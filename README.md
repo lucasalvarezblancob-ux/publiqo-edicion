@@ -7,6 +7,7 @@ que contiene, y las que se vayan añadiendo después **se instalan y se actualiz
 |---|---|
 | [`edicion-horizontal`](edicion-horizontal/) | Edición de vídeo horizontal 16:9 para YouTube a partir de brutos largos: montaje, dinamismo, recursos, intro, rótulos, mapas, música, render 4K y el paquete de YouTube (títulos, miniaturas, descripción). Trae ya hecho el perfil de Reino Selva. |
 | [`edicion-reels`](edicion-reels/) | Edición de reels verticales 9:16 en Remotion: voz en off (propia o con IA), hablando a cámara con ganchos de texto, transiciones, posing, montajes de vida, subtítulos palabra a palabra, guiones, música y descripciones. **Solo macOS.** Es una copia de la skill de Publiqo que se actualiza sola (ver «Para el autor»). |
+| [`guionaje-reels`](guionaje-reels/) | Guiones de reels para cualquier creador y nicho: ideas con su gancho, guion completo (voz, texto en pantalla y plano por frase), análisis y adaptación de virales, y aprende de cada corrección. Carga el contexto de cada creador (se guarda en `~/Documents/Guionaje`). Se enlaza global: se usa desde cualquier carpeta. Es una copia de la skill de Publiqo que se actualiza sola. |
 
 Es público para descargar; **solo el autor sube cambios**. Funciona en **macOS y Windows**.
 
@@ -65,15 +66,15 @@ cambiado el autor. Cada publicación es una versión (`v2.0`, `v2.1`…) en
 | `publicar.sh --volver v2.1` | rollback para todos (se publica como versión nueva; no se borra historial) |
 | skill nueva | una carpeta con su `SKILL.md`; al publicar, a todos se les instala sola. Con un archivo `.solo-carpeta` no se enlaza global (se instala en su carpeta de trabajo, como `edicion-horizontal`) |
 | `publicar.sh --solo <skill> "<qué cambió>"` | versión nueva con solo esa carpeta; lo demás que haya sin publicar se queda como está |
-| `espejo_reels.sh` | copia `edicion-reels` desde `~/Projects/skills` y la publica; lo lanza solo el hook `post-commit` |
+| `espejo.sh <skill>` | copia `edicion-reels` o `guionaje-reels` desde `~/Projects/skills` y la publica; lo lanza solo el hook `post-commit` |
 | `sincronizar.sh` | lo lanza el hook al abrir Claude Code: trae la versión nueva y enlaza las skills nuevas (de las que se usan desde su carpeta, avisa una vez) |
 
-**`edicion-reels` no se edita aquí.** Su original está en el repo de skills de Publiqo (`publiqo-agency/skills`,
-`~/Projects/skills/edicion-reels`), que sigue funcionando igual que siempre. Cada commit que toque `edicion-reels/`
-allí se copia aquí y se publica como versión nueva, sin hacer nada. Lo hace el hook `post-commit` de
-`~/Projects/skills`, que deja puesto `espejo_reels.sh --instalar-hook`, y deja un log en `.git/espejo-reels.log`. Si
-falla, sale un aviso de macOS. Si hiciste commits de `edicion-reels` desde otro ordenador, `espejo_reels.sh` los pone
-al día a mano (sin cambios no publica nada). En esta copia la skill es siempre de solo lectura (`modo.sh` → `local`).
+**`edicion-reels` y `guionaje-reels` no se editan aquí.** Su original está en el repo de skills de Publiqo
+(`publiqo-agency/skills`, `~/Projects/skills/<skill>`), que sigue funcionando igual que siempre. Cada commit que toque
+una de ellas allí se copia aquí y se publica como versión nueva, sin hacer nada. Lo hace el hook `post-commit` de
+`~/Projects/skills`, que deja puesto `espejo.sh --instalar-hook`, y deja un log en `.git/espejo.log`. Si falla, sale
+un aviso de macOS. Si hiciste commits desde otro ordenador, `espejo.sh <skill>` (o `--todas`) los pone al día a mano
+(sin cambios no publica nada). En esta copia las dos son siempre de solo lectura (`modo.sh` → `local`).
 
 Se puede publicar desde cualquier ordenador con una cuenta de `AUTORES` o colaboradora del repo: `publicar.sh` junta
 antes lo que se haya publicado desde otro ordenador.

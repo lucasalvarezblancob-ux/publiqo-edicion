@@ -8,7 +8,7 @@
 #                                                   nueva (nada se borra del historial; se puede volver a cualquier otra)
 #   publicar.sh --versiones                         lista las versiones publicadas
 #   publicar.sh --solo <skill> "<qué cambió>"       versión nueva con solo los cambios de esa carpeta (lo demás que
-#                                                   haya sin publicar se queda como está; lo usa espejo_reels.sh)
+#                                                   haya sin publicar se queda como está; lo usa espejo.sh)
 # Antes del commit, cada skill puede preparar lo suyo con <skill>/antes_de_publicar.sh (edicion-horizontal copia ahí
 # los perfiles de creadores desde la carpeta de edición del autor).
 set -euo pipefail
