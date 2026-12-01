@@ -1,0 +1,1830 @@
+{
+ "video": {
+  "archivo": "refs/estudio/casual-geographic/2025-10-24_why-this-is-the-scariest-predator-of-all-time.mp4",
+  "creador": "casual-geographic",
+  "canal": "Casual Geographic",
+  "url": "https://www.youtube.com/watch?v=JmPv79OiIug",
+  "titulo": "Why This is the Scariest Predator of All Time",
+  "duracion": "17:32 (1051,9 s; contenido hasta 17:14.3 y 17,6 s de pantalla final)",
+  "publicado": "2025-10-24",
+  "estilo": "documental",
+  "tipo": "estudio (voz en off guionada sobre recurso ajeno con el presentador recortado por croma y pegado en una esquina; nunca a pantalla completa ni sentado en un set)",
+  "variante": "otra",
+  "idioma": "en",
+  "resolucion": "1920x1080, 23,976 fps",
+  "material_analizado": "transcripcion.txt/.json (en, large-v3-turbo, por palabra), cortes.json (umbral 10: 238 cortes) + recuento propio (cortes.scd.txt a umbral 5 cruzado con un detector propio de diferencia+histograma a 24 fps; las 91 discrepancias revisadas a ojo en detalle/verif_cortes_0/1.jpg → 251 cortes), audio.json, sonoridad.json, sfx.json + sfx_hoja_00/03/04, todas las hojas (intro_fot, intro, min, final), 11 tramos a 0,1 s (0:00, 0:12, 4:10, 5:00, 7:30, 8:14, 10:06, 12:46, 16:26, 17:02, 17:08) + 3 a 0,25-0,5 s (9:24, 10:34, 13:58), detector propio de presentador a 4 fps (cinta roja de la gorra + camiseta negra debajo; 4 falsos positivos quitados y 3 apariciones partidas a mano), detector de formato a 2 fps (vertical con fondo desenfocado / barras negras), 27 fotogramas 1080p en rotulos/ con 20 recortes y fuente_rotulo.py, medir_zoom.py en 10 planos."
+ },
+ "variante": {
+  "valor": "otra",
+  "descripcion": "Igual que en el vídeo de 2026 del canal: narrador en off con «presentador pegatina». El creador, grabado en croma (plano medio, gorra negra hacia atrás con cinta roja, camiseta negra, cadena plateada, micro pequeño de mano), aparece recortado ENCIMA del recurso, que sigue corriendo detrás. Esquina inferior izquierda el 84 % del tiempo en que sale, derecha el 16 %; a veces desplazado hacia el centro para pegarse al borde de un clip vertical (3:01, 12:34, 15:28, 16:03). No hay plano propio a pantalla completa ni set.",
+  "pct_presentador_superpuesto": 27.9,
+  "pct_solo_recurso_con_voz_en_off": 72.1,
+  "pct_presentador_a_pantalla_completa": 0,
+  "pct_sentado_en_set": 0,
+  "pct_voz_en_off_manos_silueta": 0,
+  "como_se_midio": "detector a 4 fps (4207 muestras): mancha roja de la cinta (H<8 o >172, S>140) con camiseta oscura justo debajo; validado contra las hojas min_* y los tramos a 0,1 s. 56 apariciones, 294,0 s de 1051,9 (28,4 % del contenido sin la pantalla final)."
+ },
+ "resumen": [
+  "Explicador de ciencia animal con humor de internet: 17:14 de argumento + 17,6 s de pantalla final para defender que el cocodrilo es «el depredador más temible de todos los tiempos», contado como una build rota de videojuego («cheats», «Dark Souls boss», «nepo babies»).",
+  "Misma fórmula visual que el vídeo de 2026: el presentador es un recorte de croma en una esquina inferior encima del recurso, 27,9 % del tiempo, 56 apariciones de mediana 4,0 s (p10 2,0, p90 10,6), una cada 16,5 s de mediana; nunca a pantalla completa.",
+  "La gran diferencia con 2026 está en el material: aquí pesa mucho el clip de móvil de redes (≈28 % del tiempo es vídeo vertical con los lados rellenos del mismo clip desenfocado, frente a ≈7,5 % en 2026), con crédito a la cuenta de origen; no hay animación propia de papel recortado, ni archivo dentro de un televisor, ni censura con pixelado.",
+  "Ritmo algo más lento: 251 cortes en 17:14 = 14,6/min (16,0 en 2026), mediana 3,61 s por plano (p10 1,69, p90 7,0), solo un 3 % de planos por debajo de 1 s y una sola ráfaga (0:57-0:58, SpongeBob → hongo nuclear).",
+  "El plano que nombra la frase entra de mediana 140 ms ANTES de la palabra (12 de 17 medidas antes); cuando la palabra va a media frase el corte se adelanta al inicio de la frase (−0,8 a −1,75 s).",
+  "No hay título ni cabecera: el gancho arranca con voz en el fotograma 0 («Some animals very clearly got the middle finger from evolution») y la música no entra hasta 0:07, a −48 dB.",
+  "Textos frecuentes (≈38 eventos, 2,2/min): términos técnicos tecleados letra a letra (Brumation, negligible senescence, anthrax/cholera/botulism), cifra en caja negra con borde amarillo y contador (2643 PSI), cifras en blanco con contorno, nombre en caligrafía y muchos apartes del editor arriba a la derecha («*these are alligators», «Not Gustave, at least I don't think»).",
+  "Memes de cine y dibujos como remate (SpongeBob, Patrick, Ratatouille, DiCaprio señalando, el Lagarto de Spider-Man, un «Find Luigi»), recortes de artículos sobre papel arrugado con subrayado amarillo y capturas de web.",
+  "Mezcla muy baja (−24,7 LUFS integrados, 7 dB por debajo del vídeo de 2026), música solo el 64 % del tiempo y 15,5 dB bajo la voz; casi 4 minutos sin música (6:35-10:32) y un golpe de susto (9:41.4, +8 dB sobre la voz) tras 2 s de silencio en el gag de Halloween.",
+  "Sponsor Ground News de 69 s (10:18-11:27) enganchado con el chiste de los conejos con cuernos; cierre sin CTA hablado y pantalla final negra con agua animada y «Thanks for watching!»."
+ ],
+ "contexto": {
+  "quien": "El creador de Casual Geographic: voz en off continua y recorte de croma en la esquina. Personajes citados: el experto Vladimir Dinets (rótulo «Vladimir Dinet»), Chris/«*actually CHIP» Campbell (Okefenokee), Steve Irwin, los adolescentes australianos del árbol (2003), Ryan el kayakista neozelandés y Gustave, el cocodrilo del Nilo de 300 muertes.",
+  "donde": "Ningún rodaje propio: humedales de Florida, Australia, África y zoológicos en metraje ajeno; el presentador está sobre croma.",
+  "objetivo": "Demostrar con una lista de «superpoderes» (inteligencia, mordida, osteodermos, ojos, inmortalidad, resistencia al cáncer, trepar, sensores de presión) que el cocodrilo es el depredador de los depredadores y el gran depredador de humanos.",
+  "tono": "Divulgativo y gamberro, de jerga gamer y de calle («murk», «clock your routine», «two-factor authentication»). Picos de humor absurdo (cuenta atrás de Halloween, «Find Luigi») y un final de respeto («khaki Jesus», Steve Irwin).",
+  "gancho_5s": "0:00-0:05.4: voz desde el fotograma 0 sin música, tres planos «perdedores de la evolución» en 3,2 s (esqueleto de kiwi con su huevo 0:00, cráneo de babirusa 0:00.7, anatomía de hiena 0:01.7) y en 0:03.2 «This, though, this is the portrait of privilege» sobre un caimán con el morro fuera del hielo.",
+  "gancho_30s": "Lista de superpoderes («bulletproof, sawtoothed, predatory sledgehammer with hyperintelligence, parkour prowess…» 0:05.4) sobre cocodrilo al ataque y caimán en un campo de golf; primer presentador 0:16.0 «Yeah, that menace is alive»; rótulo «Brumation» 0:18.7 y caimanes congelados. Promesa 0:49.7-1:03: «the most disrespectful addition to the food web… humanity's greatest predator».",
+  "preguntas_abiertas": [
+   {
+    "abre": "0:47.4 «Thanks to another superpower we'll get into later»",
+    "cierra": "13:08-13:33 los sensores de presión del morro"
+   },
+   {
+    "abre": "0:53.7 «it is humanity's greatest predator»",
+    "cierra": "14:29-16:45 el que más humanos mata, historias de 2003, Ryan y Gustave"
+   },
+   {
+    "abre": "2:34.7 «how do the crocs share their victims?»",
+    "cierra": "2:51-3:18 turnos de caza en el Okefenokee"
+   },
+   {
+    "abre": "13:55.6 «What is it about this semi-aquatic bioweapon that makes me confidently call them the scariest predator on earth?»",
+    "cierra": "14:03.0 «Oh, simple. They're a predator's predator» + tarjeta 14:04"
+   },
+   {
+    "abre": "9:23-9:41 aviso «Viewer discretion is advised… Last chance»",
+    "cierra": "9:41.0 susto: el ciervo con papilomavirus"
+   }
+  ],
+  "giros": [
+   "4:13-4:32 cambio de bloque de cerebro a «hardware» con fundido a negro y 11 s de música sola.",
+   "9:23 desvío a un aviso de gore de Halloween fuera del tema (papilomavirus en ciervos y conejos) que sirve de puente al sponsor.",
+   "13:01 «we finally found a weakness» (ve mal bajo el agua)… y la compensa con algo peor.",
+   "14:03 la respuesta al título: es el depredador de los depredadores.",
+   "16:12 Gustave nunca fue capturado: «there's a small but legitimate chance he's still out there»."
+  ],
+  "recompensas": [
+   "Clips virales reales: caimanes congelados, trepando vallas y árboles, entrando en una casa (9:26).",
+   "Memes de remate ≈1 por minuto.",
+   "Cifras grandes: 3.700 psi, 20 pies, 2.000 libras, 2 años sin comer, vivo desde 1900.",
+   "Susto del ciervo (9:41) tras una cuenta atrás.",
+   "Historias de supervivencia narradas (15:06-15:55) y la leyenda de Gustave (16:12)."
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 4,
+   "motivo": "cold open: 21 cortes, lista de superpoderes, primer presentador 0:16, rótulo Brumation, SpongeBob + hongo nuclear 0:57"
+  },
+  {
+   "minuto": 1,
+   "nivel": 3,
+   "motivo": "tarjeta Crocodilians 1:04, cebo con palos; 12 cortes, planos de 4-10 s"
+  },
+  {
+   "minuto": 2,
+   "nivel": 3,
+   "motivo": "caza en grupo: recorte de artículo subrayado 2:02, fotos de los expertos con nombre; 13 cortes"
+  },
+  {
+   "minuto": 3,
+   "nivel": 3,
+   "motivo": "turnos de caza y rutinas humanas; rótulo-chiste «Put a Halo 'round your Dome» 3:55"
+  },
+  {
+   "minuto": 4,
+   "nivel": 4,
+   "motivo": "tarjeta del vídeo propio «Humiliated by Nature» 4:10, fundido a negro 4:19.5 y 11 s de música sola más alta (−32,5 dB), mordida con contador «2643 PSI» 4:41"
+  },
+  {
+   "minuto": 5,
+   "nivel": 3,
+   "motivo": "dientes, death roll, ácido, osteodermos; 14 cortes, música baja"
+  },
+  {
+   "minuto": 6,
+   "nivel": 3,
+   "motivo": "termostato, cola, cifras 20 feet/2,000 pounds 6:35; se va la música a 6:35"
+  },
+  {
+   "minuto": 7,
+   "nivel": 4,
+   "motivo": "ojos y fóvea: diagramas, Ratatouille 7:33, DiCaprio 7:36, «Find Luigi» 7:40; 17 cortes sin música"
+  },
+  {
+   "minuto": 8,
+   "nivel": 3,
+   "motivo": "resistencia e inmortalidad: anthrax/cholera/botulism tecleados, negligible senescence, artículo de Henry; 14 cortes"
+  },
+  {
+   "minuto": 9,
+   "nivel": 5,
+   "motivo": "Lagarto de Spider-Man 8:59, caimán entrando en casa con reloj «10:07», aviso de gore, Patrick, cuenta atrás y golpe de susto 9:41.4, ciervo y conejos; 17 cortes"
+  },
+  {
+   "minuto": 10,
+   "nivel": 2,
+   "motivo": "sponsor Ground News: animación de pantallas 10:06-10:18, grabación de web; 7 cortes"
+  },
+  {
+   "minuto": 11,
+   "nivel": 2,
+   "motivo": "fin del sponsor con QR (11:16-11:27) y vuelta al tema 11:27"
+  },
+  {
+   "minuto": 12,
+   "nivel": 4,
+   "motivo": "corre, trepa árboles y vallas, Florida; 19 cortes, presentador sobre los verticales"
+  },
+  {
+   "minuto": 13,
+   "nivel": 3,
+   "motivo": "debilidad bajo el agua y sensores de presión; 17 cortes"
+  },
+  {
+   "minuto": 14,
+   "nivel": 4,
+   "motivo": "tarjeta «THEY'RE A PREDATOR'S PREDATOR» 14:04, leopardos, leones, tiburones; 17 cortes"
+  },
+  {
+   "minuto": 15,
+   "nivel": 3,
+   "motivo": "historias: adolescentes en el árbol con tira de película 15:05-15:08, Ryan"
+  },
+  {
+   "minuto": 16,
+   "nivel": 4,
+   "motivo": "Gustave con apartes «Not Gustave…» y «Actual footage… I think» sobre archivo antiguo; conclusión"
+  },
+  {
+   "minuto": 17,
+   "nivel": 2,
+   "motivo": "frase final 17:09, negro 17:14.3 y pantalla final con agua animada"
+  }
+ ],
+ "ritmo_informacion": "Un dato, superpoder o chiste nuevo cada 6-10 s; cada cambio de idea trae plano nuevo (14,6 cortes/min). Es guion leído, sin esperas que recortar. Los bloques se marcan con una vuelta del presentador, un fundido a negro (4:19.5), una tarjeta negra con texto tecleado (14:04) o el sponsor.",
+ "estructura": [
+  {
+   "desde": "0:00.0",
+   "hasta": "1:03.2",
+   "parte": "cold open / gancho",
+   "que_pasa": "«middle finger from evolution» frente a «portrait of privilege», lista de superpoderes, brumación con caimanes en el hielo, promesa «humanity's greatest predator», chiste de Oppenheimer con SpongeBob y hongo nuclear"
+  },
+  {
+   "desde": "1:03.2",
+   "hasta": "1:11.2",
+   "parte": "aclaración",
+   "que_pasa": "«I'm gonna be saying crocodiles…»: tarjeta Crocodilians con 4 clips verticales y etiquetas amarillas"
+  },
+  {
+   "desde": "1:11.2",
+   "hasta": "4:13.3",
+   "parte": "bloque 1: inteligencia",
+   "que_pasa": "cebo con palos, estaciones, caza en círculo, Vladimir Dinets, turnos de caza en el Okefenokee, memorizan tu rutina; cierre «the most dangerous kind of croc is actually an investigator» + tarjeta de vídeo propio 4:10"
+  },
+  {
+   "desde": "4:13.3",
+   "hasta": "4:31.8",
+   "parte": "transición",
+   "que_pasa": "presentador «disrespectful hardware… motion-activated bear trap», fundido a negro 4:19.5-4:20.4 y 11 s de cocodrilos con música sola"
+  },
+  {
+   "desde": "4:31.8",
+   "hasta": "9:23.1",
+   "parte": "bloque 2: hardware / cuerpo",
+   "que_pasa": "mordida (comparativa PSI), dientes, ahogamiento, death roll, ácido, sangre dirigida, osteodermos (camuflaje de ondas, termostato, antiácido), tamaño, cola, ojos y fóvea, plot armor, senescencia despreciable, cáncer, regeneración"
+  },
+  {
+   "desde": "9:23.1",
+   "hasta": "10:18.7",
+   "parte": "desvío de Halloween",
+   "que_pasa": "aviso de gore, cuenta atrás, susto con el ciervo con papilomavirus, conejos con cuernos de Colorado; puente al sponsor"
+  },
+  {
+   "desde": "10:18.7",
+   "hasta": "11:27.5",
+   "parte": "sponsor Ground News",
+   "que_pasa": "69 s: animación de marca, demo en la web con la noticia de los conejos, 40 % y QR"
+  },
+  {
+   "desde": "11:27.5",
+   "hasta": "13:46.0",
+   "parte": "bloque 3: más habilidades",
+   "que_pasa": "apnea y ayuno de 2 años, sobrevivió a los dinosaurios, corre, mito del zigzag, trepa árboles y vallas (Florida), primo de las aves, la única debilidad (vista bajo el agua) y los sensores de presión, regenera la cola"
+  },
+  {
+   "desde": "13:46.0",
+   "hasta": "14:06.0",
+   "parte": "giro / tesis",
+   "que_pasa": "«What is it… scariest predator on earth? Oh, simple» + tarjeta negra tecleada «THEY'RE A PREDATOR'S PREDATOR»"
+  },
+  {
+   "desde": "14:06.0",
+   "hasta": "16:45.2",
+   "parte": "bloque 4: depredador de depredadores y de humanos",
+   "que_pasa": "leopardos, leones, tiburones toro; no discrimina presas, está en todas partes, el que más humanos mata; historias de 2003 y de Ryan; Gustave"
+  },
+  {
+   "desde": "16:45.2",
+   "hasta": "17:14.3",
+   "parte": "cierre",
+   "que_pasa": "«This is the scariest predator on Earth. But of course, it's just an animal…», Steve Irwin, «beware the landlord of croc country»"
+  },
+  {
+   "desde": "17:14.3",
+   "hasta": "17:31.9",
+   "parte": "pantalla final",
+   "que_pasa": "negro 0,3 s y fondo de agua animada gris; «Thanks for watching!» 17:14.9-17:20.2; música sola"
+  }
+ ],
+ "presentador": {
+  "resumen": "Nunca a pantalla completa. 56 apariciones como recorte de croma en una esquina encima del recurso: 294,0 s = 27,9 % del vídeo (28,4 % del contenido); el 72 % restante es solo recurso con su voz en off. En el cold open sale el 18 % del tiempo, en los bloques entre el 25 y el 27 % y en el sponsor el 66 %.",
+  "pct_tiempo_visible": 27.9,
+  "pct_tiempo_con_recurso": 27.9,
+  "pct_tiempo_solo_recurso": 72.1,
+  "segundos_visible": 294.0,
+  "apariciones": 56,
+  "duracion_por_aparicion_s": {
+   "mediana": 4.0,
+   "p10": 2.0,
+   "p90": 10.6,
+   "min": 1.0,
+   "max": 19.8
+  },
+  "cada_cuanto_vuelve": "mediana 16,5 s de inicio a inicio; hueco sin él de mediana 11,2 s; hueco máximo 41,0 s",
+  "por_partes_pct": [
+   {
+    "parte": "cold open 0:00-1:09",
+    "pct": 18.4
+   },
+   {
+    "parte": "1:09-4:19 inteligencia",
+    "pct": 27.0
+   },
+   {
+    "parte": "4:19-10:21 cuerpo + Halloween",
+    "pct": 27.3
+   },
+   {
+    "parte": "10:21-11:30 sponsor",
+    "pct": 66.0
+   },
+   {
+    "parte": "11:30-17:14 habilidades, humanos y cierre",
+    "pct": 24.8
+   }
+  ],
+  "cuando_vuelve": {
+   "chiste_o_remate": 19,
+   "frase_clave_o_tesis": 12,
+   "explicacion_o_historia": 8,
+   "inicio_o_cierre_de_bloque": 6,
+   "aparte_pregunta_o_interpelacion": 6,
+   "sponsor": 4,
+   "opinion": 4,
+   "ejemplos": [
+    "0:16.0 chiste «Yeah, that menace is alive»",
+    "3:55.0 chiste «That's a real PhD» con rótulo",
+    "4:13.8 cierra bloque y presenta el siguiente",
+    "9:37.0 cuenta atrás y reacción al susto",
+    "14:03.0 respuesta al título «Oh, simple. They're…»",
+    "16:55.2 opinión sobre Steve Irwin"
+   ],
+   "nota": "vuelve sobre todo en la frase con chiste o gancho (31 de 56) y casi siempre la frase entera; nunca para leer un dato largo, que va en recurso o rótulo."
+  },
+  "entrada_salida": "corte seco, 0 f, sin animación. Entra con el corte del fondo 26 de 56 veces y a mitad de plano 30; sale con el corte del fondo 52 de 56 (93 %). Si el fondo cambia mientras habla, puede pasar a la otra esquina en ese corte (0:33.5, 3:46, 9:30, 10:53, 12:56).",
+  "lista_apariciones": [
+   {
+    "desde": "0:16.0",
+    "hasta": "0:18.5",
+    "dur_s": 2.5,
+    "lado": "izquierda",
+    "motivo": "chiste/remate del gancho («Yeah, that menace is alive. Find out if you want to.»)"
+   },
+   {
+    "desde": "0:28.2",
+    "hasta": "0:35.2",
+    "dur_s": 7.0,
+    "lado": "izquierda y derecha",
+    "motivo": "explicación (brumación); cambia de esquina con el corte de 0:33.5"
+   },
+   {
+    "desde": "0:54.0",
+    "hasta": "0:57.2",
+    "dur_s": 3.2,
+    "lado": "izquierda",
+    "motivo": "tesis del vídeo + chiste («humanity's greatest predator… Oppenheimer»)"
+   },
+   {
+    "desde": "1:09.5",
+    "hasta": "1:16.2",
+    "dur_s": 6.8,
+    "lado": "izquierda",
+    "motivo": "inicio de bloque 1 (inteligencia) y opinión («I cannot express how much…»)"
+   },
+   {
+    "desde": "1:26.8",
+    "hasta": "1:30.2",
+    "dur_s": 3.5,
+    "lado": "izquierda",
+    "motivo": "frase clave («without the implication»)"
+   },
+   {
+    "desde": "2:11.2",
+    "hasta": "2:14.8",
+    "dur_s": 3.5,
+    "lado": "izquierda",
+    "motivo": "presenta al experto («as expert Vladimir Dinet will tell you»)"
+   },
+   {
+    "desde": "2:18.5",
+    "hasta": "2:25.0",
+    "dur_s": 6.5,
+    "lado": "derecha",
+    "motivo": "chiste («their thesis statement is your headstone engravement»)"
+   },
+   {
+    "desde": "2:34.8",
+    "hasta": "2:40.0",
+    "dur_s": 5.2,
+    "lado": "izquierda",
+    "motivo": "pregunta retórica que abre historia («how do the crocs share their victims?»)"
+   },
+   {
+    "desde": "2:51.2",
+    "hasta": "2:58.5",
+    "dur_s": 7.2,
+    "lado": "izquierda",
+    "motivo": "cuenta la historia de Campbell"
+   },
+   {
+    "desde": "3:01.0",
+    "hasta": "3:02.2",
+    "dur_s": 1.2,
+    "lado": "izquierda",
+    "motivo": "aparte («or more like wading»), recorte desplazado al centro"
+   },
+   {
+    "desde": "3:25.2",
+    "hasta": "3:28.0",
+    "dur_s": 2.8,
+    "lado": "izquierda y derecha",
+    "motivo": "frase clave («your ignorance ain't bliss»)"
+   },
+   {
+    "desde": "3:43.0",
+    "hasta": "3:47.5",
+    "dur_s": 4.5,
+    "lado": "izquierda y derecha",
+    "motivo": "remate de explicación («very little energy»); izquierda→derecha"
+   },
+   {
+    "desde": "3:55.0",
+    "hasta": "4:00.2",
+    "dur_s": 5.2,
+    "lado": "izquierda",
+    "motivo": "chiste + rótulo («put a halo around your head. That's a real PhD»)"
+   },
+   {
+    "desde": "4:13.8",
+    "hasta": "4:18.5",
+    "dur_s": 4.8,
+    "lado": "izquierda",
+    "motivo": "cierre de bloque y presenta el siguiente («disrespectful hardware… bear trap»)"
+   },
+   {
+    "desde": "4:48.8",
+    "hasta": "4:52.0",
+    "dur_s": 3.2,
+    "lado": "derecha",
+    "motivo": "contraste (dientes de tiburón) encima del recorte de artículo, a la derecha"
+   },
+   {
+    "desde": "5:06.5",
+    "hasta": "5:09.5",
+    "dur_s": 3.0,
+    "lado": "izquierda",
+    "motivo": "chiste («you'll pass tense long before he does»)"
+   },
+   {
+    "desde": "5:16.0",
+    "hasta": "5:20.2",
+    "dur_s": 4.2,
+    "lado": "izquierda",
+    "motivo": "frase clave («the death roll»)"
+   },
+   {
+    "desde": "5:26.0",
+    "hasta": "5:35.8",
+    "dur_s": 9.8,
+    "lado": "izquierda",
+    "motivo": "explicación larga (sangre al estómago, ácido)"
+   },
+   {
+    "desde": "6:12.0",
+    "hasta": "6:18.2",
+    "dur_s": 6.2,
+    "lado": "izquierda",
+    "motivo": "abre sub-bloque («There's one more trick under its skin»)"
+   },
+   {
+    "desde": "6:28.5",
+    "hasta": "6:32.5",
+    "dur_s": 4.0,
+    "lado": "izquierda",
+    "motivo": "opinión («Crocs are nature's nepo babies»)"
+   },
+   {
+    "desde": "6:39.2",
+    "hasta": "6:43.2",
+    "dur_s": 4.0,
+    "lado": "izquierda",
+    "motivo": "explicación (cola con grasa)"
+   },
+   {
+    "desde": "6:47.8",
+    "hasta": "6:52.8",
+    "dur_s": 5.0,
+    "lado": "izquierda",
+    "motivo": "frase clave (la cola te rompe la pierna)"
+   },
+   {
+    "desde": "7:12.0",
+    "hasta": "7:14.5",
+    "dur_s": 2.5,
+    "lado": "izquierda",
+    "motivo": "remate («retract their eyeballs»)"
+   },
+   {
+    "desde": "7:26.8",
+    "hasta": "7:29.2",
+    "dur_s": 2.5,
+    "lado": "izquierda",
+    "motivo": "anticipa («not even the most broken part of their vision»)"
+   },
+   {
+    "desde": "7:37.9",
+    "hasta": "7:40.4",
+    "dur_s": 2.5,
+    "lado": "izquierda",
+    "motivo": "chiste/meme («got him»)"
+   },
+   {
+    "desde": "7:43.0",
+    "hasta": "7:47.8",
+    "dur_s": 4.8,
+    "lado": "izquierda",
+    "motivo": "frase clave (fóvea «skid mark»)"
+   },
+   {
+    "desde": "7:53.0",
+    "hasta": "7:57.2",
+    "dur_s": 4.2,
+    "lado": "izquierda",
+    "motivo": "interpela al espectador («get a book and try to read…»)"
+   },
+   {
+    "desde": "8:23.5",
+    "hasta": "8:24.8",
+    "dur_s": 1.2,
+    "lado": "izquierda",
+    "motivo": "matiz («It doesn't make them immortal»)"
+   },
+   {
+    "desde": "8:40.0",
+    "hasta": "8:42.8",
+    "dur_s": 2.8,
+    "lado": "izquierda",
+    "motivo": "chiste («some sick muppet made them resistant to cancer»)"
+   },
+   {
+    "desde": "8:57.0",
+    "hasta": "8:59.2",
+    "dur_s": 2.2,
+    "lado": "izquierda",
+    "motivo": "chiste («a cancer to cancer»)"
+   },
+   {
+    "desde": "9:26.4",
+    "hasta": "9:34.3",
+    "dur_s": 7.9,
+    "lado": "izquierda y derecha",
+    "motivo": "aviso de contenido + CTA a salir («Viewer discretion is advised… go here»)"
+   },
+   {
+    "desde": "9:37.0",
+    "hasta": "9:51.0",
+    "dur_s": 14.0,
+    "lado": "izquierda",
+    "motivo": "cuenta atrás y reacción («3, 2, happy Halloween… I did gag a little»)"
+   },
+   {
+    "desde": "10:03.5",
+    "hasta": "10:18.2",
+    "dur_s": 14.8,
+    "lado": "izquierda",
+    "motivo": "chiste + enlace al sponsor («worst thing you can see while a mile high»)"
+   },
+   {
+    "desde": "10:24.0",
+    "hasta": "10:31.8",
+    "dur_s": 7.8,
+    "lado": "izquierda",
+    "motivo": "sponsor (qué hace Ground News)"
+   },
+   {
+    "desde": "10:34.0",
+    "hasta": "10:53.8",
+    "dur_s": 19.8,
+    "lado": "izquierda y derecha",
+    "motivo": "sponsor (demo en pantalla, cambia de esquina)"
+   },
+   {
+    "desde": "11:08.2",
+    "hasta": "11:26.2",
+    "dur_s": 18.0,
+    "lado": "izquierda",
+    "motivo": "sponsor CTA (40 %, QR, URL)"
+   },
+   {
+    "desde": "11:33.2",
+    "hasta": "11:36.0",
+    "dur_s": 2.8,
+    "lado": "izquierda",
+    "motivo": "vuelta al tema tras el sponsor («banned in any game»)"
+   },
+   {
+    "desde": "11:48.5",
+    "hasta": "11:50.5",
+    "dur_s": 2.0,
+    "lado": "izquierda",
+    "motivo": "chiste («God bless the bloke that breaks his fast»)"
+   },
+   {
+    "desde": "12:07.0",
+    "hasta": "12:14.2",
+    "dur_s": 7.2,
+    "lado": "derecha",
+    "motivo": "chiste («this is the one time I wish you were AI»), a la derecha"
+   },
+   {
+    "desde": "12:21.5",
+    "hasta": "12:22.8",
+    "dur_s": 1.2,
+    "lado": "izquierda",
+    "motivo": "remate («except they can do that too»)"
+   },
+   {
+    "desde": "12:26.8",
+    "hasta": "12:30.2",
+    "dur_s": 3.5,
+    "lado": "izquierda",
+    "motivo": "dato (árboles a 10 y 30 pies)"
+   },
+   {
+    "desde": "12:34.5",
+    "hasta": "12:40.5",
+    "dur_s": 6.0,
+    "lado": "izquierda",
+    "motivo": "chiste («a drop gator was an unmentioned possibility»)"
+   },
+   {
+    "desde": "12:47.2",
+    "hasta": "12:59.8",
+    "dur_s": 12.5,
+    "lado": "izquierda y derecha",
+    "motivo": "aparte («now's a good time to mention…» aves), izquierda→derecha"
+   },
+   {
+    "desde": "13:01.8",
+    "hasta": "13:04.5",
+    "dur_s": 2.8,
+    "lado": "izquierda",
+    "motivo": "giro («we finally found a weakness»)"
+   },
+   {
+    "desde": "13:25.8",
+    "hasta": "13:33.0",
+    "dur_s": 7.2,
+    "lado": "izquierda",
+    "motivo": "chiste («wake up at a Tupac concert»)"
+   },
+   {
+    "desde": "13:39.5",
+    "hasta": "13:42.5",
+    "dur_s": 3.0,
+    "lado": "izquierda",
+    "motivo": "chiste («let the croc tell it»)"
+   },
+   {
+    "desde": "14:03.0",
+    "hasta": "14:04.0",
+    "dur_s": 1.0,
+    "lado": "izquierda",
+    "motivo": "respuesta a la pregunta del vídeo («Oh, simple. They're…») justo antes de la tarjeta"
+   },
+   {
+    "desde": "14:23.0",
+    "hasta": "14:26.5",
+    "dur_s": 3.5,
+    "lado": "izquierda y derecha",
+    "motivo": "frase clave («zero prejudice»)"
+   },
+   {
+    "desde": "14:46.8",
+    "hasta": "14:48.8",
+    "dur_s": 2.0,
+    "lado": "izquierda",
+    "motivo": "frase clave («they're basically everywhere»)"
+   },
+   {
+    "desde": "15:00.8",
+    "hasta": "15:02.8",
+    "dur_s": 2.0,
+    "lado": "izquierda",
+    "motivo": "transición a historias («that number could easily be higher»)"
+   },
+   {
+    "desde": "15:28.5",
+    "hasta": "15:36.0",
+    "dur_s": 7.5,
+    "lado": "izquierda",
+    "motivo": "comentario a la historia («what else can you do in that situation?»)"
+   },
+   {
+    "desde": "16:03.5",
+    "hasta": "16:11.8",
+    "dur_s": 8.2,
+    "lado": "izquierda",
+    "motivo": "frase clave (el comedor de hombres más difícil)"
+   },
+   {
+    "desde": "16:31.5",
+    "hasta": "16:36.5",
+    "dur_s": 5.0,
+    "lado": "izquierda",
+    "motivo": "cierre de Gustav con chiste («50 shades of prey»)"
+   },
+   {
+    "desde": "16:47.8",
+    "hasta": "16:50.8",
+    "dur_s": 3.0,
+    "lado": "izquierda",
+    "motivo": "inicio del cierre / opinión («it's just an animal»)"
+   },
+   {
+    "desde": "16:55.2",
+    "hasta": "16:57.8",
+    "dur_s": 2.5,
+    "lado": "izquierda",
+    "motivo": "opinión (Steve Irwin)"
+   },
+   {
+    "desde": "17:09.0",
+    "hasta": "17:11.5",
+    "dur_s": 2.5,
+    "lado": "izquierda",
+    "motivo": "frase final («beware the landlord of croc country»)"
+   }
+  ],
+  "encuadre": "plano medio corto de cintura para arriba, cabeza en el tercio superior del recorte; mira a cámara o un poco fuera, gesticula con la mano libre y sostiene un micro pequeño. Recorte de ≈0,52 del alto de pantalla (y 515-1080 en 1080p) y ≈0,28 del ancho.",
+  "posicion": "abajo a la izquierda 84 % de las muestras / derecha 16 %; pegado al borde inferior. A veces se mete hacia dentro para quedar sobre el borde izquierdo del clip vertical (centro del recorte a x≈0,22 del ancho en 3:01, 12:34-12:59, 13:26, 15:28, 16:03).",
+  "camaras_angulos": "una sola cámara y un solo ángulo frontal en todo el vídeo; mismo vestuario y luz.",
+  "zoom_digital": "no: el recorte tiene siempre el mismo tamaño (ni cortes de escala ni punch-ins sobre él).",
+  "jump_cuts": "no se ven (al entrar y salir con los cortes del fondo, los saltos de toma quedan escondidos).",
+  "fondo_y_set": "croma eliminado: el fondo es siempre el recurso que corre detrás; con un clip vertical se coloca encima del relleno desenfocado; en el sponsor, sobre la grabación de la web."
+ },
+ "recursos": {
+  "duracion_por_plano_s": {
+   "global": {
+    "planos": 252,
+    "cortes_por_minuto": 14.6,
+    "mediana": 3.61,
+    "p10": 1.69,
+    "p90": 7.0,
+    "pct_menos_1s": 3,
+    "pct_mas_5s": 23,
+    "max": 36.75
+   },
+   "nota": "0:00-17:14.3 sin la pantalla final. cortes.json (umbral 10) da 238 (13,6/min); umbral 5 da 308 con ~65 falsos en clips de móvil movidos, agua y animaciones del sponsor; cruzado con un segundo detector y revisado a ojo → 251."
+  },
+  "por_partes": [
+   {
+    "desde": "0:00",
+    "hasta": "1:09.4",
+    "parte": "cold open",
+    "cortes_min": 19.0,
+    "mediana": 2.71,
+    "p10": 0.76,
+    "p90": 5.3
+   },
+   {
+    "desde": "1:09.4",
+    "hasta": "4:19",
+    "parte": "inteligencia",
+    "cortes_min": 13.0,
+    "mediana": 3.98,
+    "p10": 2.49,
+    "p90": 7.82
+   },
+   {
+    "desde": "4:19",
+    "hasta": "9:27",
+    "parte": "cuerpo",
+    "cortes_min": 15.0,
+    "mediana": 3.5,
+    "p10": 1.78,
+    "p90": 6.81
+   },
+   {
+    "desde": "9:27",
+    "hasta": "10:03",
+    "parte": "aviso gore",
+    "cortes_min": 18.3,
+    "mediana": 2.79,
+    "p10": 1.92,
+    "p90": 4.54
+   },
+   {
+    "desde": "10:03",
+    "hasta": "11:30",
+    "parte": "ciervo + sponsor",
+    "cortes_min": 8.3,
+    "mediana": 2.71,
+    "p10": 0.57,
+    "p90": 27.99
+   },
+   {
+    "desde": "11:30",
+    "hasta": "14:04",
+    "parte": "habilidades",
+    "cortes_min": 16.4,
+    "mediana": 3.42,
+    "p10": 1.48,
+    "p90": 6.22
+   },
+   {
+    "desde": "14:04",
+    "hasta": "17:14.3",
+    "parte": "depredador de depredadores + cierre",
+    "cortes_min": 14.5,
+    "mediana": 3.75,
+    "p10": 1.92,
+    "p90": 7.59
+   }
+  ],
+  "cortes_por_minuto_natural": [
+   21,
+   12,
+   13,
+   14,
+   12,
+   14,
+   17,
+   17,
+   14,
+   17,
+   7,
+   11,
+   19,
+   17,
+   17,
+   12,
+   13,
+   5
+  ],
+  "video_vs_foto": {
+   "video_pct_aprox": 88,
+   "foto_pct_aprox": 8,
+   "grafico_texto_pct_aprox": 4,
+   "ken_burns": "casi nunca: 4 fotos medidas fijas (×1,000-×1,006 en 1-3,5 s: 6:34.7, 2:25.2, 2:40.1, 12:41); la única que se mueve es el díptico oso polar/komodo 14:37.6-14:40.4 con zoom de salida ×0,927 en 2,8 s. Las fotos verticales van centradas con los lados de la misma foto desenfocada (6:35 «20 feet long»)."
+  },
+  "origen": [
+   {
+    "tipo": "clips de móvil verticales de redes (Shorts, TikTok, Instagram) con los lados rellenos del mismo clip ampliado y desenfocado",
+    "pct_aprox": 28,
+    "ejemplos": [
+     "0:13.6 caimán en agua turbia",
+     "0:18.6 tortuga bajo el hielo con «Brumation»",
+     "12:50 caimán trepando una valla"
+    ],
+    "como_se_midio": "detector de formato a 2 fps: 27,4 % (lados con nitidez < 1/2,2 del centro), con errores en ambos sentidos revisados en 22 muestras"
+   },
+   {
+    "tipo": "documental / stock HD horizontal (submarinos, cámara lenta, zoológicos)",
+    "pct_aprox": 40,
+    "ejemplos": [
+     "0:05.4 cocodrilo al ataque al atardecer",
+     "5:09.6 cocodrilo en plano partido agua/aire",
+     "14:06 leopardo y cocodrilo"
+    ]
+   },
+   {
+    "tipo": "fotos (expertos, cocodrilos)",
+    "pct_aprox": 8,
+    "ejemplos": [
+     "2:25 Vladimir Dinets con un cráneo",
+     "2:40 Chip Campbell",
+     "6:35 cocodrilo saltando junto a un barco"
+    ]
+   },
+   {
+    "tipo": "capturas de artículos y web sobre papel arrugado blanco, con subrayado amarillo",
+    "pct_aprox": 4,
+    "ejemplos": [
+     "2:02 «waiting in ambush»",
+     "4:50 «mutilated war blast injuries»",
+     "8:33 «He Ate People… Meet Henry»"
+    ]
+   },
+   {
+    "tipo": "memes de cine y dibujos",
+    "pct_aprox": 3,
+    "ejemplos": [
+     "0:57.1 SpongeBob (el Krusty Krab explota)",
+     "7:33 Ratatouille, 7:36.5 DiCaprio señalando",
+     "8:59 el Lagarto de Spider-Man con subtítulo «Exactly»",
+     "9:34.5 Patrick"
+    ]
+   },
+   {
+    "tipo": "sponsor (animación de marca, grabación de la web, QR)",
+    "pct_aprox": 6.5,
+    "ejemplos": [
+     "10:06-10:18 pantallas volando",
+     "10:34 demo de la noticia",
+     "11:16 QR + 40 % OFF"
+    ]
+   },
+   {
+    "tipo": "tarjetas gráficas propias (rejilla Crocodilians, «Find Luigi», tarjeta negra tecleada, clips enmarcados sobre fondo oscuro con motas)",
+    "pct_aprox": 4,
+    "ejemplos": [
+     "1:04 Crocodilians",
+     "7:40.4 Find Luigi",
+     "14:04 THEY'RE A PREDATOR'S PREDATOR",
+     "14:10.3 leopardo enmarcado"
+    ]
+   },
+   {
+    "tipo": "archivo antiguo (4:3, foto de periódico, tira de película)",
+    "pct_aprox": 3,
+    "ejemplos": [
+     "12:40 foto de periódico de un caimán en una valla",
+     "15:05-15:08 tira de película",
+     "16:28-16:36 «Actual footage… I think»"
+    ]
+   },
+   {
+    "tipo": "pantalla final",
+    "pct_aprox": 1.7,
+    "ejemplos": [
+     "17:14.3-17:31.9"
+    ]
+   }
+  ],
+  "biblioteca_stock": "no se sabe: sin marcas de agua de bancos de stock. Lo ajeno lleva crédito o marca del autor: «credit: Marty Welch» (2:50), logo de YouTube + «David Clow» (3:46), Instagram «madbioreptiles» (5:43), «Latestsightings» (14:14), «www.wildfilmsindia.com» (13:54), TikTok «jayprehistoricpets» (14:00). El HD parece de documentales de televisión sin logo.",
+  "encaje": {
+   "literal_pct_aprox": 85,
+   "ambiente_pct_aprox": 15,
+   "nota": "casi cada sustantivo concreto tiene su plano (tiburón al decir sharks, oso polar y komodo al nombrarlos, el Lagarto al decir Spider-Man); el ambiente son planos genéricos de cocodrilo bajo frases abstractas («They're not evil…»)."
+  },
+  "adelanto_sobre_palabra_ms": {
+   "mediana": -140,
+   "medidas": [
+    {
+     "palabra": "This (portrait of privilege)",
+     "t": "0:03.2",
+     "corte": "0:03.2",
+     "ms": 10
+    },
+    {
+     "palabra": "Brumation's",
+     "t": "0:18.9",
+     "corte": "0:18.6",
+     "ms": -300
+    },
+    {
+     "palabra": "Hiroshima",
+     "t": "0:57.2",
+     "corte": "0:57.1",
+     "ms": -100
+    },
+    {
+     "palabra": "mushroom",
+     "t": "0:58.6",
+     "corte": "0:58.3",
+     "ms": -330
+    },
+    {
+     "palabra": "Vlad",
+     "t": "2:25.0",
+     "corte": "2:25.1",
+     "ms": 40
+    },
+    {
+     "palabra": "Chris",
+     "t": "2:40.0",
+     "corte": "2:40.0",
+     "ms": -10
+    },
+    {
+     "palabra": "Sharks",
+     "t": "4:52.0",
+     "corte": "4:52.1",
+     "ms": 150
+    },
+    {
+     "palabra": "osteoderms",
+     "t": "5:41.8",
+     "corte": "5:40.8",
+     "ms": -1060
+    },
+    {
+     "palabra": "fovea",
+     "t": "7:29.3",
+     "corte": "7:29.2",
+     "ms": -140
+    },
+    {
+     "palabra": "Greenland (shark)",
+     "t": "8:34.9",
+     "corte": "8:33.9",
+     "ms": -1010
+    },
+    {
+     "palabra": "Buddy (Spider-Man)",
+     "t": "9:00.1",
+     "corte": "8:59.3",
+     "ms": -830
+    },
+    {
+     "palabra": "tree",
+     "t": "12:22.2",
+     "corte": "12:22.7",
+     "ms": 430
+    },
+    {
+     "palabra": "fences",
+     "t": "12:41.3",
+     "corte": "12:40.5",
+     "ms": -780
+    },
+    {
+     "palabra": "cheetahs",
+     "t": "14:10.6",
+     "corte": "14:10.3",
+     "ms": -320
+    },
+    {
+     "palabra": "sharks",
+     "t": "14:19.7",
+     "corte": "14:18.0",
+     "ms": -1750
+    },
+    {
+     "palabra": "Polar (bears)",
+     "t": "14:37.5",
+     "corte": "14:37.5",
+     "ms": 90
+    },
+    {
+     "palabra": "Gustav",
+     "t": "16:12.0",
+     "corte": "16:11.9",
+     "ms": -130
+    }
+   ],
+   "antes": 12,
+   "despues": 5,
+   "regla": "el plano entra entre −0,35 y +0,15 s de la palabra que lo nombra (11 de 17); cuando la palabra va a media frase, el corte cae al inicio de esa frase (−0,8 a −1,75 s: osteoderms, Greenland, sharks)."
+  },
+  "recursos_por_frase": "1-2 planos por frase (frase media de ≈5 s y plano de 3,6 s); en listas, un plano por elemento (0:00-0:03 tres animales en 3,2 s; 14:06-14:37 leopardo, león, tiburón, oso polar/komodo).",
+  "corte_o_transicion": "corte seco ≈97 %. Construidas: fundido a negro 4:19.5-4:20.4 (≈0,9 s) tras el cierre de bloque; tarjeta negra 14:04.0-14:06.0; tira de película con perforaciones 15:05-15:08 para el archivo de 2003; animación del sponsor 10:06-10:18; fundido a negro 17:14.2-17:14.6 a la pantalla final.",
+  "igualan_color_y_grano": "no: cada clip con su color y calidad (verticales de móvil comprimidos junto a HD de documental); la unidad la dan los rellenos desenfocados y los fondos con textura (papel arrugado, gris oscuro con motas).",
+  "censura": "no hay pixelado ni desenfoque; en su lugar un gag de aviso (9:23-9:41: «Viewer discretion is advised… go here… Last chance») antes de enseñar sin censura el ciervo con papilomavirus."
+ },
+ "intro": {
+  "duracion_s": 63.2,
+  "orden": [
+   "voz desde el fotograma 0 sin música: «middle finger from evolution» sobre 3 animales (0:00-0:03.2)",
+   "tesis «This is the portrait of privilege» (0:03.2)",
+   "lista de superpoderes (0:05.4-0:16.0); la música entra a 0:07 a −48 dB",
+   "primer presentador (0:16.0) «that menace is alive»",
+   "brumación con rótulo tecleado (0:18.6-0:47)",
+   "promesa «humanity's greatest predator» + chiste de Oppenheimer con SpongeBob y hongo nuclear (0:49.7-1:03.2)",
+   "sin título ni cabecera: entra directa la aclaración «Crocodilians» (1:04)"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 17,
+    "t": "0:00.0",
+    "que_se_ve": "esqueleto de kiwi con su huevo (rayos X)",
+    "origen": "foto ajena",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "Some animals very clearly…"
+   },
+   {
+    "f0": 17,
+    "f1": 41,
+    "t": "0:00.7",
+    "que_se_ve": "cráneo de babirusa",
+    "origen": "foto ajena",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "…got the middle finger…"
+   },
+   {
+    "f0": 41,
+    "f1": 77,
+    "t": "0:01.7",
+    "que_se_ve": "ilustración anatómica de hiena sobre blanco",
+    "origen": "ilustración ajena",
+    "camara": "fija",
+    "zoom_velocidad": "×1,006 en 1,3 s",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "…from evolution."
+   },
+   {
+    "f0": 77,
+    "f1": 130,
+    "t": "0:03.2",
+    "que_se_ve": "caimán con el morro fuera del hielo",
+    "origen": "clip ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "This, though, this is the portrait of privilege."
+   },
+   {
+    "f0": 130,
+    "f1": 233,
+    "t": "0:05.4",
+    "que_se_ve": "cocodrilo saltando a cámara al atardecer",
+    "origen": "documental HD",
+    "camara": "fija, cámara lenta",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "entra a 0:07 (−48 dB)",
+    "voz": "There is no animal that's gotten more greenlights…"
+   },
+   {
+    "f0": 233,
+    "f1": 293,
+    "t": "0:09.7",
+    "que_se_ve": "caimán gigante cruzando un campo de golf",
+    "origen": "vídeo de móvil horizontal",
+    "camara": "en mano",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "…hyperintelligence, parkour prowess…"
+   },
+   {
+    "f0": 293,
+    "f1": 325,
+    "t": "0:12.2",
+    "que_se_ve": "cocodrilo caminando en un recinto",
+    "origen": "clip ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "…cry asleep like Captain America."
+   },
+   {
+    "f0": 325,
+    "f1": 445,
+    "t": "0:13.6",
+    "que_se_ve": "vertical: caimán en agua turbia, lados desenfocados; presentador abajo izquierda desde 0:16.0 (f384)",
+    "origen": "clip de redes vertical",
+    "camara": "en mano",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "presentador recortado",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "Yeah, that menace is alive. Find out if you want to."
+   },
+   {
+    "f0": 445,
+    "f1": 510,
+    "t": "0:18.6",
+    "que_se_ve": "vertical: tortuga bajo el hielo y una zapatilla",
+    "origen": "clip de redes vertical",
+    "camara": "en mano",
+    "zoom_velocidad": "-",
+    "texto": "«Brumation» tecleado 0:18.7-0:19.0, hasta el corte",
+    "motion_graphic": "texto letra a letra",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "Brumation's pretty much hibernation for reptiles…"
+   },
+   {
+    "f0": 510,
+    "f1": 599,
+    "t": "0:21.3",
+    "que_se_ve": "caimán congelado en hielo oscuro",
+    "origen": "clip ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "…power save mode…"
+   },
+   {
+    "f0": 599,
+    "f1": 678,
+    "t": "0:25.0",
+    "que_se_ve": "caimán rompiendo el hielo con el morro",
+    "origen": "clip ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "…survive a fate with Elsa."
+   },
+   {
+    "f0": 678,
+    "f1": 802,
+    "t": "0:28.3",
+    "que_se_ve": "vertical: estanque helado dorado; presentador izquierda",
+    "origen": "clip de redes vertical",
+    "camara": "en mano",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "presentador",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "Cause gators and the like can survive a winter…"
+   },
+   {
+    "f0": 802,
+    "f1": 845,
+    "t": "0:33.5",
+    "que_se_ve": "caimán con el morro a través del hielo; el presentador pasa a la derecha",
+    "origen": "clip ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "presentador",
+    "sfx": "-",
+    "musica": "baja",
+    "voz": "…stick their snouts above water…"
+   },
+   {
+    "f0": 845,
+    "f1": 951,
+    "t": "0:35.2",
+    "que_se_ve": "morro de caimán asomando del hielo entre hojas",
+    "origen": "clip ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "se va a 0:36",
+    "voz": "…until fate decides to defrost them."
+   },
+   {
+    "f0": 951,
+    "f1": 1046,
+    "t": "0:39.7",
+    "que_se_ve": "manos sujetando el morro congelado",
+    "origen": "clip ajeno",
+    "camara": "en mano",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "Mind you, brumation's not sleep…"
+   },
+   {
+    "f0": 1046,
+    "f1": 1137,
+    "t": "0:43.6",
+    "que_se_ve": "vertical: caimán asomando en agua verde",
+    "origen": "clip de redes vertical",
+    "camara": "en mano",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "…this ill-mannered iceberg can probably sense you…"
+   },
+   {
+    "f0": 1137,
+    "f1": 1193,
+    "t": "0:47.4",
+    "que_se_ve": "caimán bajo hielo con plástico",
+    "origen": "clip ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "Thanks to another superpower we'll get into later."
+   },
+   {
+    "f0": 1193,
+    "f1": 1368,
+    "t": "0:49.8",
+    "que_se_ve": "vertical nocturno muy movido de caimanes amontonados; presentador izquierda 0:54.0-0:57.2",
+    "origen": "clip de redes vertical",
+    "camara": "en mano",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "presentador",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "…the most disrespectful addition to the food web, it is humanity's greatest predator."
+   },
+   {
+    "f0": 1368,
+    "f1": 1388,
+    "t": "0:57.1",
+    "que_se_ve": "SpongeBob: el Krusty Krab y explosión (pillarbox)",
+    "origen": "dibujos",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "entra a 0:58 (−45,6 dB)",
+    "voz": "…whatever Oppenheimer felt when Hiroshima…"
+   },
+   {
+    "f0": 1388,
+    "f1": 1431,
+    "t": "0:57.9",
+    "que_se_ve": "hongo nuclear sobre nubes",
+    "origen": "archivo",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "sí",
+    "voz": "…massacre mushroom…"
+   },
+   {
+    "f0": 1431,
+    "f1": 1535,
+    "t": "0:59.7",
+    "que_se_ve": "cocodrilo bajo el agua visto desde abajo",
+    "origen": "documental HD",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "sí",
+    "voz": "…an armor-plated equalizer onto Earth. But real quick…"
+   },
+   {
+    "f0": 1535,
+    "f1": 1665,
+    "t": "1:04.0",
+    "que_se_ve": "tarjeta Crocodilians: 4 clips verticales sobre gris con motas, título caligráfico y etiquetas amarillas",
+    "origen": "gráfico propio",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "Crocodilians / Crocodile / Caiman / Gharial / Alligator",
+    "motion_graphic": "rejilla de clips",
+    "sfx": "-",
+    "musica": "no",
+    "voz": "…crocodilians as a concept."
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "no hay título, cabecera ni logo; el cold open enlaza directo con el cuerpo.",
+   "fuente": "-",
+   "color": "-",
+   "duracion_f": 0,
+   "sonido": "-"
+  },
+  "primer_plano_hablando_s": 16.0,
+  "primer_plano_hablando_frase": "«Yeah, that menace is alive. Find out if you want to.» (recorte abajo a la izquierda sobre un vertical)"
+ },
+ "motion_graphics": [
+  {
+   "tipo": "presentador recortado (croma) en esquina",
+   "veces": 56,
+   "ejemplos": [
+    "0:16.0",
+    "9:37.0",
+    "12:47.2"
+   ],
+   "entrada_salida": "corte seco, 0 f",
+   "posicion": "abajo izquierda 84 % / derecha 16 %",
+   "alto_pantalla": "≈0,52",
+   "color": "-",
+   "fuente": "-",
+   "disparador": "chiste, frase clave, inicio de bloque, sponsor",
+   "sonido": "ninguno"
+  },
+  {
+   "tipo": "relleno desenfocado de clips y fotos verticales",
+   "veces": "≈28 % del tiempo",
+   "ejemplos": [
+    "0:13.6",
+    "6:35",
+    "12:50"
+   ],
+   "entrada_salida": "con el clip",
+   "posicion": "clip centrado de ≈0,32 del ancho; lados = el mismo clip ampliado y desenfocado",
+   "alto_pantalla": "1,0",
+   "disparador": "todo material vertical",
+   "sonido": "-"
+  },
+  {
+   "tipo": "recorte de artículo sobre papel arrugado con subrayado amarillo",
+   "veces": 4,
+   "ejemplos": [
+    "2:02",
+    "4:50 (con el presentador encima)",
+    "8:33"
+   ],
+   "entrada_salida": "corte seco",
+   "posicion": "centro",
+   "alto_pantalla": "0,25-0,45 la tarjeta",
+   "color": "blanco, subrayado #FFFF00",
+   "disparador": "cita de un estudio o noticia",
+   "sonido": "ninguno"
+  },
+  {
+   "tipo": "caja de cifra con borde amarillo y contador (comparativa de mordidas)",
+   "veces": 1,
+   "ejemplos": [
+    "4:41.4 CROCODILE 2643 PSI"
+   ],
+   "entrada_salida": "aparece la caja y el número cuenta hacia arriba",
+   "posicion": "arriba derecha",
+   "alto_pantalla": "0,17 la caja; cifra 0,07",
+   "color": "negro, borde #F5E400, texto blanco, «PSI» gris",
+   "fuente": "Montserrat 800",
+   "disparador": "cifra de mordida",
+   "sonido": "tictac de contador (confirmado)"
+  },
+  {
+   "tipo": "clip enmarcado pequeño sobre fondo oscuro con motas",
+   "veces": "≈6",
+   "ejemplos": [
+    "4:57 ñu y cocodrilo",
+    "9:00 el Lagarto",
+    "14:10.3 leopardo"
+   ],
+   "entrada_salida": "corte seco",
+   "posicion": "centro, ≈0,45 del ancho",
+   "color": "fondo gris muy oscuro con motas",
+   "disparador": "meme o clip de baja calidad",
+   "sonido": "-"
+  },
+  {
+   "tipo": "tarjeta negra con texto tecleado",
+   "veces": 1,
+   "ejemplos": [
+    "14:04.0-14:06.0 THEY'RE A PREDATOR'S PREDATOR"
+   ],
+   "entrada_salida": "letra a letra en ≈1,0 s (14:04.25-14:05.25), sale con el corte",
+   "posicion": "centro-izquierda",
+   "alto_pantalla": "0,025",
+   "color": "blanco, última palabra roja #E1141E",
+   "fuente": "sans extendida en mayúsculas (tipo Archivo Expanded), no medida",
+   "disparador": "respuesta al título",
+   "sonido": "ninguno confirmado"
+  },
+  {
+   "tipo": "«Find Luigi» (minijuego de Nintendo con cabezas de Mario, Wario y Yoshi)",
+   "veces": 1,
+   "ejemplos": [
+    "7:40.4-7:44"
+   ],
+   "entrada_salida": "corte seco",
+   "posicion": "centro sobre negro",
+   "color": "caja blanca, texto negro",
+   "fuente": "sans negra (Bangers +0,12, Bebas Neue +0,08: no fiable)",
+   "disparador": "«where's Waldo»",
+   "sonido": "-"
+  },
+  {
+   "tipo": "díptico / rejilla de clips",
+   "veces": "≈3",
+   "ejemplos": [
+    "1:04 rejilla de 4",
+    "14:37.5 oso polar + komodo"
+   ],
+   "entrada_salida": "corte seco",
+   "disparador": "enumeración",
+   "sonido": "-"
+  },
+  {
+   "tipo": "tira de película con perforaciones",
+   "veces": 1,
+   "ejemplos": [
+    "15:05-15:08"
+   ],
+   "entrada_salida": "≈3 s",
+   "disparador": "historia de 2003",
+   "sonido": "-"
+  },
+  {
+   "tipo": "animación del sponsor (pantallas en 3D, QR)",
+   "veces": 1,
+   "ejemplos": [
+    "10:06-10:18",
+    "11:16-11:27"
+   ],
+   "disparador": "sponsor",
+   "sonido": "música del sponsor"
+  }
+ ],
+ "cortes": {
+  "total": 251,
+  "por_minuto": 14.6,
+  "s_por_plano": {
+   "mediana": 3.61,
+   "p10": 1.69,
+   "p90": 7.0,
+   "max": 36.75
+  },
+  "pct_menos_1s": 3,
+  "pct_mas_5s": 23,
+  "rafagas_por_minuto": "0,06: una sola (0:57.1-0:58.3, SpongeBob → hongo nuclear, 3 cortes en 1,2 s)",
+  "pico": "cold open 0:00-1:09.4: 23 planos (19,0/min, mediana 2,71 s); minuto 12: 19 cortes",
+  "jump_cuts": "no se ven",
+  "j_l_cuts": "la voz es continua: todo el vídeo es una L/J permanente sobre el recurso",
+  "match_cuts": "no",
+  "insertos_cortos": "memes de 0,4-2,9 s (SpongeBob 0:57.1 0,8 s, hongo 0:57.9 1,8 s, DiCaprio 7:36.5 1,4 s, Patrick 9:34.5 2,5 s)",
+  "velocidad": "cámaras lentas ajenas (0:05.4); ninguna rampa propia",
+  "cortes_en_beat": "18 % de los cortes coinciden con un acento musical (42 de 238 según audio.json), lo esperable por azar: no se corta a ritmo"
+ },
+ "zooms": [
+  {
+   "tipo": "Ken Burns en fotos",
+   "escala": "×1,000-×1,006 (prácticamente fijas)",
+   "duracion": "1-3,5 s",
+   "curva": "lineal",
+   "ejemplos": [
+    "6:34.7 ×1,000",
+    "2:40.1 ×1,004",
+    "12:41 ×1,004"
+   ],
+   "por_minuto": 0
+  },
+  {
+   "tipo": "zoom de salida en díptico",
+   "escala": "×1,000→×0,927",
+   "duracion": "2,8 s",
+   "curva": "ease-out",
+   "ejemplos": [
+    "14:37.6-14:40.4"
+   ],
+   "por_minuto": 0.06
+  },
+  {
+   "tipo": "sobre el presentador",
+   "escala": "ninguno",
+   "por_minuto": 0
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "término técnico tecleado letra a letra",
+   "ejemplo": "«Brumation» 0:18.7-0:21.2 (escrito en 0,3 s; palabra «Brumation's» 0:18.86 → −160 ms); «anthrax / cholera / botulism» 8:14-8:18.4 (cada palabra 0,1-0,2 s antes de decirla); «negligible senescence» 8:19.5-8:24.7 (escrito en 0,8 s, +400 ms tras la palabra)",
+   "fuente_top3": "Brumation: Archivo 600 (+0,82), Roboto 700 (+0,63), Chakra Petch (+0,61); negligible senescence: Chakra Petch (+0,70), Roboto 700 (+0,68), Space Grotesk 700 (+0,66). A ojo: grotesca seminegra tipo Arial Bold",
+   "peso": "semibold-bold",
+   "mayusculas": "no",
+   "color": "blanco con contorno negro grueso (Brumation) o sin contorno sobre negro",
+   "tamano": "0,075 del alto (Brumation); 0,04 (negligible senescence)",
+   "posicion": "arriba centrado sobre el clip",
+   "duracion": "2,5-5,2 s, sale con el corte",
+   "sobre": "recurso"
+  },
+  {
+   "tipo": "rótulo-chiste (cita de canción)",
+   "ejemplo": "«Put a / Halo 'round your / Dome» 3:55.0-4:00.2, arriba izquierda, encima del presentador",
+   "fuente_top3": "Anton (+0,54), Barlow Condensed (+0,50), Lilita One (+0,42); «Dome» en sans fina tipo Arial",
+   "peso": "negra condensada",
+   "mayusculas": "tipo título",
+   "color": "blanco con contorno rojo #E3001B",
+   "tamano": "0,09 del alto por línea",
+   "posicion": "arriba izquierda",
+   "duracion": "5,2 s",
+   "sobre": "recurso con presentador"
+  },
+  {
+   "tipo": "cifra/medida en blanco con contorno",
+   "ejemplo": "«20 feet long (6 meters long) 2,000 pounds (907 kilograms)» 6:34.6-6:37.0, 4 líneas",
+   "fuente_top3": "Montserrat 600 (+0,68), Exo 2 700 (+0,62), Lexend 600 (+0,60)",
+   "color": "blanco, contorno negro de 3-4 px",
+   "tamano": "0,07 por línea",
+   "posicion": "izquierda, sobre el relleno desenfocado",
+   "duracion": "2,5 s",
+   "sobre": "foto vertical"
+  },
+  {
+   "tipo": "caja de cifra con contador",
+   "ejemplo": "«CROCODILE 2643 PSI» 4:41.4 (comparativa de mordida)",
+   "fuente_top3": "Montserrat 800 (+0,89), Outfit 900 (+0,80), Archivo 800 (+0,74)",
+   "color": "blanco sobre negro, borde amarillo #F5E400, «PSI» gris #555",
+   "tamano": "0,07 la cifra",
+   "posicion": "arriba derecha",
+   "sobre": "recurso"
+  },
+  {
+   "tipo": "aparte del editor (corrección o gag)",
+   "ejemplo": "«*these are alligators» 1:48, «*actually CHIP Campbell» 2:40, «*spectacled caiman by the way» 3:20, «Or apparently a crab LOL» 9:18, «or a Cuvier's dwarf caiman» 11:51, «yeah…not legs tho, that's gone» 13:48, «Don't worry, it's a dummy» 14:49, «Not Gustave, at least I don't think» 16:26.3-16:28.5, «Actual footage…I think» 16:28.6-16:36.4",
+   "fuente_top3": "*these are alligators: Chakra Petch (+0,68), Archivo 600 (+0,58), Saira 700 (+0,52); Don't worry: Inter 600 (+0,59), Manrope 800 (+0,58), Work Sans 600 (+0,57)",
+   "color": "blanco con contorno negro fino",
+   "tamano": "0,025-0,045",
+   "posicion": "arriba derecha (6), arriba centro (2), abajo derecha (2)",
+   "duracion": "2-8 s, hasta el corte",
+   "sobre": "recurso"
+  },
+  {
+   "tipo": "nombre de persona en caligrafía",
+   "ejemplo": "«Vladimir Dinet» 2:25-2:29 abajo izquierda sobre su foto",
+   "fuente_top3": "Cormorant Garamond 500 (−0,12), Caveat 600 (−0,30), Bodoni Moda 500 (−0,34): NO fiable; a ojo script inglesa con contorno negro",
+   "color": "blanco con contorno negro",
+   "tamano": "0,07",
+   "sobre": "foto"
+  },
+  {
+   "tipo": "término en rojo",
+   "ejemplo": "«nictating membrane» 7:06-7:09 arriba izquierda sobre el ojo",
+   "fuente_top3": "no fiable (Cormorant Garamond −0,06); a ojo Arial Bold roja #E8261E con contorno blanco",
+   "tamano": "0,04",
+   "sobre": "recurso"
+  },
+  {
+   "tipo": "etiqueta de clip / título de tarjeta",
+   "ejemplo": "«Crocodilians» + «Crocodile / Caiman / Gharial / Alligator» 1:04.0-1:09.4; «Osteoderms» 5:43 abajo derecha",
+   "fuente_top3": "Crocodilians: Caveat 600 (+0,13), Cormorant Garamond 700, Oswald 500: NO fiable, a ojo caligráfica negrita; Osteoderms: Archivo 600 (+0,78), Inter Tight 600 (+0,73), Inter 600 (+0,72)",
+   "color": "título blanco; etiquetas negras sobre caja amarilla #FFF200 con halo",
+   "tamano": "título 0,10, etiquetas 0,05",
+   "sobre": "tarjeta propia / recurso"
+  },
+  {
+   "tipo": "créditos de origen",
+   "ejemplo": "«credit: Marty Welch» 2:50, logo YouTube + «David Clow» 3:46, Instagram «madbioreptiles» 5:43, «Latestsightings» 14:14",
+   "color": "blanco con contorno, logo a color",
+   "tamano": "0,025-0,03",
+   "posicion": "arriba derecha",
+   "sobre": "recurso"
+  },
+  {
+   "tipo": "cierre",
+   "ejemplo": "«Thanks for watching!» 17:14.9-17:20.2 (fundido de salida 17:19.4-17:20.2)",
+   "fuente_top3": "Poppins Black (+0,34), Barlow Condensed (+0,33), Lilita One (+0,33); a ojo Impact/Anton blanca",
+   "tamano": "0,08",
+   "posicion": "arriba centro",
+   "sobre": "pantalla final"
+  }
+ ],
+ "textos_resumen": "≈38 eventos de texto en 17:14 (2,2/min) contando créditos y apartes. Ni subtítulos ni capítulos rotulados. Los términos técnicos se teclean al decirlos y los datos van en blanco con contorno; los apartes del editor, en letra pequeña arriba a la derecha.",
+ "subtitulos": "no lleva subtítulos quemados (solo el del propio meme: «Exactly» en 9:00)",
+ "sfx": {
+  "confirmados": [
+   {
+    "t": "4:41.4-4:44.2",
+    "tipo": "tictac de contador (rayas verticales finas y regulares, ≈10 golpes)",
+    "acompaña_a": "la caja «CROCODILE 2643 PSI» que cuenta hacia arriba",
+    "respecto_voz_db": -7.3
+   },
+   {
+    "t": "9:41.4",
+    "tipo": "golpe/impacto de susto (mancha ancha de todas las frecuencias que arranca seca tras ≈2 s de silencio)",
+    "acompaña_a": "el ciervo con papilomavirus tras «3, 2, happy Halloween»; el plano entra 0,4 s antes (9:41.0)",
+    "respecto_voz_db": 8.0
+   }
+  ],
+  "por_minuto": 0.12,
+  "reglas": "casi sin efectos: 2 confirmados en 17:14. Ni las entradas del presentador, ni los textos tecleados, ni los cortes llevan whoosh. Solo un contador y un susto preparado con silencio.",
+  "candidatos_descartados": "173 de 175: golpes de la propia música (patrón que se repite a compás en celdas vecinas), sonido directo de los clips (2:16.0 salpicadura submarina, dudoso) y la música del sponsor."
+ },
+ "musica": {
+  "lufs_integrado": -24.7,
+  "lra": 4.7,
+  "pico_dbtp": -1.6,
+  "proporcion_con_musica": 0.64,
+  "voz_menos_musica_db": {
+   "mediana": 15.5,
+   "rango_bajo_voz": "8,9 (3:36-3:51) a 20,6 (0:07-0:16)"
+  },
+  "nivel_musica_sola_db": "−32,5 en el interludio 4:19-4:32 y ≈−36 en la pantalla final; voz media −28,6",
+  "tramos": [
+   {
+    "desde": "0:00",
+    "hasta": "0:07",
+    "que": "sin música, solo voz"
+   },
+   {
+    "desde": "0:07",
+    "hasta": "1:16",
+    "que": "música muy baja a ratos (−46 a −48 dB) con huecos 0:16-0:22 y 0:36-0:58"
+   },
+   {
+    "desde": "1:23",
+    "hasta": "3:32",
+    "que": "cama continua a −43,8 dB"
+   },
+   {
+    "desde": "3:36",
+    "hasta": "3:51",
+    "que": "sube a −37,9 (la voz solo 8,9 dB por encima)"
+   },
+   {
+    "desde": "3:54",
+    "hasta": "6:35",
+    "que": "cama a −42 dB; 4:19-4:32 música sola a −32,5 dB tras el fundido a negro; cambio de pista 4:18"
+   },
+   {
+    "desde": "6:35",
+    "hasta": "10:32",
+    "que": "casi sin música (resto −56 dB): ojos, inmortalidad, aviso de gore; silencio antes del susto 9:39-9:41"
+   },
+   {
+    "desde": "10:32",
+    "hasta": "11:01",
+    "que": "música del sponsor"
+   },
+   {
+    "desde": "11:22",
+    "hasta": "12:33",
+    "que": "cama a −43,6 dB"
+   },
+   {
+    "desde": "13:02",
+    "hasta": "13:57",
+    "que": "cama a −46 dB; cambio de pista 13:10"
+   },
+   {
+    "desde": "14:06",
+    "hasta": "17:14",
+    "que": "cama a −42,5 dB; cambio de pista 14:16 tras la tarjeta"
+   },
+   {
+    "desde": "17:14",
+    "hasta": "17:32",
+    "que": "música sola de la pantalla final (≈−36 dB)"
+   }
+  ],
+  "generos_tempo": "no se sabe el género (Claude no oye). Por los acentos de audio.json la base va a ≈162 BPM (separación de 0,37 s en 4:24-4:31, 6:00-6:32 y 7:18-7:57), probablemente 81 BPM a medio tiempo.",
+  "cambios": "3 cambios de pista: 4:18 (cambio de bloque a «hardware»), 13:10 y 14:16 (tras la tarjeta «predator's predator»); la música se va de 6:35 a 10:32 y vuelve con el sponsor.",
+  "silencios_como_golpe": "9:39-9:41 (≈2 s sin música ni efectos, solo la cuenta atrás) antes del golpe del susto; 0:00-0:07 la voz arranca sola.",
+  "musica_a_ritmo_de_cortes": "no (34 % de los cortes en beat dentro de la música, sin patrón)",
+  "directo_vs_musica": "el sonido directo de los clips casi no se oye; todo es voz en off guionada encima."
+ },
+ "broll": "Todo el vídeo es recurso: el 100 % del tiempo hay material ajeno o gráfico y el presentador es una capa encima el 27,9 %. Plano típico de 3,6 s (p10 1,7, p90 7,0). ≈28 % del tiempo son verticales de móvil con relleno desenfocado.",
+ "voz_en_off": "100 % guionada y leída de corrido, con chistes escritos y jerga; misma toma de sonido que el croma. Habla el 97 % del tiempo (audio.json); único hueco largo 4:19-4:32 (interludio musical). Voz media −28,6 dB, mezcla −24,7 LUFS.",
+ "transiciones": [
+  {
+   "tipo": "fundido a negro",
+   "t": "4:19.5-4:20.4",
+   "duracion_s": 0.9,
+   "donde": "cambio de bloque inteligencia → hardware"
+  },
+  {
+   "tipo": "tarjeta negra con texto tecleado",
+   "t": "14:04.0-14:06.0",
+   "duracion_s": 2.0,
+   "donde": "tesis del vídeo"
+  },
+  {
+   "tipo": "tira de película",
+   "t": "15:05-15:08",
+   "duracion_s": 3.0,
+   "donde": "historia de 2003"
+  },
+  {
+   "tipo": "animación de marca del sponsor",
+   "t": "10:06-10:18",
+   "duracion_s": 12.0,
+   "donde": "entrada al sponsor"
+  },
+  {
+   "tipo": "fundido a negro",
+   "t": "17:14.2-17:14.6",
+   "duracion_s": 0.4,
+   "donde": "a la pantalla final"
+  },
+  {
+   "tipo": "corte seco",
+   "t": "resto",
+   "duracion_s": 0,
+   "donde": "≈97 % de las uniones"
+  }
+ ],
+ "cierre": "16:45.2 «This is the scariest predator on Earth. But of course, it's just an animal doing what comes naturally», 16:55 Steve Irwin y «khaki Jesus», 17:05.7 «always beware the old man in a game where men die young… the landlord of croc country, because you'll never know when rent's due», con el presentador 17:09.0-17:11.5. Sin CTA de suscripción ni despedida fija (en 2026 sí: «Drink water, hug your mother…» y «let me know»). Pantalla final 17:14.3-17:31.9 (17,6 s): agua animada gris, «Thanks for watching!» 5,3 s y música sola, con hueco para las tarjetas finales de YouTube.",
+ "para_el_estilo": [
+  "Variante «presentador pegatina» confirmada en dos vídeos del canal (2025 y 2026): recorte de croma abajo a la izquierda (84 %) o a la derecha, 27-28 % del tiempo, nunca a pantalla completa; 56 apariciones de mediana 4,0 s (p10 2,0, p90 10,6), una cada ≈16 s.",
+  "Entra con el corte o a mitad de plano (26 y 30 de 56), sin animación, y sale con el corte del fondo (93 %); puede cambiar de esquina en un corte sin dejar de hablar.",
+  "Sale en la frase con chiste o gancho (31 de 56) y en casi todo el sponsor (66 % del tramo); los datos y cifras van en recurso o en rótulo, no sobre su cara.",
+  "Recurso literal: el plano que nombra la frase entra de mediana −140 ms antes de la palabra (−0,35 a +0,15 s); si la palabra va a media frase, el corte cae al inicio de la frase.",
+  "Clips verticales de redes a pantalla completa con relleno del mismo clip ampliado y desenfocado (≈28 % del tiempo en 2025, ≈7,5 % en 2026), con crédito pequeño de la cuenta arriba a la derecha.",
+  "Términos técnicos tecleados letra a letra en 0,3-0,8 s justo al decirlos, en blanco con contorno, arriba centrados; apartes del editor de 0,03-0,045 del alto arriba a la derecha.",
+  "Memes de cine o dibujos de 0,8-2,9 s como remate de chiste, ≈1 por minuto en los bloques.",
+  "Mezcla discreta: música bajo la voz a −15,5 dB, solo el 64 % del tiempo y con minutos enteros sin ella; efectos solo para un contador o un susto (0,12/min).",
+  "Sin título ni cabecera: la voz arranca en el fotograma 0 y la música entra a los 7 s.",
+  "Lo que este vídeo NO hace frente al de 2026: animación propia de papel recortado, archivo dentro de un televisor, censura con pixelado, despedida fija y CTA hablado; y va algo más lento (14,6 frente a 16,0 cortes/min)."
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "CAMBIO_CADA": [
+   1.69,
+   3.61,
+   7.0
+  ],
+  "ESCALAS": [
+   1.0
+  ],
+  "Z_FUERTE": null,
+  "PRESENTADOR_PCT": 27.9,
+  "PRESENTADOR_MODO": "recorte_croma_esquina",
+  "PRESENTADOR_LADO": {
+   "izquierda": 0.84,
+   "derecha": 0.16
+  },
+  "PRESENTADOR_ALTO": 0.52,
+  "PRESENTADOR_APARICION_S": {
+   "mediana": 4.0,
+   "p10": 2.0,
+   "p90": 10.6
+  },
+  "PRESENTADOR_CADA_S": 16.5,
+  "RECURSO_ADELANTO_MS": -140,
+  "VERTICAL_RELLENO_DESENFOCADO_PCT": 28,
+  "KEN_BURNS_PCT_S": [
+   0.0,
+   0.2
+  ],
+  "SFX": {
+   "por_minuto": 0.12,
+   "tipos": [
+    "contador",
+    "golpe_susto"
+   ]
+  },
+  "MUSICA_NIVELES": {
+   "bajo_voz_db": -15.5,
+   "sola_db": -32.5,
+   "proporcion": 0.64
+  },
+  "LUFS": -24.7,
+  "COLD_OPEN_S": 63.2,
+  "COLD_OPEN_CORTES_MIN": 19.0,
+  "TEXTOS_POR_MIN": 2.2,
+  "TECLEO_S": [
+   0.3,
+   0.8
+  ]
+ },
+ "dudas": [
+  "Recuento de cortes: el detector de serie (umbral 10) da 238 y el umbral 5 da 308 con muchos falsos en clips de móvil movidos y en el sponsor; las 91 discrepancias entre dos detectores se revisaron a ojo con fotogramas antes/después (±5 cortes de error).",
+  "El % por origen es aproximado (a ojo en las hojas min_* y con el detector de formato, que confunde algunos clips oscuros, el QR del sponsor y la pantalla final con verticales).",
+  "Las apariciones del presentador salen de un detector por color (cinta roja + camiseta negra): quité 4 falsos positivos (pez rojo 3:20-3:23, animación del sponsor 10:20, texto rojo 14:05) y partí 3 apariciones donde un meme sin él quedaba en medio (7:40, 9:34, 10:34). Los bordes pueden variar ±0,25 s.",
+  "Género y tempo de la música sin oírla: el tempo sale de los acentos de audio.json.",
+  "Los tiempos por palabra de whisper fallan en 9:41-9:43 («happy Halloween» marcado a 9:43.05 cuando el susto suena a 9:41.4); esa zona no se usó para medir adelantos.",
+  "Fuentes de los rótulos caligráficos (Crocodilians, Vladimir Dinet, nictating membrane): fuente_rotulo.py no da nada fiable (< 0,2)."
+ ]
+}
