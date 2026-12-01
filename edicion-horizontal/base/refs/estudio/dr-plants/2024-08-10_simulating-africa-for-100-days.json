@@ -1,0 +1,1114 @@
+{
+  "video": {
+    "archivo": "refs/estudio/dr-plants/2024-08-10_simulating-africa-for-100-days.mp4",
+    "creador": "Dr. Plants",
+    "canal": "Dr. Plants",
+    "url": "https://www.youtube.com/watch?v=M3oT3-4sSOY",
+    "titulo": "Simulating Africa for 100 Days",
+    "duracion": "12:30 (749,7 s)",
+    "publicado": "2024-08-10",
+    "estilo": "documental",
+    "tipo": "documental de naturaleza en terrario 100 % voz en off; el presentador NUNCA sale a cámara (0 s de cara), solo sus manos/brazos el 8 %",
+    "idioma": "en",
+    "resolucion": "1920x1080, 30 fps",
+    "material_analizado": "transcripción completa (whisper large-v3-turbo, palabras), cortes.json (391 cortes), audio.json, sonoridad.json, sfx.json + sfx_hoja_00 y _03; hojas intro_00–03, min_00–12, final_01; 10 tramos a 0,1 s en detalle/ (00:00, 00:26, 00:44, 05:18, 07:00, 10:00, 11:11, 11:52, 12:08, 08:24) + 2 a 0,1 s (11:34, 08:52) + 5 entradas de texto a 1 fotograma (DAY 60, DAY 4, DERMESTID, ANTLION, DAY 1) + 1 a 0,25 s (DUNE GECKO); 10 fotogramas 1080p y 8 recortes en rotulos/ con fuente_rotulo.py; medir_zoom.py en 13 planos."
+  },
+  "resumen": [
+    "Documental de naturaleza 'simulación' en un terrario de 100 días: un tanque de desierto africano donde el creador va soltando especies (escarabajos, hormigas, geckos, saltamontes, hormiga león, araña camello) y simulando tormenta de arena y monzón; se cuenta día a día como una película de Attenborough.",
+    "El presentador es 100 % voz en off guionada: su cara sale 0 s. Lo único suyo en pantalla son manos/brazos en 13 apariciones, 60,9 s = 8,1 % del vídeo, casi todas al soltar una especie o construir; entre 05:28 y 11:21 (5,9 min) no aparece nada de él.",
+    "Todo el material es propio (macro con poca profundidad de campo, slider y algún timelapse/cámara lenta): 0 % stock, 0 % fotos, 0 % gráficos animados; ~3,7 % es cámara nocturna con OSD (REC/PLAY) para la escena de apareamiento.",
+    "Ritmo de corte constante y alto para un documental: 31,3 cortes/min, plano mediano 1,63 s (p10 0,8 · p90 3,5), 20 % < 1 s, 2 % > 5 s; corte seco siempre salvo relámpagos (destellos de 1–3 fotogramas), 3 fundidos a negro que marcan noche o salto de días y una tarjeta final negra.",
+    "El recurso es literal: el plano muestra el animal o la acción que se nombra y entra de media 0,65 s ANTES de la palabra (12 medidas, de −1,93 s a −0,03 s); en las presentaciones 'Meet the X' el corte cae justo en 'Meet' y el nombre aparece en texto sobre la palabra.",
+    "Rótulos mínimos y muy limpios: blanco puro, sans grotesca negra tipo Helvetica Bold, sin caja ni sombra: 'DAY N' grande (alto de letra 0,20–0,29 de pantalla) que entra palabra a palabra con la voz y a veces queda DETRÁS del animal (rotoscopia), etiqueta 'DAY N' pequeña en la esquina inferior derecha (0,074) que dura todo el bloque, y 4 nombres de especie en dos líneas.",
+    "Estructura de cine: cold open de 29,8 s con lo mejor del vídeo y una pregunta ('Can life find balance in 100 days, or is it all doomed to die?'), flash-forward al tanque roto con cinta de precaución y corte a juego al tanque vacío del día 1; luego capítulos por días con dos picos meteorológicos sin voz (tormenta 04:46–05:02, monzón 06:51–07:06) y final destructivo que cierra el círculo del cold open.",
+    "Música casi continua (80 % del tiempo) bajo la voz a −31/−35 dB (voz−música mediana 5,5 dB) que sube a −20/−26 dB en los ~15 huecos de acción sin voz; se quita para dar golpe al chiste (11:14–11:22) y a la muerte (09:00–09:23). Mezcla a −21,1 LUFS.",
+    "Lo copiable para un documental horizontal sin presentador: plano cada 1,6 s de material propio literal, texto solo para días y nombres, 'respiros' de 5–23 s sin voz en los picos, y un gancho que enseña el final."
+  ],
+  "contexto": {
+    "quien": "Dr. Plants (creador estadounidense de terrarios y ecosistemas cerrados). Sale solo como manos/brazos y voz; ningún otro personaje humano.",
+    "donde": "Un acuario rectangular de ~120 cm sobre un mueble en una habitación de su casa (puerta blanca y pared gris visibles en los planos generales 00:00 y 11:52); planos de construcción sobre mesa gris contra pared gris.",
+    "objetivo": "Montar un desierto africano en 100 días, introducir cadenas tróficas y ver si 'la vida encuentra el equilibrio o todo muere'.",
+    "tono": "Documental épico-didáctico tipo Attenborough (frases cortas, presente narrativo, 'But where there is life, there is always death'), con 3–4 chistes secos del autor ('Those are not coming out', 'One infection later', 'the charm of my mother-in-law').",
+    "gancho_5s": "00:00–00:05: plano general del tanque terminado + 'Here is Africa's desert. A hundred days ago, it was a graveyard.' con un relámpago (destello blanco/azul 00:02.1 con trueno).",
+    "gancho_30s": "Montaje de 26 planos de los mejores momentos (geckos, saltamontes, hormigas con larvas, cámara nocturna, tormenta) + pregunta abierta 'Can life find balance in 100 days, or is it all doomed to die?' (00:19.4) + flash-forward al tanque roto con cinta CAUTION (00:26.9–00:29.8) y match cut al tanque vacío ('day one').",
+    "preguntas_abiertas": [
+      "¿Sobrevivirá el ecosistema 100 días? (00:19.4) — se cierra en 11:37.5 'By day 99, life was in perfect harmony'.",
+      "¿Por qué está el tanque roto y precintado? (00:26.9) — se cierra en 11:52–12:13 (lo rompe él).",
+      "Los huevos de pez dormidos de la tormenta (05:10) — se cierra en 07:51 'finally beginning to hatch'.",
+      "¿Qué depredador hay bajo la maceta? (05:23) — se revela 05:34–05:52.",
+      "¿Le comerá la hembra? (08:46) — 'He didn't make it through the night' (08:57)."
+    ],
+    "giros": [
+      "02:56 sobrepoblación de derméstidos → necesita depredador (03:06).",
+      "05:44 el gecko pasa de cazador a cazado ('He is being hunted').",
+      "08:57 el macho muere tras el apareamiento y su cuerpo alimenta a las hormigas.",
+      "10:51 muere la madre gecko → nadie controla a los escarabajos → araña camello.",
+      "11:47 decide acabar la simulación y rompe el tanque."
+    ],
+    "recompensas": [
+      "01:48–02:03 gotas de agua formándose en el lomo del escarabajo (macro, el 'superpoder').",
+      "04:46–05:02 tormenta de arena simulada, sin voz.",
+      "06:51–07:20 monzón con relámpagos e inundación.",
+      "08:26–08:53 cámara nocturna del apareamiento con su canto.",
+      "10:02–10:18 hormiga intentando escapar del embudo de la hormiga león.",
+      "11:53–12:12 destrozo del tanque en cámara lenta y mariposa final."
+    ]
+  },
+  "curva_energia": [
+    {
+      "minuto": 0,
+      "nivel": 4,
+      "motivo": "cold open: 41 planos (mediana 1,07 s), relámpagos, pregunta y flash-forward; luego construcción con gag de la mano mágica"
+    },
+    {
+      "minuto": 1,
+      "nivel": 3,
+      "motivo": "escarabajos darkling: espera nocturna con niebla rosa y revelación de las gotas (01:48)"
+    },
+    {
+      "minuto": 2,
+      "nivel": 3,
+      "motivo": "reina de hormigas, derméstidos, pez muerto devorado (timelapse 02:50–03:02)"
+    },
+    {
+      "minuto": 3,
+      "nivel": 3,
+      "motivo": "presentación del gecko de duna, cara a cara con el escarabajo, santuario en el cráneo"
+    },
+    {
+      "minuto": 4,
+      "nivel": 4,
+      "motivo": "caza de las hormigas y arranque de la tormenta de arena (04:46) sin voz, imagen naranja"
+    },
+    {
+      "minuto": 5,
+      "nivel": 4,
+      "motivo": "huevos de pez revelados, DAY 45 y depredador oculto bajo la maceta (suspense)"
+    },
+    {
+      "minuto": 6,
+      "nivel": 4,
+      "motivo": "persecución del gecko (06:00) y 'Safe and sound'; sequía; arranca el monzón (06:50)"
+    },
+    {
+      "minuto": 7,
+      "nivel": 5,
+      "motivo": "inundación con relámpagos, 38 planos en el minuto (mediana 1,53 s), 'They were not alone' con cortes a compás"
+    },
+    {
+      "minuto": 8,
+      "nivel": 3,
+      "motivo": "eclosión de peces y gambas, puesta de geckos, cámara nocturna del canto"
+    },
+    {
+      "minuto": 9,
+      "nivel": 4,
+      "motivo": "muerte del macho, hormigas devorándolo, presentación de las hormigas león y sus trampas (cortes a compás 09:52–09:59)"
+    },
+    {
+      "minuto": 10,
+      "nivel": 4,
+      "motivo": "hormiga atrapada en el embudo (10:02–10:18) sin voz; vida en el río; muere la madre"
+    },
+    {
+      "minuto": 11,
+      "nivel": 4,
+      "motivo": "chiste de la araña camello, caza sin voz 11:25–11:37, DAY 99, empieza el destrozo (11:53)"
+    },
+    {
+      "minuto": 12,
+      "nivel": 3,
+      "motivo": "destrozo en cámara lenta, cinta CAUTION, mariposa y tarjeta final de 9,2 s"
+    }
+  ],
+  "ritmo_informacion": "Algo nuevo (día, especie, evento, giro) cada ~21 s: 16 días distintos rotulados, 9 especies introducidas, 2 fenómenos simulados y 5 giros en 740 s. Lo que se recorta: esperas de días enteros (se resumen con el rótulo DAY N y, a veces, un fundido a negro), la construcción (timelapse con saltos 00:35–00:41) y la descomposición del pez (un plano timelapse de 11,9 s, 02:50.7–03:02.6). No hay 'X HORAS DESPUÉS'; el reloj del vídeo es el contador de días.",
+  "estructura": [
+    {
+      "desde": "00:00.0",
+      "hasta": "00:29.8",
+      "parte": "cold open / tráiler",
+      "que_pasa": "26 planos de lo mejor + pregunta + flash-forward al tanque roto con cinta; sin título ni logo"
+    },
+    {
+      "desde": "00:29.8",
+      "hasta": "00:59.8",
+      "parte": "DAY 1: construcción",
+      "que_pasa": "mano mágica, sustrato, rocas, plantas; chiste de los pinchos; tanque terminado"
+    },
+    {
+      "desde": "00:59.8",
+      "hasta": "02:04.8",
+      "parte": "DAY 2: escarabajos darkling",
+      "que_pasa": "se esconden del calor, se agrupan de noche y beben de la niebla"
+    },
+    {
+      "desde": "02:04.8",
+      "hasta": "02:39.0",
+      "parte": "DAY 4: hormigas y derméstidos",
+      "que_pasa": "reina con larvas, derméstidos, cráneo de coyote"
+    },
+    {
+      "desde": "02:39.0",
+      "hasta": "03:08.0",
+      "parte": "DAY 35–37: plaga",
+      "que_pasa": "larvas, pez muerto devorado hasta los huesos"
+    },
+    {
+      "desde": "03:08.0",
+      "hasta": "04:43.0",
+      "parte": "DAY 37–42: geckos y caza de hormigas",
+      "que_pasa": "gecko de duna, cara a cara, madriguera en el cráneo, muda; las obreras cazan un escarabajo"
+    },
+    {
+      "desde": "04:43.0",
+      "hasta": "05:13.2",
+      "parte": "PICO 1: tormenta de arena",
+      "que_pasa": "16 s sin voz con imagen naranja; descubre huevos de pez"
+    },
+    {
+      "desde": "05:13.2",
+      "hasta": "06:15.0",
+      "parte": "DAY 45: nuevo depredador",
+      "que_pasa": "maceta-jaula, todos se esconden, persecución del gecko, 'Safe and sound'"
+    },
+    {
+      "desde": "06:15.0",
+      "hasta": "06:46.8",
+      "parte": "DAY 60: sequía",
+      "que_pasa": "plantas amarillas, hormigas triplicadas con granero de semillas"
+    },
+    {
+      "desde": "06:46.8",
+      "hasta": "07:22.3",
+      "parte": "PICO 2: monzón",
+      "que_pasa": "15 s sin voz en azul con relámpagos; inundación"
+    },
+    {
+      "desde": "07:22.3",
+      "hasta": "08:08.0",
+      "parte": "DAY 61: el río",
+      "que_pasa": "animales beben, eclosionan peces y gambas"
+    },
+    {
+      "desde": "08:08.0",
+      "hasta": "09:27.5",
+      "parte": "DAY 69–70: reproducción",
+      "que_pasa": "puesta de geckos; cámara nocturna del saltamontes; muere el macho; hormigas"
+    },
+    {
+      "desde": "09:27.5",
+      "hasta": "10:32.1",
+      "parte": "PICO 3: hormigas león",
+      "que_pasa": "trampas de embudo, hormiga atrapada sin voz"
+    },
+    {
+      "desde": "10:32.1",
+      "hasta": "10:51.9",
+      "parte": "el río",
+      "que_pasa": "gambas de agua dulce y killis"
+    },
+    {
+      "desde": "10:51.9",
+      "hasta": "11:37.4",
+      "parte": "DAY 90: último depredador",
+      "que_pasa": "muere la madre; araña camello con chiste; caza sin voz; fundido a negro"
+    },
+    {
+      "desde": "11:37.4",
+      "hasta": "12:13.0",
+      "parte": "DAY 99 y cierre",
+      "que_pasa": "armonía, saca los animales y destroza el tanque (20 s sin voz)"
+    },
+    {
+      "desde": "12:13.0",
+      "hasta": "12:20.5",
+      "parte": "epílogo",
+      "que_pasa": "cinta CAUTION (cierra el círculo del cold open) y mariposa: 'it marks the beginning to so many more'"
+    },
+    {
+      "desde": "12:20.5",
+      "hasta": "12:29.7",
+      "parte": "pantalla final",
+      "que_pasa": "negro con 'WATCH ANOTHER' (9,2 s) para las tarjetas de YouTube"
+    }
+  ],
+  "presentador": {
+    "resumen": "No hay presentador a cámara: 0 s de cara, nunca sentado ni hablando en plano. La voz es un narrador en off guionado el 100 % del habla. Lo único visible del creador son manos/antebrazos (sudadera azul marino, pulsera de cuentas) en 13 apariciones = 60,9 s = 8,1 % del vídeo; el 91,9 % restante es recurso puro (animales y tanque).",
+    "pct_tiempo_visible": 8.1,
+    "pct_tiempo_visible_cara": 0.0,
+    "pct_tiempo_con_recurso": 91.9,
+    "segundos_visible": 60.9,
+    "apariciones_planos": 13,
+    "duracion_por_plano_s": {
+      "mediana": 3.5,
+      "p10": 2.1,
+      "p90": 6.6,
+      "min": 1.4,
+      "max": 20.1
+    },
+    "cada_cuanto_vuelve": "Muy irregular: 5 de las 13 apariciones están en 00:26–00:52 (construcción); después 01:03, 02:26, 02:33, 03:10, 05:23 y luego un hueco de 353 s (05:28–11:21) sin rastro de él; vuelve 11:21, 11:46 y 11:52–12:12. Intervalo mediano entre apariciones ≈ 30 s, pero p90 ≈ 130 s.",
+    "manos_en_plano": "Siempre manos o antebrazo entrando por un borde (sobre todo el derecho y arriba), en planos medios/macro del tanque; nunca hombros ni cara. En el destrozo final se ven brazos y la silueta a contraluz.",
+    "cuando_vuelve": [
+      "Al introducir una especie o un objeto ('Meet the Dune Gecko' 03:10, 'introduce some' 02:26, 'Time to add him in' 11:21) — 7 de 13.",
+      "En la construcción del tanque (00:30–00:45) — 3 de 13.",
+      "En un chiste sobre sí mismo ('Those are not coming out' 00:48.6).",
+      "En el cold open como avance del final (00:26.9) y en el clímax final (11:52)."
+    ],
+    "lista_apariciones": [
+      {
+        "desde": "00:26.9",
+        "hasta": "00:29.8",
+        "dur_s": 2.9,
+        "que_se_ve": "mano en el borde derecho tensando la cinta CAUTION/CUIDADO sobre el tanque roto (flash-forward del final)",
+        "motivo": "cold open: avance del final"
+      },
+      {
+        "desde": "00:30.9",
+        "hasta": "00:35.4",
+        "dur_s": 4.5,
+        "que_se_ve": "brazo con sudadera azul marino sobre mesa gris; con un gesto de mano aparecen sacos y cactus por stop-motion",
+        "motivo": "inicio de bloque (DAY 1) + gag visual sobre 'some supplies, and a whole lot of cacti'"
+      },
+      {
+        "desde": "00:35.4",
+        "hasta": "00:38.9",
+        "dur_s": 3.5,
+        "que_se_ve": "manos vertiendo sustrato y colocando roca, cámara rápida",
+        "motivo": "construcción del tanque"
+      },
+      {
+        "desde": "00:42.2",
+        "hasta": "00:45.3",
+        "dur_s": 3.1,
+        "que_se_ve": "dedos plantando una suculenta",
+        "motivo": "construcción ('finally began to plant')"
+      },
+      {
+        "desde": "00:48.6",
+        "hasta": "00:52.4",
+        "dur_s": 3.8,
+        "que_se_ve": "palma con pinchos clavados, girándola",
+        "motivo": "chiste: 'Those are not coming out' (la mano entra 0,2 s antes de 'Those' 00:48.8)"
+      },
+      {
+        "desde": "01:03.1",
+        "hasta": "01:06.9",
+        "dur_s": 3.8,
+        "que_se_ve": "mano soltando escarabajos darkling en la arena",
+        "motivo": "introducción de especie ('starting with Darkling beetles')"
+      },
+      {
+        "desde": "02:26.9",
+        "hasta": "02:29.2",
+        "dur_s": 2.3,
+        "que_se_ve": "mano vertiendo derméstidos",
+        "motivo": "introducción de especie ('I had to introduce some')"
+      },
+      {
+        "desde": "02:33.4",
+        "hasta": "02:35.9",
+        "dur_s": 2.5,
+        "que_se_ve": "mano colocando el cráneo de coyote",
+        "motivo": "acción del creador ('this coyote skull')"
+      },
+      {
+        "desde": "03:10.2",
+        "hasta": "03:16.8",
+        "dur_s": 6.6,
+        "que_se_ve": "gecko de duna sobre los dedos, la mano lo deja en la roca",
+        "motivo": "introducción de especie ('Meet the Dune Gecko'), corte en 'Meet' 03:10.18"
+      },
+      {
+        "desde": "05:23.5",
+        "hasta": "05:27.8",
+        "dur_s": 4.3,
+        "que_se_ve": "mano colocando una maceta-jaula negra que oculta al nuevo depredador",
+        "motivo": "introducción de depredador con suspense ('introduce a new predator')"
+      },
+      {
+        "desde": "11:20.9",
+        "hasta": "11:23.0",
+        "dur_s": 2.1,
+        "que_se_ve": "antebrazo con la araña camello y mano soltándola en el tanque",
+        "motivo": "'Time to add him in' (tras el chiste de la suegra)"
+      },
+      {
+        "desde": "11:46.6",
+        "hasta": "11:48.0",
+        "dur_s": 1.4,
+        "que_se_ve": "cuatro geckos en la palma",
+        "motivo": "'move them all out' (cierre de la simulación)"
+      },
+      {
+        "desde": "11:52.5",
+        "hasta": "12:12.6",
+        "dur_s": 20.1,
+        "que_se_ve": "brazos y silueta destrozando el cristal con un hacha/martillo y aspiradora, varios planos (dos en cámara lenta)",
+        "motivo": "clímax final: 'end the simulation once and for all' (sin voz 11:53–12:14)"
+      }
+    ],
+    "encuadre": "No aplica a cara. Las manos se graban en macro con el fondo del tanque desenfocado, a la altura del sustrato; los gestos de presentación (00:30–00:35) en plano medio sobre mesa gris con pared gris, brazo entrando en diagonal desde arriba a la derecha.",
+    "camaras_angulos": "Una cámara macro a ras de sustrato (la mayoría), generales frontales del tanque (00:00, 11:52), cenitales puntuales (11:12 araña, 11:20 brazo), cámara nocturna con OSD (08:26–08:53, 00:20.5).",
+    "zoom_digital": "No hay zoom digital ni cortes de escala. Los movimientos son físicos de slider/dolly: lentos 1,3–3 %/s (00:00.1–00:02.0 ×1,033; 06:14–06:16 ×1,032) o alejamientos de 6–9 %/s (00:04.7–00:06.0 ×0,923; 00:06.2–00:07.4 ×0,898).",
+    "jump_cuts": "Solo como recurso cómico/temporal: stop-motion de objetos que aparecen con un gesto (00:31.0–00:35.3) y saltos en el timelapse de construcción (00:35.4–00:41).",
+    "fondo_y_set": "No hay set de presentador. El 'set' es el propio terrario: arena rosada/blanca, rocas de madera petrificada, cactus, euphorbias, haworthias y un cráneo de coyote; luz de pantalla LED blanca. La habitación (puerta blanca, mueble marrón) solo en los generales.",
+    "voz": "Narrador único, guionado, ritmo pausado (≈ 1,9 palabras/s), presente narrativo; pausas largas antes de la frase clave ('back to … day one' 26.2→28.0 s)."
+  },
+  "recursos": {
+    "duracion_por_plano_s": {
+      "mediana": 1.63,
+      "p10": 0.8,
+      "p90": 3.5,
+      "n": 392
+    },
+    "por_partes": [
+      {
+        "tramo": "00:00–01:00",
+        "cortes_min": 41,
+        "mediana_s": 1.07,
+        "p10": 0.53,
+        "p90": 2.77
+      },
+      {
+        "tramo": "01:00–02:00",
+        "cortes_min": 32,
+        "mediana_s": 1.37,
+        "p10": 0.73,
+        "p90": 3.7
+      },
+      {
+        "tramo": "02:00–03:00",
+        "cortes_min": 28,
+        "mediana_s": 1.87,
+        "p10": 0.5,
+        "p90": 4.5
+      },
+      {
+        "tramo": "03:00–04:00",
+        "cortes_min": 32,
+        "mediana_s": 1.87,
+        "p10": 0.73,
+        "p90": 3.03
+      },
+      {
+        "tramo": "04:00–05:00",
+        "cortes_min": 27,
+        "mediana_s": 1.87,
+        "p10": 0.93,
+        "p90": 3.9
+      },
+      {
+        "tramo": "05:00–06:00",
+        "cortes_min": 26,
+        "mediana_s": 2.0,
+        "p10": 1.17,
+        "p90": 4.03
+      },
+      {
+        "tramo": "06:00–07:00",
+        "cortes_min": 27,
+        "mediana_s": 1.73,
+        "p10": 0.6,
+        "p90": 5.17
+      },
+      {
+        "tramo": "07:00–08:00",
+        "cortes_min": 38,
+        "mediana_s": 1.53,
+        "p10": 0.6,
+        "p90": 2.4
+      },
+      {
+        "tramo": "08:00–09:00",
+        "cortes_min": 30,
+        "mediana_s": 1.83,
+        "p10": 1.1,
+        "p90": 3.07
+      },
+      {
+        "tramo": "09:00–10:00",
+        "cortes_min": 33,
+        "mediana_s": 1.57,
+        "p10": 0.87,
+        "p90": 3.8
+      },
+      {
+        "tramo": "10:00–11:00",
+        "cortes_min": 31,
+        "mediana_s": 1.73,
+        "p10": 0.67,
+        "p90": 3.03
+      },
+      {
+        "tramo": "11:00–12:00",
+        "cortes_min": 34,
+        "mediana_s": 1.73,
+        "p10": 0.83,
+        "p90": 2.8
+      },
+      {
+        "tramo": "12:00–12:30",
+        "cortes_min": 26,
+        "mediana_s": 1.83,
+        "p10": 0.83,
+        "p90": 3.07
+      }
+    ],
+    "rafaga": "Sin ráfagas (≥3 cortes en 2 s: 0). Lo más rápido son series a compás de la música: 02:06.5–02:07.9 (4 cortes cada 0,5 s), 07:32–07:34 (3 cortes cada 1,2 s, 'They were not alone') y 09:52–09:59 (6 cortes cada 1,33 s, 'a field of traps').",
+    "video_vs_foto": "100 % vídeo, 0 fotos (ni Ken Burns).",
+    "movimiento_en_recursos": "Cámara física: planos fijos de macro (medir_zoom 'fijo' en 00:41, 05:18, 12:07) y movimientos lentos de slider 1,3–3 %/s o alejamientos 6–9 %/s; en la entrada de DAY 60 (06:16.7–06:20.8) un deslizamiento lateral descubre el texto. Cámara lenta en el vertido de arena (00:52–00:56) y en el cristal roto (11:54.6–11:56.4, 12:00.4–12:02.1); timelapse en construcción y en el pez.",
+    "origen_pct": {
+      "macro_propio_del_terrario": 92.0,
+      "manos_del_creador_dentro_del_material_propio": 8.1,
+      "camara_nocturna_propia_con_OSD": 3.7,
+      "tarjeta_final_negra": 1.2,
+      "stock": 0.0,
+      "fotos": 0.0,
+      "noticias_tv_peliculas_capturas_mapas_graficos": 0.0
+    },
+    "origen_nota": "Los porcentajes de manos se solapan con el macro propio (son el mismo rodaje). Todo es grabado por el creador para este vídeo.",
+    "biblioteca_stock": "No hay stock: ningún plano de Pexels/Pixabay/Shutterstock ni marcas de agua; todo sale del mismo tanque con la misma luz y lente.",
+    "encaje": {
+      "literal_pct": 85,
+      "ambiente_pct": 15,
+      "nota": "Estimado plano a plano en las hojas cada 2 s: casi siempre se ve el animal o la acción nombrada (escarabajo cuando dice escarabajo, gotas cuando dice 'droplets', huevos cuando dice 'eggs'). Ambiente = generales del tanque, cactus y paisaje en transiciones de bloque y en las frases abstractas ('one of the most resilient yet ruthless ecosystems')."
+    },
+    "adelanto_sobre_palabra_ms": {
+      "medidas": [
+        {
+          "palabra": "Darkling (01:05.2)",
+          "corte": "01:04.7",
+          "ms": -490
+        },
+        {
+          "palabra": "queen (02:19.1)",
+          "corte": "02:18.8",
+          "ms": -280
+        },
+        {
+          "palabra": "dermistid (02:28.3)",
+          "corte": "02:26.9",
+          "ms": -1460
+        },
+        {
+          "palabra": "Dune (03:11.3)",
+          "corte": "03:10.2",
+          "ms": -1100
+        },
+        {
+          "palabra": "tail (03:27.9)",
+          "corte": "03:27.9",
+          "ms": -30
+        },
+        {
+          "palabra": "shedding (04:04.5)",
+          "corte": "04:03.5",
+          "ms": -1000
+        },
+        {
+          "palabra": "sandstorm (04:45.9)",
+          "corte": "04:44.8",
+          "ms": -1130
+        },
+        {
+          "palabra": "clouds (06:47.4)",
+          "corte": "06:47.2",
+          "ms": -120
+        },
+        {
+          "palabra": "monsoon (06:51.0)",
+          "corte": "06:49.1",
+          "ms": -1930
+        },
+        {
+          "palabra": "fish (08:00.5)",
+          "corte": "08:00.5",
+          "ms": -30
+        },
+        {
+          "palabra": "antlion (09:42.5)",
+          "corte": "09:41.9",
+          "ms": -580
+        },
+        {
+          "palabra": "camel (11:13.5)",
+          "corte": "11:12.8",
+          "ms": -720
+        }
+      ],
+      "mediana_ms": -650,
+      "regla": "El plano del animal entra 0–2 s ANTES de que se le nombre (mediana −650 ms, ninguna medida tarde). En 'Meet the X' el corte cae sobre 'Meet' (03:10.20 vs 'Meet' 03:10.18; 09:41.9 vs 09:41.5; 11:12.8 vs 11:12.7) y el nombre en texto sobre la palabra misma."
+    },
+    "recursos_por_frase": "Varios por frase: ~1 plano cada 1,6 s con un habla de ≈ 1,9 palabras/s → 2–4 planos por frase; las frases cortas de efecto ('Not all of them would make it') llevan un solo plano largo.",
+    "corte_o_transicion": "Corte seco en el 98 %. Excepciones: relámpagos (alternan el plano con un fotograma sobreexpuesto o con luz de día, 1–3 fotogramas: 00:02.1, 00:22.5, 06:54–07:20 ×6), fundidos a negro para noche o salto de días (08:24.5–08:26.3, 08:53.2–08:53.7, 11:36.5–11:37.4) y un corte a negro de 0,2 s antes del deslizamiento de DAY 60 (06:16.46–06:16.69).",
+    "color_y_grano": "Mismo look en todo (macro limpio, poca profundidad de campo, sin grano añadido). Gradaciones por evento: rosa/magenta en la noche de niebla (01:26–02:04), naranja en la tormenta (04:48–05:02), cian/azul en monzón y noche (06:52–07:20, 00:13.8), verde-agua en la cámara nocturna."
+  },
+  "intro": {
+    "duracion_s": 29.8,
+    "orden": [
+      "plano general + voz (00:00)",
+      "relámpago (00:02.1)",
+      "montaje de 24 planos con voz y pregunta (00:02.7–00:26.9)",
+      "flash-forward al tanque roto con cinta (00:26.9–00:29.8)",
+      "match cut al tanque vacío: DAY 1 (00:29.8)"
+    ],
+    "linea_de_tiempo": [
+      {
+        "f0": 0,
+        "f1": 63,
+        "t": "00:00.0–00:02.1",
+        "que_se_ve": "general frontal del tanque terminado en la habitación",
+        "origen": "propio",
+        "camara": "slider lento hacia delante",
+        "zoom_velocidad": "×1,000→1,033 (1,9 %/s)",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "trueno al final",
+        "musica": "entra en 00:00",
+        "voz": "Here is Africa's desert."
+      },
+      {
+        "f0": 63,
+        "f1": 80,
+        "t": "00:02.1–00:02.7",
+        "que_se_ve": "cráneo con niebla alternando destello blanco y azul",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "relámpago: 3 alternancias de 0,1 s",
+        "sfx": "trueno (confirmado en sfx_hoja_00 #2)",
+        "musica": "sigue",
+        "voz": ""
+      },
+      {
+        "f0": 80,
+        "f1": 95,
+        "t": "00:02.7–00:03.2",
+        "que_se_ve": "dos geckos naranjas",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": ""
+      },
+      {
+        "f0": 95,
+        "f1": 110,
+        "t": "00:03.2–00:03.7",
+        "que_se_ve": "saltamontes sobre el cráneo",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "A hundred days ago,"
+      },
+      {
+        "f0": 110,
+        "f1": 224,
+        "t": "00:03.7–00:07.5",
+        "que_se_ve": "rocas del barranco vacías (3 planos)",
+        "origen": "propio",
+        "camara": "alejamientos de slider",
+        "zoom_velocidad": "×0,975 → ×0,923 → ×0,898 (3–9 %/s)",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "it was a graveyard. But with time,"
+      },
+      {
+        "f0": 224,
+        "f1": 337,
+        "t": "00:07.5–00:11.2",
+        "que_se_ve": "hormiga en arena, hormiguero, gecko con huevos",
+        "origen": "propio",
+        "camara": "fijo/lento",
+        "zoom_velocidad": "×0,981",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "it transformed into one of the most resilient,"
+      },
+      {
+        "f0": 337,
+        "f1": 443,
+        "t": "00:11.2–00:14.8",
+        "que_se_ve": "saltamontes comiendo (2 planos), tanque inundado azul",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "×0,972",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "yet ruthless ecosystems on our planet."
+      },
+      {
+        "f0": 443,
+        "f1": 510,
+        "t": "00:14.8–00:17.0",
+        "que_se_ve": "killi rojo, hormigas con larvas en viñeta",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "But where there is life, there is always death."
+      },
+      {
+        "f0": 510,
+        "f1": 615,
+        "t": "00:17.0–00:20.5",
+        "que_se_ve": "escarabajo cabeza abajo, saltamontes hembra, escarabajo en cactus con niebla",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "Can life find balance"
+      },
+      {
+        "f0": 615,
+        "f1": 675,
+        "t": "00:20.5–00:22.5",
+        "que_se_ve": "cámara nocturna verde-agua con REC; gecko en tormenta naranja",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "OSD REC/PLAY de la cámara",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "in 100 days,"
+      },
+      {
+        "f0": 675,
+        "f1": 806,
+        "t": "00:22.5–00:26.9",
+        "que_se_ve": "tanque azul con destello, saltamontes devorado por hormigas, derméstido en cráneo de pez, cráneo de coyote, escarabajos",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "relámpago 00:22.5 (0,33 s)",
+        "sfx": "",
+        "musica": "",
+        "voz": "or is it all doomed to die? Well, we'll have to go back to"
+      },
+      {
+        "f0": 806,
+        "f1": 895,
+        "t": "00:26.9–00:29.8",
+        "que_se_ve": "general del tanque ROTO con cinta CAUTION/CUIDADO que una mano tensa desde la derecha",
+        "origen": "propio (plano del final 12:12.6)",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "… (pausa 1,8 s) day one."
+      },
+      {
+        "f0": 895,
+        "f1": 926,
+        "t": "00:29.8–00:30.9",
+        "que_se_ve": "el mismo encuadre con el tanque VACÍO (match cut)",
+        "origen": "propio",
+        "camara": "fijo",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": "With the empty tank,"
+      }
+    ],
+    "titulo_cabecera": {
+      "como_se_construye": "No hay título, cabecera ni logo. El título lo hace la voz con la pregunta (00:19.4–00:23.9) y el contador de días arranca con 'DAY 1' en la esquina (00:30.9).",
+      "fuente": "",
+      "color": "",
+      "duracion_f": 0,
+      "sonido": ""
+    },
+    "primer_plano_hablando_s": null,
+    "primera_aparicion_creador_s": 26.9,
+    "nota": "La primera vez que se ve algo del creador es su mano en el flash-forward (00:26.9); el brazo completo en 00:30.9."
+  },
+  "motion_graphics": [
+    {
+      "tipo": "texto detrás del sujeto (rotoscopia)",
+      "que_es": "el 'DAY N' grande queda detrás del animal o de la planta",
+      "ejemplos": [
+        "05:18.3 DAY 45 detrás del gecko",
+        "08:53.7 DAY 70 detrás de la pata del saltamontes",
+        "06:17.0 DAY 60 tapado por el borde de la planta al deslizar la cámara"
+      ],
+      "por_minuto": 0.25,
+      "sonido": "ninguno confirmado"
+    },
+    {
+      "tipo": "relámpago",
+      "que_es": "alternar 1–3 fotogramas del mismo plano sobreexpuesto/a plena luz con el plano azul",
+      "entrada_salida_f": "3 alternancias de 3 fotogramas",
+      "ejemplos": [
+        "00:02.1–00:02.6",
+        "07:05.4 y 07:05.6",
+        "07:10.3 y 07:10.5"
+      ],
+      "por_minuto": 0.6,
+      "sonido": "trueno"
+    },
+    {
+      "tipo": "OSD de cámara nocturna",
+      "que_es": "imagen verde-agua con 'REC' arriba a la derecha, fecha arriba a la izquierda y 'PLAY 00:12:xx' abajo; parece la propia cámara (fecha 06/23/2024)",
+      "ejemplos": [
+        "00:20.5–00:21.6",
+        "08:26.3–08:53.1"
+      ],
+      "por_minuto": null,
+      "sonido": "canto del saltamontes"
+    },
+    {
+      "tipo": "stop-motion de aparición",
+      "que_es": "con un gesto de mano aparecen sacos y cactus por saltos",
+      "ejemplos": [
+        "00:31.0–00:35.3"
+      ],
+      "por_minuto": null,
+      "sonido": "no confirmado (candidato 00:33.66)"
+    }
+  ],
+  "cortes": {
+    "total": 391,
+    "por_minuto": 31.3,
+    "s_por_plano": {
+      "media": 1.91,
+      "mediana": 1.63,
+      "p10": 0.8,
+      "p90": 3.5,
+      "max": 11.9
+    },
+    "menos_de_1s_pct": 20,
+    "mas_de_5s_pct": 2,
+    "rafagas_por_min": 0,
+    "jump_cuts": "Solo en el stop-motion de 00:31 y en el timelapse de construcción.",
+    "j_l_cuts": "La voz va siempre por encima de los cortes; el plano entra antes que la palabra (adelanto mediano 650 ms), y en los huecos sin voz la música y el sonido del tanque mandan.",
+    "planos_largos": "Los > 5 s son de espera o efecto: timelapse del pez 02:50.7–03:02.6 (11,9 s), hormiga león 10:00–10:04.7, plano final de la mariposa + negro (10,6 s).",
+    "velocidad": "Timelapse (construcción, pez, niebla), cámara lenta (arena 00:52, cristal 11:54 y 12:00); nada de speed ramps ni rebobinados.",
+    "cortes_en_beat": "18 % de los cortes caen en un acento (72/391); se concentran en series a compás: 02:06–02:08, 07:32–07:34, 09:52–09:59, 10:36–10:38."
+  },
+  "zooms": [
+    {
+      "tipo": "movimiento físico lento (slider)",
+      "escala": "×1,00→1,03",
+      "pct_s": "1,3–1,9",
+      "ejemplos": [
+        "00:00.1–00:02.0 ×1,033",
+        "06:14.1–06:16.6 ×1,032",
+        "00:10.0–00:11.1 ×0,981"
+      ]
+    },
+    {
+      "tipo": "alejamiento físico",
+      "escala": "×1,00→0,90",
+      "pct_s": "3–9",
+      "ejemplos": [
+        "00:04.7–00:06.0 ×0,923",
+        "00:06.2–00:07.4 ×0,898",
+        "01:00.5–01:03.0 ×0,904 con desplazamiento vertical"
+      ]
+    },
+    {
+      "tipo": "zoom digital / punch-in / corte de escala",
+      "escala": "no hay",
+      "pct_s": "0",
+      "ejemplos": [
+        "medir_zoom da 'fijo' en 00:41.3, 05:18.3, 12:07.0; los 'saltos' de 10:00 y 11:11 son movimiento del animal, no de cámara"
+      ]
+    }
+  ],
+  "textos": [
+    {
+      "tipo": "DAY N grande",
+      "ejemplos": [
+        "02:09.9 DAY / 02:10.4 4 (voz 'day' 02:09.89, 'four' 02:10.15)",
+        "05:18.3 DAY 45 (voz 'day 45' 05:18.27–05:18.57)",
+        "06:17.0 DAY / 06:17.4 60 (voz 'day' 06:16.93, '60' 06:17.23)"
+      ],
+      "cuantos": "9 (DAY 4, 39, 42, 45, 60, 69, 70, 90, 99)",
+      "fuente": "sans grotesca negrita tipo Helvetica/Helvetica Neue Bold, mayúsculas; fuente_rotulo.py: DAY 45 → Outfit 700 (+0,500), Plus Jakarta Sans 800 (+0,485), Manrope 800 (+0,483); DAY 4 → Manrope 800 (+0,398), Outfit 700 (+0,394), Plus Jakarta Sans 600 (+0,393)",
+      "color": "#FFFFFF sin borde, sin sombra, sin caja",
+      "tamano_alto_letra": "0,20 (DAY 4, 220 px) a 0,29 (DAY 45, 310 px)",
+      "posicion": "variable según el hueco del plano: centro-arriba (45, 69), derecha-centro (4, 39), izquierda (70, 90, 99)",
+      "entrada": "aparece palabra a palabra, de golpe y sin animación, sobre la propia palabra (+0 a +280 ms); DAY 45 entra deslizando desde arriba en 3 fotogramas (05:18.3–05:18.6); DAY 70 con fundido desde negro",
+      "duracion_s": "1,4–2,5 (hasta el corte); después pasa a la etiqueta pequeña",
+      "sobre": "recurso (no hay presentador)",
+      "recorte": "rotulos/day45_grande_recorte.png, rotulos/day4_medio_recorte.png"
+    },
+    {
+      "tipo": "DAY N esquina",
+      "ejemplos": [
+        "00:30.9 DAY 1 (dura hasta 00:46)",
+        "01:06 DAY 2",
+        "02:44 DAY 35"
+      ],
+      "cuantos": "≥ 9 bloques (DAY 1, 2, 4, 35, 36, 37, 42, 60, 61)",
+      "fuente": "misma grotesca negrita; fuente_rotulo.py DAY 1 → Chakra Petch (+0,716), Work Sans 600 (+0,676), Manrope 800 (+0,662)",
+      "color": "#FFFFFF sin borde ni sombra",
+      "tamano_alto_letra": "0,074 (80 px)",
+      "posicion": "abajo a la derecha, margen ≈ 30 px derecha y 25 px abajo",
+      "entrada": "corte, sin animación",
+      "duracion_s": "5–15, se mantiene a través de varios planos del mismo día",
+      "sobre": "recurso",
+      "recorte": "rotulos/day1_esquina_recorte.png"
+    },
+    {
+      "tipo": "nombre de especie",
+      "ejemplos": [
+        "02:28.2 DERMESTID / 02:28.9 BEETLES (voz 02:28.33 / 02:28.93)",
+        "03:11.25 DUNE / 03:11.75 GECKO (voz 03:11.30 / 03:11.68)",
+        "09:42.5 ANTLION (voz 09:42.48)",
+        "11:13.4 CAMEL / 11:13.8 SPIDER (voz 11:13.52 / 11:13.94)"
+      ],
+      "cuantos": 4,
+      "fuente": "misma grotesca negrita en dos líneas alineadas a la izquierda; fuente_rotulo.py por línea: CAMEL → Archivo 600 (+0,704), Rubik 700 (+0,591), Chakra Petch (+0,555); GECKO → Work Sans 600 (+0,759), DM Sans 900 (+0,758), Manrope 800 (+0,719)",
+      "color": "#FFFFFF",
+      "tamano_alto_letra": "0,12–0,13 por línea (CAMEL SPIDER 130 px, DUNE GECKO 140 px); DERMESTID BEETLES mucho menor (~0,03) y anclado a la escena, encogiendo con el alejamiento",
+      "posicion": "mitad derecha, a la altura del centro; ANTLION centrado abajo",
+      "entrada": "palabra a palabra sobre la palabra dicha (−140 a +70 ms)",
+      "duracion_s": "1,1–3,0 (sale con el corte)",
+      "sobre": "recurso",
+      "recorte": "rotulos/dune_gecko_recorte.png, rotulos/camel_spider_recorte.png, rotulos/camel_linea1_recorte.png, rotulos/gecko_linea2_recorte.png"
+    },
+    {
+      "tipo": "pantalla final",
+      "ejemplos": [
+        "12:20.5–12:29.7 WATCH ANOTHER"
+      ],
+      "cuantos": 1,
+      "fuente": "misma grotesca negrita; fuente_rotulo.py → Rubik 700 (+0,541), Archivo 800 (+0,525), Chakra Petch (+0,493)",
+      "color": "#FFFFFF sobre negro (primero 0,5 s sobre la mariposa en gris translúcido)",
+      "tamano_alto_letra": "0,074",
+      "posicion": "centrado, a 0,82–0,90 de alto",
+      "entrada": "fundido sobre el último plano, luego negro",
+      "duracion_s": 9.2,
+      "sobre": "negro (huecos para tarjetas de YouTube)",
+      "recorte": "rotulos/watch_another_recorte.png"
+    }
+  ],
+  "textos_resumen": "≈ 23 textos en 12:30 (1,8/min), todos de la misma familia y color. Solo días, nombres de especie y la pantalla final: ninguna cifra, cita, flecha, subtítulo ni lower third. El texto se sincroniza palabra a palabra con la narración (desfase −140 a +280 ms en 10 medidas).",
+  "subtitulos": "No hay subtítulos quemados.",
+  "sfx": {
+    "confirmados": [
+      {
+        "t": "00:02.1",
+        "tipo": "trueno/impacto grave",
+        "acompaña_a": "relámpago (destello blanco) del cold open",
+        "respecto_voz_db": 9.2
+      },
+      {
+        "t": "06:54–07:20",
+        "tipo": "truenos",
+        "acompaña_a": "6 destellos de relámpago del monzón (06:54.1, 06:55.6, 07:03.0, 07:05.4, 07:10.3, 07:20.9)",
+        "respecto_voz_db": null
+      },
+      {
+        "t": "08:27–08:53",
+        "tipo": "canto/chirrido (rayas armónicas horizontales en sfx_hoja_03)",
+        "acompaña_a": "cámara nocturna del saltamontes ('That chirping sound is him')",
+        "respecto_voz_db": null
+      },
+      {
+        "t": "11:53–12:12",
+        "tipo": "cristal rompiéndose (sonido directo)",
+        "acompaña_a": "destrozo del tanque",
+        "respecto_voz_db": null
+      }
+    ],
+    "por_minuto": 0.3,
+    "reglas": "Sonido de diseño diegético, nunca de interfaz: trueno con cada relámpago, canto real del insecto, cristal. Ni whoosh en los textos ni pops en las etiquetas: los DAY N y los nombres entran en silencio.",
+    "candidatos_descartados": "De 124 candidatos, la mayoría 'error', 'notificación' o 'redoble' son golpes de la propia música o ruido del terrario. Sin confirmar: 00:33.66 (riser durante el stop-motion), 00:48.62 (palma con pinchos), 05:48–05:51 'impacto' en la persecución, 09:49.2/09:49.4 'impacto' (hormigas león cavando)."
+  },
+  "musica": {
+    "proporcion_pct": 80,
+    "sin_musica": "Según audio.json no hay música en 01:32–01:36, 01:51–01:55, 02:13–02:24, 04:23–04:26, 04:45–04:48 (justo antes de la tormenta), 05:02–05:14, 06:13–06:16 ('Safe and sound'), 06:35–06:52, 08:10–08:26, 08:58–09:23 (muerte del macho), 09:35–09:49, 11:14–11:22 (chiste de la suegra) y 11:43–11:49.",
+    "por_partes": [
+      {
+        "desde": "00:00",
+        "hasta": "01:32",
+        "nivel_db": -31.2,
+        "voz_menos_musica_db": 5.9,
+        "nota": "cold open + construcción"
+      },
+      {
+        "desde": "02:40",
+        "hasta": "04:23",
+        "nivel_db": -31.4,
+        "voz_menos_musica_db": 5.1,
+        "nota": "cambio de pista en 03:10 al presentar el gecko"
+      },
+      {
+        "desde": "04:48",
+        "hasta": "05:02",
+        "nivel_db": -25.3,
+        "voz_menos_musica_db": null,
+        "nota": "tormenta sin voz: música sube ~6 dB"
+      },
+      {
+        "desde": "05:25",
+        "hasta": "06:13",
+        "nivel_db": -27.1,
+        "voz_menos_musica_db": 2.7,
+        "nota": "depredador y persecución, música alta (38 % con voz)"
+      },
+      {
+        "desde": "06:52",
+        "hasta": "07:23",
+        "nivel_db": -24.6,
+        "voz_menos_musica_db": 2.4,
+        "nota": "monzón, el tramo más alto"
+      },
+      {
+        "desde": "09:49",
+        "hasta": "11:14",
+        "nivel_db": -31.7,
+        "voz_menos_musica_db": 4.3,
+        "nota": "hormigas león; cambio de pista en 10:02"
+      },
+      {
+        "desde": "11:49",
+        "hasta": "12:29",
+        "nivel_db": -29.2,
+        "voz_menos_musica_db": 3.7,
+        "nota": "destrozo y epílogo; cambios en 11:56 y 12:12"
+      }
+    ],
+    "cambios_de_pista": [
+      "03:10 (Meet the Dune Gecko)",
+      "10:02 (One wrong move, and the ant is doomed)",
+      "11:56 (destrozo)",
+      "12:12 (epílogo de la mariposa)"
+    ],
+    "silencios_como_golpe": "Quita la música para el chiste (11:14–11:22: el 'resto' baja a −44/−60 dB bajo 'the charm of my mother-in-law') y para la muerte (08:58–09:23); 3 s sin música antes de la tormenta (04:45–04:48) para que entre con golpe.",
+    "musica_a_ritmo": "Sí en series concretas (02:06, 07:32, 09:52), no en general (18 % de cortes con acento).",
+    "lufs_integrado": -21.1,
+    "lra": 6.9,
+    "pico_dbtp": -0.2,
+    "voz_db_media": -26.8,
+    "voz_menos_musica_db_mediana": 5.5,
+    "nivel_musica_bajo_voz_db": "−31 a −35",
+    "nivel_musica_sin_voz_db": "−20 a −26",
+    "generos_tempo": "No se puede oír: por los acentos, pulso de ~0,67 s (≈ 90 BPM) en el cold open y ~1,3 s (≈ 45/90 BPM) en las series a compás; por el tono del montaje, orquestal/ambiental cinematográfica de documental (dudoso)."
+  },
+  "broll": "El vídeo ENTERO es recurso sobre voz en off: 91,9 % sin rastro del creador y 8,1 % con sus manos. Planos de 1,63 s de mediana, macro propio, literal (85 %), entrando 0,65 s antes de la palabra.",
+  "voz_en_off": "100 % del habla; narrador único guionado y grabado aparte; 71 % del tiempo con voz (audio.json); ~15 huecos ≥ 5 s sin voz que suman ≈ 150 s (tormenta 04:46–05:02 16 s, monzón 06:51–07:06 15 s, persecución 06:03–06:14 11 s, caza de la araña 11:25–11:37 13 s, destrozo 11:52–12:14 22 s). Voz a −26,8 dB de media.",
+  "transiciones": [
+    {
+      "tipo": "relámpago (destellos)",
+      "duracion_f": "3–10",
+      "cuantas": 8,
+      "donde": "00:02.1, 00:22.5, 06:54.1, 06:55.6, 07:03.0, 07:05.4, 07:10.3, 07:20.9"
+    },
+    {
+      "tipo": "fundido a negro + entrada desde negro",
+      "duracion_f": "15–50",
+      "cuantas": 3,
+      "donde": "08:24.5–08:26.3 (cae la noche), 08:53.2–08:53.7 (DAY 70), 11:36.5–11:37.4 (DAY 99)"
+    },
+    {
+      "tipo": "match cut",
+      "duracion_f": "0",
+      "cuantas": 1,
+      "donde": "00:29.8 tanque roto → tanque vacío, mismo encuadre"
+    },
+    {
+      "tipo": "corte seco",
+      "duracion_f": "0",
+      "cuantas": 380,
+      "donde": "todo lo demás"
+    }
+  ],
+  "cierre": "11:37.5 'By day 99, life was in perfect harmony' → saca los animales (11:46) → destroza el tanque 20 s sin voz con cámara lenta (11:52–12:12) → repite el plano del cold open con la cinta CAUTION (12:12.6) → mariposa sobre el cristal con 'This may be the end of this story, but it marks the beginning to so many more' (12:14–12:20) → 'WATCH ANOTHER' sobre negro 9,2 s. Sin CTA hablado (ni suscribirse ni patrocinador).",
+  "para_el_estilo": [
+    "Variante documental SIN presentador: cara 0 %, voz en off 100 %; las manos del creador (≈ 8 %) solo al introducir un animal u objeto, en un chiste sobre sí mismo o en la construcción.",
+    "Ritmo de recurso: 1 plano cada 1,6 s (p10 0,8 · p90 3,5), 26–41 cortes/min por partes; el minuto 0 a 41 cortes/min (mediana 1,07 s).",
+    "El plano entra 0,65 s antes de la palabra que lo nombra (rango −1,9 a 0 s); nunca después.",
+    "'Meet the X': corte en 'Meet' y nombre en texto blanco palabra a palabra sobre la palabra (±150 ms), dos líneas a la derecha, alto 0,12–0,13.",
+    "Contador de días: 'DAY N' grande (alto 0,20–0,29) en la frase 'By day N', palabra a palabra; luego etiqueta pequeña abajo a la derecha (0,074) que dura todo el bloque; si el plano lo permite, el texto va detrás del sujeto.",
+    "Material 100 % propio, 0 % stock, 0 % fotos: si no se tiene, mejor plano macro del mismo sitio que stock genérico.",
+    "Picos sin voz de 11–22 s con la música subiendo ~6–8 dB (de −31/−35 a −20/−26) y gradación de color propia del evento (naranja, azul, rosa).",
+    "Cold open de ~30 s con lo mejor + pregunta de sí/no + flash-forward al final + match cut al día 1; cerrar repitiendo el plano del flash-forward.",
+    "Quitar la música en el chiste y en la muerte; 3 s de silencio antes de un pico.",
+    "Sin zoom digital ni cortes de escala: solo movimientos físicos lentos (1–9 %/s).",
+    "Fundido a negro de 0,5–1,8 s solo para noche o salto de días; relámpagos de 1–3 fotogramas como única 'transición' construida."
+  ],
+  "para_la_base": [],
+  "para_el_motor": {
+    "CAMBIO_CADA": [
+      0.8,
+      1.63,
+      3.5
+    ],
+    "ESCALAS": [],
+    "Z_FUERTE": null,
+    "ZOOM_LENTO_PCT_S": [
+      1.3,
+      9.0
+    ],
+    "PRESENTADOR_PCT": 0.0,
+    "MANOS_PCT": 8.1,
+    "PRESENTADOR_PLANO_S": [
+      2.1,
+      3.5,
+      6.6
+    ],
+    "RECURSO_ADELANTO_S": -0.65,
+    "SFX": "solo diegéticos: trueno con relámpago, sonido real del animal, impactos reales; 0 en textos",
+    "MUSICA_NIVELES": {
+      "bajo_voz_db": -33,
+      "sin_voz_db": -24,
+      "voz_menos_musica_db": 5.5,
+      "proporcion": 0.8
+    },
+    "LUFS": -21.1,
+    "DAY_GRANDE_ALTO": [
+      0.2,
+      0.29
+    ],
+    "DAY_ESQUINA_ALTO": 0.074,
+    "ESPECIE_ALTO": [
+      0.12,
+      0.13
+    ],
+    "TEXTO_DESFASE_S": [
+      -0.14,
+      0.28
+    ],
+    "HUECOS_SIN_VOZ_S": [
+      5,
+      22
+    ]
+  },
+  "dudas": [
+    "Género y tempo de la música: no se puede oír; los BPM salen de acentos (≈ 90 BPM) y no son fiables.",
+    "La OSD de la cámara nocturna (REC, fecha 06/23/2024, PLAY 00:12:xx): parece la propia cámara grabada/reproducida, pero podría ser una plantilla añadida.",
+    "Los tiempos de las apariciones de manos son ±0,5 s (sacados de hojas a 2 s y de los cortes); el total 60,9 s puede variar ±5 s.",
+    "SFX: solo 4 tipos confirmados; los candidatos de 00:33.66 (stop-motion) y 05:48–05:51 (persecución) podrían ser efectos añadidos.",
+    "El 85 % de encaje literal es una estimación visual en hojas cada 2 s, no un conteo plano a plano.",
+    "Whisper marca 'This' en 12:03.4 cuando la frase empieza en 12:15.3; el hueco sin voz del destrozo es 11:52.4–12:15.3.",
+    "fuente_rotulo.py falla con los rótulos de dos líneas (DUNE GECKO, CAMEL SPIDER puntúan negativo con League Gothic); por línea da Archivo/Work Sans, pero a ojo es Helvetica Bold."
+  ]
+}
