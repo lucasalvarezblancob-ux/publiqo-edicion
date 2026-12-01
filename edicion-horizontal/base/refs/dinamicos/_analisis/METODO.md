@@ -9,6 +9,11 @@ Todo se lanza desde la raíz de la carpeta de edición con Git Bash. Python: `he
 `precalcular_ref.sh`; como mucho 2 vídeos «listos para ver» a la vez; se para si falta RAM o disco) → un agente por
 vídeo con `ENCARGO_ESTILO.md` → `cola_refs.py hecho <id>` (borra el mp4 y los stems; quedan hojas y JSON).
 En Windows, antes: `powershell -ExecutionPolicy Bypass -File herramientas\windows\instalar_vigilante.ps1 -Carpeta <carpeta>`.
+Ese vigilante (tarea programada cada 5 min) libera RAM, mata lo colgado y RELANZA `avanzar` si la cola se cayó o se paró
+por falta de RAM (en cuanto vuelve a haber ≥ 25 % libre); con todo hecho o saltado lanza `cola_refs.py limpiar` (borra
+todos los vídeos de la cola, también descargas a medias; quedan hojas y JSON). Log: `refs/dinamicos/_analisis/vigilante.log`.
+La sesión de Claude pone además su propio cron (`CronCreate`, cada 10–15 min) que mira `cola_refs.py estado` y sigue con
+los «listo» (ficha → `hecho`), arregla y `reintentar` los «error», y al acabar se borra. Si el cron caduca, se vuelve a poner.
 
 ## Ya calculado por vídeo en `refs/dinamicos/_analisis/<video>/`
 - `hojas/intro_fot_NN.jpg`: los primeros 30 s FOTOGRAMA A FOTOGRAMA (una hoja cada 2 s, 10 columnas).

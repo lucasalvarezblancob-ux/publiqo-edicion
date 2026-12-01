@@ -379,7 +379,9 @@ graphics, efectos confirmados, fuentes; desde 2026-11-24), `ENCARGO.md` (ficha g
 **Por tandas** (varios enlaces): `PY herramientas/cola_refs.py añadir --estilo <e> URL…` y `… avanzar` baja
 (`bajar_ref.py`, 1080p) y precalcula de uno en uno, deja como mucho 2 «listos para ver» y, con `… hecho <id>` tras
 escribir la ficha, **borra el vídeo**. En Windows, `herramientas/windows/instalar_vigilante.ps1` deja un vigilante
-cada 5 min (RAM y procesos colgados, solo los nuestros). Efectos de sonido: `escuchar_sfx.py` (candidatos + hoja de
+cada 5 min (libera RAM, mata lo colgado, solo lo nuestro; **relanza solo la cola** si se cae o se paró por RAM, y al
+acabar la cola lanza `cola_refs.py limpiar`, que **borra todos sus vídeos**). Lo que no relanza es a Claude: la sesión
+pone su cron (`CronCreate`, cada 10–15 min: `cola_refs.py estado` → ver los «listo», ficha, `hecho`) hasta acabar. Efectos de sonido: `escuchar_sfx.py` (candidatos + hoja de
 espectrogramas; se confirman mirando). Fuentes: `fuente_rotulo.py` (top-3 de Google Fonts). Por cada vídeo: cortes
 (`detectar_cortes.py`), intro fotograma a fotograma, transcripción, audio (voz y música, `analizar_audio.py`), zooms
 (`medir_zoom.py`), rótulos y gráficos → una **ficha JSON** en `refs/<tipo>/<creador>/` y los patrones, con números, en

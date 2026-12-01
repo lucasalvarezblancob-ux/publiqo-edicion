@@ -10,10 +10,14 @@ Desde la raíz de la carpeta de edición (PY = herramientas/.venv/Scripts/python
   PY herramientas/cola_refs.py saltar <id> "motivo"    no se puede (privado, región…): queda apuntado
   PY herramientas/cola_refs.py reintentar <id>         uno en «error» vuelve a «bajado» (o «pendiente») tras arreglarlo
   PY herramientas/cola_refs.py estado                  tabla de la cola
+  PY herramientas/cola_refs.py limpiar [--forzar]      al acabar la cola (todo hecho o saltado): borra TODOS sus vídeos
+        (mp4 y descargas a medias) y los stems; deja las hojas y los JSON. El vigilante lo lanza solo al terminar.
 
 Estado en refs/<tipo>/_analisis/cola.json. Mientras trabaja escribe un latido (refs/<tipo>/_analisis/latido.json: hora,
 pid, paso y vídeo) cada 20 s: el vigilante de Windows (herramientas/windows/vigilante.ps1) lo lee para saber si
 algo se ha colgado; si mata un proceso, deja relanzar.flag y la siguiente llamada a «avanzar» repite ese paso.
+El vigilante relanza «avanzar» él solo cada 5 min si la cola está parada, queda trabajo y hay RAM: no hace falta nadie.
+Nunca corren dos «avanzar» a la vez (el segundo ve el latido vivo del primero y sale).
 Pasos de cada vídeo: pendiente → bajado → precalculado (cortes, transcripción, hojas, LUFS, audio, efectos) →
 listo (para que Claude lo vea y escriba la ficha) → hecho (mp4 borrado) | saltado."""
 import argparse, json, os, re, shutil, subprocess, sys, threading, time
@@ -23,6 +27,11 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable
 sys.path.insert(0, AQUI)
 from git_bash import BASH          # en Windows, el de Git Bash (el «bash» de WSL no vale)
+# lanzada por el vigilante (salida a un archivo, sin consola) Windows usaría cp1252 y un «✓» o un título raro la tumbaría
+os.environ["PYTHONIOENCODING"] = "utf-8"
+for _f in (sys.stdout, sys.stderr):
+    try: _f.reconfigure(encoding="utf-8", errors="replace")
+    except Exception: pass
 ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="orden", required=True)
 x = sub.add_parser("añadir"); x.add_argument("urls", nargs="+"); x.add_argument("--estilo", required=True)
 x.add_argument("--creador", default=""); x.add_argument("--tipo", default="dinamicos")
@@ -32,6 +41,7 @@ x = sub.add_parser("hecho"); x.add_argument("cual"); x.add_argument("--tipo", de
 x = sub.add_parser("saltar"); x.add_argument("cual"); x.add_argument("motivo"); x.add_argument("--tipo", default="dinamicos")
 x = sub.add_parser("estado"); x.add_argument("--tipo", default="dinamicos")
 x = sub.add_parser("reintentar"); x.add_argument("cual"); x.add_argument("--tipo", default="dinamicos")
+x = sub.add_parser("limpiar"); x.add_argument("--forzar", action="store_true"); x.add_argument("--tipo", default="dinamicos")
 a = ap.parse_args()
 if not os.path.exists("personal/LEEME.md"): raise SystemExit("Lánzalo desde la raíz de la carpeta de edición (la que tiene personal/LEEME.md)")
 AN = f"refs/{a.tipo}/_analisis"; os.makedirs(AN, exist_ok=True)
@@ -160,7 +170,42 @@ elif a.orden in ("hecho", "saltar"):
         e["estado"], e["error"] = "saltado", a.motivo; print(f"– {e['id']} saltado: {a.motivo}")
     e["cambiado"] = ahora(); guardar(c)
 
+elif a.orden == "limpiar":
+    abiertos = [e["id"] for e in c if e["estado"] not in ("hecho", "saltado")]
+    if abiertos and not a.forzar:
+        raise SystemExit(f"La cola no ha acabado ({len(abiertos)} sin hacer: {', '.join(abiertos)}). Con --forzar borra igualmente.")
+    libre0, n = shutil.disk_usage(".").free, 0
+    carpetas = {os.path.dirname(e["archivo"]) for e in c if e.get("archivo")}
+    for e in c:
+        f = e.get("archivo")
+        if f and os.path.exists(f): os.remove(f); n += 1
+        if e.get("analisis") and os.path.isdir(f"{e['analisis']}/stems"): shutil.rmtree(f"{e['analisis']}/stems", ignore_errors=True)
+    for d in carpetas:          # descargas a medias de yt-dlp y vídeos de la cola que no llegaron a apuntarse
+        if not os.path.isdir(d): continue
+        for f in os.listdir(d):
+            if re.search(r"\.(mp4|mkv|webm|m4a|part|ytdl|temp)$", f, re.I) or ".part-Frag" in f:
+                try: os.remove(os.path.join(d, f)); n += 1
+                except OSError: pass
+    with Bloqueo():
+        c2 = leer()
+        for e in c2:
+            if e["estado"] in ("hecho", "saltado"): e["limpio"] = ahora()
+        guardar(c2)
+    print(f"🧹 {n} vídeo(s) borrados; liberados {(shutil.disk_usage('.').free - libre0) / 1e9:.1f} GB "
+          f"({shutil.disk_usage('.').free / 1e9:.0f} GB libres). Quedan las hojas y los JSON.")
+
 elif a.orden == "avanzar":
+    try:                         # una sola cola a la vez: si hay otra viva (latido reciente de un pid que existe), salgo
+        l = json.load(open(LATIDO, encoding="utf-8"))
+        if l.get("pid") and l["pid"] != os.getpid() and l.get("paso") != "parado" and time.time() - l.get("epoch", 0) < 600:
+            vivo = True
+            if os.name == "nt":
+                vivo = str(l["pid"]) in subprocess.run(["tasklist", "/FI", f"PID eq {l['pid']}", "/NH"], capture_output=True, text=True).stdout
+            else:
+                try: os.kill(l["pid"], 0)
+                except OSError: vivo = False
+            if vivo: raise SystemExit(f"Ya hay una cola en marcha (pid {l['pid']}, {l.get('paso')} {l.get('video')}): no lanzo otra.")
+    except (OSError, ValueError): pass
     pre = open(f"{AQUI}/precalcular_ref.sh", encoding="utf-8").read()
     if "--ligero" not in pre or "escuchar_sfx.py" not in pre:
         raise SystemExit("herramientas/precalcular_ref.sh es una versión vieja (sin intro fotograma a fotograma, LUFS, audio ni "
