@@ -89,9 +89,12 @@ foreach ($c in $colas) {
   $crudo = Get-Content (Join-Path $c.An "cola.json") -Raw -Encoding utf8 | ConvertFrom-Json
   $cola = @($crudo)
   if ($cola.Count -eq 0) { continue }
-  # trabajo = algo a medias, o pendientes y sitio para bajar otro (max 2 abiertos: los "listo" esperan a que Claude los vea)
+  # trabajo = algo a medias, o pendientes y sitio para bajar otro (los "listo" esperan a que Claude los vea)
+  # max abiertos: el ultimo --max-abiertos con que se lanzo la cola (ajustes_cola.json); si no, 2
+  $max = 2; $aj = Join-Path $c.An "ajustes_cola.json"
+  if (Test-Path $aj) { $m = (Get-Content $aj -Raw | ConvertFrom-Json).max_abiertos; if ($m) { $max = [int]$m } }
   $enCurso = @($cola | Where-Object { $_.estado -in @("bajado", "precalculado", "listo") })
-  $trabajo = @($cola | Where-Object { $_.estado -in @("bajado", "precalculado") -or ($_.estado -eq "pendiente" -and $_.intentos -lt 3 -and $enCurso.Count -lt 2) })
+  $trabajo = @($cola | Where-Object { $_.estado -in @("bajado", "precalculado") -or ($_.estado -eq "pendiente" -and $_.intentos -lt 3 -and $enCurso.Count -lt $max) })
   $errores = @($cola | Where-Object { $_.estado -eq "error" })
   $abiertos = @($cola | Where-Object { $_.estado -notin @("hecho", "saltado") })
   $sinLimpiar = @($cola | Where-Object { -not $_.limpio })

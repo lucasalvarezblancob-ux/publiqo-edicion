@@ -3,7 +3,7 @@
 
 Desde la raíz de la carpeta de edición (PY = herramientas/.venv/Scripts/python.exe en Windows, .venv/bin/python en mac):
   PY herramientas/cola_refs.py añadir --estilo vlog URL [URL…]   [--creador slug] [--tipo dinamicos]
-  PY herramientas/cola_refs.py avanzar [--max-abiertos 2] [--ram-min 25] [--ligero]
+  PY herramientas/cola_refs.py avanzar [--max-abiertos N (se recuerda; sin él, el último o 2)] [--ram-min 25] [--ligero]
         baja y precalcula los siguientes hasta tener --max-abiertos vídeos «listos para ver» (sin ficha). Se para
         si la RAM libre baja de --ram-min % o queda poco disco, y lo dice. Si algo falla, se reintenta (3 veces).
   PY herramientas/cola_refs.py hecho <id|archivo>      la ficha está escrita: borra el mp4 y lo pesado (stems)
@@ -35,7 +35,7 @@ for _f in (sys.stdout, sys.stderr):
 ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="orden", required=True)
 x = sub.add_parser("añadir"); x.add_argument("urls", nargs="+"); x.add_argument("--estilo", required=True)
 x.add_argument("--creador", default=""); x.add_argument("--tipo", default="dinamicos")
-x = sub.add_parser("avanzar"); x.add_argument("--max-abiertos", type=int, default=2); x.add_argument("--ram-min", type=float, default=25)
+x = sub.add_parser("avanzar"); x.add_argument("--max-abiertos", type=int, default=None); x.add_argument("--ram-min", type=float, default=25)
 x.add_argument("--disco-min", type=float, default=20); x.add_argument("--ligero", action="store_true"); x.add_argument("--tipo", default="dinamicos")
 x = sub.add_parser("hecho"); x.add_argument("cual"); x.add_argument("--tipo", default="dinamicos")
 x = sub.add_parser("saltar"); x.add_argument("cual"); x.add_argument("motivo"); x.add_argument("--tipo", default="dinamicos")
@@ -211,6 +211,13 @@ elif a.orden == "avanzar":
         raise SystemExit("herramientas/precalcular_ref.sh es una versión vieja (sin intro fotograma a fotograma, LUFS, audio ni "
                          "efectos): actualizar.sh no lo tocó porque estaba cambiado en local. Cópialo de la plantilla de la skill "
                          "(.claude/skills/edicion-horizontal/plantilla/herramientas/precalcular_ref.sh) y vuelve a lanzar.")
+    # --max-abiertos se recuerda (refs/<tipo>/_analisis/ajustes_cola.json): el vigilante relanza sin él y la cola sigue
+    # con el mismo número que le pusiste; él también lo lee para saber si hay sitio para bajar otro.
+    AJ = f"{AN}/ajustes_cola.json"
+    if a.max_abiertos is None:
+        try: a.max_abiertos = int(json.load(open(AJ, encoding="utf-8"))["max_abiertos"])
+        except Exception: a.max_abiertos = 2
+    else: json.dump({"max_abiertos": a.max_abiertos}, open(AJ, "w", encoding="utf-8"))
     if os.path.exists(FLAG):
         print("El vigilante cortó un paso: se repite."); os.remove(FLAG)
     lat = Latido()
