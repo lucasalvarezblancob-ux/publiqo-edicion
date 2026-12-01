@@ -1,0 +1,399 @@
+{
+  "video": {
+    "archivo": "refs/estudio/bizarre-beasts/2026-07-15_will-frogs-win-the-fight-against-fungus.mp4",
+    "creador": "bizarre-beasts",
+    "canal": "Bizarre Beasts (Complexly), serie «Endlings»",
+    "url": "https://www.youtube.com/watch?v=uWallOyZvn0",
+    "titulo": "Will Frogs Win The Fight Against Fungus?",
+    "duracion": "14:42 (881,9 s)",
+    "publicado": "2026-07-15",
+    "estilo": "documental",
+    "tipo": "estudio (presentador a cámara en un set decorado, una sola cámara fija; su voz sigue encima de recurso el 85 % del contenido)",
+    "variante": "presentador_sentado",
+    "idioma": "en",
+    "resolucion": "1920x1080, 24 fps (vp9)",
+    "material_analizado": "transcripcion.txt/.json (en, large-v3-turbo, por palabra), cortes.json (71 cortes con umbral 10) + cortes.scd.txt rehecho con umbral 5 + detector propio de límites a 5 fps (diferencia de histograma y luminancia a ±0,6 s; 55 límites suaves revisados a ojo en detalle/pares_a.jpg, pares_b.jpg y transiciones_suaves.jpg) = 128 planos; detector de presentador propio a 5 fps (cara YuNet + papel pintado + lámparas; 4410 muestras, detalle/detector.json) con 2 falsos positivos quitados (0:45.2 y 12:51.0, caras dentro del recurso); comprobación de cámara fija por correlación de fase del fondo (detalle/fondo.py); audio.json, sonoridad.json, stems (no_vocals/vocals) medidos por segundo (detalle/stems_rms.json); sfx.json + sfx_hoja_00 y _06 + recortes de _01, _02 y _05; las 39 hojas (intro_fot, intro, min, final); 9 tramos a 0,1 s (0:00, 0:20, 0:58.5, 2:16, 6:00, 6:24.5, 12:40, 13:32, 14:16); 15 fotogramas 1080p de rótulos con 9 recortes y fuente_rotulo.py; medir_zoom.py en 30 planos; créditos finales leídos a 1080p."
+  },
+  "variante": {
+    "valor": "presentador_sentado",
+    "descripcion": "Talking head de estudio: Hank Green habla a cámara en un set fijo (papel pintado verde oscuro con pájaros rojos, retratos enmarcados de animales extintos, dos lámparas de pie), con una sola cámara bloqueada. Toda la narración es su voz; el 85,5 % del contenido va tapado con recurso y él sale en 13 apariciones cortas. OJO: está DE PIE, no sentado (ver presentador.postura). Se clasifica aquí porque es el caso de «presentador a cámara en set» de la base; la postura no cambia el montaje. Patrocinio y cierre los lleva otra presentadora (probablemente Sarah Suta, productora en créditos; no se rotula): patrocinio en otro set y agradecimientos/merch en el mismo set de Hank.",
+    "pct_presentador_principal_visible_total": 11.5,
+    "pct_presentador_principal_visible_contenido": 14.5,
+    "pct_recurso_con_su_voz_contenido": 85.5,
+    "pct_segunda_presentadora_total": 10.9,
+    "pct_voz_en_off_manos_silueta": 0,
+    "contenido_definido_como": "0:29.0–13:35.9 sin el patrocinio 3:26.8–4:54.4 = 699,2 s",
+    "como_se_midio": "detector a 5 fps validado a ojo con las 441 celdas de min_*.jpg y 4 tramos a 0,1 s; bordes de cada aparición al límite de plano más cercano (±0,1–0,2 s)."
+  },
+  "resumen": "Vídeo de la serie «Endlings» de Bizarre Beasts: la historia de Toughie, la última rana arborícola de Rabb, sirve de hilo para explicar el hongo quítrido (Bd), cómo se extendió por el mundo y qué se hace hoy para salvar a los anfibios. Abre con un poema leído sobre una ilustración animada, un título animado de marca (ENDLINGS con paloma y reloj de arena) y un marco dorado que se abre a la primera foto. El montaje es pausado y sin adornos de ritmo: 8,6 cortes/min, plano mediano 6,6 s, ningún jump cut, ningún zoom en el habla salvo dos punch-ins digitales ×1,25. La identidad visual es el «gabinete de museo»: el 40 % del tiempo de recurso va dentro de marcos dorados barrocos u ovalados sobre el mismo papel pintado del set, con empujes lentos de ±4–6 %, y las transiciones de marca son una cortinilla de papel rasgado con purpurina (≈19) y la cortinilla del reloj de arena con whoosh (5). Hank solo sale 13 veces (mediana 9,2 s, vuelve cada ~58 s) y casi siempre en frases sin nada concreto que enseñar: preguntas, giros y conclusiones; todo lo que se nombra (especie, lugar, término) se ve. El recurso es 65 % vídeo, 18 % foto fija (sin Ken Burns), 10 % ilustración animada propia y 7 % gráficos; 46 % stock de Getty/iStock, 35 % material científico o institucional acreditado en pantalla, 15 % ilustración y gráfico propio, 5 % Photo Ark. La música es una cama suave a −18/−25 dB bajo la voz que desaparece en tramos enteros (casi todo 5:00–8:15) y se corta a propósito antes de frases clave; el tema solo suena alto sin voz (título y créditos, −20 dBFS). Mezcla a −16,0 LUFS. Ninguna cifra dicha se rotula: los textos son nombres de lugar, de especie, términos científicos con tipografía display y créditos.",
+  "contexto": {
+    "quien": "Hank Green (presentador y productor ejecutivo; firma «read by Hank Green» en el poema) narra todo. Patrocinio (Zocdoc) y cierre/merch: presentadora pelirroja, probablemente Sarah Suta (productora en créditos), sin rótulo. Equipo de Complexly: guionista Paige Madison, ilustradora Zoe Keller, animación Claire van Ryzin, montador Linus Obenhaus.",
+    "donde": "Set de estudio para Hank (papel pintado verde oscuro con pájaros rojos y nombres de especies extintas escritos en verde, retratos enmarcados: lobo de Hokkaido, tortuga de Pinta, tilacino, pájaro, sapo; dos lámparas de pie con pantalla dorada plisada). Patrocinio en otro set (estanterías de cubos verde agua con figuras de animales, sofá rosa). El recurso: Panamá, Costa Rica, Queensland, laboratorios, zoológicos.",
+    "objetivo": "Contar por qué desaparecen las ranas (quitridiomicosis), corregir la versión popular del origen del hongo (no fue la rana africana de los test de embarazo sino un linaje de Asia/Corea movido por el comercio de anfibios) y dejar la pregunta ética de salvar especies que no pueden volver a su hábitat.",
+    "tono": "Didáctico, elegíaco y sobrio; un solo chiste ligero (3:20 «they certainly can't swim across oceans») y un cierre irónico.",
+    "gancho_5s": "Ilustración animada de una rana mirando a cámara (parpadea) y la voz de Hank leyendo un poema: «They came to collect you, came to protect you, from meeting a sixth and a final fate». Cama musical casi inaudible (−50 dBFS).",
+    "gancho_30s": "0:29 «The first time anyone heard Tuffy's voice, he had been in captivity for almost a decade» + 0:55 «he was already the last of his kind, the endling» + promesa a 1:10.7–1:15.1 «you may have heard a version of this story… But the version you might know is probably wrong».",
+    "preguntas_abiertas": [
+      {"abre": "1:10.7 la versión que conoces es falsa", "cierra": "6:03.9–6:12 «But it turns out that wasn't quite right» (giro a Asia)"},
+      {"abre": "2:13.3 «Something bigger had to be going on. But what was it?»", "cierra": "2:16.4 «chytridiomycosis»"},
+      {"abre": "3:21.8 «So how does a frog disease leap across continents? Well, it had some help.»", "cierra": "tras el patrocinio, 4:55–8:13 (comercio de anfibios)"},
+      {"abre": "10:59.2 «Even if the breeding programs worked, what then?» / 11:09.5 «what does it mean to save something you might not be able to put back?»", "cierra": "11:19–12:07 la rana dorada de Panamá: viva en cautividad, sin vuelta segura"}
+    ],
+    "giros": ["6:08.8 la hipótesis de los test de embarazo «wasn't quite right» (punch-in en el giro)", "6:26–6:35 el origen está en Asia/Corea (mapa)", "8:09 «the problem has essentially been humans» (punch-in)", "10:06 sacarlas a tiempo no bastó", "10:47.9 muerte de Toughie (26-09-2016)", "12:13 «there are signs of hope»", "13:23.7 ironía final: ahora movemos ranas para salvarlas del hongo que movimos"],
+    "recompensas": ["animaciones propias de la conducta de la especie (planeo 9:13, macho que cuida huevos y renacuajos que comen su piel 10:15–10:36)", "mapa animado África→Asia 6:25–6:35", "rejilla de 5 especies en medallones 8:28", "cierre irónico sobre silencio musical 13:30"]
+  },
+  "curva_energia": [
+    {"minuto": 0, "nivel": 3, "motivo": "poema sobre ilustración animada + título animado con el tema alto (−20 dBFS) + marco que se abre"},
+    {"minuto": 1, "nivel": 3, "motivo": "primera aparición de Hank y promesa «the version you might know is probably wrong»; 9 cortes"},
+    {"minuto": 2, "nivel": 3, "motivo": "silencio musical 2:05.8–2:10 y pregunta; títulos CHYTRIDIOMYCOSIS y BATRACHOCHYTRIUM; microscopía"},
+    {"minuto": 3, "nivel": 2, "motivo": "chiste ligero y pregunta, patrocinio con punch-ins"},
+    {"minuto": 4, "nivel": 2, "motivo": "patrocinio (capturas de Zocdoc, QR)"},
+    {"minuto": 5, "nivel": 3, "motivo": "rana africana y test de embarazo; sin música"},
+    {"minuto": 6, "nivel": 4, "motivo": "giro con punch-in 6:08.8 y mapa animado África→Asia"},
+    {"minuto": 7, "nivel": 3, "motivo": "comercio de ranas toro, planos de granjas; sin música"},
+    {"minuto": 8, "nivel": 3, "motivo": "«the problem has been humans» (punch-in), rejilla de especies, vuelve la música"},
+    {"minuto": 9, "nivel": 2, "motivo": "planos largos (mediana 11,6 s): animación del planeo, gráfico de altitud"},
+    {"minuto": 10, "nivel": 3, "motivo": "conducta reproductora animada y muerte de Toughie"},
+    {"minuto": 11, "nivel": 3, "motivo": "pregunta ética, rana dorada"},
+    {"minuto": 12, "nivel": 3, "motivo": "señales de esperanza; cortes más rápidos (bloque 4: 11 cortes/min)"},
+    {"minuto": 13, "nivel": 3, "motivo": "ráfaga de laboratorio (7 planos de 0,9–3,1 s) y cierre irónico sobre silencio"},
+    {"minuto": 14, "nivel": 2, "motivo": "agradecimientos, merch, créditos con el tema"}
+  ],
+  "ritmo_informacion": "Un dato o nombre nuevo cada ~8–10 s (fechas, lugares y especies seguidos). Ritmo de imagen: plano de recurso mediana 6,8 s; cambia de imagen al empezar la frase que nombra lo que se ve, no en la palabra. Lo que no se puede ilustrar (preguntas, giros) lo dice Hank a cámara. Ningún resumen acelerado ni texto de tiempo: es todo narración guionizada continua.",
+  "estructura": [
+    {"desde": "0:00.0", "hasta": "0:19.6", "parte": "cold open", "que_pasa": "poema leído por Hank sobre 3 planos de ilustración animada de la especie; firma del poema abajo a la derecha todo el rato"},
+    {"desde": "0:19.6", "hasta": "0:28.8", "parte": "título de la serie", "que_pasa": "paloma + cortinilla curva, ENDLINGS revelado del centro afuera, la paloma se posa en la I que es un reloj de arena; zoom-out a marco dorado con la ilustración y placa"},
+    {"desde": "0:28.8", "hasta": "1:00.8", "parte": "historia de Toughie", "que_pasa": "foto Photo Ark, aéreo de El Valle de Antón, medallón de la especie, vídeo enmarcado de Toughie 2011"},
+    {"desde": "1:00.8", "hasta": "1:15.1", "parte": "tesis y promesa", "que_pasa": "Hank a cámara: su especie no está sola; «the version you might know is probably wrong»"},
+    {"desde": "1:15.1", "hasta": "3:26.8", "parte": "bloque 1: declives y el hongo", "que_pasa": "Costa Rica, Queensland, descubrimiento de Bd, cómo mata; pregunta-puente «Well, it had some help»"},
+    {"desde": "3:26.8", "hasta": "4:54.4", "parte": "patrocinio Zocdoc", "que_pasa": "cortinilla de reloj de arena; otra presentadora en otro set, puente temático «When little frogs get sick at a zoo…»; capturas de la web en marco amarillo, QR y URL; vuelve con cortinilla de reloj"},
+    {"desde": "4:54.4", "hasta": "8:13.6", "parte": "bloque 2: origen", "que_pasa": "rana de uñas africana, test de embarazo, giro: linaje asiático (mapa), comercio de ranas toro; «the problem has essentially been humans»"},
+    {"desde": "8:13.6", "hasta": "11:14.5", "parte": "bloque 3: Panamá y la especie de Toughie", "que_pasa": "500 especies y 90 extinciones, rescate en cajas, altitud 900–1150 m, cría imposible, muerte en 2016, pregunta ética"},
+    {"desde": "11:14.5", "hasta": "13:35.9", "parte": "bloque 4: rana dorada y esperanza", "que_pasa": "extinta en libertad desde 2009, reintroducción con 70 % de muertes, intervenciones (baños, refugios de ladrillo), cierre irónico"},
+    {"desde": "13:35.9", "hasta": "14:25.5", "parte": "agradecimientos y merch", "que_pasa": "segunda presentadora en el set de Hank: agradece a Photo Ark y San Diego Zoo (logos), anuncia el pin de Endlings (gráfico enmarcado y lower third)"},
+    {"desde": "14:25.5", "hasta": "14:41.9", "parte": "créditos y logo", "que_pasa": "créditos en panel verde a la izquierda sobre papel pintado (10,4 s) y logo Complexly (6,0 s); sin pantalla final de vídeos ni CTA de suscripción"}
+  ],
+  "presentador": {
+    "resumen": "Hank Green sale 13 veces, 101,5 s = 11,5 % del vídeo y 14,5 % del contenido; el resto del contenido (85,5 %) es recurso con su voz. Cada aparición es una sola toma con cámara fija: mediana 9,2 s. Vuelve cada 58 s de mediana y casi nunca para dar datos: sale en preguntas, giros, conclusiones y explicaciones abstractas. Ningún texto encima de él. En cámara solo hay 2 cortes, los dos punch-ins digitales ×1,25.",
+    "pct_tiempo_visible": 11.5,
+    "pct_tiempo_visible_contenido": 14.5,
+    "pct_tiempo_con_recurso_contenido": 85.5,
+    "segundos_visible": 101.5,
+    "apariciones": 13,
+    "duracion_por_aparicion_s": {"mediana": 9.2, "p10": 3.6, "p90": 11.8, "min": 1.6, "max": 12.3},
+    "cada_cuanto_vuelve": "de inicio a inicio: mediana 58,0 s (p10 28,4, p90 93,4, mín 22,8 s, máx 164,5 s, que es 3:15.8→6:00.3 con el patrocinio en medio). Tiempo fuera de cuadro entre dos apariciones: mediana 50,0 s (p10 17,1, p90 81,9, máx 153,5 s).",
+    "por_partes_pct": [
+      {"parte": "cold open + título 0:00–0:29.0", "pct": 0},
+      {"parte": "bloque 1 0:29.0–3:26.8", "pct": 12.6},
+      {"parte": "patrocinio 3:26.8–4:54.4", "pct": 0, "nota": "otra presentadora el 67,4 %"},
+      {"parte": "bloque 2 4:54.4–8:13.6", "pct": 17.2},
+      {"parte": "bloque 3 8:13.6–11:14.5", "pct": 14.0},
+      {"parte": "bloque 4 11:14.5–13:35.9", "pct": 13.7},
+      {"parte": "cierre 13:35.9–14:41.9", "pct": 0, "nota": "otra presentadora el 55,7 %"}
+    ],
+    "lista_apariciones": [
+      {"desde": "1:00.8", "hasta": "1:07.2", "dur_s": 6.4, "motivo": "inicio de bloque/tesis: pasa del relato de Toughie a lo general", "frase": "His species is far from alone. Forests… are losing their amphibian voices.", "entra": "cortinilla papel rasgado 1:00.8–1:01.4 (0,3 s después de «His» 60.52)", "sale": "corte seco en la primera palabra de la frase siguiente («So» 67.22)"},
+      {"desde": "1:23.6", "hasta": "1:25.2", "dur_s": 1.6, "motivo": "pregunta/misterio, remate corto", "frase": "it wasn't immediately obvious why.", "entra": "corte seco en «it» 83.63", "sale": "cortinilla papel rasgado 1:25.0–1:25.6"},
+      {"desde": "2:13.2", "hasta": "2:16.6", "dur_s": 3.4, "motivo": "pregunta retórica tras silencio musical", "frase": "Something bigger had to be going on. But what was it?", "entra": "corte seco en «Something» 133.29", "sale": "corte seco en «Researchers» 136.45"},
+      {"desde": "3:15.8", "hasta": "3:26.8", "dur_s": 11.0, "motivo": "pregunta + único chiste + puente al patrocinio", "frase": "Frogs aren't generally known for having huge habitat ranges… they certainly can't swim across oceans. So how does a frog disease leap across continents? Well, it had some help.", "entra": "corte seco en «Frogs» 195.79", "sale": "cortinilla reloj de arena con whoosh 3:26.6–3:27.6"},
+      {"desde": "6:00.3", "hasta": "6:12.1", "dur_s": 11.8, "motivo": "giro/refutación (con punch-in en el giro)", "frase": "So the first major hypothesis… But it turns out that wasn't quite right.", "entra": "cortinilla papel rasgado 6:00.3–6:00.8, a media frase (después de «So the» 360.03)", "sale": "corte seco en «When» 372.17"},
+      {"desde": "7:04.0", "hasta": "7:14.2", "dur_s": 10.2, "motivo": "síntesis/aclaración", "frase": "And while the pregnancy test hypothesis did not get the evolutionary origin… right, it did get one thing right, the general mechanism…", "entra": "corte seco 0,2 s antes de «And» 423.77", "sale": "corte seco en «Like» 434.27"},
+      {"desde": "8:01.3", "hasta": "8:13.6", "dur_s": 12.3, "motivo": "frase clave/opinión (punch-in en la conclusión)", "frase": "Some researchers have also speculated that… the Korean War… So the problem has essentially been humans, and our tendency to move things around.", "entra": "corte seco en «Some» 481.35", "sale": "cortinilla papel rasgado 8:13.4–8:14.2"},
+      {"desde": "9:38.0", "hasta": "9:49.6", "dur_s": 11.6, "motivo": "explicación de un concepto sin imagen literal", "frase": "See, scientists were beginning to realize that BD was somewhat fragile… higher elevations… wetter environments.", "entra": "cortinilla papel rasgado en «See» 577.91", "sale": "cortinilla papel rasgado 9:49.6–9:50.2"},
+      {"desde": "10:06.3", "hasta": "10:15.6", "dur_s": 9.3, "motivo": "giro", "frase": "But getting them out in time wasn't enough… didn't know how to successfully breed and raise them.", "entra": "corte seco en «But» 606.33", "sale": "cortinilla papel rasgado 10:15.2–10:16.0"},
+      {"desde": "11:10.0", "hasta": "11:14.5", "dur_s": 4.5, "motivo": "pregunta clave / reflexión ética", "frase": "In other words, what does it mean to save something you might not be able to put back?", "entra": "cortinilla papel rasgado 0,5 s después de «In» 669.45", "sale": "corte seco en «For» 674.57"},
+      {"desde": "12:08.8", "hasta": "12:18.0", "dur_s": 9.2, "motivo": "giro hacia la esperanza", "frase": "Scientists are buying time… there are signs of hope.", "entra": "corte seco en «Scientists» 728.73", "sale": "deslizamiento del gráfico partido en «Some» 738.07"},
+      {"desde": "12:38.5", "hasta": "12:42.8", "dur_s": 4.3, "motivo": "explicación a media enumeración (sin recurso literal para «relocating populations»)", "frase": "or relocating populations to places where conditions are inhospitable to BD.", "entra": "cortinilla papel rasgado a media frase («or» 758.17)", "sale": "corte seco en «In» 762.99"},
+      {"desde": "13:17.8", "hasta": "13:23.7", "dur_s": 5.9, "motivo": "matiz/opinión antes del cierre; toda la aparición en el encuadre cerrado ×1,2", "frase": "But what works in one place doesn't always transfer to another, making the efforts frustratingly piecemeal.", "entra": "corte seco en «But» 797.85", "sale": "corte seco en «And» 803.67"}
+    ],
+    "segunda_presentadora": {
+      "quien": "presentadora pelirroja sin rótulo (probablemente Sarah Suta, productora en créditos)",
+      "segundos": 95.8,
+      "pct_total": 10.9,
+      "apariciones": [
+        {"desde": "3:27.6", "hasta": "4:07.4", "dur_s": 39.8, "motivo": "lectura del patrocinio en otro set; 3 cortes de escala (3:38.9 ×1,29, 3:47.6 vuelta, 4:01.4 ×1,3)"},
+        {"desde": "4:32.8", "hasta": "4:52.0", "dur_s": 19.2, "motivo": "CTA del patrocinio con QR y lower third amarillo; cortes de escala 4:38.7 y 4:46.2"},
+        {"desde": "13:36.4", "hasta": "13:50.8", "dur_s": 14.4, "motivo": "agradecimientos; logos Photo Ark (13:37.9, en «PhotoArc» 818.09) y San Diego Zoo (13:39.8, en «San» 819.79) aparecen sobre ella"},
+        {"desde": "13:52.0", "hasta": "14:02.0", "dur_s": 10.0, "motivo": "merch (pin); tras una cortinilla de reloj de arena que tapa el cambio de toma 13:50.8–13:52.0; medallón del pin a la izquierda desde 13:58"},
+        {"desde": "14:12.4", "hasta": "14:24.8", "dur_s": 12.4, "motivo": "CTA de compra; punch-in ×1,21 en 14:19.4 y lower third rojo 14:20.1"}
+      ]
+    },
+    "cuando_vuelve": [
+      {"motivo": "pregunta retórica o pregunta clave", "veces": 4, "ejemplos": ["1:23.6 «it wasn't immediately obvious why»", "2:13.2 «But what was it?»", "3:15.8 «So how does a frog disease leap across continents?»", "11:10.0 «what does it mean to save something you might not be able to put back?»"]},
+      {"motivo": "giro del relato", "veces": 3, "ejemplos": ["6:00.3 «But it turns out that wasn't quite right»", "10:06.3 «But getting them out in time wasn't enough»", "12:08.8 «there are signs of hope»"]},
+      {"motivo": "explicación o síntesis abstracta", "veces": 3, "ejemplos": ["7:04.0 «it did get one thing right»", "9:38.0 «BD was somewhat fragile»", "12:38.5 «relocating populations…»"]},
+      {"motivo": "frase clave / opinión", "veces": 2, "ejemplos": ["8:01.3 «the problem has essentially been humans»", "13:17.8 «frustratingly piecemeal»"]},
+      {"motivo": "inicio de bloque / tesis", "veces": 1, "ejemplos": ["1:00.8 «His species is far from alone»"]},
+      {"motivo": "chiste", "veces": 1, "ejemplos": ["3:19 dentro de la aparición 3:15.8: «they certainly can't swim across oceans»"]},
+      {"motivo": "CTA o emoción", "veces": 0, "ejemplos": ["los CTA los hace la segunda presentadora; Hank nunca sale en el cold open, el título, la muerte de Toughie (10:47.9) ni el cierre"]}
+    ],
+    "regla_de_corte": "Entra en la primera palabra de una frase (mediana +0,0 s; 9 de 13 en la primera palabra, 3 a media frase) y sale en la primera palabra de la frase siguiente (corte 0,0–0,2 s después de que empiece). Las apariciones coinciden con frases enteras: nunca se corta a recurso a media frase de Hank.",
+    "encuadre": {
+      "plano": "plano medio (de medio pecho arriba), abertura que deja ver las dos lámparas en los bordes",
+      "cara_ancho_pct_pantalla": 13.4,
+      "cara_alto_pct_pantalla": 30,
+      "ojos_altura_pct": 25.5,
+      "posicion": "centrado (centro de la cara a 0,51 del ancho de mediana); por el balanceo va de 0,41 a 0,62. No usa la regla de los tercios; los ojos quedan por encima del tercio superior (25 % desde arriba).",
+      "mirada": "a objetivo todo el rato (lectura de teleprompter probable: mirada fija al centro)",
+      "punch_in": "recorte digital ×1,25 centrado en horizontal (comprobado: las distancias entre cuadros del fondo escalan ×1,25 con el mismo origen), cara a 16,4 % del ancho y ojos al 31 %; mismo ángulo y misma perspectiva",
+      "medidas": "detector YuNet a 640x360: ancho de cara mediana 86 px (abierto) y 105 px (cerrado); fotogramas 1:03 y 8:09 a 1080p"
+    },
+    "camaras_angulos": "1 cámara, 1 ángulo, bloqueada en trípode: la correlación de fase del fondo da 0,0 px de desplazamiento en 1:01.4–1:07 y 12:09–12:17.4. Los encuadres cerrados son recortes de esa misma imagen.",
+    "zoom_jump_cuts_en_habla": "0 jump cuts a la misma escala. 2 punch-ins de corte seco ×1,25 en 101,5 s en cámara (1 cada ~50 s en cámara): 6:08.8 en «But it turns out that wasn't quite right» y 8:08.1 en «So the problem has essentially been humans», los dos en la frase de giro o conclusión y los dos a 3,3–5,5 s del final de la aparición. 1 aparición entera ya cerrada (13:17.8). Sin zoom lento, sin reencuadre animado, sin temblor. La segunda presentadora lleva más: 5 cortes de escala en 59 s de patrocinio (×1,29–1,30) y 1 en el cierre (×1,21).",
+    "set": {
+      "fondo": "papel pintado verde muy oscuro con motivos de pájaros y plantas en rojo; nombres de especies extintas escritos en verde sobre la pared (se leen HOKKAIDO WOLF, PINTA ISLAND TORTOISE)",
+      "atrezo": "5 retratos enmarcados de animales extintos (lobo arriba a la izquierda, tortuga arriba a la derecha, tilacino en marco ovalado detrás de la cabeza, pájaro en óvalo pequeño abajo a la izquierda, sapo en marco dorado abajo a la derecha); pin dorado de Endlings en la solapa",
+      "iluminacion": "llave suave frontal en la cara, fondo 1–2 pasos más oscuro, dos lámparas de pie con pantalla dorada plisada encendidas en los bordes como prácticos cálidos (la izquierda deja ver el pie)",
+      "vestuario": "americana de cuadros oscura y camiseta blanca",
+      "set_patrocinio": "estanterías de cubos verde agua con figuras de animales y un sofá rosa, luz más plana y clara",
+      "relacion_con_graficos": "el mismo papel pintado es el fondo de todos los recursos enmarcados y de los créditos: el set y los gráficos son la misma marca"
+    },
+    "postura": {
+      "valor": "de pie (casi seguro)",
+      "como_se_sabe": "(1) con la cámara fija (fondo inmóvil, 0,0 px) el torso entero se desplaza de lado hasta un 12 % del ancho en ~4 s (12:12.0 → 12:16.2, detalle/balanceo_12-12_12-16.jpg) con los hombros nivelados y sin inclinarse: es balanceo de pie, no inclinación de alguien sentado; el centro de la cara oscila ±40 px de 640 en ciclos de 2–4 s en todas las apariciones; (2) las lámparas son de pie (se ve el pie de la izquierda) y la pantalla queda a la altura de su pecho, compatible con que esté de pie. No se ve ninguna silla ni la parte de abajo del cuerpo.",
+      "segunda_presentadora": "no se puede saber (plano medio, quieta); en el patrocinio hay un sofá detrás"
+    },
+    "voz_bajo_el_recurso": "Misma voz y, muy probablemente, la misma toma que en cámara: entra y sale de él a media frase sin saltos de sonido (6:00.3 tras «So the»), con el plano del set puesto donde no hay imagen concreta. Voz media −20 dBFS sin cambios entre cámara y recurso."
+  },
+  "recursos": {
+    "resumen": "83 planos de recurso en el contenido (596,9 s): mediana 6,8 s, p10 2,0, p90 12,4, máx 14,7. 65 % vídeo, 18 % foto fija, 10 % ilustración animada propia y 7 % gráfico (mapa, rejilla, infografía, altitud). Casi siempre uno por frase, cambiando al empezar la frase que lo nombra (mediana −1,3 s respecto a la palabra). El 40 % del tiempo de recurso va dentro de un marco dorado sobre el papel pintado de la casa.",
+    "duracion_por_plano_s": {"mediana": 6.8, "p10": 2.0, "p90": 12.4, "max": 14.67, "menos_de_2s": 8},
+    "por_partes": [
+      {"parte": "cold open + título 0:00–0:29.0", "planos": 5, "mediana_s": 5.2, "p10_s": 3.9, "p90_s": 8.2, "cortes_min": 8.3},
+      {"parte": "bloque 1 0:29.0–3:26.8", "planos": 24, "mediana_s": 6.67, "p10_s": 4.05, "p90_s": 8.95, "cortes_min": 9.5},
+      {"parte": "patrocinio 3:26.8–4:54.4", "planos": 8, "mediana_s": 3.48, "p10_s": 1.66, "p90_s": 5.39, "cortes_min": 9.6, "nota": "capturas de web de Zocdoc"},
+      {"parte": "bloque 2 4:54.4–8:13.6", "planos": 20, "mediana_s": 7.6, "p10_s": 5.03, "p90_s": 11.37, "cortes_min": 7.2},
+      {"parte": "bloque 3 8:13.6–11:14.5", "planos": 15, "mediana_s": 11.6, "p10_s": 5.01, "p90_s": 14.12, "cortes_min": 6.0, "nota": "aquí van las animaciones propias, las más largas"},
+      {"parte": "bloque 4 11:14.5–13:35.9", "planos": 23, "mediana_s": 3.07, "p10_s": 1.04, "p90_s": 10.56, "cortes_min": 11.0, "nota": "ráfaga de laboratorio 13:05.8–13:17.2: 7 planos de 0,9–3,1 s"},
+      {"parte": "cierre 13:35.9–14:41.9", "planos": 6, "mediana_s": 2.24, "p10_s": 1.36, "p90_s": 10.26, "cortes_min": 9.1}
+    ],
+    "global": {"planos": 128, "cortes_min": 8.6, "mediana_s": 6.6, "p10_s": 2.0, "p90_s": 11.9},
+    "video_vs_foto": {
+      "video": {"planos": 54, "pct_planos": 65.1, "pct_tiempo": 53.0, "mediana_s": 5.8},
+      "foto": {"planos": 15, "pct_planos": 18.1, "pct_tiempo": 21.7, "mediana_s": 8.6},
+      "ilustracion_animada": {"planos": 8, "pct_planos": 9.6, "pct_tiempo": 16.5, "mediana_s": 13.0},
+      "grafico": {"planos": 6, "pct_planos": 7.2, "pct_tiempo": 8.8, "mediana_s": 8.85},
+      "ken_burns": "Las fotos a pantalla completa van QUIETAS: 0:29.6–0:34.3 escala 0,995; 6:35.6–6:46.2 0,999; 8:39.6–8:49.8 1,000; 9:02–9:05.4 1,000; 2:17–2:22.9 1,001; 2:29–2:34.8 1,01. Excepciones suaves: 5:05.2–5:17.8 ×0,975 en 12,6 s (−0,21 %/s) y la micrografía 2:23.8–2:28.2 ×1,046 en 4,4 s. El movimiento lo pone el MARCO: empujes lentos en planos enmarcados de ×1,046–1,062 hacia dentro o ×0,94–0,957 hacia fuera en 6–12 s (0,4–1,2 %/s): 0:52.6–1:00.6 ×1,053; 2:45–2:51.2 ×1,047; 2:52–2:58.6 ×0,957; 4:54.8–5:04.4 ×1,062; 10:36.8–10:48 ×1,046; 9:15.8–9:25 ×0,94 + paneo; 11:23.6–11:33.6 ×0,954; 8:14–8:27.8 ×0,81 (el más fuerte); 1:25.6–1:35 ×1,36 (empuje dentro de la animación enmarcada); 11:34–11:47 paneo lateral de la ilustración."
+    },
+    "enmarcado": {
+      "planos_en_marco_dorado": 21,
+      "planos_con_medallon_ovalado": 3,
+      "pct_tiempo_recurso": 40,
+      "descripcion": "Marco barroco dorado rectangular (ocupa el 60–95 % de la pantalla) o medallón ovalado, siempre sobre el papel pintado verde con pájaros rojos del set, con placa dorada abajo con el nombre y el crédito. Vale para vídeo, foto, ilustración y mapa. Es el recurso que convierte material ajeno heterogéneo en «piezas de museo»."
+    },
+    "origen": [
+      {"tipo": "stock genérico (Getty Images / iStock / Creatas Video / E+ / Vetta, según créditos)", "planos": 38, "pct_planos": 45.8, "pct_tiempo": 49.2, "ejemplos": ["1:07.2 rana de ojos rojos", "1:35.4 bosque de Monteverde", "3:03.8 renacuajos", "7:14.2–7:51.8 granjas de ranas toro"]},
+      {"tipo": "material científico/institucional acreditado en pantalla (Brian Gratwicke/Smithsonian, CSIRO, Reeder et al. 2012, Understanding Animal Research/Matthew Fisher, BioBus, Rosenblum et al. 2010, Minjie Fu & Bruce Waldman 2019, San Diego Zoo Wildlife Alliance, Sydney Olympic Park Authority/Anthony Waddle, Macquarie University, Kai Squires, David A. Rodríguez Arias, Robin Moore)", "planos": 29, "pct_planos": 34.9, "pct_tiempo": 24.0, "ejemplos": ["0:52.2 Toughie 2011", "2:23.4 micrografía de Bd", "2:35.1 zoosporas", "12:42.6 refugios de ladrillo", "13:05.8 baños en laboratorio"]},
+      {"tipo": "propio de Complexly: ilustración animada (Zoe Keller / Claire van Ryzin), mapas, rejilla de medallones, gráfico de altitud", "planos": 12, "pct_planos": 14.5, "pct_tiempo": 22.1, "ejemplos": ["0:00 cold open", "6:25.4 mapa", "9:13.4 planeo", "10:15.8 hueco del árbol"]},
+      {"tipo": "Photo Ark Foundation (fotos de estudio con fondo blanco o negro y su logo en la esquina)", "planos": 4, "pct_planos": 4.8, "pct_tiempo": 4.7, "ejemplos": ["0:29.0", "9:01.6", "10:02.4", "10:48.2"]},
+      {"tipo": "noticias/TV, películas, capturas de redes", "planos": 0, "pct_planos": 0, "pct_tiempo": 0},
+      {"tipo": "capturas de web (solo en el patrocinio, Zocdoc)", "planos": 5, "nota": "fuera del contenido"}
+    ],
+    "biblioteca_stock": "Getty Images (iStock, Creatas Video, Creatas Video+, Getty Images Plus, E+, Vetta, DigitalVision Vectors), leído en los créditos 14:31–14:35; música de Epidemic Sound. Ninguna marca de agua.",
+    "reutilizacion": "Repite material: foto Photo Ark de Toughie 3 veces (0:29.0, 10:02.4, 10:48.2), vídeo de Toughie 2011 2 (0:52.2, 10:36.6), zoosporas BioBus 2 (2:39.7, 6:12.1), acuario de ranas africanas 2 (5:43.6, 7:23.0), ilustración del cold open 2 (0:11.1, 8:13.6).",
+    "encaje": {
+      "literal_pct": 84,
+      "ambiente_pct": 16,
+      "como": "Se ve lo que se nombra: especie (con rótulo de nombre común + científico), lugar (con rótulo), término (con título), objeto («clay bricks» → ladrillos, «tents» → refugio). Lo de ambiente (13 planos) son ranas o bosques genéricos en frases generales: 1:07.2–1:23.6, 2:59.0, 3:11.6, 6:57.0, 12:53.2, 12:59.8, 13:23.2.",
+      "adelanto_retraso_s": [
+        {"palabra": "cloud forests of Panama", "palabra_t": "0:35.8", "recurso_t": "0:34.5", "dif_s": -1.3},
+        {"palabra": "Costa (Rica)", "palabra_t": "1:25.7", "recurso_t": "1:25.2", "dif_s": -0.5},
+        {"palabra": "Queensland", "palabra_t": "1:53.7", "recurso_t": "1:48.2", "dif_s": -5.5, "nota": "cambia al empezar la frase («But then similar declines…» 1:48.3)"},
+        {"palabra": "feral pigs", "palabra_t": "2:07.9", "recurso_t": "2:05.8", "dif_s": -2.1, "nota": "medallón con cerdos que aparece sobre la cascada"},
+        {"palabra": "chytridiomycosis (título)", "palabra_t": "2:21.4", "recurso_t": "2:20.6", "dif_s": -0.8},
+        {"palabra": "Batrachochytrium (título)", "palabra_t": "2:24.9", "recurso_t": "2:24.8", "dif_s": -0.1},
+        {"palabra": "BD (título)", "palabra_t": "2:27.0", "recurso_t": "2:26.8", "dif_s": -0.2},
+        {"palabra": "tadpole", "palabra_t": "3:07.0", "recurso_t": "3:03.8", "dif_s": -3.2},
+        {"palabra": "Africa", "palabra_t": "5:08.2", "recurso_t": "5:04.8", "dif_s": -3.4},
+        {"palabra": "Asia (llega el paneo del mapa)", "palabra_t": "6:31.2", "recurso_t": "6:31.6", "dif_s": 0.4},
+        {"palabra": "Korean (entra el marco)", "palabra_t": "6:33.0", "recurso_t": "6:32.3", "dif_s": -0.7},
+        {"palabra": "crates", "palabra_t": "9:04.7", "recurso_t": "9:02.0", "dif_s": -2.7},
+        {"palabra": "leaping (salto animado)", "palabra_t": "9:18.1", "recurso_t": "9:19.8", "dif_s": 1.7},
+        {"palabra": "900 (etiquetas del gráfico)", "palabra_t": "9:28.0", "recurso_t": "9:28.0", "dif_s": 0.0},
+        {"palabra": "hole", "palabra_t": "10:23.1", "recurso_t": "10:15.8", "dif_s": -7.3, "nota": "la ilustración arranca con la frase anterior"},
+        {"palabra": "guard", "palabra_t": "10:29.5", "recurso_t": "10:29.2", "dif_s": -0.3},
+        {"palabra": "golden frog", "palabra_t": "11:20.4", "recurso_t": "11:14.4", "dif_s": -6.0},
+        {"palabra": "extinct in the wild (selva vacía)", "palabra_t": "11:32.1", "recurso_t": "11:34.0", "dif_s": 1.9},
+        {"palabra": "(clay bricks) In some places", "palabra_t": "12:43.0", "recurso_t": "12:42.8", "dif_s": -0.2},
+        {"palabra": "tents", "palabra_t": "12:45.6", "recurso_t": "12:50.8", "dif_s": 5.2},
+        {"palabra": "PhotoArc (logo)", "palabra_t": "13:38.1", "recurso_t": "13:37.9", "dif_s": -0.2},
+        {"palabra": "San Diego Zoo (logo)", "palabra_t": "13:39.8", "recurso_t": "13:39.8", "dif_s": 0.0},
+        {"palabra": "Martha (pin enmarcado)", "palabra_t": "14:02.9", "recurso_t": "14:02.0", "dif_s": -0.9}
+      ],
+      "adelanto_mediana_s": -0.5,
+      "regla": "Los cambios de PLANO van al empezar la frase que contiene lo nombrado (mediana −1,3 s en los 15 cambios de plano o de imagen medidos; −0,5 s contando las 23 medidas; hasta −7 s si la frase es larga); los TEXTOS y logos van en la palabra (−0,8 a 0,0 s, mediana −0,15 s). Retrasos solo cuando la imagen sigue el orden de la frase («tents over clay bricks»: ladrillos primero, refugio +5,2 s)."
+    },
+    "recursos_por_frase": "Uno por frase o por pareja de frases (mediana 6,8 s ≈ 1,5 frases). Varios por frase solo en la ráfaga de laboratorio (13:05.8–13:17.2, 7 planos en 11,4 s sobre 2 frases) y en el arranque de 12:42.6–12:53.2 (4 planos en 10,6 s).",
+    "corte_o_transicion": "≈ 67 % cortes secos; ≈ 15 % cortinilla de papel rasgado con purpurina (≈19); 5 cortinillas de reloj de arena (todas en las costuras del patrocinio y del cierre); ≈ 8 movimientos de marco o deslizamientos (el marco entra, sale o se cruza); el resto, revelados del título y cambios de pantalla del patrocinio.",
+    "color_y_grano": "No se igualan: conviven fotos de estudio con fondo blanco (Photo Ark), microscopía en gris y verde, vídeo de stock saturado y vídeo científico plano. La unidad la dan los marcos dorados sobre el papel pintado verde y rojo y los rótulos en crema (#FFF8E8 aprox.). Sin grano ni viñeta añadidos."
+  },
+  "intro": {
+    "duracion_s": 60.8,
+    "orden": ["cold open poético sobre ilustración animada 0:00–0:19.6", "título ENDLINGS 0:19.6–0:25.6", "zoom-out a marco con la ilustración 0:25.6–0:28.8", "cortinilla a la historia de Toughie 0:28.8–1:00.8", "primera aparición de Hank 1:00.8"],
+    "linea_de_tiempo": [
+      {"f0": 0, "f1": 163, "t": "0:00.0–0:06.8", "que_se_ve": "ilustración de la rana de frente sobre musgo, parpadea; firma «TALIA SCHLANGER, 2024 / read by Hank Green» abajo a la derecha", "origen": "ilustración propia animada", "camara": "deriva mínima de la ilustración", "zoom_velocidad": "—", "texto": "firma del poema (display serif crema + sans)", "motion_graphic": "animación de párpados/respiración", "sfx": "—", "musica": "cama casi inaudible (−50 dBFS)", "voz": "«They came to collect you, came to protect you, from meeting a sixth and a final fate.»"},
+      {"f0": 163, "f1": 267, "t": "0:06.8–0:11.1", "que_se_ve": "rana en una rama con musgo; otra rana pequeña salta al fondo (0:08.2–0:08.6)", "origen": "ilustración propia animada", "camara": "fija", "zoom_velocidad": "—", "texto": "firma", "motion_graphic": "salto animado", "sfx": "no confirmado", "musica": "cama sube a −40 dBFS en 0:09–0:10", "voz": "«A race to the bottom, before you're forgotten, before it's too late.»"},
+      {"f0": 267, "f1": 470, "t": "0:11.1–0:19.6", "que_se_ve": "rana en un arbusto con hojas grandes detrás", "origen": "ilustración propia animada", "camara": "fija", "zoom_velocidad": "—", "texto": "firma", "motion_graphic": "parpadeo", "sfx": "—", "musica": "cae a −60 dBFS en 0:16–0:18 (silencio antes del título)", "voz": "«They searched high and low… You are the endling, the ending of a sound.» (termina ~0:18)"},
+      {"f0": 470, "f1": 494, "t": "0:19.6–0:20.6", "que_se_ve": "una paloma blanca entra volando en primer plano y una cortinilla curva revela el papel pintado", "origen": "gráfico de marca", "camara": "—", "zoom_velocidad": "—", "texto": "—", "motion_graphic": "paloma + cortinilla curva", "sfx": "golpe ancho a 0:19.4 (no confirmado si es efecto o arranque del tema)", "musica": "entra el tema a −20 dBFS (lo más alto del vídeo junto con los créditos)", "voz": "—"},
+      {"f0": 494, "f1": 528, "t": "0:20.6–0:22.0", "que_se_ve": "ENDLINGS se revela del centro hacia los lados (0:21.1–0:21.9)", "origen": "gráfico de marca", "camara": "—", "zoom_velocidad": "—", "texto": "ENDLINGS (display serif condensada, crema)", "motion_graphic": "revelado por máscara", "sfx": "—", "musica": "tema", "voz": "—"},
+      {"f0": 528, "f1": 614, "t": "0:22.0–0:25.6", "que_se_ve": "la paloma se posa sobre la I, que es un reloj de arena; fijo", "origen": "gráfico de marca", "camara": "—", "zoom_velocidad": "—", "texto": "ENDLINGS", "motion_graphic": "aterrizaje de la paloma", "sfx": "—", "musica": "tema", "voz": "—"},
+      {"f0": 614, "f1": 641, "t": "0:25.6–0:26.7", "que_se_ve": "zoom-out: aparece un marco dorado que encierra la ilustración de la rana con su placa; el título se desvanece", "origen": "gráfico de marca", "camara": "zoom-out", "zoom_velocidad": "≈ ×2 → ×1 en 1,1 s con frenada", "texto": "placa con el nombre de la especie", "motion_graphic": "marco dorado", "sfx": "—", "musica": "tema que baja (−26 → −36 dBFS en 0:27–0:28)", "voz": "—"},
+      {"f0": 641, "f1": 691, "t": "0:26.7–0:28.8", "que_se_ve": "marco quieto", "origen": "ilustración", "camara": "fija", "zoom_velocidad": "—", "texto": "placa", "motion_graphic": "—", "sfx": "—", "musica": "cola del tema", "voz": "—"},
+      {"f0": 691, "f1": 708, "t": "0:28.8–0:29.5", "que_se_ve": "cortinilla circular de papel rasgado con purpurina desde arriba a la derecha revela la foto Photo Ark de Toughie", "origen": "Photo Ark", "camara": "—", "zoom_velocidad": "—", "texto": "logo Photo Ark arriba a la derecha", "motion_graphic": "cortinilla de papel con purpurina, 17 f", "sfx": "ninguno detectado", "musica": "cama −42/−46 dBFS", "voz": "0:29.1 «The first time anyone heard Tuffy's voice…»"},
+      {"f0": 708, "f1": 828, "t": "0:29.5–0:34.5", "que_se_ve": "foto fija de Toughie sobre blanco", "origen": "Photo Ark", "camara": "fija (escala 0,995)", "zoom_velocidad": "—", "texto": "—", "motion_graphic": "—", "sfx": "—", "musica": "cama", "voz": "«…he had been in captivity for almost a decade.»"},
+      {"f0": 828, "f1": 1046, "t": "0:34.5–0:43.6", "que_se_ve": "aéreo de montaña con niebla", "origen": "stock", "camara": "dron lento", "zoom_velocidad": "—", "texto": "«El Valle de Antón, Panama» abajo a la izquierda", "motion_graphic": "—", "sfx": "—", "musica": "cama −34 dBFS", "voz": "«The year he was collected from the cloud forests of Panama, 2005…»"},
+      {"f0": 1046, "f1": 1253, "t": "0:43.6–0:52.2", "que_se_ve": "copa de árbol en la niebla; entra un medallón ovalado con la foto de la especie", "origen": "foto de Brian Gratwicke + fondo", "camara": "fija", "zoom_velocidad": "—", "texto": "«Rabbs' fringe-limbed tree frog / Ecnomiohyla rabborum / Credit: Brian Gratwicke» abajo a la derecha", "motion_graphic": "medallón", "sfx": "—", "musica": "cama", "voz": "«…known as Rab's fringe-limbed tree frog, the forests were quiet.»"},
+      {"f0": 1253, "f1": 1459, "t": "0:52.2–1:00.8", "que_se_ve": "vídeo de Toughie en una mano, dentro de un marco dorado sobre el papel pintado", "origen": "Brian Gratwicke", "camara": "empuje ×1,053 en 8 s", "zoom_velocidad": "0,7 %/s", "texto": "placa «Toughie, 2011 / Credit: Brian Gratwicke»", "motion_graphic": "marco dorado", "sfx": "—", "musica": "cama", "voz": "«…he was already the last of his kind, the endling.»"},
+      {"f0": 1459, "f1": 1613, "t": "1:00.8–1:07.2", "que_se_ve": "cortinilla de papel → Hank a cámara en el set", "origen": "set", "camara": "fija", "zoom_velocidad": "—", "texto": "—", "motion_graphic": "cortinilla de papel 1:00.8–1:01.4", "sfx": "—", "musica": "cama −42 dBFS", "voz": "«His species is far from alone…»"}
+    ],
+    "titulo_cabecera": {
+      "como_se_construye": "Paloma blanca que cruza en primer plano y arrastra una cortinilla curva (0:19.6–0:20.6) → ENDLINGS revelado por máscara del centro afuera (0:21.1–0:21.9) → la paloma se posa en la I con forma de reloj de arena (0:22.0–0:23.0) → fijo 2,6 s → zoom-out a marco dorado (0:25.6–0:26.7). Animación a medida (equipo de motion graphics en créditos), reutilizada en toda la serie.",
+      "fuente": "display serif condensada de alto contraste (logotipo propio; fuente_rotulo no la encuentra)",
+      "color": "crema #F0E6DC sobre papel pintado verde #1F3A2A con pájaros rojos #8E2F2F (aprox.)",
+      "duracion_f": 221,
+      "sonido": "golpe ancho y arranque del tema a 0:19.4 sin voz, a −20 dBFS"
+    },
+    "primer_plano_hablando_s": 60.8
+  },
+  "motion_graphics": [
+    {"tipo": "marco dorado barroco sobre el papel pintado de la casa", "veces": 21, "por_minuto": 1.4, "entrada": "por cortinilla de papel o corte; a veces zoom-out desde pantalla completa (0:25.6, 4:54.4 desde el reloj de arena)", "salida": "cortinilla, deslizamiento o zoom a través (11:56.6)", "movimiento": "empuje lento ±4–6 % en 6–12 s, sin rebote", "tamano": "60–95 % de la pantalla", "color": "oro, papel #1F3A2A con rojo #8E2F2F", "placa": "placa dorada abajo con texto marrón oscuro (Archivo Black/800) y crédito en regular", "sonido": "ninguno", "ejemplos": ["0:52.2 Toughie 2011", "2:44.8 ciclo de vida de Bd", "10:15.8 animación del hueco del árbol"], "cuando_si": "material ajeno de cualquier formato (foto vertical, captura, vídeo 4:3, infografía) y las animaciones propias", "cuando_no": "vídeo de stock 16:9 a pantalla completa"},
+    {"tipo": "medallón ovalado dorado", "veces": 5, "ejemplos": ["0:43.6 especie sobre un árbol", "2:06 cerdos sobre la cascada", "8:28.0–8:30.0 cinco medallones que aparecen escalonados (≈0,4 s entre uno y otro) sobre el papel pintado", "13:58 pin sobre la presentadora"]},
+    {"tipo": "mapa animado", "veces": 1, "t": "6:25.2–6:35.5", "como": "en marco: África verde con medallón de la rana y flecha roja que crece (6:26.6); paneo con frenada a Asia 6:29.6–6:31.6 (2 s); marco con la rana coreana entra desde abajo 6:32.3–6:33.0 con flecha; mapa plano verde sobre verde oscuro, sin relieve ni etiquetas"},
+    {"tipo": "gráfico de altitud", "veces": 1, "t": "9:25.5–9:38.2", "como": "siluetas de montaña verdes en marco; franja magenta 900–1150 m que crece y etiquetas «900M» y «1150M» en cajas blancas a 9:28.0 (en «900» 567.97)"},
+    {"tipo": "ilustración animada propia", "veces": 8, "ejemplos": ["0:00 cold open", "9:13.4 la rana planea desde la rama (salto 9:19.8)", "10:15.8 macho llama desde el hueco y llega la hembra", "10:29.2 macho cuidando huevos y renacuajos"], "como": "ilustración pintada con animación de recortes (parpadeo, salto, parallax), en marco dorado salvo el cold open; los planos más largos del vídeo (mediana 13,0 s)"},
+    {"tipo": "título de término científico", "veces": 3, "ejemplos": ["2:20.6 CHYTRIDIOMYCOSIS", "2:24.8–2:27.5 BATRACHOCHYTRIUM DENDROBATIDIS → BD → CHYTRID (tres líneas que entran escalonadas con cada palabra)", "12:18.0 RECOVERING FROG POPULATIONS sobre dos fotos partidas por una barra roja"], "entrada": "fundido con desenfoque, 0,4–0,5 s (10–12 f)", "salida": "con el corte", "sonido": "ninguno"},
+    {"tipo": "cortinilla de papel rasgado con purpurina", "veces": 19, "duracion_f": "10–17 (0,4–0,7 s)", "como": "un círculo de borde rasgado crece desde una esquina o un lado y su borde suelta partículas de purpurina", "sonido": "ninguno detectado", "ejemplos": ["0:28.8", "1:00.8 (entrada de Hank)", "6:25.2 (al mapa)"]},
+    {"tipo": "cortinilla de reloj de arena (logotipo Endlings)", "veces": 5, "duracion_f": "≈19 (0,8 s)", "como": "la silueta roja de la paloma sobre el reloj de arena crece hasta llenar la pantalla de rojo #8E3A40 y se encoge al centro para revelar el plano siguiente", "sonido": "whoosh (confirmado en 3:26.8, 13:35.5 y 14:25.0)", "ejemplos": ["3:26.6 entrada al patrocinio", "4:54.4 salida del patrocinio", "13:35.6 al cierre", "13:50.8 tapa un cambio de toma de la presentadora", "14:24.8 a créditos"]},
+    {"tipo": "logos que aparecen sobre la presentadora", "veces": 2, "ejemplos": ["13:37.9 Photo Ark arriba a la izquierda", "13:39.8 San Diego Zoo arriba a la derecha"], "entrada": "pop de 0,2 s en la palabra"},
+    {"tipo": "paquete del patrocinio", "veces": 1, "como": "logo Zocdoc sobre el papel pintado (4:07.4), capturas de la web animadas dentro de un marco amarillo (4:10.4–4:32.6), «24–72 hours» y QR + píldora amarilla con URL sobre la presentadora (4:32.8–4:52.0)"}
+  ],
+  "cortes": {
+    "planos": 128,
+    "cortes_min": 8.6,
+    "s_por_plano": {"mediana": 6.6, "p10": 2.0, "p90": 11.9, "max": 14.7},
+    "pct_menos_1s": 1.6,
+    "rafagas_por_minuto": "1 sola ráfaga real (13:05.8–13:17.2, 7 planos de 0,9–3,1 s de baños en laboratorio); ninguna de ≥3 cortes en 2 s",
+    "jump_cuts": "0 en Hank; la segunda presentadora sí tiene cortes de escala que tapan cortes de toma (patrocinio cada 8–14 s)",
+    "jl_cuts": "La voz es continua: todos los cambios de imagen son de tipo L/J respecto a la narración (la imagen cambia al empezar la frase y la voz sigue)",
+    "insertos_cortos": "ninguno de 0,2–0,6 s",
+    "velocidad": "sin cámara rápida, lenta, congelados ni rebobinados"
+  },
+  "zooms": [
+    {"tipo": "punch-in digital en corte (presentador)", "escala": "1,00 → 1,25", "veces": 2, "ejemplos": ["6:08.8", "8:08.1"], "disparador": "frase de giro o de conclusión", "extras": "ninguno"},
+    {"tipo": "aparición entera en encuadre cerrado", "escala": "1,2", "veces": 1, "ejemplos": ["13:17.8–13:23.7"]},
+    {"tipo": "corte de escala de la segunda presentadora", "escala": "1,00 → 1,21–1,30", "veces": 6, "ejemplos": ["3:38.9", "4:01.4", "14:19.4"]},
+    {"tipo": "empuje lento del marco", "escala": "1,00 → 1,046–1,062 (o 1,00 → 0,94–0,957)", "duracion": "6–12 s, lineal", "veces": "≈15", "ejemplos": ["0:52.6–1:00.6 ×1,053", "2:52–2:58.6 ×0,957", "4:54.8–5:04.4 ×1,062"]},
+    {"tipo": "zoom-out de título a marco", "escala": "≈2 → 1", "duracion_f": 26, "veces": 2, "ejemplos": ["0:25.6", "4:54.4"]},
+    {"tipo": "paneo de cámara virtual sobre mapa o ilustración", "veces": 3, "ejemplos": ["6:29.6–6:31.6 África→Asia", "9:15.8–9:25 ×0,94 + paneo", "11:34–11:47 paneo lateral de la selva"]}
+  ],
+  "textos": [
+    {"tipo": "lugar", "ejemplos": ["0:34.5–0:43.6 «El Valle de Antón, Panama»", "1:35.4 «Monteverde Cloud Forest, Costa Rica»", "1:48.2 «Northern Queensland, Australia»"], "fuente_top3": ["Archivo 800 (+0,801)", "Inter Tight 700 (+0,547)", "Bricolage Grotesque 700 (+0,508)"], "recorte": "rotulos/r_lugar.png", "estilo": "sans negrita crema #FFF8E8, sin caja en el primero; en los siguientes, caja blanca translúcida y texto oscuro", "tamano": 0.049, "posicion": "abajo a la izquierda (x 3–5 %, y 87–92 %)", "duracion": "todo el plano (7,4–9,1 s)", "sobre": "recurso", "entrada": "con el corte, sin animación"},
+    {"tipo": "especie (nombre común + científico + crédito)", "ejemplos": ["0:43.6 «Rabbs' fringe-limbed tree frog / Ecnomiohyla rabborum / Credit: Brian Gratwicke»", "5:04.8 «African Clawed Frog / Xenopus laevis»", "12:18.0 «Panama Rocket Frog / Colostethus panamensis / Credit: Kai Squires» en caja de papel"], "fuente_top3": ["Archivo 800 (+0,817)", "Inter Tight 700 (+0,613)", "Inter 800 (+0,536)"], "recorte": "rotulos/r_especie.png", "estilo": "nombre en sans negrita, nombre científico en cursiva, crédito en regular pequeña, todo crema o en caja de papel blanco con texto verde oscuro", "tamano": "0,052 (nombre); 0,034 (crédito)", "posicion": "abajo a la derecha o a la izquierda, alineado al lado libre", "duracion": "todo el plano", "sobre": "recurso"},
+    {"tipo": "título de término científico / sección", "ejemplos": ["2:20.6–2:23.4 «CHYTRIDIOMYCOSIS» (2,8 s)", "2:24.8–2:28.6 «BATRACHOCHYTRIUM DENDROBATIDIS / BD / CHYTRID» (3,8 s)", "12:18.0–12:30.4 «RECOVERING FROG POPULATIONS» (12,4 s)"], "fuente_top3": ["Cormorant Garamond 500 (−0,129)", "Bodoni Moda 500 (−0,193)", "Cinzel 500 (−0,198)"], "fuente_juicio": "ninguna del catálogo: es la serif display condensada de alto contraste del logotipo ENDLINGS, con mayúsculas de lazo (swash) en BATRACHOCHYTRIUM/BD/CHYTRID", "recorte": ["rotulos/r_titulo_chytrid.png", "rotulos/r_titulo_batracho.png", "rotulos/r_titulo_recovering.png"], "estilo": "mayúsculas crema #F0E6DC, sin caja ni sombra visible", "tamano": "0,113 (CHYTRIDIOMYCOSIS), 0,086–0,087 (los otros)", "posicion": "abajo centrado (y 78–90 %), al centro o arriba centrado", "entrada": "fundido con desenfoque 0,4–0,5 s en la palabra (−0,8 a 0,0 s)", "sobre": "recurso"},
+    {"tipo": "placa de marco", "ejemplos": ["0:52.2 «Toughie, 2011 / Credit: Brian Gratwicke»", "2:44.8 «Bd Lifecycle»", "4:54.4 «Credit: Smithsonian»", "12:30.4 «Mountain Yellow-legged Frog Research»"], "fuente_top3": ["Archivo Black (+0,671)", "Archivo 800 (+0,659)", "Black Ops One (+0,445)"], "recorte": "rotulos/r_placa.png", "estilo": "marrón oscuro sobre placa dorada", "tamano": 0.031, "posicion": "abajo centrada en el marco", "sobre": "recurso enmarcado"},
+    {"tipo": "pie de imagen y crédito", "ejemplos": ["2:23.4 «Credit: Dr Alex Hyatt, CSIRO»", "2:28.6 «Skin Layers of a Pacific Chorus Frog Infected with Bd / Credit: Reeder et al. (2012)»", "2:35.1 «Bd zoospores»", "12:42.6 caja «Footage provided by Sydney Olympic Park Authority & Anthony Waddle / Location: The Brickpit…»", "13:05.8 «Bathing a Green and Golden Bell Frog»"], "fuente_top3": ["Plus Jakarta Sans 600 (+0,263)", "Archivo 600 (+0,255)", "Figtree 600 (+0,248)"], "fuente_juicio": "Archivo regular/semibold (misma familia que los rótulos de lugar)", "recorte": "rotulos/r_credito.png", "tamano": "0,034 (crédito); 0,045 (pie en negrita)", "posicion": "abajo a la izquierda o a la derecha", "duracion": "todo el plano", "sobre": "recurso"},
+    {"tipo": "firma del poema", "ejemplos": ["0:00–0:19.6 «TALIA SCHLANGER, 2024 / read by Hank Green»"], "recorte": "rotulos/c_firma_poema.png", "estilo": "display serif crema + sans pequeña", "posicion": "abajo a la derecha", "sobre": "ilustración"},
+    {"tipo": "lower third de patrocinio", "ejemplos": ["4:32.8–4:52.0 «Zocdoc.com/bizarrebeasts / Find and instantly book a top-rated doctor today» con QR"], "fuente_top3": ["Montserrat 600 (+0,304)", "DM Serif Display (+0,222)", "Playfair Display 700 (+0,221)"], "fuente_juicio": "sans geométrica de la marca Zocdoc", "recorte": "rotulos/r_sponsor_url.png", "estilo": "texto negro en píldora amarilla #FFE94F que cruza desde el borde izquierdo; QR en caja blanca a la izquierda; logo Z en círculo amarillo arriba a la derecha", "tamano": 0.047, "posicion": "abajo, y 80–88 %", "sobre": "presentadora"},
+    {"tipo": "lower third de merch", "ejemplos": ["14:20.1–14:24.8 «Get your new Endlings pin at BizarreBeastsShow.com»"], "fuente_top3": ["Inter 600 (+0,525)", "Archivo 600 (+0,426)", "Inter Tight 600 (+0,415)"], "recorte": "rotulos/r_merch.png", "estilo": "texto crema sobre barra roja #A8424A de lado a lado", "tamano": 0.059, "posicion": "abajo, y 72–80 %", "entrada": "sube desde abajo en 0,3 s (14:20.1–14:20.4), 0,6 s después de «Support»", "sobre": "presentadora"},
+    {"tipo": "cifras", "ejemplos": ["solo «24–72 hours» en el patrocinio y «900M / 1150M» en el gráfico"], "nota": "NINGUNA cifra del guion se rotula (1.500 sapos dorados, 500 especies, 90 extinciones, 85 %, 70 %, fechas): van dichas, con imagen"}
+  ],
+  "textos_resumen": "≈30 textos en 14:42 (≈2/min), casi todos informativos (lugar, especie, crédito) y puestos todo el plano. Ninguno sobre Hank. Dos familias: serif display condensada del logotipo para títulos y sans tipo Archivo para todo lo demás, en crema o en cajas de papel. Sin subrayados, colores de énfasis ni animaciones de palabra.",
+  "subtitulos": "No lleva subtítulos quemados.",
+  "sfx": {
+    "confirmados": [
+      {"t": "3:26.8", "tipo": "whoosh (mancha ancha que sube y baja, ~0,8 s)", "acompaña_a": "cortinilla de reloj de arena Hank → patrocinio", "respecto_voz_db": -7},
+      {"t": "13:35.5", "tipo": "whoosh doble (13:35.45 y 13:35.81) + golpe grave 13:36.1", "acompaña_a": "cortinilla de reloj de arena al cierre", "respecto_voz_db": -14},
+      {"t": "14:25.0", "tipo": "whoosh que sube hacia el instante (riser corto) y entra el tema", "acompaña_a": "cortinilla de reloj de arena a créditos", "respecto_voz_db": -1}
+    ],
+    "por_minuto": 0.2,
+    "reglas": ["Solo la cortinilla de reloj de arena lleva efecto (whoosh, 3 de 3 confirmadas; la de 4:54.6 tiene candidato «swoosh» −7,5 dB sin revisar).", "Las cortinillas de papel con purpurina, los marcos, los títulos y los cortes van SIN efecto.", "Sin sonido ambiente añadido a las imágenes: ni croar ni naturaleza bajo la voz."],
+    "candidatos_descartados": "Los otros ~140 candidatos de sfx.json son la textura de la cama musical (clasificados «notificación», «silbido», «ding» con confianza alta pero sin firma limpia en el espectrograma) o golpes de la música; 0:19.4/0:19.66 (+1/+5 dB sobre la voz) es el arranque del tema del título, queda en dudas."
+  },
+  "musica": {
+    "lufs_integrado": -16.0,
+    "rango_lra": 3.7,
+    "pico_dbtp": 0.1,
+    "voz_media_dbfs": -20.1,
+    "voz_menos_musica_db": "mediana 18,8 dB en los tramos con música (audio.json); por bloques de 30 s, 14–25 dB cuando hay música (14,6 en 0:30–1:00 y 13,7 en 13:30–14:00, los más altos). Pista sin voz entre −38 y −45 dBFS cuando suena.",
+    "generos_y_tempo": "Claude no oye: por espectro es una cama suave y oscura (centroide 520–1290 Hz), sin percusión marcada salvo en el patrocinio (más brillante, centroide 1743 Hz y pocos ataques). Tempo estimado 108–123 BPM, poco fiable. Créditos: Epidemic Sound + tema de Josef «Tuna» Metesh.",
+    "tramos": [
+      {"desde": "0:00", "hasta": "0:18", "que": "cama casi inaudible bajo el poema (−47/−52 dBFS); silencio 0:16–0:19"},
+      {"desde": "0:19.4", "hasta": "0:28.8", "que": "tema del título sin voz, −19/−21 dBFS"},
+      {"desde": "0:29", "hasta": "1:14", "que": "cama bajo la voz (−34 dBFS de mediana en 0:30–1:00)"},
+      {"desde": "1:24", "hasta": "2:05.8", "que": "cama"},
+      {"desde": "2:05.8", "hasta": "2:11", "que": "SILENCIO (−62 dBFS) en «But nothing explained such a sudden and dramatic disappearance» antes de «Something bigger had to be going on»"},
+      {"desde": "2:11", "hasta": "3:13", "que": "cama"},
+      {"desde": "3:44", "hasta": "4:57", "que": "música del patrocinio"},
+      {"desde": "4:57", "hasta": "8:15", "que": "casi sin música (−48/−64 dBFS): todo el bloque del origen va a voz seca, con dos asomos en 6:06–6:14 y 7:02–7:16"},
+      {"desde": "8:17", "hasta": "10:44", "que": "vuelve la cama (−38/−40 dBFS) en el bloque de Panamá"},
+      {"desde": "10:45", "hasta": "11:02", "que": "silencio en la muerte de Toughie y la pregunta ética"},
+      {"desde": "11:03", "hasta": "13:29", "que": "cama intermitente"},
+      {"desde": "13:30", "hasta": "13:36", "que": "SILENCIO (−63/−65 dBFS) bajo la frase irónica final «After once unknowingly moving BD… we're now moving frogs around to try and save them from it»"},
+      {"desde": "13:40", "hasta": "14:21", "que": "cama del merch (−35 dBFS)"},
+      {"desde": "14:22", "hasta": "14:25", "que": "silencio en «Time is of the essence»"},
+      {"desde": "14:25", "hasta": "14:40", "que": "tema de créditos sin voz, −19/−21 dBFS"}
+    ],
+    "cuando_cambia": "Por bloque y por tono, no por plano: entra en los bloques narrativos (1, 3) y desaparece en el bloque explicativo del origen (2). Solo 1 cambio de pista detectado (0:52) más el patrocinio y los créditos.",
+    "silencios_como_golpe": ["2:05.8 antes de la pregunta «But what was it?»", "10:45 en la muerte de Toughie", "13:30 bajo la frase final", "14:22 bajo «Time is of the essence»"],
+    "musica_a_ritmo_de_cortes": "no (cortes en golpe 0,33; 10 de 71 cortes con acento)"
+  },
+  "broll": "Ver recursos: 85,5 % del contenido es recurso con la voz de Hank; vuelve a cámara cada 58 s de mediana.",
+  "voz_en_off": "Narración guionizada (guionista y supervisora de guion en créditos), leída a cámara con teleprompter probable; la misma toma suena sobre el recurso. Voz estable (−20 dBFS ±1 dB en todos los bloques), sin efectos ni compresión audible distinta entre cámara y recurso.",
+  "transiciones": [
+    {"tipo": "corte seco", "veces": "≈85", "pct": 67, "donde": "casi todos los cambios dentro de un bloque y la mitad de las entradas y salidas de Hank (15 de 26 bordes)"},
+    {"tipo": "cortinilla de papel rasgado con purpurina", "veces": "≈19", "duracion_f": "10–17", "donde": "entradas y salidas de Hank (9 de 26 bordes) y paso a o desde recursos enmarcados"},
+    {"tipo": "cortinilla de reloj de arena con whoosh", "veces": 5, "duracion_f": "≈19", "donde": "solo en las costuras: patrocinio (entrada y salida), cierre, cambio de toma en el cierre, créditos"},
+    {"tipo": "movimiento de marco (entra, sale, se cruza, zoom a través)", "veces": "≈8", "donde": "11:23–11:57 y 12:18–12:30, entre fotos enmarcadas"},
+    {"tipo": "revelado de título y zoom-out a marco", "veces": 2, "donde": "0:19.6–0:26.7"}
+  ],
+  "cierre": {
+    "como_acaba": "Frase irónica de Hank en off sobre un plano casi quieto de una rana (13:23.2–13:35.9) con la música cortada, cortinilla de reloj de arena, agradecimientos y merch por la segunda presentadora, créditos 10,4 s y logo Complexly 6,0 s.",
+    "cta": "Merch (pin de Endlings con lower third y gráfico enmarcado) y «Support the show»; NO pide suscribirse ni enseña vídeos siguientes.",
+    "pantalla_final_s": 16.4
+  },
+  "para_el_estilo": [
+    "Presentador a cámara solo el 12–15 % del contenido, en 13 apariciones de 9,2 s de mediana (p10 3,6, p90 11,8), una cada ~58 s; el resto, su misma voz encima de recurso.",
+    "Sacarle en las frases que no tienen imagen concreta (preguntas, giros, conclusiones, explicaciones abstractas) y nunca en datos con nombre propio, que van con su imagen y su rótulo.",
+    "Cada aparición es una sola toma entera, con cámara fija y sin jump cuts; como mucho un punch-in digital ×1,25 en la frase del giro, 3–5 s antes de volver al recurso (1 cada ~50 s en cámara).",
+    "Entrar en la primera palabra de una frase y salir en la primera palabra de la siguiente; no cortar nunca al presentador a media frase.",
+    "Cambiar de recurso al empezar la frase que nombra lo que se ve (mediana −1,3 s); los rótulos, títulos y logos van en la palabra (−0,8 a 0,0 s).",
+    "Recurso: mediana 6,8 s (p10 2,0, p90 12,4); fotos a pantalla completa quietas, el movimiento lo pone un marco con empuje de ±4–6 % en 6–12 s; animaciones propias en planos largos (13 s).",
+    "Dar unidad al material ajeno metiéndolo en un marco de la marca sobre el fondo del set (40 % del tiempo de recurso).",
+    "Rotular solo nombres (lugar, especie con nombre científico, término, crédito) durante todo el plano; las cifras se dicen, no se escriben.",
+    "Dos tipografías: display de la marca para títulos de término (alto 0,09–0,11) y sans tipo Archivo para lugar y especie (0,05), en crema, sin cajas llamativas.",
+    "Transición de marca propia en las costuras (patrocinio, cierre) con whoosh; dentro del contenido, corte seco o cortinilla silenciosa.",
+    "Música como cama a −18/−25 dB bajo la voz, que falta en bloques enteros y se corta a silencio en 3–4 frases clave; el tema solo suena alto sin voz (título y créditos)."
+  ],
+  "para_la_base": [],
+  "para_el_motor": {
+    "PRESENTADOR_PCT_CONTENIDO": 0.145,
+    "PRESENTADOR_APARICION_S": {"mediana": 9.2, "p10": 3.6, "p90": 11.8, "min": 1.6, "max": 12.3},
+    "PRESENTADOR_VUELVE_CADA_S": {"mediana": 58.0, "p10": 28.4, "p90": 93.4},
+    "PRESENTADOR_ENTRA_EN": "primera palabra de frase (0,0 s)",
+    "PRESENTADOR_SALE_EN": "primera palabra de la frase siguiente (+0,0–0,2 s)",
+    "PRESENTADOR_MOTIVOS": ["pregunta", "giro", "explicación abstracta", "conclusión/opinión"],
+    "PUNCHIN_ESCALA": 1.25,
+    "PUNCHIN_CADA_S_EN_CAMARA": 50,
+    "JUMP_CUTS": 0,
+    "RECURSO_S": {"mediana": 6.8, "p10": 2.0, "p90": 12.4},
+    "RECURSO_ADELANTO_S": -1.3,
+    "TEXTO_ADELANTO_S": -0.15,
+    "MEZCLA_RECURSO": {"video": 0.65, "foto": 0.18, "ilustracion": 0.10, "grafico": 0.07},
+    "FOTO_KEN_BURNS": "no (escala 0,995–1,01)",
+    "MARCO_PCT_TIEMPO": 0.40,
+    "MARCO_EMPUJE": {"escala": [0.94, 1.062], "duracion_s": [6, 12]},
+    "CORTES_MIN": 8.6,
+    "TRANSICION_COSTURA": "logo de la marca + whoosh, 0,8 s",
+    "MUSICA_NIVELES": {"voz_menos_musica_db": 19, "tema_sin_voz_dbfs": -20, "silencio_en_frases_clave": 4},
+    "LUFS": -16.0
+  },
+  "dudas": [
+    "Postura: el balanceo lateral del torso con la cámara fija indica que Hank está DE PIE; no se ve silla ni piernas, así que no es 100 % seguro. Si la variante debe ser estrictamente «sentado», este vídeo es «presentador a cámara de pie».",
+    "La segunda presentadora no se rotula; por los créditos («Sarah Suta, MFA – Producer») y el crédito de un clip («San Diego Zoo Wildlife Alliance / Sarah Suta») probablemente es Sarah Suta.",
+    "0:19.4–0:19.66: golpe ancho +1/+5 dB sobre la voz al entrar la paloma; no se distingue si es un efecto (aleteo/whoosh) o el arranque del tema.",
+    "Foto o vídeo casi quieto en 7:14.2 (granja de ranas toro), 13:23.2 (rana final) y 5:04.8; se han contado como vídeo, foto y foto respectivamente.",
+    "El número de cortinillas de papel (≈19) y de movimientos de marco (≈8) sale de 55 límites suaves revisados en miniatura; puede variar ±2.",
+    "Firma del poema: se lee «…SCHLANGER, 2024 / read by Hank Green» en el recorte; el nombre de pila se lee «TALIA» en las hojas pequeñas.",
+    "Géneros musicales no confirmables de oído; el tempo estimado (108–123 BPM) es poco fiable en una cama sin percusión."
+  ]
+}
