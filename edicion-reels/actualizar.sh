@@ -9,6 +9,7 @@ DEST="${1:-${CLAUDE_PROJECT_DIR:-$PWD}}"; DEST="$(cd "$DEST" && pwd -P)"
 if [ -z "${EDICION_REELS_SIN_PULL:-}" ]; then echo "→ Skill (git pull de $GH_REPO)"
 git -C "$REPO_DIR" pull -q --ff-only --autostash origin main || echo "⚠️  No se pudo hacer pull (¿cambios locales en el repo de skills?). Sigo con lo que hay."
 fi
+enlazar_guionaje
 
 # RAPIDO (actualización automática al abrir sesión, copia pública): solo la plantilla; lo lento, en un actualizar.sh normal.
 RAPIDO="${EDICION_REELS_RAPIDO:-}"

@@ -3,7 +3,7 @@ SKILL="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 REPO_DIR="$(cd "$SKILL/.." && pwd -P)"
 # La skill vive en dos repos. El ORIGINAL es publiqo-agency/skills (privado): ahí la cambia Lucas. La COPIA PÚBLICA es
 # lucasalvarezblancob-ux/publiqo-edicion: un espejo que se publica solo en cada commit que toque edicion-reels/ (hook
-# post-commit del ordenador de Lucas → espejo_reels.sh de ese repo) y que se actualiza sola al abrir Claude Code.
+# post-commit del ordenador de Lucas → espejo.sh de ese repo) y que se actualiza sola al abrir Claude Code.
 # En la copia pública la skill es siempre de solo lectura y los vídeos de referencia no se redistribuyen (bajar_refs).
 GH_REPO="publiqo-agency/skills"; PUBLICA=0
 case "$(git -C "$REPO_DIR" remote get-url origin 2>/dev/null)" in
@@ -220,4 +220,12 @@ pedir_clave_elevenlabs() {
   if [ -n "$clave" ]; then
     umask 077; printf 'ELEVENLABS_API_KEY=%s\n' "$clave" > "$dest/estudio/.env.local"; echo "  ✓ Guardada en estudio/.env.local"
   else echo "  Saltada. Puedes añadirla cuando quieras (Claude te ayuda)."; fi
+}
+
+# guionaje-reels (guiones y ganchos, la usa el paso de guion) viene en el mismo repo: se enlaza global si no la tienes.
+enlazar_guionaje() {
+  local g="$REPO_DIR/guionaje-reels"
+  [ -f "$g/SKILL.md" ] || return 0
+  [ -e "$HOME/.claude/skills/guionaje-reels" ] && return 0
+  mkdir -p "$HOME/.claude/skills" && ln -s "$g" "$HOME/.claude/skills/guionaje-reels" && echo "  skill guionaje-reels enlazada en ~/.claude/skills"
 }

@@ -1,6 +1,6 @@
 ---
 name: edicion-reels
-description: Edición de reels verticales (9:16) de fitness/lifestyle en Remotion, con el estándar de Lucas (lucaselatleta) — voz en off (IA o propia), hablando a cámara con ganchos de texto animados, transiciones, posing, montajes de vida, subtítulos palabra a palabra, guiones, música y descripciones. Úsala SIEMPRE que pidan editar un vídeo de bruto/, hacer un reel, escribir un guion o gancho, generar la voz, poner subtítulos o transiciones, corregir un edit, añadir referencias o recursos, escribir la descripción, o "que aprendas" de una corrección; también para instalarla o crear la carpeta de edición ("instala la skill de reels", "monta la carpeta de edición"). No para vídeo horizontal (otra skill).
+description: Edición de reels verticales (9:16) de fitness/lifestyle en Remotion, con el estándar de Lucas (lucaselatleta) — voz en off (IA o propia), hablando a cámara con ganchos de texto animados, transiciones, posing, montajes de vida, subtítulos palabra a palabra, música y descripciones (los guiones y ganchos los escribe la skill guionaje-reels). Úsala SIEMPRE que pidan editar un vídeo de bruto/, hacer un reel, generar la voz, poner subtítulos o transiciones, corregir un edit, añadir referencias o recursos, escribir la descripción, o "que aprendas" de una corrección; también para instalarla o crear la carpeta de edición ("instala la skill de reels", "monta la carpeta de edición"). No para vídeo horizontal (otra skill).
 ---
 
 # Edición de reels
@@ -13,7 +13,7 @@ edición le añade **lo suyo en local**.
 
 - `<skill>` = la carpeta de esta skill (`.claude/skills/edicion-reels/`, enlace a `~/Projects/skills/edicion-reels` o, en la copia pública, a
   `~/Projects/publiqo-edicion/edicion-reels`).
-  **Solo lectura.** Lleva el estándar: `base/preferencias.md`, `base/ganchos.md`, `base/descripciones.md`,
+  **Solo lectura.** Lleva el estándar: `base/preferencias.md`, `base/descripciones.md`,
   `base/refs/<tipo>/` (vídeos + `CONTEXTO.md`), `base/ejemplos/<slug>/` (código de edits hechos) y `plantilla/`.
 - **La carpeta de edición** = el directorio de trabajo, el que tiene `personal/perfil.md`. **Es local y es de quien
   la usa**: `personal/` (perfil y preferencias), `refs/` (sus referencias), `recursos/`, `out/`, `estudio/` (con
@@ -47,7 +47,8 @@ preferencias.md`. Como `personal/` es local, `actualizar.sh` no los toca nunca. 
    `herramientas/proxy.sh` (HDR→SDR de Apple + corrección medida a como se ve en pantalla; en Windows/Linux, libplacebo —
    nunca un proxy HDR a mano con zscale/tonemap), render en bt709 y **comprobación contra el bruto antes de montar y
    antes de entregar**: QuickTime en Mac, `herramientas/comparar_color.sh` (mpv) en Windows/Linux. Ver preferencias → COLOR.
-2. `<skill>/base/ganchos.md` si hay gancho que proponer o reforzar; `<skill>/base/descripciones.md` si hay
+2. Si hay guion o gancho que escribir, proponer o reforzar: **carga la skill `guionaje-reels`** (el creador es el de
+   `personal/perfil.md`). `<skill>/base/descripciones.md` si hay
    descripción que escribir o programar (Instagram, TikTok o YouTube: sacada del contexto del vídeo, relevante con keyword SEO, valiosa y que genere interacción; sin "comenta PALABRA" salvo que lo pidan).
 3. Del tipo de edición que toca (o de varios si se combinan): `<skill>/base/refs/<tipo>/CONTEXTO.md` (estándar) y,
    si existe, `refs/<tipo>/CONTEXTO.md` de la carpeta (local, manda). Tipos estándar:
@@ -91,7 +92,7 @@ Python: usa siempre `herramientas/.venv/bin/python` (si falta: `python3 -m venv 
 1. **Analiza el bruto** (`bruto/…`): `ffprobe` (duración, fps, orientación — los del iPhone vienen HEVC 4K 60 fps girados; los de la Sony ZV-E10 II (`C####.MP4`, 4K 25 fps SDR) son 3840×2160 con rotación ±90° → se ven verticales: mira `stream_side_data=rotation` antes de suponer que son horizontales), `herramientas/hoja_contactos.sh` cada 1–2 s y luego más fino donde haya acción, `herramientas/transcribir.sh` para saber qué dice. Si habla a cámara: tiempos por palabra con **Scribe** (`estudio/scripts/transcribir-scribe.mjs`, preciso; necesita clave de ElevenLabs, ver § 6: si no hay, Whisper local con `transcribir.sh` y afina los cortes con la energía del audio) y jump cuts con `herramientas/cortar_pausas.py` (ver `refs/hablando a camara/CONTEXTO.md` → Flujo técnico). Identifica ángulos, reps, planos útiles (intro, cara a cámara para el cierre…). **Si hay ruido de fondo o varias personas**: `scripts/aislar-voz.mjs` + `herramientas/mezclar_voces.py` (ver `refs/hablando a camara/CONTEXTO.md` → Flujo técnico, punto 10).
    Decide qué técnicas tienen sentido para ESTE bruto (tabla de criterio en el CONTEXTO del tipo) antes de montar.
 2. **Puntos de corte**: en ejercicios, `herramientas/puntos_movimiento.py VIDEO INI FIN` da las paradas (arriba/abajo de cada rep). Confírmalas con hoja de contactos a 4 fps. Corta siempre en los extremos del movimiento (match cut entre ángulos).
-3. **Guion** (si lleva voz en off): sigue la plantilla del `CONTEXTO.md` de voice en off. El gancho normalmente lo da el creador — **úsalo literal**. Enséñale el guion si lo ha pedido revisar; si no, sigue.
+3. **Guion** (si lleva voz en off, texto o gancho que escribir): con la skill **`guionaje-reels`** (formato, plantilla, ganchos, entrega como `guion.json`; ver su `base/entrega.md` → Para edicion-reels). El gancho normalmente lo da el creador — **úsalo literal**. Enséñale el guion si lo ha pedido revisar; si no, sigue.
 4. **Voz**:
    - **Voz del creador (lo normal)**: me manda su audio → `herramientas/transcribir.sh AUDIO salida` (o Scribe si hay clave) para tiempos por palabra, y quita silencios igual (el script corta por energía, no se come letras). Procesado mínimo: ver `refs/voice en off/CONTEXTO.md` → variante A.
    - **Voz IA (solo si la pide)**: si quiere la voz generada en vez de grabarla él. Necesita su clave de ElevenLabs: si `estudio/.env.local` no existe, pídesela, créalo desde `.env.local.example` y no la imprimas. Luego `cd estudio && node --env-file=.env.local scripts/voz.mjs src/videos/<slug>/guion.json public/<slug>/voz-original` → luego `herramientas/.venv/bin/python herramientas/apretar_voz.py public/<slug>/voz-original.mp3 public/<slug>/voz-original-palabras.json public/<slug>/voz.mp3 src/videos/<slug>/voz-palabras.json 1.25`.
@@ -144,7 +145,7 @@ resultado antes de darlo por bueno.
    vídeo). Así ningún agente tiene que tocar `Root.tsx`.
 2. **Cada subagente recibe un encargo completo**: ruta del bruto, `<slug>`, tipo, lo que ha pedido quien edita (literal)
    y la orden de cargar la skill `edicion-reels` y seguir las secciones 0 y 2 (pasos 1–6) como si fuera el único vídeo:
-   leer preferencias, `personal/`, el `CONTEXTO.md` del tipo, `ganchos.md`, analizar el bruto, proxy con `proxy.sh`,
+   leer preferencias, `personal/`, el `CONTEXTO.md` del tipo, el guion ya escrito (`guionaje-reels`), analizar el bruto, proxy con `proxy.sh`,
    montar, sacar stills y revisar cortes y textos. **Solo escribe en `src/videos/<slug>/` y `public/<slug>/`.** Si
    necesita cambiar algo compartido (`src/comun/`, `marca.ts`, herramientas, `Root.tsx`) o tiene una duda de gusto, no
    lo hace: lo devuelve en su informe. Termina **antes del render** con: composición lista, stills revisados, lo que ha
@@ -168,11 +169,12 @@ Cada vez que corrigen algo ("esto no", "más rápido", "no uses rosa", "la voz t
 2. **Apúntalo en el mismo turno**, según el modo:
    - **`local`** — todo en la carpeta, nunca en `<skill>`:
      - Regla que vale para cualquier vídeo → `personal/preferencias.md`.
-     - Regla de un tipo (guion, voz, gancho, transición) → `refs/<tipo>/CONTEXTO.md` (créalo si no existe), sección "Correcciones".
+     - Regla de un tipo (voz, transición, textos) → `refs/<tipo>/CONTEXTO.md` (créalo si no existe), sección "Correcciones".
+     - Regla de guion o gancho → la skill `guionaje-reels` (sección 4: preferencias del creador).
      - Descripciones → `personal/preferencias.md` → "Entrega y publicación".
      - Color, fuentes, @, código → `estudio/src/comun/marca.ts`.
    - **`autor`** (Lucas) — decide dónde va:
-     - **Regla de estilo que debería tener todo el mundo** → el estándar: `<skill>/base/preferencias.md`, `<skill>/base/refs/<tipo>/CONTEXTO.md`, `ganchos.md` o `descripciones.md`.
+     - **Regla de estilo que debería tener todo el mundo** → el estándar: `<skill>/base/preferencias.md`, `<skill>/base/refs/<tipo>/CONTEXTO.md` o `descripciones.md` (guion y ganchos: el estándar de `guionaje-reels`).
      - **Dato o gusto solo suyo** (su marca, sus cuentas, su físico, su código, sus colaboraciones) → `personal/` o `marca.ts`, igual que en local.
      - Si no está claro, pregúntale en una línea: "¿estándar para todos o solo tuyo?".
      - Cambios en el estándar → commit y push en el mismo turno (`<skill>/publicar.sh "edicion-reels: <qué y por qué>"`, ver sección 7).

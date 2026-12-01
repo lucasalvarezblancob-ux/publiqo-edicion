@@ -5,7 +5,7 @@ Skill de edición de **reels verticales** con el estándar de Lucas. Al instalar
 
 | Viene con la skill (estándar, igual para todos) | Es tuyo (local, no sale de tu ordenador) |
 |---|---|
-| Reglas: `base/preferencias.md`, `ganchos.md`, `descripciones.md` | `personal/perfil.md` y `personal/preferencias.md` (mandan sobre el estándar) |
+| Reglas: `base/preferencias.md`, `descripciones.md` (guiones y ganchos: skill `guionaje-reels`) | `personal/perfil.md` y `personal/preferencias.md` (mandan sobre el estándar) |
 | Referencias estándar: `base/refs/<tipo>/` (vídeos + `CONTEXTO.md`) — **el mínimo, no se quitan** | `refs/<tipo>/`: añade o quita las tuyas |
 | Código de edits de ejemplo: `base/ejemplos/` | `estudio/src/videos/`: tus edits |
 | Herramientas y componentes (`plantilla/`) | `estudio/src/comun/marca.ts`: color, fuentes, @, código |

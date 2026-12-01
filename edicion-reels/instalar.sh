@@ -29,6 +29,7 @@ echo "→ Carpeta: $DEST"
 done
 mkdir -p "$DEST/.claude/skills"
 [ -e "$DEST/.claude/skills/edicion-reels" ] || ln -s "$SKILL" "$DEST/.claude/skills/edicion-reels"
+enlazar_guionaje
 # manifiesto: hash de cada archivo tal como viene de la plantilla (actualizar.sh solo pisa lo que no hayas tocado)
 archivos_plantilla | while IFS= read -r f; do echo "$(sha "$SKILL/plantilla/$f")  $f"; done > "$DEST/$MANIFIESTO_REL"
 
