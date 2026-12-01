@@ -11,11 +11,14 @@
   el texto/plano. Quiero que simplemente des el guion por frases y ya está". (guion: correr-quita-musculo)
 
 ## Estructura
-- 2026-12-01 — **No numerar los puntos en la voz**: nada de "Uno… Dos…", "Primero… Segundo…", "la tercera…". Las ideas
-  se encadenan con transiciones naturales ("además", "y lo que más…", "pero hay algo que casi nadie hace") y el re-gancho
-  no cuenta ("pero lo más importante es otra cosa"). Si hace falta marcar la estructura, que lo haga el texto en
-  pantalla, no la voz. Por qué: Lucas, "¿por qué has puesto lo de 1, 2? Si te he dicho que, a poder ser, no ponerlos".
-  (Se había entendido al revés: "gusta lo de que se ponga…" era "no gusta".) (guiones: los de 2026-12-01)
+- 2026-12-01 — **Numerar en la voz ("uno, dos", "primero, segundo", "la tercera") solo cuando el vídeo es de verdad una
+  lista**: un ranking (el número es el suspense: quién es el nº 1), un "N cosas" que el gancho promete con número, o
+  pasos donde el orden importa. En todo lo demás —historias, reflexiones, explicaciones, descubrimientos, vídeos
+  personales— **no se numera**: las ideas se encadenan con transiciones naturales ("además", "y lo que más…") y el
+  re-gancho no cuenta ("pero lo más importante es otra cosa"). Si hay que marcar la estructura, en pantalla. Por qué:
+  Lucas, "no está mal enumerar, pero en casos concretos que sí que haya que enumerar"; y los datos: de 16 virales de
+  varios nichos solo 3 numeran en la voz (un ranking, un "3 hábitos", una lista de alimentos) y ninguno de los más
+  virales sin ser lista lo hace. (Antes se había apuntado al revés, "numerar siempre", por leer mal "gusta lo de…".)
 
 ## Gancho y coletillas
 - 2026-10-31 — **El gancho que da el creador se usa literal.** Por qué: "¿Qué pasa, perras? Este es mi entreno para

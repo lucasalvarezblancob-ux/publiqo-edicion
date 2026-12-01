@@ -138,7 +138,8 @@ Contradicciones y cómo se resuelven: `estructura.md` → Lo que no está claro.
 1. **Conectar > aportar valor** en interacción: mismo creador, la reflexión polémica de 25 s saca ~4× likes y ~23×
    comentarios que su lista de valor de 41 s (`DgF6ELXNQO6` vs `DgS6GoENUDq`).
 2. Los naturales que funcionan siguen sin querer el **arco de validación** (dedicatoria → espejo → giro → mandato →
-   frase final), y el natural más viral es el que dice una **lista de 3 en voz alta** (60K likes).
+   frase final), y el natural más viral es una lista de 3 hábitos prometida en el gancho (60K likes). Solo 3 de los 16 numeran en la
+   voz, y los tres son listas o rankings.
 3. **Lo personal funciona si lleva hacia algo de fuera**; el "quién soy" no sale de la comunidad (160K vs 3,5K en la
    misma cuenta).
 4. **Momento de calendario** (fin de año, graduaciones) multiplica lo emocional.
