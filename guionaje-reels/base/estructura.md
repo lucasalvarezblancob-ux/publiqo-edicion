@@ -89,11 +89,11 @@ tanto como el valor (Guille: necesidad 15–30 s).
 
 - **Cuatro formas de dar valor** (`DTYevhFgrs6`): lista, metáfora, historia o paso a paso. Elige una por vídeo.
 - **En trozos, con re-ganchos** (`DdttI7oyswS`): valor → open loop → valor → open loop → valor. El re-gancho se abre
-  antes de cerrar el trozo anterior: "pero aquí es donde casi todos fallan", "y la tercera es la que nadie hace", "pero
+  antes de cerrar el trozo anterior: "pero aquí es donde casi todos fallan", "pero
   esto no es suficiente", "y ahora viene lo importante".
-- **Puntos dichos en voz alta**: "Uno… Dos… Pero la tercera…" / "Primero… Segundo… Y por último…" (aprobado por Lucas,
-  `preferencias.md`). La estructura se oye, no solo se ve.
-- **Lo mejor al final** y anunciado: "mi favorita", "la clave", "el paso estrella", "de regalo". Si es un ranking, el
+- **Sin numerar en la voz** (`preferencias.md`): los puntos se encadenan con transiciones naturales y el re-gancho no
+  cuenta ("pero lo más importante es otra cosa"). Si hay que marcar la estructura, en pantalla.
+- **Lo mejor al final** y anunciado sin contar: "mi favorita", "la clave", "lo que casi nadie hace", "de regalo". Si es un ranking, el
   nº 1 oculto hasta el final (`DUp7Z2aiqQK`).
 - **Puntos de curiosidad**: subidas y bajadas al principio, en medio y al final (`DNTepP6Rkfn`): una objeción, una
   pregunta del espectador, un giro, una cifra que choca.
@@ -190,7 +190,8 @@ contar** a otros · **descubrimiento** · **protección** (que no te líen, el e
   la descripción.
 - **Creador que habla natural** (sin guion): escribir solo cuatro cosas —el gancho, los nombres de los N puntos, una
   confesión y la frase final— y dejar que hable; los rótulos ("monk mode", paréntesis de voz interior) se escriben
-  después de grabar. El único natural con números de viral de la tanda es el que dice una **lista de 3 en voz alta**.
+  después de grabar. El único natural con números de viral de la tanda es una lista de 3 hábitos (ojo: en los guiones
+  de Lucas no se numera en la voz, `preferencias.md`).
 
 ## Variantes del esqueleto (son la misma estructura con otros nombres)
 

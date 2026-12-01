@@ -103,7 +103,7 @@ Gancho dirigido a un famoso del nicho → el contenido de consulta (ruta, guía,
 otra vez al famoso y CTA al espectador ("guárdalo") (`DNNp4QaSAoa`).
 
 ## A18. Lista de hábitos con confesión (toma única, natural) — 40–60 s
-"[N] hábitos que me han cambiado [X]" → cada uno nombrado en voz alta ("el tercero…"), qué hace y por qué, con una
+"[N] hábitos que me han cambiado [X]" → cada uno con su nombre (sin numerar en la voz si el creador no lo quiere), qué hace y por qué, con una
 confesión ("este lo acabo de empezar", "lo predicaba y no lo hacía") → pregunta en la descripción. Los nombres pegadizos
 van en rótulos ("monk mode") (`DKucRxcOumz`, 60K likes).
 

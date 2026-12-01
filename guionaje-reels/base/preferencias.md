@@ -11,10 +11,11 @@
   el texto/plano. Quiero que simplemente des el guion por frases y ya está". (guion: correr-quita-musculo)
 
 ## Estructura
-- 2026-12-01 — **En el valor, los puntos se dicen en voz alta y numerados**: "Uno: … Dos: … Pero la tercera…" o
-  "Primero… Segundo… Y por último…". Que se oiga la estructura (además del número en pantalla) da sensación de avance y
-  de que hay un final. Por qué: Lucas, "gusta lo de que se ponga lo de primero, segundo o 1, 2, como que pones puntos
-  en la estructura". (guiones: correr-quita-musculo, selva-para-zafira, tortuguera-de-plastico)
+- 2026-12-01 — **No numerar los puntos en la voz**: nada de "Uno… Dos…", "Primero… Segundo…", "la tercera…". Las ideas
+  se encadenan con transiciones naturales ("además", "y lo que más…", "pero hay algo que casi nadie hace") y el re-gancho
+  no cuenta ("pero lo más importante es otra cosa"). Si hace falta marcar la estructura, que lo haga el texto en
+  pantalla, no la voz. Por qué: Lucas, "¿por qué has puesto lo de 1, 2? Si te he dicho que, a poder ser, no ponerlos".
+  (Se había entendido al revés: "gusta lo de que se ponga…" era "no gusta".) (guiones: los de 2026-12-01)
 
 ## Gancho y coletillas
 - 2026-10-31 — **El gancho que da el creador se usa literal.** Por qué: "¿Qué pasa, perras? Este es mi entreno para
