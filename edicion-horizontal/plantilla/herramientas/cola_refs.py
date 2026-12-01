@@ -195,6 +195,13 @@ elif a.orden == "limpiar":
           f"({shutil.disk_usage('.').free / 1e9:.0f} GB libres). Quedan las hojas y los JSON.")
 
 elif a.orden == "avanzar":
+    # --max-abiertos se recuerda (refs/<tipo>/_analisis/ajustes_cola.json): el vigilante relanza sin él y la cola sigue
+    # con el mismo número que le pusiste; él también lo lee para saber si hay sitio para bajar otro.
+    AJ = f"{AN}/ajustes_cola.json"
+    if a.max_abiertos is None:
+        try: a.max_abiertos = int(json.load(open(AJ, encoding="utf-8"))["max_abiertos"])
+        except Exception: a.max_abiertos = 2
+    else: json.dump({"max_abiertos": a.max_abiertos}, open(AJ, "w", encoding="utf-8"))
     try:                         # una sola cola a la vez: si hay otra viva (latido reciente de un pid que existe), salgo
         l = json.load(open(LATIDO, encoding="utf-8"))
         if l.get("pid") and l["pid"] != os.getpid() and l.get("paso") != "parado" and time.time() - l.get("epoch", 0) < 600:
@@ -211,13 +218,6 @@ elif a.orden == "avanzar":
         raise SystemExit("herramientas/precalcular_ref.sh es una versión vieja (sin intro fotograma a fotograma, LUFS, audio ni "
                          "efectos): actualizar.sh no lo tocó porque estaba cambiado en local. Cópialo de la plantilla de la skill "
                          "(.claude/skills/edicion-horizontal/plantilla/herramientas/precalcular_ref.sh) y vuelve a lanzar.")
-    # --max-abiertos se recuerda (refs/<tipo>/_analisis/ajustes_cola.json): el vigilante relanza sin él y la cola sigue
-    # con el mismo número que le pusiste; él también lo lee para saber si hay sitio para bajar otro.
-    AJ = f"{AN}/ajustes_cola.json"
-    if a.max_abiertos is None:
-        try: a.max_abiertos = int(json.load(open(AJ, encoding="utf-8"))["max_abiertos"])
-        except Exception: a.max_abiertos = 2
-    else: json.dump({"max_abiertos": a.max_abiertos}, open(AJ, "w", encoding="utf-8"))
     if os.path.exists(FLAG):
         print("El vigilante cortó un paso: se repite."); os.remove(FLAG)
     lat = Latido()
