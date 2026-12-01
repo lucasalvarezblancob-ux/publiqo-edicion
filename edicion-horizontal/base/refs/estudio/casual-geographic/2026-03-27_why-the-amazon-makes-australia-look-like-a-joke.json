@@ -1,0 +1,2133 @@
+{
+ "video": {
+  "archivo": "refs/estudio/casual-geographic/2026-03-27_why-the-amazon-makes-australia-look-like-a-joke.mp4",
+  "creador": "casual-geographic",
+  "canal": "Casual Geographic",
+  "url": "https://www.youtube.com/watch?v=5JCOqYdS9PY",
+  "titulo": "Why the Amazon Makes Australia Look Like a Joke",
+  "duracion": "24:01 (1441,0 s)",
+  "publicado": "2026-03-27",
+  "estilo": "documental",
+  "tipo": "estudio (variante «otra»: voz en off guionada sobre metraje ajeno de naturaleza, con el presentador recortado por croma y pegado abajo, casi siempre a la izquierda; nunca a pantalla completa ni sentado en un set)",
+  "variante": "otra",
+  "idioma": "en",
+  "resolucion": "1920x1080, 23,976 fps",
+  "material_analizado": "transcripcion.txt/.json (en, large-v3-turbo, por palabra); cortes.json (317 cortes, umbral 10) + detector propio fotograma a fotograma (diferencia de centro, global e histograma; 469 candidatos, 40 revisados a ojo: 17 reales) ; audio.json, sonoridad.json, sfx.json + sfx_hoja_00 y _02; las 50 hojas (intro_fot, intro, min, final); 10 tramos a 0,1 s (0:11, 0:27, 0:57, 3:53, 5:40, 7:05, 10:08, 17:16, 22:42, 23:20) + 3 tramos a 1-2 fotogramas (16:25, 16:28.9, 21:43); detector de presentador a 4 fps (cinta roja de la gorra + camiseta negra en la franja baja; 5762 muestras; 10 tramos de falsos positivos por texto rojo/caras quitados a mano, validado contra min_16 y min_19: 39 % vs 40 % y 51 % vs 57 %); 24 fotogramas 1080p de rótulos, 21 recortes y fuente_rotulo.py en 12; medir_zoom.py en 12 planos; análisis de planos quietos (97) y de vídeos verticales con laterales desenfocados."
+ },
+ "variante": {
+  "valor": "otra",
+  "descripcion": "Narrador «pegatina»: el creador, grabado en croma (plano medio de cintura para arriba, gorra negra hacia atrás con cinta roja, rastas, cadena, camiseta negra con «THAT WE KNOW OF», micro de solapa pequeño en la mano), aparece recortado abajo a la izquierda (73 % del tiempo en que sale), a la derecha (21 %) o abajo al centro (6 %) ENCIMA del metraje, que sigue corriendo y cortando detrás. A la izquierda va volteado en espejo (la camiseta se lee al revés) para que mire hacia el centro. Nunca a pantalla completa, nunca set.",
+  "pct_presentador_superpuesto": 32.4,
+  "pct_solo_recurso_con_voz_en_off": 67.6,
+  "pct_presentador_a_pantalla_completa": 0,
+  "pct_sentado_en_set": 0,
+  "pct_voz_en_off_manos_silueta": 0,
+  "como_se_midio": "detector a 4 fps (5762 muestras) con 10 tramos de falsos positivos quitados a mano; 88 apariciones, 466.7 s de 1441 s."
+ },
+ "resumen": [
+  "Ranking-ensayo de 24:01 sobre los animales más peligrosos del Amazonas, contado como réplica a la fama de Australia: 17 bloques por especie en orden creciente de peligro real, del jaguar (1:10) al mosquito (21:37) y a los humanos (22:22).",
+  "Variante «otra» igual que el resto del canal: voz en off guionada sobre metraje ajeno y el presentador recortado por croma pegado abajo; se le ve el 32.4 % del tiempo en 88 apariciones de mediana 4.4 s (p10 2.0, p90 10.0, máx. 20.3).",
+  "Vuelve sobre todo a decir chistes, opiniones en primera persona («scares me the most», «I feel so bad for the caiman»), tesis y giros; nunca para leer cifras. No hay sponsor ni CTA hablado en este vídeo.",
+  "Ritmo: 317 cortes según el detector precalculado (13,2/min); recontando cambios dentro de marcos, cuadrículas y carruseles salen ≈378 (≈15,7/min). Cold open a ≈24/min; cuerpo a 11–17/min; mediana 4,0 s por plano.",
+  "Material: vídeo de naturaleza HD a pantalla completa (≈50 %), fotos fijas con Ken Burns lento ≈+0,5 %/s (≈16 % de los planos, mucho más que en las fichas anteriores del canal), vídeos verticales de móvil con laterales desenfocados (≥25 planos), clips enmarcados sobre fondo oscuro con grano, clips con logo de Nat Geo Wild/Discovery UK/New Scientist y gráficos propios en fuente pixelada de videojuego.",
+  "Los cortes caen en el arranque de cláusula: el 67 % a ≤0,2 s del inicio de una frase o cláusula (al azar sería el 14 %). El plano que ilustra una palabra entra una mediana de 170 ms antes (20 de 22 medidas antes).",
+  "Música casi continua (77 % del tiempo) a −12/−14 dB bajo la voz en la primera mitad y solo −8/−9 dB en el tramo final (insectos, mosquito, humanos); sube al nivel de la voz en los huecos sin voz (0:00–0:11 y la revelación del jaguar 0:57–1:10). LUFS −21,2.",
+  "Gags de montaje propios: tarjetas «TRIGGER WARNING – A new foe!» (estilo videojuego, con melodía chiptune) antes de serpientes (10:09) y arañas (17:23), un «13:32» para saltarse las serpientes, «That We KNOW Of» (el lema de su camiseta) como rótulo, la numeración de «middle fingers» del bosque (2.º 13:33, 3.º 16:37, 1.º 18:47) y un post-créditos con el «Snake Ninja».",
+  "Sin título ni cabecera: tras el cold open, 0,5 s de negro y 13 s de jaguar con música sola hacen de cabecera hasta «The Aguara» (1:10.5).",
+  "Cierre sin CTA: conclusión moral sobre fondo de selva al atardecer que funde a negro (23:28.9–23:34.3) y clip post-créditos de 22 s con texto «No animals were harmed, just very confused»."
+ ],
+ "contexto": {
+  "quien": "Casual Geographic: presentador joven en croma (gorra negra con cinta roja, camiseta «THAT WE KNOW OF», micro en mano) que narra con humor de internet y jerga gamer. Ningún otro personaje propio; aparecen terceros en clips (Steve Irwin en archivo de 1995, cuidadores, científicos, el «Snake Ninja» Arteval Duarte).",
+  "donde": "Voz grabada en estudio; todo el metraje es ajeno (Amazonas, Australia, zoos, laboratorios, vídeos de redes).",
+  "objetivo": "Demostrar que el Amazonas es más peligroso que Australia y, a la vez, desmontar mitos: los depredadores famosos (jaguar, nutria, anaconda, piraña, candirú) casi no matan; matan la presa defensiva, los venenosos, los insectos vectores, el mosquito y los humanos.",
+  "tono": "Divulgativo-humorístico: chistes cada pocos segundos, comparaciones absurdas («Freddy Krueger steroid sloth», «Satan's weighted jump rope»), jerga gamer (hardcore server, one-shot, bullet hell) y un cierre serio y conservacionista.",
+  "gancho_5s": "0:00–0:11 sin voz: un jaguar comiendo en un marco pequeño sobre fondo oscuro con destellos rojos, música sola; fallo de TV y estática (0:11.0–0:11.6) y entra la voz con «If Australia is Satan's sandbox…».",
+  "gancho_30s": "Promete comparar el Amazonas con Australia («the Amazon would take Australia's lunch money») y que los animales más peligrosos «may, no, will surprise you» (0:48–0:53).",
+  "preguntas_abiertas": [
+   "¿Cuál es el animal más peligroso del Amazonas? (abierta 0:44, cerrada 21:37 mosquito y 22:31 humanos)",
+   "¿Cuál es la serpiente a temer? (11:39 «That would be.» → 11:43 lancehead)",
+   "¿Cuál es el pez más temible? (14:41 → 16:23 anguila eléctrica)",
+   "¿Mordisco de escolopendra u hormiga bala? (19:44, retórica)",
+   "Cuenta de «middle fingers» del bosque (2.º 13:33, 3.º 16:37 → 1.º 18:47)"
+  ],
+  "giros": [
+   "2:46 el jaguar es el que MENOS ataca de los grandes felinos",
+   "4:17 «it's actually their cousins that do more damage»",
+   "6:13 «you fear the prey more than the predator»",
+   "11:20 cero casos de anaconda comiendo humanos",
+   "15:41 el candirú no puede subir por la orina",
+   "16:08 la piraña devorando una vaca fue un montaje para Roosevelt",
+   "21:12 Darwin murió (supuestamente) por la chinche besucona",
+   "21:37 el mosquito",
+   "22:31 los humanos empatados como el animal más peligroso"
+  ],
+  "recompensas": [
+   "revelación del jaguar con música sola 0:57.7–1:10.8",
+   "historias de ataques reales con cifras",
+   "tarjetas de trigger warning con chiste («A new foe!»)",
+   "contadores 278X (22:28) y 1,700 (22:46)",
+   "post-créditos del Snake Ninja con rana y serpiente en la boca (23:34–23:56)"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 4,
+   "motivo": "cold open a ≈24 cortes/min, tríptico, mapa, chistes encadenados, música alta en el arranque"
+  },
+  {
+   "minuto": 1,
+   "nivel": 4,
+   "motivo": "revelación del jaguar sin voz con música a 162 BPM, datos de mordida con gráfico de barras"
+  },
+  {
+   "minuto": 2,
+   "nivel": 4,
+   "motivo": "historias de ataques (2010 y 2008) con cifras y archivo"
+  },
+  {
+   "minuto": 3,
+   "nivel": 3,
+   "motivo": "moral del jaguar con la música quitada (3:20–3:36), gag del sonido de la nutria (3:38–3:44)"
+  },
+  {
+   "minuto": 4,
+   "nivel": 3,
+   "motivo": "nutria gigante: rótulo «Water Jaguar», titulares de prensa, historia del sargento"
+  },
+  {
+   "minuto": 5,
+   "nivel": 3,
+   "motivo": "oso hormiguero: chistes y dos muertes"
+  },
+  {
+   "minuto": 6,
+   "nivel": 4,
+   "motivo": "tesis presa>depredador; pecarí «the mammal that scares me the most», vídeo de ataque"
+  },
+  {
+   "minuto": 7,
+   "nivel": 3,
+   "motivo": "murciélago vampiro: cifras de rabia, texto «55 Human Rabies Cases»"
+  },
+  {
+   "minuto": 8,
+   "nivel": 3,
+   "motivo": "caimán «bullied»: montaje de enumeración, ráfaga 8:45"
+  },
+  {
+   "minuto": 9,
+   "nivel": 3,
+   "motivo": "caimán negro: cifras y matices"
+  },
+  {
+   "minuto": 10,
+   "nivel": 4,
+   "motivo": "tarjeta TRIGGER WARNING con melodía, «13:32», anaconda"
+  },
+  {
+   "minuto": 11,
+   "nivel": 3,
+   "motivo": "anaconda desmentida, «That we know of», nota «STAGED»"
+  },
+  {
+   "minuto": 12,
+   "nivel": 3,
+   "motivo": "lancehead: cifras 202,604/766, historia gore contada a cámara 17,5 s"
+  },
+  {
+   "minuto": 13,
+   "nivel": 4,
+   "motivo": "rana dardo: «second biggest f*** you», lista 20 People/20,000 Mice/2 Bull Elephants"
+  },
+  {
+   "minuto": 14,
+   "nivel": 3,
+   "motivo": "síntomas del veneno, pregunta de los peces"
+  },
+  {
+   "minuto": 15,
+   "nivel": 3,
+   "motivo": "candirú: leyenda y desmentido"
+  },
+  {
+   "minuto": 16,
+   "nivel": 4,
+   "motivo": "piraña psyop, anguila eléctrica, cuadrícula 2×2 que se construye, «third biggest middle finger»"
+  },
+  {
+   "minuto": 17,
+   "nivel": 4,
+   "motivo": "transición de capítulo «Kinda», gag «spider warning. Sorry.» + tarjeta"
+  },
+  {
+   "minuto": 18,
+   "nivel": 4,
+   "motivo": "araña bananera, «number one middle finger», priapismo"
+  },
+  {
+   "minuto": 19,
+   "nivel": 4,
+   "motivo": "cartel de Die Hard, escolopendra con clips de Nat Geo Wild, presentador 20 s seguidos"
+  },
+  {
+   "minuto": 20,
+   "nivel": 3,
+   "motivo": "hormiga bala: índice de Schmidt, rito con clip de Discovery UK, «Yeah.»"
+  },
+  {
+   "minuto": 21,
+   "nivel": 4,
+   "motivo": "chinche besucona y Darwin, revelación del mosquito con transición de zoom borroso (21:44.5)"
+  },
+  {
+   "minuto": 22,
+   "nivel": 4,
+   "motivo": "cifras del mosquito, contadores 278X y 1,700, giro de los humanos; música a solo −8/−9 dB"
+  },
+  {
+   "minuto": 23,
+   "nivel": 3,
+   "motivo": "cierre moral, fundido a negro y post-créditos cómico"
+  }
+ ],
+ "ritmo_informacion": "Un dato, cifra o chiste nuevo cada 4–8 s; un animal nuevo cada ≈80 s (17 bloques en 21:20 de cuerpo). Cada bloque: nombre + plano de revelación → 2–4 datos con cifras → 1–2 historias reales con año y edad → matiz que desmonta el mito → frase-puente al siguiente animal («Which is why you should be more afraid of…»). Nada se resume con texto de tiempo: es ensayo, no relato.",
+ "estructura": [
+  {
+   "desde": "0:00.0",
+   "hasta": "0:11.6",
+   "parte": "teaser sin voz",
+   "que_pasa": "jaguar en marco sobre fondo oscuro con música; glitch de TV y estática"
+  },
+  {
+   "desde": "0:11.6",
+   "hasta": "0:57.1",
+   "parte": "cold open / tesis",
+   "que_pasa": "Australia vs Amazonas en 20 planos (≈24 cortes/min), promesa «will surprise you»"
+  },
+  {
+   "desde": "0:57.1",
+   "hasta": "1:10.8",
+   "parte": "falsa cabecera",
+   "que_pasa": "0,5 s de negro + 13 s de jaguar con música sola"
+  },
+  {
+   "desde": "1:10.8",
+   "hasta": "3:36.0",
+   "parte": "1 jaguar",
+   "que_pasa": "mordida, ataques, 84 ataques/13 muertes, moral"
+  },
+  {
+   "desde": "3:36.0",
+   "hasta": "5:05.0",
+   "parte": "2 nutria gigante",
+   "que_pasa": "abre con el sonido de la nutria (clip de TikTok)"
+  },
+  {
+   "desde": "5:05.0",
+   "hasta": "6:20.0",
+   "parte": "3 oso hormiguero + tesis presa>depredador",
+   "que_pasa": "dos muertes, «predator paradox»"
+  },
+  {
+   "desde": "6:20.0",
+   "hasta": "6:58.0",
+   "parte": "4 pecarí",
+   "que_pasa": "«the mammal that scares me the most»"
+  },
+  {
+   "desde": "6:58.0",
+   "hasta": "8:27.0",
+   "parte": "5 murciélago vampiro",
+   "que_pasa": "rabia, cifras, defensa de los murciélagos"
+  },
+  {
+   "desde": "8:27.0",
+   "hasta": "10:06.0",
+   "parte": "6 caimán / caimán negro",
+   "que_pasa": "caimán víctima de todos; el caimán negro como superdepredador"
+  },
+  {
+   "desde": "10:06.0",
+   "hasta": "11:38.0",
+   "parte": "7 anaconda",
+   "que_pasa": "tarjeta TRIGGER WARNING 10:09.4, «13:32», cero casos"
+  },
+  {
+   "desde": "11:38.0",
+   "hasta": "13:29.0",
+   "parte": "8 jararaca / lancehead",
+   "que_pasa": "cifras 202,604 picaduras, historias gore sin imagen, mención Bushmaster"
+  },
+  {
+   "desde": "13:29.0",
+   "hasta": "14:39.0",
+   "parte": "9 rana dardo",
+   "que_pasa": "«second biggest f*** you», Navalny"
+  },
+  {
+   "desde": "14:39.0",
+   "hasta": "17:10.0",
+   "parte": "10 peces",
+   "que_pasa": "arapaima, tiburón toro, pacú, candirú, piraña → anguila eléctrica («third biggest middle finger»)"
+  },
+  {
+   "desde": "17:10.0",
+   "hasta": "19:12.0",
+   "parte": "11 arañas",
+   "que_pasa": "transición de capítulo «Kinda» + tarjeta 17:23; goliat y araña bananera («number one middle finger»)"
+  },
+  {
+   "desde": "19:12.0",
+   "hasta": "19:44.0",
+   "parte": "12 escolopendra",
+   "que_pasa": "clips de Nat Geo Wild"
+  },
+  {
+   "desde": "19:44.0",
+   "hasta": "20:38.0",
+   "parte": "13 hormiga bala",
+   "que_pasa": "índice de Schmidt, rito sateré-mawé"
+  },
+  {
+   "desde": "20:38.0",
+   "hasta": "21:28.0",
+   "parte": "14 chinche besucona",
+   "que_pasa": "Chagas y Darwin"
+  },
+  {
+   "desde": "21:28.0",
+   "hasta": "22:22.0",
+   "parte": "15 mosquito",
+   "que_pasa": "revelación «the deadliest animal of all time»"
+  },
+  {
+   "desde": "22:22.0",
+   "hasta": "23:13.0",
+   "parte": "16 humanos",
+   "que_pasa": "deforestación, 278X, 1,700 activistas"
+  },
+  {
+   "desde": "23:13.0",
+   "hasta": "23:34.3",
+   "parte": "cierre",
+   "que_pasa": "moral conservacionista, selva al atardecer que funde a negro"
+  },
+  {
+   "desde": "23:34.3",
+   "hasta": "24:01.0",
+   "parte": "post-créditos",
+   "que_pasa": "Snake Ninja con rana y serpiente en la boca, texto-chiste, negro final 23:56.5"
+  }
+ ],
+ "presentador": {
+  "resumen": "Recorte de croma fijo (sin zoom ni cortes de escala) que entra y sale de golpe sobre el metraje; vuelve cada ≈14 s de inicio a inicio para chistes, opiniones, tesis y giros; se queda largo (10–20 s) en las explicaciones o historias que no se pueden o no quieren ilustrar.",
+  "pct_tiempo_visible": 32.4,
+  "pct_tiempo_con_recurso": 100.0,
+  "pct_tiempo_solo_recurso": 67.6,
+  "segundos_visible": 466.7,
+  "apariciones": 88,
+  "duracion_por_aparicion_s": {
+   "mediana": 4.4,
+   "p10": 2.0,
+   "p90": 10.0,
+   "min": 1.0,
+   "max": 20.3
+  },
+  "cada_cuanto_vuelve": {
+   "hueco_sin_el_mediana_s": 7.8,
+   "p10_s": 3.3,
+   "p90_s": 22.9,
+   "max_s": 34.5,
+   "inicio_a_inicio_mediana_s": 14.0,
+   "apariciones_por_min": 3.7
+  },
+  "por_partes_pct": {
+   "0:00-1:00 (cold open)": 18.8,
+   "1:00-6:00": 28.6,
+   "6:00-12:00": 36.9,
+   "12:00-18:00": 36.5,
+   "18:00-23:30": 31.9,
+   "23:30-24:01 (cierre y post-créditos)": 0.0
+  },
+  "cuando_vuelve": {
+   "chiste": "≈35 % de las apariciones (0:40.0 Darwin «allegedly», 2:52.7 «heaven's driveway», 5:14.6 «I lied», 8:26.8 «wink wink», 17:20.3 «spider warning. Sorry.»)",
+   "opinion_primera_persona_o_emocion": "≈20 % (6:27.4 «scares me the most», 7:40.2 «I feel bad», 8:35.3 «I feel so bad for the caiman», 19:12.2 «I'd take a spider»)",
+   "tesis_o_giro": "≈20 % (0:27.8, 6:13.6, 9:11.1, 20:36.2 «This is.», 21:28.5, 23:01.6)",
+   "inicio_o_cierre_de_bloque_y_puentes": "≈15 % (3:16.9, 3:36.7 «For example,», 11:37.4 «That would be.», 14:42.9 pregunta, 17:11.0 «we went through mammals…»)",
+   "historia_o_explicacion_sin_imagen": "≈10 %, las más largas (12:25.7 17,5 s historia gore «not going to show it», 19:22.2 20,3 s, 20:17.2 14,3 s)",
+   "cta_o_sponsor": "ninguno: el vídeo no tiene sponsor ni pide suscripción"
+  },
+  "entrada_salida": "Corte seco del recorte, sin animación. Entra con un corte del fondo en 57 de 88 apariciones (65 %) y sale con corte del fondo en 85 de 88 (97 %); el 90 % entra a ≤0,5 s del inicio de una frase o cláusula. Detrás de él el fondo sigue cortando: 131 cortes del recurso con él encima (34 apariciones tienen ≥1 corte detrás). 16 saltos de lado dentro de una misma aparición, de golpe y sin corte del fondo (ej. 3:57.4 izq→der y 4:01.9 der→izq).",
+  "lista_apariciones": [
+   {
+    "desde": "0:27.8",
+    "hasta": "0:31.3",
+    "dur_s": 3.5,
+    "lado": "izq",
+    "motivo": "tesis del cold open «Australia is not that bad for what its reputation is»"
+   },
+   {
+    "desde": "0:36.3",
+    "hasta": "0:37.3",
+    "dur_s": 1.0,
+    "lado": "centro",
+    "motivo": "inserto de 1 s (centro) «This is a jungle that has…»"
+   },
+   {
+    "desde": "0:40.0",
+    "hasta": "0:44.8",
+    "dur_s": 4.8,
+    "lado": "izq",
+    "motivo": "chiste «even Charles Darwin was naturally selected… allegedly», junto al grabado de Darwin"
+   },
+   {
+    "desde": "0:51.8",
+    "hasta": "0:53.8",
+    "dur_s": 2.0,
+    "lado": "izq",
+    "motivo": "promesa con autocorrección «may, no, will surprise you»"
+   },
+   {
+    "desde": "1:20.8",
+    "hasta": "1:23.8",
+    "dur_s": 3.0,
+    "lado": "der→izq",
+    "motivo": "dato fuerte del jaguar «They can swim, better than any big cat ever should» (entra a la derecha y salta a la izquierda)"
+   },
+   {
+    "desde": "1:43.6",
+    "hasta": "1:45.9",
+    "dur_s": 2.3,
+    "lado": "der",
+    "motivo": "dato junto al gráfico de mordida «outclassing their carnivorous counterparts» (derecha)"
+   },
+   {
+    "desde": "1:51.9",
+    "hasta": "1:53.4",
+    "dur_s": 1.5,
+    "lado": "izq",
+    "motivo": "chiste «They also flatline caiman»"
+   },
+   {
+    "desde": "2:02.4",
+    "hasta": "2:03.4",
+    "dur_s": 1.0,
+    "lado": "izq",
+    "motivo": "chiste «John Whiskers» (1 s)"
+   },
+   {
+    "desde": "2:06.6",
+    "hasta": "2:09.1",
+    "dur_s": 2.5,
+    "lado": "izq",
+    "motivo": "arranque de sub-bloque «Victims of jaguar attacks all have one thing in common»"
+   },
+   {
+    "desde": "2:23.4",
+    "hasta": "2:27.1",
+    "dur_s": 3.8,
+    "lado": "izq",
+    "motivo": "giro de la historia «and somehow the teen survived»"
+   },
+   {
+    "desde": "2:38.4",
+    "hasta": "2:41.7",
+    "dur_s": 3.3,
+    "lado": "izq",
+    "motivo": "cierre de historia / frase-resumen «Jaguars are the Amazon equalizer»"
+   },
+   {
+    "desde": "2:52.7",
+    "hasta": "2:55.2",
+    "dur_s": 2.5,
+    "lado": "izq",
+    "motivo": "chiste «they live on heaven's driveway»"
+   },
+   {
+    "desde": "3:05.2",
+    "hasta": "3:10.9",
+    "dur_s": 5.8,
+    "lado": "der",
+    "motivo": "matiz-opinión sobre la cifra «Not only is that a little more than one attack a year» (derecha)"
+   },
+   {
+    "desde": "3:16.9",
+    "hasta": "3:28.7",
+    "dur_s": 11.8,
+    "lado": "izq",
+    "motivo": "moral de cierre de bloque «This is an apex predator that actively avoids us… we're what this brolic big cat has nightmares about» (11,8 s)"
+   },
+   {
+    "desde": "3:36.7",
+    "hasta": "3:37.7",
+    "dur_s": 1.0,
+    "lado": "izq",
+    "motivo": "puente al bloque siguiente «For example,» (1 s, justo antes del sonido de la nutria)"
+   },
+   {
+    "desde": "3:53.7",
+    "hasta": "4:03.7",
+    "dur_s": 10.0,
+    "lado": "izq→der→izq",
+    "motivo": "dato + chiste «tough enough to square up with a jaguar… water wolf pack» (salta izq→der→izq sin corte del fondo)"
+   },
+   {
+    "desde": "4:25.5",
+    "hasta": "4:31.0",
+    "dur_s": 5.5,
+    "lado": "der",
+    "motivo": "chiste «bug-eyed breast-stroking abomination» (derecha)"
+   },
+   {
+    "desde": "4:37.8",
+    "hasta": "4:42.8",
+    "dur_s": 5.0,
+    "lado": "der",
+    "motivo": "aviso-gancho «But God help you if you offend otters enough for that» (derecha)"
+   },
+   {
+    "desde": "4:56.5",
+    "hasta": "5:01.1",
+    "dur_s": 4.5,
+    "lado": "izq",
+    "motivo": "conclusión del bloque «more likely to ignore you than gore you»"
+   },
+   {
+    "desde": "5:14.6",
+    "hasta": "5:18.3",
+    "dur_s": 3.8,
+    "lado": "der",
+    "motivo": "chiste «then you'll realize that I lied» (derecha)"
+   },
+   {
+    "desde": "5:26.1",
+    "hasta": "5:31.8",
+    "dur_s": 5.8,
+    "lado": "der",
+    "motivo": "arranque de historia «In 2012 a 47 year old hunter…» (derecha)"
+   },
+   {
+    "desde": "5:34.3",
+    "hasta": "5:36.3",
+    "dur_s": 2.0,
+    "lado": "izq",
+    "motivo": "autocorrección-chiste «an anteater attacked, no, defended itself»"
+   },
+   {
+    "desde": "5:44.1",
+    "hasta": "5:52.9",
+    "dur_s": 8.8,
+    "lado": "izq",
+    "motivo": "opinión / tesis «the predator paradox» (8,8 s)"
+   },
+   {
+    "desde": "5:57.6",
+    "hasta": "5:59.9",
+    "dur_s": 2.3,
+    "lado": "izq",
+    "motivo": "chiste «legally blind Freddy Krueger steroid sloth»"
+   },
+   {
+    "desde": "6:04.6",
+    "hasta": "6:06.4",
+    "dur_s": 1.8,
+    "lado": "izq",
+    "motivo": "giro «and they don't get safer in captivity»"
+   },
+   {
+    "desde": "6:13.6",
+    "hasta": "6:16.4",
+    "dur_s": 2.8,
+    "lado": "izq",
+    "motivo": "tesis del vídeo «you fear the prey more than the predator»"
+   },
+   {
+    "desde": "6:27.4",
+    "hasta": "6:40.9",
+    "dur_s": 13.5,
+    "lado": "izq→der→izq",
+    "motivo": "opinión personal «This is the mammal that scares me the most» (13,5 s; cambia de lado dos veces)"
+   },
+   {
+    "desde": "6:42.9",
+    "hasta": "6:48.7",
+    "dur_s": 5.8,
+    "lado": "izq",
+    "motivo": "dato macabro «dead jaguars with stab wounds but surrounded by hooves»"
+   },
+   {
+    "desde": "6:52.4",
+    "hasta": "6:55.4",
+    "dur_s": 3.0,
+    "lado": "izq",
+    "motivo": "chiste «the worst mammalian jump scare in the jungle»"
+   },
+   {
+    "desde": "7:13.2",
+    "hasta": "7:24.4",
+    "dur_s": 11.3,
+    "lado": "izq→der",
+    "motivo": "dato-historia «opportunity can bring them right to humans… first known outbreak» (11,3 s, izq→der)"
+   },
+   {
+    "desde": "7:28.9",
+    "hasta": "7:31.7",
+    "dur_s": 2.8,
+    "lado": "izq",
+    "motivo": "cifra «up from the 46 in 2004»"
+   },
+   {
+    "desde": "7:40.2",
+    "hasta": "7:43.5",
+    "dur_s": 3.3,
+    "lado": "izq",
+    "motivo": "empatía / opinión «I feel bad for even contributing to it»"
+   },
+   {
+    "desde": "7:53.7",
+    "hasta": "7:59.0",
+    "dur_s": 5.3,
+    "lado": "centro",
+    "motivo": "giro «only thanks to us» (centro)"
+   },
+   {
+    "desde": "8:08.0",
+    "hasta": "8:16.5",
+    "dur_s": 8.5,
+    "lado": "izq→der",
+    "motivo": "opinión «Bats have an unfair reputation… chocolate or tequila» (izq→der)"
+   },
+   {
+    "desde": "8:26.8",
+    "hasta": "8:29.0",
+    "dur_s": 2.3,
+    "lado": "izq",
+    "motivo": "chiste «well most of the mammals wink wink»"
+   },
+   {
+    "desde": "8:35.3",
+    "hasta": "8:39.8",
+    "dur_s": 4.5,
+    "lado": "izq",
+    "motivo": "emoción «I feel so bad for the caiman»"
+   },
+   {
+    "desde": "8:45.3",
+    "hasta": "8:48.5",
+    "dur_s": 3.3,
+    "lado": "izq",
+    "motivo": "chiste «an animal that has no business having that power»"
+   },
+   {
+    "desde": "8:57.5",
+    "hasta": "9:04.3",
+    "dur_s": 6.8,
+    "lado": "der→izq",
+    "motivo": "chiste gamer «Caiman got dropped into hardcore server» (der→izq)"
+   },
+   {
+    "desde": "9:11.1",
+    "hasta": "9:18.8",
+    "dur_s": 7.8,
+    "lado": "izq",
+    "motivo": "tesis del bloque «the black caiman might be the apex predator»"
+   },
+   {
+    "desde": "9:28.3",
+    "hasta": "9:30.6",
+    "dur_s": 2.3,
+    "lado": "der",
+    "motivo": "dato «the scariest thing is their personalities» (derecha)"
+   },
+   {
+    "desde": "9:38.1",
+    "hasta": "9:42.1",
+    "dur_s": 4.0,
+    "lado": "izq",
+    "motivo": "promesa «I promise you're not ready»"
+   },
+   {
+    "desde": "9:45.6",
+    "hasta": "9:52.3",
+    "dur_s": 6.8,
+    "lado": "izq",
+    "motivo": "matiz «caiman don't really have the reputation for becoming man-eaters»"
+   },
+   {
+    "desde": "9:55.6",
+    "hasta": "9:58.3",
+    "dur_s": 2.8,
+    "lado": "izq",
+    "motivo": "opinión «humans being the real monsters»"
+   },
+   {
+    "desde": "10:12.1",
+    "hasta": "10:20.6",
+    "dur_s": 8.5,
+    "lado": "izq",
+    "motivo": "aviso personal tras la tarjeta de trigger warning «my mom's afraid of snakes… go to this timestamp» (8,5 s)"
+   },
+   {
+    "desde": "10:26.1",
+    "hasta": "10:31.1",
+    "dur_s": 5.0,
+    "lado": "izq",
+    "motivo": "tesis del bloque «the most egregious size exaggerations of any animal»"
+   },
+   {
+    "desde": "10:37.4",
+    "hasta": "10:42.6",
+    "dur_s": 5.3,
+    "lado": "izq",
+    "motivo": "explicación «it's not the suffocation that does you»"
+   },
+   {
+    "desde": "11:15.4",
+    "hasta": "11:21.2",
+    "dur_s": 5.8,
+    "lado": "der→izq",
+    "motivo": "giro «it is very, very rare… zero cases» (der→izq)"
+   },
+   {
+    "desde": "11:23.4",
+    "hasta": "11:25.7",
+    "dur_s": 2.3,
+    "lado": "izq",
+    "motivo": "énfasis «Let me say that again»"
+   },
+   {
+    "desde": "11:37.4",
+    "hasta": "11:42.0",
+    "dur_s": 4.5,
+    "lado": "izq",
+    "motivo": "puente al animal siguiente «this is not the snake to be afraid of… That would be.»"
+   },
+   {
+    "desde": "11:45.0",
+    "hasta": "11:48.5",
+    "dur_s": 3.5,
+    "lado": "der",
+    "motivo": "chiste «pick a higher power and start a conversation» (derecha)"
+   },
+   {
+    "desde": "12:16.7",
+    "hasta": "12:20.7",
+    "dur_s": 4.0,
+    "lado": "izq",
+    "motivo": "explicación gore «causes them to lyse and burst»"
+   },
+   {
+    "desde": "12:25.7",
+    "hasta": "12:43.3",
+    "dur_s": 17.5,
+    "lado": "izq",
+    "motivo": "historia gore contada a cámara en vez de enseñarla «One 10-year-old girl… I'm sure as hell not going to show it here» (17,5 s)"
+   },
+   {
+    "desde": "12:48.5",
+    "hasta": "12:56.8",
+    "dur_s": 8.3,
+    "lado": "izq",
+    "motivo": "matiz «a majority of bite victims end up making a full recovery»"
+   },
+   {
+    "desde": "13:06.5",
+    "hasta": "13:09.8",
+    "dur_s": 3.3,
+    "lado": "izq",
+    "motivo": "chiste «the snake will bite at you instead of biting you»"
+   },
+   {
+    "desde": "13:16.5",
+    "hasta": "13:26.1",
+    "dur_s": 9.5,
+    "lado": "izq→centro",
+    "motivo": "cierre de bloque + chiste «Satan's weighted jump rope… honorable mention to the Bushmaster» (izq→centro)"
+   },
+   {
+    "desde": "13:54.6",
+    "hasta": "14:05.6",
+    "dur_s": 11.0,
+    "lado": "izq→der",
+    "motivo": "explicación de síntomas «the betrachotoxin would cause numbness…» (11 s, izq→der)"
+   },
+   {
+    "desde": "14:11.9",
+    "hasta": "14:16.6",
+    "dur_s": 4.8,
+    "lado": "izq",
+    "motivo": "chiste «That is a stolen bag»"
+   },
+   {
+    "desde": "14:30.6",
+    "hasta": "14:37.4",
+    "dur_s": 6.8,
+    "lado": "izq→centro",
+    "motivo": "cierre de bloque + chiste «their dress code is a literal red flag»"
+   },
+   {
+    "desde": "14:42.9",
+    "hasta": "14:46.6",
+    "dur_s": 3.8,
+    "lado": "der",
+    "motivo": "pregunta de bloque «So what is the scariest fish in the Amazon?» (derecha)"
+   },
+   {
+    "desde": "15:11.2",
+    "hasta": "15:17.4",
+    "dur_s": 6.3,
+    "lado": "centro",
+    "motivo": "nombre clave «the candiru… never pee in the waters» (centro)"
+   },
+   {
+    "desde": "15:42.2",
+    "hasta": "15:50.2",
+    "dur_s": 8.0,
+    "lado": "izq→der",
+    "motivo": "desmentido «science has proven… physically impossible» (izq→der)"
+   },
+   {
+    "desde": "16:08.5",
+    "hasta": "16:14.5",
+    "dur_s": 6.0,
+    "lado": "izq",
+    "motivo": "dato-chiste «a psyop staged by locals to impress President Theodore Roosevelt»"
+   },
+   {
+    "desde": "16:22.7",
+    "hasta": "16:29.2",
+    "dur_s": 6.5,
+    "lado": "izq→centro",
+    "motivo": "pregunta-respuesta «So what's the scariest fish… less eel than fish» (izq→centro)"
+   },
+   {
+    "desde": "16:32.0",
+    "hasta": "16:40.2",
+    "dur_s": 8.3,
+    "lado": "izq",
+    "motivo": "opinión «the third biggest middle finger the Amazon has to offer»"
+   },
+   {
+    "desde": "16:46.3",
+    "hasta": "16:48.8",
+    "dur_s": 2.5,
+    "lado": "izq",
+    "motivo": "dato «getting knocked out in water and drowning knee deep»"
+   },
+   {
+    "desde": "17:03.3",
+    "hasta": "17:06.3",
+    "dur_s": 3.0,
+    "lado": "izq",
+    "motivo": "chiste «you blindly accept as a kid…»"
+   },
+   {
+    "desde": "17:11.0",
+    "hasta": "17:17.5",
+    "dur_s": 6.5,
+    "lado": "izq",
+    "motivo": "transición de capítulo «we went through mammals, reptiles, fish, and amphibians… Kinda.»"
+   },
+   {
+    "desde": "17:20.3",
+    "hasta": "17:23.0",
+    "dur_s": 2.8,
+    "lado": "izq",
+    "motivo": "chiste «Oh, yep, spider warning. Sorry.» (justo antes de la tarjeta)"
+   },
+   {
+    "desde": "17:29.3",
+    "hasta": "17:33.8",
+    "dur_s": 4.5,
+    "lado": "der",
+    "motivo": "chiste «the naming guy made damn sure you don't forget» (derecha)"
+   },
+   {
+    "desde": "17:51.6",
+    "hasta": "17:59.8",
+    "dur_s": 8.3,
+    "lado": "izq",
+    "motivo": "confesión-opinión «as that one weird spider apologist… the most dangerous thing about them» (8,3 s)"
+   },
+   {
+    "desde": "18:17.3",
+    "hasta": "18:21.1",
+    "dur_s": 3.8,
+    "lado": "izq",
+    "motivo": "dato «afraid of people and lash out defensively»"
+   },
+   {
+    "desde": "18:26.1",
+    "hasta": "18:36.1",
+    "dur_s": 10.0,
+    "lado": "izq",
+    "motivo": "anécdota «a store in Austria… like a jack-in-the-box» (10 s)"
+   },
+   {
+    "desde": "18:41.6",
+    "hasta": "18:47.6",
+    "dur_s": 6.0,
+    "lado": "izq",
+    "motivo": "chiste «priapism»"
+   },
+   {
+    "desde": "19:00.9",
+    "hasta": "19:01.9",
+    "dur_s": 1.0,
+    "lado": "izq",
+    "motivo": "matiz «animals don't love to waste venom» (1 s)"
+   },
+   {
+    "desde": "19:05.6",
+    "hasta": "19:08.1",
+    "dur_s": 2.5,
+    "lado": "der",
+    "motivo": "chiste «That being said, you better have anti-venom» (derecha)"
+   },
+   {
+    "desde": "19:12.2",
+    "hasta": "19:14.7",
+    "dur_s": 2.5,
+    "lado": "izq",
+    "motivo": "opinión «I'd take a spider over a Satan Pete»"
+   },
+   {
+    "desde": "19:22.2",
+    "hasta": "19:42.4",
+    "dur_s": 20.3,
+    "lado": "izq→der",
+    "motivo": "dato + opinión «one of the most painful bites… that's not as a favor to you» (20,3 s, la más larga; izq→der)"
+   },
+   {
+    "desde": "19:44.2",
+    "hasta": "19:48.4",
+    "dur_s": 4.3,
+    "lado": "izq",
+    "motivo": "pregunta al espectador «Would you rather take a bite from a centipede or stings from bullet ants?»"
+   },
+   {
+    "desde": "20:17.2",
+    "hasta": "20:31.5",
+    "dur_s": 14.3,
+    "lado": "izq",
+    "motivo": "relato del rito de la hormiga bala «up to 20 times… Yeah.» (14,3 s)"
+   },
+   {
+    "desde": "20:36.2",
+    "hasta": "20:38.0",
+    "dur_s": 1.8,
+    "lado": "izq",
+    "motivo": "giro «those aren't the bites you fear the most. This is.»"
+   },
+   {
+    "desde": "20:49.0",
+    "hasta": "20:55.8",
+    "dur_s": 6.8,
+    "lado": "der→izq",
+    "motivo": "explicación «Chagas disease… through their poop» (der→izq)"
+   },
+   {
+    "desde": "21:03.8",
+    "hasta": "21:06.3",
+    "dur_s": 2.5,
+    "lado": "izq",
+    "motivo": "chiste «lost an argument to Mike Tyson»"
+   },
+   {
+    "desde": "21:12.5",
+    "hasta": "21:22.5",
+    "dur_s": 10.0,
+    "lado": "izq",
+    "motivo": "dato-giro «including, allegedly, Charles Darwin» (10 s)"
+   },
+   {
+    "desde": "21:28.5",
+    "hasta": "21:31.5",
+    "dur_s": 3.0,
+    "lado": "izq",
+    "motivo": "giro final «the deadliest animal of all time»"
+   },
+   {
+    "desde": "22:06.1",
+    "hasta": "22:10.1",
+    "dur_s": 4.0,
+    "lado": "centro",
+    "motivo": "énfasis «And the worst part is» (centro)"
+   },
+   {
+    "desde": "22:42.9",
+    "hasta": "22:45.4",
+    "dur_s": 2.5,
+    "lado": "izq",
+    "motivo": "transición al último bloque «human-caused deaths can be even more direct»"
+   },
+   {
+    "desde": "23:01.6",
+    "hasta": "23:09.9",
+    "dur_s": 8.3,
+    "lado": "izq",
+    "motivo": "tesis final «I'm not just being edgy… is another human» (8,3 s)"
+   },
+   {
+    "desde": "23:18.1",
+    "hasta": "23:20.1",
+    "dur_s": 2.0,
+    "lado": "izq",
+    "motivo": "última aparición «and many, many more. As for the Amazon…»"
+   }
+  ],
+  "encuadre": "Plano medio de cintura/pecho para arriba, mirando a cámara o ligeramente hacia el centro de la pantalla; ocupa ≈0,50 del alto (la gorra arriba a y≈545–570 px de 1080, el cuerpo cortado por el borde inferior) y ≈0,29 del ancho. Micro pequeño en la mano derecha (izquierda en espejo) que mueve al hablar.",
+  "posicion": "abajo a la izquierda 73 % del tiempo visible (x≈35–600 px), abajo a la derecha 21 %, abajo al centro 6 % (6:27, 7:05, 7:53, 15:11, 22:06). A la izquierda va VOLTEADO en espejo (la camiseta se lee al revés) para que mire hacia dentro; a la derecha, sin voltear.",
+  "camaras_angulos": "una sola toma frontal de croma; el único cambio es el espejo según el lado",
+  "zoom_digital": "no: tamaño constante en todas las apariciones (sin punch-ins ni cortes de escala)",
+  "jump_cuts": "no visibles: al estar recortado y salir a trozos de 1–20 s, los cortes de su toma quedan escondidos tras las salidas",
+  "fondo_y_set": "no hay set: su fondo es siempre el metraje que corre, o el fondo gris/oscuro con grano de los clips enmarcados"
+ },
+ "recursos": {
+  "duracion_por_plano_s": {
+   "mediana": 4.02,
+   "p10": 1.63,
+   "p90": 8.13,
+   "max": 26.2,
+   "pct_menos_1s": 2.8,
+   "pct_mas_5s": 34.3,
+   "nota": "con los 317 cortes del detector precalculado; contando también los cambios dentro de marcos, cuadrículas y carruseles (≈60 más, revisado sobre una muestra de 40), la mediana real baja a ≈3,6 s"
+  },
+  "por_partes": [
+   {
+    "parte": "cold open 0:00-0:57",
+    "cortes_por_min_precalc": 18.9,
+    "cortes_por_min_recontado": 24.2,
+    "mediana_s": 2.4,
+    "p10_s": 1.35,
+    "p90_s": 4.96,
+    "nota": "recontado a mano: 23 cambios reales (incluye los del marco del teaser, el glitch, la estática y el negro)"
+   },
+   {
+    "parte": "jaguar 0:57-3:36",
+    "cortes_por_min_precalc": 15.1,
+    "cortes_por_min_detector_propio": 17.0,
+    "mediana_s": 3.4,
+    "p10_s": 1.58,
+    "p90_s": 6.51
+   },
+   {
+    "parte": "nutria / oso hormiguero / pecarí 3:36-6:58",
+    "cortes_por_min_precalc": 12.5,
+    "cortes_por_min_detector_propio": 18.7,
+    "mediana_s": 4.1,
+    "p10_s": 2.03,
+    "p90_s": 9.42
+   },
+   {
+    "parte": "murciélago / caimán 6:58-10:06",
+    "cortes_por_min_precalc": 14.7,
+    "cortes_por_min_detector_propio": 23.0,
+    "mediana_s": 3.3,
+    "p10_s": 1.57,
+    "p90_s": 7.23
+   },
+   {
+    "parte": "anaconda / lancehead / rana 10:06-14:39",
+    "cortes_por_min_precalc": 11.6,
+    "cortes_por_min_detector_propio": 15.8,
+    "mediana_s": 4.7,
+    "p10_s": 2.65,
+    "p90_s": 7.42,
+    "nota": "la parte más lenta (planos de casi 5 s, muchas fotos, música casi quitada)"
+   },
+   {
+    "parte": "peces / arañas 14:39-19:12",
+    "cortes_por_min_precalc": 13.4,
+    "cortes_por_min_detector_propio": 22.2,
+    "mediana_s": 3.8,
+    "p10_s": 1.29,
+    "p90_s": 7.49
+   },
+   {
+    "parte": "escolopendra / hormiga / chinche / mosquito 19:12-22:22",
+    "cortes_por_min_precalc": 11.7,
+    "cortes_por_min_detector_propio": 22.1,
+    "mediana_s": 4.5,
+    "p10_s": 1.49,
+    "p90_s": 8.28,
+    "nota": "aquí es donde el precalculado pierde más: cuadrículas y cambios dentro de marcos"
+   },
+   {
+    "parte": "humanos + cierre 22:22-23:34",
+    "cortes_por_min_precalc": 15.8,
+    "cortes_por_min_detector_propio": 18.3,
+    "mediana_s": 3.2,
+    "p10_s": 1.46,
+    "p90_s": 5.67,
+    "nota": "carrusel de recapitulación a 0,75 s por plano (22:57.5–23:00.6)"
+   },
+   {
+    "parte": "post-créditos 23:34-24:01",
+    "cortes_por_min_precalc": 2.2,
+    "mediana_s": 13.4
+   },
+   {
+    "nota_general": "el detector propio sobrecuenta (solo el 43 % de sus cortes extra eran reales en una muestra de 40): la cifra real queda entre las dos columnas"
+   }
+  ],
+  "video_vs_foto": {
+   "video_pct_planos": 84,
+   "foto_pct_planos": 16,
+   "foto_detalle": "≈50 fotos fijas de 97 planos con poco movimiento (revisados a ojo), ≈190 s (≈13 % del tiempo): retratos (Darwin 0:40, 21:06), fotos de animal recortado, carteles (Die Hard 19:09.6) y capturas.",
+   "ken_burns": "acercamiento lento casi siempre: escala final 1,007–1,063 en 1,4–4,6 s (0,32–1,57 %/s, mediana ≈0,55 %/s) en 7 de 8 fotos medidas; una foto larga con el presentador encima, fija (12:32, 0,998). Nunca aleja ni panea fuerte. Medidas: 0:16.7 1,007/1,4 s; 1:34.7 1,012/2,2 s; 1:37.2 1,010/2,0 s; 14:58.3 1,025/4,4 s; 16:44.1 1,028/4,4 s; 17:25.9 1,023/3,0 s; 20:39.4 1,063/4,0 s; 21:17.6 1,015/4,6 s."
+  },
+  "origen": {
+   "video_naturaleza_HD_pantalla_completa_pct": 50,
+   "fotos_fijas_pct": 16,
+   "videos_verticales_de_movil_o_redes_con_laterales_desenfocados_pct": 8,
+   "clips_enmarcados_sobre_fondo_oscuro_con_grano_o_archivo_pct": 6,
+   "graficos_propios_tarjetas_listas_cuadriculas_pct": 9,
+   "clips_con_logo_de_canal_TV_YouTube_pct": 5,
+   "capturas_de_prensa_o_web_pct": 3,
+   "peliculas_o_carteles_pct": 0.5,
+   "como_se_estimo": "% de planos a ojo sobre las hojas min_* y los 97 planos quietos; los verticales (26 planos, 144 s) y los enmarcados (19 planos, 107 s) medidos con un detector de laterales desenfocados/oscuros",
+   "ejemplos": "créditos visibles «Credit: Big Cat Rescue» (2:28), «@lexie.limitless via TikTok» (3:38), logos «Nat Geo» (10:43), «Nat Geo Wild» (19:20–19:34), «Discovery UK» (20:08–20:22), «New Scientist» (16:52); archivo «1995» en marco (0:31); titulares de prensa (4:19, 16:02); cita de artículo (8:08); cartel de cine (19:09.6)"
+  },
+  "biblioteca_stock": "no se sabe; no hay marcas de agua de stock. Es material de documentales y de redes, acreditado solo a veces.",
+  "encaje": {
+   "literal_pct": 80,
+   "ambiente_pct": 20,
+   "nota": "casi todo literal: el animal o la cosa nombrada; lo de ambiente va en frases abstractas («factory of nonsense on the planet» 0:24.8 → agua turbia) y en los cierres (selva al atardecer)."
+  },
+  "adelanto_sobre_palabra_ms": {
+   "mediana": -170,
+   "antes_de_la_palabra": "20 de 22",
+   "medidas": [
+    {
+     "palabra": "Aguara",
+     "t": "1:11.0",
+     "ms": -190
+    },
+    {
+     "palabra": "Jaguars",
+     "t": "1:28.3",
+     "ms": -80
+    },
+    {
+     "palabra": "bull (shark)",
+     "t": "1:46.0",
+     "ms": -150
+    },
+    {
+     "palabra": "chocolate",
+     "t": "8:15.2",
+     "ms": -200
+    },
+    {
+     "palabra": "vampire (bat)",
+     "t": "7:05.7",
+     "ms": -170
+    },
+    {
+     "palabra": "black (caiman)",
+     "t": "9:04.4",
+     "ms": -120
+    },
+    {
+     "palabra": "black (caiman)",
+     "t": "9:55.7",
+     "ms": -240
+    },
+    {
+     "palabra": "anaconda",
+     "t": "10:26.2",
+     "ms": -240
+    },
+    {
+     "palabra": "giant anteater",
+     "t": "5:07.7",
+     "ms": -560
+    },
+    {
+     "palabra": "common lancehead",
+     "t": "11:51.9",
+     "ms": -540
+    },
+    {
+     "palabra": "arapaima",
+     "t": "14:46.6",
+     "ms": -150
+    },
+    {
+     "palabra": "pacu",
+     "t": "15:06.4",
+     "ms": -220
+    },
+    {
+     "palabra": "electric (eel)",
+     "t": "16:27.9",
+     "ms": -120
+    },
+    {
+     "palabra": "Goliath",
+     "t": "17:26.0",
+     "ms": -170
+    },
+    {
+     "palabra": "tarantula",
+     "t": "18:05.7",
+     "ms": -340
+    },
+    {
+     "palabra": "Brazilian (wandering spider)",
+     "t": "18:10.1",
+     "ms": 20
+    },
+    {
+     "palabra": "Die (Hard)",
+     "t": "19:10.2",
+     "ms": -520
+    },
+    {
+     "palabra": "kissing (bug)",
+     "t": "20:39.6",
+     "ms": -260
+    },
+    {
+     "palabra": "mosquito",
+     "t": "21:38.3",
+     "ms": -170
+    },
+    {
+     "palabra": "deforestation",
+     "t": "22:23.7",
+     "ms": -130
+    },
+    {
+     "palabra": "anacondas (carrusel)",
+     "t": "22:57.5",
+     "ms": -20
+    },
+    {
+     "palabra": "caiman (carrusel)",
+     "t": "22:58.3",
+     "ms": 10
+    }
+   ],
+   "nota": "el corte cae en el artículo o adjetivo que abre el sintagma («the black caiman», «the giant anteater»), por eso 120–560 ms antes del sustantivo; en carruseles de enumeración, en la palabra (±20 ms). En global, el 67 % de los 317 cortes está a ≤0,2 s del inicio de una frase o cláusula (mediana −9 ms); al azar sería el 14 %."
+  },
+  "recursos_por_frase": "1–2 planos por frase (frase media ≈4–5 s, plano mediano 4,0 s); en enumeraciones, uno por elemento (0:11–0:27, 8:41–8:51, 22:57–23:00 a 0,75 s); frases con el presentador encima suelen llevar 1–3 cortes del fondo detrás.",
+  "corte_o_transicion": "corte seco en ≈98 %. Construidas: glitch de TV + estática (0:10.97–0:11.62), negro de 0,5 s (0:57.14–0:57.72), zoom con desenfoque radial (21:44.5–21:45.2, ≈16 fotogramas; otra parecida a ≈16:22 vista en min_16), cuadrículas que se construyen (16:29.1–16:29.7), fundido a negro final (23:28.9–23:34.3) y fundidos de 2–3 fotogramas entre fotos enmarcadas (8:14.6, 8:15.6, 11:59.0, 18:09.7).",
+  "igualan_color_y_grano": "no: cada fuente con su color y calidad (HD, móvil vertical, archivo con grano). Lo que unifica es el marco: los clips de baja calidad van enmarcados sobre un fondo oscuro con grano, motas y rayas de película o sobre un fondo gris con viñeta; los verticales, con laterales desenfocados del mismo clip.",
+  "censura": "nada difuminado; las heridas se cuentan a cámara en vez de enseñarlas (12:33 «I'm sure as hell not going to show it here»); clip de ataque marcado «Note: This is STAGED, NOT REAL!!» (11:24)."
+ },
+ "intro": {
+  "duracion_s": 70.8,
+  "orden": [
+   "teaser sin voz con jaguar enmarcado 0:00.0–0:10.97",
+   "glitch + estática 0:10.97–0:11.62",
+   "cold open / tesis con voz 0:11.6–0:57.1 (20 planos, ≈24 cortes/min, 3 apariciones del presentador)",
+   "negro 0,5 s",
+   "falsa cabecera: revelación del jaguar con música sola 0:57.7–1:10.8",
+   "primer bloque «The Aguara» 1:10.5"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 52,
+    "t": "0:00.0–0:02.2",
+    "que_se_ve": "jaguar comiendo en la orilla, dentro de un marco pequeño (≈0,47 del ancho) centrado sobre fondo azul marino con grano y destellos rojos",
+    "origen": "documental ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "marco sobre fondo con grano",
+    "sfx": "-",
+    "musica": "entra a −25,6 dB (nivel de voz), sola",
+    "voz": "sin voz"
+   },
+   {
+    "f0": 53,
+    "f1": 189,
+    "t": "0:02.2–0:07.9",
+    "que_se_ve": "otro plano del jaguar con la presa, mismo marco",
+    "origen": "documental ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "marco",
+    "sfx": "-",
+    "musica": "sola",
+    "voz": "sin voz"
+   },
+   {
+    "f0": 190,
+    "f1": 262,
+    "t": "0:07.9–0:11.0",
+    "que_se_ve": "otro animal en la hierba junto al agua, mismo marco",
+    "origen": "documental ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "marco",
+    "sfx": "-",
+    "musica": "sola",
+    "voz": "sin voz"
+   },
+   {
+    "f0": 263,
+    "f1": 268,
+    "t": "0:11.0–0:11.2",
+    "que_se_ve": "glitch: el fondo pasa a beige con barra roja (fallo de TV)",
+    "origen": "gráfico propio",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "transición glitch 6 f",
+    "sfx": "no confirmado",
+    "musica": "cambio de pista (audio.json t=10)",
+    "voz": "-"
+   },
+   {
+    "f0": 269,
+    "f1": 278,
+    "t": "0:11.2–0:11.6",
+    "que_se_ve": "estática de TV a pantalla completa",
+    "origen": "gráfico propio",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "estática 10 f",
+    "sfx": "no confirmado (ver dudas)",
+    "musica": "-",
+    "voz": "entra «If» en 11.32"
+   },
+   {
+    "f0": 279,
+    "f1": 321,
+    "t": "0:11.6–0:13.4",
+    "que_se_ve": "tríptico vertical de Australia: canguro, demonio de Tasmania, casuario con el pico abierto",
+    "origen": "vídeos/fotos de redes",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "tríptico con bordes blancos",
+    "sfx": "-",
+    "musica": "bajo la voz −12 dB",
+    "voz": "«If Australia is Satan's sandbox»"
+   },
+   {
+    "f0": 322,
+    "f1": 396,
+    "t": "0:13.4–0:16.6",
+    "que_se_ve": "serpiente sobre hojarasca",
+    "origen": "documental ajeno",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«then the Amazon is its older brother raised by Brazil's Snake Island»"
+   },
+   {
+    "f0": 397,
+    "f1": 436,
+    "t": "0:16.6–0:18.2",
+    "que_se_ve": "soldados vigilando un río en el Darién",
+    "origen": "foto de prensa",
+    "camara": "Ken Burns 1,007 en 1,4 s",
+    "zoom_velocidad": "-",
+    "texto": "pin rojo + «Darien Gap» que se escribe letra a letra (0:16.54–0:17.66), pixelada blanca con borde negro, abajo a la derecha",
+    "motion_graphic": "pin de mapa",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«and tutored by the Darien Gap»"
+   },
+   {
+    "f0": 437,
+    "f1": 473,
+    "t": "0:18.2–0:19.8",
+    "que_se_ve": "foto de un hombre de noche con hienas detrás",
+    "origen": "foto de redes",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "«DOES HE KNOW?» amarillo pixelado arriba a la izquierda",
+    "motion_graphic": "texto-chiste",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«while babysat by the Serengeti»"
+   },
+   {
+    "f0": 474,
+    "f1": 506,
+    "t": "0:19.8–0:21.1",
+    "que_se_ve": "vertical con laterales desenfocados: boca de un ciervo masticando",
+    "origen": "vídeo de móvil",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "laterales desenfocados",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«The land of felony deer»"
+   },
+   {
+    "f0": 507,
+    "f1": 536,
+    "t": "0:21.1–0:22.4",
+    "que_se_ve": "araña cazadora en macro",
+    "origen": "foto",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«and eight-legged landlords»"
+   },
+   {
+    "f0": 537,
+    "f1": 593,
+    "t": "0:22.4–0:24.8",
+    "que_se_ve": "mantis comiendo un saltamontes",
+    "origen": "documental ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«is a country club compared to the largest rainforest»"
+   },
+   {
+    "f0": 594,
+    "f1": 662,
+    "t": "0:24.8–0:27.6",
+    "que_se_ve": "vertical: pez en la mano → agua turbia",
+    "origen": "vídeo de móvil",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "laterales desenfocados",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«and factory of nonsense on the planet»"
+   },
+   {
+    "f0": 663,
+    "f1": 744,
+    "t": "0:27.6–0:31.1",
+    "que_se_ve": "emús corriendo por un camino de tierra + PRESENTADOR abajo izq",
+    "origen": "vídeo ajeno + croma",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "recorte de croma",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«Because Australia is not that bad for what its reputation is»"
+   },
+   {
+    "f0": 745,
+    "f1": 802,
+    "t": "0:31.1–0:33.5",
+    "que_se_ve": "archivo «1995» enmarcado: hombre derribado por un casuario",
+    "origen": "archivo de TV",
+    "camara": "temblor de cámara original",
+    "zoom_velocidad": "-",
+    "texto": "«1995» pequeño abajo a la izquierda del marco",
+    "motion_graphic": "marco con grano",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«common sense will keep you in present tense»"
+   },
+   {
+    "f0": 803,
+    "f1": 890,
+    "t": "0:33.5–0:37.2",
+    "que_se_ve": "vertical: caimán nadando en un río; presentador al centro 0:36.3–0:37.3",
+    "origen": "vídeo de móvil",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«But also, the Amazon would take Australia's lunch money. This is a jungle that has»"
+   },
+   {
+    "f0": 891,
+    "f1": 925,
+    "t": "0:37.2–0:38.6",
+    "que_se_ve": "vista aérea de geoglifos/ciudad perdida en la selva",
+    "origen": "documental ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«swallowed cities»"
+   },
+   {
+    "f0": 926,
+    "f1": 959,
+    "t": "0:38.6–0:40.0",
+    "que_se_ve": "vertical: escolopendra gigante en un tarro",
+    "origen": "vídeo de redes",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "laterales desenfocados",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«animated nightmares»"
+   },
+   {
+    "f0": 960,
+    "f1": 1068,
+    "t": "0:40.0–0:44.6",
+    "que_se_ve": "grabado de Charles Darwin con firma, sobre fondo gris + presentador abajo izq",
+    "origen": "archivo",
+    "camara": "Ken Burns",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "foto enmarcada sobre gris",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«and even Charles Darwin was naturally selected as a tribute to the forest, allegedly»"
+   },
+   {
+    "f0": 1069,
+    "f1": 1125,
+    "t": "0:44.6–0:47.0",
+    "que_se_ve": "hormigas cortadoras con hojas",
+    "origen": "documental ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«The Amazon is a living bullet hell»"
+   },
+   {
+    "f0": 1126,
+    "f1": 1167,
+    "t": "0:47.0–0:48.7",
+    "que_se_ve": "vertical desenfocado de un insecto",
+    "origen": "vídeo de móvil",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "laterales desenfocados",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«from top to bottom»"
+   },
+   {
+    "f0": 1168,
+    "f1": 1284,
+    "t": "0:48.7–0:53.6",
+    "que_se_ve": "araña nadando en agua verde; presentador izq 0:51.8–0:53.8",
+    "origen": "vídeo ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«the ones most likely leave you full-time horizontal, may, no, will surprise you»"
+   },
+   {
+    "f0": 1285,
+    "f1": 1369,
+    "t": "0:53.6–0:57.1",
+    "que_se_ve": "vertical: barca avanzando por el bosque inundado",
+    "origen": "vídeo de móvil",
+    "camara": "travelling original",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "laterales desenfocados",
+    "sfx": "-",
+    "musica": "-",
+    "voz": "«And what better way to start than with the actual king of the jungle?»"
+   },
+   {
+    "f0": 1370,
+    "f1": 1383,
+    "t": "0:57.1–0:57.7",
+    "que_se_ve": "negro",
+    "origen": "-",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "corte a negro 14 f",
+    "sfx": "-",
+    "musica": "sigue la música",
+    "voz": "silencio de voz 0:57–1:10"
+   },
+   {
+    "f0": 1384,
+    "f1": 1450,
+    "t": "0:57.7–1:00.5",
+    "que_se_ve": "macro de la zarpa del jaguar",
+    "origen": "documental ajeno",
+    "camara": "lento",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "música sola subida a −24,6 dB (≈11 dB más que bajo la voz), acentos cada 0,37 s (≈162 BPM)",
+    "voz": "sin voz"
+   },
+   {
+    "f0": 1451,
+    "f1": 1524,
+    "t": "1:00.5–1:03.6",
+    "que_se_ve": "jaguar caminando por la orilla",
+    "origen": "documental ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "sola",
+    "voz": "sin voz"
+   },
+   {
+    "f0": 1525,
+    "f1": 1560,
+    "t": "1:03.6–1:05.1",
+    "que_se_ve": "jaguar tumbado mirando a cámara",
+    "origen": "documental ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "sola",
+    "voz": "sin voz"
+   },
+   {
+    "f0": 1561,
+    "f1": 1632,
+    "t": "1:05.1–1:08.1",
+    "que_se_ve": "jaguar entre hierba alta",
+    "origen": "documental ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "sola",
+    "voz": "sin voz"
+   },
+   {
+    "f0": 1633,
+    "f1": 1696,
+    "t": "1:08.1–1:10.8",
+    "que_se_ve": "jaguar de cerca caminando",
+    "origen": "documental ajeno",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "-",
+    "motion_graphic": "-",
+    "sfx": "-",
+    "musica": "baja al volver la voz",
+    "voz": "«The Aguara.» en 1:10.5"
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "no hay título, logo ni cabecera animada; su papel lo hacen 0,5 s de negro y 13 s de planos del jaguar con la música sola subida (0:57.1–1:10.8)",
+   "fuente": "-",
+   "color": "-",
+   "duracion_f": 327,
+   "sonido": "música sola, sin efecto"
+  },
+  "primer_plano_hablando_s": 27.7,
+  "primer_plano_hablando_frase": "«Because Australia is not that bad for what its reputation is» (presentador recortado abajo a la izquierda sobre emús)"
+ },
+ "motion_graphics": [
+  {
+   "tipo": "presentador recortado (croma) superpuesto",
+   "entrada_salida": "corte seco, sin animación",
+   "posicion": "abajo izq/der/centro",
+   "tamano": "≈0,50 del alto",
+   "por_minuto": 3.7,
+   "ejemplos": [
+    "0:27.7",
+    "6:27.4",
+    "19:22.2"
+   ],
+   "sonido": "ninguno"
+  },
+  {
+   "tipo": "tarjeta TRIGGER WARNING estilo videojuego",
+   "que_es": "fondo gris oscuro con grano; círculo rojo (#B0101A aprox.) que aparece de golpe a la derecha; «TRIGGER / WARNING» en pixelada naranja-amarilla con degradado (#F5A000→#FFD000 aprox.) que se escribe en 2–3 f; silueta negra del animal (serpiente/araña) que se funde dentro del círculo en ≈0,3 s; «A new foe!» blanco manuscrito girado ≈−20°",
+   "entrada_salida": "10:09.40–10:12.10 (65 f) y 17:23.00–17:25.75 (66 f); corte seco de entrada y salida",
+   "sonido": "melodía chiptune corta (confirmada en el espectrograma de 10:09.5)",
+   "disparador": "«it's...» (10:06) y «Oh, yep, spider warning. Sorry.» (17:20)",
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "10:09.4",
+    "17:23.0"
+   ]
+  },
+  {
+   "tipo": "pin de mapa + nombre que se escribe",
+   "entrada_salida": "pin rojo fijo y texto «Darien Gap» que se escribe letra a letra 0:16.54–0:17.66 (≈27 f, ≈2,5 f por letra)",
+   "posicion": "abajo a la derecha",
+   "tamano": "letras ≈0,045 del alto",
+   "ejemplos": [
+    "0:16.5"
+   ],
+   "sonido": "no confirmado"
+  },
+  {
+   "tipo": "tríptico de fichas",
+   "que_es": "tres fotos verticales con borde blanco + nombre y longitud/peso en pixelada blanca",
+   "ejemplos": [
+    "0:11.6 (Australia, sin texto)",
+    "1:28.3 Siberian Tiger / Jaguar / African Lion (6,4 s)"
+   ],
+   "por_minuto": 0.1
+  },
+  {
+   "tipo": "cuadrícula que se construye",
+   "que_es": "las celdas crecen desde un punto y se colocan en ≈15 f (16:29.10–16:29.73), luego se dibujan líneas blancas de separación y aparecen las etiquetas",
+   "ejemplos": [
+    "16:29.1 Catfish/Electric Eel/Lungfish/Pangasius",
+    "20:32 Amazonian giant centipede/Brazilian Wandering Spider/Bullet Ant",
+    "21:36 jaguar/caimán/araña/chinche",
+    "22:16 Anopheles/Aedes/Culex mosquito",
+    "23:00 collage de recapitulación con la araña resaltada"
+   ],
+   "por_minuto": 0.2
+  },
+  {
+   "tipo": "gráfico de barras",
+   "que_es": "«Bite Force Relative to Weight», barras horizontales de colores con icono de cada animal y valor (7,1 / 4,6 / 4,6 / 1,5), eje 1–7 en pixelada blanca",
+   "ejemplos": [
+    "1:43.6"
+   ],
+   "por_minuto": 0.04
+  },
+  {
+   "tipo": "contador que sube",
+   "que_es": "número blanco pixelado que cuenta de 5 a 1,700 en ≈1,3 s (22:46.1–22:47.4) y se queda hasta 22:49.8; «162»→«278X» naranja arriba izq (22:26–22:29)",
+   "ejemplos": [
+    "22:26.0",
+    "22:46.1"
+   ],
+   "por_minuto": 0.08
+  },
+  {
+   "tipo": "marco de archivo",
+   "que_es": "clip reducido (≈0,6 del ancho) sobre fondo negro/gris con grano, motas blancas, rayas verticales de película y viñeta; a veces con año («1995»)",
+   "ejemplos": [
+    "0:00.0",
+    "0:31.1",
+    "3:53.6 nutrias"
+   ],
+   "por_minuto": 0.8
+  },
+  {
+   "tipo": "vertical con laterales desenfocados",
+   "que_es": "vídeo vertical de móvil centrado con el mismo clip ampliado y desenfocado a los lados",
+   "ejemplos": [
+    "0:19.8",
+    "3:38.9 (@lexie.limitless via TikTok)",
+    "6:22.4"
+   ],
+   "por_minuto": 1.1
+  },
+  {
+   "tipo": "captura de prensa / artículo",
+   "que_es": "titulares apilados que entran uno a uno sobre el clip; tarjeta de artículo con foto",
+   "ejemplos": [
+    "4:19.3",
+    "8:08.0",
+    "16:02.0"
+   ]
+  },
+  {
+   "tipo": "transición zoom borroso",
+   "que_es": "acercamiento rápido con desenfoque radial ≈16 f que entra en el plano siguiente",
+   "ejemplos": [
+    "21:44.5–21:45.2"
+   ],
+   "sonido": "no confirmado"
+  }
+ ],
+ "cortes": {
+  "total": 317,
+  "total_estimado_con_cambios_internos": 378,
+  "por_minuto": 13.2,
+  "por_minuto_estimado_real": 15.7,
+  "s_por_plano": {
+   "mediana": 4.02,
+   "p10": 1.63,
+   "p90": 8.13
+  },
+  "pct_menos_1s": 2.8,
+  "pct_mas_5s": 34.3,
+  "rafagas_por_minuto": "≈0,3 reales (≥3 cortes en 2 s): 0:11.0 glitch-estática-tríptico, 8:45 enumeración del caimán, 8:14.6 chocolate/tequila, 22:57.5 carrusel de recapitulación; el detector propio da 34 pero la mayoría son zooms o textos dentro del plano",
+  "pico": "cold open 0:11.6–0:57.1 a ≈25 cortes/min y el carrusel 22:57.5–23:00.6 a 0,75 s por plano",
+  "jump_cuts": "no visibles (el presentador sale a trozos y la voz va en off)",
+  "j_l_cuts": "la voz es continua y los planos cambian en el inicio de cláusula (67 % a ≤0,2 s); los huecos sin voz (0:57–1:10, 3:38–3:44, 10:09–10:12, 17:23–17:26) dejan sonar la música o el sonido del clip",
+  "match_cuts": "no se ven",
+  "insertos_cortos": "1 s de presentador en 3 ocasiones (0:36.3, 2:02.4, 3:36.7); planos <1 s solo en carruseles",
+  "velocidad": "sin cámara lenta ni rápida propias; algunos clips ajenos vienen ralentizados",
+  "cortes_en_beat": "35 % de los cortes caen en un pulso de la música (audio.json) y el 17 % en un acento; en la revelación del jaguar (0:57–1:10) los cortes van a pulso"
+ },
+ "zooms": [
+  {
+   "tipo": "Ken Burns de foto (acercamiento lento)",
+   "escala": "1,007–1,063 (mediana ≈1,015)",
+   "duracion_f": "34–110",
+   "curva": "lineal",
+   "centro": "el sujeto",
+   "disparador": "toda foto fija",
+   "por_minuto": 2.1,
+   "ejemplos": [
+    "1:34.7 1,012/2,2 s",
+    "17:25.9 1,023/3,0 s",
+    "20:39.4 1,063/4,0 s"
+   ]
+  },
+  {
+   "tipo": "zoom de transición con desenfoque radial",
+   "escala": "≈1→3 en ≈16 f",
+   "curva": "acelerada",
+   "disparador": "revelación (mosquito)",
+   "por_minuto": 0.05,
+   "ejemplos": [
+    "21:44.5"
+   ]
+  },
+  {
+   "tipo": "punch-in / cortes de escala sobre el presentador",
+   "nota": "no hay: el recorte mantiene siempre el mismo tamaño"
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "cifras y estadísticas",
+   "fuente": "pixelada de videojuego retro (a ojo: familia Silkscreen/Pixelify Sans/«Minecraftia»; las pixeladas no están entre las candidatas de fuente_rotulo.py)",
+   "fuente_rotulo_top3": "contador «1,700»: Saira 900 0,518 · Poppins Black 0,491 · Lilita One 0,469; «278X»: Roboto Condensed 700 0,398 · Space Mono 0,367 · Roboto 700 0,353 (ninguna pixelada: solo indican el peso y la anchura)",
+   "color": "blanco con borde negro grueso; cifras de muertes en rojo (#E0202A aprox.); énfasis en amarillo/naranja",
+   "tamano": "0,055–0,15 del alto (líneas de «1950 – 2025 / 84 Reported Attacks / 13 Deaths» ≈0,06; «278X» ≈0,15; «1,700» ≈0,09)",
+   "posicion": "arriba a la derecha o a la izquierda, o al centro sobre el animal",
+   "entrada": "las líneas se escriben letra a letra o aparecen una a una con la voz",
+   "duracion": "2–6 s",
+   "sobre": "el recurso (nunca encima del presentador)",
+   "ejemplos": [
+    "2:58 «1950 – 2025 / 84 Reported Attacks / 13 Deaths»",
+    "7:26 «55 Human Rabies Cases»",
+    "12:05.5 «Lancehead Bites/Deaths 2012–2021 / Bites 202,604 / Deaths 766» (Deaths se escribe 12:05.6–12:06.7)",
+    "13:45 «20 People / 20,000 Mice / 2 BULL African Elephants» por líneas",
+    "22:28 «278X»",
+    "22:46 contador «1,700»"
+   ]
+  },
+  {
+   "tipo": "nombre de especie / lugar",
+   "fuente": "la misma pixelada; nombre científico entre corchetes en otro color",
+   "color": "blanco, naranja y verde («Common Lancehead [Bothrops ATROX] (Fer-de-lance)» 11:53)",
+   "tamano": "≈0,04–0,06",
+   "posicion": "arriba izq o abajo izq",
+   "entrada": "letra a letra (≈2–3 f por letra)",
+   "ejemplos": [
+    "0:16.5 «Darien Gap» con pin",
+    "11:53 «Common Lancehead»",
+    "21:45.4 «Anopheles darlingi» abajo izq, se escribe"
+   ],
+   "fuente_rotulo_top3": "«Anopheles darlingi»: Caveat 600 0,092 · Cormorant Garamond 700 0,030 · Libre Baskerville 700 −0,02 (no fiable)"
+  },
+  {
+   "tipo": "etiqueta de traducción tipo máquina de escribir",
+   "fuente": "serif de máquina de escribir amarilla (a ojo tipo Special Elite/American Typewriter); fuente_rotulo: Cinzel 500 −0,159 · Bodoni Moda 500 −0,174 · Libre Baskerville 400 −0,194 (no fiable)",
+   "color": "#E8D27A aprox. con sombra",
+   "tamano": "≈0,056",
+   "posicion": "arriba a la izquierda sobre clip enmarcado",
+   "entrada": "se escribe letra a letra desde 3:58.9",
+   "ejemplos": [
+    "3:58.9 «Ariranha= \"Water Jaguar\"»",
+    "9:04.3 «Black caiman / Melanosuchus niger» en cursiva blanca-verdosa arriba a la derecha"
+   ]
+  },
+  {
+   "tipo": "texto-chiste / comentario del editor",
+   "fuente": "pixelada amarilla o blanca",
+   "tamano": "0,035–0,10",
+   "posicion": "arriba izq, arriba centro o abajo a la derecha (comentario pequeño)",
+   "ejemplos": [
+    "0:18.2 «DOES HE KNOW?»",
+    "11:24 «Note: This is STAGED, NOT REAL!!»",
+    "14:17 «Which is why they're non-toxic in captivity» abajo a la derecha",
+    "19:52 «the one who wounds deeply!»",
+    "21:06 «*has erased» abajo a la derecha"
+   ]
+  },
+  {
+   "tipo": "lema «That We KNOW Of»",
+   "que_es": "tres líneas centradas, «KNOW» en rojo; repite el lema de su camiseta",
+   "fuente": "pixelada (fuente_rotulo no fiable: Caveat 600 −1,57)",
+   "tamano": "≈0,07 por línea",
+   "ejemplos": [
+    "3:04.3 (sobre «13 deaths, that we know of»)",
+    "11:25.7 («It's never happened that we know of»)"
+   ]
+  },
+  {
+   "tipo": "aviso de capítulo / salto",
+   "que_es": "«13:32» amarillo con textura arriba a la izquierda sobre el esqueleto de serpiente, 10:15.6–10:20.3, en «go to this timestamp»",
+   "fuente_rotulo_top3": "League Gothic 0,507 · Oswald 700 0,396 · Anton 0,362",
+   "tamano": "≈0,16"
+  },
+  {
+   "tipo": "créditos de clip",
+   "fuente": "pixelada blanca pequeña (fuente_rotulo: Roboto Condensed 700 0,207 · Figtree 600 0,203 · Roboto 500 0,202)",
+   "tamano": "≈0,028",
+   "posicion": "arriba a la derecha",
+   "ejemplos": [
+    "2:28.9 «Credit: Big Cat Rescue»",
+    "3:38.9 «@lexie.limitless via TikTok»",
+    "9:02 «Credit: …»"
+   ]
+  },
+  {
+   "tipo": "post-créditos",
+   "que_es": "párrafo amarillo pequeño arriba a la derecha («This is Arteval Duarte aka the Snake Ninja…») + «No animals were harmed, just very confused» rojo abajo al centro (23:50.0–23:53.5)",
+   "tamano": "≈0,03"
+  }
+ ],
+ "textos_resumen": "≈35 eventos de texto en 24:01 (≈1,5/min) sin contar etiquetas de cuadrícula ni créditos; ninguno encima del presentador; casi todos en la misma fuente pixelada de videojuego con borde negro, entrando letra a letra en la palabra. Sin subtítulos.",
+ "subtitulos": "no lleva subtítulos quemados",
+ "sfx": {
+  "confirmados": [
+   {
+    "t": "10:09.5",
+    "tipo": "melodía chiptune (rayas armónicas que suben y bajan durante ≈2 s)",
+    "acompaña_a": "tarjeta TRIGGER WARNING de la anaconda",
+    "respecto_voz_db": "+8 a +11 (suena sola, sin voz; sfx.json #50–51)"
+   },
+   {
+    "t": "17:23.0",
+    "tipo": "la misma melodía (mismo patrón en sfx.json #202–203, conf. 1,0, a 0,0 s del corte; espectrograma no revisado)",
+    "acompaña_a": "tarjeta TRIGGER WARNING de las arañas",
+    "respecto_voz_db": "+7 a +11"
+   }
+  ],
+  "por_minuto": 0.08,
+  "reglas": [
+   "Casi sin efectos: el sonido lo ponen la música y el audio original de los clips (chillido de la nutria 3:38.9–3:44 con la voz callada, «a sound like that»; chasquidos del jaguar en 2:28.9).",
+   "Solo las tarjetas de aviso llevan efecto propio."
+  ],
+  "candidatos_descartados": "los 240 de sfx.json salvo los 4 de las tarjetas: golpes de la música (bandas verticales a compás en 10:16–11:54 y en hoja_00), audio original de clips (3:38.9–3:41.9 nutria, 2:28.9 jaguar) o habla."
+ },
+ "musica": {
+  "lufs_integrado": -21.2,
+  "lra": 4.6,
+  "pico_dbtp": -0.4,
+  "proporcion_con_musica": 0.77,
+  "voz_menos_musica_db": {
+   "mediana": 14.1,
+   "0:00-3:16": 12.0,
+   "4:16-9:58": "11,6–14,1",
+   "10:08-13:13 (anaconda, lancehead, rana)": "18,2–22,9 (la música casi desaparece)",
+   "13:38-14:53": "14,5–15,1",
+   "16:52-19:11": 8.2,
+   "19:26-24:00": 9.1
+  },
+  "nivel_musica_sola_db": "−24,6/−25,7 (al nivel de la voz) en 0:00–0:11 y 0:57–1:10; −35 en el post-créditos",
+  "tramos": [
+   {
+    "desde": "0:00",
+    "hasta": "0:10",
+    "que": "pista de teaser"
+   },
+   {
+    "desde": "0:10",
+    "hasta": "3:02",
+    "que": "pista con pulso regular cada 0,37 s (≈81/162 BPM), sube en la revelación del jaguar"
+   },
+   {
+    "desde": "3:02",
+    "hasta": "3:20",
+    "que": "otra pista bajo los datos de ataques"
+   },
+   {
+    "desde": "3:20",
+    "hasta": "3:36",
+    "que": "música quitada (resto −49,7 dB) en la moral del jaguar y el chiste «a leopard that lifts»"
+   },
+   {
+    "desde": "3:38",
+    "hasta": "3:44",
+    "que": "sin voz: suena el clip de la nutria"
+   },
+   {
+    "desde": "3:46",
+    "hasta": "3:56",
+    "que": "música quitada otra vez (−51,4 dB)"
+   },
+   {
+    "desde": "3:58",
+    "hasta": "9:44",
+    "que": "lecho continuo a −12/−14 dB (huecos del detector en 6:08–6:45 y 7:06–8:16 pero el resto está a −39/−40 dB: no está claro si hay música)"
+   },
+   {
+    "desde": "9:44",
+    "hasta": "10:16",
+    "que": "cambio de pista; tarjeta con melodía 10:09.5"
+   },
+   {
+    "desde": "10:16",
+    "hasta": "13:58",
+    "que": "pista nueva muy baja (−42/−48 dB, 18–23 dB bajo la voz) bajo serpientes y rana"
+   },
+   {
+    "desde": "13:58",
+    "hasta": "17:24",
+    "que": "cambio en 13:58; huecos 14:53–16:11"
+   },
+   {
+    "desde": "17:24",
+    "hasta": "24:01",
+    "que": "pista nueva tras la tarjeta de arañas, más alta (−8/−9 dB bajo la voz) hasta el final y el post-créditos"
+   }
+  ],
+  "generos_tempo": "no se puede oír; solo se mide el pulso: ≈162 BPM (o 81) en 0:57–3:02 con acentos regulares (ajuste 0,77–1,0); en el resto el pulso no es fiable",
+  "cambios": "en 0:10 (fin del teaser), 3:02, 9:44, 10:16 (tras la tarjeta de la anaconda), 13:58 y 17:24 (tras la tarjeta de las arañas): coinciden con cambios de bloque o con las tarjetas, no con el tono",
+  "silencios_como_golpe": [
+   "0:57.1–0:57.7 negro y la voz calla 13 s para revelar al jaguar con la música",
+   "3:20–3:36 quita la música en la moral y el chiste del jaguar",
+   "3:38–3:44 calla la voz para dejar oír a la nutria",
+   "10:06–10:09 «and it's...» → tarjeta con melodía",
+   "20:30.5 pausa «Yeah.»"
+  ],
+  "musica_a_ritmo_de_cortes": "solo en la revelación del jaguar (0:57–1:10); en el resto mandan las cláusulas de la voz",
+  "directo_vs_musica": "el audio original de los clips solo suena cuando la voz calla (nutria 3:38, post-créditos)"
+ },
+ "broll": "Todo el vídeo es recurso: 100 % del tiempo hay metraje ajeno o gráfico y el presentador va encima el 32 %. ≈80 % de encaje literal con lo que se dice; plano mediano 4,0 s; vídeos de redes verticales y clips enmarcados en ≈14 % de los planos.",
+ "voz_en_off": "100 % guionada y leída de corrido, en presente, con chistes escritos y autocorrecciones teatrales («may, no, will», «attacked, no, defended itself»); misma sesión que el croma (la voz no cambia cuando él aparece). Habla el 96 % del tiempo; huecos de voz solo en 0:00–0:11, 0:57–1:10, 3:38–3:44, 10:09–10:12, 17:22–17:26 y el post-créditos.",
+ "transiciones": [
+  {
+   "tipo": "glitch de TV + estática",
+   "t": "0:10.97–0:11.62",
+   "duracion_f": 16,
+   "donde": "teaser → cold open"
+  },
+  {
+   "tipo": "corte a negro",
+   "t": "0:57.14–0:57.72",
+   "duracion_f": 14,
+   "donde": "cold open → revelación del jaguar"
+  },
+  {
+   "tipo": "tarjeta TRIGGER WARNING",
+   "t": "10:09.4–10:12.1",
+   "duracion_f": 65,
+   "donde": "caimán → anaconda"
+  },
+  {
+   "tipo": "tarjeta TRIGGER WARNING",
+   "t": "17:23.0–17:25.75",
+   "duracion_f": 66,
+   "donde": "peces → arañas"
+  },
+  {
+   "tipo": "cuadrícula que se construye",
+   "t": "16:29.1–16:29.73",
+   "duracion_f": 15,
+   "donde": "anguila → parientes"
+  },
+  {
+   "tipo": "zoom con desenfoque radial",
+   "t": "21:44.5–21:45.2",
+   "duracion_f": 16,
+   "donde": "mosquito al microscopio → mosquito picando"
+  },
+  {
+   "tipo": "fundidos cortos entre fotos enmarcadas",
+   "t": "8:14.6, 8:15.6, 11:59.0, 18:09.7",
+   "duracion_f": "2–3"
+  },
+  {
+   "tipo": "fundido a negro",
+   "t": "23:28.9–23:34.3",
+   "duracion_f": 130,
+   "donde": "cierre → post-créditos"
+  },
+  {
+   "tipo": "corte seco",
+   "t": "resto (≈98 %)"
+  }
+ ],
+ "cierre": "23:01.6 tesis final a cámara («I'm not just being edgy… is another human»); 23:13 moral conservacionista sobre jaguar rugiendo, caimán, anaconda, guacamayos; 23:28.9–23:34.3 vista aérea de la selva al atardecer que funde a negro con «the reality of a world where they're not here». 23:34.5–23:56.5 post-créditos: el «Snake Ninja» con una rana y una serpiente en la boca, párrafo de crédito y «No animals were harmed, just very confused»; negro hasta 24:01. Sin CTA de suscripción, sin pantalla final con vídeos, sin sponsor.",
+ "para_el_estilo": [
+  "Presentador recortado abajo a la izquierda (≈73 % del tiempo en que sale; derecha 21 %, centro 6 %), ≈0,50 del alto, volteado en espejo cuando va a la izquierda para que mire hacia el centro.",
+  "Presentador en pantalla el 30–33 % del tiempo: ≈3,7 apariciones/min de mediana 4,4 s (p10 2,0, p90 10, máx. 20); hueco sin él de mediana 7,8 s; entra en inicio de frase (90 %), sale con un corte del fondo (97 %).",
+  "Que vuelva para chistes, opiniones en primera persona, tesis, giros y puentes de bloque; las historias o explicaciones que no se pueden enseñar se cuentan con él en pantalla 10–20 s.",
+  "Cortes del recurso al inicio de cláusula (67 % a ≤0,2 s); el plano del sustantivo, 120–560 ms antes (mediana −170 ms), en el artículo que abre el sintagma.",
+  "Cold open de ≈46 s a ≈24 cortes/min, una imagen por elemento de la enumeración; cuerpo a 12–16 cortes/min (mediana 4 s); carrusel de recapitulación a 0,75 s por plano.",
+  "Sin título: teaser de 11 s sin voz con un clip enmarcado + glitch de TV/estática, y 0,5 s de negro + 13 s de revelación con música sola antes del primer bloque.",
+  "Fotos ≈16 % de los planos con Ken Burns de acercamiento lineal +0,5 %/s (1,01–1,06 en 2–5 s).",
+  "Material de baja calidad o vertical: enmarcado sobre fondo oscuro con grano y motas, o vertical con laterales desenfocados; créditos pequeños arriba a la derecha.",
+  "Rótulos en fuente pixelada de videojuego con borde negro (blanco; rojo para muertes; amarillo/naranja para énfasis), letra a letra en la palabra, 0,04–0,15 del alto; ≈1,5/min; nunca encima del presentador.",
+  "Tarjetas de aviso de 2,7 s con melodía chiptune antes de los bloques de serpientes y arañas, más un rótulo de minuto para saltarse el bloque.",
+  "Música casi continua a −12/−14 dB bajo la voz, que sube al nivel de la voz cuando esta calla; se quita en una moral o en un chiste; tramo final a −8/−9 dB.",
+  "Casi sin SFX (0,08/min): el sonido extra es el audio original del clip con la voz callada."
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "CAMBIO_CADA": 4.0,
+  "ESCALAS": [
+   1.0
+  ],
+  "Z_FUERTE": null,
+  "PRESENTADOR_PCT": 32.4,
+  "PRESENTADOR_MODO": "croma recortado superpuesto (nunca pantalla completa)",
+  "PRESENTADOR_LADO": {
+   "izq": 0.73,
+   "der": 0.21,
+   "centro": 0.06,
+   "espejo_en_izq": true
+  },
+  "PRESENTADOR_ALTO": 0.5,
+  "PRESENTADOR_APARICION_S": {
+   "mediana": 4.4,
+   "p10": 2.0,
+   "p90": 10.0
+  },
+  "PRESENTADOR_CADA_S": 14.0,
+  "RECURSO_ADELANTO_MS": -170,
+  "KEN_BURNS_PCT_S": 0.55,
+  "FOTO_PCT_PLANOS": 16,
+  "SFX": {
+   "por_minuto": 0.08,
+   "solo_en": "tarjetas de aviso"
+  },
+  "MUSICA_NIVELES": {
+   "bajo_voz_db": -13,
+   "final_db": -8.5,
+   "sin_voz_db": 0,
+   "proporcion": 0.77
+  },
+  "LUFS": -21.2,
+  "COLD_OPEN_S": 57.1,
+  "COLD_OPEN_CORTES_MIN": 24.2,
+  "TEXTOS_POR_MIN": 1.5,
+  "MAQUINA_ESCRIBIR_F_LETRA": 2.5
+ },
+ "dudas": [
+  "Géneros musicales: no se pueden oír; solo hay niveles y pulso (≈162 BPM en 0:57–3:02).",
+  "Huecos de música que da audio.json en 6:08–6:45, 7:06–8:16, 14:53–16:11 y 16:16–16:52: el resto queda a −38/−42 dB, casi como con música; puede ser música muy baja o el sonido de los clips.",
+  "Si el glitch/estática de 0:11 y el negro de 0:57 llevan efecto propio: sfx.json no da ningún candidato ahí.",
+  "Tarjeta de arañas 17:23: el efecto se da por confirmado porque coincide con el de 10:09 en tipo y posición, pero su espectrograma (sfx_hoja_08) no se miró.",
+  "El % de origen y el número de fotos son a ojo (≈±5 puntos); el detector de cortes propio da 469 candidatos y solo el 43 % de una muestra eran cortes reales.",
+  "Detector de presentador: puede perder 0,5–1 s al principio de algunas apariciones (validado a ±6 puntos en min_16 y min_19); se quitaron a mano falsos positivos por texto rojo y caras.",
+  "Fuente pixelada: fuente_rotulo.py no tiene candidatas pixeladas; el nombre (Silkscreen/Pixelify Sans/Minecraftia) es a ojo.",
+  "Transición de zoom borroso a ≈16:22 vista solo en min_16; no está medida."
+ ]
+}
