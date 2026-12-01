@@ -1,0 +1,60 @@
+{
+  "id": "DLp0Z_4NNvq", "url": "https://www.instagram.com/p/DLp0Z_4NNvq/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 3, "comentarios": 25,
+  "duracion_s": 28.63, "planos": 6, "s_por_plano": 4.77, "palabras_s": 2.96,
+  "relevancia": "alta",
+  "nota_relevancia": "Likes ocultos (el 3 es el valor de la API cuando están ocultos).",
+  "ensena": {
+    "tema": "Qué ganchos verbales usar (y cuáles evitar por gastados) en el guion, y que el mejor gancho es decir literalmente de qué va el vídeo.",
+    "lecciones": [
+      {"concepto": "Olvídate de los ganchos gastados", "explicacion": "Deja de usar '¿Sabías que…?', '3 tips para…' y '5 consejos': están sobreexplotados. La caption añade: 'no abuses de usar siempre los mismos'.", "ejemplos": ["¿Sabías que…?", "3 tips para", "5 consejos"], "como_aplicarlo": "Evita las plantillas más vistas; si usas una lista, que no sea la fórmula genérica 'N tips para'."},
+      {"concepto": "'Yo tampoco sabía que…'", "explicacion": "Alternativa al '¿Sabías que…?': la misma curiosidad pero desde la experiencia propia y en tono de igual a igual.", "ejemplos": ["Yo tampoco sabía que…"], "como_aplicarlo": "Convierte el dato curioso en confesión ('yo tampoco lo sabía') en vez de pregunta-examen al espectador."},
+      {"concepto": "'Si tienes este problema, deberías hacer esto'", "explicacion": "Gancho problema → solución que filtra al público que tiene ese problema.", "ejemplos": ["Si tienes pocas reproducciones, deberías mejorar tus ganchos."], "como_aplicarlo": "Nombra el síntoma concreto que vive tu espectador y promete la acción que lo arregla."},
+      {"concepto": "'Nunca hagas esto si…'", "explicacion": "Gancho de advertencia/negativo condicionado a una situación.", "ejemplos": ["Nunca hagas esto si…"], "como_aplicarlo": "Prohibición + condición que el espectador cumple."},
+      {"concepto": "'Cómo conseguí…'", "explicacion": "Gancho de resultado personal con plazo.", "ejemplos": ["Cómo conseguí hacerme viral en menos de un año."], "como_aplicarlo": "Resultado propio concreto + tiempo."},
+      {"concepto": "El mejor gancho: di exactamente lo que vas a contar", "explicacion": "'El mejor gancho de todos, aunque no te lo creas': que tu título sea exactamente lo que vas a contar en el vídeo, 'como he hecho yo' (el vídeo abre con 'los mejores ganchos para tus vídeos').", "ejemplos": ["'(Estos son) los mejores ganchos para tus vídeos' — el propio inicio del reel."], "como_aplicarlo": "Si dudas, abre con una frase que diga literalmente el tema y el beneficio; claridad antes que ingenio."}
+    ],
+    "marcos": ["Evitar: ¿Sabías que…? · 3 tips para · 5 consejos", "Usar: Yo tampoco sabía que… · Si tienes este problema deberías hacer esto · Nunca hagas esto si… · Cómo conseguí… · Di en el título exactamente lo que vas a contar (el mejor)"],
+    "datos": [],
+    "citas_clave": ["Olvídate de los '¿sabías qué?', '3 tips para', '5 consejos'.", "El mejor gancho de todos, aunque no te lo creas: di en tu título exactamente lo que vas a contar en el vídeo."]
+  },
+  "gancho": {
+    "voz": "(Estos son) los mejores ganchos para tus vídeos.",
+    "texto_pantalla": "MEJORES GANCHOS (aparece palabra a palabra, blanco grueso, centrado sobre el pecho)",
+    "visual": "Fotograma 0: ella entra en plano desde la izquierda, desenfocada por el movimiento, saludando con la mano abierta y sonriendo; pared blanca de azulejo. Sujeta el micro con una maquinilla de afeitar naranja y negra (objeto random como micro). Camiseta negra oversize. A 0,25 s ya está centrada; 0,5 s 'MEJORES'; 1,2 s 'GANCHOS'; 1,8 s corte con desenfoque de transición (whip) a plano más abierto.",
+    "pull": "curiosidad",
+    "mecanismo": "Título literal del contenido + superlativo ('los mejores') con entrada en escena y objeto incongruente: claridad total del tema en <2 s y estímulo visual en el fotograma 0. Al final revela que ese mismo inicio era 'el mejor gancho', cerrando el círculo."
+  },
+  "guion": [
+    {"t": "0.0–1.9", "voz": "(Estos son) los mejores ganchos para tus vídeos.", "texto_pantalla": "MEJORES GANCHOS", "plano": "Entra en escena saludando; plano medio-corto; maquinilla-micro."},
+    {"t": "2.0–3.9", "voz": "Olvídate de los «¿sabías que…?»,", "texto_pantalla": "¿SABÍAS QUE… (efecto máquina de escribir)", "plano": "Corte con whip a plano medio; señala hacia arriba."},
+    {"t": "4.0–5.4", "voz": "«3 tips para»,", "texto_pantalla": "3 TIPS PARA (entra con destello dorado)", "plano": "Plano medio, mano abierta."},
+    {"t": "5.5–6.9", "voz": "«5 consejos».", "texto_pantalla": "5 CONSEJOS", "plano": "Gesto de 'stop' con la mano; luego gesto de OK."},
+    {"t": "7.0–9.9", "voz": "Utiliza alguno como «yo tampoco sabía que…».", "texto_pantalla": "Yo Tampoco Sabía que… (dentro de óvalo blanco dibujado a mano)", "plano": "Transición borrosa; plano más cercano."},
+    {"t": "10.0–12.2", "voz": "«Si tienes este problema, deberías hacer esto».", "texto_pantalla": "SI TIENES ESTE PROBLEMA DEBERÍAS DE HACER ESTO ('PROBLEMA' y 'ESTO' rodeados en rojo)", "plano": "Plano medio; rótulo arriba."},
+    {"t": "12.3–15.9", "voz": "Por ejemplo: «si tienes pocas reproducciones, deberías mejorar tus ganchos».", "texto_pantalla": "Si tienes Pocas repros Deberías mejorar Tus ganchos (óvalo blanco)", "plano": "Mismo plano; el rótulo-plantilla sigue arriba y el ejemplo aparece abajo."},
+    {"t": "16.0–18.1", "voz": "«Nunca hagas esto si…»,", "texto_pantalla": "Nunca hagas Esto si… (óvalo)", "plano": "Transición borrosa; plano corto."},
+    {"t": "18.2–22.3", "voz": "«Cómo conseguí…», por ejemplo, «hacerme viral en menos de un año».", "texto_pantalla": "COMO CONSEGUÍ… (arriba) + Como conseguí Hacerme viral en Menos de un año (óvalo)", "plano": "Mira hacia arriba pensando; mano en la mejilla."},
+    {"t": "22.4–24.7", "voz": "O el mejor gancho de todos, aunque no te lo creas:", "texto_pantalla": "(sin rótulo)", "plano": "Corte a plano medio sin texto; gesticula."},
+    {"t": "24.8–28.6", "voz": "di en tu título exactamente lo que vas a contar en el vídeo, como he hecho yo.", "texto_pantalla": "(sin rótulo)", "plano": "Se acerca a cámara; termina señalando hacia un lado."}
+  ],
+  "estructura": [
+    {"bloque": "Título literal", "t": "0.0–1.9", "funcion": "Dice el tema exacto (y es la demostración de la lección final)."},
+    {"bloque": "Lo que NO hacer", "t": "2.0–6.9", "funcion": "Contradice lo que el espectador probablemente usa: genera 'ups, yo hago eso' y ganas de saber la alternativa."},
+    {"bloque": "Alternativas (lista de plantillas con ejemplo)", "t": "7.0–22.3", "funcion": "Cada plantilla con rótulo propio; dos de ellas rellenadas con un ejemplo de su nicho."},
+    {"bloque": "Giro final: el mejor", "t": "22.4–28.6", "funcion": "Guarda el mejor para el final ('aunque no te lo creas') y lo revela como algo que ya ha visto en el propio vídeo: cierre circular."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0 · entrar en escena + maquinilla como micro", "mecanismo": "Gancho visual de movimiento + incongruencia", "explicacion": "Aplica dos de sus ganchos visuales (ver DVa0cY1AfKv) sin mencionarlos."},
+    {"momento": "2.0 · 'Olvídate de…'", "mecanismo": "Contradicción / enemigo común", "explicacion": "Atacar fórmulas populares posiciona como más avanzada y pica al espectador que las usa."},
+    {"momento": "10.0–16 · plantilla + ejemplo", "mecanismo": "Abstracto → concreto", "explicacion": "La plantilla queda arriba y debajo aparece el ejemplo relleno: se entiende cómo usarla al instante."},
+    {"momento": "22.4 · 'el mejor de todos, aunque no te lo creas'", "mecanismo": "Lo mejor al final + anticipación de sorpresa", "explicacion": "Retiene hasta el último segundo y el 'aunque no te lo creas' anuncia que será contraintuitivo."},
+    {"momento": "28.0 · 'como he hecho yo'", "mecanismo": "Cierre circular / autodemostración", "explicacion": "Remite al inicio: invita a revisionar."}
+  ],
+  "cierre": {"remate": "El mejor gancho es decir en el título exactamente lo que vas a contar, como he hecho yo.", "cta": null, "bucle": true},
+  "edicion_al_servicio_del_guion": "Cada plantilla de gancho tiene su rótulo: las 'prohibidas' en tipografía blanca gruesa grande; las recomendadas dentro de óvalos blancos dibujados a mano; la plantilla 'Si tienes este problema…' con palabras clave rodeadas en rojo y se mantiene arriba mientras abajo aparece el ejemplo. Transiciones con desenfoque de movimiento para separar cada plantilla. El cierre va sin texto para que la revelación se escuche.",
+  "aplica_lo_que_ensena": "Sí: abre con el título literal ('los mejores ganchos para tus vídeos'), que es justo su 'mejor gancho', y lo señala al final (28 s). Además arranca entrando en escena con un objeto random como micro (ganchos visuales de otros de sus reels).",
+  "caption": "'Estos son los mejores ganchos para los guiones de tus vídeos. Aunque cuidado, no abuses de usar siempre los mismos.' Sin CTA.",
+  "plantilla": "[0–2 s] Título literal: 'Los mejores [X] para [beneficio]'. [2–7 s] 'Olvídate de [fórmula gastada 1], [2], [3].' [7–22 s] 'Usa [alternativa 1]… [alternativa 2], por ejemplo: [ejemplo de tu nicho]… [alternativa 3]… [alternativa 4], por ejemplo: [ejemplo].' [22–29 s] 'Y el mejor de todos, aunque no te lo creas: [el más simple], como he hecho yo en este vídeo.'"
+}

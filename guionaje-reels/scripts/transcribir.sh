@@ -24,9 +24,9 @@ buscar_modelo() {
 }
 MODEL="$(buscar_modelo)"
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
-ffmpeg -v error -y -i "$IN" -vn -ar 16000 -ac 1 "$TMP/a.wav"
-whisper-cli -m "$MODEL" -l auto -f "$TMP/a.wav" -ml 1 -sow -ojf -of "$TMP/palabras" >/dev/null 2>&1 || true
-whisper-cli -m "$MODEL" -l auto -f "$TMP/a.wav" 2>/dev/null | sed '/^$/d' > "$OUT.txt" || true
+ffmpeg -nostdin -v error -y -i "$IN" -vn -ar 16000 -ac 1 "$TMP/a.wav"
+whisper-cli -m "$MODEL" -l auto -f "$TMP/a.wav" -ml 1 -sow -ojf -of "$TMP/palabras" </dev/null >/dev/null 2>&1 || true
+whisper-cli -m "$MODEL" -l auto -f "$TMP/a.wav" </dev/null 2>/dev/null | sed '/^$/d' > "$OUT.txt" || true
 python3 -I - "$TMP/palabras.json" "$OUT.json" <<'PY'
 import json, sys
 src, dst = sys.argv[1], sys.argv[2]

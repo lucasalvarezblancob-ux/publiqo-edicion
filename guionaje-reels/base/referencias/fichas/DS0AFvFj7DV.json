@@ -1,0 +1,64 @@
+{
+  "id": "DS0AFvFj7DV", "url": "https://www.instagram.com/p/DS0AFvFj7DV/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 10988, "comentarios": 12042,
+  "duracion_s": 44.74, "planos": 18, "s_por_plano": 2.49, "palabras_s": 3.87,
+  "relevancia": "alta",
+  "ensena": {
+    "tema": "Método en 5 pasos para sacar una idea viral cuando no se te ocurre nada: buscar en TikTok lo más gustado del mes sobre tu tema, transcribir el viral y pedir a ChatGPT guiones con el mismo gancho y estructura pero otros datos.",
+    "lecciones": [
+      {"concepto": "Valida el tema antes de escribir", "explicacion": "Busca en TikTok la temática de la que quieres hablar, entra en Filtros → ordenar por número de me gusta → publicados este mes. 'Ahora veo los temas que son virales gracias a esto.'", "ejemplos": ["Búsqueda 'rinoplastia': sale un cliente suyo (@diegocasasdr) hablando de 'cosas que no sabías después de una operación' ('¿Qué pasa una vez que te haces la rinoplastia?') con medio millón de reproducciones"], "como_aplicarlo": "Antes de escribir, encuentra 1–3 vídeos de tu tema con muchas visitas recientes: el tema ya está probado."},
+      {"concepto": "Transcribe el viral", "explicacion": "Tres puntos → copiar link → lo llevas a 'la página mágica' (nombre pixelado con '???'), pegas el link y le das a transcribir; lo pones en español porque normalmente te lo da en inglés.", "ejemplos": ["Pantalla 'Pega un enlace de YouTube… OBTENER TRANSCRIPCIÓN' con un enlace de TikTok"], "como_aplicarlo": "Trabaja sobre el texto del viral, no de memoria: así puedes ver su gancho y sus bloques."},
+      {"concepto": "Pide misma estructura, distintos datos", "explicacion": "En ChatGPT escribe exactamente: 'Dame guiones parecidos a este, con gancho y estructura parecida, pero que no sea con los mismos datos de este vídeo.'", "ejemplos": ["GUION 1 generado: 'Ya pasaste por la cirugía… pero ahora viene la parte incómoda de la que casi nadie habla.' Primero: dormir boca arriba no es opcional… Segundo: los primeros días tu nariz puede sentirse dura/'adormecida'… Tercero: … suena diferente… Y algo clave: no compares con fotos de otros pacientes, cada nariz tiene su propio ritmo.", "GUION 2: 'Nadie te prepara para… después de una rinoplastia…'"], "como_aplicarlo": "Copia el esqueleto (tipo de gancho + orden de bloques + nº de puntos), nunca el contenido ni los datos."},
+      {"concepto": "Recurso de emergencia, no sistema", "explicacion": "'No es algo para utilizar siempre, pero te salva.' Aun así: 'ya tengo cientos de vídeos virales así'.", "ejemplos": [], "como_aplicarlo": "Úsalo cuando falten ideas; no conviertas toda la cuenta en clones."}
+    ],
+    "marcos": ["Rótulos numerados en pantalla: 1. Cojo TIKTOK · 2. Filtro los VIRALES · 3. Vas a los 3 puntos Y COPIAS EL LINK · 4. Lo llevas a la PÁGINA mágica · 5. Ahora me voy A CHAT GPT.", "Prompt literal: 'Dame guiones parecidos a este, con gancho y estructura parecida, pero que no sea con los mismos datos de este vídeo.'", "Filtro de TikTok: número de me gusta + este mes."],
+    "datos": ["El viral de ejemplo tiene medio millón (500.000) de reproducciones.", "'Ya tengo cientos de vídeos virales así' (afirmación propia)."],
+    "citas_clave": ["Dame guiones parecidos a este, con gancho y estructura parecida, pero que no sea con los mismos datos de este vídeo.", "No es algo para utilizar siempre, pero te salva."]
+  },
+  "gancho": {
+    "voz": "Cuando no se me ocurre una idea viral para un vídeo, hago esto.",
+    "texto_pantalla": "'Cuando no se' (script blanco) 'ME OCURRE UNA IDEA VIRAL' (condensada coral enorme) 'HAGO ESTO' (versalitas blancas espaciadas) + subtítulo palabra a palabra",
+    "visual": "Fotograma 0: sentada en su salón (lámpara dorada, estanterías con libros, flores rojas), sudadera gris, iPad y Apple Pencil en las manos, mirando a cámara; el rótulo ocupa el tercio superior desde el primer fotograma. En 0,5–2 s brotan emojis de reacciones (corazones, caras enamoradas, likes) del iPad.",
+    "pull": "curiosidad",
+    "mecanismo": "Fórmula 'Cuando [problema que todos tienen], hago esto': identificación con el problema + promesa de un método personal y probado, con 'esto' como hueco que solo se rellena mirando. Los emojis de likes visualizan el resultado (viralidad). Primera persona = experiencia, no teoría."
+  },
+  "guion": [
+    {"t": "0.0–2.5", "voz": "Cuando no se me ocurre una idea viral para un vídeo, hago esto.", "texto_pantalla": "Cuando no se ME OCURRE UNA IDEA VIRAL hago esto", "plano": "Sentada con iPad; emojis de likes"},
+    {"t": "2.5–5.0", "voz": "Cojo TikTok, pongo sobre la temática que quiero hablar,", "texto_pantalla": "1. Cojo TIKTOK · logo de TikTok", "plano": "Corte a plano un poco más cerrado"},
+    {"t": "5.0–10.2", "voz": "por ejemplo rinoplastia, le doy a filtros, a número de me gusta y a este mes.", "texto_pantalla": "2. Filtro los VIRALES · barra de búsqueda 'Rinoplastia' · menú de filtros con círculos rojos en 'Número de me gusta' y 'Este mes'", "plano": "Capturas de TikTok superpuestas"},
+    {"t": "10.2–12.6", "voz": "Ahora veo los temas que son virales gracias a esto.", "texto_pantalla": "subtítulos", "plano": "A cámara"},
+    {"t": "12.6–17.2", "voz": "Por ejemplo, aquí sale un cliente nuestro y está hablando de cosas que no sabías después de una operación", "texto_pantalla": "subtítulos", "plano": "Resultados de búsqueda de TikTok a pantalla completa; círculo rojo en el vídeo '¿Qué pasa una vez que te haces la rinoplastia?'"},
+    {"t": "17.2–18.9", "voz": "y tiene medio millón de reproducciones.", "texto_pantalla": "'y tiene 500.000 REPRODUCCIONES' (la cifra entra con desenfoque) + miniatura del vídeo", "plano": "A cámara"},
+    {"t": "18.9–23.5", "voz": "Ahora lo que haces es ir a los tres puntos, copiar el link, lo llevas a la página mágica.", "texto_pantalla": "3. Vas a los 3 puntos Y COPIAS EL LINK (menú compartir, flecha roja en 'Copiar enlace') → 4. Lo llevas a la PÁGINA mágica (logo pixelado + '???')", "plano": "A cámara con capturas"},
+    {"t": "23.5–26.0", "voz": "Ahora pegas aquí tu link y le das a transcribir.", "texto_pantalla": "Pantalla 'Pega un enlace de YouTube… OBTENER TRANSCRIPCIÓN' → 'Transcribiendo'", "plano": "Captura superpuesta"},
+    {"t": "26.0–28.1", "voz": "Lo pones en español, porque normalmente te lo dan en inglés.", "texto_pantalla": "Transcripción con botón DESCARGAR", "plano": "Captura superpuesta"},
+    {"t": "28.1–31.1", "voz": "Ahora me voy a ChatGPT y escribo exactamente esto:", "texto_pantalla": "5. Ahora me voy A CHAT GPT · logo de ChatGPT", "plano": "A cámara"},
+    {"t": "31.1–37.0", "voz": "«Dame guiones parecidos a este, con gancho y estructura parecida, pero que no sea con los mismos datos de este vídeo».", "texto_pantalla": "Teclado de ChatGPT escribiendo el prompt en tiempo real con la voz", "plano": "Captura superpuesta"},
+    {"t": "37.0–37.7", "voz": "Y listo.", "texto_pantalla": "Respuesta 'GUION 1: «Ya pasaste por la cirugía… pero ahora viene la parte incómoda de la que casi nadie habla.» Primero… Segundo… Tercero…'", "plano": "Ella recortada sobre el fondo negro de la respuesta"},
+    {"t": "37.7–40.0", "voz": "No es algo para utilizar siempre, pero te salva.", "texto_pantalla": "No es algo para UTILIZAR SIEMPRE", "plano": "Scroll de GUION 1 → GUION 2 detrás de ella"},
+    {"t": "40.0–42.1", "voz": "Y ya tengo cientos de vídeos virales así.", "texto_pantalla": "y yo TENGO CIENTOS DE VÍDEOS VIRALES así", "plano": "Vuelve al salón"},
+    {"t": "42.1–44.7", "voz": "Comenta «idea» y te mando la página por mensaje directo.", "texto_pantalla": "Comenta IDEA Y TE MANDO LA PÁGINA · caja de comentario escribiendo 'Idea'", "plano": "A cámara"}
+  ],
+  "estructura": [
+    {"bloque": "Gancho problema + 'hago esto'", "t": "0.0–2.5", "funcion": "Identificación + promesa de método."},
+    {"bloque": "Pasos 1–2: encontrar el viral", "t": "2.5–12.6", "funcion": "Acción concreta con capturas; cada paso tiene su rótulo numerado (progreso visible)."},
+    {"bloque": "Prueba", "t": "12.6–18.9", "funcion": "Viral real de un cliente con 500.000 reproducciones: demuestra que el filtro funciona y suma autoridad ('cliente nuestro')."},
+    {"bloque": "Pasos 3–5: transcribir y remezclar", "t": "18.9–37.7", "funcion": "El paso de más valor (el prompt literal) llega al final: retiene hasta ahí."},
+    {"bloque": "Matiz + autoridad", "t": "37.7–42.1", "funcion": "'No es para siempre, pero te salva' da credibilidad; 'cientos de vídeos virales así' cierra con prueba social."},
+    {"bloque": "CTA palabra clave", "t": "42.1–44.7", "funcion": "La página (nombre oculto) por DM a cambio de comentar 'idea'."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0 · 'Cuando no se me ocurre… hago esto'", "mecanismo": "problema universal + método personal", "explicacion": "Primera persona y presente: suena a truco que usa, no a teoría."},
+    {"momento": "2.5–31 · rótulos 1 a 5", "mecanismo": "progreso visible", "explicacion": "Cada rótulo nuevo (y cambio de plano) marca avance: el espectador sabe que hay un final y sigue para llegar al paso 5."},
+    {"momento": "17.2 · '500.000 REPRODUCCIONES'", "mecanismo": "prueba con cifra", "explicacion": "La cifra aparece en grande con animación de desenfoque: es el pico de credibilidad a mitad del vídeo."},
+    {"momento": "21 · 'página mágica' pixelada con '???'", "mecanismo": "información retenida", "explicacion": "Esconde el nombre de la herramienta para que el CTA sea la única forma de conseguirla: 12.042 comentarios (> likes)."},
+    {"momento": "31–37 · prompt tecleándose en sincronía con la voz", "mecanismo": "copiable", "explicacion": "El prompt literal en pantalla provoca guardados (caption: 'Guárdalo, porque lo vas a necesitar')."},
+    {"momento": "37.7 · 'No es algo para utilizar siempre'", "mecanismo": "honestidad / matiz", "explicacion": "Reconocer un límite aumenta la credibilidad del resto."}
+  ],
+  "cierre": {"remate": "Y ya tengo cientos de vídeos virales así.", "cta": "Comenta «idea» y te mando la página por mensaje directo.", "bucle": false},
+  "edicion_al_servicio_del_guion": "Cada paso tiene su rótulo fijo arriba con la jerarquía de la casa (número + verbo en script blanco, palabra clave en condensada coral enorme). Las capturas de cada paso aparecen justo cuando se nombran, con círculos y flechas rojas dibujados en el botón exacto (Filtros, Número de me gusta, Este mes, Copiar enlace). El prompt se teclea en pantalla al ritmo de la voz. La respuesta de ChatGPT se pone detrás de ella a pantalla completa (recorte) para mostrar el resultado. Planos de ~2,5 s, saltos de encuadre a cada frase.",
+  "aplica_lo_que_ensena": "Sí: el propio vídeo tiene la estructura que pide copiar (gancho → pasos numerados → prueba → matiz → CTA) y el gancho del guion generado ('…de la que casi nadie habla') es del mismo tipo de los virales que recomienda remezclar.",
+  "caption": "'¿Sin ideas para contenido? Te voy a enseñar el método que uso para encontrar ideas ganadoras (de las que se vuelven virales) en 1 minuto. 📌 Guárdalo, porque lo vas a necesitar.' CTA de guardar (el de comentar está en el vídeo).",
+  "plantilla": "'Cuando no [consigo X], hago esto.' → '1. [paso con herramienta]' → '2. [paso], por ejemplo [caso concreto]' → prueba: 'Por ejemplo aquí [caso real] y tiene [cifra]' → '3./4. [pasos]' (recurso clave oculto) → '5. [paso final] y escribo exactamente esto: «[instrucción literal]»' → 'Y listo. No es algo para utilizar siempre, pero te salva. Y ya tengo [resultado] así.' → 'Comenta «[palabra]» y te mando [recurso] por DM'."
+}

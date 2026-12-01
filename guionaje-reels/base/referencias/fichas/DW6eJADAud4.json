@@ -1,0 +1,64 @@
+{
+  "id": "DW6eJADAud4", "url": "https://www.instagram.com/p/DW6eJADAud4/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 3577, "comentarios": 109,
+  "duracion_s": 35.43, "planos": 1, "s_por_plano": 35.43, "palabras_s": 3.48,
+  "relevancia": "media",
+  "ensena": {
+    "tema": "Qué separa un vídeo que no funciona de uno bueno y de uno viral, en 5 decisiones (duración, luz/sonido, cámara, guion, estrategia), contado como comparación a tres niveles.",
+    "lecciones": [
+      {"concepto": "Duración", "explicacion": "No funciona: vídeos de un minuto y medio (90 s). Buen vídeo: 35 s. Vídeo viral: 45 s.", "ejemplos": [], "como_aplicarlo": "Guion de reel orientado a viralidad: apunta a ~45 s; ni 90 s ni recortar por recortar (35 s queda en 'bueno')."},
+      {"concepto": "Luz y sonido", "explicacion": "No funciona: te grabas en tu habitación con poca luz. Bueno: con buena luz. Viral: buena luz + micrófono.", "ejemplos": ["Imagen de un micro inalámbrico en su estuche"], "como_aplicarlo": "El audio limpio es la diferencia entre bueno y viral: el guion solo funciona si se entiende."},
+      {"concepto": "Cámara", "explicacion": "No funciona: cámara profesional. Bueno: el teléfono. Viral: el teléfono pero en 1080 y 30 fps.", "ejemplos": ["Imagen de una cámara réflex", "Imagen de un iPhone rosa"], "como_aplicarlo": "Estética nativa de móvil > producción de cine."},
+      {"concepto": "Guion", "explicacion": "No funciona: haces tus guiones con ChatGPT. Bueno: a mano. Viral: a mano, pero coges tu información en Claude.", "ejemplos": ["Logo de ChatGPT", "Bolígrafo", "Logo de Claude"], "como_aplicarlo": "La voz y la estructura del guion las escribes tú; la IA solo para investigar o reunir la información."},
+      {"concepto": "Estrategia", "explicacion": "No funciona: replicas todo lo que ves viral por ahí. Bueno: sigues consejos de creadores como yo. Viral: sigues consejos pero solo aplicas una estrategia.", "ejemplos": [], "como_aplicarlo": "Elige un enfoque y sé constante con él en vez de copiar todo lo viral."}
+    ],
+    "marcos": ["Tabla de 3 columnas: NO FUNCIONA (▷ 747) | BUEN VÍDEO (▷ 95,2 mil) | VÍDEO VIRAL (▷ 10,3 mill.). Filas: 90 seg | 35 seg | 45 seg · Habitación + poca luz | Buena luz | Buena luz + micrófono · Cámara profesional | Teléfono | Teléfono (1080 | 30 FPS) · Guiones con Chat GPT | Guiones a mano | Guiones a mano + Claude · Replicas virales | Sigues consejos de creadores | Sigues consejos pero con 1 estrategia."],
+    "datos": ["Reproducciones asignadas a cada nivel en la cabecera: 747 / 95,2 mil / 10,3 millones (sin fuente; funcionan como ancla visual)."],
+    "citas_clave": ["Haces tus guiones a mano, pero coges tu información en Claude.", "Sigues consejos pero solo aplicas una estrategia."]
+  },
+  "gancho": {
+    "voz": "Tus vídeos duran un minuto y medio. Tus vídeos duran 35 segundos.",
+    "texto_pantalla": "Cabecera fija: NO FUNCIONA (rojo, ▷ 747) | BUEN VÍDEO (blanco, ▷ 95,2 mil) | VÍDEO VIRAL (verde, ▷ 10,3 mill.) con columnas de línea discontinua; subtítulo pequeño 'tus vídeos duran' → 'un minuto y medio'; '90 seg.' aparece en la columna roja.",
+    "visual": "Fotograma 0: andando en una cinta Life Fitness en un gimnasio grande (madera, luces lineales), cámara apoyada en la consola, plano medio con gafas y sudadera; la tabla vacía ya está dibujada en la mitad superior. Al decir cada cifra se escribe en su columna.",
+    "pull": "contradicción",
+    "mecanismo": "El espectador se sitúa en una columna en el primer segundo ('¿mis vídeos duran 90 s? → no funciona'): identificación inmediata con el error. La cabecera con 747 vs 10,3 mill. dibuja la brecha y promete explicar cómo pasar de uno a otro. Ver la tabla vacía crea curiosidad por cada fila."
+  },
+  "guion": [
+    {"t": "0.0–2.0", "voz": "Tus vídeos duran un minuto y medio.", "texto_pantalla": "'90 seg.' (NO FUNCIONA)", "plano": "Cinta, plano fijo con gafas"},
+    {"t": "2.0–4.2", "voz": "Tus vídeos duran 35 segundos.", "texto_pantalla": "'35 seg.' (BUEN VÍDEO)", "plano": "Ídem"},
+    {"t": "4.2–6.2", "voz": "Tus vídeos duran 45 segundos.", "texto_pantalla": "'45 seg.' (VÍDEO VIRAL)", "plano": "Levanta el dedo"},
+    {"t": "6.2–8.1", "voz": "Te grabas en tu habitación con poca luz.", "texto_pantalla": "'Habitación + poca luz' (la fila anterior se borra)", "plano": "Ídem"},
+    {"t": "8.1–9.3", "voz": "Te grabas con buena luz.", "texto_pantalla": "'Buena luz'", "plano": "Ídem"},
+    {"t": "9.3–11.7", "voz": "Te grabas con buena luz y con micrófono.", "texto_pantalla": "'Buena luz + micrófono'", "plano": "Imagen de micro inalámbrico sobre la consola; se señala el micro"},
+    {"t": "11.7–13.4", "voz": "Te grabas con una cámara profesional.", "texto_pantalla": "'Cámara profesional'", "plano": "Imagen de cámara réflex"},
+    {"t": "13.4–14.6", "voz": "Te grabas con el teléfono.", "texto_pantalla": "'Teléfono'", "plano": "Salto de toma (ya sin gafas, mismo encuadre); imagen de iPhone rosa"},
+    {"t": "14.6–18.2", "voz": "Te grabas con el teléfono, pero en 1080 y 30 fps.", "texto_pantalla": "'Teléfono (1080 | 30 FPS)'", "plano": "Ídem"},
+    {"t": "18.2–20.0", "voz": "Haces tus guiones con ChatGPT.", "texto_pantalla": "'Guiones con Chat GPT'", "plano": "Logo de ChatGPT"},
+    {"t": "20.0–21.7", "voz": "Haces tus guiones a mano.", "texto_pantalla": "'Guiones a mano'", "plano": "Bolígrafo"},
+    {"t": "21.7–24.4", "voz": "Haces tus guiones a mano, pero coges tu información en Claude.", "texto_pantalla": "'Guiones a mano + Claude'", "plano": "Logo de Claude"},
+    {"t": "24.4–26.4", "voz": "Replicas todo lo que ves viral por ahí.", "texto_pantalla": "'Replicas virales'", "plano": "Ídem"},
+    {"t": "26.4–28.3", "voz": "Sigues consejos de creadores como yo.", "texto_pantalla": "'Sigues consejos de creadores'", "plano": "Se señala a sí misma"},
+    {"t": "28.3–30.8", "voz": "Sigues consejos pero solo aplicas una estrategia.", "texto_pantalla": "'Sigues consejos pero con 1 estrategia'", "plano": "Ídem"},
+    {"t": "30.8–35.4", "voz": "Comenta «parte 2» si quieres saber más cosas que no funcionan, que son buenos vídeos o que son virales.", "texto_pantalla": "'Comenta para PARTE 2' (script blanco + condensada coral) · caja de comentario escribiéndose 'Parte 2' · las 3 cabeceras reaparecen abajo una a una al nombrarlas", "plano": "Zoom-in (punch-in) y tabla desaparecida de arriba"}
+  ],
+  "estructura": [
+    {"bloque": "Fila 1: duración (gancho)", "t": "0.0–6.2", "funcion": "Abre con la comparación misma; el espectador se coloca en una columna."},
+    {"bloque": "Filas 2–3: producción", "t": "6.2–18.2", "funcion": "Cada fila = 3 frases casi iguales que solo cambian un detalle (escalada mínima): fácil de seguir y de recordar."},
+    {"bloque": "Fila 4: guion", "t": "18.2–24.4", "funcion": "Matiz sorprendente en la columna viral (a mano + Claude)."},
+    {"bloque": "Fila 5: estrategia", "t": "24.4–30.8", "funcion": "Cierra con la idea más abstracta y se incluye a sí misma ('creadores como yo')."},
+    {"bloque": "CTA serie", "t": "30.8–35.4", "funcion": "Pide comentar 'parte 2' y repite las tres etiquetas como resumen."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0 · tabla vacía con 747 vs 10,3 mill.", "mecanismo": "brecha visual / promesa", "explicacion": "La distancia entre columnas es el gancho; las filas vacías crean curiosidad."},
+    {"momento": "todo · patrón 'X. X. X pero Y'", "mecanismo": "repetición con variación", "explicacion": "La tercera frase de cada fila repite la segunda y añade el matiz ('pero en 1080 y 30 fps', 'pero coges tu información en Claude'): el 'pero' es el aprendizaje y el oído lo espera."},
+    {"momento": "cada fila · el viral no es el extremo", "mecanismo": "contradicción", "explicacion": "Lo viral no es lo más caro (cámara pro = no funciona) ni lo más corto (35 s < 45 s): rompe supuestos."},
+    {"momento": "13.4 · salto de toma invisible", "mecanismo": "continuidad", "explicacion": "Mismo encuadre aunque cambian las gafas: parece un solo plano; la dinámica la da el texto."},
+    {"momento": "30.8 · punch-in + 'Comenta para PARTE 2'", "mecanismo": "marca de cierre + serialización", "explicacion": "El zoom marca el CTA; prometer parte 2 convierte el vídeo en el primer episodio."}
+  ],
+  "cierre": {"remate": "Repite las tres etiquetas (no funciona / buen vídeo / viral) como resumen.", "cta": "Comenta «parte 2» si quieres saber más cosas que no funcionan, que son buenos vídeos o que son virales.", "bucle": false},
+  "edicion_al_servicio_del_guion": "Toda la lección vive en una tabla de 3 columnas con cabeceras de color (rojo/blanco/verde) y cifras de reproducciones; cada frase escribe su celda en amarillo al pronunciarla y la fila se borra al cambiar de tema. Subtítulo pequeño palabra a palabra abajo. Iconos de objeto (micro, cámara, móvil, ChatGPT, bolígrafo, Claude) sobre la consola cuando se nombran. Un solo encuadre fijo en una cinta de gimnasio: el escenario en movimiento aporta vida sin cortes.",
+  "aplica_lo_que_ensena": "Sí: dura 35 s (su 'buen vídeo', cerca del rango que propone), grabado con el teléfono en vertical, micro inalámbrico visible, una sola idea-formato sostenida.",
+  "caption": "'Estas son algunas de las cosas que diferencian un vídeo viral de uno con poco alcance' + CTA: 'Comenta PARTE 2 si quieres saber más cosas que funcionan para hacerte viral'.",
+  "plantilla": "Tabla [MAL | BIEN | MUY BIEN] con una métrica de resultado bajo cada cabecera. Por fila (4–5 filas): 'Tú [haces X versión mala]. Tú [haces X versión buena]. Tú [haces X versión buena], pero [matiz que la lleva a top].' → CTA: 'Comenta «parte 2» si quieres más cosas que [mal/bien/top]', repitiendo las tres etiquetas."
+}

@@ -1,0 +1,71 @@
+{
+  "id": "DNnuOths2Sx",
+  "url": "https://www.instagram.com/p/DNnuOths2Sx/",
+  "plataforma": "instagram",
+  "tipo": "reel",
+  "creador": "@ivanprietox",
+  "nicho": "creación de contenido / marketing",
+  "idioma": "es-ES",
+  "seguidores": null,
+  "visitas": null,
+  "likes": 135,
+  "comentarios": 13,
+  "duracion_s": 39.68,
+  "planos": 11,
+  "s_por_plano": 3.61,
+  "palabras_s": 4.35,
+  "relevancia": "baja",
+  "ensena": {
+    "tema": "No enseña guionaje: actualización personal de su serie 'Construyendo en Público' (Entrada 002) explicando que ha estado casi dos meses sin subir por una operación de neumotórax.",
+    "lecciones": [
+      {
+        "concepto": "Enseñar el camino tal y como es (construir en público)",
+        "explicacion": "Los parones también forman parte del proceso y se cuentan: 'la gracia de esta serie es enseñar el camino tal y como es'.",
+        "ejemplos": [],
+        "como_aplicarlo": "En una serie de proceso, un vídeo de 'por qué no he subido' puede abrirse con la pregunta que se haría la audiencia."
+      }
+    ],
+    "marcos": [],
+    "datos": ["Ha perdido los primeros 60 días del reto de un año: 'me quedan 300'"],
+    "citas_clave": ["Lo guay es enseñar el camino tal y como es."]
+  },
+  "gancho": {
+    "voz": "¿Por qué no has subido vídeo en casi dos meses?",
+    "texto_pantalla": "Construyendo en Público / Entrada 002 (rojo, sobre el marco de la puerta) · Por qué no he subido vídeo en casi 2 meses?",
+    "visual": "Fotograma 0: plano general fijo, Iván sentado en una silla con camiseta roja 'DAME APRÈS PARIS', micrófono plateado en la mano y tablet sobre las rodillas, en un salón; arriba, el rótulo rojo 'Construyendo en Público / Entrada 002' con brillo, colocado dentro del hueco oscuro de una puerta. La pregunta aparece palabra a palabra en blanco, repartida en una rejilla. A 3 s corte a primer plano.",
+    "pull": "curiosidad",
+    "mecanismo": "Pregunta que pondría en boca de la audiencia (formato de pregunta-respuesta): abre una incógnita personal sobre una ausencia."
+  },
+  "guion": [
+    {"t": "0.0–2.8", "voz": "¿Por qué no has subido vídeo en casi dos meses?", "texto_pantalla": "Construyendo en Público / Entrada 002 · Por qué no he subido vídeo en casi 2 meses?", "plano": "Plano general sentado con micro"},
+    {"t": "2.8–5.0", "voz": "Bueno, pues he tenido una intervención de salud.", "texto_pantalla": "bueno pues / he tenido una / intervención de salud", "plano": "Primer plano con tablet"},
+    {"t": "5.0–8.4", "voz": "En concreto, un neumotórax, que es una movida en el pulmón, y me tuvieron que operar.", "texto_pantalla": "en concreto / un neumotórax / una movida en el pulmón / y me tuvieron que operar", "plano": "Primer plano; inserto de una ilustración médica 'Neumotórax' (pulmón colapsado / pulmón normal)"},
+    {"t": "8.4–12.4", "voz": "Por suerte ha salido todo bien y, menos boxear de momento, ya puedo tener vida normal.", "texto_pantalla": "por suerte / ha salido todo bien / y menos boxear / (de momento) / ya puedo tener vida normal", "plano": "Primer plano → clip de él golpeando un saco de boxeo en un gimnasio"},
+    {"t": "12.4–16.0", "voz": "El tema es que ha sido frustrante, porque justo estaba empezando este proyecto supermotivado.", "texto_pantalla": "el tema es que / ha sido frustrante / porque justo / estaba empezando / este proyecto / supermotivado", "plano": "Primer plano → selfie más antiguo (sudadera negra, set de grabación detrás)"},
+    {"t": "16.0–19.2", "voz": "Pero estas cosas pasan, y por eso precisamente me parece guay hablar de ello.", "texto_pantalla": "pero estas cosas pasan / y por eso / precisamente / me parece guay / hablar de ello", "plano": "Primer plano"},
+    {"t": "19.2–23.0", "voz": "¿Que quería ver el crecimiento de esta cuenta en un año y se me han escapado los primeros 60 días?", "texto_pantalla": "que / el crecimiento / de esta cuenta / en un año / y se me han escapado / los primeros 60 días", "plano": "Primer plano con captura de su perfil de Instagram superpuesta (contador de seguidores que sube)"},
+    {"t": "23.0–25.5", "voz": "Bueno, pues me quedan 300; no es el fin del mundo.", "texto_pantalla": "bueno / pues me quedan 300 / no es el fin del mundo", "plano": "Primer plano"},
+    {"t": "25.5–29.9", "voz": "Lo importante es estar bien, y que además esos 60 días forman parte del proceso.", "texto_pantalla": "lo importante es / estar bien / y / que además / esos 60 días / forman parte del proceso", "plano": "Primer plano; breve paso a blanco y negro en 'y'"},
+    {"t": "29.9–34.4", "voz": "Porque esa es la gracia de esta serie, 'Construyendo en Público': lo guay es enseñar el camino tal y como es.", "texto_pantalla": "porque esa / es la gracia de esta serie / \"Construyendo en Público\" / lo guay es / enseñar el camino / tal y como es", "plano": "Primer plano"},
+    {"t": "34.4–39.7", "voz": "Así que nada, gracias a todos los que me seguís desde el principio, y ahora que ya estoy bien, ya vuelvo a tope con el contenido.", "texto_pantalla": "así que nada / gracias a todos / los que me seguís / desde el principio / y ahora que ya estoy bien / ya vuelvo a tope / con el contenido", "plano": "Primer plano"}
+  ],
+  "estructura": [
+    {"bloque": "Pregunta de la audiencia", "t": "0.0–2.8", "funcion": "Abre con la duda que tendría el seguidor."},
+    {"bloque": "Respuesta + detalle concreto", "t": "2.8–12.4", "funcion": "Explica qué pasó, con inserto ilustrativo y clip de boxeo."},
+    {"bloque": "Reencuadre positivo", "t": "12.4–34.4", "funcion": "Convierte el parón en parte de la narrativa de la serie."},
+    {"bloque": "Agradecimiento + vuelta", "t": "34.4–39.7", "funcion": "Cierre comunitario y promesa de más contenido."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0 · pregunta en segunda persona", "mecanismo": "Pregunta del espectador", "explicacion": "Formato de respuesta a una duda que el público ya tiene."},
+    {"momento": "5.0 · ilustración médica", "mecanismo": "Inserto explicativo", "explicacion": "Un término técnico se aclara con una imagen."}
+  ],
+  "cierre": {
+    "remate": "Los 60 días perdidos forman parte del proceso.",
+    "cta": "Gracias a todos los que me seguís desde el principio, y ahora que ya estoy bien, ya vuelvo a tope con el contenido.",
+    "bucle": false
+  },
+  "edicion_al_servicio_del_guion": "Primer plano casi fijo; los insertos (ilustración del neumotórax, clip de boxeo, selfie antiguo, captura del perfil) ilustran literalmente la frase que se dice. Rótulo de serie y número de entrada en el primer fotograma.",
+  "aplica_lo_que_ensena": "No aplica una lección concreta; usa marca de serie, pregunta inicial e insertos literales.",
+  "caption": "'Parón obligado, pero seguimos en el camino🌹'. Sin CTA.",
+  "plantilla": "[0–3 s, rótulo de serie] '¿Por qué [lo que la audiencia ha notado]?' 'Bueno, pues [qué pasó], en concreto [detalle].' '[Cómo estoy ahora].' 'Ha sido [emoción], porque [contexto]. Pero estas cosas pasan, y por eso me parece guay hablar de ello.' '[Reencuadre: qué significa para el reto].' 'Gracias a [comunidad] y ahora [qué viene].'"
+}

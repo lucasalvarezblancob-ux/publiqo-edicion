@@ -1,0 +1,60 @@
+{
+  "id": "DFBZ_2mNylQ", "url": "https://www.instagram.com/p/DFBZ_2mNylQ/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 3, "comentarios": 3,
+  "duracion_s": 88.2, "planos": 21, "s_por_plano": 4.2, "palabras_s": 3.22,
+  "relevancia": "baja",
+  "nota_relevancia": "Trata de novedades de la plataforma (Instagram reacciona a la vuelta de TikTok a EE. UU.: reels de 3 min, formato vertical en el perfil, 'Prueba de reels'), no de guion ni estructura. Útil solo como ejemplo de vídeo de actualidad (newsjacking). Likes ocultos (el 3 es el valor que expone la API cuando están ocultos).",
+  "ensena": {
+    "tema": "Cómo aprovechar las actualizaciones de Instagram tras la vuelta de TikTok a EE. UU. (enero 2025) para hacerte viral.",
+    "lecciones": [
+      {"concepto": "Reels de hasta 3 minutos", "explicacion": "Instagram permite subir reels de hasta 3 minutos, justo la diferencia competitiva que tenía TikTok. Cuando Instagram lanza algo, potencia a quien lo usa: sube vídeos de más de minuto y medio y 'seguramente se te potenciarán en el para ti'.", "ejemplos": ["Rótulo animado '3:00'."], "como_aplicarlo": "Cuando la plataforma estrena un formato, úsalo pronto: suele empujarlo."},
+      {"concepto": "Perfil en formato vertical alargado", "explicacion": "La cuadrícula del perfil deja de ser cuadrada y pasa a vertical, como el feed de TikTok.", "ejemplos": ["Captura de su propio perfil con miniaturas verticales."], "como_aplicarlo": "Diseña portadas pensando en el recorte vertical del perfil."},
+      {"concepto": "Formato 'Prueba de reels'", "explicacion": "Función de hace un mes: el reel se enseña primero a no seguidores durante 72 horas; si funciona bien se publica automáticamente en tu perfil y feed; si no, se queda ahí.", "ejemplos": ["Capturas de la pantalla de publicación: interruptor 'Prueba' (NUEVO) y 'Configuración de pruebas' con 'Compartir con todos automáticamente' activándose."], "como_aplicarlo": "Usa la prueba para testar ganchos sin quemar a tus seguidores."}
+    ],
+    "marcos": ["1) Reels de más de 1:30 · 2) Prueba de reels (72 h) · 3) Formato vertical alargado (caption)"],
+    "datos": ["TikTok volvió a EE. UU. a las 9:30 hora española (titular de CNN en pantalla: 'TikTok vuelve a estar operativo en EE.UU. después de que Trump prometiera retrasar su prohibición').", "Trump todavía se tiene que reunir con el dueño de TikTok.", "Reels de hasta 3 minutos; Prueba de reels estudia el vídeo 72 h."],
+    "citas_clave": ["¿Cómo usuarios mediocres como nosotros nos podemos aprovechar de toda esta movida?", "Casualidad, no lo creo.", "De verdad que es el momento para crear contenido."]
+  },
+  "gancho": {
+    "voz": "(audio del clip) ¡TikTok! ¡Acabamos de… ! ¡TikTok! → (ella) ¿Cómo usuarios mediocres como nosotros nos podemos aprovechar de toda esta movida?",
+    "texto_pantalla": "Los de USA y PR en estos momentos (texto del clip ajeno) → CÓMO USUARIOS MEDIOCRES COMO NOSOTROS NOS PODEMOS APROVECHAR DE TODA ESTA MOVIDA",
+    "visual": "Fotograma 0: pantalla partida: arriba ella en primer plano mirando hacia abajo (reaccionando al clip), abajo un TikTok ajeno (@dvalemi) de chicos en EE. UU./Puerto Rico enseñando el móvil con el aviso de TikTok y celebrando a gritos. A los 4,2 s pasa a ella hablando a cámara con green screen sobre clips de TikTok de fondo; desde 8,3 s plano fijo en un baño/pasillo con puerta de madera, micro de solapa en la mano.",
+    "pull": "otro",
+    "mecanismo": "Actualidad (newsjacking): clip ajeno emocional y ruidoso del hecho del día + pregunta en primera persona del plural autodespectiva ('usuarios mediocres como nosotros') que convierte una noticia lejana en una oportunidad personal para el espectador."
+  },
+  "guion": [
+    {"t": "0.0–4.1", "voz": "(clip) ¡TikTok! ¡Acabamos de…! ¡TikTok!", "texto_pantalla": "Los de USA y PR en estos momentos", "plano": "Split screen: ella reaccionando arriba, TikTok ajeno abajo."},
+    {"t": "4.2–8.2", "voz": "¿Cómo usuarios mediocres como nosotros nos podemos aprovechar de toda esta movida?", "texto_pantalla": "subtítulo bloque", "plano": "Green screen sobre clips de TikTok."},
+    {"t": "8.3–12.0", "voz": "Son las nueve y media, hora española, y TikTok ha vuelto a Estados Unidos.", "texto_pantalla": "SON 09:30 · TIKTOK VUELVE A EEUU (rótulo con marco rojo)", "plano": "Plano fijo en casa; zoom in en 'TikTok vuelve'."},
+    {"t": "12.1–17.0", "voz": "Si vives en España o en Latinoamérica, te voy a contar cómo te puedes aprovechar tú de esto para hacerte viral.", "texto_pantalla": "subtítulos", "plano": "Corte a plano cerrado en 'cómo te puedes aprovechar'."},
+    {"t": "17.1–21.3", "voz": "Antes de nada, si no lo sabías, Trump todavía se tiene que reunir ahora con el dueño de TikTok.", "texto_pantalla": "titular de CNN de fondo", "plano": "Green screen con artículo de CNN."},
+    {"t": "21.4–29.0", "voz": "Instagram siempre ve las debilidades de TikTok, que aprovecha en momentos como este para hacer actualizaciones. Casualidad… no lo creo.", "texto_pantalla": "subtítulos", "plano": "Plano fijo, guiño."},
+    {"t": "29.1–39.6", "voz": "Lo más importante de todo es que ahora en Reels puedes subir vídeos hasta de tres minutos. Qué casualidad que justo es la diferenciación que tenía TikTok con Instagram, y era como bastante competitivo.", "texto_pantalla": "3:00 (contador animado en caja)", "plano": "Plano fijo; zoom en 'tres minutos'."},
+    {"t": "39.7–51.3", "voz": "Y segundo: en la mayoría de cuentas ahora las podrás ver así; que si no notas el cambio, lo que está pasando es que ya no se ven en formato cuadrado, sino que se ve bastante más alargado, como el feed de TikTok.", "texto_pantalla": "subtítulos", "plano": "Green screen con captura de su perfil en vertical; gesto de manos dibujando el formato."},
+    {"t": "51.4–67.7", "voz": "¿Qué pasa cuando Instagram hace estas actualizaciones? Que potencia mucho a la gente que lo utiliza. Así que si eres un negocio, artista, creador de contenido, es tu momento para subir vídeos más largos de minuto y medio, y seguramente se te potenciarán en el para ti.", "texto_pantalla": "subtítulos", "plano": "Plano fijo; zoom in brusco en 'creador de contenido' y 'es tu momento'."},
+    {"t": "67.8–78.5", "voz": "Acuérdate que también hay una nueva función de hace un mes, que es el formato prueba de reels. Todos los que subas, súbelos así: esto estudiará cómo funcionan los reels setenta y dos horas.", "texto_pantalla": "subtítulos", "plano": "Green screen con capturas del menú de publicación ('Prueba' NUEVO, 'Configuración de pruebas')."},
+    {"t": "78.6–84.9", "voz": "Y tienes la opción de que, si funcionan bien, se publicarán automáticamente normal y se verán en tu feed, y si no funcionan se quedarán ahí.", "texto_pantalla": "interruptor 'Compartir con todos automáticamente' activándose", "plano": "Green screen y vuelta a plano fijo."},
+    {"t": "85.0–88.2", "voz": "De verdad que es el momento para crear contenido.", "texto_pantalla": "EL MOMENTO PARA CREAR CONTENIDO", "plano": "Plano fijo."}
+  ],
+  "estructura": [
+    {"bloque": "Clip de actualidad + pregunta-oportunidad", "t": "0–8", "funcion": "Engancha con la emoción del hecho del día y lo traduce a '¿qué gano yo?'."},
+    {"bloque": "Contexto y promesa", "t": "8–17", "funcion": "Hora exacta (urgencia), a quién va dirigido (España/Latam) y qué le va a contar."},
+    {"bloque": "Contexto extra con tono conspirativo", "t": "17–29", "funcion": "'Casualidad, no lo creo': complicidad y opinión."},
+    {"bloque": "Novedades 1 y 2", "t": "29–51", "funcion": "Datos concretos con prueba en pantalla (3:00, capturas)."},
+    {"bloque": "Implicación + llamada por perfil", "t": "51–68", "funcion": "Interpela a negocio/artista/creador: es tu momento."},
+    {"bloque": "Novedad 3 (prueba de reels)", "t": "68–85", "funcion": "Tutorial rápido con capturas."},
+    {"bloque": "Cierre motivacional", "t": "85–88", "funcion": "Remate de urgencia, sin CTA explícito."}
+  ],
+  "mecanismos": [
+    {"momento": "0 · clip ajeno viral de la noticia", "mecanismo": "Prueba social / actualidad", "explicacion": "Reutiliza el momento emocional de otros para abrir sin explicar nada."},
+    {"momento": "4.2 · 'usuarios mediocres como nosotros'", "mecanismo": "Autoironía inclusiva", "explicacion": "Se pone al nivel del espectador; humor que baja la guardia."},
+    {"momento": "8.3 · 'Son las 9:30'", "mecanismo": "Urgencia temporal", "explicacion": "Sello de inmediatez: esto acaba de pasar."},
+    {"momento": "29–85 · capturas y rótulos", "mecanismo": "Prueba visual de cada dato", "explicacion": "Cada afirmación lleva su captura o rótulo."}
+  ],
+  "cierre": {"remate": "De verdad que es el momento para crear contenido.", "cta": null, "bucle": false},
+  "edicion_al_servicio_del_guion": "Split screen de reacción en la apertura; green screen con titular de CNN, perfil y menús de Instagram como prueba de cada dato; rótulos con marco rojo y contador '3:00' para las cifras; zooms bruscos en frases clave; subtítulos en caja negra por bloques.",
+  "aplica_lo_que_ensena": "Parcialmente: el vídeo dura 88 s (más de 1:30 casi), en línea con su consejo de subir vídeos más largos.",
+  "caption": "Resume las 3 claves (reels de más de 1:30, prueba de reels de 72 h, formato vertical) y cierra con '¿Listo para explotar tu contenido?'. Sin palabra clave.",
+  "plantilla": "[0–4 s] Clip/reacción del hecho del día. [4–8 s] '¿Cómo [gente como nosotros] nos podemos aprovechar de esto?' [8–17 s] Cuándo pasó + a quién afecta + 'te cuento cómo aprovecharlo'. [17–29 s] Contexto con opinión ('casualidad, no lo creo'). [29–68 s] Novedad 1 y 2 con prueba en pantalla + qué significa para ti. [68–85 s] Novedad 3 en tutorial. [85–88 s] 'Es el momento de [acción]'."
+}

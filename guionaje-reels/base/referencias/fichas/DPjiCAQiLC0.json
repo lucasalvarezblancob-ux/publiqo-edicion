@@ -1,0 +1,48 @@
+{
+  "id": "DPjiCAQiLC0", "url": "https://www.instagram.com/p/DPjiCAQiLC0/", "plataforma": "instagram", "tipo": "carrusel",
+  "creador": "@guille.colladomk", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": null, "visitas": null, "likes": 23600, "comentarios": 27000, "fecha": "2025-10-08",
+  "relevancia": "alta",
+  "ensena": {
+    "tema": "La estructura gancho → valor → CTA ya no funciona en reels: hay que meter un bloque de NECESIDAD entre el gancho y el valor.",
+    "lecciones": [
+      {"concepto": "El problema de gancho → valor → CTA", "explicacion": "La gente pasa directamente del gancho al valor, demasiado rápido, y eso penaliza la retención: el valor llega demasiado pronto y nadie está listo para valorarlo como se merece.", "ejemplos": [], "como_aplicarlo": "No entregues el valor justo después del gancho."},
+      {"concepto": "Necesidad", "explicacion": "Añadir una parte más a la estructura: gancho → necesidad → valor → CTA. La necesidad crea tensión, hype, necesidad de llegar al resultado final (la entrega de valor). Es lo que aumenta la retención y hace que el vídeo se viralice.", "ejemplos": [], "como_aplicarlo": "Tras el gancho, dedica un bloque a que el espectador quiera de verdad la respuesta: qué está en juego, qué le pasa si no lo sabe, por qué lo que viene es distinto."},
+      {"concepto": "Nueva fórmula de guion viral (tiempos)", "explicacion": "1. Gancho (3–5 s) · 2. Necesidad (15–30 s) · 3. Valor (15–30 s) · 4. CTA (5–10 s). 'La que uso en todos mis vídeos.'", "ejemplos": [], "como_aplicarlo": "Reparte el tiempo: la necesidad puede durar tanto como el valor."}
+    ],
+    "marcos": ["Gancho (3–5 s) → Necesidad (15–30 s) → Valor (15–30 s) → CTA (5–10 s)"],
+    "datos": ["La mayoría de vídeos que no se viralizan es porque no consiguen que la gente quiera verlos hasta el final (caption)."],
+    "citas_clave": ["El valor llega demasiado pronto.", "La necesidad es lo que aumentará la retención."]
+  },
+  "gancho": {"voz": null, "texto_pantalla": "Cómo hacer GUIONES VIRALES para Instagram", "visual": "Portada: él sentado en el suelo sobre fondo naranja con una cámara de cine en la cara; tipografía condensada amarilla enorme + script.", "pull": "curiosidad", "mecanismo": "Promesa directa de una fórmula + 'nueva' (slide 2) que implica que la vieja está obsoleta."},
+  "guion": [
+    {"t": "slide 1", "voz": null, "texto_pantalla": "Cómo hacer GUIONES VIRALES para Instagram", "plano": "portada con foto"},
+    {"t": "slide 2", "voz": null, "texto_pantalla": "Ésta es la nueva FÓRMULA para hacer GUIONES VIRALES en Instagram.", "plano": "fondo papel"},
+    {"t": "slide 3", "voz": null, "texto_pantalla": "La estructura [gancho | valor | CTA] NO FUNCIONA (por la siguiente razón)", "plano": "barra de la estructura"},
+    {"t": "slide 4", "voz": null, "texto_pantalla": "EL PROBLEMA: la gente pasa directamente del gancho al valor (demasiado rápido). Y esto penaliza tu retención.", "plano": "flechas"},
+    {"t": "slide 5", "voz": null, "texto_pantalla": "¿POR QUÉ? El valor llega demasiado pronto. Y nadie está listo para escucharlo (tachado) valorarlo como se merece.", "plano": ""},
+    {"t": "slide 6", "voz": null, "texto_pantalla": "Esto es lo que tienes que HACER", "plano": "fondo naranja (separador)"},
+    {"t": "slide 7", "voz": null, "texto_pantalla": "AÑADIR una parte más a la estructura [gancho | necesidad | valor | CTA] y crear necesidad por escuchar el valor.", "plano": ""},
+    {"t": "slide 8", "voz": null, "texto_pantalla": "La NECESIDAD es lo que aumentará la retención y hará que tu vídeo se VIRALICE.", "plano": ""},
+    {"t": "slide 9", "voz": null, "texto_pantalla": "Ésta es la nueva fórmula de GUION VIRAL: 1. Gancho (3-5s) 2. Necesidad (15-30s) 3. Valor (15-30s) 4. CTA (5-10s) (la que uso en todos mis vídeos)", "plano": "tabla"},
+    {"t": "slide 10", "voz": null, "texto_pantalla": "Comenta \"GUION\" y te envío toda la info.", "plano": "fondo naranja"}
+  ],
+  "estructura": [
+    {"bloque": "Promesa", "t": "slides 1–2", "funcion": "Fórmula nueva = lo que haces está viejo."},
+    {"bloque": "Enemigo / creencia rota", "t": "slide 3", "funcion": "Señala la estructura que todos usan y dice que no funciona; '(por la siguiente razón)' abre bucle al slide siguiente."},
+    {"bloque": "Problema + por qué", "t": "slides 4–5", "funcion": "Es su propio bloque de NECESIDAD: explica qué se pierde antes de dar la solución."},
+    {"bloque": "Separador", "t": "slide 6", "funcion": "Cambio de color = cambio de bloque; anticipa la solución."},
+    {"bloque": "Valor", "t": "slides 7–9", "funcion": "Solución + fórmula final resumida para guardar."},
+    {"bloque": "CTA", "t": "slide 10", "funcion": "Comenta palabra (captación)."}
+  ],
+  "mecanismos": [
+    {"momento": "slide 3 · '(por la siguiente razón)'", "mecanismo": "bucle abierto", "explicacion": "Obliga a pasar al siguiente slide."},
+    {"momento": "slide 5 · escucharlo tachado → valorarlo", "mecanismo": "corrección visible", "explicacion": "El tachado hace que se lea dos veces y matiza la idea."},
+    {"momento": "slides 4–5", "mecanismo": "aplica la necesidad", "explicacion": "Dos slides de problema antes de la solución: lo que enseña."}
+  ],
+  "cierre": {"remate": "Tabla resumen guardable", "cta": "Comenta \"GUION\" y te envío toda la info.", "bucle": false},
+  "edicion_al_servicio_del_guion": "Papel crema con tipografía condensada roja enorme para la idea clave + script rojo para la palabra emocional; slides naranjas como separadores de bloque.",
+  "aplica_lo_que_ensena": "Sí: gancho (1–3) → necesidad (4–5) → valor (7–9) → CTA (10).",
+  "caption": "Repite la tesis (gancho > valor > CTA ya no funciona; crear tensión, hype, NECESIDAD por llegar al resultado final) y CTA comenta 'guion' para una masterclass. 27K comentarios por el comenta-palabra.",
+  "plantilla": "Ésta es la nueva fórmula para [resultado]. → [Lo que todos hacen] NO FUNCIONA (por la siguiente razón) → EL PROBLEMA: [qué pasa] → ¿POR QUÉ? [causa] → Esto es lo que tienes que hacer → [solución] → [resumen guardable] → CTA."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "DIOXZjHtRn-", "url": "https://www.instagram.com/p/DIOXZjHtRn-/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 3108, "comentarios": 5583,
+  "duracion_s": 34.73, "planos": 12, "s_por_plano": 2.89, "palabras_s": 3.85,
+  "relevancia": "baja",
+  "ensena": {
+    "tema": "Recomienda una página web (no se nombra) con millones de vídeos virales de todos los nichos que muestra su guion, sus métricas y por qué funcionaron, y una IA que adapta su estructura a tu nicho.",
+    "lecciones": [
+      {"concepto": "Adaptar estructuras probadas", "explicacion": "No tienes que ir probando tú a hacer vídeos si no eres especialista en marketing: puedes adaptar a tu nicho la estructura de vídeos que ya sabes 100 % que funcionan.", "ejemplos": ["Pantallas de la herramienta: 'Biblioteca Viral', 'Auto Ideación', 'Analista de perfil', 'Detalles del gancho' + botón 'Remix Hook', 'Idea de remezcla: Haga una lluvia de ideas similares basadas en su marca'", "Métricas de un vídeo: 4.6K likes, 93 comentarios, 194 shares, 53.2K views, 2.5K guardados, 13.84 % engagement"], "como_aplicarlo": "Para un guion nuevo, parte de la estructura (gancho + bloques) de un viral del mismo formato y cambia el contenido a tu nicho."}
+    ],
+    "marcos": [],
+    "datos": ["'Millones de vídeos', 'todos virales y de todos los nichos' (afirmación suya sobre la herramienta)."],
+    "citas_clave": ["Podrás adaptar la estructura de estos vídeos que ya sabes 100 % que funcionan a tu nicho."]
+  },
+  "gancho": {
+    "voz": "Esta página es tu salvación si quieres ideas para tus vídeos.",
+    "texto_pantalla": "'PÁGINA WEB' en rojo con un cursor de mano que hace clic → subtítulos palabra a palabra en blanco ('SI QUIERES IDEAS PARA', 'TUS VÍDEOS')",
+    "visual": "Fotograma 0: plano medio en su salón (lámpara dorada arriba, estanterías con libros), sonríe y saluda con la mano, micrófono de mano en la otra. A 0,5 s aparece 'PÁGINA WEB' con un cursor animado; a 2–3 s brotan emojis de bombillas alrededor de su cabeza ('ideas').",
+    "pull": "curiosidad",
+    "mecanismo": "Promesa de solución total ('tu salvación') + condición que filtra al público ('si quieres ideas para tus vídeos'). No nombra la página: la curiosidad solo se resuelve comentando."
+  },
+  "guion": [
+    {"t": "0.0–3.3", "voz": "Esta página es tu salvación si quieres ideas para tus vídeos.", "texto_pantalla": "PÁGINA WEB (cursor) · subtítulos", "plano": "Saluda; bombillas animadas"},
+    {"t": "3.3–5.4", "voz": "Si a ti no se te ocurre qué hacer para tus guiones,", "texto_pantalla": "subtítulos", "plano": "Icono de guion/documento con lápiz sobre la cabeza"},
+    {"t": "5.4–10.7", "voz": "esta página tiene millones de vídeos y la gracia es que son todos virales y de todos los nichos.", "texto_pantalla": "subtítulos", "plano": "Grabación de pantalla de la sección 'Ideas' con vídeos de YouTube/TikTok y sus views"},
+    {"t": "10.7–17.6", "voz": "¿Por qué está tan buena esta página? Porque te dice qué guiones tienen esos vídeos, cuántos me gusta, y te cuenta el porqué de que han funcionado.", "texto_pantalla": "subtítulos", "plano": "Lista de guiones; panel de métricas (likes, shares, views, guardados, engagement); menú Biblioteca Viral / Auto Ideación / Analista de perfil"},
+    {"t": "17.6–28.1", "voz": "Lo mejor de todo es que no tienes que ir probando tú a hacer los vídeos si no eres especialista de marketing, sino que podrás adaptar la estructura de estos vídeos que ya sabes 100 % que funcionan a tu nicho o tu tipo de contenido.", "texto_pantalla": "'LO MEJOR DE TODO' · subtítulos", "plano": "A cámara; transición de zoom borroso a la pantalla 'Detalles del gancho / Remix Hook' con círculo rojo dibujado en 'Idea de remezcla'"},
+    {"t": "28.1–34.7", "voz": "Coméntame en este vídeo la palabra «viral» y te llegará instantáneamente un mensaje con el link de esta página.", "texto_pantalla": "Barra de búsqueda con lupa morada: 'VIRAL'", "plano": "A cámara, sonriendo"}
+  ],
+  "estructura": [
+    {"bloque": "Promesa", "t": "0.0–3.3", "funcion": "Solución + filtro de público."},
+    {"bloque": "Problema del espectador", "t": "3.3–5.4", "funcion": "'Si a ti no se te ocurre…': autoidentificación."},
+    {"bloque": "Qué tiene (escalada de beneficios)", "t": "5.4–17.6", "funcion": "Millones → todos virales → todos los nichos → guion + métricas + porqué."},
+    {"bloque": "'Lo mejor de todo'", "t": "17.6–28.1", "funcion": "Guarda el beneficio más fuerte para el final (adaptar a tu nicho sin ser experto)."},
+    {"bloque": "CTA palabra clave", "t": "28.1–34.7", "funcion": "Link por DM a cambio de comentar 'viral'."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0 · no dice el nombre", "mecanismo": "información retenida", "explicacion": "La herramienta nunca se nombra: obliga a comentar para conseguirla (5.583 comentarios > 3.108 likes)."},
+    {"momento": "17.6 · 'Lo mejor de todo es que…'", "mecanismo": "escalada / re-gancho", "explicacion": "Frase-bisagra que promete el beneficio máximo a mitad de vídeo."},
+    {"momento": "28.1 · 'instantáneamente'", "mecanismo": "recompensa inmediata", "explicacion": "Promete respuesta automática, reduce la duda de comentar."}
+  ],
+  "cierre": {"remate": "—", "cta": "Coméntame en este vídeo la palabra «viral» y te llegará instantáneamente un mensaje con el link de esta página.", "bucle": false},
+  "edicion_al_servicio_del_guion": "Subtítulos palabra a palabra en mayúscula condensada; emojis/iconos ilustrando palabras clave (bombillas = ideas, documento = guiones); grabaciones de pantalla superpuestas cuando habla de lo que hace la página; círculo rojo dibujado sobre la función clave.",
+  "aplica_lo_que_ensena": "Parcialmente: es la estructura clásica de recomendación de herramienta (promesa → problema → beneficios en escalada → 'lo mejor' → CTA palabra).",
+  "caption": "'Creo que es el mejor vídeo que os he hecho hasta ahora': describe la página (ideas, copiar estructuras y guiones) y la IA que adapta los vídeos a tu nicho; 'llevo probándola una semana'. Hashtags.",
+  "plantilla": "'Esta [herramienta/recurso] es tu salvación si quieres [resultado]' → 'Si a ti no se te ocurre [problema]…' → 3 beneficios en escalada con capturas → 'Lo mejor de todo es que no tienes que [esfuerzo] sino que podrás [beneficio máximo]' → 'Coméntame [palabra] y te llega el link al instante'."
+}

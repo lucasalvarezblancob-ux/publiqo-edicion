@@ -18,6 +18,24 @@ Lee antes su `perfil.md` (pilares, lo que está viviendo ahora, objetivo de la c
 5. **Creencias del nicho que se pueden contradecir** (con prueba): "no hace falta X", "Y está sobrevalorado".
 6. **Calendario**: fechas, temporada, lanzamientos, eventos de su nicho, y sus campañas con marcas.
 
+## 1b. Validar antes de escribir (del análisis de 2026-12-01)
+
+La idea vale más que el gancho: antes de escribir, comprueba que el tema **ya ha funcionado** (`DS0AFvFj7DV`,
+`DJoeyrntzvK`, `DEnVcgeNH1d`, `DE5L2eVNtNi`):
+1. **Busca el tema en TikTok** (o Instagram) filtrando por **número de me gusta** y **este mes / últimos 3 meses**. Si
+   hay vídeos con cientos de miles o millones, el tema está validado. Saca de ahí **la frase exacta** con la que la gente
+   lo busca: suele ser el mejor gancho.
+2. **Tres pilares de ideas** (salen 150+): (1) lo que más pregunta su público o sus clientes; (2) curiosidades y mitos
+   del nicho; (3) lo que más se busca del nicho en Google (preguntar a una IA "qué es lo que más buscan los
+   consumidores de [nicho] en Google", o AnswerThePublic con una palabra del nicho).
+3. **Copia la estructura, no el contenido**: transcribe el viral y escribe uno parecido, con gancho y estructura
+   parecidos pero con los datos, la vida y la voz del creador (`adaptar.md`). "No es para usar siempre, pero salva."
+4. **Mira qué repite todo el mundo en el nicho y no hagas eso** (`DE5L2eVNtNi`).
+5. **Secciones**: prueba 3–4 formatos fijos (problema → solución, A vs B, curiosidades, mitos, reacciones a casos…),
+   quédate con los que funcionan y repítelos 2–3 veces por semana (`DIgYUl0tUjL`, `DE5L2eVNtNi`).
+6. **Relevancia prestada** si tiene pocos seguidores: algo del momento (un evento, una noticia del nicho) o un referente
+   que su público ya conoce (`DcBKlynhOq6`).
+
 ## 2. Qué es una idea
 
 Una idea es **tema + ángulo + formato + gancho**. "Una rutina de pierna" es un tema; "La rutina de pierna que hago
@@ -30,7 +48,7 @@ lista con número · el "si yo empezara de cero" · la reacción a algo del nich
 
 ## 3. Filtro (cada idea pasa los cuatro)
 
-1. **¿Le importa a quien lo ve?** (le sirve, se ve reflejado o siente algo).
+1. **¿Está validada?** (ya ha funcionado en el nicho, § 1b) **¿Le importa a quien lo ve?** (le sirve, se ve reflejado o siente algo).
 2. **¿Tiene pull?** (contradicción, prueba, tabú u oscuro; si el gancho no sale fácil, la idea es floja).
 3. **¿Es suya?** ¿La puede contar él con credibilidad, con lo que ha vivido o sabe? ¿Encaja en sus pilares y no está en
    "lo que no"?
@@ -41,8 +59,8 @@ Y no está ya en su `REGISTRO.md` (la misma idea con otro gancho cuenta como rep
 
 Tabla de 5–10 ideas (o las que pidan), ordenadas por lo que creas que funcionará mejor:
 
-| # | Idea (1 línea) | Gancho (voz / texto) | Formato | Por qué funcionaría | Qué hay que grabar | Esfuerzo |
-|---|---|---|---|---|---|---|
+| # | Idea (1 línea) | Gancho (voz / texto) | Formato | Validación (qué ha funcionado así) | Por qué funcionaría | Qué hay que grabar | Esfuerzo |
+|---|---|---|---|---|---|---|---|
 
 - Mezcla formatos y esfuerzos (alguna rápida de texto + música, alguna con más trabajo).
 - Marca con ⭐ las 2–3 que harías primero y por qué.

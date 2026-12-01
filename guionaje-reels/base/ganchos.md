@@ -1,76 +1,128 @@
 # Ganchos
 
-> Estándar de `guionaje-reels`. Vale para cualquier nicho y formato (voz, texto en pantalla, a cámara). Si el creador da
-> el gancho, va **literal**; esto sirve para proponer cuando no lo da o para reforzarlo con el texto y el visual.
-> Los ejemplos van de varios nichos para que se vea el mecanismo, no el tema.
+> Estándar de `guionaje-reels`. Sale sobre todo del análisis de 2026-12-01 (`estructura.md`, fichas citadas por id).
+> Vale para cualquier nicho. Si el creador da el gancho, va **literal**; esto sirve para proponer, reforzarlo con el
+> texto y el visual, o reescribirlo cuando un vídeo no funciona.
 
-## Un gancho son tres capas a la vez
+## Qué es un gancho
 
-| Capa | Qué es | Regla |
-|---|---|---|
-| **Voz** | La primera frase que se dice | ≤ 2–3 s. Dice de qué va y por qué importa. |
-| **Texto en pantalla** | 1–2 líneas grandes | ≤ 8–10 palabras. Funciona sin sonido. Puede ser la voz resumida o añadir algo. |
-| **Visual** | Lo que se ve en el fotograma 0 | Algo que se mueve y enseña el resultado, el problema o algo raro. Nunca un plano quieto vacío. |
+Los primeros 3 s, en dos partes (`DQjpvyIiD6m`, `DSFgGwLiOvV`, `DSfIfM8CMNA`, `DKz9A7Xss8W`):
 
-Las tres cuentan lo mismo o se complementan. Si la voz dice "este es mi físico entrenando una hora", el físico se ve ya.
+| Parte | Tiempo | Filtro | Trabajo | Si falla |
+|---|---|---|---|---|
+| **Scroll stopper** | 0–1,5 s | subconsciente (piloto automático) | parar el dedo: **claridad + recurso atractivo** | se van en el 1.er segundo |
+| **Premisa** | 1–3 s | consciente | generar curiosidad: **promesa, conflicto, pregunta o punto de vista**, abierta | se van entre el 1 y el 3 |
 
-## Triple Hook
+Objetivo: **≥ 75 % de retención a los 3 s.** Un gancho son tres capas que dicen lo mismo a la vez: **voz** (la primera
+frase), **texto en pantalla** (1–5 palabras grandes, ≤ 2 líneas) y **visual** (fotograma 0).
 
-Un gancho bueno no es "pegadizo", es una trampa: **el contexto la coloca, el pull la carga y el whiplash la cierra.**
+## 1. Scroll stopper
 
-1. **Contexto**: la primera línea dice **exactamente de qué va el vídeo, ya**. Si en el primer segundo no saben qué
-   están viendo, se van. ("Esto no es un press inclinado", "Así ahorro 400 € al mes cobrando 1.200".)
-2. **Pull**: hacer que les importe. Cuatro formas; elige una (si además se puede enseñar en imagen, más fuerte):
-   - **Tabú**: algo que da un poco de corte o es socialmente arriesgado decir. ("Le cobro a mi madre por cocinarle.")
-   - **Oscuro**: destapa algo que le pasa al espectador sin saberlo. ("Tu banco gana dinero cada vez que pagas con
-     tarjeta.")
-   - **Contradicción**: va contra lo que ya cree. ("Deja de beber dos litros de agua al día.")
-   - **Prueba**: dato, resultado o evidencia. ("El 30 % de los que empiezan el gym lo dejan antes de marzo.")
-3. **Whiplash**: decir lo **opuesto a lo que esperaban**, como tirar del sedal al lado contrario de donde nada el pez.
-   ("Este reel hizo 2 millones de visitas y cero ventas. Esto es lo que hago para no volver a hacerme viral.")
+**Claridad** (de qué va), por 4 vías, mejor varias a la vez: **visual** (el objeto o la imagen del tema: unas tortitas,
+una barra, un extracto), **texto** (1–5 palabras), **voz** (lo que se dice en ese segundo) y **sonido**.
 
-## Fórmulas (rellenar huecos)
+**Recurso atractivo** (lista de `DSFgGwLiOvV`): plano poco común · zoom · entrar en plano · plano muy bonito · reacción de
+una persona · rotura de patrón · comparación de dos cosas · antes y después · destacar una imagen o clip · empezar desde
+un plano extremadamente lejano · gesto claro · cortar directo a un momento de tensión.
 
-1. **Vocativo + promesa**: "[Saludo suyo]. Este es el [cosa] que hago cuando quiero [beneficio] sin [sacrificio]."
-   — "Perras. Este es el plato que me hago cuando quiero algo cremoso sin salirme de mis macros."
-2. **Prueba + contradicción**: "Solo [hago poco de X] y tengo [resultado]. Por eso quizás deberías [dejar lo que todos
-   hacen]." — "Solo entreno una hora y tengo este físico. Por eso quizás deberías dejar de ir tanto al gimnasio." /
-   "Trabajo 4 horas al día y facturo más que cuando trabajaba 10."
-3. **Identificación incómoda**: "Tengo [edad] años y [afirmación incómoda sobre mí o mi generación]." — "Tengo 22 años y
-   voy a ser más pobre que mis padres." / "Tengo 21 años y soy un viejoven."
-4. **Etiqueta sobre uno mismo**: "Soy [etiqueta que choca] para mi edad / mi trabajo." — "Soy raro para mi edad." /
-   "Soy nutricionista y como dulce todos los días."
-5. **"Así es como…" + nota**: "Así es como [construyes / organizas / cocinas] un [cosa] 10/10."
-6. **Estatus con número + rutina copiable**: "Soy [nombre], tengo [edad] y [resultado que menos del 1 % consigue]. Esto
-   es lo que hago [cada mañana / antes de X]." (solo si el dato es cierto)
-7. **Narrador en 3.ª persona**: "Este es [nombre]. [Rasgo que haría esperar lo contrario] y aún así [resultado]. Hoy
-   os enseña [qué] [cifra]." — "Esta es Ariana. No come carne ni pescado y aún así está muy fuerte. Hoy os enseña su
-   compra mensual por menos de 200 euros."
-8. **Solo texto**: "Mi [mañana / día de X] con [edad] como [rol] y [rol]. (Brutalmente honesto)"
-9. **Pregunta con test**: "¿Qué crees que es más [peligroso / pesado / romántico]?" + opciones A/B/C en pantalla → la
-   respuesta es un giro emocional o un chiste.
-10. **Confesión de decisión**: "He dejado mi trabajo." / "He vendido el coche." / "Llevo 30 días sin móvil por la noche."
-    Corto, en pasado, con consecuencias que se intuyen.
-11. **Whiplash de logro**: "[Logro llamativo] y [resultado opuesto]. Esto es lo que hago para [lo contrario de lo
-    esperable]."
-12. **Error / aviso**: "Si haces [cosa común], para." / "El error que me costó [cifra / tiempo]."
-13. **Comentario como gancho**: captura de un comentario real ("¿21 años? Pensaba que 35") + respuesta. Los comentarios
-    que le escriben son ganchos ya validados.
+**Lo que para el dedo sin pensar** (7 estímulos, `DKz9A7Xss8W`):
+1. **Movimiento inesperado**: cortes rápidos al inicio, zoom en los primeros fotogramas, entrar de golpe en plano,
+   cámara que se mueve.
+2. **Caras y emociones**: mirada a cámara, expresión intensa, plano muy cerca.
+3. **Texto simple y agresivo** (1–5 palabras, gran contraste): "ERROR", "NO LO SABES", "TÚ haces esto mal", "esto o
+   esto".
+4. **Sonido**: riser, voz con fuerza, sonido viral reconocible.
+5. **Elementos del nicho** que el público reconoce al instante (pesas, cocina, escritorio, la ropa de la actividad,
+   manos haciendo algo).
+6. **Disonancia**: algo que no cuadra (traje en la ducha, comer cereales en la calle, un cuchillo como micro).
+7. **Ritmo raro**: pausa antes de hablar, entrada en el beat, cámara rápida o lenta.
 
-## Gancho visual (fotograma 0)
+**Ganchos visuales concretos** (Anna los demuestra en el propio vídeo, `DVa0cY1AfKv`, `DXwirLhkpBe`; inicio natural
+`DJY1-aKNo9t`): sentarse en escena · entrar por una puerta o esquina · hablar andando · interactuar con un objeto
+(cerrar el portátil, abrir la nevera, ponerse el cinturón) · un objeto cualquiera como micro · plano detalle y salir
+hablando · plano desde dentro de la nevera o un cajón · salir colocando el móvil · POV (te tocan la espalda y
+contestas) · lanzar algo · picado gran angular acercando las manos · escribir una lista a mano · **hacer una acción que
+no tiene nada que ver mientras hablas** (barrer, quemar un hilo: "engaña al cerebro", `DQpAHvWAssn`). Regla: el vídeo
+**empieza en mitad de una acción**, como si se te acabara de ocurrir, nunca con alguien quieto a punto de hablar.
 
-- El **resultado** a la vista (físico, plato terminado, casa reformada, cifra en pantalla).
-- **Acción en marcha** (ya está levantando, cocinando, corriendo), nunca "preparándose".
-- **Algo raro** o fuera de sitio que obliga a mirar (sale de un armario, está en un sitio inesperado).
-- **Cara a cámara muy cerca** con una frase fuerte, o con un zoom de entrada.
-- 2–4 planos cortos del protagonista en los primeros 3 s cuando el gancho es "este soy yo / esto es lo que hago".
+## 2. Premisa
 
-## Reglas
+Una de cuatro (`DSfIfM8CMNA`), siempre como **open loop**:
+- **Promesa de valor**: "te enseño cómo…", "esto es lo que hago para…".
+- **Conflicto**: "todo el mundo hace X y está mal", "esto me costó…".
+- **Pregunta**: la que se hace el espectador, en su voz.
+- **Punto de vista**: una opinión con la que se puede no estar de acuerdo.
 
-- De qué va en ≤ 2 s, reforzado por el texto en pantalla.
-- La imagen del primer segundo se mueve.
-- El gancho tiene que poder cumplirse: si promete "el truco que nadie te cuenta", el truco tiene que estar y ser bueno.
-  Gancho que engaña = gente que se va y no vuelve.
-- No repetir ganchos ya usados por el creador (`REGISTRO.md`); sí repetir **fórmulas** que le funcionan, con otro tema.
-- Para pruebas (trials), 2–3 ganchos distintos para el mismo cuerpo: cambia el pull (contradicción vs prueba vs tabú),
-  no solo las palabras.
+La promesa, **proporcional** a lo que se entrega, y que empiece a cumplirse pronto.
+
+## 3. Fórmulas verbales (probadas en varios nichos)
+
+Las 4 que se repiten en virales de temas totalmente distintos (`DVsvsLIjHgM`, con sus visitas):
+1. **"[N] cosas que…"** (con número concreto y beneficio o dolor específico, no "5 tips para").
+2. **"Si haces X, pasa Y"** / "Si haces esto con tu [cosa], la estás liando" (1,4 M en `DWWsycPDGWo`).
+3. **"¿Qué es mejor, A o B?"** (construir o comprar casa: 11,6 M).
+4. **"No hagas esto hasta que…"** (la favorita de Anna, +5 M).
+
+Más, de los mismos análisis:
+5. **La duda del espectador en primera persona**: "No sé si quiero ser Policía Nacional o Guardia Civil" (2,7 M frente
+   a 1.045 del mismo tema contado como recap, `DWWsycPDGWo`). "¿Cómo consigo ideas virales para mis vídeos? Te voy a
+   enseñar…" (`DJoeyrntzvK`).
+6. **Pregunta de un tercero**: "—Oye, ¿cómo haces…? —Te lo enseño." (`DE5L2eVNtNi`, `DNTepP6Rkfn`: "¿Cómo coño hace la
+   gente para…? —Así:").
+7. **Beneficio concreto con lista y cifra**: "¿Qué FP tienen más salidas? Las 10 mejor pagadas y con más demanda" (2,5 M
+   frente a 4.290 de "hoy vamos a hablar de los cursos formativos").
+8. **"Yo tampoco sabía que…"** / "El otro día me di cuenta de algo que creo que tú tampoco sabías" (espontáneo,
+   `DLp0Z_4NNvq`, `DJY1-aKNo9t`).
+9. **"Si tienes este problema, deberías hacer esto"** / "Si quieres dejar de [problema], esta es la mejor [herramienta]"
+   (PAS, `DBMwJC2Sflr`).
+10. **"Nunca hagas esto si…"** / "No [hagas X] sin haber entendido este concepto" (orden negativa con el concepto
+    oculto, `DO6TnvuiPcw`).
+11. **"Cómo conseguí [resultado] en [plazo]"**.
+12. **Antes/después de un cambio**: "Mejoré [X] y pasé de esto a esto" con las dos cifras en pantalla (`DSFgGwLiOvV`,
+    `DSfIfM8CMNA`). "Hice lo mismo dos veces y uno tiene 100.000 views más" (`DT-ZC3AiOOF`).
+13. **Autoridad + regla**: "Me gano la vida [haciendo X] y esta es mi regla número 1" (`DbiCvbuBRbe`).
+14. **Apodo autoirónico + superlativo**: "Este [friki] de aquí descubrió la forma más [científica] de [resultado]"
+    (`DTYevhFgrs6`).
+15. **"Si yo fuera / llevara [X], esto es exactamente lo que haría"** (`DbEOPjatcmb`).
+16. **"Todos estos [virales] tienen exactamente el mismo [gancho]"** con las miniaturas y sus visitas (`DVsvsLIjHgM`).
+17. **Caso ajeno**: "Este vídeo de [X] rompió el algoritmo y hoy voy a analizar cómo" / "Así es como [persona] pasó de X
+    a Y en Z días" (`DTkkLCOCF-Q`, `DPO0iNNCGIB`).
+18. **"Cuando no [consigo X], hago esto"** (problema que todos tienen + método propio, `DS0AFvFj7DV`).
+19. **Respuesta directa sin intro**: arrancar con el veredicto ("Hora de publicación: no importa nada", "Tienes que
+    subir dos o tres reels por semana") con el tablero ya montado (`DVgaFGXj8Br`, `Dd37PzftgKJ`).
+20. **Oportunidad con urgencia**: "Estamos en el mejor momento para [X], y no va a durar" (`DOMFuhZiL0a`).
+
+Del estándar anterior (siguen valiendo): **vocativo + promesa** ("[Saludo]. Este es el [X] que hago cuando quiero
+[beneficio] sin [sacrificio]") · **prueba + contradicción** ("Solo [hago poco] y tengo [resultado]. Por eso quizás
+deberías [dejar lo que todos hacen]") · **identificación incómoda** ("Tengo [edad] y [afirmación incómoda]") ·
+**narrador en 3.ª persona** ("Este es [nombre]. [Contraste] y aún así [resultado]") · **comentario como gancho**
+(captura de un comentario real + respuesta).
+
+**Triple Hook** (para revisar un gancho): **contexto** (de qué va, ya) + **pull** (tabú, oscuro, contradicción o
+prueba) + **whiplash** (lo opuesto a lo que esperaban).
+
+## 4. Lo que no funciona (con cifras)
+
+- **Saludo o presentación**: "Hola a todos, hoy vamos a hablar de…" → 4.290 visitas; el mismo tema con beneficio y
+  cifra → 2,5 M (`DWWsycPDGWo`).
+- **Recap o referencia a otro vídeo**: "La otra vez hablamos de…" → 1.045.
+- **Describir el proceso sin motivo**: "Así es como preparamos la piel del cliente" → 3.770; "Si haces esto con tu
+  tatuaje recién hecho, mejor no te hagas uno" → 1,4 M.
+- **Plantillas gastadas usadas en genérico**: "¿Sabías que…?", "5 tips para…", "cosas que no debes hacer" (`DLp0Z_4NNvq`,
+  `DG5rH0vNgKR`). Ver el matiz en `estructura.md` → Lo que no está claro.
+- **Prometer y tardar**: lo prometido llega en el segundo 38 → la gente se va en el 4 (`DEnVcgeNH1d`).
+- **Texto del gancho todo en blanco y fino**: con las palabras clave en color y más gruesas, 13× más visitas
+  (`DT-ZC3AiOOF`).
+
+## 5. Reglas al escribir el gancho
+
+1. Escribe **tres** ganchos con premisas distintas (promesa / conflicto / pregunta o punto de vista) y elige; los otros
+   dos quedan para pruebas A/B. Cambia el **mecanismo**, no solo las palabras.
+2. Para cada uno, escribe **las tres capas**: voz, texto (1–5 palabras, palabras clave marcadas) y visual del
+   fotograma 0 (en mitad de una acción, con un elemento del nicho).
+3. Comprueba: ¿se entiende de qué va en < 2 s **sin sonido**? ¿Hay algo abierto que solo se cierra viendo el vídeo?
+   ¿Lo que promete se cumple, y pronto?
+4. Habla al espectador ("tú") o pon su duda en primera persona. El gancho, amplio; el resto, para alguien concreto.
+5. Si hay prueba (cifra, antes/después, resultado), **en pantalla** en los primeros segundos.
+6. No repetir ganchos ya usados por el creador (`REGISTRO.md`); sí sus fórmulas que funcionan, con otro tema.
+7. Para la música: que el **drop entre justo al acabar el gancho** (`DT-ZC3AiOOF`). Márcalo en el guion.

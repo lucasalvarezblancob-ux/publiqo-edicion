@@ -1,0 +1,39 @@
+{
+  "id": "DWWsycPDGWo", "url": "https://www.instagram.com/p/DWWsycPDGWo/", "plataforma": "instagram", "tipo": "carrusel (slides de vídeo)",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": null, "comentarios": 801, "fecha": "2026-03-26",
+  "relevancia": "alta",
+  "ensena": {
+    "tema": "Ganchos de 1M de views vs ganchos de 100 views: el mismo tema, con gancho malo y con la versión viral (de sus clientes), con las visitas reales de cada uno.",
+    "lecciones": [
+      {"concepto": "Mal gancho = presentación / contexto vacío", "explicacion": "Empezar presentando el tema ('Hola a todos, el día de hoy vamos a hablar sobre los cursos formativos aquí en España') o explicando el proceso en tercera persona plana ('Así es como preparamos la piel del cliente antes de tatuar') o recapitulando ('La otra vez hablamos de las categorías… pero ¿qué funciones tienen?') no da motivo para quedarse.", "ejemplos": ["'Hablemos de FP grado medio y superior' / 'el día de hoy vamos a hablar sobre los cursos formativos' → 4.290 views", "'La otra vez hablamos de las categorías y empleos en la Guardia Civil, pero ¿qué funciones tienen…?' → 1.045 views", "'Así es como preparamos la piel del cliente antes de tatuar' → 3.770 views"], "como_aplicarlo": "Nunca abrir con saludo, 'hoy vamos a hablar de', ni con referencias a vídeos anteriores."},
+      {"concepto": "Buen gancho = beneficio concreto, duda del espectador en su voz, o aviso de error", "explicacion": "Las versiones virales del mismo tema: (1) promesa concreta con lista y beneficio ('¿Qué FPs tienen más salidas en España? Las 10 mejor pagadas y con más demanda de trabajo ahora mismo') → 2,5M; (2) la duda literal que tiene el espectador, en primera persona ('No sé si quiero ser Policía Nacional o Guardia Civil') → 2,7M; (3) aviso de error que amenaza ('Si haces esto con tu tatuaje recién hecho, mejor no te hagas uno, porque la estás liando') → 1,4M.", "ejemplos": ["2,5M · '¿Qué FPs tienen más salidas en España? Pues mira, las 10 mejor pagadas y con más demanda'", "2,7M · texto 'NO SÉ SI QUIERO SER POLICÍA NACIONAL O GUARDIA CIVIL'", "1,4M · 'Si haces esto con tu tatuaje recién hecho, mejor no te hagas uno'"], "como_aplicarlo": "Reescribe el gancho desde lo que el espectador quiere o teme: la pregunta que se hace, el resultado que busca (con cifra), o el error que está cometiendo."},
+      {"concepto": "El tema no cambia, cambia el gancho", "explicacion": "Mismo nicho y mismo tema: la diferencia de 1.000 a 2.700.000 views es solo la entrada.", "ejemplos": [], "como_aplicarlo": "Antes de descartar un tema, prueba 3 ganchos distintos."}
+    ],
+    "marcos": ["Mal gancho: saludo + 'hoy vamos a hablar de' / proceso descrito / recap del vídeo anterior", "Buen gancho: pregunta-beneficio con lista y cifra · duda del espectador en 1.ª persona · 'Si haces esto…, la estás liando'"],
+    "datos": ["FP: 4.290 vs 2,5M · Guardia Civil: 1.045 vs 2,7M · Tatuaje: 3.770 vs 1,4M"],
+    "citas_clave": ["El primer segundo de tus vídeos es lo que decide si la gente se queda viéndolo o no."]
+  },
+  "gancho": {"voz": null, "texto_pantalla": "GANCHOS DE 1M DE VIEWS VS GANCHOS DE 100 VIEWS", "visual": "Portada partida en blanco/rojo con collage de miniaturas y contadores de views (4,5M, 7,3M… frente a 575, 1095…).", "pull": "prueba", "mecanismo": "Contraste numérico gigante visible antes de leer nada."},
+  "guion": [
+    {"t": "slide 1", "voz": null, "texto_pantalla": "GANCHOS DE 1M DE VIEWS vs GANCHOS DE 100 VIEWS", "plano": "portada partida con contadores"},
+    {"t": "slide 2", "voz": "Hola a todos, el día de hoy vamos a hablar sobre los cursos formativos aquí en España…", "texto_pantalla": "MAL GANCHO · 'Hablemos de FP grado medio y superior' · ▷ 4290 · Versión viral →", "plano": "vídeo en mockup de móvil"},
+    {"t": "slide 3", "voz": "¿Qué FPs tienen más salidas en España? Pues mira, las 10 mejor pagadas y con más demanda de trabajo ahora mismo.", "texto_pantalla": "BUEN GANCHO · ▷ 2.5M · 'mi cliente :)'", "plano": "vídeo en mockup + Anna recortada señalando"},
+    {"t": "slide 4", "voz": "La otra vez hablamos de las categorías y empleos en la Guardia Civil, pero ¿qué funciones tienen cada una de estas categorías?", "texto_pantalla": "MAL GANCHO · ▷ 1045", "plano": ""},
+    {"t": "slide 5", "voz": "(No sé si quiero ser Policía Nacional o Guardia Civil.) Si tienes la nacionalidad española, puede ser…", "texto_pantalla": "BUEN GANCHO · 'NO SÉ SI QUIERO SER POLICÍA NACIONAL O GUARDIA CIVIL' · ▷ 2.7M", "plano": ""},
+    {"t": "slide 6", "voz": "Así es como preparamos la piel del cliente antes de tatuar. Para la limpieza utilizamos…", "texto_pantalla": "MAL GANCHO · ▷ 3770", "plano": ""},
+    {"t": "slide 7", "voz": "Si haces esto con tu tatuaje recién hecho, mejor no te hagas uno, porque la estás liando. Primero, si te pones film, no…", "texto_pantalla": "BUEN GANCHO · ▷ 1,4 mill.", "plano": ""},
+    {"t": "slide 8", "voz": null, "texto_pantalla": "COMENTA 'GANCHO' para tener los ganchos que uso con mis clientes", "plano": ""}
+  ],
+  "estructura": [
+    {"bloque": "Portada-contraste", "t": "slide 1", "funcion": "Promete comparación con cifras."},
+    {"bloque": "Pares mal/bien", "t": "slides 2–7", "funcion": "Cada par = mismo tema; la flecha 'Versión viral →' obliga a pasar al siguiente slide (bucle abierto en cada par)."},
+    {"bloque": "CTA", "t": "slide 8", "funcion": "Comenta palabra."}
+  ],
+  "mecanismos": [{"momento": "slides pares · 'Versión viral →'", "mecanismo": "bucle abierto", "explicacion": "Ves el malo y quieres ver cómo se arregla."}, {"momento": "contadores de views", "mecanismo": "prueba", "explicacion": "La diferencia numérica convence más que cualquier explicación."}],
+  "cierre": {"remate": null, "cta": "Comenta 'GANCHO' para tener los ganchos que uso con mis clientes", "bucle": false},
+  "edicion_al_servicio_del_guion": "Mockup de móvil con el vídeo real, etiqueta MAL/BUEN GANCHO arriba y el contador de views abajo; ella recortada con 'mi cliente :)' en los buenos (autoridad).",
+  "aplica_lo_que_ensena": "Sí: portada con prueba numérica.",
+  "caption": "El primer segundo decide; comparativa de ganchos virales y que no funcionan; CTA comenta GANCHO.",
+  "plantilla": "[Cosa] de 1M vs [cosa] de 100 → pares mal/bien del mismo tema con cifras → CTA."
+}

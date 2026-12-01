@@ -1,0 +1,59 @@
+{
+  "id": "Dd37PzftgKJ", "url": "https://www.instagram.com/p/Dd37PzftgKJ/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 4899, "comentarios": 3899,
+  "duracion_s": 34.04, "planos": 7, "s_por_plano": 4.86, "palabras_s": 3.83,
+  "relevancia": "media",
+  "ensena": {
+    "tema": "Cuánto, cómo y con qué acabado publicar cada formato de Instagram (reel, carrusel, historias): una matriz de 3 formatos × 3 reglas (frecuencia, formato, edición).",
+    "lecciones": [
+      {"concepto": "Frecuencia por formato", "explicacion": "Reels 2–3 por semana; carruseles con 2 al mes vale; historias 4 veces por semana.", "ejemplos": ["Calendario de octubre en pantalla con R (reel), C (carrusel) y H (historia) repartidas por días"], "como_aplicarlo": "No es guion, es estrategia: si el vídeo da un plan, enséñalo en un calendario visual."},
+      {"concepto": "Duración / tamaño por formato", "explicacion": "Reels de hasta 60 segundos 'están perfectos'; carruseles con 6 fotos es más que suficiente; historias muy naturales, sin editar con IA: cuanto más parezcan de verdad, mejor.", "ejemplos": ["Su reel 'COSAS QUE PUEDES HACER EN CAPCUT (sin saber editar)'", "Su reel 'ES MUY CUTRE'", "Carrusel escrito a mano en iPad: 'Tu perfil tiene un problema: LA TASA DE CONVERSIÓN ES BAJA ¿Por qué pasa esto?'", "Historia grabada en el coche, hablando a cámara sin edición"], "como_aplicarlo": "Techo de 60 s para un reel; si el guion pasa de ahí, recorta."},
+      {"concepto": "Acabado por formato", "explicacion": "Al reel no le hagas una portada de fuera: selecciona una parte del vídeo como portada. En los carruseles no pongas nunca tu logo si todavía no eres viral. Las historias edítalas directamente con el texto de Instagram, no desde fuera.", "ejemplos": ["Portada de reel = fotograma del propio vídeo con el rótulo 'LOS CLIENTES DE TU COMPETENCIA'", "Carrusel sobre portátil sin logo: 'La mayoría hace esto: copia a la competencia, improvisa, publica a ver qué pasa. ASÍ NO VAS A CRECER'", "Historia 'Mi método' con texto nativo de IG y 'Escribe DOC'"], "como_aplicarlo": "La portada del reel debe ser un fotograma del vídeo con el gancho escrito, no un diseño aparte: parece contenido, no anuncio."},
+      {"concepto": "Lo que suena real gana", "explicacion": "'Cuanto más parezcan de verdad, mejor' (historias). Lo nativo (texto de IG, fotograma propio, sin logo) se percibe como contenido orgánico.", "ejemplos": [], "como_aplicarlo": "En guion: tono de conversación, nada de locución corporativa."}
+    ],
+    "marcos": ["Matriz en pantalla: columnas REEL | CARRUSEL | HISTORIAS. Fila 1 (frecuencia): 2-3x semana | 2 al mes | 4x semana. Fila 2 (formato): hasta 60 seg | 6 fotos funciona | Naturales y sin IA. Fila 3 (acabado): no con portada externa | sin logo si no eres viral | edítalas con texto de IG."],
+    "datos": ["Caption: 'en un año tengo 200.000 seguidores' y 300.000 para clientes como @tristanelsubastero.", "Bio visible en pantalla: '+400mil de views al mes'."],
+    "citas_clave": ["Cuanto más parezcan de verdad, mejor.", "En los carruseles no pongas nunca tu logo si todavía no eres viral."]
+  },
+  "gancho": {
+    "voz": "Tienes que subir dos a tres reels por semana.",
+    "texto_pantalla": "REEL · CARRUSEL · HISTORIAS (entran deslizándose en los primeros 0,5 s, con iconos coral) → '2-3x semana' bajo REEL a partir de ~1 s",
+    "visual": "Fotograma 0: ella entra en cuadro con desenfoque de movimiento (barrido) en su despacho; la palabra CARRUSEL ya está entrando arriba. A los 0,5 s se asientan las tres cabeceras con iconos (móvil, fotos, play). Ella levanta el dedo índice (=1) y a los ~1 s aparece pegado sobre su pecho un calendario oscuro de octubre lleno de R; en 2–5 s se van añadiendo C rojas y H amarillas.",
+    "pull": "otro",
+    "mecanismo": "Empieza directamente por la respuesta, sin presentación ni pregunta: orden imperativa ('Tienes que…') + una cifra concreta en el primer segundo. Las tres cabeceras prometen visualmente una tabla completa que se va a rellenar: el espectador se queda para ver las celdas vacías llenarse (curiosidad de completar). La entrada en movimiento rompe la quietud del feed."
+  },
+  "guion": [
+    {"t": "0.0–2.8", "voz": "Tienes que subir dos a tres reels por semana.", "texto_pantalla": "REEL / CARRUSEL / HISTORIAS · '2-3x semana'", "plano": "Entra en cuadro con barrido; dedo índice; calendario de octubre con R superpuesto"},
+    {"t": "2.8–4.4", "voz": "Los carruseles con dos veces al mes te vale", "texto_pantalla": "'2 al mes'", "plano": "Aparecen C rojas en el calendario"},
+    {"t": "4.4–6.2", "voz": "y las historias cuatro veces a la semana.", "texto_pantalla": "'4x semana'", "plano": "Aparecen H amarillas en el calendario"},
+    {"t": "6.2–9.8", "voz": "Los reels, por favor, vídeos de hasta 60 segundos están perfectos.", "texto_pantalla": "'hasta 60 seg' (se borra la fila anterior)", "plano": "Gesto de 'por favor'; móvil con su reel 'COSAS QUE PUEDES HACER EN CAPCUT' y luego 'ES MUY CUTRE'"},
+    {"t": "9.8–12.6", "voz": "Los carruseles con seis fotos es más que suficiente.", "texto_pantalla": "'6 fotos funciona'", "plano": "Carrusel escrito a mano en iPad ('Tu perfil tiene un problema: LA TASA DE CONVERSIÓN ES BAJA')"},
+    {"t": "12.6–15.9", "voz": "Y las historias muy naturales, sin editar con IA, por favor.", "texto_pantalla": "'Naturales y sin IA'", "plano": "Historia suya hablando en el coche"},
+    {"t": "15.9–17.4", "voz": "Cuanto más parezcan de verdad, mejor.", "texto_pantalla": "(fila 2 completa)", "plano": "Plano más cerrado (corte 15,8), sin inserto"},
+    {"t": "17.4–20.8", "voz": "A los reels no les hagas una portada de fuera, selecciona una parte del vídeo.", "texto_pantalla": "'no con portada externa'", "plano": "Portada de reel 'LOS CLIENTES DE TU COMPETENCIA' (fotograma del propio vídeo)"},
+    {"t": "20.8–23.9", "voz": "En los carruseles no pongas nunca tu logo si todavía no eres viral.", "texto_pantalla": "'sin logo si no eres viral'", "plano": "Carrusel sin logo con portátil: 'La mayoría hace esto… ASÍ NO VAS A CRECER'"},
+    {"t": "23.9–27.6", "voz": "Las historias edítalas directamente con el texto que viene en Instagram, no desde fuera.", "texto_pantalla": "'edítalas con texto de IG'", "plano": "Historia 'Mi método' con texto nativo y 'Escribe DOC'"},
+    {"t": "27.6–32.4", "voz": "Y acuérdate de seguirme en mi perfil porque te voy a regalar mi guía para conseguir 10.000 seguidores.", "texto_pantalla": "(desaparece la matriz)", "plano": "Corte con barrido; captura de su perfil @tumadreanna (bio, botón Follow) y scroll de su cuadrícula; luego hojea en pantalla el documento 'Protocolo de viralización de cuentas' (desenfocado)"},
+    {"t": "32.4–34.0", "voz": "Solo comenta «yo» y te la mando.", "texto_pantalla": "Pegatina tipo caja de preguntas: 'COMENTA: YO'", "plano": "Se inclina hacia cámara y sale de cuadro con barrido"}
+  ],
+  "estructura": [
+    {"bloque": "Respuesta directa + promesa de tabla", "t": "0.0–6.2", "funcion": "Fila 1 de la matriz (frecuencia). Sin intro: el valor empieza en el segundo 0 y las cabeceras anuncian que habrá más filas."},
+    {"bloque": "Fila 2: formato", "t": "6.2–17.4", "funcion": "Cada celda = una frase + un ejemplo propio en un móvil superpuesto (prueba visual)."},
+    {"bloque": "Fila 3: acabado", "t": "17.4–27.6", "funcion": "Errores concretos ('no pongas nunca…') que el espectador puede estar cometiendo: autoidentificación."},
+    {"bloque": "CTA doble (seguir + comentar)", "t": "27.6–34.0", "funcion": "Regalo (guía 10.000 seguidores) a cambio de follow + comentario 'YO'; enseña el documento para hacerlo tangible."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0 · cabeceras de 3 columnas", "mecanismo": "tabla que se rellena", "explicacion": "Estructura visible desde el inicio: el espectador sabe que hay 3×3 celdas y se queda hasta completarlas."},
+    {"momento": "0.0 · entra en cuadro en movimiento", "mecanismo": "interrupción de patrón", "explicacion": "El primer fotograma es movimiento borroso, no una cara quieta."},
+    {"momento": "6.2, 17.4 · la fila se borra y se escribe otra", "mecanismo": "marca de bloque", "explicacion": "El cambio de texto bajo las cabeceras señala capítulo nuevo sin decirlo."},
+    {"momento": "6–27 · insertos de sus propios posts", "mecanismo": "prueba / autoridad", "explicacion": "Cada consejo se ilustra con un post suyo real (con métricas visibles), demostrando que lo aplica."},
+    {"momento": "28–32 · enseña el documento", "mecanismo": "tangibilizar el lead magnet", "explicacion": "Ver el PDF 'Protocolo de viralización de cuentas' (desenfocado para no regalarlo) sube el deseo de comentar."},
+    {"momento": "32.4 · pegatina 'COMENTA: YO'", "mecanismo": "CTA de palabra mínima", "explicacion": "Palabra de 2 letras = fricción cero; resultado: 3.899 comentarios para 4.899 likes."}
+  ],
+  "cierre": {"remate": "Sin remate de contenido: pasa del último consejo al regalo.", "cta": "Y acuérdate de seguirme en mi perfil porque te voy a regalar mi guía para conseguir 10.000 seguidores. Solo comenta «yo» y te la mando.", "bucle": true},
+  "edicion_al_servicio_del_guion": "La matriz fija arriba (iconos coral + texto blanco condensado) es el guion hecho visual: cada frase escribe su celda en el momento en que se dice y cada fila nueva borra la anterior (marca de bloque). Cada consejo lleva un inserto en forma de móvil con un post real suyo. Ritmo de 3,8 palabras/s con pocos cortes: el dinamismo lo dan los textos e insertos, no los planos. Entrada y salida con barrido (ella entra y sale de cuadro), lo que encadena final con principio.",
+  "aplica_lo_que_ensena": "Sí: dura 34 s (< 60 s, 'hasta 60 seg'); estética natural, hablando en su despacho sin producción; los ejemplos son sus propios posts que cumplen cada regla (portada = fotograma propio, carrusel sin logo, historia con texto de IG).",
+  "caption": "Refuerza el problema ('para hacerte viral tienes que saber para qué utilizar cada formato') y la autoridad (200.000 seguidores en un año; 300.000 para clientes como @tristanelsubastero). Sin CTA extra: el CTA está en el vídeo.",
+  "plantilla": "[0 s, sin intro] Imperativo + cifra de la primera regla ('Tienes que [acción] [cantidad] por [periodo]') con cabeceras de las N categorías en pantalla → completa la fila 1 para las N categorías (una frase por celda) → fila 2 (otra dimensión: tamaño/duración), cada celda con un ejemplo propio superpuesto → fila 3 (errores a evitar: 'no [error] si todavía no [estado]') → 'Y acuérdate de seguirme porque te voy a regalar [recurso con resultado numérico]. Solo comenta «[palabra corta]» y te lo mando' enseñando el recurso."
+}

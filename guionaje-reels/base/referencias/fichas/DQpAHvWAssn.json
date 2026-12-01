@@ -1,0 +1,59 @@
+{
+  "id": "DQpAHvWAssn", "url": "https://www.instagram.com/p/DQpAHvWAssn/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 3, "comentarios": 1208,
+  "duracion_s": 31.35, "planos": 8, "s_por_plano": 3.92, "palabras_s": 3.96,
+  "relevancia": "alta",
+  "nota_relevancia": "Likes ocultos (el 3 es el valor de la API cuando están ocultos).",
+  "ensena": {
+    "tema": "Truco de retención: explicar el guion mientras haces otra acción (aunque no tenga nada que ver con el vídeo) para que la gente se quede aunque no le interese el tema.",
+    "lecciones": [
+      {"concepto": "Explicar algo mientras haces otra acción", "explicacion": "'Lo que tienes que hacer literalmente es explicar algo mientras haces otra acción que a veces no tiene ni que ver con el vídeo.' Según ella, 'ha dado millones de seguidores a los creadores' y 'es la manera de captar a tu público al 100%'.", "ejemplos": ["Cortar una botella de cristal con un hilo y un mechero, sentada en el suelo (0–4,5 s)", "Ponerse guantes de goma amarillos con un rollo de papel higiénico (4,5–7 s)", "Trastear con el portátil en la silla de oficina (7–12 s)", "Colocar una planta en la estantería (12–14 s)", "Quemar un hilo con el mechero (14–16 s)", "Barrer con una escoba (16–21 s)"], "como_aplicarlo": "Graba el guion hablado mientras haces una tarea manual visible y continua; cambia de tarea cada pocos segundos si el guion es largo."},
+      {"concepto": "No hacen falta locuras", "explicacion": "'No hace falta hacer tampoco locuras, con esto vale': basta una acción cotidiana (quemar un hilo, barrer).", "ejemplos": ["Quemar un hilo con el mechero + sticker de Mr. Bean señalando en 'con esto vale'."], "como_aplicarlo": "Elige tareas domésticas sencillas que tengas a mano; lo importante es que haya movimiento, no espectáculo."},
+      {"concepto": "Engañar al cerebro", "explicacion": "'Esto hace que engañes al cerebro y, aunque no les interese lo que estás contando, se queden.' La acción da un segundo hilo de atención (¿qué está haciendo?, ¿le saldrá?) independiente del tema.", "ejemplos": [], "como_aplicarlo": "Úsalo sobre todo cuando el guion es denso o poco atractivo (caption: 'cuando el guion es algo pesado')."},
+      {"concepto": "Las dos cosas", "explicacion": "'Si lo quieres hacer tú, debes hacer dos cosas: decir tu guion mientras realizas una acción.'", "ejemplos": [], "como_aplicarlo": "1) Ten el guion escrito y dicho con naturalidad; 2) ejecútalo a la vez que una acción física."}
+    ],
+    "marcos": ["Debes hacer 2 cosas: 1) decir tu guion · 2) mientras realizas una acción"],
+    "datos": ["'Ha dado millones de seguidores a los creadores de contenido' (sin fuente).", "Ejemplos propios en pantalla con contadores rodeados (2,8 mill., 10,2 mill. y otro de varios millones; reels anclados sobre CapCut y 'El estado de tu cuenta')."],
+    "citas_clave": ["Explicar algo mientras haces otra acción que a veces no tiene ni que ver con el vídeo.", "Engañas al cerebro y, aunque no les interese lo que estás contando, se quedan.", "No hace falta hacer tampoco locuras, con esto vale."]
+  },
+  "gancho": {
+    "voz": "Hacer esto ha dado millones de seguidores a los creadores de contenido.",
+    "texto_pantalla": "hacer esto (script blanco) HA DADO (blanco grueso) millones de (script) SEGUIDORES (rojo grueso) + flecha blanca curva apuntando a la botella",
+    "visual": "Fotograma 0: ella se deja caer al suelo (todo desenfocado por el movimiento) delante de una pared de listones de madera. 0,25 s: sentada con las piernas cruzadas sobre el parqué, una botella de cristal verde delante; ata un hilo alrededor de la botella y lo enciende con un mechero (llama visible ~0,75–1,25 s) mientras habla mirando la tarea. A 2 s una flecha blanca curva señala la botella.",
+    "pull": "curiosidad",
+    "mecanismo": "'Hacer esto' es un deíctico sin referente: no dice qué es 'esto' (bucle abierto) + gran promesa (millones de seguidores). A la vez la acción ajena (quemar el hilo de la botella) crea un segundo misterio visual ('¿qué hace?'). Es la propia técnica aplicada desde el fotograma 0."
+  },
+  "guion": [
+    {"t": "0.0–4.5", "voz": "Hacer esto ha dado millones de seguidores a los creadores de contenido.", "texto_pantalla": "hacer esto HA DADO millones de SEGUIDORES (flecha a la botella)", "plano": "Se tira al suelo; sentada, quema un hilo atado a una botella con un mechero."},
+    {"t": "4.6–7.1", "voz": "Es la manera de captar a tu público al 100 %.", "texto_pantalla": "ES LA MANERA DE CAPTAR A TU PÚBLICO · al 100 X100", "plano": "Corte a picado cercano: se pone guantes de goma amarillos; rollo de papel higiénico en mano."},
+    {"t": "7.2–12.2", "voz": "Lo que tienes que hacer, literalmente, es explicar algo mientras haces otra acción que a veces no tiene ni que ver con el vídeo.", "texto_pantalla": "LO QUE TIENES QUE HACER LITERALMENTE ES · explicar ALGO · mientras haces otra ACCIÓN (flecha al portátil) · no tiene ni que ver con EL VÍDEO", "plano": "En silla de oficina con el portátil; efecto espejo/duplicado en transición; cierra y aparta el portátil."},
+    {"t": "12.3–14.0", "voz": "Como lo que estoy haciendo yo ahora mismo.", "texto_pantalla": "COMO LO QUE ESTOY HACIENDO YO AHORA MISMO (círculo rojo dibujado alrededor de la planta)", "plano": "De espaldas colocando una planta en la estantería."},
+    {"t": "14.1–16.6", "voz": "No hace falta hacer tampoco locuras, con esto vale.", "texto_pantalla": "no hace FALTA · hacer tampoco LOCURAS (flechas al hilo) · con esto VALE + sticker de Mr. Bean", "plano": "Sentada quemando un hilo con el mechero; luego primer plano a cámara."},
+    {"t": "16.7–20.7", "voz": "Esto hace que engañes al cerebro y, aunque no les interese lo que estás contando, se queden.", "texto_pantalla": "ESTO HACE QUE ENGAÑES AL CEREBRO Y AUNQUE NO LES INTERESE LO QUE ESTÁS CONTANDO", "plano": "Barre con una escoba roja, cámara baja e inclinada."},
+    {"t": "20.8–22.8", "voz": "Si lo quieres hacer tú, debes hacer dos cosas:", "texto_pantalla": "debes HACER · 2 (con dos guiones rojos debajo)", "plano": "Corte con barrido a plano fijo en la silla de oficina."},
+    {"t": "22.9–25.1", "voz": "decir tu guion mientras realizas una acción.", "texto_pantalla": "decir tu GUIÓN · mientras realizas una ACCIÓN", "plano": "Plano medio-corto a cámara."},
+    {"t": "25.2–29.1", "voz": "Si quieres hacer un vídeo y estar seguro de que va a tener muchísimas reproducciones, como estos de aquí,", "texto_pantalla": "estar SEGURO · que va a tener MUCHÍSIMAS reproducciones + tres miniaturas de reels propios con contadores rodeados", "plano": "Efecto espejo en transición; gesticula; miniaturas flotando arriba."},
+    {"t": "29.2–31.3", "voz": "comenta por aquí «retener» y te envío un documento.", "texto_pantalla": "comenta RETENER · y te envío un DOCUMENTO", "plano": "Plano fijo, brazos cruzados, recostada."}
+  ],
+  "estructura": [
+    {"bloque": "Gancho deíctico + promesa", "t": "0.0–7.1", "funcion": "'Hacer esto' sin explicar qué + gran resultado; reforzado con 'al 100 %'. Se ve la técnica antes de nombrarla."},
+    {"bloque": "Revelación de la técnica", "t": "7.2–12.2", "funcion": "Cierra el bucle del 'esto' a los 7 s."},
+    {"bloque": "Autodemostración", "t": "12.3–16.6", "funcion": "'Como lo que estoy haciendo yo ahora mismo': el espectador cae en que lleva todo el vídeo viendo la técnica; rebaja la barrera ('no hace falta hacer locuras')."},
+    {"bloque": "Por qué funciona", "t": "16.7–20.7", "funcion": "Explicación psicológica breve ('engañas al cerebro')."},
+    {"bloque": "Cómo hacerlo (2 cosas)", "t": "20.8–25.1", "funcion": "Regla accionable en una frase."},
+    {"bloque": "Prueba + CTA palabra clave", "t": "25.2–31.3", "funcion": "Miniaturas con millones de vistas y 'comenta RETENER' a cambio de un documento."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0 · 'Hacer esto…'", "mecanismo": "Deíctico sin referente (bucle abierto)", "explicacion": "Obliga a quedarse para saber qué es 'esto'; se resuelve a los 7 s."},
+    {"momento": "0.0–21 · una acción distinta en cada plano", "mecanismo": "Doble foco de atención", "explicacion": "Botella, guantes, portátil, planta, mechero, escoba: el espectador sigue mirando qué hace aunque no le interese el tema."},
+    {"momento": "12.3 · 'como lo que estoy haciendo yo ahora mismo'", "mecanismo": "Autodemostración / revelación meta", "explicacion": "Convierte todo lo visto en prueba; genera revisionado."},
+    {"momento": "14.1–16.6 · sticker de Mr. Bean", "mecanismo": "Humor visual", "explicacion": "Rompe el patrón y aligera el 'no hace falta hacer locuras'."},
+    {"momento": "25.2–29.1 · miniaturas con vistas rodeadas", "mecanismo": "Prueba social", "explicacion": "Valida la promesa del gancho justo antes del CTA."}
+  ],
+  "cierre": {"remate": "Debes hacer dos cosas: decir tu guion mientras realizas una acción.", "cta": "Comenta por aquí «retener» y te envío un documento.", "bucle": false},
+  "edicion_al_servicio_del_guion": "Rótulos de dos niveles: palabra conectora en script blanco + palabra clave en rojo grueso ('SEGUIDORES', 'ACCIÓN', 'GUIÓN', 'LOCURAS', 'RETENER'); el resto de frases en subtítulo de caja negra. Flechas blancas y círculos rojos señalando la acción que se está haciendo. Un plano/acción por frase en la primera mitad (demostración); la segunda mitad (cómo hacerlo + CTA) en plano fijo sentada, para que la regla se escuche limpia. Transiciones con efecto espejo y barridos. Sticker de Mr. Bean como remate humorístico.",
+  "aplica_lo_que_ensena": "Sí, de principio a fin de la mitad demostrativa: 0–21 s habla mientras hace seis acciones ajenas al tema y lo señala explícitamente en 12,3 s ('como lo que estoy haciendo yo ahora mismo'). Curiosamente, en 21–31 s deja de hacerlo (plano fijo) para la regla y el CTA.",
+  "caption": "'Es de los mejores trucos que os he dado jamás… yo siempre lo utilizo cuando el guion es algo pesado o quiero asegurarme de que el vídeo sea viral y subir de seguidores.' CTA: comenta 'retención' (en el vídeo dice 'retener') y te llegan ideas para cada nicho: deporte, coches, moda…",
+  "plantilla": "[0–4 s] 'Hacer esto [ha dado / da] [gran resultado] a [quién]' mientras ya haces la técnica en plano. [4–7 s] 'Es la manera de [beneficio] al 100 %.' [7–12 s] Revela qué es 'esto' en una frase. [12–16 s] 'Como lo que estoy haciendo yo ahora mismo' + 'no hace falta [barrera], con esto vale'. [16–21 s] Por qué funciona (una frase psicológica). [21–25 s] 'Si lo quieres hacer tú, debes hacer [N] cosas: [regla].' [25–31 s] Prueba ('como estos de aquí') + 'comenta [PALABRA] y te envío [recurso]'."
+}

@@ -12,9 +12,14 @@ reels analizados y de las correcciones de su autor) y cada **creador** le añade
 
 - `<skill>` = esta carpeta (enlace a `~/Projects/skills/guionaje-reels` o, en la copia pública, a
   `~/Projects/publiqo-edicion/guionaje-reels`). **Solo lectura** salvo modo autor. Lleva:
-  - `base/principios.md`: lo que hace que un guion de reel funcione (retención, ritmo, palabras por segundo, duración).
-  - `base/ganchos.md`: Triple Hook, fórmulas con huecos, tipos de gancho visual y de texto.
-  - `base/formatos.md`: cada formato con su estructura por segundos y su plantilla.
+  - **`base/estructura.md`: el esqueleto de un reel viral** (idea → scroll stopper + premisa → necesidad → valor en
+    entregas con re-ganchos → cierre → CTA), sus variantes, el diagnóstico con la curva de retención y lo que no está
+    claro. Es el centro de la skill: sale del análisis de 52 reels de creadores que enseñan viralidad.
+  - `base/principios.md`: reglas para cualquier bloque (retención, un hilo, ritmo, duración, enseñar, serie) + checklist.
+  - `base/ganchos.md`: scroll stopper (claridad + recurso, 7 estímulos, ganchos visuales), premisa, 20+ fórmulas
+    probadas con cifras y lo que no funciona.
+  - `base/formatos.md`: cada formato con su estructura por segundos y su plantilla (A: del análisis; B: voz en off,
+    cámara, b-roll).
   - `base/ideas.md`: cómo proponer ideas. `base/adaptar.md`: cómo analizar un reel ajeno y adaptarlo.
   - `base/entrega.md`: cómo se entrega y se guarda un guion. `base/preferencias.md`: reglas aprendidas (estándar).
   - `base/nichos/<nicho>.md`: lo propio de un nicho (vocabulario, banco de coletillas, qué vende). Solo lo que no vale
@@ -48,7 +53,8 @@ lo que sirva para escribir guiones a su `perfil.md` (sin duplicar lo que ya est�
 di en 3–5 líneas qué has entendido (de qué va, tono, qué está viviendo, qué no se dice). Si pasan vídeos suyos,
 analízalos (`base/adaptar.md` → Analizar) para sacar su forma de hablar, ritmo, coletillas y formatos que le funcionan.
 
-**Orden de lectura** (lo de abajo manda cuando choca): `base/principios.md` → `base/preferencias.md` →
+**Orden de lectura** (lo de abajo manda cuando choca): `base/estructura.md` → `base/principios.md` →
+`base/preferencias.md` →
 `base/nichos/<su nicho>.md` (si existe) → su `perfil.md` y sus Fuentes → su `preferencias.md` → su `REGISTRO.md` (no
 repetir ganchos ni ideas). Luego, según la tarea, `ganchos.md`, `formatos.md`, `ideas.md` o `adaptar.md`.
 
@@ -62,8 +68,10 @@ formato, por qué funcionaría y qué hay que grabar. Las que elija pasan a B.
    funciona (perfil). Si no está claro y cambia mucho el guion, pregunta solo eso; si no, elige y dilo.
 2. **Gancho**: si lo da el creador, **literal**. Si no, escribe 3 por el Triple Hook (`ganchos.md`), elige el mejor y
    deja los otros dos como alternativas (sirven para pruebas A/B).
-3. **Cuerpo y cierre** con la plantilla del formato, el ritmo de `principios.md` (palabras según la duración, un giro
-   cada 4–8 s) y el tono del perfil. Cada frase con su plano: si no se puede enseñar, reescríbela.
+3. **Necesidad, valor, cierre y CTA** sobre el esqueleto de `estructura.md` con la plantilla del formato: una razón
+   explícita para verlo hasta el final antes del valor, el valor en trozos con un re-gancho antes de cada uno y lo
+   mejor al final, algo nuevo cada 2–4 s, y el tono del perfil. Cada frase con su plano: si no se puede enseñar,
+   reescríbela.
 4. **Repaso** antes de entregar (`principios.md` → Checklist): léelo en voz alta mentalmente, cuenta palabras, quita
    todo lo que no empuja a seguir viendo, comprueba que no inventa datos del creador.
 5. **Entrega y guardado**: `base/entrega.md`.
@@ -75,7 +83,11 @@ reescribir para el creador conservando la estructura y el mecanismo, no las fras
 Cada reel acaba en una ficha y la tanda acaba en **patrones** que mejoran el estándar (modo autor) o las referencias
 locales.
 
-**E. Para un vídeo que se va a editar**: si el guion es para `edicion-reels`, entrégalo también como esa skill lo
+**E. Un vídeo publicado que no ha funcionado** ("¿por qué no ha funcionado?", captura de la curva de retención):
+`estructura.md` → Diagnóstico. Di qué bloque falla según dónde cae la curva y reescribe solo ese bloque (casi siempre
+el gancho: tres versiones para volver a subirlo).
+
+**F. Para un vídeo que se va a editar**: si el guion es para `edicion-reels`, entrégalo también como esa skill lo
 espera (`entrega.md` → Para edicion-reels) y sigue con ella.
 
 ## 3. Reglas que no se saltan

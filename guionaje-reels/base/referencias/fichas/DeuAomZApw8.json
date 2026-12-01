@@ -1,0 +1,53 @@
+{
+  "id": "DeuAomZApw8", "url": "https://www.instagram.com/p/DeuAomZApw8/", "plataforma": "instagram", "tipo": "reel",
+  "creador": "@tumadreanna", "nicho": "creación de contenido / marketing", "idioma": "es-ES",
+  "seguidores": 251000, "visitas": null, "likes": 2725, "comentarios": 3557,
+  "duracion_s": 25.94, "planos": 13, "s_por_plano": 2.0, "palabras_s": 4.41,
+  "relevancia": "baja",
+  "nota_relevancia": "Enseña una herramienta (AnswerThePublic) para encontrar ideas, no guion ni estructura. La idea de fondo sí sirve para la skill: el tema = una pregunta real que la gente busca, contestada de forma corta y sencilla. Su construcción (gancho-tutorial de una sola frase) es un buen modelo.",
+  "ensena": {
+    "tema": "Sacar ideas de vídeo de las preguntas reales que la gente busca (en Google y en IA) con AnswerThePublic y contestarlas en un vídeo corto y sencillo.",
+    "lecciones": [
+      {"concepto": "Ideas = preguntas reales de tu nicho", "explicacion": "Buscas 'Answer the Public' en Google, entras, escribes una palabra relacionada con tu negocio (ej. 'podólogo'), pulsas 'Search Keywords' y eliges una de las preguntas que salen en la rueda (sección 'AI Models'). Es 'exactamente lo que está buscando la gente en IA sobre tu nicho'.", "ejemplos": ["Palabra: podólogo → pregunta 'Técnica correcta para cortar las uñas de los pies' (etiqueta 'Informational')."], "como_aplicarlo": "Antes de escribir, parte de una pregunta literal que tu público busca; el título del vídeo es esa pregunta."},
+      {"concepto": "Contestarla corto y sencillo", "explicacion": "'Haces un vídeo contestándolo, corto y sencillo, tendrás un vídeo de más de un millón de reproducciones.'", "ejemplos": ["Vídeo de podóloga 'Cómo cortarte las uñas de los pies' (1,5 M)", "'¿Hacer bachillerato o un FP?' (2 mill.)", "'Cómo… si Hacienda te está investigando' (2,1 mill.)"], "como_aplicarlo": "Respuesta directa a la pregunta, sin rodeos; formato simple."}
+    ],
+    "marcos": ["Google → 'Answer the Public' → palabra de tu negocio → Search Keywords → elegir pregunta → vídeo contestándola corto y sencillo"],
+    "datos": ["Vídeos de clientes con este método: 1,5 M, 2 mill. y 2,1 mill. de reproducciones (contadores rodeados en pantalla)."],
+    "citas_clave": ["Es exactamente lo que está buscando la gente en IA sobre tu nicho.", "Haces un vídeo contestándolo, corto y sencillo."]
+  },
+  "gancho": {
+    "voz": "¿Sabías que si vas a Google y buscas Answer the Public, entras en la página, escribes una palabra que tenga que ver con tu negocio, pinchas aquí y coges aquí la pregunta que quieras…",
+    "texto_pantalla": "SABÍAS QUE SI VAS A GOOGLE (palabra a palabra, 'A GOOGLE' en rojo grande) → Y BUSCAS:",
+    "visual": "Fotograma 0: ella de pie junto a una mesa con portátil cerrado, junto a una ventana con jardín, haciendo un gesto con la mano hacia cámara; texto 'SABÍAS' blanco condensado. En 0,5–1,3 s la cámara gira con ella mientras abre el portátil (whip/arrastre de movimiento) y aparece Google en pantalla; 1,8 s plano cenital de manos tecleando; 2,5 s pantalla de Google con el autocompletado 'answer the public'.",
+    "pull": "curiosidad",
+    "mecanismo": "'¿Sabías que si…?' abre una promesa condicional que no se cierra hasta los 18 s (el resultado: un vídeo de más de un millón): una sola frase larga y encadenada de pasos que obliga a seguir para saber en qué acaba. El movimiento de abrir el portátil da acción en el fotograma 0."
+  },
+  "guion": [
+    {"t": "0.0–3.7", "voz": "¿Sabías que si vas a Google y buscas Answer the Public,", "texto_pantalla": "SABÍAS QUE SI VAS A GOOGLE · Y BUSCAS:", "plano": "Ella abre el portátil (cámara en movimiento), cenital tecleando, Google con autocompletado."},
+    {"t": "3.8–7.1", "voz": "entras en la página, escribes una palabra que tenga que ver con tu negocio,", "texto_pantalla": "EN LA PÁGINA · ESCRIBES UNA PALABRA QUE TENGA QUE VER CON TU NEGOCIO", "plano": "Señala el resultado; web 'See what people are searching…' escribiendo 'podólogo'."},
+    {"t": "7.2–9.9", "voz": "pinchas aquí y coges aquí la pregunta que quieras?", "texto_pantalla": "PINCHAS AQUÍ · AQUÍ LA PREGUNTA QUE QUIERAS", "plano": "Dedo pulsando 'Search Keywords'; rueda de resultados 'AI Models'."},
+    {"t": "10.0–12.3", "voz": "Y yo, en este caso, voy a coger la de 'técnica correcta para cortar uñas de los pies',", "texto_pantalla": "YO EN ESTE CASO · VOY A COGER LA DE", "plano": "Ella de pie junto al portátil; dedo sobre la tarjeta 'Técnica correcta para cortar las uñas de los pies'."},
+    {"t": "12.4–15.1", "voz": "que es exactamente lo que está buscando la gente en IA sobre tu nicho.", "texto_pantalla": "QUE ES EXACTAMENTE LO QUE ESTÁ BUSCANDO LA GENTE EN IA SOBRE TU NICHO ('EXACTAMENTE' y 'EN IA' en rojo grande)", "plano": "Primer plano a cámara, gesticulando."},
+    {"t": "15.2–19.7", "voz": "Y haces un vídeo contestándolo, corto y sencillo: tendrás un vídeo de más de un millón de reproducciones,", "texto_pantalla": "Y HACES UN VÍDEO CONTESTÁNDOLA · CORTA Y SENCILLO · TENDRÁS UN VÍDEO DE MÁS DE 1 MILLÓN DE REPRODUCCIONES", "plano": "Transición con barrido; señala en el portátil el reel de una podóloga 'Cómo cortarte las uñas de los pies'; óvalo blanco rodeando '1,5 M'."},
+    {"t": "19.8–21.3", "voz": "como este que hice, o este otro.", "texto_pantalla": "COMO ESTE · QUE HICE O ESTE OTRO", "plano": "Ella de pie; aparecen dos miniaturas flotando ('¿Hacer bachillerato o un FP?' 2 mill.; Hacienda 2,1 mill.) con óvalos en las vistas."},
+    {"t": "21.4–24.5", "voz": "Y si quieres que te pase el enlace de esta página y un tutorial de cómo utilizarla,", "texto_pantalla": "Y SI QUIERES · QUE TE PASE · A ESTA PÁGINA · HAY UN TUTORIAL DE CÓMO UTILIZARLA ('TUTORIAL' en rojo)", "plano": "Cierra el portátil y se apoya en él; zoom a primer plano con dedo índice levantado."},
+    {"t": "24.6–25.9", "voz": "comenta «yo» y te lo mando.", "texto_pantalla": "caja roja 'COMENTA:' con campo que escribe 'YO'", "plano": "Primer plano señalando a cámara."}
+  ],
+  "estructura": [
+    {"bloque": "Gancho-tutorial '¿Sabías que si…?'", "t": "0.0–9.9", "funcion": "Toda la entrega va dentro de la pregunta: los pasos se enumeran a toda velocidad con plano nuevo por paso; la pregunta queda abierta."},
+    {"bloque": "Ejemplo concreto", "t": "10.0–15.1", "funcion": "Lo aterriza en un nicho real (podología) y justifica el valor ('lo que busca la gente en IA')."},
+    {"bloque": "Resultado / prueba", "t": "15.2–21.3", "funcion": "Cierra el condicional con el payoff (más de 1 millón) y lo prueba con tres vídeos y sus contadores rodeados."},
+    {"bloque": "CTA palabra clave", "t": "21.4–25.9", "funcion": "Enlace + tutorial a cambio de comentar 'YO'."}
+  ],
+  "mecanismos": [
+    {"momento": "0.0–9.9 · frase única encadenada con 'y…'", "mecanismo": "Bucle abierto gramatical", "explicacion": "La oración condicional no termina hasta el resultado: el cerebro espera el 'entonces'."},
+    {"momento": "0–10 · un plano por paso", "mecanismo": "Sincronía voz-imagen", "explicacion": "Cada verbo (vas, buscas, entras, escribes, pinchas, coges) tiene su plano: ritmo de 1 plano cada ~1,5 s."},
+    {"momento": "17–21 · óvalos en las vistas", "mecanismo": "Prueba con cifra", "explicacion": "Muestra el resultado prometido en vídeos reales, no en abstracto."},
+    {"momento": "12.4 · 'sobre tu nicho'", "mecanismo": "Interpelación en segunda persona", "explicacion": "Aunque el ejemplo es podología, lo devuelve al nicho del espectador."}
+  ],
+  "cierre": {"remate": "como este que hice, o este otro (prueba)", "cta": "Si quieres que te pase el enlace de esta página y un tutorial de cómo utilizarla, comenta «yo» y te lo mando.", "bucle": false},
+  "edicion_al_servicio_del_guion": "Rótulos centrales en blanco condensado por grupos de palabras, con la palabra clave de cada frase en rojo y más grande ('A GOOGLE', 'EXACTAMENTE', 'EN IA', 'TUTORIAL'). Un plano por paso del tutorial (cámara en mano, cenital, pantalla). Óvalos blancos dibujados sobre los contadores de vistas. Caja 'COMENTA: YO' animada al final.",
+  "aplica_lo_que_ensena": "Sí: el propio vídeo es corto (26 s) y contesta una pregunta concreta ('¿cómo encuentro ideas que importen?') de forma directa, y prueba el resultado con cifras.",
+  "caption": "'Muchos me preguntáis cómo encontrar ideas de contenido que realmente importen a la gente…' Te enseño una de las herramientas que más uso conmigo y con mis clientes. CTA: comenta YO para el link y un paso a paso.",
+  "plantilla": "[0–10 s] '¿Sabías que si [paso 1], [paso 2], [paso 3] y [paso 4]…' (un plano por paso, sin cerrar la frase). [10–15 s] 'En este caso yo [ejemplo concreto], que es exactamente lo que [tu público] busca.' [15–21 s] 'Y haces [acción sencilla]: tendrás [resultado con cifra], como este o este otro' (pruebas en pantalla). [21–26 s] 'Si quieres [recurso], comenta [PALABRA] y te lo mando.'"
+}
