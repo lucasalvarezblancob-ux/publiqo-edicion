@@ -66,15 +66,16 @@ formato, por qué funcionaría y qué hay que grabar. Las que elija pasan a B.
 **B. Guion de una idea** ("escríbeme un reel sobre…"):
 1. Decide el **formato** (`base/formatos.md`) por lo que pide, lo que tiene grabado o puede grabar y lo que le
    funciona (perfil). Si no está claro y cambia mucho el guion, pregunta solo eso; si no, elige y dilo.
-2. **Gancho**: si lo da el creador, **literal**. Si no, escribe 3 por el Triple Hook (`ganchos.md`), elige el mejor y
-   deja los otros dos como alternativas (sirven para pruebas A/B).
+2. **Gancho**: si lo da el creador, **literal**. Si no, piensa 3 (`ganchos.md`) y usa el mejor; los otros solo si
+   los pide (pruebas A/B).
 3. **Necesidad, valor, cierre y CTA** sobre el esqueleto de `estructura.md` con la plantilla del formato: una razón
    explícita para verlo hasta el final antes del valor, el valor en trozos con un re-gancho antes de cada uno y lo
    mejor al final, algo nuevo cada 2–4 s, y el tono del perfil. Cada frase con su plano: si no se puede enseñar,
    reescríbela.
 4. **Repaso** antes de entregar (`principios.md` → Checklist): léelo en voz alta mentalmente, cuenta palabras, quita
    todo lo que no empuja a seguir viendo, comprueba que no inventa datos del creador.
-5. **Entrega y guardado**: `base/entrega.md`.
+5. **Entrega y guardado**: `base/entrega.md` — **solo las frases del guion, una por línea**; nada de bloques, planos
+   ni tablas salvo que los pida.
 
 **C. Adaptar un reel ajeno** (link, archivo o "este viral pero para mí") → `base/adaptar.md`: analizar, ficha,
 reescribir para el creador conservando la estructura y el mecanismo, no las frases.

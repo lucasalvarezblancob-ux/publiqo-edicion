@@ -4,45 +4,27 @@
 
 ## 1. Cómo se entrega
 
-En la conversación, en este orden:
+**Solo el guion, frase a frase, una por línea.** Sin nombres de bloque, sin columnas de texto en pantalla ni de
+plano, sin tablas, sin ganchos alternativos ni notas alrededor (Lucas, 2026-12-01: "simplemente el guion por frases y
+ya está"). Un título corto encima, como mucho.
 
 ```
-## <Título corto> — <formato> · ~<N> s · <P> palabras
+## <Título corto>
 
-**Idea:** <una frase>.  **Objetivo:** <alcance | seguidores | guardados | venta/código | comunidad>.
-
-**Gancho**
-- Voz: "<literal>"
-- Texto en pantalla: <2 líneas>
-- Visual (fotograma 0): <qué se ve>
-- Alternativas (para pruebas): "<gancho B>" · "<gancho C>"
-
-| Bloque | t | Voz | Texto en pantalla | Plano / qué se ve |
-|---|---|---|---|---|
-| Scroll stopper | 0–1,5 s | … | … | … (en mitad de una acción) |
-| Premisa | 1,5–3 s | … | … | … |
-| Necesidad | 3–8 s | … | … | … (prueba en pantalla) |
-| Valor 1 | … | … | … | … |
-| Re-gancho | … | "…" | … | … |
-| Valor 2 / 3 | … | … | … | … |
-| Cierre | … | … | … | … |
-| CTA | … | … | … | … |
-
-**Cierre:** <remate> · CTA: <uno o ninguno>
-
-**Para grabar:** lista de tomas que hacen falta (las que ya tiene en recursos, marcadas).
-**A confirmar:** [datos marcados con [confirmar] y la pregunta].
+<frase 1>
+<frase 2>
+…
 ```
 
-- Los bloques son los de `estructura.md` (los nombres pueden cambiar según el formato, p. ej. "Duda 1", "Nº 9"). `t` es
-  aproximado (palabras ÷ ritmo de su voz). Marca el momento del drop de la música si lo hay (justo al acabar el gancho). Sin voz (texto + música), la columna Voz se quita y `t` va por planos.
-- Si va a decirlo a cámara o grabar la voz, añade al final **"Para leer"**: el texto de la voz solo, en bloques de una
-  frase por línea, sin tablas (para el teleprompter o la nota de voz).
-- Si ha pedido varias versiones, una tabla por versión y una línea diciendo qué cambia y cuál elegirías.
+- La estructura (`estructura.md`), los planos y el texto en pantalla se piensan igual al escribir —cada frase tiene que
+  poder enseñarse—, pero **no se entregan**. Si los pide ("¿qué grabo?", "dame los planos", "ganchos alternativos",
+  "versión con tabla"), se dan aparte.
+- Si falta un dato suyo, va dentro de la frase: `[confirmar: horas de cardio a la semana]`.
+- Si pide varias versiones, una lista de frases por versión, separadas por su título.
 
 ## 2. Dónde se guarda
 
-Al entregarlo (o al aprobarlo, si lo está revisando), guárdalo en la carpeta de guiones del creador (`perfil.md` →
+Al entregarlo (o al aprobarlo, si lo está revisando), guárdalo igual que se entrega (solo las frases) en la carpeta de guiones del creador (`perfil.md` →
 "Carpeta de guiones"; por defecto `$GUIONAJE_DIR/creadores/<slug>/guiones/`) como `AAAA-MM-DD_<slug>.md` con el mismo
 contenido, y apunta una línea en su `REGISTRO.md`:
 

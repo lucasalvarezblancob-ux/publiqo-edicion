@@ -5,6 +5,11 @@
 > Formato: `- AAAA-MM-DD — <regla>. Por qué: <lo que dijo>. (guion: <slug>)`. Las de antes de 2026-12-01 vienen de
 > `edicion-reels` (voz en off), donde se aprendieron editando.
 
+## Entrega
+- 2026-12-01 — **El guion se entrega solo por frases, una por línea**: sin nombre de bloque, sin texto en pantalla ni
+  plano, sin tablas ni alternativas (se dan solo si los pide). Por qué: "no quiero que des ni el nombre del bloque, ni
+  el texto/plano. Quiero que simplemente des el guion por frases y ya está". (guion: correr-quita-musculo)
+
 ## Gancho y coletillas
 - 2026-10-31 — **El gancho que da el creador se usa literal.** Por qué: "¿Qué pasa, perras? Este es mi entreno para
   tener una espalda dorito" se quería tal cual. (jalon-espalda-dorito)
