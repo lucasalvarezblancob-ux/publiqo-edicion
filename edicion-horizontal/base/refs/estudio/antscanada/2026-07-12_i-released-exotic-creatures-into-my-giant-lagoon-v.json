@@ -1,4 +1,8 @@
 {
+  "variante": {
+    "tipo": "voz_en_off_manos_silueta",
+    "por_que": "voz en off guionada; el creador solo de espaldas o en silueta mirando el tanque, 9,3 % del tiempo; 0 s hablando a cámara"
+  },
   "video": {
     "archivo": "refs/estudio/antscanada/2026-07-12_i-released-exotic-creatures-into-my-giant-lagoon-v.mp4",
     "creador": "antscanada",
@@ -11,7 +15,8 @@
     "tipo": "estudio (variante: narrador en off sobre metraje propio; NO hay presentador sentado a cámara)",
     "idioma": "en",
     "resolucion": "1920x1080, 29.97 fps",
-    "material_analizado": "transcripcion.json (whisper large-v3-turbo, en), cortes.json (347 cortes), audio.json, sonoridad.json, sfx.json + 3 hojas de espectrograma, todas las hojas intro/intro_fot/min/final, 347 fotogramas centrales de plano (detalle/planos_00-05.jpg), 11 tramos a 0,1-0,2 s en detalle/, 20 fotogramas 1080p + 16 recortes en rotulos/, medir_zoom en 10 planos, fuente_rotulo en 14 recortes"
+    "material_analizado": "transcripcion.json (whisper large-v3-turbo, en), cortes.json (347 cortes), audio.json, sonoridad.json, sfx.json + 3 hojas de espectrograma, todas las hojas intro/intro_fot/min/final, 347 fotogramas centrales de plano (detalle/planos_00-05.jpg), 11 tramos a 0,1-0,2 s en detalle/, 20 fotogramas 1080p + 16 recortes en rotulos/, medir_zoom en 10 planos, fuente_rotulo en 14 recortes",
+    "variante": "voz_en_off_manos_silueta"
   },
   "resumen": [
     "Episodio 1 de la temporada 8 de una serie documental-narrativa: el creador suelta los primeros animales (cangrejos ermitaños, estrellas de mar y cuatro especies de caracoles) en su vivario-laguna gigante «Lumantia», invadido por diatomeas, y vive con angustia la primera marea baja.",
@@ -51,45 +56,198 @@
     ]
   },
   "curva_energia": [
-    {"minuto": 0, "nivel": 3, "motivo": "Cold open de fábula, macro onírico, sin música hasta 0:32; luego música orquestal suave a −18 dB sin voz."},
-    {"minuto": 1, "nivel": 3, "motivo": "Silueta frente al tanque, cabecera, tarjetas de suscripción y premios, capítulo THE UGLY STAGE; primer «Oh man!» con manos en la cabeza (1:49)."},
-    {"minuto": 2, "nivel": 4, "motivo": "Ráfaga de recuerdo: 2:00-2:22 un plano cada ~1 s (cascada, laguna de El Nido, olas, archivo de Lumantia limpia y otros vivarios); mediana 1,97 s en el minuto."},
-    {"minuto": 3, "nivel": 2, "motivo": "Explicación de diatomeas sobre macros de algas marrones, sin música 2:32-4:01."},
-    {"minuto": 4, "nivel": 3, "motivo": "Llegan los cangrejos ermitaños: cuenco, rótulo de especie, mano que los coloca."},
-    {"minuto": 5, "nivel": 3, "motivo": "Estrellas chocolate chip en cuenco azul, rótulo, stock de playa con estrellas."},
-    {"minuto": 6, "nivel": 3, "motivo": "Linckia; suelta de estrellas, 27 s sin voz con música (6:35-7:02)."},
-    {"minuto": 7, "nivel": 4, "motivo": "Estrellas se dan la vuelta; pies ambulacrales en macro; CTA «thumbs up» 7:28."},
-    {"minuto": 8, "nivel": 3, "motivo": "Caracoles turbo y Nassarius; tramos sin voz con música."},
-    {"minuto": 9, "nivel": 3, "motivo": "Nassarius se entierran; sifones."},
-    {"minuto": 10, "nivel": 3, "motivo": "Caracoles zombi y bumblebee."},
-    {"minuto": 11, "nivel": 3, "motivo": "Ninja star; CTA de nombres 11:36; montaje de los animales explorando."},
-    {"minuto": 12, "nivel": 4, "motivo": "Giro «larger issue», tarjeta DEATH BY BEACHING, la noche con luces azules; cambio de pista (12:22)."},
-    {"minuto": 13, "nivel": 3, "motivo": "Revista nocturna de dónde están los animales; planos lentos azules."},
-    {"minuto": 14, "nivel": 3, "motivo": "Explicación del riesgo con archivo de la marea baja y stock de costa rocosa."},
-    {"minuto": 15, "nivel": 4, "motivo": "Fundido a negro + LOW TIDE; «This was the moment of truth»."},
-    {"minuto": 16, "nivel": 4, "motivo": "Time-lapse de la primera estrella que baja; «It did know what to do!»; analogía de la oficina sin jefe."},
-    {"minuto": 17, "nivel": 5, "motivo": "La estrella del estante sube en vez de bajar; música sube (voz−música 5,8 dB); plano de 25,5 s de la línea de agua."},
-    {"minuto": 18, "nivel": 5, "motivo": "Tensión: «This was so critical»; 14 s sin voz con música fuerte (18:50-19:04)."},
-    {"minuto": 19, "nivel": 4, "motivo": "Tarjeta 3 HRS LATER; él se acerca al tanque «with my heart beating in my ears»; música fuera."},
-    {"minuto": 20, "nivel": 4, "motivo": "«Was it dying?», decide no intervenir; stock de playa con estrellas (evolución)."},
-    {"minuto": 21, "nivel": 5, "motivo": "Vuelve la marea, la estrella despierta, «No way!», YAY!!! :*) a 21:52.5."},
-    {"minuto": 22, "nivel": 3, "motivo": "Explicación: la marea limpia; sump y skimmer."},
-    {"minuto": 23, "nivel": 3, "motivo": "Diatomeas muertas flotando, olas de stock, raíces «with the fur… weren't as furry» (chiste de callback a 2:35)."},
-    {"minuto": 24, "nivel": 3, "motivo": "Fiesta nocturna de cangrejos y caracoles zombi."},
-    {"minuto": 25, "nivel": 3, "motivo": "Reflexión sobre la naturaleza; botón SUBSCRIBE; nombra a Dia-Thomas."},
-    {"minuto": 26, "nivel": 4, "motivo": "Teaser «Operation Fish» con chiste político, música por encima de la voz (−2,4 dB), TO BE CONTINUED, pantalla final 20 s."}
+    {
+      "minuto": 0,
+      "nivel": 3,
+      "motivo": "Cold open de fábula, macro onírico, sin música hasta 0:32; luego música orquestal suave a −18 dB sin voz."
+    },
+    {
+      "minuto": 1,
+      "nivel": 3,
+      "motivo": "Silueta frente al tanque, cabecera, tarjetas de suscripción y premios, capítulo THE UGLY STAGE; primer «Oh man!» con manos en la cabeza (1:49)."
+    },
+    {
+      "minuto": 2,
+      "nivel": 4,
+      "motivo": "Ráfaga de recuerdo: 2:00-2:22 un plano cada ~1 s (cascada, laguna de El Nido, olas, archivo de Lumantia limpia y otros vivarios); mediana 1,97 s en el minuto."
+    },
+    {
+      "minuto": 3,
+      "nivel": 2,
+      "motivo": "Explicación de diatomeas sobre macros de algas marrones, sin música 2:32-4:01."
+    },
+    {
+      "minuto": 4,
+      "nivel": 3,
+      "motivo": "Llegan los cangrejos ermitaños: cuenco, rótulo de especie, mano que los coloca."
+    },
+    {
+      "minuto": 5,
+      "nivel": 3,
+      "motivo": "Estrellas chocolate chip en cuenco azul, rótulo, stock de playa con estrellas."
+    },
+    {
+      "minuto": 6,
+      "nivel": 3,
+      "motivo": "Linckia; suelta de estrellas, 27 s sin voz con música (6:35-7:02)."
+    },
+    {
+      "minuto": 7,
+      "nivel": 4,
+      "motivo": "Estrellas se dan la vuelta; pies ambulacrales en macro; CTA «thumbs up» 7:28."
+    },
+    {
+      "minuto": 8,
+      "nivel": 3,
+      "motivo": "Caracoles turbo y Nassarius; tramos sin voz con música."
+    },
+    {
+      "minuto": 9,
+      "nivel": 3,
+      "motivo": "Nassarius se entierran; sifones."
+    },
+    {
+      "minuto": 10,
+      "nivel": 3,
+      "motivo": "Caracoles zombi y bumblebee."
+    },
+    {
+      "minuto": 11,
+      "nivel": 3,
+      "motivo": "Ninja star; CTA de nombres 11:36; montaje de los animales explorando."
+    },
+    {
+      "minuto": 12,
+      "nivel": 4,
+      "motivo": "Giro «larger issue», tarjeta DEATH BY BEACHING, la noche con luces azules; cambio de pista (12:22)."
+    },
+    {
+      "minuto": 13,
+      "nivel": 3,
+      "motivo": "Revista nocturna de dónde están los animales; planos lentos azules."
+    },
+    {
+      "minuto": 14,
+      "nivel": 3,
+      "motivo": "Explicación del riesgo con archivo de la marea baja y stock de costa rocosa."
+    },
+    {
+      "minuto": 15,
+      "nivel": 4,
+      "motivo": "Fundido a negro + LOW TIDE; «This was the moment of truth»."
+    },
+    {
+      "minuto": 16,
+      "nivel": 4,
+      "motivo": "Time-lapse de la primera estrella que baja; «It did know what to do!»; analogía de la oficina sin jefe."
+    },
+    {
+      "minuto": 17,
+      "nivel": 5,
+      "motivo": "La estrella del estante sube en vez de bajar; música sube (voz−música 5,8 dB); plano de 25,5 s de la línea de agua."
+    },
+    {
+      "minuto": 18,
+      "nivel": 5,
+      "motivo": "Tensión: «This was so critical»; 14 s sin voz con música fuerte (18:50-19:04)."
+    },
+    {
+      "minuto": 19,
+      "nivel": 4,
+      "motivo": "Tarjeta 3 HRS LATER; él se acerca al tanque «with my heart beating in my ears»; música fuera."
+    },
+    {
+      "minuto": 20,
+      "nivel": 4,
+      "motivo": "«Was it dying?», decide no intervenir; stock de playa con estrellas (evolución)."
+    },
+    {
+      "minuto": 21,
+      "nivel": 5,
+      "motivo": "Vuelve la marea, la estrella despierta, «No way!», YAY!!! :*) a 21:52.5."
+    },
+    {
+      "minuto": 22,
+      "nivel": 3,
+      "motivo": "Explicación: la marea limpia; sump y skimmer."
+    },
+    {
+      "minuto": 23,
+      "nivel": 3,
+      "motivo": "Diatomeas muertas flotando, olas de stock, raíces «with the fur… weren't as furry» (chiste de callback a 2:35)."
+    },
+    {
+      "minuto": 24,
+      "nivel": 3,
+      "motivo": "Fiesta nocturna de cangrejos y caracoles zombi."
+    },
+    {
+      "minuto": 25,
+      "nivel": 3,
+      "motivo": "Reflexión sobre la naturaleza; botón SUBSCRIBE; nombra a Dia-Thomas."
+    },
+    {
+      "minuto": 26,
+      "nivel": 4,
+      "motivo": "Teaser «Operation Fish» con chiste político, música por encima de la voz (−2,4 dB), TO BE CONTINUED, pantalla final 20 s."
+    }
   ],
   "ritmo_informacion": "Pasa algo nuevo (especie, dato, giro) cada 30-45 s en 4:06-12:21 (7 grupos de animales en 8,3 min = uno cada 71 s, con 2-4 datos por especie). Tiempo comprimido con tarjetas en negro («3 HRS LATER» 19:21.1-19:25.2), frases en off («The next day…» 4:08.9, 15:16.0; «A long four hours passed» 20:55) y un time-lapse anunciado en voz («This is a time lapse» 16:09.5). Esperas de la marea resumidas con planos de 4-8 s del nivel del agua.",
   "estructura": [
-    {"desde": "0:00.0", "hasta": "1:15.7", "parte": "cold open (fábula)", "que_pasa": "Narración en tercera persona de Thomas el cangrejo en macro onírico teal; 0:32 entra música; 1:04.5-1:13.3 primera silueta del creador frente al tanque."},
-    {"desde": "1:15.7", "hasta": "1:29.7", "parte": "cabecera y tarjetas", "que_pasa": "Título grunge 1:15.7-1:18.5; «Please SUBSCRIBE to my channel» 1:18.5-1:23.0 (campana 1:20.1); negro; «A 2X Webby Award-Winning Series» 1:24.7-1:27.2; capítulo THE UGLY STAGE 1:28.1-1:29.7."},
-    {"desde": "1:29.7", "hasta": "4:06.1", "parte": "presentación de Lumantia y el problema", "que_pasa": "Él de espaldas ante el tanque marrón, logo Lumantia, recuerdo de cómo era (ráfaga 2:00-2:22), explicación de diatomeas, «the creatures would arrive the next day»."},
-    {"desde": "4:06.1", "hasta": "12:21.7", "parte": "suelta de especies", "que_pasa": "Por cada especie: cuenco en estudio + rótulo de especie + 2-4 datos + mano que suelta + reacción en el tanque. Orden: ermitaños, estrellas chocolate chip, Linckia, turbo, Nassarius, bumblebee, ninja star; CTA de nombres 11:36."},
-    {"desde": "12:21.7", "hasta": "15:12.8", "parte": "capítulo DEATH BY BEACHING (noche)", "que_pasa": "Revista nocturna a la luz azul, explicación del riesgo de la marea baja, «I was up for the biggest surprise the next day», fundido a negro 15:10.8-15:12.4."},
-    {"desde": "15:12.8", "hasta": "19:21.1", "parte": "capítulo LOW TIDE", "que_pasa": "Baja el agua; la estrella del cristal baja (time-lapse); la del estante sube hacia el cristal; tensión máxima con música."},
-    {"desde": "19:21.1", "hasta": "23:53.6", "parte": "capítulo 3 HRS LATER", "que_pasa": "Marea mínima, caracoles refugiados, decide no intervenir, vuelve la marea, la estrella despierta, YAY; explicación de la limpieza por marea."},
-    {"desde": "23:53.6", "hasta": "26:09.3", "parte": "tarde y reflexión", "que_pasa": "Fiesta de animales comiendo, discurso sobre diatomeas y la naturaleza, botón SUBSCRIBE 25:38.5, nombra a Dia-Thomas (cierra el cold open)."},
-    {"desde": "26:09.3", "hasta": "26:59.8", "parte": "teaser y cierre", "que_pasa": "«Operation Fish» con plano de pez, «AC Family, welcome to Season 8, let's go!», TO BE CONTINUED 26:30.5, UP NEXT 26:33.0, VOTE 26:36.0, créditos 26:38.5, pantalla final 26:39.8-26:59.8."}
+    {
+      "desde": "0:00.0",
+      "hasta": "1:15.7",
+      "parte": "cold open (fábula)",
+      "que_pasa": "Narración en tercera persona de Thomas el cangrejo en macro onírico teal; 0:32 entra música; 1:04.5-1:13.3 primera silueta del creador frente al tanque."
+    },
+    {
+      "desde": "1:15.7",
+      "hasta": "1:29.7",
+      "parte": "cabecera y tarjetas",
+      "que_pasa": "Título grunge 1:15.7-1:18.5; «Please SUBSCRIBE to my channel» 1:18.5-1:23.0 (campana 1:20.1); negro; «A 2X Webby Award-Winning Series» 1:24.7-1:27.2; capítulo THE UGLY STAGE 1:28.1-1:29.7."
+    },
+    {
+      "desde": "1:29.7",
+      "hasta": "4:06.1",
+      "parte": "presentación de Lumantia y el problema",
+      "que_pasa": "Él de espaldas ante el tanque marrón, logo Lumantia, recuerdo de cómo era (ráfaga 2:00-2:22), explicación de diatomeas, «the creatures would arrive the next day»."
+    },
+    {
+      "desde": "4:06.1",
+      "hasta": "12:21.7",
+      "parte": "suelta de especies",
+      "que_pasa": "Por cada especie: cuenco en estudio + rótulo de especie + 2-4 datos + mano que suelta + reacción en el tanque. Orden: ermitaños, estrellas chocolate chip, Linckia, turbo, Nassarius, bumblebee, ninja star; CTA de nombres 11:36."
+    },
+    {
+      "desde": "12:21.7",
+      "hasta": "15:12.8",
+      "parte": "capítulo DEATH BY BEACHING (noche)",
+      "que_pasa": "Revista nocturna a la luz azul, explicación del riesgo de la marea baja, «I was up for the biggest surprise the next day», fundido a negro 15:10.8-15:12.4."
+    },
+    {
+      "desde": "15:12.8",
+      "hasta": "19:21.1",
+      "parte": "capítulo LOW TIDE",
+      "que_pasa": "Baja el agua; la estrella del cristal baja (time-lapse); la del estante sube hacia el cristal; tensión máxima con música."
+    },
+    {
+      "desde": "19:21.1",
+      "hasta": "23:53.6",
+      "parte": "capítulo 3 HRS LATER",
+      "que_pasa": "Marea mínima, caracoles refugiados, decide no intervenir, vuelve la marea, la estrella despierta, YAY; explicación de la limpieza por marea."
+    },
+    {
+      "desde": "23:53.6",
+      "hasta": "26:09.3",
+      "parte": "tarde y reflexión",
+      "que_pasa": "Fiesta de animales comiendo, discurso sobre diatomeas y la naturaleza, botón SUBSCRIBE 25:38.5, nombra a Dia-Thomas (cierra el cold open)."
+    },
+    {
+      "desde": "26:09.3",
+      "hasta": "26:59.8",
+      "parte": "teaser y cierre",
+      "que_pasa": "«Operation Fish» con plano de pez, «AC Family, welcome to Season 8, let's go!», TO BE CONTINUED 26:30.5, UP NEXT 26:33.0, VOTE 26:36.0, créditos 26:38.5, pantalla final 26:39.8-26:59.8."
+    }
   ],
   "presentador": {
     "resumen": "No hay presentador a cámara. El creador habla SIEMPRE en off (voz de locución, seca, a −20,4 dB de media) y aparece solo de espaldas, de perfil a contraluz o en silueta mirando el tanque, como «testigo» de la historia. Nunca mira a cámara ni se le ve hablar.",
@@ -98,7 +256,13 @@
     "segundos_visible": 150.1,
     "apariciones_planos": 32,
     "apariciones_seguidas": 22,
-    "duracion_por_plano_s": {"mediana": 4.05, "p10": 2.27, "p90": 8.28, "min": 1.73, "max": 14.31},
+    "duracion_por_plano_s": {
+      "mediana": 4.05,
+      "p10": 2.27,
+      "p90": 8.28,
+      "min": 1.73,
+      "max": 14.31
+    },
     "cada_cuanto_vuelve": "Mediana entre visitas ≈ 50 s en el primer bloque (1:29-4:06 vuelve 7 veces), pero desaparece 7 min 26 s seguidos durante la suelta de especies (4:06.1-11:32.0), 4 min 15 s en la marea baja (15:10.8-19:25.2) y 2 min 43 s en la explicación final (21:10.3-23:53.6). Vuelve ~1 vez por minuto de media en todo el vídeo, muy irregular.",
     "manos_en_plano": "Además, solo sus manos en 3 planos de suelta: 4:39.3-4:42.9 (cangrejo en la mano), 6:26.9-6:29.5 (suelta estrellas), 11:25.2-11:28.8 (coloca ninja stars).",
     "cuando_vuelve": [
@@ -109,38 +273,166 @@
       "CTA: 11:32.0 «By the way guys…» (nombres); 25:44.4 tras el «subscribe»."
     ],
     "lista_apariciones": [
-      {"desde": "1:04.5", "hasta": "1:08.0", "motivo": "cold open: silueta lateral frente al tanque, sin voz (música)"},
-      {"desde": "1:08.0", "hasta": "1:13.3", "motivo": "cold open: silueta centrada en plano general del tanque, sin voz"},
-      {"desde": "1:29.7", "hasta": "1:39.0", "motivo": "inicio de bloque tras capítulo: «Lumantia, anxious, worried, excited…» (barra de redes 1:31.8-1:35.7)"},
-      {"desde": "1:39.0", "hasta": "1:42.6", "motivo": "emoción: «I stared at the world below the waters»"},
-      {"desde": "1:42.6", "hasta": "1:45.7", "motivo": "nuca y hombro en primer plano contra el tanque marrón"},
-      {"desde": "1:45.7", "hasta": "1:49.0", "motivo": "se le ve solo el borde de la cabeza: «carpeted all surfaces»"},
-      {"desde": "1:49.0", "hasta": "1:50.7", "motivo": "reacción: se lleva las manos a la cabeza en «Oh man!»"},
-      {"desde": "1:50.7", "hasta": "1:55.7", "motivo": "presenta el vivario: silueta + logo «Lumantia / GIANT LAGOON VIVARIUM»"},
-      {"desde": "1:55.7", "hasta": "1:57.7", "motivo": "plano general, él en el borde derecho"},
-      {"desde": "2:15.4", "hasta": "2:18.5", "motivo": "archivo de episodios anteriores: perfil frente a Lumantia limpia («my greatest biological reconstruction»)"},
-      {"desde": "2:29.1", "hasta": "2:31.6", "motivo": "frase clave: «was now just brown»"},
-      {"desde": "2:38.2", "hasta": "2:41.4", "motivo": "chiste: «OK, sorry» tras repetir «the fur!»"},
-      {"desde": "2:51.3", "hasta": "2:55.9", "motivo": "explica el ciclado"},
-      {"desde": "2:55.9", "hasta": "3:00.9", "motivo": "explica el ciclado (otro ángulo)"},
-      {"desde": "4:01.9", "hasta": "4:06.1", "motivo": "cliffhanger de bloque: «The creatures would arrive the next day»"},
-      {"desde": "11:32.0", "hasta": "11:34.2", "motivo": "CTA: «By the way guys» (nombres para los animales)"},
-      {"desde": "12:13.8", "hasta": "12:16.7", "motivo": "giro: «a risky experiment… all our new creatures»"},
-      {"desde": "12:16.7", "hasta": "12:21.7", "motivo": "silueta de noche, sin voz, antes de la tarjeta DEATH BY BEACHING"},
-      {"desde": "12:23.4", "hasta": "12:36.0", "motivo": "inicio de capítulo: revelado desde negro, «Night fell in Lumantia, and I approached the lagoon»"},
-      {"desde": "12:52.7", "hasta": "12:54.5", "motivo": "plano de situación nocturno entre animales"},
-      {"desde": "13:50.1", "hasta": "13:52.9", "motivo": "frase clave: «Low tide was scheduled to hit Lumantia by morning»"},
-      {"desde": "15:02.3", "hasta": "15:10.8", "motivo": "cliffhanger: «I was up for the biggest surprise the next day» + fundido a negro"},
-      {"desde": "19:25.2", "hasta": "19:30.5", "motivo": "inicio de capítulo: «I approached the tank…»"},
-      {"desde": "19:30.5", "hasta": "19:34.9", "motivo": "emoción: «with my heart beating in my ears»"},
-      {"desde": "19:52.2", "hasta": "19:58.8", "motivo": "emoción: «knowing that so many creatures were living here»"},
-      {"desde": "20:20.9", "hasta": "20:24.1", "motivo": "emoción: «broke my heart into a million pieces»"},
-      {"desde": "20:53.7", "hasta": "20:57.1", "motivo": "decisión: «nature would take its course»"},
-      {"desde": "21:01.3", "hasta": "21:10.3", "motivo": "espera: «A long four hours passed»"},
-      {"desde": "23:53.6", "hasta": "23:59.5", "motivo": "inicio de bloque: «later that evening, I returned to Lumantia»"},
-      {"desde": "25:16.9", "hasta": "25:22.9", "motivo": "reflexión: «such a close replica of Mother Nature» (archivo, Lumantia limpia)"},
-      {"desde": "25:44.4", "hasta": "25:48.4", "motivo": "tras el CTA de suscripción: «exciting plans up ahead»"},
-      {"desde": "26:18.2", "hasta": "26:23.6", "motivo": "teaser/chiste: «make Lumantia greater, I mean awesome again… Operation Fish»"}
+      {
+        "desde": "1:04.5",
+        "hasta": "1:08.0",
+        "motivo": "cold open: silueta lateral frente al tanque, sin voz (música)"
+      },
+      {
+        "desde": "1:08.0",
+        "hasta": "1:13.3",
+        "motivo": "cold open: silueta centrada en plano general del tanque, sin voz"
+      },
+      {
+        "desde": "1:29.7",
+        "hasta": "1:39.0",
+        "motivo": "inicio de bloque tras capítulo: «Lumantia, anxious, worried, excited…» (barra de redes 1:31.8-1:35.7)"
+      },
+      {
+        "desde": "1:39.0",
+        "hasta": "1:42.6",
+        "motivo": "emoción: «I stared at the world below the waters»"
+      },
+      {
+        "desde": "1:42.6",
+        "hasta": "1:45.7",
+        "motivo": "nuca y hombro en primer plano contra el tanque marrón"
+      },
+      {
+        "desde": "1:45.7",
+        "hasta": "1:49.0",
+        "motivo": "se le ve solo el borde de la cabeza: «carpeted all surfaces»"
+      },
+      {
+        "desde": "1:49.0",
+        "hasta": "1:50.7",
+        "motivo": "reacción: se lleva las manos a la cabeza en «Oh man!»"
+      },
+      {
+        "desde": "1:50.7",
+        "hasta": "1:55.7",
+        "motivo": "presenta el vivario: silueta + logo «Lumantia / GIANT LAGOON VIVARIUM»"
+      },
+      {
+        "desde": "1:55.7",
+        "hasta": "1:57.7",
+        "motivo": "plano general, él en el borde derecho"
+      },
+      {
+        "desde": "2:15.4",
+        "hasta": "2:18.5",
+        "motivo": "archivo de episodios anteriores: perfil frente a Lumantia limpia («my greatest biological reconstruction»)"
+      },
+      {
+        "desde": "2:29.1",
+        "hasta": "2:31.6",
+        "motivo": "frase clave: «was now just brown»"
+      },
+      {
+        "desde": "2:38.2",
+        "hasta": "2:41.4",
+        "motivo": "chiste: «OK, sorry» tras repetir «the fur!»"
+      },
+      {
+        "desde": "2:51.3",
+        "hasta": "2:55.9",
+        "motivo": "explica el ciclado"
+      },
+      {
+        "desde": "2:55.9",
+        "hasta": "3:00.9",
+        "motivo": "explica el ciclado (otro ángulo)"
+      },
+      {
+        "desde": "4:01.9",
+        "hasta": "4:06.1",
+        "motivo": "cliffhanger de bloque: «The creatures would arrive the next day»"
+      },
+      {
+        "desde": "11:32.0",
+        "hasta": "11:34.2",
+        "motivo": "CTA: «By the way guys» (nombres para los animales)"
+      },
+      {
+        "desde": "12:13.8",
+        "hasta": "12:16.7",
+        "motivo": "giro: «a risky experiment… all our new creatures»"
+      },
+      {
+        "desde": "12:16.7",
+        "hasta": "12:21.7",
+        "motivo": "silueta de noche, sin voz, antes de la tarjeta DEATH BY BEACHING"
+      },
+      {
+        "desde": "12:23.4",
+        "hasta": "12:36.0",
+        "motivo": "inicio de capítulo: revelado desde negro, «Night fell in Lumantia, and I approached the lagoon»"
+      },
+      {
+        "desde": "12:52.7",
+        "hasta": "12:54.5",
+        "motivo": "plano de situación nocturno entre animales"
+      },
+      {
+        "desde": "13:50.1",
+        "hasta": "13:52.9",
+        "motivo": "frase clave: «Low tide was scheduled to hit Lumantia by morning»"
+      },
+      {
+        "desde": "15:02.3",
+        "hasta": "15:10.8",
+        "motivo": "cliffhanger: «I was up for the biggest surprise the next day» + fundido a negro"
+      },
+      {
+        "desde": "19:25.2",
+        "hasta": "19:30.5",
+        "motivo": "inicio de capítulo: «I approached the tank…»"
+      },
+      {
+        "desde": "19:30.5",
+        "hasta": "19:34.9",
+        "motivo": "emoción: «with my heart beating in my ears»"
+      },
+      {
+        "desde": "19:52.2",
+        "hasta": "19:58.8",
+        "motivo": "emoción: «knowing that so many creatures were living here»"
+      },
+      {
+        "desde": "20:20.9",
+        "hasta": "20:24.1",
+        "motivo": "emoción: «broke my heart into a million pieces»"
+      },
+      {
+        "desde": "20:53.7",
+        "hasta": "20:57.1",
+        "motivo": "decisión: «nature would take its course»"
+      },
+      {
+        "desde": "21:01.3",
+        "hasta": "21:10.3",
+        "motivo": "espera: «A long four hours passed»"
+      },
+      {
+        "desde": "23:53.6",
+        "hasta": "23:59.5",
+        "motivo": "inicio de bloque: «later that evening, I returned to Lumantia»"
+      },
+      {
+        "desde": "25:16.9",
+        "hasta": "25:22.9",
+        "motivo": "reflexión: «such a close replica of Mother Nature» (archivo, Lumantia limpia)"
+      },
+      {
+        "desde": "25:44.4",
+        "hasta": "25:48.4",
+        "motivo": "tras el CTA de suscripción: «exciting plans up ahead»"
+      },
+      {
+        "desde": "26:18.2",
+        "hasta": "26:23.6",
+        "motivo": "teaser/chiste: «make Lumantia greater, I mean awesome again… Operation Fish»"
+      }
     ],
     "encuadre": "Siempre desde detrás o de lado: (a) plano general del tanque con su silueta negra recortada abajo-centro o en un borde (≈60 %), (b) nuca/hombro en primer término con el tanque desenfocado delante (1:42.6-1:50.7, 2:29.1), (c) perfil a contraluz (2:15.4, 25:16.9). Cara nunca legible.",
     "camaras_angulos": "Una cámara por plano, fija en trípode; 3-4 ángulos por sesión (general frontal, lateral izquierdo, por encima del hombro).",
@@ -150,16 +442,67 @@
     "reacciones_mimadas": "Las exclamaciones de la voz en off se ilustran con gesto corporal de espaldas, sin sonido directo: «Oh man!» (1:47.9) → manos a la cabeza 1:49.3."
   },
   "recursos": {
-    "duracion_por_plano_s": {"mediana": 3.94, "p10": 1.74, "p90": 8.28, "n": 315},
+    "duracion_por_plano_s": {
+      "mediana": 3.94,
+      "p10": 1.74,
+      "p90": 8.28,
+      "n": 315
+    },
     "por_partes": [
-      {"parte": "cold open 0:00-1:15.7", "cortes_min": 14.3, "mediana_s": 3.04, "p10_s": 2.35, "p90_s": 8.04},
-      {"parte": "presentación/diatomeas 1:29.7-4:06.1", "cortes_min": 16.9, "mediana_s": 2.07, "p10_s": 0.97, "p90_s": 7.47},
-      {"parte": "suelta de especies 4:06.1-12:21.7", "cortes_min": 14.2, "mediana_s": 3.67, "p10_s": 1.99, "p90_s": 6.69},
-      {"parte": "noche 12:21.7-15:12.8", "cortes_min": 11.6, "mediana_s": 3.60, "p10_s": 2.14, "p90_s": 8.78},
-      {"parte": "marea baja 15:12.8-19:21.1", "cortes_min": 10.1, "mediana_s": 5.19, "p10_s": 3.15, "p90_s": 8.09},
-      {"parte": "vuelve la marea 19:21.1-23:53.6", "cortes_min": 12.8, "mediana_s": 4.10, "p10_s": 1.54, "p90_s": 8.48},
-      {"parte": "tarde/reflexión 23:53.6-26:09.3", "cortes_min": 12.4, "mediana_s": 3.92, "p10_s": 1.92, "p90_s": 7.34},
-      {"parte": "cierre 26:09.3-26:59.8", "cortes_min": 7.1, "mediana_s": 4.44}
+      {
+        "parte": "cold open 0:00-1:15.7",
+        "cortes_min": 14.3,
+        "mediana_s": 3.04,
+        "p10_s": 2.35,
+        "p90_s": 8.04
+      },
+      {
+        "parte": "presentación/diatomeas 1:29.7-4:06.1",
+        "cortes_min": 16.9,
+        "mediana_s": 2.07,
+        "p10_s": 0.97,
+        "p90_s": 7.47
+      },
+      {
+        "parte": "suelta de especies 4:06.1-12:21.7",
+        "cortes_min": 14.2,
+        "mediana_s": 3.67,
+        "p10_s": 1.99,
+        "p90_s": 6.69
+      },
+      {
+        "parte": "noche 12:21.7-15:12.8",
+        "cortes_min": 11.6,
+        "mediana_s": 3.6,
+        "p10_s": 2.14,
+        "p90_s": 8.78
+      },
+      {
+        "parte": "marea baja 15:12.8-19:21.1",
+        "cortes_min": 10.1,
+        "mediana_s": 5.19,
+        "p10_s": 3.15,
+        "p90_s": 8.09
+      },
+      {
+        "parte": "vuelve la marea 19:21.1-23:53.6",
+        "cortes_min": 12.8,
+        "mediana_s": 4.1,
+        "p10_s": 1.54,
+        "p90_s": 8.48
+      },
+      {
+        "parte": "tarde/reflexión 23:53.6-26:09.3",
+        "cortes_min": 12.4,
+        "mediana_s": 3.92,
+        "p10_s": 1.92,
+        "p90_s": 7.34
+      },
+      {
+        "parte": "cierre 26:09.3-26:59.8",
+        "cortes_min": 7.1,
+        "mediana_s": 4.44
+      }
     ],
     "rafaga": "Única ráfaga: 2:00.4-2:22.5, 12 cortes en 22 s (planos de 0,9-1,2 s) con archivo de Lumantia limpia y otros vivarios sobre «joining my collection of ecosystem worlds within glass».",
     "video_vs_foto": "100 % vídeo. Ninguna foto fija detectada en los 347 planos; no hay Ken Burns sobre fotos.",
@@ -176,15 +519,60 @@
     "metraje_propio": "Macro subacuático pegado al cristal (enfoque corto, fondo muy desenfocado), planos de cuenco de cristal en estudio (fondo negro o mesa de madera, luz suave), generales del tanque, time-lapse (16:09.5) y equipo técnico (sump 22:52.9-22:54.7, skimmer 22:54.7-22:57.3, cubeta 15:59.1).",
     "archivo_propio": "Lumantia limpia y otros vivarios del canal: 2:01.6-2:15.4, 2:15.4-2:18.5, 2:18.5-2:29.1 (otros vivarios), 14:32.3-14:45.8 (marea baja de episodios previos), 25:16.9-25:22.9.",
     "stock": [
-      {"desde": "1:57.7", "hasta": "1:59.5", "que": "cascada en selva", "dice": "«where fresh water from the land…»"},
-      {"desde": "1:59.5", "hasta": "2:00.4", "que": "aéreo de laguna kárstica (tipo El Nido)", "dice": "«…meets salt water from the ocean»"},
-      {"desde": "2:00.4", "hasta": "2:01.6", "que": "olas en orilla", "dice": "«ocean» (2:00.8)"},
-      {"desde": "5:32.5", "hasta": "5:37.3", "que": "estrellas chocolate chip en arena de playa", "dice": "«dead specimens… washed up onto the shores of beaches»"},
-      {"desde": "14:56.4", "hasta": "14:58.6", "que": "costa rocosa con algas", "dice": "«it happens in their natural habitat»"},
-      {"desde": "14:58.6", "hasta": "15:00.0", "que": "charca de marea a contraluz", "dice": "«natural habitat, right?»"},
-      {"desde": "20:44.6", "hasta": "20:48.6", "que": "estrellas en arena (el mismo clip que 5:32)", "dice": "«their natural habitat with its rising and falling tides»"},
-      {"desde": "23:24.7", "hasta": "23:29.4", "que": "olas en orilla", "dice": "«washed out into the ocean»"},
-      {"desde": "25:28.7", "hasta": "25:32.4", "que": "charca con estrella + estrellas en arena (repetido)", "dice": "«Mother Nature's design, the masterpiece»"}
+      {
+        "desde": "1:57.7",
+        "hasta": "1:59.5",
+        "que": "cascada en selva",
+        "dice": "«where fresh water from the land…»"
+      },
+      {
+        "desde": "1:59.5",
+        "hasta": "2:00.4",
+        "que": "aéreo de laguna kárstica (tipo El Nido)",
+        "dice": "«…meets salt water from the ocean»"
+      },
+      {
+        "desde": "2:00.4",
+        "hasta": "2:01.6",
+        "que": "olas en orilla",
+        "dice": "«ocean» (2:00.8)"
+      },
+      {
+        "desde": "5:32.5",
+        "hasta": "5:37.3",
+        "que": "estrellas chocolate chip en arena de playa",
+        "dice": "«dead specimens… washed up onto the shores of beaches»"
+      },
+      {
+        "desde": "14:56.4",
+        "hasta": "14:58.6",
+        "que": "costa rocosa con algas",
+        "dice": "«it happens in their natural habitat»"
+      },
+      {
+        "desde": "14:58.6",
+        "hasta": "15:00.0",
+        "que": "charca de marea a contraluz",
+        "dice": "«natural habitat, right?»"
+      },
+      {
+        "desde": "20:44.6",
+        "hasta": "20:48.6",
+        "que": "estrellas en arena (el mismo clip que 5:32)",
+        "dice": "«their natural habitat with its rising and falling tides»"
+      },
+      {
+        "desde": "23:24.7",
+        "hasta": "23:29.4",
+        "que": "olas en orilla",
+        "dice": "«washed out into the ocean»"
+      },
+      {
+        "desde": "25:28.7",
+        "hasta": "25:32.4",
+        "que": "charca con estrella + estrellas en arena (repetido)",
+        "dice": "«Mother Nature's design, the masterpiece»"
+      }
     ],
     "biblioteca_stock": "No se sabe: sin marca de agua; estilo de stock genérico de naturaleza (Pexels/Pixabay/Envato posible). El clip de estrellas en la playa se reutiliza 3 veces (5:32.5, 20:44.6, 25:30.7).",
     "encaje": {
@@ -194,22 +582,86 @@
     },
     "adelanto_sobre_palabra_ms": {
       "medidas": [
-        {"palabra": "Halloween (4:24.1)", "corte": "4:23.1", "ms": -1000},
-        {"palabra": "chocolate (5:43.2)", "corte": "5:42.0", "ms": -1200},
-        {"palabra": "beaches (5:36.3) / dead (5:32.5)", "corte": "5:32.5", "ms": -3800},
-        {"palabra": "Linkia (6:19.4)", "corte": "6:18.9", "ms": -500},
-        {"palabra": "turbo (8:13.6)", "corte": "8:11.9", "ms": -1700},
-        {"palabra": "Nassaria (8:55.7)", "corte": "8:54.1", "ms": -1600},
-        {"palabra": "bumblebee (10:38.5)", "corte": "10:36.6", "ms": -1900},
-        {"palabra": "Ninja (11:07.4)", "corte": "11:04.6", "ms": -2800},
-        {"palabra": "ocean (2:00.8)", "corte": "2:00.4", "ms": -400},
-        {"palabra": "collection (2:19.2)", "corte": "2:18.5", "ms": -700},
-        {"palabra": "habitat (14:58.0)", "corte": "14:56.4", "ms": -1600},
-        {"palabra": "sump (22:54.2)", "corte": "22:52.9", "ms": -1300},
-        {"palabra": "skimmer (22:56.8)", "corte": "22:54.7", "ms": -2100},
-        {"palabra": "seagrass (23:08.7)", "corte": "23:08.1", "ms": -600},
-        {"palabra": "zombie (24:18.3)", "corte": "24:16.2", "ms": -2100},
-        {"palabra": "Operation (26:22.2) → pez", "corte": "26:23.6", "ms": 1400}
+        {
+          "palabra": "Halloween (4:24.1)",
+          "corte": "4:23.1",
+          "ms": -1000
+        },
+        {
+          "palabra": "chocolate (5:43.2)",
+          "corte": "5:42.0",
+          "ms": -1200
+        },
+        {
+          "palabra": "beaches (5:36.3) / dead (5:32.5)",
+          "corte": "5:32.5",
+          "ms": -3800
+        },
+        {
+          "palabra": "Linkia (6:19.4)",
+          "corte": "6:18.9",
+          "ms": -500
+        },
+        {
+          "palabra": "turbo (8:13.6)",
+          "corte": "8:11.9",
+          "ms": -1700
+        },
+        {
+          "palabra": "Nassaria (8:55.7)",
+          "corte": "8:54.1",
+          "ms": -1600
+        },
+        {
+          "palabra": "bumblebee (10:38.5)",
+          "corte": "10:36.6",
+          "ms": -1900
+        },
+        {
+          "palabra": "Ninja (11:07.4)",
+          "corte": "11:04.6",
+          "ms": -2800
+        },
+        {
+          "palabra": "ocean (2:00.8)",
+          "corte": "2:00.4",
+          "ms": -400
+        },
+        {
+          "palabra": "collection (2:19.2)",
+          "corte": "2:18.5",
+          "ms": -700
+        },
+        {
+          "palabra": "habitat (14:58.0)",
+          "corte": "14:56.4",
+          "ms": -1600
+        },
+        {
+          "palabra": "sump (22:54.2)",
+          "corte": "22:52.9",
+          "ms": -1300
+        },
+        {
+          "palabra": "skimmer (22:56.8)",
+          "corte": "22:54.7",
+          "ms": -2100
+        },
+        {
+          "palabra": "seagrass (23:08.7)",
+          "corte": "23:08.1",
+          "ms": -600
+        },
+        {
+          "palabra": "zombie (24:18.3)",
+          "corte": "24:16.2",
+          "ms": -2100
+        },
+        {
+          "palabra": "Operation (26:22.2) → pez",
+          "corte": "26:23.6",
+          "ms": 1400
+        }
       ],
       "mediana_ms": -1450,
       "regla": "El plano entra al EMPEZAR la frase que nombra la cosa (≈1,3-1,5 s antes del sustantivo), no en la palabra. Única excepción medida: el pez del teaser entra 1,4 s DESPUÉS de «Operation», como remate."
@@ -220,31 +672,338 @@
   },
   "intro": {
     "duracion_s": 89.7,
-    "orden": ["cold open de fábula 0:00-1:15.7 (75,7 s)", "título 1:15.7-1:18.5 (2,8 s)", "tarjeta de suscripción + campana 1:18.5-1:23.0 (4,5 s)", "negro 1:23.0-1:24.7", "tarjeta de premios Webby 1:24.7-1:27.2 (2,5 s)", "negro 1:27.2-1:28.1", "capítulo THE UGLY STAGE 1:28.1-1:29.7 (1,6 s)"],
+    "orden": [
+      "cold open de fábula 0:00-1:15.7 (75,7 s)",
+      "título 1:15.7-1:18.5 (2,8 s)",
+      "tarjeta de suscripción + campana 1:18.5-1:23.0 (4,5 s)",
+      "negro 1:23.0-1:24.7",
+      "tarjeta de premios Webby 1:24.7-1:27.2 (2,5 s)",
+      "negro 1:27.2-1:28.1",
+      "capítulo THE UGLY STAGE 1:28.1-1:29.7 (1,6 s)"
+    ],
     "linea_de_tiempo": [
-      {"f0": 0, "f1": 180, "t": "0:00.0-0:06.0", "que_se_ve": "macro de cangrejo ermitaño (patas rojas) bajo la concha", "origen": "propio", "camara": "fija", "zoom_velocidad": "ninguno", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sin música, ambiente de agua", "voz": "«Well, this is just delightful, said Thomas…»"},
-      {"f0": 180, "f1": 305, "t": "0:06.0-0:10.2", "que_se_ve": "concha del cangrejo, look teal desenfocado", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "no", "voz": "«…was growing all around him»"},
-      {"f0": 305, "f1": 480, "t": "0:10.2-0:16.0", "que_se_ve": "cangrejo comiendo", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "no", "voz": "«I quite love it here, actually» / «Thomas had woken up…»"},
-      {"f0": 480, "f1": 572, "t": "0:16.0-0:19.1", "que_se_ve": "algas marrones en azul", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "no", "voz": "«…new and strange food-filled domain»"},
-      {"f0": 572, "f1": 680, "t": "0:19.1-0:22.7", "que_se_ve": "concha", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "no", "voz": "«…part of the lagoon he hadn't checked out before»"},
-      {"f0": 680, "f1": 738, "t": "0:22.7-0:24.6", "que_se_ve": "cangrejo", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "no", "voz": "«…carried to overnight»"},
-      {"f0": 738, "f1": 809, "t": "0:24.6-0:27.0", "que_se_ve": "olas rompiendo en raíz de manglar (azul)", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "no", "voz": "«by the waves» (0:25.1; el plano entra 0,5 s antes)"},
-      {"f0": 809, "f1": 1259, "t": "0:27.0-0:42.0", "que_se_ve": "concha del cangrejo, plano de 15 s", "origen": "propio", "camara": "fija", "zoom_velocidad": "zoom-out lento digital 1,000→0,914 en 14,5 s", "texto": "", "motion_graphic": "", "sfx": "", "musica": "entra a 0:32 (orquestal suave, −18 dB sin voz)", "voz": "«But little did he know, he wasn't alone here. In fact, Thomas was a Chosen One…»"},
-      {"f0": 1259, "f1": 1337, "t": "0:42.0-0:44.6", "que_se_ve": "cangrejo", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": "(pausa 0:31.5-0:41 sin voz)"},
-      {"f0": 1337, "f1": 1408, "t": "0:44.6-0:47.0", "que_se_ve": "estrella de mar en azul profundo", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": "«…for the fulfilling of a great purpose»"},
-      {"f0": 1408, "f1": 1484, "t": "0:47.0-0:49.5", "que_se_ve": "babosa/caracol blanco en azul", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": "«…in a great world»"},
-      {"f0": 1484, "f1": 1558, "t": "0:49.5-0:52.0", "que_se_ve": "algas", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": "«…in an entirely different lagoon»"},
-      {"f0": 1558, "f1": 1840, "t": "0:52.0-1:01.4", "que_se_ve": "estrella chocolate chip y caracoles, azul", "origen": "propio", "camara": "paneo lento", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí, cambio de pista a 1:00", "voz": "«And my, what a marvelous world it was!» (0:55.9)"},
-      {"f0": 1840, "f1": 1933, "t": "1:01.4-1:04.5", "que_se_ve": "caracoles ninja star", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí, sin voz (−14 dB)", "voz": ""},
-      {"f0": 1933, "f1": 2038, "t": "1:04.5-1:08.0", "que_se_ve": "el creador en silueta frente al tanque", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": ""},
-      {"f0": 2038, "f1": 2197, "t": "1:08.0-1:13.3", "que_se_ve": "plano general del tanque con su silueta", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": ""},
-      {"f0": 2197, "f1": 2269, "t": "1:13.3-1:15.7", "que_se_ve": "cangrejo (vuelta a Thomas)", "origen": "propio", "camara": "fija", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": ""},
-      {"f0": 2269, "f1": 2353, "t": "1:15.7-1:18.5", "que_se_ve": "TÍTULO en negro: «Presented by the AC Senate Queen Ant RobinPhoenixPlays» / «I Added Creatures Into» (rojo) / «My Giant Lagoon Vivarium» (cian) / «SEASON 8 - EPISODE 1»", "origen": "gráfico", "camara": "", "zoom_velocidad": "estático, aparece en corte seco", "texto": "título", "motion_graphic": "texto con textura grunge, sin animación visible", "sfx": "", "musica": "sí", "voz": "«Enjoy!» (1:23.1, sobre el negro siguiente)"},
-      {"f0": 2353, "f1": 2487, "t": "1:18.5-1:23.0", "que_se_ve": "«Please [SUBSCRIBE] to my channel.» en máquina de escribir; a 1:20.1 aparece encima la campana y «Hit the bell button, too!»", "origen": "gráfico", "camara": "", "zoom_velocidad": "", "texto": "CTA", "motion_graphic": "dos estados en corte", "sfx": "impacto grave 1:18.53; ding 1:20.14 con la campana", "musica": "sí", "voz": ""},
-      {"f0": 2487, "f1": 2538, "t": "1:23.0-1:24.7", "que_se_ve": "negro", "origen": "", "camara": "", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "golpe grave 1:23.67", "musica": "baja", "voz": "«Enjoy!» (1:23.1)"},
-      {"f0": 2538, "f1": 2613, "t": "1:24.7-1:27.2", "que_se_ve": "«A 2X Webby Award-Winning Series / BEST ONLINE SERIES / BEST EDITING»", "origen": "gráfico", "camara": "", "zoom_velocidad": "", "texto": "premios", "motion_graphic": "", "sfx": "", "musica": "sí", "voz": ""},
-      {"f0": 2613, "f1": 2641, "t": "1:27.2-1:28.1", "que_se_ve": "negro", "origen": "", "camara": "", "zoom_velocidad": "", "texto": "", "motion_graphic": "", "sfx": "", "musica": "", "voz": ""},
-      {"f0": 2641, "f1": 2689, "t": "1:28.1-1:29.7", "que_se_ve": "«THE UGLY STAGE» blanco centrado en negro", "origen": "gráfico", "camara": "", "zoom_velocidad": "", "texto": "capítulo", "motion_graphic": "", "sfx": "", "musica": "", "voz": ""}
+      {
+        "f0": 0,
+        "f1": 180,
+        "t": "0:00.0-0:06.0",
+        "que_se_ve": "macro de cangrejo ermitaño (patas rojas) bajo la concha",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "ninguno",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sin música, ambiente de agua",
+        "voz": "«Well, this is just delightful, said Thomas…»"
+      },
+      {
+        "f0": 180,
+        "f1": 305,
+        "t": "0:06.0-0:10.2",
+        "que_se_ve": "concha del cangrejo, look teal desenfocado",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "no",
+        "voz": "«…was growing all around him»"
+      },
+      {
+        "f0": 305,
+        "f1": 480,
+        "t": "0:10.2-0:16.0",
+        "que_se_ve": "cangrejo comiendo",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "no",
+        "voz": "«I quite love it here, actually» / «Thomas had woken up…»"
+      },
+      {
+        "f0": 480,
+        "f1": 572,
+        "t": "0:16.0-0:19.1",
+        "que_se_ve": "algas marrones en azul",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "no",
+        "voz": "«…new and strange food-filled domain»"
+      },
+      {
+        "f0": 572,
+        "f1": 680,
+        "t": "0:19.1-0:22.7",
+        "que_se_ve": "concha",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "no",
+        "voz": "«…part of the lagoon he hadn't checked out before»"
+      },
+      {
+        "f0": 680,
+        "f1": 738,
+        "t": "0:22.7-0:24.6",
+        "que_se_ve": "cangrejo",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "no",
+        "voz": "«…carried to overnight»"
+      },
+      {
+        "f0": 738,
+        "f1": 809,
+        "t": "0:24.6-0:27.0",
+        "que_se_ve": "olas rompiendo en raíz de manglar (azul)",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "no",
+        "voz": "«by the waves» (0:25.1; el plano entra 0,5 s antes)"
+      },
+      {
+        "f0": 809,
+        "f1": 1259,
+        "t": "0:27.0-0:42.0",
+        "que_se_ve": "concha del cangrejo, plano de 15 s",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "zoom-out lento digital 1,000→0,914 en 14,5 s",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "entra a 0:32 (orquestal suave, −18 dB sin voz)",
+        "voz": "«But little did he know, he wasn't alone here. In fact, Thomas was a Chosen One…»"
+      },
+      {
+        "f0": 1259,
+        "f1": 1337,
+        "t": "0:42.0-0:44.6",
+        "que_se_ve": "cangrejo",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": "(pausa 0:31.5-0:41 sin voz)"
+      },
+      {
+        "f0": 1337,
+        "f1": 1408,
+        "t": "0:44.6-0:47.0",
+        "que_se_ve": "estrella de mar en azul profundo",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": "«…for the fulfilling of a great purpose»"
+      },
+      {
+        "f0": 1408,
+        "f1": 1484,
+        "t": "0:47.0-0:49.5",
+        "que_se_ve": "babosa/caracol blanco en azul",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": "«…in a great world»"
+      },
+      {
+        "f0": 1484,
+        "f1": 1558,
+        "t": "0:49.5-0:52.0",
+        "que_se_ve": "algas",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": "«…in an entirely different lagoon»"
+      },
+      {
+        "f0": 1558,
+        "f1": 1840,
+        "t": "0:52.0-1:01.4",
+        "que_se_ve": "estrella chocolate chip y caracoles, azul",
+        "origen": "propio",
+        "camara": "paneo lento",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí, cambio de pista a 1:00",
+        "voz": "«And my, what a marvelous world it was!» (0:55.9)"
+      },
+      {
+        "f0": 1840,
+        "f1": 1933,
+        "t": "1:01.4-1:04.5",
+        "que_se_ve": "caracoles ninja star",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí, sin voz (−14 dB)",
+        "voz": ""
+      },
+      {
+        "f0": 1933,
+        "f1": 2038,
+        "t": "1:04.5-1:08.0",
+        "que_se_ve": "el creador en silueta frente al tanque",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": ""
+      },
+      {
+        "f0": 2038,
+        "f1": 2197,
+        "t": "1:08.0-1:13.3",
+        "que_se_ve": "plano general del tanque con su silueta",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": ""
+      },
+      {
+        "f0": 2197,
+        "f1": 2269,
+        "t": "1:13.3-1:15.7",
+        "que_se_ve": "cangrejo (vuelta a Thomas)",
+        "origen": "propio",
+        "camara": "fija",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": ""
+      },
+      {
+        "f0": 2269,
+        "f1": 2353,
+        "t": "1:15.7-1:18.5",
+        "que_se_ve": "TÍTULO en negro: «Presented by the AC Senate Queen Ant RobinPhoenixPlays» / «I Added Creatures Into» (rojo) / «My Giant Lagoon Vivarium» (cian) / «SEASON 8 - EPISODE 1»",
+        "origen": "gráfico",
+        "camara": "",
+        "zoom_velocidad": "estático, aparece en corte seco",
+        "texto": "título",
+        "motion_graphic": "texto con textura grunge, sin animación visible",
+        "sfx": "",
+        "musica": "sí",
+        "voz": "«Enjoy!» (1:23.1, sobre el negro siguiente)"
+      },
+      {
+        "f0": 2353,
+        "f1": 2487,
+        "t": "1:18.5-1:23.0",
+        "que_se_ve": "«Please [SUBSCRIBE] to my channel.» en máquina de escribir; a 1:20.1 aparece encima la campana y «Hit the bell button, too!»",
+        "origen": "gráfico",
+        "camara": "",
+        "zoom_velocidad": "",
+        "texto": "CTA",
+        "motion_graphic": "dos estados en corte",
+        "sfx": "impacto grave 1:18.53; ding 1:20.14 con la campana",
+        "musica": "sí",
+        "voz": ""
+      },
+      {
+        "f0": 2487,
+        "f1": 2538,
+        "t": "1:23.0-1:24.7",
+        "que_se_ve": "negro",
+        "origen": "",
+        "camara": "",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "golpe grave 1:23.67",
+        "musica": "baja",
+        "voz": "«Enjoy!» (1:23.1)"
+      },
+      {
+        "f0": 2538,
+        "f1": 2613,
+        "t": "1:24.7-1:27.2",
+        "que_se_ve": "«A 2X Webby Award-Winning Series / BEST ONLINE SERIES / BEST EDITING»",
+        "origen": "gráfico",
+        "camara": "",
+        "zoom_velocidad": "",
+        "texto": "premios",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "sí",
+        "voz": ""
+      },
+      {
+        "f0": 2613,
+        "f1": 2641,
+        "t": "1:27.2-1:28.1",
+        "que_se_ve": "negro",
+        "origen": "",
+        "camara": "",
+        "zoom_velocidad": "",
+        "texto": "",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": ""
+      },
+      {
+        "f0": 2641,
+        "f1": 2689,
+        "t": "1:28.1-1:29.7",
+        "que_se_ve": "«THE UGLY STAGE» blanco centrado en negro",
+        "origen": "gráfico",
+        "camara": "",
+        "zoom_velocidad": "",
+        "texto": "capítulo",
+        "motion_graphic": "",
+        "sfx": "",
+        "musica": "",
+        "voz": ""
+      }
     ],
     "titulo_cabecera": {
       "como_se_construye": "Tarjeta estática en negro, entra y sale en corte seco (sin revelado ni cinética). Cuatro líneas: patrocinio (Senado de mecenas «AC Senate»), título en dos colores y dos fuentes con textura de metal oxidado/grunge, y «SEASON 8 - EPISODE 1» en sans extendida fina.",
@@ -260,20 +1019,124 @@
     "nota": "Nunca habla a cámara: primera silueta a 1:04.5 (sin voz) y primera voz en primera persona sobre su silueta a 1:29.7 («Lumantia, anxious, worried, excited…»)."
   },
   "motion_graphics": [
-    {"tipo": "tarjeta de capítulo en negro", "veces": 4, "ejemplos": ["THE UGLY STAGE 1:28.1-1:29.7 (1,6 s)", "DEATH BY BEACHING 12:21.7-12:23.4 (1,7 s)", "LOW TIDE 15:12.8-15:14.9 (2,1 s, tras fundido a negro 15:10.8-15:12.4)", "3 HRS LATER 19:21.1-19:25.2 (4,1 s)"], "entrada_salida": "corte seco a negro, texto ya presente en el primer fotograma; sale en corte (DEATH BY BEACHING sale con revelado de luz desde negro, ~2 s)", "posicion": "centro exacto", "tamaño": "alto de letra 83-102 px (0,077-0,094)", "color": "#F0F0F0 sobre #000000", "sonido": "nada confirmado; 15:12.86 entra la música con LOW TIDE", "cuando": "Antes de cada bloque de tensión o salto de tiempo; nunca sobre imagen."},
-    {"tipo": "rótulo de especie (lower third)", "veces": 7, "ejemplos": ["HALLOWEEN HERMIT CRABS / Ciliopagurus strigatus 4:24.8-4:27.1 (2,3 s)", "CHOCOLATE CHIP STARFISH (5:47.6-5:53.3, plano #83)", "LINCKIA STARFISH (6:18.9-6:26.9)", "TURBO SNAILS (8:18.3-8:22.0)", "NASSARIUS SNAILS (8:58.4-9:00.7)", "BUMBLEBEE SNAILS (10:39.9-10:46.0)", "NINJA STAR SNAILS (11:08.6-11:15.0)"], "entrada_salida": "fundido corto ~0,2 s (4:24.8→4:25.0) y salida en ~0,2 s antes del corte", "posicion": "abajo-izquierda, x=40, base a y≈1050", "tamaño": "nombre 33 px de alto de letra (0,031); latín en cursiva fina ~20 px (0,019)", "color": "blanco puro, sin caja ni sombra visible", "sonido": "ninguno", "cuando": "Sobre el plano del cuenco en estudio, ~0,7 s después de decir el nombre común."},
-    {"tipo": "rótulo de lugar/concepto", "veces": 2, "ejemplos": ["Logo «Lumantia / GIANT LAGOON VIVARIUM» 1:51.7-1:54.3 (2,6 s) en «This is Lumantia» (1:51.3)", "«DIATOMS / microalgae» 2:45.7 (fundido) -2:49.7, palabra «diatomes» 2:45.2"], "posicion": "abajo-izquierda", "tamaño": "Lumantia 118 px (0,11) dorado grunge + subtítulo 30 px; DIATOMS 47 px (0,044) + microalgae fino", "color": "Lumantia dorado #C8A040 texturado; DIATOMS gris claro #E0E0E0", "sonido": "dudoso (riser/swoosh candidatos 1:51.0, 2:45.7 sin firma clara)"},
-    {"tipo": "barra de redes «ADD ME:»", "veces": 1, "ejemplos": ["1:31.8-1:35.7 (3,9 s) TikTok, X, Instagram, Facebook @AntsCanada"], "posicion": "franja inferior a todo el ancho, iconos de color", "tamaño": "iconos ~95 px (0,09)", "cuando": "Primer plano del cuerpo del vídeo, tras el capítulo."},
-    {"tipo": "botón SUBSCRIBE", "veces": 1, "ejemplos": ["25:38.5-25:44.3: fundido de entrada 25:38.5-25:39.0, fijo hasta 25:43.6, fundido de salida hasta 25:44.3"], "posicion": "centro de la pantalla", "tamaño": "~1020×230 px (0,53 del ancho, ~0,21 del alto)", "color": "rojo #D00000 con degradado y logo de YouTube blanco", "disparador": "la palabra «subscribe» (25:38.3): entra +0,2 s", "sonido": "ninguno confirmado"},
-    {"tipo": "CTA de texto", "veces": 2, "ejemplos": ["«HIT THE 'THUMBS UP' IF YOU FIND THESE STARFISH CUTE!» 7:28.1-~7:32.4 arriba, sobre macro de estrellas, sin voz que lo pida", "«LEAVE YOUR NAME SUGGESTIONS IN THE COMMENTS!» 11:36.0-11:38.4 abajo, mientras lo dice («let me know your name suggestions» 11:35-11:38)"], "tamaño": "41-43 px (0,038-0,040)", "color": "blanco con sombra suave", "entrada_salida": "fundido ~0,3 s"},
-    {"tipo": "texto-reacción del editor", "veces": 1, "ejemplos": ["«YAY!!! :*)» 21:52.5-21:55.7 (3,2 s) cuando el agua cubre a la estrella, en un hueco sin voz"], "posicion": "centro-abajo", "tamaño": "128 px (0,12)", "color": "blanco roto con textura de sello"},
-    {"tipo": "cierre en negro", "veces": 4, "ejemplos": ["TO BE CONTINUED… 26:30.5-26:33.0", "UP NEXT / OPERATION: FISH 26:33.0-26:36.0", "VOTE IN MY COMMUNITY TAB TO AFFECT THIS STORY! 26:36.0-26:38.5", "Special thanks to our AC Senate: Queen Ant RobinPhoenixPlays 26:38.5-26:39.8"]},
-    {"tipo": "pantalla final", "veces": 1, "ejemplos": ["26:39.8-26:59.8 (20 s): pez amarillo sobre coral, «A BRAND NEW ANT VIDEO UPLOADED EVERY WEEK!» arriba, flecha roja SUBSCRIBE arriba-derecha, flecha verde ANT STUFF abajo-izquierda"]}
+    {
+      "tipo": "tarjeta de capítulo en negro",
+      "veces": 4,
+      "ejemplos": [
+        "THE UGLY STAGE 1:28.1-1:29.7 (1,6 s)",
+        "DEATH BY BEACHING 12:21.7-12:23.4 (1,7 s)",
+        "LOW TIDE 15:12.8-15:14.9 (2,1 s, tras fundido a negro 15:10.8-15:12.4)",
+        "3 HRS LATER 19:21.1-19:25.2 (4,1 s)"
+      ],
+      "entrada_salida": "corte seco a negro, texto ya presente en el primer fotograma; sale en corte (DEATH BY BEACHING sale con revelado de luz desde negro, ~2 s)",
+      "posicion": "centro exacto",
+      "tamaño": "alto de letra 83-102 px (0,077-0,094)",
+      "color": "#F0F0F0 sobre #000000",
+      "sonido": "nada confirmado; 15:12.86 entra la música con LOW TIDE",
+      "cuando": "Antes de cada bloque de tensión o salto de tiempo; nunca sobre imagen."
+    },
+    {
+      "tipo": "rótulo de especie (lower third)",
+      "veces": 7,
+      "ejemplos": [
+        "HALLOWEEN HERMIT CRABS / Ciliopagurus strigatus 4:24.8-4:27.1 (2,3 s)",
+        "CHOCOLATE CHIP STARFISH (5:47.6-5:53.3, plano #83)",
+        "LINCKIA STARFISH (6:18.9-6:26.9)",
+        "TURBO SNAILS (8:18.3-8:22.0)",
+        "NASSARIUS SNAILS (8:58.4-9:00.7)",
+        "BUMBLEBEE SNAILS (10:39.9-10:46.0)",
+        "NINJA STAR SNAILS (11:08.6-11:15.0)"
+      ],
+      "entrada_salida": "fundido corto ~0,2 s (4:24.8→4:25.0) y salida en ~0,2 s antes del corte",
+      "posicion": "abajo-izquierda, x=40, base a y≈1050",
+      "tamaño": "nombre 33 px de alto de letra (0,031); latín en cursiva fina ~20 px (0,019)",
+      "color": "blanco puro, sin caja ni sombra visible",
+      "sonido": "ninguno",
+      "cuando": "Sobre el plano del cuenco en estudio, ~0,7 s después de decir el nombre común."
+    },
+    {
+      "tipo": "rótulo de lugar/concepto",
+      "veces": 2,
+      "ejemplos": [
+        "Logo «Lumantia / GIANT LAGOON VIVARIUM» 1:51.7-1:54.3 (2,6 s) en «This is Lumantia» (1:51.3)",
+        "«DIATOMS / microalgae» 2:45.7 (fundido) -2:49.7, palabra «diatomes» 2:45.2"
+      ],
+      "posicion": "abajo-izquierda",
+      "tamaño": "Lumantia 118 px (0,11) dorado grunge + subtítulo 30 px; DIATOMS 47 px (0,044) + microalgae fino",
+      "color": "Lumantia dorado #C8A040 texturado; DIATOMS gris claro #E0E0E0",
+      "sonido": "dudoso (riser/swoosh candidatos 1:51.0, 2:45.7 sin firma clara)"
+    },
+    {
+      "tipo": "barra de redes «ADD ME:»",
+      "veces": 1,
+      "ejemplos": [
+        "1:31.8-1:35.7 (3,9 s) TikTok, X, Instagram, Facebook @AntsCanada"
+      ],
+      "posicion": "franja inferior a todo el ancho, iconos de color",
+      "tamaño": "iconos ~95 px (0,09)",
+      "cuando": "Primer plano del cuerpo del vídeo, tras el capítulo."
+    },
+    {
+      "tipo": "botón SUBSCRIBE",
+      "veces": 1,
+      "ejemplos": [
+        "25:38.5-25:44.3: fundido de entrada 25:38.5-25:39.0, fijo hasta 25:43.6, fundido de salida hasta 25:44.3"
+      ],
+      "posicion": "centro de la pantalla",
+      "tamaño": "~1020×230 px (0,53 del ancho, ~0,21 del alto)",
+      "color": "rojo #D00000 con degradado y logo de YouTube blanco",
+      "disparador": "la palabra «subscribe» (25:38.3): entra +0,2 s",
+      "sonido": "ninguno confirmado"
+    },
+    {
+      "tipo": "CTA de texto",
+      "veces": 2,
+      "ejemplos": [
+        "«HIT THE 'THUMBS UP' IF YOU FIND THESE STARFISH CUTE!» 7:28.1-~7:32.4 arriba, sobre macro de estrellas, sin voz que lo pida",
+        "«LEAVE YOUR NAME SUGGESTIONS IN THE COMMENTS!» 11:36.0-11:38.4 abajo, mientras lo dice («let me know your name suggestions» 11:35-11:38)"
+      ],
+      "tamaño": "41-43 px (0,038-0,040)",
+      "color": "blanco con sombra suave",
+      "entrada_salida": "fundido ~0,3 s"
+    },
+    {
+      "tipo": "texto-reacción del editor",
+      "veces": 1,
+      "ejemplos": [
+        "«YAY!!! :*)» 21:52.5-21:55.7 (3,2 s) cuando el agua cubre a la estrella, en un hueco sin voz"
+      ],
+      "posicion": "centro-abajo",
+      "tamaño": "128 px (0,12)",
+      "color": "blanco roto con textura de sello"
+    },
+    {
+      "tipo": "cierre en negro",
+      "veces": 4,
+      "ejemplos": [
+        "TO BE CONTINUED… 26:30.5-26:33.0",
+        "UP NEXT / OPERATION: FISH 26:33.0-26:36.0",
+        "VOTE IN MY COMMUNITY TAB TO AFFECT THIS STORY! 26:36.0-26:38.5",
+        "Special thanks to our AC Senate: Queen Ant RobinPhoenixPlays 26:38.5-26:39.8"
+      ]
+    },
+    {
+      "tipo": "pantalla final",
+      "veces": 1,
+      "ejemplos": [
+        "26:39.8-26:59.8 (20 s): pez amarillo sobre coral, «A BRAND NEW ANT VIDEO UPLOADED EVERY WEEK!» arriba, flecha roja SUBSCRIBE arriba-derecha, flecha verde ANT STUFF abajo-izquierda"
+      ]
+    }
   ],
   "cortes": {
     "total": 347,
     "por_minuto": 12.9,
-    "s_por_plano": {"media": 4.65, "mediana": 3.94, "p10": 1.74, "p90": 8.44, "max": 25.49},
+    "s_por_plano": {
+      "media": 4.65,
+      "mediana": 3.94,
+      "p10": 1.74,
+      "p90": 8.44,
+      "max": 25.49
+    },
     "menos_de_1s_pct": 1,
     "mas_de_5s_pct": 34,
     "rafagas_por_min": 0,
@@ -284,29 +1147,144 @@
     "cortes_en_beat": "39 % de los cortes dentro de música caen en acento (audio.json); 45 de 347 cortes coinciden con acento: el montaje no va a compás."
   },
   "zooms": [
-    {"tipo": "zoom lento digital (in)", "escala": "1,000→1,02-1,05", "duracion": "3,5-8,5 s", "curva": "lineal", "ejemplos": ["1:29.8-1:38.4 1,000→1,053 (0,62 %/s) sobre su silueta", "16:56.6-17:00.6 1,000→1,047 (1,34 %/s) estrella en el cristal", "19:30.6-19:34.8 1,000→1,042 (1,21 %/s)"], "frecuencia": "≈1 de cada 3 planos medidos"},
-    {"tipo": "zoom lento digital (out)", "escala": "1,000→0,914", "duracion": "14,5 s", "curva": "lineal, arranca a mitad del plano", "ejemplos": ["0:27.1-0:41.9 concha de Thomas en el cold open"]},
-    {"tipo": "punch-in / corte de escala", "escala": "no", "nota": "Ninguno a la vista en las hojas. medir_zoom marca saltos en 3:38.2-3:52.1 (×1,35) y 17:19.5-17:45.0 (×1,64) pero son planos con agua/algas en movimiento: probable error de medida (ver dudas)."}
+    {
+      "tipo": "zoom lento digital (in)",
+      "escala": "1,000→1,02-1,05",
+      "duracion": "3,5-8,5 s",
+      "curva": "lineal",
+      "ejemplos": [
+        "1:29.8-1:38.4 1,000→1,053 (0,62 %/s) sobre su silueta",
+        "16:56.6-17:00.6 1,000→1,047 (1,34 %/s) estrella en el cristal",
+        "19:30.6-19:34.8 1,000→1,042 (1,21 %/s)"
+      ],
+      "frecuencia": "≈1 de cada 3 planos medidos"
+    },
+    {
+      "tipo": "zoom lento digital (out)",
+      "escala": "1,000→0,914",
+      "duracion": "14,5 s",
+      "curva": "lineal, arranca a mitad del plano",
+      "ejemplos": [
+        "0:27.1-0:41.9 concha de Thomas en el cold open"
+      ]
+    },
+    {
+      "tipo": "punch-in / corte de escala",
+      "escala": "no",
+      "nota": "Ninguno a la vista en las hojas. medir_zoom marca saltos en 3:38.2-3:52.1 (×1,35) y 17:19.5-17:45.0 (×1,64) pero son planos con agua/algas en movimiento: probable error de medida (ver dudas)."
+    }
   ],
   "textos": [
-    {"tipo": "título", "texto": "I Added Creatures Into / My Giant Lagoon Vivarium / SEASON 8 - EPISODE 1", "desde": "1:15.7", "hasta": "1:18.5", "fuente_top3": "rojo: Cormorant Garamond 700 (−0,123), Caveat 600 (−0,136), Bodoni Moda 500 (−0,154); cian: Manrope 600 (+0,010), DM Serif Display (−0,052), Roboto 500 (−0,073) → ninguna fiable, display grunge a medida", "tamaño": "0,14 + 0,19 de alto", "posicion": "centro", "sobre": "negro"},
-    {"tipo": "capítulo", "texto": "THE UGLY STAGE / DEATH BY BEACHING / LOW TIDE / 3 HRS LATER", "fuente_top3": "Chakra Petch (+0,528), Archivo 600 (+0,514), Saira 700 (+0,495); a ojo: sans geométrica ancha en negrita, mayúsculas", "tamaño": "0,077-0,094", "posicion": "centro", "duracion_s": "1,6-4,1", "sobre": "negro"},
-    {"tipo": "especie (lower third)", "texto": "HALLOWEEN HERMIT CRABS + Ciliopagurus strigatus", "fuente_top3": "Inter 600 (+0,365), Archivo 600 (+0,348), Manrope 600 (+0,315); a ojo: sans extendida tipo «Good Times»/Michroma, latín en extendida fina cursiva", "tamaño": "0,031 nombre / 0,019 latín", "posicion": "abajo-izquierda (x 40 px, y 982-1052)", "duracion_s": "2,3 (4:24.8-4:27.1)", "sobre": "recurso (cuenco en estudio)"},
-    {"tipo": "lugar (logo del vivario)", "texto": "Lumantia / GIANT LAGOON VIVARIUM", "fuente_top3": "Oswald 500 (+0,224), Roboto 500 (+0,204), Inter Tight 600 (+0,199); a ojo: serif condensada dorada con textura (logo hecho a mano)", "tamaño": "0,11", "posicion": "abajo-izquierda", "duracion_s": 2.6, "sobre": "silueta del creador"},
-    {"tipo": "concepto", "texto": "DIATOMS / microalgae", "fuente_top3": "Cormorant Garamond 500 (−0,749), Cinzel 500, Bodoni Moda 500 → lectura fallida; a ojo: sans geométrica ancha gris claro (la misma familia que los capítulos)", "tamaño": "0,044", "posicion": "abajo-izquierda", "duracion_s": 3.1, "sobre": "recurso"},
-    {"tipo": "CTA", "texto": "HIT THE 'THUMBS UP' IF YOU FIND THESE STARFISH CUTE! / LEAVE YOUR NAME SUGGESTIONS IN THE COMMENTS!", "fuente_top3": "Work Sans 600 (+0,392), Figtree 600 (+0,350), Chakra Petch (+0,316) / Archivo 600 (+0,433), Chakra Petch (+0,384), Rubik 700 (+0,353)", "tamaño": "0,038-0,040", "posicion": "arriba centrado / abajo centrado", "duracion_s": "≈4 / 2,4", "sobre": "recurso"},
-    {"tipo": "comentario del editor", "texto": "YAY!!! :*)", "fuente_top3": "Figtree 600 (+0,347), DM Sans 700 (+0,311), Work Sans 600 (+0,273); a ojo: sans negrita con textura de sello desgastado", "tamaño": "0,12", "posicion": "centro-abajo", "duracion_s": 3.2, "sobre": "recurso"},
-    {"tipo": "tarjeta de suscripción (intro)", "texto": "Please [SUBSCRIBE] to my channel. / Hit the bell button, too!", "fuente_top3": "Courier Prime (+0,279), IBM Plex Mono (+0,109), Space Mono (−0,069): máquina de escribir monoespaciada", "tamaño": "≈0,046", "posicion": "centro", "duracion_s": 4.5, "sobre": "negro"},
-    {"tipo": "cierre", "texto": "TO BE CONTINUED… / UP NEXT OPERATION: FISH", "fuente_top3": "Work Sans 600 (+0,467), Inter Tight 600, DM Sans 700 / Archivo 600 (+0,583), DM Sans 700 (+0,580), Manrope 800 (+0,569)", "tamaño": "0,046 / 0,071 (+ «UP NEXT» 0,033 fina)", "posicion": "centro", "sobre": "negro"}
+    {
+      "tipo": "título",
+      "texto": "I Added Creatures Into / My Giant Lagoon Vivarium / SEASON 8 - EPISODE 1",
+      "desde": "1:15.7",
+      "hasta": "1:18.5",
+      "fuente_top3": "rojo: Cormorant Garamond 700 (−0,123), Caveat 600 (−0,136), Bodoni Moda 500 (−0,154); cian: Manrope 600 (+0,010), DM Serif Display (−0,052), Roboto 500 (−0,073) → ninguna fiable, display grunge a medida",
+      "tamaño": "0,14 + 0,19 de alto",
+      "posicion": "centro",
+      "sobre": "negro"
+    },
+    {
+      "tipo": "capítulo",
+      "texto": "THE UGLY STAGE / DEATH BY BEACHING / LOW TIDE / 3 HRS LATER",
+      "fuente_top3": "Chakra Petch (+0,528), Archivo 600 (+0,514), Saira 700 (+0,495); a ojo: sans geométrica ancha en negrita, mayúsculas",
+      "tamaño": "0,077-0,094",
+      "posicion": "centro",
+      "duracion_s": "1,6-4,1",
+      "sobre": "negro"
+    },
+    {
+      "tipo": "especie (lower third)",
+      "texto": "HALLOWEEN HERMIT CRABS + Ciliopagurus strigatus",
+      "fuente_top3": "Inter 600 (+0,365), Archivo 600 (+0,348), Manrope 600 (+0,315); a ojo: sans extendida tipo «Good Times»/Michroma, latín en extendida fina cursiva",
+      "tamaño": "0,031 nombre / 0,019 latín",
+      "posicion": "abajo-izquierda (x 40 px, y 982-1052)",
+      "duracion_s": "2,3 (4:24.8-4:27.1)",
+      "sobre": "recurso (cuenco en estudio)"
+    },
+    {
+      "tipo": "lugar (logo del vivario)",
+      "texto": "Lumantia / GIANT LAGOON VIVARIUM",
+      "fuente_top3": "Oswald 500 (+0,224), Roboto 500 (+0,204), Inter Tight 600 (+0,199); a ojo: serif condensada dorada con textura (logo hecho a mano)",
+      "tamaño": "0,11",
+      "posicion": "abajo-izquierda",
+      "duracion_s": 2.6,
+      "sobre": "silueta del creador"
+    },
+    {
+      "tipo": "concepto",
+      "texto": "DIATOMS / microalgae",
+      "fuente_top3": "Cormorant Garamond 500 (−0,749), Cinzel 500, Bodoni Moda 500 → lectura fallida; a ojo: sans geométrica ancha gris claro (la misma familia que los capítulos)",
+      "tamaño": "0,044",
+      "posicion": "abajo-izquierda",
+      "duracion_s": 3.1,
+      "sobre": "recurso"
+    },
+    {
+      "tipo": "CTA",
+      "texto": "HIT THE 'THUMBS UP' IF YOU FIND THESE STARFISH CUTE! / LEAVE YOUR NAME SUGGESTIONS IN THE COMMENTS!",
+      "fuente_top3": "Work Sans 600 (+0,392), Figtree 600 (+0,350), Chakra Petch (+0,316) / Archivo 600 (+0,433), Chakra Petch (+0,384), Rubik 700 (+0,353)",
+      "tamaño": "0,038-0,040",
+      "posicion": "arriba centrado / abajo centrado",
+      "duracion_s": "≈4 / 2,4",
+      "sobre": "recurso"
+    },
+    {
+      "tipo": "comentario del editor",
+      "texto": "YAY!!! :*)",
+      "fuente_top3": "Figtree 600 (+0,347), DM Sans 700 (+0,311), Work Sans 600 (+0,273); a ojo: sans negrita con textura de sello desgastado",
+      "tamaño": "0,12",
+      "posicion": "centro-abajo",
+      "duracion_s": 3.2,
+      "sobre": "recurso"
+    },
+    {
+      "tipo": "tarjeta de suscripción (intro)",
+      "texto": "Please [SUBSCRIBE] to my channel. / Hit the bell button, too!",
+      "fuente_top3": "Courier Prime (+0,279), IBM Plex Mono (+0,109), Space Mono (−0,069): máquina de escribir monoespaciada",
+      "tamaño": "≈0,046",
+      "posicion": "centro",
+      "duracion_s": 4.5,
+      "sobre": "negro"
+    },
+    {
+      "tipo": "cierre",
+      "texto": "TO BE CONTINUED… / UP NEXT OPERATION: FISH",
+      "fuente_top3": "Work Sans 600 (+0,467), Inter Tight 600, DM Sans 700 / Archivo 600 (+0,583), DM Sans 700 (+0,580), Manrope 800 (+0,569)",
+      "tamaño": "0,046 / 0,071 (+ «UP NEXT» 0,033 fina)",
+      "posicion": "centro",
+      "sobre": "negro"
+    }
   ],
   "textos_resumen": "≈ 16 textos en 27 min (0,6/min), de ellos 9 en tarjetas negras o pantalla final; sobre imagen solo 10 (7 especies, 2 rótulos de concepto, 2 CTA, 1 YAY, botón). Nunca hay cifras ni fechas sobreimpresas, ni citas; los números se dicen en off («4 to 5 hours», «up to a foot») sin rótulo.",
   "subtitulos": "No hay subtítulos quemados ni texto de la locución en pantalla.",
   "sfx": {
     "confirmados": [
-      {"t": "1:18.53", "tipo": "impacto grave (mancha ancha en graves que se apaga ~1 s)", "acompaña_a": "corte del título a la tarjeta «Please SUBSCRIBE»", "respecto_voz_db": 12.8},
-      {"t": "1:20.14", "tipo": "ding/campana (rayas horizontales que se apagan)", "acompaña_a": "aparece el icono de la campana «Hit the bell button, too!»", "respecto_voz_db": null},
-      {"t": "1:23.67", "tipo": "impacto/boom grave en negro", "acompaña_a": "negro entre la tarjeta de suscripción y la de premios Webby (1:24.7)", "respecto_voz_db": 20.6},
-      {"t": "26:33.10", "tipo": "whoosh/impacto corto (banda vertical ancha de ~0,3 s)", "acompaña_a": "aparece «UP NEXT / OPERATION: FISH»", "respecto_voz_db": 12.9}
+      {
+        "t": "1:18.53",
+        "tipo": "impacto grave (mancha ancha en graves que se apaga ~1 s)",
+        "acompaña_a": "corte del título a la tarjeta «Please SUBSCRIBE»",
+        "respecto_voz_db": 12.8
+      },
+      {
+        "t": "1:20.14",
+        "tipo": "ding/campana (rayas horizontales que se apagan)",
+        "acompaña_a": "aparece el icono de la campana «Hit the bell button, too!»",
+        "respecto_voz_db": null
+      },
+      {
+        "t": "1:23.67",
+        "tipo": "impacto/boom grave en negro",
+        "acompaña_a": "negro entre la tarjeta de suscripción y la de premios Webby (1:24.7)",
+        "respecto_voz_db": 20.6
+      },
+      {
+        "t": "26:33.10",
+        "tipo": "whoosh/impacto corto (banda vertical ancha de ~0,3 s)",
+        "acompaña_a": "aparece «UP NEXT / OPERATION: FISH»",
+        "respecto_voz_db": 12.9
+      }
     ],
     "por_minuto": 0.15,
     "reglas": "El cuerpo del vídeo (1:29-26:29) no lleva efectos: ni en cortes, ni en rótulos de especie, ni en el botón de suscribir, ni en las tarjetas de capítulo. Los efectos solo marcan las tarjetas gráficas de la cabecera y el cierre.",
@@ -316,17 +1294,69 @@
     "proporcion_pct": 56,
     "sin_musica": "43 % del vídeo en huecos sin música ≥ 8 s (698 s): 0:00-0:32 (cold open con voz sola), 2:32-4:01 (89 s, explicación), 6:23-7:27, 16:24-17:06, 19:27-21:05 (98 s, la espera angustiosa: solo voz y ambiente), 22:09-22:49, 23:54-24:42, 24:50-25:32.",
     "por_partes": [
-      {"parte": "0:32-1:26 cold open/cabecera", "nivel_db": -22.8, "sin_voz_db": -18.0, "voz_menos_musica_db": 5.3, "caracter": "orquestal/ambiental de fábula (a ojo de nivel; no se oye)"},
-      {"parte": "1:29-2:32 presentación", "nivel_db": "−30 a −37", "voz_menos_musica_db": "10-16", "caracter": "tramos cortos de 4-12 s"},
-      {"parte": "4:01-12:00 suelta de especies", "nivel_db": "−31 a −35", "sin_voz_db": "−21 a −27", "voz_menos_musica_db": "13-16", "caracter": "cama larga 8:24-9:59 y 10:08-11:57"},
-      {"parte": "12:11-13:20 noche", "nivel_db": "−25 a −29", "voz_menos_musica_db": "1,4-6,1", "caracter": "cambio de pista 12:22 con DEATH BY BEACHING; música alta casi pegada a la voz"},
-      {"parte": "14:02-16:24 explicación y LOW TIDE", "nivel_db": -31.1, "voz_menos_musica_db": 11.3, "caracter": "entra con la tarjeta LOW TIDE 15:12.9"},
-      {"parte": "17:06-19:27 la estrella que no baja", "nivel_db": "−22,8 / −24,0", "sin_voz_db": -17.8, "voz_menos_musica_db": "5,8-7,7", "caracter": "pico de tensión; cambios de pista 18:48 y 19:02; corta en seco antes de 3 HRS LATER"},
-      {"parte": "21:05-23:54 vuelve la marea", "nivel_db": "−28 a −32", "voz_menos_musica_db": "7-13"},
-      {"parte": "24:42-26:25 reflexión", "nivel_db": "−32 a −36", "voz_menos_musica_db": "11-16"},
-      {"parte": "26:25-26:59 teaser y final", "nivel_db": -20.3, "sin_voz_db": -17.0, "voz_menos_musica_db": -2.4, "caracter": "la música pasa por encima de la voz en el «welcome to Season 8, let's go!»"}
+      {
+        "parte": "0:32-1:26 cold open/cabecera",
+        "nivel_db": -22.8,
+        "sin_voz_db": -18.0,
+        "voz_menos_musica_db": 5.3,
+        "caracter": "orquestal/ambiental de fábula (a ojo de nivel; no se oye)"
+      },
+      {
+        "parte": "1:29-2:32 presentación",
+        "nivel_db": "−30 a −37",
+        "voz_menos_musica_db": "10-16",
+        "caracter": "tramos cortos de 4-12 s"
+      },
+      {
+        "parte": "4:01-12:00 suelta de especies",
+        "nivel_db": "−31 a −35",
+        "sin_voz_db": "−21 a −27",
+        "voz_menos_musica_db": "13-16",
+        "caracter": "cama larga 8:24-9:59 y 10:08-11:57"
+      },
+      {
+        "parte": "12:11-13:20 noche",
+        "nivel_db": "−25 a −29",
+        "voz_menos_musica_db": "1,4-6,1",
+        "caracter": "cambio de pista 12:22 con DEATH BY BEACHING; música alta casi pegada a la voz"
+      },
+      {
+        "parte": "14:02-16:24 explicación y LOW TIDE",
+        "nivel_db": -31.1,
+        "voz_menos_musica_db": 11.3,
+        "caracter": "entra con la tarjeta LOW TIDE 15:12.9"
+      },
+      {
+        "parte": "17:06-19:27 la estrella que no baja",
+        "nivel_db": "−22,8 / −24,0",
+        "sin_voz_db": -17.8,
+        "voz_menos_musica_db": "5,8-7,7",
+        "caracter": "pico de tensión; cambios de pista 18:48 y 19:02; corta en seco antes de 3 HRS LATER"
+      },
+      {
+        "parte": "21:05-23:54 vuelve la marea",
+        "nivel_db": "−28 a −32",
+        "voz_menos_musica_db": "7-13"
+      },
+      {
+        "parte": "24:42-26:25 reflexión",
+        "nivel_db": "−32 a −36",
+        "voz_menos_musica_db": "11-16"
+      },
+      {
+        "parte": "26:25-26:59 teaser y final",
+        "nivel_db": -20.3,
+        "sin_voz_db": -17.0,
+        "voz_menos_musica_db": -2.4,
+        "caracter": "la música pasa por encima de la voz en el «welcome to Season 8, let's go!»"
+      }
     ],
-    "cambios_de_pista": ["1:00", "12:22 (capítulo DEATH BY BEACHING)", "18:48", "19:02"],
+    "cambios_de_pista": [
+      "1:00",
+      "12:22 (capítulo DEATH BY BEACHING)",
+      "18:48",
+      "19:02"
+    ],
     "silencios_como_golpe": "Corte de música en seco a 19:27 (tras el clímax de tensión) y 98 s de espera solo con voz; negro sin música 1:27.2-1:28.1 antes del primer capítulo; fundido a negro 15:10.8-15:12.4 y la música entra con LOW TIDE (15:12.86).",
     "musica_a_ritmo": "No (39 % de cortes en beat dentro de música, al azar).",
     "lufs_integrado": -16.0,
@@ -339,10 +1369,28 @@
   "broll": "Es todo b-roll: 90,7 % del tiempo es recurso sobre voz en off. Metraje propio en macro del vivario (83 %), archivo de episodios anteriores (2,3 %), stock de naturaleza (1,6 %, 9 planos, siempre en frases sobre la naturaleza fuera del tanque). Planos de 1,7-8,3 s (p10-p90).",
   "voz_en_off": "100 % guionada y grabada aparte (locución limpia, sin reverb de sala, −20,4 dB de media, rango estrecho, LRA 4,3). Narración literaria en pasado y primera persona («I stared at the world below the waters…»), con exclamaciones actuadas en presente («Oh man!», «So cool!», «What?», «No way!»), apelaciones al público («you guys will totally trip out», «AC Family») y dos registros: cuento en tercera persona en el cold open y divulgación en el cuerpo. Habla 84 % del tiempo.",
   "transiciones": [
-    {"tipo": "fundido a negro", "donde": "15:10.8-15:12.4", "duracion_f": 48, "para": "antes de la tarjeta LOW TIDE (paso a la mañana siguiente)"},
-    {"tipo": "revelado de luz desde negro (máscara izquierda→derecha)", "donde": "12:23.5-12:25.6", "duracion_f": 63, "para": "salida de DEATH BY BEACHING a la noche"},
-    {"tipo": "fundido de botón", "donde": "25:38.5-25:39.0 entrada / 25:43.6-25:44.3 salida", "duracion_f": "15 / 21"},
-    {"tipo": "corte seco", "donde": "todo lo demás", "para": "99 % de los cambios de plano"}
+    {
+      "tipo": "fundido a negro",
+      "donde": "15:10.8-15:12.4",
+      "duracion_f": 48,
+      "para": "antes de la tarjeta LOW TIDE (paso a la mañana siguiente)"
+    },
+    {
+      "tipo": "revelado de luz desde negro (máscara izquierda→derecha)",
+      "donde": "12:23.5-12:25.6",
+      "duracion_f": 63,
+      "para": "salida de DEATH BY BEACHING a la noche"
+    },
+    {
+      "tipo": "fundido de botón",
+      "donde": "25:38.5-25:39.0 entrada / 25:43.6-25:44.3 salida",
+      "duracion_f": "15 / 21"
+    },
+    {
+      "tipo": "corte seco",
+      "donde": "todo lo demás",
+      "para": "99 % de los cambios de plano"
+    }
   ],
   "cierre": "25:35.9 CTA hablado «AC Family, do remember to subscribe… to follow this continuing story» con botón SUBSCRIBE 25:38.5-25:44.3; 25:48-25:57 cierra el cold open nombrando al cangrejo «Dia-Thomas»; 25:59-26:25 teaser del siguiente capítulo («Phase 2 of the War Against the Brown Fur… Operation Fish») con chiste «make Lumantia greater, I mean awesome again»; 26:25 «AC Family, welcome to Season 8, let's go!» con música arriba; 26:29.1 negro; TO BE CONTINUED (2,5 s), UP NEXT: OPERATION: FISH (3 s), VOTE IN MY COMMUNITY TAB (2,5 s, también dicho en off 26:35.8), créditos a mecenas (1,3 s); pantalla final 20 s con flechas SUBSCRIBE y ANT STUFF.",
   "para_el_estilo": [
@@ -360,19 +1408,44 @@
   ],
   "para_la_base": [],
   "para_el_motor": {
-    "CAMBIO_CADA": [1.7, 3.9, 8.3],
-    "ESCALAS": [1.0],
+    "CAMBIO_CADA": [
+      1.7,
+      3.9,
+      8.3
+    ],
+    "ESCALAS": [
+      1.0
+    ],
     "Z_FUERTE": null,
-    "ZOOM_LENTO_PCT_S": [0.6, 1.3],
+    "ZOOM_LENTO_PCT_S": [
+      0.6,
+      1.3
+    ],
     "PRESENTADOR_PCT": 9.3,
-    "PRESENTADOR_PLANO_S": [2.3, 4.1, 8.3],
+    "PRESENTADOR_PLANO_S": [
+      2.3,
+      4.1,
+      8.3
+    ],
     "RECURSO_ADELANTO_S": -1.45,
     "SFX": "solo tarjetas de cabecera y cierre (0,15/min)",
-    "MUSICA_NIVELES": {"bajo_voz_db": -32, "sin_voz_db": -18, "voz_menos_musica_db": 11.4, "pico_tension_voz_menos_musica_db": 5.8, "proporcion": 0.56},
+    "MUSICA_NIVELES": {
+      "bajo_voz_db": -32,
+      "sin_voz_db": -18,
+      "voz_menos_musica_db": 11.4,
+      "pico_tension_voz_menos_musica_db": 5.8,
+      "proporcion": 0.56
+    },
     "LUFS": -16.0,
-    "CAPITULO_TARJETA_S": [1.6, 4.1],
+    "CAPITULO_TARJETA_S": [
+      1.6,
+      4.1
+    ],
     "LOWER_THIRD_ALTO": 0.031,
-    "LOWER_THIRD_S": [2.3, 6.1]
+    "LOWER_THIRD_S": [
+      2.3,
+      6.1
+    ]
   },
   "dudas": [
     "Géneros y tempo de la música: no se pueden oír; descrito solo por nivel y espectro.",

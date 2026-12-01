@@ -1,4 +1,8 @@
 {
+  "variante": {
+    "tipo": "voz_en_off_manos_silueta",
+    "por_que": "voz en off guionada; del creador solo manos y brazos, 8,1 % del tiempo; cara 0 s"
+  },
   "video": {
     "archivo": "refs/estudio/dr-plants/2024-08-10_simulating-africa-for-100-days.mp4",
     "creador": "Dr. Plants",
@@ -11,7 +15,8 @@
     "tipo": "documental de naturaleza en terrario 100 % voz en off; el presentador NUNCA sale a cámara (0 s de cara), solo sus manos/brazos el 8 %",
     "idioma": "en",
     "resolucion": "1920x1080, 30 fps",
-    "material_analizado": "transcripción completa (whisper large-v3-turbo, palabras), cortes.json (391 cortes), audio.json, sonoridad.json, sfx.json + sfx_hoja_00 y _03; hojas intro_00–03, min_00–12, final_01; 10 tramos a 0,1 s en detalle/ (00:00, 00:26, 00:44, 05:18, 07:00, 10:00, 11:11, 11:52, 12:08, 08:24) + 2 a 0,1 s (11:34, 08:52) + 5 entradas de texto a 1 fotograma (DAY 60, DAY 4, DERMESTID, ANTLION, DAY 1) + 1 a 0,25 s (DUNE GECKO); 10 fotogramas 1080p y 8 recortes en rotulos/ con fuente_rotulo.py; medir_zoom.py en 13 planos."
+    "material_analizado": "transcripción completa (whisper large-v3-turbo, palabras), cortes.json (391 cortes), audio.json, sonoridad.json, sfx.json + sfx_hoja_00 y _03; hojas intro_00–03, min_00–12, final_01; 10 tramos a 0,1 s en detalle/ (00:00, 00:26, 00:44, 05:18, 07:00, 10:00, 11:11, 11:52, 12:08, 08:24) + 2 a 0,1 s (11:34, 08:52) + 5 entradas de texto a 1 fotograma (DAY 60, DAY 4, DERMESTID, ANTLION, DAY 1) + 1 a 0,25 s (DUNE GECKO); 10 fotogramas 1080p y 8 recortes en rotulos/ con fuente_rotulo.py; medir_zoom.py en 13 planos.",
+    "variante": "voz_en_off_manos_silueta"
   },
   "resumen": [
     "Documental de naturaleza 'simulación' en un terrario de 100 días: un tanque de desierto africano donde el creador va soltando especies (escarabajos, hormigas, geckos, saltamontes, hormiga león, araña camello) y simulando tormenta de arena y monzón; se cuenta día a día como una película de Attenborough.",
