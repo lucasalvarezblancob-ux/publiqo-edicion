@@ -13,7 +13,8 @@
   471 visitas sin guion frente a 1,6 M con guion). "Editar bien no importa"; tener buen gancho "importa, y mucho"
   (`DVgaFGXj8Br`).
 - Retener se escribe así: **gancho** que para y abre una pregunta → **necesidad** → **valor en entregas con
-  re-ganchos** → **cierre** que paga (`estructura.md`).
+  re-ganchos** → **cierre** que paga (`estructura.md`). En reels emocionales, el arco de validación (dedicatoria →
+  espejo → giro → mandato → frase final): se retiene por lo que se siente, no por lo que falta saber.
 
 ## 2. Una idea, un hilo
 
@@ -27,7 +28,8 @@
 
 ## 3. Ritmo: algo nuevo cada 2–4 segundos
 
-- **Algo cambia cada 2–4 s**: un plano, un texto, un ejemplo, una cifra, un gesto, una pregunta (`DJY1-aKNo9t`). Los
+- **Algo cambia cada 2–4 s** (mínimo, no objetivo: por debajo de ~0,5 s por plano satura): un plano, un texto, un
+  ejemplo, una cifra, un gesto, una frase que sube, el fondo que cambia al moverse (`DJY1-aKNo9t`, `DgI2_UkoF56`). Los
   virales analizados van a **1,3–4 s por plano**; los que van más lentos ponen el ritmo con textos o tableros que se
   rellenan (`DW1UgjsgYAY`, `DVgaFGXj8Br`).
 - Un **re-gancho** antes de cada entrega de valor (`DdttI7oyswS`), y una subida o bajada de curiosidad al principio, en
@@ -84,6 +86,7 @@
 
 - El creador tiene que poder decirlo con la cara seria: nada que no haya vivido o que no sepa. Datos dudosos →
   `[confirmar]`. Logros, cifras y físico, tal cual.
+- Exagerar el marco vale ("la estás liando"); exagerar el hecho no: si la frase no es literalmente cierta, se reescribe.
 - Promesa proporcional a la entrega: prometer mucho y dar algo obvio cuesta la confianza de los vídeos siguientes
   (`DSfIfM8CMNA`).
 - Términos técnicos del nicho, exactos. Si dudas, pregunta.

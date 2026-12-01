@@ -1,0 +1,158 @@
+{
+  "id": "DgDkk9EqPJK",
+  "url": "https://www.instagram.com/p/DgDkk9EqPJK/",
+  "plataforma": "instagram",
+  "tipo": "reel",
+  "creador": "@rociochipont",
+  "nicho": "finanzas personales / inmobiliaria (vivienda, Hacienda)",
+  "idioma": "es-ES",
+  "seguidores": 169000,
+  "visitas": null,
+  "likes": 780,
+  "comentarios": 29,
+  "duracion_s": 25.4,
+  "planos": 10,
+  "s_por_plano": 2.54,
+  "palabras_s": 3.96,
+  "guionizado": "guion",
+  "formato": "Aviso + tutorial en pantalla (mezcla de B3, A8 y PAS exprés). Gancho a cámara en su despacho de la inmobiliaria → una acción mundana mientras explica la condición (servirse agua) → pasos encadenados grabados con el móvil sobre la pantalla del portátil, uno por plano cada ~1,5 s → la cifra real del certificado señalada con un boli → cierre a cámara con la captura de su propio perfil superpuesta. Seguidores: 169 mil, visibles en esa captura. (El detector marca 7 cortes; faltan el del segundo 2,5 y el del 21,3.)",
+  "idea": "Antes de vender tu casa, mira su valor de referencia del Catastro, porque Hacienda puede ir a por ti si vendes por debajo.",
+  "tipo_conexion": "valor útil, miedo / protección, momento vital (vender o comprar casa)",
+  "gancho": {
+    "voz": "¿Sabías que Hacienda puede multarte por vender tu casa?",
+    "texto_pantalla": "Hacienda puede multarte / por vender tu casa (negrita, texto amarillo-lima sobre pastillas negras, 2 líneas; se queda hasta ~8,9 s)",
+    "visual": "Fotograma 0: ella sentada a su mesa de madera en la oficina de la inmobiliaria (letras corpóreas rojas y grises 'MiCASA homes with heart' en la pared, focos), gran angular un poco picado, mirando a cámara, con un móvil naranja y papeles en la mesa. El logo de la Agencia Tributaria está superpuesto sobre la mesa en primer término. 1–2,5 s: abre las palmas hacia arriba (gesto de '¿te lo puedes creer?'). 2,5 s: corte a un plano más abierto en el que se sirve agua de una jarra.",
+    "scroll_stopper": "Una amenaza de una institución que todo español teme (Hacienda), con su logo reconocible al instante sobre la mesa, más 'tu casa'. Texto grande y de alto contraste en las primeras palabras, y una creadora con aspecto de profesional en su oficina.",
+    "premisa": "Conflicto/amenaza: te pueden castigar por algo legal y cotidiano. Queda abierto por qué y cómo evitarlo. A los 6 s se convierte en promesa: 'yo te enseño cómo mirarlo'.",
+    "formula": "'¿Sabías que [autoridad temida] puede [castigarte] por [acción cotidiana]?': variante de la nº 2 ('Si haces X, pasa Y') con la plantilla '¿Sabías que…?'"
+  },
+  "guion": [
+    {
+      "t": "0.0–2.5",
+      "voz": "¿Sabías que Hacienda puede multarte por vender tu casa?",
+      "texto_pantalla": "Hacienda puede multarte / por vender tu casa",
+      "plano": "A cámara en su mesa de la inmobiliaria, logo de la Agencia Tributaria superpuesto; abre las manos"
+    },
+    {
+      "t": "2.6–7.5",
+      "voz": "Sí, y es que Hacienda puede multarte si vendes por debajo del valor de referencia, así que yo te enseño cómo mirarlo.",
+      "texto_pantalla": "(gancho fijo) + subtítulos: Sí, y es que Hacienda puede multarte / si vendes por debajo del valor de referencia / así que yo te enseño cómo mirarlo",
+      "plano": "Plano más abierto: se sirve agua de una jarra en un vaso mientras habla"
+    },
+    {
+      "t": "7.6–9.2",
+      "voz": "Pon en Google la palabra 'catastro',",
+      "texto_pantalla": "(gancho fijo) + subtítulo",
+      "plano": "Manos tecleando en el portátil, buscador de Google"
+    },
+    {
+      "t": "9.2–10.5",
+      "voz": "entra en la sede electrónica,",
+      "texto_pantalla": "subtítulo",
+      "plano": "Resultados de búsqueda de Catastro (pantalla grabada con el móvil)"
+    },
+    {
+      "t": "10.6–11.8",
+      "voz": "busca 'valor de referencia',",
+      "texto_pantalla": "subtítulo",
+      "plano": "Portada de la sede del Catastro (mapa de España y tarjetas de colores)"
+    },
+    {
+      "t": "11.9–13.4",
+      "voz": "consulta el valor de referencia",
+      "texto_pantalla": "subtítulo",
+      "plano": "Lista de servicios con franjas naranjas"
+    },
+    {
+      "t": "13.5–15.5",
+      "voz": "y rellena la referencia catastral.",
+      "texto_pantalla": "subtítulo",
+      "plano": "Formulario de consulta"
+    },
+    {
+      "t": "15.6–18.6",
+      "voz": "Le das a 'certificado de valor de referencia' y descargas el certificado.",
+      "texto_pantalla": "subtítulo",
+      "plano": "Pantalla del resultado → ventana emergente 'Certificado de valor de referencia' con el botón de descarga"
+    },
+    {
+      "t": "19.1–21.3",
+      "voz": "Y este es el valor mínimo que Hacienda dice que vale tu casa.",
+      "texto_pantalla": "subtítulo; en pantalla: 'Fecha de valor: 03/10/2026 · Valor de referencia: 114.883,08'",
+      "plano": "Primer plano inclinado del certificado, con un boli dorado señalando la cifra"
+    },
+    {
+      "t": "21.6–25.4",
+      "voz": "Así que si no quieres tener problemas con Hacienda, solo tienes que seguirme para que no te líen.",
+      "texto_pantalla": "subtítulos + captura de su perfil arriba (rociochipont ✓, 'Rocio Chipont | Finanzas y vivienda', 653 publicaciones, 169 mil seguidores)",
+      "plano": "Ella a cámara sentada en una silla de oficina, gesticulando; la captura del perfil entra a los ~22 s"
+    }
+  ],
+  "esqueleto": [
+    {
+      "bloque": "scroll stopper + premisa (amenaza)",
+      "t": "0.0–2.5",
+      "que_hace": "Institución temida + castigo + algo tuyo (la casa), en voz, texto y logo"
+    },
+    {
+      "bloque": "necesidad (concretar el riesgo + promesa)",
+      "t": "2.6–7.5",
+      "que_hace": "Repite el gancho y añade la condición (vender por debajo del valor de referencia), luego promete el método. Plano de acción cotidiana"
+    },
+    {
+      "bloque": "valor: paso a paso",
+      "t": "7.6–18.6",
+      "que_hace": "6 pasos encadenados sin respirar, uno por plano de pantalla cada ~1,5 s"
+    },
+    {
+      "bloque": "payoff con prueba",
+      "t": "19.1–21.3",
+      "que_hace": "La cifra real del certificado en pantalla, señalada: 'el valor mínimo que Hacienda dice que vale tu casa'"
+    },
+    {
+      "bloque": "cierre + CTA de protección",
+      "t": "21.6–25.4",
+      "que_hace": "Vuelve al miedo inicial y lo convierte en motivo para seguirla, con la captura de su perfil como prueba social y dónde pulsar"
+    }
+  ],
+  "evaluacion": {
+    "nota_guion": 7,
+    "cumple": [
+      "Voz, texto y visual dicen lo mismo en el segundo 0 (Hacienda + multa + casa + logo)",
+      "El gancho se empieza a cumplir enseguida: a los 6 s promete y a los 7,6 ya está enseñando",
+      "Enseña, no cuentes: cada paso tiene su pantalla, y el payoff es una cifra real en primer plano",
+      "Algo nuevo cada ~1,5 s en el bloque de valor",
+      "CTA único, al final y ligado al dolor del gancho ('si no quieres problemas con Hacienda… para que no te líen')",
+      "Duración y densidad en rango: 25 s, 99 palabras, ~4 pal/s"
+    ],
+    "rompe": [
+      "Usa '¿Sabías que…?', que ganchos.md da por gastada, y funciona porque lo que sigue es una amenaza concreta y personal, no un dato curioso",
+      "Credibilidad: 'multarte por vender' es alarmista. El valor de referencia es sobre todo la base mínima del impuesto que paga el comprador (ITP), y lo que hace Hacienda es comprobar y regularizar, no multar por vender. [confirmar con un fiscalista]. Es el tipo de promesa desproporcionada que cuesta confianza",
+      "Los pasos van tan rápido y la pantalla grabada con el móvil se lee tan mal que no se puede seguir a la primera. Empuja a guardar o a volver a verlo, pero no hay texto numerado que lo facilite",
+      "No hay amplificación: no dice cuánto te puede costar, que sería la necesidad más fuerte",
+      "Engagement modesto para su tamaño: 780 likes y 29 comentarios con 169 mil seguidores"
+    ],
+    "por_que_conecta": "Junta los dos miedos económicos más españoles, Hacienda y la casa, en una frase, y se presenta como la aliada que te protege del sistema: 'para que no te líen'. A quien va a vender o comprar le da justo lo que necesita ese mes, una comprobación gratis de 1 minuto con un resultado tangible (su cifra). A los demás les deja la sensación de 'me puede pasar' y les da un motivo para seguirla: protección continua.",
+    "que_mejorarias": [
+      "Precisar la amenaza para no perder credibilidad: 'Si vendes tu casa por debajo de este valor, Hacienda se lo puede reclamar al comprador, y eso te puede tumbar la venta' [confirmar]",
+      "Numerar los pasos en pantalla (1–6) con texto grande o grabación de pantalla nítida, y decir 'guárdalo para cuando vendas'",
+      "Añadir amplificación con una cifra antes del tutorial: 'y te puede costar miles de euros'",
+      "Quitar la plantilla '¿Sabías que' y arrancar con la amenaza directa: 'Hacienda puede ir a por ti si vendes tu casa por debajo de esto'"
+    ]
+  },
+  "aprendizajes_nuevos": [
+    "Enemigo común institucional como scroll stopper (Hacienda, con su logo superpuesto): parar el dedo con una amenaza de una entidad que todo el público teme. El creador se pone al lado del espectador ('para que no te líen')",
+    "CTA de PROTECCIÓN: 'sígueme para que no te líen' no promete más contenido, promete defenderte. El motivo para seguir es el mismo miedo del gancho, y la captura del propio perfil (con los seguidores visibles) hace de prueba social y de 'pulsa aquí'",
+    "Eco del gancho + condición: la primera frase del cuerpo repite el gancho casi literal y le añade el 'si…' ('Sí, y es que Hacienda puede multarte si vendes por debajo…'). Concreta la amenaza y engancha a quien entró tarde",
+    "Matiza ganchos.md: '¿Sabías que…?' no está muerta si lo que sigue es una amenaza personal y concreta (castigo + algo tuyo). Lo gastado es el '¿sabías que' de dato curioso",
+    "Tutorial de pasos encadenados a ~1,5 s sin pausa: no está pensado para seguirse en directo, sino para dar sensación de 'es facilísimo' y empujar a guardar. El payoff tangible (la cifra del certificado señalada con un boli) cierra el loop del gancho con una prueba física",
+    "El escenario profesional como credencial: la oficina con el logo de su inmobiliaria detrás da autoridad sin decir 'soy experta'"
+  ],
+  "cierre": {
+    "remate": "Y este es el valor mínimo que Hacienda dice que vale tu casa.",
+    "cta": "Así que si no quieres tener problemas con Hacienda, solo tienes que seguirme para que no te líen.",
+    "bucle": false
+  },
+  "caption": "Repite el aviso en tono de alarma ('🚨Cuidado con poner el precio que quieras a tu casa 🏠') + hashtags genéricos (#parati #foryou #viral #dinero). No hay CTA en la caption.",
+  "plantilla": "¿Sabías que [autoridad o entidad temida] puede [castigarte] por [acción cotidiana que hará tu público]? Sí, y es que [repite] si [condición concreta]. Así que te enseño cómo mirarlo: [paso 1], [paso 2], [paso 3]… y [paso N]. Y este es [el dato que necesitas, en pantalla y señalado]. Así que si no quieres [problema con esa autoridad], sígueme para que no te líen."
+}

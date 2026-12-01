@@ -1,0 +1,88 @@
+{
+  "id": "DTFxSaJjJdV",
+  "url": "https://www.instagram.com/p/DTFxSaJjJdV/",
+  "plataforma": "instagram",
+  "tipo": "reel",
+  "creador": "@manuarroyo6",
+  "nicho": "creador de contenido / lifestyle joven (arenga motivacional)",
+  "idioma": "español (España)",
+  "seguidores": null,
+  "visitas": null,
+  "likes": 1502,
+  "comentarios": 20,
+  "duracion_s": 50.43,
+  "planos": 1,
+  "s_por_plano": 50.43,
+  "palabras_s": 3.24,
+  "guionizado": "natural (sin guion, sin cortes)",
+  "formato": "Nuevo: arenga de sofá de 'hermano mayor'. Selfie muy cerca con la cámara frontal, de noche y con luz cálida, toma única. Una sola palabra de texto nativo fija todo el vídeo ('arriésgate'). Sin subtítulos. Variante de B2 'Opinión' sin cortes.",
+  "idea": "Si algo te gusta, ve a por ello aunque parezca imposible: eres joven, si sale mal vuelves a lo de antes, y si te apasiona encontrarás la forma de que funcione.",
+  "tipo_conexion": "emoción/motivación (permiso para arriesgar) + identificación por edad + momento vital (inicio de año)",
+  "gancho": {
+    "voz": "Si algo os gusta, id a por ello, aunque lo veáis imposible, tío.",
+    "texto_pantalla": "'arriésgate' (texto nativo de Instagram, blanco, pequeño, en el centro, a la altura de la barbilla; fijo los 50 s).",
+    "visual": "Fotograma 0: cara muy cerca (ocupa media pantalla), cámara frontal en mano, contrapicado leve. Sofá de noche, luz cálida de lámpara, cortinas beige y una ventana con la persiana bajada. Camiseta negra. Ya está gesticulando: la mano abierta pasa delante de la cámara (desenfocada) en el fotograma 0. Entre 1 y 2,5 s cierra los ojos y se lleva la mano a la sien, con expresión intensa, casi de dolor.",
+    "scroll_stopper": "Cara muy cerca con emoción intensa (ojos cerrados, mano en la sien, mueca) y gesto que tapa la cámara. Empieza en mitad de un gesto, como si ya estuviera hablando. El texto 'arriésgate' da la claridad sin sonido.",
+    "premisa": "Mandato directo (la conclusión primero), condicional e inclusivo ('si algo os gusta'). No abre un loop de información: abre una tensión emocional ('¿y si es imposible?') que el resto del vídeo desactiva.",
+    "formula": "Nueva: 'mandato condicional + objeción en la misma frase' ('Si algo te gusta, ve a por ello, aunque lo veas imposible'). Cercana al nº 9 ('Si tienes este problema, deberías hacer esto'), pero en clave de permiso emocional."
+  },
+  "guion": [
+    {"t": "0.1–3.4", "voz": "Si algo os gusta, id a por ello, aunque lo veáis imposible, tío.", "texto_pantalla": "arriésgate", "plano": "Selfie muy cerca en el sofá, de noche. Mano por delante de la cámara; ojos cerrados y mano en la sien."},
+    {"t": "3.5–8.4", "voz": "Tenemos 23 años, 24, 20, 18, los que tengáis,", "texto_pantalla": "arriésgate", "plano": "Igual; se rasca la ceja y cuenta edades con gesto de 'da igual'."},
+    {"t": "8.6–12.6", "voz": "pero somos jóvenes, nos podemos arriesgar, y eso es lo bonito de la vida:", "texto_pantalla": "arriésgate", "plano": "Igual; abre los ojos, sonrisa."},
+    {"t": "13.0–18.3", "voz": "que intentéis quitaros los límites que hay y a por todo aquello que os gusta.", "texto_pantalla": "arriésgate", "plano": "Igual; la mano barre delante del objetivo (se tapa la cara un instante)."},
+    {"t": "18.4–23.1", "voz": "¿Que os va mal? Volvéis a lo que teníais antes y ya está, no pasa nada, intentáis cambiar otra cosa.", "texto_pantalla": "arriésgate", "plano": "Igual; tono quitándole importancia, hombros."},
+    {"t": "23.3–28.5", "voz": "Pero ahora es el momento de arriesgarse, ahora es el momento de jugársela, de decir: todo a una, a esto.", "texto_pantalla": "arriésgate", "plano": "Igual; sube la energía, junta los dedos (gesto de 'todo')."},
+    {"t": "28.9–33.5", "voz": "Porque es que si os gusta y os apasiona, vais a buscar la manera de que funcione, tío.", "texto_pantalla": "arriésgate", "plano": "Igual; mano con los dedos en pinza delante de la cámara."},
+    {"t": "33.7–42.7", "voz": "Y cuando realmente rompes con esos esquemas de decir: «Vale, me gusta esto, sí que es complicado, pero voy a meterme a muerte, a ver qué pasa»,", "texto_pantalla": "arriésgate", "plano": "Igual; ladea la cabeza al imitar el diálogo interior."},
+    {"t": "43.1–50.2", "voz": "al final, tío, es algo que te gusta tanto, que eres tan interesado, tan curioso, que te buscas la forma de que funcione. Y te va a funcionar.", "texto_pantalla": "arriésgate", "plano": "Igual; se toca la mejilla y termina mirando fijo a cámara. Se corta en 'funcionar'."}
+  ],
+  "esqueleto": [
+    {"bloque": "scroll stopper + premisa", "t": "0.1–3.4", "que_hace": "Mandato con su objeción dentro ('aunque lo veáis imposible'), con la cara muy cerca, en plena emoción y en mitad de un gesto."},
+    {"bloque": "otro: identificación por edad", "t": "3.5–8.4", "que_hace": "Pasa lista de edades ('23, 24, 20, 18, los que tengáis'): cada espectador oye la suya y entra en el 'nosotros'."},
+    {"bloque": "otro: permiso", "t": "8.6–18.3", "que_hace": "'Somos jóvenes, nos podemos arriesgar': da permiso y lo presenta como lo bonito, no como una obligación."},
+    {"bloque": "otro: desactivar el miedo (peor caso reversible)", "t": "18.4–23.1", "que_hace": "'¿Que os va mal? Volvéis a lo de antes y ya está, no pasa nada.' Es el núcleo persuasivo: el peor escenario se puede deshacer."},
+    {"bloque": "otro: urgencia", "t": "23.3–28.5", "que_hace": "'Ahora es el momento' ×2 + 'todo a una'. Pico de energía."},
+    {"bloque": "valor (la razón)", "t": "28.9–42.7", "que_hace": "Por qué va a salir: la pasión te hace buscar la manera. Con el diálogo interior de quien se lanza entre comillas ('vale, es complicado, pero voy a meterme a muerte')."},
+    {"bloque": "cierre", "t": "43.1–50.2", "que_hace": "Promesa rotunda: 'y te va a funcionar'. Corte seco, sin CTA."}
+  ],
+  "evaluacion": {
+    "nota_guion": "5",
+    "cumple": [
+      "Scroll stopper por caras y emociones: plano muy cerca, expresión intensa, gesto en el fotograma 0. Empieza en mitad de una acción.",
+      "Claridad sin sonido gracias al texto nativo 'arriésgate' (una palabra, nativo: lo natural gana a lo producido).",
+      "Anticipa la objeción principal ('¿que os va mal?') y la desmonta con un peor caso concreto.",
+      "Un solo hilo (arriesgarse) y habla a una persona con un 'tío' de colega.",
+      "Cierre con promesa rotunda en la última palabra: no hay despedida que haga caer la curva."
+    ],
+    "rompe": [
+      "Sin premisa abierta ni re-ganchos: no hay nada que 'descubrir' viendo hasta el final. Retiene solo por la energía y la cercanía.",
+      "La primera frase dura 28 s sin un punto (todo encadenado con 'y', 'que', 'pero'). Va contra 'frases de 4–12 palabras'.",
+      "50 s en un plano fijo sin subtítulos: gran parte del público ve sin sonido y solo recibe 'arriésgate'.",
+      "Abstracto: ningún ejemplo ni caso propio ('yo dejé X y…'), contra 'concreto gana a genérico' y 'enseña, no cuentes'.",
+      "La segunda mitad (28–50 s) repite la idea con otras palabras; podría acabar en el 28 s."
+    ],
+    "por_que_conecta": "Da permiso, que es justo lo que busca alguien joven a principios de año (se publica el 4 de enero, caption 'es tu momento'). Y quita el miedo con una frase: '¿que os va mal? Volvéis a lo que teníais antes y ya está, no pasa nada'. La lista de edades ('23, 24, 20, 18, los que tengáis') mete a cada espectador en el 'nosotros', y el tono de hermano mayor en el sofá, de noche y con 'tío', hace que suene a consejo de amigo y no a coach. Tanto, que la gente de fuera de ese rango comenta su edad ('tengo 30 y me siento vieja', 'voy a cumplir 48').",
+    "que_mejorarias": [
+      "Abrir con la frase que quita el miedo, que es la más potente: 'Si te sale mal, vuelves a lo de antes. Ya está.' Así queda un gancho de conflicto con loop ('entonces, ¿por qué no lo haces?').",
+      "Meter un caso propio de 10 s ('yo dejé [X] para hacer esto y…'): prueba y concreción.",
+      "Subtítulos palabra a palabra y cortes de respiración: la primera frase partida en 4–5.",
+      "Acabar en el 30 s con 'ahora es el momento: todo a una' o mantener la promesa final, pero recortar el bloque 33–43 s.",
+      "Texto de gancho más específico que 'arriésgate': 'SI SALE MAL, VUELVES. YA ESTÁ.'"
+    ]
+  },
+  "aprendizajes_nuevos": [
+    "Desactivar el peor caso ('¿que sale mal? vuelves a lo de antes, no pasa nada') es la palanca persuasiva de los vídeos de 'atrévete': el freno no es la falta de ganas, es el miedo a lo irreversible. El marco tiene 'anticipar la objeción', pero no este movimiento concreto: que el riesgo parezca reversible.",
+    "Pasar lista de edades o perfiles ('23, 24, 20, 18, los que tengáis') = identificación inclusiva en dos segundos. Además provoca comentarios de quien queda fuera del rango, que lo discute o se suma ('tengo 48 y pienso igual').",
+    "La conclusión primero (mandato en el segundo 0) funciona en lo motivacional sin loop: el espectador no se queda por saber qué pasa, sino porque le gusta sentir lo que le dicen. La retención aquí es emocional, no informativa.",
+    "Cita del diálogo interior del que se atreve ('vale, me gusta esto, es complicado, pero voy a meterme a muerte, a ver qué pasa'): da al espectador la frase exacta que se puede decir a sí mismo. Es un mantra para usar, no solo para guardar.",
+    "Una palabra de texto nativo fija todo el vídeo como título o tesis ('arriésgate'): mínima producción, pero salva la claridad sin sonido y hace de miniatura."
+  ],
+  "cierre": {
+    "remate": "Te buscas la forma de que funcione. Y te va a funcionar.",
+    "cta": "(ninguno)",
+    "bucle": false
+  },
+  "caption": "'es tu momento'. Refuerza el momento vital (inicio de año); sin CTA.",
+  "plantilla": "'Si [deseo], [ve a por ello], aunque [objeción principal].' → pasar lista: 'Tenemos [edad A, B, C], los que tengáis' (o perfiles) → permiso: 'pero [somos X], nos podemos [arriesgar], y eso es lo bonito' → peor caso reversible: '¿Que sale mal? [Vuelves a lo de antes] y ya está, no pasa nada' → urgencia: 'Ahora es el momento de [X], ahora es el momento de [Y]' → la razón: 'Porque si [te apasiona], vas a [buscar la manera]' → diálogo interior para copiar: «Vale, [es difícil], pero voy a [ir a muerte], a ver qué pasa» → promesa final: 'Y te va a funcionar.'"
+}

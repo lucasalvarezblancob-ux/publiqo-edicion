@@ -1,0 +1,88 @@
+{
+  "id": "DJpcgTgM6aP",
+  "url": "https://www.instagram.com/p/DJpcgTgM6aP/",
+  "plataforma": "instagram",
+  "tipo": "reel",
+  "creador": "@violetamorgan13",
+  "nicho": "lifestyle / medicina / curiosidades culturales",
+  "idioma": "es-ES",
+  "seguidores": null,
+  "visitas": null,
+  "likes": 160374,
+  "comentarios": 144,
+  "duracion_s": 35.74,
+  "planos": 28,
+  "s_por_plano": 1.28,
+  "palabras_s": 4.18,
+  "guionizado": "guion",
+  "formato": "Nuevo, sobre voz en off con b-roll (B1): «la historia detrás de un objeto». Superlativo personal con el objeto en pantalla → cómo lo conoció (vivencia) → la tradición → su origen histórico → un dato curioso que se puede contar → lo que significa para ella.",
+  "idea": "Su mejor regalo de graduación de Medicina fue una corona de laurel, una tradición italiana que conoció de Erasmus en Roma y que viene de la antigua Roma.",
+  "tipo_conexion": "momento vital, emoción, valor útil (curiosidad cultural), aspiración",
+  "gancho": {
+    "voz": "El mejor regalo que me hicieron para mi graduación de Medicina fue, sin duda, esta corona de laurel.",
+    "texto_pantalla": "El mejor REGALO que me hicieron para mi graduación de Medicina (se escribe palabra a palabra: «El mejor» en blanco negrita, «REGALO» en mayúsculas grandes, el resto más pequeño debajo, «Medicina» en caligrafía)",
+    "visual": "Fotograma 0: plano movido, ella entra en cuadro de lado dentro de un coche de noche, con la corona de laurel puesta y vestido dorado de lentejuelas. 0,25–1 s: se recoloca frente a cámara (selfie gran angular), sonríe; 1–1,5 s: se tapa la boca con la mano, emocionada; 1,75–2,5 s: baja el plano y se ve un ramo de flores en el regazo. A los 3 s corte a la corona sola sobre una sábana blanca, con lazo dorado, y emojis 🤩 alrededor.",
+    "scroll_stopper": "Una chica con una corona de laurel en la cabeza dentro de un coche de noche (disonancia: objeto clásico en un sitio cotidiano) + gesto de emoción (mano a la boca) + la palabra «REGALO» en grande.",
+    "premisa": "promesa/pregunta implícita: «el mejor regalo» plantea por qué una corona de hojas es lo mejor que le regalaron. Queda abierto el porqué (y nunca dice quién se la regaló).",
+    "formula": "nueva: superlativo personal + objeto en pantalla («El mejor [regalo/compra/consejo] de mi [momento vital] fue, sin duda, este [objeto]»)"
+  },
+  "guion": [
+    {"t": "0.0–4.1", "voz": "El mejor regalo que me hicieron para mi graduación de Medicina fue, sin duda, esta corona de laurel.", "texto_pantalla": "El mejor REGALO que me hicieron para mi graduación de Medicina", "plano": "Selfie en el coche de noche con la corona puesta, se tapa la boca emocionada, ramo de flores; a los 3 s, la corona sobre sábana blanca con emojis 🤩."},
+    {"t": "4.1–9.1", "voz": "Muchos lo sabréis ya, pero el año pasado viví en Roma, haciendo Erasmus allí durante mi quinto curso de Medicina.", "texto_pantalla": "subtítulo pequeño palabra a palabra", "plano": "Corona en plano detalle, Fontana di Trevi, avenida con la cúpula de San Pedro al atardecer, ella comiendo sentada en una calle de Roma."},
+    {"t": "9.1–14.4", "voz": "Y tuve la gran suerte de poder acudir a la graduación de uno de mis amigos italianos, que se graduaba de Medicina.", "texto_pantalla": "subtítulos", "plano": "Patio con arcos: un amigo le pone la corona al graduado, abrazo; el graduado con la corona y el diploma en la calle."},
+    {"t": "14.4–19.0", "voz": "Como veis, lleva una corona de laurel, y es que en Italia es tradición, cuando te gradúas, que te regalen una de estas.", "texto_pantalla": "subtítulos", "plano": "Graduado con corona y diploma, corona gigante colgada en un árbol, celebración con champán, la corona en primer plano de mano en mano."},
+    {"t": "19.0–27.5", "voz": "Símbolo de logro académico, ya que el laurel era usado en la antigua Roma y Grecia para coronar a los vencedores, poetas y sabios, ya que representaba sabiduría, honor y victoria.", "texto_pantalla": "subtítulos", "plano": "Hojas de laurel en los dedos, la corona sobre la sábana; en su graduación (Valencia, Ciudad de las Artes) una mujer de traje blanco le coloca la corona; ella ríe con la corona y el ramo."},
+    {"t": "27.5–32.3", "voz": "Incluso el verbo graduarse en italiano es laurearsi, así que os podéis imaginar la ilusión que me hizo.", "texto_pantalla": "Graduarse → Laurearsi (pastilla negra arriba)", "plano": "Primerísimo plano riendo y tapándose la boca; ella con banda amarilla de graduada, ramo y corona."},
+    {"t": "32.3–35.7", "voz": "Ya no solo por lo que representa, sino por todos los recuerdos bonitos que me trae.", "texto_pantalla": "subtítulos + pegatinas de lazos azules", "plano": "En un pasillo se coloca la corona con las dos manos, da una vuelta; acaba en selfie riendo con la mano hacia cámara."}
+  ],
+  "esqueleto": [
+    {"bloque": "scroll stopper", "t": "0.0–3.0", "que_hace": "Ella con la corona en un coche de noche, gesto de emoción y «REGALO» en grande."},
+    {"bloque": "premisa", "t": "0.0–4.1", "que_hace": "Superlativo personal con el objeto en pantalla: ¿por qué una corona de hojas es el mejor regalo?"},
+    {"bloque": "otro: contexto vivido", "t": "4.1–14.4", "que_hace": "Erasmus en Roma y la graduación de un amigo italiano: la historia por la que conoce el objeto (con postales de Roma)."},
+    {"bloque": "valor 1 (la tradición)", "t": "14.4–19.0", "que_hace": "Responde a medias: en Italia es tradición regalarla al graduarse."},
+    {"bloque": "valor 2 (el origen)", "t": "19.0–27.5", "que_hace": "Origen en la antigua Roma y Grecia, con la triada «vencedores, poetas y sabios» / «sabiduría, honor y victoria». Coincide con el paso a su propia graduación."},
+    {"bloque": "valor 3 (dato curioso)", "t": "27.5–32.3", "que_hace": "«Graduarse en italiano es laurearsi»: el dato que se puede contar a otros, marcado en pantalla."},
+    {"bloque": "cierre", "t": "32.3–35.7", "que_hace": "Giro emocional: lo que vale no es el símbolo sino los recuerdos. Plano de ella girando con la corona."},
+    {"bloque": "CTA", "t": "—", "que_hace": "No hay."}
+  ],
+  "evaluacion": {
+    "nota_guion": "7",
+    "cumple": [
+      "Voz, texto y visual dicen lo mismo en el gancho (regalo + graduación + la corona puesta).",
+      "Scroll stopper con disonancia (corona de laurel en un coche de noche) y emoción en la cara.",
+      "Un solo hilo conductor: el objeto. Vuelve en cada bloque (sábana, amigo, ella), como ancla visual.",
+      "Valor en entregas de menos a más curioso: tradición → origen histórico → dato del verbo, con lo más «contable» al final.",
+      "Duración en el punto dulce (36 s) y ritmo de voz natural (4,2 pal/s).",
+      "Enseña, no cuenta: cada frase con su plano literal (Erasmus → Fontana di Trevi; graduación del amigo → la escena real).",
+      "El dato clave en pantalla («Graduarse → Laurearsi»)."
+    ],
+    "rompe": [
+      "No hay necesidad explícita ni re-ganchos. La curiosidad del «¿por qué esto es el mejor regalo?» basta para 36 s.",
+      "«Muchos lo sabréis ya» habla a quien ya la sigue y deja fuera al nuevo (le resta poco porque el plano de Roma lo compensa).",
+      "El bucle «el mejor regalo» no se cierra del todo: nunca dice quién se la regaló.",
+      "Sin CTA (y aun así 160K likes)."
+    ],
+    "por_que_conecta": "Toca un momento vital compartido justo en su temporada (publicado el 14 de mayo, en plena época de graduaciones): quien se gradúa o lo hizo hace poco se ve en la escena y siente la ilusión del final. A eso suma una curiosidad cultural que se puede contar a otros («en italiano graduarse es laurearsi») y el lado aspiracional de Erasmus en Roma y de ser médica. La imagen que lo resume es ella emocionada con la corona puesta, tapándose la boca.",
+    "que_mejorarias": [
+      "Quitar «Muchos lo sabréis ya»: «El año pasado viví en Roma de Erasmus…».",
+      "Cerrar el bucle con quién se la regaló y enseñar ese momento («y me la regaló mi madre, que lo había visto en mis vídeos»): remate emocional más fuerte.",
+      "Anunciar el dato del verbo como re-gancho a mitad: «y lo más bonito es cómo se dice graduarse en italiano».",
+      "Pregunta final para comentarios: «¿Qué fue lo mejor que te regalaron a ti?» (la descripción no pide nada)."
+    ]
+  },
+  "aprendizajes_nuevos": [
+    "Fórmula de gancho nueva: superlativo personal + objeto a la vista («El mejor regalo de mi graduación fue, sin duda, esta corona»). El objeto raro hace de scroll stopper y el superlativo deja abierta la pregunta «¿por qué eso?».",
+    "Formato «la historia detrás de un objeto»: lo vivido → la tradición → el origen histórico → el dato curioso → lo emocional. Un objeto concreto mantiene el hilo y da plano en todos los bloques.",
+    "Relevancia de calendario: un momento vital colectivo y estacional (graduaciones en mayo, selectividad, primer trabajo, boda) publicado en su semana. Amplía la «relevancia prestada» de principios §7: no hace falta una noticia, basta con lo que está viviendo mucha gente a la vez.",
+    "Valor de curiosidad compartible: no es un consejo útil, es un dato para contar («en italiano graduarse es laurearsi»). Es otro tipo de valor que el marco no recoge y que lleva a compartir.",
+    "La emoción da likes, no comentarios (160K likes y 144 comentarios): sin pregunta ni polémica, la gente siente y sigue deslizando.",
+    "En vídeos emocionales, el cierre puede ser un giro de valor («no por lo que representa, sino por los recuerdos») en vez de CTA."
+  ],
+  "cierre": {
+    "remate": "Ya no solo por lo que representa, sino por todos los recuerdos bonitos que me trae.",
+    "cta": "",
+    "bucle": false
+  },
+  "caption": "Una línea emocional («El mejor regalo de graduación») con emojis y hashtags (#italia #medicina #coronalaurel #graduacion…). Sin CTA.",
+  "plantilla": "El mejor [regalo/compra/consejo] que me [hicieron] para mi [momento vital] fue, sin duda, este [objeto] [objeto puesto o en la mano, gesto de emoción]. [Cómo lo conocí: lo vivido en una frase]. [La escena donde lo vi por primera vez]. Y es que en [lugar] es tradición [costumbre]. [Origen en una frase con tres elementos]. Incluso [dato curioso que se puede contar, en pantalla], así que os podéis imaginar la ilusión que me hizo. Ya no solo por lo que representa, sino por [lo emocional / quién me lo dio]."
+}

@@ -92,6 +92,24 @@ Más, de los mismos análisis:
     subir dos o tres reels por semana") con el tablero ya montado (`DVgaFGXj8Br`, `Dd37PzftgKJ`).
 20. **Oportunidad con urgencia**: "Estamos en el mejor momento para [X], y no va a durar" (`DOMFuhZiL0a`).
 
+21. **Dedicatoria**: "Si te sientes [estado], este vídeo es para ti" (promete compañía, no información, `DSF1kc1DVYl`).
+22. **El cuerpo que no encaja**: "Voy a [reto] con este cuerpo, y no con este" + foto del arquetipo del deporte
+    (`DgGJNmNA6eJ`).
+23. **Objeto con historia**: "El mejor [regalo] de mi [momento vital] fue, sin duda, este [objeto]" con el objeto a la
+    vista (`DJpcgTgM6aP`, 160K).
+24. **Carta a un famoso**: "[Famoso] viene a [X] y, como no quiero que se decepcione, …" (relevancia prestada con dos
+    destinatarios, `DNNp4QaSAoa`).
+25. **Meta de la serie**: la pregunta o meta global imposible de la serie como gancho ("¿Cuántos deportes se pueden
+    probar en un año?") y el capítulo concreto en el s 4–5, con un montaje de capítulos anteriores en 3 s
+    (`DW7QEjXCETj`).
+26. **Etiqueta + prueba nueva**: "Soy un [chico de gimnasio] y hoy pruebo [algo de otro mundo]" (`DShIkW6ACfc`).
+27. **Enemigo institucional**: "Cuidado con [hacer X], que [Hacienda / el banco] puede…" con el logo en pantalla
+    (`DgDkk9EqPJK`). "¿Sabías que…?" sigue funcionando si lo que sigue es una amenaza concreta contra algo tuyo.
+28. **Lo reciente**: "Estos son los hábitos que me han cambiado… y dos los acabo de empezar" (`DKucRxcOumz`).
+29. **Clip robado**: empezar en mitad de una frase ("¿Y…?") como si fuera un trozo de conversación (`DSaVg74DOY1`).
+30. **Juicio a una costumbre**: "Salir de fiesta cada fin de semana es [juicio]" dicho por alguien de dentro
+    (`DgF6ELXNQO6`): polariza y genera comentarios.
+
 Del estándar anterior (siguen valiendo): **vocativo + promesa** ("[Saludo]. Este es el [X] que hago cuando quiero
 [beneficio] sin [sacrificio]") · **prueba + contradicción** ("Solo [hago poco] y tengo [resultado]. Por eso quizás
 deberías [dejar lo que todos hacen]") · **identificación incómoda** ("Tengo [edad] y [afirmación incómoda]") ·
@@ -115,6 +133,9 @@ prueba) + **whiplash** (lo opuesto a lo que esperaban).
   (`DT-ZC3AiOOF`).
 
 ## 5. Reglas al escribir el gancho
+
+0. Si el creador tiene un **plano de apertura firma** (Gerard: torso en la puerta o el balcón), repítelo: es scroll
+   stopper, prueba y marca a la vez.
 
 1. Escribe **tres** ganchos con premisas distintas (promesa / conflicto / pregunta o punto de vista) y elige; los otros
    dos quedan para pruebas A/B. Cambia el **mecanismo**, no solo las palabras.

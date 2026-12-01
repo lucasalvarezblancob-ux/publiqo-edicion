@@ -1,0 +1,88 @@
+{
+  "id": "DKucRxcOumz",
+  "url": "https://www.instagram.com/p/DKucRxcOumz/",
+  "plataforma": "instagram",
+  "tipo": "reel",
+  "creador": "@brian_pruett",
+  "nicho": "fitness / hábitos y estilo de vida",
+  "idioma": "en",
+  "seguidores": null,
+  "visitas": null,
+  "likes": 60417,
+  "comentarios": 499,
+  "duracion_s": 55.91,
+  "planos": 1,
+  "s_por_plano": 55.91,
+  "palabras_s": 2.81,
+  "guionizado": "natural (sin guion, sin cortes): toma única hablando a cámara, con muletillas ('it's… it's', 'like, literally') y frases que se alargan. Lo único preparado es la lista de tres y los rótulos en pantalla añadidos después",
+  "formato": "B2 Hablando a cámara, variante 'Consejo directo' cruzada con B1e ('lo que hago'): lista de 3 hábitos propios, en toma única, con rótulos numerados que ponen nombre a cada hábito",
+  "idea": "Los 3 hábitos que me están haciendo sentir genial ahora mismo (y dos los acabo de empezar).",
+  "tipo_conexion": "valor útil + aspiración + identificación (el que predica y no lo hacía)",
+  "gancho": {
+    "voz": "Three things that helped me feel amazing these days, and I just started two of them.",
+    "texto_pantalla": "3 habits for a better life (blanco, fino, centrado a media altura; se queda unos 8 s)",
+    "visual": "Fotograma 0: él ya en mitad de un gesto, con la mano izquierda levantada y abierta junto a la cara, mirando a cámara. Sin camiseta, muy en forma, gorra azul marino del revés, pulseras y reloj deportivo; apoyado con los antebrazos en una superficie negra (techo o capó de un coche) donde descansa el móvil, plano en ligero contrapicado. Fondo: césped, árboles verdes y cielo azul de pleno sol. En los 3 primeros s junta las manos, hace un gesto con los dedos y apoya los brazos: movimiento constante de manos, sin cortes.",
+    "scroll_stopper": "Aspiración física inmediata (torso definido al sol, cara cercana) + el número '3' en texto y voz a la vez + manos moviéndose desde el fotograma 0.",
+    "premisa": "Promesa de valor con número ('three things… feel amazing') + un open loop involuntario: 'I just started two of them' (¿cuáles dos? ¿y cuál ya hacía?). Además, no es un gurú: lo está probando ahora.",
+    "formula": "Nº 1 ('[N] cosas que…') en versión personal y reciente: '[N] cosas que me están haciendo [beneficio] estos días, y [N-1] las acabo de empezar'."
+  },
+  "guion": [
+    {"t": "0.0–5.3", "voz": "Three things that helped me feel amazing these days, and I just started two of them.", "texto_pantalla": "3 habits for a better life", "plano": "Toma única: apoyado en el coche, sin camiseta, gorra del revés, al sol; gestos de manos."},
+    {"t": "6.1–8.0", "voz": "One is lifting weights,", "texto_pantalla": "1. lifting weights (aparece hacia el s 8)", "plano": "Mismo plano; señala con la mano."},
+    {"t": "8.2–15.6", "voz": "and that's just something that has to be there. It's physical therapy, it's mental, it's emotional therapy, it's… it's an outlet. It truly is therapy.", "texto_pantalla": "physical / mental / emotional (una palabra cada vez)", "plano": "Mismo plano; se toca la cabeza en 'mental', mano al pecho en 'emotional'."},
+    {"t": "15.7–23.3", "voz": "So lifting four times a week is so critical for the body, the mind, the emotional health, the focus and the energy as well.", "texto_pantalla": "lifting 4x per week / for the body / the mind / the emotional health / + focus & energy", "plano": "Mismo plano; un gesto por beneficio."},
+    {"t": "23.4–35.7", "voz": "Number two is evening routine, but specifically, like, literally putting my phone away and on Do Not Disturb an hour before bed, and replacing that with reading, journaling or breathwork meditation.", "texto_pantalla": "2. monk mode every night / journaling / breathwork & meditation", "plano": "Mismo plano; mira a un lado, vuelve a cámara."},
+    {"t": "35.8–41.2", "voz": "I used to preach this but never actually implemented it. I'm implementing it now. Feels amazing.", "texto_pantalla": "(sin texto)", "plano": "Mismo plano; media sonrisa, tono de confesión."},
+    {"t": "41.3–50.7", "voz": "The third thing is the first hour of my day: I will not check social media, my phone or emails. I will move, lift, journal or plan.", "texto_pantalla": "3. first hour = power hour / move / lift / journal / plan", "plano": "Mismo plano; cuenta con los dedos en 'move, lift, journal, plan'."},
+    {"t": "50.8–56.9", "voz": "And it's completely changed my life. I promise you, you try those three things, you'll never be the same.", "texto_pantalla": "give them a try this week", "plano": "Mismo plano; señala a cámara en 'I promise you'."}
+  ],
+  "esqueleto": [
+    {"bloque": "scroll stopper + premisa", "t": "0.0–5.3", "que_hace": "Número + beneficio personal + 'acabo de empezar dos': promesa y open loop en una frase."},
+    {"bloque": "valor 1 (lo que ya hacía)", "t": "6.1–23.3", "que_hace": "Pesas: por qué es 'terapia' (físico, mental, emocional) y la dosis concreta (4 veces por semana). Es el más conocido: lo da primero."},
+    {"bloque": "valor 2 (nuevo)", "t": "23.4–35.7", "que_hace": "Rutina de noche concreta: móvil en No molestar 1 h antes de dormir → leer, escribir o respirar. El rótulo lo bautiza 'monk mode'."},
+    {"bloque": "otro: confesión (prueba por honestidad)", "t": "35.8–41.2", "que_hace": "'Lo predicaba y no lo hacía; ahora sí y me siento genial'. Sustituye a la prueba con cifra y da credibilidad."},
+    {"bloque": "valor 3 (nuevo, el mejor)", "t": "41.3–50.7", "que_hace": "La primera hora sin móvil: lo que no hace y lo que hace (4 verbos). El rótulo lo bautiza 'power hour'. La descripción lo anuncia como el mejor ('3rd one's a GAMECHANGER')."},
+    {"bloque": "cierre + CTA", "t": "50.8–56.9", "que_hace": "Resultado ('me ha cambiado la vida') + promesa + reto suave; el rótulo concreta el plazo: 'give them a try this week'."}
+  ],
+  "evaluacion": {
+    "nota_guion": "7.5",
+    "cumple": [
+      "Gancho con número concreto y beneficio, dicho y escrito a la vez en el primer segundo.",
+      "Puntos dichos en voz alta ('One is… Number two… The third thing…'): la estructura se oye y se ve (rótulos numerados).",
+      "Concreto y accionable: 4 veces por semana, 1 h antes de dormir, primera hora sin móvil, con las alternativas exactas.",
+      "Lo mejor al final (la primera hora), y la descripción lo anuncia: '3rd one's a GAMECHANGER'.",
+      "Algo nuevo cada 1–3 s sin un solo corte: rótulo nuevo o gesto nuevo constantemente.",
+      "Un solo hilo (mis 3 hábitos) y cierre con reto ligado al valor ('give them a try this week')."
+    ],
+    "rompe": [
+      "56 s en un único plano y 2,8 pal/s (marco: 35–45 s, 3,5–4,5 pal/s). Funciona porque cada bloque es concreto y la lista da sensación de avance (sabes que hay 3 y vas por la 2).",
+      "Sin necesidad explícita: no dice por qué verlo hasta el final. La sustituye el open loop de 'two of them I just started' y la aspiración visual.",
+      "Sin re-ganchos dichos ('y la tercera es la que nadie hace'): el re-gancho está en la descripción, no en el vídeo.",
+      "Texto y voz no dicen lo mismo literalmente: la voz dice 'three things that helped me feel amazing'; el texto, '3 habits for a better life'. Mismo tema, pero el texto es más amplio y vendible.",
+      "El valor 1 (pesas) es lo más obvio y dura 17 s: ahí probablemente pierde gente; lo salva que es su terreno y su cuerpo lo respalda."
+    ],
+    "por_que_conecta": "Le habla a quien quiere 'sentirse mejor' sin saber por dónde empezar, en un momento muy común (enganchado al móvil, mal descanso). Y lo hace alguien que da envidia (el cuerpo y el sol son la prueba silenciosa) pero que se pone al nivel del espectador: 'dos los acabo de empezar' y 'lo predicaba pero no lo hacía'. Los hábitos son baratos y concretos (dejar el móvil una hora), así que el espectador piensa 'esto lo puedo hacer esta semana'. La pregunta de la descripción ('¿qué hábito te ha cambiado más?') convierte eso en 499 comentarios.",
+    "que_mejorarias": [
+      "Recortar el bloque de pesas a 6–8 s ('pesas 4 días por semana: es mi terapia, física, mental y emocional') y bajar el vídeo a ~40 s.",
+      "Decir el re-gancho en voz, no solo en la descripción: 'y la tercera es la que más me ha cambiado'.",
+      "Gancho más específico en el texto: '3 hábitos que acabo de empezar' o 'Dejé el móvil 1 h antes de dormir y…' en vez de 'for a better life'.",
+      "Rótulos con la palabra clave en color y más gruesos (ahora son blancos y finos)."
+    ]
+  },
+  "aprendizajes_nuevos": [
+    "En un vídeo sin guion, la lista de N dicha en voz alta es la columna que aparece sola: basta con llevar los 3 puntos apuntados e improvisar el resto. Es lo más fácil de trasladar a un 'guion' para alguien que habla natural: escribir solo el gancho, los nombres de los puntos y la frase final.",
+    "Gancho de recencia: 'X cosas que me están funcionando estos días, y N las acabo de empezar'. Abre un loop (¿cuáles?) y baja al creador del pedestal: es 'lo que estoy probando', no 'lo que debes hacer'.",
+    "La confesión como prueba: 'lo predicaba pero nunca lo hacía; ahora sí' da credibilidad sin cifras. El marco solo contempla prueba con resultado o autoridad.",
+    "Rótulos que empaquetan: la voz habla llano y el texto pone el nombre viral de cada punto ('monk mode', 'first hour = power hour') y un beneficio más amplio que la voz ('a better life'). En vídeos naturales el texto en pantalla hace el trabajo de guionista que la voz no hace.",
+    "El re-gancho y el CTA pueden vivir en la descripción: '3rd one's a GAMECHANGER' (anuncia el mejor) + una pregunta abierta ('What's the ONE HABIT…?') que da 499 comentarios.",
+    "Aspiración silenciosa: el físico al sol es la prueba de que los hábitos funcionan y nadie lo dice. En fitness, el cuerpo en el plano sustituye a la frase de autoridad.",
+    "Un vídeo largo (56 s) y lento (2,8 pal/s) puede ir muy bien si es una lista con avance visible y cada punto es concreto y barato de aplicar."
+  ],
+  "cierre": {
+    "remate": "And it's completely changed my life. I promise you, you try those three things, you'll never be the same.",
+    "cta": "give them a try this week (rótulo) / 'you try those three things' (voz)",
+    "bucle": false
+  },
+  "caption": "'3rd one's a GAMECHANGER' (re-gancho que anuncia el mejor punto) + pregunta para comentarios: 'What's the ONE HABIT that's made the biggest positive impact on your life lately?' + programa de entreno en la bio + mención a otra cuenta + hashtags (#habits #morning #routine #monkmode…).",
+  "plantilla": "[N] cosas que me están haciendo [beneficio] estos días, y [N-1] las acabo de empezar. (Texto: '[N] [hábitos / trucos] para [beneficio amplio]'.) → Uno: [lo que ya hacía], porque [2–3 beneficios cortos] y [dosis concreta]. (Rótulo: '1. [nombre]'.) → Dos: [hábito nuevo], en concreto [acción exacta + cuándo] y lo sustituyo por [alternativas]. (Rótulo: '2. [nombre pegadizo]'.) → [Confesión: 'antes lo decía pero no lo hacía; ahora sí y…']. → Y la tercera, [la que más me ha cambiado]: [lo que no hago] y [lo que hago, en 3–4 verbos]. (Rótulo: '3. [nombre pegadizo]'.) → Me ha cambiado [X]. Pruébalas esta semana. (Descripción: 'La 3.ª es la clave' + '¿Qué hábito te ha cambiado más a ti?'.)"
+}

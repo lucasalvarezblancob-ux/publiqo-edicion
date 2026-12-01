@@ -65,6 +65,30 @@ ocultos salen como "—". Orden: relevancia para guionaje.
 | `DR2BYgujRqa` | @tumadreanna | baja | Seis errores de edición/grabación que hacen que tus vídeos no funcionen (y cómo corregirlos). | Tus vídeos no funcionan por estas 6 cosas. Y no solo no funciona, sino que es horrible. Siento decírtelo yo. | 3.495 | 44 |
 | `DeuAomZApw8` | @tumadreanna | baja | Sacar ideas de vídeo de las preguntas reales que la gente busca (en Google y en IA) con AnswerThePublic y contestarlas en un vídeo corto y sencillo. | ¿Sabías que si vas a Google y buscas Answer the Public, entras en la página, escribes una palabra que… | 2.725 | 3.557 |
 
+## Virales de varios nichos, con guion y naturales (análisis 2026-12-01, tanda 2)
+
+16 virales de verdad (no tutoriales), evaluados con el marco: nota del guion, tipo de conexión y por qué conecta. Base de
+`estructura.md` → Cuando el reel conecta, A13–A18 de `formatos.md` y las fórmulas 21–30 de `ganchos.md`.
+
+| Ficha | Creador | Nicho | Guion | Nota | Gancho | Por qué conecta | Likes |
+|---|---|---|---|---|---|---|---|
+| `DW7QEjXCETj` | @violetamorgan13 | deporte / retos (serie probando deportes) | guion | 6,5 | ¿Es posible probar todos los deportes del mundo? Yo no lo sé, pero es algo que me… | Toca la curiosidad de «quiero probarlo todo» que tiene mucha gente activa que no se atreve: ella lo hace por ti («Yo no lo sé, pero es… | 118.547 |
+| `DJpcgTgM6aP` | @violetamorgan13 | lifestyle / medicina / curiosidades culturales | guion | 7 | El mejor regalo que me hicieron para mi graduación de Medicina fue, sin duda, esta… | Toca un momento vital compartido justo en su temporada (publicado el 14 de mayo, en plena época de graduaciones): quien se gradúa o lo… | 160.374 |
+| `DgI2_UkoF56` | @violetamorgan13 | lifestyle / medicina / deporte (vídeo de presentación) | guion | 5 | Me apasionan demasiadas cosas como para ser solo una. | Conecta poco (3,5K likes frente a 118–160K de sus virales con la misma producción). Lo que sí toca es la identificación de quien siente… | 3.457 |
+| `DNNp4QaSAoa` | @meryfreshh | viajes (rutas e itinerarios) | semi | 7 | El Xokas viene a Bali y, como no quiero que se lleve una decepción, esta es la ruta… | Da algo que el viajero necesita y guarda (una ruta completa de Bali, con días y trucos) envuelto en un pretexto entretenido: hablarle de… | 2.570 |
+| `DgS6GoENUDq` | @diegosicrex | fitness / nutrición (coach de personas ocupadas) | guion | 6 | Carbohidratos para estar asquerosamente definido. | Conecta poco, y los números lo confirman. Lo que tiene es permiso y alivio para quien está a dieta y teme al pan y al arroz: 'no tienes… | 359 |
+| `DgF6ELXNQO6` | @diegosicrex | fitness / estilo de vida y mentalidad (jóvenes) | guion | 7.5 | Tengo 22 años y salir de fiesta me parece lamentable. | Pone palabras a algo que muchos jóvenes sienten el domingo y no dicen: que salir no era celebrar, sino 'llenar vacíos de cariño y amor… | 1.359 |
+| `DgDkk9EqPJK` | @rociochipont | finanzas personales / inmobiliaria (vivienda, Hacienda) | guion | 7 | ¿Sabías que Hacienda puede multarte por vender tu casa? | Junta los dos miedos económicos más españoles, Hacienda y la casa, en una frase, y se presenta como la aliada que te protege del… | 780 |
+| `DcZGSlPtOTF` | @aritz_er | ciclismo (principiantes, ropa y marcas) | semi | 7 | Día 2 ayudándote a dejar de ser un globero… aunque así igual no cuela. Ahora sí. | Toca la vergüenza del principiante en un deporte con código estético fuerte: no querer parecer un 'globero' y no saber qué ropa comprar… | 6.396 |
+| `DgGJNmNA6eJ` | @gerardfelipx | fitness híbrido / trail y ultra (gym + montaña) | guion | 8.5 | Voy a correr un ultramaratón con este cuerpo, y no con este. | Pone en voz alta el miedo de cualquiera que se ha apuntado a algo para lo que no está hecho ('no sé cómo lo voy a hacer') y lo resuelve… | 8.461 |
+| `Df7wEQ3gngK` | @gerardfelipx | fitness híbrido / nutrición para resistencia | guion | 7 | Esto es todo lo que como en un día para correr 110 km sin perder músculo. | Vende la fantasía de comer mucho (macarrones, cereales con miel, chocolatinas, helado) y seguir marcado, y da permisos que la gente… | 7.895 |
+| `DSF1kc1DVYl` | @mmarcmayol | motivación / bienestar emocional (creador deportivo, ciclista) | natural | 6 | Si te sientes un poco perdido, este vídeo es para ti. | Toca un momento vital muy común (sentirse sin rumbo, planes que no salen, gente que se va) y dice en voz alta la frase que uno se repite… | 1.398 |
+| `DKucRxcOumz` | @brian_pruett | fitness / hábitos y estilo de vida | natural | 7.5 | Three things that helped me feel amazing these days, and I just started two of them. | Le habla a quien quiere 'sentirse mejor' sin saber por dónde empezar, en un momento muy común (enganchado al móvil, mal descanso). Y lo… | 60.417 |
+| `DShIkW6ACfc` | @reidseddon | lifestyle / vlog con fitness (Australia) | natural | 4 | You have to try new things. | Conecta por la personalidad y la cercanía, no por la idea: la madre saludando 'hello vlog!', la autoironía ('un día muy, muy largo sin… | 465 |
+| `DSaVg74DOY1` | @lucasbojanich | lifestyle / vlog personal (reflexión motivacional) | natural | 6 | ¿Y qué pasa con las personas que tienen menos posibilidades que tú? | Te dice en voz alta lo que te dices tú por dentro ('y yo no puedo, y yo no tengo, y yo no valgo') y, justo cuando te sientes pillado, te… | 1.796 |
+| `DS0J2Y6jQ5h` | @mmarcmayol | running / lifestyle (reflexión motivacional) | natural | 6.5 | Solo tenemos una vida. | Llega el 28 de diciembre, cuando todo el mundo hace balance, y pone en palabras la sospecha de mucha gente joven: 'tiene su trabajo en… | 1.967 |
+| `DTFxSaJjJdV` | @manuarroyo6 | creador de contenido / lifestyle joven (arenga motivacional) | natural | 5 | Si algo os gusta, id a por ello, aunque lo veáis imposible, tío. | Da permiso, que es justo lo que busca alguien joven a principios de año (se publica el 4 de enero, caption 'es tu momento'). Y quita el… | 1.502 |
+
 ## Fitness / lifestyle — voz en off (búsqueda 2026-11-07)
 
 Ejemplo de adaptación de los 15 a un creador: `ejemplos/guiones-virales-2026-11-07.html` (Lucas). Patrones en
@@ -109,3 +133,15 @@ Ejemplo de adaptación de los 15 a un creador: `ejemplos/guiones-virales-2026-11
 10. **Ritmo**: 1,3–4 s por plano y 3,5–4,5 palabras/s en casi todos; los que van más lentos (Iván a 10 s por plano en
     `DbiCvbuBRbe`, `DOoWpsiCJ5F`) son los de menos interacción.
 Contradicciones y cómo se resuelven: `estructura.md` → Lo que no está claro.
+
+**Tanda 2026-12-01 (16 virales de varios nichos)**:
+1. **Conectar > aportar valor** en interacción: mismo creador, la reflexión polémica de 25 s saca ~4× likes y ~23×
+   comentarios que su lista de valor de 41 s (`DgF6ELXNQO6` vs `DgS6GoENUDq`).
+2. Los naturales que funcionan siguen sin querer el **arco de validación** (dedicatoria → espejo → giro → mandato →
+   frase final), y el natural más viral es el que dice una **lista de 3 en voz alta** (60K likes).
+3. **Lo personal funciona si lleva hacia algo de fuera**; el "quién soy" no sale de la comunidad (160K vs 3,5K en la
+   misma cuenta).
+4. **Momento de calendario** (fin de año, graduaciones) multiplica lo emocional.
+5. **Autoironía, aliado contra un enemigo, confesión como prueba**: la postura del creador explica la conexión mejor que
+   la estructura.
+6. Los dos más virales no tienen CTA hablado; la pregunta personal (en el vídeo o en la descripción) trae los comentarios.

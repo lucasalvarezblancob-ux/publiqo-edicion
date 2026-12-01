@@ -91,6 +91,8 @@ tanto como el valor (Guille: necesidad 15–30 s).
 - **En trozos, con re-ganchos** (`DdttI7oyswS`): valor → open loop → valor → open loop → valor. El re-gancho se abre
   antes de cerrar el trozo anterior: "pero aquí es donde casi todos fallan", "y la tercera es la que nadie hace", "pero
   esto no es suficiente", "y ahora viene lo importante".
+- **Puntos dichos en voz alta**: "Uno… Dos… Pero la tercera…" / "Primero… Segundo… Y por último…" (aprobado por Lucas,
+  `preferencias.md`). La estructura se oye, no solo se ve.
 - **Lo mejor al final** y anunciado: "mi favorita", "la clave", "el paso estrella", "de regalo". Si es un ranking, el
   nº 1 oculto hasta el final (`DUp7Z2aiqQK`).
 - **Puntos de curiosidad**: subidas y bajadas al principio, en medio y al final (`DNTepP6Rkfn`): una objeción, una
@@ -123,6 +125,72 @@ tanto como el valor (Guille: necesidad 15–30 s).
 - En series: "sígueme para no perderte la siguiente parte".
 
 ---
+
+## Cuando el reel conecta en vez de enseñar (análisis 2026-12-01, tanda 2)
+
+16 virales de varios nichos, con guion y naturales (`referencias/INDICE.md` → Virales de varios nichos). El esqueleto
+de arriba es el de los reels de **valor**. Los que **conectan** (motivación, reflexión, momento vital, personales)
+retienen por lo que el espectador **siente**, no por lo que le falta saber, y siguen otro arco, que aparece incluso sin
+guion (`DSF1kc1DVYl`, `DSaVg74DOY1`, `DS0J2Y6jQ5h`, `DTFxSaJjJdV`, `DgF6ELXNQO6`):
+
+| # | Bloque | Qué hace | Ejemplo |
+|---|---|---|---|
+| 1 | **Dedicatoria o tesis en "tú"** | Dice para quién es o qué piensa, ya | "Si te sientes perdido, este vídeo es para ti" |
+| 2 | **Espejo** | La voz interior del espectador, en primera persona, con 2–3 síntomas concretos | "¿Qué estoy haciendo con mi vida?" · "y yo no puedo, y yo no tengo, y yo no valgo" |
+| 3 | **Giro** | Cambia la perspectiva, da permiso o desactiva el miedo (el peor caso, reversible) | "hay gente que daría lo que fuera por tu vida" · "¿que os va mal? Volvéis a lo de antes y ya está" |
+| 4 | **Mandato simple** | Una sola cosa que hacer | "sigue", "atrévete" |
+| 5 | **Frase que se queda o pregunta abierta** | Remate sin despedida; la pregunta personal hace de CTA de comentarios | "la próxima vez que salgas, pregúntate…" |
+
+- El **espejo** es la versión emocional de la necesidad: el espectador se queda porque se ve retratado.
+- Admitir el tópico antes de usarlo ("suena a libro de autoayuda, pero…") desactiva el rechazo.
+- Una **repetición que va subiendo** ("y yo no…" ×5) da ritmo sin cortes.
+- Estos reels se hacen más virales cuando caen en su **momento** (fin de año, graduaciones, domingo por la mañana): el
+  calendario pone el "por qué ahora".
+
+### Otras formas de necesidad (además de las del bloque 2)
+- **Lo que se juega el creador** (reels personales): cuenta atrás + qué pasa si falla + prueba en pantalla ("5 días";
+  "si no la acabo, adiós a los 110", `DgGJNmNA6eJ`). Además es el motivo para seguirle.
+- **Descubrimiento**: si el tema es nuevo para casi todos (un deporte raro, un dato de otra cultura), la curiosidad ya
+  hace de necesidad (`DW7QEjXCETj`, `DJpcgTgM6aP`).
+- **Objetivo doble que parece incompatible**: "110 km sin perder músculo" convierte un "qué como en un día" sin premisa
+  en uno con tensión (`Df7wEQ3gngK`).
+- No siempre hace falta un bloque explícito: con tema emocional o desconocido, la curiosidad del gancho aguanta 35–50 s.
+  En valor útil, sí.
+
+### Tipos de valor
+Útil ("haz esto") · **permiso** ("no tienes que renunciar a tus tostadas", "hidratos de noche no es malo") · **dato para
+contar** a otros · **descubrimiento** · **protección** (que no te líen, el error que te cuesta dinero) · **compañía**
+("no estás solo"). Los que dan permiso o protección conectan más que los de instrucción pura.
+
+### Postura (cómo se coloca el creador)
+- **Aliado frente a un enemigo**: el creador del lado del espectador contra algo (Hacienda, "las redes", la costumbre de
+  todos). El enemigo común para el dedo mejor que una promesa (`DgDkk9EqPJK`, `DgF6ELXNQO6`).
+- **Pronombres**: "tú" para señalar, "nosotros" para el diagnóstico ("todos lo hemos hecho"), "tú" para la tarea final.
+- **Autoironía**: adelantarse a la objeción riéndose de sí mismo ("queda muy bien en la bio hasta que te pones a correr").
+  Da credibilidad sin perder aspiración (los tres de Gerard y Aritz).
+- **El b-roll toma partido**: lo que defiende, con luz y calma; lo que critica, con humo y móvil temblón.
+- **Confesión como prueba**: "dos de estos los acabo de empezar", "lo predicaba pero no lo hacía" (`DKucRxcOumz`). Baja
+  al creador del pedestal y prueba sin cifras.
+- **Lo personal funciona cuando el creador es el vehículo hacia algo que interesa fuera**, no cuando él es el tema: misma
+  cuenta, mismo estilo, 160K likes (la historia de un objeto de su graduación) frente a 3,5K (vídeo de presentación)
+  (`DJpcgTgM6aP` vs `DgI2_UkoF56`).
+
+### Matices al marco
+- **Ritmo**: "algo nuevo cada 2–4 s" es un mínimo, no un objetivo; puede ser un corte, un rótulo, un gesto, una frase
+  que sube o el fondo que cambia al hablar andando o corriendo. Por debajo de ~0,5 s por plano y > 5 pal/s satura
+  (`DgI2_UkoF56`). En emocional y natural, 2,7–3,2 pal/s funciona.
+- **Claridad del gancho**: si la imagen deja claro el nicho al instante (el físico, el deporte), la premisa verbal puede
+  llegar más tarde (hasta el s 5–15 en algunos virales con humor). Sin esa imagen, la regla de < 3 s se mantiene.
+- **Duración**: contenido de consulta (rutas, guías) puede pasar de 90 s si va por capítulos con rótulo ("ZONA · 3 DÍAS")
+  y pide que lo guarden (`DNNp4QaSAoa`). Con humor o personaje, 60–70 s; si no, 25–45.
+- **Hipérbole**: exagerar el **marco** vale ("la estás liando"); exagerar el **hecho** no (multas que no existen, "el
+  99 %" inventado). Si la frase-gancho no es literalmente cierta, se reescribe.
+- **CTA**: los dos reels más virales de la tanda no tienen CTA hablado. Alternativas: pregunta abierta y personal al
+  final, CTA emocional ("deseadme suerte"), CTA a terceros ("marcas, este es vuestro momento"), o el CTA y la pregunta en
+  la descripción.
+- **Creador que habla natural** (sin guion): escribir solo cuatro cosas —el gancho, los nombres de los N puntos, una
+  confesión y la frase final— y dejar que hable; los rótulos ("monk mode", paréntesis de voz interior) se escriben
+  después de grabar. El único natural con números de viral de la tanda es el que dice una **lista de 3 en voz alta**.
 
 ## Variantes del esqueleto (son la misma estructura con otros nombres)
 

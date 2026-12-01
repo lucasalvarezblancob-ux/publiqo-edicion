@@ -10,6 +10,12 @@
   plano, sin tablas ni alternativas (se dan solo si los pide). Por qué: "no quiero que des ni el nombre del bloque, ni
   el texto/plano. Quiero que simplemente des el guion por frases y ya está". (guion: correr-quita-musculo)
 
+## Estructura
+- 2026-12-01 — **En el valor, los puntos se dicen en voz alta y numerados**: "Uno: … Dos: … Pero la tercera…" o
+  "Primero… Segundo… Y por último…". Que se oiga la estructura (además del número en pantalla) da sensación de avance y
+  de que hay un final. Por qué: Lucas, "gusta lo de que se ponga lo de primero, segundo o 1, 2, como que pones puntos
+  en la estructura". (guiones: correr-quita-musculo, selva-para-zafira, tortuguera-de-plastico)
+
 ## Gancho y coletillas
 - 2026-10-31 — **El gancho que da el creador se usa literal.** Por qué: "¿Qué pasa, perras? Este es mi entreno para
   tener una espalda dorito" se quería tal cual. (jalon-espalda-dorito)

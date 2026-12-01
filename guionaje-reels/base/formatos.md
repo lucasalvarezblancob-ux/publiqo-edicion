@@ -78,6 +78,35 @@ Para un público concreto (un negocio, un principiante, alguien con un objetivo)
 "Hice [lo mismo] dos veces y uno [resultado mucho mejor]. Y todo por [N] cambios en [elemento]" → los cambios numerados,
 cada uno con su antes/después en pantalla → la cifra que lo explica (`DT-ZC3AiOOF`, `DEnVcgeNH1d`, `DE5L2eVNtNi`).
 
+## A13. Arco de validación (reflexión / motivación) — 25–60 s
+Dedicatoria o tesis → espejo (voz interior en primera persona) → giro (perspectiva, permiso, peor caso reversible) →
+mandato → frase que se queda o pregunta abierta. Funciona hablado de corrido en un sitio íntimo (cama, sofá, coche) o
+haciendo una actividad que es la metáfora (correr mientras habla de "no esprintar hacia los sueños"). Sin CTA.
+(`estructura.md` → Cuando el reel conecta.)
+
+## A14. Reto personal con cuenta atrás — 30–45 s
+"Voy a [reto] con este cuerpo / en estas condiciones" → por qué no encaja (autoironía, prueba en pantalla) → cuenta atrás
+y qué se juega si falla → el miedo dicho en voz alta → el permiso ("si espero a saberlo, me quedo donde estoy") → cierre
+emocional ("deseadme suerte"). Capítulo de una serie de proceso (`DgGJNmNA6eJ`).
+
+## A15. La historia detrás de un objeto — 30–40 s
+"El mejor [X] de mi [momento] fue este [objeto]" → qué es y de dónde viene → el dato curioso o cultural que encierra →
+qué significa para él → frase final. Mejor si se publica cuando mucha gente vive ese momento (`DJpcgTgM6aP`).
+
+## A16. Ranking hecho por la comunidad — dos vídeos de 30–70 s
+Vídeo 1: pregunta en comentarios ("¿qué marca de X usáis?"). Vídeo 2: "Las [N] mejores según vuestros comentarios",
+cuenta atrás con una analogía por puesto con otro mundo ("si fuera de calle sería…"), la sorpresa en el nº 1 (la barata)
+y un cierre que vuelve a pedir comentarios o se dirige a las marcas (`DcZGSlPtOTF`).
+
+## A17. Carta a un famoso — 60–120 s
+Gancho dirigido a un famoso del nicho → el contenido de consulta (ruta, guía, rutina) por capítulos con rótulo → cierre
+otra vez al famoso y CTA al espectador ("guárdalo") (`DNNp4QaSAoa`).
+
+## A18. Lista de hábitos con confesión (toma única, natural) — 40–60 s
+"[N] hábitos que me han cambiado [X]" → cada uno nombrado en voz alta ("el tercero…"), qué hace y por qué, con una
+confesión ("este lo acabo de empezar", "lo predicaba y no lo hacía") → pregunta en la descripción. Los nombres pegadizos
+van en rótulos ("monk mode") (`DKucRxcOumz`, 60K likes).
+
 ---
 
 # B. Formatos de voz en off, cámara y b-roll
