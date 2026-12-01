@@ -1,1287 +1,1288 @@
 {
- "video": {
-  "archivo": "refs/estudio/bbc-earth/2026-11-13_nature-s-most-ingenious-hunting-tactics-in-4k-bbc.mp4",
-  "creador": "bbc-earth",
-  "canal": "BBC Earth",
-  "url": "https://www.youtube.com/watch?v=vZnMcN1fz_4",
-  "titulo": "Nature's Most Ingenious Hunting Tactics in 4K | BBC Earth",
-  "duracion": "40:03 (2402,5 s)",
-  "publicado": "2026-11-13",
-  "estilo": "documental",
-  "tipo": "estudio (variante real: recopilación de 10 fragmentos de series de TV de historia natural, narrador en off, sin presentador; referencia 'documental de TV profesional' del conjunto)",
-  "variante": "otra",
-  "idioma": "en",
-  "resolucion": "1920x1080, 25 fps, AV1 (subido como 4K)",
-  "material_analizado": "transcripcion.txt/.json (en, large-v3-turbo, 1840 palabras con tiempo); cortes.json (384 cortes, umbral 10) + recuento propio sobre cortes.scd.txt (pico aislado ≥5 y ≥2× sus 4 vecinos: 482) unido al original (+4) y a las 10 transiciones de burbuja que ningún detector ve => 496 cortes, 497 planos (detalle/cortes_finales.json), comprobado contra hojas a 1 s y 0,25 s en 2:13-3:24 y 15:11-16:10; audio.json (por segundo), sonoridad.json, sfx.json + sfx_hoja_04; las 41 hojas min_* + intro_fot_00, intro_01, final_00/01; 9 tramos a 0,1 s en 6 segmentos (0:00 S1, 0:36 S1, 2:30 S1 pico, 12:40 S4, 19:10 S6, 22:40 S7, 33:36 S9, 38:44 S10, 39:29 S10); 10 uniones a 0,2 s y 2 a 1 fotograma (11:15.6 y 39:43.3); 2 comprobaciones de 'corte o paneo' a 1 fotograma (2:34.8, 2:37.8); hoja de los primeros 12 s de cada segmento; F0 del narrador por segmento (pyin sobre stems/vocals.wav, 6 frases por segmento); 4 recortes 1080p (mosca BBC y logo final) con fuente_rotulo.py; medir_zoom.py en 5 tramos."
- },
- "variante": {
-  "valor": "otra",
-  "descripcion": "Recopilación de TV narrada en off sin presentador ni persona del canal: 0 de 497 planos muestran al narrador, ni manos ni silueta. Lo distinto frente al resto del conjunto es que la voz es MINORÍA: suena el 32,4 % del tiempo y el 67,6 % lo llevan la imagen, el sonido ambiente y la música. 10 historias independientes unidas por una transición de burbuja (iris circular) de ~1 s, sin títulos ni rótulos.",
-  "pct_presentador_a_camara": 0.0,
-  "pct_presentador_sentado": 0.0,
-  "pct_voz_en_off_manos_silueta": 0.0,
-  "pct_voz_en_off_sobre_recurso": 32.4,
-  "pct_sin_voz": 67.6,
-  "como_se_midio": "Voz = unión de los intervalos de palabra de transcripcion.json juntando huecos < 0,6 s: 779,0 s de 2402,5 s. Revisión de las 41 hojas min_* (1201 celdas) y de los 9 tramos a 0,1 s: solo animales y paisaje; ningún humano en todo el vídeo."
- },
- "resumen": [
-  "Recopilación de BBC Earth de 40:03 con 10 historias de caza de distintas series de historia natural (no se acreditan en pantalla), narradas en off en inglés británico; sin presentador, sin título, sin rótulos, sin capítulos: solo una mosca 'BBC' arriba a la izquierda y el logo final.",
-  "Lo más llamativo: la narración calla el 67,6 % del tiempo. Hay 47 silencios de voz de 10 s o más y 21 de 20 s o más; el más largo, 60,8 s (2:11.0-3:11.8), es la persecución de la hiena entera, contada solo con imagen y música.",
-  "La voz entra para preparar (quién, dónde, qué está en juego) y para cerrar ('and he's made it', 'their puffling will eat'); el clímax de cada historia va casi siempre sin voz (silencio más largo de cada segmento: 12-61 s).",
-  "Ritmo: 497 planos, 12,4 cortes/min, mediana 3,76 s (p10 1,64, p90 8,98); casi nada por debajo de 1 s (1,4 %). Dos modos: historias de bichos pequeños/macro a 15-16 cortes/min (mediana ~3 s) e historias de animales grandes y paisaje a 8 cortes/min (mediana ~6 s).",
-  "En las persecuciones grandes NO se acelera el corte: la hiena corre en un único plano de seguimiento con teleobjetivo de ~30 s (2:30-3:00) y el salteador persigue al frailecillo en planos de 13-20 s. Solo las peleas pequeñas (sepia-cangrejo, hormigas-saltamontes) se cortan a 1-2 s, como plano/contraplano.",
-  "Las uniones entre historias son siempre iguales: el lecho sonoro baja 10-20 dB en los últimos 3-6 s, un círculo con la imagen nueva crece desde el centro en ~0,9-1,0 s (con una anilla de un fotograma al empezar) y la voz nueva entra a 0,45-6,5 s (mediana 1,4 s) presentando especie o lugar ('He's a marine iguana', 'The Namib Desert', 'Army ant.').",
-  "La música (orquestal, mezclada con ambiente y Foley) construye tensión con crescendos de 20-40 s y la suelta con caídas a casi silencio: la caza de la cría a -59 dB (3:16) justo después del pico de -11 dB (2:53); 9 s casi mudos (18:57-19:05) antes del golpe a -17 dB de los delfines.",
-  "Mezcla de TV, no de YouTube: -21,7 LUFS integrados, LRA 12,7 LU, pico -0,0 dBTP; el lecho baja ~7,8 dB cuando habla el narrador (-36,4 frente a -28,6 dB por segundo sin voz).",
-  "La imagen siempre adelanta a la palabra: el animal que se nombra ya está en pantalla 1,7 s antes de media (13/13 medidas, rango 0,55-6,55 s). Ningún efecto de sonido editorial confirmado; ningún zoom digital.",
-  "Un segmento (S8, osos) tiene la voz claramente más grave (F0 mediana 125 Hz frente a 156-195 Hz del resto): probablemente otro narrador; lo demás parece la misma voz."
- ],
- "contexto": {
-  "quien": "Narrador en off (voz masculina británica mayor, nunca se ve; por F0 igual en 9 de 10 segmentos y distinta en S8). Protagonistas animales: ñus y hiena, iguana marina, pulpo andante, tiburones de puntas negras y jureles, hormiga 'hot rod' y hormiga león, delfines mulares, sepia, osa y osezno, frailecillo y salteador, hormigas guerreras.",
-  "donde": "Serengeti, Galápagos, norte de Australia, atolón de arena tropical, desierto del Namib, marismas de ostras (sureste de EE. UU. por el paisaje, no se dice), Triángulo de Coral, río de salmones con bosque templado, acantilados árticos, selva tropical. Ningún lugar rotulado: solo lo dice la voz en 6 de 10 historias.",
-  "objetivo": "Enseñar 10 técnicas de caza 'ingeniosas' como historias cortas de 3-8 min, cada una con su planteamiento, su intento y su desenlace.",
-  "tono": "Épico y contemplativo con toques de humor suave (la cría que se cae 0:43.5 justo con 'some need a little more time to find their feet'; 'Too big? Perfect.' 15:45) y un aviso de conservación al final de los frailecillos (35:36).",
-  "gancho_5s": "Sin cold open ni título: arranca a la primera en un plano aéreo de la llanura vacía (0:00.0-0:05.2) con la voz desde 0:00.3: 'Every year, over a million wildebeest assemble in this particular corner of the Serengeti'. La promesa es la del título y la miniatura, no la del vídeo.",
-  "gancho_30s": "Cifras de escala dichas sobre planos tele de manada: 'half a million calves are born' (0:18.3), '24,000 a day, a thousand an hour' (0:26.6); a 1:30 'the greatest assembly of hunters on the planet' abre la amenaza que se cobra a 2:11-3:24.",
-  "preguntas_abiertas": [
-   "¿Sobrevivirá la cría? (1:26 -> se resuelve 3:11 con la caza)",
-   "¿Llegará la iguana antes de agarrotarse? (4:08 '30 minutes' -> 6:39 'he's made it')",
-   "¿Cómo caza un pulpo fuera del agua? (8:15 -> 11:08)",
-   "¿Se quedarán varados los delfines? (18:20 -> 20:12)",
-   "¿Esquivará el frailecillo a los salteadores? (31:51 -> 34:29 'and it's made it')"
+  "video": {
+    "archivo": "refs/estudio/bbc-earth/2026-11-13_nature-s-most-ingenious-hunting-tactics-in-4k-bbc.mp4",
+    "creador": "bbc-earth",
+    "canal": "BBC Earth",
+    "url": "https://www.youtube.com/watch?v=vZnMcN1fz_4",
+    "titulo": "Nature's Most Ingenious Hunting Tactics in 4K | BBC Earth",
+    "duracion": "40:03 (2402,5 s)",
+    "publicado": "2026-11-13",
+    "estilo": "documental",
+    "tipo": "estudio (variante real: recopilación de 10 fragmentos de series de TV de historia natural, narrador en off, sin presentador; referencia 'documental de TV profesional' del conjunto)",
+    "variante": "otra",
+    "idioma": "en",
+    "resolucion": "1920x1080, 25 fps, AV1 (subido como 4K)",
+    "material_analizado": "transcripcion.txt/.json (en, large-v3-turbo, 1840 palabras con tiempo); cortes.json (384 cortes, umbral 10) + recuento propio sobre cortes.scd.txt (pico aislado ≥5 y ≥2× sus 4 vecinos: 482) unido al original (+4) y a las 10 transiciones de burbuja que ningún detector ve => 496 cortes, 497 planos (detalle/cortes_finales.json), comprobado contra hojas a 1 s y 0,25 s en 2:13-3:24 y 15:11-16:10; audio.json (por segundo), sonoridad.json, sfx.json + sfx_hoja_04; las 41 hojas min_* + intro_fot_00, intro_01, final_00/01; 9 tramos a 0,1 s en 6 segmentos (0:00 S1, 0:36 S1, 2:30 S1 pico, 12:40 S4, 19:10 S6, 22:40 S7, 33:36 S9, 38:44 S10, 39:29 S10); 10 uniones a 0,2 s y 2 a 1 fotograma (11:15.6 y 39:43.3); 2 comprobaciones de 'corte o paneo' a 1 fotograma (2:34.8, 2:37.8); hoja de los primeros 12 s de cada segmento; F0 del narrador por segmento (pyin sobre stems/vocals.wav, 6 frases por segmento); 4 recortes 1080p (mosca BBC y logo final) con fuente_rotulo.py; medir_zoom.py en 5 tramos."
+  },
+  "variante": {
+    "tipo": "otra",
+    "valor": "otra",
+    "descripcion": "Recopilación de TV narrada en off sin presentador ni persona del canal: 0 de 497 planos muestran al narrador, ni manos ni silueta. Lo distinto frente al resto del conjunto es que la voz es MINORÍA: suena el 32,4 % del tiempo y el 67,6 % lo llevan la imagen, el sonido ambiente y la música. 10 historias independientes unidas por una transición de burbuja (iris circular) de ~1 s, sin títulos ni rótulos.",
+    "pct_presentador_a_camara": 0.0,
+    "pct_presentador_sentado": 0.0,
+    "pct_voz_en_off_manos_silueta": 0.0,
+    "pct_voz_en_off_sobre_recurso": 32.4,
+    "pct_sin_voz": 67.6,
+    "como_se_midio": "Voz = unión de los intervalos de palabra de transcripcion.json juntando huecos < 0,6 s: 779,0 s de 2402,5 s. Revisión de las 41 hojas min_* (1201 celdas) y de los 9 tramos a 0,1 s: solo animales y paisaje; ningún humano en todo el vídeo."
+  },
+  "resumen": [
+    "Recopilación de BBC Earth de 40:03 con 10 historias de caza de distintas series de historia natural (no se acreditan en pantalla), narradas en off en inglés británico; sin presentador, sin título, sin rótulos, sin capítulos: solo una mosca 'BBC' arriba a la izquierda y el logo final.",
+    "Lo más llamativo: la narración calla el 67,6 % del tiempo. Hay 47 silencios de voz de 10 s o más y 21 de 20 s o más; el más largo, 60,8 s (2:11.0-3:11.8), es la persecución de la hiena entera, contada solo con imagen y música.",
+    "La voz entra para preparar (quién, dónde, qué está en juego) y para cerrar ('and he's made it', 'their puffling will eat'); el clímax de cada historia va casi siempre sin voz (silencio más largo de cada segmento: 12-61 s).",
+    "Ritmo: 497 planos, 12,4 cortes/min, mediana 3,76 s (p10 1,64, p90 8,98); casi nada por debajo de 1 s (1,4 %). Dos modos: historias de bichos pequeños/macro a 15-16 cortes/min (mediana ~3 s) e historias de animales grandes y paisaje a 8 cortes/min (mediana ~6 s).",
+    "En las persecuciones grandes NO se acelera el corte: la hiena corre en un único plano de seguimiento con teleobjetivo de ~30 s (2:30-3:00) y el salteador persigue al frailecillo en planos de 13-20 s. Solo las peleas pequeñas (sepia-cangrejo, hormigas-saltamontes) se cortan a 1-2 s, como plano/contraplano.",
+    "Las uniones entre historias son siempre iguales: el lecho sonoro baja 10-20 dB en los últimos 3-6 s, un círculo con la imagen nueva crece desde el centro en ~0,9-1,0 s (con una anilla de un fotograma al empezar) y la voz nueva entra a 0,45-6,5 s (mediana 1,4 s) presentando especie o lugar ('He's a marine iguana', 'The Namib Desert', 'Army ant.').",
+    "La música (orquestal, mezclada con ambiente y Foley) construye tensión con crescendos de 20-40 s y la suelta con caídas a casi silencio: la caza de la cría a -59 dB (3:16) justo después del pico de -11 dB (2:53); 9 s casi mudos (18:57-19:05) antes del golpe a -17 dB de los delfines.",
+    "Mezcla de TV, no de YouTube: -21,7 LUFS integrados, LRA 12,7 LU, pico -0,0 dBTP; el lecho baja ~7,8 dB cuando habla el narrador (-36,4 frente a -28,6 dB por segundo sin voz).",
+    "La imagen siempre adelanta a la palabra: el animal que se nombra ya está en pantalla 1,7 s antes de media (13/13 medidas, rango 0,55-6,55 s). Ningún efecto de sonido editorial confirmado; ningún zoom digital.",
+    "Un segmento (S8, osos) tiene la voz claramente más grave (F0 mediana 125 Hz frente a 156-195 Hz del resto): probablemente otro narrador; lo demás parece la misma voz."
   ],
-  "giros": [
-   "2:30 la hiena elige una cría dentro de la manada en carrera",
-   "5:44 aparece el lobo marino cuando la iguana tiene prisa",
-   "12:36 los jureles empujan a los peces hacia los tiburones",
-   "16:03 las hormigas 'han entrado en un campo de minas'",
-   "20:42 'But this has a cost' (los dientes gastados)",
-   "24:07 'Cuttlefish may be clever, but a shark is bigger'",
-   "25:39 la osa se aleja de la competencia hacia los rápidos",
-   "38:19 'the most successful hide-and-seek player... is almost completely blind'"
-  ],
-  "recompensas": [
-   "3:13-3:24 la caza vista en un plano general fijo de ~22 s",
-   "6:39 la iguana sale del agua",
-   "12:43-13:30 tiburones varándose y frenesí en cámara lenta",
-   "19:07-19:24 ola de proa de los delfines en cámara lenta (7 s) y plano cenital",
-   "27:54 primer salmón del osezno",
-   "34:29 el frailecillo llega a casa; 35:46 arcoíris y puesta de sol",
-   "38:50 el saltamontes que se mueve, cubierto de hormigas"
-  ]
- },
- "curva_energia": [
-  {
-   "minuto": 0,
-   "nivel": 2,
-   "motivo": "amanecer en la llanura, nacimiento; 11 cortes, voz 54 %"
+  "contexto": {
+    "quien": "Narrador en off (voz masculina británica mayor, nunca se ve; por F0 igual en 9 de 10 segmentos y distinta en S8). Protagonistas animales: ñus y hiena, iguana marina, pulpo andante, tiburones de puntas negras y jureles, hormiga 'hot rod' y hormiga león, delfines mulares, sepia, osa y osezno, frailecillo y salteador, hormigas guerreras.",
+    "donde": "Serengeti, Galápagos, norte de Australia, atolón de arena tropical, desierto del Namib, marismas de ostras (sureste de EE. UU. por el paisaje, no se dice), Triángulo de Coral, río de salmones con bosque templado, acantilados árticos, selva tropical. Ningún lugar rotulado: solo lo dice la voz en 6 de 10 historias.",
+    "objetivo": "Enseñar 10 técnicas de caza 'ingeniosas' como historias cortas de 3-8 min, cada una con su planteamiento, su intento y su desenlace.",
+    "tono": "Épico y contemplativo con toques de humor suave (la cría que se cae 0:43.5 justo con 'some need a little more time to find their feet'; 'Too big? Perfect.' 15:45) y un aviso de conservación al final de los frailecillos (35:36).",
+    "gancho_5s": "Sin cold open ni título: arranca a la primera en un plano aéreo de la llanura vacía (0:00.0-0:05.2) con la voz desde 0:00.3: 'Every year, over a million wildebeest assemble in this particular corner of the Serengeti'. La promesa es la del título y la miniatura, no la del vídeo.",
+    "gancho_30s": "Cifras de escala dichas sobre planos tele de manada: 'half a million calves are born' (0:18.3), '24,000 a day, a thousand an hour' (0:26.6); a 1:30 'the greatest assembly of hunters on the planet' abre la amenaza que se cobra a 2:11-3:24.",
+    "preguntas_abiertas": [
+      "¿Sobrevivirá la cría? (1:26 -> se resuelve 3:11 con la caza)",
+      "¿Llegará la iguana antes de agarrotarse? (4:08 '30 minutes' -> 6:39 'he's made it')",
+      "¿Cómo caza un pulpo fuera del agua? (8:15 -> 11:08)",
+      "¿Se quedarán varados los delfines? (18:20 -> 20:12)",
+      "¿Esquivará el frailecillo a los salteadores? (31:51 -> 34:29 'and it's made it')"
+    ],
+    "giros": [
+      "2:30 la hiena elige una cría dentro de la manada en carrera",
+      "5:44 aparece el lobo marino cuando la iguana tiene prisa",
+      "12:36 los jureles empujan a los peces hacia los tiburones",
+      "16:03 las hormigas 'han entrado en un campo de minas'",
+      "20:42 'But this has a cost' (los dientes gastados)",
+      "24:07 'Cuttlefish may be clever, but a shark is bigger'",
+      "25:39 la osa se aleja de la competencia hacia los rápidos",
+      "38:19 'the most successful hide-and-seek player... is almost completely blind'"
+    ],
+    "recompensas": [
+      "3:13-3:24 la caza vista en un plano general fijo de ~22 s",
+      "6:39 la iguana sale del agua",
+      "12:43-13:30 tiburones varándose y frenesí en cámara lenta",
+      "19:07-19:24 ola de proa de los delfines en cámara lenta (7 s) y plano cenital",
+      "27:54 primer salmón del osezno",
+      "34:29 el frailecillo llega a casa; 35:46 arcoíris y puesta de sol",
+      "38:50 el saltamontes que se mueve, cubierto de hormigas"
+    ]
   },
-  {
-   "minuto": 1,
-   "nivel": 3,
-   "motivo": "crías trotando; 'the greatest assembly of hunters' 1:30 sube la música (-28,7 dB)"
-  },
-  {
-   "minuto": 2,
-   "nivel": 5,
-   "motivo": "persecución de la hiena: la voz calla 60,8 s (2:11.0-3:11.8), plano de seguimiento de ~30 s, música al máximo del vídeo (-11 dB a 2:53)"
-  },
-  {
-   "minuto": 3,
-   "nivel": 3,
-   "motivo": "la caza en casi silencio (-59 dB a 3:16), frase de cierre y burbuja a la iguana"
-  },
-  {
-   "minuto": 4,
-   "nivel": 2,
-   "motivo": "iguana entra al agua; reloj de 30 min"
-  },
-  {
-   "minuto": 5,
-   "nivel": 3,
-   "motivo": "come deprisa; aparece el lobo marino 5:44"
-  },
-  {
-   "minuto": 6,
-   "nivel": 4,
-   "motivo": "lucha contra el oleaje sin voz 24 s; 'and he's made it' 6:39"
-  },
-  {
-   "minuto": 7,
-   "nivel": 2,
-   "motivo": "respiro: 41 s sin voz y presentación del pulpo"
-  },
-  {
-   "minuto": 8,
-   "nivel": 2,
-   "motivo": "pulpo sale del charco (32 s sin voz)"
-  },
-  {
-   "minuto": 9,
-   "nivel": 3,
-   "motivo": "pulpo caminando; 21 cortes en el minuto"
-  },
-  {
-   "minuto": 10,
-   "nivel": 4,
-   "motivo": "caza en el charco, 39,7 s sin voz"
-  },
-  {
-   "minuto": 11,
-   "nivel": 2,
-   "motivo": "presentación de tiburones y jureles"
-  },
-  {
-   "minuto": 12,
-   "nivel": 4,
-   "motivo": "los tiburones se varan; cortes de 2-5 s, cámara lenta"
-  },
-  {
-   "minuto": 13,
-   "nivel": 5,
-   "motivo": "frenesí en 10 cm de agua, lecho a -15,9 dB, 31,7 s sin voz"
-  },
-  {
-   "minuto": 14,
-   "nivel": 2,
-   "motivo": "Namib al amanecer, sol de mediodía"
-  },
-  {
-   "minuto": 15,
-   "nivel": 3,
-   "motivo": "hormigas a 70 °C, montaje de 13 planos en 60 s"
-  },
-  {
-   "minuto": 16,
-   "nivel": 3,
-   "motivo": "campo de minas: hormiga león"
-  },
-  {
-   "minuto": 17,
-   "nivel": 4,
-   "motivo": "avalancha de arena, salida y delfines"
-  },
-  {
-   "minuto": 18,
-   "nivel": 3,
-   "motivo": "delfines preparan el cerco"
-  },
-  {
-   "minuto": 19,
-   "nivel": 5,
-   "motivo": "9 s casi mudos y golpe: ola de proa en cámara lenta (7 s) y varado"
-  },
-  {
-   "minuto": 20,
-   "nivel": 3,
-   "motivo": "garzas, siempre la derecha, el coste en dientes"
-  },
-  {
-   "minuto": 21,
-   "nivel": 2,
-   "motivo": "Triángulo de Coral: islas aéreas, ciudad submarina"
-  },
-  {
-   "minuto": 22,
-   "nivel": 4,
-   "motivo": "27 cortes: plano/contraplano sepia-cangrejo a ~1 s y huida en nube de arena; 43 s sin voz"
-  },
-  {
-   "minuto": 23,
-   "nivel": 3,
-   "motivo": "la sepia cambia de color"
-  },
-  {
-   "minuto": 24,
-   "nivel": 4,
-   "motivo": "caza hipnótica, el tiburón"
-  },
-  {
-   "minuto": 25,
-   "nivel": 3,
-   "motivo": "osa y osezno, salmones"
-  },
-  {
-   "minuto": 26,
-   "nivel": 4,
-   "motivo": "rápidos: el osezno arrastrado"
-  },
-  {
-   "minuto": 27,
-   "nivel": 4,
-   "motivo": "la osa pesca; 32,7 s sin voz"
-  },
-  {
-   "minuto": 28,
-   "nivel": 2,
-   "motivo": "acantilados del Ártico, planos de 12-22 s"
-  },
-  {
-   "minuto": 29,
-   "nivel": 2,
-   "motivo": "pareja de frailecillos, polluelo"
-  },
-  {
-   "minuto": 30,
-   "nivel": 2,
-   "motivo": "vuelo y buceo bajo el agua, planos de 20-32 s"
-  },
-  {
-   "minuto": 31,
-   "nivel": 3,
-   "motivo": "vuelta con peces"
-  },
-  {
-   "minuto": 32,
-   "nivel": 4,
-   "motivo": "salteadores roban a los que vuelven"
-  },
-  {
-   "minuto": 33,
-   "nivel": 5,
-   "motivo": "persecución salteador-frailecillo, plano de seguimiento ≥13 s, 37 s sin voz, pico -23,2 dB"
-  },
-  {
-   "minuto": 34,
-   "nivel": 4,
-   "motivo": "casi lo pillan; llega a casa"
-  },
-  {
-   "minuto": 35,
-   "nivel": 2,
-   "motivo": "reencuentro, arcoíris, puesta de sol; frase de conservación"
-  },
-  {
-   "minuto": 36,
-   "nivel": 2,
-   "motivo": "bola de hormigas; la voz más densa (57 %)"
-  },
-  {
-   "minuto": 37,
-   "nivel": 3,
-   "motivo": "la columna avanza por la hojarasca"
-  },
-  {
-   "minuto": 38,
-   "nivel": 4,
-   "motivo": "insecto palo quieto / saltamontes que se mueve y es devorado: planos de 1,6-1,9 s"
-  },
-  {
-   "minuto": 39,
-   "nivel": 3,
-   "motivo": "avispas abandonan el nido; burbuja al logo y 19 s de silencio"
-  }
- ],
- "ritmo_informacion": "Cada historia dura 3:03-7:41 (media 3:58; la de frailecillos 7:41). Dentro de cada una, dato o paso nuevo cada ~15-30 s mientras habla, y luego 20-60 s de acción sin voz. La voz va a 141,7 palabras/min cuando habla pero solo a 46 palabras/min de media en el vídeo (1840 palabras en 40 min). Valles de voz por minuto: 10 % (minutos 2, 32 y 33), picos 54-57 % (minutos 0 y 36).",
- "estructura": [
-  {
-   "desde": "00:00.0",
-   "hasta": "03:28.5",
-   "parte": "S1 (sin intro)",
-   "que_pasa": "Arranca en la llanura; planteamiento con cifras (0:00-1:53), 60,8 s sin voz con la persecución y la caza, frase de cierre 3:11.8-3:21"
-  },
-  {
-   "desde": "03:28.5",
-   "hasta": "07:30.1",
-   "parte": "S2",
-   "que_pasa": "Galápagos: iguana marina, 30 min de buceo, lobo marino, vuelta contra el oleaje"
-  },
-  {
-   "desde": "07:30.1",
-   "hasta": "11:15.8",
-   "parte": "S3",
-   "que_pasa": "Norte de Australia: el pulpo que camina por tierra cazando cangrejos"
-  },
-  {
-   "desde": "11:15.8",
-   "hasta": "14:19.0",
-   "parte": "S4",
-   "que_pasa": "Tiburones de puntas negras y jureles que se varan para cazar en 10 cm de agua"
-  },
-  {
-   "desde": "14:19.0",
-   "hasta": "17:44.2",
-   "parte": "S5",
-   "que_pasa": "Namib: hormigas 'hot rod' a 70 °C y la hormiga león que lanza arena"
-  },
-  {
-   "desde": "17:44.2",
-   "hasta": "21:15.2",
-   "parte": "S6",
-   "que_pasa": "Delfines que empujan peces al barro (siempre del lado derecho) y se gastan los dientes"
-  },
-  {
-   "desde": "21:15.2",
-   "hasta": "25:09.0",
-   "parte": "S7",
-   "que_pasa": "Triángulo de Coral: la sepia hipnotiza al cangrejo; el tiburón"
-  },
-  {
-   "desde": "25:09.0",
-   "hasta": "28:19.3",
-   "parte": "S8",
-   "que_pasa": "Osa joven lleva al osezno a los rápidos; primer salmón"
-  },
-  {
-   "desde": "28:19.3",
-   "hasta": "36:00.5",
-   "parte": "S9",
-   "que_pasa": "Frailecillo padre: 100 km de pesca, araos, salteadores que roban, vuelta al nido"
-  },
-  {
-   "desde": "36:00.5",
-   "hasta": "39:43.5",
-   "parte": "S10",
-   "que_pasa": "Hormigas guerreras: superorganismo ciego que barre la selva"
-  },
-  {
-   "desde": "39:43.5",
-   "hasta": "40:02.5",
-   "parte": "cierre",
-   "que_pasa": "Burbuja al logo BBC EARTH / bbcearth.com sobre espuma de mar, 19 s en silencio absoluto (sin música ni voz), sin CTA ni pantalla final con vídeos"
-  }
- ],
- "segmentos": [
-  {
-   "id": "S1",
-   "desde": "00:00.0",
-   "hasta": "03:28.5",
-   "tema": "Serengeti: nacen los ñus; la hiena persigue y caza una cría",
-   "planos": 36,
-   "cortes_min": 10.1,
-   "s_por_plano": {
-    "mediana": 3.5,
-    "p10": 1.35,
-    "p90": 14.93,
-    "max": 32.2
-   },
-   "pct_con_voz": 34.2,
-   "silencio_mas_largo": {
-    "desde": "02:11.0",
-    "s": 60.8
-   },
-   "pico_lecho_sonoro_5s": "-13.8 dB @02:50 (persecución)",
-   "valle_lecho_sonoro_5s": "-56.6 dB @03:15 (la caza, casi en silencio)",
-   "f0_narrador_mediana_hz": 176
-  },
-  {
-   "id": "S2",
-   "desde": "03:28.5",
-   "hasta": "07:30.1",
-   "tema": "Galápagos: iguana marina, 30 min de buceo, lobo marino, vuelta contra el oleaje",
-   "planos": 34,
-   "cortes_min": 8.2,
-   "s_por_plano": {
-    "mediana": 6.42,
-    "p10": 3.52,
-    "p90": 12.99,
-    "max": 22.9
-   },
-   "pct_con_voz": 36.0,
-   "silencio_mas_largo": {
-    "desde": "06:45.7",
-    "s": 41.2
-   },
-   "pico_lecho_sonoro_5s": "-21.5 dB @03:48",
-   "valle_lecho_sonoro_5s": "-39.8 dB @05:27",
-   "f0_narrador_mediana_hz": 195
-  },
-  {
-   "id": "S3",
-   "desde": "07:30.1",
-   "hasta": "11:15.8",
-   "tema": "Norte de Australia: el pulpo que camina por tierra cazando cangrejos",
-   "planos": 60,
-   "cortes_min": 15.7,
-   "s_por_plano": {
-    "mediana": 2.9,
-    "p10": 1.68,
-    "p90": 8.47,
-    "max": 14.6
-   },
-   "pct_con_voz": 29.4,
-   "silencio_mas_largo": {
-    "desde": "10:28.7",
-    "s": 39.7
-   },
-   "pico_lecho_sonoro_5s": "-21.5 dB @10:45",
-   "valle_lecho_sonoro_5s": "-54.2 dB @07:32",
-   "f0_narrador_mediana_hz": 158
-  },
-  {
-   "id": "S4",
-   "desde": "11:15.8",
-   "hasta": "14:19.0",
-   "tema": "Tiburones de puntas negras y jureles que se varan para cazar en 10 cm de agua",
-   "planos": 38,
-   "cortes_min": 12.1,
-   "s_por_plano": {
-    "mediana": 4.4,
-    "p10": 1.5,
-    "p90": 8.99,
-    "max": 12.8
-   },
-   "pct_con_voz": 32.3,
-   "silencio_mas_largo": {
-    "desde": "13:24.2",
-    "s": 31.7
-   },
-   "pico_lecho_sonoro_5s": "-15.9 dB @13:29 (frenesí)",
-   "valle_lecho_sonoro_5s": "-39.0 dB @11:36",
-   "f0_narrador_mediana_hz": 187
-  },
-  {
-   "id": "S5",
-   "desde": "14:19.0",
-   "hasta": "17:44.2",
-   "tema": "Namib: hormigas 'hot rod' a 70 °C y la hormiga león que lanza arena",
-   "planos": 57,
-   "cortes_min": 16.4,
-   "s_por_plano": {
-    "mediana": 3.08,
-    "p10": 1.46,
-    "p90": 5.57,
-    "max": 12.2
-   },
-   "pct_con_voz": 42.0,
-   "silencio_mas_largo": {
-    "desde": "16:33.5",
-    "s": 21.5
-   },
-   "pico_lecho_sonoro_5s": "-22.1 dB @17:36 (avalancha)",
-   "valle_lecho_sonoro_5s": "-50.4 dB @15:55",
-   "f0_narrador_mediana_hz": 156
-  },
-  {
-   "id": "S6",
-   "desde": "17:44.2",
-   "hasta": "21:15.2",
-   "tema": "Delfines que empujan peces al barro (siempre del lado derecho) y se gastan los dientes",
-   "planos": 59,
-   "cortes_min": 16.5,
-   "s_por_plano": {
-    "mediana": 2.96,
-    "p10": 1.4,
-    "p90": 6.92,
-    "max": 10.0
-   },
-   "pct_con_voz": 36.5,
-   "silencio_mas_largo": {
-    "desde": "18:51.5",
-    "s": 23.1
-   },
-   "pico_lecho_sonoro_5s": "-19.3 dB @19:19 (ola de proa)",
-   "valle_lecho_sonoro_5s": "-51.1 dB @19:00 (9 s casi mudos justo antes)",
-   "f0_narrador_mediana_hz": 163
-  },
-  {
-   "id": "S7",
-   "desde": "21:15.2",
-   "hasta": "25:09.0",
-   "tema": "Triángulo de Coral: la sepia hipnotiza al cangrejo; el tiburón",
-   "planos": 65,
-   "cortes_min": 16.4,
-   "s_por_plano": {
-    "mediana": 3.16,
-    "p10": 1.14,
-    "p90": 6.42,
-    "max": 14.2
-   },
-   "pct_con_voz": 25.7,
-   "silencio_mas_largo": {
-    "desde": "22:14.9",
-    "s": 43.4
-   },
-   "pico_lecho_sonoro_5s": "-20.0 dB @24:50",
-   "valle_lecho_sonoro_5s": "-40.9 dB @22:07",
-   "f0_narrador_mediana_hz": 177
-  },
-  {
-   "id": "S8",
-   "desde": "25:09.0",
-   "hasta": "28:19.3",
-   "tema": "Osa joven lleva al osezno a los rápidos; primer salmón",
-   "planos": 26,
-   "cortes_min": 7.9,
-   "s_por_plano": {
-    "mediana": 6.08,
-    "p10": 1.71,
-    "p90": 16.17,
-    "max": 20.2
-   },
-   "pct_con_voz": 21.7,
-   "silencio_mas_largo": {
-    "desde": "27:38.0",
-    "s": 35.8
-   },
-   "pico_lecho_sonoro_5s": "-18.0 dB @25:50",
-   "valle_lecho_sonoro_5s": "-51.9 dB @25:26",
-   "f0_narrador_mediana_hz": 125
-  },
-  {
-   "id": "S9",
-   "desde": "28:19.3",
-   "hasta": "36:00.5",
-   "tema": "Frailecillo padre: 100 km de pesca, araos, salteadores que roban, vuelta al nido",
-   "planos": 64,
-   "cortes_min": 8.2,
-   "s_por_plano": {
-    "mediana": 5.61,
-    "p10": 2.36,
-    "p90": 14.69,
-    "max": 19.6
-   },
-   "pct_con_voz": 25.4,
-   "silencio_mas_largo": {
-    "desde": "33:05.2",
-    "s": 37.3
-   },
-   "pico_lecho_sonoro_5s": "-23.2 dB @33:27 (persecución salteador)",
-   "valle_lecho_sonoro_5s": "-51.1 dB @28:37",
-   "f0_narrador_mediana_hz": 184
-  },
-  {
-   "id": "S10",
-   "desde": "36:00.5",
-   "hasta": "39:43.5",
-   "tema": "Hormigas guerreras: superorganismo ciego que barre la selva",
-   "planos": 57,
-   "cortes_min": 15.1,
-   "s_por_plano": {
-    "mediana": 3.48,
-    "p10": 1.76,
-    "p90": 5.82,
-    "max": 11.1
-   },
-   "pct_con_voz": 51.0,
-   "silencio_mas_largo": {
-    "desde": "37:53.6",
-    "s": 12.4
-   },
-   "pico_lecho_sonoro_5s": "-22.5 dB @38:47 (saltamontes atrapado)",
-   "valle_lecho_sonoro_5s": "-44.5 dB @36:58",
-   "f0_narrador_mediana_hz": 157
-  }
- ],
- "uniones_entre_segmentos": {
-  "tipo": "transición de burbuja (iris circular que se abre desde el centro); la misma las 10 veces, incluida la del logo final",
-  "tiempos": [
-   "03:28.5",
-   "07:30.1",
-   "11:15.8",
-   "14:19.0",
-   "17:44.2",
-   "21:15.2",
-   "25:09.0",
-   "28:19.3",
-   "36:00.5",
-   "39:43.5"
-  ],
-  "duracion": "0,9-1,0 s (22-25 fotogramas): 11:15.80 anilla de ~4 % del alto, 11:15.84 disco con la imagen nueva, a pantalla completa hacia 11:16.7; 39:43.50 -> 39:44.40",
-  "forma": "el primer fotograma es solo una anilla (borde del color de la imagen nueva); luego disco lleno con un punto oscuro en el centro que desaparece; crece con aceleración (ease-in), centrado, sin borde ni sombra",
-  "titulos_de_serie": "ninguno: no hay cartón, ni nombre de serie, ni lugar, ni fecha",
-  "sonido": "sin whoosh (espectrograma de sfx_hoja_04 en 11:15.9: casi negro, sin barrido de ruido). El lecho sonoro baja 10-20 dB en los 3-6 s previos (p. ej. 11:09-11:15 de -41 a -53 dB; 3:22-3:27 de -21 a -37 dB) y la historia nueva entra con su propio sonido",
-  "voz": "última palabra de la historia anterior 0,0-19,1 s antes de la burbuja (mediana 2,5 s); primera palabra de la nueva 0,45-6,52 s después (mediana 1,4 s), casi siempre nombrando especie o lugar: 'He's a marine iguana' (3:29.0), 'Northern Australia has the highest tides' (7:30.9), 'Blacktip reef sharks' (11:18.3), 'The Namib Desert' (14:20.2), 'Hunting is only possible...' (17:44.7), 'In a far corner of Southeast Asia' (21:21.7), 'unfortunately for this young mother and cub' (25:10.4), 'wave power creates towering fortresses' (28:22.4), 'Army ant.' (36:02.2). Dos entran a media frase de la fuente (S8 y S9), señal de que son cortes de episodio",
-  "primer_plano": "6 de 10 historias abren con plano de situación (llanura aérea, marisma de marea, desierto al amanecer, marisma cenital, islas aéreas, acantilado); 4 abren con el animal (iguana, tiburones, osa, hormigas)",
-  "cambio_de_narrador": "No se oye; por F0 (pyin, 6 frases por segmento) S8 = 125 Hz de mediana frente a 156-195 Hz en los otros 9: probablemente otro narrador en S8"
- },
- "presentador": {
-  "resumen": "No hay presentador. 0 apariciones en 2402,5 s; ni cara, ni manos, ni silueta, ni un solo humano en todo el vídeo. La única 'presencia' es la voz en off (32,4 % del tiempo).",
-  "pct_tiempo_visible": 0.0,
-  "pct_tiempo_con_recurso": 100.0,
-  "segundos_visible": 0.0,
-  "apariciones": 0,
-  "duracion_por_aparicion_s": {
-   "mediana": null,
-   "p10": null,
-   "p90": null,
-   "rango": null
-  },
-  "cada_cuanto_vuelve": null,
-  "cuando_vuelve": "no aplica",
-  "lista_apariciones": [],
-  "encuadre": "no aplica",
-  "camaras_angulos": "no aplica",
-  "zoom_digital": "no aplica",
-  "jump_cuts": "no aplica",
-  "fondo_y_set": "no aplica",
-  "equivalente_de_vuelta": "Lo que hace de 'vuelta' es la voz tras un silencio largo: vuelve para resolver o dar el dato que explica lo visto (3:11.8 'Wildebeest calves will survive to adulthood' tras 60,8 s; 23:01.0 'It has powerful claws' tras 43,4 s; 7:30.9 nueva historia tras 41,2 s; 33:42.5 tras 37,3 s)."
- },
- "recursos": {
-  "total_planos": 497,
-  "duracion_por_plano_s": {
-   "mediana": 3.76,
-   "p10": 1.64,
-   "p90": 8.98,
-   "media": 4.83,
-   "minimo": 0.12,
-   "maximo": 32.2,
-   "menos_de_1s": 7,
-   "de_10s_o_mas": 40,
-   "nota": "Recuento corregido: el cortes.json original (385 planos) se saltaba casi todos los cortes entre planos del mismo color (2:13-3:24 contado como 1 plano de 71 s; 15:11-16:10 como 1 de 59 s, tiene 14). Aún faltan algunos en la persecución de la hiena (vistos ~13 planos en 2:13-3:24, el recuento da 7): los números reales son algo más rápidos."
-  },
-  "por_partes": [
-   {
-    "parte": "S1",
-    "desde": "00:00.0",
-    "hasta": "03:28.5",
-    "cortes_min": 10.1,
-    "mediana_s": 3.5,
-    "p10_s": 1.35,
-    "p90_s": 14.93
-   },
-   {
-    "parte": "S2",
-    "desde": "03:28.5",
-    "hasta": "07:30.1",
-    "cortes_min": 8.2,
-    "mediana_s": 6.42,
-    "p10_s": 3.52,
-    "p90_s": 12.99
-   },
-   {
-    "parte": "S3",
-    "desde": "07:30.1",
-    "hasta": "11:15.8",
-    "cortes_min": 15.7,
-    "mediana_s": 2.9,
-    "p10_s": 1.68,
-    "p90_s": 8.47
-   },
-   {
-    "parte": "S4",
-    "desde": "11:15.8",
-    "hasta": "14:19.0",
-    "cortes_min": 12.1,
-    "mediana_s": 4.4,
-    "p10_s": 1.5,
-    "p90_s": 8.99
-   },
-   {
-    "parte": "S5",
-    "desde": "14:19.0",
-    "hasta": "17:44.2",
-    "cortes_min": 16.4,
-    "mediana_s": 3.08,
-    "p10_s": 1.46,
-    "p90_s": 5.57
-   },
-   {
-    "parte": "S6",
-    "desde": "17:44.2",
-    "hasta": "21:15.2",
-    "cortes_min": 16.5,
-    "mediana_s": 2.96,
-    "p10_s": 1.4,
-    "p90_s": 6.92
-   },
-   {
-    "parte": "S7",
-    "desde": "21:15.2",
-    "hasta": "25:09.0",
-    "cortes_min": 16.4,
-    "mediana_s": 3.16,
-    "p10_s": 1.14,
-    "p90_s": 6.42
-   },
-   {
-    "parte": "S8",
-    "desde": "25:09.0",
-    "hasta": "28:19.3",
-    "cortes_min": 7.9,
-    "mediana_s": 6.08,
-    "p10_s": 1.71,
-    "p90_s": 16.17
-   },
-   {
-    "parte": "S9",
-    "desde": "28:19.3",
-    "hasta": "36:00.5",
-    "cortes_min": 8.2,
-    "mediana_s": 5.61,
-    "p10_s": 2.36,
-    "p90_s": 14.69
-   },
-   {
-    "parte": "S10",
-    "desde": "36:00.5",
-    "hasta": "39:43.5",
-    "cortes_min": 15.1,
-    "mediana_s": 3.48,
-    "p10_s": 1.76,
-    "p90_s": 5.82
-   }
-  ],
-  "persecucion_vs_calma": {
-   "persecuciones": [
+  "curva_energia": [
     {
-     "donde": "hiena 02:11-03:24",
-     "planos": "~13 (vistos)",
-     "nota": "preparación a 1,5-3 s (2:16.7-2:30.0, 7 planos en 13 s), persecución en UN plano de seguimiento tele de ~30 s (2:30.0-~3:00, comprobado a 1 fotograma en 2:34.8 y 2:37.8: es paneo, no corte) y desenlace en un plano general de ~22 s (3:02.2-3:24.5)"
+      "minuto": 0,
+      "nivel": 2,
+      "motivo": "amanecer en la llanura, nacimiento; 11 cortes, voz 54 %"
     },
     {
-     "donde": "tiburones 12:28-13:30",
-     "cortes_min": 14.5,
-     "mediana_s": 3.24,
-     "rango_s": "1,0-12,8",
-     "nota": "12:40.5-12:53.3: planos de 2,5 / 2,2 / 3,2 (cámara lenta a ras de agua) / 4,9 (aéreo) s"
+      "minuto": 1,
+      "nivel": 3,
+      "motivo": "crías trotando; 'the greatest assembly of hunters' 1:30 sube la música (-28,7 dB)"
     },
     {
-     "donde": "delfines 18:44-19:40",
-     "cortes_min": 12.9,
-     "mediana_s": 2.84,
-     "rango_s": "0,76-9,6",
-     "nota": "en el pico: garza 0,5 s, delfín 0,6 s, ola de proa en cámara lenta 7,0 s (19:12.6-19:19.6), 2,1 s y cenital"
+      "minuto": 2,
+      "nivel": 5,
+      "motivo": "persecución de la hiena: la voz calla 60,8 s (2:11.0-3:11.8), plano de seguimiento de ~30 s, música al máximo del vídeo (-11 dB a 2:53)"
     },
     {
-     "donde": "sepia-cangrejo 22:14-23:01",
-     "cortes_min": 29.4,
-     "mediana_s": 1.36,
-     "rango_s": "0,64-5,9",
-     "nota": "plano/contraplano 1,0 / 1,2 / 0,9 / 1,7 s y respiro en un general de 5,6 s (22:44.8-22:50.4)"
+      "minuto": 3,
+      "nivel": 3,
+      "motivo": "la caza en casi silencio (-59 dB a 3:16), frase de cierre y burbuja a la iguana"
     },
     {
-     "donde": "salteadores 31:51-34:30",
-     "cortes_min": 7.5,
-     "mediana_s": 5.76,
-     "rango_s": "1,4-19,6",
-     "nota": "planos de seguimiento largos sobre el mar (33:2x-33:41.6 ≥13 s), el frailecillo en el agua 6,0 s"
+      "minuto": 4,
+      "nivel": 2,
+      "motivo": "iguana entra al agua; reloj de 30 min"
     },
     {
-     "donde": "hormigas 38:36-39:40",
-     "cortes_min": 21.6,
-     "mediana_s": 2.26,
-     "rango_s": "1,4-4,4",
-     "nota": "38:47.2-38:57.7: seis planos seguidos de 1,6-1,9 s, uno por fase del ataque"
+      "minuto": 5,
+      "nivel": 3,
+      "motivo": "come deprisa; aparece el lobo marino 5:44"
+    },
+    {
+      "minuto": 6,
+      "nivel": 4,
+      "motivo": "lucha contra el oleaje sin voz 24 s; 'and he's made it' 6:39"
+    },
+    {
+      "minuto": 7,
+      "nivel": 2,
+      "motivo": "respiro: 41 s sin voz y presentación del pulpo"
+    },
+    {
+      "minuto": 8,
+      "nivel": 2,
+      "motivo": "pulpo sale del charco (32 s sin voz)"
+    },
+    {
+      "minuto": 9,
+      "nivel": 3,
+      "motivo": "pulpo caminando; 21 cortes en el minuto"
+    },
+    {
+      "minuto": 10,
+      "nivel": 4,
+      "motivo": "caza en el charco, 39,7 s sin voz"
+    },
+    {
+      "minuto": 11,
+      "nivel": 2,
+      "motivo": "presentación de tiburones y jureles"
+    },
+    {
+      "minuto": 12,
+      "nivel": 4,
+      "motivo": "los tiburones se varan; cortes de 2-5 s, cámara lenta"
+    },
+    {
+      "minuto": 13,
+      "nivel": 5,
+      "motivo": "frenesí en 10 cm de agua, lecho a -15,9 dB, 31,7 s sin voz"
+    },
+    {
+      "minuto": 14,
+      "nivel": 2,
+      "motivo": "Namib al amanecer, sol de mediodía"
+    },
+    {
+      "minuto": 15,
+      "nivel": 3,
+      "motivo": "hormigas a 70 °C, montaje de 13 planos en 60 s"
+    },
+    {
+      "minuto": 16,
+      "nivel": 3,
+      "motivo": "campo de minas: hormiga león"
+    },
+    {
+      "minuto": 17,
+      "nivel": 4,
+      "motivo": "avalancha de arena, salida y delfines"
+    },
+    {
+      "minuto": 18,
+      "nivel": 3,
+      "motivo": "delfines preparan el cerco"
+    },
+    {
+      "minuto": 19,
+      "nivel": 5,
+      "motivo": "9 s casi mudos y golpe: ola de proa en cámara lenta (7 s) y varado"
+    },
+    {
+      "minuto": 20,
+      "nivel": 3,
+      "motivo": "garzas, siempre la derecha, el coste en dientes"
+    },
+    {
+      "minuto": 21,
+      "nivel": 2,
+      "motivo": "Triángulo de Coral: islas aéreas, ciudad submarina"
+    },
+    {
+      "minuto": 22,
+      "nivel": 4,
+      "motivo": "27 cortes: plano/contraplano sepia-cangrejo a ~1 s y huida en nube de arena; 43 s sin voz"
+    },
+    {
+      "minuto": 23,
+      "nivel": 3,
+      "motivo": "la sepia cambia de color"
+    },
+    {
+      "minuto": 24,
+      "nivel": 4,
+      "motivo": "caza hipnótica, el tiburón"
+    },
+    {
+      "minuto": 25,
+      "nivel": 3,
+      "motivo": "osa y osezno, salmones"
+    },
+    {
+      "minuto": 26,
+      "nivel": 4,
+      "motivo": "rápidos: el osezno arrastrado"
+    },
+    {
+      "minuto": 27,
+      "nivel": 4,
+      "motivo": "la osa pesca; 32,7 s sin voz"
+    },
+    {
+      "minuto": 28,
+      "nivel": 2,
+      "motivo": "acantilados del Ártico, planos de 12-22 s"
+    },
+    {
+      "minuto": 29,
+      "nivel": 2,
+      "motivo": "pareja de frailecillos, polluelo"
+    },
+    {
+      "minuto": 30,
+      "nivel": 2,
+      "motivo": "vuelo y buceo bajo el agua, planos de 20-32 s"
+    },
+    {
+      "minuto": 31,
+      "nivel": 3,
+      "motivo": "vuelta con peces"
+    },
+    {
+      "minuto": 32,
+      "nivel": 4,
+      "motivo": "salteadores roban a los que vuelven"
+    },
+    {
+      "minuto": 33,
+      "nivel": 5,
+      "motivo": "persecución salteador-frailecillo, plano de seguimiento ≥13 s, 37 s sin voz, pico -23,2 dB"
+    },
+    {
+      "minuto": 34,
+      "nivel": 4,
+      "motivo": "casi lo pillan; llega a casa"
+    },
+    {
+      "minuto": 35,
+      "nivel": 2,
+      "motivo": "reencuentro, arcoíris, puesta de sol; frase de conservación"
+    },
+    {
+      "minuto": 36,
+      "nivel": 2,
+      "motivo": "bola de hormigas; la voz más densa (57 %)"
+    },
+    {
+      "minuto": 37,
+      "nivel": 3,
+      "motivo": "la columna avanza por la hojarasca"
+    },
+    {
+      "minuto": 38,
+      "nivel": 4,
+      "motivo": "insecto palo quieto / saltamontes que se mueve y es devorado: planos de 1,6-1,9 s"
+    },
+    {
+      "minuto": 39,
+      "nivel": 3,
+      "motivo": "avispas abandonan el nido; burbuja al logo y 19 s de silencio"
     }
-   ],
-   "calma": [
+  ],
+  "ritmo_informacion": "Cada historia dura 3:03-7:41 (media 3:58; la de frailecillos 7:41). Dentro de cada una, dato o paso nuevo cada ~15-30 s mientras habla, y luego 20-60 s de acción sin voz. La voz va a 141,7 palabras/min cuando habla pero solo a 46 palabras/min de media en el vídeo (1840 palabras en 40 min). Valles de voz por minuto: 10 % (minutos 2, 32 y 33), picos 54-57 % (minutos 0 y 36).",
+  "estructura": [
     {
-     "donde": "ñus 00:00-01:26",
-     "cortes_min": 9.8,
-     "mediana_s": 4.56,
-     "max_s": 24.5
+      "desde": "00:00.0",
+      "hasta": "03:28.5",
+      "parte": "S1 (sin intro)",
+      "que_pasa": "Arranca en la llanura; planteamiento con cifras (0:00-1:53), 60,8 s sin voz con la persecución y la caza, frase de cierre 3:11.8-3:21"
     },
     {
-     "donde": "iguana 03:28-04:40",
-     "cortes_min": 9.2,
-     "mediana_s": 4.56,
-     "max_s": 22.9
+      "desde": "03:28.5",
+      "hasta": "07:30.1",
+      "parte": "S2",
+      "que_pasa": "Galápagos: iguana marina, 30 min de buceo, lobo marino, vuelta contra el oleaje"
     },
     {
-     "donde": "Namib 14:19-15:06",
-     "cortes_min": 15.3,
-     "mediana_s": 3.88,
-     "max_s": 5.2
+      "desde": "07:30.1",
+      "hasta": "11:15.8",
+      "parte": "S3",
+      "que_pasa": "Norte de Australia: el pulpo que camina por tierra cazando cangrejos"
     },
     {
-     "donde": "arrecife 21:15-22:10",
-     "cortes_min": 14.2,
-     "mediana_s": 3.74,
-     "max_s": 7.2
+      "desde": "11:15.8",
+      "hasta": "14:19.0",
+      "parte": "S4",
+      "que_pasa": "Tiburones de puntas negras y jureles que se varan para cazar en 10 cm de agua"
     },
     {
-     "donde": "osa 25:09-25:39",
-     "cortes_min": 14.0,
-     "mediana_s": 3.62,
-     "max_s": 6.1
+      "desde": "14:19.0",
+      "hasta": "17:44.2",
+      "parte": "S5",
+      "que_pasa": "Namib: hormigas 'hot rod' a 70 °C y la hormiga león que lanza arena"
     },
     {
-     "donde": "frailecillos 28:19-29:46",
-     "cortes_min": 7.6,
-     "mediana_s": 5.64,
-     "max_s": 14.6
+      "desde": "17:44.2",
+      "hasta": "21:15.2",
+      "parte": "S6",
+      "que_pasa": "Delfines que empujan peces al barro (siempre del lado derecho) y se gastan los dientes"
+    },
+    {
+      "desde": "21:15.2",
+      "hasta": "25:09.0",
+      "parte": "S7",
+      "que_pasa": "Triángulo de Coral: la sepia hipnotiza al cangrejo; el tiburón"
+    },
+    {
+      "desde": "25:09.0",
+      "hasta": "28:19.3",
+      "parte": "S8",
+      "que_pasa": "Osa joven lleva al osezno a los rápidos; primer salmón"
+    },
+    {
+      "desde": "28:19.3",
+      "hasta": "36:00.5",
+      "parte": "S9",
+      "que_pasa": "Frailecillo padre: 100 km de pesca, araos, salteadores que roban, vuelta al nido"
+    },
+    {
+      "desde": "36:00.5",
+      "hasta": "39:43.5",
+      "parte": "S10",
+      "que_pasa": "Hormigas guerreras: superorganismo ciego que barre la selva"
+    },
+    {
+      "desde": "39:43.5",
+      "hasta": "40:02.5",
+      "parte": "cierre",
+      "que_pasa": "Burbuja al logo BBC EARTH / bbcearth.com sobre espuma de mar, 19 s en silencio absoluto (sin música ni voz), sin CTA ni pantalla final con vídeos"
     }
-   ],
-   "regla": "No hay una regla 'persecución = corte rápido'. Depende de la escala: animales grandes en espacio abierto -> plano largo de seguimiento con tele (13-30 s) que deja ver la carrera entera; peleas pequeñas y macro -> plano/contraplano a 1-2 s. La calma va a 3,6-5,6 s de mediana."
-  },
-  "video_vs_foto": {
-   "video_pct": 99.2,
-   "foto_pct": 0.0,
-   "grafico_pct": 0.0,
-   "logo_final_pct": 0.8,
-   "ken_burns": "no hay fotos"
-  },
-  "origen": {
-   "rodaje_propio_de_series_bbc_pct": 99.2,
-   "stock_pct": 0,
-   "mapas_graficos_pct": 0,
-   "logo_final_pct": 0.8,
-   "series": "No se acreditan en pantalla (ni cartón, ni rótulo, ni créditos). No se puede saber de qué serie viene cada historia sin la descripción de YouTube."
-  },
-  "creditos_en_pantalla": "ninguno",
-  "biblioteca_stock": "no aplica: todo es rodaje propio de la BBC (mosca 'BBC' en todo el vídeo)",
-  "encaje": {
-   "literal_pct_estimado": 90,
-   "ambiente_pct_estimado": 10,
-   "nota": "Mientras habla, lo que se ve es casi siempre el animal o el lugar que se nombra; lo 'de ambiente' son los planos de situación que abren 6 historias (llanura, desierto, islas...). Estimado mirando las hojas, no medido frase a frase."
-  },
-  "adelanto_sobre_palabra_ms": {
-   "mediana": -1680,
-   "rango": [
-    -6550,
-    -550
-   ],
-   "n": 13,
-   "negativo_significa": "la imagen entra antes de la palabra",
-   "medidas": [
-    "iguana 3:30.4 / imagen 3:28.5 (-1,88 s)",
-    "Blacktip 11:18.3 / 11:15.8 (-2,46)",
-    "Namib 14:20.6 / 14:19.0 (-1,63)",
-    "Army ant 36:02.2 / 36:00.5 (-1,67)",
-    "Guillemots 30:43.8 / 30:42.6 (-1,19)",
-    "Rapids 26:11.5 / 26:11.0 (-0,55)",
-    "pinned 38:54.0 / 38:52.6 (-1,42)",
-    "cuttlefish 23:15.4 / 23:13.7 (-1,68)",
-    "wasps 39:24.9 / 39:22.5 (-2,43)",
-    "puffin 28:59.4 / 28:55.4 (-4,0)",
-    "crab 22:58.7 / 22:57.4 (-1,33)",
-    "skuas 32:02.4 / ~31:59.0 (-3,48)",
-    "salmon 28:18.0 / 28:11.4 (-6,55)"
-   ]
-  },
-  "donde_cae_el_corte": "26 % de los cortes caen dentro de una palabra; de las 200 frases que empiezan tras una pausa ≥0,8 s, 147 tienen un corte a ±3 s y la mediana es 1,0 s ANTES de la frase: se corta la imagen y luego habla",
-  "recursos_por_frase": "Varios planos por frase cuando la acción es pequeña (hormigas, sepia); un plano largo para dos o tres frases en paisaje y animales grandes (28:19-28:56 acantilado: 3 planos para 3 frases)",
-  "corte_o_transicion": "Corte seco en todo salvo las 10 burbujas de unión. Ningún fundido dentro de las historias.",
-  "igualan_color_y_grano": "Sí dentro de cada historia (gradación de serie de TV, alto contraste y saturación natural). Entre historias cambia la paleta con la serie (verde-dorado del Serengeti, turquesa de los tiburones, ocre del Namib)",
-  "velocidad": "Cámara lenta de alta velocidad en los picos de acción (12:45.2-12:48.4 ola con peces; 12:53.3 salpicadura; 19:12.6-19:19.6 ola de proa; 22:43.4 nube de arena) y timelapse en macro (S5 arena, S10 avance de la columna, 37:14-37:58)"
- },
- "intro": {
-  "duracion_s": 0.0,
-  "orden": [
-   "sin cold open, sin título, sin logo inicial: la primera historia empieza en el fotograma 0 con la voz a 0:00.3"
   ],
-  "linea_de_tiempo": [
-   {
-    "f0": 0,
-    "f1": 130,
-    "t": "00:00.0-00:05.2",
-    "que_se_ve": "llanura verde aérea, vacía, horizonte arriba",
-    "origen": "serie BBC",
-    "camara": "aérea fija/avance lento",
-    "zoom_velocidad": "-",
-    "texto": "mosca BBC",
-    "motion_graphic": "-",
-    "sfx": "-",
-    "musica": "ambiente bajo (-31 dB el minuto)",
-    "voz": "'Every year, over a million wildebeest assemble...'"
-   },
-   {
-    "f0": 130,
-    "f1": 285,
-    "t": "00:05.2-00:11.4",
-    "que_se_ve": "manada de ñus caminando con montañas al fondo (tele)",
-    "origen": "serie BBC",
-    "camara": "tele, zoom óptico lento ×1,0->1,16 en 5,7 s (medir_zoom)",
-    "zoom_velocidad": "-",
-    "texto": "mosca BBC",
-    "motion_graphic": "-",
-    "sfx": "-",
-    "musica": "-",
-    "voz": "'...in this particular corner of the Serengeti / to feed on grass...'"
-   },
-   {
-    "f0": 285,
-    "f1": 404,
-    "t": "00:11.4-00:16.2",
-    "que_se_ve": "ñu pastando en primer plano, contraluz dorado",
-    "origen": "serie BBC",
-    "camara": "fija",
-    "zoom_velocidad": "-",
-    "texto": "mosca BBC",
-    "motion_graphic": "-",
-    "sfx": "-",
-    "musica": "entra música 0:11 (-37 dB)",
-    "voz": "'essential minerals for the pregnant females'"
-   }
+  "segmentos": [
+    {
+      "id": "S1",
+      "desde": "00:00.0",
+      "hasta": "03:28.5",
+      "tema": "Serengeti: nacen los ñus; la hiena persigue y caza una cría",
+      "planos": 36,
+      "cortes_min": 10.1,
+      "s_por_plano": {
+        "mediana": 3.5,
+        "p10": 1.35,
+        "p90": 14.93,
+        "max": 32.2
+      },
+      "pct_con_voz": 34.2,
+      "silencio_mas_largo": {
+        "desde": "02:11.0",
+        "s": 60.8
+      },
+      "pico_lecho_sonoro_5s": "-13.8 dB @02:50 (persecución)",
+      "valle_lecho_sonoro_5s": "-56.6 dB @03:15 (la caza, casi en silencio)",
+      "f0_narrador_mediana_hz": 176
+    },
+    {
+      "id": "S2",
+      "desde": "03:28.5",
+      "hasta": "07:30.1",
+      "tema": "Galápagos: iguana marina, 30 min de buceo, lobo marino, vuelta contra el oleaje",
+      "planos": 34,
+      "cortes_min": 8.2,
+      "s_por_plano": {
+        "mediana": 6.42,
+        "p10": 3.52,
+        "p90": 12.99,
+        "max": 22.9
+      },
+      "pct_con_voz": 36.0,
+      "silencio_mas_largo": {
+        "desde": "06:45.7",
+        "s": 41.2
+      },
+      "pico_lecho_sonoro_5s": "-21.5 dB @03:48",
+      "valle_lecho_sonoro_5s": "-39.8 dB @05:27",
+      "f0_narrador_mediana_hz": 195
+    },
+    {
+      "id": "S3",
+      "desde": "07:30.1",
+      "hasta": "11:15.8",
+      "tema": "Norte de Australia: el pulpo que camina por tierra cazando cangrejos",
+      "planos": 60,
+      "cortes_min": 15.7,
+      "s_por_plano": {
+        "mediana": 2.9,
+        "p10": 1.68,
+        "p90": 8.47,
+        "max": 14.6
+      },
+      "pct_con_voz": 29.4,
+      "silencio_mas_largo": {
+        "desde": "10:28.7",
+        "s": 39.7
+      },
+      "pico_lecho_sonoro_5s": "-21.5 dB @10:45",
+      "valle_lecho_sonoro_5s": "-54.2 dB @07:32",
+      "f0_narrador_mediana_hz": 158
+    },
+    {
+      "id": "S4",
+      "desde": "11:15.8",
+      "hasta": "14:19.0",
+      "tema": "Tiburones de puntas negras y jureles que se varan para cazar en 10 cm de agua",
+      "planos": 38,
+      "cortes_min": 12.1,
+      "s_por_plano": {
+        "mediana": 4.4,
+        "p10": 1.5,
+        "p90": 8.99,
+        "max": 12.8
+      },
+      "pct_con_voz": 32.3,
+      "silencio_mas_largo": {
+        "desde": "13:24.2",
+        "s": 31.7
+      },
+      "pico_lecho_sonoro_5s": "-15.9 dB @13:29 (frenesí)",
+      "valle_lecho_sonoro_5s": "-39.0 dB @11:36",
+      "f0_narrador_mediana_hz": 187
+    },
+    {
+      "id": "S5",
+      "desde": "14:19.0",
+      "hasta": "17:44.2",
+      "tema": "Namib: hormigas 'hot rod' a 70 °C y la hormiga león que lanza arena",
+      "planos": 57,
+      "cortes_min": 16.4,
+      "s_por_plano": {
+        "mediana": 3.08,
+        "p10": 1.46,
+        "p90": 5.57,
+        "max": 12.2
+      },
+      "pct_con_voz": 42.0,
+      "silencio_mas_largo": {
+        "desde": "16:33.5",
+        "s": 21.5
+      },
+      "pico_lecho_sonoro_5s": "-22.1 dB @17:36 (avalancha)",
+      "valle_lecho_sonoro_5s": "-50.4 dB @15:55",
+      "f0_narrador_mediana_hz": 156
+    },
+    {
+      "id": "S6",
+      "desde": "17:44.2",
+      "hasta": "21:15.2",
+      "tema": "Delfines que empujan peces al barro (siempre del lado derecho) y se gastan los dientes",
+      "planos": 59,
+      "cortes_min": 16.5,
+      "s_por_plano": {
+        "mediana": 2.96,
+        "p10": 1.4,
+        "p90": 6.92,
+        "max": 10.0
+      },
+      "pct_con_voz": 36.5,
+      "silencio_mas_largo": {
+        "desde": "18:51.5",
+        "s": 23.1
+      },
+      "pico_lecho_sonoro_5s": "-19.3 dB @19:19 (ola de proa)",
+      "valle_lecho_sonoro_5s": "-51.1 dB @19:00 (9 s casi mudos justo antes)",
+      "f0_narrador_mediana_hz": 163
+    },
+    {
+      "id": "S7",
+      "desde": "21:15.2",
+      "hasta": "25:09.0",
+      "tema": "Triángulo de Coral: la sepia hipnotiza al cangrejo; el tiburón",
+      "planos": 65,
+      "cortes_min": 16.4,
+      "s_por_plano": {
+        "mediana": 3.16,
+        "p10": 1.14,
+        "p90": 6.42,
+        "max": 14.2
+      },
+      "pct_con_voz": 25.7,
+      "silencio_mas_largo": {
+        "desde": "22:14.9",
+        "s": 43.4
+      },
+      "pico_lecho_sonoro_5s": "-20.0 dB @24:50",
+      "valle_lecho_sonoro_5s": "-40.9 dB @22:07",
+      "f0_narrador_mediana_hz": 177
+    },
+    {
+      "id": "S8",
+      "desde": "25:09.0",
+      "hasta": "28:19.3",
+      "tema": "Osa joven lleva al osezno a los rápidos; primer salmón",
+      "planos": 26,
+      "cortes_min": 7.9,
+      "s_por_plano": {
+        "mediana": 6.08,
+        "p10": 1.71,
+        "p90": 16.17,
+        "max": 20.2
+      },
+      "pct_con_voz": 21.7,
+      "silencio_mas_largo": {
+        "desde": "27:38.0",
+        "s": 35.8
+      },
+      "pico_lecho_sonoro_5s": "-18.0 dB @25:50",
+      "valle_lecho_sonoro_5s": "-51.9 dB @25:26",
+      "f0_narrador_mediana_hz": 125
+    },
+    {
+      "id": "S9",
+      "desde": "28:19.3",
+      "hasta": "36:00.5",
+      "tema": "Frailecillo padre: 100 km de pesca, araos, salteadores que roban, vuelta al nido",
+      "planos": 64,
+      "cortes_min": 8.2,
+      "s_por_plano": {
+        "mediana": 5.61,
+        "p10": 2.36,
+        "p90": 14.69,
+        "max": 19.6
+      },
+      "pct_con_voz": 25.4,
+      "silencio_mas_largo": {
+        "desde": "33:05.2",
+        "s": 37.3
+      },
+      "pico_lecho_sonoro_5s": "-23.2 dB @33:27 (persecución salteador)",
+      "valle_lecho_sonoro_5s": "-51.1 dB @28:37",
+      "f0_narrador_mediana_hz": 184
+    },
+    {
+      "id": "S10",
+      "desde": "36:00.5",
+      "hasta": "39:43.5",
+      "tema": "Hormigas guerreras: superorganismo ciego que barre la selva",
+      "planos": 57,
+      "cortes_min": 15.1,
+      "s_por_plano": {
+        "mediana": 3.48,
+        "p10": 1.76,
+        "p90": 5.82,
+        "max": 11.1
+      },
+      "pct_con_voz": 51.0,
+      "silencio_mas_largo": {
+        "desde": "37:53.6",
+        "s": 12.4
+      },
+      "pico_lecho_sonoro_5s": "-22.5 dB @38:47 (saltamontes atrapado)",
+      "valle_lecho_sonoro_5s": "-44.5 dB @36:58",
+      "f0_narrador_mediana_hz": 157
+    }
   ],
-  "titulo_cabecera": {
-   "como_se_construye": "no hay",
-   "fuente": null,
-   "color": null,
-   "duracion_f": 0,
-   "sonido": null
+  "uniones_entre_segmentos": {
+    "tipo": "transición de burbuja (iris circular que se abre desde el centro); la misma las 10 veces, incluida la del logo final",
+    "tiempos": [
+      "03:28.5",
+      "07:30.1",
+      "11:15.8",
+      "14:19.0",
+      "17:44.2",
+      "21:15.2",
+      "25:09.0",
+      "28:19.3",
+      "36:00.5",
+      "39:43.5"
+    ],
+    "duracion": "0,9-1,0 s (22-25 fotogramas): 11:15.80 anilla de ~4 % del alto, 11:15.84 disco con la imagen nueva, a pantalla completa hacia 11:16.7; 39:43.50 -> 39:44.40",
+    "forma": "el primer fotograma es solo una anilla (borde del color de la imagen nueva); luego disco lleno con un punto oscuro en el centro que desaparece; crece con aceleración (ease-in), centrado, sin borde ni sombra",
+    "titulos_de_serie": "ninguno: no hay cartón, ni nombre de serie, ni lugar, ni fecha",
+    "sonido": "sin whoosh (espectrograma de sfx_hoja_04 en 11:15.9: casi negro, sin barrido de ruido). El lecho sonoro baja 10-20 dB en los 3-6 s previos (p. ej. 11:09-11:15 de -41 a -53 dB; 3:22-3:27 de -21 a -37 dB) y la historia nueva entra con su propio sonido",
+    "voz": "última palabra de la historia anterior 0,0-19,1 s antes de la burbuja (mediana 2,5 s); primera palabra de la nueva 0,45-6,52 s después (mediana 1,4 s), casi siempre nombrando especie o lugar: 'He's a marine iguana' (3:29.0), 'Northern Australia has the highest tides' (7:30.9), 'Blacktip reef sharks' (11:18.3), 'The Namib Desert' (14:20.2), 'Hunting is only possible...' (17:44.7), 'In a far corner of Southeast Asia' (21:21.7), 'unfortunately for this young mother and cub' (25:10.4), 'wave power creates towering fortresses' (28:22.4), 'Army ant.' (36:02.2). Dos entran a media frase de la fuente (S8 y S9), señal de que son cortes de episodio",
+    "primer_plano": "6 de 10 historias abren con plano de situación (llanura aérea, marisma de marea, desierto al amanecer, marisma cenital, islas aéreas, acantilado); 4 abren con el animal (iguana, tiburones, osa, hormigas)",
+    "cambio_de_narrador": "No se oye; por F0 (pyin, 6 frases por segmento) S8 = 125 Hz de mediana frente a 156-195 Hz en los otros 9: probablemente otro narrador en S8"
   },
-  "primer_plano_hablando_s": null,
-  "primer_plano_hablando_frase": "no hay plano de nadie hablando; la voz entra a 0:00.3"
- },
- "motion_graphics": [
-  {
-   "tipo": "transición de burbuja (iris circular)",
-   "veces": 10,
-   "ejemplos": [
-    "11:15.8 pulpo -> tiburones",
-    "28:19.3 osa -> acantilado",
-    "39:43.5 hormigas -> logo"
-   ],
-   "entrada": "anilla 1 f + disco que crece desde el centro con ease-in, 22-25 f",
-   "posicion_tamano": "centrada, de 0,04 del alto a pantalla completa",
-   "colores": "la propia imagen nueva",
-   "sonido": "ninguno (el lecho baja antes)",
-   "disparador": "fin de historia"
+  "presentador": {
+    "resumen": "No hay presentador. 0 apariciones en 2402,5 s; ni cara, ni manos, ni silueta, ni un solo humano en todo el vídeo. La única 'presencia' es la voz en off (32,4 % del tiempo).",
+    "pct_tiempo_visible": 0.0,
+    "pct_tiempo_con_recurso": 100.0,
+    "segundos_visible": 0.0,
+    "apariciones": 0,
+    "duracion_por_aparicion_s": {
+      "mediana": null,
+      "p10": null,
+      "p90": null,
+      "rango": null
+    },
+    "cada_cuanto_vuelve": null,
+    "cuando_vuelve": "no aplica",
+    "lista_apariciones": [],
+    "encuadre": "no aplica",
+    "camaras_angulos": "no aplica",
+    "zoom_digital": "no aplica",
+    "jump_cuts": "no aplica",
+    "fondo_y_set": "no aplica",
+    "equivalente_de_vuelta": "Lo que hace de 'vuelta' es la voz tras un silencio largo: vuelve para resolver o dar el dato que explica lo visto (3:11.8 'Wildebeest calves will survive to adulthood' tras 60,8 s; 23:01.0 'It has powerful claws' tras 43,4 s; 7:30.9 nueva historia tras 41,2 s; 33:42.5 tras 37,3 s)."
   },
-  {
-   "tipo": "mosca de cadena (logo BBC)",
-   "veces": 1,
-   "ejemplos": [
-    "00:00.0-39:43.5 siempre"
-   ],
-   "entrada": "fija todo el vídeo",
-   "posicion_tamano": "arriba-izquierda, x 60-218, y 60-105 px en 1080p: 0,042 del alto, 0,082 del ancho",
-   "colores": "tres cajas blancas semitransparentes (~75 %) con las letras B B C caladas",
-   "sonido": "-",
-   "disparador": "-"
+  "recursos": {
+    "total_planos": 497,
+    "duracion_por_plano_s": {
+      "mediana": 3.76,
+      "p10": 1.64,
+      "p90": 8.98,
+      "media": 4.83,
+      "minimo": 0.12,
+      "maximo": 32.2,
+      "menos_de_1s": 7,
+      "de_10s_o_mas": 40,
+      "nota": "Recuento corregido: el cortes.json original (385 planos) se saltaba casi todos los cortes entre planos del mismo color (2:13-3:24 contado como 1 plano de 71 s; 15:11-16:10 como 1 de 59 s, tiene 14). Aún faltan algunos en la persecución de la hiena (vistos ~13 planos en 2:13-3:24, el recuento da 7): los números reales son algo más rápidos."
+    },
+    "por_partes": [
+      {
+        "parte": "S1",
+        "desde": "00:00.0",
+        "hasta": "03:28.5",
+        "cortes_min": 10.1,
+        "mediana_s": 3.5,
+        "p10_s": 1.35,
+        "p90_s": 14.93
+      },
+      {
+        "parte": "S2",
+        "desde": "03:28.5",
+        "hasta": "07:30.1",
+        "cortes_min": 8.2,
+        "mediana_s": 6.42,
+        "p10_s": 3.52,
+        "p90_s": 12.99
+      },
+      {
+        "parte": "S3",
+        "desde": "07:30.1",
+        "hasta": "11:15.8",
+        "cortes_min": 15.7,
+        "mediana_s": 2.9,
+        "p10_s": 1.68,
+        "p90_s": 8.47
+      },
+      {
+        "parte": "S4",
+        "desde": "11:15.8",
+        "hasta": "14:19.0",
+        "cortes_min": 12.1,
+        "mediana_s": 4.4,
+        "p10_s": 1.5,
+        "p90_s": 8.99
+      },
+      {
+        "parte": "S5",
+        "desde": "14:19.0",
+        "hasta": "17:44.2",
+        "cortes_min": 16.4,
+        "mediana_s": 3.08,
+        "p10_s": 1.46,
+        "p90_s": 5.57
+      },
+      {
+        "parte": "S6",
+        "desde": "17:44.2",
+        "hasta": "21:15.2",
+        "cortes_min": 16.5,
+        "mediana_s": 2.96,
+        "p10_s": 1.4,
+        "p90_s": 6.92
+      },
+      {
+        "parte": "S7",
+        "desde": "21:15.2",
+        "hasta": "25:09.0",
+        "cortes_min": 16.4,
+        "mediana_s": 3.16,
+        "p10_s": 1.14,
+        "p90_s": 6.42
+      },
+      {
+        "parte": "S8",
+        "desde": "25:09.0",
+        "hasta": "28:19.3",
+        "cortes_min": 7.9,
+        "mediana_s": 6.08,
+        "p10_s": 1.71,
+        "p90_s": 16.17
+      },
+      {
+        "parte": "S9",
+        "desde": "28:19.3",
+        "hasta": "36:00.5",
+        "cortes_min": 8.2,
+        "mediana_s": 5.61,
+        "p10_s": 2.36,
+        "p90_s": 14.69
+      },
+      {
+        "parte": "S10",
+        "desde": "36:00.5",
+        "hasta": "39:43.5",
+        "cortes_min": 15.1,
+        "mediana_s": 3.48,
+        "p10_s": 1.76,
+        "p90_s": 5.82
+      }
+    ],
+    "persecucion_vs_calma": {
+      "persecuciones": [
+        {
+          "donde": "hiena 02:11-03:24",
+          "planos": "~13 (vistos)",
+          "nota": "preparación a 1,5-3 s (2:16.7-2:30.0, 7 planos en 13 s), persecución en UN plano de seguimiento tele de ~30 s (2:30.0-~3:00, comprobado a 1 fotograma en 2:34.8 y 2:37.8: es paneo, no corte) y desenlace en un plano general de ~22 s (3:02.2-3:24.5)"
+        },
+        {
+          "donde": "tiburones 12:28-13:30",
+          "cortes_min": 14.5,
+          "mediana_s": 3.24,
+          "rango_s": "1,0-12,8",
+          "nota": "12:40.5-12:53.3: planos de 2,5 / 2,2 / 3,2 (cámara lenta a ras de agua) / 4,9 (aéreo) s"
+        },
+        {
+          "donde": "delfines 18:44-19:40",
+          "cortes_min": 12.9,
+          "mediana_s": 2.84,
+          "rango_s": "0,76-9,6",
+          "nota": "en el pico: garza 0,5 s, delfín 0,6 s, ola de proa en cámara lenta 7,0 s (19:12.6-19:19.6), 2,1 s y cenital"
+        },
+        {
+          "donde": "sepia-cangrejo 22:14-23:01",
+          "cortes_min": 29.4,
+          "mediana_s": 1.36,
+          "rango_s": "0,64-5,9",
+          "nota": "plano/contraplano 1,0 / 1,2 / 0,9 / 1,7 s y respiro en un general de 5,6 s (22:44.8-22:50.4)"
+        },
+        {
+          "donde": "salteadores 31:51-34:30",
+          "cortes_min": 7.5,
+          "mediana_s": 5.76,
+          "rango_s": "1,4-19,6",
+          "nota": "planos de seguimiento largos sobre el mar (33:2x-33:41.6 ≥13 s), el frailecillo en el agua 6,0 s"
+        },
+        {
+          "donde": "hormigas 38:36-39:40",
+          "cortes_min": 21.6,
+          "mediana_s": 2.26,
+          "rango_s": "1,4-4,4",
+          "nota": "38:47.2-38:57.7: seis planos seguidos de 1,6-1,9 s, uno por fase del ataque"
+        }
+      ],
+      "calma": [
+        {
+          "donde": "ñus 00:00-01:26",
+          "cortes_min": 9.8,
+          "mediana_s": 4.56,
+          "max_s": 24.5
+        },
+        {
+          "donde": "iguana 03:28-04:40",
+          "cortes_min": 9.2,
+          "mediana_s": 4.56,
+          "max_s": 22.9
+        },
+        {
+          "donde": "Namib 14:19-15:06",
+          "cortes_min": 15.3,
+          "mediana_s": 3.88,
+          "max_s": 5.2
+        },
+        {
+          "donde": "arrecife 21:15-22:10",
+          "cortes_min": 14.2,
+          "mediana_s": 3.74,
+          "max_s": 7.2
+        },
+        {
+          "donde": "osa 25:09-25:39",
+          "cortes_min": 14.0,
+          "mediana_s": 3.62,
+          "max_s": 6.1
+        },
+        {
+          "donde": "frailecillos 28:19-29:46",
+          "cortes_min": 7.6,
+          "mediana_s": 5.64,
+          "max_s": 14.6
+        }
+      ],
+      "regla": "No hay una regla 'persecución = corte rápido'. Depende de la escala: animales grandes en espacio abierto -> plano largo de seguimiento con tele (13-30 s) que deja ver la carrera entera; peleas pequeñas y macro -> plano/contraplano a 1-2 s. La calma va a 3,6-5,6 s de mediana."
+    },
+    "video_vs_foto": {
+      "video_pct": 99.2,
+      "foto_pct": 0.0,
+      "grafico_pct": 0.0,
+      "logo_final_pct": 0.8,
+      "ken_burns": "no hay fotos"
+    },
+    "origen": {
+      "rodaje_propio_de_series_bbc_pct": 99.2,
+      "stock_pct": 0,
+      "mapas_graficos_pct": 0,
+      "logo_final_pct": 0.8,
+      "series": "No se acreditan en pantalla (ni cartón, ni rótulo, ni créditos). No se puede saber de qué serie viene cada historia sin la descripción de YouTube."
+    },
+    "creditos_en_pantalla": "ninguno",
+    "biblioteca_stock": "no aplica: todo es rodaje propio de la BBC (mosca 'BBC' en todo el vídeo)",
+    "encaje": {
+      "literal_pct_estimado": 90,
+      "ambiente_pct_estimado": 10,
+      "nota": "Mientras habla, lo que se ve es casi siempre el animal o el lugar que se nombra; lo 'de ambiente' son los planos de situación que abren 6 historias (llanura, desierto, islas...). Estimado mirando las hojas, no medido frase a frase."
+    },
+    "adelanto_sobre_palabra_ms": {
+      "mediana": -1680,
+      "rango": [
+        -6550,
+        -550
+      ],
+      "n": 13,
+      "negativo_significa": "la imagen entra antes de la palabra",
+      "medidas": [
+        "iguana 3:30.4 / imagen 3:28.5 (-1,88 s)",
+        "Blacktip 11:18.3 / 11:15.8 (-2,46)",
+        "Namib 14:20.6 / 14:19.0 (-1,63)",
+        "Army ant 36:02.2 / 36:00.5 (-1,67)",
+        "Guillemots 30:43.8 / 30:42.6 (-1,19)",
+        "Rapids 26:11.5 / 26:11.0 (-0,55)",
+        "pinned 38:54.0 / 38:52.6 (-1,42)",
+        "cuttlefish 23:15.4 / 23:13.7 (-1,68)",
+        "wasps 39:24.9 / 39:22.5 (-2,43)",
+        "puffin 28:59.4 / 28:55.4 (-4,0)",
+        "crab 22:58.7 / 22:57.4 (-1,33)",
+        "skuas 32:02.4 / ~31:59.0 (-3,48)",
+        "salmon 28:18.0 / 28:11.4 (-6,55)"
+      ]
+    },
+    "donde_cae_el_corte": "26 % de los cortes caen dentro de una palabra; de las 200 frases que empiezan tras una pausa ≥0,8 s, 147 tienen un corte a ±3 s y la mediana es 1,0 s ANTES de la frase: se corta la imagen y luego habla",
+    "recursos_por_frase": "Varios planos por frase cuando la acción es pequeña (hormigas, sepia); un plano largo para dos o tres frases en paisaje y animales grandes (28:19-28:56 acantilado: 3 planos para 3 frases)",
+    "corte_o_transicion": "Corte seco en todo salvo las 10 burbujas de unión. Ningún fundido dentro de las historias.",
+    "igualan_color_y_grano": "Sí dentro de cada historia (gradación de serie de TV, alto contraste y saturación natural). Entre historias cambia la paleta con la serie (verde-dorado del Serengeti, turquesa de los tiburones, ocre del Namib)",
+    "velocidad": "Cámara lenta de alta velocidad en los picos de acción (12:45.2-12:48.4 ola con peces; 12:53.3 salpicadura; 19:12.6-19:19.6 ola de proa; 22:43.4 nube de arena) y timelapse en macro (S5 arena, S10 avance de la columna, 37:14-37:58)"
   },
-  {
-   "tipo": "logo final sobre vídeo de espuma",
-   "veces": 1,
-   "ejemplos": [
-    "39:43.5-40:02.5"
-   ],
-   "entrada": "burbuja",
-   "posicion_tamano": "centrado; cajas BBC + EARTH + bbcearth.com dentro de un anillo translúcido",
-   "colores": "blanco sobre espuma verde azulada",
-   "sonido": "silencio absoluto",
-   "disparador": "fin"
-  }
- ],
- "cortes": {
-  "total": 496,
-  "planos": 497,
-  "por_minuto": [
-   11,
-   13,
-   8,
-   11,
-   7,
-   8,
-   9,
-   8,
-   13,
-   21,
-   18,
-   10,
-   14,
-   13,
-   15,
-   16,
-   17,
-   18,
-   18,
-   15,
-   16,
-   15,
-   27,
-   12,
-   15,
-   10,
-   6,
-   8,
-   6,
-   10,
-   6,
-   10,
-   9,
-   7,
-   8,
-   10,
-   12,
-   15,
-   17,
-   14,
-   0
+  "intro": {
+    "duracion_s": 0.0,
+    "orden": [
+      "sin cold open, sin título, sin logo inicial: la primera historia empieza en el fotograma 0 con la voz a 0:00.3"
+    ],
+    "linea_de_tiempo": [
+      {
+        "f0": 0,
+        "f1": 130,
+        "t": "00:00.0-00:05.2",
+        "que_se_ve": "llanura verde aérea, vacía, horizonte arriba",
+        "origen": "serie BBC",
+        "camara": "aérea fija/avance lento",
+        "zoom_velocidad": "-",
+        "texto": "mosca BBC",
+        "motion_graphic": "-",
+        "sfx": "-",
+        "musica": "ambiente bajo (-31 dB el minuto)",
+        "voz": "'Every year, over a million wildebeest assemble...'"
+      },
+      {
+        "f0": 130,
+        "f1": 285,
+        "t": "00:05.2-00:11.4",
+        "que_se_ve": "manada de ñus caminando con montañas al fondo (tele)",
+        "origen": "serie BBC",
+        "camara": "tele, zoom óptico lento ×1,0->1,16 en 5,7 s (medir_zoom)",
+        "zoom_velocidad": "-",
+        "texto": "mosca BBC",
+        "motion_graphic": "-",
+        "sfx": "-",
+        "musica": "-",
+        "voz": "'...in this particular corner of the Serengeti / to feed on grass...'"
+      },
+      {
+        "f0": 285,
+        "f1": 404,
+        "t": "00:11.4-00:16.2",
+        "que_se_ve": "ñu pastando en primer plano, contraluz dorado",
+        "origen": "serie BBC",
+        "camara": "fija",
+        "zoom_velocidad": "-",
+        "texto": "mosca BBC",
+        "motion_graphic": "-",
+        "sfx": "-",
+        "musica": "entra música 0:11 (-37 dB)",
+        "voz": "'essential minerals for the pregnant females'"
+      }
+    ],
+    "titulo_cabecera": {
+      "como_se_construye": "no hay",
+      "fuente": null,
+      "color": null,
+      "duracion_f": 0,
+      "sonido": null
+    },
+    "primer_plano_hablando_s": null,
+    "primer_plano_hablando_frase": "no hay plano de nadie hablando; la voz entra a 0:00.3"
+  },
+  "motion_graphics": [
+    {
+      "tipo": "transición de burbuja (iris circular)",
+      "veces": 10,
+      "ejemplos": [
+        "11:15.8 pulpo -> tiburones",
+        "28:19.3 osa -> acantilado",
+        "39:43.5 hormigas -> logo"
+      ],
+      "entrada": "anilla 1 f + disco que crece desde el centro con ease-in, 22-25 f",
+      "posicion_tamano": "centrada, de 0,04 del alto a pantalla completa",
+      "colores": "la propia imagen nueva",
+      "sonido": "ninguno (el lecho baja antes)",
+      "disparador": "fin de historia"
+    },
+    {
+      "tipo": "mosca de cadena (logo BBC)",
+      "veces": 1,
+      "ejemplos": [
+        "00:00.0-39:43.5 siempre"
+      ],
+      "entrada": "fija todo el vídeo",
+      "posicion_tamano": "arriba-izquierda, x 60-218, y 60-105 px en 1080p: 0,042 del alto, 0,082 del ancho",
+      "colores": "tres cajas blancas semitransparentes (~75 %) con las letras B B C caladas",
+      "sonido": "-",
+      "disparador": "-"
+    },
+    {
+      "tipo": "logo final sobre vídeo de espuma",
+      "veces": 1,
+      "ejemplos": [
+        "39:43.5-40:02.5"
+      ],
+      "entrada": "burbuja",
+      "posicion_tamano": "centrado; cajas BBC + EARTH + bbcearth.com dentro de un anillo translúcido",
+      "colores": "blanco sobre espuma verde azulada",
+      "sonido": "silencio absoluto",
+      "disparador": "fin"
+    }
   ],
-  "s_por_plano": {
-   "media": 4.83,
-   "mediana": 3.76,
-   "p10": 1.64,
-   "p90": 8.98
+  "cortes": {
+    "total": 496,
+    "planos": 497,
+    "por_minuto": [
+      11,
+      13,
+      8,
+      11,
+      7,
+      8,
+      9,
+      8,
+      13,
+      21,
+      18,
+      10,
+      14,
+      13,
+      15,
+      16,
+      17,
+      18,
+      18,
+      15,
+      16,
+      15,
+      27,
+      12,
+      15,
+      10,
+      6,
+      8,
+      6,
+      10,
+      6,
+      10,
+      9,
+      7,
+      8,
+      10,
+      12,
+      15,
+      17,
+      14,
+      0
+    ],
+    "s_por_plano": {
+      "media": 4.83,
+      "mediana": 3.76,
+      "p10": 1.64,
+      "p90": 8.98
+    },
+    "pct_menos_1s": 1.4,
+    "pct_mas_10s": 8.0,
+    "rafagas_por_minuto": 0,
+    "pico": "minuto 22 (27 cortes: sepia-cangrejo) y minuto 9 (21: pulpo caminando)",
+    "valle": "minutos 26, 28 y 30 (6 cortes: rápidos, acantilados, buceo de frailecillos)",
+    "jump_cuts": "ninguno",
+    "j_l_cuts": "la voz casi nunca empieza en el corte: el corte va ~1 s antes de la frase (mediana -1,0 s)",
+    "match_cuts": "no vistos",
+    "insertos_cortos": "7 planos < 1 s (garza 0,5 s 19:11.4; delfín 0,6 s 19:12.0)",
+    "velocidad": "cámara lenta en todos los picos de acción; timelapse en macro",
+    "cortes_en_beat": "31 % de los cortes en compás según audio.json (cortes_en_beat 0,31, sobre el recuento original): la música es de partitura y no se monta a golpe de corte",
+    "cortes_escondidos": "el detector original perdió ~100 (cortes entre planos del mismo color: hierba, arena, mar); recontados sobre cortes.scd.txt"
   },
-  "pct_menos_1s": 1.4,
-  "pct_mas_10s": 8.0,
-  "rafagas_por_minuto": 0,
-  "pico": "minuto 22 (27 cortes: sepia-cangrejo) y minuto 9 (21: pulpo caminando)",
-  "valle": "minutos 26, 28 y 30 (6 cortes: rápidos, acantilados, buceo de frailecillos)",
-  "jump_cuts": "ninguno",
-  "j_l_cuts": "la voz casi nunca empieza en el corte: el corte va ~1 s antes de la frase (mediana -1,0 s)",
-  "match_cuts": "no vistos",
-  "insertos_cortos": "7 planos < 1 s (garza 0,5 s 19:11.4; delfín 0,6 s 19:12.0)",
-  "velocidad": "cámara lenta en todos los picos de acción; timelapse en macro",
-  "cortes_en_beat": "31 % de los cortes en compás según audio.json (cortes_en_beat 0,31, sobre el recuento original): la música es de partitura y no se monta a golpe de corte",
-  "cortes_escondidos": "el detector original perdió ~100 (cortes entre planos del mismo color: hierba, arena, mar); recontados sobre cortes.scd.txt"
- },
- "zooms": [
-  {
-   "tipo": "zoom óptico lento de cámara (no digital)",
-   "escala": "×1,0 -> 1,16 (0:05.4-0:11.2) y ×1,0 -> 1,39 en ~4,5 s (18:20-18:24)",
-   "duracion_f": "110-145",
-   "curva": "lineal",
-   "centro": "el animal",
-   "disparador": "propio del rodaje",
-   "por_minuto": "<1",
-   "ejemplos": [
-    "0:05.4 manada",
-    "18:20 delfines"
-   ]
-  },
-  {
-   "tipo": "zoom digital / punch-in de edición",
-   "escala": "ninguno",
-   "duracion_f": null,
-   "curva": null,
-   "centro": null,
-   "disparador": null,
-   "por_minuto": 0,
-   "ejemplos": []
-  }
- ],
- "textos": [
-  {
-   "tipo": "mosca de cadena BBC",
-   "fuente_top3": "fuente_rotulo.py no fiable (Russo One +0,44, Exo 2 900 +0,435, Rubik 700 +0,432); a ojo la tipografía de la casa (BBC Reith Sans) en cajas",
-   "peso": "bold",
-   "mayus": "sí",
-   "color": "blanco ~75 % opaco con letras caladas",
-   "tamano": "0,042 del alto",
-   "posicion": "arriba-izquierda, margen 60 px",
-   "entrada_salida": "siempre visible hasta la burbuja final",
-   "duracion": "39:43.5",
-   "por_minuto": null,
-   "sobre": "toda la imagen",
-   "ejemplos": [
-    "00:00.5",
-    "23:15",
-    "39:43"
-   ],
-   "recorte": "rotulos/marca_bbc_recorte.png"
-  },
-  {
-   "tipo": "logo final BBC EARTH + bbcearth.com",
-   "fuente_top3": "fuente_rotulo.py no fiable con 'EARTH' (IBM Plex Mono +0,114, Manrope 600 +0,071, Special Elite +0,071); a ojo sans geométrica de la casa",
-   "peso": "bold / regular la URL",
-   "mayus": "sí / no",
-   "color": "#FFFFFF",
-   "tamano": "EARTH ~0,07 del alto",
-   "posicion": "centro",
-   "entrada_salida": "burbuja 39:43.5, sin salida (fin del archivo)",
-   "duracion": "19,0 s",
-   "por_minuto": null,
-   "sobre": "vídeo de espuma de mar",
-   "ejemplos": [
-    "39:50"
-   ],
-   "recorte": "rotulos/cierre_logo_recorte.png"
-  }
- ],
- "textos_resumen": "Cero rótulos editoriales en 40 min: ni título, ni capítulos, ni lugares, ni cifras (las cifras van dichas: '24,000 a day', '70 centigrade', '100 kilometres'), ni nombres de especie, ni subtítulos. Solo la mosca BBC fija y el logo final.",
- "subtitulos": "No.",
- "sfx": {
-  "confirmados": [],
-  "por_minuto": 0,
-  "reglas": [
-   "No hay efectos de sonido editoriales (whoosh, pop, riser): las burbujas de unión van sin sonido propio y los picos los marca la música.",
-   "Todo lo que sale como 'golpe' en sfx.json es sonido de la acción (Foley/ambiente de rodaje) o golpes de la partitura."
+  "zooms": [
+    {
+      "tipo": "zoom óptico lento de cámara (no digital)",
+      "escala": "×1,0 -> 1,16 (0:05.4-0:11.2) y ×1,0 -> 1,39 en ~4,5 s (18:20-18:24)",
+      "duracion_f": "110-145",
+      "curva": "lineal",
+      "centro": "el animal",
+      "disparador": "propio del rodaje",
+      "por_minuto": "<1",
+      "ejemplos": [
+        "0:05.4 manada",
+        "18:20 delfines"
+      ]
+    },
+    {
+      "tipo": "zoom digital / punch-in de edición",
+      "escala": "ninguno",
+      "duracion_f": null,
+      "curva": null,
+      "centro": null,
+      "disparador": null,
+      "por_minuto": 0,
+      "ejemplos": []
+    }
   ],
-  "candidatos_descartados": [
-   "11:15.9 'swoosh_largo' en la burbuja: espectrograma casi negro sin barrido de ruido -> es el arranque del ambiente de la historia nueva",
-   "22:43.4 'explosion' (21,9 dB sobre la música): coincide con la nube de arena del cangrejo -> sonido diegético/Foley, no efecto editorial",
-   "396 candidatos más (redoble, notificación, silbido...) repartidos por sonidos de animales, agua y música; sin ninguno ligado a texto o transición"
+  "textos": [
+    {
+      "tipo": "mosca de cadena BBC",
+      "fuente_top3": "fuente_rotulo.py no fiable (Russo One +0,44, Exo 2 900 +0,435, Rubik 700 +0,432); a ojo la tipografía de la casa (BBC Reith Sans) en cajas",
+      "peso": "bold",
+      "mayus": "sí",
+      "color": "blanco ~75 % opaco con letras caladas",
+      "tamano": "0,042 del alto",
+      "posicion": "arriba-izquierda, margen 60 px",
+      "entrada_salida": "siempre visible hasta la burbuja final",
+      "duracion": "39:43.5",
+      "por_minuto": null,
+      "sobre": "toda la imagen",
+      "ejemplos": [
+        "00:00.5",
+        "23:15",
+        "39:43"
+      ],
+      "recorte": "rotulos/marca_bbc_recorte.png"
+    },
+    {
+      "tipo": "logo final BBC EARTH + bbcearth.com",
+      "fuente_top3": "fuente_rotulo.py no fiable con 'EARTH' (IBM Plex Mono +0,114, Manrope 600 +0,071, Special Elite +0,071); a ojo sans geométrica de la casa",
+      "peso": "bold / regular la URL",
+      "mayus": "sí / no",
+      "color": "#FFFFFF",
+      "tamano": "EARTH ~0,07 del alto",
+      "posicion": "centro",
+      "entrada_salida": "burbuja 39:43.5, sin salida (fin del archivo)",
+      "duracion": "19,0 s",
+      "por_minuto": null,
+      "sobre": "vídeo de espuma de mar",
+      "ejemplos": [
+        "39:50"
+      ],
+      "recorte": "rotulos/cierre_logo_recorte.png"
+    }
+  ],
+  "textos_resumen": "Cero rótulos editoriales en 40 min: ni título, ni capítulos, ni lugares, ni cifras (las cifras van dichas: '24,000 a day', '70 centigrade', '100 kilometres'), ni nombres de especie, ni subtítulos. Solo la mosca BBC fija y el logo final.",
+  "subtitulos": "No.",
+  "sfx": {
+    "confirmados": [],
+    "por_minuto": 0,
+    "reglas": [
+      "No hay efectos de sonido editoriales (whoosh, pop, riser): las burbujas de unión van sin sonido propio y los picos los marca la música.",
+      "Todo lo que sale como 'golpe' en sfx.json es sonido de la acción (Foley/ambiente de rodaje) o golpes de la partitura."
+    ],
+    "candidatos_descartados": [
+      "11:15.9 'swoosh_largo' en la burbuja: espectrograma casi negro sin barrido de ruido -> es el arranque del ambiente de la historia nueva",
+      "22:43.4 'explosion' (21,9 dB sobre la música): coincide con la nube de arena del cangrejo -> sonido diegético/Foley, no efecto editorial",
+      "396 candidatos más (redoble, notificación, silbido...) repartidos por sonidos de animales, agua y música; sin ninguno ligado a texto o transición"
+    ]
+  },
+  "musica": {
+    "lufs_integrado": -21.7,
+    "lra": 12.7,
+    "pico_dbtp": -0.0,
+    "proporcion_con_musica": "0,68 según audio.json, pero el detector cuenta como 'música' todo lo que no es voz (ambiente, agua, animales). Lecho sonoro casi nunca mudo: solo el 3,5 % de los segundos sin voz baja de -45 dB",
+    "voz_menos_musica_db": 8.9,
+    "nivel_musica_sola_db": -28.6,
+    "nivel_bajo_voz_db": -36.4,
+    "tramos": [
+      {
+        "segmento": "S1",
+        "pico": "-13.8 dB @02:50 (persecución)",
+        "valle": "-56.6 dB @03:15 (la caza, casi en silencio)"
+      },
+      {
+        "segmento": "S2",
+        "pico": "-21.5 dB @03:48",
+        "valle": "-39.8 dB @05:27"
+      },
+      {
+        "segmento": "S3",
+        "pico": "-21.5 dB @10:45",
+        "valle": "-54.2 dB @07:32"
+      },
+      {
+        "segmento": "S4",
+        "pico": "-15.9 dB @13:29 (frenesí)",
+        "valle": "-39.0 dB @11:36"
+      },
+      {
+        "segmento": "S5",
+        "pico": "-22.1 dB @17:36 (avalancha)",
+        "valle": "-50.4 dB @15:55"
+      },
+      {
+        "segmento": "S6",
+        "pico": "-19.3 dB @19:19 (ola de proa)",
+        "valle": "-51.1 dB @19:00 (9 s casi mudos justo antes)"
+      },
+      {
+        "segmento": "S7",
+        "pico": "-20.0 dB @24:50",
+        "valle": "-40.9 dB @22:07"
+      },
+      {
+        "segmento": "S8",
+        "pico": "-18.0 dB @25:50",
+        "valle": "-51.9 dB @25:26"
+      },
+      {
+        "segmento": "S9",
+        "pico": "-23.2 dB @33:27 (persecución salteador)",
+        "valle": "-51.1 dB @28:37"
+      },
+      {
+        "segmento": "S10",
+        "pico": "-22.5 dB @38:47 (saltamontes atrapado)",
+        "valle": "-44.5 dB @36:58"
+      }
+    ],
+    "generos_tempo": "Partitura orquestal de serie de TV (cuerdas, percusión grave en las cazas) mezclada con ambiente; sin canciones. El stem de ritmo sube en las historias de caza grande (S4 -26,2 dB, S8 -29,0, S1 -29,7) y baja en las contemplativas (S3 -38,4, S9 -37,8). Tempo no medible con fiabilidad.",
+    "cambios": "Un tema por historia; cambia en cada burbuja (el lecho baja 10-20 dB en los 3-6 s previos y entra el sonido nuevo). audio.json detecta 10 cambios de pista, de ellos solo 1 en una unión (25:08), el resto dentro de historias (9:02, 10:08, 11:08, 15:42, 16:26, 31:08, 36:34, 37:04, 38:50).",
+    "silencios_como_golpe": [
+      "3:07-3:16: tras el pico de la persecución (-11 dB a 2:53) el lecho cae de -23 a -59 dB en 9 s y la caza se ve casi en silencio; 3:21 vuelve un acorde (-23 dB) con 'the planet's highest density of predators'",
+      "18:57-19:05: 9 s a -48/-53 dB y golpe a -17 dB a 19:07 cuando los delfines cargan (ola de proa)",
+      "39:43.5-40:02.5: 19 s de silencio absoluto con el logo final"
+    ],
+    "tension_y_suelta": "Crescendo de 20-40 s mientras calla la voz (S1: de -40 dB a 2:00 a -21 dB a 2:11 al empezar el silencio de voz, -18/-22 durante la carrera, pico -11 dB a 2:52-2:54), suelta brusca a casi silencio en el desenlace y frase del narrador que cierra. En S6 al revés: silencio antes y golpe en la acción.",
+    "musica_a_ritmo_de_cortes": "no (31 % de cortes en compás, el nivel del azar)",
+    "directo_vs_musica": "En las persecuciones suena la música por encima del ambiente; en los momentos íntimos (polluelo, osezno) queda ambiente con música muy baja (-36 a -38 dB por minuto en 30-31 y 35-36)",
+    "nota": "Claude no oye: géneros por la forma del espectrograma y los stems, no por escucha."
+  },
+  "broll": "Es todo imagen de rodaje de las series: 100 % del tiempo, 99,2 % vídeo de naturaleza y 0,8 % logo final. Sin stock, sin fotos, sin mapas, sin gráficos. Duración típica 3,8 s (p10 1,6, p90 9,0). La imagen va 1,7 s por delante de la palabra.",
+  "voz_en_off": "Guionada, de documental de TV (inglés británico), 1840 palabras en 40 min; 141,7 palabras/min cuando habla pero solo el 32,4 % del tiempo. Frases cortas que dejan aire ('Trotting and running.', 'Rapids.', 'Always the right.', 'Army ant.') y pausas largas (98 silencios ≥5 s, 47 ≥10 s, 21 ≥20 s). Por segmento, del 21,7 % (osos) al 51,0 % (hormigas guerreras). Voz unos 8,9 dB por encima del lecho. F0 igual en 9 historias y más grave en S8 (125 Hz): probable cambio de narrador.",
+  "transiciones": [
+    {
+      "tipo": "corte seco",
+      "cuantas": 486,
+      "duracion_f": 0,
+      "donde": "todo dentro de las historias"
+    },
+    {
+      "tipo": "burbuja / iris circular",
+      "cuantas": 10,
+      "duracion_f": "22-25",
+      "donde": "en cada cambio de historia y hacia el logo final"
+    }
+  ],
+  "cierre": "Sin cierre propio de la recopilación: la última historia (hormigas guerreras) termina con 'Everything alive in the path of the raiders, overwhelmed by sheer numbers' (39:34-39:41.5), 2 s de imagen, burbuja a 39:43.5 y logo BBC EARTH / bbcearth.com 19 s en silencio absoluto. Ningún CTA, ni suscripción, ni tarjetas de vídeo en el propio montaje.",
+  "para_el_estilo": [
+    "Variante 'narración en off sin presentador, voz en minoría': PRESENTADOR_PCT 0 y VOZ_PCT ~32. La voz plantea (quién, dónde, qué está en juego) y cierra; el clímax de cada bloque va sin voz entre 12 y 61 s (mediana del silencio más largo por bloque ~36 s).",
+    "Bloques independientes de 3-8 min unidos por la MISMA transición (burbuja/iris centrada de 22-25 f con ease-in), sin rótulo ni título de bloque; antes de la burbuja bajar el lecho 10-20 dB en 3-6 s; después, primera palabra a ~1,4 s nombrando especie o lugar.",
+    "Corte seco y ritmo por escala: macro/bichos pequeños 15-16 cortes/min (mediana ~3 s); animales grandes y paisaje 8 cortes/min (mediana ~6 s). Casi nunca planos < 1 s (1,4 %).",
+    "Persecución de animal grande = un plano largo de seguimiento (13-30 s), no ráfaga; pelea pequeña = plano/contraplano a 1-2 s y luego un general de ~5-6 s para respirar.",
+    "El desenlace (la caza, la llegada) se enseña en un plano general fijo de 6-22 s y con la música caída a casi silencio; la frase que lo cuenta llega después.",
+    "Imagen antes que palabra: el animal que se nombra ya está en pantalla ~1,7 s antes; el corte cae ~1 s antes de que empiece la frase.",
+    "Música: crescendo mientras calla la voz (de -40 a -11 dB en ~50 s), suelta a casi silencio (-59 dB) en el desenlace; o al revés, 9 s mudos y golpe en la acción. Lecho -36 dB bajo voz, -29 dB sin voz.",
+    "Cámara lenta solo en el pico de acción (3-7 s); timelapse para lo pequeño y lento.",
+    "Cero textos editoriales: cifras, lugares y especies se DICEN, no se rotulan. Solo mosca de canal (0,042 del alto, arriba-izquierda, ~75 % opaca).",
+    "Qué NO hace (frente a los otros documentales del conjunto): ni presentador, ni gráficos, ni mapas, ni fotos con Ken Burns, ni créditos de fuente, ni stock, ni cabecera, ni CTA; narración nada continua.",
+    "Sin intro: arranca en el fotograma 0 con un plano de situación y la voz a 0,3 s; final con logo en silencio 19 s."
+  ],
+  "para_la_base": [],
+  "para_el_motor": {
+    "CAMBIO_CADA": {
+      "mediana_s": 3.76,
+      "p10_s": 1.64,
+      "p90_s": 8.98,
+      "macro_mediana_s": 3.0,
+      "grande_mediana_s": 6.0
+    },
+    "ESCALAS": [
+      1.0
+    ],
+    "Z_FUERTE": null,
+    "PRESENTADOR_PCT": 0,
+    "PRESENTADOR_MODO": "ninguno",
+    "PRESENTADOR_APARICION_S": null,
+    "PRESENTADOR_CADA_S": null,
+    "VOZ_PCT": 32.4,
+    "VOZ_PALABRAS_MIN_HABLANDO": 141.7,
+    "SILENCIO_VOZ_CLIMAX_S": {
+      "mediana": 36,
+      "min": 12.4,
+      "max": 60.8
+    },
+    "BLOQUE_DURACION_S": {
+      "min": 183,
+      "mediana": 217,
+      "max": 461
+    },
+    "TRANSICION_BLOQUE": {
+      "tipo": "iris_centro",
+      "duracion_f": 24,
+      "curva": "ease-in",
+      "anilla_primer_f": true,
+      "sfx": null,
+      "bajada_lecho_db": [
+        10,
+        20
+      ],
+      "bajada_lecho_s": [
+        3,
+        6
+      ],
+      "voz_tras_transicion_s": 1.4
+    },
+    "PERSECUCION_PLANO_LARGO_S": [
+      13,
+      30
+    ],
+    "PELEA_MACRO_PLANO_S": [
+      1.0,
+      2.0
+    ],
+    "DESENLACE_GENERAL_S": [
+      6,
+      22
+    ],
+    "RECURSO_ADELANTO_MS": -1680,
+    "CORTE_ANTES_DE_FRASE_S": 1.0,
+    "RECURSO_LITERAL_PCT": 90,
+    "FOTO_PCT": 0,
+    "GRAFICO_PCT": 0,
+    "TEXTOS_POR_MIN": 0,
+    "MOSCA": {
+      "posicion": "arriba-izquierda",
+      "margen_px_1080": 60,
+      "alto": 0.042,
+      "opacidad": 0.75
+    },
+    "SFX": {
+      "por_minuto": 0
+    },
+    "MUSICA_NIVELES": {
+      "bajo_voz_db": -36.4,
+      "sin_voz_db": -28.6,
+      "pico_db": -11,
+      "silencio_golpe_db": -59
+    },
+    "LUFS": -21.7,
+    "LRA": 12.7,
+    "COLD_OPEN_S": 0,
+    "CABECERA_S": 0,
+    "CREDITOS_FINALES_S": 19.0,
+    "CIERRE_SILENCIO": true
+  },
+  "dudas": [
+    "Series de origen: no se acreditan en pantalla; no se ha podido comprobar de qué serie es cada historia (habría que leer la descripción de YouTube, que no está en el análisis).",
+    "Narrador: Claude no oye; el posible cambio en S8 sale solo de la F0 (125 Hz frente a 156-195 Hz). Las F0 con p10 de 60-68 Hz en S3, S5 y S10 son errores de octava o ruido.",
+    "Recuento de cortes: el detector original perdía ~100 cortes; el recontado (496) sigue corto en la persecución de la hiena (~13 vistos frente a 7). Cortes/min reales algo por encima de 12,4.",
+    "'Música' frente a ambiente: demucs no los separa; los niveles del lecho incluyen agua, viento y animales. Los géneros son deducidos.",
+    "Tramo de 'vuelta al presentador': no hay presentador; se sustituyó por la vuelta de la voz tras silencio largo (33:36-33:50, voz a 33:42.5) y el de 'chiste' por la cría que se cae (0:36-0:50).",
+    "Transcripción: en 24:44-35:44 whisper juntó frases largas, pero los tiempos por palabra son coherentes (solo 1 palabra > 1,5 s); el % de voz es fiable a ±1-2 puntos.",
+    "Encaje literal 90 % estimado mirando hojas, no medido frase a frase."
   ]
- },
- "musica": {
-  "lufs_integrado": -21.7,
-  "lra": 12.7,
-  "pico_dbtp": -0.0,
-  "proporcion_con_musica": "0,68 según audio.json, pero el detector cuenta como 'música' todo lo que no es voz (ambiente, agua, animales). Lecho sonoro casi nunca mudo: solo el 3,5 % de los segundos sin voz baja de -45 dB",
-  "voz_menos_musica_db": 8.9,
-  "nivel_musica_sola_db": -28.6,
-  "nivel_bajo_voz_db": -36.4,
-  "tramos": [
-   {
-    "segmento": "S1",
-    "pico": "-13.8 dB @02:50 (persecución)",
-    "valle": "-56.6 dB @03:15 (la caza, casi en silencio)"
-   },
-   {
-    "segmento": "S2",
-    "pico": "-21.5 dB @03:48",
-    "valle": "-39.8 dB @05:27"
-   },
-   {
-    "segmento": "S3",
-    "pico": "-21.5 dB @10:45",
-    "valle": "-54.2 dB @07:32"
-   },
-   {
-    "segmento": "S4",
-    "pico": "-15.9 dB @13:29 (frenesí)",
-    "valle": "-39.0 dB @11:36"
-   },
-   {
-    "segmento": "S5",
-    "pico": "-22.1 dB @17:36 (avalancha)",
-    "valle": "-50.4 dB @15:55"
-   },
-   {
-    "segmento": "S6",
-    "pico": "-19.3 dB @19:19 (ola de proa)",
-    "valle": "-51.1 dB @19:00 (9 s casi mudos justo antes)"
-   },
-   {
-    "segmento": "S7",
-    "pico": "-20.0 dB @24:50",
-    "valle": "-40.9 dB @22:07"
-   },
-   {
-    "segmento": "S8",
-    "pico": "-18.0 dB @25:50",
-    "valle": "-51.9 dB @25:26"
-   },
-   {
-    "segmento": "S9",
-    "pico": "-23.2 dB @33:27 (persecución salteador)",
-    "valle": "-51.1 dB @28:37"
-   },
-   {
-    "segmento": "S10",
-    "pico": "-22.5 dB @38:47 (saltamontes atrapado)",
-    "valle": "-44.5 dB @36:58"
-   }
-  ],
-  "generos_tempo": "Partitura orquestal de serie de TV (cuerdas, percusión grave en las cazas) mezclada con ambiente; sin canciones. El stem de ritmo sube en las historias de caza grande (S4 -26,2 dB, S8 -29,0, S1 -29,7) y baja en las contemplativas (S3 -38,4, S9 -37,8). Tempo no medible con fiabilidad.",
-  "cambios": "Un tema por historia; cambia en cada burbuja (el lecho baja 10-20 dB en los 3-6 s previos y entra el sonido nuevo). audio.json detecta 10 cambios de pista, de ellos solo 1 en una unión (25:08), el resto dentro de historias (9:02, 10:08, 11:08, 15:42, 16:26, 31:08, 36:34, 37:04, 38:50).",
-  "silencios_como_golpe": [
-   "3:07-3:16: tras el pico de la persecución (-11 dB a 2:53) el lecho cae de -23 a -59 dB en 9 s y la caza se ve casi en silencio; 3:21 vuelve un acorde (-23 dB) con 'the planet's highest density of predators'",
-   "18:57-19:05: 9 s a -48/-53 dB y golpe a -17 dB a 19:07 cuando los delfines cargan (ola de proa)",
-   "39:43.5-40:02.5: 19 s de silencio absoluto con el logo final"
-  ],
-  "tension_y_suelta": "Crescendo de 20-40 s mientras calla la voz (S1: de -40 dB a 2:00 a -21 dB a 2:11 al empezar el silencio de voz, -18/-22 durante la carrera, pico -11 dB a 2:52-2:54), suelta brusca a casi silencio en el desenlace y frase del narrador que cierra. En S6 al revés: silencio antes y golpe en la acción.",
-  "musica_a_ritmo_de_cortes": "no (31 % de cortes en compás, el nivel del azar)",
-  "directo_vs_musica": "En las persecuciones suena la música por encima del ambiente; en los momentos íntimos (polluelo, osezno) queda ambiente con música muy baja (-36 a -38 dB por minuto en 30-31 y 35-36)",
-  "nota": "Claude no oye: géneros por la forma del espectrograma y los stems, no por escucha."
- },
- "broll": "Es todo imagen de rodaje de las series: 100 % del tiempo, 99,2 % vídeo de naturaleza y 0,8 % logo final. Sin stock, sin fotos, sin mapas, sin gráficos. Duración típica 3,8 s (p10 1,6, p90 9,0). La imagen va 1,7 s por delante de la palabra.",
- "voz_en_off": "Guionada, de documental de TV (inglés británico), 1840 palabras en 40 min; 141,7 palabras/min cuando habla pero solo el 32,4 % del tiempo. Frases cortas que dejan aire ('Trotting and running.', 'Rapids.', 'Always the right.', 'Army ant.') y pausas largas (98 silencios ≥5 s, 47 ≥10 s, 21 ≥20 s). Por segmento, del 21,7 % (osos) al 51,0 % (hormigas guerreras). Voz unos 8,9 dB por encima del lecho. F0 igual en 9 historias y más grave en S8 (125 Hz): probable cambio de narrador.",
- "transiciones": [
-  {
-   "tipo": "corte seco",
-   "cuantas": 486,
-   "duracion_f": 0,
-   "donde": "todo dentro de las historias"
-  },
-  {
-   "tipo": "burbuja / iris circular",
-   "cuantas": 10,
-   "duracion_f": "22-25",
-   "donde": "en cada cambio de historia y hacia el logo final"
-  }
- ],
- "cierre": "Sin cierre propio de la recopilación: la última historia (hormigas guerreras) termina con 'Everything alive in the path of the raiders, overwhelmed by sheer numbers' (39:34-39:41.5), 2 s de imagen, burbuja a 39:43.5 y logo BBC EARTH / bbcearth.com 19 s en silencio absoluto. Ningún CTA, ni suscripción, ni tarjetas de vídeo en el propio montaje.",
- "para_el_estilo": [
-  "Variante 'narración en off sin presentador, voz en minoría': PRESENTADOR_PCT 0 y VOZ_PCT ~32. La voz plantea (quién, dónde, qué está en juego) y cierra; el clímax de cada bloque va sin voz entre 12 y 61 s (mediana del silencio más largo por bloque ~36 s).",
-  "Bloques independientes de 3-8 min unidos por la MISMA transición (burbuja/iris centrada de 22-25 f con ease-in), sin rótulo ni título de bloque; antes de la burbuja bajar el lecho 10-20 dB en 3-6 s; después, primera palabra a ~1,4 s nombrando especie o lugar.",
-  "Corte seco y ritmo por escala: macro/bichos pequeños 15-16 cortes/min (mediana ~3 s); animales grandes y paisaje 8 cortes/min (mediana ~6 s). Casi nunca planos < 1 s (1,4 %).",
-  "Persecución de animal grande = un plano largo de seguimiento (13-30 s), no ráfaga; pelea pequeña = plano/contraplano a 1-2 s y luego un general de ~5-6 s para respirar.",
-  "El desenlace (la caza, la llegada) se enseña en un plano general fijo de 6-22 s y con la música caída a casi silencio; la frase que lo cuenta llega después.",
-  "Imagen antes que palabra: el animal que se nombra ya está en pantalla ~1,7 s antes; el corte cae ~1 s antes de que empiece la frase.",
-  "Música: crescendo mientras calla la voz (de -40 a -11 dB en ~50 s), suelta a casi silencio (-59 dB) en el desenlace; o al revés, 9 s mudos y golpe en la acción. Lecho -36 dB bajo voz, -29 dB sin voz.",
-  "Cámara lenta solo en el pico de acción (3-7 s); timelapse para lo pequeño y lento.",
-  "Cero textos editoriales: cifras, lugares y especies se DICEN, no se rotulan. Solo mosca de canal (0,042 del alto, arriba-izquierda, ~75 % opaca).",
-  "Qué NO hace (frente a los otros documentales del conjunto): ni presentador, ni gráficos, ni mapas, ni fotos con Ken Burns, ni créditos de fuente, ni stock, ni cabecera, ni CTA; narración nada continua.",
-  "Sin intro: arranca en el fotograma 0 con un plano de situación y la voz a 0,3 s; final con logo en silencio 19 s."
- ],
- "para_la_base": [],
- "para_el_motor": {
-  "CAMBIO_CADA": {
-   "mediana_s": 3.76,
-   "p10_s": 1.64,
-   "p90_s": 8.98,
-   "macro_mediana_s": 3.0,
-   "grande_mediana_s": 6.0
-  },
-  "ESCALAS": [
-   1.0
-  ],
-  "Z_FUERTE": null,
-  "PRESENTADOR_PCT": 0,
-  "PRESENTADOR_MODO": "ninguno",
-  "PRESENTADOR_APARICION_S": null,
-  "PRESENTADOR_CADA_S": null,
-  "VOZ_PCT": 32.4,
-  "VOZ_PALABRAS_MIN_HABLANDO": 141.7,
-  "SILENCIO_VOZ_CLIMAX_S": {
-   "mediana": 36,
-   "min": 12.4,
-   "max": 60.8
-  },
-  "BLOQUE_DURACION_S": {
-   "min": 183,
-   "mediana": 217,
-   "max": 461
-  },
-  "TRANSICION_BLOQUE": {
-   "tipo": "iris_centro",
-   "duracion_f": 24,
-   "curva": "ease-in",
-   "anilla_primer_f": true,
-   "sfx": null,
-   "bajada_lecho_db": [
-    10,
-    20
-   ],
-   "bajada_lecho_s": [
-    3,
-    6
-   ],
-   "voz_tras_transicion_s": 1.4
-  },
-  "PERSECUCION_PLANO_LARGO_S": [
-   13,
-   30
-  ],
-  "PELEA_MACRO_PLANO_S": [
-   1.0,
-   2.0
-  ],
-  "DESENLACE_GENERAL_S": [
-   6,
-   22
-  ],
-  "RECURSO_ADELANTO_MS": -1680,
-  "CORTE_ANTES_DE_FRASE_S": 1.0,
-  "RECURSO_LITERAL_PCT": 90,
-  "FOTO_PCT": 0,
-  "GRAFICO_PCT": 0,
-  "TEXTOS_POR_MIN": 0,
-  "MOSCA": {
-   "posicion": "arriba-izquierda",
-   "margen_px_1080": 60,
-   "alto": 0.042,
-   "opacidad": 0.75
-  },
-  "SFX": {
-   "por_minuto": 0
-  },
-  "MUSICA_NIVELES": {
-   "bajo_voz_db": -36.4,
-   "sin_voz_db": -28.6,
-   "pico_db": -11,
-   "silencio_golpe_db": -59
-  },
-  "LUFS": -21.7,
-  "LRA": 12.7,
-  "COLD_OPEN_S": 0,
-  "CABECERA_S": 0,
-  "CREDITOS_FINALES_S": 19.0,
-  "CIERRE_SILENCIO": true
- },
- "dudas": [
-  "Series de origen: no se acreditan en pantalla; no se ha podido comprobar de qué serie es cada historia (habría que leer la descripción de YouTube, que no está en el análisis).",
-  "Narrador: Claude no oye; el posible cambio en S8 sale solo de la F0 (125 Hz frente a 156-195 Hz). Las F0 con p10 de 60-68 Hz en S3, S5 y S10 son errores de octava o ruido.",
-  "Recuento de cortes: el detector original perdía ~100 cortes; el recontado (496) sigue corto en la persecución de la hiena (~13 vistos frente a 7). Cortes/min reales algo por encima de 12,4.",
-  "'Música' frente a ambiente: demucs no los separa; los niveles del lecho incluyen agua, viento y animales. Los géneros son deducidos.",
-  "Tramo de 'vuelta al presentador': no hay presentador; se sustituyó por la vuelta de la voz tras silencio largo (33:36-33:50, voz a 33:42.5) y el de 'chiste' por la cría que se cae (0:36-0:50).",
-  "Transcripción: en 24:44-35:44 whisper juntó frases largas, pero los tiempos por palabra son coherentes (solo 1 palabra > 1,5 s); el % de voz es fiable a ±1-2 puntos.",
-  "Encaje literal 90 % estimado mirando hojas, no medido frase a frase."
- ]
 }

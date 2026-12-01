@@ -15,6 +15,7 @@
     "material_analizado": "transcripcion.txt/.json (en, large-v3-turbo, tiempos por palabra; 2797 palabras), cortes.json (83 cortes con umbral 10) + recuento propio sobre cortes.scd.txt con umbral 3 (125 picos) revisado plano a plano con 3 fotogramas por plano (detalle/planos_00..10.jpg) y pares antes/después de los 24 cortes dudosos (pares_a/b.jpg): 4 descartados por ser el mismo clip, 7 fusionados por ser la entrada y la salida de la misma foto deslizando, 2 cortes escondidos añadidos (3:23.5 corte seco y 6:33.5 fundido) => 117 planos; audio.json, sonoridad.json, sfx.json + sfx_hoja_00; las 41 hojas (intro_fot, intro, min, final); 9 tramos a 0,1 s (0:00, 0:28, 4:22, 7:06, 8:38, 10:06, 11:18, 13:52, 14:16) + 3 a 1 fotograma (rótulo DEEP SCATTERING LAYER 2:28.5, mapa 1:21.4 a 0,2 s, etiquetas Porous 8:11 a 0,2 s) + 3 comprobaciones a 0,5/0,1 s de NOAA (3:16, 3:22.6, 6:28-6:37); 19 fotogramas 1080p de rótulos con 4 recortes pasados por fuente_rotulo.py; medir_zoom.py en 15 planos (fotos, paleoarte, vídeo)."
   },
   "variante": {
+    "tipo": "otra",
     "valor": "otra",
     "descripcion": "Documental narrado 100 % en off sin presentador. La voz suena el 97 % del tiempo (audio.json habla_proporcion 0,97) y en pantalla no aparece nunca una persona del canal: 0 de 117 planos. Lo único 'del creador' en imagen son sus gráficos animados (20,1 % del tiempo) y su cabecera con logo (6,0 s). No encaja en 'presentador_sentado' (0 %) ni en 'voz_en_off_manos_silueta' (0 %: tampoco manos ni silueta).",
     "pct_presentador_a_camara": 0.0,
@@ -70,38 +71,168 @@
     ]
   },
   "curva_energia": [
-    {"minuto": 0, "nivel": 3, "motivo": "cold open de 33 s con 4 planos + gráfico de tamaño que se construye + cabecera con la única música del vídeo (10 planos en el minuto, contando los 3 fondos de la cabecera)"},
-    {"minuto": 1, "nivel": 3, "motivo": "mapa animado de áreas (1:21-1:34), corte de profundidad, calamar de NOAA/Schmidt; 8,5 planos/min"},
-    {"minuto": 2, "nivel": 3, "motivo": "historia del sonar: buque, ecograma escaneado con la capa resaltada, iconos de animales que suben y bajan, pez linterna 3D"},
-    {"minuto": 3, "nivel": 2, "motivo": "planos largos de NOAA (15,3 s a 3:16) y del ojo; 7 planos/min; solo voz"},
-    {"minuto": 4, "nivel": 3, "motivo": "giro del ojo calefactor (3:47) + diagrama de contracorriente animado en bucle (4:24-4:35)"},
-    {"minuto": 5, "nivel": 2, "motivo": "comparativa de especies con stock (atunes, tiburón blanco, pez plano), planos de 8-11 s"},
-    {"minuto": 6, "nivel": 3, "motivo": "récord de profundidad: el diagrama baja de 1500 a 2000 m y aparece BATHYPELAGIC ZONE"},
-    {"minuto": 7, "nivel": 3, "motivo": "la espada: larva en el dedo deslizando, comparativa de tamaño, ataques al cebo y a la bola de peces"},
-    {"minuto": 8, "nivel": 3, "motivo": "el minuto más cortado (9,5 planos/min): etiquetas sobre el pez, micrografías que entran y salen deslizando"},
-    {"minuto": 9, "nivel": 2, "motivo": "hueso acelular con stock de ambiente (muelle, jureles, peces vela) de 10 s"},
-    {"minuto": 10, "nivel": 3, "motivo": "círculos EELS/TARPONS/SALMON, línea de tiempo geológica, fósil y paleoarte de Hemingwaya"},
-    {"minuto": 11, "nivel": 3, "motivo": "Xiphiorhynchus y su comparativa con el tiburón blanco; árbol filogenético"},
-    {"minuto": 12, "nivel": 2, "motivo": "glándula de aceite con TAC y peces vela genéricos"},
-    {"minuto": 13, "nivel": 3, "motivo": "mito de la velocidad: guepardo, tiburón martillo, 55 km/h, hélice con cavitación"},
-    {"minuto": 14, "nivel": 1, "motivo": "frase de cierre sobre el clip del principio y 22 s de créditos de mecenas en silencio"}
+    {
+      "minuto": 0,
+      "nivel": 3,
+      "motivo": "cold open de 33 s con 4 planos + gráfico de tamaño que se construye + cabecera con la única música del vídeo (10 planos en el minuto, contando los 3 fondos de la cabecera)"
+    },
+    {
+      "minuto": 1,
+      "nivel": 3,
+      "motivo": "mapa animado de áreas (1:21-1:34), corte de profundidad, calamar de NOAA/Schmidt; 8,5 planos/min"
+    },
+    {
+      "minuto": 2,
+      "nivel": 3,
+      "motivo": "historia del sonar: buque, ecograma escaneado con la capa resaltada, iconos de animales que suben y bajan, pez linterna 3D"
+    },
+    {
+      "minuto": 3,
+      "nivel": 2,
+      "motivo": "planos largos de NOAA (15,3 s a 3:16) y del ojo; 7 planos/min; solo voz"
+    },
+    {
+      "minuto": 4,
+      "nivel": 3,
+      "motivo": "giro del ojo calefactor (3:47) + diagrama de contracorriente animado en bucle (4:24-4:35)"
+    },
+    {
+      "minuto": 5,
+      "nivel": 2,
+      "motivo": "comparativa de especies con stock (atunes, tiburón blanco, pez plano), planos de 8-11 s"
+    },
+    {
+      "minuto": 6,
+      "nivel": 3,
+      "motivo": "récord de profundidad: el diagrama baja de 1500 a 2000 m y aparece BATHYPELAGIC ZONE"
+    },
+    {
+      "minuto": 7,
+      "nivel": 3,
+      "motivo": "la espada: larva en el dedo deslizando, comparativa de tamaño, ataques al cebo y a la bola de peces"
+    },
+    {
+      "minuto": 8,
+      "nivel": 3,
+      "motivo": "el minuto más cortado (9,5 planos/min): etiquetas sobre el pez, micrografías que entran y salen deslizando"
+    },
+    {
+      "minuto": 9,
+      "nivel": 2,
+      "motivo": "hueso acelular con stock de ambiente (muelle, jureles, peces vela) de 10 s"
+    },
+    {
+      "minuto": 10,
+      "nivel": 3,
+      "motivo": "círculos EELS/TARPONS/SALMON, línea de tiempo geológica, fósil y paleoarte de Hemingwaya"
+    },
+    {
+      "minuto": 11,
+      "nivel": 3,
+      "motivo": "Xiphiorhynchus y su comparativa con el tiburón blanco; árbol filogenético"
+    },
+    {
+      "minuto": 12,
+      "nivel": 2,
+      "motivo": "glándula de aceite con TAC y peces vela genéricos"
+    },
+    {
+      "minuto": 13,
+      "nivel": 3,
+      "motivo": "mito de la velocidad: guepardo, tiburón martillo, 55 km/h, hélice con cavitación"
+    },
+    {
+      "minuto": 14,
+      "nivel": 1,
+      "motivo": "frase de cierre sobre el clip del principio y 22 s de créditos de mecenas en silencio"
+    }
   ],
   "ritmo_informacion": "Plano nuevo cada 7,6 s de media (mediana 7,7 s); dato nuevo cada ~10-15 s (la voz no para: 194 palabras/min, solo 3 pausas de ~1 s en 14:26 de narración); bloque temático nuevo cada 1-2 min (11 bloques). Picos de planos/min: 0:00-1:00 (10, por la cabecera) y 7:00-9:00 (9,5); valles 3:00-7:00 y 11:00-13:00 (6,5-7). No se resume nada con texto ni con cámara rápida: todo lo que pasa es lo que se dice.",
   "estructura": [
-    {"desde": "00:00.0", "hasta": "00:34.3", "parte": "cold open / tesis", "que_pasa": "5 frases que resumen el vídeo; 4 planos (key West Waterman, gráfico de tamaño, NOAA, ataque al cebo)"},
-    {"desde": "00:34.3", "hasta": "00:40.3", "parte": "cabecera", "que_pasa": "3 fondos de paleoarte (Nobu Tamura) con el logo en círculo gris y MOTH LIGHT MEDIA; sintonía; sin voz"},
-    {"desde": "00:40.3", "hasta": "01:30.2", "parte": "bloque 1: quién es", "que_pasa": "familia propia (árbol BILLFISH), sin dientes ni aletas pélvicas, migraciones (mapa)"},
-    {"desde": "01:30.2", "hasta": "03:04.4", "parte": "bloque 2: migración vertical", "que_pasa": "200-800 m, zona mesopelágica, historia del sonar, capa de dispersión profunda, otros depredadores"},
-    {"desde": "03:04.4", "hasta": "05:01.7", "parte": "bloque 3: calor", "que_pasa": "músculos calientes, ojo calefactor, cerebro, contracorriente, branquias"},
-    {"desde": "05:01.7", "hasta": "06:30.1", "parte": "bloque 4: endotermia regional", "que_pasa": "atún y tiburones; evolución convergente; estudio de termorregulación"},
-    {"desde": "06:30.1", "hasta": "07:07.8", "parte": "bloque 5: récord de profundidad", "que_pasa": "900 m y 1664 m, oscuridad total"},
-    {"desde": "07:07.8", "hasta": "08:27.7", "parte": "bloque 6: la espada", "que_pasa": "larva, tamaño, golpe lateral, estructura (punta mineralizada, base porosa)"},
-    {"desde": "08:27.7", "hasta": "10:31.9", "parte": "bloque 7: hueso acelular", "que_pasa": "osteocitos/osteoclastos/osteoblastos, reparación de picos rotos"},
-    {"desde": "10:31.9", "hasta": "12:08.4", "parte": "bloque 8: fósiles", "que_pasa": "pico doble, Hemingwaya, Blochius, Xiphiorhynchus, dos familias"},
-    {"desde": "12:08.4", "hasta": "12:46.0", "parte": "bloque 9: glándula de aceite", "que_pasa": "capa lubricante para reducir el rozamiento"},
-    {"desde": "12:46.0", "hasta": "14:11.0", "parte": "bloque 10: velocidad", "que_pasa": "100 km/h dudoso, medida por contracción muscular (55 km/h), cavitación"},
-    {"desde": "14:11.0", "hasta": "14:26.2", "parte": "cierre", "que_pasa": "frase final que repite la de 0:29.9 ('operate at the extreme of what is possible for their bodies') sobre el mismo clip que abrió el vídeo"},
-    {"desde": "14:27.6", "hasta": "14:48.3", "parte": "créditos", "que_pasa": "panel gris a la izquierda con nombres de mecenas en scroll; sin voz ni música; ni CTA ni suscribir"}
+    {
+      "desde": "00:00.0",
+      "hasta": "00:34.3",
+      "parte": "cold open / tesis",
+      "que_pasa": "5 frases que resumen el vídeo; 4 planos (key West Waterman, gráfico de tamaño, NOAA, ataque al cebo)"
+    },
+    {
+      "desde": "00:34.3",
+      "hasta": "00:40.3",
+      "parte": "cabecera",
+      "que_pasa": "3 fondos de paleoarte (Nobu Tamura) con el logo en círculo gris y MOTH LIGHT MEDIA; sintonía; sin voz"
+    },
+    {
+      "desde": "00:40.3",
+      "hasta": "01:30.2",
+      "parte": "bloque 1: quién es",
+      "que_pasa": "familia propia (árbol BILLFISH), sin dientes ni aletas pélvicas, migraciones (mapa)"
+    },
+    {
+      "desde": "01:30.2",
+      "hasta": "03:04.4",
+      "parte": "bloque 2: migración vertical",
+      "que_pasa": "200-800 m, zona mesopelágica, historia del sonar, capa de dispersión profunda, otros depredadores"
+    },
+    {
+      "desde": "03:04.4",
+      "hasta": "05:01.7",
+      "parte": "bloque 3: calor",
+      "que_pasa": "músculos calientes, ojo calefactor, cerebro, contracorriente, branquias"
+    },
+    {
+      "desde": "05:01.7",
+      "hasta": "06:30.1",
+      "parte": "bloque 4: endotermia regional",
+      "que_pasa": "atún y tiburones; evolución convergente; estudio de termorregulación"
+    },
+    {
+      "desde": "06:30.1",
+      "hasta": "07:07.8",
+      "parte": "bloque 5: récord de profundidad",
+      "que_pasa": "900 m y 1664 m, oscuridad total"
+    },
+    {
+      "desde": "07:07.8",
+      "hasta": "08:27.7",
+      "parte": "bloque 6: la espada",
+      "que_pasa": "larva, tamaño, golpe lateral, estructura (punta mineralizada, base porosa)"
+    },
+    {
+      "desde": "08:27.7",
+      "hasta": "10:31.9",
+      "parte": "bloque 7: hueso acelular",
+      "que_pasa": "osteocitos/osteoclastos/osteoblastos, reparación de picos rotos"
+    },
+    {
+      "desde": "10:31.9",
+      "hasta": "12:08.4",
+      "parte": "bloque 8: fósiles",
+      "que_pasa": "pico doble, Hemingwaya, Blochius, Xiphiorhynchus, dos familias"
+    },
+    {
+      "desde": "12:08.4",
+      "hasta": "12:46.0",
+      "parte": "bloque 9: glándula de aceite",
+      "que_pasa": "capa lubricante para reducir el rozamiento"
+    },
+    {
+      "desde": "12:46.0",
+      "hasta": "14:11.0",
+      "parte": "bloque 10: velocidad",
+      "que_pasa": "100 km/h dudoso, medida por contracción muscular (55 km/h), cavitación"
+    },
+    {
+      "desde": "14:11.0",
+      "hasta": "14:26.2",
+      "parte": "cierre",
+      "que_pasa": "frase final que repite la de 0:29.9 ('operate at the extreme of what is possible for their bodies') sobre el mismo clip que abrió el vídeo"
+    },
+    {
+      "desde": "14:27.6",
+      "hasta": "14:48.3",
+      "parte": "créditos",
+      "que_pasa": "panel gris a la izquierda con nombres de mecenas en scroll; sin voz ni música; ni CTA ni suscribir"
+    }
   ],
   "presentador": {
     "resumen": "No hay presentador. 0 apariciones en 888,3 s. Ni cara, ni manos, ni silueta, ni foto del autor. La voz en off es la única presencia humana del canal.",
@@ -109,7 +240,12 @@
     "pct_tiempo_con_recurso": 100.0,
     "segundos_visible": 0.0,
     "apariciones": 0,
-    "duracion_por_aparicion_s": {"mediana": null, "p10": null, "p90": null, "rango": null},
+    "duracion_por_aparicion_s": {
+      "mediana": null,
+      "p10": null,
+      "p90": null,
+      "rango": null
+    },
     "cada_cuanto_vuelve": "nunca",
     "cuando_vuelve": [],
     "lista_apariciones": [],
@@ -122,45 +258,222 @@
   },
   "recursos": {
     "total_planos": 117,
-    "duracion_por_plano_s": {"mediana": 7.72, "p10": 3.7, "p90": 11.69, "minimo": 0.68, "maximo": 25.8, "menos_de_1s": 1, "de_10s_o_mas": 24, "nota": "el máximo (14:22.5-14:48.3) incluye los créditos; sin él, el más largo es el gráfico de profundidad de 6:41.8 (15,8 s)"},
+    "duracion_por_plano_s": {
+      "mediana": 7.72,
+      "p10": 3.7,
+      "p90": 11.69,
+      "minimo": 0.68,
+      "maximo": 25.8,
+      "menos_de_1s": 1,
+      "de_10s_o_mas": 24,
+      "nota": "el máximo (14:22.5-14:48.3) incluye los créditos; sin él, el más largo es el gráfico de profundidad de 6:41.8 (15,8 s)"
+    },
     "por_partes": [
-      {"desde": "00:00", "hasta": "01:00", "planos": 10, "planos_min": 10.0, "mediana_s": 7.92, "p10_s": 1.43, "p90_s": 9.59, "nota": "incluye 3 fondos de la cabecera de 1,0-3,5 s"},
-      {"desde": "01:00", "hasta": "03:00", "planos": 17, "planos_min": 8.5, "mediana_s": 6.36, "p10_s": 3.95, "p90_s": 10.9},
-      {"desde": "03:00", "hasta": "05:00", "planos": 14, "planos_min": 7.0, "mediana_s": 8.23, "p10_s": 5.4, "p90_s": 12.01},
-      {"desde": "05:00", "hasta": "07:00", "planos": 14, "planos_min": 7.0, "mediana_s": 8.88, "p10_s": 4.83, "p90_s": 12.3},
-      {"desde": "07:00", "hasta": "09:00", "planos": 19, "planos_min": 9.5, "mediana_s": 5.88, "p10_s": 4.15, "p90_s": 8.74},
-      {"desde": "09:00", "hasta": "11:00", "planos": 17, "planos_min": 8.5, "mediana_s": 6.48, "p10_s": 3.68, "p90_s": 10.34},
-      {"desde": "11:00", "hasta": "13:00", "planos": 13, "planos_min": 6.5, "mediana_s": 9.4, "p10_s": 5.98, "p90_s": 11.7},
-      {"desde": "13:00", "hasta": "14:48", "planos": 13, "planos_min": 7.2, "mediana_s": 7.88, "p10_s": 3.06, "p90_s": 11.95}
+      {
+        "desde": "00:00",
+        "hasta": "01:00",
+        "planos": 10,
+        "planos_min": 10.0,
+        "mediana_s": 7.92,
+        "p10_s": 1.43,
+        "p90_s": 9.59,
+        "nota": "incluye 3 fondos de la cabecera de 1,0-3,5 s"
+      },
+      {
+        "desde": "01:00",
+        "hasta": "03:00",
+        "planos": 17,
+        "planos_min": 8.5,
+        "mediana_s": 6.36,
+        "p10_s": 3.95,
+        "p90_s": 10.9
+      },
+      {
+        "desde": "03:00",
+        "hasta": "05:00",
+        "planos": 14,
+        "planos_min": 7.0,
+        "mediana_s": 8.23,
+        "p10_s": 5.4,
+        "p90_s": 12.01
+      },
+      {
+        "desde": "05:00",
+        "hasta": "07:00",
+        "planos": 14,
+        "planos_min": 7.0,
+        "mediana_s": 8.88,
+        "p10_s": 4.83,
+        "p90_s": 12.3
+      },
+      {
+        "desde": "07:00",
+        "hasta": "09:00",
+        "planos": 19,
+        "planos_min": 9.5,
+        "mediana_s": 5.88,
+        "p10_s": 4.15,
+        "p90_s": 8.74
+      },
+      {
+        "desde": "09:00",
+        "hasta": "11:00",
+        "planos": 17,
+        "planos_min": 8.5,
+        "mediana_s": 6.48,
+        "p10_s": 3.68,
+        "p90_s": 10.34
+      },
+      {
+        "desde": "11:00",
+        "hasta": "13:00",
+        "planos": 13,
+        "planos_min": 6.5,
+        "mediana_s": 9.4,
+        "p10_s": 5.98,
+        "p90_s": 11.7
+      },
+      {
+        "desde": "13:00",
+        "hasta": "14:48",
+        "planos": 13,
+        "planos_min": 7.2,
+        "mediana_s": 7.88,
+        "p10_s": 3.06,
+        "p90_s": 11.95
+      }
     ],
     "video_vs_foto": {
-      "video": {"planos": 72, "segundos": 537.3, "pct_tiempo": 60.5, "mediana_s": 7.72},
-      "foto_pantalla_completa": {"planos": 8, "segundos": 55.4, "pct_tiempo": 6.2, "mediana_s": 6.3, "ken_burns": "sí, mínimo: medido ×1,028 en 4,5 s (0:59.9), ×1,018 en 7,5 s (3:36.8), ×1,008 en 5,5 s (3:54.9), ×1,006 en 5 s (10:33); el buque de 1:56.2 fijo (×0,998). Curva lineal, centro desplazado (dx -0,003 a -0,013, dy -0,004 a -0,015 = deriva hacia arriba-izquierda)."},
-      "foto_enmarcada_sobre_gris": {"planos": 10, "segundos": 68.2, "pct_tiempo": 7.7, "mediana_s": 5.98, "ken_burns": "no: ×1,000 medido en la larva (7:11.4-7:14.1), el cráneo (7:54-8:03.7), el osteocito (8:41.3-8:46.4) y la hélice (13:56.1-14:04.6). El movimiento lo pone la entrada: sube desde el borde inferior en 0,4-0,6 s con frenada (7:10.7-7:11.3; 8:40.6-8:41.1; 13:55.4-13:56.0) y a veces sale bajando (7:14.3-7:14.7; 8:46.6-8:46.9)."},
-      "paleoarte": {"planos": 3, "segundos": 27.4, "pct_tiempo": 3.1, "ken_burns": "sí: ×1,037 en 11 s (Hemingwaya 10:55.3), ×1,021 en 8,5 s y ×1,030 en 5 s (Xiphiorhynchus 11:24.9 y 11:52.8); 0,25-0,6 %/s"},
-      "documento_escaneado": {"planos": 1, "segundos": 9.2, "pct_tiempo": 1.0, "nota": "ecograma de sonar de un paper antiguo (2:02.6-2:11.8) con la capa resaltada en teal que aparece a 2:06"},
-      "cgi_3d": {"planos": 1, "segundos": 6.4, "pct_tiempo": 0.7, "nota": "pez linterna 3D con fotóforos (2:22.2), sin crédito"},
-      "graficos_animados_propios": {"planos": 19, "segundos": 178.4, "pct_tiempo": 20.1},
-      "cabecera": {"planos": 3, "segundos": 6.0, "pct_tiempo": 0.7},
+      "video": {
+        "planos": 72,
+        "segundos": 537.3,
+        "pct_tiempo": 60.5,
+        "mediana_s": 7.72
+      },
+      "foto_pantalla_completa": {
+        "planos": 8,
+        "segundos": 55.4,
+        "pct_tiempo": 6.2,
+        "mediana_s": 6.3,
+        "ken_burns": "sí, mínimo: medido ×1,028 en 4,5 s (0:59.9), ×1,018 en 7,5 s (3:36.8), ×1,008 en 5,5 s (3:54.9), ×1,006 en 5 s (10:33); el buque de 1:56.2 fijo (×0,998). Curva lineal, centro desplazado (dx -0,003 a -0,013, dy -0,004 a -0,015 = deriva hacia arriba-izquierda)."
+      },
+      "foto_enmarcada_sobre_gris": {
+        "planos": 10,
+        "segundos": 68.2,
+        "pct_tiempo": 7.7,
+        "mediana_s": 5.98,
+        "ken_burns": "no: ×1,000 medido en la larva (7:11.4-7:14.1), el cráneo (7:54-8:03.7), el osteocito (8:41.3-8:46.4) y la hélice (13:56.1-14:04.6). El movimiento lo pone la entrada: sube desde el borde inferior en 0,4-0,6 s con frenada (7:10.7-7:11.3; 8:40.6-8:41.1; 13:55.4-13:56.0) y a veces sale bajando (7:14.3-7:14.7; 8:46.6-8:46.9)."
+      },
+      "paleoarte": {
+        "planos": 3,
+        "segundos": 27.4,
+        "pct_tiempo": 3.1,
+        "ken_burns": "sí: ×1,037 en 11 s (Hemingwaya 10:55.3), ×1,021 en 8,5 s y ×1,030 en 5 s (Xiphiorhynchus 11:24.9 y 11:52.8); 0,25-0,6 %/s"
+      },
+      "documento_escaneado": {
+        "planos": 1,
+        "segundos": 9.2,
+        "pct_tiempo": 1.0,
+        "nota": "ecograma de sonar de un paper antiguo (2:02.6-2:11.8) con la capa resaltada en teal que aparece a 2:06"
+      },
+      "cgi_3d": {
+        "planos": 1,
+        "segundos": 6.4,
+        "pct_tiempo": 0.7,
+        "nota": "pez linterna 3D con fotóforos (2:22.2), sin crédito"
+      },
+      "graficos_animados_propios": {
+        "planos": 19,
+        "segundos": 178.4,
+        "pct_tiempo": 20.1
+      },
+      "cabecera": {
+        "planos": 3,
+        "segundos": 6.0,
+        "pct_tiempo": 0.7
+      },
       "resumen": "Fotos e ilustraciones (pantalla completa + enmarcadas + paleoarte + escaneo) = 22 planos, 150,2 s, 16,9 %. Vídeo = 72 planos, 60,5 %. Gráficos = 20,1 %."
     },
     "origen": [
-      {"tipo": "stock de vídeo sin crédito (acuario, arrecife, peces vela, mangosta, guepardo, tiburón martillo, payasos)", "planos": 40, "segundos": 265.7, "pct": 29.9},
-      {"tipo": "archivo de vídeo de terceros con crédito en pantalla (canales de YouTube de pesca/buceo e instituciones)", "planos": 28, "segundos": 238.3, "pct": 26.8},
-      {"tipo": "gráficos animados propios", "planos": 19, "segundos": 178.4, "pct": 20.1},
-      {"tipo": "fotos científicas enmarcadas (micrografías, TAC, fósil, cráneo, larva, hélice)", "planos": 10, "segundos": 68.2, "pct": 7.7},
-      {"tipo": "fotos/ilustraciones a pantalla completa sin crédito", "planos": 8, "segundos": 55.4, "pct": 6.2},
-      {"tipo": "paleoarte con el nombre del artista (incluye los 3 fondos de la cabecera)", "planos": 6, "segundos": 33.4, "pct": 3.8},
-      {"tipo": "archivo de vídeo sin crédito (ataque al cebo 4:3, marlin marcado, pez espada de cerca)", "planos": 4, "segundos": 33.4, "pct": 3.8},
-      {"tipo": "documento científico escaneado", "planos": 1, "segundos": 9.2, "pct": 1.0},
-      {"tipo": "CGI 3D sin crédito", "planos": 1, "segundos": 6.4, "pct": 0.7},
-      {"tipo": "noticias/TV, películas, capturas de web o redes, mapas de satélite", "planos": 0, "segundos": 0, "pct": 0.0}
+      {
+        "tipo": "stock de vídeo sin crédito (acuario, arrecife, peces vela, mangosta, guepardo, tiburón martillo, payasos)",
+        "planos": 40,
+        "segundos": 265.7,
+        "pct": 29.9
+      },
+      {
+        "tipo": "archivo de vídeo de terceros con crédito en pantalla (canales de YouTube de pesca/buceo e instituciones)",
+        "planos": 28,
+        "segundos": 238.3,
+        "pct": 26.8
+      },
+      {
+        "tipo": "gráficos animados propios",
+        "planos": 19,
+        "segundos": 178.4,
+        "pct": 20.1
+      },
+      {
+        "tipo": "fotos científicas enmarcadas (micrografías, TAC, fósil, cráneo, larva, hélice)",
+        "planos": 10,
+        "segundos": 68.2,
+        "pct": 7.7
+      },
+      {
+        "tipo": "fotos/ilustraciones a pantalla completa sin crédito",
+        "planos": 8,
+        "segundos": 55.4,
+        "pct": 6.2
+      },
+      {
+        "tipo": "paleoarte con el nombre del artista (incluye los 3 fondos de la cabecera)",
+        "planos": 6,
+        "segundos": 33.4,
+        "pct": 3.8
+      },
+      {
+        "tipo": "archivo de vídeo sin crédito (ataque al cebo 4:3, marlin marcado, pez espada de cerca)",
+        "planos": 4,
+        "segundos": 33.4,
+        "pct": 3.8
+      },
+      {
+        "tipo": "documento científico escaneado",
+        "planos": 1,
+        "segundos": 9.2,
+        "pct": 1.0
+      },
+      {
+        "tipo": "CGI 3D sin crédito",
+        "planos": 1,
+        "segundos": 6.4,
+        "pct": 0.7
+      },
+      {
+        "tipo": "noticias/TV, películas, capturas de web o redes, mapas de satélite",
+        "planos": 0,
+        "segundos": 0,
+        "pct": 0.0
+      }
     ],
     "creditos_en_pantalla": {
       "planos_con_credito": 34,
       "segundos": 271.7,
       "pct_tiempo": 30.6,
-      "por_fuente_s": {"NOAA": 94.0, "key West Waterman": 48.1, "Bad Company Fishing": 30.3, "seataceans": 21.0, "Hodari Nundu (paleoarte)": 15.4, "Fishing Business": 12.6, "Ceri Thomas (paleoarte)": 12.0, "Henry Kirkwood Filmmaking": 11.5, "DownEastGuideService": 9.6, "Schmidt Ocean Institute": 6.1, "Nobu Tamura (paleoarte, cabecera)": 6.0, "Al McGlashan": 5.1},
+      "por_fuente_s": {
+        "NOAA": 94.0,
+        "key West Waterman": 48.1,
+        "Bad Company Fishing": 30.3,
+        "seataceans": 21.0,
+        "Hodari Nundu (paleoarte)": 15.4,
+        "Fishing Business": 12.6,
+        "Ceri Thomas (paleoarte)": 12.0,
+        "Henry Kirkwood Filmmaking": 11.5,
+        "DownEastGuideService": 9.6,
+        "Schmidt Ocean Institute": 6.1,
+        "Nobu Tamura (paleoarte, cabecera)": 6.0,
+        "Al McGlashan": 5.1
+      },
       "formato": "nombre del canal o institución, tal cual (incluso 'key West Waterman' con k minúscula), blanco, Arial regular, altura de mayúscula ~25 px (0,023 del alto), abajo a la izquierda a ~18 px del borde, sin caja ni sombra, durante todo el plano; en el paleoarte, el nombre del artista va bajo el nombre de la especie."
     },
     "biblioteca_stock": "No se sabe. Ninguna marca de agua de Pexels, Pixabay, Shutterstock, Storyblocks ni Pond5 en los 117 planos, y los créditos finales solo listan mecenas, no fuentes. Lo acreditado es material de canales de YouTube de pesca y buceo (key West Waterman, Bad Company Fishing, seataceans, DownEastGuideService, Fishing Business, Henry Kirkwood Filmmaking, Al McGlashan), de instituciones (NOAA: ROV de exploración en el fondo; Schmidt Ocean Institute) y de paleoartistas (Nobu Tamura, Ceri Thomas, Hodari Nundu). Lo no acreditado (atunes y payasos de acuario, mangosta, guepardo, jureles, muelle) tiene el aspecto del stock gratuito en 4K tipo Pexels/Pixabay (nítido, sin marca), pero no se puede asegurar.",
@@ -170,8 +483,18 @@
       "literal_pct_tiempo": 63,
       "ambiente_pct_tiempo": 37,
       "base": "95 planos de recurso (sin los 19 gráficos ni los 3 de cabecera, que son literales por definición). Literal = enseña la cosa concreta que nombra la frase (61); ambiente = pez espada/pez vela genérico o pez cualquiera mientras explica fisiología o evolución (34). Solo vídeo: 41 literales frente a 31 de ambiente.",
-      "ejemplos_literal": ["01:56.2 buque de guerra en 'second world war' (01:57.5)", "05:11.8 tiburón blanco en 'great whites' (05:13.9)", "10:01.0 mangostas en 'mammals' (10:05.5)", "13:04.3 guepardo en 'any animal' (13:08.1)", "07:10.6 larva en 'larval stage' (07:12.0)"],
-      "ejemplos_ambiente": ["04:45.6 escorpénido de acuario mientras habla de branquias", "09:12.0-09:32.7 peces bajo un muelle y arrecife mientras explica huesos acelulares", "03:45.4 pez espada desde el aire en 'muscles'"]
+      "ejemplos_literal": [
+        "01:56.2 buque de guerra en 'second world war' (01:57.5)",
+        "05:11.8 tiburón blanco en 'great whites' (05:13.9)",
+        "10:01.0 mangostas en 'mammals' (10:05.5)",
+        "13:04.3 guepardo en 'any animal' (13:08.1)",
+        "07:10.6 larva en 'larval stage' (07:12.0)"
+      ],
+      "ejemplos_ambiente": [
+        "04:45.6 escorpénido de acuario mientras habla de branquias",
+        "09:12.0-09:32.7 peces bajo un muelle y arrecife mientras explica huesos acelulares",
+        "03:45.4 pez espada desde el aire en 'muscles'"
+      ]
     },
     "adelanto_sobre_palabra_ms": {
       "mediana": -1880,
@@ -181,40 +504,210 @@
       "adelantados": 32,
       "criterio": "inicio del plano menos inicio de la palabra que nombra lo que se ve; negativo = la imagen llega antes",
       "medidas": [
-        {"t": "02:22.2", "plano": "pez linterna", "palabra": "lantern 02:22.6", "ms": -420},
-        {"t": "01:56.2", "plano": "buque de guerra", "palabra": "war 01:57.5", "ms": -1380},
-        {"t": "02:02.6", "plano": "ecograma", "palabra": "seabed 02:03.8", "ms": -1220},
-        {"t": "02:54.4", "plano": "peces vela", "palabra": "sailfish 02:55.4", "ms": -1060},
-        {"t": "02:59.7", "plano": "atún", "palabra": "tuna 02:59.9", "ms": -260},
-        {"t": "03:31.7", "plano": "ojo (Al McGlashan)", "palabra": "eyes 03:33.3", "ms": -1540},
-        {"t": "04:07.4", "plano": "calamares", "palabra": "squid 04:11.0", "ms": -3620},
-        {"t": "05:11.8", "plano": "tiburón blanco", "palabra": "whites 05:13.9", "ms": -2100},
-        {"t": "05:32.4", "plano": "pez plano", "palabra": "flatfish 05:38.4", "ms": -5960},
-        {"t": "05:44.9", "plano": "atún rojo saltando", "palabra": "tuna 05:46.8", "ms": -1880},
-        {"t": "07:10.6", "plano": "larva", "palabra": "larval 07:12.0", "ms": -1400},
-        {"t": "07:26.8", "plano": "pez espada y banco", "palabra": "school 07:28.7", "ms": -1880},
-        {"t": "07:53.4", "plano": "cráneo", "palabra": "sword 07:55.0", "ms": -1610},
-        {"t": "08:40.6", "plano": "osteocito", "palabra": "osteocytes 08:45.1", "ms": -4570},
-        {"t": "08:52.5", "plano": "osteoclastos", "palabra": "osteoclasts 08:54.7", "ms": -2250},
-        {"t": "08:58.3", "plano": "osteoblastos", "palabra": "osteoblasts 08:59.0", "ms": -670},
-        {"t": "10:01.0", "plano": "mangostas", "palabra": "mammals 10:05.5", "ms": -4580},
-        {"t": "10:10.5", "plano": "círculos EELS/TARPONS", "palabra": "eels 10:13.6", "ms": -3070},
-        {"t": "10:38.6", "plano": "línea de tiempo", "palabra": "55 10:40.2", "ms": -1620},
-        {"t": "10:55.2", "plano": "Hemingwaya", "palabra": "Hemingwaya 10:56.7", "ms": -1540},
-        {"t": "11:24.7", "plano": "Xiphiorhynchus", "palabra": "Xiphyrhynchus 11:26.9", "ms": -2180},
-        {"t": "11:34.3", "plano": "comparativa con tiburón blanco", "palabra": "great white 11:36.3", "ms": -2040},
-        {"t": "11:43.7", "plano": "árbol filogenético", "palabra": "Xiphidae 11:45.5", "ms": -1860},
-        {"t": "13:55.4", "plano": "hélice", "palabra": "cavitation 13:57.6", "ms": -2260},
-        {"t": "01:40.5", "plano": "corte de profundidad", "palabra": "200 01:42.4", "ms": -1940},
-        {"t": "01:34.2", "plano": "pez espada NOAA", "palabra": "swordfish 01:33.8", "ms": 400},
-        {"t": "02:46.1", "plano": "3 peces espada en el diagrama", "palabra": "Swordfish 02:46.4", "ms": -300},
-        {"t": "01:21.4", "plano": "mapa", "palabra": "tropical 01:23.1", "ms": -1680},
-        {"t": "11:07.2", "plano": "pez aguja/trompeta", "palabra": "needlefish 11:17.0", "ms": -9840},
-        {"t": "00:09.0", "plano": "comparativa de tamaño", "palabra": "half-tonned 00:05.4", "ms": 3600},
-        {"t": "01:50.1", "plano": "calamar profundo", "palabra": "prey 01:55.3", "ms": -5220},
-        {"t": "02:34.4", "plano": "tiburón de arrecife", "palabra": "predators 02:38.9", "ms": -4480},
-        {"t": "13:04.3", "plano": "guepardo", "palabra": "animal 13:08.1", "ms": -3780},
-        {"t": "04:35.8", "plano": "silueta con órgano", "palabra": "heating organ 04:39.6", "ms": -3860}
+        {
+          "t": "02:22.2",
+          "plano": "pez linterna",
+          "palabra": "lantern 02:22.6",
+          "ms": -420
+        },
+        {
+          "t": "01:56.2",
+          "plano": "buque de guerra",
+          "palabra": "war 01:57.5",
+          "ms": -1380
+        },
+        {
+          "t": "02:02.6",
+          "plano": "ecograma",
+          "palabra": "seabed 02:03.8",
+          "ms": -1220
+        },
+        {
+          "t": "02:54.4",
+          "plano": "peces vela",
+          "palabra": "sailfish 02:55.4",
+          "ms": -1060
+        },
+        {
+          "t": "02:59.7",
+          "plano": "atún",
+          "palabra": "tuna 02:59.9",
+          "ms": -260
+        },
+        {
+          "t": "03:31.7",
+          "plano": "ojo (Al McGlashan)",
+          "palabra": "eyes 03:33.3",
+          "ms": -1540
+        },
+        {
+          "t": "04:07.4",
+          "plano": "calamares",
+          "palabra": "squid 04:11.0",
+          "ms": -3620
+        },
+        {
+          "t": "05:11.8",
+          "plano": "tiburón blanco",
+          "palabra": "whites 05:13.9",
+          "ms": -2100
+        },
+        {
+          "t": "05:32.4",
+          "plano": "pez plano",
+          "palabra": "flatfish 05:38.4",
+          "ms": -5960
+        },
+        {
+          "t": "05:44.9",
+          "plano": "atún rojo saltando",
+          "palabra": "tuna 05:46.8",
+          "ms": -1880
+        },
+        {
+          "t": "07:10.6",
+          "plano": "larva",
+          "palabra": "larval 07:12.0",
+          "ms": -1400
+        },
+        {
+          "t": "07:26.8",
+          "plano": "pez espada y banco",
+          "palabra": "school 07:28.7",
+          "ms": -1880
+        },
+        {
+          "t": "07:53.4",
+          "plano": "cráneo",
+          "palabra": "sword 07:55.0",
+          "ms": -1610
+        },
+        {
+          "t": "08:40.6",
+          "plano": "osteocito",
+          "palabra": "osteocytes 08:45.1",
+          "ms": -4570
+        },
+        {
+          "t": "08:52.5",
+          "plano": "osteoclastos",
+          "palabra": "osteoclasts 08:54.7",
+          "ms": -2250
+        },
+        {
+          "t": "08:58.3",
+          "plano": "osteoblastos",
+          "palabra": "osteoblasts 08:59.0",
+          "ms": -670
+        },
+        {
+          "t": "10:01.0",
+          "plano": "mangostas",
+          "palabra": "mammals 10:05.5",
+          "ms": -4580
+        },
+        {
+          "t": "10:10.5",
+          "plano": "círculos EELS/TARPONS",
+          "palabra": "eels 10:13.6",
+          "ms": -3070
+        },
+        {
+          "t": "10:38.6",
+          "plano": "línea de tiempo",
+          "palabra": "55 10:40.2",
+          "ms": -1620
+        },
+        {
+          "t": "10:55.2",
+          "plano": "Hemingwaya",
+          "palabra": "Hemingwaya 10:56.7",
+          "ms": -1540
+        },
+        {
+          "t": "11:24.7",
+          "plano": "Xiphiorhynchus",
+          "palabra": "Xiphyrhynchus 11:26.9",
+          "ms": -2180
+        },
+        {
+          "t": "11:34.3",
+          "plano": "comparativa con tiburón blanco",
+          "palabra": "great white 11:36.3",
+          "ms": -2040
+        },
+        {
+          "t": "11:43.7",
+          "plano": "árbol filogenético",
+          "palabra": "Xiphidae 11:45.5",
+          "ms": -1860
+        },
+        {
+          "t": "13:55.4",
+          "plano": "hélice",
+          "palabra": "cavitation 13:57.6",
+          "ms": -2260
+        },
+        {
+          "t": "01:40.5",
+          "plano": "corte de profundidad",
+          "palabra": "200 01:42.4",
+          "ms": -1940
+        },
+        {
+          "t": "01:34.2",
+          "plano": "pez espada NOAA",
+          "palabra": "swordfish 01:33.8",
+          "ms": 400
+        },
+        {
+          "t": "02:46.1",
+          "plano": "3 peces espada en el diagrama",
+          "palabra": "Swordfish 02:46.4",
+          "ms": -300
+        },
+        {
+          "t": "01:21.4",
+          "plano": "mapa",
+          "palabra": "tropical 01:23.1",
+          "ms": -1680
+        },
+        {
+          "t": "11:07.2",
+          "plano": "pez aguja/trompeta",
+          "palabra": "needlefish 11:17.0",
+          "ms": -9840
+        },
+        {
+          "t": "00:09.0",
+          "plano": "comparativa de tamaño",
+          "palabra": "half-tonned 00:05.4",
+          "ms": 3600
+        },
+        {
+          "t": "01:50.1",
+          "plano": "calamar profundo",
+          "palabra": "prey 01:55.3",
+          "ms": -5220
+        },
+        {
+          "t": "02:34.4",
+          "plano": "tiburón de arrecife",
+          "palabra": "predators 02:38.9",
+          "ms": -4480
+        },
+        {
+          "t": "13:04.3",
+          "plano": "guepardo",
+          "palabra": "animal 13:08.1",
+          "ms": -3780
+        },
+        {
+          "t": "04:35.8",
+          "plano": "silueta con órgano",
+          "palabra": "heating organ 04:39.6",
+          "ms": -3860
+        }
       ],
       "dentro_de_graficos": "Los elementos de un gráfico ya montado sí van casi a la palabra: rango del pez vela crece 01:22.4-01:23.2 ('tropical' 01:23.1), rango del pez espada 01:25.6-01:26.2 ('colder' 01:26.1), silueta del pez espada en la regla 07:16.6 ('sword' 07:16.6, 0 ms), 'Highly Mineralized' 08:13.0 ('minerals' 08:13.5, -540 ms), 'Porous' 08:15.3 ('porous' 08:15.1, +240 ms), DEEP SCATTERING LAYER 02:29.0 ('layer' 02:31.3, -2300 ms: la excepción)."
     },
@@ -228,16 +721,125 @@
   },
   "intro": {
     "duracion_s": 40.3,
-    "orden": ["fundido desde negro 0,3 s", "cold open narrado 00:00.0-00:34.3 (4 planos)", "cabecera con logo 00:34.3-00:40.3 (3 fondos, sintonía, sin voz)", "primer bloque 00:40.3"],
+    "orden": [
+      "fundido desde negro 0,3 s",
+      "cold open narrado 00:00.0-00:34.3 (4 planos)",
+      "cabecera con logo 00:34.3-00:40.3 (3 fondos, sintonía, sin voz)",
+      "primer bloque 00:40.3"
+    ],
     "linea_de_tiempo": [
-      {"f0": 0, "f1": 226, "t": "00:00.0-00:09.0", "que_se_ve": "pez espada nadando hacia y frente a cámara en azul intenso, un solo plano seguido", "origen": "archivo de YouTube, crédito 'key West Waterman'", "camara": "submarina en mano siguiendo al pez", "zoom_velocidad": "ninguno; fundido desde negro f0-f8", "texto": "crédito abajo-izquierda", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "Swordfish are so famous… half-tonned fish wielding swords on their noses, swimming the oceans,"},
-      {"f0": 226, "f1": 429, "t": "00:09.0-00:17.2", "que_se_ve": "comparativa de tamaño: tablero gris punteado, regla 0-5 m, silueta gris del máximo, azul marino del medio, buceador blanco", "origen": "gráfico propio", "camara": "fija", "zoom_velocidad": "no", "texto": "max. SWORDFISH / avg. SWORDFISH (cajas crema), 0m / 5m (teal)", "motion_graphic": "puntos aparecen 00:09.3-00:09.6; regla crece desde el centro 00:09.3-00:09.8; 0m/5m 00:10.0; silueta máx. entra barriendo desde el pico 00:10.3-00:10.6; silueta media 00:10.5-00:10.6; buceador 00:11.0; etiquetas se escriben 00:10.9-00:11.3", "sfx": "no", "musica": "no", "voz": "slicing through the water at high speeds. However, their memorable appearance is only part…"},
-      {"f0": 429, "f1": 664, "t": "00:17.2-00:26.6", "que_se_ve": "pez espada junto al fondo en la oscuridad, iluminado por el ROV", "origen": "archivo, crédito 'NOAA'", "camara": "ROV fija", "zoom_velocidad": "no", "texto": "crédito NOAA", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "of their lives in the cold of the deep sea… struck by the enormous bill of a swordfish."},
-      {"f0": 664, "f1": 857, "t": "00:26.6-00:34.3", "que_se_ve": "pez espada golpea un calamar-cebo, vídeo 4:3 centrado sobre gris", "origen": "archivo sin crédito", "camara": "submarina", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "Swordfish have developed many methods… operating at the extreme of what is possible for their bodies. (acaba 00:33.3)"},
-      {"f0": 857, "f1": 882, "t": "00:34.3-00:35.3", "que_se_ve": "paleoarte: triceratops ante una duna roja + círculo gris con la polilla del logo recortada (se ve el fondo a través)", "origen": "paleoarte, crédito 'Nobu Tamura'", "camara": "fija", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "logo fijo en el centro-arriba (círculo de 615 px = 0,57 del alto)", "sfx": "arranque de la sintonía en el corte (00:34.3)", "musica": "sintonía entra en seco", "voz": "no"},
-      {"f0": 882, "f1": 919, "t": "00:35.3-00:36.8", "que_se_ve": "paleoarte: mamífero prehistórico en un arroyo de selva", "origen": "paleoarte (Nobu Tamura)", "camara": "fija", "zoom_velocidad": "empuje horizontal hacia la izquierda en ~8 f", "texto": "no", "motion_graphic": "logo fijo, el fondo cambia por empuje", "sfx": "frase melódica 00:35.6-00:37.0", "musica": "sintonía", "voz": "no"},
-      {"f0": 919, "f1": 1007, "t": "00:36.8-00:40.3", "que_se_ve": "paleoarte: tetrápodo acuático en un bosque de kelp; el animal pasa POR DELANTE del texto", "origen": "paleoarte (Nobu Tamura)", "camara": "fija", "zoom_velocidad": "empuje vertical hacia arriba en ~5 f", "texto": "MOTH LIGHT MEDIA blanco, Arial regular, mayúscula 95 px (0,088), centrado abajo; sube a su sitio 00:38.2-00:38.3", "motion_graphic": "texto que sube + capa del animal recortado encima", "sfx": "golpe percusivo 00:38.4 (dentro de la sintonía)", "musica": "sintonía hasta ~00:39, cae", "voz": "no"},
-      {"f0": 1007, "f1": 1217, "t": "00:40.3-00:48.7", "que_se_ve": "pez vela/marlin y bola de sardinas", "origen": "stock sin crédito", "camara": "submarina", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "(entra 00:41.4) Swordfish are from a group known as billfish…"}
+      {
+        "f0": 0,
+        "f1": 226,
+        "t": "00:00.0-00:09.0",
+        "que_se_ve": "pez espada nadando hacia y frente a cámara en azul intenso, un solo plano seguido",
+        "origen": "archivo de YouTube, crédito 'key West Waterman'",
+        "camara": "submarina en mano siguiendo al pez",
+        "zoom_velocidad": "ninguno; fundido desde negro f0-f8",
+        "texto": "crédito abajo-izquierda",
+        "motion_graphic": "no",
+        "sfx": "no",
+        "musica": "no",
+        "voz": "Swordfish are so famous… half-tonned fish wielding swords on their noses, swimming the oceans,"
+      },
+      {
+        "f0": 226,
+        "f1": 429,
+        "t": "00:09.0-00:17.2",
+        "que_se_ve": "comparativa de tamaño: tablero gris punteado, regla 0-5 m, silueta gris del máximo, azul marino del medio, buceador blanco",
+        "origen": "gráfico propio",
+        "camara": "fija",
+        "zoom_velocidad": "no",
+        "texto": "max. SWORDFISH / avg. SWORDFISH (cajas crema), 0m / 5m (teal)",
+        "motion_graphic": "puntos aparecen 00:09.3-00:09.6; regla crece desde el centro 00:09.3-00:09.8; 0m/5m 00:10.0; silueta máx. entra barriendo desde el pico 00:10.3-00:10.6; silueta media 00:10.5-00:10.6; buceador 00:11.0; etiquetas se escriben 00:10.9-00:11.3",
+        "sfx": "no",
+        "musica": "no",
+        "voz": "slicing through the water at high speeds. However, their memorable appearance is only part…"
+      },
+      {
+        "f0": 429,
+        "f1": 664,
+        "t": "00:17.2-00:26.6",
+        "que_se_ve": "pez espada junto al fondo en la oscuridad, iluminado por el ROV",
+        "origen": "archivo, crédito 'NOAA'",
+        "camara": "ROV fija",
+        "zoom_velocidad": "no",
+        "texto": "crédito NOAA",
+        "motion_graphic": "no",
+        "sfx": "no",
+        "musica": "no",
+        "voz": "of their lives in the cold of the deep sea… struck by the enormous bill of a swordfish."
+      },
+      {
+        "f0": 664,
+        "f1": 857,
+        "t": "00:26.6-00:34.3",
+        "que_se_ve": "pez espada golpea un calamar-cebo, vídeo 4:3 centrado sobre gris",
+        "origen": "archivo sin crédito",
+        "camara": "submarina",
+        "zoom_velocidad": "no",
+        "texto": "no",
+        "motion_graphic": "no",
+        "sfx": "no",
+        "musica": "no",
+        "voz": "Swordfish have developed many methods… operating at the extreme of what is possible for their bodies. (acaba 00:33.3)"
+      },
+      {
+        "f0": 857,
+        "f1": 882,
+        "t": "00:34.3-00:35.3",
+        "que_se_ve": "paleoarte: triceratops ante una duna roja + círculo gris con la polilla del logo recortada (se ve el fondo a través)",
+        "origen": "paleoarte, crédito 'Nobu Tamura'",
+        "camara": "fija",
+        "zoom_velocidad": "no",
+        "texto": "no",
+        "motion_graphic": "logo fijo en el centro-arriba (círculo de 615 px = 0,57 del alto)",
+        "sfx": "arranque de la sintonía en el corte (00:34.3)",
+        "musica": "sintonía entra en seco",
+        "voz": "no"
+      },
+      {
+        "f0": 882,
+        "f1": 919,
+        "t": "00:35.3-00:36.8",
+        "que_se_ve": "paleoarte: mamífero prehistórico en un arroyo de selva",
+        "origen": "paleoarte (Nobu Tamura)",
+        "camara": "fija",
+        "zoom_velocidad": "empuje horizontal hacia la izquierda en ~8 f",
+        "texto": "no",
+        "motion_graphic": "logo fijo, el fondo cambia por empuje",
+        "sfx": "frase melódica 00:35.6-00:37.0",
+        "musica": "sintonía",
+        "voz": "no"
+      },
+      {
+        "f0": 919,
+        "f1": 1007,
+        "t": "00:36.8-00:40.3",
+        "que_se_ve": "paleoarte: tetrápodo acuático en un bosque de kelp; el animal pasa POR DELANTE del texto",
+        "origen": "paleoarte (Nobu Tamura)",
+        "camara": "fija",
+        "zoom_velocidad": "empuje vertical hacia arriba en ~5 f",
+        "texto": "MOTH LIGHT MEDIA blanco, Arial regular, mayúscula 95 px (0,088), centrado abajo; sube a su sitio 00:38.2-00:38.3",
+        "motion_graphic": "texto que sube + capa del animal recortado encima",
+        "sfx": "golpe percusivo 00:38.4 (dentro de la sintonía)",
+        "musica": "sintonía hasta ~00:39, cae",
+        "voz": "no"
+      },
+      {
+        "f0": 1007,
+        "f1": 1217,
+        "t": "00:40.3-00:48.7",
+        "que_se_ve": "pez vela/marlin y bola de sardinas",
+        "origen": "stock sin crédito",
+        "camara": "submarina",
+        "zoom_velocidad": "no",
+        "texto": "no",
+        "motion_graphic": "no",
+        "sfx": "no",
+        "musica": "no",
+        "voz": "(entra 00:41.4) Swordfish are from a group known as billfish…"
+      }
     ],
     "titulo_cabecera": {
       "como_se_construye": "Plantilla fija del canal: 3 fondos de paleoarte que cambian por empuje (izquierda y arriba) bajo un círculo gris (#7F7F7F) con la polilla del logo en líneas recortadas (máscara que deja ver el fondo), y el nombre MOTH LIGHT MEDIA que sube al final; el animal del tercer fondo va recortado por encima del texto. Sin el título del vídeo.",
@@ -250,24 +852,167 @@
     "primer_plano_hablando_frase": "No hay presentador. La voz arranca a 00:00.7 sobre el primer plano: 'Swordfish are so famous…'"
   },
   "motion_graphics": [
-    {"tipo": "comparativa de tamaño (siluetas + buceador + regla)", "veces": 3, "ejemplos": ["00:09.0-00:17.2 max/avg swordfish, 0-5 m", "07:14.3-07:21.8 pez espada + buceador, 0-5 m", "11:34.3-11:43.7 Xiphiorhynchus (teal) vs GREAT WHITE (gris) + buceador, 0-7,5 m"], "entrada": "tablero gris en corte seco; puntos en 7 f; regla crece desde el centro en 12 f; siluetas barridas de izquierda a derecha en 6-8 f; etiquetas se escriben en ~10 f", "posicion_tamano": "siluetas ocupan ~70 % del ancho; buceador arriba; regla a 0,84 del alto", "colores": "fondo #343434 con puntos blancos, máx. #CACACA, medio #001E3C, Xiphiorhynchus teal claro, cajas crema #F4EBDC con texto gris", "sonido": "ninguno", "disparador": "aparece 2-4 s después (00:09) o antes (11:34) de la palabra de tamaño; la silueta sí cae en la palabra ('sword' 07:16.6)"},
-    {"tipo": "árbol filogenético", "veces": 3, "ejemplos": ["00:48.7-01:00.0", "11:43.7-11:52.6", "11:58.5-12:07.8"], "entrada": "línea teal que crece de izquierda a derecha y se ramifica; siluetas blancas y cajas teal ISIOPHORIDAE (All other Billfish) / XIPHIIDAE (Swordfish)", "posicion_tamano": "rama centro-izquierda, siluetas a la derecha (~28 % del ancho)", "colores": "fondo #2B2F35, líneas y cajas #035C6E, siluetas #FAF9FE", "sonido": "ninguno", "disparador": "frase de 'familia'/'emparentado'"},
-    {"tipo": "mapa mundi de distribución", "veces": 1, "ejemplos": ["01:21.4-01:34.2"], "entrada": "mapa plano gris claro sobre carbón; línea del ecuador se dibuja 01:21.8-01:22.4; área teal del pez vela crece desde el ecuador 01:22.4-01:23.2; área gris del pez espada 01:25.6-01:26.2; leyenda SAILFISH / SWORDFISH arriba-izquierda", "posicion_tamano": "pantalla completa", "colores": "tierra #CACACA, mar #343434, pez vela teal, pez espada gris medio", "sonido": "ninguno", "disparador": "'tropical' y 'colder' (±0,7 s)"},
-    {"tipo": "corte de profundidad con barco (columna de agua)", "veces": 6, "ejemplos": ["01:40.5-01:50.1 MESOPELAGIC ZONE", "02:11.8-02:22.2 iconos calamar/pez/medusa suben y bajan", "06:41.8-06:57.5 la vista baja de 0-1500 m a 1000-2000 m y aparece BATHYPELAGIC ZONE"], "entrada": "silueta de barco blanca arriba, bandas teal que oscurecen con la profundidad, eje 500m/1000m/1500m a la izquierda; las etiquetas de zona se abren desde el centro en 9 f (02:28.97-02:29.34)", "posicion_tamano": "pantalla completa; etiquetas de ~0,044 del alto", "colores": "teal #2E6A78 a #1E2A33, banda gris de la capa de dispersión, etiqueta azul claro o crema", "sonido": "ninguno", "disparador": "cifras de profundidad y nombres de zona; la cámara virtual baja con 'deeper' / '1664 meters'"},
-    {"tipo": "diagrama de flujo de calor (contracorriente)", "veces": 2, "ejemplos": ["04:24.0-04:35.8", "06:18.5-06:28.2"], "entrada": "dos barras degradadas negro→naranja→amarillo entran desde la derecha en 0,7 s (04:24.5-04:25.2); flechas blancas de calor; flechas oscuras y naranjas en bucle desde 04:27.4", "posicion_tamano": "barras a media altura, de lado a lado", "colores": "#E06A10 a #F5E000; etiquetas crema COLD BLOOD / METABOLIC HEAT", "sonido": "ninguno", "disparador": "'blood vessels that run counter' (04:29.2-04:30.2)"},
-    {"tipo": "silueta anatómica", "veces": 2, "ejemplos": ["04:35.8-04:45.6 silueta blanca; músculos y órgano del ojo en rojo oscuro aparecen ~04:37", "05:01.6-05:06.2 repetida"], "entrada": "corte a gris, silueta entra, zonas rojas aparecen", "posicion_tamano": "silueta ~45 % del ancho, centrada", "colores": "blanco y #8B3A3A", "sonido": "ninguno", "disparador": "'main swimming muscles' / 'heating organ'"},
-    {"tipo": "línea de tiempo geológica", "veces": 1, "ejemplos": ["10:38.6-10:48.7"], "entrada": "barra de épocas en tonos pastel (OLIGOCENE, MIOCENE → PALEOCENE, EOCENE) que se desplaza lateralmente hasta 60-40 Ma", "posicion_tamano": "franja a media altura", "colores": "rosas y melocotón pastel sobre carbón", "sonido": "ninguno", "disparador": "'first appeared around 55 to 60 million years ago'"},
-    {"tipo": "círculos con foto (lista visual)", "veces": 1, "ejemplos": ["10:10.5-10:18.8 EELS / TARPONS / SALMON"], "entrada": "3 círculos con borde teal suben juntos desde abajo en 0,4-0,5 s (10:10.6-10:11.0); etiquetas crema 10:11.1-10:11.2", "posicion_tamano": "fila centrada, círculos de ~0,3 del alto", "colores": "borde #035C6E, etiquetas crema", "sonido": "ninguno", "disparador": "llega 3,1 s antes de 'eels'"},
-    {"tipo": "etiquetas sobre foto o vídeo", "veces": 9, "ejemplos": ["08:13.0 Highly Mineralized / 08:15.3 Porous (línea fina vertical + texto serif blanco pequeño)", "08:41.8 OSTEOCYTE (caja teal abajo-izquierda de la foto)", "13:56.6 CAVITATION (caja teal que barre desde la izquierda)"], "entrada": "0,2-0,4 s después de que la foto termine de entrar", "posicion_tamano": "abajo-izquierda del marco; ~0,03 del alto", "colores": "teal #035C6E con blanco; las de 'Porous' en blanco serif sin caja", "sonido": "ninguno", "disparador": "la palabra técnica (entre -0,5 y -4,6 s)"},
-    {"tipo": "foto enmarcada que entra deslizando", "veces": 9, "ejemplos": ["07:10.7-07:11.3 larva", "08:40.6-08:41.1 osteocito", "13:55.4-13:56.0 hélice"], "entrada": "sube desde fuera del borde inferior con frenada (0,4-0,6 s), se queda quieta; a veces sale bajando (0,3-0,4 s)", "posicion_tamano": "foto de 0,6-0,9 del alto, centrada o a la izquierda, sobre gris carbón", "colores": "fondo #343434", "sonido": "ninguno", "disparador": "frase que introduce el objeto"},
-    {"tipo": "resalte sobre documento", "veces": 1, "ejemplos": ["02:06 la capa del ecograma se tiñe de teal"], "entrada": "aparece sobre el escaneo fijo", "posicion_tamano": "sobre las bandas del ecograma", "colores": "teal translúcido", "sonido": "ninguno", "disparador": "'a layer in the ocean that scattered the sound'"},
-    {"tipo": "cuándo SÍ / cuándo NO", "veces": 0, "ejemplos": [], "nota": "SÍ: cada vez que la idea es un mecanismo, una medida, un lugar o un parentesco (19 gráficos, 1 cada 46 s). NO: nunca cifras grandes en pantalla (900 m, 1664 m, 100 km/h y 55 km/h solo se dicen o se sitúan en un eje), ni flechas sobre vídeo, ni emojis, ni subrayados, ni texto-chiste."}
+    {
+      "tipo": "comparativa de tamaño (siluetas + buceador + regla)",
+      "veces": 3,
+      "ejemplos": [
+        "00:09.0-00:17.2 max/avg swordfish, 0-5 m",
+        "07:14.3-07:21.8 pez espada + buceador, 0-5 m",
+        "11:34.3-11:43.7 Xiphiorhynchus (teal) vs GREAT WHITE (gris) + buceador, 0-7,5 m"
+      ],
+      "entrada": "tablero gris en corte seco; puntos en 7 f; regla crece desde el centro en 12 f; siluetas barridas de izquierda a derecha en 6-8 f; etiquetas se escriben en ~10 f",
+      "posicion_tamano": "siluetas ocupan ~70 % del ancho; buceador arriba; regla a 0,84 del alto",
+      "colores": "fondo #343434 con puntos blancos, máx. #CACACA, medio #001E3C, Xiphiorhynchus teal claro, cajas crema #F4EBDC con texto gris",
+      "sonido": "ninguno",
+      "disparador": "aparece 2-4 s después (00:09) o antes (11:34) de la palabra de tamaño; la silueta sí cae en la palabra ('sword' 07:16.6)"
+    },
+    {
+      "tipo": "árbol filogenético",
+      "veces": 3,
+      "ejemplos": [
+        "00:48.7-01:00.0",
+        "11:43.7-11:52.6",
+        "11:58.5-12:07.8"
+      ],
+      "entrada": "línea teal que crece de izquierda a derecha y se ramifica; siluetas blancas y cajas teal ISIOPHORIDAE (All other Billfish) / XIPHIIDAE (Swordfish)",
+      "posicion_tamano": "rama centro-izquierda, siluetas a la derecha (~28 % del ancho)",
+      "colores": "fondo #2B2F35, líneas y cajas #035C6E, siluetas #FAF9FE",
+      "sonido": "ninguno",
+      "disparador": "frase de 'familia'/'emparentado'"
+    },
+    {
+      "tipo": "mapa mundi de distribución",
+      "veces": 1,
+      "ejemplos": [
+        "01:21.4-01:34.2"
+      ],
+      "entrada": "mapa plano gris claro sobre carbón; línea del ecuador se dibuja 01:21.8-01:22.4; área teal del pez vela crece desde el ecuador 01:22.4-01:23.2; área gris del pez espada 01:25.6-01:26.2; leyenda SAILFISH / SWORDFISH arriba-izquierda",
+      "posicion_tamano": "pantalla completa",
+      "colores": "tierra #CACACA, mar #343434, pez vela teal, pez espada gris medio",
+      "sonido": "ninguno",
+      "disparador": "'tropical' y 'colder' (±0,7 s)"
+    },
+    {
+      "tipo": "corte de profundidad con barco (columna de agua)",
+      "veces": 6,
+      "ejemplos": [
+        "01:40.5-01:50.1 MESOPELAGIC ZONE",
+        "02:11.8-02:22.2 iconos calamar/pez/medusa suben y bajan",
+        "06:41.8-06:57.5 la vista baja de 0-1500 m a 1000-2000 m y aparece BATHYPELAGIC ZONE"
+      ],
+      "entrada": "silueta de barco blanca arriba, bandas teal que oscurecen con la profundidad, eje 500m/1000m/1500m a la izquierda; las etiquetas de zona se abren desde el centro en 9 f (02:28.97-02:29.34)",
+      "posicion_tamano": "pantalla completa; etiquetas de ~0,044 del alto",
+      "colores": "teal #2E6A78 a #1E2A33, banda gris de la capa de dispersión, etiqueta azul claro o crema",
+      "sonido": "ninguno",
+      "disparador": "cifras de profundidad y nombres de zona; la cámara virtual baja con 'deeper' / '1664 meters'"
+    },
+    {
+      "tipo": "diagrama de flujo de calor (contracorriente)",
+      "veces": 2,
+      "ejemplos": [
+        "04:24.0-04:35.8",
+        "06:18.5-06:28.2"
+      ],
+      "entrada": "dos barras degradadas negro→naranja→amarillo entran desde la derecha en 0,7 s (04:24.5-04:25.2); flechas blancas de calor; flechas oscuras y naranjas en bucle desde 04:27.4",
+      "posicion_tamano": "barras a media altura, de lado a lado",
+      "colores": "#E06A10 a #F5E000; etiquetas crema COLD BLOOD / METABOLIC HEAT",
+      "sonido": "ninguno",
+      "disparador": "'blood vessels that run counter' (04:29.2-04:30.2)"
+    },
+    {
+      "tipo": "silueta anatómica",
+      "veces": 2,
+      "ejemplos": [
+        "04:35.8-04:45.6 silueta blanca; músculos y órgano del ojo en rojo oscuro aparecen ~04:37",
+        "05:01.6-05:06.2 repetida"
+      ],
+      "entrada": "corte a gris, silueta entra, zonas rojas aparecen",
+      "posicion_tamano": "silueta ~45 % del ancho, centrada",
+      "colores": "blanco y #8B3A3A",
+      "sonido": "ninguno",
+      "disparador": "'main swimming muscles' / 'heating organ'"
+    },
+    {
+      "tipo": "línea de tiempo geológica",
+      "veces": 1,
+      "ejemplos": [
+        "10:38.6-10:48.7"
+      ],
+      "entrada": "barra de épocas en tonos pastel (OLIGOCENE, MIOCENE → PALEOCENE, EOCENE) que se desplaza lateralmente hasta 60-40 Ma",
+      "posicion_tamano": "franja a media altura",
+      "colores": "rosas y melocotón pastel sobre carbón",
+      "sonido": "ninguno",
+      "disparador": "'first appeared around 55 to 60 million years ago'"
+    },
+    {
+      "tipo": "círculos con foto (lista visual)",
+      "veces": 1,
+      "ejemplos": [
+        "10:10.5-10:18.8 EELS / TARPONS / SALMON"
+      ],
+      "entrada": "3 círculos con borde teal suben juntos desde abajo en 0,4-0,5 s (10:10.6-10:11.0); etiquetas crema 10:11.1-10:11.2",
+      "posicion_tamano": "fila centrada, círculos de ~0,3 del alto",
+      "colores": "borde #035C6E, etiquetas crema",
+      "sonido": "ninguno",
+      "disparador": "llega 3,1 s antes de 'eels'"
+    },
+    {
+      "tipo": "etiquetas sobre foto o vídeo",
+      "veces": 9,
+      "ejemplos": [
+        "08:13.0 Highly Mineralized / 08:15.3 Porous (línea fina vertical + texto serif blanco pequeño)",
+        "08:41.8 OSTEOCYTE (caja teal abajo-izquierda de la foto)",
+        "13:56.6 CAVITATION (caja teal que barre desde la izquierda)"
+      ],
+      "entrada": "0,2-0,4 s después de que la foto termine de entrar",
+      "posicion_tamano": "abajo-izquierda del marco; ~0,03 del alto",
+      "colores": "teal #035C6E con blanco; las de 'Porous' en blanco serif sin caja",
+      "sonido": "ninguno",
+      "disparador": "la palabra técnica (entre -0,5 y -4,6 s)"
+    },
+    {
+      "tipo": "foto enmarcada que entra deslizando",
+      "veces": 9,
+      "ejemplos": [
+        "07:10.7-07:11.3 larva",
+        "08:40.6-08:41.1 osteocito",
+        "13:55.4-13:56.0 hélice"
+      ],
+      "entrada": "sube desde fuera del borde inferior con frenada (0,4-0,6 s), se queda quieta; a veces sale bajando (0,3-0,4 s)",
+      "posicion_tamano": "foto de 0,6-0,9 del alto, centrada o a la izquierda, sobre gris carbón",
+      "colores": "fondo #343434",
+      "sonido": "ninguno",
+      "disparador": "frase que introduce el objeto"
+    },
+    {
+      "tipo": "resalte sobre documento",
+      "veces": 1,
+      "ejemplos": [
+        "02:06 la capa del ecograma se tiñe de teal"
+      ],
+      "entrada": "aparece sobre el escaneo fijo",
+      "posicion_tamano": "sobre las bandas del ecograma",
+      "colores": "teal translúcido",
+      "sonido": "ninguno",
+      "disparador": "'a layer in the ocean that scattered the sound'"
+    },
+    {
+      "tipo": "cuándo SÍ / cuándo NO",
+      "veces": 0,
+      "ejemplos": [],
+      "nota": "SÍ: cada vez que la idea es un mecanismo, una medida, un lugar o un parentesco (19 gráficos, 1 cada 46 s). NO: nunca cifras grandes en pantalla (900 m, 1664 m, 100 km/h y 55 km/h solo se dicen o se sitúan en un eje), ni flechas sobre vídeo, ni emojis, ni subrayados, ni texto-chiste."
+    }
   ],
   "cortes": {
     "total": 116,
     "planos": 117,
     "por_minuto": 7.8,
-    "s_por_plano": {"media": 7.59, "mediana": 7.72, "p10": 3.7, "p90": 11.69},
+    "s_por_plano": {
+      "media": 7.59,
+      "mediana": 7.72,
+      "p10": 3.7,
+      "p90": 11.69
+    },
     "pct_menos_1s": 0.9,
     "pct_mas_5s": 76.9,
     "rafagas_por_minuto": 0,
@@ -281,28 +1026,228 @@
     "cortes_escondidos": "el detector se salta cortes entre clips parecidos de NOAA: encontrados 2 en 29 s revisados a 0,1 s (03:23.5 seco, 06:33.5 fundido 0,9 s); podría haber 5-10 más en el resto del NOAA (94 s)."
   },
   "zooms": [
-    {"tipo": "Ken Burns lento en fotos y paleoarte a pantalla completa", "escala": "×1,006-1,037 (medidos 7)", "duracion_f": "125-275 (5-11 s, todo el plano)", "curva": "lineal", "centro": "deriva hacia arriba-izquierda (dx -0,003 a -0,02; dy -0,004 a -0,021)", "disparador": "toda foto a pantalla completa", "por_minuto": 0.7, "ejemplos": ["00:59.9 ×1,028 en 4,5 s", "10:55.3 Hemingwaya ×1,037 en 11 s", "11:52.8 Xiphiorhynchus ×1,030 en 5 s"]},
-    {"tipo": "cámara virtual en gráfico (paneo vertical)", "escala": "sin escala; la vista baja ~500 m de eje", "duracion_f": "~100", "curva": "suave", "centro": "vertical", "disparador": "'deeper' / récord de profundidad", "por_minuto": 0.07, "ejemplos": ["06:46-06:50 el eje pasa de 500-1500 m a 1000-2000 m"]},
-    {"tipo": "ampliación fija en créditos", "escala": "~×2 sobre el clip de NOAA (borroso)", "duracion_f": 517, "curva": "fija", "centro": "pez", "disparador": "créditos", "por_minuto": 0, "ejemplos": ["14:27.6-14:48.3"]},
-    {"tipo": "punch-in, snap zoom, zoom sobre vídeo", "escala": "ninguno", "duracion_f": 0, "curva": "-", "centro": "-", "disparador": "-", "por_minuto": 0, "ejemplos": ["vídeo siempre a escala ×1,000 (medido en mangostas 10:01.1-10:07.3: ×0,997, fijo)"]}
+    {
+      "tipo": "Ken Burns lento en fotos y paleoarte a pantalla completa",
+      "escala": "×1,006-1,037 (medidos 7)",
+      "duracion_f": "125-275 (5-11 s, todo el plano)",
+      "curva": "lineal",
+      "centro": "deriva hacia arriba-izquierda (dx -0,003 a -0,02; dy -0,004 a -0,021)",
+      "disparador": "toda foto a pantalla completa",
+      "por_minuto": 0.7,
+      "ejemplos": [
+        "00:59.9 ×1,028 en 4,5 s",
+        "10:55.3 Hemingwaya ×1,037 en 11 s",
+        "11:52.8 Xiphiorhynchus ×1,030 en 5 s"
+      ]
+    },
+    {
+      "tipo": "cámara virtual en gráfico (paneo vertical)",
+      "escala": "sin escala; la vista baja ~500 m de eje",
+      "duracion_f": "~100",
+      "curva": "suave",
+      "centro": "vertical",
+      "disparador": "'deeper' / récord de profundidad",
+      "por_minuto": 0.07,
+      "ejemplos": [
+        "06:46-06:50 el eje pasa de 500-1500 m a 1000-2000 m"
+      ]
+    },
+    {
+      "tipo": "ampliación fija en créditos",
+      "escala": "~×2 sobre el clip de NOAA (borroso)",
+      "duracion_f": 517,
+      "curva": "fija",
+      "centro": "pez",
+      "disparador": "créditos",
+      "por_minuto": 0,
+      "ejemplos": [
+        "14:27.6-14:48.3"
+      ]
+    },
+    {
+      "tipo": "punch-in, snap zoom, zoom sobre vídeo",
+      "escala": "ninguno",
+      "duracion_f": 0,
+      "curva": "-",
+      "centro": "-",
+      "disparador": "-",
+      "por_minuto": 0,
+      "ejemplos": [
+        "vídeo siempre a escala ×1,000 (medido en mangostas 10:01.1-10:07.3: ×0,997, fijo)"
+      ]
+    }
   ],
   "textos": [
-    {"tipo": "crédito de la fuente", "fuente_top3": "fuente_rotulo.py no fiable (IBM Plex Mono -0,04, Bodoni Moda -0,06, Libre Baskerville -0,06; < 0,5 por el fondo de vídeo). A ojo: Arial/Helvetica regular", "peso": "regular", "mayus": "tal cual el nombre del canal ('key West Waterman', 'NOAA', 'Bad Company Fishing')", "color": "#FFFFFF sin borde ni sombra", "tamano": "mayúscula ~25 px (0,023 del alto)", "posicion": "abajo-izquierda, a ~18 px del borde izquierdo y ~10 px del inferior", "entrada_salida": "con el plano, sin animación", "duracion": "todo el plano (mediana ~8 s)", "por_minuto": 2.3, "sobre": "recurso (34 planos, 30,6 % del tiempo)", "ejemplos": ["00:00-00:09 key West Waterman", "01:50-01:56 Schmidt Ocean Institute", "05:44.9-05:56.4 Henry Kirkwood Filmmaking"], "recorte": "rotulos/c_credito_kww.png"},
-    {"tipo": "etiqueta en caja teal (nombre técnico, familia, tipo de célula)", "fuente_top3": "Inter 600 (+0,600), Roboto 500 (+0,590), Plus Jakarta Sans 600 (+0,581) sobre 'BILLFISH'; a ojo Arial/Helvetica regular (no está entre las candidatas)", "peso": "regular", "mayus": "MAYÚSCULAS; subtítulo en minúscula entre paréntesis '(All other Billfish)'", "color": "texto #FFFFFF sobre caja #035C6E sin borde", "tamano": "mayúscula 48 px (0,044) en el árbol; ~30 px (0,028) en las fotos", "posicion": "encima del árbol centrado (BILLFISH) o abajo-izquierda de la foto (OSTEOCYTE, BLOCHIUS, CAVITATION)", "entrada_salida": "barrido desde la izquierda en ~5 f o aparición seca; sale con el plano", "duracion": "4-11 s", "por_minuto": 1.0, "sobre": "gráfico o foto enmarcada, nunca sobre vídeo", "ejemplos": ["00:50 BILLFISH / ISIOPHORIDAE / XIPHIIDAE", "08:41.8 OSTEOCYTE", "13:56.6 CAVITATION"], "recorte": "rotulos/c_billfish.png", "nota": "errata en pantalla: 'ISIOPHORIDAE' por Istiophoridae (las 3 veces que sale el árbol)"},
-    {"tipo": "etiqueta en caja crema (lo que señala un gráfico)", "fuente_top3": "Archivo 600 (+0,554), Figtree 600 (+0,466), Chakra Petch (+0,288) sobre 'max. SWORDFISH'; a ojo Arial/Helvetica regular", "peso": "regular", "mayus": "mayúsculas con abreviatura en minúscula ('max.', 'avg.')", "color": "texto gris #5A5A5A sobre caja #F4EBDC", "tamano": "mayúscula ~43 px (0,040)", "posicion": "pegada a la silueta o al elemento que nombra", "entrada_salida": "se escribe letra a letra en ~10 f o se abre desde el centro en 9 f", "duracion": "lo que dure el gráfico (6-12 s)", "por_minuto": 0.8, "sobre": "gráfico", "ejemplos": ["00:10.9 max. SWORDFISH / avg. SWORDFISH", "02:29.0 DEEP SCATTERING LAYER", "04:25.2 COLD BLOOD / METABOLIC HEAT"], "recorte": "rotulos/c_max_swordfish.png"},
-    {"tipo": "nombre de especie fósil + artista", "fuente_top3": "Manrope 600 (+0,336), Montserrat 600 (+0,261), Figtree 600 (+0,260) sobre 'HEMINGWAYA'; a ojo Arial/Helvetica regular", "peso": "regular", "mayus": "especie en MAYÚSCULAS; artista en tipo frase debajo", "color": "#FFFFFF sin sombra", "tamano": "especie mayúscula ~60 px (0,056); artista ~30 px (0,028)", "posicion": "abajo-izquierda, a ~20 px del borde", "entrada_salida": "con el plano", "duracion": "6-12 s", "por_minuto": 0.2, "sobre": "paleoarte", "ejemplos": ["10:55.2 HEMINGWAYA / Ceri Thomas", "11:24.7 XIPHIORHYNCHUS / Hodari Nundu"], "recorte": "rotulos/c_hemingwaya.png"},
-    {"tipo": "zona / eje / leyenda de gráfico", "fuente_top3": "no medido (tamaño pequeño); a ojo DejaVu Sans/Verdana en los ejes (500m, 1000m) y Arial en las zonas", "peso": "regular", "mayus": "MAYÚSCULAS en zonas, minúsculas en unidades", "color": "zonas texto azul-gris sobre caja azul clara; ejes blancos; regla 0m/5m teal claro", "tamano": "zonas ~0,035; ejes ~0,025", "posicion": "zonas arriba-izquierda; ejes en el borde izquierdo", "entrada_salida": "se abren desde el centro en ~9 f", "duracion": "lo que dure el gráfico", "por_minuto": 0.5, "sobre": "gráfico", "ejemplos": ["01:42 MESOPELAGIC ZONE", "06:54 BATHYPELAGIC ZONE", "01:24 leyenda SAILFISH / SWORDFISH"], "recorte": null},
-    {"tipo": "anotación con línea sobre imagen", "fuente_top3": "no medido; a ojo Times New Roman", "peso": "regular", "mayus": "tipo frase ('Highly Mineralized', 'Porous')", "color": "#FFFFFF, línea vertical blanca de 1-2 px", "tamano": "~0,025", "posicion": "sobre la espada, junto a la zona que señala", "entrada_salida": "la línea crece hacia arriba y el texto se revela en ~10 f", "duracion": "~10 s", "por_minuto": 0.07, "sobre": "foto a pantalla completa", "ejemplos": ["08:13.0 Highly Mineralized", "08:15.3 Porous"], "recorte": null},
-    {"tipo": "nombre del canal en la cabecera", "fuente_top3": "Courier Prime (-0,011), Cormorant Garamond 700 (-0,069), Bodoni Moda 500 (-0,097): no fiable; a ojo Arial/Helvetica regular", "peso": "regular", "mayus": "MAYÚSCULAS", "color": "#FFFFFF", "tamano": "mayúscula 95 px (0,088)", "posicion": "centrado a 0,85 del alto", "entrada_salida": "sube a su sitio 00:38.2-00:38.3; sale en corte 00:40.3", "duracion": "2,0 s", "por_minuto": 0, "sobre": "paleoarte, con el animal por encima del texto", "ejemplos": ["00:38.2 MOTH LIGHT MEDIA"], "recorte": "rotulos/c_titulo.png"},
-    {"tipo": "créditos de mecenas", "fuente_top3": "no medido; a ojo DejaVu Sans", "peso": "regular", "mayus": "tal cual", "color": "#FFFFFF sobre panel #2B2B2B", "tamano": "~0,02", "posicion": "columna izquierda de ~0,13 del ancho; el vídeo empujado a la derecha", "entrada_salida": "scroll hacia arriba continuo", "duracion": "20,7 s", "por_minuto": 0, "sobre": "panel junto al clip de NOAA ampliado", "ejemplos": ["14:27.6-14:48.3"], "recorte": null}
+    {
+      "tipo": "crédito de la fuente",
+      "fuente_top3": "fuente_rotulo.py no fiable (IBM Plex Mono -0,04, Bodoni Moda -0,06, Libre Baskerville -0,06; < 0,5 por el fondo de vídeo). A ojo: Arial/Helvetica regular",
+      "peso": "regular",
+      "mayus": "tal cual el nombre del canal ('key West Waterman', 'NOAA', 'Bad Company Fishing')",
+      "color": "#FFFFFF sin borde ni sombra",
+      "tamano": "mayúscula ~25 px (0,023 del alto)",
+      "posicion": "abajo-izquierda, a ~18 px del borde izquierdo y ~10 px del inferior",
+      "entrada_salida": "con el plano, sin animación",
+      "duracion": "todo el plano (mediana ~8 s)",
+      "por_minuto": 2.3,
+      "sobre": "recurso (34 planos, 30,6 % del tiempo)",
+      "ejemplos": [
+        "00:00-00:09 key West Waterman",
+        "01:50-01:56 Schmidt Ocean Institute",
+        "05:44.9-05:56.4 Henry Kirkwood Filmmaking"
+      ],
+      "recorte": "rotulos/c_credito_kww.png"
+    },
+    {
+      "tipo": "etiqueta en caja teal (nombre técnico, familia, tipo de célula)",
+      "fuente_top3": "Inter 600 (+0,600), Roboto 500 (+0,590), Plus Jakarta Sans 600 (+0,581) sobre 'BILLFISH'; a ojo Arial/Helvetica regular (no está entre las candidatas)",
+      "peso": "regular",
+      "mayus": "MAYÚSCULAS; subtítulo en minúscula entre paréntesis '(All other Billfish)'",
+      "color": "texto #FFFFFF sobre caja #035C6E sin borde",
+      "tamano": "mayúscula 48 px (0,044) en el árbol; ~30 px (0,028) en las fotos",
+      "posicion": "encima del árbol centrado (BILLFISH) o abajo-izquierda de la foto (OSTEOCYTE, BLOCHIUS, CAVITATION)",
+      "entrada_salida": "barrido desde la izquierda en ~5 f o aparición seca; sale con el plano",
+      "duracion": "4-11 s",
+      "por_minuto": 1.0,
+      "sobre": "gráfico o foto enmarcada, nunca sobre vídeo",
+      "ejemplos": [
+        "00:50 BILLFISH / ISIOPHORIDAE / XIPHIIDAE",
+        "08:41.8 OSTEOCYTE",
+        "13:56.6 CAVITATION"
+      ],
+      "recorte": "rotulos/c_billfish.png",
+      "nota": "errata en pantalla: 'ISIOPHORIDAE' por Istiophoridae (las 3 veces que sale el árbol)"
+    },
+    {
+      "tipo": "etiqueta en caja crema (lo que señala un gráfico)",
+      "fuente_top3": "Archivo 600 (+0,554), Figtree 600 (+0,466), Chakra Petch (+0,288) sobre 'max. SWORDFISH'; a ojo Arial/Helvetica regular",
+      "peso": "regular",
+      "mayus": "mayúsculas con abreviatura en minúscula ('max.', 'avg.')",
+      "color": "texto gris #5A5A5A sobre caja #F4EBDC",
+      "tamano": "mayúscula ~43 px (0,040)",
+      "posicion": "pegada a la silueta o al elemento que nombra",
+      "entrada_salida": "se escribe letra a letra en ~10 f o se abre desde el centro en 9 f",
+      "duracion": "lo que dure el gráfico (6-12 s)",
+      "por_minuto": 0.8,
+      "sobre": "gráfico",
+      "ejemplos": [
+        "00:10.9 max. SWORDFISH / avg. SWORDFISH",
+        "02:29.0 DEEP SCATTERING LAYER",
+        "04:25.2 COLD BLOOD / METABOLIC HEAT"
+      ],
+      "recorte": "rotulos/c_max_swordfish.png"
+    },
+    {
+      "tipo": "nombre de especie fósil + artista",
+      "fuente_top3": "Manrope 600 (+0,336), Montserrat 600 (+0,261), Figtree 600 (+0,260) sobre 'HEMINGWAYA'; a ojo Arial/Helvetica regular",
+      "peso": "regular",
+      "mayus": "especie en MAYÚSCULAS; artista en tipo frase debajo",
+      "color": "#FFFFFF sin sombra",
+      "tamano": "especie mayúscula ~60 px (0,056); artista ~30 px (0,028)",
+      "posicion": "abajo-izquierda, a ~20 px del borde",
+      "entrada_salida": "con el plano",
+      "duracion": "6-12 s",
+      "por_minuto": 0.2,
+      "sobre": "paleoarte",
+      "ejemplos": [
+        "10:55.2 HEMINGWAYA / Ceri Thomas",
+        "11:24.7 XIPHIORHYNCHUS / Hodari Nundu"
+      ],
+      "recorte": "rotulos/c_hemingwaya.png"
+    },
+    {
+      "tipo": "zona / eje / leyenda de gráfico",
+      "fuente_top3": "no medido (tamaño pequeño); a ojo DejaVu Sans/Verdana en los ejes (500m, 1000m) y Arial en las zonas",
+      "peso": "regular",
+      "mayus": "MAYÚSCULAS en zonas, minúsculas en unidades",
+      "color": "zonas texto azul-gris sobre caja azul clara; ejes blancos; regla 0m/5m teal claro",
+      "tamano": "zonas ~0,035; ejes ~0,025",
+      "posicion": "zonas arriba-izquierda; ejes en el borde izquierdo",
+      "entrada_salida": "se abren desde el centro en ~9 f",
+      "duracion": "lo que dure el gráfico",
+      "por_minuto": 0.5,
+      "sobre": "gráfico",
+      "ejemplos": [
+        "01:42 MESOPELAGIC ZONE",
+        "06:54 BATHYPELAGIC ZONE",
+        "01:24 leyenda SAILFISH / SWORDFISH"
+      ],
+      "recorte": null
+    },
+    {
+      "tipo": "anotación con línea sobre imagen",
+      "fuente_top3": "no medido; a ojo Times New Roman",
+      "peso": "regular",
+      "mayus": "tipo frase ('Highly Mineralized', 'Porous')",
+      "color": "#FFFFFF, línea vertical blanca de 1-2 px",
+      "tamano": "~0,025",
+      "posicion": "sobre la espada, junto a la zona que señala",
+      "entrada_salida": "la línea crece hacia arriba y el texto se revela en ~10 f",
+      "duracion": "~10 s",
+      "por_minuto": 0.07,
+      "sobre": "foto a pantalla completa",
+      "ejemplos": [
+        "08:13.0 Highly Mineralized",
+        "08:15.3 Porous"
+      ],
+      "recorte": null
+    },
+    {
+      "tipo": "nombre del canal en la cabecera",
+      "fuente_top3": "Courier Prime (-0,011), Cormorant Garamond 700 (-0,069), Bodoni Moda 500 (-0,097): no fiable; a ojo Arial/Helvetica regular",
+      "peso": "regular",
+      "mayus": "MAYÚSCULAS",
+      "color": "#FFFFFF",
+      "tamano": "mayúscula 95 px (0,088)",
+      "posicion": "centrado a 0,85 del alto",
+      "entrada_salida": "sube a su sitio 00:38.2-00:38.3; sale en corte 00:40.3",
+      "duracion": "2,0 s",
+      "por_minuto": 0,
+      "sobre": "paleoarte, con el animal por encima del texto",
+      "ejemplos": [
+        "00:38.2 MOTH LIGHT MEDIA"
+      ],
+      "recorte": "rotulos/c_titulo.png"
+    },
+    {
+      "tipo": "créditos de mecenas",
+      "fuente_top3": "no medido; a ojo DejaVu Sans",
+      "peso": "regular",
+      "mayus": "tal cual",
+      "color": "#FFFFFF sobre panel #2B2B2B",
+      "tamano": "~0,02",
+      "posicion": "columna izquierda de ~0,13 del ancho; el vídeo empujado a la derecha",
+      "entrada_salida": "scroll hacia arriba continuo",
+      "duracion": "20,7 s",
+      "por_minuto": 0,
+      "sobre": "panel junto al clip de NOAA ampliado",
+      "ejemplos": [
+        "14:27.6-14:48.3"
+      ],
+      "recorte": null
+    }
   ],
   "textos_resumen": "No hay ni una cifra grande, cita, fecha, subtítulo, capítulo ni lower third de persona. Todo el texto es: créditos minúsculos de la fuente (30,6 % del tiempo), etiquetas de gráfico y de foto (cajas teal o crema, 0,028-0,044 del alto) y nombres de especie fósil. Una sola familia tipográfica (Arial/Helvetica regular) en todo el vídeo. Ningún texto sobre vídeo aparte del crédito.",
   "subtitulos": "No.",
   "sfx": {
     "confirmados": [
-      {"t": "00:34.3", "tipo": "arranque seco de la sintonía de la cabecera (mancha ancha que empieza justo en el corte)", "acompaña_a": "corte a la cabecera", "respecto_voz_db": -11.7},
-      {"t": "00:35.6-00:37.0", "tipo": "frase melódica de la sintonía (rayas armónicas)", "acompaña_a": "empujes de los fondos (00:35.3, 00:36.8)", "respecto_voz_db": 5.9},
-      {"t": "00:38.4", "tipo": "golpe percusivo de la sintonía (rayas verticales)", "acompaña_a": "el nombre MOTH LIGHT MEDIA que sube (00:38.2-00:38.3)", "respecto_voz_db": 14.2}
+      {
+        "t": "00:34.3",
+        "tipo": "arranque seco de la sintonía de la cabecera (mancha ancha que empieza justo en el corte)",
+        "acompaña_a": "corte a la cabecera",
+        "respecto_voz_db": -11.7
+      },
+      {
+        "t": "00:35.6-00:37.0",
+        "tipo": "frase melódica de la sintonía (rayas armónicas)",
+        "acompaña_a": "empujes de los fondos (00:35.3, 00:36.8)",
+        "respecto_voz_db": 5.9
+      },
+      {
+        "t": "00:38.4",
+        "tipo": "golpe percusivo de la sintonía (rayas verticales)",
+        "acompaña_a": "el nombre MOTH LIGHT MEDIA que sube (00:38.2-00:38.3)",
+        "respecto_voz_db": 14.2
+      }
     ],
     "por_minuto": 0,
     "reglas": "Fuera de la sintonía de la cabecera no hay ni un efecto: ni whoosh en las fotos que deslizan, ni pop en las etiquetas, ni impactos en los cortes. Los tres 'efectos' confirmados son parte de la sintonía, no efectos sueltos.",
@@ -315,7 +1260,13 @@
     "proporcion_con_musica": 0.01,
     "voz_menos_musica_db": null,
     "nivel_musica_sola_db": -37.3,
-    "tramos": [{"desde": "00:34", "hasta": "00:39", "que": "sintonía de la cabecera, sin voz; resto de -45,7 a -31,2 dB (pico 00:37) frente a la voz media de -25,0 dB"}],
+    "tramos": [
+      {
+        "desde": "00:34",
+        "hasta": "00:39",
+        "que": "sintonía de la cabecera, sin voz; resto de -45,7 a -31,2 dB (pico 00:37) frente a la voz media de -25,0 dB"
+      }
+    ],
     "generos_tempo": "Solo la sintonía: melódica, corta (~5 s), sin pulso medible. El resto: nada.",
     "cambios": "ninguno",
     "silencios_como_golpe": "No hay silencios de efecto: la voz va seguida (3 pausas de ~1 s en 14:26, en cambios de bloque: 08:26.7, 10:06.9, 12:07.3). El único hueco largo es la cabecera (8,1 s sin voz).",
@@ -326,13 +1277,48 @@
   "broll": "Es todo recurso: 100 % del tiempo. Vídeo 60,5 %, fotos 16,9 %, gráficos 20,1 %, cabecera 0,7 %. Duración típica 7,7 s (p10 3,7, p90 11,7). Mucho material de canales de pesca/buceo y del ROV de NOAA con crédito; el resto stock sin marca. Encaje literal 64 %, imagen 1,9 s antes del sustantivo.",
   "voz_en_off": "Guionada y leída de una vez (inglés británico, ~194 palabras/min, 2797 palabras en 14:26 de habla), muy limpia, sin música ni efectos debajo, a -25 dB de media. Frases largas de divulgación con matices ('arguably', 'presumably', 'the reliability of the sources are questionable'). No se dirige al espectador ni pide nada.",
   "transiciones": [
-    {"tipo": "corte seco", "cuantas": 104, "duracion_f": 0, "donde": "casi todos los cambios, al empezar la frase"},
-    {"tipo": "fundido desde negro", "cuantas": 1, "duracion_f": 8, "donde": "00:00.0"},
-    {"tipo": "empuje horizontal (fondo de cabecera)", "cuantas": 1, "duracion_f": 8, "donde": "00:35.3"},
-    {"tipo": "empuje vertical (fondo de cabecera)", "cuantas": 1, "duracion_f": 5, "donde": "00:36.8"},
-    {"tipo": "foto que sube desde abajo sobre gris", "cuantas": 9, "duracion_f": "10-15", "donde": "07:10.7, 07:53.4, 08:40.6, 08:46.6, 08:52.5, 08:58.3, 10:48.7, 12:18.2, 13:55.4"},
-    {"tipo": "fundido encadenado", "cuantas": 1, "duracion_f": 22, "donde": "06:33.5 (dos clips de NOAA)"},
-    {"tipo": "panel lateral que empuja el vídeo (créditos)", "cuantas": 1, "duracion_f": 35, "donde": "14:27.8-14:29.2"}
+    {
+      "tipo": "corte seco",
+      "cuantas": 104,
+      "duracion_f": 0,
+      "donde": "casi todos los cambios, al empezar la frase"
+    },
+    {
+      "tipo": "fundido desde negro",
+      "cuantas": 1,
+      "duracion_f": 8,
+      "donde": "00:00.0"
+    },
+    {
+      "tipo": "empuje horizontal (fondo de cabecera)",
+      "cuantas": 1,
+      "duracion_f": 8,
+      "donde": "00:35.3"
+    },
+    {
+      "tipo": "empuje vertical (fondo de cabecera)",
+      "cuantas": 1,
+      "duracion_f": 5,
+      "donde": "00:36.8"
+    },
+    {
+      "tipo": "foto que sube desde abajo sobre gris",
+      "cuantas": 9,
+      "duracion_f": "10-15",
+      "donde": "07:10.7, 07:53.4, 08:40.6, 08:46.6, 08:52.5, 08:58.3, 10:48.7, 12:18.2, 13:55.4"
+    },
+    {
+      "tipo": "fundido encadenado",
+      "cuantas": 1,
+      "duracion_f": 22,
+      "donde": "06:33.5 (dos clips de NOAA)"
+    },
+    {
+      "tipo": "panel lateral que empuja el vídeo (créditos)",
+      "cuantas": 1,
+      "duracion_f": 35,
+      "donde": "14:27.8-14:29.2"
+    }
   ],
   "cierre": "14:11.0-14:26.2: 'So swordfish may be striking due to their large sword… but their lifestyle is arguably even more fascinating as they constantly operate at the extreme of what is possible for their bodies' (repite la frase de 00:29.9) sobre el mismo clip de key West Waterman que abre el vídeo (14:14.6) y el de NOAA (14:22.5). Sin CTA hablado ni escrito (ni suscribirse, ni Patreon, ni siguiente vídeo). 14:27.6-14:48.3 (20,7 s): panel gris con nombres de mecenas en scroll a la izquierda y el NOAA ampliado a la derecha, en silencio; probablemente donde YouTube pone las tarjetas finales.",
   "para_el_estilo": [
@@ -354,8 +1340,14 @@
   ],
   "para_la_base": [],
   "para_el_motor": {
-    "CAMBIO_CADA": {"mediana_s": 7.7, "p10_s": 3.7, "p90_s": 11.7},
-    "ESCALAS": [1.0],
+    "CAMBIO_CADA": {
+      "mediana_s": 7.7,
+      "p10_s": 3.7,
+      "p90_s": 11.7
+    },
+    "ESCALAS": [
+      1.0
+    ],
     "Z_FUERTE": null,
     "PRESENTADOR_PCT": 0,
     "PRESENTADOR_MODO": "ninguno",
@@ -363,18 +1355,46 @@
     "PRESENTADOR_CADA_S": null,
     "GRAFICO_PCT": 20,
     "GRAFICO_CADA_S": 46,
-    "GRAFICO_DURACION_S": {"mediana": 9.5, "min": 4.6, "max": 15.8},
+    "GRAFICO_DURACION_S": {
+      "mediana": 9.5,
+      "min": 4.6,
+      "max": 15.8
+    },
     "RECURSO_ADELANTO_MS": -1880,
     "CORTE_ANTES_DE_FRASE_S": 0.22,
     "RECURSO_LITERAL_PCT": 64,
     "FOTO_PCT": 17,
     "KEN_BURNS_PCT_S": 0.3,
-    "KEN_BURNS_ESCALA_FINAL": [1.006, 1.037],
+    "KEN_BURNS_ESCALA_FINAL": [
+      1.006,
+      1.037
+    ],
     "FOTO_ENTRADA_DESLIZA_S": 0.5,
-    "CREDITO_FUENTE": {"posicion": "abajo-izquierda", "alto": 0.023, "color": "#FFFFFF", "fuente": "Arial"},
-    "ETIQUETA": {"caja_teal": "#035C6E", "caja_crema": "#F4EBDC", "texto_crema": "#5A5A5A", "fondo_grafico": "#343434", "alto": [0.028, 0.044], "fuente": "Arial"},
-    "SFX": {"por_minuto": 0},
-    "MUSICA_NIVELES": {"bajo_voz": null, "sintonia_cabecera_db": -31.2, "proporcion": 0.01},
+    "CREDITO_FUENTE": {
+      "posicion": "abajo-izquierda",
+      "alto": 0.023,
+      "color": "#FFFFFF",
+      "fuente": "Arial"
+    },
+    "ETIQUETA": {
+      "caja_teal": "#035C6E",
+      "caja_crema": "#F4EBDC",
+      "texto_crema": "#5A5A5A",
+      "fondo_grafico": "#343434",
+      "alto": [
+        0.028,
+        0.044
+      ],
+      "fuente": "Arial"
+    },
+    "SFX": {
+      "por_minuto": 0
+    },
+    "MUSICA_NIVELES": {
+      "bajo_voz": null,
+      "sintonia_cabecera_db": -31.2,
+      "proporcion": 0.01
+    },
     "LUFS": -21.7,
     "COLD_OPEN_S": 34.3,
     "COLD_OPEN_PLANOS": 4,
