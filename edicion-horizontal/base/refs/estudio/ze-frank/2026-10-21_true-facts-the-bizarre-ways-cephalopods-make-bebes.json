@@ -1,0 +1,335 @@
+{
+  "video": {
+    "archivo": "refs/estudio/ze-frank/2026-10-21_true-facts-the-bizarre-ways-cephalopods-make-bebes.mp4",
+    "creador": "ze-frank",
+    "canal": "Ze Frank (True Facts)",
+    "url": "https://www.youtube.com/watch?v=1UAPjmFD6Go",
+    "titulo": "True Facts: The Bizarre Ways Cephalopods Make Bebes",
+    "duracion": "11:53.4 (713,4 s); narración 0:01.5-11:19.0; créditos con música 11:19.2-11:53.4",
+    "publicado": "2026-10-21",
+    "estilo": "documental",
+    "tipo": "estudio (variante: voz en off cómica pura sobre metraje ajeno —vídeos de laboratorio de artículos científicos, stock de naturaleza y figuras de papers—, sin el narrador en imagen)",
+    "variante": "otra",
+    "idioma": "en",
+    "resolucion": "1920x1080, 23,976 fps",
+    "material_analizado": "transcripcion.txt/.json (en, large-v3-turbo, 2430 palabras con tiempo), cortes.json (umbral 10: 76 cortes) + cortes.scd.txt revisado a mano (9 cortes reales por debajo del umbral añadidos, 12 falsos descartados), audio.json, sonoridad.json, sfx.json + las 5 sfx_hoja, todas las hojas (15 intro_fot, 8 intro, 12 min, 2 final), 16 tramos a 0,1 s en detalle/ (0:08-0:20, 0:35-0:47, 1:37-1:41, 1:45-1:57, 3:10-3:22, 3:33-3:37, 4:24-4:31, 4:30-4:45, 4:50-4:56, 5:15-5:27, 6:05-6:17, 8:28-8:32, 8:40-8:52, 8:45.5-8:51.5, 9:15-9:27, 10:52-11:07), 1 fotograma a mitad de cada uno de los 86 planos (planos_medio.jpg), pares antes/después de 21 cortes dudosos, silencios de la voz a 20 ms sobre stems/vocals.wav, medir_zoom.py en 15 planos, 14 fotogramas 1080p y 8 recortes en rotulos/ con fuente_rotulo.py."
+  },
+  "variante": {
+    "valor": "otra",
+    "descripcion": "Voz en off pura y continua del creador (Ze Frank), sin ninguna presencia física: ni cara, ni manos, ni espalda, ni silueta, ni croma. Solo se le «ve» como avatar diminuto en la captura de su canal de YouTube durante el bloque de Patreon (4:44.5-4:51.9). Todo el vídeo es recurso ajeno con su voz encima.",
+    "pct_voz_en_off_sobre_recurso": 100,
+    "pct_presentador_a_pantalla_completa": 0,
+    "pct_sentado_en_set": 0,
+    "pct_voz_en_off_manos_silueta": 0,
+    "pct_avatar_en_captura": 1.0,
+    "como_se_midio": "revisión de los 86 planos (fotograma central) + hojas cada 2 s de todo el vídeo: 0 fotogramas con persona; la voz cubre el 97 % del vídeo (audio.json habla_proporcion 0,97)."
+  },
+  "resumen": [
+    "Documental cómico de 11:53 sobre cómo se reproducen los cefalópodos: la voz de Ze Frank narra 215 palabras/min sin parar (2430 palabras entre 0:01.5 y 11:19.0) y nunca sale en imagen.",
+    "El metraje es casi todo ciencia citada: 40,2 % vídeos de laboratorio sacados de artículos, 13,1 % figuras de papers (fotos fijas), 34,2 % stock HD de arrecife (iStock, Pond5, Envato según créditos), 4,6 % animación propia, 3,6 % clip de un youtuber buceador (Adventure Anonymous) y 3,1 % capturas de Patreon/YouTube.",
+    "Cada clip ajeno lleva su crédito pequeño arriba a la derecha («Apostólico, L.H. et al.», «Sato N. et al.»…): ≈22 fuentes distintas acreditadas en pantalla y ≈24 referencias completas en los créditos finales.",
+    "Ritmo lento de imagen y rápido de voz: 7,2 cortes/min, mediana 6,55 s por plano (p10 3,8, p90 15,9; máx 24,2 s), 72 % de planos de más de 5 s y solo uno de menos de 1 s; todo corte seco.",
+    "Los cortes caen en el ARRANQUE DE FRASE, no en el remate: el 88 % de los 77 cortes está a ±300 ms del inicio de una frase (mediana +10 ms); el chiste se dice sobre un plano sostenido y el corte llega con el siguiente «Now,» o «Anyway,».",
+    "El humor sale de la voz (apartes con «Jerry», «honey», voces de los animales «Hey Tallulah… what's your favorite kind of sand?»), y la imagen pone pocos golpes medidos: corte a negro que censura el apareamiento (0:16.39, 1,5 s), señal «DO NOT ENTER» que aparece en la palabra «white» (4:28.95), rótulo «SEXY ARM ➡» (8:46.0), el paper real del caso médico justo en «No, for the last time, honey» (6:13.29).",
+    "Cuando el animal hace algo raro, la imagen va primero y la voz reacciona 0,5-0,7 s después («Oh, you alright there, Tallulah?», «Oop, got a little leaky», «Whoa, you just did something, right?»).",
+    "Casi sin pausas: solo 17 silencios de voz ≥0,35 s en 11 min (mediana 0,42 s, máx 0,56 s); la pausa cómica larga se hace con imagen a negro, no con voz callada.",
+    "Sonido: voz seca sin música ni ambiente el 93 % del vídeo (la pista sin voz queda a ≈-50 dBFS), ningún efecto de sonido confirmado; música solo en el bloque de Patreon (4:36.9-4:53.2, ≈10-12 dB bajo la voz) y en los créditos (11:19.2-11:53.4, a todo volumen). -17,0 LUFS, LRA 2,2.",
+    "Sin título, logo ni cabecera: abre con una tarjeta de aviso de 1,2 s («True Facts is not appropriate for children, nor for adults who don't act like children») y entra directo al chiste; cierra con un rant contra «Jerry» sobre las tarjetas finales."
+  ],
+  "contexto": {
+    "quien": "Ze Frank, solo como voz (narrador guionado, en primera persona y con personajes: Jerry —un interlocutor fuera de campo—, «honey», Marvin y Tallulah —sepias a las que pone nombre—). Investigación y producción: Caitlin Cowie y Ze Frank; revisión científica de la Dra. Christine Huffard y el Dr. Trevor Wardill (tarjeta 11:05.6).",
+    "donde": "Fondos marinos (arrecife, arena, noche) en stock y en el clip de Adventure Anonymous; acuarios, placas de Petri, tanques y microscopio en los vídeos de laboratorio de los artículos; láminas de papers sobre fondo blanco.",
+    "objetivo": "Explicar el reto reproductor de los cefalópodos (el semen sale dentro del manto y los huevos por el oviducto) y las soluciones: espermatóforos que explotan, el brazo hectocótilo, receptáculos en la boca, competencia de esperma, brazo desmontable del argonauta y la puesta.",
+    "tono": "Comedia adulta divulgativa: rigor (≈24 artículos citados) contado con chistes sexuales, tacos pitados («f***ing» ×3, «s***» ×1), apartes absurdos y personificación de los animales. «penis» sale 8 veces, «grenade» 10.",
+    "gancho_5s": "0:00-0:01.2 tarjeta de aviso (texto blanco sobre negro) y 0:01.25 fundido a dos sepias en el fondo pedregoso; 0:01.5 «I know what you're thinking. Look at that cute little baby following around its mama» — la imagen parece tierna y la voz promete darle la vuelta.",
+    "gancho_30s": "0:06.1 «only in a role-play fetish sort of way», 0:10.0 «that's Marvin, and he's trying to get busy with Big Tallulah», 0:14.4 «All he has to do is...» → 0:15.81 plano del macho abriendo los brazos → 0:16.39 corte a NEGRO con «Let's back up a bit» (1,5 s de negro). Promete: ver cómo lo consigue Marvin, y deja la pregunta abierta hasta 7:17 («You might have noticed that Marvin went in from the front»).",
+    "preguntas_abiertas": [
+      "¿Qué tiene que hacer Marvin? (0:15.5) → se retoma con su mismo metraje en 7:11-7:20 y se explica en 7:17-7:30.",
+      "«Now we'll get to what this is all for in a minute» (3:26) → se cierra en 5:40-6:05 (el tubo se clava en la piel de la hembra).",
+      "«But before that, I think we need to talk about the special arm» (4:34) → interrumpido por Patreon, se retoma con «Where were we? Oh right, the special arm» (4:53.6).",
+      "«this next part will be important later» (1:08.8, el manto como manga pastelera) → vuelve en 7:07 (ella sopla los espermatóforos por el embudo) y 7:40 (el macho limpia con el sifón).",
+      "¿El brazo es un pene? (8:24.7 «Well personally I object to that term») → cierra el vídeo como rant post-créditos (11:05.5-11:19.0)."
+    ],
+    "giros": [
+      "0:16.39 corte a negro: el apareamiento se corta justo antes de verse.",
+      "2:12-2:15 el calamar de profundidad con pene largo: «But that's flaccid. This is what it looks like erect» (dos figuras de paper seguidas).",
+      "3:17-3:19 «Now wait for it, and...» y el espermatóforo se da la vuelta como un guante en vídeo real.",
+      "6:08.9 hay documentación de humanos con la boca perforada al comer calamar → 6:13.3 el paper real en pantalla con el aparte «No, for the last time, honey, I was eating squid».",
+      "8:12.6 canibalismo sexual: el macho pálido muere estrangulado.",
+      "9:48.7 el brazo sexual del argonauta se desprende y sigue buscando la entrada solo."
+    ],
+    "recompensas": [
+      "Vídeos de laboratorio que casi nadie ha visto (explosión del espermatóforo, cámara de alta velocidad de la cópula del calamar pigmeo, brazo del argonauta suelto en una placa de Petri).",
+      "Golpes visuales puntuales: señal DO NOT ENTER, rótulo SEXY ARM, negro de censura.",
+      "Apartes recurrentes (Jerry ×3 bloques, «honey»), voces de personajes y la recompensa final del rant post-créditos.",
+      "Credibilidad: cada dato con su paper en pantalla y la bibliografía al final."
+    ]
+  },
+  "curva_energia": [
+    {"minuto": 0, "nivel": 4, "motivo": "aviso + chiste de Marvin cortado a negro en 0:16.39; 10 planos, el ritmo más alto de la narración (10,4 cortes/min); reacción a Tallulah 0:37.9"},
+    {"minuto": 1, "nivel": 3, "motivo": "anatomía: diagrama animado 9,2 s y primer plano del embudo del pulpo sostenido 23,9 s con flechas; primer aparte con Jerry 1:52"},
+    {"minuto": 2, "nivel": 4, "motivo": "pene largo flácido/erecto (dos figuras de 1,8 s, las más cortas del cuerpo), «weaponized ketchup packet», tour con flecha que avanza"},
+    {"minuto": 3, "nivel": 4, "motivo": "pico: explosión real del espermatóforo («wait for it, and...» 3:18.4), cortejo con voces de Marvin («favorite kind of sand?»)"},
+    {"minuto": 4, "nivel": 3, "motivo": "tinta y luces, señal DO NOT ENTER (4:28.95); baja con el bloque de Patreon (capturas, música lounge, fundido a negro 4:51.6-4:55)"},
+    {"minuto": 5, "nivel": 3, "motivo": "hectocótilo en figuras; cópula de calamar a cámara rápida con círculo y flecha; planos de laboratorio largos (19,8 s)"},
+    {"minuto": 6, "nivel": 4, "motivo": "el tubo se clava en la piel; paper del caso médico + aparte «honey»; hembras con «cinturón de condones»"},
+    {"minuto": 7, "nivel": 4, "motivo": "ella examina el «inventario» («wouldn't shut up about his new AI startup»), vuelve Marvin con su metraje del principio, «blowjob»"},
+    {"minuto": 8, "nivel": 3, "motivo": "pulpos enredados, canibalismo, «yawn and stretch», rótulo SEXY ARM (8:46.0), figuras de lígula"},
+    {"minuto": 9, "nivel": 4, "motivo": "dos machos en los dos oviductos («Nice to meet you. Oh, s***, we dropped them»), brazo que huele la progesterona, brazo desmontable del argonauta"},
+    {"minuto": 10, "nivel": 3, "motivo": "puesta y fecundación (laboratorio verde 21 s), pulpo cuidando los huevos 11,3 s con acercamiento lento, fundido a negro 11:00.5-11:02.9"},
+    {"minuto": 11, "nivel": 2, "motivo": "tarjetas finales con el rant de Jerry por encima (11:05.5-11:19.0) y bibliografía con música propia muy alta"}
+  ],
+  "ritmo_informacion": "Un plano nuevo cada 8,4 s de media (mediana 6,55 s) y un dato o un chiste cada ≈6-8 s: la información la da la voz (215 palabras/min, 3,6 por segundo) y la imagen solo cambia cuando cambia el tema de la frase. ≈45 chistes contados en la transcripción (≈4/min, a ojo). 17 «Now,» y 8 «Anyway,» marcan los cambios de tema y casi siempre traen corte (32.26, 68.04, 125.42, 217.22, 241.80, 312.00, 379.16, 450.76, 475.00, 535.10, 557.28, 565.26). No se recorta tiempo con rótulos: el tiempo de los procesos lo comprime el propio vídeo de laboratorio (cámara rápida/lenta de origen).",
+  "estructura": [
+    {"desde": "0:00.0", "hasta": "0:01.2", "parte": "aviso", "que_pasa": "tarjeta blanca sobre negro, 29 fotogramas; corte a negro y fundido de 0,37 s (1.25-1.62) al primer plano"},
+    {"desde": "0:01.2", "hasta": "0:16.4", "parte": "cold open (chiste)", "que_pasa": "Marvin y Tallulah (clip de Adventure Anonymous), 3 planos; se corta en «All he has to do is...»"},
+    {"desde": "0:16.4", "hasta": "0:17.9", "parte": "negro (golpe)", "que_pasa": "1,51 s de negro con «Let's back up a bit»; fundido de 0,5 s"},
+    {"desde": "0:17.9", "hasta": "0:41.6", "parte": "planteamiento", "que_pasa": "el reto: el equipo está en sitios distintos; chiste del plural «octopuses»; «Oh, you alright there, Tallulah?»"},
+    {"desde": "0:41.6", "hasta": "1:41.2", "parte": "anatomía", "que_pasa": "manto, bolsa de canguro, diagrama animado, embudo del pulpo como manga pastelera"},
+    {"desde": "1:41.2", "hasta": "2:26.8", "parte": "el problema", "que_pasa": "esperma dentro / huevos fuera; aparte con Jerry; calamar de pene largo (figuras); «usa el brazo» no es tan fácil"},
+    {"desde": "2:26.8", "hasta": "3:37.2", "parte": "espermatóforo", "que_pasa": "«weaponized ketchup packet», tour en figuras con flecha, animación propia, explosión real en laboratorio"},
+    {"desde": "3:37.2", "hasta": "4:34.0", "parte": "cortejo", "que_pasa": "voces de Marvin, mimos, tinta y luces, la raya blanca = DO NOT ENTER"},
+    {"desde": "4:34.0", "hasta": "4:55.0", "parte": "Patreon y canal educativo", "que_pasa": "«Hello, this is Ze Frank»: capturas de Patreon y YouTube, píldora PATREON.COM/TRUEFACTS, música lounge, fundido a negro y vuelta con «Where were we?»"},
+    {"desde": "4:55.0", "hasta": "5:16.6", "parte": "brazo especial", "que_pasa": "hectocótilo en figuras con rótulos MODIFIED / NOT MODIFIED"},
+    {"desde": "5:16.6", "hasta": "7:55.0", "parte": "sexo de calamar", "que_pasa": "cópula con círculo y flecha, cómo se clava el tubo, caso médico humano, hembra que elige y descarta, receptáculos en la boca, competencia de esperma"},
+    {"desde": "7:55.0", "hasta": "9:25.3", "parte": "pulpos", "que_pasa": "enredo, canibalismo, a distancia, brazo con surco y lígula (SEXY ARM), dos oviductos"},
+    {"desde": "9:25.3", "hasta": "10:09.3", "parte": "brazo que piensa", "que_pasa": "el brazo sigue la progesterona (Villar), brazo desmontable del argonauta (Battaglia)"},
+    {"desde": "10:09.3", "hasta": "11:02.9", "parte": "puesta y cierre", "que_pasa": "calamar pigmeo pone, fecundación, huevos como adornos de Navidad; «It's a f***ing complicated process» sobre fundido a negro"},
+    {"desde": "11:02.9", "hasta": "11:19.2", "parte": "post-créditos hablado", "que_pasa": "2,7 s de negro y tarjetas (aviso de rigor, merch, gracias a Patreon, créditos de metraje/audio) con el rant «No, Jerry… so does an umbrella»"},
+    {"desde": "11:19.2", "hasta": "11:53.4", "parte": "créditos", "que_pasa": "4 páginas de bibliografía de ≈4,9 s con música propia alta y la línea «researched and produced by Caitlin Cowie and Ze Frank» que se apaga"}
+  ],
+  "presentador": {
+    "resumen": "No aparece nunca. 0 apariciones; la única cara suya es el avatar del canal en la captura de YouTube (4:44.5-4:51.9, ≈0,09 del alto). Su presencia es solo la voz, que además habla de sí mismo («Hello, this is Ze Frank», «it sounds like I'm the one doing it»).",
+    "pct_tiempo_visible": 0,
+    "pct_tiempo_con_recurso": 100,
+    "pct_tiempo_solo_recurso": 100,
+    "segundos_visible": 0,
+    "apariciones": 0,
+    "duracion_por_aparicion_s": {"mediana": null, "p10": null, "p90": null, "min": null, "max": null},
+    "cada_cuanto_vuelve": "no vuelve; el papel de «vuelta al presentador» lo hacen los apartes de voz (Jerry 1:52.1-2:02.7 y 11:05.5-11:19.0, honey 6:13.3-6:19.0) y el bloque en primera persona de Patreon (4:36.9-4:53.0), siempre sobre un plano sostenido o capturas.",
+    "cuando_vuelve": [
+      "4:36.92 «Hello, this is Ze Frank» (CTA de Patreon): se marca con música y capturas, no con su cara.",
+      "1:52.1 / 1:59.8 / 11:06.0 «Jerry,…»: aparte de opinión, sin cambio de plano.",
+      "6:13.3 «No, for the last time, honey»: aparte cómico sobre el paper fijo."
+    ],
+    "lista_apariciones": [],
+    "encuadre": "no aplica",
+    "posicion": "no aplica",
+    "camaras_angulos": "no aplica",
+    "zoom_digital": "no aplica",
+    "jump_cuts": "no hay jump cuts de imagen; la VOZ sí está montada en seco: solo 17 huecos ≥0,35 s en 11 min, sin respiraciones audibles largas.",
+    "fondo_y_set": "no hay set"
+  },
+  "recursos": {
+    "duracion_por_plano_s": {
+      "global": {"planos": 78, "cortes_por_minuto": 7.2, "mediana": 6.55, "p10": 3.8, "p90": 15.86, "media": 8.42, "min": 0.58, "max": 24.19, "pct_menos_1s": 1.3, "pct_mas_5s": 72},
+      "nota": "Ventana 0:01.25-11:05.6 (664,4 s), sin tarjetas finales ni negros. cortes.json (umbral 10) da 76 cortes y 6,4/min; se añadieron 9 cortes reales por debajo del umbral (1:50.36, 2:05.42, 3:12.73, 3:20.07, 3:26.54, 4:01.74, 4:40.78, 5:38.17, 11:05.62) y se comprobaron como falsos 12 picos de movimiento (0:01-0:16, 3:33-3:41, 4:06, 4:12, 4:22-4:24, 4:46-4:49 —scroll de la captura—, 7:11-7:20)."
+    },
+    "por_partes": [
+      {"desde": "0:01.2", "hasta": "0:59.1", "planos": 10, "mediana_s": 6.21, "p10_s": 3.25, "p90_s": 9.31, "cortes_min": 10.4, "nota": "cold open + planteamiento (lo más rápido)"},
+      {"desde": "0:59.1", "hasta": "3:01.7", "planos": 16, "mediana_s": 5.88, "p10_s": 2.32, "p90_s": 14.83, "cortes_min": 7.8, "nota": "anatomía y espermatóforo; aquí están las dos figuras de 1,8 s"},
+      {"desde": "3:01.7", "hasta": "4:36.9", "planos": 11, "mediana_s": 7.34, "p10_s": 6.25, "p90_s": 11.01, "cortes_min": 6.9, "nota": "explosión y cortejo"},
+      {"desde": "4:36.9", "hasta": "4:55.0", "planos": 4, "mediana_s": 3.92, "p10_s": 3.75, "p90_s": 6.47, "cortes_min": 13.2, "nota": "Patreon (capturas)"},
+      {"desde": "4:55.0", "hasta": "7:54.9", "planos": 19, "mediana_s": 7.97, "p10_s": 4.27, "p90_s": 16.11, "cortes_min": 6.3, "nota": "sexo de calamar: laboratorio largo"},
+      {"desde": "7:54.9", "hasta": "10:09.2", "planos": 15, "mediana_s": 5.71, "p10_s": 3.78, "p90_s": 19.35, "cortes_min": 6.7, "nota": "pulpos"},
+      {"desde": "10:09.2", "hasta": "11:05.6", "planos": 6, "mediana_s": 9.3, "p10_s": 4.9, "p90_s": 18.04, "cortes_min": 6.4, "nota": "puesta y cierre (lo más lento)"}
+    ],
+    "video_vs_foto": "VÍDEO 82,6 % del tiempo (laboratorio 40,2 %, stock 34,2 %, animación 4,6 %, youtuber 3,6 %); FOTO/FIJO 16,2 % (figuras de papers 13,1 % en 16 planos, mediana 4,78 s; capturas 3,1 %: Patreon ×2, YouTube con scroll de carrusel, primera página del paper médico 6:13.3-6:19.0); negro 1,1 %. Ken Burns: NINGUNO — medir_zoom da escala 1,000 exacta en las 6 figuras medidas (2:11.9, 2:44.5, 4:55.5, 6:13.4, 8:12.6, y 5:12.4). Las figuras se mueven solo con flechas que aparecen o avanzan a saltos (2:44-2:57) y con elementos añadidos (señal DO NOT ENTER).",
+    "origen": [
+      {"tipo": "vídeo de laboratorio de artículos científicos (Open Access), con crédito arriba a la derecha", "pct": 40.2, "planos": 25, "mediana_s": 9.3, "ejemplos": "3:12.7-3:37.2 explosión del espermatóforo (Apostólico, L.H. et al.); 5:16.6-5:36.5 cópula de calamar pigmeo con círculo (Noriyosi S. et al.); 9:31.6-9:48.6 pulpos separados por una mampara con jeringas de progesterona (Villar P.S. et al.); 9:48.6-10:09.2 brazo de argonauta en placa de Petri (Battaglia, P. et al.); 10:09.2-10:30.1 calamar pigmeo poniendo en verde (Iwata Y. et al.)"},
+      {"tipo": "stock HD de naturaleza sin marca (créditos finales: iStock, Pond5, Envato)", "pct": 34.2, "planos": 25, "mediana_s": 6.63, "ejemplos": "0:17.9-0:24.1 sepias flamígeras; 1:17.2-1:41.1 embudo del pulpo en primer plano 23,9 s; 7:54.9-8:12.5 pulpos enredados en la arena; 10:49.3-11:02.9 pulpo con sus huevos"},
+      {"tipo": "figuras/láminas de papers (foto fija sobre blanco, con su letra de panel A/B/d)", "pct": 13.1, "planos": 16, "mediana_s": 4.78, "ejemplos": "2:11.8 y 2:13.6 pene no erecto / erecto (Arkhipkin, A. et al.); 2:44.3-2:58.9 espermatóforo con flecha que avanza (Shin, S.R. et al.); 5:05.9-5:12.3 brazo modificado / no modificado (Apostólico L.H. et al.); 8:38.4-8:51.2 lígula (Wodinsky, García-Flores, Ibáñez)"},
+      {"tipo": "animación propia 2D/3D sencilla (fondo negro o gris azulado, sin crédito)", "pct": 4.6, "planos": 4, "mediana_s": 7.44, "ejemplos": "0:59.1-1:08.2 corte del manto con etiquetas («Mantle wall», «Mantle cavity», «Funnel»); 1:45.5-1:50.4 dos calamares esquemáticos con flecha; 3:01.7-3:12.7 espermatóforo esquemático que se vacía; 8:32.6-8:38.4 calamar, sepia y pulpo con el manto en azul"},
+      {"tipo": "clip de un youtuber buceador, acreditado («Adventure Anonymous»)", "pct": 3.6, "planos": 4, "ejemplos": "0:01.25-0:16.4 Marvin y Tallulah; se reutiliza en 7:11.4-7:20.4 cuando vuelve a hablar de Marvin"},
+      {"tipo": "capturas de web propias (Patreon, canal True Facts Educational)", "pct": 3.1, "planos": 4, "ejemplos": "4:36.9-4:44.5 posts de Patreon; 4:44.5-4:51.6 canal de YouTube con el carrusel deslizándose"},
+      {"tipo": "foto de stock/objeto como chiste visual", "pct": 0.2, "planos": 0, "ejemplos": "4:28.95-4:30.35 señal DO NOT ENTER pegada junto a la figura (1,4 s)"}
+    ],
+    "biblioteca_stock": "Según la tarjeta 11:18: «Additional Footage From: iStock, Pond5, Envato». No se ve ninguna marca de agua de stock; las ciencias van con su crédito «Apellido, Inicial. et al.» y el clip del buceador con su nombre de canal.",
+    "creditos_en_pantalla": {
+      "fuentes_distintas": 22,
+      "lista": "Adventure Anonymous (0:01-0:16, 7:11-7:20); Arkhipkin, A. et al. (2:11.8-2:15.4); Cuccu, D. et al. (2:27.5-2:33.4); Marian JE (2:39.3-2:44.3); Shin, S.R. et al. (2:44.3-2:58.9); Vlasova, E.V. et al. (2:58.9-3:01.7); Apostólico, L.H. et al. (3:12.7-3:37.2, 5:05.9-5:16.6, 6:32.9-6:44.0); «…et al.» en el tanque de sepias (3:45.9-3:55.1); Nakayama A. et al. (4:01.7-4:19.2, 4:55.0-5:05.9); Hall, K.C. et al. (4:24.1-4:30.4); Noriyosi S. et al. (5:16.6-5:36.5, 6:19.1-6:33.0); Sato N. et al. (5:36.5-6:13.3); Sato, Noriyosi et al. (6:44.0-7:11.4); Yamamoto, J. et al. (7:20.4-7:25.9, 7:30.7-7:54.9, 10:39.9-10:49.3); Wada, T. et al. (7:26.2-7:30.7); Huffard, C.L. et al. (8:12.5-8:17.6); Wodinsky, J. (8:38.4-8:42.1); García-Flores, M. et al. (8:42.1-8:46.0); Ibáñez CM et al. (8:51.2-8:55.1); Villar P.S. et al. (9:20.6-9:48.6); Battaglia, P. et al. (9:48.6-10:09.2); Iwata Y. et al. (10:09.2-10:39.9).",
+      "estilo": "texto gris claro (#e3e3e3 sobre las figuras blancas; gris semitransparente sobre vídeo oscuro), arriba a la derecha pegado al borde (margen ≈19 px derecho, ≈14 px arriba), letras de 53 px con descendentes (0,049 del alto; mayúscula ≈0,037), sans condensada negra; visible todo el plano. Fuente top-3: Roboto 900 (+0,578), Russo One (+0,575), Oswald 700 (+0,564)."
+    },
+    "encaje": "≈85 % literal (lo que se ve es exactamente lo que dice la frase: el órgano, el proceso o el animal nombrado; toda la parte de laboratorio y figuras) y ≈15 % de ambiente (stock genérico de la especie bajo un chiste o un aparte: 1:50.4-2:05.4 calamares de noche bajo el aparte de Jerry, 2:05.4-2:11.8 sepias bajo «I'd just evolve a really long penis», 3:55.1-4:01.7 sepias bajo «What's got eight thumbs…»). Estimado a ojo plano a plano.",
+    "adelanto_sobre_palabra_ms": {
+      "medidas": [
+        {"t": "0:41.58", "palabra": "sleeping bag (0:42.58)", "ms": -1000, "nota": "flecha y plano entran con «You see this…» (-100 ms del inicio de frase)"},
+        {"t": "1:17.24", "palabra": "octopus (1:23.44)", "ms": -6200, "nota": "el pulpo entra con la frase anterior"},
+        {"t": "2:11.84", "palabra": "squid (2:10.46)", "ms": 1380, "nota": "retraso a propósito: entra en «And there it is»"},
+        {"t": "2:13.63", "palabra": "erect (2:14.66)", "ms": -1030, "nota": "entra en «This is what it looks like»"},
+        {"t": "2:44.29", "palabra": "tour (2:44.94)", "ms": -650},
+        {"t": "3:12.73", "palabra": "real thing (3:13.50)", "ms": -770},
+        {"t": "4:28.95", "palabra": "white (4:29.02)", "ms": -70, "nota": "señal DO NOT ENTER"},
+        {"t": "4:41.70", "palabra": "patreon (4:41.66)", "ms": 40, "nota": "píldora de texto"},
+        {"t": "5:16.65", "palabra": "squid sex (5:17.88)", "ms": -1230},
+        {"t": "5:18.00", "palabra": "circle (5:19.44)", "ms": -1440, "nota": "el círculo ya está cuando lo nombra"},
+        {"t": "5:23.30", "palabra": "arrow's (5:23.64)", "ms": -340},
+        {"t": "6:13.29", "palabra": "documentation (6:08.88)", "ms": 4410, "nota": "retraso a propósito: el paper entra en el remate «No, for the last time, honey»"},
+        {"t": "7:54.89", "palabra": "octopuses (7:55.38)", "ms": -490},
+        {"t": "8:46.03", "palabra": "sexy arm (8:45.20)", "ms": 830, "nota": "rótulo en el corte siguiente, 490 ms tras acabar «arm.»"},
+        {"t": "9:48.63", "palabra": "Argonaut (9:53.22)", "ms": -4590},
+        {"t": "10:49.27", "palabra": "Christmas ornaments (10:54.92)", "ms": -5650}
+      ],
+      "mediana_ms": -710,
+      "regla": "El plano entra al principio de la frase que lo nombra (mediana -710 ms sobre la palabra; si la frase es larga, hasta -6 s), y se retrasa a propósito +1,4 a +4,4 s cuando el plano ES el remate (2:11.84, 6:13.29)."
+    },
+    "recursos_por_frase": "Uno por frase o menos: un plano cubre de media 2-3 frases (8,4 s). Un mismo vídeo de laboratorio puede aguantar 15-24 s con varias frases encima (1:17.2-1:41.1, 7:30.7-7:54.9, 10:09.2-10:30.1).",
+    "corte_o_transicion": "Corte seco en todos los cambios de plano del cuerpo; solo 4 fundidos, todos a negro y como puntuación: 0:01.25 entrada (0,37 s), 0:17.9 vuelta del negro de censura (0,5 s), 4:51.6-4:55.0 salida y vuelta de Patreon (1,3 + 0,9 negro + 1,2 s), 11:00.5-11:02.9 final (2,4 s) + 2,7 s de negro.",
+    "igualan_color_y_grano": "No: se mezclan sin igualar el verde fosforito del laboratorio (10:09-10:39), figuras en B/N sobre blanco, arrecifes azules saturados y vídeo de acuario SD con bordes negros. Los clips de laboratorio de baja resolución se ponen pequeños y centrados sobre negro, con esquinas redondeadas (5:48-6:13 ≈0,50 del ancho; 7:30.7-7:54.9 ≈0,47; 9:31.6-9:48.6 ≈0,55), no se escalan a pantalla completa.",
+    "anotaciones": "≈11 flechas/círculos añadidos por el editor (≈1/min): flecha maciza blanca sin borde ni sombra, ≈165x133 px (0,12 del alto), entra y sale a corte, se mueve pegada al sujeto (0:41.6-0:44.5, 0:50-0:51 dos flechas, 1:26-1:33 cambia de sitio tres veces, 2:44-2:57 avanza a saltos por el espermatóforo, 4:24-4:28, 5:02-5:05, 5:23.3-5:27, 6:22-6:28); círculo de trazo blanco ≈8 px y ≈0,19 del alto que sigue la zona (5:18.0-5:36.5, 6:20-6:28)."
+  },
+  "intro": {
+    "duracion_s": 41.6,
+    "orden": ["tarjeta de aviso 0:00.0-0:01.2", "cold open con chiste 0:01.25-0:16.4", "negro de censura 0:16.4-0:17.9", "planteamiento 0:17.9-0:41.6 (sin título, sin logo, sin cabecera)"],
+    "linea_de_tiempo": [
+      {"f0": 0, "f1": 29, "t": "0:00.00-0:01.21", "que_se_ve": "tarjeta negra con «True Facts is not appropriate for children, / nor for adults who don't act like children.» centrada, 2 líneas", "origen": "gráfico propio", "camara": "fija", "zoom_velocidad": "no", "texto": "aviso, letras de 88 px de alto en bloque (dos líneas) = 0,081 del alto; mayúsculas ≈0,03", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "silencio (-54 dBFS)"},
+      {"f0": 29, "f1": 241, "t": "0:01.21-0:10.05", "que_se_ve": "dos sepias en fondo pedregoso, la pequeña sigue a la grande; crédito «Adventure Anonymous» arriba a la derecha", "origen": "clip de youtuber buceador", "camara": "en mano, se acerca (×1,53 en 6,5 s y vuelve a ×1,37, cámara original)", "zoom_velocidad": "fundido desde negro 1.25-1.62", "texto": "crédito", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "1.46 «I know what you're thinking. Look at that cute little baby…» 6.1 «…role-play fetish sort of way»"},
+      {"f0": 241, "f1": 379, "t": "0:10.05-0:15.81", "que_se_ve": "plano más abierto de las dos sepias", "origen": "Adventure Anonymous", "camara": "en mano", "zoom_velocidad": "no", "texto": "crédito", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "corte +70 ms tras «Because» (9.98): «that's Marvin… Big Tallulah. All he has to do is...» (15.48)"},
+      {"f0": 379, "f1": 393, "t": "0:15.81-0:16.39", "que_se_ve": "el macho abre los brazos encima de ella (inicio del apareamiento), 14 fotogramas", "origen": "Adventure Anonymous (mismo clip de 7:11)", "camara": "en mano", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "entra 330 ms después de «is...»; la voz deja 0,96 s de hueco aparente (whisper)"},
+      {"f0": 393, "f1": 429, "t": "0:16.39-0:17.90", "que_se_ve": "NEGRO total", "origen": "propio", "camara": "-", "zoom_velocidad": "corte seco a negro; vuelve con fundido de 0,5 s (17.90-18.40)", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "«Let's back up a bit.» empieza 50 ms después del negro (16.44)"},
+      {"f0": 429, "f1": 578, "t": "0:17.90-0:24.11", "que_se_ve": "dos sepias flamígeras sobre arena", "origen": "stock", "camara": "fija/casi fija (medir_zoom ±3 %)", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "«You see, Marvin and Tallulah are cuttlefish…»"},
+      {"f0": 578, "f1": 679, "t": "0:24.11-0:28.32", "que_se_ve": "dos calamares de noche, iridiscentes", "origen": "stock", "camara": "fija", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "corte -50 ms de «It's a challenge shared by all cephalopods, including squids and octopuses»"},
+      {"f0": 679, "f1": 773, "t": "0:28.32-0:32.24", "que_se_ve": "pulpo en el arrecife con agua turquesa", "origen": "stock", "camara": "fija", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "«And yes, that's the plural I'm using, and I don't want to hear about it.»"},
+      {"f0": 773, "f1": 997, "t": "0:32.24-0:41.58", "que_se_ve": "vuelven las sepias flamígeras; en 0:37.3-37.5 la grande sacude los brazos", "origen": "stock", "camara": "fija", "zoom_velocidad": "no", "texto": "no", "motion_graphic": "no", "sfx": "no", "musica": "no", "voz": "«Now, the challenge… that's f***ing obvious.» 37.90 «Oh, you alright there, Tallulah?» (+500 ms tras el gesto)"}
+    ],
+    "titulo_cabecera": {"como_se_construye": "no hay título ni cabecera ni logo; el único gráfico de apertura es la tarjeta de aviso estática de 29 fotogramas (sin animación, entra y sale a corte)", "fuente": "sans condensada bold blanca; fuente_rotulo top-3: Oswald 700 (+0,284), Barlow Condensed (+0,235), Anton (+0,181) — a ojo una grotesca condensada tipo Helvetica Neue Condensed Bold", "color": "#ffffff sobre #000000", "duracion_f": 29, "sonido": "ninguno"},
+    "primer_plano_hablando_s": null,
+    "primer_plano_hablando_frase": "no hay plano hablando; la voz entra en 0:01.46 sobre el primer plano de recurso"
+  },
+  "motion_graphics": [
+    {"tipo": "flecha blanca maciza que señala y sigue al sujeto", "veces": 9, "ejemplos": "0:41.58-0:44.55 (manto), 1:26-1:33 (agujero y embudo, cambia de sitio 3 veces), 2:44.3-2:58.9 (avanza a saltos por 5 posiciones), 5:23.3-5:27.0", "entrada_salida": "a corte, sin animación; entra con el plano o en la palabra (-340 ms en 5:23.3)", "posicion": "junto al detalle, se mueve con él", "alto_pantalla": 0.12, "color": "#ffffff, sin borde ni sombra", "fuente": "-", "disparador": "«You see this…», «this hole here», «The arrow's pointing…»", "sonido": "ninguno"},
+    {"tipo": "círculo de trazo blanco", "veces": 2, "ejemplos": "5:18.0-5:36.5 (dónde van los espermatóforos), 6:20-6:28", "entrada_salida": "a corte; sigue a la zona", "posicion": "cabeza del calamar (arriba-izquierda)", "alto_pantalla": 0.19, "color": "#ffffff trazo ≈8 px", "fuente": "-", "disparador": "«the circle is where the sperm grenades are going» (lo nombra 1,44 s después de que aparezca)", "sonido": "ninguno"},
+    {"tipo": "foto pegada como chiste (señal DO NOT ENTER)", "veces": 1, "ejemplos": "4:28.95-4:30.35", "entrada_salida": "aparece de golpe junto a la figura B/N, sale con el corte siguiente (1,40 s)", "posicion": "derecha de la figura, mismo alto que ella", "alto_pantalla": 0.33, "color": "rojo/blanco de la señal", "fuente": "-", "disparador": "«…similar to a white stripe we use» (entra en «white», -70 ms)", "sonido": "ninguno"},
+    {"tipo": "diagrama animado propio", "veces": 4, "ejemplos": "0:59.1-1:08.2, 1:45.5-1:50.4, 3:01.7-3:12.7, 8:32.6-8:38.4", "entrada_salida": "corte seco; animación interna lenta (el espermatóforo se vacía en 11 s)", "posicion": "centrado sobre negro o gris azulado", "alto_pantalla": 0.3, "color": "manto azul translúcido, cuerpo marrón, punto amarillo", "fuente": "etiquetas diminutas blancas («Mantle wall», «Funnel»…) de ≈12 px", "disparador": "explicación de anatomía o mecanismo", "sonido": "ninguno"},
+    {"tipo": "clip de laboratorio enmarcado pequeño sobre negro", "veces": 6, "ejemplos": "5:48-6:13, 7:26-7:30, 7:30.7-7:54.9, 9:31.6-9:48.6", "entrada_salida": "corte seco", "posicion": "centrado", "alto_pantalla": 0.6, "color": "fondo #000000, esquinas redondeadas", "fuente": "-", "disparador": "vídeo de origen en baja resolución o 4:3", "sonido": "ninguno"},
+    {"tipo": "captura de web con scroll (Patreon, YouTube)", "veces": 3, "ejemplos": "4:36.9-4:40.8, 4:40.8-4:44.5, 4:44.5-4:51.6 (el carrusel se desliza 3 veces: 4:46.0, 4:47.6, 4:49.5)", "entrada_salida": "corte seco; sale con fundido a blanco-gris-negro 4:51.6-4:52.9", "posicion": "pantalla completa sobre blanco", "alto_pantalla": 1.0, "color": "blanco web", "fuente": "la de la web", "disparador": "bloque de CTA", "sonido": "música lounge"}
+  ],
+  "cortes": {
+    "total": 77,
+    "total_con_creditos": 86,
+    "por_minuto": 7.2,
+    "s_por_plano": {"mediana": 6.55, "p10": 3.8, "p90": 15.86, "media": 8.42},
+    "pct_menos_1s": 1.3,
+    "pct_mas_5s": 72,
+    "rafagas_por_minuto": 0,
+    "pico": "0:01.25-0:59.1 con 10,4 cortes/min y el bloque de Patreon con 13,2/min; nunca dos cortes a menos de 0,58 s",
+    "en_que_palabra_cae_el_corte": "88 % de los cortes a ±300 ms del inicio de una frase (mediana +10 ms, p10 -118, p90 +234). Palabras de arranque típicas: «Now,» (0:32.26 -20 ms, 2:05.42 0 ms, 4:01.80 -60, 7:30.76 -60, 7:55.00 -110, 8:55.10 -20, 9:17.28 +30), «Anyway,» (3:37.22 +40, 6:19.16 -110), «Here,» (3:12.62 +110, 5:16.62 +30), «So» (7:11.48 -90, 9:20.32 +240). Los 9 cortes fuera de ±300 ms son planos que entran a mitad de una explicación larga (1:45.48, 3:20.07, 5:38.17, 5:55.81).",
+    "jump_cuts": "0 en imagen",
+    "j_l_cuts": "la voz corre continua por encima de todos los cortes, así que todos son técnicamente cortes de imagen bajo voz; no hay sonido directo que adelantar o retrasar",
+    "match_cuts": 0,
+    "insertos_cortos": "1: 0:15.81-0:16.39 (0,58 s, el inicio del apareamiento antes del negro)",
+    "velocidad": "no se ven rampas ni congelados del editor; los vídeos de laboratorio traen su cámara rápida o lenta de origen (5:16-5:36 cópula de calamar pigmeo, 9:31-9:48 timelapse del brazo)",
+    "cortes_en_beat": "solo con música: 4:40.78 y 4:44.49 en el bloque de Patreon y las páginas de créditos cada 4,9 s (11:19.18, 11:24.10, 11:29.06, 11:34.03, 11:38.82)"
+  },
+  "humor_voz_imagen": {
+    "resumen": "La voz manda: el chiste se dice sobre un plano que NO cambia, y el corte llega con la siguiente frase. La imagen solo da el golpe en 5 momentos contados y casi siempre al final de la frase o en su palabra clave.",
+    "patrones_medidos": [
+      {"patron": "corte a negro como censura (el remate es la ausencia de imagen)", "ejemplo": "«All he has to do is...» (0:15.48) → +330 ms plano de la acción 0,58 s → 0:16.39 negro 1,51 s → voz «Let's back up a bit» +50 ms", "ms": "+330 / 580 / +50 / 1510"},
+      {"patron": "la imagen va primero y la voz reacciona", "ejemplo": "Tallulah sacude los brazos 0:37.3-37.5 → «Oh, you alright there, Tallulah?» 0:37.90 (+500 ms); el tubo pierde líquido 3:34.8 → «Oop, got a little leaky back there» 3:35.48 (+680 ms); la hembra cambia de color 8:30.3 → «Whoa, you just did something, right?» 8:30.80 (+500 ms)", "ms": "+500 a +680"},
+      {"patron": "golpe visual EN la palabra del remate y fuera con la frase siguiente", "ejemplo": "DO NOT ENTER aparece en 4:28.95 (palabra «white» 4:29.02, -70 ms), dura 1,40 s y sale en el corte de «But» (4:30.35, +90 ms)", "ms": "-70 / 1400 / +90"},
+      {"patron": "la prueba se guarda para el remate", "ejemplo": "dice «documentation of humans…» en 6:08.88 sobre otro plano; el paper real entra en «No,» 6:13.28 (+10 ms) y aguanta 5,76 s con el aparte «for the last time, honey, I was eating squid»", "ms": "+4410 sobre la palabra, +10 sobre el remate"},
+      {"patron": "pausa de voz para que la imagen haga el chiste", "ejemplo": "«Now wait for it, and...» (3:17.22-3:18.40): silencio 3:16.86-3:17.28 (0,42 s) antes y 3:19.08-3:19.46 (0,38 s) después; el espermatóforo revienta justo en «and...» (3:18.4) y la voz vuelve con «And that's just the start of it» 3:18.90", "ms": "0 de desfase acción-palabra; 380-420 de silencio"},
+      {"patron": "apartes y diálogos inventados sobre plano sostenido, sin cortes", "ejemplo": "Jerry 1:52.12-2:02.74 (10,6 s) sobre un solo plano de 1:50.36-2:05.42; «honey» 6:13.28-6:19.0 sobre el paper fijo; «Nice to meet you. Oh, s***, we dropped them» 9:22.68-9:25.08 sobre el plano de los dos pulpos; corte siguiente en «Now,» (+0 a +260 ms)", "ms": "0 cortes durante el aparte"},
+      {"patron": "rótulo-chiste en el corte siguiente a la palabra", "ejemplo": "«…up his sexy arm.» acaba 8:45.54 → corte con SEXY ARM ➡ en 8:46.03 (+490 ms), 1,9 s, sigue al brazo", "ms": "+490 / 1900"}
+    ],
+    "silencios_comicos": "En la voz casi no hay: 17 silencios ≥0,35 s en 11:17 de narración (1,5/min), mediana 0,42 s, máximo 0,56 s (6:32.58); ninguno ≥0,6 s fuera del aviso. Las pausas largas se hacen con NEGRO en imagen: 0:16.39 (1,51 s, con voz), 4:52.9-4:53.8 (0,9 s, «Thank you»), 11:02.9-11:05.6 (2,7 s, con voz).",
+    "velocidad_voz": "215 palabras/min de media (2428 palabras en 677,5 s); voz media -20 dBFS, presente el 97 % del vídeo."
+  },
+  "zooms": [
+    {"tipo": "ninguno del editor", "escala": "1,000 exacto en las 6 figuras fijas medidas y en la animación 5:12.4", "duracion": "-", "curva": "-", "ejemplos": "2:44.5-2:58.5, 4:55.5-5:05.5, 6:13.4-6:18.9", "por_minuto": 0},
+    {"tipo": "movimiento de la cámara original (no del editor)", "escala": "0:01.5-0:09.9 ×1,53 y vuelta a ×1,37 (buceador se acerca); 1:17.5-1:40.8 ×0,71 (se aleja); 10:49.5-11:00 ×2,26 en 10 s (acercamiento lento al pulpo con sus huevos)", "duracion": "8-23 s", "curva": "lineal, irregular de cámara en mano", "ejemplos": "0:01.5, 1:17.5, 10:49.5", "por_minuto": 0.3}
+  ],
+  "textos": [
+    {"tipo": "tarjeta de aviso inicial", "ejemplo": "0:00.0-0:01.2 «True Facts is not appropriate for children, / nor for adults who don't act like children.»", "fuente_top3": "Oswald 700 (+0,284), Barlow Condensed (+0,235), Anton (+0,181); a ojo grotesca condensada bold", "alto": "bloque de 2 líneas 88 px = 0,081; minúscula ≈0,028", "posicion": "centro (x 591-1327, y 496-583)", "color": "#ffffff sobre negro", "duracion_s": 1.21, "sobre": "negro", "entrada": "a corte"},
+    {"tipo": "crédito de fuente", "ejemplo": "«Arkhipkin, A. et al.» 2:11.8-2:15.4; «Adventure Anonymous» 0:01-0:16", "fuente_top3": "Roboto 900 (+0,578), Russo One (+0,575), Oswald 700 (+0,564)", "alto": "0,049 con descendentes (mayúscula ≈0,037)", "posicion": "arriba a la derecha, x 1472-1901, y 14-66", "color": "#e3e3e3 sobre blanco / gris semitransparente sobre vídeo", "duracion_s": "todo el plano (1,8-24 s)", "sobre": "recurso ajeno (≈57 % del tiempo)", "entrada": "a corte con el plano"},
+    {"tipo": "píldora de CTA", "ejemplo": "«PATREON.COM/TRUEFACTS» 4:41.70-4:44.50", "fuente_top3": "Barlow Condensed (+0,379), Anton (+0,353), Bangers (+0,270); a ojo condensada negra tipo Impact/Anton", "alto": "letras 105 px = 0,097; caja 164 px = 0,15", "posicion": "centro, caja de x 183 a 1740 (81 % del ancho), y 448-612", "color": "texto amarillo pálido #f0ea91 con sombra suave, caja gris #959595 semitransparente redondeada", "duracion_s": 2.8, "sobre": "captura de Patreon", "entrada": "de golpe en la palabra «patreon» (+40 ms); sale con el corte"},
+    {"tipo": "rótulo-chiste con flecha", "ejemplo": "«SEXY ARM ➡» 8:46.03-8:47.90", "fuente_top3": "Roboto Condensed 900 (+0,632), Roboto 900 (+0,587), Exo 2 900 (+0,570)", "alto": "mayúsculas 50 px = 0,046; flecha ≈0,07", "posicion": "abajo-centro-izquierda (x 645-1035, y 812-890), junto al brazo y moviéndose con él", "color": "#fcfafb sin borde ni sombra", "duracion_s": 1.9, "sobre": "recurso", "entrada": "a corte con el plano, 490 ms después de decir «sexy arm»"},
+    {"tipo": "etiquetas explicativas añadidas", "ejemplo": "«MODIFIED (HECTOCOTYLUS)» / «NOT MODIFIED» 5:05.9-5:12.3; «Female» / «Male» 9:31.6-9:38.2; «Squid / Cuttlefish / Octopus» 8:32.6-8:38.4", "fuente_top3": "no medida (letra demasiado pequeña); sans condensada negra", "alto": "≈0,02-0,03", "posicion": "junto a cada elemento", "color": "negro sobre blanco o blanco sobre negro", "duracion_s": "todo el plano (5-7 s)", "sobre": "figura o vídeo enmarcado", "entrada": "a corte"},
+    {"tipo": "tarjetas finales", "ejemplo": "11:05.62-11:12.59 aviso de rigor y agradecimientos; 11:12.59-11:15.01 merch; 11:15.01-11:17.80 gracias a Patreon + captura; 11:17.80-11:19.18 «Additional Footage From: iStock, Pond5, Envato / True Facts Audio / Sponsorship Audio: Backbay Lounge Kevin MacLeod / Outro music by me…»; 11:19.18-11:38.82 bibliografía en 4 páginas de ≈4,9 s; 11:38.82-11:53.4 «This episode was researched and produced by Caitlin Cowie and Ze Frank»", "fuente_top3": "misma grotesca condensada bold del aviso", "alto": "títulos ≈0,04, bibliografía ≈0,012", "posicion": "centro / columna", "color": "#ffffff sobre negro", "duracion_s": "1,4-14,6", "sobre": "negro", "entrada": "a corte; la última línea se apaga 11:50-11:53"}
+  ],
+  "textos_resumen": "7 rótulos del editor en 11:05 de cuerpo (0,6/min) sin contar créditos de fuente (22, presentes ≈57 % del tiempo) ni anotaciones (≈11 flechas/círculos). Nada de subtítulos, cifras, fechas ni capítulos en pantalla.",
+  "subtitulos": "no lleva subtítulos quemados",
+  "sfx": {
+    "confirmados": [],
+    "por_minuto": 0,
+    "reglas": "Ningún efecto de sonido: ni whoosh en los cortes, ni pop en flechas, rótulos o la señal DO NOT ENTER, ni impacto en el negro de 0:16.39. La pista sin voz queda a ≈-50 dBFS (mediana por tramos de 20 s entre -46 y -52) salvo en los dos bloques de música.",
+    "candidatos_descartados": "118 candidatos de sfx.json revisados en las 5 hojas: espectrograma de ruido de fondo sin forma (notificacion/silbido/error con db_pico -35 a -47, 25-28 dB bajo la voz); 6 chasquidos de 1 fotograma a ≈-20 dB (0:36.80, 3:00.65, 7:06.34, 9:16.55, 9:23.46, 11:01.98) que parecen clics de edición de la voz, no efectos; 11:23.5-11:52.9 «redoble/boing/pop» son la batería de la música final."
+  },
+  "musica": {
+    "lufs_integrado": -17.0,
+    "lra": 2.2,
+    "pico_dbtp": -0.4,
+    "proporcion_con_musica": 0.07,
+    "voz_menos_musica_db": "bloque de Patreon: 12,5 dB (audio.json); picos de música -24 dBFS frente a voz -14 dBFS",
+    "nivel_musica_sola_db": "créditos: música a ≈-10/-7 dBFS de pico (-19,5 de media), MÁS alta que la voz del cuerpo",
+    "tramos": [
+      {"desde": "4:36.86", "hasta": "4:53.2", "que": "«Backbay Lounge» de Kevin MacLeod (incompetech, según créditos), lounge/jazz suave", "nivel": "-31,3 dB medio, 12,5 dB bajo la voz", "entrada": "de golpe en el corte de «Hello, this is Ze Frank» (4:36.86)", "salida": "se apaga con el fundido a negro, desaparece en 4:53.2"},
+      {"desde": "11:19.18", "hasta": "11:53.4", "que": "música propia («Outro music by me…»), batería marcada; dentro se oye «Grenade, grenade» (11:27.7 y 11:37.15)", "nivel": "-19,5 dB medio, picos -7 dBFS", "entrada": "de golpe en el corte a la bibliografía (11:19.18), sin voz encima", "salida": "hasta el último fotograma"}
+    ],
+    "generos_tempo": "Patreon: lounge ≈116 golpes/min (acentos cada 0,515 s); créditos: tema rítmico propio con acentos cada 0,30-0,44 s (tempo exacto no se sabe).",
+    "cambios": "0 cambios de pista dentro de la narración; la música es una «etiqueta» de bloque (CTA y créditos), no acompaña al contenido.",
+    "silencios_como_golpe": "el vídeo entero es «sin música»; el golpe es el negro de imagen (0:16.39) con la voz siguiendo, no un silencio de audio.",
+    "musica_a_ritmo_de_cortes": "solo en Patreon (cortes 4:40.78, 4:44.49) y en las páginas de créditos (cada ≈4,9 s)",
+    "directo_vs_musica": "no hay sonido directo del metraje en ningún momento (todo el ambiente original está quitado); 93 % del vídeo es voz sola y seca"
+  },
+  "broll": "Todo el vídeo es recurso (100 %): 25 planos de laboratorio, 25 de stock, 16 figuras, 4 animaciones, 4 del youtuber, 4 capturas. Mediana 6,55 s. El stock va a los planteamientos y a los chistes (34 %); la ciencia (laboratorio + figuras, 53 %) a las explicaciones, siempre con su crédito.",
+  "voz_en_off": "100 % guionada, en primera persona, con personajes y apartes; 215 palabras/min; montada muy apretada (17 huecos ≥0,35 s en 11 min); tacos pitados con «***» en la transcripción (f***ing 2:58.9, 0:36.9, 11:02.0; s*** 9:23.56). Voz seca, -20 dBFS de media, sin música debajo salvo en Patreon.",
+  "transiciones": [
+    {"tipo": "corte a negro + fundido desde negro (entrada)", "t": "0:01.21-0:01.62", "duracion_s": 0.41, "donde": "tras la tarjeta de aviso"},
+    {"tipo": "corte seco a negro (censura) + fundido desde negro", "t": "0:16.39-0:18.40", "duracion_s": 2.01, "donde": "remate del cold open (1,51 s de negro + 0,5 s de fundido)"},
+    {"tipo": "fundido a negro (vía blanco-gris) + negro + fundido desde negro", "t": "4:51.6-4:55.0", "duracion_s": 3.4, "donde": "salida del bloque de Patreon; «Thank you» en el negro, «Where were we?» en el fundido"},
+    {"tipo": "fundido a negro + negro + corte a tarjeta", "t": "11:00.5-11:05.62", "duracion_s": 5.1, "donde": "final del contenido; la voz sigue en el negro"},
+    {"tipo": "fundido de salida del texto final", "t": "11:50-11:53.4", "duracion_s": 3.4, "donde": "última línea de créditos"}
+  ],
+  "cierre": "11:00.5 «I mean, you'd hope so. It's a f***ing complicated process to go through for it not to work» sobre el fundido a negro del pulpo con sus huevos; 11:05.62 tarjeta de aviso de rigor («This episode is a very generalized picture…», gracias a Huffard y Wardill, «thank you to all the scientists and researchers who have made their work available through Open Access and Wikimedia») mientras la voz suelta el rant «What? No, Jerry…» hasta 11:19.0; merch 2,4 s, Patreon 2,8 s, créditos de metraje/audio 1,4 s; bibliografía con música propia 19,6 s; producción 14,6 s. CTA: solo Patreon y el canal True Facts Educational, en mitad del vídeo (4:36.9-4:53.0), sin «suscríbete» ni pantalla final de YouTube visible.",
+  "para_el_estilo": [
+    "Voz en off cómica pura sin narrador en imagen (0 %), 215 palabras/min, huecos de voz ≤0,56 s: VOZ_SIN_PAUSAS, máximo 0,6 s entre frases.",
+    "Planos largos: mediana 6,5 s, p90 16 s, 72 % >5 s, 7 cortes/min; un plano cubre 2-3 frases. Nada de ráfagas.",
+    "Cortar al INICIO de la frase que trae el tema nuevo (±300 ms en el 88 % de los cortes, mediana +10 ms), sobre todo en «Now,», «Anyway,», «Here,», «So».",
+    "Un chiste hablado o un aparte (personaje, «Jerry», «honey») se dice sobre UN plano sostenido, con 0 cortes; el corte llega con la frase siguiente.",
+    "Cuando el animal hace algo, la imagen primero y la voz reacciona +500-700 ms después.",
+    "Golpe visual en la palabra del remate (-70 a +40 ms) y fuera con la siguiente frase (≈1,4-2,8 s): foto pegada, píldora o rótulo-chiste. Máximo 1 cada 2-3 min.",
+    "La prueba (paper, figura) se puede retrasar al remate (+4,4 s sobre la palabra) para que la imagen sea el chiste.",
+    "Pausa cómica = imagen a NEGRO (1,5 s) con la voz siguiendo, no voz callada.",
+    "Cada clip ajeno lleva su crédito «Apellido, I. et al.» arriba a la derecha (≈0,04 del alto, gris claro, todo el plano) y bibliografía al final.",
+    "Figuras fijas sin Ken Burns (escala 1,000); se animan con flechas blancas macizas (0,12 del alto) que saltan de sitio, y círculos de trazo blanco que siguen la zona.",
+    "Clips de laboratorio de baja resolución: pequeños y centrados sobre negro (≈0,5 del ancho) con esquinas redondeadas, no escalados.",
+    "Cero SFX, cero ambiente original, cero música bajo la narración; música solo como etiqueta del bloque de CTA (≈12 dB bajo la voz) y de los créditos (a todo volumen, sin voz).",
+    "Sin título ni logo: tarjeta de aviso de 1,2 s y directo al chiste del cold open (15 s) que se corta a negro.",
+    "Qué NO se hereda de CONTEXTO.md/dinámicos: punch-ins, zooms de escala, ráfagas, whoosh/pop, textos con cada frase, música continua, cara del creador."
+  ],
+  "para_la_base": [],
+  "para_el_motor": {
+    "CAMBIO_CADA": [3.8, 6.5, 15.9],
+    "ESCALAS": [1.0],
+    "Z_FUERTE": null,
+    "PRESENTADOR_PCT": 0,
+    "PRESENTADOR_MODO": "ninguno (voz en off pura)",
+    "RECURSO_ADELANTO_MS": -710,
+    "CORTE_EN_INICIO_FRASE_MS": [-120, 10, 230],
+    "REACCION_VOZ_TRAS_IMAGEN_MS": [500, 680],
+    "GOLPE_VISUAL_EN_PALABRA_MS": [-70, 40],
+    "GOLPE_VISUAL_DURACION_S": [1.4, 2.8],
+    "NEGRO_COMICO_S": 1.5,
+    "KEN_BURNS_PCT_S": 0,
+    "FLECHA_ALTO": 0.12,
+    "CIRCULO_ALTO": 0.19,
+    "CREDITO_FUENTE": {"posicion": "arriba-derecha", "alto": 0.04, "color": "#e3e3e3"},
+    "SFX": 0,
+    "MUSICA_NIVELES": {"cuerpo": null, "cta_voz_menos_musica_db": 12.5, "creditos_db": -19.5},
+    "LUFS": -17.0,
+    "VOZ_PALABRAS_MIN": 215,
+    "VOZ_HUECO_MAX_S": 0.56,
+    "COLD_OPEN_S": 15.1,
+    "TEXTOS_POR_MIN": 0.6
+  },
+  "dudas": [
+    "La voz: no se oye; no puedo confirmar si Ze Frank cambia el tono para Jerry, Marvin o la hembra (por la transcripción, sí interpreta personajes).",
+    "11:27.7 y 11:37.15 «Grenade, grenade»: whisper lo transcribe dentro de la música final; no sé si es la voz de Ze Frank grabada aparte o parte de la canción.",
+    "El acercamiento ×2,26 en 10:49.5-11:00 puede ser de la cámara original o un zoom digital del editor; por el paralaje parece de cámara, sin confirmar.",
+    "Los 6 chasquidos de 1 fotograma a ≈-20 dB (0:36.80, 3:00.65…) podrían ser clics de la edición de la voz o pequeños efectos; no confirmados.",
+    "Clasificación stock/laboratorio de 4:19.2-4:24.1 y 9:20.6-9:25.5: el crédito es casi invisible; contados como stock y laboratorio respectivamente.",
+    "≈45 chistes y el 85/15 literal/ambiente son estimaciones a ojo sobre la transcripción y los fotogramas.",
+    "El tempo de la música de créditos no está claro (acentos cada 0,30-0,44 s)."
+  ]
+}
