@@ -6,7 +6,7 @@ Tipo: **guion + voz en off sobre el bruto**. Dos variantes de voz (el resto del 
 - **A · Voz del creador** (lo normal, por defecto): me manda el audio → Scribe (tiempos por palabra) → **procesado mínimo** (preferencias → Audio, regla 2026-11-05 de la voz real): medir ruido; si está limpia, solo highpass 80; quitar retomas y recortar pausas a 0,4 s con los tiempos de Scribe; **sin aislar, sin acelerar, sin loudnorm ni limitador**, ganancia fija a −16 LUFS → montar igual. (Sin clave de ElevenLabs, tiempos con `herramientas/transcribir.sh` en vez de Scribe.)
 - **B · Voz IA estilo Blair** (solo si la pide en vez de grabarla): ElevenLabs, ver "Voz". Necesita su clave (SKILL.md § 6); pídesela si no está.
 
-**El guion** (estructuras, plantillas, ganchos, coletillas, duración) es de la skill **guionaje-reels** (`base/formatos.md` → 1. Voz en off; `base/nichos/fitness.md`): cárgala para escribirlo. Aquí queda lo de editar este tipo.
+**El guion** (estructuras, plantillas, ganchos, coletillas, duración) es de la skill **guionaje-reels** (`base/estructura.md` y `base/formatos.md` → B1. Voz en off; `base/nichos/fitness.md`): cárgala para escribirlo. Aquí queda lo de editar este tipo.
 
 ## Referencias analizadas (2026-10-31)
 
@@ -42,7 +42,7 @@ Tipo: **guion + voz en off sobre el bruto**. Dos variantes de voz (el resto del 
 - Guion de ~105–115 palabras ≈ 25 s.
 
 ## Plantillas de guion y coletillas
-Movidas a **guionaje-reels** (2026-12-01): `base/formatos.md` (lista estilo Blair, narrador estilo Ariana, storytelling, "lo que hago cada día") y `base/nichos/fitness.md` (banco de coletillas del gym).
+Movidas a **guionaje-reels** (2026-12-01): `base/formatos.md` → B1 (lista estilo Blair, narrador estilo Ariana, storytelling, "lo que hago cada día") y `base/nichos/fitness.md` (banco de coletillas del gym).
 
 ## Edición en este tipo (de las refs + lo aprobado)
 - Voz continua, sin silencios; música de fondo continua 6–9 dB por debajo (nuestro volumen 0,22).
