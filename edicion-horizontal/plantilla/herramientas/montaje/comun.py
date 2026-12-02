@@ -51,8 +51,20 @@ ESTILO = _g("ESTILO") or None
 # Los de estudio (documental…) viven en refs/estudio/estilos/: mismo mecanismo, otra carpeta. Lo local manda sobre la skill.
 _SK = f"{RAIZ}/.claude/skills/edicion-horizontal/base/refs"
 _ESTILOS = [f"{_SK}/dinamicos/estilos", f"{_SK}/estudio/estilos", f"{RAIZ}/refs/dinamicos/estilos", f"{RAIZ}/refs/estudio/estilos"]
-if ESTILO and not any(os.path.exists(f"{d}/{ESTILO}.md") for d in _ESTILOS):
-    _hay = sorted({os.path.splitext(f)[0] for d in _ESTILOS if os.path.isdir(d) for f in os.listdir(d) if f.endswith(".md") and f != "LEEME.md"})
+# Alias: «# Estilo: viaje → es el estilo vlog» en viaje.md → se cargan los números de vlog.py.
+for _d in (_ESTILOS if ESTILO else []):
+    if os.path.exists(f"{_d}/{ESTILO}.md"):
+        _al = re.search(r"→\s*es el estilo\s+(\w+)", open(f"{_d}/{ESTILO}.md", encoding="utf-8").read().lstrip().split("\n", 1)[0])
+        if _al: ESTILO = _al.group(1)
+        break
+
+
+def _es_estilo(r):   # las notas del estudio (INTROS_…, PROPUESTAS_BASE_…) viven al lado pero no son estilos
+    t = open(r, encoding="utf-8").read(); return bool(re.match(r"\s*#\s*Estilo\b", t, re.I) or "**Qué es**" in t)
+
+
+if ESTILO and not any(os.path.exists(f"{d}/{ESTILO}.md") and _es_estilo(f"{d}/{ESTILO}.md") for d in _ESTILOS):
+    _hay = sorted({os.path.splitext(f)[0] for d in _ESTILOS if os.path.isdir(d) for f in os.listdir(d) if f.endswith(".md") and f != "LEEME.md" and _es_estilo(f"{d}/{f}")})
     raise SystemExit(f"No existe el estilo '{ESTILO}' (hay: {', '.join(_hay) or 'ninguno'}). Quita ESTILO de proyecto.py o créalo en refs/dinamicos/estilos/.")
 
 

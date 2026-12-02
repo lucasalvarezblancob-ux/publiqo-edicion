@@ -123,6 +123,11 @@ MARCA_UI = {
 
 
 # ---------- estilos: los de la skill y los locales (los locales mandan); dinámicos y de estudio (documental) ----------
+# Solo cuentan los .md que son un estilo («# Estilo…» o «**Qué es**»): las notas del estudio (INTROS_…, PROPUESTAS_BASE_…)
+# no salen. Un alias («# Estilo: viaje → es el estilo vlog») no tiene tarjeta propia: se usa su estilo (ALIAS).
+ALIAS = {}
+
+
 def estilos():
     out = {}
     for d in [os.path.join(b, "refs", t, "estilos") for b in (os.path.join(SKILL, "base"), RAIZ) for t in ("dinamicos", "estudio")]:
@@ -130,6 +135,10 @@ def estilos():
             n = os.path.splitext(os.path.basename(f))[0]
             if n.upper() == "LEEME" or n.startswith("_"): continue
             t = leer(f)
+            cab = t.lstrip().split("\n", 1)[0]
+            al = re.search(r"→\s*es el estilo\s+(\w+)", cab)
+            if al: ALIAS[n] = al.group(1); continue
+            if not (re.match(r"#\s*Estilo\b", cab, re.I) or "**Qué es**" in t): continue
             que = re.search(r"\*\*Qué es\*\*:\s*(.+)", t)
             est = re.search(r"\*\*Estado\*\*:\s*(.+)", t)
             sin = bool(est and "sin analizar" in est.group(1).lower())
@@ -146,6 +155,8 @@ def defecto_perfil():
     m = re.search(r"Estilo (?:por defecto|de edición)\*{0,2}:\*{0,2}\s*([^\n(]*)", perfil, re.I)
     if not m: return None
     v = m.group(1).strip().lower()
+    for a, n in ALIAS.items():
+        if re.search(rf"\b{re.escape(a)}\b", v) and n in EST: return n
     for n in EST:
         if re.search(rf"\b{re.escape(n)}\b", v): return n
     return None
@@ -153,7 +164,7 @@ def defecto_perfil():
 
 ESTILO_PROY = P.get("ESTILO") or None
 rec_estilo = None
-for cand in (args.estilo, ESTILO_PROY, defecto_perfil()):
+for cand in (ALIAS.get(c, c) if c else c for c in (args.estilo, ESTILO_PROY, defecto_perfil())):
     if cand and cand in EST and EST[cand]["reglas"]: rec_estilo = cand; break
 estilo_perfil = defecto_perfil()
 
