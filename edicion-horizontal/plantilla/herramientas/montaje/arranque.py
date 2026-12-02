@@ -16,7 +16,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 VIDEO = os.getcwd()
 if not os.path.exists("proyecto.py"):
     raise SystemExit("Ejecuta desde la carpeta del vídeo (out/<slug>/): aquí no hay proyecto.py")
-RAIZ = os.path.abspath(os.path.join(VIDEO, "..", ".."))
+RAIZ = os.path.dirname(os.path.dirname(AQUI))   # la de herramientas/: si out/ es un enlace a otro disco, ../.. del vídeo cae ahí
 EXT = (".mp4", ".mov", ".m4v", ".mxf", ".mkv")
 sys.path.insert(0, os.path.dirname(AQUI))
 from ruta_skill import skill as _skill

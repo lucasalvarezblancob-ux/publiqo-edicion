@@ -18,14 +18,18 @@ _g = lambda n, d=None: getattr(_p, n, d)
 SLUG = _p.SLUG
 COMP = _g("COMP") or (lambda c: ("V" + c) if c[0].isdigit() else c)("".join(x.capitalize() for x in re.split(r"[^a-zA-Z0-9]+", SLUG) if x) + "Capas")   # id de la composición Remotion (nunca empieza por cifra)
 BRUTOS = [_p.BRUTOS] if isinstance(_p.BRUTOS, str) else list(_p.BRUTOS)       # carpeta(s) con los brutos
-ANALISIS = _g("ANALISIS", f"../../bruto/{SLUG}-analisis")                    # transcripciones, hojas y registro visual
+# Raíz de la carpeta de edición = la de herramientas/, no ../.. del vídeo: si out/ es un enlace a otro disco, ../.. desde
+# out/<slug>/ cae en ese disco (Reino, 2026-12-02: la ventana no veía estilos). Las rutas «../../x» se leen desde la raíz.
+RAIZ = os.path.dirname(os.path.dirname(AQUI)).replace("\\", "/")
+_r = lambda v: f"{RAIZ}/{v[6:]}" if isinstance(v, str) and v.replace("\\", "/").startswith("../../") else v
+ANALISIS = _r(_g("ANALISIS", f"../../bruto/{SLUG}-analisis"))                # transcripciones, hojas y registro visual
 TRANSCRIPCIONES = _g("TRANSCRIPCIONES", f"{ANALISIS}/transcripcion")         # <clip>.json, <clip>.txt, <clip>.w.json
 FPS = _g("FPS", 25)
 ANCHO, ALTO = _g("ANCHO", 3840), _g("ALTO", 2160)                            # lienzo = el del mejor bruto (nunca menos)
 IDIOMA = _g("IDIOMA")                                                        # idioma HABLADO (lo detecta paso0); nunca supuesto
 NUMEROS = _g("NUMEROS", {})                                                  # cifras -> como se dicen, para alinear: {"100": "onehundred"}
 SINCRO = _g("SINCRO", {})                                                    # otra cámara: {"C0132": ("IMG_2120", 2.82)} (sincro.py lo mide)
-ESTUDIO = os.path.abspath(_g("ESTUDIO", "../../estudio"))
+ESTUDIO = os.path.abspath(_r(_g("ESTUDIO", "../../estudio")))
 TRABAJO = "trabajo"
 CAPAS_JSON = f"{ESTUDIO}/src/videos/{SLUG}/capas.json"
 PY = sys.executable
@@ -35,7 +39,6 @@ os.makedirs(TRABAJO, exist_ok=True)
 # Personalización del CREADOR: personal/<creador>/ de la carpeta de edición (local, nunca en la skill).
 # Orden: estándar de la skill < estilo del vídeo (si lo pide) < personal/<creador>/ajustes.py < plan.py del vídeo.
 # El creador de un vídeo es CREADOR en su proyecto.py; si en personal/ solo hay uno, es ese.
-RAIZ = os.path.dirname(os.path.dirname(AQUI)).replace("\\", "/")
 _cre = sorted(d for d in (os.listdir(f"{RAIZ}/personal") if os.path.isdir(f"{RAIZ}/personal") else []) if os.path.isdir(f"{RAIZ}/personal/{d}") and not d.startswith(("_", ".")))
 CREADOR = _g("CREADOR") or (_cre[0] if len(_cre) == 1 else None)
 if CREADOR is None and len(_cre) > 1: raise SystemExit(f"Hay varios creadores en personal/ ({', '.join(_cre)}): pon CREADOR = '...' en proyecto.py")
