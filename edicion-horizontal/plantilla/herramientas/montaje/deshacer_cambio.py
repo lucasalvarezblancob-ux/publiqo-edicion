@@ -13,7 +13,9 @@ Las dos marcas llevan el id para poder quitarlas con --volver."""
 import json, os, re, sys
 
 RAIZ = os.getcwd()
-CAMBIOS = next((p for p in (f"{RAIZ}/.claude/skills/edicion-horizontal/base/CAMBIOS_GLOBALES.md",
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from ruta_skill import skill as _skill
+CAMBIOS = next((p for p in (f"{_skill(RAIZ) or RAIZ + '/.claude/skills/edicion-horizontal'}/base/CAMBIOS_GLOBALES.md",
                             os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "base", "CAMBIOS_GLOBALES.md"))
                 if os.path.exists(p)), None)
 if not CAMBIOS: raise SystemExit("No encuentro base/CAMBIOS_GLOBALES.md de la skill (lánzalo desde la carpeta de edición)")

@@ -49,7 +49,10 @@ MUSICA = _g("MUSICA") or (f"{RECURSOS}/musica" if RECURSOS else None)
 # y todo queda como siempre. Sus números van en <estilo>.py: el de la skill y, encima, el local de refs/ de la carpeta.
 ESTILO = _g("ESTILO") or None
 # Los de estudio (documental…) viven en refs/estudio/estilos/: mismo mecanismo, otra carpeta. Lo local manda sobre la skill.
-_SK = f"{RAIZ}/.claude/skills/edicion-horizontal/base/refs"
+sys.path.insert(0, os.path.dirname(AQUI))
+from ruta_skill import skill as _skill
+SKILL = (_skill(RAIZ) or f"{RAIZ}/.claude/skills/edicion-horizontal").replace("\\", "/")
+_SK = f"{SKILL}/base/refs"
 _ESTILOS = [f"{_SK}/dinamicos/estilos", f"{_SK}/estudio/estilos", f"{RAIZ}/refs/dinamicos/estilos", f"{RAIZ}/refs/estudio/estilos"]
 # Alias: «# Estilo: viaje → es el estilo vlog» en viaje.md → se cargan los números de vlog.py.
 for _d in (_ESTILOS if ESTILO else []):

@@ -17,9 +17,14 @@ VIDEO = os.getcwd()
 if not os.path.exists("proyecto.py"):
     raise SystemExit("Ejecuta desde la carpeta del vídeo (out/<slug>/): aquí no hay proyecto.py")
 RAIZ = os.path.abspath(os.path.join(VIDEO, "..", ".."))
-SKILL = os.path.join(RAIZ, ".claude", "skills", "edicion-horizontal")
 EXT = (".mp4", ".mov", ".m4v", ".mxf", ".mkv")
 sys.path.insert(0, os.path.dirname(AQUI))
+from ruta_skill import skill as _skill
+SKILL = _skill(RAIZ) or os.path.join(RAIZ, ".claude", "skills", "edicion-horizontal")
+if not os.path.isdir(os.path.join(SKILL, "base", "refs")):
+    print(f"AVISO: no encuentro la skill edicion-horizontal ({SKILL} no existe o es un enlace roto): la ventana solo "
+          "enseñará «Como siempre». Arréglalo con  bash <ruta de la skill>/instalar.sh  o export EDICION_HORIZONTAL_SKILL=<ruta>.",
+          file=sys.stderr)
 import color_log
 try:
     from git_bash import BASH          # en Windows, Git Bash (no el de WSL)
