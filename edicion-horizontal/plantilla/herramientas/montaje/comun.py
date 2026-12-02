@@ -45,10 +45,12 @@ PERSONAL = f"{RAIZ}/personal/{CREADOR}" if CREADOR else None
 # archivo y b-roll), fotos/, mapas/, musica/, sonidos/.
 RECURSOS = f"{PERSONAL}/recursos" if PERSONAL else None
 MUSICA = _g("MUSICA") or (f"{RECURSOS}/musica" if RECURSOS else None)
-# ESTILO (opcional, en proyecto.py): capa de refs/dinamicos/estilos/ (vlog, viaje, reto…). Sin ESTILO no se carga nada
+# ESTILO (opcional, en proyecto.py): capa de refs/dinamicos/estilos/ (vlog, viaje, reto…) o refs/estudio/estilos/ (documental). Sin ESTILO no se carga nada
 # y todo queda como siempre. Sus números van en <estilo>.py: el de la skill y, encima, el local de refs/ de la carpeta.
 ESTILO = _g("ESTILO") or None
-_ESTILOS = [f"{RAIZ}/.claude/skills/edicion-horizontal/base/refs/dinamicos/estilos", f"{RAIZ}/refs/dinamicos/estilos"]
+# Los de estudio (documental…) viven en refs/estudio/estilos/: mismo mecanismo, otra carpeta. Lo local manda sobre la skill.
+_SK = f"{RAIZ}/.claude/skills/edicion-horizontal/base/refs"
+_ESTILOS = [f"{_SK}/dinamicos/estilos", f"{_SK}/estudio/estilos", f"{RAIZ}/refs/dinamicos/estilos", f"{RAIZ}/refs/estudio/estilos"]
 if ESTILO and not any(os.path.exists(f"{d}/{ESTILO}.md") for d in _ESTILOS):
     _hay = sorted({os.path.splitext(f)[0] for d in _ESTILOS if os.path.isdir(d) for f in os.listdir(d) if f.endswith(".md") and f != "LEEME.md"})
     raise SystemExit(f"No existe el estilo '{ESTILO}' (hay: {', '.join(_hay) or 'ninguno'}). Quita ESTILO de proyecto.py o créalo en refs/dinamicos/estilos/.")

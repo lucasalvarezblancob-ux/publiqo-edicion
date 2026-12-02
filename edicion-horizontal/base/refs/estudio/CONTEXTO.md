@@ -5,6 +5,9 @@ con el mismo método que los dinámicos (`../dinamicos/_analisis/METODO.md`) y l
 
 ## Referencias analizadas
 
+- **Estilo documental** (persona quieta a cámara + mucho recurso de stock): 13 refs, 2026-12-02 → `estilos/documental.md`
+  (+ `documental.py`), fichas en `<creador>/`, hallazgos cruzados en `NOTAS_documental.md`. Solo con `ESTILO = "documental"`.
+
 ## Patrones
 
 ## Correcciones

@@ -122,10 +122,10 @@ MARCA_UI = {
 }
 
 
-# ---------- estilos: los de la skill y los locales (los locales mandan) ----------
+# ---------- estilos: los de la skill y los locales (los locales mandan); dinámicos y de estudio (documental) ----------
 def estilos():
     out = {}
-    for d in (os.path.join(SKILL, "base", "refs", "dinamicos", "estilos"), os.path.join(RAIZ, "refs", "dinamicos", "estilos")):
+    for d in [os.path.join(b, "refs", t, "estilos") for b in (os.path.join(SKILL, "base"), RAIZ) for t in ("dinamicos", "estudio")]:
         for f in sorted(glob.glob(os.path.join(d, "*.md"))):
             n = os.path.splitext(os.path.basename(f))[0]
             if n.upper() == "LEEME" or n.startswith("_"): continue

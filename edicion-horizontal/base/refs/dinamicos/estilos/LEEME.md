@@ -28,6 +28,7 @@ edición, nunca su marca, sus recursos ni sus reglas.
 | [viaje](viaje.md) | = vlog (§ En viajes) | — |
 | [reto](reto.md) | **analizado** (7 refs + 1 de contraste, 2026-11-24; con `reto.py`) | Plex ×2, Jesse James West ×2, MrBeast ×2, THE FEZZ; contraste: Lucas Álvarez (Survivor Race) |
 | [entreno](entreno.md) | sin analizar | ninguna: hacen falta referencias |
+| [documental](../../estudio/estilos/documental.md) | **analizado** (13 refs, 2026-12-02; con `documental.py`). Es de **estudio**: vive en `refs/estudio/estilos/`, se carga igual (`ESTILO = "documental"`) | AntsCanada ×2, Dr. Plants, Casual Geographic ×4, Bizarre Beasts, Ze Frank, Moth Light, BeyondTheBlue, BBC Earth, Free Documentary |
 
 Un estilo **sin analizar** todavía no cambia nada: si lo piden, se avisa en una línea («el estilo X aún no tiene
 reglas propias; lo edito con la base y, si quieres, analizo referencias») y se edita con `../CONTEXTO.md`.
