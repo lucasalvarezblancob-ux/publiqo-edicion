@@ -14,6 +14,8 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
   FALLOS    [(ancla_inicio, ancla_fin)]: un fail (se cae la cámara, se va la luz, se le cae algo): el tramo en BLANCO Y NEGRO
             y la voz algo saturada (paso5_audio.py), hasta que se recupera («¡hemos vuelto!»)
   REPETIR_OK [(clip, segundo)]: tramos del bruto que salen dos veces A PROPÓSITO (si no, paso3 se para: «REPETIDO»)
+  REPETIR_CLIP_OK [(clip, "por qué")]: con UN_CLIP_UNA_VEZ (estilo documental), clips de recurso que salen más de una vez
+            porque no hay más (si no, paso3 se para: «MISMO CLIP»)
   KIT DE INTROS (estudio/src/comun/Intro.tsx; base/intros.md → «Dos tipos de intro»):
   PARTIDAS  etiqueta partida «izq | der» (nombre, título, «lugar | hora»): [(ancla, segundos, "IZQ", "DER", {desfase, y, alto, color})]
   MAQUINA   lema a máquina, 1 letra/fotograma, sobre negro: [(ancla, "texto", {fijo: 25, cps: 1, fondo: "negro"|"ninguno"})]
@@ -320,6 +322,20 @@ for c, a, b, o, z, rb in _us:
     if rb and z == "cuerpo" and any(f" {c} " in r_ and _mm(o) in r_ for r_ in _rep):
         t = _libre(c, a, b, o); print(f"  -> el recurso de {c} en {_mm(o)} ({a:.1f} s): tramo libre más cercano en {t} s (míralo con tira.py antes de usarlo)" if t is not None else f"  -> el recurso de {c} en {_mm(o)}: no hay tramo libre cerca: otro bruto")
 if _rep: parar("Hay trozos de bruto que salen dos veces: cambia el recurso, recorta el V(…) o la frase en edl.py, o, si es a propósito, REPETIR_OK en plan.py")
+# ---- cada clip de recurso, una sola vez (estilo documental: UN_CLIP_UNA_VEZ; Lucas, 2026-12-03) ----
+# «que no se repitan vídeos de stock o planos durante el vídeo, es mejor que haya variedad». REPETIDO solo mira el mismo
+# tramo; esto mira el mismo CLIP en otro tramo. Dos V seguidos del mismo clip (corte de escala) cuentan como uno; el
+# tráiler no cuenta (sale del cuerpo). Lo inevitable: REPETIR_CLIP_OK = [("clip", "por qué")] en plan.py.
+if ajuste("UN_CLIP_UNA_VEZ", False):
+    _okc = {c for c, *_ in g("REPETIR_CLIP_OK", [])}; _veces = {}
+    for v in sorted((v for v in vid if v["b"] and _z(v["o"]) == "cuerpo"), key=lambda v: v["o"]):
+        ap = _veces.setdefault(v["clip"], [])
+        if ap and v["o"] - ap[-1][1] <= F(0.5): ap[-1][1] = v["o"] + v["n"]
+        else: ap.append([v["o"], v["o"] + v["n"]])
+    _mc = [f"MISMO CLIP: {c} sale {len(ap)} veces de recurso ({', '.join(_mm(a) for a, _ in ap)})" for c, ap in _veces.items() if len(ap) > 1 and c not in _okc]
+    for r_ in _mc: print(r_)
+    if _mc: parar("Hay clips de recurso que salen más de una vez: pon otro clip del mismo tema (trabajo/stock_candidatos.md) o, "
+                  "si de verdad no hay más, REPETIR_CLIP_OK = [(clip, 'por qué')] en plan.py (documental.md § 5 bis)")
 # ---- tráiler-resumen: planos cortos y variados ----
 # Lucas, 2026-11-17: «el primer clip se ve muy largo… si la intro es un recap, los clips tienen que ser llamativos para la
 # retención». Un recurso del tráiler de más de 2,6 s se monta con varios planos (BROLL con lista).

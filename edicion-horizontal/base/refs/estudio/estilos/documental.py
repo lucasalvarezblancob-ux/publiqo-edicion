@@ -28,3 +28,10 @@ SFX = {"titulo": None, "seccion": None, "mapa": None, "dato": None, "golpe": Non
 #       Base: -13.
 # SECCION: tarjeta de capítulo en negro, sin voz: como SINVOZ. Base: -15.
 MUSICA_NIVELES = {"BASE": -21.5, "SINVOZ": -9.0, "SECCION": -9.0}
+
+# ---------- Variedad del recurso (paso3_plan.py) ----------
+# Lucas, 2026-12-03: «que no se repitan vídeos de stock o planos durante el vídeo… si encuentras suficientes, no repitas
+# el mismo vídeo, mira de poner otro». Cada clip de recurso sale una vez en el cuerpo (ni otro tramo del mismo clip):
+# si no, paso3 se para con MISMO CLIP; lo inevitable va en REPETIR_CLIP_OK de plan.py. Base: False (solo REPETIDO, el
+# mismo tramo). Ver documental.md § 5 bis.
+UN_CLIP_UNA_VEZ = True

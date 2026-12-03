@@ -97,6 +97,49 @@ Tres familias, todas válidas. **Por defecto, la media** (a decidir con el cread
 Todo clip bajado lleva su ficha en el `INDICE.md` del creador (banco, id, licencia, tramos útiles), para reutilizarlo.
 El color del stock **no se iguala** (8 de 13 no lo hacen); solo si el creador tiene un look propio (`LOOK`).
 
+## 5 bis. Búsqueda exhaustiva y cada clip una sola vez (Lucas, 2026-12-03)
+
+Lucas: «la búsqueda de vídeos de stock y recursos tiene que ser exhaustiva, no vale con lo primero que encuentres;
+también míralos y analízalos para tener un contexto del vídeo y que encaje mejor» y «a poder ser, que no se repitan
+vídeos de stock o planos durante el vídeo: es mejor que haya variedad». Antes la base pedía 2–3 candidatos por hueco
+(`base/recursos.md` § 5 bis) y solo prohibía repetir el MISMO tramo de un clip; en este estilo eso no basta.
+
+**Antes de buscar, el mapa de temas.** Con el guion o la transcripción ya montada, una lista de TODO lo que se nombra
+y cuántas veces vuelve cada tema a lo largo del vídeo (la hormiga reina sale en 6 frases → hacen falta 6 planos
+distintos de reinas). Va en `trabajo/stock_candidatos.md` y marca cuánto hay que encontrar de cada cosa.
+
+**Búsqueda exhaustiva, no lo primero que salga:**
+- En **todas** las fuentes del orden de § 5 que apliquen, no solo hasta la primera que dé algo: su librería,
+  Shutterstock (si tiene), Pexels, Pixabay, Coverr y Mixkit (Unsplash solo para fotos, y solo si no hay vídeo).
+- **Varias búsquedas por tema**: en inglés (los bancos indexan en inglés) y en el idioma del vídeo; nombre común y
+  científico; la acción concreta que se dice («ant carrying leaf», no solo «ant»); plano general, detalle y macro; y
+  sinónimos. Se pasa de la primera página de resultados.
+- **5–8 candidatos por hueco** cuando los haya (no 2–3), de bancos distintos, y en los temas que se repiten tantos
+  como veces sale el tema más 2–3 de reserva.
+
+**Mirarlos y analizarlos antes de elegir** (nunca por la miniatura ni por el título):
+- De cada candidato se mira la previa entera y se saca una **hoja de fotogramas** (`hoja_contactos.sh`): qué pasa en
+  cada segundo, encuadre y tamaño del sujeto, movimiento de cámara, luz, color, época, resolución y proporción, marcas
+  de agua o texto incrustado, y si algo contradice lo que se dice (otra especie, otro país, otra época).
+- Se elige por **encaje con la frase** (lo exacto que se nombra, § 3) y **con el contexto del vídeo**: los planos de
+  antes y de después (continuidad de luz, tono y época), el bloque en que está (tono serio o de broma) y lo que ya se
+  ha enseñado. El tramo exacto sale de la hoja: el gesto que ilustra la palabra, no el arranque del clip.
+- Las previas para analizar van a `trabajo/stock_previas/` en la calidad más baja que se pueda (en los bancos gratis,
+  SD o 720p) y **se borran al acabar el vídeo**. Lo de Shutterstock se sigue descargando con la confirmación de
+  siempre (§ 5); su previa con marca de agua sirve para analizar, nunca para montar.
+- `trabajo/stock_candidatos.md`, por hueco: minuto y frase, cada candidato (banco, id, enlace, qué se ve, tramo útil,
+  por qué sí o por qué no) y el elegido. Así se ve que la búsqueda fue completa y quedan alternativas para no repetir.
+
+**Cada clip, una sola vez en el vídeo.** En el cuerpo, cada clip de recurso (stock, archivo del creador o bruto que va
+de recurso) sale **una vez**: tampoco otro tramo del mismo clip. Si un tema vuelve, cada vez **otro clip**. Solo se
+repite si de verdad no hay más: buscado en todas las fuentes y apuntado en `stock_candidatos.md`. Entonces va en
+`REPETIR_CLIP_OK = [("clip", "por qué")]` en `plan.py`, con otro tramo y si se puede otro encuadre (zoom al detalle), y
+se dice al entregar. Lo comprueba `paso3_plan.py` (`UN_CLIP_UNA_VEZ = True` en `documental.py`: se para con
+`MISMO CLIP`). Un plano largo partido en dos seguidos (corte de escala) cuenta como uno. El tráiler o cold open puede
+repetir planos del cuerpo (sale de él), pero no repetirse a sí mismo. El presentador no cuenta: es el plano principal.
+
+Al entregar, una línea: cuántos temas, cuántos candidatos mirados, de qué bancos y si se repitió algo (y por qué).
+
 ## 6. Transiciones
 
 - **Corte seco en el 96–99 %** de los cambios. Nada de whooshes, zooms de transición ni deslizamientos entre planos.
