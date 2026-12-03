@@ -9,7 +9,7 @@ edición muy, muy diferente a todo lo demás»). Los números del motor van en `
 **Estado**: analizado (13 refs, 2026-12-02; con `documental.py`).
 
 El creador está **quieto, sentado en un sitio, hablando a cámara**, y encima va
-**muchísimo plano de recurso**: su propio material de archivo y stock (Shutterstock si lo tiene; si no, bancos gratis).
+**muchísimo plano de recurso**: su propio material de archivo y stock (Adobe Stock y Shutterstock si los tiene; si no, bancos gratis).
 Lucas: «de vez en cuando tendrá que salir» (el creador) y «que los planos que se ponen a poder ser siempre sean
 vídeos, no fotos».
 
@@ -87,14 +87,19 @@ Tres familias, todas válidas. **Por defecto, la media** (a decidir con el cread
 ## 5. De dónde sale el recurso (orden de búsqueda)
 
 1. **El material del propio creador** (`personal/<creador>/recursos/`, `INDICE.md`): primero, siempre.
-2. **Shutterstock, si el creador tiene cuenta** (prioritario sobre los gratis; Lucas, 2026-12-01). Con Claude in
-   Chrome, como dice `base/recursos.md` § 5 bis (la prueba de si tiene sesión, los pasos aprendidos y la ficha de cada
-   clip). Cada descarga se confirma antes con quien edita.
-3. **Bancos gratis**, en este orden (uso comercial, sin obligación de citar; bien valorados en las comparativas de 2026):
+2. **Adobe Stock, si tiene la sesión iniciada en su Chrome** (Lucas, 2026-12-03: «Adobe primero, Shutterstock segundo
+   y luego las otras… si tiene logueado Adobe, que mire Adobe; si tiene logueado Shutterstock, etc.»).
+3. **Shutterstock, si tiene la sesión iniciada** (Lucas, 2026-12-01).
+   Los dos con Claude in Chrome, como dice `base/recursos.md` § 5 bis: la prueba de qué bancos tienen sesión
+   (`personal/bancos.md`), los pasos aprendidos y la ficha de cada clip. Solo se mira el banco con sesión iniciada; si
+   no la hay, se salta al siguiente (Claude nunca inicia sesión). Si tiene los dos, se busca en los dos y se elige el
+   mejor plano; a igual encaje, Adobe. Cada descarga se confirma antes con quien edita (licencias, créditos): nunca
+   comprar créditos, cambiar de plan ni aceptar condiciones nuevas.
+4. **Bancos gratis**, en este orden (uso comercial, sin obligación de citar; bien valorados en las comparativas de 2026):
    **Pexels → Pixabay → Coverr → Mixkit** (solo clips con su licencia libre; los de «Restricted License» no) **→
    Unsplash** (casi todo fotos: última opción, y solo si no hay vídeo).
    **Fuera**: Videezy, Vecteezy y Vidsplay (obligan a citar) y Videvo salvo clip a clip con licencia libre.
-4. Archivo con crédito (instituciones, artículos científicos, clips de YouTube) solo si quien edita lo trae o lo pide:
+5. Archivo con crédito (instituciones, artículos científicos, clips de YouTube) solo si quien edita lo trae o lo pide:
    crédito pequeño arriba a la derecha («Fuente | YouTube», «Apellido et al.»).
 
 Todo clip bajado lleva su ficha en el `INDICE.md` del creador (banco, id, licencia, tramos útiles), para reutilizarlo.
@@ -127,7 +132,8 @@ distintos de reinas). Va en `trabajo/stock_candidatos.md` y marca cuánto hay qu
 
 **Búsqueda exhaustiva, no lo primero que salga:**
 - En **todas** las fuentes del orden de § 5 que apliquen, no solo hasta la primera que dé algo: su librería,
-  Shutterstock (si tiene), Pexels, Pixabay, Coverr y Mixkit (Unsplash solo para fotos, y solo si no hay vídeo).
+  Adobe Stock y Shutterstock (los que tengan sesión), Pexels, Pixabay, Coverr y Mixkit (Unsplash solo para fotos, y
+  solo si no hay vídeo).
 - **Varias búsquedas por tema**: en inglés (los bancos indexan en inglés) y en el idioma del vídeo; nombre común y
   científico; la acción concreta que se dice («ant carrying leaf», no solo «ant»); plano general, detalle y macro; y
   sinónimos. Se pasa de la primera página de resultados.
@@ -142,8 +148,8 @@ distintos de reinas). Va en `trabajo/stock_candidatos.md` y marca cuánto hay qu
   antes y de después (continuidad de luz, tono y época), el bloque en que está (tono serio o de broma) y lo que ya se
   ha enseñado. El tramo exacto sale de la hoja: el gesto que ilustra la palabra, no el arranque del clip.
 - Las previas para analizar van a `trabajo/stock_previas/` en la calidad más baja que se pueda (en los bancos gratis,
-  SD o 720p) y **se borran al acabar el vídeo**. Lo de Shutterstock se sigue descargando con la confirmación de
-  siempre (§ 5); su previa con marca de agua sirve para analizar, nunca para montar.
+  SD o 720p) y **se borran al acabar el vídeo**. Lo de Adobe Stock y Shutterstock se sigue descargando con la
+  confirmación de siempre (§ 5); su previa con marca de agua sirve para analizar, nunca para montar.
 - `trabajo/stock_candidatos.md`, por hueco: minuto y frase, cada candidato (banco, id, enlace, qué se ve, tramo útil,
   por qué sí o por qué no) y el elegido. Así se ve que la búsqueda fue completa y quedan alternativas para no repetir.
 
@@ -228,5 +234,5 @@ color): faltaban 30–140 cortes por vídeo. Recontar con umbral 3–5 y comprob
 1. Modelo A o B (§ 1).
 2. Ritmo rápido, medio o lento (§ 2).
 3. Si la música va tan baja (−13 dB) o como en sus vlogs.
-4. Si tiene cuenta de Shutterstock (§ 5).
+4. Si tiene cuenta de Adobe Stock o Shutterstock y qué cubre (§ 5; lo dice `personal/bancos.md`).
 Claude no oye: los géneros de la música de las refs están sin confirmar.

@@ -162,6 +162,9 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
    «Licencias») o pide «Iniciar sesión»? En el menú de la cuenta, qué cubre el plan (música, vídeo, imágenes) y los
    créditos que quedan, si se ven. **Claude nunca inicia sesión ni escribe contraseñas**: si no hay sesión, se le
    pide a quien edita que la inicie él en ese navegador y se repite la prueba.
+   Lo mismo en `https://stock.adobe.com/` (Adobe Stock, primero en el estilo documental; Lucas, 2026-12-03): sesión
+   iniciada o no, y qué cubre el plan. Si `bancos.md` ya existe sin la línea de Adobe Stock, se prueba la primera vez
+   que un documental necesite stock y se añade.
 3. Si no hay Claude in Chrome o no se puede comprobar, se pregunta en una línea: «¿tienes Shutterstock (música y/o
    vídeo)? ¿lo abro con Claude in Chrome en este ordenador?».
 4. Se escribe `personal/bancos.md`:
@@ -169,6 +172,7 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
    # Bancos de este ordenador (prueba: AAAA-MM-DD)
    - Shutterstock: SÍ | NO | SIN SESIÓN — por Claude in Chrome, navegador «<nombre que da switch_browser>»
      - cubre: música sí/no · vídeo sí/no · imágenes sí/no · créditos: <n o «no se ve»>
+   - Adobe Stock: SÍ | NO | SIN SESIÓN — cubre: vídeo sí/no · imágenes sí/no · créditos: <n o «no se ve»>
    - Otros bancos: …
    - Notas: (lo que falle al descargar, cambios de la web)
    ```
@@ -177,7 +181,7 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
 **Cómo se usa** (con `bancos.md` en SÍ):
 - **Buscar y escuchar/ver previas, libre**: se busca por mood, género y BPM (música) o por lo que dice la frase
   (vídeo: la especie exacta, el sitio, el gesto; en un canal de animales, la especie correcta o nada). Para cada hueco,
-  2–3 candidatos. Con `ESTILO = "documental"`, búsqueda exhaustiva (5–8 candidatos mirados y analizados por hueco) y
+  2–3 candidatos. Con `ESTILO = "documental"`, Adobe Stock antes que Shutterstock (si tiene sesión), búsqueda exhaustiva (5–8 candidatos mirados y analizados por hueco) y
   cada clip una sola vez: `refs/estudio/estilos/documental.md` § 5 bis.
 - **Descargar, con UNA confirmación por tanda**: antes de descargar se enseña la lista (pista o clip, id, duración,
   para qué ventana o frase, y créditos que gasta si el plan los cuenta) y quien edita dice «sí» una vez para esa tanda;
