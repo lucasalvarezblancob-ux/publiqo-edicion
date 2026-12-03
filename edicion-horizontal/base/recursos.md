@@ -177,7 +177,8 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
 **Cómo se usa** (con `bancos.md` en SÍ):
 - **Buscar y escuchar/ver previas, libre**: se busca por mood, género y BPM (música) o por lo que dice la frase
   (vídeo: la especie exacta, el sitio, el gesto; en un canal de animales, la especie correcta o nada). Para cada hueco,
-  2–3 candidatos.
+  2–3 candidatos. Con `ESTILO = "documental"`, búsqueda exhaustiva (5–8 candidatos mirados y analizados por hueco) y
+  cada clip una sola vez: `refs/estudio/estilos/documental.md` § 5 bis.
 - **Descargar, con UNA confirmación por tanda**: antes de descargar se enseña la lista (pista o clip, id, duración,
   para qué ventana o frase, y créditos que gasta si el plan los cuenta) y quien edita dice «sí» una vez para esa tanda;
   no hace falta pedir pista a pista. **Nunca** extras de pago (stems, licencias ampliadas, comprar créditos o cambiar

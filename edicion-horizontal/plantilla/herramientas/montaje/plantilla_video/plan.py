@@ -33,6 +33,7 @@ DETALLE = set()      # rótulos de TRK ("GRANDE") tras los que se cierra x1,6 so
 # ---- Fails (se cae la cámara, se va la luz): blanco y negro y voz algo saturada hasta que se recupera. Con criterio: 1-2 por vídeo.
 FALLOS = []          # [(ancla de inicio, ancla de fin)], p. ej. [(((A, "Uy", -1), -0.3), (A, "Hemos vuelto", -1))]
 REPETIR_OK = []      # [(clip, segundo)]: tramos de bruto que salen dos veces A PROPÓSITO
+REPETIR_CLIP_OK = []  # [(clip, "por qué")]: estilo documental, clips de recurso que salen 2+ veces porque no hay más
 
 # ---- Mapa de satélite a pantalla completa: (ancla, duración s, [regiones encendidas], la que se presenta). Regiones: Capas.tsx
 MAPAS = []
