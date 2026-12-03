@@ -202,7 +202,7 @@ def cortar(f):   # parte el plano que contiene el frame f
 #                   a mano, y el plano no pasa del final de esa pieza. Zoom (1,9 si no se da) con la cara a ~30 % del alto.
 #                   Por qué: vaciamos-estanque-2 (2026-11-19), «hay lag con mi voz y mis labios»: un plano de la Sony puesto
 #                   a ojo iba 0,47 s adelantado y otros dos eran de otra toma de la misma frase.
-nb = 0; _caras = Caras(TRABAJO)
+nb = 0; _caras = Caras(TRABAJO); _entradas = []   # (frame, clip) de cada BROLL, para AVISO ENTRADA
 def pegar(f):   # nada de planos de un puñado de frames: el recurso se pega al corte más cercano
     cs = [v["o"] for v in vid] + [L.total]; c_ = min(cs, key=lambda x: abs(x - f)); return c_ if abs(c_ - f) <= F(0.48) else f
 for b_ in BROLL:
@@ -232,7 +232,7 @@ for b_ in BROLL:
         cy = max(alto / 2, min(AH - alto / 2, cy + alto * 0.2))       # la cara a ~30 % del alto del cuadro
         zz = [(z, int(cx), int(cy))]
         if not cara: print(f"AVISO SYNC: @sync:{sync} en {f0 / FPS:.1f} s: sin cara detectada en {sync} {t:.1f} s; encuadre arriba al centro (míralo en hoja_recursos.py)")
-    cortar(f0); cortar(f1)
+    cortar(f0); cortar(f1); _entradas.append((f0, fuentes[0][0] if fuentes else c))
     i0 = next(i for i, v in enumerate(vid) if v["o"] == f0); i1 = next((i for i, v in enumerate(vid) if v["o"] == f1), len(vid))
     n = f1 - f0; base = {"speed": 1.0, "b": 1, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": 0.5}
     if fuentes:     # montaje: cada plano su duración; el último se ajusta a lo que queda
@@ -336,6 +336,29 @@ if ajuste("UN_CLIP_UNA_VEZ", False):
     for r_ in _mc: print(r_)
     if _mc: parar("Hay clips de recurso que salen más de una vez: pon otro clip del mismo tema (trabajo/stock_candidatos.md) o, "
                   "si de verdad no hay más, REPETIR_CLIP_OK = [(clip, 'por qué')] en plan.py (documental.md § 5 bis)")
+# ---- el recurso entra al INICIO de la frase que lo nombra (estilo documental: AVISO_ENTRADA; Lucas, 2026-12-03) ----
+# Medido en las 13 refs (documental.md § 3): el plano de lo que se nombra entra ANTES de la palabra en los 13 (mediana
+# −0,14 a −1,9 s), casi nunca tarde (0–2 de cada 15–30), y el corte cae al inicio de la frase (Ze Frank 88 % a ±0,3 s;
+# Casual Geographic 67 % a ±0,2 s de la cláusula, 14 % por azar). Aviso, no para: a veces es a propósito (el segundo
+# nombre de una frase larga, en su artículo; un gag). Inicio de frase = tras . ? ! … ; : , o una pausa de ≥ 0,35 s.
+if ajuste("AVISO_ENTRADA", False):
+    _pw = L.palabras; _ini = []
+    for k, w_ in enumerate(_pw):
+        prev = _pw[k - 1] if k else None
+        if not prev or prev["w"].rstrip().endswith((".", "?", "!", "…", ";", ":", ",")) or w_["o0"] - prev["o1"] >= F(0.35) or prev["clip"] != w_["clip"]: _ini.append(w_["o0"])
+    _bien = _tot = 0
+    for f_, c_ in _entradas:
+        if _z(f_) != "cuerpo": continue
+        sig = [w_ for w_ in _pw if w_["o1"] > f_]
+        if not sig: continue
+        s0 = max((x for x in _ini if x <= max(f_, sig[0]["o0"]) + F(0.05)), default=None)
+        if s0 is None: continue
+        _tot += 1; d = (f_ - s0) / FPS
+        if -2.5 <= d <= 0.3: _bien += 1; continue
+        txt = " ".join(w_["w"].strip() for w_ in _pw if s0 <= w_["o0"])[:45]
+        print(f"AVISO ENTRADA: el recurso {c_} en {_mm(f_)} entra {d:+.1f} s respecto al inicio de su frase («{txt}…»): "
+              + ("tarde, a mitad de frase: adelántalo al inicio de la frase" if d > 0.3 else "demasiado pronto, en la frase anterior"))
+    if _tot: print(f"Recurso al inicio de su frase: {100 * _bien // _tot} % de {_tot} (refs: 67–88 %; documental.md § 3)")
 # ---- tráiler-resumen: planos cortos y variados ----
 # Lucas, 2026-11-17: «el primer clip se ve muy largo… si la intro es un recap, los clips tienen que ser llamativos para la
 # retención». Un recurso del tráiler de más de 2,6 s se monta con varios planos (BROLL con lista).

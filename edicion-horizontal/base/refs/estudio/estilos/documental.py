@@ -35,3 +35,6 @@ MUSICA_NIVELES = {"BASE": -21.5, "SINVOZ": -9.0, "SECCION": -9.0}
 # si no, paso3 se para con MISMO CLIP; lo inevitable va en REPETIR_CLIP_OK de plan.py. Base: False (solo REPETIDO, el
 # mismo tramo). Ver documental.md § 5 bis.
 UN_CLIP_UNA_VEZ = True
+# El recurso entra al inicio de la frase que lo nombra: paso3 avisa (no para) de los que entran a mitad de frase o
+# demasiado pronto, y da el % al inicio de frase (refs 67–88 %). documental.md § 3. Base: False.
+AVISO_ENTRADA = True

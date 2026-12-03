@@ -69,6 +69,9 @@ Tres familias, todas válidas. **Por defecto, la media** (a decidir con el cread
   del nombre.
 - **Encaje literal** con lo que dice en el 70–85 % de los planos (es lo que se pide en el registro visual y en el stock:
   la especie, el sitio, el objeto exactos). El resto, ambiente del mismo tema; nunca algo que contradiga lo que se dice.
+- **Lo comprueba `paso3_plan.py`** (`AVISO_ENTRADA = True` en `documental.py`): avisa de cada recurso que entra a
+  mitad de frase (más de 0,3 s después de su inicio) o demasiado pronto, y da el % al inicio de frase (refs: 67–88 %).
+  Es aviso, no para: lo que se deja así es a propósito (el segundo nombre de una frase larga, un gag).
 - Cuando en el plano pasa algo (el animal salta, algo se rompe), la **imagen va primero y la voz reacciona 0,5–0,7 s
   después**: no se pega el clímax del plano encima de la palabra.
 
@@ -104,7 +107,21 @@ también míralos y analízalos para tener un contexto del vídeo y que encaje m
 vídeos de stock o planos durante el vídeo: es mejor que haya variedad». Antes la base pedía 2–3 candidatos por hueco
 (`base/recursos.md` § 5 bis) y solo prohibía repetir el MISMO tramo de un clip; en este estilo eso no basta.
 
-**Antes de buscar, el mapa de temas.** Con el guion o la transcripción ya montada, una lista de TODO lo que se nombra
+**Antes de buscar nada, la ficha del vídeo** (`trabajo/ficha_documental.md`, Lucas, 2026-12-03: «que se entienda todo
+el contexto del vídeo para buscar los mejores vídeos y ponerlos en el momento concreto»). Se lee la transcripción montada
+ENTERA y se escribe, corto:
+- **De qué va y qué defiende**: el tema y la tesis o el giro, en dos líneas.
+- **Dónde y cuándo**: el lugar (país, hábitat, interior o exterior) y la época de lo que se cuenta.
+- **Lo que se nombra, en su forma exacta**: cada especie con su nombre científico, cada sitio, objeto o persona tal
+  cual (la hormiga cortadora *Atta*, no «hormigas»). Es lo que se busca en los bancos; lo parecido no vale (§ 3).
+- **El tono de cada bloque**: serio, de asombro, de broma, triste. Decide el plano (uno de broma admite stock fuera de
+  contexto; uno serio, nunca) y si va con música (§ 7).
+- **Lo que NO puede salir**: otra especie parecida, otro continente, otra época, algo que contradiga la tesis.
+Toda búsqueda y toda elección de plano se comprueban contra esta ficha. En las refs, el 64–85 % de los planos
+enseñan justo lo que se nombra y el resto es ambiente del mismo tema, nunca algo que lo contradiga: sin saber de qué
+va el vídeo entero no se llega a eso.
+
+**Después, el mapa de temas.** Con el guion o la transcripción ya montada, una lista de TODO lo que se nombra
 y cuántas veces vuelve cada tema a lo largo del vídeo (la hormiga reina sale en 6 frases → hacen falta 6 planos
 distintos de reinas). Va en `trabajo/stock_candidatos.md` y marca cuánto hay que encontrar de cada cosa.
 
