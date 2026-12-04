@@ -68,6 +68,8 @@ DATOS = []           # (ancla de frase, "CIFRA", "qué es", duración mínima s)
 GOLPES = []          # (ancla, duración s, "PALABRA|SEGUNDA LÍNEA"[, {"y": 0.62}]): palabra-golpe grande abajo (o más arriba, si abajo está lo que se enseña)
 NOTAS = []           # (ancla, retardo s, duración s, "*comentario del editor*"): PROPUESTAS, se validan con el creador
 
+# ---- Voz limpia (ruido de fondo): paso2_voz.py avisa con AVISO RUIDO y, con Adobe y el sí de quien edita, usa la voz que
+# devuelve Adobe Enhance Speech (voz_limpia.py; preferencias → Audio). Para dejar este vídeo con el audio del bruto: VOZ_LIMPIA = False
 # ---- Efectos de sonido: por defecto, uno suave por gráfico (paso5_audio.py). Para cambiarlos o quitarlos: SFX = {"dato": ("pop", 0.2)}
 
 # ---- Música: SOLO donde toca (30-40 % del vídeo) salvo que el creador la lleve seguida (su preferencias.md): entonces,

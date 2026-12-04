@@ -178,7 +178,8 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
    `frases.py` (**frases a medias**: cada pieza con lo que se dice justo antes y después; cada aviso se resuelve
    alargando hasta el borde de la frase, o se apunta en `OK_A_MEDIAS` del EDL por qué vale; y **la misma idea dos
    veces** (`REPITE`): la retoma se corta y se queda la toma buena, o se apunta en `OK_REPITE` por qué va) →
-   `paso2_voz.py` → `comprobar_voz.py` (ratio ≥ 0,97 y ninguna palabra comida o repetida en un corte; si no, corrige
+   `paso2_voz.py` (mide el ruido de fondo: con `AVISO RUIDO` y Adobe en su Chrome, la voz se limpia con Adobe Enhance
+   Speech tras confirmarlo, `voz_limpia.py`; preferencias → Audio) → `comprobar_voz.py` (ratio ≥ 0,97 y ninguna palabra comida o repetida en un corte; si no, corrige
    el EDL; y cada `HUECO` —silencio de más de 1,5 s dentro de lo hablado: se corta o se enseña el gesto con su sonido— y
    cada `VOZ SIN TEXTO` —casi siempre quien graba dando indicaciones: fuera— se resuelve; y cada `AVISO ESTIRADA` de
    `paso1_alinear.py` —ahí suena algo que Whisper no transcribió, casi siempre una orden de rodaje—, con `retranscribir.py`).

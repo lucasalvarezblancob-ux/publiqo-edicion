@@ -111,3 +111,15 @@ el título enorme junto a la cara. Se sigue prometiendo solo lo que el vídeo cu
 {"id": "G010", "fecha": "2026-11-27", "tipo": "regla", "nombre": "MINIATURAS_DESDE_CERO",
  "regla_antes": "Las miniaturas parten de un fotograma real del vídeo (A.jpg, A2.jpg) y la IA lo rehace exagerando lo que hay, con aspecto de foto de móvil, luz natural y fondo desenfocado si no es el contenido; el molde de postal desde cero solo cuando el creador lo prefiere (titulos-miniaturas.md, regla 24 antigua)."}
 ```
+
+## G011 — Voz con ruido de fondo: se detecta y, si tiene Adobe, se limpia (2026-12-04)
+Lucas: «si se detecta mucho ruido de fondo, se puede pasar el audio por Adobe para reducir el ruido de fondo; esto en todos
+los estilos, si se detecta ruido de fondo y si la persona tiene Adobe Pro». `paso2_voz.py` mide el ruido de cada bruto
+hablado (`voz_limpia.py`) y avisa (`AVISO RUIDO`); con Adobe en su Chrome y el sí de quien edita, las frases usadas de los
+brutos con ruido pasan por Adobe Enhance Speech y el montaje usa esa voz (preferencias → Audio).
+Antes: nunca se medía el ruido ni se limpiaba la voz (solo paso alto suave, y subtítulos donde se oye mal).
+Deshacer: `VOZ_LIMPIA = False` en su `ajustes.py` (ni aviso ni voz limpia).
+```json
+{"id": "G011", "fecha": "2026-12-04", "tipo": "ajuste", "nombre": "VOZ_LIMPIA", "antes": false, "ahora": true,
+ "regla_antes": "No se medía el ruido de fondo ni se limpiaba la voz: el audio del bruto tal cual (paso alto suave y ganancia)."}
+```

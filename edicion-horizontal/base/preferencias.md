@@ -597,6 +597,32 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
 ## Audio
 - **La voz del bruto es el audio.** Proceso mínimo: paso alto suave y ganancia; sin compresión fuerte ni reducción de
   ruido que la deje enlatada. Fundido de 8 ms en cada corte.
+- 2026-12-04 — **Si hay ruido de fondo y tiene Adobe, la voz se limpia con Adobe Enhance Speech** (todos los estilos; G011).
+  Por qué: Lucas, «si se detecta mucho ruido de fondo, se puede pasar el audio por Adobe para reducir el ruido de fondo;
+  esto en todos los estilos, si se detecta ruido de fondo y si la persona tiene Adobe Pro».
+  - **Detectar**: `paso2_voz.py` mide cada bruto hablado (`voz_limpia.py`: la voz en las piezas contra el fondo del bruto
+    entero) y escribe `AVISO RUIDO` con los brutos por debajo de `RUIDO_SNR` (20 dB; voz de cerca en sitio tranquilo:
+    40 o más; calle, viento, coches o gente: 10–20). Solo avisa si hay ≥ 30 s de voz con ruido.
+  - **¿Tiene Adobe?** Lo dice `personal/bancos.md` (línea «Adobe Enhance Speech», `base/recursos.md` § 5 bis); si no
+    está, se hace la prueba de sesión en `https://podcast.adobe.com/enhance`. Claude nunca inicia sesión ni paga Premium.
+  - **Confirmar con quien edita, una vez por vídeo** (se sube su audio a Adobe): «La voz tiene ruido de fondo en <brutos>
+    (SNR <n> dB). ¿La paso por Adobe Enhance Speech? Subo solo las frases usadas de esos brutos (<min> min) y bajo el
+    resultado». Ese sí vale para subir y bajar todas las partes del vídeo.
+  - **Pasos**: `voz_limpia.py preparar` (solo los brutos con ruido; `--todo` para todos) → en Claude in Chrome, pestaña
+    nueva en Enhance Speech, se sube cada `trabajo/limpio/subir_N.wav` (`file_upload`), se baja el resultado y
+    `voz_limpia.py meter <descarga> N` (comprueba duración y desfase, y dice cuánto ha mejorado) → se borra la descarga →
+    `paso2_voz.py` y `comprobar_voz.py`. Si la página deja elegir la intensidad, no al máximo (≈ 70–80 %): al 100 % la voz
+    suena enlatada, que es justo lo que la regla de arriba evita; lo que funcione se apunta en las notas de `bancos.md`.
+  - **Límites**: con la cuenta gratis de Adobe, 30 min y 500 MB por archivo y 1 h al día (`preparar` corta en partes de 28
+    min); Premium, 2 h por archivo y 4 h al día. Si no llega el día, se sigue al siguiente o se pregunta.
+  - **Antes de seguir, quien edita escucha 20–30 s** de una pieza limpia (Claude no oye): si suena metálica o enlatada,
+    `VOZ_LIMPIA_ORIGINAL = 0.1` en su `ajustes.py` (mete un poco del original) o se vuelve a pasar con menos intensidad.
+  - **Si cambia el EDL**, solo se sube lo nuevo: la voz limpia se guarda por tramo de bruto (`trabajo/limpio/`), no por
+    montaje; `paso2_voz.py` avisa (`AVISO VOZ LIMPIA`) si un bruto limpiado tiene piezas nuevas sin limpiar.
+  - **Sin Adobe**: si tiene clave de ElevenLabs, se ofrece lo mismo con `estudio/scripts/aislar-voz.mjs subir_N.wav
+    salida.mp3` y `meter`; si no, se queda el audio del bruto, con subtítulos donde se oye mal, y se le dice una vez.
+  - **Un vídeo sin limpiar**: `VOZ_LIMPIA = False` en `plan.py`; un creador: `deshacer_cambio.py <creador> G011`.
+    `trabajo/limpio/` se borra con el resto de `trabajo/` al cerrar el vídeo.
 - **Mezcla final −14 LUFS integrados, pico real ≤ −1,5 dB**, en dos pasadas (`paso5_audio.py`). Mide el archivo final.
 - 2026-11-11 — **Música solo cuando toca**, no cama continua: gancho + título + arranque, entrada de cada sección (rótulo
   + ~10–14 s), secuencias de planos sin voz, mapas, la frase emotiva y el cierre. Orientación: **30–40 % del vídeo,

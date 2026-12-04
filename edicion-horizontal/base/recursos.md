@@ -165,6 +165,9 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
    Lo mismo en `https://stock.adobe.com/` (Adobe Stock, primero en el estilo documental; Lucas, 2026-12-03): sesión
    iniciada o no, y qué cubre el plan. Si `bancos.md` ya existe sin la línea de Adobe Stock, se prueba la primera vez
    que un documental necesite stock y se añade.
+   Y en `https://podcast.adobe.com/enhance` (Adobe Enhance Speech, para limpiar la voz con ruido de fondo en todos los
+   estilos; preferencias → Audio, G011): sesión iniciada o no, y si es Premium o gratis (límites). Si `bancos.md` ya
+   existe sin esa línea, se prueba la primera vez que salga un `AVISO RUIDO` y se añade.
 3. Si no hay Claude in Chrome o no se puede comprobar, se pregunta en una línea: «¿tienes Shutterstock (música y/o
    vídeo)? ¿lo abro con Claude in Chrome en este ordenador?».
 4. Se escribe `personal/bancos.md`:
@@ -173,6 +176,7 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
    - Shutterstock: SÍ | NO | SIN SESIÓN — por Claude in Chrome, navegador «<nombre que da switch_browser>»
      - cubre: música sí/no · vídeo sí/no · imágenes sí/no · créditos: <n o «no se ve»>
    - Adobe Stock: SÍ | NO | SIN SESIÓN — cubre: vídeo sí/no · imágenes sí/no · créditos: <n o «no se ve»>
+   - Adobe Enhance Speech: SÍ (Premium | gratis) | SIN SESIÓN — para la voz con ruido; intensidad que funcionó: <n o «—»>
    - Otros bancos: …
    - Notas: (lo que falle al descargar, cambios de la web)
    ```
