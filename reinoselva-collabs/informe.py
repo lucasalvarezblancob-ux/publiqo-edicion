@@ -170,7 +170,7 @@ def embudo(contactos, pista):
     neg = [c for c in contactados if c["clase"] == "negociando"]
     n = len(contactados)
     pc = lambda x: f" ({round(100 * len(x) / n)} %)" if n else ""
-    return (f'<div class="tarjeta"><h3><span class="punto" style="background:{color}"></span>{nombre}</h3>'
+    return (f'<div class="tarjeta"><h3><span class="punto" style="background:{color}"></span>{ICONO[pista]} {nombre}</h3>'
             + barra_h("Contactados", n, n, color)
             + barra_h("Respondieron", len(resp), n, color, pc(resp))
             + barra_h("Negociando", len(neg), n, color, pc(neg))
@@ -219,9 +219,14 @@ def tabla_variantes(variantes):
             f'<th>Sí</th><th>Notas</th></tr>{"".join(filas)}</table>')
 
 
+ICONO = {"C": "🎬", "P": "🛒"}
+TINTA = {"C": "#FFF8E6", "P": "#0A1808"}
+
+
 def chip(pista):
     n, c = PISTAS.get(pista, ("—", "#3A7323"))
-    return f'<span class="chip" style="--c:{c}">{esc(n)}</span>'
+    return (f'<span class="chip" style="--c:{c};--t:{TINTA.get(pista, "#0A1808")}">'
+            f'<span aria-hidden="true">{ICONO.get(pista, "")}</span> {esc(n)}</span>')
 
 
 def debe(d):
@@ -356,7 +361,8 @@ def construir(datos):
         prog = (f'<div class="prog" hidden><label for="p-{esc(cid)}">Fecha de envío</label>'
                 f'<input type="date" id="p-{esc(cid)}" min="{esc(t.get("fecha", HOY.isoformat()))}"></div>') if editable else ""
         clase = "decision" + (" mensaje" if tipo == "borrador" else "") + borde
-        return (f'<div class="{clase}" data-tipo="{tipo}" data-id="{esc(cid)}" data-marca="{esc(d.get("marca"))}" data-pista="{esc(d.get("pista"))}">'
+        color_p = PISTAS.get(d.get("pista"), ("", "#3A7323"))[1]
+        return (f'<div class="{clase}" style="--c:{color_p}" data-tipo="{tipo}" data-id="{esc(cid)}" data-marca="{esc(d.get("marca"))}" data-pista="{esc(d.get("pista"))}">'
                 f'{chip(d.get("pista"))}<h4>{esc(d.get("marca"))}</h4><p class="preg">{esc(preg)}</p>'
                 + ult + hilo + extra + caja
                 + f'<div class="resp-form" hidden><div class="opciones">{bot}</div>{prog}'
@@ -409,7 +415,7 @@ def construir(datos):
         items = [f"📧 {esc(e.get('marca'))} <small>{esc(e.get('variante', ''))}</small>" for e in d.get("emails") or []]
         items += [f"💬 {esc(e.get('marca'))} <small>{esc(e.get('handle', ''))}</small>" for e in d.get("dms") or []]
         items += [f"↩️ seguimiento: {esc(s.get('marca') if isinstance(s, dict) else s)}" for s in d.get("seguimientos") or []]
-        enviados.append(f'<div class="tarjeta"><h3><span class="punto" style="background:{PISTAS[p][1]}"></span>{PISTAS[p][0]}</h3>'
+        enviados.append(f'<div class="tarjeta"><h3><span class="punto" style="background:{PISTAS[p][1]}"></span>{ICONO[p]} {PISTAS[p][0]}</h3>'
                         + ("<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>" if items else '<p class="vacio">Nada enviado.</p>')
                         + "</div>")
 
@@ -447,25 +453,28 @@ h2{{font-size:26px;color:var(--leaf);margin-bottom:12px}}h3{{font-size:20px;disp
 .grid2{{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}}
 .tarjeta{{background:var(--eye);border:2px solid var(--ink);border-radius:18px;padding:16px 18px}}
 .punto{{width:14px;height:14px;border-radius:4px;display:inline-block}}
-.decision{{background:#fff;border:2px solid var(--tongue);border-radius:16px;padding:14px 16px;margin-bottom:10px}}
+.decision{{background:#fff;border:2px solid var(--sand);border-left:12px solid var(--c);border-radius:16px;padding:14px 16px;margin-bottom:10px}}
 .decision h4{{margin:6px 0 4px;font-size:17px}}.opciones{{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}}
 .opciones button,.guardar{{border:2px solid var(--ink);background:var(--eye);border-radius:999px;padding:8px 16px;min-height:44px;font:inherit;font-weight:700;cursor:pointer}}
-.opciones button.on{{background:var(--selva);color:var(--eye)}}.guardar{{background:var(--gold)}}.resp-form textarea{{width:100%;font-family:inherit;font-size:16px;line-height:1.4;border:2px solid var(--ink);border-radius:12px;padding:8px 10px;margin-bottom:8px}}
+.opciones button.on{{background:var(--ink);color:var(--eye)}}.guardar{{background:var(--ink);color:var(--eye)}}.resp-form textarea{{width:100%;font-family:inherit;font-size:16px;line-height:1.4;border:2px solid var(--ink);border-radius:12px;padding:8px 10px;margin-bottom:8px}}
 .estado-r{{margin-left:10px;font-weight:700;color:var(--selva)}}.aviso-chat{{background:#FDE4D3;border-radius:12px;padding:8px 12px}}.decision p{{margin:4px 0}}.borrador{{color:var(--muted)}}
 .texto{{white-space:pre-wrap;background:var(--paper);border:1px solid var(--sand);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:15px;line-height:1.45}}
 .texto span{{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px;white-space:normal}}
-.mensaje{{border-color:var(--selva)}}
+.mensaje{{border-style:solid}}
 .prio{{font-weight:800;font-size:13px;padding:3px 10px;border-radius:999px;white-space:nowrap}}
-.p-urg{{background:#B42318;color:#fff}}.p-seg{{background:#1F5FD1;color:#fff}}.p-med{{background:var(--gold);color:var(--ink)}}
+.p-urg{{background:#B42318;color:#fff}}.p-seg{{background:#1F5FD1;color:#fff}}.p-med{{background:#6941C6;color:#fff}}
 .p-esp{{border:2px dashed var(--selva);color:var(--selva)}}.p-new{{border:2px solid var(--sand);color:var(--muted)}}
-.decision.d-urg{{border-color:#B42318}}.decision.d-seg{{border-color:#1F5FD1}}
+.decision.d-urg{{border-color:#B42318;border-left-color:var(--c)}}.decision.d-seg{{border-color:#1F5FD1;border-left-color:var(--c)}}
+.verpista{{position:sticky;top:0;z-index:4;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--paper);padding:10px 0;border-bottom:2px solid var(--sand)}}
+.verpista button{{font:inherit;font-weight:700;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;background:var(--eye);cursor:pointer;min-height:40px}}
+.verpista button.on{{background:var(--ink);color:var(--eye)}}.verpista button[data-v=C].on{{background:#1F6E2B;border-color:#1F6E2B}}.verpista button[data-v=P].on{{background:#F2910A;border-color:#F2910A;color:var(--ink)}}
 .codigos{{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 12px;color:var(--muted);font-size:14px}}
 .ult{{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--muted);font-size:14px}}.ult b{{color:var(--ink)}}
 .hilo{{margin:8px 0}}.hilo summary{{font-weight:700;color:var(--muted);margin-bottom:6px}}
 .msg{{border-radius:12px;padding:8px 12px;margin-bottom:6px;max-width:92%}}.msg.ellos{{background:var(--paper);border:1px solid var(--sand)}}
 .msg.yo{{background:#E3F0DA;margin-left:auto}}.mq{{font-size:12px;color:var(--muted);margin:0 0 2px!important}}.mt{{white-space:pre-wrap;margin:0!important}}
 .et-texto{{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:8px 0 4px}}
-textarea.ed{{width:100%;font-family:inherit;font-size:15px;line-height:1.45;border:2px solid var(--selva);border-radius:12px;padding:10px 12px;background:var(--paper)}}
+textarea.ed{{width:100%;font-family:inherit;font-size:15px;line-height:1.45;border:2px solid var(--ink);border-radius:12px;padding:10px 12px;background:var(--paper)}}
 .prog{{display:flex;flex-direction:column;gap:4px;max-width:240px;margin-bottom:8px}}.prog[hidden],.resp-form[hidden]{{display:none}}.prog input{{font:inherit;border:2px solid var(--ink);border-radius:10px;padding:6px 10px}}
 .opciones button[data-o="programar"].on{{background:#1F5FD1;color:#fff}}
 .conseg{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}}.conseg li{{background:#fff;border:2px solid var(--lima);border-radius:999px;padding:4px 12px}}
@@ -473,7 +482,7 @@ textarea.ed{{width:100%;font-family:inherit;font-size:15px;line-height:1.45;bord
 .tctl input,.tctl select,.tctl button,.pag button{{font:inherit;border:2px solid var(--ink);border-radius:999px;padding:6px 12px;background:var(--eye);min-height:40px}}
 .tctl button,.pag button{{cursor:pointer;font-weight:700}}.pag{{display:flex;gap:12px;align-items:center;justify-content:flex-end;margin-top:10px}}.pag button:disabled{{opacity:.4;cursor:default}}
 th button{{all:unset;cursor:pointer;font-weight:700}}th[aria-sort=ascending] button::after{{content:" ▲"}}th[aria-sort=descending] button::after{{content:" ▼"}}th button:focus-visible{{outline:2px solid var(--selva)}}
-.scroll{{overflow-x:auto}}td.ellos{{font-weight:700;color:var(--duna)}}#todos-ok{{border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}}
+.scroll{{overflow-x:auto}}td.ellos{{font-weight:700;color:var(--duna)}}#todos-ok{{background:var(--ink);color:var(--eye);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}}
 .fila-barra{{display:grid;grid-template-columns:120px 1fr 90px;align-items:center;gap:10px;margin:8px 0}}
 .fb-pista{{height:16px;background:var(--sand);border-radius:4px;overflow:hidden}}.fb-barra{{display:block;height:100%;border-radius:0 4px 4px 0}}
 .fb-val{{font-weight:700;font-variant-numeric:tabular-nums}}.fb-et{{font-weight:600}}
@@ -487,7 +496,7 @@ table{{width:100%;border-collapse:collapse;background:var(--eye);border:2px soli
 th{{background:var(--leaf);color:var(--eye);text-align:left;padding:8px 10px;font-weight:600}}td{{padding:7px 10px;border-top:1px solid var(--sand);vertical-align:top}}
 tr.vencido td{{background:#FDE4D3}}.celda-barra{{white-space:nowrap}}.mini{{display:inline-block;height:10px;border-radius:0 3px 3px 0;margin-right:6px;max-width:120px}}
 .notas{{color:var(--muted);font-size:13px}}td.ellos{{color:var(--duna);font-weight:700}}
-.chip{{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700;border:2px solid var(--c);color:var(--ink);white-space:nowrap}}
+.chip{{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:800;background:var(--c);border:2px solid var(--c);color:var(--t,var(--ink));white-space:nowrap}}
 .estado{{padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700;background:var(--sand)}}
 .e-si{{background:var(--lima)}}.e-negociando{{background:var(--gold)}}.e-respondio{{background:#CFE8C2}}.e-rechazado{{background:#F3C9B8}}
 .filtros{{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}}.filtros button{{border:2px solid var(--ink);background:var(--eye);border-radius:999px;padding:4px 12px;font:inherit;cursor:pointer}}
@@ -500,6 +509,10 @@ footer{{text-align:center;color:var(--muted);font-size:12px;padding:20px}}
 <main>
 <section><div class="resumen">{esc(t.get("resumen", "Sin resumen de tanda."))}</div></section>
 <section><div class="tiles">{tiles_html}</div></section>
+<div class="verpista" role="group" aria-label="Ver tarjetas de"><span class="nota" style="margin:0">Ver tarjetas de:</span>
+<button type="button" data-v="" class="on">Las dos</button>
+<button type="button" data-v="C">🎬 Colaboraciones ({sum(1 for d in decis + borr if d.get("pista") == "C")})</button>
+<button type="button" data-v="P">🛒 Proveedores ({sum(1 for d in decis + borr if d.get("pista") == "P")})</button></div>
 {f'<section><h2>Mantener el hilo abierto</h2><p class="nota">Marcas que dijeron sí o estaban negociando y se han quedado paradas. Lo último que nos dijeron y lo que les contestaría para seguir en contacto sin comprometer nada. Retócalo y elige «Enviar así», «Programar» (con fecha) o «No enviar».</p>{LEYENDA_PRIO}{hilos_html}</section>' if hilos_html else ""}
 <section><h2>Necesitan tu decisión</h2>{LEYENDA_PRIO}<p class="nota">Primero lo que te toca contestar a ti (lo más antiguo arriba); después, lo que esperamos de ellos.</p><p id="hint-decis" class="nota">Contéstame en el chat de Claude.</p>{decis_html}</section>
 {f'<section><h2>Mensajes nuevos para revisar ({len(borr)})</h2><p class="nota">Así saldrían. Dale a «Enviar así», corrige lo que no te guste o descártalo. Con lo que corrijas aprendo cómo te gusta escribir.</p><p><button type="button" id="todos-ok" class="guardar" hidden>Enviar así todos los que no he tocado</button></p>{borr_html}</section>' if borr else ""}
@@ -533,7 +546,7 @@ const esc=x=>String(x==null?'':x).replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;
 const clave=(r,k)=>k==='e'?EO[r.e]:String(r[k]||'').toLowerCase();
 const COLS=[['p','Pista'],['m','Marca'],['em','Email usado'],['ig','Instagram'],['fe','Email'],['dm','DM'],['sg','Seguimiento'],['u','Último'],['e','Estado'],['px','Próximo paso'],['rv','Revisado']];
 function celda(r,k){{
- if(k==='p')return '<span class="chip" style="--c:'+(r.p==='C'?'#1F6E2B':'#F2910A')+'">'+esc(r.pn)+'</span>';
+ if(k==='p')return '<span class="chip" style="--c:'+(r.p==='C'?'#1F6E2B;--t:#FFF8E6':'#F2910A;--t:#0A1808')+'"><span aria-hidden="true">'+(r.p==='C'?'🎬':'🛒')+'</span> '+esc(r.pn)+'</span>';
  if(k==='m')return '<b>'+esc(r.m)+'</b>';
  if(k==='e')return '<span class="estado e-'+esc(r.e)+'">'+esc(r.en)+'</span>';
  return esc(r[k]);
@@ -558,6 +571,11 @@ $('prev').onclick=()=>{{if(st.pg>0){{st.pg--;pinta();}}}};
 $('next').onclick=()=>{{st.pg++;pinta();}};
 document.querySelectorAll('#contactos th').forEach(th=>th.querySelector('button').onclick=()=>{{const k=th.dataset.k;st.dir=(st.k===k)?-st.dir:1;st.k=k;st.pg=0;pinta();}});
 pinta();
+}}
+{{
+const vb=[...document.querySelectorAll('.verpista button')];
+vb.forEach(b=>b.onclick=()=>{{vb.forEach(x=>x.classList.toggle('on',x===b));const v=b.dataset.v;
+ document.querySelectorAll('.decision[data-pista]').forEach(c=>c.style.display=(!v||c.dataset.pista===v)?'':'none');}});
 }}
 {{
 const cards=[...document.querySelectorAll('.decision[data-id]')];
