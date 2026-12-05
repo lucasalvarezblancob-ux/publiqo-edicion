@@ -104,6 +104,7 @@ Negocia **Ramon**. Cuando una marca o proveedor pide o propone algo que negocia 
 - Cada pista tiene su pitch, lo que se ofrece y lo que se pide: `references/colaboraciones.md` y `references/proveedores.md`. Personaliza cada email (algo real de la marca, el producto concreto, en qué vídeo, animal o recinto encajaría) y su DM.
 - **Cómo escribir**: `references/escribir.md`. Que suene a Ramon, con personalidad, hecho para ese negocio (algo real de ellos + dónde encaja en el Reino) y vendiendo bien el proyecto. Nada de plantillas.
 - **Idioma**: **español** si quien lo lee es de España (marca española o su oficina, distribuidor o agencia en España); **inglés** para todas las demás (nada de francés, alemán, italiano…). Si dudas, inglés.
+- **Promoción en todo**: en los dos tipos de mensaje (colaboraciones y proveedores) di siempre que la marca sale en **Instagram, TikTok y YouTube de Reino Selva y de RayWild**.
 - **Presentación: las dos cuentas siempre juntas**, con **Reino Selva (español) primero**, porque es la que más alcance tiene, y **RayWild** (inglés) como alcance extra. Vale tanto en español como en inglés: en inglés, «Reino Selva, and its English channel RayWild». En la pista P, la tienda (en inglés, la versión inglesa).
 - **Datos**: usa solo los números de `CONFIG.md` (`stats`) o del media kit. Nunca los inventes ni los redondees al alza. Audiencia: solo lo que diga CONFIG.
 - **Firma**: la de CONFIG para cada correo (texto plano; sustituye a la automática del webmail si duplica).
@@ -138,6 +139,7 @@ Con los 10 emails y los 10 DMs redactados (y antes de enviarlos):
 Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). Cómo: `references/enviar-email.md` (Gmail y otros webmails). Un email por llamada de JS (los bucles largos superan el timeout). Al final, verifica en **Enviados** de cada buzón que salieron todos y desde la dirección correcta.
 
 ## 7. Enviar los DMs (Instagram @reinoselva)
+**Todos los DMs salen de @reinoselva**, también los de marcas de fuera de España, porque es la cuenta con más seguidores. Se escriben en el idioma que toca (español o inglés). No uses @raywild10 para escribir a marcas.
 1. Abre `instagram.com/<handle>/`. Si sale "Sorry, this page isn't available", busca el handle correcto (web de la marca) y corrige el registro.
 2. `find` → botón **Message** del perfil → clic. El primer clic suele dar "Something went wrong": espera 3 s y vuelve a pulsar.
 3. Se abre un chat flotante abajo a la derecha. **Si ya hay mensajes nuestros, no envíes** (evita duplicados).

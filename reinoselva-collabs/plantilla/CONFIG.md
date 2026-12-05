@@ -32,7 +32,7 @@ Proveedores:
 ```
 
 ## Instagram y TikTok
-- cuenta_dm: @reinoselva (todo el setup en el mismo Chrome: Gmail, Instagram, TikTok)
+- cuenta_dm: @reinoselva, para todas las marcas, también las de fuera de España (es la que más seguidores tiene; todo el setup en el mismo Chrome: Gmail, Instagram, TikTok)
 - tiktok: @reinoselva (solo para revisar si alguna marca escribe por ahí)
 
 ## Datos para los mensajes (solo estos, nunca inventados)
@@ -62,6 +62,7 @@ Proveedores:
 
 ## Pista P · Proveedores
 - condiciones con DFT REPTILE (el modelo):
+- países de los proveedores: cualquiera mientras el producto llegue bien (España, Europa, Reino Unido, EE. UU.); ajustar con el brief
 - categorías que quiere en la tienda:
 - otros productos y marcas que ya usa y querría vender:
 - marcas o productos vetados:

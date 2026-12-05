@@ -22,7 +22,8 @@ Es un proyecto **único**: hay que transmitirlo en 2–3 frases, elegidas según
 - **Escala real**: más de 100 animales, recintos enteros (un bosque inundable amazónico en una sala de 10×5 m, estanques de cuatro continentes, un Kalahari para suricatas).
 - **Audiencia que mira de verdad**: series por capítulos que la gente sigue y vuelve a ver meses después, personajes que el público ya conoce (Zafira, Hilary, Brutus, Ragnar…), mucho alcance más allá de sus seguidores (cifras de CONFIG).
 - **Dos marcas, dos idiomas**: **Reino Selva** en español (la que más alcance tiene, siempre primero) y **RayWild**, su versión en inglés con público global. Una marca que entra, sale en las dos si quiere.
-- **Tres redes**: YouTube (vídeos largos), Instagram y TikTok (reels y vídeos cortos casi a diario).
+- **Tres redes en cada marca**: YouTube (vídeos largos), Instagram y TikTok (reels y vídeos cortos casi a diario).
+- ⚠️ **En todos los mensajes, de las dos pistas, se mencionan las dos marcas** (Reino Selva y RayWild) **y que la promoción sale en todas sus redes**: Instagram, TikTok y YouTube. Es parte de lo que se ofrece, no un detalle.
 - **Documentales de animales** (del Reino y de fuera): el formato más fácil de patrocinar.
 - Para la tienda (pista P): el producto se ve **funcionando** en recintos reales, que es lo que lo vende; la tienda es la del propio canal.
 Elige los 2–3 argumentos que más le importan a ese negocio (a una plataforma de documentales, los documentales; a una marca de herramientas, la obra). No los metas todos.

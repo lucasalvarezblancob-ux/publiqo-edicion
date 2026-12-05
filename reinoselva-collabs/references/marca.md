@@ -38,7 +38,7 @@ Emisores cerámicos de calor para las madrigueras, iluminación UVB, pienso para
 **No ha colaborado con ninguna marca todavía** (Lucas, 05-12-2026; tampoco se ven patrocinios en sus canales). Es una ventaja que se puede usar: «aún no he metido ninguna marca en el canal». Publiqo le lleva estrategia y guiones desde abril de 2026: la propuesta se apoya en el **crecimiento reciente** y en el **alcance fuera de sus seguidores**, con las cifras de CONFIG.
 
 ## Cómo se presenta en los mensajes
-- **Siempre las dos cuentas juntas, Reino Selva primero** (la de español es la que más alcance tiene) y RayWild como su versión en inglés (Lucas, 05-12-2026). Las cifras, sumadas o por cuenta, de CONFIG.
+- **Siempre las dos cuentas juntas, Reino Selva primero** (la de español es la que más alcance tiene) y RayWild como su versión en inglés, **y siempre todas las redes** (Instagram, TikTok y YouTube de cada una): la promoción, tanto en colaboraciones como con proveedores, sale en todas (Lucas, 05-12-2026). Las cifras, sumadas o por cuenta, de CONFIG.
 - **Pista C** (como creador): «Soy Ramon, de Reino Selva: construyo ecosistemas vivos desde cero y lo cuento en YouTube, Instagram y TikTok, en español y en inglés (RayWild)» + la serie o el animal donde encaja el producto. En inglés: «I'm Ramon from Reino Selva, and its English channel RayWild…».
 - **Pista P** (como tienda): «Soy Ramon, de Reino Selva Shop, la tienda del canal Reino Selva» + por qué ese producto encaja en la tienda y en los vídeos.
 - Nunca exagerar: ni cifras infladas ni «el mayor canal de…».

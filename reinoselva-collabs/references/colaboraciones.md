@@ -13,6 +13,7 @@ Antes de cada tanda: categorías y marcas **vetadas** de CONFIG. Nunca: marcas q
 Prioriza **marcas medianas y especialistas**: las enormes casi nunca contestan a un correo en frío. En las grandes, busca su agencia o su responsable de influencers en España.
 
 ## Qué se ofrece
+- **Siempre las dos marcas y todas las redes**: la propuesta es salir en **Instagram, TikTok y YouTube de Reino Selva y de RayWild** (Lucas, 05-12-2026). Dilo en todos los mensajes.
 - **De pago (lo que buscamos)**: integración dentro de un vídeo largo (YouTube ES y/o EN), vídeo dedicado, Short/reel, stories, enlace en la descripción, packs. Tarifas: **solo las de CONFIG y solo cuando la marca pregunte o Reino lo autorice**. En frío no se ponen precios: se abre la conversación.
 - **A cambio de producto**: solo **integración** (el producto se usa y se ve en sus vídeos y stories, mencionando la marca) y solo si el valor supera el mínimo de CONFIG. **Vídeo dedicado o review = siempre de pago.** Si una marca pide vídeo dedicado por producto, reconduce a integración o a tarifa, y avisa a Reino.
 - **Argumentos** (con las cifras de CONFIG; cómo venderlos en `escribir.md`): proyecto único (ecosistemas vivos desde cero, sin decorados), aún sin ninguna marca en el canal, vídeos largos que se siguen viendo meses después (series por capítulos), público adulto con casa, jardín y mascotas, alcance fuera de sus seguidores, dos idiomas (Reino Selva + RayWild), personajes que la audiencia ya conoce, y documentales de animales (del Reino y de fuera) que encajan con marcas de divulgación y naturaleza.
@@ -34,7 +35,7 @@ Asunto (variantes de partida, se miden en METRICAS):
 - **C-C**: «<Producto> en mi próxima obra · Reino Selva».
 
 ## DM (≈ 50 palabras)
-Mismo ángulo en corto. Si ya hay email: «Os acabo de escribir a <email> sobre una colaboración en Reino Selva (construyo ecosistemas vivos y lo cuento en YouTube). ¿Con quién podría hablarlo?». Sin email: el pitch en tres frases + la pregunta.
+Mismo ángulo en corto, en el idioma que toca. Si ya hay email: «Os acabo de escribir a <email> sobre una colaboración en Reino Selva y RayWild (construyo ecosistemas vivos y lo cuento en YouTube, Instagram y TikTok, en español y en inglés). ¿Con quién podría hablarlo?». Sin email: el pitch en tres frases + la pregunta.
 
 ## Registro (`colaboraciones/REGISTRO.md`)
 Columnas: #, marca, país, categoría, Instagram, email verificado (y dónde se vio), qué producto o formato encaja, prioridad, estado, notas. Cada contacto, también en `CONTACTOS.md`.
