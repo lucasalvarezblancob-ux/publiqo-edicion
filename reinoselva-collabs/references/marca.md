@@ -17,7 +17,7 @@ Léelo antes de redactar. Es información pública (canales, media kit 2026, cas
 | TikTok | **@reinoselva** · RayWild: @raywild1 | |
 | Tienda | **Reino Selva Shop** (Shopify; en inglés se presenta como RayWild) | merch propio + productos para animales de proveedores (DFT REPTILE el primero) |
 
-Referencia (media kit oct-2026): +111K seguidores en 3 redes, ~1,15 M visualizaciones en 30 días; mercados principales **España, Argentina y México**; público adulto (sobre todo 25–54), con casa, jardín y mascotas. RayWild: público angloparlante global (EE. UU., India, Australia, Reino Unido).
+Referencia (media kit oct-2026): +111K seguidores en 3 redes (YouTube 55,3K, Instagram 37,2K, TikTok 18,8K), ~1,15 M visualizaciones en 30 días (Instagram 445K, TikTok 593K, YouTube 112K). A 05-12-2026: Instagram ~40K y TikTok 20,1K (Lucas). mercados principales **España, Argentina y México**; público adulto (sobre todo 25–54), con casa, jardín y mascotas. RayWild: público angloparlante global (EE. UU., India, Australia, Reino Unido).
 
 ## Contenido
 - **Series de construcción** que avanzan por capítulos: **La Várzea** (bosque inundable amazónico en una sala de 10×5 m), **Grandes Lagos**, estanques **asiático, ibérico, europeo, norteamericano y koi**, **Kalahari** (suricatas), **Gran Chaco**.
