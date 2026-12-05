@@ -224,9 +224,73 @@ def chip(pista):
     return f'<span class="chip" style="--c:{c}">{esc(n)}</span>'
 
 
+def debe(d):
+    """Quién tiene que contestar: campo `debe`, o según quién escribió el último mensaje de `cita` ("Tú" = nosotros)."""
+    if d.get("debe") in ("nosotros", "ellos"):
+        return d["debe"]
+    cita = d.get("cita") or []
+    return "ellos" if cita and str(cita[-1].get("quien", "")).strip().lower() in ("tú", "tu", "nosotros") else "nosotros"
+
+
+def desde(d, hoy):
+    """(DD-MM, días) desde el mensaje pendiente: campo `desde` o fecha del último mensaje de `cita`."""
+    f = d.get("desde") or ((d.get("cita") or [{}])[-1].get("fecha", "").split(" ")[0] if d.get("cita") else "")
+    m = re.match(r"(\d{1,2})-(\d{1,2})", str(f or ""))
+    if not m:
+        return None, -1
+    dd, mm = int(m.group(1)), int(m.group(2))
+    try:
+        fecha = dt.date(hoy.year if mm <= hoy.month else hoy.year - 1, mm, dd)
+    except ValueError:
+        return f, -1
+    return f"{dd:02d}-{mm:02d}", (hoy - fecha).days
+
+
+def nivel(d, hoy):
+    """Etiqueta de prioridad: (clase, texto, frase) o None si no hay fecha."""
+    f, dias = desde(d, hoy)
+    if f is None:
+        return None
+    if debe(d) == "ellos":
+        if dias >= 7:
+            return "seg", "Toca seguimiento", f"Les escribimos el <b>{f}</b> · llevan {dias} días sin contestar"
+        return "esp", "Esperando su respuesta", f"Les escribimos el <b>{f}</b>"
+    quien = "Pendiente desde el" if d.get("desde_tipo") == "pregunta" else "Te escribieron el"
+    if dias >= 7:
+        return "urg", f"Urgente · {dias} días sin contestar", f"{quien} <b>{f}</b>"
+    if dias >= 3:
+        return "med", f"Lleva {dias} días", f"{quien} <b>{f}</b>"
+    return "new", "Reciente" if dias else "De hoy", f"{quien} <b>{f}</b>"
+
+
+def prioridad(d, hoy):
+    """Primero lo que debemos contestar nosotros (lo más antiguo arriba); después lo que esperamos de ellos."""
+    dias = desde(d, hoy)[1]
+    return (0 if debe(d) == "nosotros" else (1 if dias >= 7 else 2), -dias)
+
+
+LEYENDA_PRIO = ('<div class="codigos"><span><span class="prio p-urg">Urgente</span> te toca contestar, 7+ días</span>'
+                '<span><span class="prio p-seg">Toca seguimiento</span> no nos contestan, 7+ días</span>'
+                '<span><span class="prio p-med">Lleva N días</span> te toca, 3–6 días</span>'
+                '<span><span class="prio p-esp">Esperando su respuesta</span> les escribimos hace menos de 7 días</span>'
+                '<span><span class="prio p-new">Reciente</span> menos de 3 días</span></div>')
+
+
 def construir(datos):
     contactos, variantes, tandas = cargar(datos)
     t = tandas[-1] if tandas else {}
+    try:
+        hoy_t = dt.date.fromisoformat(str(t.get("fecha")))
+    except ValueError:
+        hoy_t = HOY
+    conseguido = []
+    for tt in tandas:
+        for x in tt.get("conseguido") or []:
+            if x and x.lower() not in [y.lower() for y in conseguido]:
+                conseguido.append(x)
+    for c in contactos:
+        if any(c["marca"].lower().startswith(x.lower()) for x in conseguido):
+            c["clase"] = "si"
     logo = b64(SKILL / "marca" / "logo.png", "image/png")
     lilita = b64(SKILL / "marca" / "rs-lilita-one.woff2", "font/woff2")
     archivo = b64(SKILL / "marca" / "rs-archivo-cond-800.woff2", "font/woff2")
@@ -254,38 +318,62 @@ def construir(datos):
         raw = str(d.get("id") or f"{t.get('fecha', HOY.isoformat())}-{t.get('numero', 0)}-{i}")
         return re.sub(r"[^A-Za-z0-9_.~:@+-]", "-", raw)[:120]
 
-    def form(si, no, otra, ph):
-        return ('<div class="resp-form" hidden><div class="opciones">'
-                f'<button type="button" data-o="si">{si}</button><button type="button" data-o="no">{no}</button>'
-                f'<button type="button" data-o="otra">{otra}</button></div>'
-                f'<textarea rows="2" placeholder="{ph}"></textarea>'
-                '<button type="button" class="guardar">Guardar respuesta</button><span class="estado-r" role="status"></span></div>')
+    def tarjeta(d, i, tipo):
+        cid = did(d if d.get("id") else {"id": f"{t.get('fecha', HOY.isoformat())}-{t.get('numero', 0)}-{tipo[0]}{i}"}, i)
+        if tipo == "borrador":
+            canal = "Email" if d.get("canal") == "email" else "DM de Instagram"
+            preg = f"{canal} a {d.get('a', '')}"
+            texto = d.get("texto", "")
+            et = "Así saldría"
+        else:
+            preg = d.get("pregunta", "")
+            texto = d.get("respuesta", "")
+            et = "Lo que les contestaría" + (f" · {d.get('canal')}" if d.get("canal") else "")
+        editable = bool(texto) and d.get("editable", True)
+        nv = nivel(d, hoy_t)
+        ult = (f'<p class="ult"><span class="prio p-{nv[0]}">{esc(nv[1])}</span> {nv[2]}</p>') if nv else ""
+        borde = (" d-urg" if debe(d) == "nosotros" else " d-seg") if nv and nv[0] in ("urg", "seg") else ""
+        cita = d.get("cita") or []
+        hilo = ('<details class="hilo" open><summary>Lo que nos dijeron</summary>' + "".join(
+            f'<div class="msg {"yo" if str(m.get("quien", "")).lower() in ("tú", "tu", "nosotros") else "ellos"}">'
+            f'<p class="mq">{esc(m.get("quien", ""))} · <b>{esc(m.get("fecha", ""))}</b></p><p class="mt">{esc(m.get("texto", ""))}</p></div>'
+            for m in cita) + "</details>") if cita else ""
+        extra = ((f'<p class="dice"><b>Lo que dicen:</b> {esc(d.get("dice"))}</p>' if d.get("dice") and not cita else "")
+                 + (f'<p class="borrador"><b>Propongo:</b> {esc(d.get("propuesta"))}</p>' if d.get("propuesta") else "")
+                 + (f'<p><b>Asunto:</b> {esc(d.get("asunto"))}</p>' if d.get("asunto") else ""))
+        if editable:
+            caja = (f'<label class="et-texto" for="b-{esc(cid)}">{esc(et)} (puedes retocarlo)</label>'
+                    f'<textarea class="ed" id="b-{esc(cid)}" rows="8">{esc(texto)}</textarea>')
+            ops, claves = ["Enviar así", "Programar", "No enviar"], ["enviar", "programar", "no"]
+        else:
+            caja = f'<div class="texto"><span>{esc(et)}</span>{esc(texto)}</div>' if texto else ""
+            if d.get("opciones"):
+                ops = d["opciones"]
+                claves = [f"o{k}" for k in range(len(ops))]
+            else:
+                ops, claves = ["Sí, adelante", "No", "Otra cosa"], ["si", "no", "otra"]
+        bot = "".join(f'<button type="button" data-o="{k}">{esc(o)}</button>' for k, o in zip(claves, ops))
+        prog = (f'<div class="prog" hidden><label for="p-{esc(cid)}">Fecha de envío</label>'
+                f'<input type="date" id="p-{esc(cid)}" min="{esc(t.get("fecha", HOY.isoformat()))}"></div>') if editable else ""
+        clase = "decision" + (" mensaje" if tipo == "borrador" else "") + borde
+        return (f'<div class="{clase}" data-tipo="{tipo}" data-id="{esc(cid)}" data-marca="{esc(d.get("marca"))}" data-pista="{esc(d.get("pista"))}">'
+                f'{chip(d.get("pista"))}<h4>{esc(d.get("marca"))}</h4><p class="preg">{esc(preg)}</p>'
+                + ult + hilo + extra + caja
+                + f'<div class="resp-form" hidden><div class="opciones">{bot}</div>{prog}'
+                f'<label class="et-texto" for="c-{esc(cid)}">Comentario o cambios (opcional)</label><textarea id="c-{esc(cid)}" class="coment" rows="2"></textarea>'
+                '<button type="button" class="guardar">Guardar respuesta</button><span class="estado-r" role="status"></span></div></div>')
 
-    def tarjeta_decision(d, i):
-        negocia = bool(d.get("respuesta"))
-        return (f'<div class="decision" data-tipo="decision" data-id="{esc(did(d, i))}" data-marca="{esc(d.get("marca"))}" data-pista="{esc(d.get("pista"))}">'
-                f'{chip(d.get("pista"))}<h4>{esc(d.get("marca"))}</h4><p class="preg">{esc(d.get("pregunta"))}</p>'
-                + (f'<p class="dice"><b>Lo que dicen:</b> {esc(d.get("dice"))}</p>' if d.get("dice") else "")
-                + (f'<p class="borrador"><b>Propongo:</b> {esc(d.get("propuesta"))}</p>' if d.get("propuesta") else "")
-                + (f'<div class="texto"><span>Respuesta que les enviaría</span>{esc(d.get("respuesta"))}</div>' if negocia else "")
-                + (form("Enviar esta respuesta", "No, todavía no", "Cambiar algo", "Qué cambio, o qué les digo (opcional)") if negocia
-                   else form("Sí, adelante", "No", "Otra cosa", "Comentario o respuesta (opcional)"))
-                + "</div>")
-
-    def tarjeta_borrador(b, i):
-        bid = did({"id": b.get("id") or f"{t.get('fecha', HOY.isoformat())}-{t.get('numero', 0)}-b{i}"}, i)
-        canal = "Email" if b.get("canal") == "email" else "DM de Instagram"
-        return (f'<div class="decision mensaje" data-tipo="borrador" data-id="{esc(bid)}" data-marca="{esc(b.get("marca"))}" data-pista="{esc(b.get("pista"))}">'
-                f'{chip(b.get("pista"))}<h4>{esc(b.get("marca"))}</h4>'
-                f'<p class="preg">{esc(canal)} a {esc(b.get("a"))}</p>'
-                + (f'<p><b>Asunto:</b> {esc(b.get("asunto"))}</p>' if b.get("asunto") else "")
-                + f'<div class="texto">{esc(b.get("texto"))}</div>'
-                + form("Enviar así", "No enviar", "Cambiar", "Qué cambio (tono, frase, dato…)")
-                + "</div>")
-
-    decis_html = "".join(tarjeta_decision(d, i) for i, d in enumerate(decis, 1)) \
+    orden = sorted(enumerate(decis, 1), key=lambda x: prioridad(x[1], hoy_t))
+    hilos_html = "".join(tarjeta(d, i, "decision") for i, d in orden if d.get("grupo") == "hilo")
+    decis_html = "".join(tarjeta(d, i, "decision") for i, d in orden if d.get("grupo") != "hilo") \
         or '<p class="vacio">Nada pendiente de tu decisión. 🙌</p>'
-    borr_html = ("".join(tarjeta_borrador(b, i) for i, b in enumerate(borr, 1))) if borr else ""
+    borr_html = "".join(tarjeta(b, i, "borrador") for i, b in enumerate(borr, 1))
+    sies = []
+    for c in contactos:
+        if c["clase"] == "si" and c["marca"].lower() not in [x["marca"].lower() for x in sies]:
+            sies.append(c)
+    conseg_html = ('<ul class="conseg">' + "".join(f'<li>{chip(c["pista"])} <b>{esc(c["marca"])}</b></li>' for c in sies) + "</ul>"
+                   if sies else '<p class="vacio">Todavía ninguna. La primera está al caer.</p>')
 
     resp_html = "".join(
         f'<tr><td>{chip(r.get("pista"))}</td><td><b>{esc(r.get("marca"))}</b></td><td>{esc(r.get("canal"))}</td>'
@@ -325,17 +413,14 @@ def construir(datos):
                         + ("<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>" if items else '<p class="vacio">Nada enviado.</p>')
                         + "</div>")
 
-    filas_c = "".join(
-        f'<tr data-p="{c["pista"]}" data-e="{c["clase"]}"><td>{chip(c["pista"])}</td><td><b>{esc(c["marca"])}</b></td>'
-        f'<td>{esc(c["email"])}</td><td>{esc(c["ig"])}</td><td>{esc(c["f_email"])}</td><td>{esc(c["dm"])}</td>'
-        f'<td>{esc(c["seg"])}</td><td class="{"ellos" if c["ellos"] else ""}">{esc(c["ultimo"])}</td>'
-        f'<td><span class="estado e-{c["clase"]}">{esc(ETIQUETA[c["clase"]])}</span></td>'
-        f'<td>{esc(c["proximo"])}</td><td>{esc(c["revisado"])}</td></tr>' for c in contactos)
-    filtros = ('<div class="filtros"><button data-f="todos" class="on">Todos</button>'
-               + "".join(f'<button data-f="p:{p}">{n}</button>' for p, (n, _) in PISTAS.items())
-               + '<button data-f="e:ellos">Por contestar</button>'
-               + "".join(f'<button data-f="e:{k}">{v}</button>' for k, v in ETIQUETA.items())
-               + '<input type="search" placeholder="Buscar marca…" id="buscar"></div>')
+    datos_c = json.dumps([{"p": c["pista"], "pn": PISTAS[c["pista"]][0], "m": c["marca"], "em": c["email"], "ig": c["ig"],
+                           "fe": c["f_email"], "dm": c["dm"], "sg": c["seg"], "u": c["ultimo"], "el": c["ellos"],
+                           "e": c["clase"], "en": ETIQUETA[c["clase"]], "px": c["proximo"], "rv": c["revisado"]}
+                          for c in contactos], ensure_ascii=False).replace("<", "\\u003c")
+    sel_p = "".join(f'<option value="{p}">{n} ({sum(1 for c in contactos if c["pista"] == p)})</option>' for p, (n, _) in PISTAS.items())
+    n_ellos = sum(1 for c in contactos if c["ellos"] and c["clase"] not in ("rechazado", "cerrado"))
+    sel_e = (f'<option value="ellos">Por contestar ({n_ellos})</option>'
+             + "".join(f'<option value="{k}">{v} ({sum(1 for c in contactos if c["clase"] == k)})</option>' for k, v in ETIQUETA.items()))
 
     lista = lambda xs: ("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in xs) + "</ul>") if xs else '<p class="vacio">—</p>'
     titulo_tanda = f"Tanda {t.get('numero', '')} · {t.get('fecha', HOY.isoformat())}" if t else f"Estado a {HOY.isoformat()}"
@@ -369,7 +454,26 @@ h2{{font-size:26px;color:var(--leaf);margin-bottom:12px}}h3{{font-size:20px;disp
 .estado-r{{margin-left:10px;font-weight:700;color:var(--selva)}}.aviso-chat{{background:#FDE4D3;border-radius:12px;padding:8px 12px}}.decision p{{margin:4px 0}}.borrador{{color:var(--muted)}}
 .texto{{white-space:pre-wrap;background:var(--paper);border:1px solid var(--sand);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:15px;line-height:1.45}}
 .texto span{{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px;white-space:normal}}
-.mensaje{{border-color:var(--selva)}}#todos-ok{{border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}}
+.mensaje{{border-color:var(--selva)}}
+.prio{{font-weight:800;font-size:13px;padding:3px 10px;border-radius:999px;white-space:nowrap}}
+.p-urg{{background:#B42318;color:#fff}}.p-seg{{background:#1F5FD1;color:#fff}}.p-med{{background:var(--gold);color:var(--ink)}}
+.p-esp{{border:2px dashed var(--selva);color:var(--selva)}}.p-new{{border:2px solid var(--sand);color:var(--muted)}}
+.decision.d-urg{{border-color:#B42318}}.decision.d-seg{{border-color:#1F5FD1}}
+.codigos{{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 12px;color:var(--muted);font-size:14px}}
+.ult{{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--muted);font-size:14px}}.ult b{{color:var(--ink)}}
+.hilo{{margin:8px 0}}.hilo summary{{font-weight:700;color:var(--muted);margin-bottom:6px}}
+.msg{{border-radius:12px;padding:8px 12px;margin-bottom:6px;max-width:92%}}.msg.ellos{{background:var(--paper);border:1px solid var(--sand)}}
+.msg.yo{{background:#E3F0DA;margin-left:auto}}.mq{{font-size:12px;color:var(--muted);margin:0 0 2px!important}}.mt{{white-space:pre-wrap;margin:0!important}}
+.et-texto{{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:8px 0 4px}}
+textarea.ed{{width:100%;font-family:inherit;font-size:15px;line-height:1.45;border:2px solid var(--selva);border-radius:12px;padding:10px 12px;background:var(--paper)}}
+.prog{{display:flex;flex-direction:column;gap:4px;max-width:240px;margin-bottom:8px}}.prog[hidden],.resp-form[hidden]{{display:none}}.prog input{{font:inherit;border:2px solid var(--ink);border-radius:10px;padding:6px 10px}}
+.opciones button[data-o="programar"].on{{background:#1F5FD1;color:#fff}}
+.conseg{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}}.conseg li{{background:#fff;border:2px solid var(--lima);border-radius:999px;padding:4px 12px}}
+.tctl{{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}}
+.tctl input,.tctl select,.tctl button,.pag button{{font:inherit;border:2px solid var(--ink);border-radius:999px;padding:6px 12px;background:var(--eye);min-height:40px}}
+.tctl button,.pag button{{cursor:pointer;font-weight:700}}.pag{{display:flex;gap:12px;align-items:center;justify-content:flex-end;margin-top:10px}}.pag button:disabled{{opacity:.4;cursor:default}}
+th button{{all:unset;cursor:pointer;font-weight:700}}th[aria-sort=ascending] button::after{{content:" ▲"}}th[aria-sort=descending] button::after{{content:" ▼"}}th button:focus-visible{{outline:2px solid var(--selva)}}
+.scroll{{overflow-x:auto}}td.ellos{{font-weight:700;color:var(--duna)}}#todos-ok{{border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}}
 .fila-barra{{display:grid;grid-template-columns:120px 1fr 90px;align-items:center;gap:10px;margin:8px 0}}
 .fb-pista{{height:16px;background:var(--sand);border-radius:4px;overflow:hidden}}.fb-barra{{display:block;height:100%;border-radius:0 4px 4px 0}}
 .fb-val{{font-weight:700;font-variant-numeric:tabular-nums}}.fb-et{{font-weight:600}}
@@ -396,10 +500,11 @@ footer{{text-align:center;color:var(--muted);font-size:12px;padding:20px}}
 <main>
 <section><div class="resumen">{esc(t.get("resumen", "Sin resumen de tanda."))}</div></section>
 <section><div class="tiles">{tiles_html}</div></section>
-<section><h2>Necesitan tu decisión</h2><p id="hint-decis" class="nota">Contéstame en el chat de Claude.</p>{decis_html}</section>
+{f'<section><h2>Mantener el hilo abierto</h2><p class="nota">Marcas que dijeron sí o estaban negociando y se han quedado paradas. Lo último que nos dijeron y lo que les contestaría para seguir en contacto sin comprometer nada. Retócalo y elige «Enviar así», «Programar» (con fecha) o «No enviar».</p>{LEYENDA_PRIO}{hilos_html}</section>' if hilos_html else ""}
+<section><h2>Necesitan tu decisión</h2>{LEYENDA_PRIO}<p class="nota">Primero lo que te toca contestar a ti (lo más antiguo arriba); después, lo que esperamos de ellos.</p><p id="hint-decis" class="nota">Contéstame en el chat de Claude.</p>{decis_html}</section>
 {f'<section><h2>Mensajes nuevos para revisar ({len(borr)})</h2><p class="nota">Así saldrían. Dale a «Enviar así», corrige lo que no te guste o descártalo. Con lo que corrijas aprendo cómo te gusta escribir.</p><p><button type="button" id="todos-ok" class="guardar" hidden>Enviar así todos los que no he tocado</button></p>{borr_html}</section>' if borr else ""}
 <section><h2>Respuestas de esta tanda</h2>{resp_html}</section>
-<section><h2>Dinero sobre la mesa</h2>{dinero_html}</section>
+<section class="grid2"><div><h2>Conseguido</h2>{conseg_html}</div><div><h2>Dinero sobre la mesa</h2>{dinero_html}</div></section>
 <section><h2>Embudo por pista</h2><div class="grid2">{embudo(contactos, "C")}{embudo(contactos, "P")}</div></section>
 <section><h2>Mensajes por tanda</h2><div class="tarjeta">{historico(tandas)}</div></section>
 <section><h2>Qué asuntos y mensajes funcionan</h2>{tabla_variantes(variantes)}</section>
@@ -407,18 +512,52 @@ footer{{text-align:center;color:var(--muted);font-size:12px;padding:20px}}
 <section><h2>Enviado en esta tanda</h2><div class="grid2">{"".join(enviados)}</div></section>
 <section class="grid2"><div class="tarjeta"><h3>Incidencias</h3>{lista(t.get("incidencias") or [])}</div>
 <div class="tarjeta"><h3>Próxima tanda</h3>{lista(t.get("proxima") or [])}</div></section>
-<section><h2>Todos los contactos ({len(contactos)})</h2>{filtros}
-<table id="contactos"><tr><th>Pista</th><th>Marca</th><th>Email usado</th><th>Instagram</th><th>Email</th><th>DM</th><th>Seguimiento</th>
-<th>Último</th><th>Estado</th><th>Próximo paso</th><th>Revisado</th></tr>{filas_c}</table></section>
+<section><h2>Todos los contactos</h2>
+<div class="tctl"><input id="buscar" type="search" placeholder="Buscar marca o texto" aria-label="Buscar">
+<select id="fp" aria-label="Pista"><option value="">Las dos pistas ({len(contactos)})</option>{sel_p}</select>
+<select id="fe" aria-label="Estado"><option value="">Cualquier estado</option>{sel_e}</select>
+<select id="fpp" aria-label="Filas por página"><option value="15">15 por página</option><option value="30" selected>30 por página</option><option value="60">60 por página</option></select>
+<button type="button" id="limpiar">Quitar filtros</button></div>
+<p class="nota" id="cuenta" aria-live="polite"></p>
+<div class="scroll"><table id="contactos"><thead><tr><th data-k="p" aria-sort="none"><button type="button">Pista</button></th><th data-k="m" aria-sort="none"><button type="button">Marca</button></th><th data-k="em" aria-sort="none"><button type="button">Email usado</button></th><th data-k="ig" aria-sort="none"><button type="button">Instagram</button></th><th data-k="fe" aria-sort="none"><button type="button">Email</button></th><th data-k="dm" aria-sort="none"><button type="button">DM</button></th><th data-k="sg" aria-sort="none"><button type="button">Seguimiento</button></th><th data-k="u" aria-sort="none"><button type="button">Último</button></th><th data-k="e" aria-sort="ascending"><button type="button">Estado</button></th><th data-k="px" aria-sort="none"><button type="button">Próximo paso</button></th><th data-k="rv" aria-sort="none"><button type="button">Revisado</button></th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="pag"><button type="button" id="prev">‹ Anterior</button><span id="pinfo"></span><button type="button" id="next">Siguiente ›</button></div>
+<script type="application/json" id="datos-c">{datos_c}</script></section>
 </main><footer>Generado {dt.datetime.now():%d-%m-%Y %H:%M} · skill reinoselva-collabs</footer>
 <script>
 {{
-const filas=[...document.querySelectorAll('#contactos tr[data-p]')];let f='todos';
-function aplica(){{const q=document.getElementById('buscar').value.toLowerCase();filas.forEach(r=>{{
- const ok=f==='todos'||(f.startsWith('p:')&&r.dataset.p===f.slice(2))||(f==='e:ellos'&&r.querySelector('td.ellos'))||(f.startsWith('e:')&&r.dataset.e===f.slice(2));
- r.style.display=ok&&r.textContent.toLowerCase().includes(q)?'':'none';}});}}
-document.querySelectorAll('.filtros button').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.filtros button').forEach(x=>x.classList.remove('on'));b.classList.add('on');f=b.dataset.f;aplica();}});
-document.getElementById('buscar').oninput=aplica;
+const C=JSON.parse(document.getElementById('datos-c').textContent||'[]');
+const EO={{si:0,negociando:1,respondio:2,enviado:3,pendiente:4,cerrado:5,rechazado:6}};
+const st={{q:'',p:'',e:'',k:'e',dir:1,pg:0,pp:30}};
+const $=id=>document.getElementById(id);
+const esc=x=>String(x==null?'':x).replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}})[c]);
+const clave=(r,k)=>k==='e'?EO[r.e]:String(r[k]||'').toLowerCase();
+const COLS=[['p','Pista'],['m','Marca'],['em','Email usado'],['ig','Instagram'],['fe','Email'],['dm','DM'],['sg','Seguimiento'],['u','Último'],['e','Estado'],['px','Próximo paso'],['rv','Revisado']];
+function celda(r,k){{
+ if(k==='p')return '<span class="chip" style="--c:'+(r.p==='C'?'#1F6E2B':'#F2910A')+'">'+esc(r.pn)+'</span>';
+ if(k==='m')return '<b>'+esc(r.m)+'</b>';
+ if(k==='e')return '<span class="estado e-'+esc(r.e)+'">'+esc(r.en)+'</span>';
+ return esc(r[k]);
+}}
+function pinta(){{
+ const q=st.q.toLowerCase();
+ let f=C.filter(r=>(!st.p||r.p===st.p)&&(!st.e||(st.e==='ellos'?(r.el&&r.e!=='rechazado'&&r.e!=='cerrado'):r.e===st.e))&&(!q||Object.values(r).join(' ').toLowerCase().includes(q)));
+ f.sort((a,b)=>{{const x=clave(a,st.k),y=clave(b,st.k);return (x<y?-1:x>y?1:a.m.localeCompare(b.m))*st.dir;}});
+ const np=Math.max(1,Math.ceil(f.length/st.pp));if(st.pg>=np)st.pg=np-1;
+ $('tb').innerHTML=f.slice(st.pg*st.pp,(st.pg+1)*st.pp).map(r=>'<tr>'+COLS.map(([k])=>'<td'+(k==='u'&&r.el?' class="ellos"':'')+'>'+celda(r,k)+'</td>').join('')+'</tr>').join('')||'<tr><td colspan="11" class="vacio">Ningún contacto con estos filtros.</td></tr>';
+ $('cuenta').textContent=f.length+' de '+C.length+' contactos';
+ $('pinfo').textContent='Página '+(st.pg+1)+' de '+np;
+ $('prev').disabled=st.pg===0;$('next').disabled=st.pg>=np-1;
+ document.querySelectorAll('#contactos th').forEach(th=>th.setAttribute('aria-sort',th.dataset.k===st.k?(st.dir>0?'ascending':'descending'):'none'));
+}}
+$('buscar').oninput=e=>{{st.q=e.target.value.trim();st.pg=0;pinta();}};
+$('fp').onchange=e=>{{st.p=e.target.value;st.pg=0;pinta();}};
+$('fe').onchange=e=>{{st.e=e.target.value;st.pg=0;pinta();}};
+$('fpp').onchange=e=>{{st.pp=+e.target.value;st.pg=0;pinta();}};
+$('limpiar').onclick=()=>{{st.q='';st.p='';st.e='';st.pg=0;$('buscar').value='';$('fp').value='';$('fe').value='';pinta();}};
+$('prev').onclick=()=>{{if(st.pg>0){{st.pg--;pinta();}}}};
+$('next').onclick=()=>{{st.pg++;pinta();}};
+document.querySelectorAll('#contactos th').forEach(th=>th.querySelector('button').onclick=()=>{{const k=th.dataset.k;st.dir=(st.k===k)?-st.dir:1;st.k=k;st.pg=0;pinta();}});
+pinta();
 }}
 {{
 const cards=[...document.querySelectorAll('.decision[data-id]')];
@@ -426,28 +565,34 @@ async function conDb(){{
  if(!cards.length||!window.claude||typeof window.claude.use!=='function')return;
  let db=null;try{{db=await window.claude.use('db');}}catch(e){{db=null;}}
  if(!db)return;
- document.getElementById('hint-decis').textContent='Contesta aquí: tus respuestas se guardan y Claude sigue con ellas cuando le escribas «listo» (o en la próxima tanda).';
+ document.getElementById('hint-decis').textContent='Contesta aquí y escríbeme «listo» en el chat: sigo con tus respuestas. Tu respuesta en una tarjeta vale como tu OK solo para eso.';
  for(const c of cards){{
-  const f=c.querySelector('.resp-form'),st=c.querySelector('.estado-r'),ta=c.querySelector('textarea');let op='';
+  const f=c.querySelector('.resp-form'),st=c.querySelector('.estado-r'),ta=c.querySelector('textarea.coment'),ed=c.querySelector('textarea.ed');
+  const pg=c.querySelector('.prog'),pin=pg?pg.querySelector('input'):null;let op='';
   f.hidden=false;
-  const marca=b=>{{op=b;c.querySelectorAll('.opciones button').forEach(x=>x.classList.toggle('on',x.dataset.o===b));}};
+  const marca=b=>{{op=b;c.querySelectorAll('.opciones button').forEach(x=>x.classList.toggle('on',x.dataset.o===b));if(pg)pg.hidden=(b!=='programar');}};
   c.querySelectorAll('.opciones button').forEach(b=>b.onclick=()=>marca(b.dataset.o));
   let ref;try{{ref=db.doc('respuestas/'+c.dataset.id);}}catch(e){{f.hidden=true;continue;}}
-  try{{const s=await ref.get();if(s.exists){{const d=s.data()||{{}};marca(String(d.opcion||''));ta.value=String(d.texto||'');st.textContent='Guardada ✓';}}}}catch(e){{}}
+  try{{const s=await ref.get();if(s.exists){{const d=s.data()||{{}};marca(String(d.opcion||''));ta.value=String(d.texto||'');
+   if(ed&&d.borrador_final)ed.value=String(d.borrador_final);if(pin&&d.programar_fecha)pin.value=String(d.programar_fecha);
+   st.textContent=d.procesada?'Hecho ✓':'Guardada ✓';}}}}catch(e){{}}
   let ocupado=false;
-  c._marca=marca;c._tocada=()=>!!op||!!ta.value.trim()||st.textContent==='Guardada ✓';
+  c._marca=marca;c._tocada=()=>!!op||!!ta.value.trim()||st.textContent!=='';
   c.querySelector('.guardar').onclick=async()=>{{
    if(ocupado)return;if(!op&&!ta.value.trim()){{st.textContent='Elige una opción o escribe algo';return;}}
+   if(op==='programar'&&!(pin&&pin.value)){{st.textContent='Pon la fecha de envío';return;}}
    ocupado=true;st.textContent='Guardando…';
    const n=new Date(),p=x=>String(x).padStart(2,'0');
+   const lab=[...c.querySelectorAll('.opciones button')].find(x=>x.dataset.o===op);
    try{{await ref.set({{id:c.dataset.id,tipo:c.dataset.tipo||'decision',marca:c.dataset.marca,pista:c.dataset.pista,pregunta:c.querySelector('.preg').textContent,
-     opcion:op,texto:ta.value.trim(),fecha:n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())+' '+p(n.getHours())+':'+p(n.getMinutes()),procesada:false}});
+     opcion:op,opcion_texto:lab?lab.textContent:'',texto:ta.value.trim(),borrador_final:ed?ed.value:'',programar_fecha:(op==='programar'&&pin)?pin.value:'',
+     fecha:n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())+' '+p(n.getHours())+':'+p(n.getMinutes()),procesada:false}});
      st.textContent='Guardada ✓';}}catch(e){{st.textContent='No se pudo guardar: contéstalo en el chat';}}
    ocupado=false;}};
  }}
  const todos=document.getElementById('todos-ok');
  if(todos){{todos.hidden=false;todos.onclick=()=>{{
-  cards.filter(c=>c.dataset.tipo==='borrador'&&c._tocada&&!c._tocada()).forEach(c=>{{c._marca('si');c.querySelector('.guardar').click();}});}};}}
+  cards.filter(c=>c.dataset.tipo==='borrador'&&c._tocada&&!c._tocada()).forEach(c=>{{c._marca('enviar');c.querySelector('.guardar').click();}});}};}}
 }}
 conDb();
 }}

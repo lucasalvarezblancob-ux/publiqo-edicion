@@ -8,6 +8,7 @@ Siempre desde el buzón de la pista (`correo_colaboraciones` o `correo_proveedor
 3. **Remitente**: si los dos correos están en la misma cuenta de Google (uno es alias «Enviar como»), elige en el campo "De" el de la pista antes de nada (clic en "De" → la dirección). Si son dos cuentas, cada una tiene su `/mail/u/<N>/` en CONFIG. Comprueba el remitente, el destinatario (`[email]`), el asunto (`input[name="subjectbox"]`) y el cuerpo. Después, clic en el botón cuyo aria-label empieza por "Enviar" (o "Send").
 4. Un JS por email.
 5. Responder en un hilo (seguimientos y acuses): abre el hilo, pulsa "Responder", y el cuerpo igual que en el paso 2.
+6. **Envío programado** (cuando Ramon elige «Programar» en el informe): con el email listo, abre la flecha junto a «Enviar» → «Programar envío» → «Elegir fecha y hora» → el día de `programar_fecha` a las **9:30** → «Programar envío». Comprueba que aparece en la carpeta **Programados** y apúntalo en el registro como «programado DD-MM 9:30».
 
 ## Otro webmail (Arsys, Outlook, OX, Roundcube…), solo si algún día deja de entrar con Google
 La primera vez, con Reino delante:
