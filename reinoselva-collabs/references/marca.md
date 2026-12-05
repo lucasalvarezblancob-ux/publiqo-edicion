@@ -1,0 +1,43 @@
+# Reino Selva: contexto de marca
+
+Léelo antes de redactar. Es información pública (canales, media kit 2026, casos de Publiqo). **Las cifras que salen en los mensajes son solo las de `CONFIG.md` → stats** (las de aquí son de referencia y se quedan viejas).
+
+## Quién es
+- **Ramon Seva**, creador de **Reino Selva** (España; empresa REINO SELVA, S.L., Barcelona). En inglés, la marca hermana **RayWild**.
+- Lema: *«Piedra a piedra, planta a planta, vida a vida.»* (EN: *«Stone by stone, plant by plant, life by life.»*)
+- Qué hace: **construye ecosistemas vivos desde cero** (sin materiales artificiales) y los cuenta de principio a fin: diseño, obra, imprevistos, las primeras lluvias y los animales que llegan. *«No es un decorado. Es una selva que crece, respira y evoluciona.»* Ingeniería + naturaleza, con respeto por lo salvaje.
+- Cría y cuida **tortugas y reptiles** (más de 100 animales en los días de comida).
+
+## Canales
+| Canal | Handle | Notas |
+|---|---|---|
+| YouTube (ES) | **@ReinoSelva10** (ojo: @reinoselva en YouTube es otro canal) | vídeos largos de 13–26 min, ~2 por semana (miércoles y sábado) + Shorts casi a diario |
+| YouTube (EN) | **@raywild10** (RayWild) | versiones en inglés de los vídeos |
+| Instagram | **@reinoselva** · RayWild: **@raywild10** | casi todo reels; mucho alcance de no seguidores |
+| TikTok | **@reinoselva** · RayWild: @raywild1 | |
+| Linktree | linktr.ee/reinoselva | formulario **«Sponsors & Colabs»** (sponsorship, producto o donación): marcas que llegan solas |
+| Tienda | **Reino Selva Shop** (Shopify; en inglés se presenta como RayWild) | merch propio + productos para animales de proveedores (DFT REPTILE el primero) |
+
+Referencia (media kit oct-2026): +111K seguidores en 3 redes, ~1,15 M visualizaciones en 30 días; mercados principales **España, Argentina y México**; público adulto (sobre todo 25–54), con casa, jardín y mascotas. RayWild: público angloparlante global (EE. UU., India, Australia, Reino Unido).
+
+## Contenido
+- **Series de construcción** que avanzan por capítulos: **La Várzea** (bosque inundable amazónico en una sala de 10×5 m), **Grandes Lagos**, estanques **asiático, ibérico, europeo, norteamericano y koi**, **Kalahari** (suricatas), **Gran Chaco**.
+- **La vida del Reino**: nacimientos, días de comida, tormentas, sorpresas en el estanque, fauna salvaje que llega sola (garzas, martines pescadores, libélulas), preparación del invierno de las sulcatas, dietas de tortugas.
+- **Formato corto diario**: Shorts, reels y TikToks con descubrimientos, trucos rápidos y momentos con los animales.
+- **Personajes**: Zafira/Sapphire (lagarto caimán, 10 años juntos), Hilary (la tortuga escapista), Michelangelo (ojos rojos), Brutus y Gold Digger (sulcatas), Anubis (tortuga egipcia), Cherry Head (patas rojas), Ragnar (el perro del Reino).
+- **Tono**: documental y cercano, con humor (Ragnar), especies con nombre científico, apto para familias. Canal **no** marcado como contenido para niños.
+- Temáticas: principales **ecosistemas y estanques**, **tortugas y reptiles**, **construcción DIY y hardscape** (muros de piedra, obra); secundarias plantas acuáticas y autóctonas, fauna del estanque, cuidado y bienestar animal, vida con mascotas.
+
+## Con qué marcas encaja (según su media kit)
+Jardinería y paisajismo · Acuariofilia y estanques · Mascotas y reptiles · Herramientas y bricolaje · Outdoor y ropa de trabajo. A eso se suma, por su contenido: iluminación y calefacción de terrario, comida y pienso, plantas y sustratos, cámaras (fototrampeo, acción, drones), maquinaria para la obra, divulgación y naturaleza.
+
+## Productos que ya se ven en sus vídeos (sin marca visible)
+Emisores cerámicos de calor para las madrigueras, iluminación UVB, pienso para tortugas, maderas (vid, alcornoque), sifones y filtros. DFT REPTILE (UVB, basking, cerámicos, mantas térmicas, purés de insectos) ya está en su tienda.
+
+## Historial con marcas
+No hay patrocinios públicos visibles en sus canales (revisado dic-2026). Publiqo le lleva estrategia y guiones desde abril de 2026: la propuesta se apoya en el **crecimiento reciente** y en el **alcance fuera de sus seguidores**, con las cifras de CONFIG.
+
+## Cómo se presenta en los mensajes
+- **Pista C** (como creador): «Soy Ramon, de Reino Selva: construyo ecosistemas vivos desde cero y lo cuento en YouTube, Instagram y TikTok» + la serie o el animal donde encaja el producto. En inglés: «I'm Ramon from Reino Selva / RayWild…».
+- **Pista P** (como tienda): «Soy Ramon, de Reino Selva Shop, la tienda del canal Reino Selva» + por qué ese producto encaja en la tienda y en los vídeos.
+- Nunca exagerar: ni cifras infladas ni «el mayor canal de…».
