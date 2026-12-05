@@ -17,6 +17,8 @@ Lista de partida (investigada dic-2026; **ningún email verificado todavía**: v
 | C9 | Kiwoko / Tiendanimal | ES | cadenas de mascotas | | | patrocinio de series; clientes en España | alta | pendiente | competencia de la tienda: valorar con Reino |
 | C10 | Leroy Merlin / Bricomart | ES / FR | bricolaje y jardín | | | material de obra de los recintos | media | pendiente | |
 | C11 | CuriosityStream | EE. UU. | divulgación | | | patrocinio habitual en canales de naturaleza | media | pendiente | RayWild (EN) |
+| C15 | Swarovski Optik / Zeiss | AT / DE | óptica de naturaleza (prismáticos) | | | documentales y fauna del estanque | media | pendiente | patrocinan divulgación de naturaleza |
+| C16 | MagellanTV / Nebula | EE. UU. | plataformas de documentales | | | patrocinio de sus documentales de animales | media | pendiente | RayWild (EN) sobre todo |
 | C12 | Exo Terra (Rolf C. Hagen España) | ES (Silla, Valencia) | terrarios, luz, calor | | | Várzea, Kalahari, Chaco | alta | pendiente | **combinar con P** |
 | C13 | Arcadia Reptile | UK | UVB, calor | | | sulcatas, Anubis | media | pendiente | **combinar con P** |
 | C14 | Lucky Reptile | DE | terrario | | | | media | pendiente | **combinar con P** |

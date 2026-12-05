@@ -23,13 +23,14 @@ Referencia (media kit oct-2026): +111K seguidores en 3 redes, ~1,15 M visualizac
 ## Contenido
 - **Series de construcción** que avanzan por capítulos: **La Várzea** (bosque inundable amazónico en una sala de 10×5 m), **Grandes Lagos**, estanques **asiático, ibérico, europeo, norteamericano y koi**, **Kalahari** (suricatas), **Gran Chaco**.
 - **La vida del Reino**: nacimientos, días de comida, tormentas, sorpresas en el estanque, fauna salvaje que llega sola (garzas, martines pescadores, libélulas), preparación del invierno de las sulcatas, dietas de tortugas.
+- **Documentales sobre animales**, tanto de los del Reino como de otros que no viven allí (p. ej. orcas, tiburón blanco): formato divulgativo, narrado, con datos de especie, comportamiento y conservación. No sale en el media kit, pero es parte de su contenido (Lucas, 05-12-2026).
 - **Formato corto diario**: Shorts, reels y TikToks con descubrimientos, trucos rápidos y momentos con los animales.
 - **Personajes**: Zafira/Sapphire (lagarto caimán, 10 años juntos), Hilary (la tortuga escapista), Michelangelo (ojos rojos), Brutus y Gold Digger (sulcatas), Anubis (tortuga egipcia), Cherry Head (patas rojas), Ragnar (el perro del Reino).
 - **Tono**: documental y cercano, con humor (Ragnar), especies con nombre científico, apto para familias. Canal **no** marcado como contenido para niños.
 - Temáticas: principales **ecosistemas y estanques**, **tortugas y reptiles**, **construcción DIY y hardscape** (muros de piedra, obra); secundarias plantas acuáticas y autóctonas, fauna del estanque, cuidado y bienestar animal, vida con mascotas.
 
 ## Con qué marcas encaja (según su media kit)
-Jardinería y paisajismo · Acuariofilia y estanques · Mascotas y reptiles · Herramientas y bricolaje · Outdoor y ropa de trabajo. A eso se suma, por su contenido: iluminación y calefacción de terrario, comida y pienso, plantas y sustratos, cámaras (fototrampeo, acción, drones), maquinaria para la obra, divulgación y naturaleza.
+Jardinería y paisajismo · Acuariofilia y estanques · Mascotas y reptiles · Herramientas y bricolaje · Outdoor y ropa de trabajo. A eso se suma, por su contenido (incluidos los documentales): divulgación y educación, documentales y plataformas de naturaleza, viajes y turismo de naturaleza, óptica (prismáticos), conservación y ONG, iluminación y calefacción de terrario, comida y pienso, plantas y sustratos, cámaras (fototrampeo, acción, drones), maquinaria para la obra, divulgación y naturaleza.
 
 ## Productos que ya se ven en sus vídeos (sin marca visible)
 Emisores cerámicos de calor para las madrigueras, iluminación UVB, pienso para tortugas, maderas (vid, alcornoque), sifones y filtros. DFT REPTILE (UVB, basking, cerámicos, mantas térmicas, purés de insectos) ya está en su tienda.
