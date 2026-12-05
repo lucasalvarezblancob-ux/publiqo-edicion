@@ -1,6 +1,6 @@
 # Plan: colaboraciones y proveedores de Reino Selva
 
-Ritmo: una tanda cada vez que Reino lo pide (skill `reinoselva-collabs`). Cada tanda: revisar **todos** los contactados → seguimientos → **5 emails + 5 DMs por pista** (C desde el correo de colaboraciones, P desde el de proveedores, DMs desde @reinoselva).
+Ritmo: **lunes a viernes**, una tanda completa al día (skill `reinoselva-collabs`): revisar **todos** los contactados → seguimientos → **5 emails + 5 DMs por pista** (C desde el correo de colaboraciones, P desde el de proveedores, DMs desde @reinoselva). **Sábado y domingo**: solo revisar respuestas y acusar recibo.
 
 ## Estado de las pistas
 | Pista | Estado | Próxima tanda |
@@ -8,7 +8,10 @@ Ritmo: una tanda cada vez que Reino lo pide (skill `reinoselva-collabs`). Cada t
 | C · Colaboraciones | sin empezar | |
 | P · Proveedores | sin empezar (DFT REPTILE ya es proveedor activo) | |
 
-## ❓ Preguntas pendientes para Reino
+## ⏳ Esperando a Ramon (negociaciones y decisiones abiertas)
+<!-- Una línea por decisión: id · pista · marca · qué piden · desde cuándo · acuse enviado (sí/no). Sale en cada informe hasta que conteste. -->
+
+## ❓ Preguntas pendientes para Ramon
 
 ## ⏰ Recordatorios con fecha
 

@@ -235,6 +235,7 @@ def construir(datos):
     dm_hoy = sum(n_envios(t, p, "dms") for p in PISTAS)
     resp_hoy = t.get("respuestas") or []
     decis = t.get("decisiones") or []
+    borr = t.get("borradores") or []
     contestar = [c for c in contactos if c["ellos"] and c["clase"] not in ("rechazado", "cerrado")]
     contactados = [c for c in contactos if c["clase"] != "pendiente"]
     resp_tot = [c for c in contactados if c["clase"] in ("respondio", "negociando", "si", "rechazado")]
@@ -243,7 +244,7 @@ def construir(datos):
     tiles = [("Emails hoy", em_hoy, " / ".join(f"{PISTAS[p][0][:5]}. {n_envios(t, p, 'emails')}" for p in PISTAS)),
              ("DMs hoy", dm_hoy, " / ".join(f"{PISTAS[p][0][:5]}. {n_envios(t, p, 'dms')}" for p in PISTAS)),
              ("Respuestas nuevas", len(resp_hoy), "en esta tanda"),
-             ("Necesitan tu decisión", len(decis), "abajo, lo primero"),
+             ("Necesitan tu decisión", len(decis) + len(borr), f"{len(decis)} decisiones · {len(borr)} mensajes"),
              ("Contactados en total", len(contactados), f"{tasa} % han respondido"),
              ("Por contestar", len(contestar), "su último mensaje es suyo")]
     tiles_html = "".join(f'<div class="tile"><span class="t-n">{v}</span><span class="t-l">{esc(l)}</span>'
@@ -253,15 +254,38 @@ def construir(datos):
         raw = str(d.get("id") or f"{t.get('fecha', HOY.isoformat())}-{t.get('numero', 0)}-{i}")
         return re.sub(r"[^A-Za-z0-9_.~:@+-]", "-", raw)[:120]
 
-    decis_html = "".join(
-        f'<div class="decision" data-id="{esc(did(d, i))}" data-marca="{esc(d.get("marca"))}" data-pista="{esc(d.get("pista"))}">'
-        f'{chip(d.get("pista"))}<h4>{esc(d.get("marca"))}</h4><p class="preg">{esc(d.get("pregunta"))}</p>'
-        + (f'<p class="borrador"><b>Propuesta:</b> {esc(d.get("propuesta"))}</p>' if d.get("propuesta") else "")
-        + '<div class="resp-form" hidden><div class="opciones"><button type="button" data-o="si">Sí, adelante</button>'
-          '<button type="button" data-o="no">No</button><button type="button" data-o="otra">Otra cosa</button></div>'
-          '<textarea rows="2" placeholder="Comentario o respuesta (opcional)"></textarea>'
-          '<button type="button" class="guardar">Guardar respuesta</button><span class="estado-r" role="status"></span></div>'
-        + "</div>" for i, d in enumerate(decis, 1)) or '<p class="vacio">Nada pendiente de tu decisión. 🙌</p>'
+    def form(si, no, otra, ph):
+        return ('<div class="resp-form" hidden><div class="opciones">'
+                f'<button type="button" data-o="si">{si}</button><button type="button" data-o="no">{no}</button>'
+                f'<button type="button" data-o="otra">{otra}</button></div>'
+                f'<textarea rows="2" placeholder="{ph}"></textarea>'
+                '<button type="button" class="guardar">Guardar respuesta</button><span class="estado-r" role="status"></span></div>')
+
+    def tarjeta_decision(d, i):
+        negocia = bool(d.get("respuesta"))
+        return (f'<div class="decision" data-tipo="decision" data-id="{esc(did(d, i))}" data-marca="{esc(d.get("marca"))}" data-pista="{esc(d.get("pista"))}">'
+                f'{chip(d.get("pista"))}<h4>{esc(d.get("marca"))}</h4><p class="preg">{esc(d.get("pregunta"))}</p>'
+                + (f'<p class="dice"><b>Lo que dicen:</b> {esc(d.get("dice"))}</p>' if d.get("dice") else "")
+                + (f'<p class="borrador"><b>Propongo:</b> {esc(d.get("propuesta"))}</p>' if d.get("propuesta") else "")
+                + (f'<div class="texto"><span>Respuesta que les enviaría</span>{esc(d.get("respuesta"))}</div>' if negocia else "")
+                + (form("Enviar esta respuesta", "No, todavía no", "Cambiar algo", "Qué cambio, o qué les digo (opcional)") if negocia
+                   else form("Sí, adelante", "No", "Otra cosa", "Comentario o respuesta (opcional)"))
+                + "</div>")
+
+    def tarjeta_borrador(b, i):
+        bid = did({"id": b.get("id") or f"{t.get('fecha', HOY.isoformat())}-{t.get('numero', 0)}-b{i}"}, i)
+        canal = "Email" if b.get("canal") == "email" else "DM de Instagram"
+        return (f'<div class="decision mensaje" data-tipo="borrador" data-id="{esc(bid)}" data-marca="{esc(b.get("marca"))}" data-pista="{esc(b.get("pista"))}">'
+                f'{chip(b.get("pista"))}<h4>{esc(b.get("marca"))}</h4>'
+                f'<p class="preg">{esc(canal)} a {esc(b.get("a"))}</p>'
+                + (f'<p><b>Asunto:</b> {esc(b.get("asunto"))}</p>' if b.get("asunto") else "")
+                + f'<div class="texto">{esc(b.get("texto"))}</div>'
+                + form("Enviar así", "No enviar", "Cambiar", "Qué cambio (tono, frase, dato…)")
+                + "</div>")
+
+    decis_html = "".join(tarjeta_decision(d, i) for i, d in enumerate(decis, 1)) \
+        or '<p class="vacio">Nada pendiente de tu decisión. 🙌</p>'
+    borr_html = ("".join(tarjeta_borrador(b, i) for i, b in enumerate(borr, 1))) if borr else ""
 
     resp_html = "".join(
         f'<tr><td>{chip(r.get("pista"))}</td><td><b>{esc(r.get("marca"))}</b></td><td>{esc(r.get("canal"))}</td>'
@@ -341,8 +365,11 @@ h2{{font-size:26px;color:var(--leaf);margin-bottom:12px}}h3{{font-size:20px;disp
 .decision{{background:#fff;border:2px solid var(--tongue);border-radius:16px;padding:14px 16px;margin-bottom:10px}}
 .decision h4{{margin:6px 0 4px;font-size:17px}}.opciones{{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}}
 .opciones button,.guardar{{border:2px solid var(--ink);background:var(--eye);border-radius:999px;padding:8px 16px;min-height:44px;font:inherit;font-weight:700;cursor:pointer}}
-.opciones button.on{{background:var(--selva);color:var(--eye)}}.guardar{{background:var(--gold)}}.resp-form textarea{{width:100%;font:16px/1.4 inherit;border:2px solid var(--ink);border-radius:12px;padding:8px 10px;margin-bottom:8px}}
+.opciones button.on{{background:var(--selva);color:var(--eye)}}.guardar{{background:var(--gold)}}.resp-form textarea{{width:100%;font-family:inherit;font-size:16px;line-height:1.4;border:2px solid var(--ink);border-radius:12px;padding:8px 10px;margin-bottom:8px}}
 .estado-r{{margin-left:10px;font-weight:700;color:var(--selva)}}.aviso-chat{{background:#FDE4D3;border-radius:12px;padding:8px 12px}}.decision p{{margin:4px 0}}.borrador{{color:var(--muted)}}
+.texto{{white-space:pre-wrap;background:var(--paper);border:1px solid var(--sand);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:15px;line-height:1.45}}
+.texto span{{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px;white-space:normal}}
+.mensaje{{border-color:var(--selva)}}#todos-ok{{border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}}
 .fila-barra{{display:grid;grid-template-columns:120px 1fr 90px;align-items:center;gap:10px;margin:8px 0}}
 .fb-pista{{height:16px;background:var(--sand);border-radius:4px;overflow:hidden}}.fb-barra{{display:block;height:100%;border-radius:0 4px 4px 0}}
 .fb-val{{font-weight:700;font-variant-numeric:tabular-nums}}.fb-et{{font-weight:600}}
@@ -370,6 +397,7 @@ footer{{text-align:center;color:var(--muted);font-size:12px;padding:20px}}
 <section><div class="resumen">{esc(t.get("resumen", "Sin resumen de tanda."))}</div></section>
 <section><div class="tiles">{tiles_html}</div></section>
 <section><h2>Necesitan tu decisión</h2><p id="hint-decis" class="nota">Contéstame en el chat de Claude.</p>{decis_html}</section>
+{f'<section><h2>Mensajes nuevos para revisar ({len(borr)})</h2><p class="nota">Así saldrían. Dale a «Enviar así», corrige lo que no te guste o descártalo. Con lo que corrijas aprendo cómo te gusta escribir.</p><p><button type="button" id="todos-ok" class="guardar" hidden>Enviar así todos los que no he tocado</button></p>{borr_html}</section>' if borr else ""}
 <section><h2>Respuestas de esta tanda</h2>{resp_html}</section>
 <section><h2>Dinero sobre la mesa</h2>{dinero_html}</section>
 <section><h2>Embudo por pista</h2><div class="grid2">{embudo(contactos, "C")}{embudo(contactos, "P")}</div></section>
@@ -407,15 +435,19 @@ async function conDb(){{
   let ref;try{{ref=db.doc('respuestas/'+c.dataset.id);}}catch(e){{f.hidden=true;continue;}}
   try{{const s=await ref.get();if(s.exists){{const d=s.data()||{{}};marca(String(d.opcion||''));ta.value=String(d.texto||'');st.textContent='Guardada ✓';}}}}catch(e){{}}
   let ocupado=false;
+  c._marca=marca;c._tocada=()=>!!op||!!ta.value.trim()||st.textContent==='Guardada ✓';
   c.querySelector('.guardar').onclick=async()=>{{
    if(ocupado)return;if(!op&&!ta.value.trim()){{st.textContent='Elige una opción o escribe algo';return;}}
    ocupado=true;st.textContent='Guardando…';
    const n=new Date(),p=x=>String(x).padStart(2,'0');
-   try{{await ref.set({{id:c.dataset.id,marca:c.dataset.marca,pista:c.dataset.pista,pregunta:c.querySelector('.preg').textContent,
+   try{{await ref.set({{id:c.dataset.id,tipo:c.dataset.tipo||'decision',marca:c.dataset.marca,pista:c.dataset.pista,pregunta:c.querySelector('.preg').textContent,
      opcion:op,texto:ta.value.trim(),fecha:n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())+' '+p(n.getHours())+':'+p(n.getMinutes()),procesada:false}});
      st.textContent='Guardada ✓';}}catch(e){{st.textContent='No se pudo guardar: contéstalo en el chat';}}
    ocupado=false;}};
  }}
+ const todos=document.getElementById('todos-ok');
+ if(todos){{todos.hidden=false;todos.onclick=()=>{{
+  cards.filter(c=>c.dataset.tipo==='borrador'&&c._tocada&&!c._tocada()).forEach(c=>{{c._marca('si');c.querySelector('.guardar').click();}});}};}}
 }}
 conDb();
 }}

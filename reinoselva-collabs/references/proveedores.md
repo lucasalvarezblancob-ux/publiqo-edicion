@@ -33,7 +33,7 @@ El primer email abre la conversación: modelo + muestras + «¿con quién lo hab
 - **Visibilidad natural**: lo que manden sale en los vídeos cuando lo usa, con alguna story o mención. Sin compromisos cerrados salvo lo que diga CONFIG o Reino. Un vídeo dedicado es una colaboración de pago (pista C).
 - **Sin exclusividad.**
 
-## Estructura del email (≈ 150 palabras, texto plano)
+## Estructura del email (≈ 150 palabras, texto plano; voz y ejemplos en `escribir.md`)
 1. Saludo (al departamento comercial, de distribuidores o de ventas si existe).
 2. «Soy Ramon, de Reino Selva Shop, la tienda del canal Reino Selva (construyo ecosistemas vivos y cuido más de 100 animales; lo cuento en YouTube, Instagram y TikTok).»
 3. **Por qué ellos**: el producto concreto y dónde lo usaría o lo enseñaría.
