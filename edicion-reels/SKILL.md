@@ -105,7 +105,7 @@ Python: usa siempre `herramientas/.venv/bin/python` (si falta: `python3 -m venv 
    **Después, el paso por Edits (obligatorio en todo ordenador que tenga Edits; estándar desde 2026-11-17)**: si existe
    `/Applications/Edits.app` (la app Edits de Meta; en Windows/Linux no existe y el paso se salta, dilo al entregar), el
    render pasa por Edits **sin que haga falta pedirlo**: se importa, se le hace el cambio invisible (PNG transparente
-   encima; la música comercial, desde Edits) y se exporta (cómo, paso a paso: preferencias → Entrega). **El archivo de
+   encima + un texto sacado fuera del lienzo; la música comercial, desde Edits) y se exporta (cómo, paso a paso: preferencias → Entrega). **El archivo de
    `out/` es el de Edits**: el export comprobado (misma resolución, fps, duración ±1 fotograma, color y sonoridad que el
    render) se copia como `out/AAAA-MM-DD_<slug>.mp4`, el nombre normal, que es el que se sube y se programa; con Edits, el
    render de Remotion sale como `out/AAAA-MM-DD_<slug>_sin-edits.mp4` y **se borra en cuanto el export de Edits está
