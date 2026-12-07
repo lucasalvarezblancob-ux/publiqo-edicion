@@ -17,20 +17,25 @@ Viene ya con las respuestas del brief de Publiqo (07-12-2026). Lo que pone «(se
 - artifact_informe:   <!-- slug del artifact; se rellena solo la primera vez -->
 - url_informe:
 
-## Correos de envío (entra con Google: Gmail / Google Workspace)
-| Pista | Correo | Cuenta de Google (/mail/u/N/) o alias «Enviar como» | Nombre que firma |
+## Correos de envío (alojados en Arsys; Ramon los lee en Outlook; Claude envía desde el webmail)
+- outlook_conexion:   <!-- IMAP o POP (con POP, «dejar copia en el servidor»); se mira en el setup -->
+- webmail_url:   <!-- la del webmail de Arsys que usa; se apunta en el setup -->
+- como_cambiar_buzon:   <!-- misma sesión (otra cuenta / identidad / campo De) o un perfil de Chrome por buzón -->
+- envio_programado:   <!-- sí/no, si el webmail permite programar -->
+
+| Pista | Correo | Cómo se llega a él en el webmail | Nombre que firma |
 |---|---|---|---|
 | C · Colaboraciones | correo_colaboraciones: collabs@reinoselva.com | (se mira en el setup) | Ramon · Equipo REINO SELVA |
 | P · Proveedores | correo_proveedores: shop@reinoselva.com | (se mira en el setup) | Ramon · Equipo REINO SELVA |
 
 ### Firma (texto plano)
-La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la firma de la empresa («Equipo REINO SELVA» con el aviso legal). **No se guarda en este repo**: en el setup se copia de la firma que ya tiene Gmail en cada correo (Configuración → General → Firma) o se le pide a Ramon. Si Gmail ya la pone sola, no se repite: solo se añade «Ramon» al final del texto.
+La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la firma de la empresa («Equipo REINO SELVA» con el aviso legal). **No se guarda en este repo**: en el setup se copia de la que tiene en Outlook (Archivo → Opciones → Correo → Firmas) o se le pide a Ramon. El webmail no pone la de Outlook: se pega en cada email, salvo que el webmail tenga la suya activada.
 ```
 (se rellena en el setup)
 ```
 
 ## Instagram y TikTok
-- cuenta_dm: @reinoselva, para todas las marcas, también las de fuera de España (es la que más seguidores tiene; todo el setup en el mismo Chrome: Gmail, Instagram, TikTok)
+- cuenta_dm: @reinoselva, para todas las marcas, también las de fuera de España (es la que más seguidores tiene; todo el setup en el mismo Chrome: webmail, Instagram, TikTok)
 - tiktok: @reinoselva (solo para revisar si alguna marca escribe por ahí)
 - dm_por_pista: 3   <!-- DMs nuevos por pista y tanda: 3 las dos primeras semanas (6 al día); 5 desde la tercera si no hay avisos (10 al día). Lo cambia la skill (§7) -->
 - dm_inicio:   <!-- fecha de la primera tanda con DMs (DD-MM-AAAA) -->
@@ -71,3 +76,6 @@ La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la fir
 - forma de pago a proveedores: pedido a pedido
 - contenido que ofrece a cambio de producto para los vídeos: lo decide Ramon en cada caso, según quién sea y cuánto envíe → siempre como decisión en el informe
 - datos de la empresa para altas de distribuidor: los da Ramon cada vez
+
+## Cómo enviar desde el webmail
+<!-- URL, selectores y pasos que han funcionado (se rellena en el setup; references/enviar-email.md) -->
