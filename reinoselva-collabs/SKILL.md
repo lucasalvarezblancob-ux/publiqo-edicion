@@ -72,6 +72,7 @@ Reino quiere un **seguimiento completo**: en cada tanda se revisa **cada fila de
 - ⚠️ **NUNCA dejes un email o DM de una marca o proveedor sin contestar.** Aunque digan que lo revisan, que otra persona escribirá o que lo envían: acuse corto **en la misma tanda** ("¡Muchas gracias! Quedo atento", "Thanks so much! Looking forward to it"). Si piden algo que decide Reino: "¡Gracias! Lo reviso y os digo algo en unos días", **sin comprometer nada**. Los acuses se envían también en modo `borradores` (no negocian nada).
 - Si nos pasan **otro email de contacto** ("escribid a X"): escribe ahí directamente en esta tanda (no cuenta para el cupo), salvo que pidan media kit, datos, exclusividad, tarifas o condiciones → avisa a Reino.
 - Si piden **media kit**: envíalo ese mismo día si `media_kit` de CONFIG tiene ruta; si no hay, avisa a Reino. En los emails en frío, nunca adjuntos.
+- Si piden **más datos** (estadísticas por red, países, edad y sexo, resultados de vídeos, capturas): sigue `datos_si_piden_mas` de CONFIG. Si dice que se le pregunte, va como decisión en el informe, con el acuse a la marca ese mismo día.
 - Si una marca o proveedor **menciona exclusividad** (la pide, la ofrece o la pone como condición): avisa a Reino destacado en el informe y no sigas con ellos hasta que diga.
 - Negativas → `rechazado ❌`. Formularios web, altas de afiliado o de distribuidor → tarea para Reino (o pregúntale si lo rellenas tú).
 - Actualiza **Respuesta** y **Próximo paso** en el registro.
@@ -107,7 +108,7 @@ Negocia **Ramon**. Cuando una marca o proveedor pide o propone algo que negocia 
 - **Promoción en todo**: en los dos tipos de mensaje (colaboraciones y proveedores) di siempre que la marca sale en **Instagram, TikTok y YouTube de Reino Selva y de RayWild**.
 - **Presentación: las dos cuentas siempre juntas**, con **Reino Selva (español) primero**, porque es la que más alcance tiene, y **RayWild** (inglés) como alcance extra. Vale tanto en español como en inglés: en inglés, «Reino Selva, and its English channel RayWild». En la pista P, la tienda (en inglés, la versión inglesa).
 - **Datos**: usa solo los números de `CONFIG.md` (`stats`) o del media kit. Nunca los inventes ni los redondees al alza. Audiencia: solo lo que diga CONFIG.
-- **Firma**: la de CONFIG para cada correo (texto plano; sustituye a la automática del webmail si duplica).
+- **Firma**: el texto acaba con «Ramon» y debajo va la firma de CONFIG (texto plano). Si Gmail ya pone esa firma sola en ese correo, no la pegues otra vez.
 - Guarda los textos en el `mensajes.md` de la pista antes de enviar.
 
 ## 5b. Que no acabe en spam

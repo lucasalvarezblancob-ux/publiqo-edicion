@@ -8,7 +8,7 @@ Objetivo: sumar a la tienda **productos para animales de cualquier tipo** (comid
 
 **Lo que importa es el margen**: es una vía de ingresos. Primero proveedores con **buen descuento sobre PVP** (mínimo el de CONFIG) y productos que **se recompran** (comida, pienso, sustratos, suplementos, recambios de iluminación y filtros), que dan ventas recurrentes; después los de compra única. Las muestras para los vídeos ayudan a vender, pero no compensan un mal margen.
 
-Se envía desde `correo_proveedores`, como **Reino Selva Shop**. **Referencia: DFT REPTILE**, proveedor activo (UVB, calor, purés de insectos): sus condiciones son el modelo que buscamos con los demás (en CONFIG / tabla de condiciones). No se le escribe en frío.
+Se envía desde `correo_proveedores`, como **Reino Selva Shop**. **DFT REPTILE** (UVB, calor, purés de insectos) ya está en la tienda, pero sus condiciones **aún están por concretar** (Ramon, 07-12-2026): no sirve de modelo todavía. Las ofertas se comparan con el **descuento mínimo de CONFIG**. No se le escribe en frío.
 
 ## A quién (por orden de prioridad)
 **De cualquier país** (España, Portugal y resto de Europa, Reino Unido, Estados Unidos…), salvo lo que diga CONFIG: **lo importante es que el producto llegue bien y a tiempo al cliente** (Lucas, 05-12-2026).
@@ -24,10 +24,10 @@ Primero lo que encaja con el canal (reptiles y tortugas, estanques y acuariofili
 - ¿Trabajan con **dropshipping / envío directo al cliente final**? ¿Con qué marca en el paquete (neutro o suyo)?
 - **Tarifa profesional** o descuento sobre PVP, PVP recomendado, pedido mínimo, forma de pago.
 - **Plazo y coste de envío** (península, Baleares, Portugal, UE y, si aplica, EE. UU. o Reino Unido), **aduanas e IVA** si envían desde fuera de la UE (que lleguen pagados), devoluciones y productos dañados.
-- **Cómo se les pasan los pedidos** (email, portal, CSV, integración) y si dan **seguimiento** del envío.
+- **Cómo se les pasan los pedidos** y si dan **seguimiento** del envío. Ramon quiere que sea **automático** si se puede: pregunta siempre si pueden recibir los pedidos solos (integración con Shopify, app de dropshipping, API o email automático de pedido) y apúntalo; es un punto a favor al comparar.
 - **Datos de producto**: fotos, textos, fichas técnicas, EAN, peso, **permiso para usar sus fotos y textos**, y un **feed o aviso de stock**.
 - **Datos del fabricante** para la ficha (reglamento europeo de seguridad de los productos, GPSR: nombre, dirección postal y electrónica del fabricante o del responsable en la UE). En comida para animales, los datos completos de la etiqueta (y su IVA del 10 %).
-- **Muestras para los vídeos**: qué productos mandan para usarlos y enseñarlos.
+- **Muestras para los vídeos**: qué productos mandan para usarlos y enseñarlos. **Qué se les da a cambio lo decide Ramon en cada caso** (según quién sea y cuánto mande): cuando lo ofrezcan o pregunten, va como decisión en el informe.
 El primer email abre la conversación: modelo + muestras + «¿con quién lo hablo?». El detalle viene cuando contestan.
 
 ## Qué se ofrece
@@ -53,5 +53,5 @@ Asunto (variantes de partida, se miden en METRICAS):
 
 ## Registro (`proveedores/REGISTRO.md`)
 1. **Lista**: #, marca, país, tipo (fabricante / distribuidor / mayorista), categoría, Instagram, email verificado (y dónde), ¿dropshipping público? (con URL), prioridad, estado, notas.
-2. **Tabla de condiciones** (una fila por proveedor que conteste): descuento o tarifa, PVP, pedido mínimo, dropshipping (sí/no, paquete neutro), plazo y coste de envío, devoluciones, cómo se pasan los pedidos, datos de producto y permiso de fotos, datos del fabricante (GPSR), stock, muestras, contacto de pedidos. **Nada se acepta sin el OK de Reino**: se apunta y se le enseña comparado con DFT.
+2. **Tabla de condiciones** (una fila por proveedor que conteste): descuento o tarifa, PVP, pedido mínimo, dropshipping (sí/no, paquete neutro), plazo y coste de envío, devoluciones, cómo se pasan los pedidos, datos de producto y permiso de fotos, datos del fabricante (GPSR), stock, muestras, contacto de pedidos. **Nada se acepta sin el OK de Reino**: se apunta y se le enseña comparado con el descuento mínimo de CONFIG y con los demás proveedores de la tabla.
 Cada contacto, también en `CONTACTOS.md`.

@@ -30,7 +30,7 @@ Lista de partida (investigada dic-2026; **ningún email verificado salvo DFT**: 
 ## Condiciones (una fila por proveedor que conteste; nada se acepta sin OK de Reino)
 | Proveedor | Descuento / tarifa | PVP rec. | Pedido mín. | Dropshipping (paquete neutro) | Envío (plazo, coste) | Devoluciones | Cómo se pasan los pedidos | Fotos y textos (permiso) | Fabricante (GPSR) | Stock | Muestras | Contacto pedidos |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DFT REPTILE | (Reino) | tarifa de venta DFT | | | | | | (confirmar permiso) | (pendiente) | | | |
+| DFT REPTILE | (Reino) | por concretar | | | | | | (confirmar permiso) | (pendiente) | | | |
 
 ## Tandas
 | Tanda | Fecha | Emails | DMs | Seguimientos |
