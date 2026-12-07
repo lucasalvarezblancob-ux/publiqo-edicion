@@ -26,6 +26,7 @@ Lista de partida (investigada dic-2026; **ningún email verificado salvo DFT**: 
 | P17 | Peregrine Livefoods (ProRep) | UK | mayorista | reptiles (+3.000 productos) | | | venta a tiendas | baja | pendiente | aduanas UK; sin comida viva |
 | P18 | Vitafauna | ES | distribuidor | marcas NL/DE/EE. UU. | | | mayorista (directorio, sin verificar) | media | pendiente | |
 | P19 | Sandimas | ES | mayorista | comida, menciona reptiles | | | mayorista (directorio, sin verificar) | media | pendiente | |
+| P20 | Mazuri (distribuidor en España/UE) | EE. UU. / UK | marca | pienso de tortuga y otros animales | | | buscar distribuidor oficial en España/UE (Special Diets Services en Europa) | **alta** | pendiente | lo usa y lo recomienda en los vídeos; consumible que se recompra; combinar con C17 |
 
 ## Condiciones (una fila por proveedor que conteste; nada se acepta sin OK de Reino)
 | Proveedor | Descuento / tarifa | PVP rec. | Pedido mín. | Dropshipping (paquete neutro) | Envío (plazo, coste) | Devoluciones | Cómo se pasan los pedidos | Fotos y textos (permiso) | Fabricante (GPSR) | Stock | Muestras | Contacto pedidos |

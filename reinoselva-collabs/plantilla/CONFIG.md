@@ -30,7 +30,7 @@ Viene ya con las respuestas del brief de Publiqo (07-12-2026). Lo que pone «(se
 | P · Proveedores | correo_proveedores: shop@reinoselva.com | (se mira en el setup) | Ramon · Equipo REINO SELVA |
 
 ### Firma (texto plano)
-La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la firma de la empresa («Equipo REINO SELVA» con el aviso legal). **No se guarda en este repo**: en el setup se mira en el webmail (Configuración → Identidades); si no está, se le pide a Ramon y, con su permiso, se pone ahí para que salga sola.
+La misma para los dos correos. El mensaje acaba con «Ramón» (en inglés, «Ray») y debajo va la firma de la empresa («Equipo REINO SELVA» con el aviso legal). **No se guarda en este repo**: en el setup se mira en el webmail (Configuración → Identidades); si no está, se le pide a Ramon y, con su permiso, se pone ahí para que salga sola.
 ```
 (se rellena en el setup)
 ```
@@ -60,9 +60,9 @@ La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la fir
 - comision_por_ventas: avisar a Ramon y lo decide él
 - categorías que quiere: todas las del brief (reptiles, terrarios y acuarios; comida y pienso; plantas, sustratos y jardín; herramientas y construcción; maquinaria y vehículos de finca; cámaras, drones y fototrampeo; óptica; ropa y calzado outdoor y de trabajo; divulgación y plataformas de documentales; viajes y turismo de naturaleza; educación y juguetes para familias; seguros y veterinaria) + productos de limpieza. En general le vale cualquier marca salvo las vetadas.
 - vetadas: alcohol, juego y apuestas, y marcas que vendan animales de captura salvaje
-- marcas con las que ya ha trabajado: ninguna (dic-2026)
+- marcas con las que ya ha trabajado: comidaparatortugas.com (Mazuri, semillas y flores; código REINOSELVA10, #publi) y DFT REPTILE (lámpara UVB en un vídeo en inglés). Ninguna grande de pago. No escribirles en frío.
 - exclusividad: avisar a Ramon y lo decide él
-- documentales: uno cada semana o cada 15 días. Próximo: Hilary, la tortuga cuello de serpiente argentina
+- documentales: uno cada semana o cada 15 días. Próximo: Hillary, la tortuga cuello de serpiente argentina
 - próximas series y proyectos: la laguna de Grandes Lagos; un viaje a las islas Galápagos; nuevos habitantes para La Várzea
 
 ## Pista P · Proveedores

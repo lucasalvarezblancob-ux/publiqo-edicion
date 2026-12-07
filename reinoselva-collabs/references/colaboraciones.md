@@ -17,14 +17,15 @@ Prioriza **marcas medianas y especialistas**: las enormes casi nunca contestan a
 - **De pago (lo que buscamos)**: integración dentro de un vídeo largo (YouTube ES y/o EN), vídeo dedicado, Short/reel, stories, enlace en la descripción, packs. Tarifas: **solo las de CONFIG y solo cuando la marca pregunte o Reino lo autorice**. En frío no se ponen precios: se abre la conversación.
 - **Si piden contenido**: llévalo a **contenido orgánico** (el producto sale en sus vídeos, reels, TikToks y stories porque lo usa, mencionando la marca), que puede ser a cambio de producto si llega al mínimo de CONFIG. Vídeo dedicado o review, siempre de pago.
 - **A cambio de producto**: solo **integración** (el producto se usa y se ve en sus vídeos y stories, mencionando la marca) y solo si el valor supera el mínimo de CONFIG. **Vídeo dedicado o review = siempre de pago.** Si una marca pide vídeo dedicado por producto, reconduce a integración o a tarifa, y avisa a Reino.
-- **Argumentos** (con las cifras de CONFIG; cómo venderlos en `escribir.md`): proyecto único (ecosistemas vivos desde cero, sin decorados), aún sin ninguna marca en el canal, vídeos largos que se siguen viendo meses después (series por capítulos), público adulto con casa, jardín y mascotas, alcance fuera de sus seguidores, dos idiomas (Reino Selva + RayWild), personajes que la audiencia ya conoce, y documentales de animales (del Reino y de fuera) que encajan con marcas de divulgación y naturaleza.
+- **Argumentos** (con las cifras de CONFIG; cómo venderlos en `escribir.md`): proyecto único (ecosistemas vivos desde cero, sin decorados), casi sin marcas en el canal (solo producto que usa de verdad), vídeos largos que se siguen viendo meses después (series por capítulos), público adulto con casa, jardín y mascotas, alcance fuera de sus seguidores, dos idiomas (Reino Selva + RayWild), personajes que la audiencia ya conoce, y documentales de animales (del Reino y de fuera) que encajan con marcas de divulgación y naturaleza.
+- **#publi**: en Instagram, lo pagado se marca con #publi (no puede usar la etiqueta de colaboración pagada).
 - **Sin exclusividad** por defecto. Si la piden o la ofrecen, se avisa a Reino.
 - **Media kit**: solo si lo piden (ruta en CONFIG). En frío, sin adjuntos.
 
 ## Estructura del email (≈ 150 palabras, texto plano; voz y ejemplos en `escribir.md`)
 1. Saludo con el nombre si lo hay.
 2. Quién soy en una frase (ver `marca.md`).
-3. **Por qué ellos**: el producto concreto y dónde saldría (serie, recinto, animal o tarea real: «estoy levantando los muros de piedra del estanque ibérico y…»).
+3. **Por qué ellos**: el producto concreto y dónde saldría (serie, recinto, animal o tarea real: «estoy montando la lluvia de La Várzea, la selva de Safira, y…»).
 4. Qué propongo: colaboración de pago o integración en mis vídeos (sin cifras en frío).
 5. 1–2 datos de CONFIG (no más).
 6. Pregunta final fácil: «¿Con quién podría hablarlo?» / «Who would be the best person to talk to about this?».

@@ -131,7 +131,7 @@ Negocia **Ramon**. Cuando una marca o proveedor pide o propone algo que negocia 
 - **Promoción en todo**: en los dos tipos de mensaje (colaboraciones y proveedores) di siempre que la marca sale en **Instagram, TikTok y YouTube de Reino Selva y de RayWild**.
 - **Presentación: las dos cuentas siempre juntas**, con **Reino Selva (español) primero**, porque es la que más alcance tiene, y **RayWild** (inglés) como alcance extra. Vale tanto en español como en inglés: en inglés, «Reino Selva, and its English channel RayWild». En la pista P, la tienda (en inglés, la versión inglesa).
 - **Datos**: usa solo los números de `CONFIG.md` (`stats`) o del media kit. Nunca los inventes ni los redondees al alza. Audiencia: solo lo que diga CONFIG.
-- **Firma**: el texto acaba con «Ramon» y debajo va la firma de CONFIG (texto plano), que el webmail pone sola si está en Identidades (`firma_automatica`); si no, se pega en cada email. Nunca dos veces.
+- **Firma**: el texto acaba con «Ramón» (en inglés, «Ray») y debajo va la firma de CONFIG (texto plano), que el webmail pone sola si está en Identidades (`firma_automatica`); si no, se pega en cada email. Nunca dos veces.
 - Guarda los textos en el `mensajes.md` de la pista antes de enviar.
 
 ## 5b. Que no acabe en spam
@@ -224,5 +224,6 @@ Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). C�
 - **Si una marca o un proveedor pide contenido** (como en la skill de Lucas): intenta siempre llevarlo a **contenido orgánico**: el producto sale en sus vídeos, reels, TikToks y stories porque lo usa de verdad, mencionando la marca. Eso **sí puede ser a cambio de producto** (en colaboraciones, si el valor llega al mínimo de CONFIG; en proveedores, con las muestras). Un **vídeo dedicado** o una review es **siempre de pago**, con las tarifas de CONFIG. Si insisten en el dedicado sin pagar, reconduce a orgánico o a tarifa, y va como decisión para Ramon. Las demás condiciones de Ramon siguen igual: mínimos, tarifas, comisión y exclusividad las decide él.
 - **Pista P**: nunca se acuerdan condiciones por nuestra cuenta; se piden y se apuntan en la tabla de condiciones para que decida Reino.
 - **Sin exclusividad** por defecto: nunca dar a entender que solo usará o venderá esa marca.
-- **DFT REPTILE** es proveedor activo: no se le escribe en frío; lo que haya con ellos, a través de Reino.
+- **DFT REPTILE** es proveedor activo y **comidaparatortugas.com** ya le patrocinó con código: a ninguno de los dos se le escribe en frío; lo que haya con ellos, a través de Reino.
+- ⛔ **Nunca digas dónde está el Reino** (ciudad, zona, clima) en ningún mensaje. Dirección para muestras: la da Ramon cada vez (decisión en el informe). Ver `references/marca.md`.
 - No inventes datos de audiencia, ventas ni resultados.

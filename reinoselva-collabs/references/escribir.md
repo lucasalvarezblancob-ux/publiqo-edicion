@@ -5,7 +5,7 @@ Antes de redactar: lee `MEMORIA.md` (sus correcciones mandan sobre esta guía) y
 
 ## Voz
 - **Primera persona, cercano y con ganas**: Ramon habla de su proyecto con orgullo y entusiasmo, como quien enseña su obra. Frases cortas, naturales, alguna con chispa. Nada de lenguaje corporativo («sinergias», «propuesta de valor», «estimado equipo», «nos complace»).
-- **Concreto**: el animal, el recinto, la obra, el capítulo. «Estoy levantando los muros de piedra del estanque ibérico» y no «hago contenido de naturaleza».
+- **Concreto**: el animal, el recinto, la obra, el capítulo. «Estoy montando la lluvia de La Várzea, la selva inundable de Safira» y no «hago contenido de naturaleza».
 - **Honesto**: cifras solo de CONFIG, sin superlativos inventados («el mayor canal de…»). El proyecto ya impresiona por sí solo.
 - Tuteo y «vosotros» en español de España; en inglés, cercano y directo («Hi <Name>», «I'd love to…»).
 - Un emoji como mucho, y solo en DMs.
@@ -18,13 +18,13 @@ Si no encuentras ninguna de las dos, esa marca todavía no está lista: investig
 
 ## Vender Reino Selva y RayWild (darles valor)
 Es un proyecto **único**: hay que transmitirlo en 2–3 frases, elegidas según el destinatario:
-- **Qué es**: un hombre que construye **ecosistemas vivos desde cero**, piedra a piedra y planta a planta, sin decorados, y lo cuenta de principio a fin. No hay otro canal así en español.
-- **Escala real**: más de 100 animales, recintos enteros (un bosque inundable amazónico en una sala de 10×5 m, estanques de cuatro continentes, un Kalahari para suricatas).
-- **Audiencia que mira de verdad**: series por capítulos que la gente sigue y vuelve a ver meses después, personajes que el público ya conoce (Zafira, Hilary, Brutus, Ragnar…), mucho alcance más allá de sus seguidores (cifras de CONFIG).
+- **Qué es**: un hombre que construye **ecosistemas que imitan biomas reales**, piedra a piedra y planta a planta, y lo cuenta de principio a fin, obra incluida. Con fines educativos y de conservación: «Esto no es un zoo, es un ecosistema». No hay otro canal así en español.
+- **Escala real**: más de 100 animales (muchos rescatados), recintos enteros: una habitación de más de 40 m² convertida en bosque inundable amazónico, con 10.300 litros y lluvia dos veces al día; un Kalahari de 40 × 5 m para las tortugas gigantes africanas; un sistema de estanques que mueve unos 155.000 litros de agua reciclada.
+- **Audiencia que mira de verdad**: series por capítulos que la gente sigue y vuelve a ver meses después, personajes que el público ya conoce (Safira, Hillary, Brutus, Gold Digger, Ragnar…), mucho alcance más allá de sus seguidores (cifras de CONFIG).
 - **Dos marcas, dos idiomas**: **Reino Selva** en español (la que más alcance tiene, siempre primero) y **RayWild**, su versión en inglés con público global. Una marca que entra, sale en las dos si quiere.
 - **Tres redes en cada marca**: YouTube (vídeos largos), Instagram y TikTok (reels y vídeos cortos casi a diario).
 - ⚠️ **En todos los mensajes, de las dos pistas, se mencionan las dos marcas** (Reino Selva y RayWild) **y que la promoción sale en todas sus redes**: Instagram, TikTok y YouTube. Es parte de lo que se ofrece, no un detalle.
-- **Documentales de animales** (del Reino y de fuera): el formato más fácil de patrocinar.
+- **Documentales de animales** (del Reino y de fuera, cada semana o cada 15 días) y **viajes** (tiburón blanco en Sudáfrica, Komodo; próximo, Galápagos): lo más fácil de patrocinar.
 - Para la tienda (pista P): el producto se ve **funcionando** en recintos reales, que es lo que lo vende; la tienda es la del propio canal.
 Elige los 2–3 argumentos que más le importan a ese negocio (a una plataforma de documentales, los documentales; a una marca de herramientas, la obra). No los metas todos.
 
@@ -41,19 +41,22 @@ El DM es lo mismo en 3–4 frases.
 ## Ejemplo (pista C, para inspirarse, no para copiar)
 > Hola, equipo de Gardena:
 >
-> Soy Ramon, de Reino Selva. Construyo ecosistemas vivos desde cero, piedra a piedra, y lo cuento en YouTube, Instagram y TikTok, en español y en inglés (RayWild).
+> Soy Ramón, de Reino Selva. Construyo ecosistemas que imitan biomas reales y cuido de más de 100 animales, y lo cuento en YouTube, Instagram y TikTok, en español y en inglés (RayWild).
 >
-> Ahora mismo estoy montando el riego de La Várzea, un bosque inundable amazónico dentro de una sala de 10×5 m, y vuestro sistema de microaspersión es justo lo que necesito para que las plantas aguanten la humedad sin encharcar a las tortugas. Me encantaría que saliera en la serie, montándolo desde el primer tubo.
+> En el Kalahari, una llanura de 40 metros para mis tortugas gigantes africanas, simulo la estación de lluvias con aspersores que manejo desde el móvil. Brutus, mi sulcata de 25 kilos, sale de la madriguera en cuanto empieza a regar. Vuestro riego inteligente encajaría ahí de lleno, y saldría en los vídeos tal como lo uso.
 >
 > Entre las dos cuentas sumamos <dato de CONFIG>, con capítulos que se siguen viendo meses después.
 >
 > ¿Con quién podría hablarlo?
 >
-> Ramon
+> Ramón
+
+En inglés firma **Ray** («I'm Ray, from RayWild…»).
 
 ## Antes de dar un mensaje por bueno
 - ¿Se nota que lo he escrito para **este** negocio? ¿Hay algo que solo vale para ellos?
 - ¿Suena a Ramon hablando, o a una agencia?
 - ¿Se entiende en 10 segundos por qué el Reino es especial y qué gana la marca?
 - ¿Ninguna cifra inventada, ningún precio en frío, ninguna exclusividad insinuada?
+- ¿Nada que diga o insinúe **dónde está el Reino** (ciudad, zona, clima)? ¿Ningún recinto que ya no existe (estanque europeo/ibérico)? ¿Nombres bien escritos (Safira, Hillary)?
 - ¿Es distinto de los demás mensajes de hoy?
