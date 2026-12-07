@@ -41,7 +41,7 @@ Nunca copies a este repo nada de esa carpeta (tarifas, mínimos, firma, teléfon
      1. **Tarifas** de colaboración (las que eligió en el brief de Publiqo): integración en YouTube, reel, TikTok, story, vídeo dedicado y pack. Opciones de guía: Prudente 150/300/200/60/450/600 €, Recomendada 250/450/300/100/700/900 €, Ambiciosa 400/650/450/150/1.000/1.300 € (en ese orden; todo + IVA), u «Otro» para escribir las suyas.
      2. **Valor mínimo en producto** para aceptar sin cobrar (300 / 500 / 800 € u Otro).
      3. **Descuento mínimo** que necesita de un proveedor sobre el PVP (15 / 20 / 25 / 30 % u Otro).
-   - **Correo (Arsys, lo lee en Outlook)**: sigue «Primera vez» de `references/enviar-email.md` con él delante: IMAP o POP en Outlook, URL del webmail, cómo usar los dos buzones, los pasos para enviar, la **firma** (de su Outlook; el webmail no la pone sola), un email de prueba de cada correo al otro y si se puede programar el envío. Todo a CONFIG.
+   - **Correo (webmail de Arsys, https://serviciodecorreo.es/)**: sigue «Primera vez» de `references/enviar-email.md` con él delante: que entre él, **un perfil de Chrome por buzón** (Roundcube solo abre un buzón por sesión), la **firma** en Identidades (con su permiso), texto plano, un email de prueba de cada correo al otro. Todo a CONFIG.
    - **Dominio**: comprueba SPF, DKIM y DMARC (§4b). El 07-12-2026 tenía SPF de Arsys pero **no DMARC**: díselo y que lo añada quien lleve el dominio antes de los primeros correos en frío.
    - **Chrome**: comprueba que están abiertos el webmail (los dos correos), Instagram @reinoselva y TikTok @reinoselva. Si falta alguno, que inicie sesión él (nunca escribas tú contraseñas ni códigos).
    - **Media kit**: comprueba que hay un PDF en `mediakit/`; si no, dile que Lucas lo subirá y sigue (solo se manda si lo piden).
@@ -65,7 +65,7 @@ Si hoy es sábado o domingo (o Ramon pide «solo revisa»):
 ## 1. Navegador
 - Chrome con sus sesiones abiertas: el webmail de cada correo de envío y Instagram **@reinoselva**. Si el navegador conectado no es ese perfil, `switch_browser` y que Reino pulse Connect.
 - Comprueba: en cada webmail se ve la dirección de ese correo; en Instagram existe el enlace `/reinoselva/` en la barra lateral.
-- Los correos están en **Arsys** y Ramon los lee en **Outlook**; Claude trabaja en el **webmail** del mismo buzón, como diga CONFIG (`webmail_url`, `como_cambiar_buzon`). Detalle en `references/enviar-email.md`.
+- Los correos están en el **webmail de Arsys** (https://serviciodecorreo.es/, Roundcube), uno por sesión: cada buzón en su perfil de Chrome, como diga CONFIG (`como_cambiar_buzon`). Detalle en `references/enviar-email.md`.
 - No lances subagentes que usen Chrome a la vez (comparten la pestaña).
 
 ## 2. Revisar respuestas: SIEMPRE a TODOS los contactados (primero, las dos pistas)
@@ -120,12 +120,12 @@ Negocia **Ramon**. Cuando una marca o proveedor pide o propone algo que negocia 
 - **Promoción en todo**: en los dos tipos de mensaje (colaboraciones y proveedores) di siempre que la marca sale en **Instagram, TikTok y YouTube de Reino Selva y de RayWild**.
 - **Presentación: las dos cuentas siempre juntas**, con **Reino Selva (español) primero**, porque es la que más alcance tiene, y **RayWild** (inglés) como alcance extra. Vale tanto en español como en inglés: en inglés, «Reino Selva, and its English channel RayWild». En la pista P, la tienda (en inglés, la versión inglesa).
 - **Datos**: usa solo los números de `CONFIG.md` (`stats`) o del media kit. Nunca los inventes ni los redondees al alza. Audiencia: solo lo que diga CONFIG.
-- **Firma**: el texto acaba con «Ramon» y debajo va la firma de CONFIG (texto plano), pegada en cada email: el webmail no pone la de Outlook. Si el webmail tiene la suya activada, no la repitas.
+- **Firma**: el texto acaba con «Ramon» y debajo va la firma de CONFIG (texto plano), que el webmail pone sola si está en Identidades (`firma_automatica`); si no, se pega en cada email. Nunca dos veces.
 - Guarda los textos en el `mensajes.md` de la pista antes de enviar.
 
 ## 5b. Que no acabe en spam
 Lo que depende de nosotros es la **reputación** de cada buzón: tasa de spam < 0,3 % (umbral de Google; ideal < 0,1 %), pocos rebotes y que la gente responda.
-- **Volumen bajo y espaciado**: máx. 5 nuevos + seguimientos por buzón y tanda; **intercala** (email C1 → DM C1 → email P1 → DM P1 → email C2…) para no mandar ráfagas. Nunca más de ~15 emails en frío al día **por buzón**.
+- **Volumen bajo y espaciado**: máx. 5 nuevos + seguimientos por buzón y tanda; **intercala** para no mandar ráfagas. Con un perfil de Chrome por buzón, para no cambiar de perfil a cada mensaje: primero el bloque del perfil de colaboraciones (emails C intercalados con todos los DMs, que salen de @reinoselva en ese perfil) y luego el de proveedores (emails P, espaciados). Nunca más de ~15 emails en frío al día **por buzón**.
 - **Dominio propio** (p. ej. @reinoselva.com): antes de la primera tanda, comprueba que el dominio tiene SPF, DKIM y DMARC (`dig TXT reinoselva.com`, `dig TXT _dmarc.reinoselva.com`; DKIM, en el panel del proveedor del correo). Si falta alguno, avisa a Reino (o a quien lleve el dominio) **antes** de enviar en frío.
 - **Un destinatario por email**: nada de CC/CCO con varias marcas.
 - **Solo direcciones verificadas** en la web de la marca.
@@ -149,7 +149,7 @@ Con los 10 emails y los DMs del día redactados (y antes de enviarlos):
 5. Si no contesta en la sesión, los mensajes quedan en el informe para la próxima tanda (no se envían por su cuenta).
 
 ## 6. Enviar los emails
-Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). Cómo: `references/enviar-email.md` (webmail de Arsys). Un email por llamada de JS (los bucles largos superan el timeout). Al final, verifica en **Enviados** de cada buzón que salieron todos y desde la dirección correcta.
+Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). Cómo: `references/enviar-email.md` (webmail de Arsys, Roundcube). Un email por llamada de JS (los bucles largos superan el timeout). Al final, verifica en **Enviados** de cada buzón que salieron todos y desde la dirección correcta.
 
 ## 7. Enviar los DMs (Instagram @reinoselva)
 **Todos los DMs salen de @reinoselva**, también los de marcas de fuera de España, porque es la cuenta con más seguidores. Se escriben en el idioma que toca (español o inglés). No uses @raywild10 para escribir a marcas.

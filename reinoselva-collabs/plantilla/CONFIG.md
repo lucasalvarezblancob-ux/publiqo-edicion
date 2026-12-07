@@ -17,11 +17,11 @@ Viene ya con las respuestas del brief de Publiqo (07-12-2026). Lo que pone «(se
 - artifact_informe:   <!-- slug del artifact; se rellena solo la primera vez -->
 - url_informe:
 
-## Correos de envío (alojados en Arsys; Ramon los lee en Outlook; Claude envía desde el webmail)
-- outlook_conexion:   <!-- IMAP o POP (con POP, «dejar copia en el servidor»); se mira en el setup -->
-- webmail_url:   <!-- la del webmail de Arsys que usa; se apunta en el setup -->
-- como_cambiar_buzon:   <!-- misma sesión (otra cuenta / identidad / campo De) o un perfil de Chrome por buzón -->
-- envio_programado:   <!-- sí/no, si el webmail permite programar -->
+## Correos de envío (Arsys; Ramon los usa desde el webmail)
+- webmail_url: https://serviciodecorreo.es/   (Roundcube; un buzón por sesión)
+- como_cambiar_buzon:   <!-- recomendado: un perfil de Chrome por buzón (switch_browser); se apunta en el setup -->
+- firma_automatica:   <!-- sí si la firma está en Configuración → Identidades de cada buzón -->
+- envio_programado: no   <!-- Roundcube no suele permitirlo; «Programar» = recordatorio y se envía ese día -->
 
 | Pista | Correo | Cómo se llega a él en el webmail | Nombre que firma |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Viene ya con las respuestas del brief de Publiqo (07-12-2026). Lo que pone «(se
 | P · Proveedores | correo_proveedores: shop@reinoselva.com | (se mira en el setup) | Ramon · Equipo REINO SELVA |
 
 ### Firma (texto plano)
-La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la firma de la empresa («Equipo REINO SELVA» con el aviso legal). **No se guarda en este repo**: en el setup se copia de la que tiene en Outlook (Archivo → Opciones → Correo → Firmas) o se le pide a Ramon. El webmail no pone la de Outlook: se pega en cada email, salvo que el webmail tenga la suya activada.
+La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la firma de la empresa («Equipo REINO SELVA» con el aviso legal). **No se guarda en este repo**: en el setup se mira en el webmail (Configuración → Identidades); si no está, se le pide a Ramon y, con su permiso, se pone ahí para que salga sola.
 ```
 (se rellena en el setup)
 ```
