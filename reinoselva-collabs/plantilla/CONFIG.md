@@ -3,6 +3,7 @@
 Viene ya con las respuestas del brief de Publiqo (07-12-2026). Lo que pone «(se rellena en el setup)» no se guarda en GitHub (es público): la skill se lo pregunta a Ramon la primera vez y lo guarda solo en su ordenador.
 
 - setup: pendiente   <!-- la skill lo cambia a «hecho DD-MM-AAAA» al acabar el setup inicial (§0) -->
+- comprobacion_navegador: pendiente   <!-- repaso en Chrome antes de la primera tanda (§0, 1c); «ok DD-MM-AAAA» cuando todo funciona -->
 
 ## Modo de envío
 - modo_envio: aprendizaje

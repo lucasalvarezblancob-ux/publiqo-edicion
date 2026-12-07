@@ -47,6 +47,17 @@ Nunca copies a este repo nada de esa carpeta (tarifas, mínimos, firma, teléfon
    - **Media kit**: comprueba que hay un PDF en `mediakit/`; si no, dile que Lucas lo subirá y sigue (solo se manda si lo piden).
    - Guarda las respuestas en CONFIG, pon `setup: hecho DD-MM-AAAA` y sigue con lo que pidió. Si fue una tanda y es laborable, haz la tanda.
    - Si para algo no contesta, guarda el resto y pregunta solo eso en la siguiente vez; lo que no dependa de ese dato sigue adelante (sin tarifas puede escribir en frío, porque ahí nunca van cifras).
+1c. **Comprobación en el navegador antes de la primera tanda** (si CONFIG dice `comprobacion_navegador: pendiente`): después del setup y **antes de enviar nada**, repasa en Chrome que todo funciona, con capturas (`zoom`). Nada se envía a marcas en esta comprobación.
+   - **Webmail, los dos correos**: en el perfil de cada uno, https://serviciodecorreo.es/ abierto con la sesión de ese correo (se ve arriba a la derecha); se abre la pantalla de redactar con Para y Asunto rellenos; el cuerpo acepta texto (`#composebody` o el editor); la firma sale una sola vez.
+   - **Email de prueba**: de collabs@ a shop@ y de shop@ a collabs@; que lleguen a la bandeja de entrada (no a Spam), con el remitente, el formato y la firma bien, y que salgan en Enviados. Bórralos después solo si Ramon quiere.
+   - **Buscador**: buscar en Enviados y en la bandeja funciona (lo usa la comprobación de duplicados).
+   - **Cambio de perfil**: `switch_browser` entre los dos perfiles funciona y en cada uno sigue la sesión correcta.
+   - **Instagram**: la cuenta activa es **@reinoselva**; abre el chat de un perfil cualquiera con «Message» y comprueba que se puede escribir (**sin enviar**: borra el texto); el detector de DMs (`dm-check.js`) responde en un chat.
+   - **TikTok**: sesión de @reinoselva y se ven sus mensajes.
+   - **Informe**: `informe.py` genera el informe, se publica como artifact, **se abre solo en una pestaña aparte** y un botón de prueba guarda la respuesta (luego se borra).
+   - **Dominio**: SPF, DKIM y DMARC (§4b); si falta DMARC, se dice, pero no bloquea.
+   - **Media kit**: hay PDF en `mediakit/` (si no, se dice; no bloquea).
+   - Enséñale a Ramon el resultado en una lista corta (✅ / ❌ y qué falta). Si todo lo que bloquea está bien, pon `comprobacion_navegador: ok DD-MM-AAAA` y sigue. Si algo falla (sesión, envío, Instagram, informe), **no hagas la tanda**: arréglalo con él o apúntalo en ❓ de PLAN.md y avisa.
 2. Lee `CONFIG.md`. Si falta algo que la tanda necesita (correo de una pista, firma, modo de envío), **pregúntaselo a Reino y guárdalo** antes de enviar nada. Si falta lo de una sola pista, haz la otra.
 3. **Modo de envío** (`modo_envio` en CONFIG):
    - `aprendizaje` (al principio): los emails y DMs **nuevos** se redactan y se le enseñan en el informe (§5d) como tarjetas con «Enviar así» / «Cambiar» / «No enviar». Salen cuando los aprueba, con su corrección si la hay. Cada corrección se convierte en una regla en `MEMORIA.md` («Cómo le gusta que escriba»). Los acuses de recibo y los seguimientos de 7 días sí salen sin esperar (no negocian nada).
