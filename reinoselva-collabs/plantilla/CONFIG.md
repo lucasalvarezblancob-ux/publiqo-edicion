@@ -32,6 +32,9 @@ La misma para los dos correos. El mensaje acaba con «Ramon» y debajo va la fir
 ## Instagram y TikTok
 - cuenta_dm: @reinoselva, para todas las marcas, también las de fuera de España (es la que más seguidores tiene; todo el setup en el mismo Chrome: Gmail, Instagram, TikTok)
 - tiktok: @reinoselva (solo para revisar si alguna marca escribe por ahí)
+- dm_por_pista: 3   <!-- DMs nuevos por pista y tanda: 3 las dos primeras semanas (6 al día); 5 desde la tercera si no hay avisos (10 al día). Lo cambia la skill (§7) -->
+- dm_inicio:   <!-- fecha de la primera tanda con DMs (DD-MM-AAAA) -->
+- dm_ultimo_aviso:   <!-- fecha del último aviso o bloqueo de Instagram; vacío si nunca -->
 
 ## Datos para los mensajes (solo estos, nunca inventados)
 - stats (con fecha):

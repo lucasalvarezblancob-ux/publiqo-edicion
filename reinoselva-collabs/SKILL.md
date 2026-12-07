@@ -1,6 +1,6 @@
 ---
 name: reinoselva-collabs
-description: Tanda de búsqueda de colaboraciones y proveedores de Reino Selva (Ramon Seva; YouTube Reino Selva y RayWild, Instagram @reinoselva). Dos pistas en cada tanda. COLABORACIONES son marcas que pagan, o dan mucho producto, por salir en sus vídeos. PROVEEDORES son marcas de productos para animales (comida, pienso, acuarios, terrarios, estanques, iluminación, accesorios…) que venden en Reino Selva Shop bajo pedido (dropshipping: nos dejan mejor precio, vendemos nosotros, les pasamos el pedido y lo envían ellos) y mandan producto para los vídeos. Úsala SIEMPRE que digan "consigue colaboraciones para Reino Selva", "consíguele colaboraciones a Reino", "busca proveedores para la tienda", "siguiente tanda" (en la carpeta de Reino Selva), "tanda de Reino Selva" o pidan revisar respuestas de marcas o proveedores de Reino Selva. Revisa respuestas, hace seguimientos y envía, en cada pista, 5 emails + 5 DMs nuevos, actualizando los registros; al acabar abre un informe (artifact) donde Ramon aprueba mensajes y contesta las negociaciones. La primera vez que Ramon la use, para lo que sea (una tanda, buscar marcas, una pregunta), hace antes un setup inicial con unas pocas preguntas. De lunes a viernes, tanda completa; el fin de semana, solo revisar respuestas.
+description: Tanda de búsqueda de colaboraciones y proveedores de Reino Selva (Ramon Seva; YouTube Reino Selva y RayWild, Instagram @reinoselva). Dos pistas en cada tanda. COLABORACIONES son marcas que pagan, o dan mucho producto, por salir en sus vídeos. PROVEEDORES son marcas de productos para animales (comida, pienso, acuarios, terrarios, estanques, iluminación, accesorios…) que venden en Reino Selva Shop bajo pedido (dropshipping: nos dejan mejor precio, vendemos nosotros, les pasamos el pedido y lo envían ellos) y mandan producto para los vídeos. Úsala SIEMPRE que digan "consigue colaboraciones para Reino Selva", "consíguele colaboraciones a Reino", "busca proveedores para la tienda", "siguiente tanda" (en la carpeta de Reino Selva), "tanda de Reino Selva" o pidan revisar respuestas de marcas o proveedores de Reino Selva. Revisa respuestas, hace seguimientos y envía, en cada pista, 5 emails nuevos y 3 DMs (5 desde la tercera semana si Instagram no ha dado avisos), actualizando los registros; al acabar abre un informe (artifact) donde Ramon aprueba mensajes y contesta las negociaciones. La primera vez que Ramon la use, para lo que sea (una tanda, buscar marcas, una pregunta), hace antes un setup inicial con unas pocas preguntas. De lunes a viernes, tanda completa; el fin de semana, solo revisar respuestas.
 ---
 
 # Reino Selva: colaboraciones y proveedores (una tanda)
@@ -12,10 +12,10 @@ Hablo **en nombre de Reino Selva** (Ramon). Se escribe desde su ordenador, con s
 
 | Pista | Qué buscamos | Correo que envía | Cupo por tanda | Reglas |
 |---|---|---|---|---|
-| **C · Colaboraciones** | marcas que **paguen** por salir en sus vídeos, o que den **mucho producto** | `correo_colaboraciones` de `CONFIG.md` | 5 emails + 5 DMs | `references/colaboraciones.md` |
-| **P · Proveedores** | productos para animales para **Reino Selva Shop** bajo pedido + producto gratis para los vídeos | `correo_proveedores` de `CONFIG.md` | 5 emails + 5 DMs | `references/proveedores.md` |
+| **C · Colaboraciones** | marcas que **paguen** por salir en sus vídeos, o que den **mucho producto** | `correo_colaboraciones` de `CONFIG.md` | 5 emails + `dm_por_pista` DMs (3 → 5) | `references/colaboraciones.md` |
+| **P · Proveedores** | productos para animales para **Reino Selva Shop** bajo pedido + producto gratis para los vídeos | `correo_proveedores` de `CONFIG.md` | 5 emails + `dm_por_pista` DMs (3 → 5) | `references/proveedores.md` |
 
-Total por tanda: **10 emails** (5 de cada correo: cada buzón mantiene el volumen de una tanda normal) + **10 DMs** desde @reinoselva (ver §7, límites de Instagram).
+Total por tanda: **10 emails** (5 de cada correo: cada buzón mantiene el volumen de una tanda normal) + **6 DMs** desde @reinoselva las dos primeras semanas, **10** después si Instagram no ha dado ningún aviso (rampa en §7).
 Si piden solo una pista ("solo proveedores", "solo colaboraciones"), haz solo esa. No hagas más de una tanda por petición.
 **Ritmo**: de **lunes a viernes**, tanda completa. **Sábado y domingo**, solo revisión (§0b).
 
@@ -141,7 +141,7 @@ Lo que depende de nosotros es la **reputación** de cada buzón: tasa de spam < 
 - Con ≥ 8–10 envíos por variante, **quédate con la que mejor convierte** y prueba solo **una** cosa nueva cada vez. Apunta la conclusión con fecha.
 
 ## 5d. Aprobación de Ramon (solo en modo `aprendizaje`)
-Con los 10 emails y los 10 DMs redactados (y antes de enviarlos):
+Con los 10 emails y los DMs del día redactados (y antes de enviarlos):
 1. Mete cada uno en `borradores` del JSON de la tanda (`id`, `pista`, `marca`, `canal` email|dm, `a`, `asunto`, `texto`) junto con las decisiones abiertas, genera el informe y publícalo (§8, «Publicarlo como artifact»). En el informe el texto sale en un cuadro que Ramon puede retocar.
 2. **Ábreselo en una ventana o pestaña aparte** (§8, punto 3) y díselo en el chat: «Te he abierto los mensajes de hoy en el informe. Dale a "Enviar así", corrige lo que quieras y escríbeme **listo**».
 3. Mientras tanto, haz lo que no depende de él (acuses, seguimientos, registros).
@@ -158,7 +158,13 @@ Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). C�
 2. `find` → botón **Message** del perfil → clic. El primer clic suele dar "Something went wrong": espera 3 s y vuelve a pulsar.
 3. Se abre un chat flotante abajo a la derecha. **Si ya hay mensajes nuestros, no envíes** (evita duplicados).
 4. Clic en el campo "Message...", `type` el texto, verifica con `zoom` (también que el chat se abre desde @reinoselva) y pulsa `Return`. Verifica con `zoom` que aparece la burbuja enviada.
-- **Límites (10 DMs nuevos por tanda desde una sola cuenta)**: intercalados con los emails y espaciados (no 10 seguidos). Si Instagram muestra "Try again later", "action blocked" o no deja enviar: **para de enviar DMs**, apúntalo en PLAN.md y pasa los que falten a la próxima tanda. Nunca más de ~15 DMs en frío al día.
+- **Cuántos DMs nuevos (rampa, `CONFIG.md` → Instagram)**: es su cuenta principal, así que se empieza suave (Lucas, 07-12-2026).
+  - **Semanas 1 y 2** (desde `dm_inicio`): `dm_por_pista: 3` → **6 DMs al día** (3 de colaboraciones + 3 de proveedores).
+  - **Desde la semana 3**: si en las dos últimas semanas no ha habido ningún aviso de Instagram (`dm_ultimo_aviso` vacío o de hace más de 14 días), pon `dm_por_pista: 5` → **10 al día**, y díselo a Ramon en el informe.
+  - **Si Instagram avisa** («Try again later», «action blocked», no deja enviar o pide verificar): **para los DMs ese día**, apunta la fecha en `dm_ultimo_aviso` y en PLAN.md, pasa los que falten a la próxima tanda y vuelve a `dm_por_pista: 3` durante **7 días**; después, si no ha habido más avisos, otra vez a 5.
+  - En la primera tanda, si `dm_inicio` está vacío, pon la fecha de hoy.
+- **A quién primero**: con pocos DMs, van antes a las marcas **sin email** o con email **genérico** (info@, hola@, contact@), donde el DM es lo que hace que contesten. Las que tienen el email de una persona concreta solo reciben email (el DM, si sobra hueco).
+- Intercalados con los emails y espaciados (nunca seguidos). Nunca más de 10 DMs en frío al día, aunque sobren pendientes.
 
 ## 8. Cerrar la tanda
 - **Vuelve a mirar los DMs** de los que acabas de escribir (a veces contestan en minutos).
@@ -189,7 +195,7 @@ Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). C�
    "incidencias": [""], "proxima": [""]}
   ```
   - **Quién debe contestar** (`debe`): `nosotros` si el último mensaje es suyo **o si prometimos contestar** (aunque el último sea nuestro); `ellos` si esperamos su respuesta. Si falta, se deduce de quién escribió el último mensaje de `cita`. Nunca pongas «te escribieron» cuando el último mensaje fue nuestro.
-  - **Prioridad y colores** (los calcula el informe con `debe` y `desde`): rojo «Urgente» = nos toca y llevamos 7+ días; azul «Toca seguimiento» = no nos contestan desde hace 7+ días; amarillo «Lleva N días» = nos toca, 3–6 días; discontinuo «Esperando su respuesta» = les escribimos hace menos de 7 días; contorno «Reciente» = menos de 3 días. Primero sale lo que debemos nosotros (lo más antiguo arriba) y luego lo que nos deben.
+  - **Prioridad y colores** (los calcula el informe con `debe` y `desde`): rojo «Urgente» = nos toca y llevamos 7+ días; azul «Toca seguimiento» = no nos contestan desde hace 7+ días; morado «Lleva N días» = nos toca, 3–6 días; discontinuo «Esperando su respuesta» = les escribimos hace menos de 7 días; contorno «Reciente» = menos de 3 días. Primero sale lo que debemos nosotros (lo más antiguo arriba) y luego lo que nos deben.
   - **Opciones sin ambigüedad**: si una opción dice quién hace algo, se nombra entre paréntesis desde el punto de vista de Ramon: «Lo hago yo (Ramon)» / «Hazlo tú (Claude)».
   En `decisiones` van **todas las abiertas** (también las de tandas anteriores que Reino no ha contestado), cada una con un `id` fijo (`AAAA-MM-DD-<tanda>-<n>`, sin espacios) que no cambia de una tanda a otra.
 - **Publicarlo como artifact** (herramientas `claude-artifacts`; si no están, salta al último punto):
