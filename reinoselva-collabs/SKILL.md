@@ -153,10 +153,11 @@ Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). C�
 
 ## 7. Enviar los DMs (Instagram @reinoselva)
 **Todos los DMs salen de @reinoselva**, también los de marcas de fuera de España, porque es la cuenta con más seguidores. Se escriben en el idioma que toca (español o inglés). No uses @raywild10 para escribir a marcas.
+0. **Antes de cada DM, comprueba que la cuenta activa es @reinoselva**: el enlace de «Perfil» de la barra lateral lleva a `/reinoselva/` (también vale abrir `instagram.com/accounts/edit/` y ver el usuario). Si en ese Chrome también está @raywild10 y la activa es esa, cambia a @reinoselva con el selector de cuentas (Más → Cambiar de cuenta) y vuelve a comprobarlo. Si @reinoselva no tiene la sesión abierta, para los DMs y pídele a Ramon que entre él (nunca escribas tú la contraseña).
 1. Abre `instagram.com/<handle>/`. Si sale "Sorry, this page isn't available", busca el handle correcto (web de la marca) y corrige el registro.
 2. `find` → botón **Message** del perfil → clic. El primer clic suele dar "Something went wrong": espera 3 s y vuelve a pulsar.
 3. Se abre un chat flotante abajo a la derecha. **Si ya hay mensajes nuestros, no envíes** (evita duplicados).
-4. Clic en el campo "Message...", `type` el texto, verifica con `zoom` y pulsa `Return`. Verifica con `zoom` que aparece la burbuja enviada.
+4. Clic en el campo "Message...", `type` el texto, verifica con `zoom` (también que el chat se abre desde @reinoselva) y pulsa `Return`. Verifica con `zoom` que aparece la burbuja enviada.
 - **Límites (10 DMs nuevos por tanda desde una sola cuenta)**: intercalados con los emails y espaciados (no 10 seguidos). Si Instagram muestra "Try again later", "action blocked" o no deja enviar: **para de enviar DMs**, apúntalo en PLAN.md y pasa los que falten a la próxima tanda. Nunca más de ~15 DMs en frío al día.
 
 ## 8. Cerrar la tanda
