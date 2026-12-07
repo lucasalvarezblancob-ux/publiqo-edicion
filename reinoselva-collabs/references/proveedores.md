@@ -32,7 +32,7 @@ El primer email abre la conversación: modelo + muestras + «¿con quién lo hab
 
 ## Qué se ofrece
 - **Un canal de venta nuevo** con un público que ya ve esos productos en uso: la tienda del canal (en español y en inglés) y los vídeos (cifras de CONFIG).
-- **Promoción en todas sus redes y en las dos marcas**: lo que manden sale cuando lo usa en **Instagram, TikTok y YouTube de Reino Selva y de RayWild**, con alguna story o mención. Sin compromisos cerrados salvo lo que diga CONFIG o Reino. Un vídeo dedicado es una colaboración de pago (pista C).
+- **Promoción en todas sus redes y en las dos marcas**: lo que manden sale cuando lo usa en **Instagram, TikTok y YouTube de Reino Selva y de RayWild**, con alguna story o mención. Sin compromisos cerrados salvo lo que diga CONFIG o Reino. Si piden contenido, se ofrece **contenido orgánico** (sale en sus vídeos porque lo usa), que sí puede ser a cambio de las muestras. Un vídeo dedicado o una review es siempre de pago (pista C, tarifas de CONFIG).
 - **Sin exclusividad.**
 
 ## Estructura del email (≈ 150 palabras, texto plano; voz y ejemplos en `escribir.md`)

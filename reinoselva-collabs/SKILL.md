@@ -1,6 +1,6 @@
 ---
 name: reinoselva-collabs
-description: Tanda de búsqueda de colaboraciones y proveedores de Reino Selva (Ramon Seva; YouTube Reino Selva y RayWild, Instagram @reinoselva). Dos pistas en cada tanda. COLABORACIONES son marcas que pagan, o dan mucho producto, por salir en sus vídeos. PROVEEDORES son marcas de productos para animales (comida, pienso, acuarios, terrarios, estanques, iluminación, accesorios…) que venden en Reino Selva Shop bajo pedido (dropshipping: nos dejan mejor precio, vendemos nosotros, les pasamos el pedido y lo envían ellos) y mandan producto para los vídeos. Úsala SIEMPRE que digan "consigue colaboraciones para Reino Selva", "consíguele colaboraciones a Reino", "busca proveedores para la tienda", "siguiente tanda" (en la carpeta de Reino Selva), "tanda de Reino Selva" o pidan revisar respuestas de marcas o proveedores de Reino Selva. Revisa respuestas, hace seguimientos y envía, en cada pista, 5 emails + 5 DMs nuevos, actualizando los registros; al acabar abre un informe (artifact) donde Ramon aprueba mensajes y contesta las negociaciones. De lunes a viernes, tanda completa; el fin de semana, solo revisar respuestas.
+description: Tanda de búsqueda de colaboraciones y proveedores de Reino Selva (Ramon Seva; YouTube Reino Selva y RayWild, Instagram @reinoselva). Dos pistas en cada tanda. COLABORACIONES son marcas que pagan, o dan mucho producto, por salir en sus vídeos. PROVEEDORES son marcas de productos para animales (comida, pienso, acuarios, terrarios, estanques, iluminación, accesorios…) que venden en Reino Selva Shop bajo pedido (dropshipping: nos dejan mejor precio, vendemos nosotros, les pasamos el pedido y lo envían ellos) y mandan producto para los vídeos. Úsala SIEMPRE que digan "consigue colaboraciones para Reino Selva", "consíguele colaboraciones a Reino", "busca proveedores para la tienda", "siguiente tanda" (en la carpeta de Reino Selva), "tanda de Reino Selva" o pidan revisar respuestas de marcas o proveedores de Reino Selva. Revisa respuestas, hace seguimientos y envía, en cada pista, 5 emails + 5 DMs nuevos, actualizando los registros; al acabar abre un informe (artifact) donde Ramon aprueba mensajes y contesta las negociaciones. La primera vez que Ramon la use, para lo que sea (una tanda, buscar marcas, una pregunta), hace antes un setup inicial con unas pocas preguntas. De lunes a viernes, tanda completa; el fin de semana, solo revisar respuestas.
 ---
 
 # Reino Selva: colaboraciones y proveedores (una tanda)
@@ -24,17 +24,29 @@ Contexto de marca (quién es, qué hace, audiencia, la tienda): `references/marc
 ## Archivos de trabajo (en su ordenador, NO en este repo, que es público)
 Carpeta de datos: `~/Documents/ReinoSelva/colaboraciones/` (en Windows `%USERPROFILE%\Documents\ReinoSelva\colaboraciones\`).
 - **`CONTACTOS.md`: el índice maestro. Una fila por cada marca o proveedor contactado, de las dos pistas**, con: pista, marca, dominio, email usado, Instagram, fecha del email, fecha del DM, seguimiento, **quién habló el último** (nosotros / ellos) y cuándo, estado, próximo paso **con fecha**, y la fecha de la última revisión. Es lo que se revisa entero en cada tanda (§2) y lo que se comprueba al cerrar (§8).
-- `CONFIG.md`: correos de envío y su webmail, firmas, cuenta de Instagram, tarifas, mínimos, modo de envío, ruta del media kit. **Privado.**
+- `CONFIG.md`: correos de envío y su webmail, firma, cuenta de Instagram, tarifas, mínimos, modo de envío, ruta del media kit. Llega ya relleno con las respuestas del brief (desde `plantilla/`); **tarifas, mínimos y firma** solo se guardan aquí, en su ordenador (se preguntan en el setup).
 - `PLAN.md`: estado de cada pista, ❓ preguntas pendientes para Reino, ⏰ recordatorios con fecha, 📥 respuestas pendientes.
 - `colaboraciones/REGISTRO.md` + `colaboraciones/mensajes.md`
 - `proveedores/REGISTRO.md` (incluye la **tabla de condiciones** de cada proveedor) + `proveedores/mensajes.md`
 - `METRICAS.md`: conversión por variante, separada por pista.
 - **`MEMORIA.md`**: lo que Ramon ha corregido en los mensajes (cómo le gusta escribir) y lo que ha decidido en negociaciones. Se lee antes de redactar y de proponer, y se actualiza con cada respuesta suya.
 - Media kit: no está en esa carpeta sino en `mediakit/` de **esta skill** (lo actualiza Lucas en el repo).
-Nunca copies a este repo nada de esa carpeta (tarifas, teléfonos, direcciones, respuestas, contactos).
+Nunca copies a este repo nada de esa carpeta (tarifas, mínimos, firma, teléfonos, direcciones, respuestas, contactos): el repo es público.
 
 ## 0. Primera vez y comprobaciones
-1. Si no existe la carpeta de datos, créala copiando `plantilla/` de esta skill (Mac: `cp -R`; Windows: `Copy-Item -Recurse`).
+1. Si no existe la carpeta de datos, créala copiando `plantilla/` de esta skill (Mac: `cp -R`; Windows: `Copy-Item -Recurse`). Viene ya rellena con las respuestas del brief.
+1b. **Setup inicial** (si CONFIG dice `setup: pendiente`): se hace **antes que nada, pida lo que pida Ramon** (una tanda, buscar colaboradores o proveedores, una pregunta). Corto, en unos 5 minutos:
+   - Salúdale y explícale en dos frases qué va a pasar: cada día laborable busco marcas y proveedores y les escribo; él aprueba en un informe que se le abre solo; las negociaciones siempre las decide él.
+   - **Preguntas** (con `AskUserQuestion`, todas de una vez; lo que sea un número, que lo escriba en «Otro»):
+     1. **Tarifas** de colaboración (las que eligió en el brief de Publiqo): integración en YouTube, reel, TikTok, story, vídeo dedicado y pack. Opciones de guía: Prudente 150/300/200/60/450/600 €, Recomendada 250/450/300/100/700/900 €, Ambiciosa 400/650/450/150/1.000/1.300 € (en ese orden; todo + IVA), u «Otro» para escribir las suyas.
+     2. **Valor mínimo en producto** para aceptar sin cobrar (300 / 500 / 800 € u Otro).
+     3. **Descuento mínimo** que necesita de un proveedor sobre el PVP (15 / 20 / 25 / 30 % u Otro).
+   - **Firma**: ábrele Gmail → Configuración → General → Firma de cada correo. Si ya hay una, cópiala a CONFIG y apunta que Gmail la pone sola; si no, pídele que la pegue.
+   - **Cuentas de Gmail**: comprueba si collabs@ y shop@ son dos cuentas (`/mail/u/N/`) o un alias «Enviar como» (`references/enviar-email.md`, paso 0) y apúntalo. Un email de prueba de cada correo al otro.
+   - **Chrome**: comprueba que están abiertos Gmail (los dos correos), Instagram @reinoselva y TikTok @reinoselva. Si falta alguno, que inicie sesión él (nunca escribas tú contraseñas ni códigos).
+   - **Media kit**: comprueba que hay un PDF en `mediakit/`; si no, dile que Lucas lo subirá y sigue (solo se manda si lo piden).
+   - Guarda las respuestas en CONFIG, pon `setup: hecho DD-MM-AAAA` y sigue con lo que pidió. Si fue una tanda y es laborable, haz la tanda.
+   - Si para algo no contesta, guarda el resto y pregunta solo eso en la siguiente vez; lo que no dependa de ese dato sigue adelante (sin tarifas puede escribir en frío, porque ahí nunca van cifras).
 2. Lee `CONFIG.md`. Si falta algo que la tanda necesita (correo de una pista, firma, modo de envío), **pregúntaselo a Reino y guárdalo** antes de enviar nada. Si falta lo de una sola pista, haz la otra.
 3. **Modo de envío** (`modo_envio` en CONFIG):
    - `aprendizaje` (al principio): los emails y DMs **nuevos** se redactan y se le enseñan en el informe (§5d) como tarjetas con «Enviar así» / «Cambiar» / «No enviar». Salen cuando los aprueba, con su corrección si la hay. Cada corrección se convierte en una regla en `MEMORIA.md` («Cómo le gusta que escriba»). Los acuses de recibo y los seguimientos de 7 días sí salen sin esperar (no negocian nada).
@@ -191,6 +203,7 @@ Desde el correo de la pista (`correo_colaboraciones` o `correo_proveedores`). C�
 ## Reglas fijas (mandan siempre)
 - **Negocia Ramon**: todo pasa por el informe y espera su respuesta (§2b). **Necesita su OK** todo lo que negocia o compromete: dinero, tarifas, precios de compra o venta, márgenes, condiciones de proveedor, contenidos a entregar, derechos de uso, exclusividad, contratos, dirección y datos personales, fechas. Resúmele lo que dicen y propón la respuesta (además del acuse inmediato).
 - **Pista C**: lo pagado primero. A cambio de producto, solo **integración** y solo si el valor llega al mínimo de CONFIG. **Vídeo dedicado = siempre de pago.**
+- **Si una marca o un proveedor pide contenido** (como en la skill de Lucas): intenta siempre llevarlo a **contenido orgánico**: el producto sale en sus vídeos, reels, TikToks y stories porque lo usa de verdad, mencionando la marca. Eso **sí puede ser a cambio de producto** (en colaboraciones, si el valor llega al mínimo de CONFIG; en proveedores, con las muestras). Un **vídeo dedicado** o una review es **siempre de pago**, con las tarifas de CONFIG. Si insisten en el dedicado sin pagar, reconduce a orgánico o a tarifa, y va como decisión para Ramon. Las demás condiciones de Ramon siguen igual: mínimos, tarifas, comisión y exclusividad las decide él.
 - **Pista P**: nunca se acuerdan condiciones por nuestra cuenta; se piden y se apuntan en la tabla de condiciones para que decida Reino.
 - **Sin exclusividad** por defecto: nunca dar a entender que solo usará o venderá esa marca.
 - **DFT REPTILE** es proveedor activo: no se le escribe en frío; lo que haya con ellos, a través de Reino.
