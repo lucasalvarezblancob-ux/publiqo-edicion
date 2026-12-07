@@ -28,7 +28,7 @@ Quien graba no sale nunca, ni su nombre.
 | TikTok | **@reinoselva** · RayWild: **@raywild1** | |
 | Tienda | **Reino Selva Shop** (Shopify; en inglés se presenta como RayWild) | merch propio + productos para animales de proveedores (DFT REPTILE el primero) |
 
-Referencia (media kit oct-2026): +111K seguidores en 3 redes (YouTube 55,3K, Instagram 37,2K, TikTok 18,8K), ~1,15 M visualizaciones en 30 días (Instagram 445K, TikTok 593K, YouTube 112K). A 05-12-2026: Instagram ~40K y TikTok 20,1K (Lucas). Mercados principales **España, Argentina y México**; público adulto (sobre todo 25–54), con casa, jardín y mascotas. RayWild: público angloparlante global (EE. UU., India, Australia, Reino Unido).
+Referencia (media kits dic-2026, seguidores a 07-12-2026): **Reino Selva +115K seguidores en 3 redes** (YouTube 55,2K, Instagram 40K, TikTok 20,1K) y **1,05 M de visualizaciones en 30 días** (Instagram 740,5K, TikTok 286,3K, YouTube 25,7K). Audiencia: España 57 %, Argentina 20 %, México 8 %; el 77 % entre 25 y 54 años. **RayWild**: ~70K visualizaciones al mes, YouTube 3,08K suscriptores, Instagram 1.277 seguidores (el 96 % de las visualizaciones, de no seguidores); público de EE. UU., India, Australia, España y Reino Unido. Media kits en `mediakit/` de la skill.
 
 ## Los recintos (estado a 01-12-2026; usa solo estos nombres)
 - **La Várzea**: una habitación entera convertida en **bosque inundable amazónico** (inspirada en el río Madre de Dios, Perú): más de 40 m² (sala de 10 × 5 m), **10.300 litros**, lluvia dos veces al día con nebulizadores, niebla, cascada, filtración con UV, sump, ósmosis y cuadro de control. Obra desde agosto de 2024, aún abierta. Es el hogar de **Safira**.

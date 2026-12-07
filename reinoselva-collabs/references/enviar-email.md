@@ -20,6 +20,7 @@ Antes de pulsar Enviar, comprueba siempre **remitente**, destinatario, asunto y 
 2. Abre `https://serviciodecorreo.es/?_task=mail&_action=compose&_to=<email>&_subject=<asunto URL-encoded>` (si no rellena Para o Asunto, rellénalos a mano: `input` de Para y `#compose-subject`).
 3. Cuerpo, en texto plano: `const t=document.querySelector('#composebody'); t.focus(); t.value=cuerpo; t.dispatchEvent(new Event('input',{bubbles:true}));`. Si la firma sale sola, el cuerpo va **sin** firma (solo hasta «Ramon»), y comprueba que la firma queda debajo una sola vez. Si el editor es HTML (TinyMCE, dentro de un iframe), usa `iframe.contentDocument.body` + `execCommand('insertText', false, cuerpo)`.
 4. Comprueba remitente (campo «De»), destinatario, asunto y cuerpo con `zoom`, y pulsa **Enviar**. Espera a que salga el aviso de «Mensaje enviado». Un email por llamada de JS.
+4b. **Adjuntar el media kit** (solo si lo piden): en la pantalla de redactar, «Adjuntar» y sube el PDF con `file_upload` (ruta absoluta del PDF en `mediakit/` de esta skill). Espera a que termine de subir antes de enviar.
 5. **Responder** (seguimientos y acuses): abre el mensaje de la marca en la Bandeja de entrada → «Responder», y el cuerpo igual que en el paso 3 (el texto citado queda debajo).
 6. **Revisar respuestas y Enviados** (§2 y la comprobación de duplicados): buscador de arriba en Bandeja de entrada y en **Enviados** de cada buzón (por dominio y por nombre de la marca). Mira también **Spam**/«Correo no deseado»: a veces las respuestas caen ahí.
 

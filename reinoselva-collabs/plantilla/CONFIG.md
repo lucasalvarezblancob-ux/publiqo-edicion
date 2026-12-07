@@ -2,6 +2,7 @@
 
 Viene ya con las respuestas del brief de Publiqo (07-12-2026). Lo que pone «(se rellena en el setup)» no se guarda en GitHub (es público): la skill se lo pregunta a Ramon la primera vez y lo guarda solo en su ordenador.
 
+- version_datos: 2026-12-07   <!-- última entrada de plantilla/ACTUALIZACIONES.md aplicada a esta carpeta -->
 - setup: pendiente   <!-- la skill lo cambia a «hecho DD-MM-AAAA» al acabar el setup inicial (§0) -->
 - comprobacion_navegador: pendiente   <!-- repaso en Chrome antes de la primera tanda (§0, 1c); «ok DD-MM-AAAA» cuando todo funciona -->
 
@@ -43,15 +44,16 @@ La misma para los dos correos. El mensaje acaba con «Ramón» (en inglés, «Ra
 - dm_ultimo_aviso:   <!-- fecha del último aviso o bloqueo de Instagram; vacío si nunca -->
 
 ## Datos para los mensajes (solo estos, nunca inventados)
-- stats (con fecha):
-  - YouTube: 55,3K suscriptores (media kit oct-2026)
-  - Instagram: ~40K seguidores (05-12-2026)
-  - TikTok: 20,1K seguidores (05-12-2026)
-  - visualizaciones en 30 días (media kit oct-2026): Instagram 445K, TikTok 593K, YouTube 112K (~1,15 M en total)
-  - por cuenta (Reino Selva / RayWild): sin desglosar; usa las cifras de arriba como «entre las dos marcas» hasta que haya desglose
-- audiencia (cómo describirla): sobre todo España, Argentina y México en Reino Selva; público angloparlante global con RayWild (EE. UU., India, Australia, Reino Unido). Adultos con casa, jardín y mascotas.
+- stats (con fecha; de los media kits de dic-2026, seguidores a 07-12-2026):
+  - **Reino Selva** (español): **+115K seguidores en 3 redes** y **1,05 M de visualizaciones en 30 días**.
+    - YouTube @ReinoSelva10: 55,2K suscriptores, 886 vídeos, 25,7K visualizaciones en 28 días.
+    - Instagram @reinoselva: 40K seguidores (+2,7K en 30 días, +7,5 %), 740,5K visualizaciones en 30 días.
+    - TikTok @reinoselva: 20,1K seguidores, 286,3K visualizaciones en 28 días.
+  - **RayWild** (inglés): ~70K visualizaciones al mes (Instagram 65,2K, YouTube 5,1K); YouTube @raywild10 3,08K suscriptores y 564 vídeos; Instagram @raywild10 1.277 seguidores (+10,5 % en 30 días; el 96 % de las visualizaciones son de no seguidores).
+  - Para los mensajes, lo fuerte es Reino Selva: «+115K seguidores y más de 1 millón de visualizaciones al mes», y RayWild como su canal en inglés con público global.
+- audiencia (cómo describirla): Reino Selva, sobre todo España (57 %), Argentina (20 %) y México (8 %); el 77 % entre 25 y 54 años. RayWild, público angloparlante global (EE. UU., India, Australia, Reino Unido), sobre todo 25–44 años. Adultos con casa, jardín y mascotas. En frío, sin porcentajes: los detalles van en el media kit.
 - presentación: las dos cuentas juntas (Reino Selva + RayWild), con Reino Selva (español) primero porque es la que más alcance tiene
-- media_kit: <carpeta de la skill>/mediakit/ (el PDF más reciente; para email, la versión comprimida si existe)
+- media_kit: <carpeta de la skill>/mediakit/: «Reino Selva - Media Kit 2026.pdf» (español) y «Ray Wild - Media Kit 2026.pdf» (inglés). Ver mediakit/LEEME.md.
 - datos_si_piden_mas: el media kit se manda directamente. Seguidores y visualizaciones por red, países, edad y sexo, resultados de vídeos y capturas de estadísticas se pueden mandar, pero **preguntando antes a Ramon cada vez** (lo marcó en el brief, 07-12-2026)
 
 ## Pista C · Colaboraciones

@@ -35,6 +35,8 @@ Nunca copies a este repo nada de esa carpeta (tarifas, mínimos, firma, teléfon
 
 ## 0. Primera vez y comprobaciones
 1. Si no existe la carpeta de datos, créala copiando `plantilla/` de esta skill (Mac: `cp -R`; Windows: `Copy-Item -Recurse`). Viene ya rellena con las respuestas del brief.
+1a. **Poner al día sus datos sin tocar lo que ya hay** (cada vez, si la carpeta ya existía): lee `plantilla/ACTUALIZACIONES.md` de esta skill y aplica las entradas **más nuevas que `version_datos`** de su CONFIG (si no tiene ese campo, todas). Solo se añade lo que falta y se sustituyen los campos de datos que diga cada entrada: **nunca** cambies ni borres contactos, filas de los registros, estados, notas, mensajes, MEMORIA, PLAN, METRICAS, tandas ni informes. Al acabar, pon `version_datos` con la fecha de la última entrada y apúntalo en el Diario.
+   - Cuando cambies la plantilla en el repo (Lucas o Claude), añade una entrada nueva aquí con lo que hay que llevar a su carpeta.
 1b. **Setup inicial** (si CONFIG dice `setup: pendiente`): se hace **antes que nada, pida lo que pida Ramon** (una tanda, buscar colaboradores o proveedores, una pregunta). Corto, en unos 5 minutos:
    - Salúdale y explícale en dos frases qué va a pasar: cada día laborable busco marcas y proveedores y les escribo; él aprueba en un informe que se le abre solo; las negociaciones siempre las decide él.
    - **Preguntas** (con `AskUserQuestion`, todas de una vez; lo que sea un número, que lo escriba en «Otro»):
@@ -94,7 +96,7 @@ Reino quiere un **seguimiento completo**: en cada tanda se revisa **cada fila de
   - Cada chat pendiente va a **"📥 Pendientes de responder"** de PLAN.md con su borrador, hasta que se envíe o Reino lo descarte.
 - ⚠️ **NUNCA dejes un email o DM de una marca o proveedor sin contestar.** Aunque digan que lo revisan, que otra persona escribirá o que lo envían: acuse corto **en la misma tanda** ("¡Muchas gracias! Quedo atento", "Thanks so much! Looking forward to it"). Si piden algo que decide Reino: "¡Gracias! Lo reviso y os digo algo en unos días", **sin comprometer nada**. Los acuses se envían también en modo `borradores` (no negocian nada).
 - Si nos pasan **otro email de contacto** ("escribid a X"): escribe ahí directamente en esta tanda (no cuenta para el cupo), salvo que pidan media kit, datos, exclusividad, tarifas o condiciones → avisa a Reino.
-- Si piden **media kit**: envíalo ese mismo día si `media_kit` de CONFIG tiene ruta; si no hay, avisa a Reino. En los emails en frío, nunca adjuntos.
+- Si piden **media kit**: envíalo ese mismo día, en su idioma (`mediakit/LEEME.md`: español → Reino Selva; inglés → Ray Wild, y también el de Reino Selva si quieren ver todo el alcance). Si no hay PDF, avisa a Reino. En los emails en frío, nunca adjuntos.
 - Si piden **más datos** (estadísticas por red, países, edad y sexo, resultados de vídeos, capturas): sigue `datos_si_piden_mas` de CONFIG. Si dice que se le pregunte, va como decisión en el informe, con el acuse a la marca ese mismo día.
 - Si una marca o proveedor **menciona exclusividad** (la pide, la ofrece o la pone como condición): avisa a Reino destacado en el informe y no sigas con ellos hasta que diga.
 - Negativas → `rechazado ❌`. Formularios web, altas de afiliado o de distribuidor → tarea para Reino (o pregúntale si lo rellenas tú).
