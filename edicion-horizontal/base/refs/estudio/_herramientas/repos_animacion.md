@@ -199,14 +199,14 @@ El objetivo es replicar en Remotion textos cinéticos, listas, cifras que cuenta
 
 ## Dudas
 
-- **Usuario de earshot:** en pantalla se lee «Leonxlnx», pero en esa fuente la «l» minúscula y la «I» mayúscula se confunden, así que podría ser «LeonxInx». Hay que comprobarlo antes de clonar.
-- **pixelfx 244 o 299:** la voz y el filtro de la web dicen 244; los commits dicen «299 code-driven pixel art effects».
+- ~~Usuario de earshot~~ **Resuelto (2026-12-08, comprobado en el Mac):** es «Leonxlnx», con l minúscula: github.com/Leonxlnx/earshot.
+- ~~pixelfx 244 o 299~~ **Resuelto:** el README actual dice 244 efectos (los commits hablaban de 299).
 - **earshot «más de 200» o 252 sonidos:** la voz dice «más de 200»; la pantalla dice 252. La licencia de cada sonido no se lee: el README habla de «takes from the earshot bank» y de una grabación CC0, y video-shotcraft dice sacar sus SFX de Freesound.
 - **«Estos dos gráficos los revisé con HyperFrames en 10 segundos cada uno»:** whisper dice «revisé»; por contexto será «hice». No está claro si las tarjetas «En fila / En paralelo» (6:58–7:03) y las de 2:36–2:47 también son de HyperFrames: solo las dos de 7:03–7:09 llevan el crédito «hecho con HyperFrames».
 - **Marcador de HyperFrames:** dice 21 s, frente a «10 s cada uno» de la voz (puede ser la suma de los dos).
 - **Estrellas:** el overlay y la página no coinciden en lemo-opuscar (14.793 contra 15.3k) ni en claude-animated-shorts (2.763/2.900 contra 2.9k). Serán fotos de días distintos.
-- **OpenMontage y video-shotcraft:** dice que «no se actualizan hace harto tiempo», pero sus páginas enseñan commits de hace 4 días y de ayer.
-- **Fondo transparente:** el vídeo no dice si HyperFrames ni huashu-motion exportan con canal alfa para superponer sobre la persona a cámara. Hay que mirarlo en la skill instalada.
+- ~~OpenMontage y video-shotcraft~~ **Resuelto:** tienen commits recientes. Lo que dice el vídeo («no se actualizan hace harto tiempo») está desfasado.
+- ~~Fondo transparente~~ **Resuelto (README):** los dos exportan con alfa. HyperFrames: `render --format webm|mov|png-sequence` (en la nube, 4K no admite alfa). huashu-motion: MOV ProRes 4444 con alfa.
 - **lemo-opuscar «CPU»:** los topics incluyen threejs y webgl, así que algunos de sus 99 estilos podrían pedir GPU.
 - **huashu-motion:** el prompt se corta en «huashu-m…» y «No escribas ni insta…». El resto del encargo no se lee.
 - **react-three-rapier:** el cartel cae hacia las 3:14, pero no hay corte detectado ahí (fundido), así que el inicio es aproximado.
