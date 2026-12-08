@@ -4146,77 +4146,158 @@
   },
   {
    "capas_atras_adelante": [],
-   "curva": "no medida a 1 f",
+   "curva": "entrada 4–5 f ease-out (blur 10→0, opacidad 0→1, escala ~0,92→1); cursor 10 f ease-out; relleno del pulgar 2 f; salida 8 f ease-in (blur 0→16, opacidad 1→0, sin moverse)",
    "stagger_f": 0,
    "parallax_camara": "no",
-   "tamano_pct_alto": 6,
-   "posicion": "centro, a la altura del micro",
-   "colores_hex": [],
+   "tamano_pct_alto": 21,
+   "posicion": "abajo en el centro: x 838–1082, y 685–915 (delante de las manos, bajo el micro)",
+   "colores_hex": [
+    "#ffffff"
+   ],
    "degradados": "",
    "sombra": "",
    "borde": "",
-   "radio_esquina_px": null,
+   "radio_esquina_px": 28,
    "glow": "",
    "grano": "no",
    "fuente": null,
-   "fondo": "",
+   "fondo": "cristal: backdrop-blur ~12 px, relleno blanco ~10 %, borde 1 px blanco ~20 %",
    "disparador": {},
    "sonido": {
     "tipo": "whoosh",
     "f": 4153,
-    "confirmado_en": "sfx_hoja #15 (166,13 s)"
+    "confirmado_en": "sfx_hoja #15 (166,13 s) y espectrograma detalle/espec_zernio_r3.jpg (fila 2: mancha ancha 166,05–166,35)",
+    "clic": "no hay sonido de clic (el relleno cae sobre la palabra 'like')",
+    "salida": "sin sonido (el candidato 168,23 s es la 's' de 'empezamos')"
    },
    "por_minuto": 0.04,
    "ejemplos": [
     "02:46.02"
    ],
    "mejor_ejemplo": {
-    "inicio": "02:45.13",
-    "fin": "02:48.00",
-    "por_que": "único CTA animado"
+    "inicio": "02:45.20",
+    "fin": "02:48.13",
+    "por_que": "único; entrada, clic y salida a 1 f"
    },
    "como_replicarlo": {
-    "componente_remotion": "<IconoLike>",
-    "props": {},
-    "duraciones_f": {
-     "entrada": 6
+    "componente_remotion": "<LikeCristal>",
+    "props": {
+     "tam": [
+      245,
+      230
+     ],
+     "centro": [
+      960,
+      800
+     ],
+     "radio": 28,
+     "f_clic": 16
     },
-    "curva": "spring({damping: 14})",
-    "sonido": "whoosh",
-    "de_donde_salen_iconos_logos_imagenes": "icono de like (emoji/3D)"
+    "duraciones_f": {
+     "entrada": 5,
+     "cursor": 10,
+     "relleno": 2,
+     "cursor_fuera": 4,
+     "permanencia": 46,
+     "salida": 8
+    },
+    "curva": "entrada interpolate(f,[0,5],[0,1],{easing: Easing.out(Easing.cubic)}) para opacidad/blur(10→0)/escala(0.92→1); salida Easing.in(Easing.quad) blur 0→16 + opacidad 1→0",
+    "sonido": "whoosh suave en el primer fotograma de la entrada, ~−9 dB bajo la voz",
+    "de_donde_salen_iconos_logos_imagenes": "pulgar de SF Symbols (hand.thumbsup / hand.thumbsup.fill) + cursor de macOS"
    },
    "id": "A32",
-   "nombre": "Icono like que sube",
-   "que_es": "Icono de pulgar arriba (like) pequeño, aparece delante del pecho/micro y sube, cuando pide el like.",
+   "nombre": "Tarjeta de cristal con like + cursor que lo pulsa",
+   "que_es": "Al pedir el like, abajo en el centro (delante de las manos) aparece una tarjeta de cristal cuadrada con el pulgar en contorno; un cursor de macOS sube, hace clic y el pulgar se rellena de blanco; luego se va con blur.",
    "linea_de_tiempo": {
     "entrada": [
      {
-      "f": 4150,
-      "que_cambia": "aparece con whoosh (visto a 1 s: 2:46–2:47)"
+      "f": 4149,
+      "que_cambia": "cursor de macOS (~30 px) aparece abajo a la derecha (x 1200, y 1005) y sube",
+      "x_px": 1200,
+      "y_px": 1005,
+      "opacidad": 1
+     },
+     {
+      "f": 4153,
+      "que_cambia": "fantasma del pulgar, opacidad ~0,3, blur ~10 (whoosh en este fotograma)",
+      "opacidad": 0.3,
+      "blur_px": 10,
+      "escala": 0.92
+     },
+     {
+      "f": 4155,
+      "que_cambia": "tarjeta visible a medias",
+      "opacidad": 0.8,
+      "blur_px": 4,
+      "escala": 0.98
+     },
+     {
+      "f": 4157,
+      "que_cambia": "asentada: tarjeta ~245×230 px, centro (960, 800); pulgar en contorno blanco ~110 px",
+      "opacidad": 1,
+      "blur_px": 0,
+      "escala": 1.0
+     },
+     {
+      "f": 4160,
+      "que_cambia": "el cursor llega al pulgar (x 1015, y 885) tras 10 f ease-out",
+      "x_px": 1015,
+      "y_px": 885
      }
     ],
     "permanencia": {
      "f": [
-      4150,
-      4200
+      4157,
+      4203
      ],
-     "movimiento": "sube"
+     "movimiento": "f4167 contorno → f4169 pulgar relleno blanco (2 f, sin rebote) = 'clic'; f4173–4177 el cursor se desvanece (4 f); la tarjeta no se mueve"
     },
-    "salida": []
+    "salida": [
+     {
+      "f": 4203,
+      "que_cambia": "pulgar baja a gris claro",
+      "opacidad": 0.85,
+      "blur_px": 0
+     },
+     {
+      "f": 4205,
+      "que_cambia": "blur ~5",
+      "opacidad": 0.6,
+      "blur_px": 5
+     },
+     {
+      "f": 4207,
+      "que_cambia": "blur ~10",
+      "opacidad": 0.35,
+      "blur_px": 10
+     },
+     {
+      "f": 4209,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.12,
+      "blur_px": 14
+     },
+     {
+      "f": 4211,
+      "que_cambia": "fuera",
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
    }
   },
   {
    "capas_atras_adelante": [],
-   "curva": "no medida a 1 f",
+   "curva": "entrada 9 f ease-out (desde la derecha +120 px, escala 1,08→1, opacidad 0→1, blur 10→0); badges 4 f blur-in sin movimiento; salida 6 f ease-in (+80 px a la derecha, blur 0→14, opacidad 1→0)",
    "stagger_f": 0,
    "parallax_camara": "no",
-   "tamano_pct_alto": 85,
-   "posicion": "x ~1700–1900 del cuadro; badges a su izquierda",
+   "tamano_pct_alto": 90,
+   "posicion": "derecha: x 1415–1850, y 60–1035; badges a su izquierda a la altura del dato que nombran",
    "colores_hex": [],
    "degradados": "",
    "sombra": "",
    "borde": "",
-   "radio_esquina_px": null,
+   "radio_esquina_px": 60,
    "glow": "",
    "grano": "no",
    "fuente": null,
@@ -4225,7 +4306,7 @@
    "sonido": {
     "tipo": "ninguno confirmado",
     "f": null,
-    "confirmado_en": null
+    "nota": "el candidato whoosh 1103,13 s (f27578) cae en la transición por blur de antes, pero en el espectrograma (detalle/espec_r3b.jpg) ahí hay un hueco casi en silencio: no se confirma; badges y salida sin sonido"
    },
    "por_minuto": 0.04,
    "ejemplos": [
@@ -4234,9 +4315,9 @@
     "18:56.00"
    ],
    "mejor_ejemplo": {
-    "inicio": "18:23.00",
-    "fin": "19:02.00",
-    "por_que": "móvil + badges"
+    "inicio": "18:22.24",
+    "fin": "19:13.05",
+    "por_que": "entrada, badges y salida a 1 f"
    },
    "como_replicarlo": {
     "componente_remotion": "<MovilLateral>",
@@ -4244,9 +4325,12 @@
      "grabacion": "ig.mp4"
     },
     "duraciones_f": {
-     "entrada": 10
+     "blur_previo": 5,
+     "entrada": 9,
+     "badge": 4,
+     "salida": 6
     },
-    "curva": "Easing.out(Easing.cubic)",
+    "curva": "entrada Easing.out(Easing.cubic) en x(+120→0)/escala(1.08→1)/opacidad/blur(10→0); salida Easing.in(Easing.quad) x(0→+80)/opacidad/blur(0→14)",
     "sonido": "ninguno",
     "de_donde_salen_iconos_logos_imagenes": "grabación de móvil real"
    },
@@ -4256,46 +4340,130 @@
    "linea_de_tiempo": {
     "entrada": [
      {
-      "f": 27575,
-      "que_cambia": "el móvil sube desde abajo (visto a 1 s: 18:23)"
+      "f": 27576,
+      "que_cambia": "el plano de cámara se desenfoca (transición por blur entre dos tomas)",
+      "blur_px": 3
+     },
+     {
+      "f": 27579,
+      "que_cambia": "blur máximo ~10 px; corte a la otra toma en f27580",
+      "blur_px": 10
+     },
+     {
+      "f": 27581,
+      "que_cambia": "nítido",
+      "blur_px": 0
+     },
+     {
+      "f": 27585,
+      "que_cambia": "fantasma del móvil más grande y desplazado a la derecha (x ~1535–1935, sale por el borde)",
+      "x_px": 1535,
+      "escala": 1.08,
+      "opacidad": 0.2,
+      "blur_px": 10
+     },
+     {
+      "f": 27588,
+      "que_cambia": "a medias",
+      "x_px": 1480,
+      "escala": 1.04,
+      "opacidad": 0.6,
+      "blur_px": 5
+     },
+     {
+      "f": 27591,
+      "que_cambia": "casi",
+      "x_px": 1450,
+      "escala": 1.01,
+      "opacidad": 0.9,
+      "blur_px": 1
+     },
+     {
+      "f": 27594,
+      "que_cambia": "asentado: móvil ~430×975 px en x 1415–1850, y 60–1035 (margen dcho ~70 px)",
+      "x_px": 1415,
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
      }
     ],
     "permanencia": {
      "f": [
-      27575,
-      28625
+      27594,
+      28818
      ],
-     "movimiento": "scroll de la UI; badges entran con blur y cambian de cifra"
+     "movimiento": "grabación real del móvil (scroll del perfil); badges de cristal a su izquierda: '12 seguidores' blur-in f27667–27671 (4 f, ~200×170 px en x 1190–1390, y 170–340) y en f27672 el dato del perfil se enmarca con un borde azul 2 px; '9 cuentas' (9 en degradado de firma) blur-in f27846–27850 (4 f); después '25' y vistas 147→183→1.475→1.718 igual"
     },
     "salida": [
      {
-      "f": 28625,
-      "que_cambia": "corte (19:13)"
+      "f": 28810,
+      "que_cambia": "el feed hace scroll rápido (la grabación cambia cada fotograma)"
+     },
+     {
+      "f": 28818,
+      "que_cambia": "último fotograma nítido",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 28819,
+      "que_cambia": "se desplaza a la derecha ~+80 px",
+      "x_px": 1495,
+      "opacidad": 0.7,
+      "blur_px": 4
+     },
+     {
+      "f": 28821,
+      "que_cambia": "blur ~10",
+      "x_px": 1530,
+      "opacidad": 0.35,
+      "blur_px": 10
+     },
+     {
+      "f": 28823,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.1,
+      "blur_px": 14
+     },
+     {
+      "f": 28824,
+      "que_cambia": "fuera",
+      "opacidad": 0
+     },
+     {
+      "f": 28826,
+      "que_cambia": "el plano de cámara se desenfoca (~4 f) y corta a primer plano en f28829",
+      "blur_px": 10
      }
     ]
    }
   },
   {
    "capas_atras_adelante": [],
-   "curva": "no medida a 1 f",
-   "stagger_f": 25,
+   "curva": "cada móvil blur-in 6 f ease-out (blur 12→0, opacidad 0→1, escala 0,95→1); reflow del grupo 6 f ease-in-out; contador lineal (el que no llega, ease-out); foco por oscurecer 7 f; salida 11 f ease-out (blur 0→16, opacidad 1→0), todos a la vez",
+   "stagger_f": 88,
    "parallax_camara": "no",
-   "tamano_pct_alto": 12,
-   "posicion": "fila centrada en el panel",
-   "colores_hex": [],
+   "tamano_pct_alto": 28,
+   "posicion": "fila centrada en el panel de pantalla (centro x 731), bajo la tarjeta, y ~545–845",
+   "colores_hex": [
+    "#4a4a4a",
+    "#f7f7f7",
+    "#e5484d",
+    "#fc7e42"
+   ],
    "degradados": "",
-   "sombra": "",
+   "sombra": "0 8px 24px rgba(0,0,0,0.18)",
    "borde": "",
-   "radio_esquina_px": null,
+   "radio_esquina_px": 16,
    "glow": "",
    "grano": "no",
    "fuente": null,
    "fondo": "web blanca",
    "disparador": {},
    "sonido": {
-    "tipo": "ninguno confirmado",
+    "tipo": "ninguno",
     "f": null,
-    "confirmado_en": null
+    "nota": "ni entradas ni contadores llevan efecto (energía 6–10 kHz sin picos fuera de la voz)"
    },
    "por_minuto": 0.04,
    "ejemplos": [
@@ -4303,9 +4471,9 @@
     "20:50.00"
    ],
    "mejor_ejemplo": {
-    "inicio": "20:40.00",
-    "fin": "21:05.00",
-    "por_que": "fila completa"
+    "inicio": "20:40.10",
+    "fin": "21:05.05",
+    "por_que": "fila completa, foco y salida a 1 f"
    },
    "como_replicarlo": {
     "componente_remotion": "<FilaMoviles>",
@@ -4313,9 +4481,15 @@
      "n": 5
     },
     "duraciones_f": {
-     "cada": 6
+     "subida_tarjeta": 21,
+     "movil": 6,
+     "reflow": 6,
+     "contador_1000": 46,
+     "chip": 4,
+     "foco": 7,
+     "salida": 11
     },
-    "curva": "spring({damping: 200})",
+    "curva": "Easing.out(Easing.cubic) en cada móvil; reflow Easing.inOut(Easing.cubic); contador lineal Math.round(interpolate(f,[0,46],[0,1000]))",
     "sonido": "ninguno",
     "de_donde_salen_iconos_logos_imagenes": "miniaturas de clips reales"
    },
@@ -4325,58 +4499,146 @@
    "linea_de_tiempo": {
     "entrada": [
      {
-      "f": 31025,
-      "que_cambia": "aparece el primero (20:41)"
+      "f": 31010,
+      "que_cambia": "la caja naranja (A22) sobre 'Pago mínimo' se apaga en 4 f"
+     },
+     {
+      "f": 31014,
+      "que_cambia": "la tarjeta de Instagram sube para dejar sitio (cámara virtual): top y 405 → 247 (−158 px) en 21 f ease-in-out",
+      "y_px": 405
+     },
+     {
+      "f": 31035,
+      "que_cambia": "tarjeta arriba",
+      "y_px": 247
+     },
+     {
+      "f": 31037,
+      "que_cambia": "mini-móvil 1 fantasma en el centro del panel",
+      "opacidad": 0.2,
+      "blur_px": 12,
+      "escala": 0.95
+     },
+     {
+      "f": 31041,
+      "que_cambia": "a medias",
+      "opacidad": 0.9,
+      "blur_px": 3
+     },
+     {
+      "f": 31043,
+      "que_cambia": "asentado: ~170×300 px, marco gris #4a4a4a ~8 px, radio ~16, sombra suave; centro x 731",
+      "opacidad": 1,
+      "blur_px": 0,
+      "escala": 1.0
+     },
+     {
+      "f": 31051,
+      "que_cambia": "vistas cuentan 0 → 1.000 lineal (~22 vistas/f) en 46 f"
+     },
+     {
+      "f": 31097,
+      "que_cambia": "1.000"
+     },
+     {
+      "f": 31099,
+      "que_cambia": "chip '$1,50' blur-in bajo el móvil (4 f)"
      },
      {
       "f": 31125,
-      "que_cambia": "dos (20:45)"
+      "que_cambia": "el móvil 1 se desliza a la izquierda ~94 px (6 f ease-in-out) y el 2 entra con blur a su derecha; el grupo queda centrado"
+     },
+     {
+      "f": 31133,
+      "que_cambia": "móvil 2 asentado; cuenta 2 → 640 con frenada (ease-out, 20 f) y se queda en '$0' gris"
+     },
+     {
+      "f": 31177,
+      "que_cambia": "la caja naranja salta a 'Pago mínimo' (4 f)"
      },
      {
       "f": 31250,
-      "que_cambia": "cinco (20:50)"
+      "que_cambia": "ya hay 5 móviles (3.º, 4.º y 5.º con el mismo reflow; 4.º y 5.º casi a la vez)"
+     },
+     {
+      "f": 31363,
+      "que_cambia": "chips '$1,50' de los móviles 3–5 entran escalonados cada 4 f"
      }
     ],
     "permanencia": {
      "f": [
-      31250,
-      31600
+      31371,
+      31618
      ],
-     "movimiento": "vistas cuentan; la caja de resalte salta a 'Pago máximo'"
+     "movimiento": "f31400 la caja salta a 'Pago máximo'; f31551–31558 FOCO: los otros 4 móviles bajan a ~45 % (7 f ease-out) y el 4.º sigue; su contador acelera 1.000→4.000 (f31562–31610) y el chip pasa a '$3,00' y '$6,00' en rojo-rosa"
     },
-    "salida": []
+    "salida": [
+     {
+      "f": 31618,
+      "que_cambia": "último nítido",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 31620,
+      "que_cambia": "blur ~6",
+      "opacidad": 0.6,
+      "blur_px": 6
+     },
+     {
+      "f": 31622,
+      "que_cambia": "blur ~12",
+      "opacidad": 0.4,
+      "blur_px": 12
+     },
+     {
+      "f": 31625,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.12,
+      "blur_px": 16
+     },
+     {
+      "f": 31629,
+      "que_cambia": "fuera",
+      "opacidad": 0
+     },
+     {
+      "f": 31640,
+      "que_cambia": "luego zoom-out de la grabación (A21) a la página de campaña"
+     }
+    ]
    }
   },
   {
    "capas_atras_adelante": [],
-   "curva": "blur-in 6 f ease-out por término; ancho de la caja interpolado",
-   "stagger_f": 0,
+   "curva": "cada término blur-in 4–6 f ease-out; ancho de la caja y recentrado del grupo 6 f ease-out; '= 675' cifra a cifra cada 2 f; salida 9 f ease-in (blur 0→16, opacidad 1→0, sin escala)",
+   "stagger_f": 2,
    "parallax_camara": "no",
    "tamano_pct_alto": 8,
-   "posicion": "centro del panel",
+   "posicion": "centro-izquierda del panel de pantalla (centro x ~600, y ~420); se recentra al crecer",
    "colores_hex": [],
    "degradados": "degradado vertical de texto: arriba violeta #7e33a5/#9637c5 → medio magenta #e74e93/#c6437d → abajo naranja #ee783d/#cd5b52",
    "sombra": "",
    "borde": "",
-   "radio_esquina_px": null,
+   "radio_esquina_px": 28,
    "glow": "",
    "grano": "no",
    "fuente": null,
-   "fondo": "",
+   "fondo": "cristal oscuro: rgba(30,30,35,0.7) + backdrop-blur ~10, borde 1 px blanco ~10 %",
    "disparador": {},
    "sonido": {
-    "tipo": "ninguno confirmado",
+    "tipo": "ninguno",
     "f": null,
-    "confirmado_en": null
+    "nota": "el pico agudo de 1184,24 s es la 's' de 'setenta' (espectrograma detalle/espec_r3b.jpg, fila 4)"
    },
    "por_minuto": 0.04,
    "ejemplos": [
     "19:43.24"
    ],
    "mejor_ejemplo": {
-    "inicio": "19:43.15",
-    "fin": "19:50.00",
-    "por_que": "única"
+    "inicio": "19:43.20",
+    "fin": "19:50.10",
+    "por_que": "única; entrada término a término y salida a 1 f"
    },
    "como_replicarlo": {
     "componente_remotion": "<Ecuacion>",
@@ -4388,7 +4650,10 @@
      ]
     },
     "duraciones_f": {
-     "termino": 6
+     "termino": 6,
+     "recentrado": 6,
+     "cifra": 2,
+     "salida": 9
     },
     "curva": "Easing.out(Easing.cubic)",
     "sonido": "ninguno",
@@ -4401,98 +4666,273 @@
     "entrada": [
      {
       "f": 29599,
-      "que_cambia": "'75' blur-in",
+      "que_cambia": "'75' blur-in en caja de cristal oscura",
       "blur_px": 16,
       "opacidad": 0.3
      },
      {
       "f": 29605,
-      "que_cambia": "nítido",
+      "que_cambia": "nítido; caja ~300×170 px, cifras ~115 px (cap ~82 px)",
       "blur_px": 0,
       "opacidad": 1
      },
      {
-      "f": 29650,
-      "que_cambia": "'× 9' (visto a 1 s)"
+      "f": 29655,
+      "que_cambia": "'×' fantasma a la derecha; la caja empieza a ensancharse y '75' se corre a la izquierda",
+      "opacidad": 0.4,
+      "blur_px": 8
      },
      {
-      "f": 29700,
-      "que_cambia": "'= 675' degradado (visto a 1 s)"
+      "f": 29657,
+      "que_cambia": "'×' nítido"
+     },
+     {
+      "f": 29659,
+      "que_cambia": "'9' a medias",
+      "blur_px": 6,
+      "opacidad": 0.6
+     },
+     {
+      "f": 29661,
+      "que_cambia": "'75 × 9' nítido y centrado; caja ~530×180 px (el grupo se recentra ~150 px en 6 f)"
+     },
+     {
+      "f": 29704,
+      "que_cambia": "'=' fantasma"
+     },
+     {
+      "f": 29706,
+      "que_cambia": "'6'"
+     },
+     {
+      "f": 29708,
+      "que_cambia": "'7'"
+     },
+     {
+      "f": 29710,
+      "que_cambia": "'5' (una cifra cada 2 f, cada una blur-in ~4 f)"
+     },
+     {
+      "f": 29714,
+      "que_cambia": "'75 × 9 = 675' asentado y centrado; '675' en degradado de firma"
      }
     ],
     "permanencia": {
      "f": [
-      29700,
+      29714,
       29750
      ],
-     "movimiento": "quieta"
+     "movimiento": "la grabación de debajo sigue (scroll)"
     },
-    "salida": []
+    "salida": [
+     {
+      "f": 29749,
+      "que_cambia": "nítido"
+     },
+     {
+      "f": 29750,
+      "que_cambia": "la caja se desvanece primero",
+      "opacidad": 0.8,
+      "blur_px": 3
+     },
+     {
+      "f": 29752,
+      "que_cambia": "blur ~8",
+      "opacidad": 0.6,
+      "blur_px": 8
+     },
+     {
+      "f": 29755,
+      "que_cambia": "blur ~14",
+      "opacidad": 0.3,
+      "blur_px": 14
+     },
+     {
+      "f": 29758,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.08,
+      "blur_px": 16
+     },
+     {
+      "f": 29759,
+      "que_cambia": "fuera",
+      "opacidad": 0
+     }
+    ]
    }
   },
   {
    "capas_atras_adelante": [],
-   "curva": "no medida a 1 f",
+   "curva": "vuelo 10 f ease-out (≈cubic: 52 %→75 %→90 %→97 %→100 %), fondo blur 0→14 a la vez; salida 8 f ease-in (blur + opacidad); minimizar 14 f ease-in; Finder blur-in 4–6 f",
    "stagger_f": 0,
    "parallax_camara": "no",
-   "tamano_pct_alto": 10,
-   "posicion": "centro del panel",
-   "colores_hex": [],
+   "tamano_pct_alto": 17,
+   "posicion": "de arriba-derecha (barra del navegador) al centro del panel de pantalla",
+   "colores_hex": [
+    "#ffffff",
+    "#1d1d1f"
+   ],
    "degradados": "",
-   "sombra": "",
+   "sombra": "0 12px 32px rgba(0,0,0,0.45)",
    "borde": "",
-   "radio_esquina_px": null,
+   "radio_esquina_px": 14,
    "glow": "",
    "grano": "no",
    "fuente": null,
    "fondo": "grabación desenfocada",
    "disparador": {},
    "sonido": {
-    "tipo": "ninguno confirmado",
+    "tipo": "ninguno",
     "f": null,
-    "confirmado_en": null
+    "nota": "sin picos fuera de la voz (610,0–611,0 s); en el modal de 16:29 el candidato 'error' de 989,29 s es voz"
    },
-   "por_minuto": 0.07,
+   "por_minuto": 0.04,
    "ejemplos": [
-    "10:10.00",
-    "16:29.00"
+    "10:10.05"
    ],
    "mejor_ejemplo": {
-    "inicio": "10:09.13",
-    "fin": "10:13.00",
-    "por_que": "zip"
+    "inicio": "10:10.00",
+    "fin": "10:14.00",
+    "por_que": "vuelo, salida y minimizado a 1 f"
    },
    "como_replicarlo": {
-    "componente_remotion": "<FocoModal>",
+    "componente_remotion": "<FocoNotificacion>",
     "props": {
-     "blur": 10,
-     "oscurecer": 0.3
+     "desde": [
+      1039,
+      265
+     ],
+     "hasta": [
+      731,
+      538
+     ],
+     "escala_ini": 0.52,
+     "blur_fondo": 14,
+     "oscurecer": 0.2
     },
     "duraciones_f": {
-     "entrada": 8
+     "vuelo": 10,
+     "permanencia": 38,
+     "salida": 8,
+     "minimizar": 14
     },
-    "curva": "Easing.out(Easing.cubic)",
+    "curva": "posición y escala interpolate(f,[0,10],…,{easing: Easing.out(Easing.cubic)}); blur del fondo con la misma curva",
     "sonido": "ninguno",
-    "de_donde_salen_iconos_logos_imagenes": "UI de macOS/web"
+    "de_donde_salen_iconos_logos_imagenes": "recorte de la propia notificación del navegador (captura de la grabación)"
    },
    "id": "A36",
-   "nombre": "Foco: fondo desenfocado + tarjeta modal",
-   "que_es": "Para enseñar una descarga o un aviso, la grabación se desenfoca (~10 px) y oscurece y aparece encima una tarjeta blanca (archivo .zip, diálogo de enlace) con sombra.",
+   "nombre": "Foco: notificación que vuela al centro con el fondo desenfocado",
+   "que_es": "La notificación de descarga (.zip) de la barra del navegador vuela y crece hasta el centro del panel mientras la grabación se desenfoca y oscurece; luego se apaga con blur y la ventana se minimiza hacia el Dock. (El diálogo de 16:29 es un modal propio de la app grabada, no del montaje.)",
    "linea_de_tiempo": {
     "entrada": [
      {
-      "f": 15250,
-      "que_cambia": "fondo se desenfoca y aparece la tarjeta (visto a 1 s: 10:10, 16:29)"
+      "f": 15254,
+      "que_cambia": "notificación nativa arriba a la derecha de la barra del navegador"
+     },
+     {
+      "f": 15258,
+      "que_cambia": "volando: 453×96 px en (813, 217)",
+      "escala": 0.52,
+      "x_px": 813,
+      "y_px": 217
+     },
+     {
+      "f": 15260,
+      "que_cambia": "645×137 en (573, 325); el fondo empieza a desenfocarse",
+      "escala": 0.75,
+      "x_px": 573,
+      "y_px": 325,
+      "blur_px": 4
+     },
+     {
+      "f": 15262,
+      "que_cambia": "781×166 en (402, 401)",
+      "escala": 0.9,
+      "x_px": 402,
+      "y_px": 401,
+      "blur_px": 8
+     },
+     {
+      "f": 15264,
+      "que_cambia": "839×179 en (330, 433)",
+      "escala": 0.97,
+      "x_px": 330,
+      "y_px": 433,
+      "blur_px": 11
+     },
+     {
+      "f": 15268,
+      "que_cambia": "asentada: 864×183 px en (299, 447), centrada en el panel (731, 538); fondo blur ~14 px y ~20 % más oscuro",
+      "escala": 1.0,
+      "x_px": 299,
+      "y_px": 447,
+      "blur_px": 14
      }
     ],
     "permanencia": {
      "f": [
-      15250,
-      15300
+      15268,
+      15306
      ],
      "movimiento": "quieta"
     },
-    "salida": []
+    "salida": [
+     {
+      "f": 15308,
+      "que_cambia": "la tarjeta pierde brillo",
+      "opacidad": 0.8,
+      "blur_px": 2
+     },
+     {
+      "f": 15310,
+      "que_cambia": "blur ~8",
+      "opacidad": 0.5,
+      "blur_px": 8
+     },
+     {
+      "f": 15312,
+      "que_cambia": "blur ~14",
+      "opacidad": 0.25,
+      "blur_px": 14
+     },
+     {
+      "f": 15316,
+      "que_cambia": "fuera; queda la grabación desenfocada",
+      "opacidad": 0
+     },
+     {
+      "f": 15322,
+      "que_cambia": "la ventana del navegador se encoge hacia abajo-centro (Dock) y aparece el fondo naranja de macOS",
+      "escala": 0.95
+     },
+     {
+      "f": 15328,
+      "que_cambia": "escala ~0,75",
+      "escala": 0.75
+     },
+     {
+      "f": 15330,
+      "que_cambia": "~0,45 abajo",
+      "escala": 0.45
+     },
+     {
+      "f": 15336,
+      "que_cambia": "fuera",
+      "escala": 0
+     },
+     {
+      "f": 15344,
+      "que_cambia": "ventana 'Descargas' del Finder blur-in",
+      "opacidad": 0.4,
+      "blur_px": 8
+     },
+     {
+      "f": 15348,
+      "que_cambia": "nítida",
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
    }
   }
  ],
@@ -4655,12 +5095,6 @@
    ],
    "dudoso": [
     {
-     "t": 1400.53,
-     "fin": 1400.93,
-     "transicion": "blob desde la píldora zernio (empieza f35030 = 1401,2)",
-     "nota": "mancha ancha 0,4 s que acaba 0,3 s ANTES del blob; no coincide con ningún cambio visible"
-    },
-    {
      "t": 608.43,
      "transicion": "cámara → pantalla partida",
      "nota": "coincide con sibilantes de la voz"
@@ -4672,7 +5106,8 @@
     "blob blanco 526,84 s (solo clics de 50 ms)",
     "blanco que se encoge 571,12 s",
     "blob desde clip 1458,1 s",
-    "pantalla partida → cámara 188,9 / 994,5 / 1101,9 s"
+    "pantalla partida → cámara 188,9 / 994,5 / 1101,9 s",
+    "1400,2–1400,9 s antes del blob de zernio: en el espectrograma de la mezcla (detalle/espec_zernio_r3.jpg) 1400,22–1400,50 es ruido ancho sin armónicos en la pausa de la voz = respiración, y 1400,55–1400,90 es la 's' de 'estas'; no hay ningún cambio visible entre f35000 y f35030 (detalle/i09_zernio_previo.jpg)"
    ],
    "regla": "las máscaras (light leak, blobs) van SIN whoosh; solo 1 de 10 transiciones revisadas lleva whoosh claro (la primera a pantalla partida)"
   }
@@ -4819,16 +5254,62 @@
   },
   {
    "tipo": "creep-in lento",
-   "escala": "+1,5–2 %",
-   "duracion_f": "175–300",
+   "escala": "×1,017–×1,075 por plano (≈ +0,3 %/s, lineal)",
+   "duracion_f": "125–605 (todo el plano)",
    "curva": "lineal",
-   "centro": "cara",
+   "centro": "cara (ancla x ~960, y ~240)",
    "disparador": "todo plano de cámara",
-   "por_minuto": 1.0,
+   "por_minuto": 0.73,
    "ejemplos": [
     "01:01.15",
     "01:13.23",
     "01:20.24"
+   ],
+   "apariciones": 20,
+   "medido": "a ojo: tamaño del cuadro del fondo en el primer y el último fotograma de cada plano de cámara ≥5 s (24 planos), con ORB+afín entre los dos como apoyo",
+   "ejemplos_medidos": [
+    {
+     "plano": [
+      "02:09.00",
+      "02:26.02"
+     ],
+     "escala": 1.052,
+     "dur_s": 16.5,
+     "a_ojo": "el cuadro pasa de ~1424 a ~1500 px de ancho"
+    },
+    {
+     "plano": [
+      "22:13.05",
+      "22:37.23"
+     ],
+     "escala": 1.074,
+     "dur_s": 24.1,
+     "a_ojo": "fila y=100: borde a borde 1218 → 1312 px"
+    },
+    {
+     "plano": [
+      "01:01.13",
+      "01:13.20"
+     ],
+     "escala": 1.04,
+     "dur_s": 11.8
+    },
+    {
+     "plano": [
+      "07:39.00",
+      "07:58.05"
+     ],
+     "escala": 1.06,
+     "dur_s": 18.6
+    },
+    {
+     "plano": [
+      "26:43.15",
+      "27:08.08"
+     ],
+     "escala": 1.075,
+     "dur_s": 24.2
+    }
    ]
   },
   {
@@ -4880,6 +5361,29 @@
    "ejemplos": [
     "25:46.05"
    ]
+  },
+  {
+   "tipo": "creep-out lento",
+   "escala": "×0,95–×0,97 por plano (≈ −0,3 %/s, lineal)",
+   "duracion_f": "195–420",
+   "curva": "lineal",
+   "centro": "cara",
+   "disparador": "plano que empieza ya apretado",
+   "apariciones": 4,
+   "por_minuto": 0.15,
+   "medido": "a ojo (igual que el creep-in)",
+   "ejemplos": [
+    "00:48.15",
+    "02:50.10",
+    "17:40.00",
+    "23:04.00"
+   ]
+  },
+  {
+   "tipo": "planos de cámara sin zoom lento",
+   "apariciones": 4,
+   "nota": "≤ ±0,5 % en todo el plano (1102,5–1153,2 con el móvil A33, 995–1004,5, 230,5–245,5, 1598,4–1603,6)",
+   "medido": "a ojo"
   }
  ],
  "textos": [
@@ -5155,10 +5659,8 @@
   "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t22_1630.jpg"
  ],
  "dudas": [
-  "A32 (like), A33 (móvil Instagram), A34 (fila de mini-móviles), A35 ('× 9 = 675') y A36 (fondo desenfocado + modal) solo vistos a 1 s / 0,1 s: entradas sin medir a 1 f.",
-  "Fuentes: lo GTA (CLIPPING, precios, contador $) parece Pricedown pero fuente_rotulo no la tiene; 'intereses'/'comisiones' serif itálica con puntuación baja (Cormorant Garamond a juicio).",
-  "Whoosh de 1400,5–1400,9 s: acaba 0,3 s antes del blob de zernio y no coincide con nada visible; ¿es un whoosh adelantado de la transición?",
-  "Recuento de zoom/pan (A21): movimientos lentos de < ~35 px/s no los detecta el método (5 fps); puede haber alguna deriva lenta más.",
+  "Pricedown (lo GTA: CLIPPING, precios, contador $): es de marca y no se replica; 'intereses'/'comisiones' serif itálica con puntuación baja (Cormorant Garamond a juicio).",
+  "Whoosh de 608,43 s (cámara → pantalla partida): coincide con sibilantes de la voz; sin stems no se puede separar.",
   "Género de la música a juicio (lo-fi / electrónica suave)."
  ],
  "top5_por_minuto_medido": [
