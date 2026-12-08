@@ -349,3 +349,5 @@ Cuanto más motion graphic, más densidad. Sobre la persona hablando, casi nada:
   y el anuncio, además, los niveles salen de stems de demucs.
 - **La web archivo.syncralabs.es**: el menú con «Salir» sugiere que la ficha está detrás de un inicio de sesión. No se sabe si el ZIP es
   de descarga libre.
+
+- **real-sfx, resuelto (2026-12-08, mirado en el Mac):** el repo no tiene licencia, no busca ni descarga sonidos (trabaja sobre una biblioteca tuya) y necesita ffmpeg con drawtext y rubberband. No se sigue con él.
