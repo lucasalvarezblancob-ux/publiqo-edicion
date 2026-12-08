@@ -1,0 +1,6109 @@
+{
+ "video": {
+  "archivo": "refs/estudio/adrian-saenz/2026-11-03_que-es-claude-y-como-usarlo-explicado-en-4-minutos.mp4",
+  "creador": "Adrián Sáenz",
+  "canal": "Adrián Sáenz",
+  "url": "https://www.youtube.com/watch?v=DBdC5Y5vNuo",
+  "titulo": "Qué Es Claude y Cómo Usarlo (Explicado En 4 Minutos)",
+  "duracion": "4:33 (273,2 s; 6830 f a 25 fps)",
+  "publicado": "2026-11-03",
+  "estilo": "motion",
+  "tipo": "estudio",
+  "idioma": "es",
+  "resolucion": "1920×1080, 25 fps (1 f = 0,04 s)"
+ },
+ "resumen": [
+  "Explicador de 4:33 a cámara en plano fijo de estudio (cuadro de rayas detrás, micro Shure, jersey azul marino) con dos cámaras: A frontal y B lateral 3/4 solo en el último minuto.",
+  "Solo el 37 % del tiempo se ve al presentador; el 63 % son escenas gráficas a pantalla completa: renders 3D (25,8 %), interfaz de Claude recreada (20,8 %), escenas blancas con iconos (14,7 %) y la cabecera 3D (1,6 %).",
+  "La pieza central es el icono de app squircle 3D (Claude terracota / ChatGPT blanco): aparece 10 veces con blur-in y viaja entre escenas como hilo visual.",
+  "Sistema de píldoras oscuras estilo Apple (relleno #1c1e20, filo brillante, SF Pro Semibold blanco): agenda, capítulos, normas, listas con check y CTA; 17 píldoras en total (3,73/min).",
+  "Transición firma: disolución con desenfoque a blanco (12 f fuera, 2 f blanco, 8 f dentro) y vuelta al presentador desde desenfoque seguida de un zoom-out lento.",
+  "Casi todo entra ~450 ms antes de la palabra que lo nombra (mediana de 32 disparadores medidos); las listas, hasta 1 s antes.",
+  "Ritmo: solo 6 cortes reales (1,3/min) pero un elemento nuevo cada 2,24 s (mediana; p90 5,6 s).",
+  "Sonido muy discreto: voz −18,8 LUFS, música suave solo el 38 % del tiempo a ~22 dB bajo la voz, 8 SFX confirmados (1,76/min), casi todos en la cabecera y en titulares fuertes.",
+  "Estructura: gancho 0–41 s con promesa y agenda, cabecera 3D «ADRIÁN SÁENZ», 3 capítulos rotulados («Qué es Claude», «Qué puedes hacer», «Diferencias») y CTA a un curso gratuito.",
+  "Difiere del vídeo de GTA 6 del mismo creador: aquí hay menos texto encima del presentador y más escenas a pantalla completa (3D y UI), y la paleta sale de la marca de Claude (coral) en vez del degradado violeta."
+ ],
+ "contexto": {
+  "quien": "Adrián Sáenz, creador español de tecnología/IA, solo a cámara en su estudio",
+  "donde": "estudio con dos cuadros de trazos negros sobre blanco, mesa oscura, micro Shure SM7B, luz suave de ventana a la izquierda; cam B lateral contra cortina beige",
+  "objetivo": "explicar en 4 min qué es Claude, qué puede hacer y en qué se diferencia de ChatGPT, y llevar a un curso gratuito de 6 h en la descripción",
+  "tono": "didáctico, tranquilo, limpio estilo Apple keynote; sin humor",
+  "gancho_5s": "«Estoy seguro de que has escuchado hablar acerca de Claude» + el icono de Claude vuela desde la cabeza a la esquina con el zoom-out de apertura",
+  "gancho_30s": "autoridad («más de mil horas de uso», texto metálico) + problema («hay personas que no saben qué es exactamente Claude o la diferencia con ChatGPT», multitud 3D con «?») + promesa en 4 min con agenda de 3 píldoras",
+  "preguntas_abiertas": [
+   "¿qué es Claude? (se cierra 45–121 s)",
+   "¿qué puedo hacer con él? (121–184 s)",
+   "¿en qué se diferencia de ChatGPT? (184–241 s)"
+  ],
+  "giros": [
+   "«no le dijeron solo las normas sino por qué» (93–106 s, chips + No mientas)",
+   "«es como tener a una persona inteligente usando tu ordenador» (170–183 s)",
+   "«no tiene anuncios: nadie ha pagado por estar ahí» (219–226 s)"
+  ],
+  "recompensas": [
+   "demostraciones visuales de cada capacidad en la UI recreada",
+   "regla práctica final «prueba ambas»",
+   "curso gratuito de +6 horas"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 4,
+   "motivo": "gancho muy cargado: icono, tarjeta, texto metálico, multitud 3D, agenda, cabecera 3D con riser e impacto; elemento nuevo cada ~1,7 s"
+  },
+  {
+   "minuto": 1,
+   "nivel": 4,
+   "motivo": "escenas blancas y renders 3D encadenados (edificios, chips, whip, SELLO DE IDENTIDAD con impacto); casi sin presentador"
+  },
+  {
+   "minuto": 2,
+   "nivel": 3,
+   "motivo": "UI de Claude recreada a pantalla completa 57 s; cambios por carrusel cada ~12 s, tecleo y clics; música baja"
+  },
+  {
+   "minuto": 3,
+   "nivel": 4,
+   "motivo": "diferencias: iconos que se juntan, listas con check, móviles 3D, órbita de apps, anuncio, «Nadie ha pagado»"
+  },
+  {
+   "minuto": 4,
+   "nivel": 2,
+   "motivo": "cierre al presentador con cam A/B, «PRUEBA AMBAS», CTA en píldora; 17,5 s sin gráficos"
+  }
+ ],
+ "ritmo_informacion": {
+  "elemento_nuevo_cada_s": {
+   "mediana": 2.24,
+   "p90": 5.6,
+   "max": 12.32,
+   "n_eventos": 101,
+   "nota": "eventos de 0–126 s y 183–273 s medidos a 1 f; dentro de la UI (126–183 s), 8 eventos a 0,1 s"
+  },
+  "que_se_recorta": "no hay esperas: guion leído con frases enteras, sin jump cuts; la información visual cambia sin cortar",
+  "como_se_resume": "cada idea abstracta pasa a una escena 3D o a una maqueta de UI en vez de a b-roll"
+ },
+ "estructura": [
+  {
+   "desde": "00:00.00",
+   "hasta": "00:41.08",
+   "parte": "gancho + promesa + agenda",
+   "que_pasa": "icono Claude, tarjeta con app, +1.000 h, multitud 3D con «?», diferencia Claude/ChatGPT, agenda de 3 píldoras"
+  },
+  {
+   "desde": "00:41.08",
+   "hasta": "00:45.56",
+   "parte": "cabecera 3D «ADRIÁN SÁENZ»",
+   "que_pasa": "corte a negro, macros, plano general con resplandor, fundido; riser + impacto + ding"
+  },
+  {
+   "desde": "00:45.56",
+   "hasta": "02:01.04",
+   "parte": "capítulo 1 «Qué es Claude»",
+   "que_pasa": "asterisco → chat, OpenAI vs Anthropic en blanco, edificios 3D, chips y normas, SU PROPIO CRITERIO, SELLO DE IDENTIDAD"
+  },
+  {
+   "desde": "02:01.04",
+   "hasta": "03:03.56",
+   "parte": "capítulo 2 «Qué puedes hacer»",
+   "que_pasa": "UI de Claude recreada: tecleo, PDF, presentación, permiso de ordenador, web de Marte, comparación UI oscura, escritorio con checklist"
+  },
+  {
+   "desde": "03:03.56",
+   "hasta": "04:01.20",
+   "parte": "capítulo 3 «Diferencias»",
+   "que_pasa": "iconos sobre presentador, «Hacen prácticamente lo mismo», lista con check, móviles 3D, órbita de apps, anuncio, «Nadie ha pagado», cam B «PRUEBA AMBAS»"
+  },
+  {
+   "desde": "04:01.20",
+   "hasta": "04:33.20",
+   "parte": "conclusión + CTA + despedida",
+   "que_pasa": "cam A/B, píldora «Enlace en la descripción ▼», «+6 horas», «soy Adrián Sáenz… chao», sin pantalla final"
+  }
+ ],
+ "intro": {
+  "duracion_s": 45.56,
+  "orden": [
+   "gancho con icono (0–6,6)",
+   "demostración en tarjeta (7–14,4)",
+   "autoridad +1.000 h (14,8–17,5)",
+   "problema en 3D (17,5–28)",
+   "promesa + agenda (28–41)",
+   "cabecera 3D (41,08–45,56)"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 47,
+    "t": "00:00.00",
+    "que_se_ve": "presentador cam A, plano medio",
+    "origen": "bruto",
+    "camara": "fija",
+    "zoom_velocidad": "zoom-out 1,095→1,0 en 47 f ease-out",
+    "texto": null,
+    "motion_graphic": "icono Claude M02 desde f43",
+    "sfx": null,
+    "musica": "no",
+    "voz": "«Estoy seguro de que has escuchado hablar acerca de Claude»"
+   },
+   {
+    "f0": 43,
+    "f1": 165,
+    "t": "00:01.72",
+    "que_se_ve": "icono Claude 295 px arriba-izquierda con etiqueta serif «Claude»",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "1,014 fijo",
+    "texto": "«Claude» serif #f5f0ea",
+    "motion_graphic": "M02 vuelo 35 f",
+    "sfx": null,
+    "musica": "no",
+    "voz": "«…es prácticamente imposible no haber escuchado esta palabra»"
+   },
+   {
+    "f0": 166,
+    "f1": 360,
+    "t": "00:06.64",
+    "que_se_ve": "icono encoge a insignia; tarjeta con app Sistema Solar detrás del presentador",
+    "origen": "grabación de pantalla + matte",
+    "camara": "reencuadre ×1,2 a la derecha f183–212",
+    "zoom_velocidad": "×1,2 en 29 f",
+    "texto": null,
+    "motion_graphic": "M03 + M04",
+    "sfx": null,
+    "musica": "no",
+    "voz": "«…vídeos de personas haciendo cosas increíbles gracias a esta herramienta»"
+   },
+   {
+    "f0": 360,
+    "f1": 437,
+    "t": "00:14.40",
+    "que_se_ve": "tarjeta se va; icono vuelve abajo; «+1.000 h de uso» metálico",
+    "origen": "gráfico",
+    "camara": "vuelve 1→0,87 (14,2–17,4)",
+    "zoom_velocidad": "ease-out",
+    "texto": "+1.000 h de uso",
+    "motion_graphic": "M03 + M05",
+    "sfx": null,
+    "musica": "entra a 14 s, −44,5 dB",
+    "voz": "«En mi equipo la utilizamos… más de mil horas de uso»"
+   },
+   {
+    "f0": 438,
+    "f1": 700,
+    "t": "00:17.52",
+    "que_se_ve": "disolución a blanco → multitud 3D gris con bocadillos «?»; entra Claude, línea con X «diferencia», entra ChatGPT",
+    "origen": "render 3D",
+    "camara": "dolly 3D",
+    "zoom_velocidad": "lento",
+    "texto": "diferencia",
+    "motion_graphic": "M06, M08, M02, M09",
+    "sfx": null,
+    "musica": "−38,4 dB",
+    "voz": "«…personas que no saben qué es exactamente Claude o la diferencia entre Claude y ChatGPT»"
+   },
+   {
+    "f0": 700,
+    "f1": 1026,
+    "t": "00:28.00",
+    "que_se_ve": "presentador; agenda de 3 píldoras salen de la mano",
+    "origen": "bruto",
+    "camara": "fija",
+    "zoom_velocidad": "28,6–34,6 ×1,036; 38,6–39,6 ×1,076",
+    "texto": "Qué es Claude / Qué puedes hacer / Diferencias",
+    "motion_graphic": "M07, M10",
+    "sfx": null,
+    "musica": "no",
+    "voz": "«…qué es Claude, qué puedes hacer gracias a Claude y qué lo diferencia… empezamos con el vídeo»"
+   },
+   {
+    "f0": 1027,
+    "f1": 1138,
+    "t": "00:41.08",
+    "que_se_ve": "cabecera 3D ADRIÁN SÁENZ",
+    "origen": "plantilla 3D del canal",
+    "camara": "macros + general",
+    "zoom_velocidad": "push-in lento",
+    "texto": "ADRIÁN SÁENZ",
+    "motion_graphic": "M12",
+    "sfx": "riser 40,63→41,10 + impacto + ding 43,32",
+    "musica": "sube a −25,6 dB sin voz",
+    "voz": "silencio 41–45 s"
+   },
+   {
+    "f0": 1139,
+    "f1": 1232,
+    "t": "00:45.56",
+    "que_se_ve": "presentador; capítulo «Qué es Claude»; asterisco entre las manos",
+    "origen": "bruto",
+    "camara": "zoom-out 0,946 en ~1 s",
+    "zoom_velocidad": "ease-out",
+    "texto": "Qué es Claude",
+    "motion_graphic": "M11, M13",
+    "sfx": null,
+    "musica": "baja",
+    "voz": "«Claude es un asistente de inteligencia artificial por chat»"
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "corte duro a negro f1027; macro 1 travelling sobre letras cromadas (27 f); corte a macro 2 (27 f); 1 f negro; plano general con reflejo en suelo (f1082), resplandor naranja sube f1087–1100; fundido a negro f1130–1138; fade-up al presentador f1139–1143",
+   "fuente": "sans extendida bold mayúsculas en 3D cromado (logo del canal; ver dudas)",
+   "color": "letras #eccfba iluminadas, fondo #040000, glow #672300",
+   "duracion_f": 111,
+   "sonido": "riser + impacto al corte, ding metálico con el plano general, música sube sin voz",
+   "plantilla_o_mano": "plantilla 3D propia del canal (misma que en «Claude acaba de cambiar YouTube»)"
+  },
+  "primer_plano_hablando_s": 0.0
+ },
+ "motion_graphics": "ver catalogo_animaciones (31 tipos, M01–M31)",
+ "catalogo_animaciones": [
+  {
+   "id": "M01",
+   "nombre": "reencuadre_zoom_presentador",
+   "equivale_a": "GTA6 A09 (mini zoom-out al volver) y zoom-out de apertura (allí 1,11→1,0 en 35 f; aquí 1,095→1,0 en ~47 f)",
+   "que_es": "El plano del presentador nunca está quieto al volver: entra ampliado y se asienta con un zoom-out lento ease-out (×1,05–1,10 → 1,0 en 1–2 s); además empujes suaves hacia dentro (×1,04–1,08) en frases de cierre y un reencuadre fuerte ×1,2 + desplazamiento para dejar sitio a una tarjeta. Cámara virtual sobre el 4K, sin corte.",
+   "capas_atras_adelante": [
+    "presentador (bruto)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "t": "00:00.00",
+      "que_cambia": "arranca a escala 1,095 (medir_zoom 0→1,9 s: 0,98 @0,1 s, 0,95 @0,4 s, 0,92 @1,1 s, 0,913 @1,9 s)",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1.095,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 47,
+      "t": "00:01.88",
+      "que_cambia": "asentado a 1,0; desde aquí fijo (2–6,8 s: 1,014)",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "2–7 s fijo; 7,0–9,6 s reencuadre ×1,201 con desplazamiento a la derecha (f183–212) para la tarjeta; 14,2–17,4 s vuelve (1→0,87 relativo)",
+     "movimiento": "ninguno salvo el reencuadre"
+    },
+    "salida": [
+     {
+      "f": 1139,
+      "t": "00:45.56",
+      "que_cambia": "vuelta del título: entra ampliado y baja 0,946 en ~1 s (45,8 s)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.057,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3026,
+      "t": "02:01.04",
+      "que_cambia": "121,1 s: 0,927 en 1,8 s",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.079,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 6030,
+      "t": "04:01.20",
+      "que_cambia": "241,3 s: 0,907 en 2 s y luego empuje 1,037 en 244,4–246,4 s",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out (sin rebote); empujes ease-in-out",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa; centro de zoom ≈ cara (960,400)",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "vuelta a cámara (cambio de plano) o frase de cierre («empezamos con el vídeo» 39,86 → empuje 38,6–39,6 s)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: el zoom va sin sonido"
+   },
+   "por_minuto": 2.86,
+   "recuento": {
+    "n": 13,
+    "tiempos": [
+     "00:00.00",
+     "00:07.32",
+     "00:14.20",
+     "00:38.60",
+     "00:45.80",
+     "02:01.10",
+     "03:04.60",
+     "03:47.00",
+     "04:01.30",
+     "04:04.40",
+     "04:08.50",
+     "04:14.20",
+     "04:18.40"
+    ],
+    "como": "medir_zoom.py en cada plano del presentador (13 movimientos medidos)"
+   },
+   "ejemplos": [
+    "00:00.00",
+    "00:07.32",
+    "00:14.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:00.00",
+    "fin": "00:02.00",
+    "por_que": "zoom-out de apertura limpio, sin nada encima"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CamaraVirtual> envolviendo el <OffthreadVideo> del presentador",
+    "props": {
+     "desde": 1.095,
+     "hasta": 1.0,
+     "centro": [
+      960,
+      420
+     ]
+    },
+    "duraciones_f": {
+     "asentamiento": "25–50 (mediana 40)",
+     "empuje": "25–50"
+    },
+    "curva": "interpolate(f,[0,40],[1.095,1],{easing:Easing.out(Easing.cubic)})",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "bruto 4K"
+   },
+   "medido_a_1f_en": "medir_zoom.py en 16 planos (ver zooms) + detalle/f_11_vuelta_presentador.jpg"
+  },
+  {
+   "id": "M02",
+   "nombre": "icono_app_squircle_blur_in",
+   "equivale_a": "otra ficha Claude-YouTube: icono_app_anillo_barrido (aquí sin anillo)",
+   "que_es": "Icono de app 3D tipo squircle (Claude: terracota con asterisco blanco; ChatGPT: blanco con nudo negro) que aparece desde desenfoque y pequeño, crece y se nitidiza. Sobre el presentador, sobre blanco o sobre renders.",
+   "capas_atras_adelante": [
+    "fondo (presentador / blanco / render)",
+    "sombra difusa del icono",
+    "icono squircle 3D (cara, bisel, brillo superior)",
+    "etiqueta opcional debajo (M15)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 43,
+      "t": "00:01.72",
+      "que_cambia": "aparece a la derecha junto a la cabeza, pequeño y borroso",
+      "x_px": 636,
+      "y_px": 464,
+      "escala": 0.46,
+      "rotacion_deg": 0,
+      "opacidad": 0.0,
+      "blur_px": 18
+     },
+     {
+      "f": 53,
+      "t": "00:02.12",
+      "que_cambia": "opacidad 1; vuela arriba-izquierda",
+      "x_px": 520,
+      "y_px": 400,
+      "escala": 0.75,
+      "rotacion_deg": 0,
+      "opacidad": 1.0,
+      "blur_px": 10
+     },
+     {
+      "f": 78,
+      "t": "00:03.12",
+      "que_cambia": "llega a su caja x253–548 y180–481 (295 px), nítido",
+      "x_px": 400,
+      "y_px": 330,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1.0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "79–165",
+     "movimiento": "deriva mínima; ninguno"
+    },
+    "salida": [
+     {
+      "f": 166,
+      "t": "00:06.64",
+      "que_cambia": "empieza a encoger hacia la esquina (M03)",
+      "x_px": 404,
+      "y_px": 332,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 200,
+      "t": "00:08.00",
+      "que_cambia": "insignia de esquina 117 px",
+      "x_px": 112,
+      "y_px": 278,
+      "escala": 0.4,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out sin rebote (spring muy amortiguado); 10–35 f de entrada según distancia (en blanco: 25 f f577–600; sobre cam B: 8 f f5778–5786)",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 27,
+   "posicion": "variable: arriba-izquierda sobre presentador (centro 400,330), centrados en blanco (centros 560,574 y 1357,574), laterales a la derecha del presentador en cam B",
+   "colores_hex": [
+    "#bb664e (cara Claude iluminada)",
+    "#93503c (cara Claude en sombra)",
+    "#8b4c39 (bisel inferior)",
+    "#eae4e1 (asterisco)",
+    "#eaeae7 (cara ChatGPT)",
+    "#212020 (nudo ChatGPT)",
+    "#7a645e (Claude apagado en la ventana oscura)"
+   ],
+   "degradados": null,
+   "sombra": "difusa abajo-derecha, ~40 px, negro 30 % (en blanco: sombra suave gris)",
+   "borde": "bisel 3D claro arriba, oscuro abajo",
+   "radio_esquina_px": "≈22 % del lado (≈65 px a 295 px)",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "presentador / blanco degradado / render 3D",
+   "disparador": {
+    "palabra": "el nombre de la herramienta («Cloud» 2,20 s, «ChatGPT» 57,48, «Cloud» 62,40, 188,10, 188,68, 231,66, 233,36)",
+    "adelanto_ms": -450
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "detalle/espec_eventos.jpg (icono 1,8 / icono en blanco 22,95 / icono viaja 14,6: sin firma)"
+   },
+   "por_minuto": 2.2,
+   "recuento": {
+    "n": 10,
+    "tiempos": [
+     "00:01.72",
+     "00:23.08",
+     "00:26.24",
+     "00:57.04",
+     "01:01.88",
+     "03:07.60",
+     "03:08.28",
+     "03:30.80",
+     "03:51.12",
+     "03:53.04"
+    ],
+    "como": "cada aparición localizada en d01 y fijada a 1 f; 10 entradas"
+   },
+   "ejemplos": [
+    "00:01.72",
+    "00:23.08",
+    "00:26.24"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:01.60",
+    "fin": "00:03.40",
+    "por_que": "vuelo completo desde la cabeza a la esquina con blur y escala, sobre el presentador"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<IconoApp marca='claude'|'chatgpt'>",
+    "props": {
+     "desde": [
+      636,
+      464
+     ],
+     "hasta": [
+      400,
+      330
+     ],
+     "lado_px": 295,
+     "blurInicial": 18,
+     "escalaInicial": 0.46
+    },
+    "duraciones_f": {
+     "entrada": 35,
+     "opacidad": 10
+    },
+    "curva": "spring({damping:200, stiffness:120, mass:1}) para posición y escala; blur interpolate [18,0] en 0–30 f Easing.out(Easing.quad)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "logos de marca (Claude/Anthropic, OpenAI) en squircle 3D renderizado (Blender/Spline o PNG con bisel), no emoji"
+   },
+   "medido_a_1f_en": "detalle/f_icono_entrada.jpg, f_08_icono_en_blanco.jpg, f_42_iconos_camB.jpg, f_32_iconos_sobre_presentador.jpg"
+  },
+  {
+   "id": "M03",
+   "nombre": "icono_viajero",
+   "que_es": "El mismo icono ya en pantalla se desplaza a otro sitio y cambia de papel: a insignia de esquina, a icono de un texto, a un lado de la escena. Hilo visual entre gráficos.",
+   "capas_atras_adelante": [
+    "fondo",
+    "icono"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 166,
+      "t": "00:06.64",
+      "que_cambia": "icono 300 px empieza a encoger; la etiqueta «Claude» se funde",
+      "x_px": 404,
+      "y_px": 332,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 200,
+      "t": "00:08.00",
+      "que_cambia": "insignia 117 px en esquina",
+      "x_px": 112,
+      "y_px": 278,
+      "escala": 0.39,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "200–360 (insignia de la tarjeta M04)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 360,
+      "t": "00:14.40",
+      "que_cambia": "sale deslizándose a la izquierda con desenfoque de movimiento",
+      "x_px": 60,
+      "y_px": 278,
+      "escala": 0.39,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 8
+     },
+     {
+      "f": 371,
+      "t": "00:14.84",
+      "que_cambia": "reaparece abajo-izquierda con motion blur",
+      "x_px": 200,
+      "y_px": 890,
+      "escala": 0.6,
+      "rotacion_deg": 0,
+      "opacidad": 0.6,
+      "blur_px": 12
+     },
+     {
+      "f": 395,
+      "t": "00:15.80",
+      "que_cambia": "se queda como icono del texto +1.000 (x248–425 y800–975)",
+      "x_px": 336,
+      "y_px": 887,
+      "escala": 0.6,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in-out (34 f para 300→117 px)",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 11,
+   "posicion": "esquina sup. izq. / abajo izq. / lateral",
+   "colores_hex": [
+    "#bb664e",
+    "#eae4e1"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "presentador / blanco",
+   "disparador": {
+    "palabra": "cambio de idea (de «Cloud» a «vídeos de personas haciendo cosas» 6,5 s)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec_eventos.jpg 'icono viaja 14,6' sin firma"
+   },
+   "por_minuto": 0.88,
+   "recuento": {
+    "n": 4,
+    "tiempos": [
+     "00:06.64",
+     "00:14.84",
+     "03:15.92",
+     "03:38.36"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:06.64",
+    "00:14.84",
+    "03:15.92"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:06.50",
+    "fin": "00:08.20",
+    "por_que": "encoge a insignia mientras entra la tarjeta"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<IconoApp> con keyframes de layout (mismo id entre escenas)",
+    "props": {
+     "tramos": [
+      [
+       166,
+       200,
+       [
+        404,
+        332,
+        295
+       ],
+       [
+        112,
+        278,
+        117
+       ]
+      ]
+     ]
+    },
+    "duraciones_f": {
+     "viaje": "12–34"
+    },
+    "curva": "interpolate + Easing.inOut(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "mismo PNG/3D del M02"
+   },
+   "medido_a_1f_en": "detalle/f_02_icono_esquina_tarjeta.jpg, f_04_tarjeta_salida_icono_viaja.jpg, f_35b_sube_salida.jpg, f_38b_orbita_sale_ventana.jpg"
+  },
+  {
+   "id": "M04",
+   "nombre": "tarjeta_captura_detras_presentador",
+   "equivale_a": "GTA6 A12 tarjeta de cristal; Claude-YouTube tarjeta_captura_3d_flotante (aquí plana y detrás del presentador)",
+   "que_es": "Tarjeta de cristal con una grabación de pantalla (app «Sistema Solar» hecha con Claude) que aparece DETRÁS del presentador (recortado con máscara) mientras la cámara se reencuadra ×1,2 a la derecha para dejarle sitio.",
+   "capas_atras_adelante": [
+    "fondo del set",
+    "tarjeta de cristal gris translúcido + grabación",
+    "presentador recortado (matte)",
+    "insignia del icono en la esquina de la tarjeta"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 177,
+      "t": "00:07.08",
+      "que_cambia": "caja de cristal gris translúcida aparece",
+      "x_px": 525,
+      "y_px": 487,
+      "escala": 0.95,
+      "rotacion_deg": 0,
+      "opacidad": 0.0,
+      "blur_px": 10
+     },
+     {
+      "f": 195,
+      "t": "00:07.80",
+      "que_cambia": "grabación visible, opacidad 1",
+      "x_px": 525,
+      "y_px": 487,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 200,
+      "t": "00:08.00",
+      "que_cambia": "caja x175–875 y287–688",
+      "x_px": 525,
+      "y_px": 487,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "200–360",
+     "movimiento": "empuje lento: a f330 x88–890 y260–720 (×1,15 en 130 f, a ojo) y el contenido hace zoom a la Tierra"
+    },
+    "salida": [
+     {
+      "f": 360,
+      "t": "00:14.40",
+      "que_cambia": "fundido + desenfoque",
+      "x_px": 489,
+      "y_px": 490,
+      "escala": 1.15,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 372,
+      "t": "00:14.88",
+      "que_cambia": "fuera",
+      "x_px": 489,
+      "y_px": 490,
+      "escala": 1.15,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 12
+     }
+    ]
+   },
+   "curva": "ease-out (entrada 18 f), lineal en la permanencia",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 40,
+   "posicion": "mitad izquierda, detrás del hombro del presentador",
+   "colores_hex": [
+    "#9a9a9a (cristal, a ojo)"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "fino claro (cristal)",
+   "radio_esquina_px": "≈16 (a ojo)",
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "presentador detrás → aquí el presentador DELANTE",
+   "disparador": {
+    "palabra": "«vídeos de personas haciendo cosas increíbles» (6,5–11,9 s)",
+    "adelanto_ms": 600
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec_eventos 'tarjeta 7,5' sin firma clara (sfx.json #1 6,72 descartado)"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "00:07.08"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:07.08"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:06.60",
+    "fin": "00:15.00",
+    "por_que": "único ejemplo; tarjeta detrás del presentador con reencuadre"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TarjetaTrasPresentador> (capa vídeo, capa matte del presentador encima)",
+    "props": {
+     "caja": [
+      175,
+      287,
+      700,
+      401
+     ],
+     "radio": 16,
+     "cristal": "rgba(160,160,160,.35) + backdrop blur 20"
+    },
+    "duraciones_f": {
+     "entrada": 18,
+     "permanencia": 165,
+     "salida": 12
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "grabación de pantalla real de una app hecha con Claude; matte del presentador (rotoscopia/segmentación)"
+   },
+   "medido_a_1f_en": "detalle/f_02_icono_esquina_tarjeta.jpg, f_04_tarjeta_salida_icono_viaja.jpg"
+  },
+  {
+   "id": "M05",
+   "nombre": "texto_metalico_grande_revelado",
+   "que_es": "Cifra/frase grande en sans semibold con cara degradada blanco→gris cálido (efecto metal/3D extruido) que se revela letra a letra desde desenfoque. «+1.000 h de uso» (con icono a la izquierda) y «+6 horas» (detrás de la cabeza del presentador).",
+   "capas_atras_adelante": [
+    "presentador",
+    "texto metálico (en +6 horas: detrás del presentador, matte)",
+    "presentador recortado delante (solo +6 horas)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 399,
+      "t": "00:15.96",
+      "que_cambia": "primera letra «+» aparece borrosa",
+      "x_px": 540,
+      "y_px": 887,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 12
+     },
+     {
+      "f": 408,
+      "t": "00:16.32",
+      "que_cambia": "medio texto («+1.000») nítido",
+      "x_px": 800,
+      "y_px": 887,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 418,
+      "t": "00:16.72",
+      "que_cambia": "«uso» nítido; ~20 caracteres/s",
+      "x_px": 1024,
+      "y_px": 887,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "418–437",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 438,
+      "t": "00:17.52",
+      "que_cambia": "se va con la disolución a blanco M06 (desenfoque + blanco)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 4
+     },
+     {
+      "f": 450,
+      "t": "00:18.00",
+      "que_cambia": "blanco",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 30
+     }
+    ]
+   },
+   "curva": "lineal por letra (revelado L→R, cada letra 4–5 f de blur a 0)",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 12,
+   "posicion": "abajo (y 800–980) con el icono a la izquierda; +6 horas a la izquierda a media altura (x145–825 y320–470)",
+   "colores_hex": [
+    "#ffffff (arriba)",
+    "#a29997 (abajo)"
+   ],
+   "degradados": "vertical #ffffff → #a29997 en la cara; +6 horas: cara blanca rosada con canto extruido rosa-gris",
+   "sombra": "caída 6 px abajo, negro ~45 %",
+   "borde": "canto 3D extruido ~4 px",
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Cormorant Garamond 500",
+      -0.417
+     ],
+     [
+      "Libre Baskerville 400",
+      -0.499
+     ],
+     [
+      "Special Elite",
+      -0.515
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r16_6horas": [
+      [
+       "League Gothic",
+       0.081
+      ],
+      [
+       "Oswald 500",
+       0.074
+      ],
+      [
+       "Roboto Condensed 700",
+       0.049
+      ]
+     ]
+    },
+    "juicio": "NO fiable (degradado y extrusión confunden la máscara). A ojo: SF Pro Display Semibold, tracking −2 %, números tabulares; sustituto Inter 600 / Inter Tight 600",
+    "peso": 600,
+    "tracking": "-0.02em",
+    "mayusculas": "no"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«más de mil horas de uso» (mil 16,20); «más de seis horas» (seis 261,68)",
+    "adelanto_ms": -240
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "espec_eventos2 'texto 16,2' (golpe grave dudoso, ver dudas)"
+   },
+   "por_minuto": 0.44,
+   "recuento": {
+    "n": 2,
+    "tiempos": [
+     "00:15.96",
+     "04:21.16"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:15.96",
+    "04:21.16"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:15.80",
+    "fin": "00:17.60",
+    "por_que": "revelado completo con icono y salida a blanco"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TextoMetalRevelado>",
+    "props": {
+     "texto": "+1.000 h de uso",
+     "icono": "claude",
+     "alto_px": 130,
+     "degradado": [
+      "#ffffff",
+      "#a29997"
+     ],
+     "sombra": "0 6px 14px rgba(0,0,0,.45)",
+     "extrusion_px": 4
+    },
+    "duraciones_f": {
+     "por_letra": 5,
+     "stagger_letra": 1.3,
+     "total": 19
+    },
+    "curva": "por letra interpolate blur [12,0], opacidad [0,1] Easing.out(Easing.quad)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "texto vivo con degradado + bisel; matte del presentador para +6 horas"
+   },
+   "medido_a_1f_en": "detalle/f_05_texto_1000h.jpg, f_05b_*.jpg, f_43b_6horas.jpg, f_43c_salida_final.jpg",
+   "salida_mas6horas": "f6688–6700 fundido + desenfoque (12 f) junto con la píldora de enlace"
+  },
+  {
+   "id": "M06",
+   "nombre": "disolucion_desenfoque_a_blanco",
+   "que_es": "Transición firma: el plano se desenfoca y se lava a blanco (o a la siguiente escena) en ~12 f; 1–2 f de blanco; la escena nueva emerge del blanco desenfocada y se enfoca en ~8 f. Se usa para entrar y salir de las escenas gráficas.",
+   "capas_atras_adelante": [
+    "plano saliente",
+    "capa blanca/niebla",
+    "plano entrante"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 438,
+      "t": "00:17.52",
+      "que_cambia": "presentador empieza a desenfocar y aclarar",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 2
+     },
+     {
+      "f": 444,
+      "t": "00:17.76",
+      "que_cambia": "medio: blur fuerte, 50 % blanco",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 25
+     },
+     {
+      "f": 450,
+      "t": "00:18.00",
+      "que_cambia": "blanco casi puro (#f0f0f0)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 40
+     }
+    ],
+    "permanencia": {
+     "f": "450–452 (2 f de blanco)",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 453,
+      "t": "00:18.12",
+      "que_cambia": "la escena 3D (multitud) asoma desenfocada",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.05,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 25
+     },
+     {
+      "f": 459,
+      "t": "00:18.36",
+      "que_cambia": "escena nítida; cámara ya en dolly",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in-out; total 20–22 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#f0f0f0 (blanco de paso)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "—",
+   "disparador": {
+    "palabra": "fin de frase / cambio de idea",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "espec_eventos 'a blanco 56,9' y 'a UI 126,77' sin whoosh claro"
+   },
+   "por_minuto": 1.98,
+   "recuento": {
+    "n": 9,
+    "tiempos": [
+     "00:17.48",
+     "00:56.84",
+     "01:09.60",
+     "01:25.56",
+     "02:06.64",
+     "02:54.32",
+     "03:10.32",
+     "03:39.04",
+     "03:43.92"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:17.48",
+    "00:56.84",
+    "01:09.60"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:17.40",
+    "fin": "00:18.50",
+    "por_que": "presentador → blanco → render 3D, la firma del canal"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<DisolucionBlanco> (TransitionSeries con presentación propia)",
+    "props": {
+     "blurMax": 40,
+     "color": "#f0f0f0",
+     "salida_f": 12,
+     "blanco_f": 2,
+     "entrada_f": 8
+    },
+    "duraciones_f": {
+     "total": 22
+    },
+    "curva": "salida Easing.in(Easing.quad), entrada Easing.out(Easing.quad)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f_en": "detalle/f_06_salida_a_blanco.jpg, f_20_blanco_openai.jpg, f_22_a_edificios.jpg, f_24_a_chips.jpg, f_29_a_ui_clara.jpg, f_33_blanco_iconos_juntan.jpg",
+   "variantes": "entre escenas blancas (69,6; 85,56; 174,32) es un fundido cruzado con desenfoque de 8–14 f sin blanco intermedio; 219,04: la ventana blanca se vuelve oscura en 19 f (f5476–5495)"
+  },
+  {
+   "id": "M07",
+   "nombre": "vuelta_presentador_desde_desenfoque",
+   "equivale_a": "GTA6 A09 (misma pieza)",
+   "que_es": "Vuelta al presentador: el gráfico se desenfoca/aclara y entra el presentador muy desenfocado que se enfoca en ~15 f, normalmente seguido del zoom-out M01.",
+   "capas_atras_adelante": [
+    "gráfico saliente",
+    "presentador"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4589,
+      "t": "03:03.56",
+      "que_cambia": "UI empieza a desenfocarse",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 5
+     },
+     {
+      "f": 4598,
+      "t": "03:03.92",
+      "que_cambia": "UI fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 30
+     },
+     {
+      "f": 4599,
+      "t": "03:03.96",
+      "que_cambia": "corte a presentador MUY desenfocado",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.06,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 30
+     },
+     {
+      "f": 4614,
+      "t": "03:04.56",
+      "que_cambia": "presentador nítido",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "—",
+     "movimiento": "sigue con zoom-out M01"
+    },
+    "salida": [
+     {
+      "f": 700,
+      "t": "00:28.00",
+      "que_cambia": "ejemplo 28,0 s: fundido cruzado desenfocado de 14 f (f700–714)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 20
+     }
+    ]
+   },
+   "curva": "ease-out",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "—",
+   "disparador": {
+    "palabra": "vuelta a cámara",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'a camB 226,05' sin firma clara"
+   },
+   "por_minuto": 0.66,
+   "recuento": {
+    "n": 3,
+    "tiempos": [
+     "00:28.00",
+     "03:03.56",
+     "03:46.20"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:28.00",
+    "03:03.56",
+    "03:46.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:03.50",
+    "fin": "03:04.80",
+    "por_que": "UI→presentador con enfoque de 15 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<EnfoqueDesdeBlur>",
+    "props": {
+     "blurInicial": 30,
+     "escalaInicial": 1.06
+    },
+    "duraciones_f": {
+     "salida_grafico": 10,
+     "enfoque": 15
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f_en": "detalle/f_11_vuelta_presentador.jpg, f_31_ui_a_presentador.jpg, f_41_a_camB.jpg",
+   "ejemplo_camB": "f5655–5668: blanco → cam B desenfocada → nítida en 13 f"
+  },
+  {
+   "id": "M08",
+   "nombre": "escena_render_3d",
+   "que_es": "Escena 3D renderizada a pantalla completa con cámara en movimiento (dolly, tilt, push-in): multitud gris con bocadillos «?», edificios OpenAI/Anthropic con gente que cruza, placa de chips que se encienden en rojo, iconos 3D sobre suelo reflectante oscuro, móviles 3D sobre blanco. Los textos van encima como píldoras o letras 3D.",
+   "capas_atras_adelante": [
+    "render 3D",
+    "iconos/textos superpuestos (M02, M16, M18)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 453,
+      "t": "00:18.12",
+      "que_cambia": "multitud emerge del blanco (M06)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.05,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 25
+     },
+     {
+      "f": 459,
+      "t": "00:18.36",
+      "que_cambia": "nítida; dolly lento",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "459–700",
+     "movimiento": "dolly/push-in continuo de la cámara 3D (a ojo ×1,15 en 10 s); edificios: tilt-up 69,6–85,5 s; chips: push-in al chip central 85,6–108 s"
+    },
+    "salida": [
+     {
+      "f": 700,
+      "t": "00:28.00",
+      "que_cambia": "sale con M07 (14 f)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 20
+     }
+    ]
+   },
+   "curva": "lineal / ease-in-out (movimiento de cámara 3D)",
+   "stagger_f": null,
+   "parallax_camara": "sí: la cámara 3D se mueve; los textos superpuestos NO siguen la cámara salvo los integrados (SEGURIDAD, SU PROPIO CRITERIO)",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#e5e5e5 (suelo blanco)",
+    "#3e3e3e (placa chips)",
+    "#e86863 (rojo encendido chips)",
+    "#161616 (fondo suelo reflectante)",
+    "#c2714d (icono Claude 3D)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "render (blanco con sombra / oscuro reflectante)",
+   "disparador": {
+    "palabra": "concepto abstracto («personas que no saben», «empresa», «normas», «criterio»)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh en el whip final (M19)",
+    "f": 2760,
+    "confirmado_en": "detalle/espec_eventos.jpg 'whip chips 110,35'"
+   },
+   "por_minuto": 1.1,
+   "recuento": {
+    "n": 5,
+    "tiempos": [
+     "00:17.48",
+     "01:09.60",
+     "01:25.56",
+     "01:50.70",
+     "03:22.56"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:17.48",
+    "01:09.60",
+    "01:25.56"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:25.50",
+    "fin": "01:50.80",
+    "por_que": "chips: encendido, push-in, píldoras encima, resalte y whip"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Video src='render_x.mp4'> o @remotion/three con escena simple",
+    "props": {
+     "camara": "dolly lento"
+    },
+    "duraciones_f": {
+     "escena": "260–630"
+    },
+    "curva": "lineal",
+    "sonido": "whoosh en el whip",
+    "de_donde_salen_iconos_logos_imagenes": "3D hecho a medida (Blender/Spline) o vídeo IA; en el kit propio: renders genéricos reutilizables (multitud, chips, suelo reflectante)"
+   },
+   "medido_a_1f_en": "detalle/f_06_salida_a_blanco.jpg, f_22_a_edificios.jpg, f_24_a_chips.jpg, f_25c_salida_y_flash.jpg, f_36_moviles.jpg"
+  },
+  {
+   "id": "M09",
+   "nombre": "conector_linea_etiqueta",
+   "que_es": "Línea horizontal fina que se dibuja desde el centro entre dos iconos con una palabra pequeña encima (o una X en el centro): «diferencia» con X, «son lo mismo», «prueba».",
+   "capas_atras_adelante": [
+    "fondo",
+    "iconos a los lados",
+    "línea",
+    "palabra"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 633,
+      "t": "00:25.32",
+      "que_cambia": "línea nace en el centro",
+      "x_px": 960,
+      "y_px": 255,
+      "escala": 0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 641,
+      "t": "00:25.64",
+      "que_cambia": "línea completa (≈350 px) con X",
+      "x_px": 960,
+      "y_px": 255,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 636,
+      "t": "00:25.44",
+      "que_cambia": "palabra «diferencia» entra desde blur",
+      "x_px": 960,
+      "y_px": 225,
+      "escala": 0.95,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 8
+     },
+     {
+      "f": 646,
+      "t": "00:25.84",
+      "que_cambia": "palabra nítida",
+      "x_px": 960,
+      "y_px": 225,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "646–700",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 700,
+      "t": "00:28.00",
+      "que_cambia": "sale con la escena (M07)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 10
+     }
+    ]
+   },
+   "curva": "ease-out desde el centro (8 f); palabra blur-in 10 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 3,
+   "posicion": "entre los dos iconos, a la altura de su centro",
+   "colores_hex": [
+    "#a50030 (línea y X)",
+    "#333333 (palabra)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "juicio": "palabra en SF Pro Text Medium Italic ~28 px; «son lo mismo» con «mismo» en negrita; sustituto Inter 500 italic",
+    "peso": 500,
+    "tracking": 0,
+    "mayusculas": "no"
+   },
+   "fondo": "blanco / render / presentador",
+   "disparador": {
+    "palabra": "«diferencia» 25,42 / «mismo» 68,40 / «pruebes» 233,02",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'linea 67,5' sin firma"
+   },
+   "por_minuto": 0.66,
+   "recuento": {
+    "n": 3,
+    "tiempos": [
+     "00:25.32",
+     "01:07.48",
+     "03:52.48"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:25.32",
+    "01:07.48",
+    "03:52.48"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:25.20",
+    "fin": "00:26.80",
+    "por_que": "línea con X y palabra + entra ChatGPT al otro lado"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Conector>",
+    "props": {
+     "x1": 785,
+     "x2": 1135,
+     "y": 255,
+     "color": "#a50030",
+     "grosor": 3,
+     "texto": "diferencia",
+     "x_central": true
+    },
+    "duraciones_f": {
+     "linea": 8,
+     "texto": 10,
+     "palabra_a_palabra": 4
+    },
+    "curva": "scaleX desde el centro Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f_en": "detalle/f_09_linea_diferencia.jpg, f_21c_linea_sonlomismo.jpg, f_42_iconos_camB.jpg",
+   "variantes": "«son lo mismo» f1687–1692 línea, texto palabra a palabra f1694–1708; en cam B la línea es gris clara #d0d0d0 a ojo sobre la pared"
+  },
+  {
+   "id": "M10",
+   "nombre": "pildoras_agenda_flotantes",
+   "equivale_a": "GTA6 A14 píldora de texto con blur-in (aquí con vuelo desde la mano); Claude-YouTube lista_tipografica_numerada (otra forma)",
+   "que_es": "Índice del vídeo: tres píldoras oscuras con icono SF Symbol vuelan desde la mano del presentador a tres puntos alrededor de él, ligeramente rotadas, mientras dice los tres puntos.",
+   "capas_atras_adelante": [
+    "presentador",
+    "píldoras (con sombra)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 815,
+      "t": "00:32.60",
+      "que_cambia": "«Qué es Claude» sale junto a la mano que señala, pequeña y borrosa",
+      "x_px": 595,
+      "y_px": 365,
+      "escala": 0.3,
+      "rotacion_deg": -4,
+      "opacidad": 0,
+      "blur_px": 20
+     },
+     {
+      "f": 822,
+      "t": "00:32.88",
+      "que_cambia": "a medio vuelo",
+      "x_px": 500,
+      "y_px": 280,
+      "escala": 0.7,
+      "rotacion_deg": -3,
+      "opacidad": 1,
+      "blur_px": 8
+     },
+     {
+      "f": 830,
+      "t": "00:33.20",
+      "que_cambia": "llega a x128–742 y157–290, nítida",
+      "x_px": 435,
+      "y_px": 223,
+      "escala": 1,
+      "rotacion_deg": -2,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 838,
+      "t": "00:33.52",
+      "que_cambia": "«Qué puedes hacer» (stagger 23 f) → x1113–1838 y296–425",
+      "x_px": 1475,
+      "y_px": 360,
+      "escala": 1,
+      "rotacion_deg": 2,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 878,
+      "t": "00:35.12",
+      "que_cambia": "«Diferencias» (stagger 40 f) → x695–1225 y783–922",
+      "x_px": 960,
+      "y_px": 852,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "830–962",
+     "movimiento": "flotación mínima"
+    },
+    "salida": [
+     {
+      "f": 962,
+      "t": "00:38.48",
+      "que_cambia": "salida blur-out + leve encogimiento, stagger 2 f",
+      "x_px": null,
+      "y_px": null,
+      "escala": 0.95,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 10
+     },
+     {
+      "f": 972,
+      "t": "00:38.88",
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 0.9,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 20
+     }
+    ]
+   },
+   "curva": "ease-out (15 f de vuelo), sin rebote",
+   "stagger_f": 23,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 12,
+   "posicion": "alrededor del presentador: arriba-izq, derecha, abajo-centro",
+   "colores_hex": [
+    "#1c1e20 (relleno)",
+    "#94959a (filo brillante)",
+    "#ffffff (texto e icono)"
+   ],
+   "degradados": null,
+   "sombra": "caída 0 10px 24px rgba(0,0,0,.45)",
+   "borde": "filo superior brillante 2 px (#94959a), cristal oscuro",
+   "radio_esquina_px": "66 (cápsula)",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.146
+     ],
+     [
+      "Manrope 600",
+      0.142
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.125
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r17_enlace": [
+      [
+       "Inter 600",
+       0.574
+      ],
+      [
+       "Figtree 600",
+       0.555
+      ],
+      [
+       "Roboto 500",
+       0.55
+      ]
+     ],
+     "r09_no_mientas": [
+      [
+       "Plus Jakarta Sans 600",
+       0.237
+      ],
+      [
+       "Inter 600",
+       0.217
+      ],
+      [
+       "Roboto 500",
+       0.17
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Semibold (sistema Apple: Q, é y a de un piso no; a de dos pisos, g de un piso). Sustituto libre: Inter 600 (mejor puntuación fiable, 0,574 en «Enlace en la descripción»)",
+    "peso": 600,
+    "tracking": "0 (normal)",
+    "mayusculas": "no (frase con mayúscula inicial)"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«qué es Cloud» 32,94 / «qué puedes hacer» 33,50 / «diferencia» 35,54",
+    "adelanto_ms": -250
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'pildora 1 32,45' sin firma (−32,8 dB)"
+   },
+   "por_minuto": 0.66,
+   "recuento": {
+    "n": 3,
+    "tiempos": [
+     "00:32.60",
+     "00:33.52",
+     "00:35.12"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:32.60",
+    "00:33.52",
+    "00:35.12"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:32.40",
+    "fin": "00:39.00",
+    "por_que": "las tres píldoras salen de la mano y se van con stagger"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Pildora icono texto> ×3 con vuelo",
+    "props": {
+     "alto_px": 133,
+     "radio": "alto/2",
+     "rotacion": [
+      -2,
+      2,
+      0
+     ],
+     "origen": [
+      595,
+      365
+     ]
+    },
+    "duraciones_f": {
+     "vuelo": 15,
+     "salida": 10,
+     "stagger_salida": 2
+    },
+    "curva": "spring({damping:200, stiffness:140})",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "SF Symbols (sparkle/asterisco, llave inglesa, formas) → en libre: Lucide/Phosphor"
+   },
+   "medido_a_1f_en": "detalle/f_12_pildoras_agenda.jpg, f_12b_*.jpg, f_12c_agenda_salida.jpg"
+  },
+  {
+   "id": "M11",
+   "nombre": "etiqueta_capitulo_pildora",
+   "que_es": "Cabecera de capítulo: la misma píldora oscura con icono, arriba a la izquierda, entra deslizándose desde la derecha con blur al empezar cada sección y se va a los ~3 s deslizándose a la izquierda con blur.",
+   "capas_atras_adelante": [
+    "presentador",
+    "píldora"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1150,
+      "t": "00:46.00",
+      "que_cambia": "entra desde la derecha, borrosa",
+      "x_px": 420,
+      "y_px": 125,
+      "escala": 0.95,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 14
+     },
+     {
+      "f": 1158,
+      "t": "00:46.32",
+      "que_cambia": "en su sitio x70–580 y70–180",
+      "x_px": 325,
+      "y_px": 125,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "1158–1218 (2,4 s)",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 1218,
+      "t": "00:48.72",
+      "que_cambia": "empieza a irse a la izquierda",
+      "x_px": 325,
+      "y_px": 125,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1226,
+      "t": "00:49.04",
+      "que_cambia": "medio fuera, blur ~10 px",
+      "x_px": 230,
+      "y_px": 125,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.6,
+      "blur_px": 10
+     },
+     {
+      "f": 1232,
+      "t": "00:49.28",
+      "que_cambia": "fuera por la izquierda",
+      "x_px": 120,
+      "y_px": 125,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
+   },
+   "curva": "ease-out entrada (8 f), ease-in salida (14 f)",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 10,
+   "posicion": "arriba-izquierda (margen 70 px)",
+   "colores_hex": [
+    "#1c1e20",
+    "#94959a",
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": "0 8px 20px rgba(0,0,0,.4)",
+   "borde": "filo brillante 2 px",
+   "radio_esquina_px": "55 (cápsula)",
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.146
+     ],
+     [
+      "Manrope 600",
+      0.142
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.125
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r17_enlace": [
+      [
+       "Inter 600",
+       0.574
+      ],
+      [
+       "Figtree 600",
+       0.555
+      ],
+      [
+       "Roboto 500",
+       0.55
+      ]
+     ],
+     "r09_no_mientas": [
+      [
+       "Plus Jakarta Sans 600",
+       0.237
+      ],
+      [
+       "Inter 600",
+       0.217
+      ],
+      [
+       "Roboto 500",
+       0.17
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Semibold (sistema Apple: Q, é y a de un piso no; a de dos pisos, g de un piso). Sustituto libre: Inter 600 (mejor puntuación fiable, 0,574 en «Enlace en la descripción»)",
+    "peso": 600,
+    "tracking": "0 (normal)",
+    "mayusculas": "no (frase con mayúscula inicial)"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "inicio de sección (0,4 s tras volver al presentador)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "sin firma (espec 'fade a presentador 45,7')"
+   },
+   "por_minuto": 0.66,
+   "recuento": {
+    "n": 3,
+    "tiempos": [
+     "00:46.00",
+     "02:01.36",
+     "03:04.32"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:46.00",
+    "02:01.36",
+    "03:04.32"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:45.90",
+    "fin": "00:49.40",
+    "por_que": "entrada y salida completas, y el asterisco M13 a la vez"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CapituloPildora icono texto>",
+    "props": {
+     "x": 70,
+     "y": 70,
+     "alto_px": 110
+    },
+    "duraciones_f": {
+     "entrada": 8,
+     "permanencia": 60,
+     "salida": 14
+    },
+    "curva": "translateX +100→0 Easing.out(Easing.cubic); salida 0→−250 Easing.in(Easing.cubic) + blur",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "SF Symbols"
+   },
+   "medido_a_1f_en": "detalle/f_14_capitulo_tag.jpg, f_14b_capitulo_salida.jpg",
+   "tiempos_medidos_1f": "«Qué es Claude» f1150–1158 / f1218–1232; «Qué puedes hacer» f3034–3046 / f3104–3114; «Diferencias» f4608–4624 / f4684–4692"
+  },
+  {
+   "id": "M12",
+   "nombre": "titulo_nombre_3d",
+   "equivale_a": "Claude-YouTube A17 titulo_nombre_3d (misma pieza)",
+   "que_es": "Cabecera del canal: corte duro a negro, dos macros de letras metálicas 3D «ADRIÁN SÁENZ» con reflejo, plano general con resplandor naranja que sube, fundido a negro y vuelta al presentador. 111 f, voz en silencio.",
+   "capas_atras_adelante": [
+    "negro",
+    "letras 3D metálicas sobre suelo reflectante",
+    "resplandor naranja detrás"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1027,
+      "t": "00:41.08",
+      "que_cambia": "corte duro a negro + macro 1 de letras (travelling lateral)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1054,
+      "t": "00:42.16",
+      "que_cambia": "corte a macro 2",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1081,
+      "t": "00:43.24",
+      "que_cambia": "negro 1 f",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 1082,
+      "t": "00:43.28",
+      "que_cambia": "plano general del título con reflejo",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1087,
+      "t": "00:43.48",
+      "que_cambia": "resplandor naranja empieza a subir",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1100,
+      "t": "00:44.00",
+      "que_cambia": "resplandor al máximo",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "1100–1130",
+     "movimiento": "push-in lento de la cámara 3D"
+    },
+    "salida": [
+     {
+      "f": 1130,
+      "t": "00:45.20",
+      "que_cambia": "fundido a negro",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1138,
+      "t": "00:45.52",
+      "que_cambia": "negro",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 1143,
+      "t": "00:45.72",
+      "que_cambia": "presentador ya visible (fade-up 5 f)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.057,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "golpe (cortes duros) + fundidos lineales",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 20,
+   "posicion": "centrado",
+   "colores_hex": [
+    "#040000 (fondo)",
+    "#eccfba (letras iluminadas)",
+    "#672300 (resplandor)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "naranja #672300 detrás de las letras",
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "juicio": "sans geométrica extendida en mayúsculas, peso bold, en 3D cromado (tipo Eurostile/Druk Wide). Logo del canal: no se replica, va a dudas",
+    "peso": 700,
+    "tracking": "+5 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "negro / render",
+   "disparador": {
+    "palabra": "«empezamos con el vídeo» (39,86) → título 1,2 s después",
+    "adelanto_ms": 1220
+   },
+   "sonido": {
+    "tipo": "riser (40,63→41,10) + impacto al corte a negro + ding metálico en el plano general (43,32)",
+    "f": 1027,
+    "confirmado_en": "sfx_hoja_00 #9 #10 #11 y detalle/espec_eventos.jpg"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "00:41.08"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:41.08"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:40.50",
+    "fin": "00:46.00",
+    "por_que": "único; riser, golpe, ding y vuelta"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Video src='titulo_adrian_3d.mp4'> (pieza fija del canal)",
+    "props": {},
+    "duraciones_f": {
+     "macro1": 27,
+     "macro2": 27,
+     "general": 48,
+     "fundido": 9
+    },
+    "curva": "cortes duros",
+    "sonido": "riser 0,5 s + impacto + ding",
+    "de_donde_salen_iconos_logos_imagenes": "3D del canal (plantilla propia)"
+   },
+   "medido_a_1f_en": "detalle/f_13_titulo3d.jpg"
+  },
+  {
+   "id": "M13",
+   "nombre": "asterisco_flotante_a_avatar",
+   "que_es": "Asterisco plano coral (el logo de Claude) aparece entre las manos del presentador girando, flota y luego vuela abajo-izquierda encogiendo para convertirse en el avatar del chat (M14).",
+   "capas_atras_adelante": [
+    "presentador (manos detrás)",
+    "asterisco",
+    "¿manos delante? (posible matte, dudas)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1149,
+      "t": "00:45.96",
+      "que_cambia": "aparece borroso entre las manos",
+      "x_px": 960,
+      "y_px": 810,
+      "escala": 0.6,
+      "rotacion_deg": -20,
+      "opacidad": 0,
+      "blur_px": 14
+     },
+     {
+      "f": 1160,
+      "t": "00:46.40",
+      "que_cambia": "nítido ~250 px, girando",
+      "x_px": 960,
+      "y_px": 810,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "1160–1211",
+     "movimiento": "rotación lenta continua (~1°/f, a ojo) y flotación"
+    },
+    "salida": [
+     {
+      "f": 1211,
+      "t": "00:48.44",
+      "que_cambia": "vuela abajo-izquierda",
+      "x_px": 900,
+      "y_px": 860,
+      "escala": 1,
+      "rotacion_deg": 10,
+      "opacidad": 1,
+      "blur_px": 4
+     },
+     {
+      "f": 1222,
+      "t": "00:48.88",
+      "que_cambia": "es el avatar de 40 px a la izquierda de la burbuja",
+      "x_px": 307,
+      "y_px": 867,
+      "escala": 0.16,
+      "rotacion_deg": 30,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out entrada; ease-in-out en el vuelo (11 f)",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 23,
+   "posicion": "centro-abajo, delante del torso",
+   "colores_hex": [
+    "#d2785c"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«Cloud es un asistente de inteligencia artificial por chat» (45,28)",
+    "adelanto_ms": 680
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "sin firma"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "00:45.96"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:45.96"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:45.90",
+    "fin": "00:49.00",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Asterisco> SVG + rotate",
+    "props": {
+     "color": "#d2785c",
+     "lado": 250
+    },
+    "duraciones_f": {
+     "entrada": 11,
+     "vuelo": 11
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "logo de Claude (asterisco) plano en SVG"
+   },
+   "medido_a_1f_en": "detalle/f_16_asterisco.jpg, f_17_burbuja.jpg"
+  },
+  {
+   "id": "M14",
+   "nombre": "burbujas_chat_tecleo",
+   "equivale_a": "Claude-YouTube tarjeta_prompt_tecleo (aquí burbujas sueltas sobre el presentador)",
+   "que_es": "Conversación de chat sobre el presentador: burbuja oscura del usuario a la derecha (se expande con blur) y burbuja clara de la respuesta con avatar de asterisco que se escribe letra a letra con ancho automático; luego aparecen los iconos de acción.",
+   "capas_atras_adelante": [
+    "presentador",
+    "burbuja usuario oscura translúcida",
+    "burbuja respuesta clara translúcida",
+    "avatar asterisco",
+    "iconos de acción"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1222,
+      "t": "00:48.88",
+      "que_cambia": "burbuja usuario empieza a expandirse desde su borde derecho, borrosa",
+      "x_px": 1705,
+      "y_px": 739,
+      "escala": 0.4,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 10
+     },
+     {
+      "f": 1230,
+      "t": "00:49.20",
+      "que_cambia": "burbuja x730–1705 y688–790 nítida",
+      "x_px": 1217,
+      "y_px": 739,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1286,
+      "t": "00:51.44",
+      "que_cambia": "burbuja respuesta aparece (vacía, a la izquierda)",
+      "x_px": 400,
+      "y_px": 867,
+      "escala": 0.1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1287,
+      "t": "00:51.48",
+      "que_cambia": "empieza el tecleo",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1324,
+      "t": "00:52.96",
+      "que_cambia": "59 caracteres en 37 f ≈ 40 c/s; ancho crece con el texto hasta x1748",
+      "x_px": 1054,
+      "y_px": 867,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1330,
+      "t": "00:53.20",
+      "que_cambia": "iconos de acción (copiar, altavoz, pulgares, repetir) fundido 4 f",
+      "x_px": null,
+      "y_px": 935,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "1334–1392",
+     "movimiento": "quietas"
+    },
+    "salida": [
+     {
+      "f": 1392,
+      "t": "00:55.68",
+      "que_cambia": "las dos se desenfocan y funden",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.6,
+      "blur_px": 8
+     },
+     {
+      "f": 1398,
+      "t": "00:55.92",
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
+   },
+   "curva": "ease-out (8 f) + tecleo lineal",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 9.4,
+   "posicion": "tercio inferior: usuario derecha (x730–1705), respuesta izquierda (x360–1748)",
+   "colores_hex": [
+    "#1c1a18 (burbuja usuario, translúcida)",
+    "#d5d1ca (burbuja respuesta, translúcida clara)",
+    "#ffffff (texto usuario)",
+    "#000000 (texto respuesta)",
+    "#d2785c (avatar)"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "50 (cápsula)",
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Roboto 500",
+      0.442
+     ],
+     [
+      "Inter 600",
+      0.44
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.426
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r06_respuesta": [
+      [
+       "Figtree 600",
+       0.409
+      ],
+      [
+       "Inter 600",
+       0.315
+      ],
+      [
+       "Plus Jakarta Sans 600",
+       0.288
+      ]
+     ]
+    },
+    "juicio": "SF Pro Text Regular/Medium ~44 px; sustituto Inter 500",
+    "peso": 500,
+    "tracking": 0,
+    "mayusculas": "no"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«le puedes escribir» (48,88–49,26)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec_eventos2 'burbuja 48,85' sin firma; sin sonido de teclado"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "00:48.88"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:48.88"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:48.80",
+    "fin": "00:56.00",
+    "por_que": "único, completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ChatBurbujas>",
+    "props": {
+     "usuario": "Hola Claude, ¿qué hago de cenar hoy?",
+     "respuesta": "¡Hola! Una tortilla de patatas: fácil y lista en 20 min",
+     "cps": 40,
+     "radio": 50,
+     "backdropBlur": 20
+    },
+    "duraciones_f": {
+     "burbuja": 8,
+     "pausa": 56,
+     "tecleo": 37,
+     "iconos": 4,
+     "salida": 6
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "iconos de acción tipo SF Symbols"
+   },
+   "medido_a_1f_en": "detalle/f_17_burbuja.jpg, f_18_respuesta.jpg, f_19_salida_burbujas.jpg"
+  },
+  {
+   "id": "M15",
+   "nombre": "etiqueta_marca_blur_in",
+   "equivale_a": "GTA6 A04 texto blur-in (aquí sin caja, en gris sobre blanco)",
+   "que_es": "En la escena blanca, nombre de la empresa en gris oscuro encima de cada icono 3D, entra con blur-in en ~9 f.",
+   "capas_atras_adelante": [
+    "fondo blanco degradado",
+    "icono 3D",
+    "etiqueta"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1497,
+      "t": "00:59.88",
+      "que_cambia": "«OpenAI» borrosa, opacidad 0",
+      "x_px": 560,
+      "y_px": 322,
+      "escala": 0.96,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 10
+     },
+     {
+      "f": 1506,
+      "t": "01:00.24",
+      "que_cambia": "nítida",
+      "x_px": 560,
+      "y_px": 322,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "1506–1740",
+     "movimiento": "quieta (la escena tiene un push-in muy lento, a ojo ×1,03)"
+    },
+    "salida": [
+     {
+      "f": 1740,
+      "t": "01:09.60",
+      "que_cambia": "sale con el fundido desenfocado a los edificios (M06, 8 f)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 6
+     },
+     {
+      "f": 1748,
+      "t": "01:09.92",
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 20
+     }
+    ]
+   },
+   "curva": "ease-out 9 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 5.3,
+   "posicion": "centrada encima de cada icono (≈ 90 px sobre su borde)",
+   "colores_hex": [
+    "#000000→#222222 (texto)",
+    "#fbfbfb→#e5e5e5 (fondo)"
+   ],
+   "degradados": null,
+   "sombra": "sombra suave gris",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Figtree 600",
+      0.699
+     ],
+     [
+      "Inter Tight 600",
+      0.61
+     ],
+     [
+      "Montserrat 600",
+      0.58
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r08_anthropic": [
+      [
+       "Roboto 500",
+       0.647
+      ],
+      [
+       "Inter Tight 600",
+       0.644
+      ],
+      [
+       "Figtree 600",
+       0.606
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Medium ~57 px; Inter Tight 600 es la que sale en los dos recortes",
+    "peso": 500,
+    "tracking": "-1 %",
+    "mayusculas": "no"
+   },
+   "fondo": "degradado blanco (#fbfbfb esquinas → #e5e5e5 centro)",
+   "disparador": {
+    "palabra": "«OpenAI» 60,36 / «Anthropic» 64,66",
+    "adelanto_ms": -480
+   },
+   "sonido": {
+    "tipo": "tick/pop agudo",
+    "f": 1500,
+    "confirmado_en": "detalle/espec_eventos.jpg 'OpenAI etiqueta 60,0' (dos manchas finas en agudos, −21,8 dB bajo la voz)"
+   },
+   "por_minuto": 0.44,
+   "recuento": {
+    "n": 2,
+    "tiempos": [
+     "00:59.88",
+     "01:04.40"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "00:59.88",
+    "01:04.40",
+    "01:04.40 (Anthropic, a 0,1 s)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:59.70",
+    "fin": "01:00.40",
+    "por_que": "entrada con su tick"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<EtiquetaBlurIn>",
+    "props": {
+     "texto": "OpenAI",
+     "color": "#1a1a1a",
+     "alto_px": 57,
+     "sombra": "0 2px 6px rgba(0,0,0,.15)"
+    },
+    "duraciones_f": {
+     "entrada": 9
+    },
+    "curva": "blur [10,0], opacidad [0,1], escala [0.96,1] Easing.out(Easing.quad)",
+    "sonido": "tick corto −22 dB",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f_en": "detalle/f_20_blanco_openai.jpg, f_21_etiqueta_openai.jpg, f_21b_claude_entra.jpg"
+  },
+  {
+   "id": "M16",
+   "nombre": "pildora_sobre_grafico_blur_in",
+   "equivale_a": "GTA6 A14 píldora de texto con blur-in",
+   "que_es": "Píldora oscura con texto blanco que aparece desde blur sobre un render o ventana (normas «Sé amable», «No hagas daño», «No mientas»; «Otras herramientas de IA»).",
+   "capas_atras_adelante": [
+    "render/ventana",
+    "píldora"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2362,
+      "t": "01:34.48",
+      "que_cambia": "«Sé amable» borrosa",
+      "x_px": 1080,
+      "y_px": 352,
+      "escala": 0.95,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 12
+     },
+     {
+      "f": 2370,
+      "t": "01:34.80",
+      "que_cambia": "nítida",
+      "x_px": 1080,
+      "y_px": 352,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2382,
+      "t": "01:35.28",
+      "que_cambia": "«No hagas daño» (stagger 20 f)",
+      "x_px": 1360,
+      "y_px": 352,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2405,
+      "t": "01:36.20",
+      "que_cambia": "«No mientas» (stagger 23 f)",
+      "x_px": 1630,
+      "y_px": 352,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "2405–2539",
+     "movimiento": "quietas mientras la cámara 3D empuja (sin parallax)"
+    },
+    "salida": [
+     {
+      "f": 2539,
+      "t": "01:41.56",
+      "que_cambia": "«Sé amable» y «No hagas daño» se desenfocan",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 10
+     },
+     {
+      "f": 2544,
+      "t": "01:41.76",
+      "que_cambia": "fuera; «No mientas» se queda (M17)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
+   },
+   "curva": "ease-out 8 f",
+   "stagger_f": 21,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 8,
+   "posicion": "fila horizontal encima del chip central (y≈352)",
+   "colores_hex": [
+    "#1c1e20",
+    "#94959a",
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": "44 (cápsula)",
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.146
+     ],
+     [
+      "Manrope 600",
+      0.142
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.125
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r17_enlace": [
+      [
+       "Inter 600",
+       0.574
+      ],
+      [
+       "Figtree 600",
+       0.555
+      ],
+      [
+       "Roboto 500",
+       0.55
+      ]
+     ],
+     "r09_no_mientas": [
+      [
+       "Plus Jakarta Sans 600",
+       0.237
+      ],
+      [
+       "Inter 600",
+       0.217
+      ],
+      [
+       "Roboto 500",
+       0.17
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Semibold (sistema Apple: Q, é y a de un piso no; a de dos pisos, g de un piso). Sustituto libre: Inter 600 (mejor puntuación fiable, 0,574 en «Enlace en la descripción»)",
+    "peso": 600,
+    "tracking": "0 (normal)",
+    "mayusculas": "no (frase con mayúscula inicial)"
+   },
+   "fondo": "render 3D oscuro",
+   "disparador": {
+    "palabra": "«le dijeron las normas» (95,58) — van 1 s antes",
+    "adelanto_ms": -1100
+   },
+   "sonido": {
+    "tipo": "dudoso: pop 94,04 (450 ms antes)",
+    "f": 2351,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": 0.88,
+   "recuento": {
+    "n": 4,
+    "tiempos": [
+     "01:34.48",
+     "01:35.28",
+     "01:36.20",
+     "03:39.56"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "01:34.48",
+    "01:35.28",
+    "01:36.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:34.40",
+    "fin": "01:41.80",
+    "por_que": "tres píldoras con stagger y salida de dos"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Pildora> (sin icono)",
+    "props": {
+     "alto_px": 88
+    },
+    "duraciones_f": {
+     "entrada": 8,
+     "salida": 5
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f_en": "detalle/f_25_pildoras_3d.jpg, f_25c_salida_y_flash.jpg, f_39_anuncio.jpg",
+   "otras_herramientas": "«Otras herramientas de IA» baja desde arriba 8 f (f5489–5497) sobre la ventana oscura"
+  },
+  {
+   "id": "M17",
+   "nombre": "resalte_pildora_color_y_extension",
+   "que_es": "La píldora clave («No mientas») se centra y crece, se rellena de magenta oscuro (resalte) y luego se alarga escribiendo la explicación («No mientas, porque si mientes la gente no va a confiar en ti»).",
+   "capas_atras_adelante": [
+    "render",
+    "píldora"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2545,
+      "t": "01:41.80",
+      "que_cambia": "«No mientas» viaja al centro y crece",
+      "x_px": 1500,
+      "y_px": 320,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2551,
+      "t": "01:42.04",
+      "que_cambia": "relleno pasa a magenta",
+      "x_px": 1200,
+      "y_px": 330,
+      "escala": 1.4,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2556,
+      "t": "01:42.24",
+      "que_cambia": "en el centro x705–1213 y283–433 (14 %), texto 64 px",
+      "x_px": 959,
+      "y_px": 358,
+      "escala": 1.6,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "2556–2700",
+     "movimiento": "~f2590 vuelve a oscuro; 104,2–106,3 s se alarga con tecleo (≈25 c/s) y el ancho sigue al texto"
+    },
+    "salida": [
+     {
+      "f": 2700,
+      "t": "01:48.00",
+      "que_cambia": "blur-out",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 8
+     },
+     {
+      "f": 2704,
+      "t": "01:48.16",
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 14
+     }
+    ]
+   },
+   "curva": "ease-in-out 11 f; relleno de color en 5 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 14,
+   "posicion": "centro-arriba sobre el chip",
+   "colores_hex": [
+    "#5c021c (resalte)",
+    "#51021a",
+    "#1c1e20"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.146
+     ],
+     [
+      "Manrope 600",
+      0.142
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.125
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r17_enlace": [
+      [
+       "Inter 600",
+       0.574
+      ],
+      [
+       "Figtree 600",
+       0.555
+      ],
+      [
+       "Roboto 500",
+       0.55
+      ]
+     ],
+     "r09_no_mientas": [
+      [
+       "Plus Jakarta Sans 600",
+       0.237
+      ],
+      [
+       "Inter 600",
+       0.217
+      ],
+      [
+       "Roboto 500",
+       0.17
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Semibold (sistema Apple: Q, é y a de un piso no; a de dos pisos, g de un piso). Sustituto libre: Inter 600 (mejor puntuación fiable, 0,574 en «Enlace en la descripción»)",
+    "peso": 600,
+    "tracking": "0 (normal)",
+    "mayusculas": "no (frase con mayúscula inicial)"
+   },
+   "fondo": "render 3D oscuro",
+   "disparador": {
+    "palabra": "«no mientas» 102,20",
+    "adelanto_ms": -400
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'No mientas resalte 102,25' sin firma"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "01:41.80"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "01:41.80"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:41.70",
+    "fin": "01:48.20",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PildoraResalte>",
+    "props": {
+     "colorResalte": "#5c021c",
+     "textoLargo": "No mientas, porque si mientes la gente no va a confiar en ti",
+     "cps": 25
+    },
+    "duraciones_f": {
+     "centrar": 11,
+     "color": 5,
+     "tecleo": 53
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f_en": "detalle/f_25b_nomientas_resalte.jpg, f_25c_salida_y_flash.jpg"
+  },
+  {
+   "id": "M18",
+   "nombre": "titulo_3d_motion_blur",
+   "que_es": "Palabras clave en MAYÚSCULAS heavy, blancas, integradas en el render 3D: «SU PROPIO CRITERIO» entra deslizando desde la izquierda con blur; «SELLO DE IDENTIDAD» entra desde la derecha con mucho motion blur y sesgo itálico, en 2 líneas con 4 f de stagger.",
+   "capas_atras_adelante": [
+    "render oscuro",
+    "texto (integrado, sigue el travelling)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2800,
+      "t": "01:52.00",
+      "que_cambia": "«SU PROPIO CRITERIO» entra desde la izquierda, borroso",
+      "x_px": 800,
+      "y_px": 314,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 20
+     },
+     {
+      "f": 2812,
+      "t": "01:52.48",
+      "que_cambia": "nítido",
+      "x_px": 960,
+      "y_px": 314,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2972,
+      "t": "01:58.88",
+      "que_cambia": "«SELLO DE» entra desde la derecha, sesgo ~−15°, blur horizontal fuerte",
+      "x_px": 1700,
+      "y_px": 470,
+      "escala": 1,
+      "rotacion_deg": -15,
+      "opacidad": 0.3,
+      "blur_px": 40
+     },
+     {
+      "f": 2976,
+      "t": "01:59.04",
+      "que_cambia": "«IDENTIDAD» empieza (stagger 4 f)",
+      "x_px": 1700,
+      "y_px": 650,
+      "escala": 1,
+      "rotacion_deg": -15,
+      "opacidad": 0.3,
+      "blur_px": 40
+     },
+     {
+      "f": 2990,
+      "t": "01:59.60",
+      "que_cambia": "las dos líneas asentadas x920–1848 y380–740",
+      "x_px": 1384,
+      "y_px": 560,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "2990–3026",
+     "movimiento": "travelling de cámara (el texto se mueve con la escena = parallax)"
+    },
+    "salida": [
+     {
+      "f": 3026,
+      "t": "02:01.04",
+      "que_cambia": "corte al presentador (cortes.json 121,04)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out fuerte (12–18 f)",
+   "stagger_f": 4,
+   "parallax_camara": "sí, sigue el travelling",
+   "tamano_pct_alto": 4.7,
+   "posicion": "SU PROPIO: arriba centrado (y 280–348); SELLO: derecha del icono, 2 líneas (33 % del alto el bloque)",
+   "colores_hex": [
+    "#e2e1e0 (texto)",
+    "#161616 (fondo)"
+   ],
+   "degradados": null,
+   "sombra": "reflejo en el suelo",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Bricolage Grotesque 800",
+      0.646
+     ],
+     [
+      "Inter Tight 800",
+      0.632
+     ],
+     [
+      "Exo 2 900",
+      0.627
+     ]
+    ],
+    "juicio": "SF Pro Display Heavy, tracking −2 %; sustituto Inter Tight 800",
+    "peso": 800,
+    "tracking": "-0.02em",
+    "mayusculas": "sí"
+   },
+   "fondo": "render oscuro con suelo reflectante",
+   "disparador": {
+    "palabra": "«criterio» 112,90 / «sello» 119,36",
+    "adelanto_ms": -700
+   },
+   "sonido": {
+    "tipo": "impacto grave + whoosh (SELLO)",
+    "f": 2979,
+    "confirmado_en": "sfx_hoja_01 #28 (119,16, explosion 1,0, +4 dB) y espec_eventos 'SELLO 119,25'"
+   },
+   "por_minuto": 0.44,
+   "recuento": {
+    "n": 2,
+    "tiempos": [
+     "01:52.00",
+     "01:58.88"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "01:52.00",
+    "01:58.88"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:58.70",
+    "fin": "02:01.00",
+    "por_que": "SELLO DE IDENTIDAD con motion blur, sesgo y stagger de líneas"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Titular3D>",
+    "props": {
+     "lineas": [
+      "SELLO DE",
+      "IDENTIDAD"
+     ],
+     "desde": "derecha",
+     "sesgo": -15,
+     "blurX": 40
+    },
+    "duraciones_f": {
+     "entrada": 18,
+     "stagger": 4
+    },
+    "curva": "Easing.out(Easing.expo)",
+    "sonido": "whoosh + impacto grave",
+    "de_donde_salen_iconos_logos_imagenes": "texto 3D dentro del render (o texto 2D con sombra en el suelo)"
+   },
+   "medido_a_1f_en": "detalle/f_27_su_propio_criterio.jpg, f_27b_sello_identidad.jpg"
+  },
+  {
+   "id": "M19",
+   "nombre": "whip_camara_3d",
+   "que_es": "Salida de una escena 3D: el chip central brilla más, su glow pasa a coral y la cámara 3D sale disparada hacia delante con motion blur hasta negro, enlazando con la escena siguiente.",
+   "capas_atras_adelante": [
+    "render chips",
+    "glow",
+    "motion blur"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2718,
+      "t": "01:48.72",
+      "que_cambia": "glow blanco del chip crece",
+      "x_px": 960,
+      "y_px": 600,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2744,
+      "t": "01:49.76",
+      "que_cambia": "glow pasa a coral",
+      "x_px": 960,
+      "y_px": 600,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "2744–2752",
+     "movimiento": "push-in acelerando"
+    },
+    "salida": [
+     {
+      "f": 2752,
+      "t": "01:50.08",
+      "que_cambia": "whip hacia delante con motion blur",
+      "x_px": 960,
+      "y_px": 600,
+      "escala": 1.3,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 30
+     },
+     {
+      "f": 2768,
+      "t": "01:50.72",
+      "que_cambia": "oscuro; entra la escena del suelo reflectante",
+      "x_px": null,
+      "y_px": null,
+      "escala": 2.0,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 60
+     }
+    ]
+   },
+   "curva": "ease-in (aceleración) 16 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#e86863 (glow rojo)",
+    "#d97655 (coral)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "blanco→coral #d97655",
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "render",
+   "disparador": {
+    "palabra": "fin de idea («confiar en ti» 105,86)",
+    "adelanto_ms": 4200
+   },
+   "sonido": {
+    "tipo": "whoosh corto",
+    "f": 2759,
+    "confirmado_en": "detalle/espec_eventos.jpg 'whip chips 110,35' (raya vertical ancha, −6,7 dB)"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "01:50.08"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "01:50.08"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:48.70",
+    "fin": "01:50.80",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<WhipZoom>",
+    "props": {
+     "escalaFinal": 2.0,
+     "blurMax": 60,
+     "colorGlow": "#d97655"
+    },
+    "duraciones_f": {
+     "glow": 34,
+     "whip": 16
+    },
+    "curva": "Easing.in(Easing.cubic)",
+    "sonido": "whoosh",
+    "de_donde_salen_iconos_logos_imagenes": "render 3D"
+   },
+   "medido_a_1f_en": "detalle/f_25c_salida_y_flash.jpg"
+  },
+  {
+   "id": "M20",
+   "nombre": "ui_claude_recreada",
+   "que_es": "Interfaz de Claude recreada a pantalla completa (fondo crema, respuesta en serif, campo de mensaje con «Opus 5.5 Medio», botón de enviar coral), sin marco de navegador: se teclea el prompt, se adjunta un PDF, sale una presentación «Viaje a Marte», diálogo de permiso de ordenador, escritorio con checklist. También una UI oscura tipo ChatGPT.",
+   "capas_atras_adelante": [
+    "fondo crema #fbfbf8",
+    "mensajes",
+    "campo de texto",
+    "cursor/tecleo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3166,
+      "t": "02:06.64",
+      "que_cambia": "presentador se lava a blanco con blur (M06)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 10
+     },
+     {
+      "f": 3177,
+      "t": "02:07.08",
+      "que_cambia": "UI nítida, campo vacío «Escribe un mensaje…»",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3267,
+      "t": "02:10.68",
+      "que_cambia": "tecleo «Créame una presentación sobre el viaje a Marte» (46 c en 30 f ≈ 38 c/s); botón enviar pasa de rosa pálido a coral en 2 f (f3268–3270)",
+      "x_px": 700,
+      "y_px": 984,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3296,
+      "t": "02:11.84",
+      "que_cambia": "fin del tecleo; cursor «|» parpadea cada 8 f",
+      "x_px": 700,
+      "y_px": 984,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "3177–4589 (56,9 s)",
+     "movimiento": "escenas: chat (126,8), escritorio+permiso (142,7), Marte (154,5 expansión M22), UI oscura (158,4), «¿Qué haremos hoy?» (170,9), escritorio checklist (174,4; ventana crece f4368–4375)"
+    },
+    "salida": [
+     {
+      "f": 4589,
+      "t": "03:03.56",
+      "que_cambia": "UI se desenfoca",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 5
+     },
+     {
+      "f": 4598,
+      "t": "03:03.92",
+      "que_cambia": "fuera; vuelve el presentador desenfocado (M07)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 30
+     }
+    ]
+   },
+   "curva": "cortes internos por M21; tecleo lineal",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa, sin marco",
+   "colores_hex": [
+    "#fbfbf8 (fondo UI clara)",
+    "#d97655 (botón enviar)",
+    "#2c2c2c (UI oscura)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "juicio": "respuesta en serif tipo Tiempos/Copernicus (fuente de marca de Anthropic → dudas); usuario en sans SF; no se mide con fuente_rotulo por ser UI",
+    "peso": 400,
+    "tracking": 0,
+    "mayusculas": "no"
+   },
+   "fondo": "liso crema",
+   "disparador": {
+    "palabra": "«si nosotros le preguntamos algo» 127,46",
+    "adelanto_ms": -820
+   },
+   "sonido": {
+    "tipo": "click (adjuntar/enviar) y ding suave al pasar al escritorio",
+    "f": 3365,
+    "confirmado_en": "sfx_hoja_01 #30 (134,33 click) y espec_eventos 'a escritorio 174,5'"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "02:06.64"
+    ],
+    "como": "1 bloque continuo de 56,9 s con 6 pantallas"
+   },
+   "ejemplos": [
+    "02:06.64"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:10.50",
+    "fin": "02:12.00",
+    "por_que": "tecleo con cursor y botón que se activa"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<UIClaude> (maqueta React) con <Tecleo cps=38>",
+    "props": {
+     "modelo": "Opus 5.5 Medio",
+     "prompt": "Créame una presentación sobre el viaje a Marte"
+    },
+    "duraciones_f": {
+     "tecleo": 30,
+     "parpadeo_cursor": 16
+    },
+    "curva": "lineal",
+    "sonido": "click al enviar −20 dB",
+    "de_donde_salen_iconos_logos_imagenes": "maqueta recreada de la UI real (no grabación); imagen IA de Marte"
+   },
+   "medido_a_1f_en": "detalle/f_29_a_ui_clara.jpg, f_30g_tecleo_ui.jpg, f_30h_tecleo_ui2.jpg, f_30e_a_escritorio.jpg"
+  },
+  {
+   "id": "M21",
+   "nombre": "carrusel_barrido_tarjetas",
+   "que_es": "Cambio de pantalla dentro de la UI: la ventana encoge a tarjeta sobre gris y se va a la izquierda con desenfoque horizontal mientras entra la siguiente tarjeta por la derecha (carrusel).",
+   "capas_atras_adelante": [
+    "gris #e0e0e0 (a ojo)",
+    "tarjeta saliente",
+    "tarjeta entrante"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3564,
+      "t": "02:22.56",
+      "que_cambia": "la ventana a pantalla completa encoge a tarjeta",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3568,
+      "t": "02:22.72",
+      "que_cambia": "tarjeta (≈0,85) sobre gris",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 0.85,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "3568",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 3572,
+      "t": "02:22.88",
+      "que_cambia": "barrido a la izquierda con motion blur horizontal",
+      "x_px": 400,
+      "y_px": 540,
+      "escala": 0.85,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 30
+     },
+     {
+      "f": 3580,
+      "t": "02:23.20",
+      "que_cambia": "siguiente tarjeta (escritorio con diálogo de permiso) centrada; crece a pantalla completa",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 0.85,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in-out; 4 f encoger + 12 f barrido",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#e0e0e0 (a ojo)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": "≈20 (a ojo)",
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "gris liso",
+   "disparador": {
+    "palabra": "nueva capacidad («dar acceso a tu ordenador» 143,94)",
+    "adelanto_ms": -1400
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado (sfx.json #30 141,44 whoosh no visible)",
+    "f": null,
+    "confirmado_en": "espec 'whip 158' y 'whip 170' sin raya clara"
+   },
+   "por_minuto": 0.66,
+   "recuento": {
+    "n": 3,
+    "tiempos": [
+     "02:22.56",
+     "02:37.20",
+     "02:50.56"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "02:22.56",
+    "02:37.20",
+    "02:50.56"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:22.40",
+    "fin": "02:23.40",
+    "por_que": "encoger + barrido completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Carrusel>",
+    "props": {
+     "escalaTarjeta": 0.85,
+     "radio": 20,
+     "blurX": 30
+    },
+    "duraciones_f": {
+     "encoger": 4,
+     "barrido": 12
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "maquetas"
+   },
+   "medido_a_1f_en": "detalle/f_30_barrido_ui.jpg, f_30c_encoge_barrido.jpg, f_30d_barrido_4260.jpg"
+  },
+  {
+   "id": "M22",
+   "nombre": "expansion_artefacto_a_pantalla",
+   "que_es": "Clic en la tarjeta del artefacto (la web «Viaje a Marte») y se expande a pantalla completa; el contenido de la web entra con blur-in.",
+   "capas_atras_adelante": [
+    "UI",
+    "tarjeta del artefacto → web a pantalla completa"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3862,
+      "t": "02:34.48",
+      "que_cambia": "la tarjeta empieza a crecer",
+      "x_px": 1400,
+      "y_px": 500,
+      "escala": 0.4,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3870,
+      "t": "02:34.80",
+      "que_cambia": "pantalla completa",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3882,
+      "t": "02:35.28",
+      "que_cambia": "contenido de la web blur-in",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 12
+     },
+     {
+      "f": 3888,
+      "t": "02:35.52",
+      "que_cambia": "nítido",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "3888–3930",
+     "movimiento": "zoom lento a una zona (×1,1 a ojo)"
+    },
+    "salida": [
+     {
+      "f": 3930,
+      "t": "02:37.20",
+      "que_cambia": "encoge a tarjeta para el carrusel M21",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 0.85,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 8 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#2a1410 (web oscura, a ojo)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "UI",
+   "disparador": {
+    "palabra": "«cree una página web» 153,20",
+    "adelanto_ms": 1280
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'zoom marte 154,5' sin firma"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "02:34.48"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "02:34.48"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:34.40",
+    "fin": "02:35.60",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ExpandirTarjeta>",
+    "props": {
+     "desde": [
+      1100,
+      380,
+      600,
+      240
+     ]
+    },
+    "duraciones_f": {
+     "expandir": 8,
+     "contenido": 6
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "web recreada + imagen IA de Marte"
+   },
+   "medido_a_1f_en": "detalle/f_30b_zoom_marte.jpg"
+  },
+  {
+   "id": "M23",
+   "nombre": "texto_tecleado_bajo_icono",
+   "que_es": "Frase de una línea en negro sobre blanco, centrada bajo el icono, que se escribe letra a letra con desenfoque en las últimas letras; la parte clave en negrita itálica («lo mismo», «Nadie ha pagado»).",
+   "capas_atras_adelante": [
+    "blanco puro",
+    "icono(s)",
+    "texto"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4834,
+      "t": "03:13.36",
+      "que_cambia": "empieza «Hacen…»; cada letra entra borrosa",
+      "x_px": 600,
+      "y_px": 756,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 8
+     },
+     {
+      "f": 4867,
+      "t": "03:14.68",
+      "que_cambia": "«Hacen prácticamente lo mismo» completo (28 c en 33 f ≈ 21 c/s)",
+      "x_px": 964,
+      "y_px": 756,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "4867–4892",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 4892,
+      "t": "03:15.68",
+      "que_cambia": "blur-out",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 8
+     },
+     {
+      "f": 4900,
+      "t": "03:16.00",
+      "que_cambia": "fuera; los iconos se desplazan a la izquierda f4898–4912",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
+   },
+   "curva": "lineal por letra",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 6,
+   "posicion": "centrada, 70–100 px bajo el icono",
+   "colores_hex": [
+    "#000000 (texto)",
+    "#ffffff (fondo)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Manrope 800",
+      0.132
+     ],
+     [
+      "Roboto Condensed 700",
+      0.13
+     ],
+     [
+      "Roboto 500",
+      0.118
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r12_hacen_mismo": [
+      [
+       "Roboto 500",
+       0.241
+      ],
+      [
+       "Libre Baskerville 400",
+       0.195
+      ],
+      [
+       "DM Serif Display",
+       0.141
+      ]
+     ]
+    },
+    "juicio": "NO fiable (mezcla pesos). A ojo: SF Pro Display Regular para la frase y SF Pro Display Bold Italic para la parte clave; sustituto Inter 400 + Inter 700 italic",
+    "peso": "400 + 700 itálica",
+    "tracking": "-1 %",
+    "mayusculas": "no"
+   },
+   "fondo": "blanco liso #ffffff",
+   "disparador": {
+    "palabra": "«hacen prácticamente lo mismo» 193,7–195,18 / «nadie» 224,42",
+    "adelanto_ms": -200
+   },
+   "sonido": {
+    "tipo": "dudoso (redoble 224,94 / swoosh 195,09)",
+    "f": null,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": 0.44,
+   "recuento": {
+    "n": 2,
+    "tiempos": [
+     "03:13.36",
+     "03:44.32"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "03:13.36",
+    "03:44.32"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:44.20",
+    "fin": "03:46.40",
+    "por_que": "«Nadie ha pagado por estar ahí» con negrita itálica y salida a cam B"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TecleoFrase>",
+    "props": {
+     "partes": [
+      [
+       "Nadie ha pagado",
+       "700 italic"
+      ],
+      [
+       " por estar ahí",
+       "400"
+      ]
+     ],
+     "cps": 21,
+     "blurLetra": 8,
+     "alto_px": 60
+    },
+    "duraciones_f": {
+     "tecleo": "33–37",
+     "salida": 8
+    },
+    "curva": "lineal (letra a letra) con blur por letra Easing.out",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "icono M02"
+   },
+   "medido_a_1f_en": "detalle/f_34_hacen_lo_mismo.jpg, f_40_nadie_ha_pagado.jpg, f_41_a_camB.jpg",
+   "salida_nadie": "f5648–5658 todo se desenfoca y se lava; f5658–5668 cam B se enfoca"
+  },
+  {
+   "id": "M24",
+   "nombre": "iconos_se_juntan",
+   "que_es": "Los dos iconos (Claude y ChatGPT) se deslizan uno hacia otro y se solapan (Claude delante) para decir «son iguales / prueba ambas».",
+   "capas_atras_adelante": [
+    "fondo",
+    "icono ChatGPT",
+    "icono Claude delante"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4787,
+      "t": "03:11.48",
+      "que_cambia": "iconos separados empiezan a acercarse",
+      "x_px": 960,
+      "y_px": 640,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 4805,
+      "t": "03:12.20",
+      "que_cambia": "solapados (Claude delante, ChatGPT asoma a la derecha)",
+      "x_px": 960,
+      "y_px": 640,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "4805–4898",
+     "movimiento": "quietos"
+    },
+    "salida": [
+     {
+      "f": 4898,
+      "t": "03:15.92",
+      "que_cambia": "el par se desplaza a la izquierda para la lista M25",
+      "x_px": 700,
+      "y_px": 680,
+      "escala": 0.8,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 4912,
+      "t": "03:16.48",
+      "que_cambia": "en su sitio",
+      "x_px": 560,
+      "y_px": 680,
+      "escala": 0.8,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in-out 18 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 25,
+   "posicion": "centro",
+   "colores_hex": [
+    "#bb664e",
+    "#eaeae7"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "blanco / presentador cam B",
+   "disparador": {
+    "palabra": "«tanto Cloud como ChatGPT» 192,46–193,08",
+    "adelanto_ms": -980
+   },
+   "sonido": {
+    "tipo": "whoosh (solo en PRUEBA AMBAS)",
+    "f": 5967,
+    "confirmado_en": "sfx_hoja_01 #44 (238,50 swoosh_largo)"
+   },
+   "por_minuto": 0.44,
+   "recuento": {
+    "n": 2,
+    "tiempos": [
+     "03:11.48",
+     "03:58.70"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "03:11.48",
+    "03:58.70"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:58.60",
+    "fin": "04:00.00",
+    "por_que": "PRUEBA AMBAS: titular + iconos que se juntan sobre cam B"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ParIconos juntar>",
+    "props": {
+     "solape_px": 120
+    },
+    "duraciones_f": {
+     "juntar": 18
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": "whoosh opcional",
+    "de_donde_salen_iconos_logos_imagenes": "M02"
+   },
+   "medido_a_1f_en": "detalle/f_33_blanco_iconos_juntan.jpg, f_42b_prueba_ambas.jpg"
+  },
+  {
+   "id": "M25",
+   "nombre": "lista_pildoras_check",
+   "que_es": "Lista que se construye: cada ítem es una píldora oscura que aparece primero como mancha gris borrosa, se nitidiza, revela su texto y termina con un círculo de check blanco que se dibuja; al añadir cada ítem el grupo se recentra verticalmente.",
+   "capas_atras_adelante": [
+    "blanco",
+    "iconos / móviles a la izquierda",
+    "píldoras",
+    "check"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4926,
+      "t": "03:17.04",
+      "que_cambia": "«Redactar»: mancha gris borrosa",
+      "x_px": 1290,
+      "y_px": 530,
+      "escala": 0.95,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 20
+     },
+     {
+      "f": 4936,
+      "t": "03:17.44",
+      "que_cambia": "píldora nítida, texto empieza a revelarse",
+      "x_px": 1290,
+      "y_px": 530,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 4944,
+      "t": "03:17.76",
+      "que_cambia": "check: círculo blanco se dibuja (4 f)",
+      "x_px": 1020,
+      "y_px": 530,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 4952,
+      "t": "03:18.08",
+      "que_cambia": "«Programar» empieza (stagger 26 f); el grupo sube ~23 px",
+      "x_px": 1290,
+      "y_px": 600,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 20
+     },
+     {
+      "f": 4986,
+      "t": "03:19.44",
+      "que_cambia": "«Trabajar por ti» (stagger 34 f)",
+      "x_px": 1290,
+      "y_px": 650,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 20
+     }
+    ],
+    "permanencia": {
+     "f": "5004–5040",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 5040,
+      "t": "03:21.60",
+      "que_cambia": "toda la escena sube (scroll M26); las píldoras van ~3 f por detrás",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 10
+     },
+     {
+      "f": 5059,
+      "t": "03:22.36",
+      "que_cambia": "fuera por arriba",
+      "x_px": null,
+      "y_px": -300,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 25
+     }
+    ]
+   },
+   "curva": "ease-out 10 f + check 4 f; sin rebote",
+   "stagger_f": 28,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 12,
+   "posicion": "derecha del par de iconos (x972–1608), en columna",
+   "colores_hex": [
+    "#383632 (píldora sobre blanco)",
+    "#ececec (check)",
+    "#ffffff (texto)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": "33 (cápsula)",
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.146
+     ],
+     [
+      "Manrope 600",
+      0.142
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.125
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r17_enlace": [
+      [
+       "Inter 600",
+       0.574
+      ],
+      [
+       "Figtree 600",
+       0.555
+      ],
+      [
+       "Roboto 500",
+       0.55
+      ]
+     ],
+     "r09_no_mientas": [
+      [
+       "Plus Jakarta Sans 600",
+       0.237
+      ],
+      [
+       "Inter 600",
+       0.217
+      ],
+      [
+       "Roboto 500",
+       0.17
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Semibold (sistema Apple: Q, é y a de un piso no; a de dos pisos, g de un piso). Sustituto libre: Inter 600 (mejor puntuación fiable, 0,574 en «Enlace en la descripción»)",
+    "peso": 600,
+    "tracking": "0 (normal)",
+    "mayusculas": "no (frase con mayúscula inicial)"
+   },
+   "fondo": "blanco liso",
+   "disparador": {
+    "palabra": "«redactar» 198,16 / «programar» 199,02 / «trabajar» 199,84; móviles: «aplicaciones» 205,56 / «llamar» 206,74 / «fotos» 207,72",
+    "adelanto_ms": -900
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "sfx 199,63 pop descartado (grave de voz)"
+   },
+   "por_minuto": 1.32,
+   "recuento": {
+    "n": 6,
+    "tiempos": [
+     "03:17.04",
+     "03:18.08",
+     "03:19.44",
+     "03:24.56",
+     "03:25.68",
+     "03:26.96"
+    ],
+    "como": "6 ítems medidos a 1 f (f4926, f4952, f4986, f5114, f5142, f5174)"
+   },
+   "ejemplos": [
+    "03:17.04",
+    "03:18.08",
+    "03:19.44"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:16.90",
+    "fin": "03:21.70",
+    "por_que": "tres ítems completos con check y salida por scroll"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ListaCheck items>",
+    "props": {
+     "items": [
+      "Redactar",
+      "Programar",
+      "Trabajar por ti"
+     ],
+     "alto_px": 66,
+     "gap_px": 16,
+     "recentrar": true
+    },
+    "duraciones_f": {
+     "mancha": 10,
+     "texto": 8,
+     "check": 4,
+     "stagger": 28
+    },
+    "curva": "Easing.out(Easing.cubic); recentrado spring({damping:200})",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "check tipo SF Symbol checkmark.circle.fill"
+   },
+   "medido_a_1f_en": "detalle/f_35_pildoras_check.jpg, f_35c_pildoras_check_todas.jpg, f_36b_pildoras_moviles.jpg",
+   "nota": "los ítems entran 0,4–1,1 s ANTES de su palabra"
+  },
+  {
+   "id": "M26",
+   "nombre": "scroll_vertical_entre_escenas",
+   "que_es": "Entre dos escenas blancas, todo sube a la vez con desenfoque vertical (como hacer scroll) y lo siguiente entra por abajo.",
+   "capas_atras_adelante": [
+    "blanco",
+    "escena saliente",
+    "escena entrante"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 5040,
+      "t": "03:21.60",
+      "que_cambia": "escena empieza a subir (ease-in)",
+      "x_px": null,
+      "y_px": 540,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5050,
+      "t": "03:22.00",
+      "que_cambia": "medio, motion blur vertical",
+      "x_px": null,
+      "y_px": 200,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 25
+     }
+    ],
+    "permanencia": {
+     "f": "5059–5064",
+     "movimiento": "blanco"
+    },
+    "salida": [
+     {
+      "f": 5059,
+      "t": "03:22.36",
+      "que_cambia": "fuera por arriba",
+      "x_px": null,
+      "y_px": -300,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 25
+     },
+     {
+      "f": 5064,
+      "t": "03:22.56",
+      "que_cambia": "móviles 3D empiezan a subir desde abajo (M27)",
+      "x_px": null,
+      "y_px": 1300,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 10
+     }
+    ]
+   },
+   "curva": "ease-in salida 19 f; ease-out entrada",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "blanco",
+   "disparador": {
+    "palabra": "cambio de ejemplo («es como elegir entre iPhone y Android» 202,8)",
+    "adelanto_ms": -1200
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'sube 201,6' sin firma"
+   },
+   "por_minuto": 0.44,
+   "recuento": {
+    "n": 2,
+    "tiempos": [
+     "03:21.60",
+     "03:30.00"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "03:21.60",
+    "03:30.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:21.50",
+    "fin": "03:23.70",
+    "por_que": "scroll + móviles entrando"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ScrollVertical>",
+    "props": {
+     "distancia": 1400,
+     "retrasoCapas_f": 3
+    },
+    "duraciones_f": {
+     "salida": 19,
+     "entrada": 26
+    },
+    "curva": "Easing.in(Easing.cubic) / Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f_en": "detalle/f_35b_sube_salida.jpg, f_37_sube_icono.jpg"
+  },
+  {
+   "id": "M27",
+   "nombre": "moviles_3d_suben",
+   "que_es": "Dos móviles 3D (iPhone y Samsung, vistos por detrás) suben desde abajo sobre blanco, el segundo 6 f después; luego se apartan a la izquierda para la lista M25.",
+   "capas_atras_adelante": [
+    "blanco",
+    "sombra",
+    "móvil 1",
+    "móvil 2"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 5064,
+      "t": "03:22.56",
+      "que_cambia": "iPhone sube desde abajo",
+      "x_px": 800,
+      "y_px": 1300,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 10
+     },
+     {
+      "f": 5070,
+      "t": "03:22.80",
+      "que_cambia": "Samsung empieza (stagger 6 f)",
+      "x_px": 1100,
+      "y_px": 1300,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 10
+     },
+     {
+      "f": 5090,
+      "t": "03:23.60",
+      "que_cambia": "los dos en su sitio",
+      "x_px": 900,
+      "y_px": 560,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "5090–5250",
+     "movimiento": "f5106–5118 se desplazan a la izquierda y se acercan"
+    },
+    "salida": [
+     {
+      "f": 5250,
+      "t": "03:30.00",
+      "que_cambia": "scroll vertical M26",
+      "x_px": null,
+      "y_px": -300,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 25
+     },
+     {
+      "f": 5270,
+      "t": "03:30.80",
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": -600,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 26 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 60,
+   "posicion": "centro → izquierda",
+   "colores_hex": [
+    "#3a3a3a (móviles, a ojo)",
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "blanco",
+   "disparador": {
+    "palabra": "«iPhone» 202,82",
+    "adelanto_ms": -260
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'moviles 202,6' sin firma"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "03:22.56"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "03:22.56"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:22.50",
+    "fin": "03:24.80",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Img> PNG de móviles 3D con translateY",
+    "props": {
+     "stagger": 6
+    },
+    "duraciones_f": {
+     "subida": 26
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "renders 3D de producto (mockups)"
+   },
+   "medido_a_1f_en": "detalle/f_36_moviles.jpg, f_36b_pildoras_moviles.jpg"
+  },
+  {
+   "id": "M28",
+   "nombre": "orbita_apps_conectores",
+   "que_es": "El icono de Claude en el centro, se dibujan anillos y aparecen alrededor 8 baldosas oscuras de apps (GitHub, Gmail, Drive, Figma, Notion, Slack…) con 1–2 f de stagger, girando al entrar.",
+   "capas_atras_adelante": [
+    "blanco",
+    "anillos",
+    "baldosas",
+    "icono central"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 5364,
+      "t": "03:34.56",
+      "que_cambia": "anillos empiezan a dibujarse",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 0.8,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 5372,
+      "t": "03:34.88",
+      "que_cambia": "baldosas empiezan a aparecer (pop + giro), stagger 1–2 f",
+      "x_px": null,
+      "y_px": null,
+      "escala": 0.6,
+      "rotacion_deg": -20,
+      "opacidad": 0,
+      "blur_px": 10
+     },
+     {
+      "f": 5390,
+      "t": "03:35.60",
+      "que_cambia": "las 8 en órbita",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "5390–5459",
+     "movimiento": "rotación lenta de la órbita (a ojo)"
+    },
+    "salida": [
+     {
+      "f": 5459,
+      "t": "03:38.36",
+      "que_cambia": "baldosas se desenfocan y se van hacia fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.1,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 12
+     },
+     {
+      "f": 5472,
+      "t": "03:38.88",
+      "que_cambia": "fuera; el icono se mueve a la derecha",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.2,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 20
+     }
+    ]
+   },
+   "curva": "ease-out 18 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 8,
+   "posicion": "alrededor del icono central (radio ≈300 px)",
+   "colores_hex": [
+    "#2a2a2a (baldosas, a ojo)",
+    "#bb664e"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": null,
+    "peso": null,
+    "tracking": null,
+    "mayusculas": null
+   },
+   "fondo": "blanco liso",
+   "disparador": {
+    "palabra": "«Cloud está enfocado para el mundo profesional» 214,20–215,60",
+    "adelanto_ms": 360
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'orbita 214,5' sin firma"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "03:34.56"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "03:34.56"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:34.40",
+    "fin": "03:39.00",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Orbita icono apps>",
+    "props": {
+     "apps": [
+      "github",
+      "gmail",
+      "drive",
+      "figma",
+      "notion",
+      "slack",
+      "calendar",
+      "excel"
+     ],
+     "radio": 300,
+     "stagger": 2
+    },
+    "duraciones_f": {
+     "anillos": 11,
+     "baldosas": 18,
+     "salida": 13
+    },
+    "curva": "Easing.out(Easing.back(1.0))? — sin rebote visible: usar Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "logos de marca de apps (Simple Icons) en baldosas oscuras"
+   },
+   "medido_a_1f_en": "detalle/f_38_orbita.jpg, f_38b_orbita_sale_ventana.jpg"
+  },
+  {
+   "id": "M29",
+   "nombre": "ventana_chat_oscura_anuncio",
+   "que_es": "Contraejemplo: el blanco se vuelve una ventana de chat oscura tipo ChatGPT (icono de Claude en gris), cae la píldora «Otras herramientas de IA», se ve la pregunta y aparece una tarjeta de producto patrocinado «Zapatillas Velo Run 3».",
+   "capas_atras_adelante": [
+    "ventana oscura",
+    "píldora",
+    "pregunta",
+    "tarjeta de anuncio"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 5476,
+      "t": "03:39.04",
+      "que_cambia": "blanco empieza a oscurecerse",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5495,
+      "t": "03:39.80",
+      "que_cambia": "ventana oscura #2c2c2c",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5489,
+      "t": "03:39.56",
+      "que_cambia": "píldora baja desde arriba",
+      "x_px": 960,
+      "y_px": 120,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 10
+     },
+     {
+      "f": 5497,
+      "t": "03:39.88",
+      "que_cambia": "píldora en su sitio",
+      "x_px": 960,
+      "y_px": 160,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5551,
+      "t": "03:42.04",
+      "que_cambia": "tarjeta de anuncio blur-in",
+      "x_px": null,
+      "y_px": null,
+      "escala": 0.96,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 12
+     },
+     {
+      "f": 5556,
+      "t": "03:42.24",
+      "que_cambia": "nítida",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "5556–5598",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 5598,
+      "t": "03:43.92",
+      "que_cambia": "ventana se funde a blanco",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5608,
+      "t": "03:44.32",
+      "que_cambia": "blanco con el icono centrado (M23)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#2c2c2c",
+    "#7a645e (icono apagado)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.146
+     ],
+     [
+      "Manrope 600",
+      0.142
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.125
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r17_enlace": [
+      [
+       "Inter 600",
+       0.574
+      ],
+      [
+       "Figtree 600",
+       0.555
+      ],
+      [
+       "Roboto 500",
+       0.55
+      ]
+     ],
+     "r09_no_mientas": [
+      [
+       "Plus Jakarta Sans 600",
+       0.237
+      ],
+      [
+       "Inter 600",
+       0.217
+      ],
+      [
+       "Roboto 500",
+       0.17
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Semibold (sistema Apple: Q, é y a de un piso no; a de dos pisos, g de un piso). Sustituto libre: Inter 600 (mejor puntuación fiable, 0,574 en «Enlace en la descripción»)",
+    "peso": 600,
+    "tracking": "0 (normal)",
+    "mayusculas": "no (frase con mayúscula inicial)"
+   },
+   "fondo": "liso oscuro",
+   "disparador": {
+    "palabra": "«no tiene anuncios» 220,64",
+    "adelanto_ms": -1600
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'ventana 219' sin firma"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "03:39.04"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "03:39.04"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:38.90",
+    "fin": "03:44.40",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<VentanaChatOscura anuncio>",
+    "props": {
+     "pregunta": "¿Qué zapatillas me recomiendas para correr?",
+     "producto": "Zapatillas Velo Run 3"
+    },
+    "duraciones_f": {
+     "oscurecer": 19,
+     "pildora": 8,
+     "anuncio": 5
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "maqueta + foto de producto (stock/IA)"
+   },
+   "medido_a_1f_en": "detalle/f_38b_orbita_sale_ventana.jpg, f_39_anuncio.jpg"
+  },
+  {
+   "id": "M30",
+   "nombre": "iconos_laterales_sobre_presentador",
+   "equivale_a": "GTA6 A20 (no: aquí no hay pantalla partida, los gráficos ocupan el aire libre del encuadre)",
+   "que_es": "Iconos de app flotando junto al presentador (cam A abajo a los lados; cam B en la mitad derecha libre), con conector M09 y titular blanco heavy itálico «PRUEBA AMBAS» que se revela L→R con blur cuando se juntan (M24).",
+   "capas_atras_adelante": [
+    "presentador",
+    "iconos",
+    "línea + palabra",
+    "titular"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 5778,
+      "t": "03:51.12",
+      "que_cambia": "ChatGPT aparece borroso a la derecha de la cara (cam B)",
+      "x_px": 1290,
+      "y_px": 560,
+      "escala": 0.7,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 14
+     },
+     {
+      "f": 5786,
+      "t": "03:51.44",
+      "que_cambia": "nítido",
+      "x_px": 1290,
+      "y_px": 560,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5826,
+      "t": "03:53.04",
+      "que_cambia": "Claude aparece más a la derecha",
+      "x_px": 1700,
+      "y_px": 560,
+      "escala": 0.7,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 14
+     },
+     {
+      "f": 5832,
+      "t": "03:53.28",
+      "que_cambia": "nítido",
+      "x_px": 1700,
+      "y_px": 560,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5955,
+      "t": "03:58.20",
+      "que_cambia": "ChatGPT desaturado; f5967 empiezan a juntarse",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 5967,
+      "t": "03:58.68",
+      "que_cambia": "«PRUEBA AMBAS» se revela L→R desde blur",
+      "x_px": 1450,
+      "y_px": 355,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 15
+     },
+     {
+      "f": 5985,
+      "t": "03:59.40",
+      "que_cambia": "titular completo x1080–1830 y310–400; iconos solapados x1250–1650 y435–690",
+      "x_px": 1450,
+      "y_px": 355,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "5985–6030",
+     "movimiento": "quietos"
+    },
+    "salida": [
+     {
+      "f": 6030,
+      "t": "04:01.20",
+      "que_cambia": "corte a cam A (241,20) se lo lleva",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 8 f por icono; titular 18 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 23,
+   "posicion": "mitad derecha libre del encuadre de cam B",
+   "colores_hex": [
+    "#fffef8 (titular)",
+    "#bb664e",
+    "#eaeae7"
+   ],
+   "degradados": null,
+   "sombra": "titular: 0 4px 10px rgba(0,0,0,.35)",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Montserrat 600",
+      0.112
+     ],
+     [
+      "Black Ops One",
+      0.075
+     ],
+     [
+      "Playfair Display 900",
+      0.066
+     ]
+    ],
+    "juicio": "NO fiable (itálica). A ojo: SF Pro Display Heavy Italic con sombra; sustituto Inter Tight 800 italic",
+    "peso": 800,
+    "tracking": "0",
+    "mayusculas": "sí"
+   },
+   "fondo": "presentador cam B",
+   "disparador": {
+    "palabra": "«ChatGPT» 231,66 / «pruebes Cloud» 233,02–233,36 / «pruebes las dos» 238,58–239,00",
+    "adelanto_ms": -450
+   },
+   "sonido": {
+    "tipo": "whoosh/subida (con PRUEBA AMBAS)",
+    "f": 5963,
+    "confirmado_en": "sfx_hoja_01 #44 (238,50) y espec_eventos 'PRUEBA AMBAS 238,75'"
+   },
+   "por_minuto": 0.44,
+   "recuento": {
+    "n": 2,
+    "tiempos": [
+     "03:07.60",
+     "03:51.12"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "03:07.60",
+    "03:51.12"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:51.00",
+    "fin": "04:01.20",
+    "por_que": "cam B con iconos, conector, juntar y titular"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<IconosLaterales> + <Titular italic>",
+    "props": {
+     "zonaLibre": [
+      1050,
+      250,
+      820,
+      600
+     ],
+     "titular": "PRUEBA AMBAS"
+    },
+    "duraciones_f": {
+     "icono": 8,
+     "titular": 18
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "whoosh en el titular",
+    "de_donde_salen_iconos_logos_imagenes": "M02"
+   },
+   "medido_a_1f_en": "detalle/f_32_iconos_sobre_presentador.jpg, f_42_iconos_camB.jpg, f_42b_prueba_ambas.jpg"
+  },
+  {
+   "id": "M31",
+   "nombre": "pildora_cta_enlace",
+   "que_es": "CTA final: píldora oscura ancha «Enlace en la descripción ▼» abajo al centro, entra desde blur; sale con desenfoque a la vez que «+6 horas».",
+   "capas_atras_adelante": [
+    "presentador",
+    "píldora"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 6467,
+      "t": "04:18.68",
+      "que_cambia": "aparece borrosa abajo al centro",
+      "x_px": 960,
+      "y_px": 960,
+      "escala": 0.96,
+      "rotacion_deg": 0,
+      "opacidad": 0.2,
+      "blur_px": 14
+     },
+     {
+      "f": 6475,
+      "t": "04:19.00",
+      "que_cambia": "nítida x545–1375 y900–1020",
+      "x_px": 960,
+      "y_px": 960,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "6475–6688 (8,5 s)",
+     "movimiento": "quieta; el presentador hace zoom-in 0,91→1,033 (258,4–259 s)"
+    },
+    "salida": [
+     {
+      "f": 6688,
+      "t": "04:27.52",
+      "que_cambia": "blur-out",
+      "x_px": 960,
+      "y_px": 960,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.6,
+      "blur_px": 8
+     },
+     {
+      "f": 6700,
+      "t": "04:28.00",
+      "que_cambia": "fuera",
+      "x_px": 960,
+      "y_px": 960,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
+   },
+   "curva": "ease-out 8 f / ease-in 12 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 11,
+   "posicion": "abajo al centro (margen inferior 60 px)",
+   "colores_hex": [
+    "#1c1e20",
+    "#94959a",
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": "0 10px 24px rgba(0,0,0,.45)",
+   "borde": "filo brillante 2 px #94959a",
+   "radio_esquina_px": "60 (cápsula)",
+   "glow": null,
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.146
+     ],
+     [
+      "Manrope 600",
+      0.142
+     ],
+     [
+      "Plus Jakarta Sans 600",
+      0.125
+     ]
+    ],
+    "top3_otro_recorte": {
+     "r17_enlace": [
+      [
+       "Inter 600",
+       0.574
+      ],
+      [
+       "Figtree 600",
+       0.555
+      ],
+      [
+       "Roboto 500",
+       0.55
+      ]
+     ],
+     "r09_no_mientas": [
+      [
+       "Plus Jakarta Sans 600",
+       0.237
+      ],
+      [
+       "Inter 600",
+       0.217
+      ],
+      [
+       "Roboto 500",
+       0.17
+      ]
+     ]
+    },
+    "juicio": "SF Pro Display Semibold (sistema Apple: Q, é y a de un piso no; a de dos pisos, g de un piso). Sustituto libre: Inter 600 (mejor puntuación fiable, 0,574 en «Enlace en la descripción»)",
+    "peso": 600,
+    "tracking": "0 (normal)",
+    "mayusculas": "no (frase con mayúscula inicial)"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«en la descripción» 257,88 (entra DESPUÉS)",
+    "adelanto_ms": 800
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "espec 'enlace 258,8' sin firma"
+   },
+   "por_minuto": 0.22,
+   "recuento": {
+    "n": 1,
+    "tiempos": [
+     "04:18.68"
+    ],
+    "como": "localizado a 0,1 s (detalle/d01_*) y fijado a 1 f"
+   },
+   "ejemplos": [
+    "04:18.68"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:18.50",
+    "fin": "04:28.10",
+    "por_que": "único; junto a +6 horas"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Pildora texto='Enlace en la descripción' sufijo='▼'>",
+    "props": {
+     "alto_px": 120,
+     "ancho_px": 830
+    },
+    "duraciones_f": {
+     "entrada": 8,
+     "salida": 12
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": null,
+    "de_donde_salen_iconos_logos_imagenes": "triángulo ▼ de texto"
+   },
+   "medido_a_1f_en": "detalle/f_43_enlace.jpg, f_43c_salida_final.jpg"
+  }
+ ],
+ "top5_por_minuto_medido": [
+  {
+   "id": "M01",
+   "nombre": "reencuadre_zoom_presentador",
+   "por_minuto": 2.86,
+   "n": 13
+  },
+  {
+   "id": "M02",
+   "nombre": "icono_app_squircle_blur_in",
+   "por_minuto": 2.2,
+   "n": 10
+  },
+  {
+   "id": "M06",
+   "nombre": "disolucion_desenfoque_a_blanco",
+   "por_minuto": 1.98,
+   "n": 9
+  },
+  {
+   "id": "M25",
+   "nombre": "lista_pildoras_check",
+   "por_minuto": 1.32,
+   "n": 6
+  },
+  {
+   "id": "M08",
+   "nombre": "escena_render_3d",
+   "por_minuto": 1.1,
+   "n": 5
+  },
+  {
+   "familia": "píldora oscura (M10+M11+M16+M25+M31, todas las variantes)",
+   "n": 17,
+   "por_minuto": 3.73
+  }
+ ],
+ "cortes": {
+  "n": 6,
+  "por_minuto": 1.32,
+  "tiempos": [
+   "00:41.08 (a cabecera)",
+   "02:01.04 (render → presentador)",
+   "03:03.96 (UI → presentador; dentro de M07)",
+   "04:01.20 (cam B → A)",
+   "04:08.48 (A → B)",
+   "04:14.16 (B → A)"
+  ],
+  "s_por_plano_mediana": 41.08,
+  "pct_menor_1s": 0,
+  "rafagas_por_min": 0,
+  "jump_cuts": "ninguno (guion de una toma, sin cortes dentro de las frases)",
+  "j_l_cuts": "la voz sigue sobre todas las escenas gráficas (cambio de imagen a mitad de frase)",
+  "match_cuts": "el icono M03 hace de enlace entre escenas",
+  "insertos_cortos": "no",
+  "velocidad": "no hay cámara rápida/lenta",
+  "cortes_internos_cabecera": [
+   "f1054 (macro 2)",
+   "f1081/1082 (negro → general)"
+  ],
+  "cambios_de_escena_sin_corte": 31
+ },
+ "zooms": [
+  {
+   "tipo": "zoom-out de apertura/asentamiento",
+   "escala": "1,095→1,0 (apertura); 1,057→1,0 (45,8 s); 1,079→1,0 (121,1 s); 1,028→1,0 (184,6 s); 1,064→1,0 (227 s); 1,10→1,0 (241,3 s); 1,105→1,0 (254,2 s)",
+   "duracion_f": "25–50",
+   "curva": "ease-out",
+   "centro": "cara",
+   "disparador": "vuelta al presentador",
+   "extras": "nunca con sonido",
+   "por_minuto": 1.54,
+   "ejemplos": [
+    "00:00.00",
+    "02:01.10",
+    "04:01.30"
+   ],
+   "medido": "medir_zoom.py"
+  },
+  {
+   "tipo": "empuje lento (creep-in)",
+   "escala": "×1,036 (28,6–34,6 s); ×1,076 (38,6–39,6 s); ×1,037 (244,4–246,4 s); ×1,08 (248,5 s cam B); ×1,033 (258,4–259 s)",
+   "duracion_f": "25–150",
+   "curva": "ease-in-out",
+   "centro": "cara",
+   "disparador": "frase de cierre o CTA",
+   "por_minuto": 1.1,
+   "ejemplos": [
+    "00:38.60",
+    "04:04.40",
+    "04:18.40"
+   ],
+   "medido": "medir_zoom.py"
+  },
+  {
+   "tipo": "reencuadre para dejar sitio a un gráfico",
+   "escala": "×1,201 + desplazamiento a la derecha f183–212 (29 f), vuelta 14,2–17,4 s",
+   "curva": "ease-in-out",
+   "disparador": "entra la tarjeta M04",
+   "por_minuto": 0.22,
+   "ejemplos": [
+    "00:07.32"
+   ],
+   "medido": "medir_zoom.py 7,0–9,6 → 1,201"
+  },
+  {
+   "tipo": "zoom lento dentro de gráficos (a ojo)",
+   "escala": "tarjeta Sistema Solar ×1,15 en 130 f; escena blanca OpenAI ×1,03; web de Marte ×1,1",
+   "curva": "lineal",
+   "medido": "a ojo (tamaño de la tarjeta/icono en dos fotogramas)"
+  },
+  {
+   "tipo": "fijos medidos",
+   "planos": [
+    "2,0–6,8 s: 1,014",
+    "9,6–14,4 s: fijo"
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "píldora oscura (agenda, capítulo, normas, lista, CTA)",
+   "ver": [
+    "M10",
+    "M11",
+    "M16",
+    "M25",
+    "M31"
+   ],
+   "fuente": "SF Pro Display Semibold → Inter 600 (0,574)",
+   "color": "#ffffff sobre #1c1e20",
+   "por_minuto": 3.73
+  },
+  {
+   "tipo": "cifra/frase metálica grande",
+   "ver": [
+    "M05"
+   ],
+   "fuente": "SF Pro Semibold → Inter 600 (a ojo)",
+   "color": "#ffffff→#a29997"
+  },
+  {
+   "tipo": "etiqueta de marca gris sobre blanco",
+   "ver": [
+    "M15"
+   ],
+   "fuente": "Inter Tight 600 (0,61–0,64)"
+  },
+  {
+   "tipo": "frase tecleada bajo icono",
+   "ver": [
+    "M23"
+   ],
+   "fuente": "SF Pro Regular + Bold Italic"
+  },
+  {
+   "tipo": "titular MAYÚSCULAS heavy",
+   "ver": [
+    "M18",
+    "M30"
+   ],
+   "fuente": "Inter Tight 800 (0,632)",
+   "color": "#e2e1e0 / #fffef8"
+  },
+  {
+   "tipo": "palabra de conector",
+   "ver": [
+    "M09"
+   ]
+  },
+  {
+   "tipo": "burbujas de chat",
+   "ver": [
+    "M14"
+   ]
+  },
+  {
+   "tipo": "etiqueta serif «Claude» bajo el icono (00:01.72–00:06.64)",
+   "fuente": "serif de marca (Tiempos/Copernicus de Anthropic, a dudas); fuente_rotulo: Bodoni Moda 500 −0,206 / Cormorant Garamond 500 −0,208 / Libre Baskerville 400 −0,33 (no fiable)",
+   "color": "#f5f0ea"
+  }
+ ],
+ "textos_voz": {
+  "palabras_clave_en_pantalla": "sí: nombres (Claude, OpenAI, Anthropic), cifras (+1.000 h, +6 horas), normas, capacidades, conclusiones («Hacen prácticamente lo mismo», «Nadie ha pagado por estar ahí», «PRUEBA AMBAS»)",
+  "tipografia_cinetica": "revelado letra a letra con blur por letra (M05, M23, M30); tecleo con cursor (M14, M17, M20)",
+  "subtitulos": "no",
+  "cifras_que_cuentan": "no (las cifras se revelan, no cuentan)",
+  "listas_que_se_construyen": "M10 (agenda, 3), M25 (check, 3+3), M16 (normas, 3)",
+  "como_resaltan": "negrita itálica en la parte clave de la frase (M23, M09 «mismo»), relleno magenta de la píldora (M17), MAYÚSCULAS heavy (M18, M30)",
+  "sobre_que": "sobre el presentador: agenda, capítulos, chat, +1.000/+6 h, iconos, CTA; sobre gráfico: el resto",
+  "palabras_por_texto": {
+   "mediana": 2,
+   "rango": [
+    1,
+    13
+   ]
+  },
+  "pct_tiempo_con_texto": {
+   "superpuesto": 38.8,
+   "incluyendo_texto_de_la_UI_recreada": 59.6,
+   "como": "suma de intervalos de texto medidos (105,9 s de 273,2 s)"
+  },
+  "adelanto_mediano_ms": -440,
+  "adelanto_nota": "mediana de 32 disparadores medidos a 1 f contra las palabras de transcripcion.json; listas −760 a −1100 ms; CTA +800 ms"
+ },
+ "subtitulos": "no lleva subtítulos; solo palabras clave",
+ "pantallas_capturas": {
+  "tipo": "interfaz de Claude RECREADA (maqueta), no grabación: chat, adjuntos, presentación, diálogo de permiso, web, escritorio con checklist; una UI oscura tipo ChatGPT; y una grabación real (app Sistema Solar) en la tarjeta M04",
+  "marco": "ninguno a pantalla completa; en el carrusel, tarjeta con radio ≈20 sobre gris",
+  "inclinacion_3d_deg": 0,
+  "sombra": "suave en tarjetas",
+  "zoom_a_zona": "web de Marte ×1,1 lineal (a ojo); tarjeta M04 ×1,15 en 130 f",
+  "cursor_resaltado": "cursor normal visible en clics (no resaltado)",
+  "desenfoque_o_foco": "entrada/salida por desenfoque completo; no hay foco parcial",
+  "tecleo_cps": {
+   "prompt_UI": 38,
+   "respuesta_chat": 40,
+   "no_mientas_extension": 25,
+   "frases_bajo_icono": 21
+  },
+  "colores": {
+   "fondo_ui_clara": "#fbfbf8",
+   "boton_enviar": "#d97655",
+   "ui_oscura": "#2c2c2c"
+  }
+ },
+ "presentador": {
+  "pct_tiempo": {
+   "pantalla_completa_sin_nada": 14.8,
+   "con_graficos_encima": 22.2,
+   "total_visible": 37.0,
+   "tapado_por_escena_grafica": 63.0
+  },
+  "segundos": {
+   "visible": 101.2,
+   "sin_nada": 40.5,
+   "con_graficos": 60.7
+  },
+  "jump_cuts": "ninguno; frases enteras en una toma",
+  "punch_ins": "ver zooms (13 movimientos, 2,86/min), todos suaves, ninguno de golpe",
+  "encuadre_set_luz": "cam A frontal plano medio (cabeza en el tercio superior, aire a los lados para gráficos); cam B lateral 3/4 primer plano, aire a la derecha; luz suave cálida; micro en cuadro",
+  "recortado": "delante de la tarjeta M04 y de «+6 horas» (matte); el asterisco M13 quizá detrás de los dedos",
+  "transiciones_presentador_grafico": [
+   {
+    "de": "presentador → gráfico",
+    "como": "disolución con desenfoque a blanco M06 (12+2+8 f)",
+    "ejemplos_f": [
+     438,
+     1421,
+     3166,
+     4758
+    ]
+   },
+   {
+    "de": "gráfico → presentador",
+    "como": "desenfoque + presentador muy desenfocado que se enfoca en 15 f M07, luego zoom-out M01",
+    "ejemplos_f": [
+     700,
+     4599,
+     5655
+    ]
+   },
+   {
+    "de": "render → presentador",
+    "como": "corte seco (121,04)",
+    "ejemplos_f": [
+     3026
+    ]
+   },
+   {
+    "de": "presentador → cabecera",
+    "como": "corte duro a negro",
+    "ejemplos_f": [
+     1027
+    ]
+   },
+   {
+    "de": "cabecera → presentador",
+    "como": "fundido desde negro 5 f",
+    "ejemplos_f": [
+     1139
+    ]
+   }
+  ]
+ },
+ "broll_stock": {
+  "proporcion": "0 % de b-roll/stock/memes/pelis; 100 % del material no-presentador es gráfico hecho a medida: renders 3D 70,4 s, UI recreada 56,9 s, escenas blancas 40,2 s, cabecera 4,5 s; 1 grabación de pantalla real (tarjeta M04, 11 s)",
+  "imagenes_ia": "probables: Marte, producto «Zapatillas Velo Run 3» (dudas)"
+ },
+ "sonido": {
+  "sfx_por_minuto_confirmados": 1.76,
+  "por_tipo": {
+   "riser": 1,
+   "impacto": 2,
+   "ding": 2,
+   "whoosh": 2,
+   "tick/click": 2
+  },
+  "por_evento": "la cabecera lleva riser+impacto+ding; los titulares fuertes (SELLO DE IDENTIDAD, PRUEBA AMBAS) llevan whoosh/impacto; whip 3D lleva whoosh; los iconos, píldoras y disoluciones van SIN sonido",
+  "nivel_vs_voz_db": {
+   "tick_ui": -20.5,
+   "whoosh_whip": -6.7,
+   "impactos_titulares": "+4 a +5 (con subida de música)"
+  },
+  "musica": {
+   "genero": "pad electrónico/ambiental suave (inferido: rayas armónicas sostenidas en el espectrograma)",
+   "nivel_bajo_voz_db": 22.3,
+   "nivel_dbfs": "−44 a −47 bajo la voz; −37 en la cabecera; −34 en PRUEBA AMBAS",
+   "cuando_cambia": "no hay cambios de pista; entra y sale por tramos (38 % del tiempo)",
+   "silencios_como_golpe": "41–45 s sin voz bajo la cabecera (la música sube)"
+  },
+  "lufs": -18.8,
+  "lra": 2.2,
+  "pico_dbtp": -0.3
+ },
+ "sfx": {
+  "confirmados": [
+   {
+    "t": "00:40.63–00:41.10",
+    "f": 1016,
+    "tipo": "riser",
+    "acompaña_a": "antes del corte a negro de la cabecera",
+    "respecto_voz_db": 3.0,
+    "confirmado_en": "sfx_hoja_00 #9/#10"
+   },
+   {
+    "t": "00:41.10",
+    "f": 1027,
+    "tipo": "impacto + whoosh ancho",
+    "acompaña_a": "corte duro a negro (cabecera)",
+    "respecto_voz_db": 4.8,
+    "confirmado_en": "detalle/espec_eventos.jpg 'titulo corte'"
+   },
+   {
+    "t": "00:43.32",
+    "f": 1083,
+    "tipo": "ding metálico (rayas armónicas que se apagan)",
+    "acompaña_a": "plano general de «ADRIÁN SÁENZ»",
+    "respecto_voz_db": "sin voz (−17,7 dBFS)",
+    "confirmado_en": "sfx_hoja_00 #11 y espec_eventos 'titulo completo'"
+   },
+   {
+    "t": "01:00.00",
+    "f": 1500,
+    "tipo": "tick/pop agudo",
+    "acompaña_a": "etiqueta «OpenAI» blur-in",
+    "respecto_voz_db": -21.8,
+    "confirmado_en": "detalle/espec_eventos.jpg 'OpenAI etiqueta'"
+   },
+   {
+    "t": "01:50.38",
+    "f": 2759,
+    "tipo": "whoosh corto",
+    "acompaña_a": "whip de cámara 3D en los chips",
+    "respecto_voz_db": -6.7,
+    "confirmado_en": "detalle/espec_eventos.jpg 'whip chips'"
+   },
+   {
+    "t": "01:59.16",
+    "f": 2979,
+    "tipo": "impacto grave + whoosh",
+    "acompaña_a": "«SELLO DE IDENTIDAD»",
+    "respecto_voz_db": 4.0,
+    "confirmado_en": "sfx_hoja_01 #28"
+   },
+   {
+    "t": "02:14.60",
+    "f": 3365,
+    "tipo": "click",
+    "acompaña_a": "clic en la UI recreada (adjuntar/enviar)",
+    "respecto_voz_db": -19.8,
+    "confirmado_en": "sfx_hoja_01 #30 y espec_eventos2 'click 134'"
+   },
+   {
+    "t": "03:58.50–03:58.77",
+    "f": 5963,
+    "tipo": "whoosh/subida",
+    "acompaña_a": "«PRUEBA AMBAS» + iconos que se juntan",
+    "respecto_voz_db": 5.0,
+    "confirmado_en": "sfx_hoja_01 #44/#45"
+   }
+  ],
+  "dudosos_a_dudas": [
+   "02:54.50 tono/ding al pasar al escritorio (rayas horizontales tras 174,5; −20,9 dB)",
+   "01:34.04 pop ancho antes de las píldoras de normas",
+   "00:16.08 golpe grave con «+1.000 h»",
+   "03:44.94 'redoble' con «Nadie ha pagado»",
+   "03:15.09 swoosh suave con la salida de «Hacen prácticamente lo mismo»"
+  ],
+  "por_minuto": 1.76,
+  "reglas": [
+   "iconos, píldoras, etiquetas, disoluciones y zooms: SIN sonido",
+   "cabecera: riser 0,5 s + impacto en el corte + ding en el plano general",
+   "titular fuerte en mayúsculas o whip 3D: whoosh/impacto a 0 a +5 dB de la voz",
+   "clics y ticks de UI muy bajos (−20 dB)"
+  ],
+  "candidatos_descartados": [
+   {
+    "t": "00:06.72 whoosh / 00:06.98 explosion",
+    "motivo": "sin firma en el stem sin voz; restos de voz"
+   },
+   {
+    "t": "00:14.37, 00:22.26, 00:22.48 whoosh",
+    "motivo": "no se ve mancha de ruido en el instante"
+   },
+   {
+    "t": "00:25.30 silbido, 00:27.64 caja registradora, 00:38.23 error",
+    "motivo": "música/voz"
+   },
+   {
+    "t": "00:48.08 error, 00:56.96, 01:01.92 whoosh, 01:02.21 silbido",
+    "motivo": "sin firma"
+   },
+   {
+    "t": "01:11.60 error, 01:13.73, 01:20.68, 01:20.93 whoosh",
+    "motivo": "voz en el stem"
+   },
+   {
+    "t": "01:29.81 redoble",
+    "motivo": "golpe de música (entra el tramo 84–93 s)"
+   },
+   {
+    "t": "01:47.40, 01:47.68, 01:47.90 whoosh",
+    "motivo": "no visibles (dudoso: salida de la píldora en 108,0)"
+   },
+   {
+    "t": "01:54.22 boing, 01:58.84/91 whoosh",
+    "motivo": "música (tramo 116–128)"
+   },
+   {
+    "t": "02:06.47 error, 02:21.44 whoosh, 02:30.24 pop, 02:39.90 whoosh, 02:40.16 pop",
+    "motivo": "graves de voz/música, sin raya fina"
+   },
+   {
+    "t": "02:50.71, 02:50.99, 03:02.06, 03:19.63 pop",
+    "motivo": "manchas graves curvas = voz"
+   },
+   {
+    "t": "03:07.98 error, 03:38.46, 03:38.89 silbido",
+    "motivo": "sin firma"
+   }
+  ]
+ },
+ "musica": {
+  "tramos": [
+   {
+    "desde": 14,
+    "hasta": 22,
+    "db": -44.5
+   },
+   {
+    "desde": 23,
+    "hasta": 29,
+    "db": -38.4
+   },
+   {
+    "desde": 39,
+    "hasta": 48,
+    "db": -37.1,
+    "sin_voz_db": -25.6
+   },
+   {
+    "desde": 84,
+    "hasta": 93,
+    "db": -39.6
+   },
+   {
+    "desde": 116,
+    "hasta": 128,
+    "db": -44.4
+   },
+   {
+    "desde": 182,
+    "hasta": 207,
+    "db": -44.6
+   },
+   {
+    "desde": 214,
+    "hasta": 228,
+    "db": -45.4
+   },
+   {
+    "desde": 238,
+    "hasta": 242,
+    "db": -34.2
+   },
+   {
+    "desde": 259,
+    "hasta": 272,
+    "db": -47.2
+   }
+  ],
+  "voz_menos_musica_db_mediana": 22.3,
+  "pct_tiempo_con_musica": 38,
+  "cambios_de_pista": 0,
+  "a_ritmo_de_cortes": "no",
+  "silencios": "0–14 s sin música (gancho solo voz); 41–45 s sin voz con música arriba (cabecera)",
+  "lufs": -18.8,
+  "lra": 2.2,
+  "regla": "música solo en escenas gráficas y cabecera, muy baja (−22 dB bajo la voz); sube en la cabecera y en PRUEBA AMBAS"
+ },
+ "broll": "no hay b-roll ni stock: todo lo que no es presentador es gráfico hecho a medida (ver broll_stock)",
+ "voz_en_off": "toda la voz es la del presentador, guionada y leída (tono uniforme), continua sobre las escenas gráficas; sin voz en off grabada aparte",
+ "transiciones": [
+  {
+   "tipo": "disolución desenfocada a blanco (M06)",
+   "duracion_f": 22,
+   "n": 9,
+   "donde": [
+    "00:17.48",
+    "00:56.84",
+    "01:09.60",
+    "01:25.56",
+    "02:06.64",
+    "02:54.32",
+    "03:10.32",
+    "03:39.04",
+    "03:43.92"
+   ]
+  },
+  {
+   "tipo": "vuelta al presentador desde desenfoque (M07)",
+   "duracion_f": "14–25",
+   "n": 3,
+   "donde": [
+    "00:28.00",
+    "03:03.56",
+    "03:46.20"
+   ]
+  },
+  {
+   "tipo": "carrusel de tarjetas (M21)",
+   "duracion_f": 16,
+   "n": 3,
+   "donde": [
+    "02:22.56",
+    "02:37.20",
+    "02:50.56"
+   ]
+  },
+  {
+   "tipo": "scroll vertical (M26)",
+   "duracion_f": 19,
+   "n": 2,
+   "donde": [
+    "03:21.60",
+    "03:30.00"
+   ]
+  },
+  {
+   "tipo": "whip 3D (M19)",
+   "duracion_f": 16,
+   "n": 1,
+   "donde": [
+    "01:50.08"
+   ]
+  },
+  {
+   "tipo": "expansión de tarjeta (M22)",
+   "duracion_f": 8,
+   "n": 1,
+   "donde": [
+    "02:34.48"
+   ]
+  },
+  {
+   "tipo": "corte duro a negro + fundido (cabecera)",
+   "n": 1,
+   "donde": [
+    "00:41.08"
+   ]
+  },
+  {
+   "tipo": "corte seco",
+   "n": 4,
+   "donde": [
+    "02:01.04",
+    "04:01.20",
+    "04:08.48",
+    "04:14.16"
+   ]
+  }
+ ],
+ "cierre": {
+  "como_acaba": "presentador cam A, «soy Adrián Sáenz y nos vemos en el próximo vídeo, chao» (272,4 s); termina en 273,2 s sin pantalla final",
+  "cta": "píldora «Enlace en la descripción ▼» (258,68–268,0) + «+6 horas» metálico detrás de la cabeza (261,16–268,0) para un curso gratuito; sin botón de suscribir ni like",
+  "pantalla_final_s": 0
+ },
+ "ritmo": {
+  "elemento_nuevo_cada_s": {
+   "mediana": 2.24,
+   "p90": 5.6
+  },
+  "cortes_por_min": 1.32,
+  "cambios_de_escena_por_min": 6.8,
+  "max_s_presentador_sin_nada": {
+   "s": 17.5,
+   "desde": "04:01.20",
+   "hasta": "04:18.68",
+   "nota": "con 2 cortes de cámara y 3 zooms dentro; sin corte, máximo 7,3 s (04:01.20–04:08.48)"
+  },
+  "otros_huecos_sin_nada": [
+   "03:46.40–03:51.12 (4,7 s)",
+   "00:28.70–00:32.60 (3,9 s)"
+  ]
+ },
+ "kit_creador": {
+  "paleta": {
+   "claude_coral_ui": "#d97655",
+   "claude_icono_cara": "#bb664e",
+   "claude_icono_sombra": "#93503c",
+   "asterisco_plano": "#d2785c",
+   "chatgpt_cara": "#eaeae7",
+   "chatgpt_logo": "#212020",
+   "pildora_relleno": "#1c1e20",
+   "pildora_filo": "#94959a",
+   "texto_pildora": "#ffffff",
+   "blanco_escena_esquinas": "#fbfbfb",
+   "blanco_escena_centro": "#e5e5e5",
+   "blanco_puro": "#ffffff",
+   "texto_sobre_blanco": "#000000",
+   "linea_conector": "#a50030",
+   "resalte_magenta": "#5c021c",
+   "ui_crema": "#fbfbf8",
+   "ui_oscura": "#2c2c2c",
+   "render_oscuro": "#161616",
+   "chips_rojo": "#e86863",
+   "metal_arriba": "#ffffff",
+   "metal_abajo": "#a29997",
+   "cabecera_glow": "#672300"
+  },
+  "fuentes": {
+   "interfaz": "SF Pro Display/Text (Apple) → sustituto Inter 600 / Inter Tight 600–800",
+   "titulares": "SF Pro Display Heavy (italic en PRUEBA AMBAS) → Inter Tight 800",
+   "serif_marca": "Tiempos/Copernicus (Anthropic) solo en la etiqueta «Claude» y la UI → dudas"
+  },
+  "cajas": {
+   "pildora": "cápsula (radio = alto/2), relleno #1c1e20 casi opaco, filo superior brillante 2 px, sombra 0 10px 24px rgba(0,0,0,.45)",
+   "tarjeta": "radio ≈16–20, cristal translúcido",
+   "burbujas": "cápsula, translúcidas con backdrop-blur"
+  },
+  "iconografia": "iconos de app squircle 3D con bisel + SF Symbols en píldoras + logos de apps en baldosas oscuras",
+  "fondos": "set real; blanco degradado 3D con sombras; blanco puro; render oscuro reflectante; UI crema",
+  "movimiento": "todo entra desde desenfoque (blur 10–40 px → 0) con ease-out, sin rebote; 8–12 f por entrada; nada de golpes ni sacudidas",
+  "sonidos_de_firma": "riser + impacto + ding de la cabecera; casi silencio en el resto",
+  "comparacion_con_otras_fichas": "mismo creador que GTA 6 (12-05) y «Claude acaba de cambiar YouTube» (12-01): comparten la cabecera 3D (A17), la vuelta desde desenfoque (A09), el blur-in de píldoras (A14) y el zoom-out de apertura; aquí la paleta sale del coral de Claude y hay mucho más 3D y UI a pantalla completa"
+ },
+ "para_el_estilo": [
+  "Toda entrada = blur 10–40 px→0 + opacidad 0→1 + escala 0,9–0,96→1 en 8–12 f, ease-out, sin rebote.",
+  "Los gráficos entran ~450 ms ANTES de la palabra que los nombra (mediana medida); los ítems de una lista, 0,8–1,1 s antes.",
+  "Presentador visible solo ~37 % del tiempo: cada idea abstracta se lleva a una escena gráfica a pantalla completa (3D, blanco con iconos o UI recreada) de 8–25 s.",
+  "Entrar en una escena gráfica con disolución desenfocada a blanco (12 f fuera, 2 f blanco, 8 f dentro); volver al presentador desenfocado y enfocar en 15 f + zoom-out 1,05–1,10→1,0 en 25–50 f.",
+  "Un objeto «hilo» (el icono de la herramienta) viaja entre escenas en vez de desaparecer: insignia, icono de texto, centro de órbita.",
+  "Píldora oscura estilo Apple como único contenedor de texto sobre vídeo: cápsula #1c1e20, filo brillante, Inter/SF 600 blanco; listas con check y recentrado vertical.",
+  "Capítulos: píldora arriba-izquierda 10 % del alto, entra desde la derecha 8 f, se va a la izquierda a los 2,4 s.",
+  "Frases clave tecleadas letra a letra (21–40 c/s) con la parte importante en negrita itálica.",
+  "Casi sin SFX (1,76/min): solo cabecera, titulares en mayúsculas y whip; nada en iconos ni píldoras.",
+  "Sin jump cuts: 6 cortes en 4:33; el dinamismo sale de un elemento nuevo cada 2,2 s (p90 5,6 s).",
+  "NO hereda de CONTEXTO.md: punch-ins de golpe, ráfagas de cortes, memes, b-roll de stock, subtítulos, zooms con temblor, SFX en cada texto."
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "ESCALAS": {
+   "apertura": [
+    1.095,
+    1.0
+   ],
+   "asentamiento": [
+    1.05,
+    1.0
+   ],
+   "empuje": [
+    1.0,
+    1.04
+   ],
+   "reencuadre_grafico": 1.2
+  },
+  "CAMBIO_CADA": {
+   "elemento_nuevo_s": 2.24,
+   "p90_s": 5.6,
+   "corte_s": 45
+  },
+  "Z_FUERTE": null,
+  "Z_SIN_CARA": 1.0,
+  "ZOOM_DURACION_F": {
+   "asentamiento": 40,
+   "empuje": 50
+  },
+  "ZOOM_CURVA": "ease-out (Easing.out(Easing.cubic))",
+  "ENTRADA_BLUR": {
+   "blur_px": [
+    10,
+    40
+   ],
+   "frames": [
+    8,
+    12
+   ],
+   "escala_inicial": 0.94,
+   "curva": "ease-out",
+   "rebote": false
+  },
+  "ADELANTO_GRAFICO_MS": -440,
+  "ADELANTO_LISTA_MS": -900,
+  "DISOLUCION_BLANCO": {
+   "salida_f": 12,
+   "blanco_f": 2,
+   "entrada_f": 8,
+   "blur_max": 40,
+   "color": "#f0f0f0"
+  },
+  "VUELTA_DESENFOQUE": {
+   "blur": 30,
+   "enfoque_f": 15
+  },
+  "PANTALLA_PARTIDA": null,
+  "PCT_PRESENTADOR": 0.37,
+  "SFX": {
+   "por_minuto": 1.76,
+   "en": [
+    "cabecera",
+    "titular_mayusculas",
+    "whip_3d",
+    "clic_ui"
+   ],
+   "no_en": [
+    "iconos",
+    "pildoras",
+    "disoluciones",
+    "zooms"
+   ],
+   "nivel_vs_voz_db": {
+    "tick": -20,
+    "whoosh": -7,
+    "impacto": 4
+   }
+  },
+  "MUSICA_NIVELES": {
+   "bajo_voz_db": -22,
+   "sin_voz_db": -25.6,
+   "pct_tiempo": 0.38,
+   "solo_en_escenas_graficas": true
+  },
+  "TECLEO_CPS": {
+   "ui": 38,
+   "chat": 40,
+   "frase": 21
+  },
+  "PILDORA": {
+   "relleno": "#1c1e20",
+   "filo": "#94959a",
+   "texto": "#ffffff",
+   "fuente": "Inter 600",
+   "alto_pct": [
+    8,
+    12
+   ],
+   "stagger_f": [
+    20,
+    34
+   ]
+  }
+ },
+ "tramos_01s": [
+  "detalle/d01_000.jpg (00:00.00–00:10.00)",
+  "detalle/d01_010.jpg (00:10.00–00:20.00)",
+  "detalle/d01_020.jpg (00:20.00–00:30.00)",
+  "detalle/d01_030.jpg (00:30.00–00:40.00)",
+  "detalle/d01_040.jpg (00:40.00–00:50.00)",
+  "detalle/d01_050.jpg (00:50.00–01:00.00)",
+  "detalle/d01_060.jpg (01:00.00–01:10.00)",
+  "detalle/d01_070.jpg (01:10.00–01:20.00)",
+  "detalle/d01_080.jpg (01:20.00–01:30.00)",
+  "detalle/d01_090.jpg (01:30.00–01:40.00)",
+  "detalle/d01_100.jpg (01:40.00–01:50.00)",
+  "detalle/d01_110.jpg (01:50.00–02:00.00)",
+  "detalle/d01_120.jpg (02:00.00–02:10.00)",
+  "detalle/d01_130.jpg (02:10.00–02:20.00)",
+  "detalle/d01_140.jpg (02:20.00–02:30.00)",
+  "detalle/d01_150.jpg (02:30.00–02:40.00)",
+  "detalle/d01_160.jpg (02:40.00–02:50.00)",
+  "detalle/d01_170.jpg (02:50.00–03:00.00)",
+  "detalle/d01_180.jpg (03:00.00–03:10.00)",
+  "detalle/d01_190.jpg (03:10.00–03:20.00)",
+  "detalle/d01_200.jpg (03:20.00–03:30.00)",
+  "detalle/d01_210.jpg (03:30.00–03:40.00)",
+  "detalle/d01_220.jpg (03:40.00–03:50.00)",
+  "detalle/d01_230.jpg (03:50.00–04:00.00)",
+  "detalle/d01_240.jpg (04:00.00–04:10.00)",
+  "detalle/d01_250.jpg (04:10.00–04:20.00)",
+  "detalle/d01_260.jpg (04:20.00–04:30.00)",
+  "detalle/d01_270.jpg (04:30.00–04:40.00)"
+ ],
+ "dudas": [
+  "Fuentes de marca: etiqueta serif «Claude» y respuestas de la UI recreada en la serif de Anthropic (Tiempos/Copernicus); el logo 3D «ADRIÁN SÁENZ» de la cabecera. No se replican.",
+  "Las fuentes de interfaz parecen SF Pro (Apple, no libre); fuente_rotulo solo da puntuaciones fiables (>0,5) en «Enlace en la descripción» (Inter 600 0,574), «OpenAI» (Figtree 600 0,699), «Anthropic» (Roboto 500 0,647 / Inter Tight 600 0,644) y «SU PROPIO CRITERIO» (Bricolage Grotesque 800 0,646 / Inter Tight 800 0,632); +1.000 h, +6 horas, PRUEBA AMBAS, «Hacen…» y «Nadie…» salen no fiables (degradado, itálica o pesos mezclados).",
+  "Asterisco M13 (45,96–48,9 s): ¿hay matte para que pase por detrás de los dedos o va siempre delante? No se distingue a 1080p.",
+  "SFX dudosos (no confirmados): tono al pasar al escritorio 174,5 s; pop 94,04 s antes de las píldoras de normas; golpe grave 16,08 s con «+1.000 h»; «redoble» 224,94 s con «Nadie ha pagado»; swoosh 195,09 s.",
+  "Género de la música inferido del espectrograma (pad electrónico suave); Claude no lo oye.",
+  "Renders 3D (multitud, edificios, chips, suelo reflectante, móviles) e imágenes (Marte, zapatillas): ¿3D propio o vídeo/imagen IA? Para replicar hace falta decidir de dónde salen.",
+  "Dentro de la UI recreada (126,6–183,6 s), solo el tecleo, los carruseles, la expansión y la vuelta están a 1 f; los demás cambios internos (adjuntar PDF, checklist del escritorio) están a 0,1 s.",
+  "Tiempos de Anthropic (64,4 s) en M15 a 0,1 s; el tipo está medido a 1 f con «OpenAI»."
+ ]
+}
