@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
 # SOLO AUTOR (cuenta de AUTORES o con permiso de escritura en el repo), y solo cuando Lucas lo pida.
-# Publica TODAS las skills del repo como una VERSIÓN nueva: commit, push a main, etiqueta vMAYOR.MENOR y Release en
-# GitHub. Quien las tenga instaladas se pone al día solo al abrir Claude Code.
-#   publicar.sh "<qué cambió y por qué>"            versión menor nueva (v2.3 → v2.4)
-#   publicar.sh "<qué cambió>" --mayor              versión mayor nueva (v2.4 → v3.0)
+# Publica TODAS las skills del repo como una VERSIÓN nueva: commit, push a main, etiqueta y Release en GitHub. Quien
+# las tenga instaladas se pone al día solo al abrir Claude Code.
+# Numeración: desde la versión final 1 (vf1.0, 2026-12-08, = v4.83) las versiones son vfMAYOR.MENOR (vf1.1, vf1.2…;
+# Lucas: «a partir de la base que ya tenemos sólida ir actualizándolo desde ahí»). Las v1.0–v4.83 siguen ahí para
+# --volver.
+#   publicar.sh "<qué cambió y por qué>"            versión menor nueva (vf1.3 → vf1.4)
+#   publicar.sh "<qué cambió>" --mayor              versión mayor nueva (vf1.4 → vf2.0)
 #   publicar.sh --volver v2.2 ["<por qué>"]         ROLLBACK: todo vuelve a quedar como en v2.2, publicado como versión
 #                                                   nueva (nada se borra del historial; se puede volver a cualquier otra)
 #   publicar.sh --versiones                         lista las versiones publicadas
@@ -15,7 +18,10 @@ set -euo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 GH_REPO="lucasalvarezblancob-ux/publiqo-edicion"
 limpia() { tr -d '\r'; }
-ultima_version() { git -C "$REPO" tag -l 'v[0-9]*.[0-9]*' --sort=-v:refname | limpia | head -1; }
+ultima_version() {   # la última vfX.Y si ya hay alguna; si no, la última vX.Y (numeración antigua)
+  local u; u="$(git -C "$REPO" tag -l 'vf[0-9]*.[0-9]*' --sort=-v:refname | limpia | head -1)"
+  [ -n "$u" ] || u="$(git -C "$REPO" tag -l 'v[0-9]*.[0-9]*' --sort=-v:refname | limpia | head -1)"
+  echo "$u"; }
 modo() {
   local login push
   login="$(gh api user -q .login 2>/dev/null | limpia || true)"
@@ -32,7 +38,9 @@ for a in "$@"; do
   case "$a" in
     --mayor) MAYOR=1;; --volver) sig=volver;; --solo) sig=solo;;
     --versiones) git -C "$REPO" fetch -q --tags origin 2>/dev/null || true
-                 git -C "$REPO" tag -l 'v[0-9]*.[0-9]*' --sort=-v:refname --format='%(refname:short)  %(creatordate:short)  %(subject)'; exit 0;;
+                 for pat in 'vf[0-9]*.[0-9]*' 'v[0-9]*.[0-9]*'; do
+                   git -C "$REPO" tag -l "$pat" --sort=-v:refname --format='%(refname:short)  %(creatordate:short)  %(subject)'
+                 done; exit 0;;
     *) MSG="$a";;
   esac
 done
@@ -49,15 +57,17 @@ if [ -n "$VOLVER" ]; then
 else
   for h in "$REPO"/${SOLO:-*}/antes_de_publicar.sh; do [ -f "$h" ] && bash "$h"; done
 fi
-[ -n "$MSG" ] || { echo "Uso: publicar.sh \"<qué cambió y por qué>\" [--mayor]  |  --volver vX.Y  |  --versiones"; exit 1; }
+[ -n "$MSG" ] || { echo "Uso: publicar.sh \"<qué cambió y por qué>\" [--mayor]  |  --volver vfX.Y|vX.Y  |  --versiones"; exit 1; }
 
 RUTA="${SOLO:-.}"
 git -C "$REPO" add -A -- "$RUTA"
 if git -C "$REPO" diff --cached --quiet -- "$RUTA"; then echo "Nada que publicar."; exit 0; fi
 git -C "$REPO" commit -q -m "$MSG" -- "$RUTA"
 git -C "$REPO" pull -q --rebase --autostash origin main
-ULT="$(ultima_version)"; ULT="${ULT:-v1.-1}"; MA="${ULT#v}"; MA="${MA%%.*}"; ME="${ULT##*.}"
-if [ $MAYOR = 1 ]; then V="v$((MA + 1)).0"; else V="v$MA.$((ME + 1))"; fi
+ULT="$(ultima_version)"; ULT="${ULT:-v1.-1}"
+case "$ULT" in vf*) PRE=vf;; *) PRE=v;; esac
+MA="${ULT#$PRE}"; MA="${MA%%.*}"; ME="${ULT##*.}"
+if [ $MAYOR = 1 ]; then V="$PRE$((MA + 1)).0"; else V="$PRE$MA.$((ME + 1))"; fi
 git -C "$REPO" tag -a "$V" -m "$MSG"
 git -C "$REPO" push -q origin main "$V"
 if command -v gh >/dev/null 2>&1; then

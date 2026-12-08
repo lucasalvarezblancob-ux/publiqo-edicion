@@ -432,5 +432,6 @@ flujo funciona con Whisper local, los sonidos de serie y la música del creador.
   las unidades) y copia lo pesado de sus `refs/`. Para cuando cambia la letra del disco o se conecta por primera vez.
 - `bash <skill>/publicar.sh "<mensaje>"` — **solo modo autor y solo cuando Lucas lo pida expresamente**: publica TODO
   el repo (todas las skills; antes copia a `creadores/<n>/` el perfil desde la carpeta de edición) como versión nueva
-  (`vX.Y`, con Release). `--versiones` las lista; `--volver vX.Y` hace
+  (`vfX.Y`, con Release: desde la **versión final 1**, `vf1.0` del 2026-12-08, igual a v4.83, se numera vf1.1, vf1.2…;
+  `--mayor` → vf2.0). `--versiones` las lista; `--volver vf1.0` (o cualquier `vX.Y` antigua) hace
   rollback para todos (publicado como versión nueva; no borra historial).

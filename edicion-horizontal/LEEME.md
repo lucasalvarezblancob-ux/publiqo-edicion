@@ -106,7 +106,7 @@ vuelve atrás para todos:
 ```sh
 bash ~/Projects/publiqo-edicion/publicar.sh "qué cambió y por qué"     # versión nueva de TODAS las skills
 bash ~/Projects/publiqo-edicion/publicar.sh --versiones               # lista de versiones
-bash ~/Projects/publiqo-edicion/publicar.sh --volver v2.0             # rollback (se publica como versión nueva)
+bash ~/Projects/publiqo-edicion/publicar.sh --volver vf1.0            # rollback (se publica como versión nueva)
 ```
 Pone al día las herramientas y los gráficos de serie que no hayas tocado. **Nunca pisa** `personal/` (con tus recursos), `refs/`,
 `out/`, `marca.ts`, tus gráficos propios ni nada que hayas cambiado (te lo lista).

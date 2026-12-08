@@ -55,7 +55,7 @@ instalador los baja de Instagram cuando puede. Si no puede, se edita igual: el a
 
 Al abrir Claude Code (como mucho cada 6 h) se mira si hay versión nueva y, si la hay, se pone al día sola: las skills,
 las skills nuevas (quedan instaladas) y, en la carpeta de edición, las herramientas y el perfil del creador que haya
-cambiado el autor. Cada publicación es una versión (`v2.0`, `v2.1`…) en
+cambiado el autor. Cada publicación es una versión (desde la versión final 1: `vf1.0`, `vf1.1`…) en
 [Releases](https://github.com/lucasalvarezblancob-ux/publiqo-edicion/releases).
 
 ## Para el autor
@@ -64,7 +64,7 @@ cambiado el autor. Cada publicación es una versión (`v2.0`, `v2.1`…) en
 |---|---|
 | `publicar.sh "<qué cambió>"` | publica todo como versión nueva (`--mayor` para saltar de versión mayor) |
 | `publicar.sh --versiones` | lista las versiones |
-| `publicar.sh --volver v2.1` | rollback para todos (se publica como versión nueva; no se borra historial) |
+| `publicar.sh --volver vf1.0` | rollback para todos (se publica como versión nueva; no se borra historial) |
 | skill nueva | una carpeta con su `SKILL.md`; al publicar, a todos se les instala sola. Con un archivo `.solo-carpeta` no se enlaza global (se instala en su carpeta de trabajo, como `edicion-horizontal`) |
 | `publicar.sh --solo <skill> "<qué cambió>"` | versión nueva con solo esa carpeta; lo demás que haya sin publicar se queda como está |
 | `espejo.sh <skill>` | copia `edicion-reels` o `guionaje-reels` desde `~/Projects/skills` y la publica; lo lanza solo el hook `post-commit` |

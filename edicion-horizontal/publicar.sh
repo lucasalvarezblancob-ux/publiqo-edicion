@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SOLO AUTOR, y solo cuando Lucas lo pida. Publica TODAS las skills del repo como versión nueva: lo hace publicar.sh de
-# la raíz del repo (mismas opciones: "<mensaje>", --mayor, --volver vX.Y, --versiones).
+# la raíz del repo (mismas opciones: "<mensaje>", --mayor, --volver vfX.Y, --versiones).
 # Con --con-videos sube además los vídeos nuevos de base/refs al Release de referencias y regenera base/refs/VIDEOS.txt.
 set -euo pipefail
 source "$(dirname "$0")/lib.sh"
