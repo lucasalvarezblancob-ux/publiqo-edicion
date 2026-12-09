@@ -1,0 +1,3891 @@
+{
+ "video": {
+  "archivo": "refs/estudio/adrian-saenz/2026-09-26_he-creado-un-canal-de-youtube-solo-con-claude.mp4",
+  "creador": "Adrián Sáenz",
+  "canal": "Adrián Sáenz",
+  "url": "https://www.youtube.com/watch?v=R9HLtrNlRj4",
+  "titulo": "He Creado Un Canal De YouTube Solo Con Claude",
+  "duracion": "31:47.6",
+  "duracion_s": 1907.6,
+  "publicado": "2026-09-26",
+  "estilo": "motion",
+  "tipo": "estudio",
+  "idioma": "es",
+  "resolucion": "1920x1080",
+  "fps": 25
+ },
+ "resumen": [
+  "Adrián Sáenz cuenta cómo ha montado con Claude una herramienta propia que escribe el guion, pone la voz y genera vídeos con IA, y cómo con ella ha creado un canal nuevo de YouTube ('Las Finanzas De Adrián').",
+  "El 62 % del vídeo es una pantalla partida fija (grabación a la izquierda, webcam vertical a la derecha, fondo dorado); el resto alterna presentador a pantalla completa, escenas gráficas oscuras y tarjetas de páginas.",
+  "Los motion graphics se concentran en el gancho (0–45 s: tarjeta 3D detrás del presentador y 4 píldoras de agenda), en la explicación de costes (0:47–1:32 y 5:16–6:20: carrusel, rejilla, árbol de herramientas, barras con contadores) y en el diagrama del VPS de Hostinger (7:39–8:24).",
+  "Dentro de la pantalla partida el guía visual son flechas y rectángulos rojos dibujados a mano, zooms a zona y focos que oscurecen el resto.",
+  "Es mucho más sobrio en sonido que los otros cuatro: solo 3 efectos confirmados (ding tonal y glitch en el corte a negro del 0:45); todo lo demás se mueve sobre música lo-fi continua a −46 dB.",
+  "Ritmo bajo de cortes (2,4/min, plano mediano 9,8 s) pero un elemento nuevo en pantalla cada 5,8 s de mediana.",
+  "Cierra con números (AdSense, afiliación de Audible), pide que dejen su canal en comentarios (caja de comentario tecleada) y acaba en seco en el presentador sin pantalla final."
+ ],
+ "contexto": {
+  "quien": "Adrián Sáenz, creador español de negocio online/IA, solo a cámara en su estudio (camiseta negra, micro de brazo, cuadro de rascacielos dorado).",
+  "donde": "Estudio en casa, luz cálida; grabaciones de pantalla de su app web y de Hostinger.",
+  "objetivo": "Enseñar la herramienta (y regalarla), cómo instalarla en un VPS de Hostinger (enlace en la descripción) y si un canal 100 % IA puede monetizar.",
+  "tono": "didáctico, cercano, entusiasta; poco humor",
+  "gancho_5s": "«He creado un canal de YouTube utilizando Claude» mientras entra la página del canal IA en 3D detrás de él (0:00.96).",
+  "gancho_30s": "Promete 4 cosas con píldoras: cómo la creó, regalarla, cómo funciona y números/ganar dinero.",
+  "preguntas_abiertas": [
+   "¿Cuánto cuesta un vídeo con IA? (se abre 0:47, se cierra 1:32 con $210)",
+   "¿Se puede ganar dinero con el canal? (se abre 0:31, se cierra 28:50 con AdSense + afiliación)"
+  ],
+  "giros": [
+   "Los clips de IA salen caros (tinte rojo 1:01)",
+   "Su herramienta trabaja con imágenes y abarata ($14.30 frente a $210, 5:54)"
+  ],
+  "recompensas": [
+   "Herramienta gratis (enlace)",
+   "Resultado final del vídeo IA (4:18 y 17:09)",
+   "Canales de los espectadores en comentarios"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 5,
+   "motivo": "gancho con tarjeta 3D, píldoras, corte a negro con ding y glitch, carrusel"
+  },
+  {
+   "minuto": 1,
+   "nivel": 5,
+   "motivo": "rejilla, árbol de herramientas y barras de coste, un gráfico cada 2–5 s"
+  },
+  {
+   "minuto": 2,
+   "nivel": 3,
+   "motivo": "b-roll y entrada a la pantalla partida, flechas"
+  },
+  {
+   "minuto": 3,
+   "nivel": 3,
+   "motivo": "lista numerada sobre el panel"
+  },
+  {
+   "minuto": 4,
+   "nivel": 3,
+   "motivo": "zoom al vídeo resultado"
+  },
+  {
+   "minuto": 5,
+   "nivel": 4,
+   "motivo": "barras con contadores"
+  },
+  {
+   "minuto": 6,
+   "nivel": 3,
+   "motivo": "barras 'IMÁGENES', presentador"
+  },
+  {
+   "minuto": 7,
+   "nivel": 4,
+   "motivo": "CTA enlace, transición desenfocada y diagrama Hostinger"
+  },
+  {
+   "minuto": 8,
+   "nivel": 3,
+   "motivo": "diagrama y vuelta al layout, foco del plan"
+  },
+  {
+   "minuto": 9,
+   "nivel": 2,
+   "motivo": "grabación de compra en Hostinger, flechas"
+  },
+  {
+   "minuto": 10,
+   "nivel": 3,
+   "motivo": "4 flechas y 2 rectángulos"
+  },
+  {
+   "minuto": 11,
+   "nivel": 2,
+   "motivo": "grabación larga sin gráficos"
+  },
+  {
+   "minuto": 12,
+   "nivel": 2,
+   "motivo": "zoom ×1.92"
+  },
+  {
+   "minuto": 13,
+   "nivel": 2,
+   "motivo": "zoom ×1.67"
+  },
+  {
+   "minuto": 14,
+   "nivel": 2,
+   "motivo": "presentador, enseña el móvil"
+  },
+  {
+   "minuto": 15,
+   "nivel": 3,
+   "motivo": "maqueta inclinada y galería de webs"
+  },
+  {
+   "minuto": 16,
+   "nivel": 3,
+   "motivo": "foco + zoom"
+  },
+  {
+   "minuto": 17,
+   "nivel": 4,
+   "motivo": "vídeo IA en tarjeta con subtítulos"
+  },
+  {
+   "minuto": 18,
+   "nivel": 2,
+   "motivo": "grabación"
+  },
+  {
+   "minuto": 19,
+   "nivel": 2,
+   "motivo": "flecha, maqueta"
+  },
+  {
+   "minuto": 20,
+   "nivel": 3,
+   "motivo": "foco + zooms"
+  },
+  {
+   "minuto": 21,
+   "nivel": 3,
+   "motivo": "zoom in/out"
+  },
+  {
+   "minuto": 22,
+   "nivel": 3,
+   "motivo": "flecha, foco"
+  },
+  {
+   "minuto": 23,
+   "nivel": 3,
+   "motivo": "flechas, foco + zoom en dos tiempos"
+  },
+  {
+   "minuto": 24,
+   "nivel": 2,
+   "motivo": "zoom-out, scroll"
+  },
+  {
+   "minuto": 25,
+   "nivel": 2,
+   "motivo": "dos flechas"
+  },
+  {
+   "minuto": 26,
+   "nivel": 3,
+   "motivo": "maqueta, zoom, vídeo IA en el panel"
+  },
+  {
+   "minuto": 27,
+   "nivel": 2,
+   "motivo": "vídeo IA en el panel"
+  },
+  {
+   "minuto": 28,
+   "nivel": 4,
+   "motivo": "pantalla del canal, página YouTube con destello, b-roll, lista verde"
+  },
+  {
+   "minuto": 29,
+   "nivel": 4,
+   "motivo": "b-roll, páginas de Audible, foco en franja"
+  },
+  {
+   "minuto": 30,
+   "nivel": 4,
+   "motivo": "tarjeta YouTube, pantalla inclinada, caja de comentario tecleada"
+  },
+  {
+   "minuto": 31,
+   "nivel": 2,
+   "motivo": "maqueta y despedida en seco"
+  }
+ ],
+ "ritmo_informacion": {
+  "elemento_nuevo_cada_s": {
+   "mediana": 5.8,
+   "p90": 35.3,
+   "n_eventos": 165,
+   "metodo": "cortes + zooms de panel + flechas + focos + entradas de gráficos/textos fechados"
+  },
+  "que_se_recorta": "esperas de carga y pasos repetidos de la web (jump cuts dentro del panel, p. ej. 2:41.36 y 20:31.50)",
+  "como_se_resume": "pasos de la web en saltos; la teoría (costes, VPS) en escenas gráficas"
+ },
+ "estructura": [
+  {
+   "desde": "0:00",
+   "hasta": "0:45.32",
+   "parte": "gancho + agenda",
+   "que_pasa": "tarjeta 3D, 4 píldoras, CTA like"
+  },
+  {
+   "desde": "0:45.32",
+   "hasta": "0:47.0",
+   "parte": "separador",
+   "que_pasa": "corte a negro @ADRIANS + glitch"
+  },
+  {
+   "desde": "0:47.0",
+   "hasta": "2:29.3",
+   "parte": "contexto: coste del vídeo IA",
+   "que_pasa": "carrusel, rejilla, árbol, barras, b-roll"
+  },
+  {
+   "desde": "2:29.3",
+   "hasta": "7:11.4",
+   "parte": "la herramienta",
+   "que_pasa": "pantalla partida, flechas, lista, zoom al resultado, barras v2"
+  },
+  {
+   "desde": "7:08.1",
+   "hasta": "7:11.4",
+   "parte": "CTA/patrocinio",
+   "que_pasa": "ENLACE EN LA DESCRIPCIÓN (Hostinger)"
+  },
+  {
+   "desde": "7:11.4",
+   "hasta": "8:24.6",
+   "parte": "qué es un VPS",
+   "que_pasa": "transición desenfocada, logo morph, diagrama"
+  },
+  {
+   "desde": "8:24.6",
+   "hasta": "14:33.4",
+   "parte": "instalación en Hostinger",
+   "que_pasa": "grabación con flechas, rectángulos, foco, zooms"
+  },
+  {
+   "desde": "14:33.4",
+   "hasta": "27:54",
+   "parte": "cómo funciona",
+   "que_pasa": "maquetas, vídeo IA, estilos, guion, focos y zooms"
+  },
+  {
+   "desde": "27:54",
+   "hasta": "30:12",
+   "parte": "números",
+   "que_pasa": "canal nuevo, AdSense/afiliación (lista verde), Audible"
+  },
+  {
+   "desde": "30:12",
+   "hasta": "31:47.6",
+   "parte": "CTA y cierre",
+   "que_pasa": "comentarios con el nombre del canal, despedida «chao»"
+  }
+ ],
+ "intro": {
+  "duracion_s": 45.32,
+  "orden": [
+   "presentador con zoom-out (sin cold open)",
+   "tarjeta 3D del canal detrás de él",
+   "agenda en 4 píldoras",
+   "CTA like hablado",
+   "separador negro @ADRIANS + glitch"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 24,
+    "t": "0:00.00",
+    "que_se_ve": "presentador plano ancho frontal",
+    "origen": "rodaje",
+    "camara": "fija",
+    "zoom_velocidad": "zoom-out de cerrado a abierto en 24 f",
+    "texto": null,
+    "motion_graphic": null,
+    "sfx": null,
+    "musica": "lo-fi entra en 0:00 a ≈−46 dB",
+    "voz": "«He creado un canal de YouTube»"
+   },
+   {
+    "f0": 24,
+    "f1": 42,
+    "t": "0:00.96",
+    "que_se_ve": "tarjeta 3D de YouTube entra por la izquierda detrás de él (miniatura 'HISTÓRICO' f26–31)",
+    "origen": "gráfico + capturas",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "PATRÓN ORO (de la página)",
+    "motion_graphic": "S07",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«utilizando Claude»"
+   },
+   {
+    "f0": 42,
+    "f1": 226,
+    "t": "0:01.68",
+    "que_se_ve": "tarjeta quieta con la página del canal IA",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": null,
+    "motion_graphic": "S07",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«mi propia herramienta… espectacular»"
+   },
+   {
+    "f0": 226,
+    "f1": 234,
+    "t": "0:09.04",
+    "que_se_ve": "baja la interfaz del guion",
+    "origen": "captura",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": null,
+    "motion_graphic": "S25",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«genera el guión»"
+   },
+   {
+    "f0": 362,
+    "f1": 370,
+    "t": "0:14.48",
+    "que_se_ve": "baja el vídeo resultado",
+    "origen": "captura",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": null,
+    "motion_graphic": "S25",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«finalmente va a crear el vídeo»"
+   },
+   {
+    "f0": 455,
+    "f1": 469,
+    "t": "0:18.20",
+    "que_se_ve": "tarjeta sale por la izquierda con destello blanco",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": null,
+    "motion_graphic": "S07/S24",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«lo siguiente»"
+   },
+   {
+    "f0": 492,
+    "f1": 501,
+    "t": "0:19.68",
+    "que_se_ve": "píldora 'Crear la herramienta'",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "Crear la herramienta",
+    "motion_graphic": "S08",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«Primero, cómo he hecho…»"
+   },
+   {
+    "f0": 571,
+    "f1": 582,
+    "t": "0:22.84",
+    "que_se_ve": "píldora 'Herramienta gratis'",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "Herramienta gratis",
+    "motion_graphic": "S08",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«te voy a regalar»"
+   },
+   {
+    "f0": 706,
+    "f1": 716,
+    "t": "0:28.25",
+    "que_se_ve": "píldora 'Cómo funciona'",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "Cómo funciona",
+    "motion_graphic": "S08",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«explicar cómo funciona»"
+   },
+   {
+    "f0": 775,
+    "f1": 785,
+    "t": "0:31.00",
+    "que_se_ve": "píldora 'Ganar dinero'",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": "Ganar dinero",
+    "motion_graphic": "S08",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«finalmente… números»"
+   },
+   {
+    "f0": 923,
+    "f1": 930,
+    "t": "0:36.92",
+    "que_se_ve": "las 4 se funden",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "-",
+    "texto": null,
+    "motion_graphic": "S08",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«ganar dinero»"
+   },
+   {
+    "f0": 930,
+    "f1": 1133,
+    "t": "0:37.20",
+    "que_se_ve": "presentador solo",
+    "origen": "rodaje",
+    "camara": "fija",
+    "zoom_velocidad": "creep ≈−0,14 %/s (medir_zoom 18.8–44.0)",
+    "texto": null,
+    "motion_graphic": null,
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«no dudes en dejar un like… empezamos con»"
+   },
+   {
+    "f0": 1133,
+    "f1": 1161,
+    "t": "0:45.32",
+    "que_se_ve": "negro con @ADRIANS",
+    "origen": "gráfico",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": "@ADRIANS",
+    "motion_graphic": "S09",
+    "sfx": "ding tonal 45.36 y 45.62",
+    "musica": "cae (banda alta casi en silencio antes del ding)",
+    "voz": "-"
+   },
+   {
+    "f0": 1161,
+    "f1": 1169,
+    "t": "0:46.44",
+    "que_se_ve": "glitch RGB",
+    "origen": "gráfico",
+    "camara": "-",
+    "zoom_velocidad": "-",
+    "texto": null,
+    "motion_graphic": "S09",
+    "sfx": "glitch 46.34",
+    "musica": "vuelve",
+    "voz": "-"
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "no hay título del vídeo; la cabecera es el corte a negro con el @ de Instagram (S09)",
+   "fuente": "sans negrita condensada (Roboto Condensed 900, 0,17)",
+   "color": "#ffffff sobre #000000",
+   "duracion_f": 36,
+   "sonido": "ding tonal + glitch"
+  },
+  "primer_plano_hablando_s": 0.0
+ },
+ "catalogo_animaciones": [
+  {
+   "id": "S01",
+   "nombre": "layout_pantalla_webcam",
+   "que_es": "Pantalla partida fija: grabación de pantalla grande a la izquierda y webcam del presentador en vertical a la derecha, sobre fondo degradado dorado. Es el 'plano base' del 62 % del vídeo (mismo nombre que A01 de 2026-12-01; aquí el fondo es dorado y no granate).",
+   "capas_atras_adelante": [
+    "fondo degradado radial dorado (#925a00 centro-izq → #301b03/#352006 esquinas)",
+    "panel grabación x14–1332 y12–1068 (1318×1056) con borde claro 1–2 px #e2e0dc/#ada6a1",
+    "webcam x1345–1908 y131–949 (≈564×819) mismo borde",
+    "gráficos encima del panel (flechas, foco, zoom)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3733,
+      "que_cambia": "única entrada animada (2:29.32): la webcam entra desde la derecha y el panel desliza desde la izquierda",
+      "x_px": "borde izq. webcam: 12→1343 (f3733→f3768); borde der. panel 23→1332",
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": "desenfoque de movimiento en el pico"
+     },
+     {
+      "f": 3741,
+      "que_cambia": "aceleración: borde webcam 108→184 px/f…",
+      "x_px": 144
+     },
+     {
+      "f": 3749,
+      "que_cambia": "pico de velocidad ≈57 px/f",
+      "x_px": 481
+     },
+     {
+      "f": 3757,
+      "que_cambia": "deceleración",
+      "x_px": 1021
+     },
+     {
+      "f": 3767,
+      "que_cambia": "asentado (1342→1343 en f3768)",
+      "x_px": 1342
+     }
+    ],
+    "permanencia": {
+     "f": "segmentos de 9–369 s (el más largo 8:24.6–14:33.4)",
+     "movimiento": "fondo y marcos fijos; solo cambia el contenido del panel (grabación) y la webcam (con jump cuts propios)"
+    },
+    "salida": [
+     {
+      "f": 10785,
+      "que_cambia": "lo normal: corte seco al presentador a pantalla completa o a escena oscura (ej. 7:11.40)"
+     },
+     {
+      "f": 11473,
+      "que_cambia": "variante S18: todo el layout se desenfoca y oscurece hasta negro-gris f11473–f11482 (7:38.92–7:39.28)"
+     },
+     {
+      "f": 7897,
+      "que_cambia": "variante S21: fundido con desenfoque a negro f7897–f7904 (5:15.88–5:16.16)"
+     }
+    ]
+   },
+   "curva": "ease-in-out (entrada 34 f, pico a mitad); salidas por corte (golpe) o por S18/S21",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": {
+    "panel": 97.8,
+    "webcam": 75.8
+   },
+   "posicion": "panel izquierda pegado a 12–14 px del borde; webcam derecha centrada en vertical (y131–949)",
+   "colores_hex": [
+    "#925a00",
+    "#623a04",
+    "#452b05",
+    "#352006",
+    "#301b03",
+    "#e2e0dc",
+    "#ada6a1"
+   ],
+   "degradados": "radial dorado: centro-izquierda #925a00 → esquinas #301b03/#352006; esquina sup-izq #623a04",
+   "sombra": "no apreciable",
+   "borde": "1–2 px claro #e2e0dc (panel) / #ada6a1 (webcam)",
+   "radio_esquina_px": "≈12 (a ojo sobre 1080p)",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«y luego ya entraremos» 149.42–149.86 (entrada animada 149.32)",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "espectrograma no_vocals >4 kHz: solo charles de la música"
+   },
+   "recuento": {
+    "apariciones": 15,
+    "tiempos": [
+     "2:29.6",
+     "3:12.6",
+     "3:36.6",
+     "5:05.4",
+     "6:54.6",
+     "7:11.4",
+     "8:24.6",
+     "15:34.4",
+     "16:03.6",
+     "16:46.6",
+     "17:34.8",
+     "19:06.2",
+     "20:28.0",
+     "24:37.4",
+     "26:35.4"
+    ],
+    "metodo": "clasificación a 5 fps por fracción de anillo dorado >0,15 (scan_feats.npy)"
+   },
+   "por_minuto": 0.47,
+   "ejemplos": [
+    "2:29.32",
+    "8:24.60",
+    "20:28.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "2:28.80",
+    "fin": "2:32.00",
+    "por_que": "la única entrada animada (webcam + panel deslizando, 34 f)"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<LayoutPantallaWebcam pantalla webcam fondo='dorado' entrada='desliza'|'corte'>",
+    "props": {
+     "panel": [
+      14,
+      12,
+      1318,
+      1056
+     ],
+     "webcam": [
+      1345,
+      131,
+      564,
+      819
+     ],
+     "radio": 12,
+     "borde": "1.5px #e2e0dc"
+    },
+    "duraciones_f": {
+     "entrada": 34
+    },
+    "curva": "interpolate(f,[0,34],[…],{easing: Easing.inOut(Easing.cubic)})",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "grabación de pantalla real + webcam real"
+   }
+  },
+  {
+   "id": "S02",
+   "nombre": "zoom_a_zona_grabacion",
+   "que_es": "Zoom de cámara virtual DENTRO del panel de grabación hacia la zona de la que habla (vídeo, tarjeta, fila) y zoom-out de vuelta. Mismo concepto que A21/zoom_a_zona_grabacion de los otros vídeos.",
+   "capas_atras_adelante": [
+    "grabación escalada dentro de la máscara del panel"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 6457,
+      "que_cambia": "4:18.28 empieza a escalar hacia el reproductor (escala 1.00)",
+      "escala": 1.0
+     },
+     {
+      "f": 6466,
+      "que_cambia": "mitad",
+      "escala": "≈1.22"
+     },
+     {
+      "f": 6480,
+      "que_cambia": "casi asentado",
+      "escala": "≈1.45"
+     },
+     {
+      "f": 6490,
+      "que_cambia": "asentado",
+      "escala": 1.51,
+      "x_px": "desplaz. −95 px (escala 1/2)"
+     }
+    ],
+    "permanencia": {
+     "f": "1–6 s",
+     "movimiento": "quieto o con scroll de la propia grabación"
+    },
+    "salida": [
+     {
+      "f": 31706,
+      "que_cambia": "zoom-out (21:08.24): la tarjeta superior se encoge y baja, escala 1→0.76 en ≈20 f",
+      "escala": "1.0→0.76"
+     },
+     {
+      "f": 31723,
+      "que_cambia": "aún moviéndose; asentado ≈f31726"
+     }
+    ]
+   },
+   "curva": "ease-in-out, 30–35 f la entrada, ≈20 f la salida",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 97.8,
+   "posicion": "dentro del panel",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "grabación",
+   "disparador": {
+    "palabra": "«Y ese es el resultado final» 258.20 (zoom 258.28)",
+    "adelanto_ms": 80
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals >4 kHz: pico 258.10 = charles de la música"
+   },
+   "recuento": {
+    "apariciones": 13,
+    "tiempos": [
+     "4:18.2 (×1.51)",
+     "10:24.0 (×1.27)",
+     "12:09.2 (×1.92)",
+     "13:56.0 (×1.67)",
+     "16:39.4 (×1.24)",
+     "18:38.0 (out ×0.77)",
+     "20:33.6 (×1.29)",
+     "21:08.4 (out ×0.76)",
+     "21:10.6 (×1.38)",
+     "21:50.2 (out ×0.72)",
+     "23:50.6 (×1.22→1.61, dos tiempos)",
+     "24:03.6 (out ×0.55)",
+     "26:45.2 (×1.48)"
+    ],
+    "metodo": "diferencia de imagen del panel a 5 fps + ORB/afín (panzoom.py) en cada tramo con movimiento; descartados scrolls (dy sin escala) y cortes de contenido"
+   },
+   "por_minuto": 0.41,
+   "ejemplos": [
+    "4:18.28",
+    "12:09.20",
+    "26:45.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "4:17.80",
+    "fin": "4:20.50",
+    "por_que": "zoom limpio ×1.51 al vídeo resultado, sin foco a la vez"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ZoomZona src escalaFinal=1.5 centro=[x,y] desde=f>",
+    "props": {
+     "escala": "1.24–1.92 (mediana 1.48)",
+     "zoom_out": "0.55–0.77"
+    },
+    "duraciones_f": {
+     "in": 33,
+     "out": 20
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "la grabación"
+   }
+  },
+  {
+   "id": "S03",
+   "nombre": "flecha_roja_dibujada",
+   "que_es": "Flecha roja a mano alzada, vertical, que se dibuja sobre la grabación señalando un botón/zona (y se borra hacia la punta).",
+   "capas_atras_adelante": [
+    "grabación",
+    "trazo rojo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3987,
+      "que_cambia": "aparece un punto en la cola (2:39.48)",
+      "opacidad": 1
+     },
+     {
+      "f": 3991,
+      "que_cambia": "trazo a media altura"
+     },
+     {
+      "f": 3996,
+      "que_cambia": "flecha completa con punta (≈9–10 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "≈50 f (f3996–f4045)",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 4045,
+      "que_cambia": "se borra desde la cola hacia la punta"
+     },
+     {
+      "f": 4053,
+      "que_cambia": "desaparece (≈8 f)"
+     }
+    ]
+   },
+   "curva": "lineal-ease-out en el trazo (write-on), sin rebote",
+   "stagger_f": 0,
+   "parallax_camara": "no (va pegada a la grabación)",
+   "tamano_pct_alto": 17.0,
+   "posicion": "sobre el panel, apuntando hacia abajo a la barra inferior / botón (ej. x≈115 y≈240–300 en la miniatura)",
+   "colores_hex": [
+    "#fd3638"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "trazo 7–8 px, puntas redondas",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "grabación",
+   "disparador": {
+    "palabra": "«para que se entienda» 159.48 → flecha 159.48",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals >4 kHz: sin pico propio (rango 7/8)"
+   },
+   "recuento": {
+    "apariciones": 15,
+    "tiempos": [
+     "2:39.6",
+     "2:48.4",
+     "2:53.8",
+     "4:15.2",
+     "9:55.4",
+     "10:01.2",
+     "10:13.6",
+     "10:18.8",
+     "19:14.4",
+     "22:39.4",
+     "23:18.6",
+     "23:36.6",
+     "24:06.0",
+     "25:49.4",
+     "25:52.0"
+    ],
+    "metodo": "máscara de rojo saturado a 5 fps dentro del panel (feat5.npy) + verificación en hojas"
+   },
+   "por_minuto": 0.47,
+   "ejemplos": [
+    "2:39.48",
+    "9:55.40",
+    "25:49.40"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "2:39.30",
+    "fin": "2:42.30",
+    "por_que": "entrada y salida completas, aislada"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<FlechaMano path='M… ' color='#fd3638' grosor={8}/> con strokeDasharray",
+    "props": {
+     "alto_px": 184,
+     "ancho_px": 32
+    },
+    "duraciones_f": {
+     "dibujar": 10,
+     "quieta": 50,
+     "borrar": 8
+    },
+    "curva": "interpolate(…, Easing.out(Easing.quad)) sobre strokeDashoffset",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "trazo vectorial propio (SVG)"
+   }
+  },
+  {
+   "id": "S04",
+   "nombre": "rectangulo_rojo_dibujado",
+   "que_es": "Rectángulo redondeado rojo a mano que rodea una opción de la web y se dibuja en sentido horario.",
+   "capas_atras_adelante": [
+    "grabación",
+    "trazo rojo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 15910,
+      "que_cambia": "empieza en la esquina sup-izq (10:36.40)"
+     },
+     {
+      "f": 15922,
+      "que_cambia": "lado superior completo"
+     },
+     {
+      "f": 15923,
+      "que_cambia": "baja por el lado derecho…"
+     },
+     {
+      "f": 15945,
+      "que_cambia": "rectángulo cerrado: bbox x216–677 y487–652"
+     }
+    ],
+    "permanencia": {
+     "f": "≈30 f",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 15976,
+      "que_cambia": "se des-dibuja en sentido contrario (vuelve hacia el inicio)"
+     },
+     {
+      "f": 15984,
+      "que_cambia": "queda lado izq + parte del superior"
+     },
+     {
+      "f": 15996,
+      "que_cambia": "desaparece en la esquina sup-izq (≈20 f)"
+     }
+    ]
+   },
+   "curva": "write-on ease-out, des-dibujado lineal",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 15.3,
+   "posicion": "sobre la opción de la web (x216–677, y487–652)",
+   "colores_hex": [
+    "#f64042"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "trazo ≈7 px",
+   "radio_esquina_px": "≈10",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "grabación (web blanca)",
+   "disparador": {
+    "palabra": "la opción que nombra (escáner de malware)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals >4 kHz: pico 636.50 es de la música (rango 6/9)"
+   },
+   "recuento": {
+    "apariciones": 2,
+    "tiempos": [
+     "10:36.4",
+     "10:46.2"
+    ],
+    "metodo": "máscara de rojo a 5 fps + hojas a 1 s"
+   },
+   "por_minuto": 0.06,
+   "ejemplos": [
+    "10:36.40",
+    "10:46.20",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "10:36.20",
+    "fin": "10:40.00",
+    "por_que": "entrada y salida enteras"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RectanguloMano x y w h color='#f64042'/> con strokeDashoffset",
+    "props": {},
+    "duraciones_f": {
+     "dibujar": 35,
+     "quieto": 30,
+     "borrar": 20
+    },
+    "curva": "Easing.out(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "SVG propio"
+   }
+  },
+  {
+   "id": "S05",
+   "nombre": "foco_oscurecer_resto",
+   "que_es": "Se oscurece todo el contenido del panel (o de la tarjeta de página) salvo la fila/tarjeta de la que habla, que queda a brillo normal; a menudo combinado con S02 (zoom a esa fila). Igual idea que A36 'foco' de 2026-12-01.",
+   "capas_atras_adelante": [
+    "grabación",
+    "capa negra semitransparente con agujero",
+    "zona resaltada (copia a brillo normal, en la variante blanca sube un poco con sombra)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 24989,
+      "que_cambia": "16:39.56: el resto empieza a oscurecerse (luminancia del panel 11→6)",
+      "opacidad": "capa 0→"
+     },
+     {
+      "f": 24993,
+      "que_cambia": "luminancia 5→4"
+     },
+     {
+      "f": 24999,
+      "que_cambia": "luminancia 2 = asentado (≈10 f)",
+      "opacidad": "≈0.8"
+     }
+    ],
+    "permanencia": {
+     "f": "2–25 s",
+     "movimiento": "a veces el zoom S02 empieza dentro (16:39.4 ×1.24)"
+    },
+    "salida": [
+     {
+      "f": 33441,
+      "que_cambia": "22:17.64: la capa se va (luminancia 5→12)"
+     },
+     {
+      "f": 33461,
+      "que_cambia": "luminancia 20 = brillo normal (≈20 f, ease-in-out)"
+     }
+    ]
+   },
+   "variantes": {
+    "pagina_blanca": "29:48.80 (f44720–f44735, 15 f): una página blanca de Audible pasa a gris y una franja ('Información del programa de Asociados') queda blanca, con sombra"
+   },
+   "curva": "ease-out 10 f al entrar; ease-in-out 20 f al salir",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "zona resaltada 8–20 % del alto",
+   "posicion": "la fila de la que habla",
+   "colores_hex": [
+    "#000000 (capa)",
+    "#030303 (resultado medio del panel oscurecido)"
+   ],
+   "degradados": null,
+   "sombra": "en la variante blanca, sombra suave bajo la franja",
+   "borde": "no",
+   "radio_esquina_px": "el de la fila de la web",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "grabación",
+   "disparador": {
+    "palabra": "«Para crear un estilo» 997.73 → foco 998.8",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: picos a ±0,1 s son charles de la música"
+   },
+   "recuento": {
+    "apariciones": 8,
+    "tiempos": [
+     "8:42.2",
+     "16:38.8",
+     "17:36.8",
+     "20:17.2",
+     "20:33.2",
+     "22:11.0",
+     "23:49.8",
+     "29:48.8"
+    ],
+    "metodo": "caída de luminancia media del panel ≥38 % sostenida (feat5.npy) + revisión de un fotograma antes/después de cada candidato (foco_cands.jpg); descartados los modales propios de la web (9:11, 10:15.6, 10:48.2)"
+   },
+   "por_minuto": 0.25,
+   "ejemplos": [
+    "16:39.56",
+    "20:33.20",
+    "29:48.80"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "20:33.00",
+    "fin": "20:36.50",
+    "por_que": "foco + zoom a la fila a la vez, el uso típico"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Foco rect={[x,y,w,h]} opacidad={0.8}/> (máscara con agujero redondeado)",
+    "props": {
+     "opacidad_resto": 0.8
+    },
+    "duraciones_f": {
+     "in": 10,
+     "out": 20
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "la grabación"
+   }
+  },
+  {
+   "id": "S06",
+   "nombre": "lista_tipografica_numerada",
+   "que_es": "Lista numerada que se construye ítem a ítem: número en color + palabra clave en blanco, grande, a la izquierda. Variante A sobre el panel desenfocado y casi negro (número dorado); variante B sobre el presentador (número verde). Mismo nombre que A20 de 2026-12-01.",
+   "capas_atras_adelante": [
+    "grabación desenfocada y oscurecida (A) / presentador (B)",
+    "número",
+    "texto"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4886,
+      "que_cambia": "A 3:15.44: el panel se oscurece y desenfoca hasta casi negro (#030303) en ≈18 f",
+      "blur_px": "0→≈20"
+     },
+     {
+      "f": 4892,
+      "que_cambia": "«1.» dorado aparece en fundido (opacidad 0→1, ≈6 f)",
+      "x_px": 285,
+      "y_px": 440
+     },
+     {
+      "f": 4919,
+      "que_cambia": "«Más barato» entra con fundido + desenfoque→nítido (f4919–f4924, 5 f)",
+      "blur_px": "≈8→0"
+     },
+     {
+      "f": 5061,
+      "que_cambia": "«2.» fundido + blur f5061–f5066 (5 f) bajo el 1"
+     },
+     {
+      "f": 43267,
+      "que_cambia": "B 28:50.68: «1.» verde sobre el presentador; «AdSense» ≈28:52; «2.» ≈28:56; «Afiliación» ≈28:58"
+     }
+    ],
+    "permanencia": {
+     "f": "A 3:15.4–3:33.6 (455 f); B 28:50.7–29:00.0",
+     "movimiento": "deriva lentísima del bloque de texto"
+    },
+    "salida": [
+     {
+      "f": 5341,
+      "que_cambia": "A: sale con el corte 3:33.64 (golpe)"
+     },
+     {
+      "f": 43500,
+      "que_cambia": "B: sale con el corte 29:00.00 (golpe)"
+     }
+    ]
+   },
+   "curva": "fundido + desenfoque ease-out 5–6 f por elemento",
+   "stagger_f": "número → texto ≈27 f (A: dicho al ritmo de la voz)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": 6.6,
+   "posicion": "izquierda, x≈285 (A) / x≈168 (B), primera línea y≈440 (A) / y≈350 (B); interlineado ≈90 px",
+   "colores_hex": [
+    "#ffffff (texto)",
+    "#b4680b (número dorado, píxel más saturado; a la vista ≈#c47a1c)",
+    "#5eba65 (número verde, variante B)",
+    "#030303 (fondo A)"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Roboto 500",
+      0.672
+     ],
+     [
+      "Inter 600",
+      0.666
+     ],
+     [
+      "Work Sans 600",
+      0.619
+     ]
+    ],
+    "top3_variante_B": [
+     [
+      "Plus Jakarta Sans 600",
+      0.377
+     ],
+     [
+      "Roboto 500",
+      0.342
+     ],
+     [
+      "Lexend 600",
+      0.336
+     ]
+    ],
+    "peso": "600 (semibold)",
+    "tracking": "normal",
+    "mayusculas": "no (tipo frase)",
+    "juicio": "sans geométrica semibold tipo Inter/Plus Jakarta; número en el mismo peso"
+   },
+   "fondo": "bruto desenfocado (A) / presentador detrás (B)",
+   "disparador": {
+    "palabra": "«primera» 195.86 → «1.» 195.68; «barato» 197.52 → texto 196.76",
+    "adelanto_ms": -180
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: sin pico a ±0,25 s"
+   },
+   "recuento": {
+    "apariciones": 2,
+    "tiempos": [
+     "3:15.44",
+     "28:50.68"
+    ],
+    "metodo": "hojas a 1 s completas (seg1s_01–16) + 1 f"
+   },
+   "por_minuto": 0.06,
+   "ejemplos": [
+    "3:15.44",
+    "3:22.44",
+    "28:50.68"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "3:15.00",
+    "fin": "3:34.00",
+    "por_que": "el oscurecido del panel + dos ítems enteros"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ListaNumerada items={[{n:'1.',t:'Más barato'},…]} colorNumero='#c47a1c' fondo='desenfoque'/>",
+    "props": {
+     "tam_px": 70,
+     "interlineado": 90
+    },
+    "duraciones_f": {
+     "oscurecer_fondo": 18,
+     "numero": 6,
+     "texto": 5
+    },
+    "curva": "Easing.out(Easing.cubic) sobre opacidad y blur 8→0",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "solo tipografía"
+   }
+  },
+  {
+   "id": "S07",
+   "nombre": "tarjeta_youtube_3d_detras_presentador",
+   "que_es": "Gancho: una tarjeta grande (maqueta de la página de YouTube de su canal IA) en perspectiva 3D entra por la izquierda DETRÁS del presentador recortado (rotoscopia), con el fondo del set desenfocado; su contenido cambia deslizando (S25) y sale por la izquierda con destello blanco. Pariente de M04 tarjeta_captura_detras_presentador.",
+   "capas_atras_adelante": [
+    "set desenfocado",
+    "tarjeta 3D (radio ≈40)",
+    "presentador recortado"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "presentador en plano ancho con zoom-out rápido de cerrado a abierto f0–f24 (0.96 s)"
+     },
+     {
+      "f": 24,
+      "que_cambia": "la tarjeta entra desde la izquierda con mucho desenfoque de movimiento",
+      "blur_px": "≈40 horizontal"
+     },
+     {
+      "f": 26,
+      "que_cambia": "primero enseña una miniatura 'HISTÓRICO' (f26–f31)"
+     },
+     {
+      "f": 42,
+      "que_cambia": "asentada: página de YouTube 'PATRÓN ORO', canal 'Las Finanzas De Adrián', x125–1200 y155–805",
+      "rotacion_deg": "≈15–20 en Y (a ojo)"
+     }
+    ],
+    "permanencia": {
+     "f": "f42–f455 (16.5 s)",
+     "movimiento": "deriva lenta; cambios de contenido f226–f234 y f362–f365 (S25)"
+    },
+    "salida": [
+     {
+      "f": 455,
+      "que_cambia": "sale hacia la izquierda con desenfoque"
+     },
+     {
+      "f": 457,
+      "que_cambia": "destello blanco en el contenido"
+     },
+     {
+      "f": 469,
+      "que_cambia": "fuera (≈14 f)"
+     }
+    ]
+   },
+   "curva": "ease-out rápido (≈18 f) con blur de movimiento; salida ease-in ≈14 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 60.2,
+   "posicion": "izquierda-centro, detrás del hombro del presentador",
+   "colores_hex": [
+    "interfaz de YouTube oscura"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "no",
+   "radio_esquina_px": "≈40",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "presentador delante, set desenfocado detrás",
+   "disparador": {
+    "palabra": "«He creado un canal de YouTube» 0.00–1.04 → entrada 0.96",
+    "adelanto_ms": -80
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "sfx_hoja_00 #1–#2: rayas verticales iguales a la música"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "0:00.96"
+    ],
+    "metodo": "hojas a 1 s"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "0:00.96",
+    "0:09.04",
+    "0:14.48"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "0:00.00",
+    "fin": "0:19.00",
+    "por_que": "gancho entero: entrada, dos cambios y salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TarjetaDetrasPresentador mate='presentador_alpha.webm' contenido={[img1,img2,img3]} rotY={18}/>",
+    "props": {
+     "radio": 40
+    },
+    "duraciones_f": {
+     "zoom_out_presentador": 24,
+     "entrada": 18,
+     "salida": 14
+    },
+    "curva": "spring({damping: 200}) ≈ ease-out sin rebote",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "capturas de su canal IA (YouTube) + recorte del presentador (rotoscopia)"
+   }
+  },
+  {
+   "id": "S08",
+   "nombre": "pildoras_3d_detras_presentador",
+   "que_es": "Agenda del vídeo: 4 píldoras blancas inclinadas en 3D con icono gris oscuro (estilo Tabler) + texto, que aparecen de una en una alrededor del presentador y DETRÁS de él (el micro y la cabeza las tapan). Mismo concepto que M10 pildoras_agenda_flotantes.",
+   "capas_atras_adelante": [
+    "set",
+    "píldoras",
+    "presentador recortado"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 492,
+      "que_cambia": "«Crear la herramienta» (varita) entra deslizando en horizontal con desenfoque de movimiento + fundido",
+      "x_px": "388–876",
+      "y_px": "265–393"
+     },
+     {
+      "f": 501,
+      "que_cambia": "asentada (≈10 f)"
+     },
+     {
+      "f": 571,
+      "que_cambia": "«Herramienta gratis» (regalo) f571–f582",
+      "x_px": "1176–1820",
+      "y_px": "608–793"
+     },
+     {
+      "f": 706,
+      "que_cambia": "«Cómo funciona» (play) ≈28.25 s",
+      "x_px": "168–705",
+      "y_px": "520–700"
+     },
+     {
+      "f": 775,
+      "que_cambia": "«Ganar dinero» (bolsa de dinero) ≈31.0 s",
+      "x_px": "1132–1542",
+      "y_px": "350–482"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta f923",
+     "movimiento": "flotación leve"
+    },
+    "salida": [
+     {
+      "f": 923,
+      "que_cambia": "las cuatro se funden a la vez"
+     },
+     {
+      "f": 930,
+      "que_cambia": "fuera (≈7 f)"
+     }
+    ]
+   },
+   "curva": "ease-out ≈10 f con blur de movimiento horizontal; salida fundido lineal 7 f",
+   "stagger_f": "por la voz: 79, 135 y 69 f",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "11.9–17.1 (128–185 px)",
+   "posicion": "en cruz alrededor del presentador (arriba-izq, abajo-der, abajo-izq, arriba-der)",
+   "colores_hex": [
+    "#e6e4e0 (relleno)",
+    "#302e2a (texto e icono)"
+   ],
+   "degradados": "brillo suave de arriba",
+   "sombra": "suave difusa",
+   "borde": "no",
+   "radio_esquina_px": "píldora completa (alto/2)",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Caveat 600",
+      0.03
+     ],
+     [
+      "Cormorant Garamond 700",
+      -0.078
+     ],
+     [
+      "Bodoni Moda 500",
+      -0.127
+     ]
+    ],
+    "peso": "500–600",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "fuente_rotulo falla por la perspectiva; a ojo es sans geométrica tipo Inter/SF Pro medium"
+   },
+   "fondo": "presentador delante",
+   "disparador": {
+    "palabra": "«Primero» 19.32/«cómo» 19.86 → 19.68; «regalar» 23.40 → 22.84; «explicar» 28.60 → 28.25; «finalmente» 30.80 → 31.0",
+    "adelanto_ms": -350
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "sfx_hoja_00 #9–#20: rayas a 0,53 s regulares = charles de la música"
+   },
+   "recuento": {
+    "apariciones": 4,
+    "tiempos": [
+     "0:19.68",
+     "0:22.84",
+     "0:28.25",
+     "0:31.00"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.13,
+   "ejemplos": [
+    "0:19.68",
+    "0:22.84",
+    "0:31.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "0:19.20",
+    "fin": "0:37.40",
+    "por_que": "las cuatro y la salida conjunta"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PildoraAgenda icono texto rotY rotX posicion detrasDe='presentador'/>",
+    "props": {
+     "alto_px": [
+      128,
+      185
+     ],
+     "rot": "≈15–25° en Y (a ojo)"
+    },
+    "duraciones_f": {
+     "entrada": 10,
+     "salida": 7
+    },
+    "curva": "Easing.out(Easing.cubic) + blur de movimiento 12→0",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "iconos de línea tipo Tabler Icons (wand, gift, player-play, moneybag)"
+   }
+  },
+  {
+   "id": "S09",
+   "nombre": "corte_a_negro_handle_glitch",
+   "que_es": "Separador gancho→cuerpo: corte seco a negro con «@ADRIANS» (glifo de Instagram + texto blanco), golpe tonal, y salida con glitch RGB a la siguiente escena. Pariente de A35 corte_a_negro_golpe.",
+   "capas_atras_adelante": [
+    "negro #000",
+    "texto blanco"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1133,
+      "que_cambia": "corte seco a negro con el texto ya puesto (0:45.32), sin animación",
+      "x_px": "661–1327",
+      "y_px": "476–601",
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": "f1133–f1160 (28 f)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 1161,
+      "que_cambia": "glitch: franjas verticales desplazadas + destellos de fondo rojo oscuro/rojo/verde/azul/marino/oliva"
+     },
+     {
+      "f": 1168,
+      "que_cambia": "fin del glitch (8 f)"
+     },
+     {
+      "f": 1169,
+      "que_cambia": "escena oscura del carrusel"
+     }
+    ]
+   },
+   "curva": "golpe (entrada) + glitch 8 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 11.6,
+   "posicion": "centrado",
+   "colores_hex": [
+    "#000000",
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Roboto Condensed 900",
+      0.166
+     ],
+     [
+      "Oswald 500",
+      0.147
+     ],
+     [
+      "Poppins Black",
+      0.094
+     ]
+    ],
+    "peso": "800–900",
+    "tracking": "normal",
+    "mayusculas": "sí",
+    "juicio": "sans negrita algo condensada; confianza baja"
+   },
+   "fondo": "liso negro",
+   "disparador": {
+    "palabra": "«empezamos» 44.36 / «con» 45.18 → corte 45.32",
+    "adelanto_ms": 140
+   },
+   "sonido": {
+    "tipo": "golpe tonal tipo ding (dos ataques 45.36 y 45.62, rayas horizontales armónicas) + ráfaga de ruido glitch 46.34–46.6",
+    "f": [
+     1134,
+     1140,
+     1158
+    ],
+    "confirmado_en": "sfx_hoja_00 #22–#24 y sfx_hoja_01 #25"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "0:45.32"
+    ],
+    "metodo": "cortes.json + 1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "0:45.32",
+    "0:46.44",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "0:45.00",
+    "fin": "0:47.20",
+    "por_que": "único; con su sonido"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CorteNegroHandle texto='@ADRIANS' icono='instagram'/> + <GlitchRGB dur={8}/>",
+    "props": {},
+    "duraciones_f": {
+     "negro": 28,
+     "glitch": 8
+    },
+    "curva": "golpe",
+    "sonido": "ding tonal +5,9 dB sobre la voz (sfx.json) y glitch −1,7 dB",
+    "de_donde_salen_iconos_logos_imagenes": "glifo de Instagram (logo de marca)"
+   }
+  },
+  {
+   "id": "S10",
+   "nombre": "carrusel_tarjetas_video",
+   "que_es": "Tres tarjetas de vídeo redondeadas en abanico sobre fondo oscuro: la central delante, las laterales salen de detrás.",
+   "capas_atras_adelante": [
+    "fondo degradado oscuro #1b1c1f/#151619/#0a0b0e",
+    "tarjetas laterales",
+    "tarjeta central"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1176,
+      "que_cambia": "la central entra con desenfoque→nítido + escala desde el centro",
+      "blur_px": "≈20→0",
+      "escala": "≈0.9→1"
+     },
+     {
+      "f": 1188,
+      "que_cambia": "las laterales se abren desde detrás"
+     },
+     {
+      "f": 1200,
+      "que_cambia": "asentado (24 f); central x552–1372 y305–768"
+     }
+    ],
+    "permanencia": {
+     "f": "f1200–f1574",
+     "movimiento": "deriva leve; encima S11 y S12"
+    },
+    "salida": [
+     {
+      "f": 1574,
+      "que_cambia": "suben y se desenfocan"
+     },
+     {
+      "f": 1584,
+      "que_cambia": "fuera (10 f)"
+     }
+    ]
+   },
+   "curva": "ease-out 24 f / ease-in 10 f",
+   "stagger_f": "≈12 (central→laterales)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": 42.9,
+   "posicion": "centro",
+   "colores_hex": [
+    "#1b1c1f",
+    "#151619",
+    "#0a0b0e"
+   ],
+   "degradados": "lineal oscuro de arriba-izq a abajo-der",
+   "sombra": "suave",
+   "borde": "no",
+   "radio_esquina_px": "≈30",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "tras el glitch (0:47.04)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno propio (la cola del glitch)",
+    "f": null,
+    "confirmado_en": "sfx_hoja_01 #25"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "0:47.04"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "0:47.04",
+    "0:55.44",
+    "1:02.96"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "0:46.40",
+    "fin": "1:03.40",
+    "por_que": "entrada, dólares, tinte rojo y salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CarruselTarjetas videos={[a,b,c]}/>",
+    "props": {
+     "radio": 30
+    },
+    "duraciones_f": {
+     "in": 24,
+     "out": 10
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "clips de vídeo IA"
+   }
+  },
+  {
+   "id": "S11",
+   "nombre": "glifos_dolar_stagger",
+   "que_es": "Racimos de «$» gris/blanco de varios tamaños que brotan encima de las tarjetas, uno tras otro.",
+   "capas_atras_adelante": [
+    "tarjetas S10",
+    "racimos $"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1386,
+      "que_cambia": "primer racimo (0:55.44) con escala+fundido"
+     },
+     {
+      "f": 1394,
+      "que_cambia": "segundo (+8 f)"
+     },
+     {
+      "f": 1402,
+      "que_cambia": "tercero (+8 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "≈180 f",
+     "movimiento": "flotan; se tiñen de rojo con S12"
+    },
+    "salida": [
+     {
+      "f": 1574,
+      "que_cambia": "se van con las tarjetas (S10)"
+     }
+    ]
+   },
+   "curva": "ease-out ≈6 f por racimo",
+   "stagger_f": 8,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈5–9 por glifo",
+   "posicion": "encima de cada tarjeta",
+   "colores_hex": [
+    "gris/blanco; en rojo durante S12"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "800",
+    "tracking": "-",
+    "mayusculas": "-",
+    "juicio": "glifo $ de una sans negrita"
+   },
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«dinero» 55.92 → 55.44",
+    "adelanto_ms": -480
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals >4 kHz: pico de la música"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "0:55.44"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "0:55.44",
+    "—",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "0:55.20",
+    "fin": "0:57.00",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RacimoDolares n={3} stagger={8}/>",
+    "props": {},
+    "duraciones_f": {
+     "in": 6
+    },
+    "curva": "spring({damping: 200})",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "tipografía"
+   }
+  },
+  {
+   "id": "S12",
+   "nombre": "tinte_rojo_golpe",
+   "que_es": "Todo el gráfico se tiñe de rojo de golpe y se va apagando (énfasis negativo: 'caro').",
+   "capas_atras_adelante": [
+    "escena",
+    "capa roja multiplicada"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1529,
+      "que_cambia": "tinte rojo entra en 2 f (1:01.16)"
+     },
+     {
+      "f": 1531,
+      "que_cambia": "máximo"
+     }
+    ],
+    "permanencia": {
+     "f": "-",
+     "movimiento": "decae"
+    },
+    "salida": [
+     {
+      "f": 1580,
+      "que_cambia": "vuelta a neutro (≈2 s de caída)"
+     }
+    ]
+   },
+   "curva": "golpe + decaimiento ease-out 49 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "rojo saturado en tarjetas y $"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«relativamente» 61.24 / «caras» 61.98 → 61.16",
+    "adelanto_ms": -80
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: pico 61.14 de 0,10 s, rango 5/7 = música"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "1:01.16"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "1:01.16",
+    "—",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "1:01.00",
+    "fin": "1:03.40",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TinteRojo desde=f/> (mix-blend multiply o colorize)",
+    "props": {},
+    "duraciones_f": {
+     "in": 2,
+     "decae": 49
+    },
+    "curva": "Easing.out(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "-"
+   }
+  },
+  {
+   "id": "S13",
+   "nombre": "cuadricula_miniaturas_stagger",
+   "que_es": "Rejilla 4×4 de miniaturas de clips que aparecen una a una en orden de lectura con etiqueta gris «Clips de pocos segundos»; luego se desplaza a la izquierda para dejar sitio a S14.",
+   "capas_atras_adelante": [
+    "fondo oscuro",
+    "miniaturas",
+    "etiqueta"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1590,
+      "que_cambia": "primera miniatura blur-in (≈6 f) mientras la rejilla se recentra (1:03.6)"
+     },
+     {
+      "f": 1592,
+      "que_cambia": "siguiente (+2 f)…"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta f1767",
+     "movimiento": "recentrado lento"
+    },
+    "salida": [
+     {
+      "f": 1767,
+      "que_cambia": "la rejilla se desplaza a la izquierda y encoge (f1767–f1785)"
+     },
+     {
+      "f": 2036,
+      "que_cambia": "sale hacia arriba con el reproductor (f2036–f2043)"
+     }
+    ]
+   },
+   "curva": "ease-out 6 f por miniatura",
+   "stagger_f": 2,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈45 la rejilla",
+   "posicion": "centro → izquierda",
+   "colores_hex": [
+    "#151619",
+    "#c3c4c2 (etiqueta)"
+   ],
+   "degradados": "fondo oscuro",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": "≈6",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "400 + 700 ('pocos segundos' en negrita)",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "sans tipo Inter, cursiva ligera"
+   },
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«clips» (≈1:03.6)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "sfx_hoja_01 #27"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "1:03.60"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "1:03.60",
+    "1:10.68",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "1:03.40",
+    "fin": "1:06.00",
+    "por_que": "stagger completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RejillaMiniaturas cols={4} stagger={2}/>",
+    "props": {},
+    "duraciones_f": {
+     "por_item": 6
+    },
+    "curva": "Easing.out(Easing.cubic) opacidad+blur 10→0",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "fotogramas de vídeos IA"
+   }
+  },
+  {
+   "id": "S14",
+   "nombre": "reproductor_largo_con_flecha",
+   "que_es": "Una línea-flecha fina sale de la rejilla y entra un reproductor de vídeo grande (barra roja de progreso, '10–15 min'): de clips cortos a vídeo largo.",
+   "capas_atras_adelante": [
+    "rejilla S13",
+    "línea",
+    "reproductor"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1767,
+      "que_cambia": "aparece la línea fina a la derecha de la rejilla (1:10.68)"
+     },
+     {
+      "f": 1770,
+      "que_cambia": "el reproductor entra desde la derecha muy desenfocado"
+     },
+     {
+      "f": 1778,
+      "que_cambia": "medio nítido"
+     },
+     {
+      "f": 1785,
+      "que_cambia": "asentado (≈15 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f1785–f2036",
+     "movimiento": "el vídeo se reproduce; miniaturas de la rejilla vuelan hacia el reproductor (1:12.1–1:13.1)"
+    },
+    "salida": [
+     {
+      "f": 2036,
+      "que_cambia": "todo sube y sale por arriba con desenfoque de movimiento"
+     },
+     {
+      "f": 2043,
+      "que_cambia": "fuera (8 f)"
+     }
+    ]
+   },
+   "curva": "ease-out 15 f / ease-in 8 f",
+   "stagger_f": 3,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈27",
+   "posicion": "derecha",
+   "colores_hex": [
+    "rojo de YouTube en la barra"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "1 px claro",
+   "radio_esquina_px": "≈10",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«vídeo de 10–15 minutos» (≈1:10.7)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: pico 70.92 rango 3/8"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "1:10.68"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "1:10.68",
+    "1:12.12",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "1:10.40",
+    "fin": "1:13.40",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Reproductor src duracionTexto='10 - 15 min'/>",
+    "props": {},
+    "duraciones_f": {
+     "in": 15,
+     "out": 8
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "vídeo IA"
+   }
+  },
+  {
+   "id": "S15",
+   "nombre": "arbol_herramientas_conectores",
+   "que_es": "Diagrama en árbol: ventana de vídeo arriba, de su base salen líneas curvas que se dibujan y se abren a 4 baldosas de herramientas (Kling, Wan, Seedance, Veo) que entran con desenfoque escalonado. Sale con un paneo vertical hacia arriba que trae la siguiente escena (barras S16).",
+   "capas_atras_adelante": [
+    "fondo oscuro",
+    "ventana",
+    "líneas",
+    "baldosas"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2036,
+      "que_cambia": "la ventana sube desde abajo (1:21.44) mientras la escena anterior sale por arriba"
+     },
+     {
+      "f": 2048,
+      "que_cambia": "ventana asentada (12 f)"
+     },
+     {
+      "f": 2050,
+      "que_cambia": "nace la línea en la base de la ventana"
+     },
+     {
+      "f": 2058,
+      "que_cambia": "línea abriéndose en dos ramas"
+     },
+     {
+      "f": 2066,
+      "que_cambia": "ramas completas (16 f)"
+     },
+     {
+      "f": 2074,
+      "que_cambia": "baldosa 1 (Kling) empieza blur-in"
+     },
+     {
+      "f": 2078,
+      "que_cambia": "baldosa 2"
+     },
+     {
+      "f": 2082,
+      "que_cambia": "baldosa 3"
+     },
+     {
+      "f": 2085,
+      "que_cambia": "baldosa 4"
+     },
+     {
+      "f": 2092,
+      "que_cambia": "todas nítidas"
+     }
+    ],
+    "permanencia": {
+     "f": "f2092–f2200",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 2200,
+      "que_cambia": "paneo hacia arriba de toda la escena (1:28.00) con desenfoque"
+     },
+     {
+      "f": 2214,
+      "que_cambia": "las barras S16 asoman por abajo"
+     },
+     {
+      "f": 2220,
+      "que_cambia": "árbol fuera (20 f)"
+     }
+    ]
+   },
+   "curva": "ease-out; líneas write-on 16 f; baldosas 5–6 f cada una",
+   "stagger_f": 4,
+   "parallax_camara": "no",
+   "tamano_pct_alto": {
+    "ventana": 13,
+    "baldosa": 9
+   },
+   "posicion": "ventana centro-arriba, baldosas en fila abajo",
+   "colores_hex": [
+    "#151619",
+    "líneas gris claro",
+    "baldosas #2a2b2f aprox"
+   ],
+   "degradados": null,
+   "sombra": "suave bajo baldosas",
+   "borde": "1 px",
+   "radio_esquina_px": "≈12",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "400",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "etiquetas pequeñas sans bajo los logos"
+   },
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«herramientas» (1:21.4)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: pico 81.24 rango 2/6 margen −1,5 dB = música"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "1:21.44"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "1:21.44",
+    "1:22.00",
+    "1:23.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "1:21.40",
+    "fin": "1:29.00",
+    "por_que": "construcción entera y paneo de salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ArbolConectores raiz hijos={[…]}/> con <path> y strokeDashoffset",
+    "props": {},
+    "duraciones_f": {
+     "raiz": 12,
+     "lineas": 16,
+     "hoja": 6,
+     "paneo_salida": 20
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logos de marca de Kling, Wan, Seedance y Veo"
+   }
+  },
+  {
+   "id": "S16",
+   "nombre": "barras_contador",
+   "que_es": "Gráfico de barras horizontales con cifra que cuenta: cada fila = etiqueta gris pequeña + barra que se llena + valor grande que cuenta a la vez. Las filas nuevas entran arriba y empujan las demás hacia abajo. Título en cursiva de color. Pariente de 'cifra_que_cuenta' + 'barra_progreso' de 2026-12-01.",
+   "capas_atras_adelante": [
+    "fondo oscuro #151619",
+    "pistas de barra",
+    "relleno",
+    "cifra"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2214,
+      "que_cambia": "v1: fila '01:00' (azul) sube desde abajo con desenfoque (1:28.56)"
+     },
+     {
+      "f": 2226,
+      "que_cambia": "asentada"
+     },
+     {
+      "f": 2256,
+      "que_cambia": "nueva pista: punto gris que crece"
+     },
+     {
+      "f": 2262,
+      "que_cambia": "«$10» entra con blur→nítido y la fila azul baja (f2262–f2276)"
+     },
+     {
+      "f": 2300,
+      "que_cambia": "barra blanca al ≈70 %"
+     },
+     {
+      "f": 7915,
+      "que_cambia": "v2 (5:16.60): tras S21, título rojo «CLIPS DE VÍDEO» con blur-in (f7915–f7922)"
+     },
+     {
+      "f": 7985,
+      "que_cambia": "contador 00:00→14:00 y barra azul: 00:15@7989, 01:25@7993, 05:07@7997, 08:44@8001, 10:39@8005, 11:50@8009, 12:37@8013, 13:10@8017, 13:32@8021, 13:47@8025, 13:56@8029, 14:00@8033 (48 f)"
+     },
+     {
+      "f": 8150,
+      "que_cambia": "fila roja $: $15@8158, $121@8166, $174@8174, $196@8182, $206@8190, $210@8198 (48 f)"
+     },
+     {
+      "f": 8294,
+      "que_cambia": "nueva fila 'Tiempo de trabajo' entra arriba y empuja (f8294–f8310)"
+     },
+     {
+      "f": 8318,
+      "que_cambia": "0 HS → 6@8326, 11@8334, 13@8342, 14@8350 (32 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "v1 1:28.6–1:32.1; v2 5:16.6–5:36.2 y 5:54.4–6:19.6 ('IMÁGENES' verde)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 2302,
+      "que_cambia": "corte seco al presentador (1:32.08)"
+     },
+     {
+      "f": 8406,
+      "que_cambia": "corte seco (5:36.24)"
+     }
+    ]
+   },
+   "curva": "contadores ease-out fuerte (≈quint: 80 % del valor en la primera mitad); filas ease-out 12–16 f",
+   "stagger_f": "fila→fila por la voz",
+   "parallax_camara": "no",
+   "tamano_pct_alto": {
+    "cifra": 7.0,
+    "barra": 1.2,
+    "titulo": 4.4
+   },
+   "posicion": "bloque centrado; cifra a la izquierda encima de la barra (v1) o a la derecha al final (v2)",
+   "colores_hex": [
+    "#1878bf (azul duración)",
+    "#dddddf (blanco coste)",
+    "#de0f28 (rojo coste/título)",
+    "#03b891 (verde 'IMÁGENES')",
+    "#151619 (fondo centro)",
+    "#121316 (fondo esquina)"
+   ],
+   "degradados": "fondo lineal oscuro",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": "barra redondeada (alto/2)",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Rubik 700",
+      0.501
+     ],
+     [
+      "Inter 800",
+      0.434
+     ],
+     [
+      "DM Sans 900",
+      0.412
+     ]
+    ],
+    "top3_titulo": [
+     [
+      "Inter Tight 600",
+      0.207
+     ],
+     [
+      "DM Sans 700",
+      0.194
+     ],
+     [
+      "Roboto Condensed 700",
+      0.185
+     ]
+    ],
+    "peso": "700–800 cifras; título 700 cursiva",
+    "tracking": "normal",
+    "mayusculas": "título sí",
+    "juicio": "cifras en sans redondeada negrita (Rubik/Inter); título en cursiva negrita"
+   },
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«10 dólares» 90.70 → $10 90.48; «14 minutos» 320.58 → contador 319.40; «210» 327.18 → 326.00; «14 horas» 333.58 → 332.72",
+    "adelanto_ms": -1000
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado (sin tic de contador)",
+    "f": null,
+    "confirmado_en": "no_vocals: sin pico a ±0,25 s en 319.4 y 326.0"
+   },
+   "recuento": {
+    "apariciones": 3,
+    "tiempos": [
+     "1:28.56",
+     "5:16.60",
+     "5:54.40"
+    ],
+    "metodo": "hojas a 1 s + 1 f"
+   },
+   "por_minuto": 0.09,
+   "ejemplos": [
+    "1:30.24",
+    "5:19.40",
+    "5:32.72"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "5:15.80",
+    "fin": "5:36.20",
+    "por_que": "dip a negro, título, tres contadores y fila que empuja"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<BarrasContador filas={[{etq,valor,max,color,formato}]}/>",
+    "props": {
+     "colores": [
+      "#1878bf",
+      "#de0f28",
+      "#03b891",
+      "#dddddf"
+     ]
+    },
+    "duraciones_f": {
+     "contador": 48,
+     "fila_entra": 14,
+     "titulo": 7
+    },
+    "curva": "interpolate(f,[0,48],[0,1],{easing: Easing.out(Easing.poly(5))})",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "solo tipografía y formas"
+   }
+  },
+  {
+   "id": "S17",
+   "nombre": "rotulo_enlace_descripcion",
+   "que_es": "Texto CTA blanco en mayúsculas con brillo, abajo al centro sobre el presentador.",
+   "capas_atras_adelante": [
+    "presentador",
+    "texto con glow"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 10703,
+      "que_cambia": "fundido + subida ≈12 px (7:08.12)",
+      "y_px": "1017→1005",
+      "opacidad": "0→1"
+     },
+     {
+      "f": 10712,
+      "que_cambia": "asentado (9 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f10712–f10785",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 10785,
+      "que_cambia": "sale con el corte seco 7:11.40"
+     }
+    ]
+   },
+   "curva": "ease-out 9 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 3.1,
+   "posicion": "abajo centro (x632–1284, base y≈1022)",
+   "colores_hex": [
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "blanco suave ≈10 px",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Roboto Condensed 700",
+      0.491
+     ],
+     [
+      "Roboto 700",
+      0.464
+     ],
+     [
+      "Inter Tight 700",
+      0.424
+     ]
+    ],
+    "peso": "700",
+    "tracking": "+2 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«descripción» 428.24 → 428.12",
+    "adelanto_ms": -120
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: pico 428.24 rango 2/8, margen −0,4 dB (no se distingue de la música)"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "7:08.12"
+    ],
+    "metodo": "hojas a 1 s"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "7:08.12",
+    "—",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "7:07.80",
+    "fin": "7:11.40",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RotuloCTA texto='ENLACE EN LA DESCRIPCIÓN'/>",
+    "props": {
+     "tam_px": 33
+    },
+    "duraciones_f": {
+     "in": 9
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "-"
+   }
+  },
+  {
+   "id": "S18",
+   "nombre": "transicion_desenfoque_a_escena_oscura",
+   "que_es": "Todo el layout se desenfoca y oscurece hasta un gris casi negro y de ese desenfoque nace la escena gráfica (logo de Hostinger). Igual familia que D04/M06 disolución con desenfoque.",
+   "capas_atras_adelante": [
+    "layout",
+    "escena nueva"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 11473,
+      "que_cambia": "empieza el desenfoque (7:38.92)",
+      "blur_px": "0→"
+     },
+     {
+      "f": 11476,
+      "que_cambia": "blur ≈15 px y −30 % de luz"
+     },
+     {
+      "f": 11482,
+      "que_cambia": "casi gris liso (blur ≈40 px)"
+     },
+     {
+      "f": 11483,
+      "que_cambia": "asoma el logo HOSTINGER desenfocado"
+     },
+     {
+      "f": 11490,
+      "que_cambia": "logo medio nítido"
+     },
+     {
+      "f": 11496,
+      "que_cambia": "logo nítido"
+     }
+    ],
+    "permanencia": {
+     "f": "-",
+     "movimiento": "-"
+    },
+    "salida": [
+     {
+      "f": 11496,
+      "que_cambia": "fin: 23 f en total"
+     }
+    ]
+   },
+   "curva": "ease-in al desenfocar (10 f) + ease-out al enfocar lo nuevo (13 f)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#151619 (gris del medio)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "bruto desenfocado",
+   "disparador": {
+    "palabra": "«VPS…» explicación → «es como si nosotros» 459.26",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: sin pico a ±0,25 s"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "7:38.92"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "7:38.92",
+    "—",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "7:38.60",
+    "fin": "7:40.00",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TransicionDesenfoque dur={23}/>",
+    "props": {
+     "blur_max": 40
+    },
+    "duraciones_f": {
+     "total": 23
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "-"
+   }
+  },
+  {
+   "id": "S19",
+   "nombre": "logo_morph_a_dispositivo",
+   "que_es": "El logo grande de la marca se encoge y vuela a la esquina superior-izquierda de una tarjeta-servidor que aparece debajo (el logo se convierte en la etiqueta del servidor).",
+   "capas_atras_adelante": [
+    "fondo oscuro",
+    "tarjeta servidor",
+    "logo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 11530,
+      "que_cambia": "logo centrado empieza a encoger y subir (7:41.20)"
+     },
+     {
+      "f": 11534,
+      "que_cambia": "aparece la silueta del servidor bajo el logo"
+     },
+     {
+      "f": 11538,
+      "que_cambia": "logo a ≈60 %"
+     },
+     {
+      "f": 11550,
+      "que_cambia": "logo en la barra del servidor (≈20 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f11550–f11640",
+     "movimiento": "aparece un interruptor verde y una tarjeta pequeña sale del servidor (f11572–f11586)"
+    },
+    "salida": [
+     {
+      "f": 11648,
+      "que_cambia": "el servidor se desplaza a la derecha (f11648–f11672) para dejar sitio al portátil (S20)"
+     }
+    ]
+   },
+   "curva": "ease-in-out 20 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "servidor ≈25",
+   "posicion": "centro → derecha",
+   "colores_hex": [
+    "#6e4aee (morado del logo, marca)",
+    "#151619"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "1 px gris",
+   "radio_esquina_px": "≈16",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "«contratásemos un ordenador» 460.54–461.66 → 461.20",
+    "adelanto_ms": -460
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: pico 461.16 rango 2/7 margen −0,5 dB"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "7:41.20"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "7:41.20",
+    "7:42.88",
+    "7:45.92"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "7:39.40",
+    "fin": "7:47.40",
+    "por_que": "logo, morph y desplazamiento"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<LogoAServidor logo/>",
+    "props": {},
+    "duraciones_f": {
+     "morph": 20
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logo de marca (Hostinger) + dispositivo dibujado"
+   }
+  },
+  {
+   "id": "S20",
+   "nombre": "diagrama_dispositivos_conectores",
+   "que_es": "Diagrama de red: portátil y móvil en baldosas oscuras a la izquierda, servidor a la derecha; tarjetas que viajan de uno a otro, líneas verdes que conectan, insignia roja→verde en el móvil, el servidor se ilumina en verde y aparece «24/7».",
+   "capas_atras_adelante": [
+    "fondo oscuro",
+    "baldosas",
+    "líneas",
+    "tarjetas viajeras",
+    "insignias"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 11674,
+      "que_cambia": "portátil entra con desenfoque + fundido (7:46.96)",
+      "blur_px": "≈20→0"
+     },
+     {
+      "f": 11684,
+      "que_cambia": "nítido (10 f)"
+     },
+     {
+      "f": 11768,
+      "que_cambia": "una tarjeta-pantalla vuela del portátil al servidor (f11768–f11830)"
+     },
+     {
+      "f": 12560,
+      "que_cambia": "estado final: líneas verdes, móvil con check, '24/7'"
+     }
+    ],
+    "permanencia": {
+     "f": "7:42–8:24 (≈42 s)",
+     "movimiento": "se construye por pasos con la voz"
+    },
+    "salida": [
+     {
+      "f": 12600,
+      "que_cambia": "S21: fundido a negro f12600–f12606"
+     },
+     {
+      "f": 12607,
+      "que_cambia": "el layout vuelve desde negro f12607–f12616"
+     }
+    ]
+   },
+   "curva": "ease-out 10 f por elemento",
+   "stagger_f": "por la voz",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "baldosas ≈20, servidor ≈30",
+   "posicion": "izquierda dispositivos, derecha servidor",
+   "colores_hex": [
+    "#56acaa (líneas/acentos verde-azulado)",
+    "#151619"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "1 px, verde cuando 'conectado'",
+   "radio_esquina_px": "≈16",
+   "glow": "verde en el servidor",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "700",
+    "tracking": "normal",
+    "mayusculas": "-",
+    "juicio": "'24/7' sans negrita pequeña"
+   },
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "explicación del VPS por pasos",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: sin pico a ±0,25 s en 466.96"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "7:46.96"
+    ],
+    "metodo": "1 f + hoja a 8 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "7:46.96",
+    "7:50.72",
+    "8:22.40"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "7:41.00",
+    "fin": "8:25.00",
+    "por_que": "único y largo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<DiagramaRed nodos lineas pasos/>",
+    "props": {},
+    "duraciones_f": {
+     "nodo": 10,
+     "tarjeta_viaje": 60
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "dispositivos dibujados (vector/3D simple), capturas reales dentro de las pantallas"
+   }
+  },
+  {
+   "id": "S21",
+   "nombre": "dip_a_negro",
+   "que_es": "Fundido a través de negro (con algo de desenfoque al salir) para pasar del presentador/layout a una escena gráfica oscura y de vuelta.",
+   "capas_atras_adelante": [
+    "plano A",
+    "negro",
+    "plano B"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 22504,
+      "que_cambia": "el presentador se oscurece (15:00.16)"
+     },
+     {
+      "f": 22509,
+      "que_cambia": "negro (5 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "0–5 f de negro",
+     "movimiento": "-"
+    },
+    "salida": [
+     {
+      "f": 22510,
+      "que_cambia": "la escena nueva sube desde negro"
+     },
+     {
+      "f": 22520,
+      "que_cambia": "plena (10 f); con empuje lento continuo"
+     }
+    ]
+   },
+   "variantes": {
+    "5:15.88": "con desenfoque: f7897–f7904 baja, negro f7904–f7909, fondo f7910–f7914",
+    "8:24.00": "diagrama→layout: f12600–f12606 baja, f12607–f12616 sube",
+    "15:23.72": "a fondo degradado (no negro puro): f23093–f23097 baja, f23101–f23105 entran las webs"
+   },
+   "curva": "ease-in 5–7 f / ease-out 8–10 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#000000"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "liso negro",
+   "disparador": {
+    "palabra": "cambio de bloque (pasa de explicar a enseñar)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno; la música sigue",
+    "f": null,
+    "confirmado_en": "no_vocals: sin pico a ±0,25 s en 900.2, 923.8, 504.0"
+   },
+   "recuento": {
+    "apariciones": 8,
+    "tiempos": [
+     "5:16.2",
+     "8:24.2",
+     "15:00.4",
+     "18:56.4",
+     "19:05.6",
+     "26:10.6",
+     "26:34.8",
+     "31:20.6"
+    ],
+    "metodo": "luminancia media <6 a 5 fps (scan_feats.npy) + verificación 1 f; 15:23.7 (a degradado) aparte"
+   },
+   "por_minuto": 0.25,
+   "ejemplos": [
+    "5:15.88",
+    "8:24.00",
+    "15:00.16"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "14:59.80",
+    "fin": "15:01.20",
+    "por_que": "presentador→maqueta oscura, limpio"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<DipNegro bajada={5} subida={10} blur={12}/>",
+    "props": {},
+    "duraciones_f": {
+     "bajada": 5,
+     "negro": 1,
+     "subida": 10
+    },
+    "curva": "Easing.inOut(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "-"
+   }
+  },
+  {
+   "id": "S22",
+   "nombre": "tarjeta_pantalla_sobre_fondo_oscuro",
+   "que_es": "Una captura/grabación (web, chat de IA, página de YouTube, página blanca de Audible, vídeo IA con subtítulos) metida en una tarjeta redondeada con borde fino, sobre fondo degradado oscuro, a pantalla casi completa, con empuje lento continuo (zoom-in o deriva). A veces ligeramente inclinada en perspectiva.",
+   "capas_atras_adelante": [
+    "fondo degradado oscuro (#151619 / cálido #282624)",
+    "tarjeta con sombra",
+    "contenido"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 43840,
+      "que_cambia": "corte seco (29:13.60): la tarjeta entra algo más grande y se asienta en 4 f",
+      "escala": "≈1.03→1.00"
+     },
+     {
+      "f": 45324,
+      "que_cambia": "corte seco (30:12.96) y asentado rápido 2–3 f + zoom-out lento"
+     },
+     {
+      "f": 22510,
+      "que_cambia": "tras S21: tarjeta inclinada sube desde negro (15:00.40)"
+     }
+    ],
+    "permanencia": {
+     "f": "4–25 s",
+     "movimiento": "empuje/deriva lenta continua (a ojo ≈2–4 % en toda la toma); scroll de la página dentro"
+    },
+    "salida": [
+     {
+      "f": 44069,
+      "que_cambia": "corte seco (29:22.72)"
+     },
+     {
+      "f": 42392,
+      "que_cambia": "variante: cambio de contenido dentro con destello blanco S24"
+     }
+    ]
+   },
+   "variantes": {
+    "maqueta_inclinada": "15:00, 18:56, 26:10, 31:20 (sube desde negro)",
+    "chat_IA/estudio": "28:05.96 corte",
+    "pagina_youtube": "28:13–28:25",
+    "tarjeta_video_IA_subtitulos": "17:09.28 corte (x≈240–1668, y≈132–936)",
+    "paginas_blancas_audible": "29:13.6, 29:26, 29:44",
+    "tarjeta_youtube_ajeno": "30:12.96",
+    "pantalla_oscura_inclinada": "30:39.72"
+   },
+   "curva": "golpe de entrada + asentado ease-out 2–4 f; empuje lineal lento",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "74–90",
+   "posicion": "centrada",
+   "colores_hex": [
+    "#151619",
+    "#121316",
+    "#282624"
+   ],
+   "degradados": "lineal oscuro, más claro arriba-izq",
+   "sombra": "suave difusa",
+   "borde": "1 px claro",
+   "radio_esquina_px": "≈20",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "cuando nombra la web/página («Audible», «mi canal»…)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: sin pico a ±0,25 s en 1685.96, 1753.6, 1812.96"
+   },
+   "recuento": {
+    "apariciones": 12,
+    "tiempos": [
+     "15:00.4",
+     "17:09.3",
+     "18:56.4",
+     "26:10.6",
+     "28:05.96",
+     "28:15.76",
+     "29:13.6",
+     "29:26.0",
+     "29:44.2",
+     "30:12.96",
+     "30:39.72",
+     "31:20.6"
+    ],
+    "metodo": "clasificación D/P a 5 fps + hojas a 1 s + 1 f"
+   },
+   "por_minuto": 0.38,
+   "ejemplos": [
+    "17:09.28",
+    "29:13.60",
+    "30:12.96"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "29:13.40",
+    "fin": "29:23.00",
+    "por_que": "entrada con asentado y scroll lento de la página"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TarjetaPantalla src radio={20} empuje={0.03} inclinacion={0|8}/>",
+    "props": {},
+    "duraciones_f": {
+     "asentado": 4
+    },
+    "curva": "Easing.out(Easing.cubic) + interpolate lineal del empuje",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "capturas y grabaciones reales; vídeos IA propios"
+   }
+  },
+  {
+   "id": "S23",
+   "nombre": "galeria_par_webs",
+   "que_es": "Dos capturas de webs lado a lado en tarjetas redondeadas que van cambiando por parejas (galería de ejemplos).",
+   "capas_atras_adelante": [
+    "fondo oscuro",
+    "tarjeta izq",
+    "tarjeta der"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 23093,
+      "que_cambia": "presentador se funde a degradado (15:23.72)"
+     },
+     {
+      "f": 23101,
+      "que_cambia": "las dos webs entran en fundido"
+     },
+     {
+      "f": 23105,
+      "que_cambia": "plenas (4 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f23105–f23238",
+     "movimiento": "empuje lento; cambia de pareja cada ≈1 s con corte (15:26, 15:27, 15:28)"
+    },
+    "salida": [
+     {
+      "f": 23238,
+      "que_cambia": "corte seco (15:29.52)"
+     }
+    ]
+   },
+   "curva": "fundido ease-out 4 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈40 cada una",
+   "posicion": "dos columnas",
+   "colores_hex": [
+    "#151619"
+   ],
+   "degradados": "oscuro",
+   "sombra": "suave",
+   "borde": "1 px",
+   "radio_esquina_px": "≈12",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "ejemplos de webs (15:23.7)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "no_vocals sin pico"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "15:23.72"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "15:24.12",
+    "15:26.00",
+    "15:28.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "15:23.60",
+    "fin": "15:29.60",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<GaleriaPares pares={[[a,b],…]} cada={25}/>",
+    "props": {},
+    "duraciones_f": {
+     "in": 4,
+     "por_pareja": 25
+    },
+    "curva": "lineal",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "capturas de webs"
+   }
+  },
+  {
+   "id": "S24",
+   "nombre": "destello_blanco_cambio_contenido",
+   "que_es": "El contenido de una tarjeta pasa a otro a través de un destello blanco (solo dentro de la tarjeta).",
+   "capas_atras_adelante": [
+    "contenido A",
+    "blanco",
+    "contenido B"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 42389,
+      "que_cambia": "A se lava a blanco (28:15.56)"
+     },
+     {
+      "f": 42391,
+      "que_cambia": "blanco pleno (2 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "2 f",
+     "movimiento": "-"
+    },
+    "salida": [
+     {
+      "f": 42393,
+      "que_cambia": "aparece B sobre blanco"
+     },
+     {
+      "f": 42396,
+      "que_cambia": "B normal (≈8 f en total)"
+     }
+    ]
+   },
+   "curva": "ease-in-out 8 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "el de la tarjeta",
+   "posicion": "dentro de la tarjeta",
+   "colores_hex": [
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "-",
+   "disparador": {
+    "palabra": "cambio de escena del vídeo IA",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "no_vocals: pico 1695.36 rango 4/8"
+   },
+   "recuento": {
+    "apariciones": 2,
+    "tiempos": [
+     "0:18.28 (salida de S07)",
+     "28:15.56"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.06,
+   "ejemplos": [
+    "28:15.56",
+    "0:18.28",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "28:15.40",
+    "fin": "28:16.00",
+    "por_que": "limpio"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<DestelloBlanco dur={8}/>",
+    "props": {},
+    "duraciones_f": {
+     "total": 8
+    },
+    "curva": "Easing.inOut(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "-"
+   }
+  },
+  {
+   "id": "S25",
+   "nombre": "cambio_contenido_deslizando",
+   "que_es": "Dentro de la tarjeta del gancho, el contenido nuevo baja desde arriba tapando el anterior (como una persiana).",
+   "capas_atras_adelante": [
+    "contenido A",
+    "contenido B que baja"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 226,
+      "que_cambia": "la interfaz oscura del guion empieza a bajar desde el borde superior (0:09.04)"
+     },
+     {
+      "f": 234,
+      "que_cambia": "cubre la tarjeta (8 f)"
+     },
+     {
+      "f": 362,
+      "que_cambia": "segundo cambio (0:14.48): miniatura/vídeo baja desde arriba"
+     },
+     {
+      "f": 365,
+      "que_cambia": "a mitad"
+     }
+    ],
+    "permanencia": {
+     "f": "-",
+     "movimiento": "-"
+    },
+    "salida": [
+     {
+      "f": 370,
+      "que_cambia": "asentado (≈8 f)"
+     }
+    ]
+   },
+   "curva": "ease-out 8 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 60,
+   "posicion": "dentro de S07",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": "borde inferior con sombra",
+   "borde": null,
+   "radio_esquina_px": "≈40 (heredado)",
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "-",
+   "disparador": {
+    "palabra": "«genera el guión» 9.26 → 9.04; «finalmente» 14.46 → 14.48",
+    "adelanto_ms": -220
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "sfx_hoja_00 #5 (10.68) es música"
+   },
+   "recuento": {
+    "apariciones": 2,
+    "tiempos": [
+     "0:09.04",
+     "0:14.48"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.06,
+   "ejemplos": [
+    "0:09.04",
+    "0:14.48",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "0:08.90",
+    "fin": "0:09.60",
+    "por_que": "limpio"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PersianaContenido de={a} a={b} dur={8}/>",
+    "props": {},
+    "duraciones_f": {
+     "total": 8
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "capturas propias"
+   }
+  },
+  {
+   "id": "S26",
+   "nombre": "caja_comentario_youtube_tecleo",
+   "que_es": "Caja de comentario de YouTube (modo oscuro, avatar-orbe morado) que aparece arriba a la izquierda sobre el presentador y en la que se escribe el comentario letra a letra con cursor.",
+   "capas_atras_adelante": [
+    "presentador (plano cerrado)",
+    "caja translúcida oscura",
+    "texto + cursor"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 46429,
+      "que_cambia": "aparece muy desenfocada (30:57.16)",
+      "blur_px": "≈20",
+      "y_px": "≈+40 bajo su sitio",
+      "opacidad": 0.2
+     },
+     {
+      "f": 46434,
+      "que_cambia": "medio enfocada"
+     },
+     {
+      "f": 46440,
+      "que_cambia": "nítida y en su sitio (11 f)",
+      "blur_px": 0,
+      "opacidad": 1
+     },
+     {
+      "f": 46461,
+      "que_cambia": "tecleo: «¡Es» (30:58.44)"
+     },
+     {
+      "f": 46545,
+      "que_cambia": "«…https://www.youtube.co» (31:01.80): 66 caracteres en 84 f = 19,6 car/s"
+     }
+    ],
+    "permanencia": {
+     "f": "f46440–f46893",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 46893,
+      "que_cambia": "empieza a desenfocarse (31:15.72)"
+     },
+     {
+      "f": 46902,
+      "que_cambia": "fuera (≈9 f)"
+     }
+    ]
+   },
+   "curva": "ease-out 11 f (blur+subida+fundido) / ease-in 9 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 13,
+   "posicion": "arriba-izquierda (x≈40–1000 de 1920 a escala del recorte)",
+   "colores_hex": [
+    "#32312f (relleno translúcido)",
+    "#ffffff (texto)",
+    "morado del orbe"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "no",
+   "radio_esquina_px": "≈24",
+   "glow": "orbe con brillo",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "400",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "sans de interfaz de YouTube (Roboto)"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«que pongáis el nombre del canal» 1857.65–1858.91 → caja 1857.16",
+    "adelanto_ms": -490
+   },
+   "sonido": {
+    "tipo": "ninguno (sin teclado)",
+    "f": null,
+    "confirmado_en": "no_vocals: pico 1857.42 rango 3/8 = música"
+   },
+   "recuento": {
+    "apariciones": 1,
+    "tiempos": [
+     "30:57.16"
+    ],
+    "metodo": "1 f"
+   },
+   "por_minuto": 0.03,
+   "ejemplos": [
+    "30:57.16",
+    "30:58.44",
+    "31:15.72"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "30:57.00",
+    "fin": "31:16.20",
+    "por_que": "entrada, tecleo y salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CajaComentarioYT texto cps={19.6}/>",
+    "props": {},
+    "duraciones_f": {
+     "in": 11,
+     "out": 9
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "UI de YouTube recreada"
+   }
+  },
+  {
+   "id": "S27",
+   "nombre": "zoom_lento_presentador",
+   "que_es": "Empuje lento continuo (creep) sobre el plano del presentador a pantalla completa; no hay punch-ins de golpe.",
+   "capas_atras_adelante": [
+    "presentador"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 9748,
+      "que_cambia": "6:29.9 escala 1.000"
+     },
+     {
+      "f": 10360,
+      "que_cambia": "6:54.4 escala 1.081 (24.4 s)"
+     }
+    ],
+    "permanencia": {
+     "f": "toda la toma",
+     "movimiento": "0,22–0,66 %/s"
+    },
+    "salida": [
+     {
+      "f": 10363,
+      "que_cambia": "corte seco"
+     }
+    ]
+   },
+   "curva": "lineal",
+   "stagger_f": 0,
+   "parallax_camara": "-",
+   "tamano_pct_alto": 100,
+   "posicion": "centro hacia la cara",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "set real",
+   "disparador": {
+    "palabra": "ninguno (toda la toma)",
+    "adelanto_ms": null
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "-"
+   },
+   "recuento": {
+    "apariciones": 5,
+    "tiempos": [
+     "6:29.9 ×1.081/24.4 s",
+     "14:33.5 ×1.17/26.2 s (con reencuadre al móvil 14:39)",
+     "15:43.8 ×1.088/19.6 s",
+     "28:25.3 ×1.019/8.6 s",
+     "28:41.1 ×1.06/18.6 s"
+    ],
+    "metodo": "medir_zoom.py en 12 planos de presentador; 5 con zoom lento, 5 fijos, 1 b-roll, 1 paneo de página"
+   },
+   "por_minuto": 0.16,
+   "ejemplos": [
+    "6:29.90",
+    "15:43.80",
+    "28:41.10"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "15:43.80",
+    "fin": "16:03.50",
+    "por_que": "creep limpio 0,41 %/s"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Creep escalaFinal={1.08}/>",
+    "props": {
+     "pct_s": 0.4
+    },
+    "duraciones_f": {
+     "toda_la_toma": null
+    },
+    "curva": "lineal",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "-"
+   }
+  }
+ ],
+ "motion_graphics": "ver catalogo_animaciones (S01–S27)",
+ "cortes": {
+  "total": 77,
+  "por_minuto": 2.4,
+  "plano_mediana_s": 9.8,
+  "plano_media_s": 24.46,
+  "p90_s": 47.68,
+  "max_s": 242.8,
+  "pct_menos_1s": 5,
+  "rafagas": 0,
+  "jump_cuts": "presentador: 6350 palabras / 77 cortes = 1 corte cada ≈82 palabras (≈200 palabras/min); dentro de la pantalla partida además hay saltos de la grabación y de la webcam por separado que cortes.json no cuenta (dudas)",
+  "transiciones_con_duracion": "1 (28:15.76, destello blanco S24)",
+  "tramos_01s": [
+   "0:00–0:12",
+   "0:18–0:30",
+   "0:44–0:56",
+   "1:03–1:15",
+   "1:20–1:32",
+   "5:15–5:27",
+   "7:39–7:51",
+   "14:56–15:08",
+   "17:05–17:17",
+   "20:28–20:40",
+   "28:05–28:17",
+   "29:45–29:57",
+   "30:55–31:07",
+   "31:34–31:47"
+  ]
+ },
+ "zooms": [
+  {
+   "tipo": "zoom a zona en la grabación (S02)",
+   "escala": "1.24–1.92 in, 0.55–0.77 out",
+   "duracion_f": "≈33 in / ≈20 out",
+   "curva": "ease-in-out",
+   "por_minuto": 0.41,
+   "ejemplos": [
+    "4:18.28",
+    "12:09.2",
+    "26:45.2"
+   ]
+  },
+  {
+   "tipo": "creep del presentador (S27)",
+   "escala": "1.019–1.17 en 8–26 s (0,22–0,66 %/s)",
+   "curva": "lineal",
+   "por_minuto": 0.16,
+   "ejemplos": [
+    "6:29.9",
+    "15:43.8",
+    "28:41.1"
+   ]
+  },
+  {
+   "tipo": "zoom-out de apertura",
+   "escala": "cerrado→abierto en 24 f",
+   "curva": "ease-out",
+   "ejemplos": [
+    "0:00.00"
+   ]
+  },
+  {
+   "tipo": "empuje lento de tarjetas (a ojo)",
+   "escala": "≈1.03→1.00 asentado en 2–4 f y luego deriva lenta",
+   "ejemplos": [
+    "29:13.60",
+    "30:12.96",
+    "15:00.40"
+   ]
+  },
+  {
+   "tipo": "punch-in de golpe",
+   "escala": "no hay; medir_zoom no encontró saltos en 12 planos del presentador (el ×1.60 de 2:00.8 es el propio clip de stock)"
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "agenda en píldoras",
+   "ref": "S08"
+  },
+  {
+   "tipo": "handle",
+   "ref": "S09"
+  },
+  {
+   "tipo": "lista numerada",
+   "ref": "S06"
+  },
+  {
+   "tipo": "cifras que cuentan",
+   "ref": "S16"
+  },
+  {
+   "tipo": "CTA enlace",
+   "ref": "S17"
+  },
+  {
+   "tipo": "comentario tecleado",
+   "ref": "S26"
+  },
+  {
+   "tipo": "etiqueta de gráfico",
+   "ref": "S13 «Clips de pocos segundos»"
+  }
+ ],
+ "subtitulos": "No subtitula al presentador. Solo hay subtítulos quemados dentro de los vídeos IA que enseña (17:09–17:34, 'En el Imperio Romano,').",
+ "textos_voz": {
+  "palabras_clave_en_pantalla": "pocas: agenda (4 píldoras de 2–3 palabras), lista (2+2 ítems), CTA y cifras",
+  "tipografia_cinetica": "no",
+  "cifras_que_cuentan": "sí, S16: 00:00→14:00, $15→$210, 0→14 HS en 32–48 f con ease-out fuerte",
+  "listas_que_se_construyen": "S06 ×2",
+  "como_resaltan": "con gráficos sobre la grabación (flecha/rectángulo rojo, foco, zoom), no con color en el texto; el número de la lista va en color (dorado o verde)",
+  "donde": "sobre el presentador (píldoras, lista verde, CTA, comentario) y sobre gráficos/panel (lista dorada, barras)",
+  "palabras_por_texto": {
+   "mediana": 2,
+   "rango": "1–11 (el comentario)"
+  },
+  "pct_tiempo_con_texto": "≈9 % (≈170 s de 1907; sin contar el texto de las grabaciones)"
+ },
+ "pantallas_capturas": {
+  "marco": "ninguno de navegador: tarjeta redondeada con borde fino 1–2 px; en la pantalla partida, marco del panel",
+  "inclinacion_3d_deg": "gancho ≈15–20° (S07, a ojo); maquetas 15:00/26:10/31:20 y 30:39 levemente en perspectiva (≈5–8°, a ojo)",
+  "sombra": "suave difusa en tarjetas sobre fondo oscuro",
+  "zoom_a_zona": "S02: ×1.24–1.92, ≈33 f ease-in-out, 13 veces",
+  "cursor_resaltado": "no (cursor normal de la grabación)",
+  "foco": "S05: resto al ≈20 % de luz en 10 f, 8 veces",
+  "texto_letra_a_letra": "S26: 19,6 caracteres/s",
+  "fuentes": "su app web (modo oscuro), Hostinger, YouTube y YouTube Studio, Audible, chat de IA"
+ },
+ "presentador": {
+  "pct_pantalla_completa": "≈20 % (P menos b-roll y páginas claras; estimado)",
+  "pct_junto_a_grafico": "62 % pantalla partida (1187.8 s) + ≈1 % recortado delante de gráficos (gancho)",
+  "pct_tapado": "≈13 % escenas oscuras sin él (241.8 s) + páginas/b-roll",
+  "jump_cuts": "1 cada ≈82 palabras a pantalla completa; webcam con saltos propios",
+  "punch_ins": "no; solo creep lento (S27) y un plano cerrado distinto a 28:49",
+  "encuadre_set_luz": "plano medio frontal centrado, micro de brazo a la derecha del cuadro, cuadro de rascacielos dorado detrás, luz cálida lateral; webcam: mismo set desde 3/4 izquierda",
+  "transiciones_presentador_grafico": [
+   {
+    "tipo": "corte seco",
+    "ejemplo": "1:32.08 barras→presentador (f2302)"
+   },
+   {
+    "tipo": "dip a negro",
+    "ejemplo": "15:00.16–15:00.80 (f22504–f22520)"
+   },
+   {
+    "tipo": "desenfoque",
+    "ejemplo": "7:38.92 layout→escena oscura (f11473–f11496)"
+   },
+   {
+    "tipo": "deslizar a pantalla partida",
+    "ejemplo": "2:29.32 (f3733–f3767)"
+   },
+   {
+    "tipo": "recortado delante del gráfico",
+    "ejemplo": "0:00.96 gancho"
+   }
+  ],
+  "max_s_solo_sin_nada": "≈26.8 s (14:33.4–15:00.2, con el móvil en mano a 14:39)"
+ },
+ "broll_stock": {
+  "clips": [
+   "2:00.7–2:06.4",
+   "2:13.6–2:24.9",
+   "6:20–6:29",
+   "28:34–28:41",
+   "29:00–29:09",
+   "30:03–30:09"
+  ],
+  "segundos": "≈52 s (2,7 %)",
+  "proporcion": "stock/b-roll 2,7 %; vídeo IA propio ≈4 % (4:25–4:48, 17:09–17:34, 26:44–27:52); gráfico hecho desde cero ≈8 % (escenas oscuras propias); grabación de pantalla ≈62 %"
+ },
+ "sonido": {
+  "sfx_por_minuto_confirmados": 0.09,
+  "por_tipo": {
+   "ding/golpe tonal": 2,
+   "glitch": 1
+  },
+  "por_evento": "solo el separador del 0:45 lleva sonido; flechas, píldoras, listas, contadores, zooms y transiciones van SIN efecto",
+  "nivel_vs_voz_db": {
+   "ding": "+5,9 (sfx.json)",
+   "glitch": "−1,7 (sfx.json)"
+  },
+  "musica": {
+   "genero": "lo-fi tranquilo continuo (charles a ≈0,53 s)",
+   "nivel_db": "≈−46/−47 dB; voz −28,5 dB; voz−música mediana 18,8 dB",
+   "cambios": "ninguno de pista; pausas cortas 1:32–1:42, 4:27–4:32, 4:40–4:42, 12:11–12:15, 20:20–20:24, 27:16–",
+   "silencios_como_golpe": "sí, uno: la banda alta cae justo antes del ding del 0:45.3"
+  },
+  "lufs": -25.1,
+  "lra": 3.6,
+  "pico_dbtp": -2.6
+ },
+ "sfx": {
+  "confirmados": [
+   {
+    "t": "0:45.36",
+    "f": 1134,
+    "tipo": "ding/golpe tonal (rayas horizontales armónicas)",
+    "acompaña_a": "corte a negro @ADRIANS (S09)",
+    "respecto_voz_db": 5.9,
+    "hoja": "sfx_hoja_00 #23"
+   },
+   {
+    "t": "0:45.62",
+    "f": 1140,
+    "tipo": "segundo ataque tonal ('boing')",
+    "acompaña_a": "@ADRIANS",
+    "respecto_voz_db": 5.6,
+    "hoja": "sfx_hoja_00 #24"
+   },
+   {
+    "t": "0:46.34",
+    "f": 1158,
+    "tipo": "glitch (ráfaga de ruido ancho ≈0,25 s)",
+    "acompaña_a": "glitch RGB f1161–f1168",
+    "respecto_voz_db": -1.7,
+    "hoja": "sfx_hoja_01 #25"
+   }
+  ],
+  "por_minuto": 0.09,
+  "reglas": [
+   "el estilo casi no usa SFX: los gráficos entran en silencio sobre la música",
+   "un único golpe sonoro en el separador gancho→cuerpo"
+  ],
+  "candidatos_descartados": "314 de 317: los de 0:18.5–0:25.5 caen cada ≈0,53 s (charles de la música, sfx_hoja_00 #9–#20); 4:26.72 'whoosh' es el audio del vídeo IA que suena dentro del panel; en 41 eventos visuales medidos (>4 kHz, ventana ±0,25 s) ningún pico supera a los de la música salvo 45.3–46.6"
+ },
+ "musica": {
+  "tramos": "0–92, 102–267, 272–280, 282–731, 735–1220, 1224–1636 s… (audio.json)",
+  "voz_menos_musica_db": 18.8,
+  "nivel_musica_db": -46.5,
+  "cambios_pista": 0,
+  "a_ritmo_de_cortes": "no (solo 6 % de cortes en acento)",
+  "lufs": -25.1
+ },
+ "broll": "6 clips de stock (≈52 s) sobre la voz cuando habla de trabajo/dinero; vuelve al presentador por corte",
+ "voz_en_off": "no; todo es su voz a cámara (sigue hablando sobre gráficos y grabaciones)",
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": "mayoría de los 77"
+  },
+  {
+   "tipo": "dip a negro S21",
+   "n": 8,
+   "dur_f": "5 + 10"
+  },
+  {
+   "tipo": "desenfoque S18",
+   "n": 1,
+   "dur_f": 23
+  },
+  {
+   "tipo": "deslizar a pantalla partida S01",
+   "n": 1,
+   "dur_f": 34
+  },
+  {
+   "tipo": "glitch S09",
+   "n": 1,
+   "dur_f": 8
+  },
+  {
+   "tipo": "destello blanco S24",
+   "n": 2,
+   "dur_f": 8
+  },
+  {
+   "tipo": "paneo vertical entre escenas S15",
+   "n": 1,
+   "dur_f": 20
+  }
+ ],
+ "cierre": {
+  "como_acaba": "en seco en el presentador: «soy Adrián Sáenz y nos vemos en el próximo vídeo, chao» (31:44.5–31:46.7), fin 31:47.6",
+  "cta": [
+   "like hablado 0:42.8 y 31:43.7",
+   "comentar el nombre de su canal (caja tecleada 30:57)",
+   "enlace en la descripción 7:08"
+  ],
+  "pantalla_final_s": 0
+ },
+ "ritmo": {
+  "elemento_nuevo_cada_s": {
+   "mediana": 5.8,
+   "p90": 35.3
+  },
+  "cortes_por_minuto": 2.4,
+  "max_s_presentador_sin_nada": 26.8
+ },
+ "kit_creador": {
+  "paleta": {
+   "fondo_pantalla_partida": [
+    "#925a00",
+    "#623a04",
+    "#452b05",
+    "#301b03"
+   ],
+   "fondo_escenas": [
+    "#151619",
+    "#121316",
+    "#282624"
+   ],
+   "acentos": [
+    "#fd3638 / #f64042 rojo trazo",
+    "#de0f28 rojo cifras",
+    "#1878bf azul",
+    "#03b891 verde",
+    "#5eba65 verde lista",
+    "#c47a1c dorado lista",
+    "#56acaa verde-azulado conectores"
+   ],
+   "pildora": [
+    "#e6e4e0",
+    "#302e2a"
+   ]
+  },
+  "fuentes": "sans geométrica semibold tipo Inter/Roboto para listas y títulos; cifras en sans redondeada negrita (Rubik/Inter 800); CTA en Roboto (Condensed) 700 mayúsculas; título de barras en cursiva negrita",
+  "cajas": "tarjetas redondeadas 12–40 px con borde fino claro y sombra suave; píldoras blancas con perspectiva",
+  "iconografia": "iconos de línea tipo Tabler; logos de marca de herramientas IA; trazos rojos a mano",
+  "fondos": "degradado radial dorado (pantalla partida) y degradado gris casi negro (escenas gráficas)",
+  "movimiento": "todo entra con desenfoque→nítido + fundido (5–15 f, ease-out, sin rebote); contadores ease-out fuerte; cámara virtual con zooms ease-in-out ≈33 f",
+  "sonidos_de_firma": "casi ninguno: ding tonal + glitch en el separador; música lo-fi a −46 dB",
+  "repetido_en_los_5_videos": "Piezas que salen en los cinco vídeos estudiados de Adrián Sáenz: (1) la entrada desde desenfoque con fundido, sin rebote, de 5–15 f (kit de 11-03, 12-05 y este); (2) las tarjetas de captura redondeadas con borde fino sobre fondo oscuro o detrás del presentador (M04/A tarjeta cristal/S07–S22); (3) el corte a negro con golpe como separador (D01 cabecera tras negro, A35, S09); (4) la cifra que cuenta (D cifra contador, A cifra_que_cuenta, S16); (5) la disolución/transición con desenfoque (D04/M06/A, S18). En 3 de 5 (12-01, 12-05 y este): pantalla partida grabación + webcam (A01, cámara→pantalla partida, S01) y zoom/pan dentro de la grabación (A21, S02). Píldoras de agenda en 2 (M10 de 11-03 y S08). Diferencias de este: fondo dorado en vez de granate o violeta, flechas y rectángulos rojos a mano (no salen en los otros fichados), y casi sin SFX."
+ },
+ "top5_por_minuto_medido": [
+  {
+   "tipo": "S03 flecha_roja_dibujada",
+   "por_minuto": 0.47,
+   "n": 15
+  },
+  {
+   "tipo": "S01 layout_pantalla_webcam (apariciones)",
+   "por_minuto": 0.47,
+   "n": 15
+  },
+  {
+   "tipo": "S02 zoom_a_zona_grabacion",
+   "por_minuto": 0.41,
+   "n": 13
+  },
+  {
+   "tipo": "S22 tarjeta_pantalla_sobre_fondo_oscuro",
+   "por_minuto": 0.38,
+   "n": 12
+  },
+  {
+   "tipo": "S05 foco_oscurecer_resto / S21 dip_a_negro",
+   "por_minuto": 0.25,
+   "n": 8
+  }
+ ],
+ "para_el_estilo": [
+  "Plano base = pantalla partida fija (panel 1318×1056 a la izq. + webcam 564×819 a la der.) sobre degradado de color de marca; 62 % del vídeo.",
+  "Guiar la vista en la grabación con flecha roja #fd3638 dibujada (10 f in, ≈50 f quieta, 8 f out) ≈0,5/min.",
+  "Zoom a zona dentro del panel ×1.25–1.9 en ≈33 f ease-in-out, ≈0,4/min; foco (resto al 20 %) en 10 f ≈0,25/min, a menudo juntos.",
+  "Cifras: barras con contador 48 f Easing.out(poly 5) que empieza ≈1 s antes de decir la cifra.",
+  "Sin SFX en gráficos; un solo golpe sonoro (ding + glitch) en el separador del gancho.",
+  "Sin punch-ins: el presentador solo tiene creep 0,2–0,7 %/s; cortes 2,4/min."
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "CAMBIO_CADA": 5.8,
+  "ESCALAS": {
+   "zoom_panel": [
+    1.24,
+    1.92
+   ],
+   "creep_presentador_pct_s": [
+    0.22,
+    0.66
+   ]
+  },
+  "Z_FUERTE": null,
+  "SFX": {
+   "por_minuto": 0.09,
+   "en_graficos": false
+  },
+  "MUSICA_NIVELES": {
+   "musica_db": -46.5,
+   "voz_menos_musica_db": 18.8
+  },
+  "TRANSICIONES": {
+   "dip_negro_f": [
+    5,
+    10
+   ],
+   "desenfoque_f": 23
+  }
+ },
+ "dudas": [
+  "SFX: solo 3 confirmados; con el lo-fi y sus charles cada 0,53 s no se puede descartar del todo un whoosh muy bajo bajo las píldoras o las barras.",
+  "Radios de esquina, inclinaciones 3D y desenfoques en px medidos a ojo sobre los fotogramas.",
+  "Fuente de las píldoras sin identificar (la perspectiva rompe fuente_rotulo.py); el handle @ADRIANS con confianza baja (0,17).",
+  "Logos de marca (Hostinger morado #6e4aee, Kling, Wan, Seedance, Veo, Instagram, YouTube, Audible): solo se nombran, no se replican.",
+  "Los jump cuts dentro del panel y de la webcam no están en cortes.json; no se han contado uno a uno.",
+  "Posible flecha doble en 22:39.4 y ruido rojo sin verificar en 7:11–7:37 y 27:34.6 (no contados).",
+  "Los oscurecimientos de 9:11, 10:15.6 y 10:48.2 parecen modales de la propia web y no se cuentan como foco.",
+  "El fotograma oscuro de 28:13.0 (luminancia <6) no se ha clasificado."
+ ]
+}
