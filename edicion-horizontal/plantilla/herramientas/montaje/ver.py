@@ -3,10 +3,11 @@ en trabajo/still/v<F>.jpg. Para comprobar ANTES de renderizar: cada texto (en el
 en el de la palabra, sí), cada cifra junto a la cara, cada zoom (¿apunta a la cara o al sujeto, o a una pared?).
 F = frame de salida; con mm:ss.d también vale (ver.py 4:18.2)."""
 import json, os, shutil, subprocess, sys
-from comun import ALTO, ANCHO, COMP, ESTUDIO, FPS, TRABAJO, fuente, video
+from comun import ALTO, ANCHO, COMP, ESTUDIO, FPS, SLUG, TRABAJO, fuente, video
 from dinamica import CARA_Y, RECORTE_169, encuadre
 
-os.makedirs(f"{TRABAJO}/still", exist_ok=True); NPX = shutil.which("npx") or "npx"; GL = ["--gl=angle"] if os.name == "nt" else []
+os.makedirs(f"{TRABAJO}/still", exist_ok=True); NPX = shutil.which("npx") or "npx"; _CJ = f"{ESTUDIO}/src/videos/{SLUG}/capas.json"
+GL = ["--gl=angle"] if os.name == "nt" or (os.path.exists(_CJ) and '"m_3d"' in open(_CJ, encoding="utf-8").read()) else []      # la escena 3D (m_3d) pide la GPU también en macOS
 vid = video(); rangos = json.load(open(f"{TRABAJO}/video.json"))["rangos"]
 for arg in sys.argv[1:]:
     F_ = round((int(arg.split(":")[0]) * 60 + float(arg.split(":")[1])) * FPS) if ":" in arg else int(arg)

@@ -8,7 +8,7 @@ Solo actúa si plan.py los pide; sin ellos, paso3_plan.py no cambia nada. Reglas
                  "gris"      el presentador se lava a gris y el gráfico va encima (Arnas St)
            tema  "oscuro" | "claro" | "gris" (Motion.tsx TEMAS). Sin modo ni tema, los del preajuste (MOTION_PREAJUSTE).
   MOTION   piezas: [(ancla, segundos, "tipo", {datos})], tipo = palabras, rotulo, lista, cifra, captura, clip, iconos,
-           tecleo, capitulo, slam, sello, pildoras, cta, comparacion, diagrama, barras, titular (motion.md § 5).
+           tecleo, capitulo, slam, sello, pildoras, cta, comparacion, diagrama, barras, titular, 3d (motion.md § 5).
            Dentro de un BLOQUE toman su tema y su zona libre; fuera, van sobre el presentador (al lado contrario de la cara).
            Tiempos dentro de una pieza: un número = segundos desde su entrada; un ancla = esa palabra (las filas de una
            lista, 0,9 s antes: «en»; los zooms y marcas de una captura, en la palabra).
@@ -221,6 +221,18 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             if not b:      # sobre el presentador: el alargue de lectura no puede meterla en el bloque siguiente (se quedaba sobre el lienzo)
                 sig = min((b_["ini"] for b_ in bloques if b_["ini"] > f0), default=None)
                 if sig is not None and it["f1"] >= sig: it["f1"] = sig; it["hasta_bloque"] = True
+        if tipo == "3d":             # escena 3D (estudio/src/comun/motion3d/): opaca, tapa al presentador
+            n3 = len(o.get("escenas", []))
+            if not n3: raise SystemExit("MOTION 3d: falta \"escenas\": [{\"etiqueta\", \"titulo\", \"cifra\", \"unidad\", \"grafico\"}, …]")
+            en3 = list(o.get("en", []))
+            if len(en3) == n3 - 1: en3 = [0] + en3      # «en» = la palabra de cada escena a partir de la segunda (la primera, con la pieza)
+            if len(en3) != n3: raise SystemExit(f"MOTION 3d en {f0 / FPS:.1f} s: {n3} escenas y {len(o.get('en', []))} anclas en «en» (una por escena desde la segunda)")
+            o["en"] = [0 if x is None else x for x in en3]
+            if not b and "zona" not in o: it.pop("zona", None); it.pop("lado", None)      # sin bloque, el cuadro entero (no el hueco junto a la cara)
+            if not b: print(f"AVISO MOTION: «3d» en {f0 / FPS:.1f} s va fuera de un BLOQUE y es opaca: tapa al presentador {(it['f1'] - f0) / FPS:.1f} s. Mejor dentro de un bloque «tarjeta» (él sigue a la vista) o «pantalla»")
+            elif b["modo"] == "partida": print(f"AVISO MOTION: «3d» en {f0 / FPS:.1f} s en pantalla partida: la zona libre es estrecha (25 %); mejor un bloque «tarjeta» o «pantalla»")
+            if (not b or b["modo"] == "pantalla") and it["f1"] - f0 > F(SIN_CARA_MAX) and not o.get("sin_cara"):
+                print(f"AVISO MOTION: «3d» de {(it['f1'] - f0) / FPS:.1f} s sin que se le vea (más de {SIN_CARA_MAX} s): bloque «tarjeta», o \"sin_cara\": True si es a propósito")
         if "en" in o:                # filas de lista, iconos, píldoras, nodos, barras: en su palabra; las listas 0,9 s antes
             # una lista que entra con el corte de su bloque: la primera fila llega ya subiendo (hasta 0,9 s antes del corte), como las demás antes de su palabra
             suelo = -F(0.9) if tipo == "lista" and it.get("sin_entrada") else 0
@@ -229,7 +241,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             n_ = max(1, len(o.get("iconos", []))); it["tam"] = round(min(0.205, 0.94 * (it["zona"][2] - it["zona"][0]) * 16 / 9 / (n_ * 1.31)), 4)
         for kk in ("zooms", "marcas"):
             if kk in o: it[kk] = [[rel(z[0], f0), *z[1:]] for z in o.pop(kk)]
-        for kk in ("gana_en", "num_en", "empieza", "texto_en", "titulo_en", "etiqueta_en"):
+        for kk in ("gana_en", "num_en", "empieza", "texto_en", "titulo_en", "etiqueta_en", "cierre_en", "confeti_en"):
             if kk in o: it[kk] = rel(o.pop(kk), f0)
         if tipo == "captura" and "img" in o and "iw" not in o:
             im = cv2.imread(f"{estudio}/public/{o['img']}", cv2.IMREAD_UNCHANGED)
@@ -248,6 +260,15 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
                 if it.get("sin_salida"): sons.append(["whoosh-short", 0.22, it["f1"] - it["f0"] - F(0.1)])
             elif tipo == "sello": sons += [["whoosh-short", 0.22, -F(0.25)], ["impact-bass-1", 0.34, 3]]
             elif tipo == "slam": sons += [["impact-bass-2", 0.28, it.get("ent", 4)]]
+            elif tipo == "3d":         # cada latigazo de cámara (9 f, llega EN la palabra) con su whoosh; el alejamiento del cierre, uno largo; el confeti, chispas
+                sons += [["whoosh-short", 0.20, max(0, e - F(0.25))] for e in it["en"][1:]]
+                if it.get("cierre"):
+                    ce = it.get("cierre_en", it["f1"] - it["f0"] - F(2.4)); it["cierre_en"] = ce; sons.append(["whoosh-cinematic", 0.16, max(0, ce)])
+                if it.get("confeti"):
+                    if "confeti_en" not in it:      # como Pieza3D: cuando la cifra de la última escena acaba de contar
+                        e0 = max(it["en"][-1], F(0.3)) if len(it["en"]) > 1 else 0; e1 = it.get("cierre_en", it["f1"] - it["f0"]) if it.get("cierre") else it["f1"] - it["f0"]
+                        it["confeti_en"] = round(e0 + F(0.2 if len(it["en"]) == 1 else 0.15) + F(min(2.2, max(0.6, (e1 - e0) / FPS - 0.6))))
+                    sons.append(["sparkle", 0.14, it["confeti_en"]])
             elif tipo in ("lista", "iconos") and o.get("pops", tipo == "iconos"): sons += [["pop", 0.10, e] for e in it.get("en", []) if e >= 0]
             elif tipo == "tecleo":
                 n = len(str(it.get("texto", ""))); cps = it.get("cps", 22.2)
@@ -271,6 +292,10 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         for y in cs[i + 1:]:
             if lateral(x) == lateral(y) and donde(x) == donde(y) and min(x["f1"], y["f1"]) - max(x["f0"], y["f0"]) > 2:
                 pis.append(f"PISA MOTION: «{x['t'][2:]}» ({x['f0'] / FPS:.1f}-{x['f1'] / FPS:.1f} s) y «{y['t'][2:]}» ({y['f0'] / FPS:.1f}-{y['f1'] / FPS:.1f} s) a la vez en la misma zona")
+    for x in (it for it in items if it["t"] == "m_3d"):      # la escena 3D llena su zona entera: ninguna otra pieza a la vez (sus textos van dentro)
+        for y in items:
+            if y is not x and y["t"] not in ("m_lienzo", "m_base") and min(x["f1"], y["f1"]) - max(x["f0"], y["f0"]) > 2:
+                pis.append(f"PISA MOTION: «3d» ({x['f0'] / FPS:.1f}-{x['f1'] / FPS:.1f} s) y «{y['t'][2:]}» ({y['f0'] / FPS:.1f}-{y['f1'] / FPS:.1f} s) a la vez: los títulos y cifras van dentro de la escena")
     for p_ in pis: print(p_)
     if pis: raise SystemExit("Dos piezas motion se pisan: acorta la primera, retrasa la segunda o dale a una su \"zona\" [x0, y0, x1, y1]. Nunca se renderiza con un solape.")
     return items

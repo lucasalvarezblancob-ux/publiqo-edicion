@@ -23,6 +23,13 @@ ENC = {"x264": ["-c:v", "libx264", "-preset", "fast", "-crf", "19", "-x264-param
        "videotoolbox": ["-c:v", "h264_videotoolbox", "-q:v", "65", "-g", G, "-profile:v", "high"]}   # macOS; sin probar por Lucas: compara un tramo con x264
 COLOR = ["-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv"]
 GL = ["--gl=angle"] if os.name == "nt" else []
+# La escena 3D del estilo motion (m_3d, WebGL) necesita la GPU también en macOS: con el GL por defecto, sin aceleración,
+# va unas 10 veces más lenta (demo 3D, 2026-12-09: 0,10 s por fotograma a 1080p con angle). Solo en los rangos que la llevan.
+def _gl(a, b):
+    if GL: return GL
+    try: its = json.load(open(f"{ESTUDIO}/src/videos/{SLUG}/capas.json", encoding="utf-8"))["items"]
+    except (OSError, ValueError, KeyError): return []
+    return ["--gl=angle"] if any(it.get("t") == "m_3d" and it["f0"] < b and it["f1"] > a for it in its) else []
 # Navegadores a la vez al pintar las capas. 6 con 16 GB libres; si el sistema se queda sin memoria (el render se para o
 # lo mata el sistema), relánzalo con menos: CAPAS_HILOS=3 PY paso4_render.py capas (es reanudable: no repite lo hecho).
 HILOS = int(os.environ.get("CAPAS_HILOS", "6"))
@@ -52,7 +59,7 @@ def capas(tope=0):
         if os.path.exists(o): continue
         if tope and time.time() - t > tope:
             n = sum(not os.path.exists(f"{OUT}/capas/c{x}.mov") for x, _ in V["rangos"]); print(f"capas: quedan {n} rangos; relanza para seguir"); sys.exit(3)
-        r = subprocess.run([NPX, "remotion", "render", f"build-{SLUG}", COMP, o + ".tmp.mov", "--config=remotion.capas.config.ts", f"--frames={a}-{b - 1}", *GL, f"--concurrency={HILOS}"], cwd=ESTUDIO, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        r = subprocess.run([NPX, "remotion", "render", f"build-{SLUG}", COMP, o + ".tmp.mov", "--config=remotion.capas.config.ts", f"--frames={a}-{b - 1}", *_gl(a, b), f"--concurrency={HILOS}"], cwd=ESTUDIO, capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode: print(r.stdout[-1500:], r.stderr[-1500:]); sys.exit(1)
         os.replace(o + ".tmp.mov", o); print(f"capa {a}-{b} lista ({time.time() - t:.0f} s)", flush=True)
     print(f"capas: {time.time() - t:.0f} s")

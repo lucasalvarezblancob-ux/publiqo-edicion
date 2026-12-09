@@ -70,6 +70,9 @@ def _motion(it):
     elif t == "m_cifra": pon(it.get("etiqueta") or it.get("arriba"), it.get("etiqueta_en", 0) if it.get("etiqueta") else 0)
     elif t == "m_tecleo": pon(it.get("texto"), 0, it.get("empieza", 9) / FPS)
     elif t in ("m_slam", "m_sello", "m_cta", "m_titular"): pon(it.get("texto"))
+    elif t == "m_3d":      # escena 3D: el título de cada panel llega con la cámara, en su palabra; el del cierre, con el alejamiento
+        for x, e in zip(it.get("escenas", []), it.get("en") or [0]): pon(x.get("titulo"), e)
+        if it.get("cierre"): pon(it["cierre"].get("titulo"), it.get("cierre_en", 0) + round(0.75 * FPS))
     elif t == "m_comparacion": pon(" ".join(str((it.get(k) or {}).get("titulo", "")) for k in ("a", "b")))
     else:
         for k in ("filas", "iconos", "pildoras", "nodos", "barras"):

@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useVideoConfig } from "remotion";
 import { ACENTO } from "./marca";
 import { F_ANCHA, F_TXT } from "./fuentes";
+import { Pieza3D } from "./motion3d/Pieza3D";
 
 // ESTILO MOTION (estudio): persona a cámara + motion graphics hechos desde cero. Catálogo y números en
 // base/refs/estudio/estilos/motion.md (sale de 16 referencias medidas a 1 fotograma, 2026-12-08/09; notas en
@@ -727,7 +728,7 @@ export const Titular: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f,
 
 // ---------------------------------------------------------------- despachador
 export const TIPOS_MOTION = new Set(["m_lienzo", "m_base", "m_palabras", "m_rotulo", "m_lista", "m_cifra", "m_captura", "m_clip", "m_iconos", "m_tecleo", "m_capitulo",
-  "m_slam", "m_sello", "m_pildoras", "m_cta", "m_comparacion", "m_diagrama", "m_barras", "m_titular"]);
+  "m_slam", "m_sello", "m_pildoras", "m_cta", "m_comparacion", "m_diagrama", "m_barras", "m_titular", "m_3d"]);
 // Blur cut (camposgym, tira 01): en un bloque a pantalla completa TODO el cuadro (lienzo y piezas) entra desenfocado con
 // el corte, 16 px → 0 en 10 f (lo que queda ×0,68 por fotograma), y se desenfoca 6 f antes del corte de vuelta (→ 8 px,
 // acelerando). it.bc = [corte de entrada, corte de salida] en fotogramas de la pieza (lo pone paso3).
@@ -762,6 +763,7 @@ const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = (
     case "m_diagrama": return <Diagrama it={it} f={f} dur={dur} />;
     case "m_barras": return <Barras it={it} f={f} dur={dur} />;
     case "m_titular": return <Titular it={it} f={f} dur={dur} />;
+    case "m_3d": return <Pieza3D it={it} f={f} />;      // escena 3D (motion3d/)
     default: return null;
   }
 };

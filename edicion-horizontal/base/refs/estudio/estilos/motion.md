@@ -160,22 +160,28 @@ catálogo de NOTAS § 4 entre paréntesis. **Imprescindibles** (salen en casi to
 | `diagrama` (13) | nodos en cadena con conectores que se trazan | `nodos`, `en` |
 | `barras` (19) | barras que se llenan | `barras` [{txt, valor, etiqueta}], `en` |
 | `titular` (36) | título de escena con sobretítulo | `texto`, `arriba`, `clave` |
+| `3d` (20) | escena 3D: paneles de vidrio con un gráfico que se dibuja (ondas, línea, anillo, barra) y una cifra que cuenta; la cámara llega a cada panel EN su palabra con un latigazo de 9 f (whoosh); cierre opcional alejándose a un plano general con título, y confeti. **Opaca**: dentro de un bloque `tarjeta` (él sigue en su tarjeta y la escena se encaja en la zona libre) o `pantalla`; fuera de bloque, o más de 8 s sin su cara, avisa | `escenas` [{etiqueta, titulo, cifra (número o texto), unidad, decimales, grafico, valor (0–1, lo que se llena)}], `en` (un ancla por escena desde la segunda), `cierre` {titulo, sub, pildora}, `cierre_en`, `confeti`, `confeti_en`, `sin_cara` |
 
 Lo que no está en la tabla (rejilla de miniaturas, ecuación, pixel art, máscaras, whips, morph) se hace como gráfico
 propio del vídeo (`PROPIOS`), con las mismas reglas de § 2. Cantera: video-shotcraft (transiciones) y el registry de
 HyperFrames (`../_herramientas/repos_animacion.md`). Antes de escribir un componente nuevo, la skill
 `remotion-best-practices`.
 
-**3D** (tipo 20: objeto o escena protagonista, tarjetas de vidrio «premium»): **con Remotion + `@remotion/three`**
-(decisión de Lucas, 2026-12-09, tras ver una demo de 15 s de cada vía; la de Three.js suelto con Playwright queda
-descartada). Por qué: es una pieza más del estudio (mismo flujo de capas), renderiza 3 veces más rápido (0,10 s por
-fotograma a 1080p con `--gl=angle`, por GPU) y los textos van en HTML, nítidos. La demo, con su código y lo que falló por
-el camino, está en `../_herramientas/demo_3d_remotion_three/` (léela antes de escribir una escena): posproceso propio
-con el `EffectComposer` de three y sin `useFrame` (el de `@react-three/postprocessing` saca en negro el primer
-fotograma), cámara como función pura del fotograma, y el navegador fijado con `Config.setBrowserExecutable` (el
-`chrome-headless-shell` 157 que baja Remotion no dispara `requestAnimationFrame` en el Mac de Lucas). Pendiente de
-pulir antes de darla de alta como pieza (`m_3d`): más muestras en el desenfoque de los latigazos (se ven escalones), el
-primer fotograma (sale vacío) y un fondo sin tonos granates (nada de rosa). La receta de escena sigue en
+**3D** (tipo 20: objeto o escena protagonista, tarjetas de vidrio «premium»): pieza **`3d`** de la tabla, hecha
+**con Remotion + `@remotion/three`** (decisión de Lucas, 2026-12-09, tras ver una demo de 15 s de cada vía; la de
+Three.js suelto con Playwright queda descartada). Por qué: es una pieza más del estudio (mismo flujo de capas), renderiza
+3 veces más rápido (0,10 s por fotograma a 1080p con `--gl=angle`, por GPU) y los textos van en HTML, nítidos. Código en
+`estudio/src/comun/motion3d/` (`escena.ts`: todo lo que se mueve, como función del fotograma; `Mundo.tsx`: lo 3D y el
+posproceso; `Pieza3D.tsx`: títulos, cifras y cierre), sacado de la demo de `../_herramientas/demo_3d_remotion_three/`
+(léela antes de tocarla): posproceso propio con el `EffectComposer` de three y sin `useFrame` (el de
+`@react-three/postprocessing` saca en negro el primer fotograma) y la cámara como función pura del fotograma, que también
+coloca las cifras HTML sobre los paneles. Pulido al darla de alta (2026-12-09): el desenfoque de los latigazos con 32
+muestras y tramado (con 12 se veían escalones), el primer panel y el primer título ya entrando en el fotograma 0 (en la
+demo salía vacío), el fondo sin el naranja que con el violeta daba granate (nada de rosa) y los títulos medidos con la
+letra real del creador para que quepan (con una estimación por letras, «IRONMAN 70.3» se salía del cuadro). La GPU la
+pide sola: `paso4_render.py` y `ver.py` pasan `--gl=angle` en los rangos con `3d` (en Windows, siempre). En el Mac de
+Lucas no hizo falta fijar el navegador (`Config.setBrowserExecutable`) como en la demo: con el `chrome-headless-shell` de
+Remotion 4.0.539 renderiza bien. La receta de escena sigue en
 `../_herramientas/tutorial_threejs.md`.
 
 ## 6. Sonido (Lucas, 2026-12-09: «como las referencias»)
@@ -254,7 +260,7 @@ transcripción del montaje, con qué pieza le toca (o «presentador»).
 
 ## 11. Por decidir
 
-- **3D**: decidido, Remotion + `@remotion/three` (§ 5); falta darla de alta como pieza `m_3d`.
+- **3D**: pieza `3d` dada de alta (§ 5), probada en el banco (fotogramas sueltos y un render por la vía de las capas); falta verla en un vídeo real y que Lucas la apruebe.
 - **Presentador recortado delante del gráfico** (tipo 22, VQ 10,8 %): hay matte con `detras.py` (rembg), sin probar en
   este estilo.
 - **Licencias de sonido**: 9 de los sonidos de serie no tienen una licencia clara. Hay sustitutos CC0 en Openverse y
