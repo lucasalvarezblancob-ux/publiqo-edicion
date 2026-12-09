@@ -509,6 +509,18 @@ for a, d, *op in ELIMINADOS:      # sin x/y en el plan, la X va sobre la persona
 # ---- estilo MOTION (motion_plan.py → Motion.tsx): BLOQUES y piezas MOTION, solo si plan.py los pide ----
 from motion_plan import items_motion, fuentes_base
 items += items_motion(plan, L, F, FPS, ajuste, _cara_en, ESTUDIO, IDIOMA)
+# Las piezas motion van con los cortes del montaje (banco con bruto real, 2026-12-09; solo con MOTION, no toca la base):
+_cm = sorted({v["o"] for v in vid})
+for it in items:
+    if not it["t"].startswith("m_"): continue
+    # - sobre el presentador, una pieza que acabaría hasta 0,4 s después de un corte se va CON él (en la ref de la palabra a palabra, corte seco)
+    if it.get("sobre") == "presentador" and not it.get("sin_salida"):
+        c = max((c for c in _cm if 0 <= it["f1"] - c <= F(0.4) and c - it["f0"] >= F(0.5)), default=None)
+        if c is not None: it["f1"] = c; it["sin_salida"] = True
+    # - blur cut: ningún corte del montaje dentro de los fotogramas en que el presentador se desenfoca antes del corte al gráfico
+    if it["t"] == "m_lienzo" and it.get("bc"):
+        c = next((c for c in _cm if 0 < it["f0"] - c <= F(0.2)), None)
+        if c is not None: print(f"AVISO MOTION: hay un corte del montaje {it['f0'] - c} fotogramas antes del blur cut de {it['f0'] / FPS:.1f} s (cae dentro del desenfoque de salida): cuelga el bloque del principio de esa frase o de una palabra posterior")
 # ---- ningún texto se va antes de que se haya DICHO entero y se pueda leer (comun.texto_dicho) ----
 # Se alarga solo hasta medio segundo después de su última palabra (o hasta la pausa) y nunca menos que el tiempo de
 # leerlo; sin pisar el texto siguiente. Imprime lo que alarga: si un texto crece mucho, mira si el ancla está bien.
