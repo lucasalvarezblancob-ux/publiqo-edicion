@@ -485,6 +485,10 @@ export const Clip: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, du
 //   ease-in-out). Disco de ≈20,5 % del alto; paso entre centros 1,31 × diámetro, igual en todos (el rótulo no lo ensancha).
 // - el disco lleva sombra (lienzo claro) O filo (oscuro), nunca las dos cosas.
 // rebote: 0 → blur-in sin rebote (Adrián). baldosa: false → sin fondo. forma: "disco" | "baldosa".
+// Logos de marca (TikTok, Instagram…): SIEMPRE el logo oficial a color, nunca teñido de blanco o del acento (Lucas, 2026-12-09:
+// «que sean a color como los logos normales, no en blanco y negro»). Por icono (o para todos, en la pieza): fondo = color del
+// disco ("#fff" para un logo oscuro sobre el lienzo oscuro) y ocupa = parte del disco que llena la imagen (de serie 0,62; 1 si
+// la imagen ya es el icono de la app, con su fondo).
 const ICONO_ESC: [number, number][] = [[-1, 0], [8, 1], [11, 1.046], [18, 0.986], [25, 1.005], [28, 1]];
 export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur }) => {
   const { H, u } = useU(); const T = tema(it); const xs: Item[] = it.iconos ?? [];
@@ -500,8 +504,8 @@ export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }>
           return (
             <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: tam * 0.1, width: tam }}>
               <div style={{ ...estilo(a), width: tam, height: tam, borderRadius: it.forma === "baldosa" ? tam * 0.24 : "50%", display: "flex", alignItems: "center", justifyContent: "center",
-                background: it.baldosa === false ? "transparent" : disco, boxShadow: it.baldosa === false || T.borde !== "transparent" ? undefined : T.sombra, outline: it.baldosa !== false && T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined }}>
-                {ic.img ? <Img src={staticFile(ic.img)} style={{ width: "62%", height: "62%", objectFit: "contain" }} /> : <div style={{ fontSize: tam * 0.5, lineHeight: 1 }}>{ic.emoji}</div>}
+                overflow: (ic.ocupa ?? it.ocupa ?? 0.62) >= 1 ? "hidden" : undefined, background: it.baldosa === false ? "transparent" : ic.fondo ?? it.fondo ?? disco, boxShadow: it.baldosa === false || T.borde !== "transparent" ? undefined : T.sombra, outline: it.baldosa !== false && T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined }}>
+                {ic.img ? <Img src={staticFile(ic.img)} style={{ width: `${(ic.ocupa ?? it.ocupa ?? 0.62) * 100}%`, height: `${(ic.ocupa ?? it.ocupa ?? 0.62) * 100}%`, objectFit: "contain" }} /> : <div style={{ fontSize: tam * 0.5, lineHeight: 1 }}>{ic.emoji}</div>}
               </div>
               {ic.txt ? <div style={{ ...estilo(entrada(g - 6, u, 6, 6, 1, 6)), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.17, color: colorDe(it, T), textShadow: sombraTexto(it, u), textAlign: "center", width: tam * 1.3, flex: "none" }}>{ic.txt}</div> : null}
             </div>

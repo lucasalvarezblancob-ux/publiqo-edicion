@@ -24,6 +24,7 @@ CARA_MAX = 1150 / 3840                # la cara no pasa del ~30 % del ancho del 
 # una pared (Lucas, prueba-3 v2, 10:25 y 10:35: «está zoomeado a su hombro, mejor ahí no tener zoom»). Si hay un sujeto
 # que merece acercarse, se hace con su centro (BROLL con (zoom, cx, cy), DETALLE, ENTRADAS sobre la cara).
 Z_SIN_CARA = ajuste("Z_SIN_CARA", 1.0)
+ZOOM_FINO = ajuste("ZOOM_FINO", False)                 # zoom animado sobre un plano (deriva, vaivén, rampa) con precisión de subpíxel: ver filtro_zoom
 V_CONTINUA = ajuste("V_CONTINUA", False)               # un V pegado al plano anterior (el aire tras una frase) lo continúa, sin corte de escala
 
 
@@ -137,8 +138,9 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=()):
 RECORTE_169 = f"crop=w='2*trunc(min(iw,ih*{AW}/{AH})/2)':h='2*trunc(min(ih,iw*{AH}/{AW})/2)',"
 
 
-def filtro_zoom(v):
-    """Filtro ffmpeg (tras fps=FPS) para la escala y el encuadre de un plano. Siempre deja la imagen en ANCHO x ALTO."""
+def filtro_zoom(v, f_ini=0):
+    """Filtro ffmpeg (tras fps=FPS) para la escala y el encuadre de un plano. Siempre deja la imagen en ANCHO x ALTO.
+    f_ini: fotograma del plano en que empieza lo que se filtra (0 = el plano; el recorte de la persona empieza más tarde)."""
     z0, z1, t, n = v["z0"], v["z1"], v.get("t", 0), v["n"]
     # fuente que no es 16:9 (stock DCI 4096x2160, vertical): primero se recorta al centro a la proporción del lienzo; con una
     # fuente 16:9 no hace nada (min(iw, ih*16/9) = iw). Sin esto, scale a ANCHO x ALTO la deformaba (vaciamos-estanque-2,
@@ -148,7 +150,9 @@ def filtro_zoom(v):
     cx, cy, ax, ay = v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y)
     an = v.get("anim")
     if an and t == 0 and z0 == z1:      # vaivén / rampa hacia un remate (paso3: VAIVENES, ZOOM_REMATE), sobre la escala del plano
-        u = f"(t-{an['desde'] / FPS:.4f})"
+        fino = ZOOM_FINO and (an["z"] >= 1 if an["tipo"] == "vaiven" else an["vel"] >= 0)
+        # ZOOM_FINO: el tiempo sale del nº de fotograma («in» empieza en 1), porque perspective no tiene «t»
+        u = f"((in-1+{f_ini})/{FPS}-{an['desde'] / FPS:.4f})" if fino else f"(t-{an['desde'] / FPS:.4f})"
         if an["tipo"] == "vaiven":
             e, h_, s = an["ent"] / FPS, an["aguanta"] / FPS, an["sal"] / FPS
             env = (f"if(lt({u},0),0,if(lt({u},{e:.4f}),1-pow(1-{u}/{e:.4f},3),if(lt({u},{e + h_:.4f}),1,"
@@ -156,6 +160,17 @@ def filtro_zoom(v):
             Z = f"({z1}*(1+{an['z'] - 1:.4f}*{env}))"
         else:
             Z = f"({z1}*(1+{an['vel']:.4f}*min(max({u},0),{(an['hasta'] - an['desde']) / FPS:.4f})))"
+        if fino:
+            # Con scale + crop por fotograma el tamaño va de 2 en 2 px y el recorte en px enteros: en un zoom LENTO (la deriva
+            # del estilo motion, +1,2 %/s) el ancho, el alto y la posición saltan en fotogramas distintos y la imagen TIEMBLA
+            # (Lucas, reset-dopamina, 2026-12-09: «durante todo el vídeo la cámara tiembla»). Aquí el plano se deja a su escala
+            # como un plano quieto (un solo remuestreo desde el bruto) y el zoom animado lo hace perspective, con 1/256 px,
+            # alrededor del punto del sujeto (cx, cy), que no se mueve en pantalla.
+            w, h, x, y = encuadre(z1, cx, cy, ax, ay)
+            px = AW / 2 if cx is None else min(max(cx * z1 - x, 0), AW); py = AH / 2 if cy is None else min(max(cy * z1 - y, 0), AH)
+            r = Z.replace(f"({z1}*", "(", 1); xa, ya = f"{px:.2f}*(1-1/{r})", f"{py:.2f}*(1-1/{r})"; xb, yb = f"{xa}+W/{r}", f"{ya}+H/{r}"
+            return pre + (f"scale={w}:{h}:flags=bicubic,crop={AW}:{AH}:{x}:{y},perspective=x0='{xa}':y0='{ya}':x1='{xb}':y1='{ya}':"
+                          f"x2='{xa}':y2='{yb}':x3='{xb}':y3='{yb}':interpolation=cubic:eval=frame,")
         xs = f"({AW}*{Z}-{AW})/2" if cx is None else f"min(max({cx:.0f}*{Z}-{ax * AW:.0f},0),max({AW}*{Z}-{AW + 2},0))"
         ys = f"({AH}*{Z}-{AH})/2" if cy is None else f"min(max({cy:.0f}*{Z}-{ay * AH:.0f},0),max({AH}*{Z}-{AH + 2},0))"
         return pre + f"scale=w='2*trunc({AW // 2}*{Z}+0.01)':h='2*trunc({AH // 2}*{Z}+0.01)':eval=frame:flags=bicubic,crop=w={AW}:h={AH}:x='{xs}':y='{ys}',"
