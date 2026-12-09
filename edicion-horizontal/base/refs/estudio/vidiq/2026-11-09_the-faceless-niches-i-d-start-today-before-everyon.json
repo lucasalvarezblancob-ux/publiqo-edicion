@@ -1,0 +1,4615 @@
+{
+ "video": {
+  "archivo": "refs/estudio/vidiq/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon.mp4",
+  "creador": "vidiq",
+  "canal": "vidIQ",
+  "url": "https://www.youtube.com/watch?v=rStytOzzLwo",
+  "titulo": "The Faceless Niches I'd Start Today (Before Everyone Else Does)",
+  "duracion": "9:52 (592,4 s)",
+  "publicado": "2026-11-09",
+  "estilo": "motion",
+  "tipo": "estudio",
+  "idioma": "en",
+  "resolucion": "1920x1080",
+  "fps": 60,
+  "fotograma_s": 0.01667
+ },
+ "resumen": [
+  "Rob Wilson (YouTuber-in-Residence de vidIQ, calvo, gafas azul celeste, camiseta negra con logo vidIQ) presenta en su set fijo de estudio (pared de estanterías con luces LED azul/morado, logos vidIQ, micro azul vidIQ en primer plano) seis nichos 'faceless' con canales de menos de 6 meses sacados de los datos de vidIQ.",
+  "Estructura de lista numerada: gancho de 50 s, 6 nichos (cada uno abierto con la MISMA tarjeta de nicho morada con puntos de paginación 1-6, título y 3 miniaturas) y cierre con CTA a vidIQ.com/mcp y a otro vídeo.",
+  "El presentador sale a pantalla completa solo el 23,2 % del tiempo (medido por el color del set en todo el vídeo, 34 tramos); el resto es gráfico, captura o b-roll, y en 16 ocasiones (10,8 % del vídeo) Rob aparece RECORTADO (sin fondo) abajo a la derecha encima del gráfico (tarjetas de nicho, rejillas de miniaturas, clips).",
+  "Las 'pruebas' son capturas reales de YouTube en modo oscuro (página de canal, pestaña Popular, miniaturas, descripción, comentarios) animadas con movimiento de cámara virtual lento + resaltes de selección (caja clara tras la palabra) sobre la cifra o el título que dice.",
+  "La integración de producto (vidIQ MCP conectado a Claude) se enseña como un panel de chat oscuro dentro de un marco morado con borde luminoso, cabecera 'vidIQ + logo Claude' y píldora 'vidIQ.com/mcp' abajo: se escribe el prompt, 'Thinking', y la respuesta se amplía hasta leerse a pantalla completa.",
+  "Mucho b-roll de los propios canales citados (sus clips con sus subtítulos), stock (manos, libros, teclado) y algún meme (Fry de Futurama, Bob Esponja); textos propios escasos y sobrios: sans geométrica blanca fina, sin mayúsculas forzadas.",
+  "Ritmo: 16,4 cortes/min, mediana 3,0 s por plano; un elemento nuevo en pantalla cada 1,8 s (mediana, p90 3,8 s) incluso sin corte; el tramo más largo sin nada nuevo es de 12,6 s y el presentador limpio más largo es el cierre (09:41.6-09:52.4, 10,8 s).",
+  "Sonido: voz muy por delante (voz−música 22,5 dB), música solo en el 37 % del vídeo, -15,1 LUFS; 16 SFX confirmados (1,6/min): un ping en cada tarjeta de nicho desde la 2, whoosh en algunas entradas de captura, pop en las etiquetas, ding con el tick, click al enviar el prompt."
+ ],
+ "contexto": {
+  "quien": "Rob Wilson, YouTuber-in-Residence de vidIQ (rótulo en 00:17). Canal de la empresa vidIQ (herramienta de analítica de YouTube), equipo de edición y motion.",
+  "donde": "Set fijo de estudio: silla gaming, pared con estanterías iluminadas en azul/morado, cartel 'Hype', 'Subscribed', '1 of 10', botón play rojo, micro azul vidIQ a la derecha en primer plano.",
+  "objetivo": "Enseñar 6 nichos faceless con canales nuevos que ya funcionan, y vender (gratis) el vidIQ MCP para Claude/ChatGPT con el que se encontraron.",
+  "tono": "Didáctico, cercano, británico con ironía ('a bit damn cheeky', 'like bread that's just come out of the oven'); datos y capturas como prueba.",
+  "gancho_5s": "'So I went looking for faceless YouTube channels that didn't exist six months ago' con collage de capturas de canales que se aleja + presentador recortado a la derecha sobre negro y palabra 'Faceless'/'that didn't exist' (00:00-00:04), luego rejilla de miniaturas 'HOW I'D SURVIVE' y la miniatura de 1,6M vistas.",
+  "gancho_30s": "Datos propios: 'I pulled every one of these channels straight out of our data at vidIQ, which tracks over 135 million YouTube channels' sobre el panel MCP escribiendo el prompt; promesa: 6 nichos, uno con un aviso (00:45 'One of the six comes with a warning').",
+  "preguntas_abiertas": [
+   "Cuál de los 6 nichos tiene el aviso (abierta 00:45 con triángulo rojo en la rejilla; cerrada 07:11 'This is the warning I was talking about earlier')",
+   "Cuál empezaría él mismo (abierta 07:34; cerrada 09:06 'That's a niche for me')",
+   "Los prompts exactos (prometidos 03:58, repetidos 07:31 y 09:32: en la descripción)"
+  ],
+  "giros": [
+   "Nicho 5 (Living in [Country]) parece el mejor 'on paper' pero la comprobación MCP da 84 canales copiando: ventana cerrándose (06:36-07:11)"
+  ],
+  "recompensas": [
+   "Cada nicho trae canal concreto + cifras + miniatura top",
+   "Comprobación de competencia de 10 s replicable (07:20)",
+   "Defensa anti-AI-slop del nicho de lore (08:09)"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 5,
+   "motivo": "gancho: collage + barrido, palabra a palabra, meme de Fry, lower third, panel MCP tecleando, etiquetas, rejilla 1-6 con aviso; mediana 1,57 s/plano, 32 % de planos < 1 s; música suave (-38,5 dB) 0-51 s"
+  },
+  {
+   "minuto": 1,
+   "nivel": 5,
+   "motivo": "nicho 1: capturas de Spooky, moneda $ censurando, avance 'COMING UP' del canal con flashes blancos, juego pixel; mediana 1,65 s, 36 % < 1 s; audio del clip alto 81-88 s (voz−música 9,5 dB)"
+  },
+  {
+   "minuto": 2,
+   "nivel": 4,
+   "motivo": "tick dibujado con ding, tarjeta 2 con ping, rejilla THE END OF…, stock de cartuchos, purpurina dorada y moneda en '$62'; mediana 2,03 s"
+  },
+  {
+   "minuto": 3,
+   "nivel": 3,
+   "motivo": "Global Index, 4 punch-ins, 'Source: [link/name]', órbita y web del MCP con clic; mediana 3,45 s, ningún plano < 1 s"
+  },
+  {
+   "minuto": 4,
+   "nivel": 3,
+   "motivo": "tarjeta 3, clips de Ollie Finance con sus subtítulos, cabecera de canal con fundidos de 60 f; mediana 3,83 s; sin música 241-286 s"
+  },
+  {
+   "minuto": 5,
+   "nivel": 4,
+   "motivo": "disclaimer, tarjeta 4, autopsias: frase deslizante, pie tecleado, rótulo TUDOR, búsqueda 'Dark history', zoom + anillo azul; mediana 3,2 s; música 317-325 s"
+  },
+  {
+   "minuto": 6,
+   "nivel": 3,
+   "motivo": "tarjeta 5 'Living in [Country]', capturas de Happy Travel 99 con resaltes; mediana 4,17 s; cambio de pista de música en 398 s"
+  },
+  {
+   "minuto": 7,
+   "nivel": 3,
+   "motivo": "MCP sobre copias, 'copy' en glitch, punch-ins, fondo de teclado con píldora, tarjeta 6; mediana 4,67 s, 42 % de planos > 5 s; música 390-454 s"
+  },
+  {
+   "minuto": 8,
+   "nivel": 4,
+   "motivo": "Dune, zoom a 'Est. monthly earnings', Bolter & Blade, cita en caja, resaltes; mediana 3,38 s"
+  },
+  {
+   "minuto": 9,
+   "nivel": 3,
+   "motivo": "recap rápido (fantasma, clips enmarcados, Ollie), veredicto del MCP, píldora vidIQ.com/mcp y punch-in de cierre sin gráficos; mediana 2,35 s"
+  }
+ ],
+ "ritmo_informacion": {
+  "elemento_nuevo_mediana_s": 1.8,
+  "elemento_nuevo_p90_s": 3.8,
+  "maximo_sin_nada_nuevo_s": 12.6,
+  "medido": "270 cambios de imagen a 5 fps (ev.py) sobre todo el vídeo",
+  "dato_nuevo": "cada nicho trae 4-6 datos con número (edad del canal, nº de vídeos, suscriptores, vistas por vídeo, búsquedas/mes, ingresos estimados) y cada dato sale en pantalla resaltado (V06) o ampliado (V18)",
+  "como_resume": "no hay esperas: la demostración del MCP salta el 'Thinking' (2-4 s) y desplaza la respuesta; el recap final repasa los 6 nichos con 1 plano de ~1 s cada uno"
+ },
+ "estructura": [
+  {
+   "desde": "00:00",
+   "hasta": "00:50",
+   "parte": "gancho",
+   "que_pasa": "Collage de canales, rejilla HOW I'D SURVIVE, Rob en estudio, lower third nombre, panel MCP con prompt, etiquetas No Face/No Big Budget, rejilla numerada 1-6 con aviso rojo en el 5"
+  },
+  {
+   "desde": "00:50",
+   "hasta": "02:19",
+   "parte": "nicho 1: horror survival breakdowns",
+   "que_pasa": "Tarjeta de nicho 1/6, canal Spooky (página de canal, Popular, miniatura 1,7M con moneda $ tapando gore), clips de su vídeo, juego pixel 'choose your character', fantasmas, comentarios, canal Cineparty, MCP: cuántos canales usan 'How I'd Survive'"
+  },
+  {
+   "desde": "02:20",
+   "hasta": "03:36",
+   "parte": "nicho 2: boom-to-bust economy documentaries",
+   "que_pasa": "Tarjeta 2/6, Ground Break (rejilla THE END OF ...?), clip de cartuchos de tinta, $62, The Global Index (Dubái), aviso de fuentes con 'Source: [link/name]'"
+  },
+  {
+   "desde": "03:36",
+   "hasta": "04:02",
+   "parte": "integración vidIQ MCP",
+   "que_pasa": "Órbita vidIQ↔Claude/ChatGPT/Codex/Cursor, panel MCP 'Loading tools', web 'YouTube MCP server for AI assistants', clic en 'Connect to Claude', 'Check out the video description'"
+  },
+  {
+   "desde": "04:02",
+   "hasta": "05:16",
+   "parte": "nicho 3: 'POV: You…' quiet-wealth stories",
+   "que_pasa": "Tarjeta 3/6, clips de Ollie Finance con sus subtítulos, página del canal, canal ruso Price of Risk, disclaimer con resalte"
+  },
+  {
+   "desde": "05:16",
+   "hasta": "06:09",
+   "parte": "nicho 4: historical autopsies",
+   "que_pasa": "Tarjeta 4/6, clips de Ancient Forensics (grabados, documentos, texto a máquina), búsqueda 'Dark history' + volumen 499,832 en vidIQ, panel 'Autopsy Reconstruction'"
+  },
+  {
+   "desde": "06:09",
+   "hasta": "07:34",
+   "parte": "nicho 5: 'Living in [Country]' (el del aviso)",
+   "que_pasa": "Tarjeta 5/6 con '⚠ The closing window', Happy Travel 99, drones de Noruega con Rob recortado, MCP cuenta 84 canales (zoom al texto), 'copy copy' glitch, teclado con Rob recortado y píldora vidIQ.com/mcp"
+  },
+  {
+   "desde": "07:34",
+   "hasta": "09:06",
+   "parte": "nicho 6: sci-fi & fantasy book lore",
+   "que_pasa": "Tarjeta 6/6 'The one I'd start', The Understory (Dune), Est. monthly earnings US$2.7k, Bolter & Blade (Human Made), cita del canal con resalte"
+  },
+  {
+   "desde": "09:06",
+   "hasta": "09:52",
+   "parte": "recap + CTA + pantalla final",
+   "que_pasa": "Montaje de recap (libros, fantasma, clips), política de YouTube con resalte, panel MCP veredicto, píldora vidIQ.com/mcp sobre Rob, 'We've done a full guide on that right over here'"
+  }
+ ],
+ "intro": {
+  "duracion_s": 50.0,
+  "orden": [
+   "collage + barrido (sin título)",
+   "palabra a palabra sobre negro",
+   "prueba: capturas de canales",
+   "primer plano de Rob",
+   "meme",
+   "capturas de búsqueda",
+   "Rob recortado + lower third de nombre",
+   "b-roll de pan (metáfora)",
+   "panel MCP con prompt y respuesta",
+   "etiquetas No Face / No Big Budget",
+   "rejilla numerada 1-6 con aviso en la 5",
+   "tarjeta del nicho 1 (00:50.03)"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 75,
+    "t": "00:00.00-00:01.25",
+    "que_se_ve": "collage de capturas de YouTube que se aleja (V26) con Rob recortado abajo-derecha",
+    "origen": "capturas + presentador recortado",
+    "camara": "zoom-out 0,35→1 en 42 f + deriva",
+    "zoom_velocidad": "Easing.out 42 f",
+    "texto": "—",
+    "motion_graphic": "V26 + V09",
+    "sfx": "pico en banda alta en 0,77 s (no confirmado)",
+    "musica": "suave desde 0 s (-38,5 dB)",
+    "voz": "'So I went looking for faceless'"
+   },
+   {
+    "f0": 76,
+    "f1": 83,
+    "t": "00:01.27-00:01.38",
+    "que_se_ve": "barrido horizontal con motion blur hacia negro",
+    "origen": "gráfico",
+    "camara": "—",
+    "zoom_velocidad": "8 f",
+    "texto": "—",
+    "motion_graphic": "V26 salida",
+    "sfx": "—",
+    "musica": "suave",
+    "voz": "'faceless'"
+   },
+   {
+    "f0": 84,
+    "f1": 221,
+    "t": "00:01.40-00:03.68",
+    "que_se_ve": "negro con palabras blancas que aparecen con la voz ('Faceless' → 'Faceless YouTube channels' → 'that' → 'that didn't exist') junto a Rob recortado",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "V10 palabra a palabra",
+    "motion_graphic": "V10",
+    "sfx": "golpe en banda alta en 1,87 s (no confirmado)",
+    "musica": "suave",
+    "voz": "'YouTube channels that didn't exist six months ago'"
+   },
+   {
+    "f0": 222,
+    "f1": 476,
+    "t": "00:03.70-00:07.93",
+    "que_se_ve": "página del canal Spooky que sube, rejilla HOW I'D SURVIVE que se desplaza y miniatura de The Maze Runner ampliada, con Rob recortado",
+    "origen": "capturas reales",
+    "camara": "cámara virtual: scroll y push-in",
+    "zoom_velocidad": "lento",
+    "texto": "—",
+    "motion_graphic": "V05 + V09",
+    "sfx": "—",
+    "musica": "suave",
+    "voz": "'and some of them are already pulling in over a million views per video'"
+   },
+   {
+    "f0": 477,
+    "f1": 546,
+    "t": "00:07.95-00:09.10",
+    "que_se_ve": "PRIMER PLANO DE ROB HABLANDO en el estudio",
+    "origen": "cámara",
+    "camara": "fija, plano base",
+    "zoom_velocidad": "—",
+    "texto": "—",
+    "motion_graphic": "—",
+    "sfx": "—",
+    "musica": "suave",
+    "voz": "'which quite frankly seems'"
+   },
+   {
+    "f0": 547,
+    "f1": 624,
+    "t": "00:09.12-00:10.40",
+    "que_se_ve": "meme de Fry entrecerrando los ojos",
+    "origen": "meme",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "—",
+    "motion_graphic": "V14",
+    "sfx": "—",
+    "musica": "suave",
+    "voz": "'a bit damn cheeky to me'"
+   },
+   {
+    "f0": 625,
+    "f1": 671,
+    "t": "00:10.42-00:11.18",
+    "que_se_ve": "Rob señalando a cámara",
+    "origen": "cámara",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "—",
+    "motion_graphic": "—",
+    "sfx": "—",
+    "musica": "suave",
+    "voz": "'While most'"
+   },
+   {
+    "f0": 672,
+    "f1": 965,
+    "t": "00:11.20-00:16.08",
+    "que_se_ve": "búsqueda de YouTube de nichos faceless (17 NEW NICHES, YouTube AUTOMATION) con scroll lento; entra desde negro",
+    "origen": "captura",
+    "camara": "scroll vertical lento",
+    "zoom_velocidad": "—",
+    "texto": "—",
+    "motion_graphic": "V05",
+    "sfx": "whoosh largo CONFIRMADO en 11,15 s",
+    "musica": "suave",
+    "voz": "'creators are still piling into the same saturated faceless ideas'"
+   },
+   {
+    "f0": 966,
+    "f1": 1302,
+    "t": "00:16.10-00:21.70",
+    "que_se_ve": "Rob recortado sobre fondo de tarjetas de canales pixeladas (entra con glitch vertical) + lower third ROB WILSON (00:17.47)",
+    "origen": "presentador + capturas",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "V03 lower third",
+    "motion_graphic": "V20 + V08 + V03",
+    "sfx": "golpe en banda alta 17,98 s (no confirmado)",
+    "musica": "suave",
+    "voz": "'these channels found little pockets where the niches and the concepts are still fresh'"
+   },
+   {
+    "f0": 1302,
+    "f1": 1414,
+    "t": "00:21.70-00:23.57",
+    "que_se_ve": "stock: mano sobre bollos de pan recién hechos",
+    "origen": "stock",
+    "camara": "—",
+    "zoom_velocidad": "—",
+    "texto": "—",
+    "motion_graphic": "—",
+    "sfx": "—",
+    "musica": "suave",
+    "voz": "'like bread that's just come out of the oven'"
+   },
+   {
+    "f0": 1415,
+    "f1": 2162,
+    "t": "00:23.58-00:36.03",
+    "que_se_ve": "panel MCP vidIQ+Claude: prompt escrito, 'Thinking', respuesta que se desplaza; luego nuevo prompt tecleado",
+    "origen": "grabación de pantalla montada",
+    "camara": "push/scroll",
+    "zoom_velocidad": "—",
+    "texto": "prompt tecleado",
+    "motion_graphic": "V04",
+    "sfx": "whoosh CONFIRMADO en 23,66 s (entrada del panel)",
+    "musica": "suave",
+    "voz": "'I pulled every one of these channels straight out of our data at vidIQ… over 135 million YouTube channels… under six months old with fewer than 50 videos published'"
+   },
+   {
+    "f0": 2163,
+    "f1": 2348,
+    "t": "00:36.05-00:39.13",
+    "que_se_ve": "etiquetas blancas 'No Face' y 'No Big Budget'",
+    "origen": "gráfico",
+    "camara": "—",
+    "zoom_velocidad": "—",
+    "texto": "V11",
+    "motion_graphic": "V11",
+    "sfx": "pop CONFIRMADO 36,16 s y 37,74 s",
+    "musica": "suave",
+    "voz": "'None of them need your face and none of them need a big budget'"
+   },
+   {
+    "f0": 2349,
+    "f1": 3001,
+    "t": "00:39.15-00:50.02",
+    "que_se_ve": "rejilla numerada 1-6 de miniaturas desenfocadas; aviso rojo ⚠ en la 5",
+    "origen": "gráfico",
+    "camara": "—",
+    "zoom_velocidad": "—",
+    "texto": "números",
+    "motion_graphic": "V02",
+    "sfx": "alerta CONFIRMADA 46,96 s con el ⚠",
+    "musica": "suave hasta 51 s",
+    "voz": "'So here are the six faceless niches… One of the six comes with a warning though'"
+   }
+  ],
+  "titulo_cabecera": {
+   "hay": false,
+   "como_se_construye": "no hay título ni cabecera animada: el gancho entra directo y la primera 'cabecera' es la tarjeta de nicho 1/6 (V01) en 00:50.03",
+   "fuente": "—",
+   "color": "—",
+   "duracion_f": 0,
+   "sonido": "—"
+  },
+  "primer_plano_hablando_s": 7.95,
+  "primer_plano_hablando_frase": "'which quite frankly seems a bit damn cheeky to me' (antes habla en off sobre gráficos y recortado desde 0 s)"
+ },
+ "catalogo_animaciones": [
+  {
+   "capas_atras_adelante": [
+    "fondo negro #000000 con halo morado difuso alrededor del panel (#121131 a 8 px del borde)",
+    "panel: degradado radial #3f3988 (arriba-centro) → #080816 (esquinas inferiores), borde 1-2 px #323053",
+    "fila de 6 píldoras (activa rellena #484293 con número blanco; inactivas contorno #2d2965 con número #7d7cbc)",
+    "título blanco 1 línea",
+    "subtítulo opcional gris-lavanda pequeño (nicho 5 '⚠ The closing window', nicho 6 'The one I'd start')",
+    "3 miniaturas 504×284 px, radio ~8 px, borde 2 px #9790da con glow #5e57a1",
+    "presentador recortado (sin fondo) abajo al centro, por delante de todo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3002,
+      "que_cambia": "CORTE desde la rejilla 1-6. Panel ya visible a escala 0,958 (ancho 1710 px, x 104→1815, y 224→853); palabra 1 del título 'Horror-movie' ya a ~50 % opacidad",
+      "escala": 0.958,
+      "opacidad": 1
+     },
+     {
+      "f": 3006,
+      "que_cambia": "panel escala 0,979 (1747 px); palabra 2 'survival' aparece (fundido + desenfoque→nítido, ~6 f); miniatura 1 entra (fundido + sube ~20 px)",
+      "escala": 0.979
+     },
+     {
+      "f": 3010,
+      "que_cambia": "palabra 3 'breakdowns' aparece; título completo hacia f3016",
+      "escala": 0.983
+     },
+     {
+      "f": 3012,
+      "que_cambia": "panel 1755 px (0,984): fin del arranque rápido; desde aquí push-in lineal lento",
+      "escala": 0.984
+     },
+     {
+      "f": 3015,
+      "que_cambia": "miniatura 2 (detrás del presentador) entra con el mismo fundido+subida, stagger 9 f"
+     },
+     {
+      "f": 3024,
+      "que_cambia": "miniatura 3 entra, stagger 9 f; asentada hacia f3032"
+     }
+    ],
+    "permanencia": {
+     "f": "f3012-f3271 (4,3 s)",
+     "movimiento": "push-in lineal de cámara: ancho del panel 1755→1784 px de f3012 a f3200 (+1,6 % en 188 f ≈ +0,5 %/s); presentador en directo (vídeo a 30 fps duplicado)"
+    },
+    "salida": [
+     {
+      "f": 3271,
+      "que_cambia": "último fotograma de la tarjeta, sin animación de salida (diferencia entre fotogramas ≤0,4 de f3261 a f3271)"
+     },
+     {
+      "f": 3272,
+      "que_cambia": "CORTE seco al presentador a pantalla completa"
+     }
+    ]
+   },
+   "curva": "panel: ease-out rápido 0,958→0,984 en 10 f + lineal lento después; palabras del título: fundido+blur 6 f, stagger 4 f; miniaturas: ease-out 8-10 f (opacidad 0→1, y +20→0 px, escala 0,93→1), stagger 9 f",
+   "stagger_f": {
+    "palabras_titulo": 4,
+    "miniaturas": 9,
+    "subtitulo_tras_titulo": "~38 f (nicho 6: título f27382, subtítulo f27420)"
+   },
+   "parallax_camara": "el panel crece con push-in; el presentador recortado NO escala con el panel (capa aparte)",
+   "tamano_pct_alto": "panel 58 % del alto (y 212→866 en reposo); título ~68 px de cuerpo (letras 390-464 px de y) = 6,3 %; miniaturas 26 % del alto",
+   "posicion": "panel centrado, márgenes laterales 68 px; píldoras centradas en y≈300; título centrado y≈425; miniaturas y 510-794 a x 170-674 / 706-1210 / 1244-1748",
+   "colores_hex": [
+    "#000000",
+    "#121131",
+    "#3f3988",
+    "#3c3877",
+    "#080816",
+    "#323053",
+    "#484293",
+    "#2d2965",
+    "#7d7cbc",
+    "#ffffff",
+    "#9790da",
+    "#5e57a1"
+   ],
+   "degradados": "radial morado desde arriba-centro del panel (#3f3988) a casi negro azulado (#080816) en las esquinas inferiores",
+   "sombra": "halo/glow morado exterior alrededor del panel (~40 px, #1b1845→#000)",
+   "borde": "1-2 px #323053 en el panel; 2 px #9790da en miniaturas",
+   "radio_esquina_px": {
+    "panel": 24,
+    "miniaturas": 8,
+    "pildoras": "completo (pill)"
+   },
+   "glow": "sí: glow morado exterior del panel y glow lavanda en miniaturas",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Figtree 600",
+      0.6
+     ],
+     [
+      "Roboto 500",
+      0.434
+     ],
+     [
+      "Inter 600",
+      0.364
+     ]
+    ],
+    "peso": "a ojo 400-500 (más fina de lo que da Figtree 600)",
+    "tracking": "normal",
+    "mayusculas": "no (frase en minúscula con mayúscula inicial)",
+    "juicio": "sans geométrica humanista tipo Figtree/Plus Jakarta Sans; es la fuente de UI de vidIQ"
+   },
+   "fondo": "liso negro con halo morado + panel con degradado",
+   "disparador": {
+    "palabra": "anuncio del nicho: 'But first up'@50.30 (corte f3002 = -270 ms), 'Next up'@139.96 (corte 139.95 = 0 ms), 'Okay, niche three'@242.65 (corte 242.45 = -200 ms), 'Dark history'@316.15 (corte 316.00 = -150 ms), 'For this concept'@369.22 (corte 369.08 = -140 ms), 'final niche'@456.07 (corte 456.37 = +300 ms)",
+    "adelanto_ms": "-270 a +300 (mediana -145)"
+   },
+   "sonido": {
+    "tipo": "whoosh suave + golpe grave de entrada (ver sfx)",
+    "f": 3002,
+    "confirmado_en": "ver sfx.confirmados"
+   },
+   "por_minuto": "6 en 9,87 min = 0,61/min: 00:50.03, 02:19.95, 04:02.45, 05:16.00, 06:09.08, 07:36.37 (duraciones 4,5 / 4,95 / 5,8 / 6,8 / 4,2 / 6,9 s)",
+   "ejemplos": [
+    "00:50.03 Horror-movie survival breakdowns (1/6)",
+    "04:02.45 \"POV: You…\" quiet-wealth stories (3/6)",
+    "07:36.37 Sci-fi and fantasy book lore (6/6, subtítulo 'The one I'd start')"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:49.95",
+    "fin": "00:54.60",
+    "por_que": "entrada completa por corte desde la rejilla, palabras y miniaturas escalonadas, push-in y salida por corte"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TarjetaNicho n={1..6} titulo subtitulo miniaturas[3]> + <PresentadorRecortado> encima",
+    "props": {
+     "activo": "1-6",
+     "titulo": "string",
+     "subtitulo": "opcional",
+     "miniaturas": "3 rutas"
+    },
+    "duraciones_f": {
+     "panel_arranque": 10,
+     "palabra": 6,
+     "stagger_palabra": 4,
+     "miniatura": 9,
+     "stagger_miniatura": 9,
+     "total_tipico": 270
+    },
+    "curva": "panel: interpolate(f,[0,10],[0.958,0.984],{easing:Easing.out(Easing.cubic)}) y luego interpolate lineal +0,5 %/s; palabras: opacity 0→1 + filter blur(8px→0) en 6 f Easing.out(Easing.quad); miniaturas: spring({damping:200,stiffness:120}) opacidad y translateY 20→0",
+    "sonido": "whoosh corto en f0",
+    "de_donde_salen_iconos_logos_imagenes": "miniaturas reales de YouTube de los canales citados (capturas)"
+   },
+   "medido_a_1f": "entrada f2998-f3029 (hoja n1in) y f27378-f27456 a 2 f; bordes del panel medidos sobre 1080p en f3002/3006/3012/3020/3040/3060/3200; salida f3260-f3275 y f8688-f8699 (diferencia 1 f: corte sin animación)",
+   "id": "V01",
+   "nombre": "Tarjeta de nicho (capítulo) morada con paginación 1-6",
+   "que_es": "Cabecera de cada uno de los 6 nichos. Fondo negro con halo morado; panel redondeado casi a pantalla completa con degradado radial morado desde arriba-centro; arriba una fila de 6 píldoras numeradas (la del nicho actual rellena); título en blanco; debajo 3 miniaturas 16:9 del nicho con borde lavanda; el presentador RECORTADO delante, abajo al centro, tapando la miniatura central. Entra por CORTE seco y sale por corte seco."
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo negro + halo morado",
+    "panel morado (igual que V01)",
+    "6 tiles: miniatura con blur gaussiano ~20 px, borde 2 px #9790da + glow",
+    "número blanco fino",
+    "triángulo de aviso rojo 3D (solo tile 5)",
+    "presentador recortado abajo a la derecha"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2349,
+      "que_cambia": "CORTE al panel; tile 1 ya entrando (opacidad ~0,6 → 1 en f2356)"
+     },
+     {
+      "f": 2371,
+      "que_cambia": "tile 2 invisible"
+     },
+     {
+      "f": 2372,
+      "que_cambia": "tile 2 aparece a ~60 % opacidad, escala ~0,93, 23 px más abajo",
+      "escala": 0.93,
+      "opacidad": 0.6,
+      "y_px": "+23"
+     },
+     {
+      "f": 2378,
+      "que_cambia": "tile 2 casi asentado (escala ~0,99, y +3 px)"
+     },
+     {
+      "f": 2382,
+      "que_cambia": "tile 2 asentado (10 f en total)",
+      "escala": 1.0,
+      "opacidad": 1
+     },
+     {
+      "f": "≈2394 / 2416 / 2438 / 2460",
+      "que_cambia": "tiles 3-6 con el mismo movimiento, stagger ≈22 f"
+     },
+     {
+      "f": 2799,
+      "que_cambia": "aviso: triángulo rojo aparece minúsculo en el centro del tile 5 (escala ~0,05) mientras el '5' se funde",
+      "escala": 0.05
+     },
+     {
+      "f": 2805,
+      "que_cambia": "triángulo ~35 % de su tamaño final",
+      "escala": 0.35
+     },
+     {
+      "f": 2812,
+      "que_cambia": "triángulo ~90 %",
+      "escala": 0.9
+     },
+     {
+      "f": 2815,
+      "que_cambia": "triángulo a tamaño final (alto ≈ 260 px); el tile 5 empieza a crecer y su miniatura se tiñe de azul",
+      "escala": 1.0
+     },
+     {
+      "f": 2826,
+      "que_cambia": "tile 5 asentado a escala ≈1,03 (x 692-1228, y 552-858) con viñeta azulada; sin rebote visible",
+      "escala": 1.03
+     }
+    ],
+    "permanencia": {
+     "f": "f2826-f3001",
+     "movimiento": "estático; presentador en vivo"
+    },
+    "salida": [
+     {
+      "f": 3001,
+      "que_cambia": "último fotograma, sin animación de salida"
+     },
+     {
+      "f": 3002,
+      "que_cambia": "CORTE a la tarjeta de nicho 1 (V01)"
+     }
+    ]
+   },
+   "curva": "tiles: ease-out 10 f (opacidad, translateY 23→0, escala 0,93→1); triángulo: ease-out 16 f escala 0,05→1 (sin overshoot), tile 5 escala 1→1,03 en 11 f",
+   "stagger_f": {
+    "tiles": 22,
+    "nota": "al ritmo del habla, no fijo"
+   },
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cada tile 27 % del alto (292 px); número ≈100 px de alto (9 %); triángulo ≈24 %",
+   "posicion": "tiles fila 1 y 228-520, fila 2 y 560-850; columnas x 140-662 / 698-1220 / 1256-1778; presentador recortado tapa el tile 6",
+   "colores_hex": [
+    "#ffffff",
+    "#9790da",
+    "#d42a2a (triángulo)",
+    "#3c3877"
+   ],
+   "degradados": "triángulo con brillo/bisel 3D (rojo claro arriba a oscuro abajo)",
+   "sombra": "sombra suave bajo el triángulo",
+   "borde": "2 px #9790da",
+   "radio_esquina_px": 10,
+   "glow": "glow lavanda en los tiles",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "300 (Light)",
+    "tracking": "normal",
+    "mayusculas": "n/a (cifras)",
+    "juicio": "misma familia geométrica que V01 en peso fino"
+   },
+   "fondo": "panel morado de V01",
+   "disparador": {
+    "palabra": "tiles: 'here are the six faceless niches' (six@40.06; tile1 al corte f2349 tras 'So'@39.24); aviso: 'warning'@46.92 (f2815) → empieza f2799",
+    "adelanto_ms": "aviso -270 (el triángulo llega a tamaño completo justo en la palabra)"
+   },
+   "sonido": {
+    "tipo": "pop/whoosh corto por tile (no confirmados uno a uno); golpe/alerta en el aviso (ver sfx)",
+    "f": 2799,
+    "confirmado_en": "ver sfx"
+   },
+   "por_minuto": "1 vez (00:39.15-00:50.02) = 0,10/min",
+   "ejemplos": [
+    "00:39.15 entrada tile 1",
+    "00:39.53 tile 2",
+    "00:46.65 aviso en tile 5"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:39.10",
+    "fin": "00:50.05",
+    "por_que": "rejilla completa + aviso + corte a la tarjeta 1"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RejillaNichos items[6] aviso={5}> sobre <PanelMorado>",
+    "props": {
+     "blur_px": 20,
+     "aviso_en": "índice"
+    },
+    "duraciones_f": {
+     "tile": 10,
+     "stagger": 22,
+     "aviso": 16
+    },
+    "curva": "tiles spring({damping:20,stiffness:200,mass:0.6}) sin rebote visible o interpolate 10 f Easing.out(Easing.cubic); triángulo interpolate(f,[0,16],[0.05,1],Easing.out(Easing.cubic))",
+    "sonido": "pop suave por tile, alerta en el aviso",
+    "de_donde_salen_iconos_logos_imagenes": "miniaturas de los nichos con blur; triángulo de aviso 3D tipo icono/emoji 3D (set 3D reconocible, no Apple)"
+   },
+   "medido_a_1f": "entrada tile 2 f2368-f2387 (hoja t03b, recorte), aviso f2794-f2835 (hojas t03c/t03d), salida por corte f2998-f3002 (hoja n1in)",
+   "id": "V02",
+   "nombre": "Rejilla numerada 1-6 de miniaturas desenfocadas + aviso ⚠ en una",
+   "que_es": "Avance de la lista: en el mismo panel morado de V01, 6 tiles 16:9 (3×2) con una miniatura muy desenfocada de cada nicho y un número blanco fino grande en el centro. Entran uno a uno al ritmo de 'six faceless niches'. Al decir 'warning' el tile 5 se convierte en un triángulo rojo 3D de aviso que crece desde el centro y el tile se agranda."
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador (aquí con fondo sustituido por tarjetas de canales pixeladas)",
+    "bloque superior translúcido #25253a→#1a0f1b, esquinas superiores redondeadas",
+    "texto 'ROB WILSON' blanco",
+    "barra inferior degradado horizontal #2a75ef (izq) → #1fc8f1 (der)",
+    "texto 'YouTuber-In-Residence' blanco + logo vidIQ azul marino"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1048,
+      "que_cambia": "aparece por el borde izquierdo (solo asoma la última letra), con blur de movimiento",
+      "x_px": "borde izq ≈ -600"
+     },
+     {
+      "f": 1066,
+      "que_cambia": "a media entrada, muy desenfocado en horizontal"
+     },
+     {
+      "f": 1081,
+      "que_cambia": "borde izquierdo de la barra entra en pantalla (x=4)",
+      "x_px": 4
+     },
+     {
+      "f": 1084,
+      "que_cambia": "x=34",
+      "x_px": 34
+     },
+     {
+      "f": 1088,
+      "que_cambia": "x=66",
+      "x_px": 66
+     },
+     {
+      "f": 1092,
+      "que_cambia": "x=75",
+      "x_px": 75
+     },
+     {
+      "f": 1094,
+      "que_cambia": "asentado en x=78 (46 f desde el primer fotograma = 0,77 s)",
+      "x_px": 78
+     }
+    ],
+    "permanencia": {
+     "f": "f1094-f1272 (3,0 s)",
+     "movimiento": "fijo"
+    },
+    "salida": [
+     {
+      "f": 1280,
+      "que_cambia": "ya saliendo: borde izq 62, der 667",
+      "x_px": 62
+     },
+     {
+      "f": 1284,
+      "que_cambia": "izq 42 / der 645 (8 px/f)"
+     },
+     {
+      "f": 1292,
+      "que_cambia": "der 561 (14 px/f)"
+     },
+     {
+      "f": 1300,
+      "que_cambia": "der 423 (24 px/f): acelera"
+     },
+     {
+      "f": 1303,
+      "que_cambia": "der 363; el corte a b-roll de f1304 lo corta antes de terminar"
+     }
+    ]
+   },
+   "curva": "entrada ease-out (cubic/expo) 46 f con motion blur; salida ease-in ~32 f (6→27 px/f) cortada por el plano siguiente",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "bloque total ≈147 px = 13,6 % del alto (nombre ≈67 px de alto de caja, texto ≈62 px; barra ≈47 px); ancho 607 px",
+   "posicion": "abajo-izquierda: x 78→685, y ≈875→1022 (margen inferior 58 px)",
+   "colores_hex": [
+    "#ffffff",
+    "#25253a",
+    "#1a0f1b",
+    "#2a75ef",
+    "#1fc8f1",
+    "#16c1d3",
+    "#0d1b4a (logo)"
+   ],
+   "degradados": "barra: lineal horizontal azul #2a75ef → cian #1fc8f1; bloque superior: vertical gris-morado translúcido",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": {
+    "bloque": 14,
+    "barra": "inferiores ~10"
+   },
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "nombre 800-900 (tipo Montserrat ExtraBold / Gilroy Black), cargo 500",
+    "tracking": "nombre +1 %",
+    "mayusculas": "nombre sí, cargo no",
+    "juicio": "sans geométrica gruesa; distinta de la UI (es la plantilla de lower third de vidIQ)"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "sin palabra: ~0,95 s después del corte de f966 (16.10), en la 2.ª frase en la que se le ve; 'little'@17.44 (f1046)",
+    "adelanto_ms": "+30"
+   },
+   "sonido": {
+    "tipo": "whoosh suave (no confirmado)",
+    "f": 1048,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "1 vez = 0,10/min (00:17.47-00:21.72)",
+   "ejemplos": [
+    "00:17.47 entrada",
+    "00:21.20 salida",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:17.40",
+    "fin": "00:21.75",
+    "por_que": "entrada, permanencia y salida completas"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<LowerThirdNombre nombre cargo logo>",
+    "props": {
+     "nombre": "ROB WILSON",
+     "cargo": "YouTuber-In-Residence"
+    },
+    "duraciones_f": {
+     "entrada": 46,
+     "permanencia": 178,
+     "salida": 32
+    },
+    "curva": "translateX interpolate(f,[0,46],[-690,0],Easing.out(Easing.exp)) + motion blur (filter blur horizontal proporcional a la velocidad, máx ~12 px); salida Easing.in(Easing.cubic)",
+    "sonido": "whoosh suave",
+    "de_donde_salen_iconos_logos_imagenes": "logo vidIQ (marca)"
+   },
+   "medido_a_1f": "entrada f1044-f1117 y salida f1280-f1305 a 1 f (borde del azul medido por fotograma en 1080p) + hoja lt (f990-f1106 a 4 f, f1250-f1308 a 2 f)",
+   "id": "V03",
+   "nombre": "Lower third de nombre (ROB WILSON / YouTuber-In-Residence vidIQ)",
+   "que_es": "Rótulo de presentación abajo a la izquierda: bloque superior gris-oscuro translúcido con el nombre en blanco extra-negrita mayúsculas y barra inferior en degradado azul→cian con el cargo y el logo vidIQ. Entra deslizando desde fuera por la izquierda con desenfoque de movimiento y sale igual hacia la izquierda."
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo negro azulado #010207 con viñeta (#040410 en bordes)",
+    "glow exterior del marco #4045a1→#5658b3 (~30 px)",
+    "marco 2 px #9a9cf7, radio ~24 px",
+    "panel #1e201d (gris cálido de la UI de Claude)",
+    "caja de entrada (borde gris, radio ~16 px) con '+', flecha y micro",
+    "texto del chat blanco/gris",
+    "logo 'vidIQ + ✳' arriba-derecha",
+    "píldora 'vidIQ | vidIQ.com/mcp' #10122b con borde #4b4b90 y glow",
+    "cursor de ratón (a veces)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1415,
+      "que_cambia": "CORTE desde b-roll (pan) al panel vacío; el glow del marco se asienta en 7 f (diferencias 5,1→0,8 f1416-f1422)",
+      "opacidad": 1
+     },
+     {
+      "f": 1428,
+      "que_cambia": "empieza a entrar el prompt: mancha gris con desenfoque de movimiento DIAGONAL muy fuerte (~60 px) y escala ~4×",
+      "escala": 4.0,
+      "blur_px": 60
+     },
+     {
+      "f": 1433,
+      "que_cambia": "se reconocen letras gigantes, blur ~25 px",
+      "escala": 3.0,
+      "blur_px": 25
+     },
+     {
+      "f": 1437,
+      "que_cambia": "texto ×2 legible con blur ~6 px",
+      "escala": 2.0,
+      "blur_px": 6
+     },
+     {
+      "f": 1441,
+      "que_cambia": "caja de entrada ×1,15 casi nítida",
+      "escala": 1.15,
+      "blur_px": 1
+     },
+     {
+      "f": 1446,
+      "que_cambia": "caja asentada (×1,0), nítida: 18 f desde f1428",
+      "escala": 1.0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "f1446-f2162",
+     "movimiento": "f1570 corte interno a 'Thinking' (puntos naranjas animados + contador 2s→4s); f1670 respuesta que sube en scroll continuo (~140 px/s) hasta f1900; f1908-f2085 nuevo prompt tecleado letra a letra (~95 caracteres en ~175 f ≈ 32 car/s) con cursor de texto; f2040-f2162 cursor de ratón baja hasta la píldora vidIQ.com/mcp. Variante 06:44-07:05: prompt estático 9 s y luego CORTE en f24815 (en 'It came back'@413.53) a la respuesta ampliada ×3,3 con los bordes desenfocados; f25247 otro corte a otra zona ampliada"
+    },
+    "salida": [
+     {
+      "f": 2162,
+      "que_cambia": "último fotograma, sin animación (diferencias 0,0-0,1 de f2153 a f2162)"
+     },
+     {
+      "f": 2163,
+      "que_cambia": "CORTE seco al presentador recortado sobre b-roll"
+     }
+    ]
+   },
+   "curva": "zoom-out de entrada: escala 4→1 en 18 f, Easing.out(Easing.expo), con motion blur direccional diagonal (≈30°) proporcional a la velocidad; glow del marco: fundido 7 f; scroll lineal; tecleo lineal 32 car/s; punch-in de la respuesta: corte duro (golpe)",
+   "stagger_f": 0,
+   "parallax_camara": "no; el marco y la píldora no se mueven",
+   "tamano_pct_alto": "marco 83 % del alto (y 30→930, x 160→1762); píldora 8 % (y 948→1036, x 552→1370); texto del prompt ~30 px (2,8 %); en el punch-in la frase ocupa ~45 px de x-height",
+   "posicion": "centrado, ligeramente arriba para dejar la píldora debajo",
+   "colores_hex": [
+    "#010207",
+    "#040410",
+    "#4045a1",
+    "#5658b3",
+    "#9a9cf7",
+    "#1e201d",
+    "#10122b",
+    "#4b4b90",
+    "#ffffff",
+    "#e07a4f (icono Claude)",
+    "#1e7bf2 (IQ de vidIQ)"
+   ],
+   "degradados": "glow exterior azul-morado; viñeta oscura del fondo",
+   "sombra": "glow (no sombra negra)",
+   "borde": "2 px #9a9cf7 en el marco; 2 px #4b4b90 en la píldora",
+   "radio_esquina_px": {
+    "marco": 24,
+    "caja_entrada": 16,
+    "pildora": "completo"
+   },
+   "glow": "sí, exterior ~30 px azul-morado en marco y píldora",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.622
+     ],
+     [
+      "Manrope 600",
+      0.574
+     ],
+     [
+      "Figtree 600",
+      0.561
+     ]
+    ],
+    "peso": "píldora 600; chat 400 (fuente de la app de Claude, tipo Styrene/Anthropic Sans: fuente_rotulo no dio resultado fiable en el prompt)",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "píldora en la sans geométrica de marca vidIQ; texto del chat imitando la UI real"
+   },
+   "fondo": "liso negro azulado con viñeta",
+   "disparador": {
+    "palabra": "cuando habla de datos/IA: 'I pulled every one…'@24.06 (prompt cae f1428 = 23.80, -260 ms); 'Using the vidIQ MCP count…'@01:54; 'I asked the vidIQ MCP through Claude'@06:44.3; 'It came back'@413.53 → punch-in f24815 (+50 ms)",
+    "adelanto_ms": "-260 a +50"
+   },
+   "sonido": {
+    "tipo": "whoosh en el zoom del prompt; tecleo de teclado bajo la música en el tecleo (ver sfx)",
+    "f": 1428,
+    "confirmado_en": "ver sfx"
+   },
+   "por_minuto": "6 apariciones = 0,61/min: 00:23.58-00:36.03, 01:53.93-02:03.4, 03:43.5-03:54 (vidIQ ✕ MCP, 'Loading tools'), 06:44.28-07:05.8, 09:27.5-09:35.8, +03:48-03:52 tabla de resultados; dentro: 4 prompts con zoom-out, 2 tecleados, 3 punch-ins por corte",
+   "ejemplos": [
+    "00:23.58 prompt con zoom-out + Thinking + respuesta en scroll",
+    "06:53.58 punch-in ×3,3 a '…at least 84 different channels…'",
+    "09:27.5 veredicto 'you're late if you copy it as is'"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:23.55",
+    "fin": "00:36.05",
+    "por_que": "entrada, zoom-out del prompt con motion blur, Thinking, scroll de respuesta, tecleo y cursor a la píldora"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PanelChatIA logoDerecha prompt respuesta modo='pegar|teclear'> + <PildoraURL texto='vidIQ.com/mcp'> fija",
+    "props": {
+     "prompt": "string",
+     "respuesta": "texto largo",
+     "cps": 32,
+     "thinking_s": [
+      2,
+      4
+     ]
+    },
+    "duraciones_f": {
+     "glow": 7,
+     "zoom_prompt": 18,
+     "thinking": 100,
+     "scroll": 230,
+     "tecleo": "len/32*60"
+    },
+    "curva": "escala interpolate(f,[0,18],[4,1],{easing:Easing.out(Easing.exp)}) + blur direccional (SVG feGaussianBlur stdDeviation='x y' rotado 30°) = 60*(1-progreso)^2",
+    "sonido": "whoosh grave al entrar el prompt; clicks de teclado en el tecleo",
+    "de_donde_salen_iconos_logos_imagenes": "logo vidIQ y logo/icono de Claude (marcas); UI dibujada a mano imitando claude.ai"
+   },
+   "medido_a_1f": "entrada f1410-f1439 y zoom del prompt f1426-f1451 a 1 f (hojas mcp, mcp2); punch-in f24812-f24835 a 1 f (mcp4); salida f2152-f2165 a 1 f (diferencias)",
+   "id": "V04",
+   "nombre": "Panel de chat IA 'vidIQ + Claude' (MCP) en marco con glow y píldora vidIQ.com/mcp",
+   "que_es": "Recreación del chat de Claude (UI oscura) dentro de un marco redondeado con borde lavanda y glow azul-morado, sobre negro. Arriba a la derecha 'vidIQ + [icono Claude naranja]' (o 'vidIQ ✕ MCP'); abajo, fuera del panel, una píldora fija 'vidIQ | vidIQ.com/mcp'. Dentro pasan micro-animaciones: el prompt entra con un zoom-out desde muy cerca con desenfoque de movimiento diagonal, contador '2s · Thinking' con puntos naranjas, la respuesta sube en scroll continuo, prompts que se escriben letra a letra, cursor que se va a la píldora, y punch-ins por corte a frases de la respuesta (×3,3)."
+  },
+  {
+   "capas_atras_adelante": [
+    "captura de YouTube (fondo #0f0f0f)",
+    "resaltes de selección (V06)",
+    "censura / etiquetas",
+    "presentador recortado opcional"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4268,
+      "que_cambia": "negro total (2 f) tras el plano anterior"
+     },
+     {
+      "f": 4270,
+      "que_cambia": "fundido desde negro: luminancia media 5 → 31 (f4290) → 43 (f4300) → 57 (f4325); ya con push-in en marcha",
+      "opacidad": 0.1
+     },
+     {
+      "f": 4300,
+      "que_cambia": "imagen a ~75 % de brillo final; resto del fundido muy suave hasta ~f4325",
+      "opacidad": 0.75
+     },
+     {
+      "f": 3780,
+      "que_cambia": "otra variante (01:03.00): entra con la transición glitch vertical V08 y queda FIJA (medir_zoom: escala 1,000 de 63,0 a 64,1 s)"
+     }
+    ],
+    "permanencia": {
+     "f": "f4275-f4736 (7,7 s)",
+     "movimiento": "push-in lento escala 1,00→1,238 en 7,4 s (medir_zoom, paso 0,25 s): curva en S — 1,00/1,006/1,023/1,049/1,079/1,112/1,145/1,183/1,216/1,235/1,238 (ease-in-out, máx 3,3 %/s), desplazado hacia arriba-izquierda (dy -0,118) para acabar centrado en la miniatura y el título. Variante scroll (01:07.6-01:11.1): paneo vertical dy -0,07 sin zoom"
+    },
+    "salida": [
+     {
+      "f": 4736,
+      "que_cambia": "último fotograma de la captura, sin animación"
+     },
+     {
+      "f": 4737,
+      "que_cambia": "CORTE seco al clip del canal (pantalla de TV con estática)"
+     }
+    ]
+   },
+   "curva": "push-in: Easing.inOut(Easing.cubic) ~+24 % en 7,4 s; fundido de entrada desde negro 30 f lineal",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "pantalla completa; las miniaturas acaban ocupando ~55 % del alto tras el push-in",
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#0f0f0f",
+    "#ffffff",
+    "#aaaaaa",
+    "#3ea6ff (botones azules de YouTube)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "Roboto (la de YouTube, es captura)",
+    "tracking": "—",
+    "mayusculas": "—",
+    "juicio": "no se replica: es la UI real"
+   },
+   "fondo": "captura",
+   "disparador": {
+    "palabra": "el nombre del canal o 'the biggest video on the channel' (corte f4268 = 71.13 tras 'And incredibly'@71.22, -90 ms)",
+    "adelanto_ms": "-90 a 0"
+   },
+   "sonido": {
+    "tipo": "ninguno propio salvo el whoosh de la transición de entrada",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "40 planos de captura de YouTube contados en las hojas de 1 s = 4,05/min: 00:04, 00:11, 00:16, 01:03, 01:04, 01:06, 01:07, 01:11, 01:43, 01:48, 01:52, 02:03, 02:25, 02:29, 02:37, 02:52, 03:02, 03:20, 03:30, 04:19, 04:26, 04:35, 04:41, 05:40, 05:42, 05:44, 05:52, 06:13, 06:18, 07:07, 07:56, 08:00, 08:04, 08:16, 08:18, 08:31, 08:37, 08:45, 08:52, 09:22",
+   "ejemplos": [
+    "01:11.13 Popular de Spooky con push-in en S",
+    "02:37.00 rejilla 'THE END OF…?' de Ground Break con zoom a 'THE END OF INK?'",
+    "08:51.8 página del vídeo de Dune con resalte en la descripción"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:11.10",
+    "fin": "01:19.00",
+    "por_que": "fundido desde negro, push-in en S, censura con moneda, dos resaltes y salida por corte"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CapturaCamara src zoom={[1,1.24]} foco={[x,y]} fundidoNegro={30}>",
+    "props": {
+     "escala_final": 1.24,
+     "foco": "centro de la miniatura/cifra"
+    },
+    "duraciones_f": {
+     "fundido": 30,
+     "push_in": 444
+    },
+    "curva": "interpolate(f,[0,444],[1,1.238],{easing:Easing.inOut(Easing.cubic)}) + translate hacia el foco",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "capturas reales de YouTube en modo oscuro (grabación de pantalla 1080p)"
+   },
+   "medido_a_1f": "entrada f4268-f4327 a 1 f (luminancia por fotograma) y hoja tv (f4274-f4293); salida f4728-f4751 a 1 f (hoja tv); push-in con medir_zoom 71,5-78,9 s",
+   "id": "V05",
+   "nombre": "Captura real de YouTube (página de canal / pestaña Popular / vídeo / comentarios) con cámara virtual",
+   "que_es": "Grabación/captura de YouTube en modo oscuro a pantalla completa (sin marco de navegador) sobre la que se mueve una cámara virtual: push-in lento en S hacia la miniatura o cifra de la que habla, scroll vertical de la rejilla, o planos fijos encadenados por corte. Es la 'prueba' de cada canal. Suele llevar V06 (resalte) y a veces censura (V07) o presentador recortado (V09)."
+  },
+  {
+   "capas_atras_adelante": [
+    "captura",
+    "caja #efefef (radio ~4 px) detrás del texto",
+    "texto original recoloreado a negro"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4399,
+      "que_cambia": "línea 1 'How I'd Survive EVERY Final Destination' empieza a pintarse desde la izquierda (px claros 7273→7473)"
+     },
+     {
+      "f": 4403,
+      "que_cambia": "~25 % (9518)"
+     },
+     {
+      "f": 4406,
+      "que_cambia": "~55 % (11645)"
+     },
+     {
+      "f": 4409,
+      "que_cambia": "~85 % (12747)"
+     },
+     {
+      "f": 4411,
+      "que_cambia": "línea 1 completa (13103): 12 f"
+     },
+     {
+      "f": 4418,
+      "que_cambia": "línea 2 'Movie' empieza (7 f de pausa)"
+     },
+     {
+      "f": 4425,
+      "que_cambia": "'Movie' completa (7 f)"
+     },
+     {
+      "f": 4598,
+      "que_cambia": "cifra '1.7M': empieza la caja"
+     },
+     {
+      "f": 4606,
+      "que_cambia": "'1.7M' completa (8 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el corte",
+     "movimiento": "se mueve con el push-in de la captura (va pegada a ella)"
+    },
+    "salida": [
+     {
+      "f": 4736,
+      "que_cambia": "no sale: desaparece con el corte del plano (f4737)"
+     }
+    ]
+   },
+   "curva": "barrido izquierda→derecha ease-in-out (aceleración en el centro), velocidad ≈ 60-70 px/f a escala 1",
+   "stagger_f": {
+    "entre_lineas": 7
+   },
+   "parallax_camara": "no",
+   "tamano_pct_alto": "alto de la línea de texto + 4-6 px de margen (≈4 % del alto tras el zoom)",
+   "posicion": "exactamente sobre el texto que nombra",
+   "colores_hex": [
+    "#efefef",
+    "#000000"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 4,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "la del texto capturado",
+    "tracking": "—",
+    "mayusculas": "—"
+   },
+   "fondo": "captura",
+   "disparador": {
+    "palabra": "la palabra que lee: título 'How'@73.52 → empieza f4399 (-200 ms); '1.7M' en 'one and a half million'@77.50 → f4598 (76.63, -870 ms: anticipa la cifra)",
+    "adelanto_ms": "-200 a -870"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "15 resaltes seguros en 9,87 min = 1,52/min: 01:04.5 (fecha en 'more info'), 01:13.3 (título), 01:16.6 ('1.7M'), 02:38.0 ('Ink Cartridges'), 03:54.5 ('every plan, even Free'), 04:22 ('13 videos' / '6.21K subscribers'), 05:03.0 (disclaimer), 06:18.0 ('Living in Norway'), 06:20.0 ('3.2M'), 07:06.6 ('How People Live'), 08:00.0 ('The Complete History of Dune'), 08:25.0 ('human-read narration'), 08:32.0 ('10.2K subscribers'), 08:52.0 (frase de la descripción), 09:22.0 (política 'repetitious content'); dudoso: 08:01 '2M'",
+   "ejemplos": [
+    "01:13.32 título en dos líneas",
+    "01:16.63 '1.7M'",
+    "08:25.0 'human-read narration' en la cita"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:13.25",
+    "fin": "01:16.80",
+    "por_que": "dos líneas encadenadas y luego la cifra, sobre captura en push-in"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ResalteSeleccion lineas={[{x,y,w,h}]} inicio>",
+    "props": {
+     "color": "#efefef",
+     "radio": 4,
+     "texto_a_negro": true
+    },
+    "duraciones_f": {
+     "por_linea": "7-12 (≈ ancho/65 px por f)",
+     "pausa_entre_lineas": 7
+    },
+    "curva": "clip-path inset(0 (1-p)*100% 0 0) con p=interpolate(f,[0,12],[0,1],Easing.inOut(Easing.quad)); el texto negro va dentro del mismo clip",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "línea 1 f4380-f4419 por píxeles claros por fotograma; 'Movie' f4412-f4441 y '1.7M' f4596-f4619 en hoja hl a 1 f",
+   "id": "V06",
+   "nombre": "Resalte de selección sobre texto de la captura (caja clara, texto a negro)",
+   "que_es": "Sobre un título, cifra o frase de una captura aparece una caja gris-blanca detrás del texto que se 'pinta' de izquierda a derecha como una selección de texto; el texto pasa de blanco a negro. Línea a línea (cada línea es una barra aparte, encadenadas)."
+  },
+  {
+   "capas_atras_adelante": [
+    "captura",
+    "mosaico de píxeles (bloques ~36 px a escala 1, ~70 px tras el zoom) sobre la cara",
+    "moneda #d4a021 con '$' blanco",
+    "nota blanca con texto negro pequeño"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4270,
+      "que_cambia": "el mosaico ya está (entra con la captura, fundido desde negro)"
+     },
+     {
+      "f": 4285,
+      "que_cambia": "moneda aparece a ~30 % de opacidad",
+      "opacidad": 0.3
+     },
+     {
+      "f": 4288,
+      "que_cambia": "moneda ~80 %, nota blanca aparece arriba-izquierda",
+      "opacidad": 0.8
+     },
+     {
+      "f": 4290,
+      "que_cambia": "moneda opaca (fundido de 5 f, sin escala)",
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": "f4290-f4736",
+     "movimiento": "pegada a la captura (escala con el push-in)"
+    },
+    "salida": [
+     {
+      "f": 4737,
+      "que_cambia": "corte del plano"
+     }
+    ]
+   },
+   "curva": "fundido lineal 5 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "moneda 26 % del alto tras el zoom (≈140 px a escala 1)",
+   "posicion": "centrada sobre la cara censurada",
+   "colores_hex": [
+    "#d4a021",
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "$ en sans bold",
+    "tracking": "—",
+    "mayusculas": "—"
+   },
+   "fondo": "captura",
+   "disparador": {
+    "palabra": "sin palabra: 0,25 s después de entrar la captura",
+    "adelanto_ms": "+250 desde el corte"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 plano (01:11.1-01:19.0, sigue en 01:12-01:17) + la misma moneda en el clip de 01:25-01:27 = 2 apariciones = 0,20/min",
+   "ejemplos": [
+    "01:11.42 moneda sobre la miniatura",
+    "01:25.6 moneda gigante sobre el clip de Final Destination",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:11.10",
+    "fin": "01:13.00",
+    "por_que": "entrada de la moneda y la nota"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Censura tipo='mosaico' bloque={36}> + <Img moneda> con opacity",
+    "props": {},
+    "duraciones_f": {
+     "fundido": 5
+    },
+    "curva": "lineal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "moneda plana dibujada (icono de dólar); mosaico generado"
+   },
+   "medido_a_1f": "entrada f4274-f4293 (hoja tv) a 1 f; salida por corte f4728-f4737 (hoja tv)",
+   "id": "V07",
+   "nombre": "Censura 'brand friendly': pixelado + moneda $ dorada + nota",
+   "que_es": "La parte gore de una miniatura se pixela en mosaico grande y encima aparece una moneda dorada con '$' blanco (círculo plano), más una nota blanca pequeña arriba a la izquierda 'We're keeping this video brand friendly 😉'."
+  },
+  {
+   "capas_atras_adelante": [
+    "plano saliente estirado en vertical",
+    "plano entrante desplazándose hacia abajo con franjas estiradas"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3757,
+      "que_cambia": "primeras franjas verticales en el clip (diferencia 2,8)"
+     },
+     {
+      "f": 3760,
+      "que_cambia": "franjas azules estiradas desde el borde inferior (diferencia 14,7)"
+     },
+     {
+      "f": 3766,
+      "que_cambia": "el clip casi desaparece; asoma arriba la cabecera del canal estirada"
+     },
+     {
+      "f": 3770,
+      "que_cambia": "captura entrante ~50 %: cabecera y miniaturas con franjas verticales"
+     },
+     {
+      "f": 3775,
+      "que_cambia": "máxima diferencia (29,7): la captura baja a su sitio"
+     }
+    ],
+    "permanencia": {
+     "f": "—",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 3780,
+      "que_cambia": "captura casi limpia (12,2)"
+     },
+     {
+      "f": 3782,
+      "que_cambia": "asentada, nítida (0,2): 25 f en total"
+     }
+    ]
+   },
+   "curva": "ease-in-out, 25 f (0,42 s)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "pantalla completa",
+   "posicion": "—",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "—",
+   "disparador": {
+    "palabra": "'This channel, Spooky'@63.00 (asentada en f3782 = 63.03, +30 ms)",
+    "adelanto_ms": "-420 (empieza) / +30 (termina)"
+   },
+   "sonido": {
+    "tipo": "whoosh/glitch (candidato sfx en la zona; no confirmado)",
+    "f": 3765,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "3 confirmadas a 1 f en 9,87 min = 0,30/min: 00:16.17 (f967-f975, entrada del fondo de canales, V20), 01:02.6 (f3757-f3782, clip → cabecera del canal), 02:51.43 (f10286-f10289…, purpurina → página de The Global Index). Revisadas a 1 f y DESCARTADAS como transición construida: 01:00.0 (fundido de 2 f dentro del clip), 01:21.6 / 01:22.4 / 01:24.0 (cortes del propio clip del canal), 01:24.87 y 01:25.65 (flash blanco de 2-3 f DENTRO del avance 'COMING UP…' del canal Final Destination: material del canal), 01:31.85 / 01:32.45 (cambios de luz del b-roll del ratón), 02:40.5 / 02:42.0 / 05:32.75 (cortes secos a stock), 07:09.6 ('copy' = V22, entra por corte)",
+   "ejemplos": [
+    "01:02.62 clip → página de Spooky",
+    "07:09.6 'copy copy' con glitch RGB",
+    "01:31.85 transición de 0,33 s (juego pixel)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:02.55",
+    "fin": "01:03.10",
+    "por_que": "transición completa de 25 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TransitionSeries> con presentación custom 'pixelStretch' (shader: desplazamiento vertical por columnas con ruido + translateY del entrante)",
+    "props": {
+     "columnas": "~40",
+     "estiramiento_max": "60 % del alto"
+    },
+    "duraciones_f": {
+     "total": 25
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": "whoosh glitch corto",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "f3756-f3783 a 1 f (hoja yt2); verificación de las 12 transiciones de cortes.json a 1 f (hojas G5, G9)",
+   "id": "V08",
+   "nombre": "Transición glitch de estiramiento vertical (pixel-stretch) clip → captura",
+   "que_es": "Transición construida: el plano saliente se rompe en franjas verticales que se estiran/arrastran (como datamosh o pixel sorting vertical) mientras el plano entrante (captura de canal) cae desde arriba con el mismo estiramiento, y se asienta nítido."
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo: gráfico / captura / clip / foto",
+    "presentador recortado (vídeo 30 fps duplicado a 60)",
+    "a veces texto encima (lower third, palabra)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2349,
+      "que_cambia": "corte a la rejilla: el recorte aún NO está (f2349-f2350)"
+     },
+     {
+      "f": 2351,
+      "que_cambia": "presentador recortado ya completo abajo-derecha (aparece 2 f después del fondo, sin fundido visible)"
+     },
+     {
+      "f": 3002,
+      "que_cambia": "en las tarjetas de nicho aparece en el MISMO fotograma del corte, abajo-centro"
+     }
+    ],
+    "permanencia": {
+     "f": "todo el plano",
+     "movimiento": "fijo (no escala ni se mueve con el push-in del fondo: capa independiente)"
+    },
+    "salida": [
+     {
+      "f": 3001,
+      "que_cambia": "sale con el corte del fondo (sin animación propia)"
+     },
+     {
+      "f": 3271,
+      "que_cambia": "idem en la tarjeta 1: corte a pantalla completa en f3272"
+     }
+    ]
+   },
+   "curva": "golpe (aparece/desaparece por corte)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "a ojo: escala ≈0,37 del plano a pantalla completa (gafas 200 px en tarjeta de nicho y 170 px en la rejilla frente a ~540 px a pantalla completa); ocupa ~50-55 % del alto desde abajo",
+   "posicion": "abajo-derecha (cabeza centrada en x≈1665, y≈720 en la rejilla; borde inferior cortado por el cuadro); abajo-centro en las tarjetas (cabeza x≈1110, y≈640); izquierda en 00:36 y 02:14; tamaño completo en 00:16",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "no (recorte limpio)",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "gráfico / captura / clip detrás",
+   "disparador": {
+    "palabra": "siempre que el fondo es gráfico y él sigue argumentando; NUNCA sobre el panel MCP (V04) ni sobre las capturas largas de canal",
+    "adelanto_ms": "0 (va con el corte)"
+   },
+   "sonido": {
+    "tipo": "ninguno propio",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "16 apariciones en 9,87 min = 1,62/min (≈ 64 s en total = 10,8 % del vídeo): 00:00.0-00:07.9, 00:16.1-00:21.7 (fondo sustituido), 00:36.0-00:39.1, 00:39.15-00:50.0, 00:50.0-00:54.5, 02:03.0-02:09.6, 02:14.7-02:17.9, 02:19.95-02:24.9, 02:49.5-02:50.5 (fondo dorado), 04:02.45-04:08.2, 05:16.0-05:22.8, 06:01.0-06:04.6, 06:39.7-06:44.3, 07:24.0-07:29.9 (teclado), 07:36.4-07:43.3, 08:37.0-08:43.6",
+   "ejemplos": [
+    "00:39.2 abajo-derecha sobre la rejilla",
+    "00:50.0 abajo-centro delante de la tarjeta de nicho",
+    "06:40.0 abajo-derecha sobre dron de Noruega"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:39.10",
+    "fin": "00:54.55",
+    "por_que": "rejilla + tarjeta de nicho con el recorte en dos posiciones"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PresentadorRecortado src='presentador_alpha.webm' posicion='abajo-derecha|abajo-centro|izquierda' escala={0.37}>",
+    "props": {
+     "escala": 0.37,
+     "anclaje": "borde inferior"
+    },
+    "duraciones_f": {
+     "entrada": 0,
+     "salida": 0
+    },
+    "curva": "—",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "recorte de persona (quitar_fondo.py / recortar_persona.py) del plano de estudio"
+   },
+   "medido_a_1f": "entrada f2346-f2375 (hoja t03) y f2998-f3029 (n1in); salida f2998-f3002 y f3260-f3275 a 1 f",
+   "id": "V09",
+   "nombre": "Presentador recortado (sin fondo) encima del gráfico, captura o clip",
+   "que_es": "El plano de estudio de Rob se recorta (máscara de persona, borde limpio, sin halo ni contorno) y se pone delante de la pieza gráfica: abajo-derecha sobre clips/capturas/rejilla, abajo-centro sobre las tarjetas de nicho, a la izquierda sobre fotos, o a tamaño completo delante de un fondo sustituido (00:16-00:21 tarjetas de canales pixeladas). Sigue hablando en directo: es la forma principal de que la cara no desaparezca durante los gráficos."
+  },
+  {
+   "capas_atras_adelante": [
+    "negro #000000",
+    "texto blanco",
+    "presentador recortado a la derecha"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 78,
+      "que_cambia": "el collage inicial sale volando con desenfoque de movimiento (f78-f83)"
+     },
+     {
+      "f": 84,
+      "que_cambia": "'Faceless' aparece desenfocado (blur ~8 px) y gris",
+      "blur_px": 8,
+      "opacidad": 0.5
+     },
+     {
+      "f": 86,
+      "que_cambia": "casi nítido",
+      "blur_px": 2
+     },
+     {
+      "f": 88,
+      "que_cambia": "nítido, blanco (4 f)",
+      "blur_px": 0,
+      "opacidad": 1
+     },
+     {
+      "f": "≈132",
+      "que_cambia": "'Faceless' se sustituye por 'that' (mismo efecto)"
+     },
+     {
+      "f": 170,
+      "que_cambia": "'didn't exist' se añade a la derecha de 'that', en gris y desenfocado"
+     },
+     {
+      "f": 174,
+      "que_cambia": "'that didn't exist' entera en blanco nítido (4 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f174-f228",
+     "movimiento": "fijo"
+    },
+    "salida": [
+     {
+      "f": 224,
+      "que_cambia": "detrás empieza a entrar por fundido la página de Spooky"
+     },
+     {
+      "f": 229,
+      "que_cambia": "el texto empieza a apagarse"
+     },
+     {
+      "f": 234,
+      "que_cambia": "texto al ~10 %",
+      "opacidad": 0.1
+     },
+     {
+      "f": 235,
+      "que_cambia": "texto fuera (fundido de 6 f); la página sigue subiendo de brillo hasta ~f250"
+     }
+    ]
+   },
+   "curva": "entrada por palabra: opacidad 0,5→1 + blur 8→0 + gris→blanco en 4 f (ease-out); salida: fundido lineal 6 f",
+   "stagger_f": {
+    "palabras": "al ritmo de la voz (no fijo)"
+   },
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cuerpo ~75 px (letras 503-578 px de y) = 7 % del alto",
+   "posicion": "centrado-izquierda: x 636-1282, y 503-578 (centro vertical); presentador a la derecha",
+   "colores_hex": [
+    "#000000",
+    "#ffffff",
+    "#8a8a8a (palabra entrando)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Plus Jakarta Sans 600",
+      0.647
+     ],
+     [
+      "Inter Tight 600",
+      0.62
+     ],
+     [
+      "Roboto 500",
+      0.586
+     ]
+    ],
+    "peso": "500-600",
+    "tracking": "normal",
+    "mayusculas": "no (minúsculas, 'Faceless' con mayúscula inicial)",
+    "juicio": "la misma sans geométrica de UI de vidIQ"
+   },
+   "fondo": "liso negro",
+   "disparador": {
+    "palabra": "'faceless'@1.04 → aparece f84 (+360 ms); 'exist'@2.82 (f169) → 'didn't exist' f170 (+20 ms)",
+    "adelanto_ms": "+20 a +360 (va DETRÁS de la palabra)"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": 84,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 vez (00:01.40-00:03.92) = 0,10/min",
+   "ejemplos": [
+    "00:01.40 'Faceless'",
+    "00:02.20 'that'",
+    "00:02.83 'that didn't exist'"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:01.25",
+    "fin": "00:04.00",
+    "por_que": "entrada desde el collage, 3 cambios y salida por fundido"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PalabraClave palabras={[{t,texto,reemplaza}]}> sobre negro + <PresentadorRecortado posicion='derecha'>",
+    "props": {
+     "color": "#ffffff",
+     "tamano": 75
+    },
+    "duraciones_f": {
+     "palabra": 4,
+     "salida": 6
+    },
+    "curva": "interpolate(f,[0,4],[0,1],Easing.out(Easing.quad)) para opacity, blur 8→0 y color #8a8a8a→#ffffff",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "entrada f50-f96 a 2 f y f150-f194 a 4 f (hoja A1); salida f196-f239 a 1 f (hoja A4)",
+   "id": "V10",
+   "nombre": "Palabra a palabra en blanco sobre negro junto al presentador recortado (gancho)",
+   "que_es": "En el gancho, fondo negro puro con Rob recortado a la derecha y las palabras clave de la frase escribiéndose al centro-izquierda, una a una, con fundido desde desenfoque y de gris a blanco ('Faceless' → 'that' → 'that didn't exist'). Entra tras un zoom-out con desenfoque del collage inicial y sale fundiéndose mientras entra la captura del canal."
+  },
+  {
+   "capas_atras_adelante": [
+    "b-roll / foto / captura",
+    "caja blanca #ffffff radio ~14 px",
+    "texto negro"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2163,
+      "que_cambia": "aparece una raya blanca de ~20 px (escala X ≈0,1)",
+      "escala": "X 0,1"
+     },
+     {
+      "f": 2164,
+      "que_cambia": "caja ~70 % de ancho, texto cortado 'o Fa'",
+      "escala": "X 0,7"
+     },
+     {
+      "f": 2165,
+      "que_cambia": "caja completa, texto aún con 'Face' gris claro",
+      "escala": "X 1,0"
+     },
+     {
+      "f": 2166,
+      "que_cambia": "asentada (3 f en total)",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": "f2166-f2252",
+     "movimiento": "fijo"
+    },
+    "salida": [
+     {
+      "f": 2252,
+      "que_cambia": "entera"
+     },
+     {
+      "f": 2254,
+      "que_cambia": "cerrándose: ancho ~45 %, texto cortado 'lo Fa'",
+      "escala": "X 0,45"
+     },
+     {
+      "f": 2256,
+      "que_cambia": "desaparecida (4 f), justo antes del corte de f2258"
+     }
+    ]
+   },
+   "curva": "pop en escala X: ease-out muy rápido 3 f (sin rebote); salida ease-in 4 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "caja 85 px = 7,9 % del alto (240 px de ancho para 'No Face'); texto ~40 px",
+   "posicion": "junto al objeto: x 634-874, y 285-370 en 'No Face' (sobre la cara pixelada); 'No Big Budget' a la derecha del presentador; 'Is this thing…' centrado arriba sobre la calle",
+   "colores_hex": [
+    "#ffffff",
+    "#000000"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 14,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter 600",
+      0.855
+     ],
+     [
+      "DM Sans 700",
+      0.815
+     ],
+     [
+      "Manrope 800",
+      0.775
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "normal",
+    "mayusculas": "no (Title Case)"
+   },
+   "fondo": "b-roll / foto",
+   "disparador": {
+    "palabra": "'None of them need your face'@36.14-37.00 → etiqueta f2163 (36.05, -90 ms sobre 'None'); 'big budget'@38.58 → 'No Big Budget' ≈38.3",
+    "adelanto_ms": "-90 a -300"
+   },
+   "sonido": {
+    "tipo": "pop corto (no confirmado)",
+    "f": 2163,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "4 en 9,87 min = 0,41/min: 00:36.05 'No Face', 00:37.9 'No Big Budget', 01:11.47 'We're keeping this video brand friendly 😉', 03:05.0 'Is this thing about to collapse?'",
+   "ejemplos": [
+    "00:36.05 No Face",
+    "00:37.9 No Big Budget",
+    "03:05.0 Is this thing about to collapse?"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:36.00",
+    "fin": "00:37.65",
+    "por_que": "entrada y salida completas en 1,6 s"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<EtiquetaBlanca texto x y>",
+    "props": {
+     "radio": 14,
+     "padding": "18px 26px",
+     "fontSize": 40
+    },
+    "duraciones_f": {
+     "entrada": 3,
+     "salida": 4
+    },
+    "curva": "scaleX interpolate(f,[0,3],[0.1,1],Easing.out(Easing.cubic)) con transformOrigin centro; salida Easing.in",
+    "sonido": "pop",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "entrada f2163-f2186 y salida f2240-f2270 a 1-2 f (hoja A2, recorte)",
+   "id": "V11",
+   "nombre": "Etiqueta blanca (caja blanca, texto negro) que salta",
+   "que_es": "Etiqueta pequeña tipo 'pill' rectangular blanca con texto negro en negrita, colocada junto a lo que nombra (sobre b-roll o foto): 'No Face', 'No Big Budget', 'Is this thing about to collapse?', 'We're keeping this video brand friendly 😉'. Entra con un pop horizontal muy rápido (la caja se abre desde una línea) y sale cerrándose igual."
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador a pantalla completa (o clip)",
+    "texto blanco con sombra suave negra 50 %"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 14375,
+      "que_cambia": "corte al presentador (sin texto)"
+     },
+     {
+      "f": 14382,
+      "que_cambia": "el texto empieza a aparecer (opacidad baja)"
+     },
+     {
+      "f": 14390,
+      "que_cambia": "~40 % (píxeles >235: 67)",
+      "opacidad": 0.4
+     },
+     {
+      "f": 14392,
+      "que_cambia": "~75 % (3854)",
+      "opacidad": 0.75
+     },
+     {
+      "f": 14397,
+      "que_cambia": "opaco (≈5000): fundido de ~15 f ease-out",
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": "f14397-f14546",
+     "movimiento": "fijo"
+    },
+    "salida": [
+     {
+      "f": 14546,
+      "que_cambia": "sigue entero"
+     },
+     {
+      "f": 14547,
+      "que_cambia": "sale con el CORTE a la tarjeta de nicho 3 (sin fundido). Otras (WHO ELSE… 07:20, Lessons 05:08) salen por fundido ~10 f"
+     }
+    ]
+   },
+   "curva": "fundido ease-out 15 f; sin movimiento ni escala",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cuerpo ~55 px (letras 840-895) = 5 % del alto",
+   "posicion": "abajo, x 462→~1400, y 840-895 (tercio inferior, a la izquierda del micro); 'Lessons' abajo-izquierda más grande (~70 px); 'Source:' abajo-izquierda pequeña",
+   "colores_hex": [
+    "#ffffff",
+    "#000000 (sombra 50 %)"
+   ],
+   "degradados": null,
+   "sombra": "sombra/blur negra suave ~6 px",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "300-400 (Light/Regular)",
+    "tracking": "normal, con doble espacio entre palabras en 'Check out  the'",
+    "mayusculas": "no (salvo 'WHO ELSE IS OPERATING IN THAT SPACE?' en mayúsculas finas)",
+    "juicio": "sans geométrica redondeada fina tipo Lexend Light / Jost Light (fuente_rotulo sin resultado fiable: <0,1)"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "'in the video description'@241.73 → visible desde f14382 (239.70, ANTES: entra con 'I use to find these channels'); 'who else is operating in that space?'@438.89; 'needs a source'@199.55 → 'Source: [link/name]' (¡placeholder olvidado en el render!)",
+    "adelanto_ms": "-2000 a 0"
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "6 en 9,87 min = 0,61/min: 03:18.0 'Source: [link/name]', 03:59.7 'Check out the video description', 05:07.3 'Lessons', 07:18.9 'WHO ELSE IS OPERATING IN THAT SPACE?', 07:32.3 'Take a look at the description', 07:43.6 cita '\"The channel primarily features faceless content…\"' sobre clip",
+   "ejemplos": [
+    "03:59.70 Check out the video description",
+    "07:19.0 WHO ELSE IS OPERATING IN THAT SPACE?",
+    "03:18.0 Source: [link/name]"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:59.55",
+    "fin": "04:02.50",
+    "por_que": "entrada por fundido y salida con el corte"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<FraseFina texto x y tamano={55}>",
+    "props": {
+     "color": "#ffffff",
+     "sombra": "0 0 6px rgba(0,0,0,.5)"
+    },
+    "duraciones_f": {
+     "entrada": 15,
+     "salida": "0 (corte) o 10"
+    },
+    "curva": "opacity interpolate(f,[0,15],[0,1],Easing.out(Easing.quad))",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "entrada f14374-f14399 a 1 f (píxeles claros por fotograma) y hoja B1 (f14330-f14420 a 3 f); salida f14520-f14543 a 1 f (hoja B1)",
+   "id": "V12",
+   "nombre": "Frase fina blanca sobre el presentador (subtítulo suelto / aparte)",
+   "que_es": "Frase corta en blanco, fuente sans geométrica FINA y redondeada, sin caja, con una sombra/brillo suave, abajo a la izquierda-centro sobre el plano del presentador: remite a la descripción, cita una fuente o subraya una idea ('Check out the video description', 'Source: [link/name]', 'Lessons', 'WHO ELSE IS OPERATING IN THAT SPACE?', 'Take a look at the description'). Variante: cita entre comillas abajo-izquierda sobre el clip de otro creador (07:44). Entra por fundido, sale por fundido o con el corte."
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador",
+    "caja #262626 radio ~10 px",
+    "emoji ⚠️ + texto blanco",
+    "resalte V06 sobre la frase clave"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 18039,
+      "que_cambia": "corte al presentador; la caja ya está al ~45 % (píxeles claros 12719)",
+      "opacidad": 0.45
+     },
+     {
+      "f": 18041,
+      "que_cambia": "~85 % (24983)",
+      "opacidad": 0.85
+     },
+     {
+      "f": 18048,
+      "que_cambia": "opaca (29034): fundido 10 f ease-out",
+      "opacidad": 1
+     },
+     {
+      "f": "≈18180",
+      "que_cambia": "resalte V06 en 'should not be considered financial advice.' (en 'not financial advice'@304.63)"
+     }
+    ],
+    "permanencia": {
+     "f": "f18048-f18306",
+     "movimiento": "fijo"
+    },
+    "salida": [
+     {
+      "f": 18307,
+      "que_cambia": "empieza el fundido de salida"
+     },
+     {
+      "f": 18312,
+      "que_cambia": "~50 %",
+      "opacidad": 0.5
+     },
+     {
+      "f": 18320,
+      "que_cambia": "casi invisible",
+      "opacidad": 0.05
+     },
+     {
+      "f": 18322,
+      "que_cambia": "fuera (15 f)"
+     }
+    ]
+   },
+   "curva": "fundido ease-out 10 f / fundido lineal 15 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "caja ≈216 px = 20 % del alto (y 752-968), ancho ≈1330 px (x ≈285-1616); texto ~24 px",
+   "posicion": "abajo-centro, tapando el pecho del presentador",
+   "colores_hex": [
+    "#262626",
+    "#ffffff",
+    "#ffc352 (emoji ⚠️)",
+    "#efefef (resalte)"
+   ],
+   "degradados": null,
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 10,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "400 (emoji + 'Disclaimer:' en 600)",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "sans neutra tipo Inter/Roboto (texto de interfaz)"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "'include a disclaimer'@302.89-303.43 → la caja ya entra en 'But just to be on the safe side'@300.77 (corte f18039 = 300.65, -120 ms)",
+    "adelanto_ms": "-120"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "2 en 9,87 min = 0,20/min: 05:00.65-05:05.37 disclaimer, 08:22.67-08:28.0 cita de Bolter & Blade ('I do all my own research… human-read narration…')",
+   "ejemplos": [
+    "05:00.65 disclaimer",
+    "05:03.0 resalte dentro",
+    "08:22.67 cita con resalte 'human-read narration'"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:00.60",
+    "fin": "05:05.40",
+    "por_que": "entrada, resalte interno y salida por fundido"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CajaTexto texto resalte={[ini,fin]}>",
+    "props": {
+     "fondo": "#262626",
+     "radio": 10,
+     "ancho": 1330
+    },
+    "duraciones_f": {
+     "entrada": 10,
+     "salida": 15
+    },
+    "curva": "opacity Easing.out(Easing.quad) / lineal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "emoji ⚠️ (set Apple/Google)"
+   },
+   "medido_a_1f": "entrada f18036-f18065 y salida f18300-f18322 a 1 f (hojas B2/B3 + píxeles claros por fotograma)",
+   "id": "V13",
+   "nombre": "Caja de texto oscura (disclaimer / cita) con resalte dentro",
+   "que_es": "Caja rectangular gris muy oscura opaca abajo al centro sobre el presentador, con texto blanco pequeño en 3 líneas (disclaimer con emoji ⚠️ / cita literal de la descripción de un canal). Dentro, una frase clave recibe el resalte V06 (caja blanca, texto negro). Entra con el corte del plano o fundido corto y sale por fundido."
+  },
+  {
+   "capas_atras_adelante": [
+    "(a) negro + imagen 4:3 del meme centrada",
+    "(b) presentador + clip del meme en la esquina superior derecha"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 547,
+      "que_cambia": "(a) CORTE seco a Fry (en 'seems'@9.14: -20 ms)"
+     },
+     {
+      "f": 11485,
+      "que_cambia": "(b) CORTE a punch-in del presentador con el clip de Bob Esponja ya puesto arriba-derecha (en 'whatever is dying'@191.19 con comillas con los dedos)"
+     }
+    ],
+    "permanencia": {
+     "f": "(a) f547-f625 (79 f = 1,32 s, fijo); (b) f11485-f11560",
+     "movimiento": "(a) imagen fija; (b) el clip se reproduce"
+    },
+    "salida": [
+     {
+      "f": 626,
+      "que_cambia": "(a) CORTE seco de vuelta al presentador (tras 'cheeky'@10.16)"
+     },
+     {
+      "f": 11560,
+      "que_cambia": "(b) empieza a disolverse sobre el fondo del set (mezcla tipo pantalla)"
+     },
+     {
+      "f": 11600,
+      "que_cambia": "(b) fuera: disolución de ~40 f"
+     }
+    ]
+   },
+   "curva": "(a) golpe por corte; (b) golpe de entrada + disolución lineal 40 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "(a) ~100 % del alto, 4:3 con bandas negras; (b) ≈25 % del alto en la esquina (x ≈1600-1920, y 0-250)",
+   "posicion": "(a) centro; (b) arriba-derecha",
+   "colores_hex": [
+    "#000000"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "negro / presentador",
+   "disparador": {
+    "palabra": "chiste/ironía: 'seems a bit damn cheeky to me' (Fry); 'whatever is dying concept' (Bob Esponja)",
+    "adelanto_ms": "-20 / +240"
+   },
+   "sonido": {
+    "tipo": "(b) audio del propio meme muy bajo (no confirmado)",
+    "f": null,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "2 en 9,87 min = 0,20/min: 00:09.12 Fry, 03:11.42 Bob Esponja",
+   "ejemplos": [
+    "00:09.12 Fry 'not sure if'",
+    "03:11.42 Bob Esponja 'imagination' en la esquina",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:09.05",
+    "fin": "00:10.50",
+    "por_que": "inserto de reacción de 1,3 s entre dos cortes"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Sequence> con <Img/OffthreadVideo> del meme; (b) en esquina con opacity 1→0 en 40 f",
+    "props": {},
+    "duraciones_f": {
+     "a": 79,
+     "b_disolucion": 40
+    },
+    "curva": "golpe / lineal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "memes de dibujos animados conocidos (Futurama, Bob Esponja)"
+   },
+   "medido_a_1f": "(a) f543-f550 y f620-f629 a 1 f (hoja B4); (b) f11482-f11489 a 1 f y f11540-f11618 a 2 f (hoja B5)",
+   "id": "V14",
+   "nombre": "Meme insertado (pantalla completa o en la esquina)",
+   "que_es": "Inserto breve de un meme reconocible de dibujos animados como reacción a lo que dice: (a) Fry de Futurama entrecerrando los ojos a pantalla completa con bandas negras laterales, por corte; (b) clip de Bob Esponja 'imagination' pequeño en la esquina superior derecha sobre un punch-in del presentador, que se disuelve."
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo #080c14 con rejilla de puntos tenues y viñeta",
+    "anillos concéntricos #0e1d3e→azul con glow central",
+    "líneas discontinuas grises con puntos viajeros (rojo-naranja en la de Claude)",
+    "teselas satélite #121212 radio ~16 px, borde gris 2 px (Claude con borde y glow naranja #e07a4f)",
+    "etiquetas en píldora gris con texto en mayúsculas espaciado",
+    "tesela central con logo vidIQ"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 13173,
+      "que_cambia": "CORTE a negro"
+     },
+     {
+      "f": 13174,
+      "que_cambia": "fundido desde negro del diagrama visto de cerca (tesela central ~2,5× su tamaño final)",
+      "opacidad": 0.1,
+      "escala": 2.5
+     },
+     {
+      "f": 13185,
+      "que_cambia": "fundido completo (12 f); anillos y puntos ya girando",
+      "opacidad": 1
+     },
+     {
+      "f": 13270,
+      "que_cambia": "empieza el zoom-out de cámara ('plugs'@221.27)",
+      "escala": 2.5
+     },
+     {
+      "f": 13285,
+      "que_cambia": "mitad del zoom-out (máxima velocidad); entran por los bordes las teselas CHATGPT y CLAUDE",
+      "escala": 1.6
+     },
+     {
+      "f": 13300,
+      "que_cambia": "zoom-out terminado (30 f), las 5 teselas visibles",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": "f13300-f13413",
+     "movimiento": "puntos viajando por las líneas discontinuas (rotación lenta, diferencia 0,2/f)"
+    },
+    "salida": [
+     {
+      "f": 13413,
+      "que_cambia": "último fotograma, sin animación"
+     },
+     {
+      "f": 13414,
+      "que_cambia": "CORTE al panel MCP (V04) en 'straight into our data'@223.63 (-60 ms)"
+     }
+    ]
+   },
+   "curva": "fundido 12 f lineal; zoom-out 2,5→1 en 30 f Easing.inOut(Easing.cubic) (máximo de diferencia en el f15 del movimiento)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "tesela central 9 % del alto (≈96 px) en el estado final; satélites 8 %; anillo exterior ≈50 % del alto",
+   "posicion": "centrado (x 960, y 560)",
+   "colores_hex": [
+    "#080c14",
+    "#0e1d3e",
+    "#1e3a8a",
+    "#121212",
+    "#e07a4f",
+    "#39414f",
+    "#ffffff"
+   ],
+   "degradados": "glow radial azul en el centro",
+   "sombra": null,
+   "borde": "2 px gris #39414f en teselas",
+   "radio_esquina_px": 16,
+   "glow": "sí: azul central y naranja en Claude",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "500, mayúsculas con tracking +10 %",
+    "tracking": "+10 %",
+    "mayusculas": "sí (etiquetas)",
+    "juicio": "sans geométrica de UI (familia de V01)"
+   },
+   "fondo": "liso azul-negro con rejilla de puntos",
+   "disparador": {
+    "palabra": "'found with the vidIQ MCP'@219.37 (corte f13173 = 219.55, en 'the vidIQ'); zoom-out en 'plugs Claude or ChatGPT'@221.77-222.89",
+    "adelanto_ms": "-500 (el zoom-out empieza en 'basically plugs' antes de nombrarlos)"
+   },
+   "sonido": {
+    "tipo": "whoosh grave en el zoom-out (no confirmado)",
+    "f": 13270,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "1 vez (03:39.55-03:43.57) = 0,10/min",
+   "ejemplos": [
+    "03:39.55 entrada",
+    "03:41.17 zoom-out",
+    "03:43.57 corte al panel MCP"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:39.50",
+    "fin": "03:43.60",
+    "por_que": "pieza completa"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<OrbitaIntegraciones centro='vidIQ' nodos={[...]}> (SVG: círculos, strokeDasharray en las líneas, puntos con offset-path)",
+    "props": {
+     "nodos": [
+      "CLAUDE",
+      "CHATGPT",
+      "CURSOR",
+      "CODEX",
+      "+more"
+     ]
+    },
+    "duraciones_f": {
+     "fundido": 12,
+     "espera": 85,
+     "zoom_out": 30,
+     "final": 113
+    },
+    "curva": "escala interpolate(f,[85,115],[2.5,1],{easing:Easing.inOut(Easing.cubic)})",
+    "sonido": "whoosh",
+    "de_donde_salen_iconos_logos_imagenes": "logos de marca (vidIQ, Claude, OpenAI, Cursor, Codex) en blanco/naranja"
+   },
+   "medido_a_1f": "entrada f13170-f13199 a 1 f; zoom-out f13268-f13303 a 1 f; salida f13396-f13419 a 1 f (hojas C1, C2)",
+   "id": "V15",
+   "nombre": "Diagrama de órbita: vidIQ en el centro conectado a Claude / ChatGPT / Codex / Cursor",
+   "que_es": "Animación 2D hecha desde cero: fondo azul-negro con rejilla de puntos, logo vidIQ en una tesela redondeada oscura en el centro con anillos concéntricos azules y glow, líneas discontinuas radiales con puntos que viajan; primero se ve de cerca y luego la cámara se aleja (zoom-out) revelando 5 teselas satélite con su etiqueta en píldora: CLAUDE (naranja, arriba), CHATGPT (derecha), CURSOR (abajo-derecha), CODEX (abajo-izquierda) y '+more' (atenuada, izquierda)."
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo y marco de V04",
+    "captura/maqueta web",
+    "resalte V06",
+    "botón ampliado",
+    "cursor de mano",
+    "píldora URL"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 14060,
+      "que_cambia": "la tabla anterior sube en scroll (f14060-f14063)"
+     },
+     {
+      "f": 14064,
+      "que_cambia": "CORTE a la landing (en 'slash'@234.53, -130 ms)"
+     },
+     {
+      "f": 14165,
+      "que_cambia": "CORTE a la página de conectores de Claude"
+     },
+     {
+      "f": 14234,
+      "que_cambia": "CORTE a 'Connect to Claude' ampliado (botón #e8e6df, 25 % del ancho)"
+     }
+    ],
+    "permanencia": {
+     "f": "f14234-f14276",
+     "movimiento": "cursor quieto sobre el botón"
+    },
+    "salida": [
+     {
+      "f": 14277,
+      "que_cambia": "CLIC: en 1 f el botón encoge a ~0,80 y pasa a blanco #ffffff con spinner; el cursor baja ~6 px",
+      "escala": 0.8
+     },
+     {
+      "f": 14281,
+      "que_cambia": "spinner girando (≈1 vuelta/s)"
+     },
+     {
+      "f": 14372,
+      "que_cambia": "último fotograma del spinner"
+     },
+     {
+      "f": 14373,
+      "que_cambia": "CORTE al presentador (diferencia 95,5 a 1 f)"
+     }
+    ]
+   },
+   "curva": "cortes duros; clic = golpe de 1 f (escala 1→0,8) sin rebote",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "botón ampliado ≈11 % del alto (y ≈520-640), 46 % del ancho del marco",
+   "posicion": "centrado en el marco",
+   "colores_hex": [
+    "#e8e6df (botón)",
+    "#ffffff",
+    "#1e7bf2 ('AI assistants')",
+    "#e07a4f (Add to Claude)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": "no",
+   "radio_esquina_px": {
+    "boton": 18
+   },
+   "glow": "el del marco",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "landing: 500-600; botón: 500",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "web real de vidIQ/Claude (capturas)"
+   },
+   "fondo": "marco V04",
+   "disparador": {
+    "palabra": "'vidIQ.com forward slash MCP'@233.31-234.85 → landing; 'up and running'@236.59 → clic f14277 = 237.95 en 'minutes'@237.65 (+300 ms)",
+    "adelanto_ms": "-130 / +300"
+   },
+   "sonido": {
+    "tipo": "click de ratón en f14277 (candidato, no confirmado)",
+    "f": 14277,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "1 secuencia (03:54.40-03:59.55) = 0,10/min",
+   "ejemplos": [
+    "03:54.40 landing",
+    "03:57.23 botón ampliado",
+    "03:57.95 clic + spinner"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:57.20",
+    "fin": "03:59.58",
+    "por_que": "botón, clic y spinner"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<BotonClic texto='Connect to Claude' clicEn={43}> dentro de <MarcoMCP>",
+    "props": {
+     "cursor": "mano"
+    },
+    "duraciones_f": {
+     "antes_del_clic": 43,
+     "spinner": 100
+    },
+    "curva": "scale 1→0.8 de golpe; spinner rotate 360°/60 f lineal",
+    "sonido": "click",
+    "de_donde_salen_iconos_logos_imagenes": "capturas de vidiq.com/mcp y de claude.ai; cursor de mano del sistema"
+   },
+   "medido_a_1f": "entrada f14058-f14069 a 1 f, clic f14274-f14289 a 1 f (hoja C4); salida f14370-f14377 a 1 f (hoja G5: corte en f14373)",
+   "id": "V16",
+   "nombre": "Web de producto dentro del marco MCP + clic en botón con spinner",
+   "que_es": "Dentro del mismo marco con glow y la píldora (ahora 'vidIQ.com/mcp · Free on every plan'), se suceden por cortes: la landing 'YouTube MCP server for AI assistants' (con 'AI assistants' en azul y resalte V06 en 'every plan, even Free'), la página de conectores de Claude, y un plano ampliado del botón 'Connect to Claude' con cursor de mano: en el clic el botón encoge y pasa a blanco con un spinner girando."
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo #080c14",
+    "banda de la barra #151921 (y 85-765) con líneas azules #0339a1 arriba y abajo",
+    "lupa gris #3e414c",
+    "texto blanco + cursor azul parpadeante"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 20782,
+      "que_cambia": "CORTE a la barra con placeholder gris 'Discover a vir' (en 'Now dark history'@346.42: -80 ms)"
+     },
+     {
+      "f": 20785,
+      "que_cambia": "'D' (el placeholder desaparece de golpe)"
+     },
+     {
+      "f": 20792,
+      "que_cambia": "'Da'"
+     },
+     {
+      "f": 20799,
+      "que_cambia": "'Dar'"
+     },
+     {
+      "f": 20806,
+      "que_cambia": "'Dark' (4 letras en 21 f ≈ 11 car/s)"
+     },
+     {
+      "f": 20842,
+      "que_cambia": "tras 36 f de pausa con el cursor, 'Dark h'"
+     },
+     {
+      "f": 20850,
+      "que_cambia": "'Dark hi'"
+     },
+     {
+      "f": 20854,
+      "que_cambia": "'Dark his'"
+     },
+     {
+      "f": 20866,
+      "que_cambia": "'Dark hist'"
+     },
+     {
+      "f": 20870,
+      "que_cambia": "'Dark histo'"
+     },
+     {
+      "f": 20874,
+      "que_cambia": "'Dark histor'"
+     },
+     {
+      "f": 20878,
+      "que_cambia": "'Dark history' completo (12 caracteres en 93 f ≈ 7,7 car/s de media)"
+     }
+    ],
+    "permanencia": {
+     "f": "f20878-f20917",
+     "movimiento": "cursor parpadeando"
+    },
+    "salida": [
+     {
+      "f": 20917,
+      "que_cambia": "último fotograma"
+     },
+     {
+      "f": 20918,
+      "que_cambia": "CORTE a la herramienta de keywords de vidIQ (V18)"
+     }
+    ]
+   },
+   "curva": "tecleo a saltos (4-12 f por letra, pausa de 36 f entre palabras); sin movimiento de cámara",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "banda 63 % del alto; texto: x 523-1780, letras y 347-574 (≈190 px de cuerpo = 18 %)",
+   "posicion": "pantalla completa, texto alineado a la izquierda tras la lupa",
+   "colores_hex": [
+    "#080c14",
+    "#151921",
+    "#0339a1",
+    "#00155c",
+    "#3e414c",
+    "#ffffff",
+    "#2f6bff (cursor)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "400",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "la sans de UI de vidIQ (Figtree/Inter)"
+   },
+   "fondo": "liso",
+   "disparador": {
+    "palabra": "'dark history'@346.56-346.96: el tecleo de 'Dark' acaba (f20806 = 346.77) a la vez que lo dice",
+    "adelanto_ms": "-80"
+   },
+   "sonido": {
+    "tipo": "tecleo (no confirmado)",
+    "f": 20785,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "1 vez (05:46.37-05:48.62) = 0,10/min (+ tecleo dentro del panel MCP: V04)",
+   "ejemplos": [
+    "05:46.37 placeholder",
+    "05:46.77 'Dark'",
+    "05:47.97 'Dark history'"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:46.30",
+    "fin": "05:48.65",
+    "por_que": "pieza completa"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<BarraBusqueda texto='Dark history' tiempos={[3,10,17,24,60,68,72,84,88,92,96]}>",
+    "props": {
+     "placeholder": "Discover a viral…"
+    },
+    "duraciones_f": {
+     "total": 136
+    },
+    "curva": "texto.slice(0, n(f)) con tiempos humanos; cursor opacity on/off 30 f",
+    "sonido": "teclas",
+    "de_donde_salen_iconos_logos_imagenes": "maqueta de la UI de vidIQ"
+   },
+   "medido_a_1f": "f20778-f20807 a 1 f, f20810-f20926 a 4 f, salida f20930-f20939 a 1 f (hoja D1)",
+   "id": "V17",
+   "nombre": "Barra de búsqueda gigante con tecleo letra a letra",
+   "que_es": "Plano a pantalla completa de una barra de búsqueda oscura enorme (lupa gris + texto blanco ~190 px de cuerpo, cursor azul) entre dos líneas azules horizontales; primero el placeholder gris 'Discover a vir…', después se teclea la palabra clave con ritmo humano. Introduce una consulta en la herramienta de keywords de vidIQ."
+  },
+  {
+   "capas_atras_adelante": [
+    "captura del panel vidIQ (fondo #0f1117, tarjetas #1a1d25 radio ~16)",
+    "anillo azul #2f6bff 4 px con glow",
+    "cursor de ratón"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 20918,
+      "que_cambia": "CORTE a la keyword tool completa (fija 56 f)"
+     },
+     {
+      "f": 20970,
+      "que_cambia": "empieza el zoom hacia la tarjeta 'Search volume' (diferencia 8→11/f)"
+     },
+     {
+      "f": 21000,
+      "que_cambia": "mitad del zoom"
+     },
+     {
+      "f": 21030,
+      "que_cambia": "zoom acabado (60 f), escala a ojo ≈3,5× (la tarjeta pasa de ~12 % a ~45 % del ancho)",
+      "escala": 3.5
+     },
+     {
+      "f": 21032,
+      "que_cambia": "el anillo empieza a dibujarse desde abajo-izquierda en sentido horario"
+     },
+     {
+      "f": 21040,
+      "que_cambia": "anillo al ~60 %"
+     },
+     {
+      "f": 21052,
+      "que_cambia": "anillo cerrado (20 f, ease-out)"
+     },
+     {
+      "f": 29167,
+      "que_cambia": "variante Est. monthly earnings: zoom rápido con desenfoque desde la página del canal"
+     },
+     {
+      "f": 29230,
+      "que_cambia": "zoom asentado (63 f, ease-out: diferencias 28→34→28→17→9→5→0)"
+     }
+    ],
+    "permanencia": {
+     "f": "f21052-f21107 / f29230-f29386",
+     "movimiento": "fijo; cursor quieto"
+    },
+    "salida": [
+     {
+      "f": 21108,
+      "que_cambia": "el anillo se recoge en sentido contrario"
+     },
+     {
+      "f": 21114,
+      "que_cambia": "queda ~15 %"
+     },
+     {
+      "f": 21118,
+      "que_cambia": "anillo desaparecido (10 f, ease-in)"
+     },
+     {
+      "f": 21124,
+      "que_cambia": "CORTE a captura de búsqueda (Salem Witch Trials)"
+     },
+     {
+      "f": 29387,
+      "que_cambia": "variante: CORTE seco al presentador"
+     }
+    ]
+   },
+   "curva": "zoom: Easing.inOut (cifra, 60 f) / Easing.out(Easing.expo) con motion blur (earnings, 63 f); anillo: stroke-dashoffset ease-out 20 f, recogida ease-in 10 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cifra '499,832' ≈80 px tras el zoom; anillo ≈40 % del alto de diámetro",
+   "posicion": "cifra a la izquierda-centro (x ≈480, y ≈720); tarjeta de earnings arriba-izquierda",
+   "colores_hex": [
+    "#0f1117",
+    "#1a1d25",
+    "#2f6bff",
+    "#ffffff",
+    "#22c55e (Very high)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 16,
+   "glow": "sí, en el anillo",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "cifra 500",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "UI real de vidIQ"
+   },
+   "fondo": "captura del panel",
+   "disparador": {
+    "palabra": "'around half a million searches'@349.10-349.82 → zoom f20970 (349.5), anillo f21032 (350.53, en 'searches a month'); earnings: 'earning thousands of dollars'@486.03 → zoom f29167 (486.12, +90 ms)",
+    "adelanto_ms": "-300 a +90"
+   },
+   "sonido": {
+    "tipo": "whoosh en el zoom (no confirmado)",
+    "f": 20970,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "2 en 9,87 min = 0,20/min: 05:49.5 search volume + anillo, 08:06.1 Est. monthly earnings",
+   "ejemplos": [
+    "05:50.53 anillo alrededor de 499,832",
+    "08:06.12 zoom a US$2.7k",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:48.60",
+    "fin": "05:52.10",
+    "por_que": "zoom + anillo + recogida + corte"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ZoomMetrica src foco escala={3.5}> + <AnilloDibujado r stroke='#2f6bff' glow>",
+    "props": {
+     "inicio_anillo": 62,
+     "duracion_anillo": 20,
+     "recoger_en": 138
+    },
+    "duraciones_f": {
+     "zoom": 60,
+     "anillo": 20,
+     "recogida": 10
+    },
+    "curva": "strokeDashoffset interpolate(f,[0,20],[C,0],Easing.out(Easing.cubic)); recogida Easing.in",
+    "sonido": "whoosh suave",
+    "de_donde_salen_iconos_logos_imagenes": "capturas de la herramienta vidIQ"
+   },
+   "medido_a_1f": "zoom f20918-f21154 a 4 f; anillo f21030-f21064 a 2 f y recogida+corte f21108-f21127 a 1 f (hoja D3); earnings f29160-f29386 a 6 f y salida f29380-f29403 a 1 f (hoja D5)",
+   "id": "V18",
+   "nombre": "Zoom de cámara a una métrica de la herramienta vidIQ + círculo azul dibujado",
+   "que_es": "Captura del panel de vidIQ (keyword tool o estadísticas de canal) sobre la que la cámara hace un zoom rápido hasta una sola tarjeta de métrica ('Search volume · Very high · 499,832', 'Est. monthly earnings US$2.7k'). En el caso de la cifra, un anillo azul con glow se dibuja alrededor del número y luego se recoge antes del corte."
+  },
+  {
+   "capas_atras_adelante": [
+    "negro con degradado dorado #3a2c0a→#000 desde abajo",
+    "texto pixel blanco/gris",
+    "botón crema #f3efdc borde negro 4 px",
+    "retratos con marco #f5c542 radio ~10",
+    "cursor de ratón blanco",
+    "(02:16) presentador recortado a la izquierda"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 5568,
+      "que_cambia": "CORTE desde el b-roll del ratón (en 'And then it turns into a game'@92.60-93.84: +200 ms)"
+     },
+     {
+      "f": 5583,
+      "que_cambia": "el cursor entra desde abajo y sube al botón (f5583-f5595)"
+     },
+     {
+      "f": 5656,
+      "que_cambia": "empuje lateral: la pantalla sale hacia la izquierda y 'choose your character' entra desde la derecha"
+     },
+     {
+      "f": 5663,
+      "que_cambia": "mitad del empuje (diferencia máxima 31,7)"
+     },
+     {
+      "f": 5674,
+      "que_cambia": "empuje terminado (18 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f5674-f5764",
+     "movimiento": "cursor que se mueve de un retrato a otro (hover: el retrato bajo el cursor ~5 % más grande y más brillante)"
+    },
+    "salida": [
+     {
+      "f": 5764,
+      "que_cambia": "último fotograma"
+     },
+     {
+      "f": 5765,
+      "que_cambia": "CORTE al clip del canal (fantasma) en 'I am keeping the group together'@96.06"
+     }
+    ]
+   },
+   "curva": "empuje lateral Easing.inOut(Easing.cubic) 18 f (máximo a mitad); cursor con movimiento suave",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "botón ≈16 % del alto (y ≈420-600 en 1080), texto pixel ~40 px; retratos ≈25 % del alto",
+   "posicion": "centrado",
+   "colores_hex": [
+    "#000000",
+    "#3a2c0a",
+    "#f3efdc",
+    "#000000",
+    "#f5c542",
+    "#ffffff",
+    "#bdbdbd"
+   ],
+   "degradados": "dorado desde abajo",
+   "sombra": null,
+   "borde": "4 px negro en el botón",
+   "radio_esquina_px": {
+    "boton": 12,
+    "retratos": 10
+   },
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "pixel (tipo 'Press Start 2P' / 'VT323' / 'Silkscreen')",
+    "tracking": "+5 %",
+    "mayusculas": "botón sí, resto minúsculas",
+    "juicio": "fuente bitmap monoespaciada"
+   },
+   "fondo": "degradado",
+   "disparador": {
+    "palabra": "'it turns into a game. Could you have made it out alive?'@92.60-95.52",
+    "adelanto_ms": "+200"
+   },
+   "sonido": {
+    "tipo": "posible blip/selección 8-bit al hover (no confirmado)",
+    "f": 5656,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "2 en 9,87 min = 0,20/min: 01:32.80-01:36.07 (completa), 02:15.97-02:17.9 (repetición de 'choose your character' con Rob recortado a la izquierda)",
+   "ejemplos": [
+    "01:32.80 press play to start",
+    "01:34.27 empuje a choose your character",
+    "02:16.0 repetición con presentador"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:32.75",
+    "fin": "01:36.10",
+    "por_que": "entrada, cursor, empuje y salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<MenuPixel pantallas={['start','choose']} cursor={ruta}> con <TransitionSeries> slide('from-right') 18 f",
+    "props": {
+     "pregunta": "COULD YOU HAVE MADE IT OUT ALIVE?",
+     "personajes": 2
+    },
+    "duraciones_f": {
+     "start": 88,
+     "empuje": 18,
+     "choose": 90
+    },
+    "curva": "slide Easing.inOut(Easing.cubic)",
+    "sonido": "blip 8-bit",
+    "de_donde_salen_iconos_logos_imagenes": "fotogramas de la película (retratos) + fuente pixel libre"
+   },
+   "medido_a_1f": "entrada f5506-f5545 a 1 f y f5544-f5661 a 3 f (hoja E1); empuje f5655-f5678 a 1 f; salida f5758-f5767 a 1 f (hoja E2)",
+   "id": "V19",
+   "nombre": "Pantalla de videojuego pixel-art ('press play to start' / 'choose your character')",
+   "que_es": "Recreación hecha a mano de un menú de videojuego retro sobre fondo negro con degradado dorado abajo: texto pixel blanco 'press play to start', botón crema con borde negro 'COULD YOU HAVE MADE IT OUT ALIVE?', cursor de ratón que se mueve hasta él; transición de empuje lateral a 'choose your character' con dos retratos (fotos de personajes de Final Destination 3 con marco amarillo redondeado) y sus nombres en pixel; el cursor pasa por encima de cada uno."
+  },
+  {
+   "capas_atras_adelante": [
+    "b-roll / imagen de fondo (a veces desaturada)",
+    "presentador recortado",
+    "píldora vidIQ.com/mcp (07:24)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 967,
+      "que_cambia": "CORTE: Rob recortado sobre negro"
+     },
+     {
+      "f": 970,
+      "que_cambia": "las tarjetas de canales entran con estiramiento vertical de píxeles (como V08)"
+     },
+     {
+      "f": 975,
+      "que_cambia": "fondo asentado (8 f)"
+     },
+     {
+      "f": 10233,
+      "que_cambia": "CORTE a punch-in sobre purpurina dorada (en '$62'@170.53, +20 ms); la purpurina cae a 30 fps"
+     },
+     {
+      "f": 26652,
+      "que_cambia": "el teclado B/N empieza a disolverse detrás de Rob (tras el corte f26643)"
+     },
+     {
+      "f": 26700,
+      "que_cambia": "teclado opaco (disolución de 48 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "—",
+     "movimiento": "b-roll en movimiento detrás; Rob fijo"
+    },
+    "salida": [
+     {
+      "f": 1303,
+      "que_cambia": "(00:16) sale con el corte al b-roll del pan"
+     },
+     {
+      "f": 10270,
+      "que_cambia": "(02:50) moneda de oro gigante gira detrás (f10270-f10285)"
+     },
+     {
+      "f": 10286,
+      "que_cambia": "(02:50) negro con franjas de píxeles estirados hacia la página de The Global Index (transición V08)"
+     },
+     {
+      "f": 26962,
+      "que_cambia": "(07:24) el teclado se disuelve"
+     },
+     {
+      "f": 27000,
+      "que_cambia": "(07:24) fondo de estudio de vuelta (40 f)"
+     }
+    ]
+   },
+   "curva": "glitch de estiramiento 8 f / disolución lineal 40-48 f / corte",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "pantalla completa",
+   "posicion": "detrás de Rob",
+   "colores_hex": [
+    "#d4a021 (oro)",
+    "#f2f2f2 (teclado)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "b-roll",
+   "disparador": {
+    "palabra": "'these channels found little pockets'@16.34 (corte 16.10); '$62'@170.53; 'Run that exact MCP data check'@444.23 (corte 444.05)",
+    "adelanto_ms": "-240 a +20"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "3 en 9,87 min = 0,30/min: 00:16.12-00:21.72, 02:50.55-02:51.43, 07:24.05-07:29.9",
+   "ejemplos": [
+    "00:16.12 tarjetas de canales pixeladas",
+    "02:50.55 purpurina dorada",
+    "07:24.2 teclado B/N"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "07:24.00",
+    "fin": "07:30.10",
+    "por_que": "disolución de entrada y salida completas con la píldora encima"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<FondoSustituido src presentador='alpha.webm' entrada='glitch|disolver'>",
+    "props": {
+     "desaturar": "true en teclado"
+    },
+    "duraciones_f": {
+     "disolver_entrada": 48,
+     "disolver_salida": 40,
+     "glitch": 8
+    },
+    "curva": "lineal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "stock (purpurina, moneda, teclado, manos) + capturas de canales pixeladas"
+   },
+   "medido_a_1f": "f962-f975, f10166-f10177, f10228-f10247, f10270-f10289 a 1 f (hoja F7); teclado f26636-f26651 a 1 f y f26652-f26730 / f26960-f27018 a 2 f (hojas F5, F6)",
+   "id": "V20",
+   "nombre": "Fondo sustituido detrás del presentador recortado (cartas de canales, purpurina dorada, teclado en B/N)",
+   "que_es": "Rob se queda en su encuadre de estudio pero su fondo se reemplaza por una imagen o b-roll relacionado con lo que dice: tarjetas de canales con nombres PIXELADOS (00:16), purpurina dorada cayendo + moneda de oro girando en '$62' (02:50, en punch-in), teclado blanco desaturado con manos fantasmales tecleando (07:24). Entra por corte con glitch vertical o por disolución."
+  },
+  {
+   "capas_atras_adelante": [
+    "panel MCP (V04) con la respuesta ampliada",
+    "tick blanco ~6 px de trazo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 7280,
+      "que_cambia": "sin tick"
+     },
+     {
+      "f": 7281,
+      "que_cambia": "tick completo de golpe (1 f, sin trazo animado)"
+     }
+    ],
+    "permanencia": {
+     "f": "f7281-f7405",
+     "movimiento": "fijo"
+    },
+    "salida": [
+     {
+      "f": 7405,
+      "que_cambia": "sigue"
+     },
+     {
+      "f": 7406,
+      "que_cambia": "sale con el CORTE al clip de Cineparty"
+     }
+    ]
+   },
+   "curva": "golpe",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈12 % del alto (≈130 px)",
+   "posicion": "arriba-izquierda de la frase (x ≈960-1100 del panel ampliado, y ≈60-190)",
+   "colores_hex": [
+    "#ffffff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "panel MCP",
+   "disparador": {
+    "palabra": "'you're going to need a voiceover'@120.58-121.30 (f7281 = 121.35, +50 ms sobre 'voiceover')",
+    "adelanto_ms": "+50"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 en 9,87 min = 0,10/min (02:01.35)",
+   "ejemplos": [
+    "02:01.35",
+    "—",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:01.25",
+    "fin": "02:03.45",
+    "por_que": "aparición y salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Img src='tick_rotulador.svg'> en <Sequence from>",
+    "props": {},
+    "duraciones_f": {
+     "entrada": 0
+    },
+    "curva": "golpe",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "trazo de rotulador dibujado a mano (SVG)"
+   },
+   "medido_a_1f": "f7276-f7283 y f7398-f7409 a 1 f (hoja E6)",
+   "id": "V21",
+   "nombre": "Marca de verificación dibujada a mano (✓) sobre el texto",
+   "que_es": "Un tick blanco de trazo de rotulador, inclinado, aparece de golpe a la izquierda de la frase clave del panel MCP (sobre 'under 10 channels'), como anotación del editor."
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo gris muy oscuro con textura",
+    "filas de 'copy' blancas con desplazamiento rojo y cian ±6 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 25801,
+      "que_cambia": "CORTE desde el scroll de resultados (en 'hundredth'@430.21: -190 ms)"
+     },
+     {
+      "f": 25805,
+      "que_cambia": "primer salto (cada 4 f cambia la posición: diferencias 17-18 cada 4 f, 0 entre medias)"
+     }
+    ],
+    "permanencia": {
+     "f": "f25801-f25885",
+     "movimiento": "filas subiendo a saltos de 4 f y jitter horizontal"
+    },
+    "salida": [
+     {
+      "f": 25885,
+      "que_cambia": "último salto"
+     },
+     {
+      "f": 25886,
+      "que_cambia": "CORTE al presentador ('copycat'@430.93 ya dicho)"
+     }
+    ]
+   },
+   "curva": "escalonada (step) a 15 fps",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cada fila ≈27 % del alto (texto ~280 px)",
+   "posicion": "filas a la izquierda, desbordando el cuadro",
+   "colores_hex": [
+    "#1a1a1a",
+    "#ffffff",
+    "#ff3b3b",
+    "#3bf0ff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "sí (textura)",
+   "fuente": {
+    "top3": [],
+    "peso": "800-900",
+    "tracking": "-2 %",
+    "mayusculas": "no",
+    "juicio": "sans geométrica negrita redondeada"
+   },
+   "fondo": "textura oscura",
+   "disparador": {
+    "palabra": "'as a hundredth or so copycat'@430.21-430.93",
+    "adelanto_ms": "-190"
+   },
+   "sonido": {
+    "tipo": "glitch/estática (candidato, no confirmado)",
+    "f": 25801,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "1 en 9,87 min = 0,10/min (07:10.02-07:11.42)",
+   "ejemplos": [
+    "07:10.02",
+    "—",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "07:09.95",
+    "fin": "07:11.50",
+    "por_que": "pieza completa"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TextoGlitch palabra='copy' filas={4} fps={15}>",
+    "props": {
+     "rgb_offset_px": 6
+    },
+    "duraciones_f": {
+     "total": 85,
+     "paso": 4
+    },
+    "curva": "Math.floor(f/4) para todo el movimiento",
+    "sonido": "glitch",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "f25801-f25820 y f25874-f25887 a 1 f (hoja F2)",
+   "id": "V22",
+   "nombre": "Texto 'copy' repetido con glitch RGB (15 fps)",
+   "que_es": "Pantalla de 1,4 s con la palabra 'copy' en minúsculas gruesas repetida en varias filas que suben, cortadas por el borde izquierdo, con aberración cromática roja/cian y textura oscura, animada a pasos de 4 f (15 fps) para dar sensación de vídeo roto. Ilustra 'copycat'."
+  },
+  {
+   "capas_atras_adelante": [
+    "negro #0a0a0a con cuadrícula 1 px #222 cada ~90 px",
+    "clip con radio ~16 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 32972,
+      "que_cambia": "último fotograma del fantasma"
+     },
+     {
+      "f": 32973,
+      "que_cambia": "CORTE al clip enmarcado (sin animación de entrada)"
+     }
+    ],
+    "permanencia": {
+     "f": "f32973-f33067",
+     "movimiento": "clip a 30 fps; marco fijo"
+    },
+    "salida": [
+     {
+      "f": 33067,
+      "que_cambia": "último fotograma"
+     },
+     {
+      "f": 33068,
+      "que_cambia": "CORTE al clip de Ollie Finance"
+     }
+    ]
+   },
+   "curva": "golpe",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "clip ≈62 % del alto",
+   "posicion": "centrado",
+   "colores_hex": [
+    "#0a0a0a",
+    "#222222"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 16,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "negro con cuadrícula",
+   "disparador": {
+    "palabra": "recap 'real research, real footage'@557",
+    "adelanto_ms": "0"
+   },
+   "sonido": {
+    "tipo": "—",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "2 en 9,87 min = 0,20/min: 09:09.55, 09:10.6 (dos clips seguidos con el mismo marco)",
+   "ejemplos": [
+    "09:09.55 tinta/cartucho",
+    "09:10.6 slime",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "09:09.50",
+    "fin": "09:11.20",
+    "por_que": "los dos clips enmarcados"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ClipEnmarcado src radio={16} fondo='cuadricula'>",
+    "props": {},
+    "duraciones_f": {
+     "clip": 95
+    },
+    "curva": "—",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "stock / clips de los canales"
+   },
+   "medido_a_1f": "f32968-f32987 y f33060-f33071 a 1 f (hoja F3)",
+   "id": "V23",
+   "nombre": "Clip enmarcado sobre fondo negro con cuadrícula",
+   "que_es": "En el montaje del recap, un clip de stock 16:9 reducido (~60 % del ancho) con esquinas redondeadas, centrado sobre negro con una cuadrícula gris tenue; entra y sale por corte."
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador (plano base o recorte ×1,31)",
+    "a veces píldora vidIQ.com/mcp (V25) encima, que NO escala"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 18349,
+      "que_cambia": "último fotograma del plano base",
+      "escala": 1.0
+     },
+     {
+      "f": 18350,
+      "que_cambia": "CORTE a ×1,396 (cara centrada) en 'and'… (305.83)",
+      "escala": 1.396
+     },
+     {
+      "f": 26165,
+      "que_cambia": "último plano base",
+      "escala": 1.0
+     },
+     {
+      "f": 26166,
+      "que_cambia": "CORTE a ×1,313",
+      "escala": 1.313
+     }
+    ],
+    "permanencia": {
+     "f": "cada plano cerrado dura 0,8-5 s (mediana 2,6 s)",
+     "movimiento": "ninguno (fijo); excepción: 05:00.7-05:05.8 ×1,000→1,012 (5,1 s, 0,25 %/s) y 08:22.7-08:28.7 ×1,000→1,013 (6,0 s) — empuje lento casi imperceptible, lineal"
+    },
+    "salida": [
+     {
+      "f": 34896,
+      "que_cambia": "plano base con la píldora"
+     },
+     {
+      "f": 34897,
+      "que_cambia": "CORTE a ×1,234 bajado (cierre 09:41.62, 'full guide right over here')",
+      "escala": 1.234
+     }
+    ]
+   },
+   "curva": "golpe (sin transición); empuje lento lineal",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cara ≈30 % del alto en plano base → ≈40 % en ×1,31",
+   "posicion": "cara centrada horizontalmente; en base, Rob algo a la izquierda del centro",
+   "colores_hex": [
+    "#1d4fd6 (azul del set)",
+    "#6ec6f0 (gafas)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "cambio de idea / remate: 'So…' 'But here…' 'And…'; el punch-in cae en la frase-conclusión de cada nicho",
+    "adelanto_ms": "0 (el corte va entre frases)"
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "14 en 9,87 min = 1,42/min: 02:17.6 (×1,275), 02:50.55 (punch-in sobre purpurina, V20), 03:12.6 (×1,293), 03:26.6 (×1,288), 03:36.1 (×1,344), 03:59.6 (×1,286), 05:05.83 (×1,396), 05:08.6 (×1,396), 06:07.72 (×1,459), 07:16.08 (×1,313), 07:21.25 (×1,313), 07:34.35 (×1,381), 08:12.5 (×1,317), 09:41.62 (×1,234)",
+   "ejemplos": [
+    "05:05.83 ×1,396",
+    "07:16.08 ×1,313",
+    "09:41.62 ×1,234"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:00.70",
+    "fin": "05:07.40",
+    "por_que": "empuje lento de 5 s + punch-in de golpe ×1,4"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<OffthreadVideo> en <div style={{transform:`scale(${s})`, transformOrigin:'cara'}}> con s por plano",
+    "props": {
+     "escalas": [
+      1.0,
+      1.31
+     ],
+     "rango": [
+      1.23,
+      1.46
+     ]
+    },
+    "duraciones_f": {
+     "transicion": 0
+    },
+    "curva": "sin interpolación; empuje lento interpolate(f,[0,306],[1,1.012])",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "cortes f18346-f18351, f26162-f26167, f34894-f34899 a 1 f (hoja G2); escalas con ORB en 43 planos (esc.py); medir_zoom.py en 14 planos",
+   "id": "V24",
+   "nombre": "Corte de escala / punch-in del presentador (de golpe en el corte)",
+   "que_es": "Jump cut que a la vez cambia de plano abierto a plano cerrado del mismo encuadre fijo de estudio (reencuadre digital), sin animación: la escala salta en el corte y vuelve al plano base en el siguiente corte. Medido con ORB contra el plano base de 00:09: 14 planos cerrados de ×1,23 a ×1,46 (mediana ×1,31), centrados en la cara (desplazamiento x −130…−300 px a 960 de ancho, la cara queda centrada). Dentro de cada plano la cámara está quieta (medir_zoom: 'fijo' en 14 planos), salvo dos empujes lentísimos de +1,2-1,3 % en 5-6 s."
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador",
+    "píldora #18162b con borde #7d71d8 glow",
+    "logo vidIQ + texto blanco"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 26642,
+      "que_cambia": "plano cerrado sin píldora"
+     },
+     {
+      "f": 26643,
+      "que_cambia": "CORTE a plano base con la píldora ya puesta (en 'Run that exact MCP'@444.23: -180 ms)"
+     },
+     {
+      "f": 34550,
+      "que_cambia": "panel MCP"
+     },
+     {
+      "f": 34551,
+      "que_cambia": "CORTE a Rob con la píldora (en '.com forward slash MCP'@575.25-576.21)"
+     }
+    ],
+    "permanencia": {
+     "f": "f26643-f27000 (≈6 s, sobre el fondo de teclado V20) / f34551-f34896 (5,75 s)",
+     "movimiento": "fija"
+    },
+    "salida": [
+     {
+      "f": 34896,
+      "que_cambia": "último fotograma con píldora"
+     },
+     {
+      "f": 34897,
+      "que_cambia": "CORTE al punch-in de cierre, sin píldora"
+     }
+    ]
+   },
+   "curva": "golpe (entra/sale con el corte)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "11,6 % (y ≈925-1050); x ≈630-1250 (32 % del ancho)",
+   "posicion": "abajo, centrada",
+   "colores_hex": [
+    "#18162b",
+    "#1a1731",
+    "#7d71d8",
+    "#5c69b2",
+    "#ffffff",
+    "#2073ff"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": "2-3 px lila con glow",
+   "radio_esquina_px": 62,
+   "glow": "sí (borde lila)",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight",
+      0.622
+     ],
+     [
+      "Manrope",
+      0.574
+     ],
+     [
+      "Figtree",
+      0.561
+     ]
+    ],
+    "peso": "500",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "misma sans que la píldora del panel MCP (rotulos/pildora_mcp.png)"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "'vidIQ.com/mcp' dicho",
+    "adelanto_ms": "-180 a 0"
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "2 en 9,87 min = 0,20/min: 07:24.05-07:30.0, 09:35.85-09:41.6 (además aparece en pequeño dentro de los paneles MCP, V04)",
+   "ejemplos": [
+    "07:24.05",
+    "09:35.85",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "09:35.80",
+    "fin": "09:41.65",
+    "por_que": "píldora limpia sobre el estudio con la URL dicha"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PildoraURL logo='vidiq.svg' texto='vidIQ.com/mcp'> absoluta bottom 30px",
+    "props": {
+     "alto_px": 125
+    },
+    "duraciones_f": {
+     "entrada": 0
+    },
+    "curva": "golpe",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "logo de marca vidIQ"
+   },
+   "medido_a_1f": "entradas f26636-f26651 (hoja F5) y f34546-f34569 (hoja F3) a 1 f; salida f34880-f34899 a 1 f (hoja F4); colores en fr/34880.png",
+   "id": "V25",
+   "nombre": "Píldora vidIQ.com/mcp abajo al centro sobre el presentador",
+   "que_es": "Píldora redondeada índigo oscuro con borde-glow lila, logo vidIQ (vid blanco + IQ azul) a la izquierda y 'vidIQ.com/mcp' en blanco; fija abajo al centro mientras Rob da la URL. Entra y sale con el corte del plano (no anima)."
+  },
+  {
+   "capas_atras_adelante": [
+    "negro",
+    "collage de capturas de YouTube (canales, miniaturas, gráficas)",
+    "presentador recortado (V09) abajo-derecha"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "collage diminuto agrupado en el centro-izquierda (≈20 % del ancho) sobre negro; Rob ya presente abajo-derecha",
+      "escala": 0.25
+     },
+     {
+      "f": 1,
+      "que_cambia": "las capturas salen disparadas hacia fuera desde el centro con motion blur radial (diferencia 9,7)",
+      "blur_px": 30
+     },
+     {
+      "f": 3,
+      "que_cambia": "capturas ya a media pantalla, muy borrosas (diferencia 27,6)",
+      "escala": 0.6,
+      "blur_px": 25
+     },
+     {
+      "f": 6,
+      "que_cambia": "cubren casi todo el cuadro; aparecen miniaturas grandes y blancos (diferencia 32,5)",
+      "escala": 0.8
+     },
+     {
+      "f": 11,
+      "que_cambia": "pico de movimiento (diferencia 34,1); las capturas aún se recolocan",
+      "escala": 0.9,
+      "blur_px": 8
+     },
+     {
+      "f": 20,
+      "que_cambia": "diferencia 12,5: casi asentado",
+      "escala": 0.97
+     },
+     {
+      "f": 30,
+      "que_cambia": "diferencia 5,0",
+      "escala": 0.99
+     },
+     {
+      "f": 42,
+      "que_cambia": "asentado (diferencia 0,5): entrada de 42 f, ease-out fuerte",
+      "escala": 1.0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "f42-f75",
+     "movimiento": "deriva lenta del collage (diferencia 8-16 cada 6 f; medir_zoom 'paneo', x +0,36)"
+    },
+    "salida": [
+     {
+      "f": 76,
+      "que_cambia": "empieza el barrido: el collage se desplaza a la izquierda con motion blur horizontal (diferencia 20)"
+     },
+     {
+      "f": 79,
+      "que_cambia": "pico del barrido (diferencia 41), imagen casi borrada"
+     },
+     {
+      "f": 82,
+      "que_cambia": "negro con 'Faceless' asomando (diferencia 19)"
+     },
+     {
+      "f": 83,
+      "que_cambia": "barrido acabado (8 f); Rob sigue delante sin moverse"
+     }
+    ]
+   },
+   "curva": "entrada: explosión radial desde el centro con motion blur, Easing.out(Easing.exp) 42 f (las diferencias caen de 34 a 0,5); salida: barrido horizontal ease-in-out 8 f con blur horizontal",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "collage a pantalla completa; Rob recortado ≈80 % del alto abajo-derecha",
+   "posicion": "Rob x ≈1150-1700",
+   "colores_hex": [
+    "#000000",
+    "#ff0033 (logos YouTube)"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "negro",
+   "disparador": {
+    "palabra": "primer fotograma ('Faceless niches'…)",
+    "adelanto_ms": "0"
+   },
+   "sonido": {
+    "tipo": "whoosh del barrido (candidato, no confirmado)",
+    "f": 78,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "1 (00:00.00-00:01.38) = 0,10/min",
+   "ejemplos": [
+    "00:00.00",
+    "00:01.30 barrido",
+    "—"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:00.00",
+    "fin": "00:01.50",
+    "por_que": "apertura completa"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Collage> con scale interpolate(f,[0,42],[0.35,1],Easing.out(Easing.exp)) y salida translateX + filter blur(40px) en f76-f83",
+    "props": {
+     "blur_px": 40
+    },
+    "duraciones_f": {
+     "zoom_out": 42,
+     "barrido": 8
+    },
+    "curva": "Easing.out(Easing.exp) / Easing.inOut",
+    "sonido": "whoosh",
+    "de_donde_salen_iconos_logos_imagenes": "capturas reales de YouTube"
+   },
+   "medido_a_1f": "entrada f0-f47 a 1 f (hoja H5); salida f72-f87 a 1 f (hoja F8); medir_zoom 0-1,2 s ('paneo', x +0,36)",
+   "id": "V26",
+   "nombre": "Apertura: collage de capturas que se aleja + barrido con desenfoque",
+   "que_es": "El vídeo arranca en el f0 con Rob recortado abajo-derecha delante de un collage de miniaturas/canales de YouTube que entra con un zoom-out rápido desde muy cerca (la imagen se aleja y se recoloca en 40 f); a los 1,3 s todo el collage se va con un barrido horizontal con motion blur y queda negro con la palabra 'Faceless' (V10)."
+  },
+  {
+   "capas_atras_adelante": [
+    "negro #0f0f0f",
+    "captura de la cabecera del canal"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 15541,
+      "que_cambia": "último fotograma del clip anterior"
+     },
+     {
+      "f": 15542,
+      "que_cambia": "CORTE a negro con la cabecera al ~10 % (p99 luminancia 29)",
+      "opacidad": 0.1
+     },
+     {
+      "f": 15555,
+      "que_cambia": "≈45 % (p99 111)",
+      "opacidad": 0.45
+     },
+     {
+      "f": 15570,
+      "que_cambia": "≈68 % (p99 160)",
+      "opacidad": 0.68
+     },
+     {
+      "f": 15585,
+      "que_cambia": "≈85 % (p99 200)",
+      "opacidad": 0.85
+     },
+     {
+      "f": 15601,
+      "que_cambia": "100 % (p99 233): fundido de 60 f, ease-out",
+      "opacidad": 1.0
+     },
+     {
+      "f": 20415,
+      "que_cambia": "variante 05:40: CORTE a negro #0f0f0f"
+     },
+     {
+      "f": 20418,
+      "que_cambia": "franjas horizontales borrosas aparecen a la izquierda (blur horizontal ~60 px)",
+      "blur_px": 60
+     },
+     {
+      "f": 20428,
+      "que_cambia": "cabecera a lo ancho, aún borrosa",
+      "blur_px": 25
+     },
+     {
+      "f": 20436,
+      "que_cambia": "cabecera nítida (18 f, ease-out)",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "f15601-f15870",
+     "movimiento": "fija"
+    },
+    "salida": [
+     {
+      "f": 15871,
+      "que_cambia": "empieza el fundido a negro (p99 239→)",
+      "opacidad": 1.0
+     },
+     {
+      "f": 15900,
+      "que_cambia": "≈70 % (p99 168)",
+      "opacidad": 0.7
+     },
+     {
+      "f": 15920,
+      "que_cambia": "≈40 % (p99 96)",
+      "opacidad": 0.4
+     },
+     {
+      "f": 15930,
+      "que_cambia": "negro (fundido de 60 f, ease-in)",
+      "opacidad": 0
+     },
+     {
+      "f": 15940,
+      "que_cambia": "tras 10 f de negro, el grid de vídeos entra desde negro con zoom-out ×1,3→1,0 en 9 f (f15940-f15948)"
+     }
+    ]
+   },
+   "curva": "fundido de entrada ease-out 60 f; salida ease-in 60 f; grid siguiente Easing.out 9 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "avatar ≈30 % del alto; nombre ≈6 %",
+   "posicion": "centrada-izquierda",
+   "colores_hex": [
+    "#0f0f0f",
+    "#ffffff",
+    "#065fd4 (botón azul de YouTube)",
+    "#f1f1f1"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "liso",
+   "disparador": {
+    "palabra": "'Oli Finance'@258.99 → corte f15542 (259.03, +40 ms)",
+    "adelanto_ms": "+40"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "4 en 9,87 min = 0,41/min: 04:19.03 (Ollie Finance), 04:41.1, 05:40.2, 08:16.0",
+   "ejemplos": [
+    "04:19.03",
+    "05:40.2",
+    "08:16.0"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:19.00",
+    "fin": "04:26.00",
+    "por_que": "fundido de entrada, dato y fundido de salida a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Img captura> con opacity interpolate(f,[0,60],[0.1,1],Easing.out(Easing.quad)) y salida interpolate(f,[fin-60,fin],[1,0],Easing.in(Easing.quad))",
+    "props": {},
+    "duraciones_f": {
+     "fade_in": 60,
+     "fade_out": 60,
+     "negro": 10
+    },
+    "curva": "Easing.out / Easing.in quad",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "captura real de YouTube"
+   },
+   "medido_a_1f": "entrada f15538-f15561 a 1 f (hoja E4) + luminancia f15540-f15603 a 1 f; salida luminancia f15868-f15947 a 1 f y hoja G4 f15936-f15951 a 1 f; variante de barrido f20390-f20419 (hoja G1) y f20414-f20441 a 1 f (hoja G9)",
+   "id": "V27",
+   "nombre": "Cabecera de canal que aparece desde negro (fundido) y se va a negro",
+   "que_es": "Captura de la cabecera de un canal de YouTube (avatar, nombre, @, suscriptores, vídeos, botones) sobre negro, centrada y algo ampliada; entra con un fundido desde negro de 60 f, se queda fija mientras Rob da los datos del canal (con el dato resaltado, V06) y sale con fundido a negro de 60 f, 10 f de negro y el grid de vídeos del canal entra con zoom-out rápido. Variante (05:40.25, Ancient Forensics): tras 3 f de negro la cabecera entra con un barrido de desenfoque horizontal de izquierda a derecha (franjas borrosas que se estiran y se enfocan) en 18 f."
+  },
+  {
+   "capas_atras_adelante": [
+    "negro #000000 con cuadrícula #272727 1 px cada ~130 px",
+    "línea de texto ocre #ae793d"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 19716,
+      "que_cambia": "CORTE a la cuadrícula vacía (en 'Cause'@328.66, -100 ms)"
+     },
+     {
+      "f": 19736,
+      "que_cambia": "'Cause of' aparece muy desenfocado y transparente (x ≈440-1285 px)",
+      "opacidad": 0.1,
+      "blur_px": 20
+     },
+     {
+      "f": 19752,
+      "que_cambia": "'Cause of' enfocado (16 f, ease-out)",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 19756,
+      "que_cambia": "la línea empieza a deslizarse a la izquierda a ~10 px/f",
+      "x_px": 380
+     },
+     {
+      "f": 19770,
+      "que_cambia": "~25 px/f; 'death: sh…' entra desenfocado por la derecha",
+      "x_px": 240
+     },
+     {
+      "f": 19782,
+      "que_cambia": "~38 px/f; el inicio ya sale por la izquierda",
+      "x_px": 3
+     }
+    ],
+    "permanencia": {
+     "f": "f19782-f19940",
+     "movimiento": "desplazamiento continuo a la izquierda (≈25-35 px/f); cada palabra nueva se enfoca al entrar ('sharp-force' ~330.0, 'neck injury.' ~331.2, en su palabra dicha)"
+    },
+    "salida": [
+     {
+      "f": 19940,
+      "que_cambia": "la línea se para con 'e neck injury.' a la izquierda (diferencias 0 desde f19941)"
+     },
+     {
+      "f": 19965,
+      "que_cambia": "último fotograma, quieto 25 f"
+     },
+     {
+      "f": 19966,
+      "que_cambia": "CORTE a stock (papel claro)"
+     }
+    ]
+   },
+   "curva": "palabras: opacidad+blur ease-out 16 f; desplazamiento con aceleración (ease-in) y parada seca",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "texto 14 % (y 474-625, ≈110 px de mayúscula)",
+   "posicion": "centrado verticalmente, línea que cruza la pantalla",
+   "colores_hex": [
+    "#000000",
+    "#272727",
+    "#ae793d",
+    "#b07e59"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Montserrat 800",
+      -0.032
+     ],
+     [
+      "Chakra Petch",
+      -0.032
+     ],
+     [
+      "DM Sans 900",
+      -0.047
+     ]
+    ],
+    "peso": "600",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "puntuaciones negativas = no fiables; a ojo una humanista tipo Open Sans / Noto Sans SemiBold"
+   },
+   "fondo": "negro con cuadrícula",
+   "disparador": {
+    "palabra": "'Cause of death, sharp force injury to the neck'@328.66-331.98: cada palabra se enciende cuando se dice",
+    "adelanto_ms": "-100 a 0"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 en 9,87 min = 0,10/min (05:28.60-05:32.75)",
+   "ejemplos": [
+    "05:29.27 'Cause of'",
+    "05:30.33 'death: sharp-force'",
+    "05:31.33 'neck injury.'"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:28.55",
+    "fin": "05:32.80",
+    "por_que": "pieza completa"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<FraseDeslizante palabras tiempos> con translateX acumulado y por palabra opacity/blur interpolate 16 f; render a 30 fps (Math.floor(f/2)*2)",
+    "props": {
+     "color": "#ae793d",
+     "cuadricula": 130
+    },
+    "duraciones_f": {
+     "enfoque_palabra": 16,
+     "total": 250
+    },
+    "curva": "Easing.out(Easing.cubic) por palabra; x con Easing.in(Easing.quad) hasta velocidad constante",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "entrada f19716-f19755 a 1 f (hoja G7) y f19736-f19794 a 2 f + extensión de píxeles a 1 f (track.py); salida f19940-f19967 a 1 f (hoja G8); color en fr/19880.png",
+   "id": "V28",
+   "nombre": "Frase que se desplaza en horizontal con palabras que se encienden (sobre cuadrícula negra)",
+   "que_es": "Sobre negro con cuadrícula gris tenue, una frase de dato forense en color ocre ('Cause of death: sharp-force neck injury.') entra palabra a palabra: cada palabra aparece desenfocada y a baja opacidad y se enfoca en ~16 f, mientras toda la línea se desliza hacia la izquierda acelerando, como un rótulo de teleprompter; termina con la última palabra quieta en la izquierda. Animado a 30 fps."
+  },
+  {
+   "capas_atras_adelante": [
+    "b-roll (foto sepia de documento/vértebras)",
+    "texto blanco cálido #f7ece3 + cursor"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 19966,
+      "que_cambia": "CORTE a plano de papel claro con solo el cursor '|' (x ≈105, y ≈860)"
+     },
+     {
+      "f": 19970,
+      "que_cambia": "CORTE al documento; 'D|'"
+     },
+     {
+      "f": 19974,
+      "que_cambia": "'De|'"
+     },
+     {
+      "f": 19980,
+      "que_cambia": "'Deca|'"
+     },
+     {
+      "f": 19986,
+      "que_cambia": "'Decapitat|'"
+     },
+     {
+      "f": 19990,
+      "que_cambia": "'Decapitation:|'"
+     },
+     {
+      "f": 20004,
+      "que_cambia": "'Decapitation: Transve'"
+     },
+     {
+      "f": 20012,
+      "que_cambia": "'Decapitation: Transverse cu' (línea llena)"
+     },
+     {
+      "f": 20014,
+      "que_cambia": "la línea 1 sube una línea de golpe; línea 2 'a'"
+     },
+     {
+      "f": 20026,
+      "que_cambia": "'at C3' completo: 34 caracteres en 56 f ≈ 36 car/s (≈2 f por carácter)"
+     }
+    ],
+    "permanencia": {
+     "f": "f20026-f20156",
+     "movimiento": "fijo; el cursor desaparece"
+    },
+    "salida": [
+     {
+      "f": 20156,
+      "que_cambia": "último fotograma"
+     },
+     {
+      "f": 20157,
+      "que_cambia": "CORTE (sale con el plano)"
+     }
+    ]
+   },
+   "curva": "tecleo lineal a ~2 f/carácter; salto de línea de golpe",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cada línea ≈4 % (≈45 px de mayúscula); bloque y 816-963",
+   "posicion": "abajo-izquierda, x desde 105 px",
+   "colores_hex": [
+    "#f7ece3"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "400",
+    "tracking": "normal",
+    "mayusculas": "no",
+    "juicio": "sans humanista regular tipo Open Sans (texto pequeño sobre fondo con textura; no se pasó fuente_rotulo)"
+   },
+   "fondo": "bruto (b-roll) detrás",
+   "disparador": {
+    "palabra": "'mechanism, decapitation'@333.02-334.44: empieza a teclearse 0,2 s antes de 'mechanism'",
+    "adelanto_ms": "-190"
+   },
+   "sonido": {
+    "tipo": "tecleo suave (candidato 05:33.07, +12,7 dB en banda alta: débil)",
+    "f": 19984,
+    "confirmado_en": "dudas"
+   },
+   "por_minuto": "1 en 9,87 min = 0,10/min (05:32.77-05:35.93)",
+   "ejemplos": [
+    "05:32.83 'D|'",
+    "05:33.40 'Decapitation: Transve'",
+    "05:33.77 'at C3'"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:32.70",
+    "fin": "05:36.00",
+    "por_que": "tecleo completo con salto de línea"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Tecleo texto='Decapitation: Transverse cut at C3' cps={36} cursor>",
+    "props": {
+     "color": "#f7ece3",
+     "x": 105,
+     "y": 860
+    },
+    "duraciones_f": {
+     "tecleo": 56,
+     "total": 191
+    },
+    "curva": "text.slice(0, Math.floor(f/2))",
+    "sonido": "teclas",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "medido_a_1f": "f19966-f20064 a 2 f (el texto cambia cada 2 f: animación a 30 fps, cada carácter queda recogido) y f20064-f20136 a 4 f (hoja H1); corte de salida 335.95 = f20157 confirmado en hoja H4 (diferencia 99,2 en f20158)",
+   "id": "V29",
+   "nombre": "Pie de dato tecleado a máquina sobre b-roll (dos líneas, abajo-izquierda)",
+   "que_es": "Sobre un plano de archivo/foto de documento, abajo a la izquierda, se teclea muy rápido un dato forense en blanco cálido con cursor '|' ('Decapitation: Transverse cut at C3'); al llenar la primera línea, esta sube y la segunda se escribe debajo."
+  },
+  {
+   "capas_atras_adelante": [
+    "foto del documento",
+    "título blanco negrita",
+    "fecha blanca pequeña"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 20157,
+      "que_cambia": "CORTE al documento sin texto"
+     },
+     {
+      "f": 20190,
+      "que_cambia": "'T' aparece (fundido de ~4 f)",
+      "opacidad": 0.4
+     },
+     {
+      "f": 20196,
+      "que_cambia": "'TU'"
+     },
+     {
+      "f": 20210,
+      "que_cambia": "'TUDOR'"
+     },
+     {
+      "f": 20230,
+      "que_cambia": "'TUDOR ROYAL'"
+     },
+     {
+      "f": 20264,
+      "que_cambia": "'TUDOR ROYAL WARRANT' completo: 19 caracteres en 74 f ≈ 15 car/s"
+     },
+     {
+      "f": 20297,
+      "que_cambia": "'MAY' (línea 2, ~1/3 del tamaño)"
+     },
+     {
+      "f": 20316,
+      "que_cambia": "'MAY 1536' completo (19 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f20316-f20413",
+     "movimiento": "fijo; el documento tiene un empuje lento"
+    },
+    "salida": [
+     {
+      "f": 20414,
+      "que_cambia": "último fotograma con el rótulo"
+     },
+     {
+      "f": 20415,
+      "que_cambia": "CORTE a negro → cabecera Ancient Forensics (V27 variante)"
+     }
+    ]
+   },
+   "curva": "revelado por letra: opacidad 0→1 en ~4 f por letra, 4 f entre letras",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "título ≈3,5 % (≈38 px de mayúscula); fecha ≈1,3 %",
+   "posicion": "abajo-derecha (título x ≈830-1840, y ≈900-940)",
+   "colores_hex": [
+    "#ffffff",
+    "#feecdb"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "peso": "800",
+    "tracking": "+2 %",
+    "mayusculas": "sí",
+    "juicio": "sans geométrica ExtraBold (como el lower third ROB WILSON)"
+   },
+   "fondo": "bruto (documento) detrás",
+   "disparador": {
+    "palabra": "'manner, judicial execution'@336.12-337.94; la fecha cae en 338.28, antes de 'under'@338.72",
+    "adelanto_ms": "+380 (título sobre 'manner')"
+   },
+   "sonido": {
+    "tipo": "click seco con la línea de fecha",
+    "f": 20303,
+    "confirmado_en": "sfx_hoja_03 #69 (05:38.37) + banda alta de no_vocals: pico +40 dB en 338.39"
+   },
+   "por_minuto": "1 en 9,87 min = 0,10/min (05:36.50-05:40.23)",
+   "ejemplos": [
+    "05:36.50 'T'",
+    "05:37.73 'TUDOR ROYAL WARRANT'",
+    "05:38.60 'MAY 1536'"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:35.95",
+    "fin": "05:40.25",
+    "por_que": "revelado completo de las dos líneas"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RotuloFicha titulo='TUDOR ROYAL WARRANT' fecha='MAY 1536'> con cada letra opacity interpolate(f-i*4,[0,4],[0,1])",
+    "props": {
+     "paso_letra_f": 4
+    },
+    "duraciones_f": {
+     "titulo": 74,
+     "fecha": 19
+    },
+    "curva": "lineal por letra",
+    "sonido": "click en la fecha",
+    "de_donde_salen_iconos_logos_imagenes": "foto de archivo del documento"
+   },
+   "medido_a_1f": "f20156-f20198 a 2 f (hoja H4), f20196-f20274 a 2 f y f20296-f20319 a 1 f (hoja H3), f20286-f20325 a 1 f (hoja H2); salida f20390-f20419 a 1 f (hoja G1)",
+   "id": "V30",
+   "nombre": "Rótulo de documento tecleado con fundido por letra (TÍTULO + fecha), abajo-derecha",
+   "que_es": "Sobre un documento antiguo a pantalla completa, abajo a la derecha, aparece letra a letra en blanco negrita mayúsculas 'TUDOR ROYAL WARRANT' (cada letra nace con un fundido corto) y, debajo, en pequeño 'MAY 1536', como ficha de museo."
+  }
+ ],
+ "textos_voz": {
+  "palabras_clave_en_pantalla": "pocas y puntuales: 4 etiquetas blancas (V11), 6 frases finas (V12), 1 palabra a palabra (V10), títulos de nicho en las tarjetas (V01), datos tecleados (V17, V29, V30), frase deslizante (V28)",
+  "tipografia_cinetica": "palabra a palabra en el gancho (V10) y palabras que se encienden al decirlas (V28); tecleo letra a letra (V17 7,7 car/s, V29 36 car/s, V30 15 car/s, prompts del MCP)",
+  "subtitulos": "NO hay subtítulos completos; los que se ven son de los clips de los canales citados (Ollie Finance, Spooky)",
+  "cifras": "no hay contadores animados: las cifras se resaltan sobre la captura real (V06) o se amplían con zoom y anillo (V18)",
+  "listas": "rejilla numerada 1-6 (V02) y paginación de 6 puntos en cada tarjeta de nicho (V01)",
+  "resalte": "caja clara de selección que pinta el texto de izquierda a derecha en 8-12 f con el texto a negro (V06); anillo azul dibujado (V18); tick blanco (V21)",
+  "sobre_que": "sobre el gráfico/captura casi siempre; sobre el presentador solo las frases finas (V12) y la píldora (V25)",
+  "palabras_por_texto": {
+   "mediana": 3,
+   "rango": "1-8 (sin contar paneles MCP ni capturas)"
+  },
+  "pct_tiempo_con_texto_propio": "≈18 % con texto añadido por el editor (estimado sumando las duraciones del catálogo); con capturas y paneles con texto legible, ≈70 %"
+ },
+ "pantallas_capturas": {
+  "capturas_youtube": "40 planos (4,05/min) de YouTube en modo oscuro: páginas de canal, pestaña Popular, vídeo, descripción, comentarios, rejillas; sin marco de navegador, a pantalla completa, sin inclinación 3D (0°), sin sombra",
+  "camara_virtual": "scroll vertical lento y push-in suave sobre la captura (V05); zoom rápido a una métrica ×3,5 en 60 f ease-in-out (V18)",
+  "cursor": "cursor de ratón normal (blanco) en la web del producto, el juego pixel y la keyword tool; sin resaltar",
+  "foco": "pixelado para censurar gore (V07); fondo de canales pixelados (V20); miniaturas desenfocadas en la rejilla 1-6",
+  "chat_ia": "panel MCP vidIQ+Claude (V04) en marco #121131 con borde-glow #3f3988; prompt tecleado, puntos 'Thinking' con contador de segundos, respuesta que sube con scroll",
+  "tecleo": "barra de búsqueda 7,7 car/s (ráfagas 11 car/s) V17; pie tecleado 36 car/s V29; rótulo 15 car/s V30",
+  "web_producto": "landing vidIQ MCP y página de conectores de Claude dentro del marco MCP, clic con spinner (V16)"
+ },
+ "presentador": {
+  "pantalla_completa_pct": 23.2,
+  "recortado_sobre_grafico_pct": 10.8,
+  "tapado_pct": 66.0,
+  "medicion": "pantalla completa por el color del set en todo el vídeo (34 tramos, pres.py); recortado = 16 apariciones de V09 sumando ≈64 s",
+  "jump_cuts": "en los tramos a pantalla completa, un corte cada ~12 palabras (mediana de plano de presentador 2,6 s)",
+  "cortes_de_escala": "14 punch-ins de golpe ×1,23-1,46 (mediana ×1,31) medidos con ORB contra el plano base; ninguno animado (V24)",
+  "zooms_dentro_del_plano": "medir_zoom.py en 14 planos: 12 'fijo' (escala 1,000±0,004), 2 empujes lentos de +1,2 % y +1,3 % en 5,1 y 6,0 s (05:00.7 y 08:22.7, ambos con la caja de texto V13 encima)",
+  "encuadre_set_luz": "plano medio fijo, Rob algo a la izquierda del centro; estanterías con LED azul y morado, logos vidIQ, micro azul vidIQ abajo-derecha; luz de cara suave, fondo azul saturado",
+  "paso_a_grafico_y_vuelta": [
+   "corte seco (≈90 % de los casos), p. ej. f14373 web → Rob, f29387 earnings → Rob",
+   "Rob se queda recortado delante y el fondo cambia (V20: glitch vertical de 8 f en f967-f975 o disolución de 48 f en f26652-f26700)",
+   "Rob recortado se mantiene mientras el gráfico cambia detrás (V09, tarjetas de nicho)",
+   "barrido con blur en la apertura (V26 f76-f83)"
+  ]
+ },
+ "broll_stock": {
+  "proporcion": "del ≈77 % del tiempo sin presentador a pantalla completa (estimado a ojo sobre las hojas de 1 s): ≈40 % capturas reales (YouTube, vidIQ, web), ≈25 % clips de los canales citados (con sus subtítulos y su sonido), ≈10 % stock (pan, cartuchos, manos, teclado, libro, purpurina), ≈2 % memes (2), ≈23 % gráfico hecho desde cero (tarjetas de nicho, panel MCP, rejilla, órbita, juego pixel, textos)",
+  "imagen_ia": "no se detecta imagen IA propia; el fantasma de dibujo (09:05-09:08) y las ilustraciones de Ollie Finance son material de los canales",
+  "duracion_tipica": "clips de canal 1-3 s; stock 1-2 s"
+ },
+ "sonido": {
+  "sfx_por_minuto_confirmados": 1.62,
+  "por_tipo": {
+   "ping/notificación en tarjeta de nicho": 5,
+   "whoosh en entrada de captura o panel": 4,
+   "pop en etiqueta": 2,
+   "alerta con el ⚠": 1,
+   "ding con el tick": 1,
+   "blip 8-bit en el juego": 1,
+   "click": 2
+  },
+  "nivel_respecto_voz_db": "pings de tarjeta +1 a +6 dB (por encima de la voz); whoosh -3 a -11 dB; clicks -4 a -20 dB (respecto_voz_db de sfx.json)",
+  "musica": {
+   "genero": "electrónica/lo-fi suave instrumental de fondo",
+   "nivel_bajo_voz_db": "voz−música 22,5 dB de mediana (17,5-26,7 según tramo)",
+   "presencia": "37 % del tiempo, en 11 tramos (0-51, 81-88, 173-187, 196-211, 221-241, 286-304, 317-325, 363-370, 373-382, 390-454, 468-473 s)",
+   "cambio_de_pista": "398 s",
+   "silencios_como_golpe": "no; la música entra y sale por secciones sin golpes"
+  },
+  "lufs": -15.1,
+  "lra": 4.9,
+  "pico_dbtp": 1.3
+ },
+ "ritmo": {
+  "cortes_por_minuto": 16.4,
+  "plano_mediana_s": 3.02,
+  "plano_p90_s": 6.9,
+  "menos_de_1s_pct": 14,
+  "elemento_nuevo_mediana_s": 1.8,
+  "elemento_nuevo_p90_s": 3.8,
+  "max_s_presentador_sin_nada_encima": 10.8,
+  "max_s_presentador_donde": "09:41.62-09:52.40 (cierre); antes, 07:11.4-07:24.2 (12,8 s de presentador con 2 cortes de escala y sin gráfico)",
+  "rafagas": "0 ráfagas de ≥3 cortes en 2 s (cortes.json) fuera del avance del canal"
+ },
+ "kit_creador": {
+  "paleta": {
+   "fondo_negro": "#000000",
+   "fondo_marco_mcp": "#121131",
+   "borde_glow_morado": "#3f3988",
+   "morado_medio": "#484293",
+   "lila_claro": "#9790da",
+   "lila_azulado": "#9a9cf7",
+   "gris_tarjeta": "#1e201d",
+   "indigo_oscuro": "#10122b",
+   "degradado_azul": "#2a75ef→#1fc8f1",
+   "resalte_claro": "#efefef",
+   "fondo_herramienta": "#080c14",
+   "pildora": "#18162b con borde #7d71d8",
+   "azul_vidiq": "#2073ff",
+   "anillo": "#2f6bff",
+   "ocre_forense": "#ae793d"
+  },
+  "fuentes": {
+   "ui_titulos_nicho": "Figtree 600 (0,600) / sans geométrica de UI",
+   "etiquetas": "Inter 600 (0,855)",
+   "lower_third": "sans ExtraBold mayúsculas",
+   "pildora": "Inter Tight 600 (0,622)",
+   "palabra_sobre_negro": "Plus Jakarta Sans 600 (0,647)",
+   "frase_fina": "sans geométrica ligera redondeada (Lexend/Jost Light a ojo)",
+   "pixel": "bitmap tipo Press Start 2P"
+  },
+  "cajas": "radio 16-24 px, borde 1-3 px morado con glow exterior, sin sombra dura; píldoras de radio completo",
+  "iconografia": "logos reales (vidIQ, Claude, ChatGPT, Cursor, Codex), ⚠ rojo, moneda $ dorada, tick a mano",
+  "fondos": "negro/índigo con viñeta morada; cuadrícula gris tenue en piezas de archivo",
+  "sonidos_de_firma": "ping/notificación brillante en cada tarjeta de nicho"
+ },
+ "motion_graphics": "ver catalogo_animaciones (30 tipos, V01-V30)",
+ "cortes": {
+  "por_minuto": 16.4,
+  "total": 162,
+  "mediana_s": 3.02,
+  "media_s": 3.63,
+  "p10_s": 0.73,
+  "p90_s": 6.9,
+  "max_s": 17.68,
+  "menos_de_1s": 0.14,
+  "mas_de_5s": 0.22,
+  "por_tramo_mediana_s": {
+   "0-1": 1.57,
+   "1-2": 1.65,
+   "2-3": 2.03,
+   "3-4": 3.45,
+   "4-5": 3.83,
+   "5-6": 3.2,
+   "6-7": 4.17,
+   "7-8": 4.67,
+   "8-9": 3.38,
+   "9-fin": 2.35
+  },
+  "rafagas_por_min": 0,
+  "jump_cuts": "cada ~12 palabras en presentador",
+  "jl_cuts": "la voz sigue en off sobre los gráficos casi todo el vídeo (voz continua, imagen cortada)",
+  "insertos_cortos": "meme de Fry 1,3 s, Bob Esponja ~1 s; flashes blancos de 2-3 f solo dentro del clip del canal",
+  "cortes_en_beat": 0.33,
+  "cortes_con_acento": 0.17,
+  "transiciones_construidas": "V26 barrido, 3× V08 glitch, V27 fundidos/barrido de desenfoque, V19 empuje, V20 disolución; el resto, corte seco"
+ },
+ "zooms": [
+  {
+   "tipo": "punch-in en corte",
+   "escala": "1,0→1,31 (1,23-1,46)",
+   "duracion_f": 0,
+   "curva": "golpe",
+   "centro": "cara",
+   "disparador": "frase-conclusión",
+   "por_minuto": 1.42,
+   "ejemplos": [
+    "05:05.83",
+    "07:16.08",
+    "09:41.62"
+   ]
+  },
+  {
+   "tipo": "zoom lento (medir_zoom)",
+   "escala": "1,000→1,012 / 1,013",
+   "duracion_f": "306 / 360",
+   "curva": "lineal",
+   "centro": "cara",
+   "disparador": "caja de texto encima",
+   "por_minuto": 0.2,
+   "ejemplos": [
+    "05:00.7",
+    "08:22.7",
+    "—"
+   ]
+  },
+  {
+   "tipo": "cámara virtual sobre captura (scroll/push)",
+   "escala": "a ojo 1,0→1,1 en 3-5 s",
+   "duracion_f": "180-300",
+   "curva": "lineal/ease-out",
+   "centro": "zona citada",
+   "disparador": "dato dicho",
+   "por_minuto": 4.05,
+   "ejemplos": [
+    "00:11.2",
+    "04:26",
+    "08:00"
+   ]
+  },
+  {
+   "tipo": "zoom rápido a métrica",
+   "escala": "×3,5 (a ojo, por el ancho de la tarjeta)",
+   "duracion_f": 60,
+   "curva": "ease-in-out / ease-out expo",
+   "centro": "cifra",
+   "disparador": "'half a million searches'",
+   "por_minuto": 0.2,
+   "ejemplos": [
+    "05:49.5",
+    "08:06.1",
+    "—"
+   ]
+  },
+  {
+   "tipo": "zoom-out de apertura",
+   "escala": "0,35→1 (a ojo)",
+   "duracion_f": 42,
+   "curva": "ease-out",
+   "centro": "collage",
+   "disparador": "inicio",
+   "por_minuto": 0.1,
+   "ejemplos": [
+    "00:00.0",
+    "—",
+    "—"
+   ]
+  },
+  {
+   "tipo": "zoom-out de entrada de rejilla tras negro",
+   "escala": "1,3→1,0 (a ojo)",
+   "duracion_f": 9,
+   "curva": "ease-out",
+   "centro": "rejilla",
+   "disparador": "tras fundido a negro",
+   "por_minuto": 0.1,
+   "ejemplos": [
+    "04:25.67",
+    "—",
+    "—"
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "Tarjeta de nicho (capítulo) morada con paginación 1-6",
+   "id": "V01",
+   "por_minuto": "6 en 9,87 min = 0,61/min: 00:50.03, 02:19.95, 04:02.45, 05:16.00, 06:0"
+  },
+  {
+   "tipo": "Lower third de nombre (ROB WILSON / YouTuber-In-Residence vidIQ)",
+   "id": "V03",
+   "por_minuto": "1 vez = 0,10/min (00:17.47-00:21.72)"
+  },
+  {
+   "tipo": "Palabra a palabra en blanco sobre negro junto al presentador recortado (gancho)",
+   "id": "V10",
+   "por_minuto": "1 vez (00:01.40-00:03.92) = 0,10/min"
+  },
+  {
+   "tipo": "Etiqueta blanca (caja blanca, texto negro) que salta",
+   "id": "V11",
+   "por_minuto": "4 en 9,87 min = 0,41/min: 00:36.05 'No Face', 00:37.9 'No Big Budget',"
+  },
+  {
+   "tipo": "Frase fina blanca sobre el presentador (subtítulo suelto / aparte)",
+   "id": "V12",
+   "por_minuto": "6 en 9,87 min = 0,61/min: 03:18.0 'Source: [link/name]', 03:59.7 'Chec"
+  },
+  {
+   "tipo": "Caja de texto oscura (disclaimer / cita) con resalte dentro",
+   "id": "V13",
+   "por_minuto": "2 en 9,87 min = 0,20/min: 05:00.65-05:05.37 disclaimer, 08:22.67-08:28"
+  },
+  {
+   "tipo": "Barra de búsqueda gigante con tecleo letra a letra",
+   "id": "V17",
+   "por_minuto": "1 vez (05:46.37-05:48.62) = 0,10/min (+ tecleo dentro del panel MCP: V"
+  },
+  {
+   "tipo": "Texto 'copy' repetido con glitch RGB (15 fps)",
+   "id": "V22",
+   "por_minuto": "1 en 9,87 min = 0,10/min (07:10.02-07:11.42)"
+  },
+  {
+   "tipo": "Píldora vidIQ.com/mcp abajo al centro sobre el presentador",
+   "id": "V25",
+   "por_minuto": "2 en 9,87 min = 0,20/min: 07:24.05-07:30.0, 09:35.85-09:41.6 (además a"
+  },
+  {
+   "tipo": "Frase que se desplaza en horizontal con palabras que se encienden (sobre cuadrícula negra)",
+   "id": "V28",
+   "por_minuto": "1 en 9,87 min = 0,10/min (05:28.60-05:32.75)"
+  },
+  {
+   "tipo": "Pie de dato tecleado a máquina sobre b-roll (dos líneas, abajo-izquierda)",
+   "id": "V29",
+   "por_minuto": "1 en 9,87 min = 0,10/min (05:32.77-05:35.93)"
+  },
+  {
+   "tipo": "Rótulo de documento tecleado con fundido por letra (TÍTULO + fecha), abajo-derecha",
+   "id": "V30",
+   "por_minuto": "1 en 9,87 min = 0,10/min (05:36.50-05:40.23)"
+  }
+ ],
+ "subtitulos": "No. Ningún subtítulo propio; solo frases sueltas finas (V12, 0,61/min) y los subtítulos quemados de los clips de los canales citados.",
+ "sfx": {
+  "confirmados": [
+   {
+    "t": "00:11.15",
+    "f": 669,
+    "tipo": "whoosh largo",
+    "acompaña_a": "entrada de la captura de búsqueda (V05)",
+    "respecto_voz_db": 7.2
+   },
+   {
+    "t": "00:23.66",
+    "f": 1420,
+    "tipo": "whoosh",
+    "acompaña_a": "entrada del panel MCP (V04)",
+    "respecto_voz_db": null
+   },
+   {
+    "t": "00:36.16",
+    "f": 2170,
+    "tipo": "pop",
+    "acompaña_a": "etiqueta 'No Face' (V11)",
+    "respecto_voz_db": null
+   },
+   {
+    "t": "00:37.74",
+    "f": 2264,
+    "tipo": "pop",
+    "acompaña_a": "etiqueta 'No Big Budget' (V11)",
+    "respecto_voz_db": null
+   },
+   {
+    "t": "00:46.96",
+    "f": 2818,
+    "tipo": "alerta",
+    "acompaña_a": "⚠ rojo en la miniatura 5 (V02)",
+    "respecto_voz_db": -10.4
+   },
+   {
+    "t": "01:34.06",
+    "f": 5644,
+    "tipo": "blip/selección 8-bit",
+    "acompaña_a": "cursor sobre el botón del juego pixel (V19)",
+    "respecto_voz_db": -10.8
+   },
+   {
+    "t": "02:01.38",
+    "f": 7283,
+    "tipo": "ding",
+    "acompaña_a": "tick dibujado (V21)",
+    "respecto_voz_db": -2.1
+   },
+   {
+    "t": "02:20.11",
+    "f": 8407,
+    "tipo": "ping/notificación",
+    "acompaña_a": "tarjeta de nicho 2 (V01)",
+    "respecto_voz_db": 1.9
+   },
+   {
+    "t": "02:30.22",
+    "f": 9013,
+    "tipo": "whoosh",
+    "acompaña_a": "captura de Ground Break (V05)",
+    "respecto_voz_db": -11.0
+   },
+   {
+    "t": "04:02.59",
+    "f": 14555,
+    "tipo": "ping/notificación",
+    "acompaña_a": "tarjeta de nicho 3",
+    "respecto_voz_db": 5.7
+   },
+   {
+    "t": "05:16.15",
+    "f": 18969,
+    "tipo": "ping/notificación",
+    "acompaña_a": "tarjeta de nicho 4",
+    "respecto_voz_db": 1.2
+   },
+   {
+    "t": "05:38.39",
+    "f": 20303,
+    "tipo": "click",
+    "acompaña_a": "fecha 'MAY 1536' (V30)",
+    "respecto_voz_db": -20.2
+   },
+   {
+    "t": "06:09.41",
+    "f": 22165,
+    "tipo": "ping/notificación",
+    "acompaña_a": "tarjeta de nicho 5",
+    "respecto_voz_db": 2.0
+   },
+   {
+    "t": "07:36.53",
+    "f": 27392,
+    "tipo": "ping/notificación",
+    "acompaña_a": "tarjeta de nicho 6",
+    "respecto_voz_db": -2.1
+   },
+   {
+    "t": "07:59.89",
+    "f": 28793,
+    "tipo": "whoosh/impacto",
+    "acompaña_a": "captura de canales de Dune (V05) con resalte",
+    "respecto_voz_db": -2.7
+   },
+   {
+    "t": "09:29.96",
+    "f": 34198,
+    "tipo": "click doble",
+    "acompaña_a": "envío del prompt en el panel MCP (V04)",
+    "respecto_voz_db": -4.3
+   }
+  ],
+  "por_minuto": 1.62,
+  "metodo": "hojas sfx_hoja_00-04 (las 98 candidatas vistas) + espectrograma propio de no_vocals en banda > 4 kHz en ±0,6 s de cada evento (hb.py): confirmado si hay subida > 20 dB sobre la mediana a ≤ 0,25 s del evento visual",
+  "reglas": [
+   "cada tarjeta de nicho lleva un ping brillante salvo la 1 (00:50.03 sin pico: +9 dB)",
+   "las capturas de YouTube llevan whoosh solo a veces (4 de 40)",
+   "los punch-ins, las cabeceras con fundido, la búsqueda y el anillo NO llevan SFX claro (picos de +9 a +12 dB)",
+   "clicks y pops muy por debajo de la voz (-10 a -20 dB); pings por encima (+1 a +6 dB)"
+  ],
+  "candidatos_descartados": "82 de 98: golpes de la música o sonido propio de los clips de los canales (moto 00:59.86, glitch de TV 01:18.96, avance 'COMING UP', clips de Ollie Finance, etc.)"
+ },
+ "musica": {
+  "tramos": "11 tramos, 37 % del tiempo (ver sonido.musica)",
+  "nivel_db": "-36,8 a -46,8 dB; voz−música 17,5-26,7 dB (mediana 22,5)",
+  "cambios_de_pista": [
+   398
+  ],
+  "silencios_a_proposito": "no se usan como golpe; la música desaparece en las partes de datos (241-286 s, 473-592 s)",
+  "a_ritmo_de_cortes": "no (33 % de cortes en beat ≈ azar)",
+  "sonido_directo_en_clips": "los clips de los canales suenan con su audio bajo la voz (81-88 s a -29,8 dB)"
+ },
+ "broll": {
+  "proporcion_sobre_voz": "≈77 % del tiempo la voz va en off sobre gráfico, captura o b-roll",
+  "de_donde": "capturas reales de YouTube y vidIQ, clips de los canales citados, stock, 2 memes",
+  "duracion_tipica_s": "1-3",
+  "vuelta_a_camara": "corte seco al plano base o a un punch-in"
+ },
+ "voz_en_off": "Guionada y leída a cámara en una sola toma de estudio (micro en plano); la misma pista sigue en off sobre los gráficos (J/L continuo). Sin voz en off aparte.",
+ "transiciones": [
+  {
+   "tipo": "barrido horizontal con motion blur",
+   "duracion_f": 8,
+   "cuantas": 1,
+   "donde": "00:01.27 (V26)"
+  },
+  {
+   "tipo": "glitch de estiramiento vertical de píxeles",
+   "duracion_f": "8-25",
+   "cuantas": 3,
+   "donde": "00:16.17, 01:02.6, 02:51.43 (V08)"
+  },
+  {
+   "tipo": "fundido a/desde negro de 60 f",
+   "duracion_f": 60,
+   "cuantas": "cabeceras de canal (V27)",
+   "donde": "04:19, 04:41, 08:16"
+  },
+  {
+   "tipo": "barrido de desenfoque horizontal",
+   "duracion_f": 18,
+   "cuantas": 1,
+   "donde": "05:40.25 (V27 variante)"
+  },
+  {
+   "tipo": "empuje lateral",
+   "duracion_f": 18,
+   "cuantas": 1,
+   "donde": "01:34.27 dentro del juego pixel (V19)"
+  },
+  {
+   "tipo": "disolución de fondo detrás de Rob",
+   "duracion_f": "48 / 40",
+   "cuantas": 1,
+   "donde": "07:24.2-07:30 (V20)"
+  },
+  {
+   "tipo": "corte seco",
+   "duracion_f": 0,
+   "cuantas": "≈150 de 162",
+   "donde": "todo el vídeo"
+  }
+ ],
+ "cierre": {
+  "como_acaba": "Rob a pantalla completa da el CTA del MCP con la píldora vidIQ.com/mcp (09:35.85-09:41.6), punch-in ×1,23 sin gráficos (09:41.62) y 'We've done a full guide on that right over here. I'll see you in there.' hasta el final (09:52.4)",
+  "cta": [
+   "prompts en la descripción",
+   "MCP gratis en vidiq.com/mcp (píldora V25)",
+   "otro vídeo: cómo hacer un canal faceless que no se desmonetice"
+  ],
+  "pantalla_final": "no hay pantalla final renderizada: los últimos 10,8 s son Rob hablando limpio (las tarjetas finales de YouTube irían encima)",
+  "duracion_s": 10.8
+ },
+ "para_el_estilo": [
+  "Presentador a pantalla completa solo ~23 % del tiempo; el resto gráfico/captura/b-roll con la voz en off; 1 elemento nuevo cada 1,8 s (p90 3,8 s), nunca > 12,6 s sin nada nuevo",
+  "Cada sección de la lista se abre con la MISMA tarjeta (V01) con paginación 1-N y ping: 6 tarjetas = 0,61/min",
+  "Pruebas = capturas reales en modo oscuro con cámara virtual lenta + resalte de selección de la palabra/cifra dicha (V06, 8-12 f de izquierda a derecha): 4,05 capturas/min y 1,5 resaltes/min",
+  "Punch-in de golpe ×1,31 (1,23-1,46) en la frase-conclusión, 1,4/min, sin animación y sin SFX",
+  "Presentador recortado abajo-derecha delante del gráfico 1,6/min (10,8 % del vídeo)",
+  "Integración de producto como panel de chat IA tecleado (prompt → Thinking → respuesta desplazándose) 0,61/min",
+  "SFX escasos (1,6/min): ping en tarjetas, whoosh ocasional en capturas, pop en etiquetas; música baja (voz−música 22,5 dB) solo el 37 % del tiempo",
+  "Piezas 'de archivo' para nichos de historia: cuadrícula negra, texto ocre que se enciende al decirse, pies tecleados, rótulo de ficha de museo letra a letra",
+  "Qué NO hace: no subtitula, no usa contadores animados, no pone título ni cabecera de vídeo, no corta a ritmo de música, no hace zooms animados al presentador (solo cortes de escala)"
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "ESCALAS": [
+   1.0,
+   1.31
+  ],
+  "Z_FUERTE": 1.31,
+  "Z_RANGO": [
+   1.23,
+   1.46
+  ],
+  "CAMBIO_CADA": "punch-in 1 cada ~42 s (1,42/min); elemento nuevo cada 1,8 s",
+  "PRESENTADOR_PANTALLA_COMPLETA": 0.23,
+  "RECORTADO_SOBRE_GRAFICO": 0.11,
+  "SFX": {
+   "por_minuto": 1.6,
+   "tarjeta": "ping +2 dB sobre la voz",
+   "captura": "whoosh -3…-11 dB (1 de cada 10)",
+   "etiqueta": "pop",
+   "tick": "ding -2 dB",
+   "click": "-4…-20 dB"
+  },
+  "MUSICA_NIVELES": {
+   "voz_menos_musica_db": 22.5,
+   "presencia": 0.37,
+   "lufs": -15.1
+  },
+  "CORTES_POR_MIN": 16.4,
+  "PLANO_MEDIANA_S": 3.0,
+  "RESALTE_F": 10,
+  "FUNDIDO_CABECERA_F": 60
+ },
+ "dudas": [
+  "03:18.0 'Source: [link/name]': marcador de posición del guion que se quedó sin rellenar en el render final (frase fina V12); no imitar",
+  "Juego pixel (V19), fantasma de dibujo (09:05-09:08), frase deslizante ocre (V28), pie tecleado (V29) y rótulo TUDOR (V30): no está claro si son gráficos de vidIQ o fragmentos de los vídeos de los canales citados (Spooky, Ancient Forensics); se catalogan porque se ven montados con su propia entrada",
+  "El avance 'COMING UP…' con flashes blancos de 2-3 f (01:21-01:27), el glitch de TV de colores (01:18.9), sus subtítulos y 'MADE IN…' son del clip del canal, no de vidIQ",
+  "SFX no confirmados (picos débiles de +9 a +16 dB o sin evento visual claro): 00:00.77, 00:01.87 (palabra a palabra), 00:17.98 (lower third), tarjeta 1 00:50.03, tecleo 05:33.07 y 05:46-05:48, zoom/anillo 05:49-05:50, 'copy' 07:10, zoom earnings 08:06.1, punch-in 08:12.17, pops del MCP 09:31-09:34",
+  "Fuentes de marca: logos de vidIQ, Claude, ChatGPT, Cursor, Codex y YouTube tal cual; tipografía de la UI de Claude en el panel MCP (fuente_rotulo no fiable en prompt_mcp.png) y de la UI de vidIQ: no se replican",
+  "Frase fina (V12), frase ocre (V28) y pie (V29): fuente_rotulo no fiable (< 0,1 o negativo); a ojo Lexend/Jost Light, Open Sans SemiBold y Open Sans",
+  "V06: el resalte de '2M' en 08:01 no se distingue bien del de 08:00 (contado como dudoso)",
+  "Cabeceras V27 de 04:41 y 08:16: no medidas a 1 f por separado (se asume la variante de fundido medida en 04:19); la de 05:40 es la variante de barrido de desenfoque"
+ ],
+ "top5_por_minuto_medido": [
+  {
+   "id": "V05",
+   "nombre": "captura de YouTube con cámara virtual",
+   "por_minuto": 4.05,
+   "n": 40
+  },
+  {
+   "id": "V09",
+   "nombre": "presentador recortado sobre el gráfico",
+   "por_minuto": 1.62,
+   "n": 16
+  },
+  {
+   "id": "V06",
+   "nombre": "resalte de selección sobre la captura",
+   "por_minuto": 1.52,
+   "n": 15
+  },
+  {
+   "id": "V24",
+   "nombre": "punch-in / corte de escala",
+   "por_minuto": 1.42,
+   "n": 14
+  },
+  {
+   "id": "V01 / V04 / V12",
+   "nombre": "tarjeta de nicho · panel MCP · frase fina (empate)",
+   "por_minuto": 0.61,
+   "n": 6
+  }
+ ],
+ "tramos_01s": [
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_01_0s.jpg",
+   "desde_s": 0,
+   "hasta_s": 12,
+   "zona": "gancho"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_02_12s.jpg",
+   "desde_s": 12,
+   "hasta_s": 24,
+   "zona": "gancho"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_03_24s.jpg",
+   "desde_s": 24,
+   "hasta_s": 36,
+   "zona": "gancho"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_04_84s.jpg",
+   "desde_s": 84,
+   "hasta_s": 96,
+   "zona": "gráfico: avance + juego pixel"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_05_116s.jpg",
+   "desde_s": 116,
+   "hasta_s": 128,
+   "zona": "gráfico: MCP + tick"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_06_160s.jpg",
+   "desde_s": 160,
+   "hasta_s": 172,
+   "zona": "gráfico: printer + purpurina"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_07_240s.jpg",
+   "desde_s": 240,
+   "hasta_s": 252,
+   "zona": "medio"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_08_300s.jpg",
+   "desde_s": 300,
+   "hasta_s": 312,
+   "zona": "medio"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_09_340s.jpg",
+   "desde_s": 340,
+   "hasta_s": 352,
+   "zona": "medio: cabecera + búsqueda + anillo"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_10_420s.jpg",
+   "desde_s": 420,
+   "hasta_s": 432,
+   "zona": "gráfico: copy glitch"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_11_568s.jpg",
+   "desde_s": 568,
+   "hasta_s": 580,
+   "zona": "final"
+  },
+  {
+   "archivo": "refs/estudio/_analisis/2026-11-09_the-faceless-niches-i-d-start-today-before-everyon/detalle/tramo_12_580s.jpg",
+   "desde_s": 580,
+   "hasta_s": 592,
+   "zona": "final"
+  }
+ ],
+ "medido_a_1f": "SÍ: los 30 tipos del catálogo (V01-V30) tienen su entrada y su salida medidas a 1 fotograma (a 2 f solo donde la pieza está animada a 30 fps y cambia cada 2 f, indicado en cada entrada) en su mejor ejemplo; ninguna entrada sale solo de las hojas a 0,1 s o 2 s. Tramos a 0,1 s en detalle/, rótulos en rotulos/."
+}
