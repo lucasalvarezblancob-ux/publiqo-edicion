@@ -10,7 +10,8 @@ a piezas, en `herramientas/montaje/motion_plan.py`.
 textos cinéticos, capturas en panel, listas, cifras, iconos, tarjetas, diagramas. Los gráficos tapan al presentador, lo
 encogen a una tarjeta o se le ponen al lado. Todo entra con desenfoque y sin rebote, y una cámara virtual mueve lo que no se
 mueve solo.
-**Estado**: analizado (16 refs, 2026-12-08/09, medidas a 1 fotograma en el Windows; con `motion.py` y `Motion.tsx`).
+**Estado**: analizado (16 refs, 2026-12-08/09, medidas a 1 fotograma en el Windows; con `motion.py` y `Motion.tsx`), probado pieza a pieza
+con bruto real (banco) y **aprobado por Lucas en un vídeo completo** (`reset-dopamina` v2, 2026-12-09; § 10). Publicado en vf1.1.
 
 Sale de 16 fichas en `../<creador>/`: Adrián Sáenz ×5, camposgym ×4, Aleix Treso ×2, Arnas St, Caffeinated Blogger, vidIQ,
 Yeray Artajo y Matt Penny. Los hallazgos cruzados, con cada cifra y su ficha, están en `../NOTAS_motion.md`. Las

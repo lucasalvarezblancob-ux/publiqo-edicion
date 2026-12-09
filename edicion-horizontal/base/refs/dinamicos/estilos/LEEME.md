@@ -29,7 +29,7 @@ edición, nunca su marca, sus recursos ni sus reglas.
 | [reto](reto.md) | **analizado** (7 refs + 1 de contraste, 2026-11-24; con `reto.py`) | Plex ×2, Jesse James West ×2, MrBeast ×2, THE FEZZ; contraste: Lucas Álvarez (Survivor Race) |
 | [entreno](entreno.md) | sin analizar | ninguna: hacen falta referencias |
 | [documental](../../estudio/estilos/documental.md) | **analizado** (13 refs, 2026-12-02; con `documental.py`). Es de **estudio**: vive en `refs/estudio/estilos/`, se carga igual (`ESTILO = "documental"`) | AntsCanada ×2, Dr. Plants, Casual Geographic ×4, Bizarre Beasts, Ze Frank, Moth Light, BeyondTheBlue, BBC Earth, Free Documentary |
-| [motion](../../estudio/estilos/motion.md) | **analizado** (16 refs, 2026-12-08/09; con `motion.py`, `Motion.tsx` y `motion_plan.py`). Es de **estudio**: persona a cámara + motion graphics hechos desde cero. Tres preajustes (`camara`, `pantalla`, `explicador`). Se carga igual (`ESTILO = "motion"`) | Adrián Sáenz ×5, camposgym ×4, Aleix Treso ×2, Arnas St, Caffeinated Blogger, vidIQ, Yeray Artajo, Matt Penny |
+| [motion](../../estudio/estilos/motion.md) | **analizado y aprobado** (16 refs, 2026-12-08/09; con `motion.py`, `Motion.tsx` y `motion_plan.py`; primer vídeo aprobado por Lucas el 2026-12-09). Es de **estudio**: persona a cámara + motion graphics hechos desde cero. Tres preajustes (`camara`, `pantalla`, `explicador`). Se carga igual (`ESTILO = "motion"`) | Adrián Sáenz ×5, camposgym ×4, Aleix Treso ×2, Arnas St, Caffeinated Blogger, vidIQ, Yeray Artajo, Matt Penny |
 
 Un estilo **sin analizar** todavía no cambia nada: si lo piden, se avisa en una línea («el estilo X aún no tiene
 reglas propias; lo edito con la base y, si quieres, analizo referencias») y se edita con `../CONTEXTO.md`.
