@@ -151,6 +151,7 @@ export const Base: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
   const bl = c.blur * u, entero = c.w >= 0.999 && c.h >= 0.999, idf = `mbase${it.f0}`;
   const filtro = [bl > 0.05 ? (entero ? `url(#${idf})` : `blur(${bl.toFixed(2)}px)`) : "", c.sat < 0.999 ? `saturate(${c.sat.toFixed(3)})` : ""].join(" ").trim();
   const cx = it.cx ?? 0.5, cy = it.ay ?? 0.38;                 // la cara en el plano
+  if (c.op <= 0.001) return null;                              // tapado por el gráfico (bloque «pantalla»): ni se pide el fotograma del vídeo
   const as: number[] | undefined = it.asienta;
   const esc = c.esc * (as && f >= as[0] ? interpolate(f - as[0], [0, as[1]], [as[2], 1], { ...CL, easing: E.asienta }) : 1);
   const cw = c.w * W, ch = c.h * H; const tarjeta = c.w < 0.999 || c.h < 0.999;
@@ -539,7 +540,7 @@ export const Sello: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
   const { W, H, u } = useU();
   const p = interpolate(f, [0, 3], [0, 1], { ...CL, easing: E.in }); const col = it.color ?? ACENTO; const tam = (it.tam ?? 0.08) * H;
   return (
-    <div style={{ position: "absolute", left: W * (it.x ?? 0.5), top: H * (it.y ?? 0.5), transform: `translate(-50%, -50%) rotate(${it.giro ?? -8}deg) scale(${1.55 - 0.55 * p})`, opacity: Math.min(1, p * 1.5) * salida(f, dur, u).o,
+    <div style={{ position: "absolute", left: W * (it.x ?? 0.5), top: H * (it.y ?? 0.5), transform: `translate(-50%, -50%) rotate(${it.giro ?? -8}deg) scale(${1.55 - 0.55 * p})`, opacity: Math.min(1, p * 1.5) * fuera(f, dur, u, it).o,
       border: `${0.008 * H}px solid ${col}`, borderRadius: 0.014 * H, padding: `${tam * 0.18}px ${tam * 0.45}px`, fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam, letterSpacing: "0.04em", textTransform: "uppercase", color: col, whiteSpace: "nowrap" }}>
       {it.texto}
     </div>

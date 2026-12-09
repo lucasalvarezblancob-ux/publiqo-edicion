@@ -40,7 +40,7 @@ for k, tr in enumerate(V2["tramos"]):
     o0, o1 = tr[0]["o"], tr[-1]["o"] + tr[-1]["n"]
     if k >= len(V1["tramos"]) or s(V1["tramos"][k]) != s(tr) or cruza(o0, o1) or any(a < o1 and b > o0 for a, b in capas_fuera) \
        or any(a < o1 and b > o0 and (a, b) not in {tuple(r) for r in V1["rangos"]} for a, b in V2["rangos"]):
-        for f in glob.glob(f"{TRABAJO}/tramos/t{k:03d}.*"): os.remove(f); borrados.append(f)
+        for f in glob.glob(f"{TRABAJO}/tramos/t{k:03d}.*") + glob.glob(f"{TRABAJO}/limpio/t{k:03d}.*"): os.remove(f); borrados.append(f)      # limpio: el presentador de los bloques motion
 for f in glob.glob(f"{TRABAJO}/tramos/t*.*"):            # tramos que ya no existen (el montaje tiene menos)
     try: k = int(os.path.basename(f)[1:4])
     except ValueError: continue

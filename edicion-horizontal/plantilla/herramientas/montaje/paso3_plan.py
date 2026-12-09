@@ -158,8 +158,15 @@ orden = sorted(esp, key=lambda e: e["f0"])
 for x, y in zip(orden, orden[1:]):
     if y["f0"] < x["f1"]: print("AVISO: especiales solapados", x["tipo"], x["f0"], x["f1"], y["tipo"], y["f0"]); x["f1"] = y["f0"]
 
+# estilo motion: mientras el presentador va en tarjeta o en pantalla partida, el montaje se queda a ×1,0 (sin saltos dentro de su caja)
+from motion_plan import fijos_motion
+_FIJOS = fijos_motion(plan, L, F, FPS, ajuste)
+esp += [{"tipo": "fijo", "z": 1.0, "f0": a, "f1": b, "motion": True} for a, b in _FIJOS]
 _CARAS = Caras(TRABAJO)
 vid = planos_de_voz(P, W, _CARAS, esp, L.secciones)
+for v in vid:      # y el plano que solo pisa un trozo del bloque (el deslizamiento empieza 0,4 s antes del ancla, en la frase anterior): entero a ×1,0
+    if not v["b"] and any(a < v["o"] + v["n"] and b > v["o"] for a, b in _FIJOS) and ("esp" not in v or esp[v["esp"]].get("motion")):
+        v.update(z0=1.0, z1=1.0, t=0, quieto=True)
 # ---- zoom de vaivén y zoom lento hacia un remate (dinamica.filtro_zoom, "anim"): solo si el plan.py los pide ----
 def _plano(fr): return next((v for v in vid if v["o"] <= fr < v["o"] + v["n"]), None)
 for a, *op in VAIVENES:
@@ -599,6 +606,7 @@ json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CRE
 _creep = ajuste("CREEP", 0)
 if _creep:
     for v in vid:
+        if v.get("quieto"): continue      # en tarjeta o pantalla partida, quieto
         if not v.get("b") and not v.get("t") and not v.get("anim") and v["z0"] == v["z1"] and v["n"] > F(0.8):
             v["anim"] = {"tipo": "rampa", "desde": 0, "hasta": v["n"], "vel": _creep}
 # ---- tramos de render: ~24 s o 12 planos, sin partir ningún gráfico ----
