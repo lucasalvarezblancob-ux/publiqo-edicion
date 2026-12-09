@@ -160,7 +160,7 @@ catálogo de NOTAS § 4 entre paréntesis. **Imprescindibles** (salen en casi to
 | `diagrama` (13) | nodos en cadena con conectores que se trazan | `nodos`, `en` |
 | `barras` (19) | barras que se llenan | `barras` [{txt, valor, etiqueta}], `en` |
 | `titular` (36) | título de escena con sobretítulo | `texto`, `arriba`, `clave` |
-| `3d` (20) | escena 3D: paneles de vidrio con un gráfico que se dibuja (ondas, línea, anillo, barra) y una cifra que cuenta; la cámara llega a cada panel EN su palabra con un latigazo de 9 f (whoosh); cierre opcional alejándose a un plano general con título, y confeti. **Opaca**: dentro de un bloque `tarjeta` (él sigue en su tarjeta y la escena se encaja en la zona libre) o `pantalla`; fuera de bloque, o más de 8 s sin su cara, avisa | `escenas` [{etiqueta, titulo, cifra (número o texto), unidad, decimales, grafico, valor (0–1, lo que se llena)}], `en` (un ancla por escena desde la segunda), `cierre` {titulo, sub, pildora}, `cierre_en`, `confeti`, `confeti_en`, `sin_cara` |
+| `3d` (20) | escena 3D: paneles de vidrio con un gráfico que se dibuja (ondas, línea, anillo, barra) y una cifra que cuenta; la cámara llega a cada panel EN su palabra con un latigazo de 9 f (whoosh); cierre opcional alejándose a un plano general con título, y confeti. Va **sobre el lienzo del bloque** (transparente, con las tarjetas y colores de su tema: cristal ahumado y líneas del acento que brillan en el oscuro; tarjetas blancas con sombra suave y líneas en tinta en el claro y el gris), dentro de un bloque `tarjeta` (él sigue en su tarjeta y la escena se encaja en la zona libre) o `pantalla`; fuera de bloque lleva su propio lienzo y avisa, igual que con más de 8 s sin su cara | `escenas` [{etiqueta, titulo, cifra (número o texto), unidad, decimales, grafico, valor (0–1, lo que se llena)}], `en` (un ancla por escena desde la segunda), `cierre` {titulo, sub, pildora}, `cierre_en`, `confeti`, `confeti_en`, `sin_cara`; `fondo: "escena"` → el fondo de la demo (opaco, cúpula de color con orbes y esferas de vidrio) |
 
 Lo que no está en la tabla (rejilla de miniaturas, ecuación, pixel art, máscaras, whips, morph) se hace como gráfico
 propio del vídeo (`PROPIOS`), con las mismas reglas de § 2. Cantera: video-shotcraft (transiciones) y el registry de
@@ -181,7 +181,13 @@ demo salía vacío), el fondo sin el naranja que con el violeta daba granate (na
 letra real del creador para que quepan (con una estimación por letras, «IRONMAN 70.3» se salía del cuadro). La GPU la
 pide sola: `paso4_render.py` y `ver.py` pasan `--gl=angle` en los rangos con `3d` (en Windows, siempre). En el Mac de
 Lucas no hizo falta fijar el navegador (`Config.setBrowserExecutable`) como en la demo: con el `chrome-headless-shell` de
-Remotion 4.0.539 renderiza bien. La receta de escena sigue en
+Remotion 4.0.539 renderiza bien. **Fondo** (Lucas, 2026-12-09, al ver la pieza: «lo único que no me gusta es el fondo con las gotas… si te has fijado en
+los otros vídeos, no ponen fondos así»): de serie la escena es transparente y se ve el lienzo del bloque, como el resto
+de piezas; nada de cúpula de color, orbes ni esferas flotando. Por qué se coló: se copió la demo entera, que era una
+pieza suelta con su propio decorado, sin mirar que en las referencias el 3D va sobre el mismo fondo que el resto del
+vídeo. Con transparencia, el tone mapping y el sRGB van en el pase final sobre el color sin premultiplicar (hechos antes,
+la sombra de las tarjetas salía como un halo violeta), sin aberración cromática (filo rosa en los bordes) y, en los temas
+claros, sin bloom. La receta de escena sigue en
 `../_herramientas/tutorial_threejs.md`.
 
 ## 6. Sonido (Lucas, 2026-12-09: «como las referencias»)

@@ -229,7 +229,10 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             if len(en3) != n3: raise SystemExit(f"MOTION 3d en {f0 / FPS:.1f} s: {n3} escenas y {len(o.get('en', []))} anclas en «en» (una por escena desde la segunda)")
             o["en"] = [0 if x is None else x for x in en3]
             if not b and "zona" not in o: it.pop("zona", None); it.pop("lado", None)      # sin bloque, el cuadro entero (no el hueco junto a la cara)
-            if not b: print(f"AVISO MOTION: «3d» en {f0 / FPS:.1f} s va fuera de un BLOQUE y es opaca: tapa al presentador {(it['f1'] - f0) / FPS:.1f} s. Mejor dentro de un bloque «tarjeta» (él sigue a la vista) o «pantalla»")
+            if not b:      # fuera de un bloque lleva su propio lienzo debajo (la escena es transparente: se vería sobre el presentador)
+                it["tema"] = o.get("tema") or pre["tema"]
+                if o.get("fondo") != "escena": items.append({"t": "m_lienzo", "f0": f0, "f1": it["f1"], "tema": it["tema"]})
+                print(f"AVISO MOTION: «3d» en {f0 / FPS:.1f} s va fuera de un BLOQUE: tapa al presentador {(it['f1'] - f0) / FPS:.1f} s, y entra y sale de golpe. Mejor dentro de un bloque «tarjeta» (él sigue a la vista) o «pantalla»")
             elif b["modo"] == "partida": print(f"AVISO MOTION: «3d» en {f0 / FPS:.1f} s en pantalla partida: la zona libre es estrecha (25 %); mejor un bloque «tarjeta» o «pantalla»")
             if (not b or b["modo"] == "pantalla") and it["f1"] - f0 > F(SIN_CARA_MAX) and not o.get("sin_cara"):
                 print(f"AVISO MOTION: «3d» de {(it['f1'] - f0) / FPS:.1f} s sin que se le vea (más de {SIN_CARA_MAX} s): bloque «tarjeta», o \"sin_cara\": True si es a propósito")

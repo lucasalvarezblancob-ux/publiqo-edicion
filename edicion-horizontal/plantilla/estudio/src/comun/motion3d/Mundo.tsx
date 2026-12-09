@@ -3,6 +3,9 @@
 // (base/refs/estudio/_herramientas/demo_3d_remotion_three/), con lo que quedó pendiente al verla: sin el naranja de la
 // cúpula (con el violeta daba tonos granates: nada de rosa) y el desenfoque del latigazo con 32 muestras y tramado (con
 // 12 se veían los bordes de los paneles repetidos).
+// Dos fondos (Pieza3D): «lienzo» (de serie) = transparente sobre el lienzo del bloque, sin cúpula ni objetos flotando, con
+// paneles como las tarjetas del tema; «escena» = el fondo de la demo (cúpula de color, orbes y esferas de vidrio). Lucas,
+// 2026-12-09, al ver la demo: «lo único que no me gusta es el fondo con las gotas… en los otros vídeos no ponen fondos así».
 import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect, useMemo, useRef } from "react";
 import { Easing, interpolate } from "remotion";
@@ -108,6 +111,40 @@ const losa = (w: number, h: number, r: number) => {
   return s;
 };
 
+// estilo de los paneles y del color de las líneas, según el fondo y el tema del bloque
+export type Estilo3D = { fondo: "lienzo" | "escena"; claro: boolean; linea: string };
+
+// sombra suave bajo una tarjeta blanca (tema claro o gris: «tarjetas blancas con sombra suave y sin borde»)
+const materialSombra = () => new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, uniforms: { uTam: { value: new THREE.Vector2(1, 1) } },
+  vertexShader: `varying vec2 vP; void main() { vP = position.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+  fragmentShader: `uniform vec2 uTam; varying vec2 vP;
+    void main() { vec2 q = abs(vP) - uTam * 0.5 + 0.45; float d = length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - 0.45;
+      gl_FragColor = vec4(vec3(0.0), 0.085 * (1.0 - smoothstep(-0.2, 0.5, d))); }`,
+});
+
+const PanelTema: React.FC<{ w: number; h: number; claro: boolean }> = ({ w, h, claro }) => {
+  const geo = useMemo(() => { const g = new THREE.ExtrudeGeometry(losa(w, h, 0.3), { depth: 0.16, bevelEnabled: true, bevelThickness: 0.06, bevelSize: 0.06, bevelSegments: 6, curveSegments: 18 }); g.center(); return g; }, [w, h]);
+  const borde = useMemo(() => {
+    const pts = losa(w - 0.06, h - 0.06, 0.27).getPoints(24).map((p) => new THREE.Vector3(p.x, p.y, FRENTE - 0.03));
+    return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true, "catmullrom", 0.05), 400, 0.009, 6, true);
+  }, [w, h]);
+  const sombra = useMemo(() => { const m = materialSombra(); m.uniforms.uTam.value.set(w + 0.5, h + 0.5); return m; }, [w, h]);
+  if (claro) return (
+    <>
+      <mesh material={sombra} position={[0, -0.22, -0.3]}><planeGeometry args={[w + 2, h + 2]} /></mesh>
+      <mesh geometry={geo}><meshStandardMaterial color="#ffffff" roughness={0.55} metalness={0} envMapIntensity={0.9} emissive="#ffffff" emissiveIntensity={0.55} /></mesh>
+    </>
+  );
+  // oscuro: la tarjeta del tema (blanco al 7 % con filo al 16 %), con el bisel y el barniz cogiendo la luz
+  return (
+    <>
+      <mesh geometry={geo}><meshPhysicalMaterial color="#ffffff" transparent opacity={0.06} roughness={0.3} clearcoat={0.6} clearcoatRoughness={0.15} envMapIntensity={0.5} depthWrite={false} /></mesh>
+      <mesh geometry={borde}><meshBasicMaterial color={lin("#ffffff", 0.9)} transparent opacity={0.35} /></mesh>
+    </>
+  );
+};
+
 const PanelVidrio: React.FC<{ w: number; h: number }> = ({ w, h }) => {
   const geo = useMemo(() => { const g = new THREE.ExtrudeGeometry(losa(w, h, 0.3), { depth: 0.16, bevelEnabled: true, bevelThickness: 0.06, bevelSize: 0.06, bevelSegments: 6, curveSegments: 18 }); g.center(); return g; }, [w, h]);
   const borde = useMemo(() => {
@@ -140,7 +177,7 @@ const Ondas: React.FC<{ t: number; p: number; w: number; acento: string }> = ({ 
 };
 
 // línea que sube y baja con relleno (evolución, perfil, recorrido)
-const Linea: React.FC<{ p: number; w: number; acento: string }> = ({ p, w, acento }) => {
+const Linea: React.FC<{ p: number; w: number; acento: string; claro?: boolean }> = ({ p, w, acento, claro }) => {
   const X0 = -w * 0.41, X1 = w * 0.41;
   const perfilY = (x: number) => -0.76 + 0.26 * Math.sin((1.25 * x * 5) / w + 0.5) + 0.13 * Math.sin((3.2 * x * 5) / w + 1.4) + 0.05 * Math.sin((7.7 * x * 5) / w + 0.3);
   const curva = useMemo(() => new THREE.CatmullRomCurve3(Array.from({ length: 81 }, (_, k) => { const x = X0 + ((X1 - X0) * k) / 80; return new THREE.Vector3(x, perfilY(x), 0); })), [w]);    // eslint-disable-line react-hooks/exhaustive-deps
@@ -156,10 +193,10 @@ const Linea: React.FC<{ p: number; w: number; acento: string }> = ({ p, w, acent
     return g;
   }, [w]);    // eslint-disable-line react-hooks/exhaustive-deps
   const matRelleno = useMemo(() => new THREE.ShaderMaterial({
-    transparent: true, depthWrite: false, uniforms: { uColor: { value: lin(acento) }, uProgreso: { value: 0 } },
+    transparent: true, depthWrite: false, uniforms: { uColor: { value: lin(acento) }, uProgreso: { value: 0 }, uK: { value: claro ? 1 : 0.55 } },
     vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
-    fragmentShader: `uniform vec3 uColor; uniform float uProgreso; varying vec2 vUv; void main(){ if (vUv.x > uProgreso) discard; gl_FragColor = vec4(uColor * 0.55, 0.26 * vUv.y * vUv.y); }`,
-  }), [acento]);
+    fragmentShader: `uniform vec3 uColor; uniform float uProgreso, uK; varying vec2 vUv; void main(){ if (vUv.x > uProgreso) discard; gl_FragColor = vec4(uColor * uK, (uK > 0.9 ? 0.12 : 0.26) * vUv.y * vUv.y); }`,
+  }), [acento, claro]);
   mat.uniforms.uProgreso.value = p;
   const cabeza = curva.getPointAt(clamp01(p));
   matRelleno.uniforms.uProgreso.value = (cabeza.x - X0) / (X1 - X0);      // el tubo va por longitud de arco; el relleno, por x
@@ -173,8 +210,8 @@ const Linea: React.FC<{ p: number; w: number; acento: string }> = ({ p, w, acent
 };
 
 // anillo que se llena hasta «valor» (porcentaje, parte de un total)
-const Anillo: React.FC<{ p: number; valor: number; w: number; acento: string }> = ({ p, valor, w, acento }) => {
-  const pista = useMemo(() => materialAnillo("#ffffff", 0.35, 0.22), []);
+const Anillo: React.FC<{ p: number; valor: number; w: number; acento: string; claro?: boolean }> = ({ p, valor, w, acento, claro }) => {
+  const pista = useMemo(() => materialAnillo(claro ? "#0b0a12" : "#ffffff", claro ? 1 : 0.35, claro ? 0.1 : 0.22), [claro]);
   const lleno = useMemo(() => materialAnillo(acento, 1.0, 1), [acento]);
   lleno.uniforms.uProgreso.value = p * valor;
   return (
@@ -186,10 +223,10 @@ const Anillo: React.FC<{ p: number; valor: number; w: number; acento: string }> 
 };
 
 // barra bajo la cifra que se llena hasta «valor» (un total, una meta)
-const Barra: React.FC<{ p: number; valor: number; w: number; h: number; acento: string }> = ({ p, valor, w, h, acento }) => {
+const Barra: React.FC<{ p: number; valor: number; w: number; h: number; acento: string; claro?: boolean }> = ({ p, valor, w, h, acento, claro }) => {
   const geo = useMemo(() => new THREE.TubeGeometry(new THREE.LineCurve3(new THREE.Vector3(-w / 3, 0, 0), new THREE.Vector3(w / 3, 0, 0)), 200, 0.018, 6), [w]);
   const mat = useMemo(() => materialLinea({ color: acento, intensidad: 1.3, cabeza: 6, ancho: 0.04, fundido: 0.06, transparente: true }), [acento]);
-  const pista = useMemo(() => materialLinea({ color: "#ffffff", intensidad: 0.35, cabeza: 0, ancho: 1, opacidad: 0.18, transparente: true }), []);
+  const pista = useMemo(() => materialLinea({ color: claro ? "#0b0a12" : "#ffffff", intensidad: claro ? 1 : 0.35, cabeza: 0, ancho: 1, opacidad: claro ? 0.1 : 0.18, transparente: true }), [claro]);
   mat.uniforms.uProgreso.value = p * valor;
   return (
     <>
@@ -199,7 +236,7 @@ const Barra: React.FC<{ p: number; valor: number; w: number; h: number; acento: 
   );
 };
 
-export const Paneles: React.FC<{ t: number; P: Plan3D; acento: string }> = ({ t, P, acento }) => (
+export const Paneles: React.FC<{ t: number; P: Plan3D; acento: string; E: Estilo3D }> = ({ t, P, acento, E }) => (
   <>
     {P.PANELES.map((p, i) => {
       const pose = P.posePanel(i, t);
@@ -207,11 +244,11 @@ export const Paneles: React.FC<{ t: number; P: Plan3D; acento: string }> = ({ t,
       const g = P.escenas[i].grafico ?? "ninguno", pr = P.progreso(i, t), valor = clamp01(P.escenas[i].valor ?? 1);
       return (
         <group key={i} position={pose.pos} rotation={pose.rot} scale={pose.esc}>
-          <PanelVidrio w={p.w} h={p.h} />
-          {g === "ondas" && <Ondas t={t} p={interpolate(pr, [0, 0.45], [0, 1], { ...CL, easing: Easing.out(Easing.cubic) })} w={p.w} acento={acento} />}
-          {g === "linea" && <Linea p={pr} w={p.w} acento={acento} />}
-          {g === "anillo" && <Anillo p={pr} valor={valor} w={p.w} acento={acento} />}
-          {g === "barra" && <Barra p={pr} valor={valor} w={p.w} h={p.h} acento={acento} />}
+          {E.fondo === "escena" ? <PanelVidrio w={p.w} h={p.h} /> : <PanelTema w={p.w} h={p.h} claro={E.claro} />}
+          {g === "ondas" && <Ondas t={t} p={interpolate(pr, [0, 0.45], [0, 1], { ...CL, easing: Easing.out(Easing.cubic) })} w={p.w} acento={E.linea} />}
+          {g === "linea" && <Linea p={pr} w={p.w} acento={E.linea} claro={E.claro} />}
+          {g === "anillo" && <Anillo p={pr} valor={valor} w={p.w} acento={E.linea} claro={E.claro} />}
+          {g === "barra" && <Barra p={pr} valor={valor} w={p.w} h={p.h} acento={E.linea} claro={E.claro} />}
         </group>
       );
     })}
@@ -311,22 +348,40 @@ export const Confeti: React.FC<{ t: number; P: Plan3D; acento: string }> = ({ t,
 // (y autoClear=false) para que el render por defecto de R3F no pise el resultado.
 const PaseFinal = {
   uniforms: { tDiffuse: { value: null as THREE.Texture | null }, uRes: { value: new THREE.Vector2(1920, 1080) }, uSemilla: { value: 0 }, uBlur: { value: new THREE.Vector2(0, 0) },
-    uCA: { value: 0.0018 }, uGrano: { value: 0.045 }, uVineta: { value: 0.38 } },
+    uCA: { value: 0.0018 }, uGrano: { value: 0.045 }, uVineta: { value: 0.38 }, uAlfa: { value: 0 } },
   vertexShader: `varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
   fragmentShader: `
-    uniform sampler2D tDiffuse; uniform vec2 uRes, uBlur; uniform float uSemilla, uCA, uGrano, uVineta; varying vec2 vUv;
+    uniform sampler2D tDiffuse; uniform vec2 uRes, uBlur; uniform float uSemilla, uCA, uGrano, uVineta, uAlfa; varying vec2 vUv;
     float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
-    vec3 muestra(vec2 uv, vec2 d) { vec2 off = d * uCA * (0.4 + 2.2 * dot(d, d)); return vec3(texture2D(tDiffuse, uv + off).r, texture2D(tDiffuse, uv).g, texture2D(tDiffuse, uv - off).b); }
+    vec3 srgb(vec3 c) { return mix(c * 12.92, 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, c)); }
+    vec3 neutral(vec3 color) {      // NeutralToneMapping de three (Khronos PBR Neutral)
+      float x = min(color.r, min(color.g, color.b)); float off = x < 0.08 ? x - 6.25 * x * x : 0.04; color -= off;
+      float peak = max(color.r, max(color.g, color.b)); if (peak < 0.76) return color;
+      float d = 0.24; float np = 1.0 - d * d / (peak + d - 0.76); color *= np / peak;
+      return mix(color, vec3(np), 1.0 - 1.0 / (0.15 * (peak - np) + 1.0));
+    }
+    vec4 muestra(vec2 uv, vec2 d) { vec2 off = d * uCA * (1.0 - uAlfa) * (0.4 + 2.2 * dot(d, d));      // sobre el lienzo, sin aberración (filo rosa en los bordes)
+      vec4 c = texture2D(tDiffuse, uv); return vec4(texture2D(tDiffuse, uv + off).r, c.g, texture2D(tDiffuse, uv - off).b, c.a); }
     void main() {
-      vec2 d = vUv - 0.5; vec3 col = vec3(0.0);
+      vec2 d = vUv - 0.5; vec4 acc = vec4(0.0);
       float pasos = length(uBlur) > 0.0005 ? 32.0 : 1.0;
       float j = hash(vUv * uRes + uSemilla) - 0.5;      // tramado: cada píxel desplaza sus muestras un poco (sin escalones)
       for (int i = 0; i < 32; i++) {
         if (float(i) >= pasos) break;
         float k = pasos > 1.0 ? ((float(i) + 0.5 + j) / pasos - 0.5) : 0.0;
-        col += muestra(clamp(vUv + uBlur * k, 0.0, 1.0), d);
+        acc += muestra(clamp(vUv + uBlur * k, 0.0, 1.0), d);
       }
-      col /= pasos;
+      acc /= pasos; vec3 col = acc.rgb;
+      if (uAlfa > 0.5) {
+        // sobre el lienzo (transparente). Aquí llega LINEAL y premultiplicado (sin OutputPass): el tone mapping y el sRGB van
+        // sobre el color SIN premultiplicar y luego se vuelve a multiplicar por el alfa. Hechos sobre el premultiplicado (el
+        // OutputPass), las sombras suaves de las tarjetas salían como un halo violeta claro en vez de oscurecer el lienzo.
+        float a = clamp(acc.a, 0.0, 1.0);
+        vec3 nucleo = a > 0.0001 ? srgb(neutral(max(acc.rgb, vec3(0.0)) / a)) * a : vec3(0.0);
+        vec3 brillo = srgb(neutral(max(acc.rgb - vec3(a), vec3(0.0))));      // la luz que sobra de lo que cubre el alfa (bloom donde no hay nada): se suma como luz
+        float ab = max(brillo.r, max(brillo.g, brillo.b)) * (1.0 - a);
+        gl_FragColor = vec4(nucleo + brillo * (1.0 - a), clamp(a + ab, 0.0, 1.0)); return;
+      }
       float r = length(d * vec2(1.0, 0.82)); col *= mix(1.0, smoothstep(0.86, 0.22, r), uVineta);
       float n = hash(vUv * uRes + vec2(uSemilla * 17.13, uSemilla * 5.71)) - 0.5; float lum = dot(col, vec3(0.2126, 0.7152, 0.0722));
       col += n * uGrano * (0.55 + 0.45 * (1.0 - clamp(lum, 0.0, 1.0)));
@@ -334,22 +389,23 @@ const PaseFinal = {
     }`,
 };
 
-export const PostFX: React.FC<{ camera: THREE.PerspectiveCamera; width: number; height: number; frame: number; blur: [number, number] }> = ({ camera, width, height, frame, blur }) => {
+export const PostFX: React.FC<{ camera: THREE.PerspectiveCamera; width: number; height: number; frame: number; blur: [number, number]; alfa?: boolean; bloom?: boolean }> = ({ camera, width, height, frame, blur, alfa = false, bloom = true }) => {
   const gl = useThree((s) => s.gl), scene = useThree((s) => s.scene);
   const fx = useMemo(() => {
     const rt = new THREE.WebGLRenderTarget(width, height, { type: THREE.HalfFloatType, samples: 4 });
     const composer = new EffectComposer(gl, rt);
     composer.setPixelRatio(1); composer.setSize(width, height);
     composer.addPass(new RenderPass(scene, camera));
-    composer.addPass(new UnrealBloomPass(new THREE.Vector2(width, height), 0.7, 0.45, 1.0));
-    composer.addPass(new OutputPass());
-    const final = new ShaderPass(PaseFinal); final.uniforms.uRes.value.set(width, height); composer.addPass(final);
+    if (bloom) composer.addPass(new UnrealBloomPass(new THREE.Vector2(width, height), 0.7, 0.45, 1.0));
+    if (!alfa) composer.addPass(new OutputPass());      // con alfa, el tone mapping y el sRGB los hace el pase final
+    const final = new ShaderPass(PaseFinal); final.uniforms.uRes.value.set(width, height); final.uniforms.uAlfa.value = alfa ? 1 : 0; composer.addPass(final);
     return { composer, final };
-  }, [gl, scene, camera, width, height]);
+  }, [gl, scene, camera, width, height, alfa, bloom]);
   useLayoutEffect(() => () => fx.composer.dispose(), [fx]);
   useLayoutEffect(() => {
     gl.toneMapping = THREE.NeutralToneMapping; gl.toneMappingExposure = 1.0;
     fx.final.uniforms.uSemilla.value = frame % 97; fx.final.uniforms.uBlur.value.set(blur[0], blur[1]);
+    if (alfa) { gl.setClearColor(0x000000, 0); scene.background = null; }
     scene.visible = true; gl.autoClear = true; fx.composer.render(); scene.visible = false; gl.autoClear = false;
   });
   return null;

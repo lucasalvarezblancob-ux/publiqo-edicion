@@ -763,7 +763,7 @@ const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = (
     case "m_diagrama": return <Diagrama it={it} f={f} dur={dur} />;
     case "m_barras": return <Barras it={it} f={f} dur={dur} />;
     case "m_titular": return <Titular it={it} f={f} dur={dur} />;
-    case "m_3d": return <Pieza3D it={it} f={f} />;      // escena 3D (motion3d/)
+    case "m_3d": { const T = tema(it); return <Pieza3D it={it} f={f} C={{ claro: T.claro, tinta: T.tinta, gris: T.gris, panelTinta: T.panelTinta, fondo: T.fondo, seLee: acentoSeLee(it, T) }} />; }      // escena 3D (motion3d/)
     default: return null;
   }
 };
