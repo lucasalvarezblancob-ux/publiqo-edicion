@@ -147,7 +147,9 @@ const enClave = (kf: [number, Partial<Clave>, Ease?][], f: number): Clave => {
 };
 export const Base: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
   const { W, H, u } = useU(); const T = tema(it); const c = enClave(it.kf ?? [], f);
-  const filtro = [c.blur > 0.05 ? `blur(${(c.blur * u).toFixed(2)}px)` : "", c.sat < 0.999 ? `saturate(${c.sat.toFixed(3)})` : ""].join(" ").trim();
+  // a cuadro entero el desenfoque va por un filtro SVG que deja los bordes opacos (con blur() de CSS el borde quedaba medio transparente y se veía debajo el montaje nítido)
+  const bl = c.blur * u, entero = c.w >= 0.999 && c.h >= 0.999, idf = `mbase${it.f0}`;
+  const filtro = [bl > 0.05 ? (entero ? `url(#${idf})` : `blur(${bl.toFixed(2)}px)`) : "", c.sat < 0.999 ? `saturate(${c.sat.toFixed(3)})` : ""].join(" ").trim();
   const cx = it.cx ?? 0.5, cy = it.ay ?? 0.38;                 // la cara en el plano
   const as: number[] | undefined = it.asienta;
   const esc = c.esc * (as && f >= as[0] ? interpolate(f - as[0], [0, as[1]], [as[2], 1], { ...CL, easing: E.asienta }) : 1);
@@ -158,6 +160,7 @@ export const Base: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
   const arr = Math.min(0, Math.max(ch - sv * H, a0 + (a1 - a0) * t));                         // a ×1 no se mueve en vertical
   return (
     <AbsoluteFill>
+      {bl > 0.05 && entero ? <svg width="0" height="0" style={{ position: "absolute" }}><filter id={idf} x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB"><feGaussianBlur stdDeviation={bl.toFixed(2)} edgeMode="duplicate" /><feComponentTransfer><feFuncA type="discrete" tableValues="1 1" /></feComponentTransfer></filter></svg> : null}
       <div style={{ position: "absolute", left: c.x * W, top: c.y * H, width: cw, height: ch, borderRadius: c.r * H, overflow: "hidden", opacity: c.op,
         boxShadow: tarjeta && it.sombra ? T.sombra : undefined }}>
         <div style={{ position: "absolute", left: izq, top: arr, width: sv * W, height: sv * H, transform: esc !== 1 ? `scale(${esc.toFixed(4)})` : undefined, transformOrigin: `${cx * 100}% ${(it.aye ?? 0.16) * 100}%`, filter: filtro || undefined }}>

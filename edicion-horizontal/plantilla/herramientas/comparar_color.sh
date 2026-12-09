@@ -12,7 +12,7 @@ B="$1"; O="$2"; TS="$3"; DES="${4:-0}"
 MPV="$(command -v mpv || true)"; [ -z "$MPV" ] && [ -x "/c/Program Files/MPV Player/mpv.exe" ] && MPV="/c/Program Files/MPV Player/mpv.exe"
 [ -z "$MPV" ] && { echo "Falta mpv (Windows: winget install shinchiro.mpv)" >&2; exit 1; }
 DIR="$(cd "$(dirname "$0")" && pwd)"; PY="$DIR/.venv/Scripts/python.exe"; [ -x "$PY" ] || PY="$DIR/.venv/bin/python"
-OUT="${TMPDIR:-/tmp}/comparar_color"; mkdir -p "$OUT"
+OUT="${TMPDIR:-/tmp}/comparar_color"; mkdir -p "$OUT"; command -v cygpath >/dev/null 2>&1 && OUT="$(cygpath -m "$OUT")"      # Git Bash: python y mpv necesitan la ruta de Windows (C:/…), no /c/… ni /tmp
 cat > "$OUT/cap.lua" <<'LUA'
 local out = mp.get_opt("cap-out"); local hecho = false
 mp.register_event("playback-restart", function()
