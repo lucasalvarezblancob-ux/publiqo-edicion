@@ -71,8 +71,8 @@ de este creador?». Los recursos y gustos de un creador **nunca** se apuntan en 
    ⚠️ **Color: el del bruto, sin tocar.** ⚠️ **Idioma: el que se habla en el vídeo, detectado, nunca supuesto.**
 2. `<skill>/base/refs/dinamicos/CONTEXTO.md` (números de ritmo, zooms, textos, mapas, música) y, si existe,
    `refs/dinamicos/CONTEXTO.md` de la carpeta (local, manda). Tipos: `dinamicos` (vlog, viaje, reto: lo hecho
-   hasta ahora) y `estudio` (a cámara en interior; su estilo `documental`, con 13 refs, en `base/refs/estudio/estilos/documental.md`: solo con `ESTILO = "documental"`, no toca la base). Un tipo nuevo local = una carpeta en `refs/`.
-   **Estilos** (vlog, viaje = vlog, reto, entreno sin analizar, documental): capa OPCIONAL en `<skill>/base/refs/dinamicos/estilos/` y `…/estudio/estilos/`. Solo se
+   hasta ahora) y `estudio` (a cámara en interior; sus estilos, aislados de la base y solo con `ESTILO` en `proyecto.py`: `documental`, con 13 refs, en `base/refs/estudio/estilos/documental.md`; y `motion`, con 16 refs, persona a cámara + motion graphics hechos desde cero con `BLOQUES` y `MOTION` en `plan.py`, en `base/refs/estudio/estilos/motion.md`). Un tipo nuevo local = una carpeta en `refs/`.
+   **Estilos** (vlog, viaje = vlog, reto, entreno sin analizar, documental, motion): capa OPCIONAL en `<skill>/base/refs/dinamicos/estilos/` y `…/estudio/estilos/`. Solo se
    aplica si lo piden para ese vídeo o si el `perfil.md` del creador tiene `Estilo por defecto:`; si no, se edita
    exactamente como hasta ahora, con `CONTEXTO.md` y nada más. Nunca se deduce del bruto. Ver `estilos/LEEME.md`.
 3. `<skill>/base/intros.md` (gancho, ráfaga, título, capítulos, cierre) y `<skill>/base/recursos.md` (registro visual,

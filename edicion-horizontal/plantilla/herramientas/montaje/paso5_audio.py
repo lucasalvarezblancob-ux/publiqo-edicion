@@ -145,6 +145,12 @@ if __name__ == "__main__":
         return [0]
 
     for it in C["items"]:
+        for nombre, g, en, *dur in it.get("sons", []):     # estilo motion: varios sonidos por pieza [archivo, ganancia, fotograma desde su entrada (puede ser < 0), duración en f]
+            s0 = snd(nombre) * g
+            if dur:      # tecleo: se repite lo que dura escribir y se apaga en 20 ms
+                L_ = int(dur[0]) * SR // FPS; s0 = np.tile(s0, (L_ // max(len(s0), 1) + 1, 1))[:L_].copy(); k = min(len(s0), SR // 50); s0[-k:] *= np.linspace(1, 0, k)[:, None]
+            o = max(0, (it["f0"] + int(en)) * SR // FPS)
+            if o < len(fx): s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += 1
         if not it.get("snd") and it["t"] not in SFX and "dinero" in SFX and DINERO.search(str(it.get("txt", "")) + " " + str(it.get("sub", ""))):
             it = {**it, "snd": SFX["dinero"]}
         if it.get("snd") or it["t"] in SFX:      # "snd_en": fotogramas desde la entrada (el CAMBIO: casilla, vida, X); "snd": [archivo, ganancia, velocidad?] en el item (botones, gráficos propios) manda sobre el mapa por tipo

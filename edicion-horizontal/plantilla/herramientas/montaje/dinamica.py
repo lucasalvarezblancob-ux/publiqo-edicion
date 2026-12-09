@@ -6,12 +6,14 @@ Números medidos en refs/dinamicos (YoSoyPlex, TheGrefg, elxokas) y corregidos p
 - pocos zooms animados (entrada rápida con frenada; zoom-out al abrir sección); nada de zoom lento sostenido a cámara;
 - "dato": plano x1,3 con la cara a un tercio para dejar sitio a la cifra al otro lado.
 Todas las coordenadas van en píxeles del LIENZO (ANCHO x ALTO de proyecto.py)."""
+import sys
 import json
 import numpy as np
 from comun import ALTO as AH, ANCHO as AW, F, FPS, ajuste, norm
 
 # Lo que lleva ajuste(...) se puede cambiar en personal/<creador>/ajustes.py (gusto del creador) sin tocar este archivo.
-NIVELES = ajuste("ESCALAS", [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, 1.0, 1.35, 1.0, 1.5, 1.0, 1.25])   # G002: vuelta a ×1,0 entre escalas (13 de 13 refs)
+NIVELES = getattr(sys.modules.get("plan"), "ESCALAS", None) or ajuste("ESCALAS", [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, 1.0, 1.35, 1.0, 1.5, 1.0, 1.25])   # plan.py manda (estilo motion: el preajuste «explicador» va a ×1,04–1,07)
+#   # G002: vuelta a ×1,0 entre escalas (13 de 13 refs)
 VUELTA = ajuste("ESCALAS_VUELTA", True)
 Z_FUERTE = ajuste("Z_FUERTE", 1.65)
 SEG_MIN, SEG_MAX = (F(s) for s in ajuste("CAMBIO_CADA", (2.48, 4.48)))   # segundos entre cambios de escala

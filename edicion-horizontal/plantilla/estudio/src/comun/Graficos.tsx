@@ -4,6 +4,7 @@ import { ACENTO, Marca, usarMarca } from "./marca";
 import { F_ANCHA, F_RELLENO, F_TXT, usarFuentes } from "./fuentes";
 import { PiezaIntro, TIPOS_INTRO } from "./Intro";
 import { PiezaJuego, TIPOS_JUEGO } from "./Juego";
+import { PiezaMotion, TIPOS_MOTION } from "./Motion";
 
 // Capas gráficas del vídeo horizontal: SOLO lo que va encima de la imagen (fondo transparente, salvo el mapa).
 // El montaje (cortes, zooms, planos de recurso) lo hace ffmpeg desde los brutos (herramientas/montaje/paso4_render.py);
@@ -215,7 +216,9 @@ export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extr
   const frame = useCurrentFrame();
   usarMarca(datos.marca);      // color y cuentas del creador de ESTE vídeo (personal/<creador>/marca.json)
   usarFuentes(datos.marca); usarContorno(datos.marca);    // sus fuentes, si marca.json o MARCA de proyecto.py traen "fuentes" (si no, las de marca.ts)
-  const vivos = datos.items.filter((it) => frame >= it.f0 && frame < it.f1);
+  // los fondos del estilo motion (lienzo y presentador) van siempre debajo del resto de lo que esté vivo
+  const fondo = (it: Item) => (it.t === "m_lienzo" ? 2 : it.t === "m_base" ? 1 : 0);
+  const vivos = datos.items.filter((it) => frame >= it.f0 && frame < it.f1).sort((a, b) => fondo(b) - fondo(a));
   return (
     <AbsoluteFill style={{ fontFamily: F_RELLENO }}>
       {vivos.map((it) => {
@@ -229,6 +232,7 @@ export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extr
         if (it.t === "nota") return <Nota key={k} it={it} />;
         if (it.t === "suscribe") return <Suscribe key={k} f={f} it={it} />;
         if (it.t === "boton") return <Boton key={k} it={it} />;
+        if (TIPOS_MOTION.has(it.t)) return <PiezaMotion key={k} f={f} dur={dur} it={it} />;   // estilo motion (Motion.tsx)
         if (TIPOS_INTRO.has(it.t)) return <PiezaIntro key={k} f={f} dur={dur} it={it} />;
         if (TIPOS_JUEGO.has(it.t)) return <PiezaJuego key={k} f={f} dur={dur} it={it} />;   // juego y destello (Juego.tsx)   // kit de intros (Intro.tsx)
         return extra ? <React.Fragment key={k}>{extra(it, f, dur, k)}</React.Fragment> : null;

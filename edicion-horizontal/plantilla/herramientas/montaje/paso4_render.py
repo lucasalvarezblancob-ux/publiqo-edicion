@@ -44,6 +44,7 @@ def capas(tope=0):
     if not V["rangos"]: print("sin gráficos"); return
     faltan = [(a, b) for a, b in V["rangos"] if not os.path.exists(f"{OUT}/capas/c{a}.mov")]
     if not faltan: print("capas: ya están todas"); return          # rehacer solo tramos (un difuminado, un recurso) no necesita Remotion ni Node
+    limpio()      # estilo motion: antes de empaquetar, el montaje limpio de los tramos con bloque (Remotion lo copia al bundle)
     if not shutil.which("npx"): sys.exit(f"Faltan {len(faltan)} capas gráficas y no encuentro Node (npx): Remotion no puede dibujarlas. Instala Node (LEEME.md) y repite; lo ya hecho se conserva.")
     subprocess.run([NPX, "remotion", "bundle", f"--out-dir=build-{SLUG}"], cwd=ESTUDIO, check=True, capture_output=True)
     for a, b in V["rangos"]:
@@ -57,8 +58,30 @@ def capas(tope=0):
     print(f"capas: {time.time() - t:.0f} s")
 
 
-def tramo(i, enc):
-    tr = V["tramos"][i]; o = f"{TRABAJO}/tramos/t{i:03d}.mp4"
+def limpio():
+    """Estilo motion: el montaje SIN gráficos de cada tramo con un bloque (m_base en capas.json), para que Remotion mueva al
+    presentador (desenfocarlo, encogerlo a tarjeta, partir la pantalla). Va a trabajo/limpio/ y se enlaza en
+    estudio/public/<slug>/limpio antes de empaquetar Remotion. Reanudable."""
+    from comun import CAPAS_JSON
+    ids = sorted({it["tramo"] for it in json.load(open(CAPAS_JSON, encoding="utf-8"))["items"] if it["t"] == "m_base"})
+    if not ids: return
+    import sdr
+    if sdr.asegurar(): sys.exit(3)          # brutos HDR o Log: antes, su copia revelada (como en «tramos»)
+    os.makedirs(f"{TRABAJO}/limpio", exist_ok=True); t = time.time()
+    with ThreadPoolExecutor(2) as ex: res = list(ex.map(lambda i: tramo(i, "x264", sin_capas=True), ids))
+    if -1 in res: sys.exit("limpio: falló algún tramo (arriba el error)")
+    pub = f"{ESTUDIO}/public/{SLUG}/limpio"; os.makedirs(os.path.dirname(pub), exist_ok=True)
+    if not os.path.exists(pub):
+        try: os.symlink(OUT + "/limpio", pub, target_is_directory=True)
+        except OSError: shutil.copytree(OUT + "/limpio", pub)      # Windows sin permiso de enlaces: copia
+    else:
+        for i in ids:
+            if not os.path.exists(f"{pub}/t{i:03d}.mp4"): shutil.copy(f"{OUT}/limpio/t{i:03d}.mp4", pub)
+    print(f"limpio: {len(ids)} tramos para los bloques motion ({time.time() - t:.0f} s)")
+
+
+def tramo(i, enc, sin_capas=False):
+    tr = V["tramos"][i]; o = f"{TRABAJO}/{'limpio' if sin_capas else 'tramos'}/t{i:03d}.mp4"
     if os.path.exists(o): return 0
     T0 = tr[0]["o"]; T1 = tr[-1]["o"] + tr[-1]["n"]; cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y"]; fc = []
     parches = []       # parches con alfa encima del bruto, ANTES del zoom: resaltes (foco.py) y matrículas difuminadas (tapar.py)
@@ -77,22 +100,24 @@ def tramo(i, enc):
         f += f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={v['n']},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{j}]"; fc.append(f)
     for p in parches: cmd += ["-i", p]
     fc.append("".join(f"[v{j}]" for j in range(len(tr))) + f"concat=n={len(tr)}:v=1:a=0[b0]"); n = len(tr) + len(parches); k = 0
-    for a, b in V["rangos"]:
+    for a, b in ([] if sin_capas else V["rangos"]):
         if a >= T0 and b <= T1:
             cmd += ["-i", f"{TRABAJO}/capas/c{a}.mov"]
             fc.append(f"[{n}:v]setpts=PTS-STARTPTS+{(a - T0) / FPS:.3f}/TB[g{k}];[b{k}][g{k}]overlay=enable='between(n,{a - T0},{b - T0 - 1})':eof_action=pass[b{k + 1}]"); n += 1; k += 1
         else: assert b <= T0 or a >= T1, f"gráfico {a}-{b} partido por el tramo {i}"
     # persona por ENCIMA de los gráficos (detras.py, DETRAS en plan.py): el recorte con alfa lleva el mismo zoom y encuadre
     # que su plano (filtro_zoom con el tiempo del plano) y se pone solo en sus fotogramas. Sin trabajo/detras, nada.
-    for v in tr:
+    for v in ([] if sin_capas else tr):
         for pj in sorted(glob.glob(f"{TRABAJO}/detras/p{v['o']}_*.json")):
             P = json.load(open(pj)); cmd += ["-i", pj[:-5] + ".mov"]
             fc.append(f"[{n}:v]setpts=PTS-STARTPTS+{(P['f0'] - v['o']) / FPS:.4f}/TB,format=rgba," + filtro_zoom(v) +
                       f"setpts=PTS+{(v['o'] - T0) / FPS:.4f}/TB,format=yuva420p[d{k}];[b{k}][d{k}]overlay=enable='between(n,{P['f0'] - T0},{P['f1'] - T0 - 1})':eof_action=pass[b{k + 1}]")
             n += 1; k += 1
     fc.append(f"[b{k}]format=yuv420p[out]")
-    open(f"{TRABAJO}/tramos/t{i:03d}.fc", "w").write(";\n".join(fc))     # el filtro va en un archivo: en Windows no cabe en la línea de órdenes
-    cmd += ["-/filter_complex", f"{TRABAJO}/tramos/t{i:03d}.fc", "-map", "[out]", "-frames:v", str(T1 - T0), *ENC[enc], *COLOR, "-an", o + ".tmp.mp4"]
+    fcf = o[:-4] + ".fc"; open(fcf, "w").write(";\n".join(fc))     # el filtro va en un archivo: en Windows no cabe en la línea de órdenes
+    # el limpio lo lee Remotion fotograma a fotograma: más calidad (crf 14) y todo intra cada 1 s para buscar rápido
+    enc_ = ["-c:v", "libx264", "-preset", "fast", "-crf", "14", "-g", str(FPS)] if sin_capas else ENC[enc]
+    cmd += ["-/filter_complex", fcf, "-map", "[out]", "-frames:v", str(T1 - T0), *enc_, *COLOR, "-an", o + ".tmp.mp4"]
     t = time.time(); r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode: print("TRAMO", i, r.stderr[-2000:]); return -1
     os.replace(o + ".tmp.mp4", o); d = time.time() - t; print(f"tramo {i} ({(T1 - T0) / FPS:.0f} s de vídeo) en {d:.0f} s", flush=True); return d
