@@ -233,7 +233,7 @@ export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extr
         if (it.t === "nota") return <Nota key={k} it={it} />;
         if (it.t === "suscribe") return <Suscribe key={k} f={f} it={it} />;
         if (it.t === "boton") return <Boton key={k} it={it} />;
-        if (TIPOS_MOTION.has(it.t)) return <PiezaMotion key={k} f={f} dur={dur} it={it} />;   // estilo motion (Motion.tsx)
+        if (TIPOS_MOTION.has(it.t)) return <Sequence key={k} from={it.f0} durationInFrames={dur} layout="none"><PiezaMotion f={f} dur={dur} it={it} /></Sequence>;   // estilo motion (Motion.tsx)
         if (TIPOS_INTRO.has(it.t)) return <PiezaIntro key={k} f={f} dur={dur} it={it} />;
         if (TIPOS_JUEGO.has(it.t)) return <PiezaJuego key={k} f={f} dur={dur} it={it} />;   // juego y destello (Juego.tsx)   // kit de intros (Intro.tsx)
         return extra ? <React.Fragment key={k}>{extra(it, f, dur, k)}</React.Fragment> : null;
