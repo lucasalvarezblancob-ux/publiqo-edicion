@@ -115,7 +115,7 @@ def tramo(i, enc, sin_capas=False):
     for v in ([] if sin_capas else tr):
         for pj in sorted(glob.glob(f"{TRABAJO}/detras/p{v['o']}_*.json")):
             P = json.load(open(pj)); cmd += ["-i", pj[:-5] + ".mov"]
-            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+{P['f0'] - v['o']}/{FPS}/TB,format=rgba," + filtro_zoom(v) +
+            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+{P['f0'] - v['o']}/{FPS}/TB,format=rgba," + filtro_zoom(v, P['f0'] - v['o']) +
                       f"setpts=PTS+({v['o'] - T0}-0.3)/{FPS}/TB,format=yuva420p[d{k}];[b{k}][d{k}]overlay=enable='between(n,{P['f0'] - T0},{P['f1'] - T0 - 1})':eof_action=repeat[b{k + 1}]")
             n += 1; k += 1
     fc.append(f"[b{k}]format=yuv420p[out]")

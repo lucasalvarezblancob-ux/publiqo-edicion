@@ -26,6 +26,9 @@ CREEP = 0.012
 # Un V que sigue al plano anterior (el aire que se deja tras una frase, mismo bruto y seguido) lo continúa: con deriva, el
 # corte a ×1,0 de ese resto se veía como un bote de 12–15 f (reset-dopamina, 2026-12-09). Base: False.
 V_CONTINUA = True
+# La deriva es un zoom muy lento: con el zoom de la base (tamaño de 2 en 2 px, recorte en px enteros) la imagen tiembla en
+# todos los planos (Lucas, 2026-12-09). Con ZOOM_FINO el zoom animado va con precisión de subpíxel. Base: False.
+ZOOM_FINO = True
 
 # ---------- Efectos de sonido (paso5_audio.py; motion.md § 6) ----------
 # Lucas, 2026-12-09: densidad como las referencias (mediana ≈1,7/min, casi todo en el gancho y en transiciones).

@@ -36,6 +36,7 @@ TRANS = {
 CAJA_TARJETA = [0.0365, 0.038, 0.359, 0.964]          # AT M01: tarjeta alta a la izquierda, 620×1000 px en (70, 41): 32,3 % del ancho y 92,6 % del alto
 CAJA_PARTIDA = [0.371, 0.10, 0.923, 0.90]             # AS A23 (tira 18b): presentador 55,2 % del ancho y 80 % del alto; hueco del 4 %; la tarjeta gráfica, 25,4 % (0,077–0,331)
 CAJA_PARTIDA_MITAD = [0.50, 0.10, 0.923, 0.90]        # "reparto": "mitad" en el bloque: más sitio para el gráfico (38 %) cuando lo que va es ancho (lista, captura)
+SIN_CARA_MAX = 8                                      # s: un bloque a pantalla completa más largo avisa (motion.md § 3)
 TEMAS_REJILLA = ("claro",)                              # los temas de Motion.tsx que dibujan rejilla (en ellos se ve el paneo del lienzo)
 ACERCA_TARJETA = 1.15                                 # AT (tira 18): dentro de la tarjeta la cara ocupa el 31 % del ancho y deja 134 px de aire (a 1080p); a ×1 quedaba baja y pequeña (banco y reset-dopamina, 2026-12-09). "acerca": 1 en el bloque lo quita
 RADIO = 0.028                                         # tarjeta: ≈30 px a 1080p (AT)
@@ -84,6 +85,9 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         card = {"x": caja[0], "y": caja[1], "w": caja[2] - caja[0], "h": caja[3] - caja[1], "r": RADIO_PARTIDA if modo == "partida" else RADIO}
         fin = D; sons = []; extra = {}; lienzo_ini = f0
         ini = f0      # desde cuándo hace falta el presentador limpio (el blur cut empieza ANTES del corte)
+        # Lucas, 2026-12-09 (reset-dopamina, lista de 13,8 s a pantalla completa): «que salga mi cara también, aparte de las animaciones»
+        if modo == "pantalla" and D > F(SIN_CARA_MAX) and not o.get("sin_cara"):
+            print(f"AVISO MOTION: bloque a pantalla completa de {D / FPS:.1f} s en {f0 / FPS:.1f} s: más de {SIN_CARA_MAX} s hablando sin que se le vea. Ponlo en \"modo\": \"tarjeta\" o \"partida\" (él sigue en pantalla junto al gráfico), o \"sin_cara\": True si es a propósito")
         if modo == "pantalla":
             # Blur cut (CG, tira 01), igual en los dos sentidos: 6 f de desenfoque del plano que se va (0 → 10 px,
             # acelerando) + CORTE SECO + 10 f de enfoque del que entra (16–20 px → 0, lo que queda ×0,68 por fotograma).
