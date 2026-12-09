@@ -264,6 +264,8 @@ transcripción del montaje, con qué pieza le toca (o «presentador»).
 
 - 2026-12-09 — **Primer vídeo aprobado** (`reset-dopamina` v2, 3:02, preajuste `camara`): «ya lo he revisado y me parece que está bien la V2». Iba con 41 piezas de 14 tipos en 10 bloques, 24,4 cortes/min, algo en pantalla el 80 % del tiempo y como mucho 4,7 s solo a cámara; las tres correcciones de § 3 aplicadas (cámara sin temblor, su cara en los bloques largos, logos a color). (vídeo: reset-dopamina)
 
+- 2026-12-09 — **Pieza `3d` limpia, sobre el lienzo claro o gris**: tarjetas blancas con sombra suave, líneas en tinta, título grande en tinta arriba a la izquierda y la unidad en tinta sobre franja del acento («FOCO ×2», «−3 H / 3 H AL DÍA», cierre «RESET / 7 DÍAS»). Lucas, al ver la hoja: «me gusta bastante lo limpio que has hecho». Es la dirección para el 3D: el decorado sobra, manda el lienzo del vídeo. (banco)
+
 ## 11. Por decidir
 
 - **3D**: pieza `3d` dada de alta (§ 5), probada en el banco (fotogramas sueltos y un render por la vía de las capas); falta verla en un vídeo real y que Lucas la apruebe.
