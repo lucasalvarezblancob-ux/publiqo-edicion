@@ -55,11 +55,33 @@ def primera(ks, f0, f1, todas=()):
             if n and any(n == k or (len(n) >= 5 and len(k) >= 5 and (n.startswith(k[:5]) or k.startswith(n[:5]))) for k in ks): return w
     return None
 
+# ---- estilo motion (Motion.tsx): cada pieza m_* se mira como uno o varios textos, cada uno desde SU fotograma ----
+# («texto_en», «titulo_en», «en» de filas, iconos, píldoras…). La palabra a palabra no se mira: va con la voz por
+# definición. Las filas de lista entran a propósito hasta 1,1 s antes de decirse: se cuenta que se «leen» 0,6 s después.
+# Lo que va dentro de un bloque (sobre el lienzo) puede cruzar cortes, y lo que se va con el corte del bloque no avisa.
+def _motion(it):
+    t = it["t"]; f0, f1 = it["f0"], it["f1"]; out = []
+    def pon(txt, en=0, ret=0):
+        if txt and str(txt).strip(): out.append({"t": t, "f0": f0 + int(en), "f1": f1, "txt": str(txt).replace("|", " "), "_p": id(it), "_ret": ret,
+                                                  "_corte": bool(it.get("sin_salida")), "_cruza": it.get("sobre") != "presentador"})
+    lista = lambda k: [x if isinstance(x, str) else (x.get("txt") or x.get("titulo") or "") for x in it.get(k, [])]
+    if t == "m_rotulo": pon(it.get("arriba")); pon(it.get("texto"), it.get("texto_en", 0))
+    elif t == "m_capitulo": pon(it.get("titulo"), it.get("titulo_en", it.get("num_en", 0) + round(46 * FPS / 30)))
+    elif t == "m_cifra": pon(it.get("etiqueta") or it.get("arriba"))
+    elif t == "m_tecleo": pon(it.get("texto"), 0, it.get("empieza", 9) / FPS)
+    elif t in ("m_slam", "m_sello", "m_cta", "m_titular"): pon(it.get("texto"))
+    elif t == "m_comparacion": pon(" ".join(str((it.get(k) or {}).get("titulo", "")) for k in ("a", "b")))
+    else:
+        for k in ("filas", "iconos", "pildoras", "nodos", "barras"):
+            xs = lista(k); en = it.get("en") or [0] * len(xs)
+            for x, e in zip(xs, en): pon(x, e, 0.6 if t == "m_lista" else 0)
+    return out
+C = [x for it in C for x in (_motion(it) if it["t"].startswith("m_") else [it])]; C.sort(key=lambda i: i["f0"])
 textos = [it for it in C if it["t"] not in SIN_VOZ and any(it.get(k) for k in ("txt", "grande", "peq", "sub"))]
 n_av = 0
 for it in textos:
     if args and it["t"] not in args: continue
-    f0, f1 = it["f0"], it["f1"]; ret = RET.get(it["t"], 0); fe = f0 + round(ret * FPS)      # fe: desde cuándo se LEE
+    f0, f1 = it["f0"], it["f1"]; ret = it.get("_ret") or RET.get(it["t"], 0); fe = f0 + round(ret * FPS)      # fe: desde cuándo se LEE
     l1 = it.get("txt") or it.get("grande") or ""; l1 = " ".join(l1) if isinstance(l1, list) else l1
     l2 = it.get("sub") or it.get("peq") or ""
     av = []
@@ -74,7 +96,7 @@ for it in textos:
             if w2 and w2["o0"] >= f1: av.append(f"2.ª línea: «{w2['w']}» se dice cuando el texto ya se ha ido (+{s(w2['o0'] - f1):.1f} s)")
     # ¿se va con la frase a medias?
     dentro = [w for w in W if w["o0"] < f1 <= w["o1"] + 0.3 * FPS]; sig = [w for w in W if w["o0"] >= f1]
-    en_corte = any(abs(f1 - c) <= 4 for c in cortes)                         # acabar en un corte es a propósito
+    en_corte = it.get("_corte") or any(abs(f1 - c) <= 4 for c in cortes)                         # acabar en un corte es a propósito
     if dentro and sig and not en_corte and sig[0]["o0"] - dentro[-1]["o1"] < 0.2 * FPS:
         k0 = k = W.index(sig[0]); fin = None
         while k + 1 < len(W) and k - k0 < 3 and W[k]["o1"] - f1 < 0.9 * FPS:
@@ -85,7 +107,7 @@ for it in textos:
         nec, ult = texto_dicho(W, l1 or l2, fe, f1)
         if f1 < nec - 2: av.append(f"CORTO: se va {s(nec - f1):.1f} s antes de que se diga y se pueda leer" + (f" (su última palabra, «{ult['w']}», acaba en +{s(ult['o1'] - fe):.1f} s)" if ult else ""))
     # colas sobre un corte
-    for c in cortes:
+    for c in ([] if it.get("_cruza") else cortes):
         if 0 < f1 - c <= 0.3 * FPS and c - f0 > 0.3 * FPS and it["t"] not in INFO: av.append(f"COLA: {f1 - c} fotogramas sobre el plano siguiente (corte en +{s(c - f0):.2f} s)")
         if 0 < c - f0 <= 0.2 * FPS and f1 - c > 0.3 * FPS and it["t"] not in INFO: av.append(f"COLA: entra {c - f0} fotogramas antes de un corte")
         if 0 < c - f1 <= 0.2 * FPS and it["t"] not in INFO: av.append(f"COLA: se va {c - f1} fotogramas antes del corte")
@@ -94,7 +116,7 @@ for it in textos:
     if np_ >= 4 and np_ / max(vis, 0.1) > 4.0: av.append(f"LECTURA: {np_} palabras en {vis:.1f} s")
     # pegado a otro texto
     for o in textos:
-        if o is it or {o["t"], it["t"]} <= {"trk", "sub"}: continue
+        if o is it or {o["t"], it["t"]} <= {"trk", "sub"} or (it.get("_p") and o.get("_p") == it.get("_p")): continue      # las partes de una misma pieza motion van juntas
         if "nota" in (o["t"], it["t"]): continue                              # un comentario del editor va pegado a lo que comenta
         if 0 <= f0 - o["f1"] < 0.3 * FPS: av.append(f"PEGADO: entra {s(f0 - o['f1']):.2f} s después de «{str(o.get('txt') or o.get('grande'))[:24]}»")
         elif o["f0"] <= f0 < o["f1"] and o["t"] != "sub" and it["t"] != "sub": av.append(f"PEGADO: coincide con «{str(o.get('txt') or o.get('grande'))[:24]}» ({o['t']})")

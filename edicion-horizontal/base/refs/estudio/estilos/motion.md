@@ -92,6 +92,16 @@ BLOQUES = [(("IMG_0001", "la clave es la proteína", 0), 6.5),                  
 - Las piezas de `MOTION` que caen dentro de un bloque toman su `tema` y su **zona libre** (la pantalla entera, o lo que deja
   la tarjeta). Si una pieza sigue después del final del bloque, se recorta y paso3 avisa.
 - **Fuera de los bloques** las piezas van **sobre el presentador**: texto blanco con sombra, al lado contrario de la cara.
+  El lado automático solo mira la cara: si ese lado tiene un fondo claro o recargado (una ventana), `MOTION_LADO = "izq"`
+  (o `"der"`) en `plan.py` lo fija para todo el vídeo. Con el plano fijo basta mirarlo una vez con `ver.py`.
+- **En tarjeta y en pantalla partida el montaje se queda a ×1,0**: sin cortes de escala ni deriva mientras el presentador
+  está en su caja (dentro de ella un corte de escala es un salto de tamaño; en las refs va a ×1). Lo hace `paso3_plan.py`
+  solo; el plano que pisa el principio del bloque también va entero a ×1,0.
+- **Palabra a palabra sin la puntuación de la transcripción**: fuera el punto y la coma finales; la palabra clave, sin
+  ningún signo.
+- **Comprobar antes de renderizar**: `timing_textos.py` conoce las piezas motion (cada rótulo, fila, icono o título desde
+  su fotograma); `paso4_render.py limpio` saca solo el montaje limpio de los bloques, para mirar con `ver.py` antes de
+  las capas. Si cambia el EDL o el plan, `rehacer.py` borra también el limpio de los tramos que cambian.
 - El presentador a pantalla completa nunca pasa más de lo que marca el preajuste sin que entre algo (mediana de las refs:
   ≈27 s; CG llega a 70–80 s en el cuerpo, AT a 4,5 s).
 - Cortes de escala, `FUERTES` y `ENTRADAS` siguen funcionando como en la base, con los números de `motion.py`.

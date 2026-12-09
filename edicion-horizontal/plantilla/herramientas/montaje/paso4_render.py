@@ -75,8 +75,9 @@ def limpio():
         try: os.symlink(OUT + "/limpio", pub, target_is_directory=True)
         except OSError: shutil.copytree(OUT + "/limpio", pub)      # Windows sin permiso de enlaces: copia
     else:
-        for i in ids:
-            if not os.path.exists(f"{pub}/t{i:03d}.mp4"): shutil.copy(f"{OUT}/limpio/t{i:03d}.mp4", pub)
+        for i in ids:      # copia (Windows): se pone al día si el limpio se ha rehecho (antes solo se copiaba si faltaba y se quedaba el viejo)
+            a, b = f"{OUT}/limpio/t{i:03d}.mp4", f"{pub}/t{i:03d}.mp4"
+            if os.path.realpath(a) != os.path.realpath(b) and (not os.path.exists(b) or os.path.getmtime(a) > os.path.getmtime(b) or os.path.getsize(a) != os.path.getsize(b)): shutil.copy2(a, b)
     print(f"limpio: {len(ids)} tramos para los bloques motion ({time.time() - t:.0f} s)")
 
 
@@ -129,6 +130,7 @@ def tramo(i, enc, sin_capas=False):
 
 orden = sys.argv[1] if len(sys.argv) > 1 else ""
 if orden == "capas": capas(float(sys.argv[2]) if len(sys.argv) > 2 else 0)
+elif orden == "limpio": limpio()      # estilo motion: solo el montaje limpio de los bloques (ver.py lo necesita antes de las capas)
 elif orden == "tramos":
     enc = sys.argv[2] if len(sys.argv) > 2 else "auto"; par = int(sys.argv[3]) if len(sys.argv) > 3 else 2
     if enc == "auto": enc = codificador()

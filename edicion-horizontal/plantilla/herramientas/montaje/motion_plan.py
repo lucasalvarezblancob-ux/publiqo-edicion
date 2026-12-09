@@ -52,6 +52,19 @@ def _zona_libre(modo, caja, lado):
     return max((izq, der, arr), key=area)
 
 
+def fijos_motion(plan, L, F, FPS, ajuste):
+    """Tramos [(f0, f1)] en que el presentador va en TARJETA o en PANTALLA PARTIDA. Ahí el montaje no cambia de escala ni
+    deriva (paso3_plan.py los marca «fijo» a ×1,0): dentro de su caja, un corte de escala es un salto de tamaño del
+    presentador, y en las refs va a ×1 (AT M01, AS A23). Visto en el banco con bruto real, 2026-12-09."""
+    pre = PREAJUSTES.get(getattr(plan, "MOTION_PREAJUSTE", None) or ajuste("MOTION_PREAJUSTE", "camara"), PREAJUSTES["camara"])
+    tr = {**TRANS, **ajuste("MOTION_TRANS", {})}; out = []
+    for a, seg, *op in getattr(plan, "BLOQUES", []):
+        o = {**pre, **(op[0] if op else {})}; f0 = L.ancla(a) + 1; D = F(seg)
+        if o["modo"] == "tarjeta": out.append((f0, f0 + D))
+        elif o["modo"] == "partida": out.append((max(0, f0 - F(0.4)), f0 + D + max(1, round(tr["parte"] * FPS / 30)) + 1))
+    return out
+
+
 def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
     """Items m_* de capas.json. cara_en(f) → (x, y, ancho) de la cara en pantalla o None."""
     BLOQUES, MOTION = getattr(plan, "BLOQUES", []), getattr(plan, "MOTION", [])
@@ -138,19 +151,28 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
                 print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s seguía {(it['f1'] - sig) / FPS:.1f} s dentro del bloque siguiente: se recorta a su entrada"); it["f1"] = sig
             cara = cara_en(f0 + 2); it["sobre"] = "presentador"
             if tipo == "capitulo": it["num_en"] = 0
-            if cara: it["zona"] = [0.05, 0.1, max(0.4, cara[0] - 0.14), 0.9] if cara[0] >= 0.5 else [min(0.6, cara[0] + 0.14), 0.1, 0.95, 0.9]
+            # MOTION_LADO = "izq" | "der" en plan.py: el lado de TODO lo que va sobre el presentador en este vídeo. El lado
+            # automático solo mira la cara, y en el banco con bruto real mandó textos sobre una ventana (fondo claro).
+            fijo = getattr(plan, "MOTION_LADO", None)
+            if fijo and "zona" not in o:
+                it["zona"] = [0.05, 0.1, max(0.4, cara[0] - 0.14) if cara and cara[0] >= 0.5 else 0.45, 0.9] if fijo == "izq" else [min(0.6, cara[0] + 0.14) if cara and cara[0] < 0.5 else 0.55, 0.1, 0.95, 0.9]
+                if cara and (fijo == "izq") == (cara[0] < 0.42 if fijo == "izq" else cara[0] <= 0.58): print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s: MOTION_LADO = \"{fijo}\" y la cara está en ese lado (x = {cara[0]:.2f}): míralo con ver.py")
+                if "lado" not in o: it["lado"] = fijo
+            elif cara: it["zona"] = [0.05, 0.1, max(0.4, cara[0] - 0.14), 0.9] if cara[0] >= 0.5 else [min(0.6, cara[0] + 0.14), 0.1, 0.95, 0.9]
             elif tipo not in ("palabras", "cta", "titular") and "zona" not in o and "x" not in o:
                 print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s va sobre el presentador y no hay cara detectada en ese plano: cae en el centro; pon \"zona\" o \"lado\" y míralo con ver.py")
-            if tipo in ("rotulo", "palabras", "tecleo") and "lado" not in o: it["lado"] = "izq" if (not cara or cara[0] >= 0.5) else "der"      # junto a la cabeza, al lado contrario
+            if tipo in ("rotulo", "palabras", "tecleo") and "lado" not in o and "lado" not in it: it["lado"] = "izq" if (not cara or cara[0] >= 0.5) else "der"      # junto a la cabeza, al lado contrario
         # ---- datos que dependen de la línea de voz ----
         if tipo == "palabras":       # cada palabra, en el fotograma en que se dice (alineación del paso 1)
-            from comun import buscar
+            from comun import buscar, norm
             i0, i1 = buscar(L.palabras, *a) if not isinstance(a, str) else (None, None)
             if i0 is None: raise SystemExit("MOTION palabras: el ancla tiene que ser una frase (clip, \"frase\", n): sus palabras son el texto")
-            por = int(o.pop("por_linea", 5)); ws = []
+            por = int(o.pop("por_linea", 5)); ws = []; cl = {norm(c) for c in o.get("clave", [])}
+            # la puntuación de la transcripción no se rotula: fuera el punto y la coma finales; la palabra clave (grande), sin ningún signo
+            limpia = lambda w: (w.strip().strip(".,;:…\"«»()¿?¡!") if norm(w) in cl else w.strip().rstrip(".,;:…")) or w.strip()
             for j, i in enumerate(range(i0, i1 + 1)):
                 if j and j % por == 0: ws.append([0, "|"])
-                ws.append([int(round(L.palabras[i]["o0"])) - f0, L.palabras[i]["w"]])
+                ws.append([int(round(L.palabras[i]["o0"])) - f0, limpia(L.palabras[i]["w"])])
             it["ws"] = ws; it["f1"] = max(it["f1"], int(round(L.palabras[i1]["o1"])) + F(0.5))
         if "en" in o:                # filas de lista, iconos, píldoras, nodos, barras: en su palabra; las listas 0,9 s antes
             it["en"] = [max(0, rel(x, f0, 0.9 if tipo == "lista" else 0)) for x in o.pop("en")]
