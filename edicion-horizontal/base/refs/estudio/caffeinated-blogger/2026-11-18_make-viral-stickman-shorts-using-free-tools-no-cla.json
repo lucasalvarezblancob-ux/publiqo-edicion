@@ -1,0 +1,6687 @@
+{
+ "video": {
+  "archivo": "refs/estudio/caffeinated-blogger/2026-11-18_make-viral-stickman-shorts-using-free-tools-no-cla.mp4",
+  "creador": "Caffeinated Blogger",
+  "canal": "Caffeinated Blogger",
+  "url": "https://www.youtube.com/watch?v=M_1IGXSQX_g",
+  "titulo": "Make Viral Stickman Shorts using FREE TOOLS (NO CLAUDE CODE) like Ricks Clips",
+  "duracion": "11:33",
+  "duracion_s": 692.37,
+  "publicado": "2026-11-18",
+  "estilo": "motion",
+  "tipo": "estudio",
+  "idioma": "en",
+  "resolucion": "1920x1080",
+  "fps": 30
+ },
+ "resumen": "Tutorial de 11:33 de Caffeinated Blogger que enseña a hacer shorts de stickman como los del canal Ricks Clips solo con herramientas gratis (ChatGPT, Google Flow con Nano Banana y Omni Flash, AI Studio para la voz y CapCut). Casi no se ve al presentador (6,4 % del tiempo, 44,5 s en 10 planos): todo pasa sobre una mesa de papel beige donde caen hojas-captura con cinta, tarjetas-foto de los shorts, etiquetas en Fraunces cursiva, notas de rotulador rojo y azul y fichas de papel. Una cámara virtual se mueve sobre esa mesa (≈9,8 movimientos/min) y es el motor del ritmo junto a los cortes (12,4/min). El gancho (0–54 s) es una cadena de datos animados: 460M views × $0,20/1000 = $92,000, barras 16M vs 3.8M = 4×, y la promesa de un master prompt. El cuerpo sigue un mapa de 4 pasos (story, animation, voice, edit) que vuelve 9 veces como índice. Cada espera se resume con «a minute later» o una pila de fichas. Cierra con el CTA del lead magnet (comenta PROMPT), un Subscribe animado y 23 s del short final como demo. Sonido limpio: voz el 99 % del tiempo, sin cama musical y pocos SFX (26 confirmados, 2,3/min).",
+ "contexto": {
+  "quien": "Caffeinated Blogger (presentador con gafas y camiseta negra, set con neón rosa y azul y placa de YouTube detrás)",
+  "donde": "set fijo de estudio + mesa de papel virtual (todo el gráfico)",
+  "objetivo": "enseñar paso a paso un flujo gratis para hacer shorts animados de stickman 'true story' que copian el éxito de Ricks Clips, y captar comentarios con el lead magnet del prompt",
+  "tono": "didáctico, cercano, con datos; humor ligero (garabatos, 'looks like an idiot')",
+  "gancho_5s": "dos shorts lado a lado (Rick's Clips vs el suyo) con etiquetas y flechas; sello «same» a los 7 s y «free» de golpe a los 8,5 s",
+  "gancho_30s": "460 millones de vistas en un año → ¿cuánto vale? → ecuación que se rellena hasta $92,000 'so far!'",
+  "preguntas_abiertas": [
+   "¿cómo se hace el mismo vídeo gratis? (se responde a lo largo del tutorial)",
+   "¿dónde está el master prompt? (se promete en 01:24 y se cierra en 10:56 con 'comment prompt')"
+  ],
+  "giros": [
+   "solo funcionan las true stories: 16M vs 3.8M = 4× (00:50)",
+   "su short en un canal nuevo hizo 59.1k vistas (01:01)",
+   "el plano 5 sale mal y se arregla con el modelo caro (09:07–10:10)",
+   "CapCut pide pagar para exportar y se esquiva (10:35)"
+  ],
+  "recompensas": [
+   "el prompt (CTA)",
+   "el short final entero como demo (11:09.5–11:33)"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 5,
+   "motivo": "gancho de datos: 52 eventos visuales, 14 cortes, 2 golpes de SFX, ecuación, contador, barras"
+  },
+  {
+   "minuto": 1,
+   "nivel": 4,
+   "motivo": "collage de 4 pasos, primer plano del presentador, prompt, comentario PROMPT con tecleo (52 eventos, 8 cortes)"
+  },
+  {
+   "minuto": 2,
+   "nivel": 3,
+   "motivo": "respuestas de ChatGPT, fichas de pasos y de ideas, pila de fichas (47 eventos, solo 4 cortes)"
+  },
+  {
+   "minuto": 3,
+   "nivel": 3,
+   "motivo": "historia elegida, karaoke largo: el hueco máximo sin elemento nuevo (10,4 s en 03:30) (34 eventos)"
+  },
+  {
+   "minuto": 4,
+   "nivel": 3,
+   "motivo": "capturas de Rick, teclas del atajo, flash de captura, fichas de style sheet (58 eventos)"
+  },
+  {
+   "minuto": 5,
+   "nivel": 3,
+   "motivo": "Google Flow: panel oscuro, imagen de referencia con ding (37 eventos)"
+  },
+  {
+   "minuto": 6,
+   "nivel": 3,
+   "motivo": "créditos 50÷7≈7, presentador con tarjeta, primer plano generado con check (41 eventos, 16 cortes)"
+  },
+  {
+   "minuto": 7,
+   "nivel": 3,
+   "motivo": "rejilla de planos, tira numerada, AI Studio (40 eventos)"
+  },
+  {
+   "minuto": 8,
+   "nivel": 4,
+   "motivo": "nube de voces, tarjeta TTS con onda, tira de montaje simulada con insignias (36 eventos, 14 cortes)"
+  },
+  {
+   "minuto": 9,
+   "nivel": 3,
+   "motivo": "arreglo del plano 5: try 1-2-3 tachados, garabatos en fichas (49 eventos, 22 cortes: el máximo)"
+  },
+  {
+   "minuto": 10,
+   "nivel": 4,
+   "motivo": "18 vs 10 créditos, X en cascada, before/after, diamante de pago, recap con checks (60 eventos, 20 cortes)"
+  },
+  {
+   "minuto": 11,
+   "nivel": 3,
+   "motivo": "CTA sobre el presentador (comentario + Subscribe) y demo final de 23 s (el minuto dura 33 s)"
+  }
+ ],
+ "ritmo_informacion": {
+  "elemento_nuevo_cada_s": {
+   "mediana": 1.0,
+   "p90": 2.7,
+   "max": 10.4,
+   "max_en": "03:30 (tarjeta-cita con karaoke)"
+  },
+  "eventos_por_min": 45.9,
+  "dato_nuevo": "en el gancho, un dato cada ≈3 s (460M, $0,03–0,44, 20¢, $92,000, 3.8M, 16M, 4×, 59.1k)",
+  "que_se_recorta": "esperas de generación y de ChatGPT",
+  "como_se_resume": [
+   "etiqueta «a minute later» / «2 minutes later» con icono ⏩ (A29, 7 veces)",
+   "pila de fichas en blanco que cae (A28)",
+   "corte directo al resultado con ding"
+  ]
+ },
+ "estructura": [
+  {
+   "desde": "00:00",
+   "hasta": "00:54.2",
+   "parte": "gancho de datos",
+   "que_pasa": "shorts lado a lado, «free», Ricks Clips 460M → $92,000, true vs what-if 4×"
+  },
+  {
+   "desde": "00:54.2",
+   "hasta": "01:29.8",
+   "parte": "promesa",
+   "que_pasa": "master prompt, short propio con 59.1k, mapa de 4 pasos, sin Claude Code ni Higgsfield (X sobre los logos), prompt al final"
+  },
+  {
+   "desde": "01:29.8",
+   "hasta": "03:43",
+   "parte": "paso 1 story (ChatGPT)",
+   "que_pasa": "prompt, CTA comentario PROMPT (01:55), preguntas una a una, 10 ideas, historia del dented ball"
+  },
+  {
+   "desde": "03:43",
+   "hasta": "05:03",
+   "parte": "estilo",
+   "que_pasa": "capturas de Rick (⌘⇧4), style sheet y prompts por plano"
+  },
+  {
+   "desde": "05:03",
+   "hasta": "07:41",
+   "parte": "paso 2 animation (Google Flow)",
+   "que_pasa": "imagen de referencia con Nano Banana, planos con Omni 1.1 Flash, créditos 50/día ÷ 7"
+  },
+  {
+   "desde": "07:41",
+   "hasta": "08:26",
+   "parte": "paso 3 voice (AI Studio)",
+   "que_pasa": "Gemini 3.8 Flash TTS, voz Sadaltager"
+  },
+  {
+   "desde": "08:26",
+   "hasta": "10:40",
+   "parte": "paso 4 edit (CapCut)",
+   "que_pasa": "voz primero, planos en orden, cortes por frase, arreglo del plano 5 con Omni 1.2 Flash (18 vs 10 créditos), zooms, export sin pagar"
+  },
+  {
+   "desde": "10:40",
+   "hasta": "10:56.8",
+   "parte": "recap",
+   "que_pasa": "collage con checks y $ prohibido"
+  },
+  {
+   "desde": "10:56.8",
+   "hasta": "11:09.5",
+   "parte": "CTA",
+   "que_pasa": "comenta PROMPT, Subscribe, tarjeta AI workflows"
+  },
+  {
+   "desde": "11:09.5",
+   "hasta": "11:33",
+   "parte": "demo",
+   "que_pasa": "el short terminado entero en tarjeta-foto con «made with free tools»"
+  }
+ ],
+ "intro": {
+  "duracion_s": 89.8,
+  "orden": [
+   "cold open con demo comparada (0–8,3)",
+   "palabra-promesa «free» (8,3–11,1)",
+   "dato-gancho Ricks Clips (11,1–34,2)",
+   "contraste true vs what-if (34,2–54,2)",
+   "presentador + master prompt (54,2–59,1)",
+   "prueba social 59.1k (59,1–75)",
+   "mapa de 4 pasos (75–80,5)",
+   "presentador: sin pagar nada (80,5–89,8)"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 249,
+    "t": "00:00.00",
+    "que_se_ve": "dos tarjetas-foto verticales (short de Rick y el suyo) que caen; etiquetas «Rick's Clips» y «mine» con flechas rojas (f92–109); sello rojo «same» en f210",
+    "origen": "demo (shorts IA)",
+    "camara": "zoom lento a ojo ×1,10 en 4 s",
+    "zoom_velocidad": "≈2,5 %/s",
+    "texto": "Rick's Clips / mine / same",
+    "motion_graphic": "A02, A03, A22",
+    "sfx": "—",
+    "musica": "no",
+    "voz": "check out these two shorts… the one on the right I made"
+   },
+   {
+    "f0": 249,
+    "f1": 333,
+    "t": "00:08.30",
+    "que_se_ve": "«free» gigante cae con subrayado rojo + moneda $ que salta y se tacha con prohibido",
+    "origen": "gráfico",
+    "camara": "zoom-out ≈0,9 en 2 s",
+    "zoom_velocidad": "lento",
+    "texto": "free",
+    "motion_graphic": "A04, A07",
+    "sfx": "impacto/pop 00:08.52 (−6,4 dB)",
+    "musica": "no",
+    "voz": "…for free without any paid tools"
+   },
+   {
+    "f0": 333,
+    "f1": 570,
+    "t": "00:11.10",
+    "que_se_ve": "hoja del canal Ricks Clips; pop-up More info (f399); círculo rojo + calendario en la fecha (f444–470); círculo en las vistas (f528)",
+    "origen": "captura",
+    "camara": "la cámara virtual entra a la línea",
+    "zoom_velocidad": "ease-out 6 f",
+    "texto": "—",
+    "motion_graphic": "A05, A06, A07, A17",
+    "sfx": "whoosh 00:11.25",
+    "musica": "no",
+    "voz": "rick's clips only started just over a year ago… 460 million views"
+   },
+   {
+    "f0": 570,
+    "f1": 642,
+    "t": "00:19.00",
+    "que_se_ve": "la hoja se desenfoca y salta la tarjeta «460M views»",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "460M views",
+    "motion_graphic": "A08",
+    "sfx": "—",
+    "musica": "no",
+    "voz": "so how much is that worth"
+   },
+   {
+    "f0": 642,
+    "f1": 1026,
+    "t": "00:21.40",
+    "que_se_ve": "ecuación 460M × ? = $? con huecos; hoja AI Overview con resaltador (f746–757); recta 3¢–44¢ (f822–839); 20¢ (f887–901); contador hasta $92,000 (f945–989); «so far!» manuscrito",
+    "origen": "gráfico + captura",
+    "camara": "saltos entre la ecuación y la hoja (f914–917)",
+    "zoom_velocidad": "ease-in-out 3–4 f",
+    "texto": "cifras",
+    "motion_graphic": "A09, A05, A11, A13, A10, A15",
+    "sfx": "whoosh 00:22.15",
+    "musica": "no",
+    "voz": "a quick google search… 20 cents per thousand… that's 92 thousand dollars"
+   },
+   {
+    "f0": 1026,
+    "f1": 1626,
+    "t": "00:34.20",
+    "que_se_ve": "rejilla de miniaturas, scorecard 3.8m con círculo, tarjetas-foto con notas «looks like an idiot…», barras 16M vs 3.8M + «4×» (f1556–1578)",
+    "origen": "capturas + demo",
+    "camara": "zoom-in a la cifra",
+    "zoom_velocidad": "ease-out",
+    "texto": "3.8M / 16M / 4×",
+    "motion_graphic": "A05, A06, A02, A15, A14",
+    "sfx": "whoosh 00:45.79, whoosh fuerte 00:52.21 (−3,2 dB)",
+    "musica": "no",
+    "voz": "what-if stories… around 4 million… true stories… 16 million… four times"
+   },
+   {
+    "f0": 1626,
+    "f1": 1678,
+    "t": "00:54.20",
+    "que_se_ve": "PRIMER PLANO DEL PRESENTADOR, con la tarjeta «master prompt» encima",
+    "origen": "presentador",
+    "camara": "fija (medir_zoom 0,994)",
+    "zoom_velocidad": "—",
+    "texto": "master prompt",
+    "motion_graphic": "A38, A16",
+    "sfx": "—",
+    "musica": "no",
+    "voz": "so I wrote a master prompt"
+   },
+   {
+    "f0": 1678,
+    "f1": 2280,
+    "t": "00:55.93",
+    "que_se_ve": "hoja del prompt, presentador de 57.5 a 59.1, tarjeta-foto de su short + «made this one» + Reach 59.1k con círculo",
+    "origen": "captura + demo",
+    "camara": "zoom lento",
+    "zoom_velocidad": "—",
+    "texto": "made this one",
+    "motion_graphic": "A05, A02, A15, A06",
+    "sfx": "whoosh 00:59.25",
+    "musica": "no",
+    "voz": "…it actually got 59,000 views in just a few days"
+   },
+   {
+    "f0": 2280,
+    "f1": 2415,
+    "t": "01:16.00",
+    "que_se_ve": "collage de los 4 pasos (story, animation, voice, edit) con $ prohibido",
+    "origen": "gráfico",
+    "camara": "—",
+    "zoom_velocidad": "—",
+    "texto": "1. story… 4. edit",
+    "motion_graphic": "A25, A07",
+    "sfx": "—",
+    "musica": "no",
+    "voz": "the story the animation the voice and the edit all with free tools"
+   },
+   {
+    "f0": 2415,
+    "f1": 2694,
+    "t": "01:20.50",
+    "que_se_ve": "presentador con logos de Claude/Higgsfield que saltan y se tachan con X (f2438–2480); jump cut con punch-in en f2650 (88,33 s); tarjeta del prompt (01:26.8)",
+    "origen": "presentador",
+    "camara": "punch-in ×1,19 y vuelta ×0,84 en el jump cut",
+    "zoom_velocidad": "golpe",
+    "texto": "Rick's Clips Master Prompt",
+    "motion_graphic": "A24, A12, A16",
+    "sfx": "whoosh 01:26.78",
+    "musica": "no",
+    "voz": "you don't have to pay for Claude code… let's get started"
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "no hay título ni cabecera animada; el 'título' es la palabra «free» que cae a los 8,3 s (A04)",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "color": "#1a1816 con subrayado #cf342f",
+   "duracion_f": 84,
+   "sonido": "impacto/pop 00:08.52"
+  },
+  "primer_plano_hablando_s": 54.2,
+  "primer_plano_frase": "so I wrote a master prompt"
+ },
+ "catalogo_animaciones": [
+  {
+   "id": "A01",
+   "nombre": "Mesa de papel beige (fondo de todo el vídeo)",
+   "que_es": "Fondo fijo de textura de papel/cartulina crema con viñeta más oscura en las esquinas; sobre él se posan todas las tarjetas, hojas y etiquetas. Es el 'escritorio' del vídeo: 93,6 % del tiempo está en pantalla (solo se va en los 44,5 s de presentador).",
+   "capas_atras_adelante": [
+    "papel crema con fibras",
+    "viñeta radial oscura en esquinas"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "ya está en el f0 del vídeo, sin animación"
+     }
+    ],
+    "permanencia": {
+     "f": "todo el vídeo salvo presentador",
+     "movimiento": "se mueve con la cámara virtual (zoom lento y paneos, ver A30) porque todo está en el mismo plano"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a presentador"
+     }
+    ]
+   },
+   "curva": "—",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#e3d7c6 (mediana global)",
+    "#ded0be (centro arriba)",
+    "#d6c9b4 (centro abajo)",
+    "#bfb29b (esquina, viñeta)"
+   ],
+   "degradados": "viñeta radial: centro #e3d7c6 → esquinas #bfb29b",
+   "sombra": "—",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "sí: fibras de papel finas, estáticas (no es grano animado)",
+   "fuente": null,
+   "fondo": "es el fondo",
+   "disparador": {
+    "palabra": "—",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": null,
+   "conteo": {
+    "n": 1,
+    "por_minuto": null,
+    "nota": "fondo continuo; 93,6 % del tiempo (648 s de 692)"
+   },
+   "ejemplos": [
+    "00:00.00",
+    "03:40.00",
+    "11:20.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:08.30",
+    "fin": "00:08.50",
+    "por_que": "7 f de papel vacío entre las tarjetas y «free»"
+   },
+   "medido_1f": [
+    "detalle/j01_tarjeta_in.jpg",
+    "detalle/j03_free.jpg"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PaperDesk> AbsoluteFill con <Img src=papel.jpg> + radial-gradient(transparent 55%, rgba(80,60,30,.25))",
+    "props": {
+     "color": "#e3d7c6",
+     "vineta": "#bfb29b"
+    },
+    "duraciones_f": "—",
+    "curva": "—",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "textura de papel de stock (papel kraft/cartulina crema escaneado)"
+   }
+  },
+  {
+   "id": "A02",
+   "nombre": "Tarjeta-foto vertical con cinta que cae sobre la mesa",
+   "que_es": "Clip vertical 9:16 (demo de stickman o captura de un short) impreso como foto con borde blanco de ~12 px, una tira de cinta adhesiva translúcida arriba en el centro y sombra suave; cae desde arriba girada y se asienta casi recta. Van de 1 a 3 en fila; el vídeo dentro sigue reproduciéndose.",
+   "capas_atras_adelante": [
+    "sombra difusa",
+    "foto blanca (borde 12 px)",
+    "vídeo 9:16 reproduciéndose",
+    "cinta translúcida arriba (≈140×45 px, girada 2–4°)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "no está"
+     },
+     {
+      "f": 1,
+      "que_cambia": "asoma por arriba, solo se ve el tercio inferior",
+      "y_px": "≈−700 (borde inferior en y≈200)",
+      "rotacion_deg": 9,
+      "escala": 1.0,
+      "opacidad": 1
+     },
+     {
+      "f": 3,
+      "y_px": "≈−250",
+      "rotacion_deg": 6
+     },
+     {
+      "f": 5,
+      "y_px": "≈−40",
+      "rotacion_deg": 3
+     },
+     {
+      "f": 7,
+      "que_cambia": "posada",
+      "y_px": 0,
+      "rotacion_deg": -2
+     },
+     {
+      "f": 8,
+      "que_cambia": "entra la segunda tarjeta igual por arriba-derecha (stagger 8 f)"
+     },
+     {
+      "f": 14,
+      "que_cambia": "segunda posada"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el corte (8 s en el gancho)",
+     "movimiento": "zoom lento de cámara virtual sobre la mesa ×1,00→≈1,10 en 4 s (a ojo, alto de la tarjeta 790→870 px) y cambio de clip dentro de la foto a cada frase"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a papel vacío (f248→f249) o la siguiente hoja la tapa al caer encima"
+     }
+    ]
+   },
+   "curva": "ease-out (cubic) 7 f, sin rebote; la rotación pasa de +9° a −2° (se pasa un poco y se queda)",
+   "stagger_f": 8,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "80–87 (2 tarjetas en el gancho: 790–936 px de alto); 30–55 en las filas de 3 o junto a texto",
+   "posicion": "2 tarjetas: x≈365–915 y 1010–1550 (centro ±320 px); 1 tarjeta: centro o tercio derecho",
+   "colores_hex": [
+    "#ffffff (borde de foto, en sombra #d2c4b4)",
+    "#ebdfc3 (cinta, ≈60 % opacidad)"
+   ],
+   "degradados": "no",
+   "sombra": "drop-shadow 0 8px 24px rgba(60,40,20,.35) aprox.",
+   "borde": "blanco 12 px",
+   "radio_esquina_px": 4,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "A01 mesa de papel",
+   "disparador": {
+    "palabra": "«check out these two shorts» (f0) / cuando nombra un short o enseña el resultado",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh suave en algunas entradas de tarjeta-foto (3 de 53)",
+    "f": "00:45.79, 00:59.25, 10:17.78",
+    "confirmado_en": "sfx_hoja_00 #12 #14; 04 #104",
+    "respecto_voz_db": "−10,5 a −23"
+   },
+   "por_minuto": 4.6,
+   "conteo": {
+    "n": 53,
+    "por_minuto": 4.6,
+    "tiempos": [
+     "00:00.0",
+     "00:03.0",
+     "00:46.0",
+     "00:47.0",
+     "00:59.0",
+     "01:02.0",
+     "01:05.0",
+     "01:12.0",
+     "01:14.0",
+     "02:21.0",
+     "02:22.0",
+     "02:43.0",
+     "02:55.0",
+     "02:57.0",
+     "03:10.0",
+     "03:23.0",
+     "03:40.0",
+     "03:42.0",
+     "03:50.0",
+     "04:15.0",
+     "04:29.0",
+     "04:37.0",
+     "04:43.0",
+     "04:49.0",
+     "05:10.0",
+     "05:11.0",
+     "05:35.0",
+     "05:40.0",
+     "06:36.0",
+     "06:38.0",
+     "06:51.0",
+     "07:10.0",
+     "07:21.0",
+     "07:28.0",
+     "07:33.0",
+     "08:03.0",
+     "09:02.0",
+     "09:08.0",
+     "09:21.0",
+     "09:29.0",
+     "09:31.0",
+     "09:39.0",
+     "09:43.0",
+     "10:02.0",
+     "10:04.0",
+     "10:08.0",
+     "10:17.0",
+     "10:18.0",
+     "10:21.0",
+     "10:29.0",
+     "10:46.0",
+     "10:48.0",
+     "11:09.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:00.03",
+    "00:45.75",
+    "11:10.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:00.00",
+    "fin": "00:00.50",
+    "por_que": "las dos tarjetas caen con stagger de 8 f"
+   },
+   "medido_1f": [
+    "detalle/j01_tarjeta_in.jpg (entrada f0–f17)",
+    "detalle/j01b_tarjetas_out.jpg (salida f237–f254: corte seco en f249)",
+    "hojas/intro_fot_00.jpg"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PhotoCard src clip9x16 tape>",
+    "props": {
+     "from": {
+      "y": -760,
+      "rot": 9
+     },
+     "to": {
+      "y": 0,
+      "rot": -2
+     },
+     "borde": 12,
+     "cinta": {
+      "w": 140,
+      "h": 45,
+      "rot": 3,
+      "color": "rgba(235,223,195,.6)"
+     }
+    },
+    "duraciones_f": 7,
+    "curva": "interpolate(f,[0,7],[0,1],{easing:Easing.out(Easing.cubic)})",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "clips reales de Rick's Clips (YouTube) y sus propios clips de Google Flow (vídeo IA)"
+   }
+  },
+  {
+   "id": "A03",
+   "nombre": "Etiqueta de papel con palabra en serifa cursiva + flecha roja dibujada",
+   "que_es": "Tira de papel crema (un poco más clara que la mesa, sombra mínima) girada −6° con 1–3 palabras en serifa negra cursiva (Fraunces Black Italic); aparece de golpe escalando y después una flecha roja curva se dibuja hacia lo que nombra (una tarjeta).",
+   "capas_atras_adelante": [
+    "sombra corta",
+    "papel #e1d6c7",
+    "texto #1b130b",
+    "flecha roja #cf342f (trazo ≈7 px, punta abierta)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "punto diminuto (f94)",
+      "escala": 0.05,
+      "rotacion_deg": -6
+     },
+     {
+      "f": 1,
+      "escala": 0.25
+     },
+     {
+      "f": 2,
+      "escala": 0.6
+     },
+     {
+      "f": 3,
+      "que_cambia": "tamaño final",
+      "escala": 1.0
+     },
+     {
+      "f": 4,
+      "que_cambia": "empieza la flecha (punto rojo) desde la etiqueta hacia arriba-derecha"
+     },
+     {
+      "f": 6,
+      "que_cambia": "media flecha"
+     },
+     {
+      "f": 10,
+      "que_cambia": "flecha completa con punta (f104)"
+     }
+    ],
+    "permanencia": {
+     "f": "≈145 f (hasta el corte de f249)",
+     "movimiento": "quieta, sigue la cámara virtual"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco con todo el plano"
+     }
+    ]
+   },
+   "curva": "escala ease-out 3–4 f casi sin rebote (golpe suave); flecha: dibujo lineal de trazo 7 f (stroke-dashoffset)",
+   "stagger_f": "la flecha empieza 4 f después de la etiqueta; «mine» (2.ª etiqueta) entra 58 f después en su palabra",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "caja ≈10 (110 px); texto 4,5 (≈48 px de x-height+asc.)",
+   "posicion": "a los lados de las tarjetas: «Rick's Clips» x 35–345 y 705–815; «mine» a la derecha simétrico",
+   "colores_hex": [
+    "#e1d6c7 (papel etiqueta)",
+    "#1b130b (texto)",
+    "#cf342f (flecha)"
+   ],
+   "degradados": "no",
+   "sombra": "0 2px 6px rgba(0,0,0,.2)",
+   "borde": "no",
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«Rick's Clips» (f94 = 00:03.13, la dice en 00:03.2) y «mine» en «I made»",
+    "adelanto_ms": -60
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 2.08,
+   "conteo": {
+    "n": 24,
+    "por_minuto": 2.08,
+    "tiempos": [
+     "00:03.0",
+     "03:23.0",
+     "03:24.0",
+     "03:25.0",
+     "03:41.0",
+     "03:42.0",
+     "04:29.0",
+     "04:31.0",
+     "04:32.0",
+     "04:49.0",
+     "04:51.0",
+     "07:11.0",
+     "09:08.0",
+     "09:21.5",
+     "09:29.0",
+     "09:44.0",
+     "10:02.0",
+     "10:19.0",
+     "10:20.0",
+     "10:22.0",
+     "10:27.0",
+     "10:31.0",
+     "10:46.0",
+     "10:48.5"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:03.13 Rick's Clips",
+    "00:05.0 mine",
+    "05:36.0 most important step (variante sin papel)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:03.10",
+    "fin": "00:03.50",
+    "por_que": "etiqueta + flecha completas en 12 f"
+   },
+   "medido_1f": [
+    "detalle/j02_etiqueta_flecha.jpg (f92–f109)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PaperLabel text rot=-6 arrow={path,dir}>",
+    "props": {
+     "fontFamily": "Fraunces",
+     "fontStyle": "italic",
+     "fontWeight": 900,
+     "fontSize": 48,
+     "padding": "18px 28px"
+    },
+    "duraciones_f": {
+     "escala": 3,
+     "flecha": 7,
+     "retardo_flecha": 4
+    },
+    "curva": "scale: spring({damping:20,stiffness:220}) ≈ 3 f; flecha: evolvePath lineal",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A04",
+   "nombre": "Palabra gigante que cae (slam) + subrayado rojo que se dibuja",
+   "que_es": "Una sola palabra clave enorme en Fraunces Black Italic negra sobre la mesa vacía; entra desde muy grande y transparente hasta su tamaño (como si cayera sobre el papel), y un subrayado rojo de rotulador se dibuja debajo de izquierda a derecha.",
+   "capas_atras_adelante": [
+    "papel",
+    "palabra #1a1816",
+    "subrayado #d23d32 (rotulador, ≈30 px de grueso, ligeramente curvo)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "papel vacío 7 f antes (f249–f255)"
+     },
+     {
+      "f": 7,
+      "que_cambia": "palabra aparece gigante y casi transparente",
+      "escala": "≈3",
+      "opacidad": 0.15
+     },
+     {
+      "f": 8,
+      "escala": "≈2,3",
+      "opacidad": 0.35
+     },
+     {
+      "f": 9,
+      "escala": "≈1,7",
+      "opacidad": 0.55
+     },
+     {
+      "f": 10,
+      "escala": "≈1,2",
+      "opacidad": 0.8
+     },
+     {
+      "f": 11,
+      "que_cambia": "asentada (f260)",
+      "escala": 1.0,
+      "opacidad": 1
+     },
+     {
+      "f": 19,
+      "que_cambia": "empieza el subrayado por la izquierda (f268)"
+     },
+     {
+      "f": 26,
+      "que_cambia": "subrayado completo (f275)"
+     }
+    ],
+    "permanencia": {
+     "f": "≈70 f",
+     "movimiento": "zoom lento de cámara ≈ ×1,0→×0,9 (la palabra sube y se reduce al entrar el icono, a ojo)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "la tapa una hoja que cae (A05) en f333"
+     }
+    ]
+   },
+   "curva": "golpe: escala 3→1 y opacidad 0,15→1 en 4–5 f, ease-in (acelera hacia el papel), sin rebote; subrayado lineal 8 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 21.5,
+   "posicion": "centro horizontal, x 716–1205, y 285–517 (subrayado y 489–523)",
+   "colores_hex": [
+    "#1a1816",
+    "#d23d32"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01 mesa vacía",
+   "disparador": {
+    "palabra": "«for free» (00:08.3–08.6)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "impacto/pop corto (raya vertical + mancha) al caer «free»",
+    "f": "f256 (00:08.52)",
+    "confirmado_en": "sfx_hoja_00 #2",
+    "respecto_voz_db": -6.4
+   },
+   "por_minuto": 0.35,
+   "conteo": {
+    "n": 4,
+    "por_minuto": 0.35,
+    "tiempos": [
+     "00:09.0",
+     "01:33.0",
+     "02:19.0",
+     "07:00.7"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:08.53 free",
+    "07:00.0 tip",
+    "02:12.0 variante en tarjeta",
+    "07:00.70 «tip» (gris grande y transparente → negro asentado en 3 f; subrayado rojo 07:01.2–07:01.4)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:08.25",
+    "fin": "00:09.40",
+    "por_que": "golpe de la palabra + subrayado + icono"
+   },
+   "medido_1f": [
+    "detalle/j03_free.jpg (f246–f305)",
+    "detalle/j04_hoja_in.jpg (salida f318–f338)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<SlamWord text underline>",
+    "props": {
+     "fontSize": 250,
+     "color": "#1a1816",
+     "underline": {
+      "color": "#d23d32",
+      "thickness": 30,
+      "delay_f": 12,
+      "dur_f": 8
+     }
+    },
+    "duraciones_f": {
+     "slam": 5,
+     "subrayado": 8
+    },
+    "curva": "scale interpolate(f,[0,5],[3,1],{easing:Easing.in(Easing.quad)}), opacity [0,5]→[0.15,1]",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A05",
+   "nombre": "Hoja-captura con cinta que cae sobre la mesa (clara u oscura)",
+   "que_es": "Captura o grabación de pantalla (web, ChatGPT, YouTube, Google Flow, CapCut, AI Studio) impresa en una hoja blanca —o en un panel negro para apps oscuras— con una o dos tiras de cinta en las esquinas superiores, sombra y un leve giro; entra 'cayendo' sobre la mesa ya grande y girada y se asienta en 3–4 f. Es el contenedor de TODA la grabación de pantalla del tutorial.",
+   "capas_atras_adelante": [
+    "sombra difusa",
+    "hoja blanca #f7f5f1 o panel negro #0d0d0d (radio 6–8)",
+    "captura/grabación (sin marco de navegador)",
+    "cinta translúcida en esquina sup. derecha (y a veces izquierda), girada 30–40°"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "aparece ya encima de lo anterior (f333), más grande y girada",
+      "escala": 1.15,
+      "rotacion_deg": 4,
+      "y_px": "+30"
+     },
+     {
+      "f": 1,
+      "escala": 1.06,
+      "rotacion_deg": 2
+     },
+     {
+      "f": 2,
+      "escala": 1.01,
+      "rotacion_deg": 1
+     },
+     {
+      "f": 3,
+      "que_cambia": "asentada (f336)",
+      "escala": 1.0,
+      "rotacion_deg": 0.5
+     }
+    ],
+    "permanencia": {
+     "f": "3–40 s",
+     "movimiento": "cámara virtual sobre la hoja (A17): zoom a la zona de la que habla, paneo al bajar por el texto; dentro, la grabación con cursor real y scroll"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "lo más común: corte seco a la siguiente composición, o la tapa otra hoja que cae"
+     },
+     {
+      "f": 0,
+      "que_cambia": "variante deslizada (f829–f833): la hoja baja 3 f y sale por abajo mientras entra la siguiente gráfica",
+      "y_px": "+0→+700",
+      "curva": "ease-in"
+     }
+    ]
+   },
+   "curva": "golpe ease-out 3–4 f (escala 1,15→1 y giro 4°→0,5°), sin rebote; variante panel oscuro con giro fuerte −10°→−1° en 4 f (f2284–f2288, como si se lanzara a la mesa)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "70–95 (la hoja casi llena la pantalla; la cámara la recorta por arriba o por abajo)",
+   "posicion": "centrada o desplazada al lado contrario de un objeto que acompaña",
+   "colores_hex": [
+    "#faf8f4 (hoja)",
+    "#0d0d0d (panel oscuro)",
+    "#ebdfc3 (cinta)"
+   ],
+   "degradados": "no",
+   "sombra": "0 10px 30px rgba(60,40,20,.35)",
+   "borde": "no (la hoja no tiene borde; la cinta la 'sujeta')",
+   "radio_esquina_px": 6,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "juicio": "la de la propia captura (Google Sans/SF de la web); no hay tipografía añadida"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "la herramienta o web que nombra («rick's clips», «chat gpt», «google flow», «cap cut»)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh (mancha ancha) en ALGUNAS entradas de hoja (8 de 97)",
+    "f": "00:11.25, 00:22.15, 01:39.20, 01:43.25, 03:03.15, 04:12.68, 07:07.32, 08:34.98",
+    "confirmado_en": "sfx_hoja_00 #3 #6 #22 #23; 01 #36; 02 #51; 03 #78 #89",
+    "respecto_voz_db": "−11 a −25"
+   },
+   "por_minuto": 8.41,
+   "conteo": {
+    "n": 97,
+    "por_minuto": 8.41,
+    "metodo": "censo a 1 s: cada hoja-captura nueva que cae o sustituye a otra",
+    "tiempos": [
+     "00:11",
+     "00:22",
+     "00:35",
+     "00:41",
+     "00:50",
+     "00:56",
+     "01:02",
+     "01:15",
+     "01:16",
+     "01:35",
+     "01:43",
+     "01:54",
+     "02:00",
+     "02:06",
+     "02:08",
+     "02:15",
+     "02:25",
+     "02:27",
+     "02:37",
+     "02:51",
+     "03:02",
+     "03:08",
+     "03:13",
+     "03:27",
+     "03:43",
+     "03:46",
+     "03:51",
+     "03:53",
+     "03:56",
+     "04:00",
+     "04:03",
+     "04:05",
+     "04:12",
+     "04:18",
+     "04:21",
+     "04:25",
+     "04:34",
+     "04:39",
+     "04:42",
+     "04:46",
+     "04:53",
+     "05:04",
+     "05:12",
+     "05:17",
+     "05:21",
+     "05:23",
+     "05:47",
+     "05:58",
+     "06:06",
+     "06:27",
+     "06:33",
+     "06:35",
+     "06:39",
+     "06:49",
+     "06:54",
+     "06:56",
+     "06:59",
+     "07:01",
+     "07:05",
+     "07:07",
+     "07:13",
+     "07:24",
+     "07:25",
+     "07:30",
+     "07:43",
+     "07:48",
+     "07:51",
+     "07:57",
+     "08:00",
+     "08:09",
+     "08:11",
+     "08:16",
+     "08:24",
+     "08:30",
+     "08:31",
+     "08:35",
+     "08:37",
+     "08:52",
+     "08:58",
+     "09:17",
+     "09:19",
+     "09:23",
+     "09:34",
+     "09:41",
+     "09:45",
+     "09:57",
+     "10:10",
+     "10:12",
+     "10:13",
+     "10:16",
+     "10:24",
+     "10:34",
+     "10:38",
+     "10:39",
+     "10:44",
+     "10:47",
+     "10:52"
+    ]
+   },
+   "ejemplos": [
+    "00:11.10 canal de Rick's Clips",
+    "01:16.13 panel oscuro de Flow",
+    "02:14.87 respuesta de ChatGPT"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:11.00",
+    "fin": "00:13.50",
+    "por_que": "cae la hoja del canal y la cámara entra al pop-up de «More info»"
+   },
+   "medido_1f": [
+    "detalle/j04_hoja_in.jpg (f318–f338)",
+    "detalle/j18_collage.jpg (panel oscuro f2279–f2293)",
+    "detalle/j17_baldosa.jpg (hoja que sube de abajo f4045–f4048)",
+    "detalle/j09_tachado_recta.jpg (salida deslizada f829–f833)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<TapedSheet dark? tilt> con <OffthreadVideo> o <Img> dentro",
+    "props": {
+     "from": {
+      "scale": 1.15,
+      "rot": 4
+     },
+     "to": {
+      "scale": 1,
+      "rot": 0.5
+     },
+     "tape": [
+      {
+       "corner": "tr",
+       "rot": 35
+      }
+     ],
+     "radius": 6
+    },
+    "duraciones_f": {
+     "entrada": 3,
+     "salida_deslizada": 4
+    },
+    "curva": "interpolate(f,[0,3],[0,1],{easing:Easing.out(Easing.quad)})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "grabaciones de pantalla propias (OBS/Screen Studio) y capturas; cinta y papel de stock"
+   }
+  },
+  {
+   "id": "A06",
+   "nombre": "Círculo rojo a mano alzada que se dibuja",
+   "que_es": "Óvalo rojo de rotulador fino alrededor de un dato de la captura (fecha, vistas, número, palabra); se dibuja en sentido horario empezando arriba a la izquierda, con el final pasando un poco del inicio.",
+   "capas_atras_adelante": [
+    "captura",
+    "trazo rojo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "arranca el trazo arriba-izquierda (f455)"
+     },
+     {
+      "f": 2,
+      "que_cambia": "medio óvalo (arriba)"
+     },
+     {
+      "f": 4,
+      "que_cambia": "3/4"
+     },
+     {
+      "f": 5,
+      "que_cambia": "cerrado y pasa ≈10 % del inicio (f460)"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta que cambia la composición (1–4 s)",
+     "movimiento": "sigue a la hoja con la cámara"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "se va con la hoja (corte o salida de la hoja); nunca se borra solo"
+     }
+    ]
+   },
+   "curva": "lineal 5–6 f (stroke-dashoffset)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "3–6 (el alto del dato + 30 %)",
+   "posicion": "sobre el dato",
+   "colores_hex": [
+    "#cf342f"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "trazo ≈3–4 px a 1080p, extremos redondeados",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "captura (A05)",
+   "disparador": {
+    "palabra": "el dato exacto: «just over a year ago» → «Joined 27 Aug 2025»; «460 million views» → views",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 1.82,
+   "conteo": {
+    "n": 21,
+    "por_minuto": 1.82,
+    "tiempos": [
+     "00:15.0",
+     "00:17.0",
+     "00:44.0",
+     "01:06.0",
+     "02:15.0",
+     "02:23.0",
+     "02:31.0",
+     "03:05.0",
+     "03:29.0",
+     "04:20.0",
+     "05:14.0",
+     "05:21.0",
+     "06:08.0",
+     "07:15.0",
+     "08:10.0",
+     "08:12.0",
+     "08:25.0",
+     "09:13.0",
+     "10:37.0",
+     "10:40.0",
+     "10:45.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:15.17 Joined 27 Aug 2025",
+    "00:17.60 467,081,579 views",
+    "01:02.0 59.1k"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:15.10",
+    "fin": "00:15.40",
+    "por_que": "óvalo completo en 6 f sobre la fecha"
+   },
+   "medido_1f": [
+    "detalle/j05_circulo_cal.jpg (f444–f470)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<HandCircle bbox pad=0.3 overshoot=0.1>",
+    "props": {
+     "stroke": "#cf342f",
+     "width": 4,
+     "jitter": "elipse algo irregular"
+    },
+    "duraciones_f": 6,
+    "curva": "interpolate lineal sobre strokeDashoffset",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "trazo vectorial propio"
+   }
+  },
+  {
+   "id": "A07",
+   "nombre": "Objeto-icono que salta sobre la mesa (calendario, moneda $, lupa) + señal de prohibido dibujada",
+   "que_es": "Objeto ilustrado plano con sombra (hoja de calendario «AUG 2025 / 27», moneda blanca con $, lupa con !, pila de hojas) que aparece con un pop de escala en el hueco libre; la moneda $ recibe después un anillo rojo de prohibido que se dibuja en círculo y la barra diagonal.",
+   "capas_atras_adelante": [
+    "sombra",
+    "objeto (blanco #f6f1e6 con tinta #1a1816; calendario con cabecera roja #cf342f)",
+    "anillo de prohibido rojo #d2322a"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "punto diminuto (f463 calendario / f271 moneda)",
+      "escala": 0.05,
+      "rotacion_deg": -10
+     },
+     {
+      "f": 1,
+      "escala": 0.3
+     },
+     {
+      "f": 3,
+      "escala": 0.85
+     },
+     {
+      "f": 5,
+      "que_cambia": "tamaño final con ligero exceso",
+      "escala": 1.04
+     },
+     {
+      "f": 6,
+      "escala": 1.0,
+      "rotacion_deg": -6
+     }
+    ],
+    "permanencia": {
+     "f": "1–3 s",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte con la composición"
+     }
+    ],
+    "prohibido": [
+     {
+      "f": 18,
+      "que_cambia": "empieza el anillo arriba-izquierda (f289), sentido horario"
+     },
+     {
+      "f": 23,
+      "que_cambia": "anillo cerrado (f294)"
+     },
+     {
+      "f": 24,
+      "que_cambia": "barra diagonal de golpe (f295)"
+     }
+    ]
+   },
+   "curva": "spring ligero: escala 0→1,04→1 en 6 f (≈4 % de exceso, asienta en 1 f); anillo lineal 6 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "moneda 22 (Ø 240 px) cuando va sola; 6–10 cuando acompaña a otra gráfica; calendario ≈30 (sube hasta 330 px)",
+   "posicion": "moneda: centrada bajo la palabra (960, 800); calendario: a la derecha de la captura (x≈1450–1700, y≈500–830)",
+   "colores_hex": [
+    "#f6f1e6 (moneda)",
+    "#1a1816 ($)",
+    "#d2322a (prohibido)",
+    "#cf342f (cabecera calendario)"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 14px rgba(0,0,0,.25)",
+   "borde": "anillo 22 px",
+   "radio_esquina_px": "moneda circular; calendario 8",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "juicio": "el $ y el 27 en Fraunces 900 Italic; «AUG 2025» en sans negrita blanca espaciada"
+   },
+   "fondo": "A01 o junto a A05",
+   "disparador": {
+    "palabra": "«without any paid tools» (prohibido sobre $); «just over a year ago» (calendario)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "pop posible, sin confirmar",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 1.3,
+   "conteo": {
+    "n": 15,
+    "por_minuto": 1.3,
+    "tiempos": [
+     "00:09.0",
+     "00:10.0",
+     "01:19.0",
+     "01:40.0",
+     "01:51.0",
+     "05:07.0",
+     "06:11.0",
+     "06:21.0",
+     "06:22.0",
+     "10:24.0",
+     "10:27.0",
+     "10:28.0",
+     "10:50.0",
+     "10:55.0",
+     "11:03.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:09.03 moneda $ + prohibido",
+    "00:15.43 calendario 27",
+    "10:32.5 lupa con !"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:09.00",
+    "fin": "00:09.85",
+    "por_que": "pop de la moneda y anillo de prohibido completos"
+   },
+   "medido_1f": [
+    "detalle/j03_free.jpg (moneda f271–f276, prohibido f289–f295)",
+    "detalle/j05_circulo_cal.jpg (calendario f463–f470)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PopIcon kind='coin|calendar|magnifier' forbid?>",
+    "props": {
+     "size": 240
+    },
+    "duraciones_f": {
+     "pop": 6,
+     "anillo": 6,
+     "barra": 1,
+     "retardo_anillo": 18
+    },
+    "curva": "spring({damping:14,stiffness:200,mass:0.6})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "iconos planos propios (estilo pegatina) dibujados en vector"
+   }
+  },
+  {
+   "id": "A08",
+   "nombre": "Foco: la hoja se desenfoca y salta una tarjeta con el dato",
+   "que_es": "Para subrayar una cifra de la captura, el fondo (la hoja) se desenfoca y oscurece de golpe y aparece encima, sin animación de escala, una tarjeta blanca con el dato reescrito en grande (rojo + negro, Fraunces). Después la tarjeta viaja sola a su sitio en la siguiente gráfica (la ecuación).",
+   "capas_atras_adelante": [
+    "hoja captura desenfocada (blur ≈8 px, −10 % brillo)",
+    "tarjeta blanca #faf8f4 con sombra",
+    "texto: cifra roja #cf332a + palabra negra"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "tarjeta aparece entera de golpe sobre el dato, fondo aún nítido (f570)",
+      "escala": 1.0,
+      "opacidad": 1
+     },
+     {
+      "f": 1,
+      "que_cambia": "fondo desenfocado y oscurecido (f571)",
+      "blur_px": 8
+     }
+    ],
+    "permanencia": {
+     "f": "≈26 f",
+     "movimiento": "deriva lenta de cámara"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "la hoja desenfocada desaparece de golpe; la tarjeta queda sola en el centro (f597)"
+     },
+     {
+      "f": 1,
+      "que_cambia": "viaja hacia arriba-izquierda",
+      "x_px": "960→≈560",
+      "y_px": "540→≈420",
+      "escala": 0.85
+     },
+     {
+      "f": 4,
+      "x_px": "≈380",
+      "y_px": "≈330",
+      "escala": 0.78
+     },
+     {
+      "f": 7,
+      "que_cambia": "en su sitio (f604)",
+      "x_px": "≈345",
+      "y_px": "≈305",
+      "escala": 0.75
+     }
+    ]
+   },
+   "curva": "entrada golpe 1 f; viaje ease-out 7 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "13 (tarjeta 142 px de alto, x 100–570 en el f615)",
+   "posicion": "primero sobre el dato; luego arriba a la izquierda",
+   "colores_hex": [
+    "#faf8f4",
+    "#cf332a",
+    "#1a1816"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 10px rgba(0,0,0,.25)",
+   "borde": null,
+   "radio_esquina_px": 3,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "hoja captura desenfocada",
+   "disparador": {
+    "palabra": "«460 million views» (00:18.9)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "por_minuto": 0.09,
+    "tiempos": [
+     "00:19.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:19.00 460M views",
+    "02:56.0 20M views (etiqueta roja sobre tarjeta-foto)",
+    "03:41.0 ours: 327 dents"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:18.90",
+    "fin": "00:20.20",
+    "por_que": "foco + viaje de la tarjeta a la ecuación"
+   },
+   "medido_1f": [
+    "detalle/j06_blur460.jpg (f566–f580)",
+    "detalle/j06b_460mueve.jpg (f593–f604)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<FocusCard> + filter:blur(8px) brightness(.9) en la capa de debajo",
+    "props": {
+     "text": [
+      {
+       "t": "460M",
+       "color": "#cf332a"
+      },
+      {
+       "t": " views",
+       "color": "#1a1816"
+      }
+     ]
+    },
+    "duraciones_f": {
+     "blur": 1,
+     "viaje": 7
+    },
+    "curva": "viaje interpolate(f,[0,7],[0,1],{easing:Easing.out(Easing.cubic)})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A09",
+   "nombre": "Ecuación de tarjetas con huecos punteados que se rellenan",
+   "que_es": "Fórmula construida en una fila con tarjetas blancas: «460M views × [ ? ] = [ $? ]». Los operadores y los huecos (rectángulos de trazo discontinuo marrón con ? dentro) saltan uno a uno; después cada hueco se rellena: una etiqueta roja vuela desde abajo al hueco y se cambia por una tarjeta blanca con el valor; el resultado cuenta (A10).",
+   "capas_atras_adelante": [
+    "papel",
+    "tarjetas blancas con sombra",
+    "huecos discontinuos #8a7a63 con '?' en Fraunces gris",
+    "operadores × = en negro"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "'×' aparece pequeño (f644)",
+      "escala": 0.3
+     },
+     {
+      "f": 2,
+      "que_cambia": "hueco '?' salta",
+      "escala": 0.4
+     },
+     {
+      "f": 4,
+      "que_cambia": "hueco '?' en tamaño",
+      "escala": 1.0
+     },
+     {
+      "f": 5,
+      "que_cambia": "'=' salta"
+     },
+     {
+      "f": 6,
+      "que_cambia": "hueco '$?' salta"
+     },
+     {
+      "f": 9,
+      "que_cambia": "'$?' con exceso",
+      "escala": 1.05
+     },
+     {
+      "f": 13,
+      "que_cambia": "asentado (f657)",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": "≈10 s (de 00:21.5 a 00:34), arriba del todo mientras abajo pasan la captura y la recta (A13)",
+     "movimiento": "cámara: al entrar la captura la ecuación sube y se encoge ×0,75 (f661–f664); vuelve al centro y ×2 en f914–f917"
+    },
+    "relleno": [
+     {
+      "f": "f920",
+      "que_cambia": "la etiqueta roja «20¢» entra desde abajo hacia el hueco"
+     },
+     {
+      "f": "f923",
+      "que_cambia": "dentro del hueco"
+     },
+     {
+      "f": "f924",
+      "que_cambia": "desaparece"
+     },
+     {
+      "f": "f926",
+      "que_cambia": "el hueco es ya tarjeta blanca «$0.20 / 1,000» (cambio en 1 f)"
+     },
+     {
+      "f": "f951",
+      "que_cambia": "el hueco '$?' pasa a tarjeta blanca con «$0» rojo y cuenta (A10)"
+     }
+    ],
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a la siguiente composición (00:34.2)"
+     }
+    ]
+   },
+   "curva": "cada pieza: spring 3–4 f con ≈5 % de exceso; stagger 2–3 f; viaje de la etiqueta 3 f ease-out",
+   "stagger_f": 2,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "tarjetas 13 (≈140 px) cuando la ecuación ocupa el ancho; 5 cuando está arriba pequeña",
+   "posicion": "fila horizontal centrada (x 60–1860) o arriba del todo (y≈20–60) mientras abajo pasa otra gráfica",
+   "colores_hex": [
+    "#faf8f4 (tarjeta)",
+    "#cf332a (cifra roja)",
+    "#1a1816 (texto/operadores)",
+    "#8a7a63 (discontinuo y ?)"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 10px rgba(0,0,0,.22)",
+   "borde": "huecos: trazo discontinuo 3 px, guiones ≈8 px",
+   "radio_esquina_px": 3,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«so how much is that worth» (00:21.4) → piezas; «20 cents» → relleno; «that's 92 thousand» → resultado",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.17,
+   "conteo": {
+    "n": 2,
+    "por_minuto": 0.17,
+    "tiempos": [
+     "00:21.0",
+     "06:13.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:21.47 460M × ? = $?",
+    "00:30.67 relleno 20¢ → $0.20/1,000",
+    "06:13.5 50 ÷ 7 ≈ 7 (variante A18)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:21.40",
+    "fin": "00:33.10",
+    "por_que": "construcción, relleno y contador completos"
+   },
+   "medido_1f": [
+    "detalle/j07_ecuacion.jpg (f639–f671)",
+    "detalle/j11_contador.jpg (relleno f914–f928)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<EquationRow items=[card|op|slot]> con <Slot filled?>",
+    "props": {
+     "slotDash": "8 6",
+     "slotColor": "#8a7a63"
+    },
+    "duraciones_f": {
+     "pieza": 4,
+     "stagger": 2,
+     "vuelo_etiqueta": 3
+    },
+    "curva": "spring({damping:12,stiffness:220,mass:0.5})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A10",
+   "nombre": "Cifra que cuenta en tarjeta (contador)",
+   "que_es": "El resultado aparece en una tarjeta blanca con la cifra en rojo Fraunces 900 Italic y cuenta de $0 al valor final con frenada (ease-out), redondeando a centenas; al llegar, un pequeño golpe de escala.",
+   "capas_atras_adelante": [
+    "tarjeta blanca",
+    "cifra roja"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "hueco discontinuo → tarjeta con $0 (f951, 1 f)"
+     },
+     {
+      "f": 1,
+      "que_cambia": "$8,900"
+     },
+     {
+      "f": 2,
+      "que_cambia": "$18,800"
+     },
+     {
+      "f": 4,
+      "que_cambia": "$40,100"
+     },
+     {
+      "f": 6,
+      "que_cambia": "$56,800"
+     },
+     {
+      "f": 9,
+      "que_cambia": "$71,200"
+     },
+     {
+      "f": 13,
+      "que_cambia": "$80,900"
+     },
+     {
+      "f": 17,
+      "que_cambia": "$86,200"
+     },
+     {
+      "f": 23,
+      "que_cambia": "$90,200"
+     },
+     {
+      "f": 28,
+      "que_cambia": "$91,600"
+     },
+     {
+      "f": 32,
+      "que_cambia": "$92,000 (f983)"
+     },
+     {
+      "f": 33,
+      "que_cambia": "golpe de escala ×1,06 (f984) y vuelve en 1 f",
+      "escala": 1.06
+     }
+    ],
+    "permanencia": {
+     "f": "≈40 f",
+     "movimiento": "aparece «so far!» manuscrito rojo debajo (A15)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco"
+     }
+    ]
+   },
+   "curva": "ease-out fuerte (≈ easeOutQuart en 32 f): 10 % en 1 f, 77 % en 9 f, 98 % en 23 f; golpe final 1 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cifra ≈8 (≈85 px), tarjeta 13",
+   "posicion": "último elemento de la ecuación (derecha)",
+   "colores_hex": [
+    "#faf8f4",
+    "#cf332a"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 10px rgba(0,0,0,.22)",
+   "borde": null,
+   "radio_esquina_px": 3,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«that's 92 thousand dollars» (00:31.7–00:33.0): empieza en «that's»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "por_minuto": 0.09,
+    "tiempos": [
+     "00:31.70"
+    ]
+   },
+   "ejemplos": [
+    "00:31.70 $0→$92,000"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:31.60",
+    "fin": "00:33.00",
+    "por_que": "único contador del vídeo"
+   },
+   "medido_1f": [
+    "detalle/j12_contador.jpg (f945–f968)",
+    "detalle/j12b_contador_fin.jpg (f960–f989)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CountUp from=0 to=92000 step=100 prefix='$'>",
+    "props": {},
+    "duraciones_f": 32,
+    "curva": "interpolate(f,[0,32],[0,92000],{easing:Easing.out(Easing.poly(4))}) y Math.round(v/100)*100; golpe scale 1.06 en f33",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A11",
+   "nombre": "Resaltador amarillo que barre texto de la captura (por tramos, con la voz)",
+   "que_es": "Rectángulo amarillo translúcido detrás del texto de una captura que se extiende de izquierda a derecha siguiendo lo que dice: primero la primera cifra, luego el resto de la frase. Casi siempre va con un zoom de cámara a esa línea.",
+   "capas_atras_adelante": [
+    "hoja captura",
+    "resalte amarillo (multiply)",
+    "texto de la captura"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "empieza sobre «$0.03» (f748) a la vez que la cámara entra ×1→×1,6 en 6 f (f749–f754)"
+     },
+     {
+      "f": 2,
+      "que_cambia": "«$0.03» cubierto (f750)"
+     },
+     {
+      "f": 12,
+      "que_cambia": "segundo tramo: «to $0.4…» (f760, con la voz «to 44 cents»)"
+     },
+     {
+      "f": 14,
+      "que_cambia": "«$0.03 to $0.44» cubierto (f762)"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta que se va la hoja",
+     "movimiento": "con la hoja"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "no se quita: se va con la hoja; a veces encima se dibuja el tachado (A12)"
+     }
+    ]
+   },
+   "curva": "barrido lineal ≈3 f por tramo (≈ 20 caracteres/3 f)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "alto de línea + 4 px",
+   "posicion": "sobre la frase de la captura",
+   "colores_hex": [
+    "#e6d36a aprox. (amarillo translúcido sobre blanco; ver kit)"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "captura (A05)",
+   "disparador": {
+    "palabra": "cada cifra en el momento en que la dice («3» → «to 44 cents»)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.95,
+   "conteo": {
+    "n": 11,
+    "por_minuto": 0.95,
+    "tiempos": [
+     "00:25.0",
+     "01:42.0",
+     "02:39.0",
+     "04:25.0",
+     "04:39.0",
+     "04:46.0",
+     "05:19.0",
+     "06:50.0",
+     "07:43.0",
+     "08:02.0",
+     "09:35.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:24.93 $0.03 to $0.44",
+    "02:18.0 Step 1 — How long…",
+    "03:30–03:39 (variante palabra a palabra, A20)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:24.90",
+    "fin": "00:25.45",
+    "por_que": "barrido en dos tramos + zoom de cámara"
+   },
+   "medido_1f": [
+    "detalle/j08_resaltado.jpg (f746–f757)",
+    "detalle/j08b_resaltado.jpg (f750–f773)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<Highlight spans=[{bbox,from_f,dur_f}]> mixBlendMode:'multiply'",
+    "props": {
+     "color": "rgba(240,215,60,.55)"
+    },
+    "duraciones_f": 3,
+    "curva": "interpolate lineal de width",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A12",
+   "nombre": "Tachado rojo: raya sobre texto o X sobre tarjeta/logo",
+   "que_es": "Trazo rojo de rotulador que tacha: una raya horizontal sobre una frase que se descarta (el rango de la captura) o una X de dos trazos sobre un logo o una tarjeta-foto que no vale (Claude Code, Higgsfield, intentos fallidos).",
+   "capas_atras_adelante": [
+    "elemento tachado",
+    "trazo rojo #d2342d (≈8 px en logos, ≈4 px en texto)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "raya sobre texto: arranca a la izquierda (f826)"
+     },
+     {
+      "f": 2,
+      "que_cambia": "raya completa (f828)"
+     },
+     {
+      "f": 0,
+      "que_cambia": "X: primer trazo arriba-izq → abajo-der (f2457)"
+     },
+     {
+      "f": 4,
+      "que_cambia": "primer trazo completo (f2461)"
+     },
+     {
+      "f": 5,
+      "que_cambia": "segundo trazo arriba-der → abajo-izq (f2462)"
+     },
+     {
+      "f": 8,
+      "que_cambia": "X completa (f2465)"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el corte",
+     "movimiento": "con el elemento"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "se va con el elemento"
+     }
+    ]
+   },
+   "curva": "lineal; raya 3 f, cada trazo de la X 4–5 f, sin pausa entre trazos",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "X ≈ tamaño del logo (≈20 % alto sobre presentador)",
+   "posicion": "encima del elemento",
+   "colores_hex": [
+    "#d2342d"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "extremos redondeados",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "captura, logo o tarjeta",
+   "disparador": {
+    "palabra": "«you don't have to pay for Claude code» → X sobre Claude Code en «Claude»; «for Higgs field» → aparece Higgsfield",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.87,
+   "conteo": {
+    "n": 10,
+    "por_minuto": 0.87,
+    "tiempos": [
+     "01:22.0",
+     "01:23.0",
+     "01:38.0",
+     "05:09.0",
+     "08:04.0",
+     "09:31.0",
+     "09:39.0",
+     "10:03.0",
+     "10:09.0",
+     "10:37.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:27.53 raya sobre $0.03 to $0.44",
+    "01:21.90 X sobre Claude Code",
+    "10:03.0 X sobre 3 intentos (try 1–3)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:21.80",
+    "fin": "01:22.70",
+    "por_que": "X de dos trazos y segundo logo con spring"
+   },
+   "medido_1f": [
+    "detalle/j09_tachado_recta.jpg (raya f822–f839)",
+    "detalle/j21_xlogo.jpg (X f2454–f2480)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<StrikeX bbox> / <StrikeLine bbox>",
+    "props": {
+     "color": "#d2342d",
+     "width": 8
+    },
+    "duraciones_f": {
+     "raya": 3,
+     "trazo_x": 4
+    },
+    "curva": "evolvePath lineal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A13",
+   "nombre": "Recta numérica que se dibuja + etiqueta roja que cae en su sitio",
+   "que_es": "Segmento negro horizontal con topes y los extremos en Fraunces (3¢ / 44¢), nota manuscrita azul en el centro («middle value?») y una etiqueta roja con el valor que cae desde arriba sobre la recta; luego la etiqueta vuela al hueco de la ecuación (A09).",
+   "capas_atras_adelante": [
+    "papel",
+    "recta negra 4 px con topes verticales",
+    "etiquetas 3¢/44¢",
+    "nota manuscrita azul #2f4fb0",
+    "etiqueta roja #cf342f con texto blanco"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "3¢ y 44¢ aparecen fantasma sobre la captura (f824, opacidad 0,2)"
+     },
+     {
+      "f": 1,
+      "que_cambia": "opacidad 1 (f825)"
+     },
+     {
+      "f": 6,
+      "que_cambia": "la recta se dibuja de izquierda a derecha (f830)"
+     },
+     {
+      "f": 7,
+      "que_cambia": "recta completa (f831) mientras la captura sale por abajo"
+     }
+    ],
+    "permanencia": {
+     "f": "≈90 f",
+     "movimiento": "quieta"
+    },
+    "etiqueta": [
+     {
+      "f": "f891",
+      "que_cambia": "etiqueta «20¢» aparece entera arriba (y≈ −250 px sobre la recta)",
+      "rotacion_deg": -4
+     },
+     {
+      "f": "f894",
+      "que_cambia": "a media caída"
+     },
+     {
+      "f": "f897",
+      "que_cambia": "posada sobre la recta, centrada",
+      "rotacion_deg": -2
+     }
+    ],
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "la cámara sube a la ecuación (f914) y la etiqueta vuela al hueco (f920–f923)"
+     }
+    ]
+   },
+   "curva": "recta 2 f lineal; caída de la etiqueta ease-out 6 f sin rebote",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "recta ≈1,5 de grueso; etiqueta 6 (≈65 px)",
+   "posicion": "centro-bajo (y≈620–700), ancho ≈ 560 px",
+   "colores_hex": [
+    "#1a1816",
+    "#cf342f",
+    "#2f4fb0"
+   ],
+   "degradados": "no",
+   "sombra": "etiqueta 0 3px 8px rgba(0,0,0,.25)",
+   "borde": null,
+   "radio_esquina_px": 3,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«3 to 44 cents» (recta) → «middle value of 20 cents» (etiqueta, 00:29.7)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "por_minuto": 0.09,
+    "tiempos": [
+     "00:27.47"
+    ]
+   },
+   "ejemplos": [
+    "00:27.47 recta 3¢–44¢",
+    "00:29.70 etiqueta 20¢"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:27.40",
+    "fin": "00:30.90",
+    "por_que": "única recta del vídeo, con el viaje de la etiqueta"
+   },
+   "medido_1f": [
+    "detalle/j09_tachado_recta.jpg (f822–f839)",
+    "detalle/j10_20c_contador.jpg (f887–f901)",
+    "detalle/j11_contador.jpg (f914–f928)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<NumberLine from='3¢' to='44¢' note='middle value?' marker='20¢'>",
+    "props": {},
+    "duraciones_f": {
+     "recta": 2,
+     "caida": 6
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A14",
+   "nombre": "Barras horizontales que crecen + multiplicador que cae (4×)",
+   "que_es": "Comparación de dos categorías: rótulos pequeños en versalitas espaciadas («TRUE STORIES», «“WHAT IF” STORIES»), una barra roja que crece hacia la derecha y una barra oscura corta ya puesta, con la cifra en Fraunces al final de cada barra; luego un «4×» rojo grande cae como A04.",
+   "capas_atras_adelante": [
+    "papel",
+    "rótulos versalitas #7d6e5c",
+    "barra roja #cf342f / barra oscura #3a332c (alto ≈28 px)",
+    "cifra Fraunces al final",
+    "«4×» rojo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la composición; barra roja con ancho 0 y la cifra «16M» pegada al inicio (f1558)"
+     },
+     {
+      "f": 1,
+      "que_cambia": "barra ≈35 %"
+     },
+     {
+      "f": 3,
+      "que_cambia": "≈80 %"
+     },
+     {
+      "f": 5,
+      "que_cambia": "100 % (f1563); la cifra viaja con el extremo"
+     },
+     {
+      "f": 12,
+      "que_cambia": "«4×» aparece enorme y transparente (f1570)",
+      "escala": 2.2,
+      "opacidad": 0.15
+     },
+     {
+      "f": 14,
+      "escala": 1.4,
+      "opacidad": 0.6
+     },
+     {
+      "f": 16,
+      "que_cambia": "asentado (f1574)",
+      "escala": 1.0,
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": "≈65 f",
+     "movimiento": "zoom lento de cámara (a ojo ×1,0→1,03)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a presentador (f1626)"
+     }
+    ]
+   },
+   "curva": "barra ease-out 5 f; 4× golpe 4–5 f como A04",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "barra 2,6; cifra 5; «4×» 12",
+   "posicion": "barras a la izquierda (x 160–800, y 230–520); 4× a la derecha (x≈1280–1500, y≈380–480)",
+   "colores_hex": [
+    "#cf342f",
+    "#3a332c",
+    "#7d6e5c",
+    "#1a1816"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": null,
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«around 16 million» (barra) → «that's four times the views» (4×, 00:52.3)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh fuerte al crecer las barras",
+    "f": "f1566 (00:52.21)",
+    "confirmado_en": "sfx_hoja_00 #13",
+    "respecto_voz_db": -3.2
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "por_minuto": 0.09,
+    "tiempos": [
+     "00:52.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:51.93 16M vs 3.8M + 4×",
+    "04:56.9 10 s ×3 vs 5 s/4 s ×8 (variante de duraciones)",
+    "10:00.0 18 vs 10 créditos (variante con tarjetas)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:51.90",
+    "fin": "00:53.00",
+    "por_que": "barra que crece y 4× que cae"
+   },
+   "medido_1f": [
+    "detalle/j14_barras.jpg (f1556–f1578)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<BarCompare rows=[{label,value,color}] multiplier='4×'>",
+    "props": {
+     "labelFont": "sans 700 uppercase tracking .2em 14px"
+    },
+    "duraciones_f": {
+     "barra": 5,
+     "multiplicador": 5,
+     "retardo": 12
+    },
+    "curva": "barra Easing.out(Easing.cubic); 4× como A04",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A15",
+   "nombre": "Nota manuscrita que se escribe sola (rojo o azul)",
+   "que_es": "Comentario del editor en letra de rotulador (rojo para la crítica/énfasis, azul para aclaraciones y tiempos), sin caja, escrito de izquierda a derecha letra a letra junto al elemento que comenta; a veces con una flecha corta. Ej.: «looks like an idiot…», «…physics says he's right», «≈ 15 months ago», «so far!», «made this one», «a minute later», «made with free tools».",
+   "capas_atras_adelante": [
+    "papel o captura",
+    "texto manuscrito"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "primer trazo (f1397)"
+     },
+     {
+      "f": 1,
+      "que_cambia": "«lo»"
+     },
+     {
+      "f": 2,
+      "que_cambia": "«looks»"
+     },
+     {
+      "f": 4,
+      "que_cambia": "«looks like an»"
+     },
+     {
+      "f": 6,
+      "que_cambia": "«looks like an idiot»"
+     },
+     {
+      "f": 8,
+      "que_cambia": "completo con puntos suspensivos (f1405)"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el corte (2–4 s)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco con la composición"
+     }
+    ]
+   },
+   "curva": "revelado lineal por máscara de izquierda a derecha ≈ 2,3 caracteres/f (≈70 car/s)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "2,5–3,5 (x-height ≈ 18 px)",
+   "posicion": "al lado de la tarjeta o del dato que comenta, ligeramente girada −3°",
+   "colores_hex": [
+    "#d0342e (rojo)",
+    "#2f4fb0 (azul)"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "a mano tipo Caveat Brush / Kalam Bold (juicio; fuente_rotulo no tiene manuscritas)",
+      0
+     ]
+    ],
+    "peso": "700",
+    "tracking": "0",
+    "mayusculas": "no",
+    "juicio": "rotulador redondo, inclinado, minúsculas"
+   },
+   "fondo": "A01 o captura",
+   "disparador": {
+    "palabra": "la idea que resume: «one guy looks like an idiot» (00:46.4), «real physics proves him right» (00:48.6)",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 1.56,
+   "conteo": {
+    "n": 18,
+    "por_minuto": 1.56,
+    "tiempos": [
+     "00:33.0",
+     "00:47.0",
+     "00:49.0",
+     "01:00.0",
+     "01:48.0",
+     "01:58.0",
+     "03:22.0",
+     "03:45.0",
+     "04:02.0",
+     "04:41.0",
+     "05:37.0",
+     "06:05.0",
+     "08:07.0",
+     "09:01.0",
+     "09:13.0",
+     "10:08.0",
+     "10:46.0",
+     "11:28.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:46.43 looks like an idiot…",
+    "00:48.70 …physics says he's right",
+    "01:00.0 made this one"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:46.40",
+    "fin": "00:49.30",
+    "por_que": "dos notas encadenadas, roja y azul"
+   },
+   "medido_1f": [
+    "detalle/j13_mano.jpg (f1391–f1411)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<HandNote text color='red|blue' rot=-3>",
+    "props": {
+     "fontFamily": "Caveat Brush",
+     "fontSize": 34
+    },
+    "duraciones_f": "len(text)/2.3",
+    "curva": "clipPath inset(0 X% 0 0) lineal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A16",
+   "nombre": "Tarjeta de papel con frase sobre el presentador",
+   "que_es": "Sobre el plano del presentador aparece arriba a la izquierda una tarjeta de cartulina crema, girada −4°, con un antetítulo en versalitas espaciadas («I WROTE A», «EACH GOOGLE ACCOUNT», «SAY IT WITH ME», «YOU'LL GET BETTER AT») y la palabra clave en Fraunces negra grande («master prompt», «50 credits a day», «Sadaltager?», «prompting», «AI workflows»).",
+   "capas_atras_adelante": [
+    "presentador",
+    "tarjeta #eee4d8 con sombra",
+    "antetítulo versalitas #8a7a6a",
+    "texto Fraunces #23181b"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "fantasma grande y algo desenfocado (f1637)",
+      "escala": 1.2,
+      "opacidad": 0.3,
+      "rotacion_deg": -10,
+      "blur_px": 3
+     },
+     {
+      "f": 1,
+      "escala": 1.1,
+      "opacidad": 0.7,
+      "rotacion_deg": -8
+     },
+     {
+      "f": 2,
+      "escala": 1.03,
+      "opacidad": 0.95,
+      "rotacion_deg": -5
+     },
+     {
+      "f": 3,
+      "que_cambia": "asentada (f1640)",
+      "escala": 1.0,
+      "opacidad": 1,
+      "rotacion_deg": -4
+     }
+    ],
+    "permanencia": {
+     "f": "≈40 f (hasta el corte)",
+     "movimiento": "ninguno"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco (sale con el plano)"
+     }
+    ],
+    "variantes": [
+     {
+      "nombre": "«prompting» sobre el presentador",
+      "f": "f17781–f17784 entra desde la izquierda girada ≈−8° → −4° (4 f); sale en f17819 con el corte del punch-in",
+      "fuente": "detalle/j48_pres951.jpg"
+     }
+    ]
+   },
+   "curva": "ease-out 3–4 f (escala 1,2→1, giro −10°→−4°, opacidad 0,3→1): 'cae' sobre el plano",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 27,
+   "posicion": "arriba-izquierda: x 84–518, y 297–590 (el presentador queda centrado a su derecha)",
+   "colores_hex": [
+    "#eee4d8",
+    "#8a7a6a",
+    "#23181b"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 16px rgba(0,0,0,.4)",
+   "borde": "no",
+   "radio_esquina_px": 3,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "la palabra clave: «so I wrote a master prompt» (00:54.9)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh al entrar la tarjeta sobre el presentador",
+    "f": "f2603 (01:26.78)",
+    "confirmado_en": "sfx_hoja_00 #20",
+    "respecto_voz_db": -15.3
+   },
+   "por_minuto": 0.61,
+   "conteo": {
+    "n": 7,
+    "por_minuto": 0.61,
+    "tiempos": [
+     "00:55.0",
+     "01:27.0",
+     "06:24.0",
+     "08:14.0",
+     "09:53.0",
+     "10:58.0",
+     "11:06.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:54.57 master prompt",
+    "06:24.0 50 credits a day",
+    "08:14.0 Sadaltager?"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:54.50",
+    "fin": "00:55.90",
+    "por_que": "entrada completa en 4 f sobre el presentador"
+   },
+   "medido_1f": [
+    "detalle/j15_pres_tarjeta.jpg (f1625–f1660)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PresenterCard kicker title rot=-4>",
+    "props": {
+     "x": 84,
+     "y": 297,
+     "w": 434,
+     "h": 293,
+     "kicker": "Inter 700 uppercase 18px tracking .18em"
+    },
+    "duraciones_f": 4,
+    "curva": "interpolate(f,[0,4],[0,1],{easing:Easing.out(Easing.cubic)}) → scale 1.2→1, rotate −10→−4, opacity .3→1, blur 3→0",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A17",
+   "nombre": "Cámara virtual sobre la mesa (zoom y paneo a la zona de la que habla)",
+   "que_es": "Toda la mesa es un plano 2D grande y la 'cámara' se mueve sobre él: entra a la línea de una captura, sube a otra gráfica, se aleja para dejar sitio a una hoja nueva y mantiene una deriva lenta en casi todos los planos. Es el motor del dinamismo: sustituye a los cortes.",
+   "capas_atras_adelante": [
+    "toda la composición (papel + hojas + gráficos) se escala y traslada junta"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "paneo+zoom de lectura: arranca suave (f4422)",
+      "escala": 1.0
+     },
+     {
+      "f": 3,
+      "escala": 1.04,
+      "y_px": "−30"
+     },
+     {
+      "f": 6,
+      "escala": 1.12,
+      "y_px": "−110"
+     },
+     {
+      "f": 9,
+      "que_cambia": "para (f4431)",
+      "escala": 1.15,
+      "y_px": "−140"
+     }
+    ],
+    "permanencia": {
+     "f": "deriva lenta entre movimientos",
+     "movimiento": "zoom lento a ojo: tarjetas del gancho 790→870 px de alto en 4 s (×1,10, ≈2,5 %/s); «free» ×1→≈0,9 en 2 s (zoom-out); cita «Ask me ONE…» ×1→×1,55 en ≈10 f ease-out y luego ≈1 %/s"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "no hay salida: el siguiente movimiento o un corte"
+     }
+    ],
+    "variantes": [
+     {
+      "nombre": "entrar a una línea",
+      "f": "f749–f754",
+      "escala": "×1,0→×1,6",
+      "curva": "ease-out 6 f"
+     },
+     {
+      "nombre": "alejarse para dejar sitio",
+      "f": "f661–f664",
+      "escala": "×1,0→×0,75 + sube ≈200 px",
+      "curva": "ease-out 4 f, a la vez que cae la hoja"
+     },
+     {
+      "nombre": "saltar a otra gráfica",
+      "f": "f914–f917",
+      "escala": "×0,5→×1 + paneo vertical ≈500 px",
+      "curva": "ease-in-out 3–4 f"
+     }
+    ]
+   },
+   "curva": "ease-in-out 9 f para lecturas; ease-out 4–6 f para golpes; deriva lineal 1–2,5 %/s",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "—",
+   "colores_hex": [],
+   "degradados": "no",
+   "sombra": "—",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "—",
+   "disparador": {
+    "palabra": "el dato que va a leer o la siguiente idea",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 9.79,
+   "conteo": {
+    "n": 113,
+    "por_minuto": 9.79,
+    "metodo": "ECC afín entre fotogramas a 10 fps (detalle/camara.json, camara.py), fuera de los tramos de presentador y de cortes; movimientos ≥0,3 s con escala 0,75–1,8",
+    "zoom_in": {
+     "n": 68,
+     "escala_mediana": 1.1,
+     "p10_p90": [
+      1.04,
+      1.46
+     ],
+     "dur_mediana_s": 0.5
+    },
+    "zoom_out": {
+     "n": 15,
+     "escala_mediana": 0.89,
+     "p10_p90": [
+      0.81,
+      0.95
+     ],
+     "dur_mediana_s": 0.4
+    },
+    "paneo": {
+     "n": 30,
+     "dur_mediana_s": 0.35
+    },
+    "deriva_lenta_pct_tiempo": 19.7
+   },
+   "ejemplos": [
+    "00:14.07 sube al pop-up More info",
+    "00:24.97 entra a $0.03 to $0.44",
+    "00:30.47 sube a la ecuación"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:14.00",
+    "fin": "00:14.50",
+    "por_que": "paneo+zoom limpio de 9 f"
+   },
+   "medido_1f": [
+    "detalle/j44_camara.jpg (f4422–f4435)",
+    "detalle/j08_resaltado.jpg (f746–f757)",
+    "detalle/j07_ecuacion.jpg (f661–f664)",
+    "detalle/j11_contador.jpg (f914–f917)",
+    "detalle/j24_cita.jpg (zoom tras la entrada f3974–f3981)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<DeskCamera keyframes=[{f,scale,x,y,ease}]> envolviendo toda la composición",
+    "props": {
+     "deriva": "scale += 0.01–0.025/s"
+    },
+    "duraciones_f": {
+     "lectura": 9,
+     "golpe": "4–6"
+    },
+    "curva": "interpolate con Easing.inOut(Easing.cubic) (lectura) / Easing.out(Easing.cubic) (golpe)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A18",
+   "nombre": "Tarjetas-ficha con antetítulo (pasos, ajustes, opciones)",
+   "que_es": "Fichas rectangulares de cartulina blanca (a veces rayadas como ficha de índice) con un antetítulo diminuto en versalitas («STEP 1», «MODE», «INPUT», «MODEL», «QUALITY», «RATIO», «OUTPUTS», «CREDITS / DAY») y la palabra en Fraunces negra («length», «Video», «Ingredients», «9:16», «720p», «30 sec»). Construyen listas de pasos o los ajustes de la herramienta antes de enseñar la captura; luego se marcan con check azul (A35).",
+   "capas_atras_adelante": [
+    "sombra",
+    "ficha #faf8f4 (rayas azules finas y línea roja si es ficha de índice)",
+    "antetítulo #8a7a6a",
+    "palabra #1a1816"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "variante A (lista de pasos): entra desde abajo girada (f3649)",
+      "y_px": "+300",
+      "rotacion_deg": -4
+     },
+     {
+      "f": 2,
+      "y_px": "+80",
+      "rotacion_deg": -2
+     },
+     {
+      "f": 4,
+      "que_cambia": "asentada (f3653)",
+      "y_px": 0,
+      "rotacion_deg": -1
+     },
+     {
+      "f": 0,
+      "que_cambia": "variante B (ajustes): pop de escala desde un punto (f10525)",
+      "escala": 0.05
+     },
+     {
+      "f": 3,
+      "escala": 0.8
+     },
+     {
+      "f": 4,
+      "que_cambia": "exceso",
+      "escala": 1.12
+     },
+     {
+      "f": 6,
+      "que_cambia": "asentada (f10531)",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": "2–8 s, se van sumando",
+     "movimiento": "zoom-out lento de cámara (×1→0,85 en 10 f) cuando entran más"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a la captura correspondiente"
+     }
+    ]
+   },
+   "curva": "A: ease-out 5 f; B: spring 6 f con ≈12 % de exceso",
+   "stagger_f": "9 f (A, va con la palabra) / 4 f (B)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "7–9 (fichas de ≈80–100 px de alto) en rejilla de 2–3 columnas",
+   "posicion": "rejilla arriba-izquierda → derecha, filas de 2–3",
+   "colores_hex": [
+    "#faf8f4",
+    "#8a7a6a",
+    "#1a1816",
+    "#cfd8e8 (rayas)",
+    "#e2a39c (línea roja de ficha)"
+   ],
+   "degradados": "no",
+   "sombra": "0 3px 8px rgba(0,0,0,.18)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "sans grotesca 700 en versalitas espaciadas (tipo Inter/Montserrat 700, tracking +18 %) para antetítulos",
+      0
+     ],
+     [
+      "Fraunces 900 Italic para la palabra",
+      0.9
+     ]
+    ],
+    "peso": "700/900",
+    "tracking": "+18 % antetítulo",
+    "mayusculas": "antetítulo sí; palabra en minúsculas",
+    "juicio": "sistema de 2 niveles: kicker diminuto marrón-gris #8a7a6a + palabra Fraunces negra"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "cada paso/ajuste al nombrarlo («how long» → length; «video» → Video; «ingredients» → Ingredients)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.95,
+   "conteo": {
+    "n": 11,
+    "por_minuto": 0.95,
+    "tiempos": [
+     "02:02.0",
+     "02:19.0",
+     "02:29.0",
+     "04:24.0",
+     "04:57.0",
+     "05:15.0",
+     "05:51.0",
+     "06:00.0",
+     "07:53.0",
+     "08:00.0",
+     "10:00.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "02:01.63 STEP 1 length",
+    "05:50.83 MODE Video / INPUT Ingredients",
+    "02:19.0 30 / 45 / 60 sec"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:01.60",
+    "fin": "02:03.70",
+    "por_que": "lista de 5 pasos que se construye"
+   },
+   "medido_1f": [
+    "detalle/j23_pasos.jpg (f3636–f3671)",
+    "detalle/j31_chips.jpg (f10524–f10547)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ChipCard kicker word lined? enter='slide|pop'>",
+    "props": {
+     "w": "≈260 px",
+     "h": "≈90 px"
+    },
+    "duraciones_f": {
+     "slide": 5,
+     "pop": 6
+    },
+    "curva": "slide: Easing.out(Easing.cubic); pop: spring({damping:10,stiffness:200,mass:0.5})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A19",
+   "nombre": "Tarjeta-cita con antetítulo (lo que dice el prompt / la regla)",
+   "que_es": "Tarjeta horizontal blanca con cinta, antetítulo en versalitas («FROM THE MASTER PROMPT», «THE PROMPT'S RULE», «HOW OUR STORY OPENS») y una frase citada en Fraunces cursiva negra con la palabra clave en rojo (o la frase de la captura en sans negra). Entra con fundido+desenfoque y la cámara se le acerca; después se marca la palabra clave con círculo (A06) o resaltado (A20).",
+   "capas_atras_adelante": [
+    "sombra",
+    "tarjeta #faf8f4 + cinta",
+    "antetítulo #8a7a6a",
+    "frase #1a1816 con palabra clave #cf342f"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "texto fantasma sin tarjeta (f3972)",
+      "opacidad": 0.1,
+      "blur_px": 6,
+      "escala": 0.9
+     },
+     {
+      "f": 1,
+      "que_cambia": "tarjeta a media opacidad",
+      "opacidad": 0.5,
+      "blur_px": 2,
+      "escala": 0.95
+     },
+     {
+      "f": 2,
+      "que_cambia": "nítida (f3974)",
+      "opacidad": 1,
+      "escala": 1.0
+     },
+     {
+      "f": 3,
+      "que_cambia": "la cámara se acerca ease-out",
+      "escala": 1.3
+     },
+     {
+      "f": 9,
+      "escala": 1.55
+     }
+    ],
+    "permanencia": {
+     "f": "≈70 f",
+     "movimiento": "zoom lento ≈1 %/s; círculo rojo sobre «ONE» en f3997–f4004"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte a papel vacío (f4045) y sube la captura siguiente desde abajo en 3 f"
+     }
+    ],
+    "variante": "«HOW OUR STORY OPENS»: entra deslizando desde arriba-derecha 4 f (f6303–f6307) y lleva el texto en sans negra 600"
+   },
+   "curva": "fundido+desenfoque 3 f + zoom de cámara ease-out ≈10 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "10–14 al entrar; 25 tras el zoom",
+   "posicion": "centrada",
+   "colores_hex": [
+    "#faf8f4",
+    "#8a7a6a",
+    "#1a1816",
+    "#cf342f"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 18px rgba(0,0,0,.2)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "sans grotesca 700 en versalitas espaciadas (tipo Inter/Montserrat 700, tracking +18 %) para antetítulos",
+      0
+     ],
+     [
+      "Fraunces 900 Italic para la palabra",
+      0.9
+     ]
+    ],
+    "peso": "700/900",
+    "tracking": "+18 % antetítulo",
+    "mayusculas": "antetítulo sí; palabra en minúsculas",
+    "juicio": "sistema de 2 niveles: kicker diminuto marrón-gris #8a7a6a + palabra Fraunces negra"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«by asking us one question at a time» (02:12.4)",
+    "adelanto_ms": -150
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.61,
+   "conteo": {
+    "n": 7,
+    "por_minuto": 0.61,
+    "tiempos": [
+     "02:12.0",
+     "02:57.0",
+     "03:30.0",
+     "05:20.0",
+     "06:32.0",
+     "06:58.0",
+     "09:34.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "02:12.40 Ask me ONE question at a time",
+    "02:56.0 THE PROMPT'S RULE",
+    "03:30.10 HOW OUR STORY OPENS"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:12.35",
+    "fin": "02:14.70",
+    "por_que": "entrada, zoom y círculo"
+   },
+   "medido_1f": [
+    "detalle/j24_cita.jpg (f3969–f3986)",
+    "detalle/j24b_cita_one.jpg (f3987–f4010)",
+    "detalle/j27_karaoke.jpg (variante f6300–f6341)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<QuoteCard kicker quote highlightWord>",
+    "props": {},
+    "duraciones_f": {
+     "entrada": 3,
+     "zoom": 10
+    },
+    "curva": "opacity/blur interpolate 3 f + DeskCamera Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A20",
+   "nombre": "Resaltado amarillo karaoke (sigue la lectura letra a letra)",
+   "que_es": "Sobre una frase en tarjeta (o la transcripción del TTS) el resaltador amarillo avanza a la velocidad a la que se lee la frase, letra a letra, como karaoke; a mitad se dibuja un círculo rojo en la cifra.",
+   "capas_atras_adelante": [
+    "tarjeta",
+    "resalte amarillo",
+    "texto"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "cubre «A» (f6352)"
+     },
+     {
+      "f": 5,
+      "que_cambia": "«A golf»"
+     },
+     {
+      "f": 10,
+      "que_cambia": "«A golfer ham»"
+     },
+     {
+      "f": 14,
+      "que_cambia": "«A golfer hammers» (f6366)"
+     },
+     {
+      "f": 26,
+      "que_cambia": "círculo rojo alrededor de «327» se dibuja en 8 f (f6378–f6385)"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el corte",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "se va con la tarjeta"
+     }
+    ]
+   },
+   "curva": "lineal ≈1 carácter/f (≈30 car/s, la velocidad de la lectura)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "alto de línea",
+   "posicion": "sobre el texto",
+   "colores_hex": [
+    "#f3dc6b aprox.",
+    "#cf342f (círculo)"
+   ],
+   "degradados": "no",
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "tarjeta A19 o tarjeta de voz A32",
+   "disparador": {
+    "palabra": "lee la frase en voz alta («listen to how it opens: a golfer hammers…», 03:30.9)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.17,
+   "conteo": {
+    "n": 2,
+    "por_minuto": 0.17,
+    "tiempos": [
+     "03:32.0",
+     "08:20.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "03:31.73 A golfer hammers 327 dents…",
+    "08:20.5 transcripción del TTS (palabras en negro y amarillo según suenan)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:31.70",
+    "fin": "03:34.00",
+    "por_que": "resaltado letra a letra + círculo en la cifra"
+   },
+   "medido_1f": [
+    "detalle/j27b_karaoke.jpg (f6345–f6389)",
+    "detalle/j35c_onda.jpg (f15030–f15077)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<KaraokeHighlight text charsPerFrame=1>",
+    "props": {},
+    "duraciones_f": "len(text)",
+    "curva": "interpolate lineal del ancho por carácter",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A21",
+   "nombre": "Ficha de índice rayada con sello TRUE y garabato que se dibuja",
+   "que_es": "Ficha de índice (rayas azules, línea roja arriba) que sube desde abajo; salta un sello rojo «TRUE» en la esquina, aparece el titular en Fraunces y debajo se dibuja a mano un garabato explicativo (pelota con hoyuelos + trayectoria + bandera; monigote golpeando; árbol y cámara).",
+   "capas_atras_adelante": [
+    "sombra",
+    "ficha #fbfaf6 con rayas #d6deea y línea #e6a29a",
+    "sello rojo (A22)",
+    "titular #1a1816",
+    "garabato negro 3 px + detalles rojos"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "papel vacío (f5900)"
+     },
+     {
+      "f": 1,
+      "que_cambia": "la ficha asoma por abajo girada",
+      "y_px": "+420",
+      "rotacion_deg": -3
+     },
+     {
+      "f": 3,
+      "que_cambia": "asentada (f5903)",
+      "y_px": 0,
+      "rotacion_deg": -1
+     },
+     {
+      "f": 5,
+      "que_cambia": "sello TRUE salta (f5905–f5908)"
+     },
+     {
+      "f": 7,
+      "que_cambia": "titular fantasma (opacidad 0,5)"
+     },
+     {
+      "f": 8,
+      "que_cambia": "titular nítido (f5908)"
+     },
+     {
+      "f": 82,
+      "que_cambia": "empieza la trayectoria desde la pelota (f5982)"
+     },
+     {
+      "f": 95,
+      "que_cambia": "trayectoria completa (f5995)"
+     },
+     {
+      "f": 96,
+      "que_cambia": "bandera roja de golpe (f5996)"
+     }
+    ],
+    "permanencia": {
+     "f": "≈4 s",
+     "movimiento": "zoom lento"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco"
+     }
+    ]
+   },
+   "curva": "ficha ease-out 3 f; titular fundido 2 f; garabato lineal 14 f (≈40 px/f)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "ficha 33 (≈360 px)",
+   "posicion": "centro-izquierda; a veces junto a una tarjeta-foto",
+   "colores_hex": [
+    "#fbfaf6",
+    "#d6deea",
+    "#e6a29a",
+    "#1a1816",
+    "#cf342f"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 16px rgba(0,0,0,.2)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«golfers really did find out that dented balls fly farther» (03:16.6) → garabato en «fly farther»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh suave al caer la ficha en blanco",
+    "f": "03:16.78",
+    "confirmado_en": "sfx_hoja_01 #42",
+    "respecto_voz_db": -23.7
+   },
+   "por_minuto": 0.87,
+   "conteo": {
+    "n": 10,
+    "por_minuto": 0.87,
+    "tiempos": [
+     "02:43.0",
+     "02:45.0",
+     "02:47.0",
+     "02:49.0",
+     "03:06.0",
+     "03:17.0",
+     "09:26.0",
+     "09:37.0",
+     "09:47.0",
+     "10:32.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "03:16.67 TRUE Dented balls fly farther",
+    "09:26.0 the ball flies over the tree",
+    "09:47.5 + he takes out his own club"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:16.60",
+    "fin": "03:20.00",
+    "por_que": "ficha + sello + titular + trayectoria"
+   },
+   "medido_1f": [
+    "detalle/j26_true.jpg (f5897–f5911)",
+    "detalle/j26b_doodle.jpg (f5970–f6029)",
+    "detalle/j25b_idea_sel.jpg (garabato de pelota f4898–f4904)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<IndexCard stamp title doodlePath>",
+    "props": {},
+    "duraciones_f": {
+     "ficha": 3,
+     "sello": 4,
+     "garabato": 14
+    },
+    "curva": "evolvePath lineal para el garabato",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "garabatos vectoriales a mano propios"
+   }
+  },
+  {
+   "id": "A22",
+   "nombre": "Sello o etiqueta roja (TRUE, made up, same, paid, after, SHOT 7, 4–6 s)",
+   "que_es": "Rectángulo rojo con texto blanco en Fraunces cursiva que salta girado sobre una ficha o tarjeta-foto para clasificarla (verdadero/inventado, igual, de pago, después, nº de plano, duración).",
+   "capas_atras_adelante": [
+    "tarjeta",
+    "sello #cf342f con sombra corta",
+    "texto #ffffff"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "punto (f5905)",
+      "escala": 0.15,
+      "rotacion_deg": -8
+     },
+     {
+      "f": 1,
+      "escala": 0.6
+     },
+     {
+      "f": 2,
+      "escala": 1.08
+     },
+     {
+      "f": 3,
+      "que_cambia": "asentado (f5908)",
+      "escala": 1.0,
+      "rotacion_deg": -6
+     }
+    ],
+    "permanencia": {
+     "f": "lo que dure la tarjeta",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "con la tarjeta"
+     }
+    ]
+   },
+   "curva": "pop 3–4 f con ≈8 % de exceso",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "4–6 (≈50–65 px)",
+   "posicion": "esquina superior izquierda de la ficha o borde inferior de la tarjeta-foto, solapando",
+   "colores_hex": [
+    "#cf342f",
+    "#ffffff"
+   ],
+   "degradados": "no",
+   "sombra": "0 2px 6px rgba(0,0,0,.3)",
+   "borde": null,
+   "radio_esquina_px": 3,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "ficha/tarjeta",
+   "disparador": {
+    "palabra": "«true» / «made up» / «same» al decirlo",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 1.13,
+   "conteo": {
+    "n": 13,
+    "por_minuto": 1.13,
+    "tiempos": [
+     "00:07.0",
+     "02:43.0",
+     "02:56.0",
+     "03:17.0",
+     "03:25.0",
+     "04:43.0",
+     "04:51.0",
+     "05:43.0",
+     "07:23.0",
+     "08:00.0",
+     "10:08.0",
+     "10:20.0",
+     "10:28.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "00:07.0 same",
+    "03:16.83 TRUE",
+    "03:25.0 made up"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:16.80",
+    "fin": "03:17.00",
+    "por_que": "pop del sello TRUE"
+   },
+   "medido_1f": [
+    "detalle/j26_true.jpg (f5905–f5908)",
+    "detalle/j01b_tarjetas_out.jpg (same ya puesto)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<Stamp text rot=-6>",
+    "props": {
+     "bg": "#cf342f"
+    },
+    "duraciones_f": 3,
+    "curva": "spring({damping:12,stiffness:260,mass:0.4})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A23",
+   "nombre": "Rejilla de fichas que vuelan en cascada + selección de una",
+   "que_es": "Las 10 ideas de ChatGPT como fichas de índice numeradas (nº rojo + título en Fraunces) que llegan volando desde abajo una tras otra hasta formar una rejilla 5×2; luego todas reciben su sello TRUE; al elegir una, las demás se apagan de golpe y la elegida crece hacia el centro mientras entra una tarjeta-foto y se dibuja su garabato.",
+   "capas_atras_adelante": [
+    "fichas atenuadas (opacidad 0,35)",
+    "ficha elegida con sombra",
+    "tarjeta-foto A02",
+    "garabato"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "ficha 1 asoma abajo-izquierda (f4821)"
+     },
+     {
+      "f": 2,
+      "que_cambia": "ficha 1 en su sitio; entra la 2"
+     },
+     {
+      "f": 16,
+      "que_cambia": "entra la 10 (f4837)"
+     },
+     {
+      "f": 19,
+      "que_cambia": "rejilla completa (f4840)"
+     }
+    ],
+    "seleccion": [
+     {
+      "f": "f4891",
+      "que_cambia": "las otras 9 bajan a opacidad ≈0,35 en 1 f"
+     },
+     {
+      "f": "f4892",
+      "que_cambia": "la 1 empieza a crecer y viajar al centro-izquierda",
+      "escala": 1.0
+     },
+     {
+      "f": "f4895",
+      "escala": 1.7,
+      "que_cambia": "entra la tarjeta-foto por la derecha"
+     },
+     {
+      "f": "f4898",
+      "que_cambia": "asentada",
+      "escala": 2.2
+     }
+    ],
+    "permanencia": {
+     "f": "≈2 s por idea",
+     "movimiento": "cambia de idea elegida con cada nombre (1, 2, 5, 8)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la captura"
+     }
+    ]
+   },
+   "curva": "cada ficha ease-out 4 f; stagger 2 f; selección ease-out 6 f",
+   "stagger_f": 2,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "ficha 13 en rejilla; 30 elegida",
+   "posicion": "rejilla 5×2 centrada (x 60–1860, y 180–700)",
+   "colores_hex": [
+    "#fbfaf6",
+    "#cf342f",
+    "#1a1816"
+   ],
+   "degradados": "no",
+   "sombra": "0 3px 8px rgba(0,0,0,.18)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«it has given us 10 ideas» (02:38.0) → rejilla; «the dented ball…» → selección",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "por_minuto": 0.09,
+    "tiempos": [
+     "02:40.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "02:40.70 rejilla 10 ideas",
+    "02:43.03 selección idea 1",
+    "02:48.0 idea 5"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:40.60",
+    "fin": "02:43.40",
+    "por_que": "cascada de 10 fichas y selección"
+   },
+   "medido_1f": [
+    "detalle/j25_ideas.jpg (f4818–f4844)",
+    "detalle/j25c_true_grid.jpg (f4860–f4886)",
+    "detalle/j25b_idea_sel.jpg (f4887–f4904)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CardGrid items stagger=2 selected>",
+    "props": {
+     "cols": 5,
+     "rows": 2
+    },
+    "duraciones_f": {
+     "vuelo": 4,
+     "seleccion": 6
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A24",
+   "nombre": "Baldosa de logo de app que salta con muelle",
+   "que_es": "Icono de app en baldosa cuadrada redondeada (blanca, o del color de la marca) con el nombre debajo (ChatGPT, Flow, AI Studio, CapCut, Claude Code, Higgsfield, el diamante de pago) que aparece con un muelle marcado, sobre la mesa o sobre el presentador; si la herramienta NO se usa se tacha con X roja (A12).",
+   "capas_atras_adelante": [
+    "sombra",
+    "baldosa (radio ≈22 % del lado)",
+    "logo",
+    "nombre en sans 700"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "punto (f2443)",
+      "escala": 0.1,
+      "rotacion_deg": -12
+     },
+     {
+      "f": 2,
+      "escala": 0.55
+     },
+     {
+      "f": 3,
+      "escala": 0.85
+     },
+     {
+      "f": 4,
+      "que_cambia": "exceso máximo (f2447–f2448)",
+      "escala": 1.1
+     },
+     {
+      "f": 7,
+      "escala": 0.98
+     },
+     {
+      "f": 9,
+      "que_cambia": "asentada (f2452)",
+      "escala": 1.0,
+      "rotacion_deg": -6
+     }
+    ],
+    "permanencia": {
+     "f": "1–3 s",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte; sobre la mesa a veces la baldosa se queda y se le escribe una palabra slam debajo (A04 «chatbot»)"
+     }
+    ]
+   },
+   "curva": "spring con ≈10–12 % de exceso, asienta en ≈9 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "11–20 (≈120–215 px)",
+   "posicion": "sobre el presentador: arriba-derecha y abajo-derecha en diagonal; en la mesa: centrada o junto a la captura",
+   "colores_hex": [
+    "#f7f3ec (baldosa)",
+    "#d97757 (Claude)",
+    "#c8f03c (Higgsfield)",
+    "#7a5cf0 (diamante)"
+   ],
+   "degradados": "no",
+   "sombra": "0 8px 18px rgba(0,0,0,.35)",
+   "borde": null,
+   "radio_esquina_px": "≈26 % del lado",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "juicio": "nombre en sans redonda 700 (tipo SF Pro Rounded / Nunito 800)"
+   },
+   "fondo": "presentador o A01",
+   "disparador": {
+    "palabra": "el nombre de la herramienta («Claude code», «Higgs field», «chat gpt»)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 1.21,
+   "conteo": {
+    "n": 14,
+    "por_minuto": 1.21,
+    "tiempos": [
+     "01:21.0",
+     "01:34.0",
+     "01:38.0",
+     "03:50.0",
+     "04:17.0",
+     "04:22.0",
+     "05:03.0",
+     "06:30.0",
+     "07:42.0",
+     "07:47.0",
+     "07:52.0",
+     "08:30.0",
+     "09:18.0",
+     "10:27.0"
+    ],
+    "metodo": "censo a 1 s (detalle/s1_00–11.jpg), cada aparición nueva"
+   },
+   "ejemplos": [
+    "01:21.43 Claude Code (luego X)",
+    "01:22.30 Higgsfield (luego X)",
+    "01:34.0 ChatGPT"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:21.40",
+    "fin": "01:22.70",
+    "por_que": "dos baldosas con muelle y X"
+   },
+   "medido_1f": [
+    "detalle/j16_xlogos.jpg (f2438–f2455)",
+    "detalle/j21_xlogo.jpg (f2454–f2480)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<AppTile logo name>",
+    "props": {},
+    "duraciones_f": 9,
+    "curva": "spring({damping:9,stiffness:180,mass:0.6})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "logos oficiales de las apps"
+   }
+  },
+  {
+   "id": "A25",
+   "nombre": "Collage-mapa de los 4 pasos y foco sobre uno",
+   "que_es": "Mapa del flujo como 4 miniaturas de captura en rejilla 2×2 con etiqueta Fraunces en la esquina («1. story», «2. animation», «3. voice», «4. edit»), a veces con flechas rojas entre ellas o el icono $ tachado en el centro. Vuelve cada vez que se cambia de paso: el paso actual se levanta y crece mientras los otros se oscurecen, y luego los otros salen y entra la palabra del paso (slam A04).",
+   "capas_atras_adelante": [
+    "4 hojas-captura pequeñas con cinta",
+    "etiquetas Fraunces sobre papel",
+    "velo gris sobre las no elegidas",
+    "icono $ prohibido o checks azules"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco al collage ya montado (01:17.9)"
+     }
+    ],
+    "foco": [
+     {
+      "f": "f2746",
+      "que_cambia": "«1. story» empieza a subir y crecer"
+     },
+     {
+      "f": "f2749",
+      "escala": 1.15,
+      "que_cambia": "las otras 3 se oscurecen (velo ≈30 %)"
+     },
+     {
+      "f": "f2752",
+      "que_cambia": "asentada arriba-centro",
+      "escala": 1.35
+     }
+    ],
+    "salida_de_las_demas": [
+     {
+      "f": "f2795",
+      "que_cambia": "las otras 3 se deslizan fuera hacia los lados y entra la palabra «chatbot» gigante"
+     },
+     {
+      "f": "f2798",
+      "que_cambia": "solo queda la elegida + palabra"
+     }
+    ],
+    "permanencia": {
+     "f": "2–4 s",
+     "movimiento": "deriva lenta"
+    }
+   },
+   "curva": "foco ease-out 6–7 f; salida de las demás ease-in 3–4 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cada miniatura ≈40; elegida 55",
+   "posicion": "rejilla 2×2 centrada",
+   "colores_hex": [
+    "#faf8f4",
+    "#0d0d0d",
+    "#1a1816",
+    "rgba(60,50,40,.3) (velo)"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 16px rgba(0,0,0,.25)",
+   "borde": null,
+   "radio_esquina_px": 4,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«the story, the animation, the voice and the edit» (01:15.2) y cada «now let's…» de cambio de paso",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh al volver el collage",
+    "f": "10:41.78",
+    "confirmado_en": "sfx_hoja_04 #107",
+    "respecto_voz_db": -14.5
+   },
+   "por_minuto": 0.78,
+   "conteo": {
+    "n": 9,
+    "tiempos": [
+     "01:17.9",
+     "01:29.0",
+     "02:10.0",
+     "03:45.0",
+     "05:01.0",
+     "07:45.5",
+     "08:27.8",
+     "10:42.0",
+     "10:51.0"
+    ],
+    "por_minuto": 0.78
+   },
+   "ejemplos": [
+    "01:17.90 presentación del flujo",
+    "01:31.53 foco en 1. story",
+    "08:28.0 checks azules en 3 pasos"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:31.50",
+    "fin": "01:33.30",
+    "por_que": "foco + salida + slam «chatbot»"
+   },
+   "medido_1f": [
+    "detalle/j19_zoom_paso.jpg (f2745–f2758)",
+    "detalle/j19b_zoom_paso.jpg (f2790–f2801)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<FlowMap steps=[…] focus={i}>",
+    "props": {},
+    "duraciones_f": {
+     "foco": 7,
+     "salida": 4
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A26",
+   "nombre": "Caja de comentario de YouTube con texto que se escribe y clic",
+   "que_es": "Réplica de la caja «Add a comment…» de YouTube (avatar gris, línea, botón Comment) que sube desde abajo; se escribe «PROMPT» letra a letra con cursor parpadeante, el botón se vuelve azul y entra un puntero que hace clic. CTA del lead magnet (el prompt).",
+   "capas_atras_adelante": [
+    "tarjeta blanca con sombra",
+    "avatar gris Ø≈26",
+    "texto tecleado negro 700",
+    "botón gris → azul #065fd4",
+    "puntero de ratón"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "asoma por abajo (f3463)",
+      "y_px": "+150",
+      "opacidad": 0.6
+     },
+     {
+      "f": 3,
+      "y_px": "+30"
+     },
+     {
+      "f": 6,
+      "que_cambia": "asentada (f3469)",
+      "y_px": 0
+     }
+    ],
+    "tecleo": [
+     {
+      "f": "f3484",
+      "que_cambia": "P"
+     },
+     {
+      "f": "f3486",
+      "que_cambia": "PR"
+     },
+     {
+      "f": "f3489",
+      "que_cambia": "PRO"
+     },
+     {
+      "f": "f3491",
+      "que_cambia": "PROM"
+     },
+     {
+      "f": "f3494",
+      "que_cambia": "PROMP"
+     },
+     {
+      "f": "f3496",
+      "que_cambia": "PROMPT y el botón pasa a azul"
+     }
+    ],
+    "clic": [
+     {
+      "f": "f3502",
+      "que_cambia": "entra el puntero por abajo-izquierda"
+     },
+     {
+      "f": "f3508",
+      "que_cambia": "sobre el botón"
+     },
+     {
+      "f": "f3509",
+      "que_cambia": "clic"
+     }
+    ],
+    "permanencia": {
+     "f": "≈2 s",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "aparece un check azul «sent to you!» (01:58) y corte"
+     }
+    ]
+   },
+   "curva": "subida ease-out 6 f; tecleo ≈2 f por letra (15 car/s); puntero ease-in-out 7 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "caja ≈7 (≈75 px)",
+   "posicion": "abajo-centro (y≈850–930); sobre el presentador abajo-izquierda (11:01)",
+   "colores_hex": [
+    "#ffffff",
+    "#065fd4",
+    "#0f0f0f",
+    "#e5e5e5"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 14px rgba(0,0,0,.2)",
+   "borde": null,
+   "radio_esquina_px": 10,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "juicio": "Roboto (la de YouTube), texto en mayúsculas 700"
+   },
+   "fondo": "A01 o presentador",
+   "disparador": {
+    "palabra": "«just comment prompt below» (01:55.7) / «leave a comment saying prompt» (11:00.9)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "tecleo (rayas verticales repetidas) mientras se escribe PROMPT",
+    "f": "01:56.46–01:56.77 y 11:01.40–11:01.65",
+    "confirmado_en": "sfx_hoja_01 #26 #27; 04 #111 #112",
+    "respecto_voz_db": "−17 a −22"
+   },
+   "por_minuto": 0.17,
+   "conteo": {
+    "n": 2,
+    "tiempos": [
+     "01:55.43",
+     "11:00.9"
+    ],
+    "por_minuto": 0.17
+   },
+   "ejemplos": [
+    "01:55.43 sobre la mesa",
+    "11:01.0 sobre el presentador"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:55.40",
+    "fin": "01:58.00",
+    "por_que": "subida, tecleo, botón azul y clic"
+   },
+   "medido_1f": [
+    "detalle/j40_comentario.jpg (f3462–f3509)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<YTCommentBox text='PROMPT' charEvery=2 click>",
+    "props": {},
+    "duraciones_f": {
+     "subida": 6,
+     "tecleo": 12,
+     "puntero": 7
+    },
+    "curva": "subida Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "réplica de la UI de YouTube"
+   }
+  },
+  {
+   "id": "A27",
+   "nombre": "Botón Subscribe de YouTube con puntero y clic",
+   "que_es": "Píldora roja «Subscribe» que salta con muelle sobre el presentador abajo-derecha; un puntero entra, hace clic y el botón cambia a gris «Subscribed ✓».",
+   "capas_atras_adelante": [
+    "presentador",
+    "píldora #cc0000 / #f2f2f2",
+    "texto blanco/negro 700",
+    "puntero"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "punto (f19934)",
+      "escala": 0.15
+     },
+     {
+      "f": 2,
+      "escala": 0.75
+     },
+     {
+      "f": 4,
+      "que_cambia": "exceso (f19938)",
+      "escala": 1.1
+     },
+     {
+      "f": 6,
+      "que_cambia": "asentado (f19940)",
+      "escala": 1.0
+     }
+    ],
+    "clic": [
+     {
+      "f": "f19940",
+      "que_cambia": "entra el puntero desde abajo-derecha"
+     },
+     {
+      "f": "f19944",
+      "que_cambia": "sobre el botón"
+     },
+     {
+      "f": "f19947",
+      "que_cambia": "clic"
+     },
+     {
+      "f": "f19948",
+      "que_cambia": "cambia a «Subscribed ✓» gris en 1 f"
+     }
+    ],
+    "permanencia": {
+     "f": "≈2 s",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la demo final (11:09.5)"
+     }
+    ]
+   },
+   "curva": "spring 6 f ≈10 % de exceso; puntero ease-out 4 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈6 (≈65 px)",
+   "posicion": "abajo-derecha del presentador (x≈1380–1620, y≈800–870)",
+   "colores_hex": [
+    "#cc0000",
+    "#ffffff",
+    "#f2f2f2",
+    "#0f0f0f"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 10px rgba(0,0,0,.35)",
+   "borde": null,
+   "radio_esquina_px": "píldora",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "juicio": "Roboto 700"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«don't forget to subscribe» (11:03.7)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "tiempos": [
+     "11:04.47"
+    ],
+    "por_minuto": 0.09
+   },
+   "ejemplos": [
+    "11:04.47 Subscribe → Subscribed"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "11:04.40",
+    "fin": "11:05.30",
+    "por_que": "único CTA de suscripción"
+   },
+   "medido_1f": [
+    "detalle/j39b_sub.jpg (f19929–f19958)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<YTSubscribe click>",
+    "props": {},
+    "duraciones_f": {
+     "pop": 6,
+     "puntero": 4
+    },
+    "curva": "spring({damping:10,stiffness:220,mass:0.5})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "réplica de la UI de YouTube"
+   }
+  },
+  {
+   "id": "A28",
+   "nombre": "Pila de fichas en blanco que se amontona (paso del tiempo)",
+   "que_es": "Para resumir una espera (ChatGPT escribiendo), fichas en blanco rayadas caen una tras otra desde abajo y se apilan en abanico en el centro mientras salta la etiqueta de salto de tiempo «2 minutes later» (A29).",
+   "capas_atras_adelante": [
+    "papel",
+    "fichas en blanco con rayas",
+    "etiqueta de tiempo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "papel vacío 4 f (f4634–f4637)"
+     },
+     {
+      "f": 4,
+      "que_cambia": "1.ª ficha asoma abajo (f4638)",
+      "rotacion_deg": -25
+     },
+     {
+      "f": 7,
+      "que_cambia": "posada en el centro",
+      "rotacion_deg": -20
+     },
+     {
+      "f": 8,
+      "que_cambia": "2.ª ficha"
+     },
+     {
+      "f": 11,
+      "que_cambia": "etiqueta «2 minutes later» (f4645)"
+     },
+     {
+      "f": 27,
+      "que_cambia": "≈6 fichas en abanico (f4661)"
+     }
+    ],
+    "permanencia": {
+     "f": "≈1 s",
+     "movimiento": "siguen cayendo"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la respuesta (captura)"
+     }
+    ]
+   },
+   "curva": "cada ficha ease-out ≈4 f, stagger 3–4 f, giro −25°→−10°",
+   "stagger_f": 4,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "ficha ≈22",
+   "posicion": "centro-izquierda; etiqueta arriba-derecha",
+   "colores_hex": [
+    "#fbfaf6",
+    "#d6deea"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 10px rgba(0,0,0,.18)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "tras «click send» (02:34.5), mientras ChatGPT 'piensa'",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "tiempos": [
+     "02:34.60"
+    ],
+    "por_minuto": 0.09
+   },
+   "ejemplos": [
+    "02:34.60 2 minutes later"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:34.50",
+    "fin": "02:36.20",
+    "por_que": "única pila"
+   },
+   "medido_1f": [
+    "detalle/j28_pila.jpg (f4632–f4661)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PaperStack count=8 stagger=4>",
+    "props": {},
+    "duraciones_f": {
+     "ficha": 4,
+     "stagger": 4
+    },
+    "curva": "Easing.out(Easing.quad)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A29",
+   "nombre": "Etiqueta de salto de tiempo («a minute later», «2 minutes later»)",
+   "que_es": "Pequeña tira de papel con un icono azul de avance rápido (⏩ en cuadrado) y el texto en Fraunces cursiva, que salta en una esquina libre para indicar que se ha recortado una espera (generación de imagen o vídeo).",
+   "capas_atras_adelante": [
+    "tira #f3ede2 con sombra",
+    "icono ⏩ blanco en cuadrado azul #3b6fd8",
+    "texto #1a1816"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "línea diminuta (f5714)",
+      "escala": 0.1
+     },
+     {
+      "f": 1,
+      "escala": 0.5
+     },
+     {
+      "f": 2,
+      "escala": 0.9
+     },
+     {
+      "f": 3,
+      "que_cambia": "asentada (f5717)",
+      "escala": 1.0,
+      "rotacion_deg": -3
+     }
+    ],
+    "permanencia": {
+     "f": "≈1,5 s",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte"
+     }
+    ]
+   },
+   "curva": "pop 3–4 f casi sin exceso",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈4 (≈45 px)",
+   "posicion": "arriba-derecha o junto a la tarjeta (x≈1550–1850, y≈100–300)",
+   "colores_hex": [
+    "#f3ede2",
+    "#3b6fd8",
+    "#1a1816"
+   ],
+   "degradados": "no",
+   "sombra": "0 2px 5px rgba(0,0,0,.2)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "justo después de «click generate/send» al saltar la espera",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "tono agudo corto (raya horizontal fina) con «a minute later»; whoosh en 06:37.85",
+    "f": "03:12.17 / 03:12.71; 06:37.85",
+    "confirmado_en": "sfx_hoja_01 #40 #41; 03 #73",
+    "respecto_voz_db": "−17 a −21"
+   },
+   "por_minuto": 0.61,
+   "conteo": {
+    "n": 7,
+    "tiempos": [
+     "02:34.83",
+     "03:10.5",
+     "04:22.0",
+     "05:22.5",
+     "06:38.0",
+     "09:29.5",
+     "09:31.0"
+    ],
+    "por_minuto": 0.61
+   },
+   "ejemplos": [
+    "03:10.47 a minute later",
+    "02:34.83 2 minutes later",
+    "05:22.5 a minute later (sobre panel oscuro)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:10.40",
+    "fin": "03:10.70",
+    "por_que": "pop de la etiqueta"
+   },
+   "medido_1f": [
+    "detalle/j41_later.jpg (f5697–f5726)",
+    "detalle/j28_pila.jpg (f4643–f4645)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<TimeSkip text>",
+    "props": {},
+    "duraciones_f": 4,
+    "curva": "spring({damping:16,stiffness:240})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "icono ⏩ (emoji o SF Symbol)"
+   }
+  },
+  {
+   "id": "A30",
+   "nombre": "Teclas de teclado del atajo (⌘ + ⇧ + 4)",
+   "que_es": "Rótulo «Mac» / «Windows» en Fraunces y, a su lado, teclas blancas con sombra (símbolo grande + nombre pequeño debajo) que saltan una a una separadas por «+», al ritmo con que dice el atajo.",
+   "capas_atras_adelante": [
+    "papel",
+    "tecla blanca con sombra inferior",
+    "símbolo negro",
+    "nombre gris"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "'+' y punto de la tecla (f7472)",
+      "escala": 0.1
+     },
+     {
+      "f": 2,
+      "escala": 0.8
+     },
+     {
+      "f": 4,
+      "que_cambia": "exceso (f7476)",
+      "escala": 1.12
+     },
+     {
+      "f": 7,
+      "que_cambia": "asentada (f7479)",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": "≈3 s",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte"
+     }
+    ]
+   },
+   "curva": "spring 7 f con ≈12 % de exceso; stagger = palabra («command» f≈7445, «shift» f7472, «4» f≈7490)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈8 (≈85 px)",
+   "posicion": "fila arriba a la derecha de «Mac» (y≈200–300); «Windows» debajo",
+   "colores_hex": [
+    "#ffffff",
+    "#1a1816",
+    "#8a8a8a"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 0 #d8d2c8 + 0 6px 12px rgba(0,0,0,.15)",
+   "borde": null,
+   "radio_esquina_px": 12,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "juicio": "símbolos ⌘ ⇧ y número en sans 700; nombre en sans 500 diminuto"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«command shift 4» (04:07.8–04:09.8) / «windows shift S»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "tiempos": [
+     "04:08.0"
+    ],
+    "por_minuto": 0.09
+   },
+   "ejemplos": [
+    "04:08.0 Mac ⌘ + ⇧ + 4",
+    "04:10.5 Windows ⊞ + …"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:08.00",
+    "fin": "04:12.00",
+    "por_que": "teclas al ritmo del atajo"
+   },
+   "medido_1f": [
+    "detalle/j29b_teclas.jpg (f7446–f7484)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<KeyCombo keys=['⌘','⇧','4']>",
+    "props": {},
+    "duraciones_f": 7,
+    "curva": "spring({damping:10,stiffness:200,mass:0.5})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "símbolos de teclado (SF Symbols)"
+   }
+  },
+  {
+   "id": "A31",
+   "nombre": "Flash de captura de pantalla",
+   "que_es": "Para 'hacer la captura' del short, la hoja con el vídeo se cubre de un velo crema-blanco que sube y baja (como el destello de la captura de macOS) y luego corta a papel vacío.",
+   "capas_atras_adelante": [
+    "hoja con el vídeo",
+    "velo #fff3df"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "empieza el velo (f7418)",
+      "opacidad": 0.2
+     },
+     {
+      "f": 4,
+      "opacidad": 0.6
+     },
+     {
+      "f": 8,
+      "que_cambia": "máximo (f7426)",
+      "opacidad": 0.8
+     }
+    ],
+    "permanencia": {
+     "f": "—",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "baja (f7427–f7431)",
+      "opacidad": 0.2
+     },
+     {
+      "f": 6,
+      "que_cambia": "corte a papel vacío (f7433)"
+     }
+    ]
+   },
+   "curva": "ease-in-out 8 f subida + 5 f bajada",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "sobre la hoja",
+   "colores_hex": [
+    "#fff3df"
+   ],
+   "degradados": "no",
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "hoja-captura",
+   "disparador": {
+    "palabra": "«take a screenshot» (04:07.0)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "tiempos": [
+     "04:07.27"
+    ],
+    "por_minuto": 0.09
+   },
+   "ejemplos": [
+    "04:07.27"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:07.20",
+    "fin": "04:07.80",
+    "por_que": "único flash"
+   },
+   "medido_1f": [
+    "detalle/j29_teclas.jpg (f7413–f7442)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<Flash>",
+    "props": {
+     "color": "#fff3df"
+    },
+    "duraciones_f": 13,
+    "curva": "interpolate(f,[0,8,13],[0,.8,0])",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A32",
+   "nombre": "Hueco punteado de plano con spinner de carga (y flecha roja desde la referencia)",
+   "que_es": "Rectángulo vertical 9:16 de trazo discontinuo con «SHOT 1» en versalitas arriba, que salta con muelle junto a la imagen de referencia; una flecha roja dibujada une ambos y dentro gira un arco azul de carga (se está generando). También para intentos vacíos («try 2», «try 3»).",
+   "capas_atras_adelante": [
+    "papel",
+    "tarjeta-foto de referencia",
+    "flecha roja",
+    "hueco discontinuo #8a7a63",
+    "arco azul #2f4fb0 girando"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "punto (f10380)",
+      "escala": 0.1
+     },
+     {
+      "f": 3,
+      "escala": 0.9
+     },
+     {
+      "f": 5,
+      "que_cambia": "exceso (f10385)",
+      "escala": 1.08
+     },
+     {
+      "f": 7,
+      "que_cambia": "asentado (f10387)",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": "1–2 s",
+     "movimiento": "spinner: arco de 60° que da una vuelta cada ≈22 f (f11894–f11916)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte al panel oscuro con el plano generado"
+     }
+    ]
+   },
+   "curva": "spring 7 f ≈8 % de exceso; spinner lineal",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈30 (≈330 px)",
+   "posicion": "a la derecha de la referencia, separados ≈250 px",
+   "colores_hex": [
+    "#8a7a63",
+    "#cf342f",
+    "#2f4fb0"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "discontinuo 2 px",
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "sans 700 versalitas espaciadas (antetítulo)",
+      0
+     ],
+     [
+      "Fraunces 900 Italic",
+      0.9
+     ]
+    ],
+    "peso": "700/900",
+    "tracking": "+18 %",
+    "mayusculas": "antetítulo",
+    "juicio": "mismo sistema que A18"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«let's make our first shot» (05:45.6) / «click generate»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.35,
+   "conteo": {
+    "n": 4,
+    "tiempos": [
+     "05:46.0",
+     "06:36.0",
+     "09:32.0 (try 2 / try 3)",
+     "09:38.0"
+    ],
+    "por_minuto": 0.35
+   },
+   "ejemplos": [
+    "05:46.00 SHOT 1",
+    "06:36.3 con spinner",
+    "09:32.0 try 2 / try 3"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:36.30",
+    "fin": "06:37.30",
+    "por_que": "hueco + flecha + spinner"
+   },
+   "medido_1f": [
+    "detalle/j33b_hueco_in.jpg (f10359–f10388)",
+    "detalle/j33_hueco.jpg (spinner f11889–f11918)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ShotSlot label='SHOT 1' loading>",
+    "props": {},
+    "duraciones_f": {
+     "pop": 7,
+     "vuelta_spinner": 22
+    },
+    "curva": "spring({damping:12,stiffness:220})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A33",
+   "nombre": "Tira de montaje simulada (película vacía + onda de voz + insignias numeradas)",
+   "que_es": "Explicación del montaje en CapCut con gráficos: una tira de película negra vacía sobre una onda de voz en papel, etiqueta «voiceover», las fotos de los planos que caen en la tira, la línea de tiempo real de CapCut que entra girada, insignias cuadradas rojas numeradas (1, 2, 3) sobre cada plano, marcas rojas de corte en la onda («sentence 1/2/3») y etiquetas rojas «longer/shorter/split».",
+   "capas_atras_adelante": [
+    "papel",
+    "tira de película #1c1a18 / captura de timeline",
+    "onda gris en tira de papel",
+    "insignias rojas #cf342f texto blanco Fraunces",
+    "marcas rojas verticales"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la tira vacía + onda (f15549)"
+     },
+     {
+      "f": 4,
+      "que_cambia": "etiqueta «voiceover» salta (f15553–f15556)"
+     },
+     {
+      "f": "f15688",
+      "que_cambia": "la timeline de CapCut entra girada −3° desde abajo-izquierda"
+     },
+     {
+      "f": "f15690",
+      "que_cambia": "asentada"
+     },
+     {
+      "f": "f15697",
+      "que_cambia": "insignia 1: punto"
+     },
+     {
+      "f": "f15700",
+      "que_cambia": "insignia 1 con exceso ×1,15"
+     },
+     {
+      "f": "f15702",
+      "que_cambia": "asentada; la 2 empieza en f15705 (stagger 8 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "≈20 s de bloque (08:37–08:57)",
+     "movimiento": "zoom lento"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la grabación de CapCut"
+     }
+    ]
+   },
+   "curva": "insignias spring 5 f ≈15 % de exceso, stagger 8 f; timeline ease-out 3 f",
+   "stagger_f": 8,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "tira ≈15; insignia ≈6",
+   "posicion": "centro horizontal (x 380–1500)",
+   "colores_hex": [
+    "#1c1a18",
+    "#cf342f",
+    "#7a7a7a",
+    "#ffffff"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 14px rgba(0,0,0,.25)",
+   "borde": null,
+   "radio_esquina_px": 3,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«drag the voiceover onto the timeline first» (08:35.6) → «shot one followed by shot two, shot three» (insignias)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh al entrar la tira de onda",
+    "f": "08:45.73",
+    "confirmado_en": "sfx_hoja_03 #90",
+    "respecto_voz_db": -22.0
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "tiempos": [
+     "08:37.6 (bloque de ≈20 s con 6 sub-animaciones)"
+    ],
+    "por_minuto": 0.09
+   },
+   "ejemplos": [
+    "08:37.63 tira vacía + voiceover",
+    "08:43.23 insignias 1-2-3",
+    "08:48.5 longer/shorter + marcas de frase"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "08:43.20",
+    "fin": "08:45.00",
+    "por_que": "timeline girada + insignias en cascada"
+   },
+   "medido_1f": [
+    "detalle/j36_timeline.jpg (f15546–f15569)",
+    "detalle/j36b_insignias.jpg (f15681–f15710)",
+    "detalle/j34_pila_tira.jpg (tira de 9 fotos con números y check f13677–f13712)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<EditStrip slots voiceover badges cuts>",
+    "props": {},
+    "duraciones_f": {
+     "badge": 5,
+     "stagger": 8
+    },
+    "curva": "spring({damping:10,stiffness:240,mass:0.4})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A34",
+   "nombre": "Tarjeta de voz TTS con onda que se dibuja al sonar",
+   "que_es": "Tarjeta crema con el nombre de la voz en Fraunces («Sadaltager»), el modelo en versalitas («GEMINI 3.8 FLASH TTS») y la frase en gris cursiva; al reproducir, la onda gris crece de izquierda a derecha detrás de un cabezal rojo y las palabras se ponen negras y en amarillo a medida que suenan (A20).",
+   "capas_atras_adelante": [
+    "sombra",
+    "tarjeta #faf8f4 con cinta",
+    "nombre Fraunces + modelo versalitas",
+    "frase gris #9a9288 → negra",
+    "onda gris #4a4a4a",
+    "cabezal rojo #cf342f 2 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "asoma por abajo (f14958)",
+      "y_px": "+300",
+      "rotacion_deg": 3
+     },
+     {
+      "f": 3,
+      "y_px": "+40"
+     },
+     {
+      "f": 5,
+      "que_cambia": "asentada (f14963)",
+      "y_px": 0,
+      "rotacion_deg": 0
+     }
+    ],
+    "permanencia": {
+     "f": "≈4 s",
+     "movimiento": "onda: el cabezal avanza ≈24 px/f (≈720 px/s) con el audio TTS (f15030→)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la captura de AI Studio"
+     }
+    ]
+   },
+   "curva": "subida ease-out 5 f; onda lineal con el audio",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈25",
+   "posicion": "centro",
+   "colores_hex": [
+    "#faf8f4",
+    "#9a9288",
+    "#4a4a4a",
+    "#cf342f",
+    "#f3dc6b"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 16px rgba(0,0,0,.2)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "sans 700 versalitas espaciadas (antetítulo)",
+      0
+     ],
+     [
+      "Fraunces 900 Italic",
+      0.9
+     ]
+    ],
+    "peso": "700/900",
+    "tracking": "+18 %",
+    "mayusculas": "antetítulo",
+    "juicio": "mismo sistema que A18"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«then click run let's hear what it sounds like» (08:18.0) → onda al sonar el TTS (08:19.8)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "el propio TTS (voz IA) suena a volumen de voz",
+    "f": null,
+    "confirmado_en": "transcripción 08:19.8"
+   },
+   "por_minuto": 0.17,
+   "conteo": {
+    "n": 2,
+    "tiempos": [
+     "08:18.60",
+     "10:50.0 (onda azul «our free voiceover»)"
+    ],
+    "por_minuto": 0.17
+   },
+   "ejemplos": [
+    "08:18.60 Sadaltager",
+    "10:50.0 our free voiceover"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "08:18.50",
+    "fin": "08:22.60",
+    "por_que": "tarjeta + onda + palabras que se encienden"
+   },
+   "medido_1f": [
+    "detalle/j35_onda.jpg (f14955–f14981)",
+    "detalle/j35c_onda.jpg (f15030–f15077)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<TTSCard voice model text audio>",
+    "props": {},
+    "duraciones_f": {
+     "subida": 5
+    },
+    "curva": "onda: barras de la envolvente del audio reveladas por clipPath hasta el cabezal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "audio TTS de Google AI Studio"
+   }
+  },
+  {
+   "id": "A35",
+   "nombre": "Check azul de rotulador que se dibuja",
+   "que_es": "Marca ✓ azul de rotulador (trazo corto hacia abajo y largo hacia arriba-derecha) junto a un paso, ficha o plano para darlo por bueno.",
+   "capas_atras_adelante": [
+    "elemento",
+    "trazo azul #2f4fb0 ≈8 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "arranca el trazo corto (f12042)"
+     },
+     {
+      "f": 3,
+      "que_cambia": "trazo corto completo (f12045)"
+     },
+     {
+      "f": 4,
+      "que_cambia": "trazo largo"
+     },
+     {
+      "f": 6,
+      "que_cambia": "✓ completo (f12048)"
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el corte",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "con la composición"
+     }
+    ]
+   },
+   "curva": "lineal 6–7 f (stroke-dashoffset)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "4–8",
+   "posicion": "arriba-derecha del elemento",
+   "colores_hex": [
+    "#2f4fb0"
+   ],
+   "degradados": "no",
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "cualquiera",
+   "disparador": {
+    "palabra": "«okay this actually came out really well» / al completar un paso",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 1.21,
+   "conteo": {
+    "n": 14,
+    "tiempos": [
+     "01:58.3",
+     "02:03.6–02:05.8 (×6 fichas)",
+     "02:31.0",
+     "06:41.40",
+     "07:36.97",
+     "08:28.0 (×3)",
+     "09:04.0",
+     "10:10.0",
+     "10:31.0",
+     "10:49.0",
+     "10:54.0"
+    ],
+    "por_minuto": 1.21
+   },
+   "ejemplos": [
+    "06:41.40 junto al plano bueno",
+    "02:03.60 checks en las fichas de pasos",
+    "07:36.97 tira de 9 planos"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:41.35",
+    "fin": "06:41.70",
+    "por_que": "check completo"
+   },
+   "medido_1f": [
+    "detalle/j22b_check.jpg (f12041–f12058)",
+    "detalle/j34_pila_tira.jpg (f13690–f13697)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<HandCheck>",
+    "props": {
+     "color": "#2f4fb0",
+     "width": 8
+    },
+    "duraciones_f": 7,
+    "curva": "evolvePath lineal",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A36",
+   "nombre": "Nube de palabras-etiqueta que saltan dispersas",
+   "que_es": "Muchas etiquetas pequeñas (nombres de voces) que saltan una a una en posiciones dispersas por la mesa, con una nota manuscrita «…quite a few»; antes, 2 nombres tachados con X roja y el elegido con check azul.",
+   "capas_atras_adelante": [
+    "papel",
+    "etiquetas de papel con texto Fraunces"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "«Brio» punto (f14579)"
+     },
+     {
+      "f": 4,
+      "que_cambia": "«Brio» asentada; empieza «Jori»"
+     },
+     {
+      "f": 8,
+      "que_cambia": "«Rami»"
+     },
+     {
+      "f": 11,
+      "que_cambia": "«Enzo»"
+     },
+     {
+      "f": 15,
+      "que_cambia": "«Riko» + nota «…quite a few» se escribe"
+     }
+    ],
+    "permanencia": {
+     "f": "≈2 s",
+     "movimiento": "—"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte"
+     }
+    ]
+   },
+   "curva": "cada etiqueta pop 3–4 f; stagger 3–4 f",
+   "stagger_f": 4,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈3,5 cada etiqueta",
+   "posicion": "dispersas por toda la mesa",
+   "colores_hex": [
+    "#f3ede2",
+    "#1a1816",
+    "#2f4fb0"
+   ],
+   "degradados": "no",
+   "sombra": "0 2px 5px rgba(0,0,0,.2)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Fraunces 900 Italic (SOFT 100, WONK 1) — comparación visual render vs recorte, coincide la f con cola y las terminaciones en bola",
+      0.9
+     ],
+     [
+      "Lilita One (fuente_rotulo +0,363, no fiable: la lista no tiene serifas itálicas)",
+      0.363
+     ],
+     [
+      "Playfair Display 900 (fuente_rotulo +0,328)",
+      0.328
+     ]
+    ],
+    "peso": 900,
+    "tracking": "0 / −1 %",
+    "mayusculas": "no (minúsculas de frase; Title Case en títulos de fichas)",
+    "juicio": "serifa blanda negra cursiva (Fraunces Black Italic / Cooper Black Italic); es la fuente de TODAS las etiquetas y palabras grandes del vídeo"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«I went through quite a few» (08:04–08:08)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "whoosh al empezar la nube de nombres",
+    "f": "08:06.04",
+    "confirmado_en": "sfx_hoja_03 #84",
+    "respecto_voz_db": -18.1
+   },
+   "por_minuto": 0.17,
+   "conteo": {
+    "n": 2,
+    "tiempos": [
+     "07:58.0 (2.5 Pro Preview / 3.8 Flash: Achernar, Achird, Algenib…)",
+     "08:06.0"
+    ],
+    "por_minuto": 0.17
+   },
+   "ejemplos": [
+    "08:06.0 Brio, Jori, Rami…",
+    "07:58.5 lista de voces + «3,000+ voices»"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "08:05.90",
+    "fin": "08:06.60",
+    "por_que": "cascada de nombres"
+   },
+   "medido_1f": [
+    "detalle/j37_nombres.jpg (f14574–f14597)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<WordScatter words stagger=4>",
+    "props": {},
+    "duraciones_f": {
+     "pop": 4,
+     "stagger": 4
+    },
+    "curva": "spring({damping:14,stiffness:240})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A37",
+   "nombre": "Botón de interfaz de pago con muelle («Join Pro to export»)",
+   "que_es": "Botón morado degradado de la propia app (CapCut) reproducido grande sobre la mesa que salta con muelle marcado; después se le tacha (A12).",
+   "capas_atras_adelante": [
+    "papel",
+    "botón degradado",
+    "texto blanco 700"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "punto (f19078)",
+      "escala": 0.05
+     },
+     {
+      "f": 3,
+      "escala": 0.9
+     },
+     {
+      "f": 6,
+      "que_cambia": "exceso (f19084)",
+      "escala": 1.12
+     },
+     {
+      "f": 9,
+      "escala": 0.99
+     },
+     {
+      "f": 12,
+      "que_cambia": "asentado (f19090)",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": "≈1,5 s",
+     "movimiento": "zoom lento"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte a la captura del export"
+     }
+    ]
+   },
+   "curva": "spring 12 f con ≈12 % de exceso",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈7 (≈75 px)",
+   "posicion": "centro",
+   "colores_hex": [
+    "#6a5cf5 → #b06cf0 (degradado horizontal)",
+    "#ffffff"
+   ],
+   "degradados": "lineal izquierda→derecha",
+   "sombra": "0 6px 14px rgba(90,60,200,.35)",
+   "borde": null,
+   "radio_esquina_px": 12,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [],
+    "juicio": "sans 700 (la de CapCut)"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«cap cut asks you to join pro» (10:35.0)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.09,
+   "conteo": {
+    "n": 1,
+    "tiempos": [
+     "10:36.0"
+    ],
+    "por_minuto": 0.09
+   },
+   "ejemplos": [
+    "10:36.00 Join Pro to export"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "10:35.90",
+    "fin": "10:37.40",
+    "por_que": "muelle completo"
+   },
+   "medido_1f": [
+    "detalle/j38_joinpro.jpg (f19074–f19097)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<UIButton gradient>",
+    "props": {},
+    "duraciones_f": 12,
+    "curva": "spring({damping:8,stiffness:160,mass:0.6})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "réplica de UI de CapCut"
+   }
+  },
+  {
+   "id": "A38",
+   "nombre": "Corte seco mesa ⇄ presentador",
+   "que_es": "El paso al presentador y la vuelta a la mesa son siempre cortes secos de 1 f, sin transición; el presentador entra en mitad de una frase y suele llevar encima una tarjeta (A16), logos (A24) o el CTA (A26/A27).",
+   "capas_atras_adelante": [
+    "—"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f1625 mesa con barras → f1626 presentador (00:54.20)"
+     }
+    ],
+    "permanencia": {
+     "f": "1,7–12 s (10 tramos, 44,5 s en total)",
+     "movimiento": "plano fijo, sin punch-in medible"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f1677 presentador → f1678 hoja del prompt (00:55.93)"
+     }
+    ]
+   },
+   "curva": "golpe (corte)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "—",
+   "colores_hex": [],
+   "degradados": "no",
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "—",
+   "disparador": {
+    "palabra": "frases en primera persona o de opinión («so I wrote a master prompt», «you don't have to pay for Claude code», «this sucks but…»)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.87,
+   "conteo": {
+    "n": 10,
+    "tiempos": [
+     "00:54.2",
+     "00:57.5",
+     "01:20.5",
+     "06:09.4",
+     "06:23.2",
+     "08:13.9",
+     "09:05.1",
+     "09:14.5",
+     "09:50.9",
+     "10:56.8"
+    ],
+    "por_minuto": 0.87,
+    "nota": "a los 10 tramos se suma el jump cut de 09:53.97 (f17818→f17819) con punch-in ×1,19, no detectado por cortes.json porque la tarjeta «prompting» sale en el mismo fotograma"
+   },
+   "ejemplos": [
+    "00:54.20",
+    "01:20.50",
+    "10:56.80"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:54.15",
+    "fin": "00:55.95",
+    "por_que": "entrada y salida del primer plano de presentador"
+   },
+   "medido_1f": [
+    "detalle/j15_pres_tarjeta.jpg (f1625–f1660)",
+    "detalle/j43_pres_out.jpg (f1674–f1682)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<Sequence> con corte seco",
+    "props": {},
+    "duraciones_f": 0,
+    "curva": "—",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A39",
+   "nombre": "Miniatura del collage que se expande a pantalla completa (zoom a través) y vuelve a encogerse",
+   "que_es": "Transición propia del recap y de los cambios de paso: una de las 4 miniaturas del collage (A25) cambia su contenido por la hoja que representa y crece hasta ocupar casi toda la pantalla tapando el collage; al terminar, la hoja se encoge de vuelta a su hueco, el collage se oscurece salvo la miniatura siguiente, se dibuja un check azul en la anterior y la siguiente se expande igual.",
+   "capas_atras_adelante": [
+    "papel",
+    "collage 2×2 (las no activas con velo gris ≈30 %)",
+    "miniatura activa con sombra",
+    "check azul A35"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": "f19323",
+      "que_cambia": "collage quieto, «1. story» en su hueco",
+      "escala": 1.0
+     },
+     {
+      "f": "f19327",
+      "que_cambia": "el contenido de la miniatura cambia en 1 f a la hoja del master prompt (mismo tamaño)"
+     },
+     {
+      "f": "f19328",
+      "escala": 1.15
+     },
+     {
+      "f": "f19331",
+      "escala": 1.9,
+      "que_cambia": "crece desde la esquina superior izquierda hacia el centro"
+     },
+     {
+      "f": "f19334",
+      "escala": 2.6,
+      "que_cambia": "casi a pantalla completa"
+     },
+     {
+      "f": "f19340",
+      "escala": 2.65,
+      "que_cambia": "asentada, deriva lenta"
+     }
+    ],
+    "permanencia": {
+     "f": "≈60 f (2 s)",
+     "movimiento": "deriva lenta"
+    },
+    "salida": [
+     {
+      "f": "f19393",
+      "que_cambia": "la hoja a pantalla completa empieza a encoger hacia arriba-izquierda",
+      "escala": 0.97
+     },
+     {
+      "f": "f19396",
+      "escala": 0.7
+     },
+     {
+      "f": "f19399",
+      "escala": 0.45,
+      "que_cambia": "entra en su hueco del collage"
+     },
+     {
+      "f": "f19400",
+      "que_cambia": "en 1 f el contenido vuelve a ser la miniatura «1. story»"
+     },
+     {
+      "f": "f19404",
+      "que_cambia": "velo gris sobre todas menos «2. animation»"
+     },
+     {
+      "f": "f19405",
+      "que_cambia": "check azul se dibuja en «1. story» (f19405–f19408)"
+     },
+     {
+      "f": "f19408",
+      "que_cambia": "«2. animation» cambia a panel oscuro y crece (f19409–f19415, 7 f)"
+     },
+     {
+      "f": "f19416",
+      "que_cambia": "panel oscuro asentado a pantalla completa"
+     }
+    ]
+   },
+   "curva": "ease-out 7 f al crecer y al encoger; cambio de contenido en golpe de 1 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "de ≈45 (miniatura) a ≈95",
+   "posicion": "sale y vuelve al hueco de su miniatura",
+   "colores_hex": [
+    "#faf8f4",
+    "#1c1a18",
+    "rgba(60,50,40,.3)",
+    "#2f4fb0"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 16px rgba(0,0,0,.25)",
+   "borde": null,
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "cada paso nombrado en el recap: «one master prompt» (10:44.50; la miniatura crece a 10:44.2, −300 ms), «made a reference image» (10:46.62; encoge 10:46.4 y crece la siguiente 10:46.9)",
+    "adelanto_ms": -300
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado (el whoosh de 10:41.78 es la vuelta del collage, A25)",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": 0.43,
+   "conteo": {
+    "n": 5,
+    "por_minuto": 0.43,
+    "tiempos": [
+     "05:02.6 (con la baldosa de Flow encima)",
+     "10:44.2",
+     "10:46.5 (encoge)",
+     "10:46.9",
+     "10:49.4 (encoge)"
+    ],
+    "metodo": "tramos a 0,1 s t01_300 y t01_640 + 1 f; el recap 10:50–10:56 puede tener alguno más"
+   },
+   "ejemplos": [
+    "10:44.20 expande «1. story»",
+    "10:46.40 encoge y expande «2. animation»",
+    "05:02.60 Flow sobre «2. animation»"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "10:46.25",
+    "fin": "10:47.30",
+    "por_que": "encoge, oscurece, check y expande la siguiente en 1 s"
+   },
+   "medido_1f": [
+    "detalle/j46_expande.jpg (f19323–f19340)",
+    "detalle/j47_encoge.jpg (f19389–f19418)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CollageZoomThrough tiles active={i}>: la miniatura activa se anima con interpolate(frame,[0,7],[rectMiniatura,rectPantalla]) en un solo contenedor; el contenido se cambia en un fotograma",
+    "props": {
+     "tiles": 4,
+     "dim": 0.3
+    },
+    "duraciones_f": {
+     "expandir": 7,
+     "encoger": 7,
+     "check": 4
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "las propias capturas del vídeo"
+   }
+  }
+ ],
+ "top5_por_minuto_medido": [
+  {
+   "id": "A17",
+   "nombre": "cámara virtual sobre la mesa",
+   "por_minuto": 9.79,
+   "n": 113
+  },
+  {
+   "id": "A05",
+   "nombre": "hoja-captura con cinta",
+   "por_minuto": 8.41,
+   "n": 97
+  },
+  {
+   "id": "A02",
+   "nombre": "tarjeta-foto vertical con cinta",
+   "por_minuto": 4.6,
+   "n": 53
+  },
+  {
+   "id": "A03",
+   "nombre": "etiqueta de papel + flecha roja",
+   "por_minuto": 2.08,
+   "n": 24
+  },
+  {
+   "id": "A06",
+   "nombre": "círculo rojo a mano",
+   "por_minuto": 1.82,
+   "n": 21
+  }
+ ],
+ "textos_voz": {
+  "palabras_clave": "etiquetas de 1–4 palabras en Fraunces 900 Italic sobre tira de papel (A03, A18) que nombran lo que dice: «free», «master prompt», «chatbot», «big round white heads», «one place», «voiceover»",
+  "tipografia_cinetica": "no hay kinetic type: los textos caen o saltan enteros (pop de 3–5 f), no letra a letra; la excepción es el tecleo de la caja de comentario (A26, 15 car/s)",
+  "subtitulos": "no",
+  "cifras_que_cuentan": "una (A10, $92,000) + barras (A14) + ecuaciones de tarjetas (A09: 460M × $0.20/1000 = $92,000 y 50 ÷ 7 ≈ 7)",
+  "listas_que_se_construyen": "fichas con antetítulo que caen en rejilla (A18, A23), nombres de voces en nube (A36)",
+  "como_resaltan": [
+   "resaltador amarillo que barre (A11)",
+   "karaoke amarillo sobre la frase leída (A20)",
+   "círculo rojo a mano (A06)",
+   "subrayado rojo bajo la palabra (A04)",
+   "nota manuscrita roja o azul al lado (A15)"
+  ],
+  "donde": "94 % sobre el gráfico (mesa); sobre el presentador solo 7 tarjetas (A16) y el CTA",
+  "palabras_por_texto": {
+   "mediana": 3,
+   "rango": [
+    1,
+    22
+   ],
+   "nota": "etiquetas 1–4; citas 8–22"
+  },
+  "pct_tiempo_con_texto_propio": "≈50 % (censo a 1 s de los minutos 0, 4 y 8: 35/60, 22/60, 33/60 celdas con texto añadido por el editor, sin contar el texto de las capturas)"
+ },
+ "pantallas_capturas": {
+  "marco": "ninguno (ni navegador ni móvil): la captura recortada va en una hoja blanca con 2 tiras de cinta #ebdfc3 en las esquinas superiores; variante oscura (#1c1a18) para Flow y CapCut",
+  "inclinacion_3d_deg": "0 (solo giro 2D de ±1–3° al entrar; el panel oscuro entra con giro fuerte ≈−8° → 0 en f2284–2288)",
+  "sombra": "0 6px 16px rgba(0,0,0,.25), suave",
+  "zoom_a_zona": "cámara virtual A17: zoom-in mediana ×1,10 (p90 ×1,46) en 15 f ease-out; entrar a una línea ×1,0→×1,6 en 6 f (f749–754)",
+  "cursor": "el del sistema, sin resaltar ni agrandar; en las réplicas de UI (comentario, Subscribe) un puntero dibujado que entra en 4–7 f y hace clic",
+  "desenfoque_foco": "A08: la hoja se desenfoca y salta la tarjeta del dato; velo + nota manuscrita roja en 01:48",
+  "texto_letra_a_letra": "réplicas: 15 car/s (2 f por carácter); grabaciones reales: el tecleo en vivo de la propia grabación (09:23–09:25)",
+  "cuantas": "97 hojas-captura (8,41/min)",
+  "tipos": [
+   "canal de YouTube y YouTube Studio (Reach, scorecard)",
+   "AI Overview de Google",
+   "ChatGPT",
+   "Google Flow",
+   "AI Studio",
+   "CapCut",
+   "caja de comentario y botón Subscribe replicados"
+  ]
+ },
+ "presentador": {
+  "pct_pantalla_completa": 6.4,
+  "segundos": 44.5,
+  "planos": 10,
+  "tramos_s": [
+   [
+    54.2,
+    55.9
+   ],
+   [
+    57.5,
+    59.1
+   ],
+   [
+    80.5,
+    88.9
+   ],
+   [
+    369.4,
+    371.9
+   ],
+   [
+    383.2,
+    387.2
+   ],
+   [
+    493.9,
+    496.2
+   ],
+   [
+    545.1,
+    547.8
+   ],
+   [
+    554.5,
+    557.0
+   ],
+   [
+    590.9,
+    597.3
+   ],
+   [
+    656.8,
+    669.2
+   ]
+  ],
+  "pct_junto_a_grafico": "≈40 % de sus 44,5 s lleva algo encima (tarjeta A16, logos A24, $ A07, CTA A26/A27)",
+  "pantalla_partida": "no",
+  "tapado": "no",
+  "jump_cuts": {
+   "n": 3,
+   "t": [
+    "01:28.33",
+    "09:53.97",
+    "11:00.03"
+   ],
+   "nota": "los 3 con punch-in de golpe ×1,16–1,19 y vuelta; el de 09:53.97 (f17818→f17819) no estaba en cortes.json porque la tarjeta «prompting» sale en el mismo fotograma"
+  },
+  "punch_ins": [
+   {
+    "t": "01:20.6–01:25.0",
+    "escala": 1.186,
+    "tipo": "salto en jump cut",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "10:57.0–11:03.0",
+    "escala": 1.158,
+    "tipo": "salto en jump cut",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "06:23.3–06:27.1",
+    "escala": 1.028,
+    "tipo": "zoom lento",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "09:53.97 (f17819)",
+    "escala": 1.188,
+    "tipo": "punch-in de golpe en jump cut (corte de 1 f, sin animación de zoom), mirado a 1 f",
+    "fuente": "medir_zoom 09:51.0–09:57.2 + detalle/j48_pres951.jpg"
+   }
+  ],
+  "planos_fijos_medidos": [
+   "00:54.3 0,994",
+   "00:57.6 1,005",
+   "06:09.5 1,006",
+   "09:05.2 1,005"
+  ],
+  "medir_zoom_planos": 12,
+  "encuadre": "plano medio centrado, cabeza en el tercio superior, mirada a cámara",
+  "set": "pared de listones oscuros, placa de YouTube plateada a la izquierda, tubos de neón rosa (izq.) y cian (der.), estantería con altavoces",
+  "luz": "frontal suave + contraluces de color",
+  "paso_a_grafico_y_vuelta": "siempre corte seco de 1 f (A38): f1625→1626 a presentador, f1677→1678 a la mesa; sin empuje, máscara ni zoom a través",
+  "max_s_sin_nada_encima": 3.5,
+  "max_s_sin_nada_encima_en": "≈01:23.5–01:27.0 y 09:54–09:57"
+ },
+ "broll_stock": {
+  "stock": 0,
+  "memes": 0,
+  "clips_de_pelis": 0,
+  "imagenes_video_ia": "los shorts de stickman (demos y planos generados) en tarjetas-foto: hay uno visible ≈25–30 % del tiempo (a ojo sobre el censo a 1 s)",
+  "grafico_desde_cero_y_capturas_montadas": "≈93 % (mesa de papel con hojas, tarjetas, etiquetas y notas)",
+  "presentador": "6,4 %"
+ },
+ "sonido": {
+  "sfx_por_min_confirmados": 2.25,
+  "por_tipo": {
+   "whoosh": 18,
+   "tecleo": 3,
+   "ding": 3,
+   "impacto/pop": 1,
+   "tono corto": 1
+  },
+  "por_evento": {
+   "entrada de hoja/tarjeta": "whoosh suave en ≈1 de cada 8",
+   "resultado IA que aparece": "ding (3/3)",
+   "tecleo": "sonido de teclado (3/3)",
+   "golpe del gancho": "impacto/whoosh fuerte (−3 a −6 dB)"
+  },
+  "nivel_vs_voz_db": {
+   "whoosh": "−3 a −25 (mediana ≈ −17)",
+   "ding": "−10 a −13",
+   "tecleo": "−17 a −22"
+  },
+  "musica": {
+   "genero": "no hay cama musical (ver dudas)",
+   "nivel_bajo_voz_db": "−38 a −50 dB absolutos en 6 ventanas de 4–5 s; voz − música 31,2 dB",
+   "cuando_cambia": "no hay cambios de pista",
+   "silencios_como_golpe": "no"
+  },
+  "voz": {
+   "lufs": -14.1,
+   "lra": 2.4,
+   "pico_dbtp": -1.4,
+   "habla_pct": 99
+  }
+ },
+ "ritmo": {
+  "elemento_nuevo_cada_s": {
+   "mediana": 1.0,
+   "p90": 2.7,
+   "max": 10.4
+  },
+  "eventos_por_min": 45.9,
+  "cortes_por_min": 12.4,
+  "movimientos_camara_por_min": 9.79,
+  "pct_fotogramas_estaticos": 40.6,
+  "max_s_presentador_sin_nada": 3.5,
+  "por_minuto": {
+   "eventos": [
+    52,
+    52,
+    47,
+    34,
+    58,
+    37,
+    41,
+    40,
+    36,
+    49,
+    60,
+    24
+   ],
+   "cortes": [
+    14,
+    8,
+    4,
+    8,
+    9,
+    11,
+    16,
+    14,
+    14,
+    22,
+    20,
+    3
+   ]
+  }
+ },
+ "kit_creador": {
+  "paleta": {
+   "papel_mesa": "#e3d7c6 (viñeta a #bfb29b)",
+   "tarjeta": "#faf8f4",
+   "tira_etiqueta": "#e1d6c7 / #f3ede2",
+   "cinta": "#ebdfc3",
+   "rojo": "#cf342f",
+   "texto": "#1a1816",
+   "azul_rotulador": "#2f4fb0",
+   "rojo_rotulador": "#d0342e",
+   "resaltador": "#f3dc6b",
+   "antetitulo": "#8a7a6a",
+   "panel_oscuro": "#1c1a18"
+  },
+  "fuentes": {
+   "titulos_etiquetas": "Fraunces 900 Italic (SOFT 100, WONK 1)",
+   "antetitulos": "sans grotesca 700 versalitas con tracking amplio",
+   "notas": "rotulador tipo Caveat Brush / Kalam (ver dudas)",
+   "ui_replicada": "Roboto (YouTube)"
+  },
+  "cajas": {
+   "radio_px": "2–4 (papel) / 10–12 (UI replicada)",
+   "borde": "no",
+   "sombra": "0 6px 16px rgba(0,0,0,.2–.25)",
+   "cinta": "2 tiras en las esquinas superiores"
+  },
+  "iconografia": "objetos ilustrados planos (moneda $, calendario, lupa, diamante), logos de apps en baldosa blanca redondeada, señales dibujadas a mano (círculos, flechas, X, checks, prohibido)",
+  "fondos": "siempre la mesa de papel beige con viñeta; nunca degradados ni partículas",
+  "sonidos_de_firma": "whoosh suave escaso + ding de resultado IA + tecleo",
+  "firma_visual": "collage de papel: todo es un objeto físico (hoja, tarjeta, ficha) que cae sobre la mesa y una cámara que lo recorre"
+ },
+ "motion_graphics": "ver catalogo_animaciones",
+ "subtitulos": "no hay subtítulos; solo palabras clave sueltas (A03) y frases en tarjetas (A16, A19)",
+ "textos": "ver catalogo_animaciones y textos_voz",
+ "sfx": {
+  "confirmados": [
+   {
+    "t": "00:08.52",
+    "f": 256,
+    "tipo": "impacto/pop",
+    "acompaña_a": "slam «free» (A04)",
+    "respecto_voz_db": -6.4,
+    "confirmado_en": "sfx_hoja_00 #2"
+   },
+   {
+    "t": "00:11.25",
+    "f": 338,
+    "tipo": "whoosh",
+    "acompaña_a": "cae la hoja del canal Ricks Clips (A05)",
+    "respecto_voz_db": -10.9,
+    "confirmado_en": "sfx_hoja_00 #3"
+   },
+   {
+    "t": "00:22.15",
+    "f": 664,
+    "tipo": "whoosh",
+    "acompaña_a": "entra la hoja AI Overview (A05)",
+    "respecto_voz_db": -12.9,
+    "confirmado_en": "sfx_hoja_00 #6"
+   },
+   {
+    "t": "00:45.79",
+    "f": 1374,
+    "tipo": "whoosh",
+    "acompaña_a": "entra tarjeta-foto (A02)",
+    "respecto_voz_db": -23.4,
+    "confirmado_en": "sfx_hoja_00 #12"
+   },
+   {
+    "t": "00:52.21",
+    "f": 1566,
+    "tipo": "whoosh",
+    "acompaña_a": "crecen las barras 16M/3.8M (A14)",
+    "respecto_voz_db": -3.2,
+    "confirmado_en": "sfx_hoja_00 #13"
+   },
+   {
+    "t": "00:59.25",
+    "f": 1778,
+    "tipo": "whoosh",
+    "acompaña_a": "tarjeta-foto «made this one» (A02)",
+    "respecto_voz_db": -10.5,
+    "confirmado_en": "sfx_hoja_00 #14"
+   },
+   {
+    "t": "01:26.78",
+    "f": 2603,
+    "tipo": "whoosh",
+    "acompaña_a": "tarjeta «Rick's Clips Master Prompt» sobre el presentador (A16)",
+    "respecto_voz_db": -15.3,
+    "confirmado_en": "sfx_hoja_00 #20"
+   },
+   {
+    "t": "01:39.20",
+    "f": 2976,
+    "tipo": "whoosh",
+    "acompaña_a": "entra la hoja de ChatGPT (A05)",
+    "respecto_voz_db": -21.4,
+    "confirmado_en": "sfx_hoja_00 #22"
+   },
+   {
+    "t": "01:43.25",
+    "f": 3098,
+    "tipo": "whoosh",
+    "acompaña_a": "cae la hoja del master prompt (A05)",
+    "respecto_voz_db": -14.4,
+    "confirmado_en": "sfx_hoja_00 #23"
+   },
+   {
+    "t": "01:56.46",
+    "f": 3494,
+    "tipo": "tecleo",
+    "acompaña_a": "se escribe PROMPT en la caja de comentario (A26)",
+    "respecto_voz_db": -17.3,
+    "confirmado_en": "sfx_hoja_01 #26 #27"
+   },
+   {
+    "t": "03:03.15",
+    "f": 5494,
+    "tipo": "whoosh",
+    "acompaña_a": "hoja de respuesta de ChatGPT (A05)",
+    "respecto_voz_db": -16.2,
+    "confirmado_en": "sfx_hoja_01 #36"
+   },
+   {
+    "t": "03:12.17",
+    "f": 5765,
+    "tipo": "tono agudo corto",
+    "acompaña_a": "etiqueta «a minute later» (A29)",
+    "respecto_voz_db": -18.9,
+    "confirmado_en": "sfx_hoja_01 #40 #41"
+   },
+   {
+    "t": "03:16.78",
+    "f": 5903,
+    "tipo": "whoosh",
+    "acompaña_a": "cae ficha en blanco (A21)",
+    "respecto_voz_db": -23.7,
+    "confirmado_en": "sfx_hoja_01 #42"
+   },
+   {
+    "t": "04:12.68",
+    "f": 7580,
+    "tipo": "whoosh",
+    "acompaña_a": "hoja de captura (A05)",
+    "respecto_voz_db": -24.7,
+    "confirmado_en": "sfx_hoja_02 #51"
+   },
+   {
+    "t": "05:23.00",
+    "f": 9690,
+    "tipo": "ding (rayas horizontales que se apagan)",
+    "acompaña_a": "aparece la imagen generada en el panel oscuro",
+    "respecto_voz_db": -10.0,
+    "confirmado_en": "sfx_hoja_02 #67"
+   },
+   {
+    "t": "06:37.85",
+    "f": 11936,
+    "tipo": "whoosh",
+    "acompaña_a": "«a minute later» + plano 1 (A29/A32)",
+    "respecto_voz_db": -21.5,
+    "confirmado_en": "sfx_hoja_03 #73"
+   },
+   {
+    "t": "06:39.03",
+    "f": 11971,
+    "tipo": "ding",
+    "acompaña_a": "aparece el plano generado en el panel oscuro",
+    "respecto_voz_db": -12.7,
+    "confirmado_en": "sfx_hoja_03 #74"
+   },
+   {
+    "t": "07:07.32",
+    "f": 12820,
+    "tipo": "whoosh",
+    "acompaña_a": "panel de Flow (A05 oscura)",
+    "respecto_voz_db": -18.0,
+    "confirmado_en": "sfx_hoja_03 #78"
+   },
+   {
+    "t": "08:06.04",
+    "f": 14581,
+    "tipo": "whoosh",
+    "acompaña_a": "nube de nombres de voces (A36)",
+    "respecto_voz_db": -18.1,
+    "confirmado_en": "sfx_hoja_03 #84"
+   },
+   {
+    "t": "08:34.98",
+    "f": 15449,
+    "tipo": "whoosh",
+    "acompaña_a": "captura de CapCut (A05 oscura)",
+    "respecto_voz_db": -17.4,
+    "confirmado_en": "sfx_hoja_03 #89"
+   },
+   {
+    "t": "08:45.73",
+    "f": 15772,
+    "tipo": "whoosh",
+    "acompaña_a": "tira de onda + insignias (A33)",
+    "respecto_voz_db": -22.0,
+    "confirmado_en": "sfx_hoja_03 #90"
+   },
+   {
+    "t": "09:24.33",
+    "f": 16930,
+    "tipo": "tecleo",
+    "acompaña_a": "se escribe el prompt del plano 5 en Flow",
+    "respecto_voz_db": -21.0,
+    "confirmado_en": "sfx_hoja_03 #95"
+   },
+   {
+    "t": "09:28.52",
+    "f": 17056,
+    "tipo": "ding doble (568.52 y 568.89)",
+    "acompaña_a": "aparece el vídeo generado (try)",
+    "respecto_voz_db": -12.6,
+    "confirmado_en": "sfx_hoja_03 #96, 04 #97"
+   },
+   {
+    "t": "10:17.78",
+    "f": 18533,
+    "tipo": "whoosh",
+    "acompaña_a": "tarjetas-foto Rick vs ours (A02)",
+    "respecto_voz_db": -23.1,
+    "confirmado_en": "sfx_hoja_04 #104"
+   },
+   {
+    "t": "10:41.78",
+    "f": 19253,
+    "tipo": "whoosh",
+    "acompaña_a": "vuelve el collage de 4 pasos (A25)",
+    "respecto_voz_db": -14.5,
+    "confirmado_en": "sfx_hoja_04 #107"
+   },
+   {
+    "t": "11:01.40",
+    "f": 19842,
+    "tipo": "tecleo",
+    "acompaña_a": "PROMPT en la caja sobre el presentador (A26)",
+    "respecto_voz_db": -22.1,
+    "confirmado_en": "sfx_hoja_04 #111 #112"
+   }
+  ],
+  "por_minuto": 2.25,
+  "por_tipo": {
+   "whoosh": 18,
+   "tecleo": 3,
+   "ding": 3,
+   "impacto/pop": 1,
+   "tono corto": 1
+  },
+  "metodo": "vistas las 5 hojas sfx_hoja_00–04 (115 candidatos): solo se confirma lo que se ve claro en el espectrograma de su celda; como no hay cama musical, no hizo falta espectrograma propio de no_vocals",
+  "reglas": [
+   "whoosh suave (−11 a −25 dB bajo la voz) solo en ≈1 de cada 8 entradas de hoja/tarjeta: no es sistemático; la mayoría de entradas van en silencio",
+   "ding cuando aparece un resultado generado por IA en el panel oscuro (3 de 3 vistos: 05:23, 06:39, 09:28)",
+   "tecleo audible cuando se escribe (caja de comentario y prompt)",
+   "golpe más fuerte (−3 a −6 dB) solo en dos momentos del gancho: «free» y las barras 4×",
+   "sin riser, sin caja registradora, sin impacto grave confirmado"
+  ],
+  "candidatos_descartados": "89 de 115: whoosh sin mancha clara o que coinciden con sílabas de la voz, 'silbidos' que son sibilantes de la voz, clics sueltos, 'notificacion' ×9, 'caja_registradora' ×6, 'boing' ×3, 'error', 'risas' (ver dudas)"
+ },
+ "musica": {
+  "hay_cama": false,
+  "tramos": [
+   {
+    "desde": 112,
+    "hasta": 116,
+    "db": -50.3
+   },
+   {
+    "desde": 243,
+    "hasta": 248,
+    "db": -49.0
+   },
+   {
+    "desde": 396,
+    "hasta": 400,
+    "db": -46.5
+   },
+   {
+    "desde": 446,
+    "hasta": 450,
+    "db": -48.6
+   },
+   {
+    "desde": 563,
+    "hasta": 567,
+    "db": -50.3
+   },
+   {
+    "desde": 604,
+    "hasta": 608,
+    "db": -38.7
+   }
+  ],
+  "voz_menos_musica_db_mediana": 31.2,
+  "nota": "6 ventanas de 4–5 s casi inaudibles; coinciden con demos y resultados generados (probable audio de los clips, no música puesta)",
+  "lufs": -14.1,
+  "a_ritmo_de_cortes": "no (14 % de cortes en beat, al azar)"
+ },
+ "cortes": {
+  "n": 144,
+  "por_minuto": 12.49,
+  "s_por_plano_mediana": 2.9,
+  "pct_menos_1s": 7,
+  "rafagas_por_min": 0,
+  "jump_cuts_presentador": 3,
+  "j_l_cuts": "la voz es continua (voz en off guionada); los cortes de imagen caen entre frases o en la palabra que nombra lo nuevo",
+  "match_cuts": "no",
+  "insertos_cortos": "1: hoja de ChatGPT de 2–3 f en 09:24.90 dentro de la grabación de Flow",
+  "velocidad": "sin cámara rápida ni lenta; esperas resumidas con etiqueta",
+  "nota": "casi todos los cortes son mesa→mesa (cambia la composición entera) y van con la palabra: 'chatbot', 'flow', 'capcut'"
+ },
+ "zooms": [
+  {
+   "tipo": "cámara virtual zoom-in (A17)",
+   "escala": "×1,10 mediana (p10–p90 ×1,04–×1,46)",
+   "duracion_f": 15,
+   "curva": "ease-out",
+   "centro": "la línea o cifra de la que habla",
+   "disparador": "la palabra que la nombra",
+   "por_minuto": 5.9,
+   "n": 68,
+   "ejemplos": [
+    "00:24.9 ×1,34",
+    "01:34.2 ×1,75",
+    "02:45.0 ×1,60"
+   ]
+  },
+  {
+   "tipo": "cámara virtual zoom-out (A17)",
+   "escala": "×0,89 mediana (p10–p90 ×0,81–×0,95)",
+   "duracion_f": 12,
+   "curva": "ease-out, a la vez que cae una hoja nueva",
+   "por_minuto": 1.3,
+   "n": 15,
+   "ejemplos": [
+    "00:45.8 ×0,83",
+    "01:01.6 ×0,92",
+    "04:57.6 ×0,80"
+   ]
+  },
+  {
+   "tipo": "paneo de la cámara virtual",
+   "escala": "≈1,0",
+   "duracion_f": 10,
+   "curva": "ease-in-out",
+   "por_minuto": 2.6,
+   "n": 30
+  },
+  {
+   "tipo": "deriva lenta",
+   "escala": "a ojo: ×1,10 en 4 s (gancho, tarjetas de 790→870 px de alto); ≈1 %/s en citas",
+   "duracion_f": "todo el plano",
+   "curva": "lineal",
+   "pct_tiempo": 19.7
+  },
+  {
+   "tipo": "punch-in del presentador en jump cut",
+   "escala": "×1,19 y vuelta ×0,84",
+   "duracion_f": 0,
+   "curva": "golpe",
+   "por_minuto": 0.26,
+   "n": 3,
+   "ejemplos": [
+    "01:28.33",
+    "09:53.97",
+    "11:00.03"
+   ]
+  },
+  {
+   "tipo": "zoom lento del presentador",
+   "escala": "×1,028 en 3,8 s (06:23.3–06:27.1)",
+   "curva": "lineal",
+   "n": 1
+  }
+ ],
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 143,
+   "nota": "única transición entre planos"
+  },
+  {
+   "tipo": "hoja/tarjeta que cae sobre la anterior (A05/A02)",
+   "duracion_f": "4–8",
+   "nota": "hace de transición dentro de la mesa, sin corte"
+  },
+  {
+   "tipo": "salida en bloque: todo vuela hacia arriba y entra lo nuevo desde abajo",
+   "duracion_f": 3,
+   "ejemplo": "f4045–f4048 y 10:04.4"
+  },
+  {
+   "tipo": "flash de captura (A31)",
+   "duracion_f": 13,
+   "n": 1
+  },
+  {
+   "tipo": "miniatura del collage que se expande/encoge (A39)",
+   "duracion_f": 7,
+   "n": 5
+  }
+ ],
+ "broll": "no hay b-roll grabado; el 'b-roll' son los clips IA de stickman en tarjetas-foto (demos y resultados) y las capturas",
+ "voz_en_off": "voz guionada continua (hay habla el 99 % del tiempo) grabada en estudio; es la misma voz del presentador, que solo se ve en 10 planos; el audio del TTS suena a volumen de voz en 08:19.8",
+ "cierre": {
+  "como_acaba": "recap con el collage y checks (10:40–10:56) → CTA sobre el presentador → short final entero como demo",
+  "cta": [
+   "comenta PROMPT (caja de comentario animada con tecleo y clic, 11:00.9)",
+   "Subscribe → Subscribed con puntero (11:04.47)",
+   "tarjeta «AI workflows» (11:06)"
+  ],
+  "pantalla_final": "no hay end screen: el vídeo acaba con la demo y negro",
+  "duracion_demo_s": 23.5
+ },
+ "demo": {
+  "nota": "material de resultado, separado del montaje",
+  "tramos": [
+   {
+    "t": "00:00–00:08.3",
+    "que": "short de Rick's Clips vs el suyo"
+   },
+   {
+    "t": "01:00–01:15",
+    "que": "su short con 59.1k vistas"
+   },
+   {
+    "t": "05:23–07:40",
+    "que": "imágenes y planos generados en Flow"
+   },
+   {
+    "t": "10:04.8–10:20",
+    "que": "plano 5 arreglado + before/after"
+   },
+   {
+    "t": "11:09.5–11:33",
+    "que": "el short terminado entero, en tarjeta-foto centrada con «made with free tools» en azul"
+   }
+  ]
+ },
+ "para_el_estilo": [
+  "fondo único: mesa de papel #e3d7c6 con viñeta; todo lo demás son objetos de papel con sombra 0 6px 16px rgba(0,0,0,.2) que caen sobre ella",
+  "presentador ≤ 7 % del tiempo, planos de 1,7–12 s, entrada y salida por corte seco; con tarjeta encima ≈40 % de su tiempo",
+  "una hoja-captura nueva cada ≈7 s (8,4/min) y una tarjeta-foto cada ≈13 s (4,6/min); cada una cae desde abajo en 4–8 f ease-out con giro de ±2°",
+  "cámara virtual: zoom-in ×1,10 (hasta ×1,6) en 15 f ease-out a la línea que se nombra, ≈6/min, + zoom-out ×0,89 al caer una hoja nueva, + deriva lenta ≈2,5 %/s",
+  "marcas a mano sobre las capturas: círculo rojo 1,8/min, nota manuscrita 1,65/min, X/tachado 0,87/min, check azul 1,2/min; trazos de 6–12 f",
+  "etiquetas de 1–4 palabras en Fraunces 900 Italic sobre tira de papel con flecha roja hacia lo que nombran, ≈1,9/min",
+  "cada rótulo entra ≈130 ms antes de la palabra que lo nombra (rango −640/+180 ms; 25 casos medidos)",
+  "esperas = etiqueta «a minute later» con ⏩ que salta en 3–4 f",
+  "SFX escasos (≈2,3/min): whoosh suave solo en 1 de cada 8 entradas, ding al aparecer un resultado IA, tecleo audible; sin música",
+  "CTA del lead magnet con caja de comentario replicada y tecleo de 15 car/s, y Subscribe con puntero",
+  "Qué NO se hereda: punch-ins frecuentes del presentador, subtítulos, música de fondo, transiciones construidas, b-roll grabado, memes"
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "CAMBIO_CADA": 1.0,
+  "CORTES_POR_MIN": 12.4,
+  "ESCALAS": {
+   "camara_virtual_in": 1.1,
+   "camara_virtual_in_max": 1.6,
+   "camara_virtual_out": 0.89,
+   "punch_presentador": 1.19
+  },
+  "Z_FUERTE": 1.6,
+  "DUR_ZOOM_F": 15,
+  "CURVA_ZOOM": "Easing.out(Easing.cubic)",
+  "DERIVA_LENTA_PCT_S": 2.5,
+  "ENTRADA_TARJETA_F": [
+   4,
+   8
+  ],
+  "SPRING_POP": {
+   "damping": 10,
+   "stiffness": 220,
+   "mass": 0.5,
+   "exceso_pct": 10,
+   "asienta_f": 6
+  },
+  "TRAZO_A_MANO_F": [
+   6,
+   12
+  ],
+  "TECLEO_CAR_S": 15,
+  "SFX": {
+   "por_min": 2.25,
+   "whoosh_db": -17,
+   "ding_db": -12,
+   "tecleo_db": -20,
+   "whoosh_prob_entrada": 0.125
+  },
+  "MUSICA_NIVELES": null,
+  "PRESENTADOR_PCT": 6.4
+ },
+ "tramos_01s": [
+  {
+   "ini": 0,
+   "dur": 10,
+   "hoja": "detalle/t01_0.jpg",
+   "visto": "tarjetas-foto bajan desde arriba 00:00.0–00:00.3 (la 2.ª desde arriba-derecha); etiqueta «Rick's Clips» 03.2 y «mine» 05.2 con flecha; sello «same» 07.4; corte a papel vacío 08.3; «free» entra grande, gris y transparente 08.5 → negro asentado 08.7 (3 f) con subrayado; moneda $ salta 09.1–09.2; anillo de prohibido se dibuja 09.6–09.9"
+  },
+  {
+   "ini": 15,
+   "dur": 10,
+   "hoja": "detalle/t01_15.jpg",
+   "visto": "círculo en la fecha 15.3; calendario «AUG 2025 27» salta 15.5–15.6 con exceso y se asienta 15.7; zoom de cámara a la línea de vistas 16.6–16.9; círculo en las vistas 17.8–17.9; foco: hoja gris + tarjeta «460M views» 19.0; todo lo demás desaparece en 19.9 y la tarjeta se va arriba-izquierda y encoge (20.0); ecuación × 21.5, ? 21.6, = $? 21.7 (stagger 3 f); hoja AI Overview sube girada desde abajo-izquierda 22.0–22.2"
+  },
+  {
+   "ini": 30,
+   "dur": 10,
+   "hoja": "detalle/t01_30.jpg",
+   "visto": "la etiqueta 20¢ VUELA de la recta numérica al hueco de la ecuación 30.5–30.8 (la recta se desvanece 30.5); $0.20/1,000 asentado 30.9; contador 31.6 → $92,000 en 32.79 (≈36 f, ease-out: 8.900, 40.100, 62.700, 74.500, 80.900… 91.900); «so far!» manuscrito 33.5–33.8; rejilla de miniaturas sube girada desde abajo-derecha 34.9–35.1; saltos de cámara a otra zona 36.6, 37.5; corte a rejilla grande 38.2"
+  },
+  {
+   "ini": 100,
+   "dur": 10,
+   "hoja": "detalle/t01_100.jpg",
+   "visto": "$ prohibido salta 01:40.5–01:40.6 y encoge 01:41.7; resaltado amarillo del input 01:42.1–01:42.2; hoja del prompt entra girada 01:43.1; subrayado rojo bajo 'Prompt' 01:44.8; zoom a la hoja 01:46.3; velo + nota roja «one prompt does the whole process» 01:48.0 con huecos punteados"
+  },
+  {
+   "ini": 200,
+   "dur": 10,
+   "hoja": "detalle/t01_200.jpg",
+   "visto": "ficha «Dented balls fly farther» con curva roja; nota gris «why every golf ball has dimples» 03:21.5; la ficha desaparece 03:22.9; tarjeta-foto entra 03:23.0; etiquetas the rival 03:23.2, the trophy 03:23.9, the jokes 03:24.7 (una por palabra); sello rojo «made up» salta girado 03:25.2–03:25.4; hoja de la narración sube 03:26.6; nota azul «105 seconds» 03:29.3"
+  },
+  {
+   "ini": 300,
+   "dur": 10,
+   "hoja": "detalle/t01_300.jpg",
+   "visto": "collage reaparece 05:01.0 con check 05:01.4; zoom a «2. animation» y baldosa de Flow salta encima 05:02.6–05:02.8 (A39); corte a la baldosa sola 05:02.9; hoja de Flow entra girada 05:03.6; paneo 05:05.5; icono de película salta 05:06.8–05:07.0; X roja de 2 trazos 05:08.8–05:09.0; tarjeta-foto crece desde un punto 05:09.7–05:09.9"
+  },
+  {
+   "ini": 420,
+   "dur": 10,
+   "hoja": "detalle/t01_420.jpg",
+   "visto": "TIPO SIN CONTAR ANTES: palabra «tip» (A04) 07:00.7 grande y transparente → 07:00.8 asentada, subrayado rojo 07:01.2–07:01.4; panel oscuro entra girado desde arriba-derecha 07:01.5; zoom-out de la rejilla 07:04.8; panel entra desde abajo-izquierda girado 07:06.5; tarjeta-foto 07:09.9"
+  },
+  {
+   "ini": 480,
+   "dur": 10,
+   "hoja": "detalle/t01_480.jpg",
+   "visto": "sello rojo «3,000+ voices» salta 08:00.2–08:00.3; hoja con texto seleccionado 08:01.0 y resaltado amarillo 08:02.1; tarjeta-foto crece desde abajo 08:02.7–08:02.8; «Puck?» salta 08:03.0, X roja 08:03.5–08:03.7; «Rasalgethi?» 08:03.8, X 08:04.3–08:04.6; «Sadaltager» 08:04.8, check 08:05.0–08:05.2; nube de nombres desde 08:06.0 (un nombre cada 3–4 f) y «…quite a few» 08:06.5"
+  },
+  {
+   "ini": 515,
+   "dur": 10,
+   "hoja": "detalle/t01_515.jpg",
+   "visto": "captura de CapCut; corte a la timeline 08:36.6; corte a la tira vacía + onda 08:38.3, «voiceover» 08:38.4; tarjetas caen en la tira una a una 08:39.4, 08:40.6, 08:41.6 con insignia roja, y el resto en cascada acelerada 08:42.2–08:42.7 (stagger 1–2 f); timeline real entra girada 08:42.9; insignias 1-2-3 08:43.2 / 08:43.5 / 08:43.8 (stagger 9 f); check azul 08:44.6–08:44.8"
+  },
+  {
+   "ini": 560,
+   "dur": 10,
+   "hoja": "detalle/t01_560.jpg",
+   "visto": "etiqueta Fraunces «a frame of it» 09:21.5–09:21.6 (no es manuscrita: corregido, pasa de A15 a A03); la tarjeta-foto encoge y sale hacia abajo-izquierda 09:23.2–09:23.3; panel oscuro entra girado 09:23.4; tecleo real del prompt 09:24.2–09:26.2; INSERTO de 2–3 f de la hoja de ChatGPT 09:24.9–09:25.0; ficha sube 09:26.3 y se dibuja el garabato (stickman, árbol, arco azul) 09:26.4–09:27.0; corte de vuelta 09:27.9; tarjeta 09:28.9; «try 1» 09:29.4"
+  },
+  {
+   "ini": 600,
+   "dur": 10,
+   "hoja": "detalle/t01_600.jpg",
+   "visto": "tarjetas de 18 y 10 créditos saltan 10:00.4–10:00.6; nota «only when the cheap one fails» 10:01.1; try 1/2/3 caen desde arriba 10:02.2–10:02.5; X rojas en cascada 10:03.1–10:03.5 (stagger ≈3 f); todo sale hacia arriba 10:04.4 y entra tarjeta desde abajo 10:04.8; «finally!» manuscrito 10:07.8; before/after con etiquetas rojas 10:08.6; X sobre before 10:09.3"
+  },
+  {
+   "ini": 640,
+   "dur": 10,
+   "hoja": "detalle/t01_640.jpg",
+   "visto": "$ salta 10:40.1, anillo de prohibido 10:40.3; el collage se recompone con piezas que vuelan 10:41.7–10:42.0 (whoosh 10:41.78); velo gris 10:43.7; TIPO NUEVO A39: «1. story» se expande a la hoja del prompt 10:44.2–10:44.4, encoge 10:46.4, «2. animation» se expande 10:46.9; corte 10:48.2; «our shots» 10:48.5; encoge 10:49.4 y check 10:49.5"
+  }
+ ],
+ "medido_a_1f": {
+  "todos_los_tipos": true,
+  "tipos": 39,
+  "nota": "cada tipo A02–A39 tiene entrada y salida a 1 f (medido_1f de cada entrada); A01 es el fondo continuo. Los 12 tramos a 0,1 s están leídos y anotados en tramos_01s",
+  "hojas_1f": [
+   "j01_tarjeta_in",
+   "j01b_tarjetas_out",
+   "j02_etiqueta_flecha",
+   "j03_free",
+   "j04_hoja_in",
+   "j05_circulo_cal",
+   "j06_blur460",
+   "j06b_460mueve",
+   "j07_ecuacion",
+   "j08_resaltado",
+   "j08b_resaltado",
+   "j09_tachado_recta",
+   "j10_20c_contador",
+   "j11_contador",
+   "j12_contador",
+   "j12b_contador_fin",
+   "j13_mano",
+   "j14_barras",
+   "j15_pres_tarjeta",
+   "j16_xlogos",
+   "j17_baldosa",
+   "j18_collage",
+   "j18b_collage",
+   "j19_zoom_paso",
+   "j19b_zoom_paso",
+   "j20b_x_tarjeta",
+   "j21_xlogo",
+   "j22b_check",
+   "j23_pasos",
+   "j24_cita",
+   "j24b_cita_one",
+   "j25_ideas",
+   "j25b_idea_sel",
+   "j25c_true_grid",
+   "j26_true",
+   "j26b_doodle",
+   "j27_karaoke",
+   "j27b_karaoke",
+   "j28_pila",
+   "j29_teclas",
+   "j29b_teclas",
+   "j31_chips",
+   "j33_hueco",
+   "j33b_hueco_in",
+   "j34_pila_tira",
+   "j35_onda",
+   "j35c_onda",
+   "j36_timeline",
+   "j36b_insignias",
+   "j37_nombres",
+   "j38_joinpro",
+   "j39b_sub",
+   "j40_comentario",
+   "j41_later",
+   "j43_pres_out",
+   "j44_camara",
+   "j46_expande",
+   "j47_encoge",
+   "j48_pres951"
+  ]
+ },
+ "dudas": [
+  "SFX no confirmados: 89 de 115 candidatos (whoosh sin mancha clara, 'silbidos' que parecen sibilantes de la voz, 'caja_registradora' ×6, 'notificacion' ×9, 'boing' ×3, 'error' 05:00.63, 'risas' 10:04.83 —probable audio de la demo—, clics de 10:37.34/10:37.60 junto a «Join Pro» y el tono de 08:23.77 durante la tarjeta TTS)",
+  "música: no hay cama; las 6 ventanas de 4–5 s a −38/−50 dB parecen audio de los clips de demo; género desconocido",
+  "fuente manuscrita de las notas: tipo Caveat Brush / Kalam, sin confirmar con fuente_rotulo",
+  "fuente de la caja de comentario, Subscribe y «Join Pro»: Roboto/sans de la UI replicada, no medida",
+  "logotipo «RICKS CLIPS» (fuente de marca del canal de Rick): no se replica",
+  "fuente_rotulo dio un top-3 de baja confianza para el titular (Lilita One +0,363, Roboto 900 +0,355, Playfair Display 900 +0,328); se eligió Fraunces 900 Italic comparando el render junto al recorte (rotulos/cmp_fuente.png)",
+  "conteo de A17 por ECC automático (±15 %); los demás conteos, por censo a 1 s (puede faltar alguna aparición de menos de 1 s)",
+  "onda de la tarjeta TTS: no se ve si arranca justo con el audio o 1–2 f antes",
+  "los conteos del censo a 1 s pierden apariciones de < 1 s: al leer los 12 tramos a 0,1 s salieron 1 slam más («tip»), 2 etiquetas más y el tipo A39; puede faltar alguna más fuera de esos tramos",
+  "ningún SFX nuevo: los tramos a 0,1 s son imagen; el candidato 'pop' de 00:07.38 junto al sello «same» no se ve claro en sfx_hoja_00 #1 y sigue sin confirmar"
+ ],
+ "disparadores_medidos": {
+  "lista": [
+   {
+    "elemento": "Rick's Clips (A03)",
+    "t_animacion": "00:03.20",
+    "palabra": "rick's",
+    "t_palabra": "00:03.18",
+    "adelanto_ms": 20
+   },
+   {
+    "elemento": "mine (A03)",
+    "t_animacion": "00:05.20",
+    "palabra": "made",
+    "t_palabra": "00:05.24",
+    "adelanto_ms": -40
+   },
+   {
+    "elemento": "same (A22)",
+    "t_animacion": "00:07.40",
+    "palabra": "same",
+    "t_palabra": "00:07.52",
+    "adelanto_ms": -120
+   },
+   {
+    "elemento": "free (A04)",
+    "t_animacion": "00:08.50",
+    "palabra": "free",
+    "t_palabra": "00:08.64",
+    "adelanto_ms": -140
+   },
+   {
+    "elemento": "moneda $ (A07)",
+    "t_animacion": "00:09.10",
+    "palabra": "without",
+    "t_palabra": "00:08.98",
+    "adelanto_ms": 120
+   },
+   {
+    "elemento": "prohibido (A07)",
+    "t_animacion": "00:09.60",
+    "palabra": "paid",
+    "t_palabra": "00:09.94",
+    "adelanto_ms": -340
+   },
+   {
+    "elemento": "calendario (A07)",
+    "t_animacion": "00:15.50",
+    "palabra": "year",
+    "t_palabra": "00:15.56",
+    "adelanto_ms": -60
+   },
+   {
+    "elemento": "foco 460M (A08)",
+    "t_animacion": "00:19.00",
+    "palabra": "views",
+    "t_palabra": "00:19.20",
+    "adelanto_ms": -200
+   },
+   {
+    "elemento": "ecuación (A09)",
+    "t_animacion": "00:21.50",
+    "palabra": "worth",
+    "t_palabra": "00:21.56",
+    "adelanto_ms": -60
+   },
+   {
+    "elemento": "AI Overview (A05)",
+    "t_animacion": "00:22.00",
+    "palabra": "google",
+    "t_palabra": "00:22.54",
+    "adelanto_ms": -540
+   },
+   {
+    "elemento": "20¢ vuela a su hueco (A09)",
+    "t_animacion": "00:30.50",
+    "palabra": "per thousand",
+    "t_palabra": "00:30.46",
+    "adelanto_ms": 40
+   },
+   {
+    "elemento": "contador (A10)",
+    "t_animacion": "00:31.60",
+    "palabra": "92",
+    "t_palabra": "00:31.96",
+    "adelanto_ms": -360
+   },
+   {
+    "elemento": "so far! (A15)",
+    "t_animacion": "00:33.50",
+    "palabra": "so far",
+    "t_palabra": "00:34.14",
+    "adelanto_ms": -640
+   },
+   {
+    "elemento": "the rival (A03)",
+    "t_animacion": "03:23.20",
+    "palabra": "rival",
+    "t_palabra": "03:23.28",
+    "adelanto_ms": -80
+   },
+   {
+    "elemento": "the trophy (A03)",
+    "t_animacion": "03:23.90",
+    "palabra": "trophy",
+    "t_palabra": "03:24.00",
+    "adelanto_ms": -100
+   },
+   {
+    "elemento": "the jokes (A03)",
+    "t_animacion": "03:24.70",
+    "palabra": "jokes",
+    "t_palabra": "03:24.82",
+    "adelanto_ms": -120
+   },
+   {
+    "elemento": "made up (A22)",
+    "t_animacion": "03:25.20",
+    "palabra": "invented",
+    "t_palabra": "03:25.44",
+    "adelanto_ms": -240
+   },
+   {
+    "elemento": "tip (A04)",
+    "t_animacion": "07:00.70",
+    "palabra": "tip",
+    "t_palabra": "07:01.05",
+    "adelanto_ms": -350
+   },
+   {
+    "elemento": "Puck? (A36)",
+    "t_animacion": "08:03.00",
+    "palabra": "few",
+    "t_palabra": "08:03.19",
+    "adelanto_ms": -190
+   },
+   {
+    "elemento": "Sadaltager (A36)",
+    "t_animacion": "08:04.80",
+    "palabra": "fits",
+    "t_palabra": "08:04.93",
+    "adelanto_ms": -130
+   },
+   {
+    "elemento": "nube de nombres (A36)",
+    "t_animacion": "08:06.00",
+    "palabra": "went",
+    "t_palabra": "08:06.47",
+    "adelanto_ms": -470
+   },
+   {
+    "elemento": "a frame of it (A03)",
+    "t_animacion": "09:21.50",
+    "palabra": "frame",
+    "t_palabra": "09:21.67",
+    "adelanto_ms": -170
+   },
+   {
+    "elemento": "garabato en ficha (A21)",
+    "t_animacion": "09:26.30",
+    "palabra": "exactly",
+    "t_palabra": "09:26.25",
+    "adelanto_ms": 50
+   },
+   {
+    "elemento": "miniatura expande (A39)",
+    "t_animacion": "10:44.20",
+    "palabra": "one",
+    "t_palabra": "10:44.50",
+    "adelanto_ms": -300
+   },
+   {
+    "elemento": "our shots (A03)",
+    "t_animacion": "10:48.50",
+    "palabra": "our shots",
+    "t_palabra": "10:48.32",
+    "adelanto_ms": 180
+   }
+  ],
+  "n": 25,
+  "adelanto_mediana_ms": -130,
+  "rango_ms": [
+   -640,
+   180
+  ],
+  "regla": "el elemento entra ≈130 ms ANTES de la palabra que lo nombra (25 casos con tiempos de palabra de transcripcion.json y animación a 0,1 s); los rótulos cortos (etiquetas, sellos) van a −40/−240 ms; lo que necesita leerse antes (hoja AI Overview, «so far!», nube de nombres) se adelanta 0,45–0,65 s; las tiras de insignias 1-2-3 de 08:43 NO van con «shot one, two, three» (519–521 s) sino 2 s después",
+  "metodo": "inicio visible en los tramos a 0,1 s (precisión ±50 ms) frente al 't' de la palabra"
+ }
+}
