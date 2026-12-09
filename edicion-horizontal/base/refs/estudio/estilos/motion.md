@@ -247,7 +247,11 @@ transcripción del montaje, con qué pieza le toca (o «presentador»).
 - Mapas de satélite, botones de juego, destellos: solo si el vídeo lo pide.
 - Packaging: títulos, miniaturas y descripción, como en la base (los estilos no tocan el paquete de YouTube).
 
-## 10. Por decidir con el primer vídeo
+## 10. Lo que funciona
+
+- 2026-12-09 — **Primer vídeo aprobado** (`reset-dopamina` v2, 3:02, preajuste `camara`): «ya lo he revisado y me parece que está bien la V2». Iba con 41 piezas de 14 tipos en 10 bloques, 24,4 cortes/min, algo en pantalla el 80 % del tiempo y como mucho 4,7 s solo a cámara; las tres correcciones de § 3 aplicadas (cámara sin temblor, su cara en los bloques largos, logos a color). (vídeo: reset-dopamina)
+
+## 11. Por decidir
 
 - **3D**: decidido, Remotion + `@remotion/three` (§ 5); falta darla de alta como pieza `m_3d`.
 - **Presentador recortado delante del gráfico** (tipo 22, VQ 10,8 %): hay matte con `detras.py` (rembg), sin probar en
