@@ -1,0 +1,5647 @@
+{
+ "video": {
+  "archivo": "refs/estudio/yeray-artajo/2026-11-20_asi-hago-shorts-de-gta-6-con-ia.mp4",
+  "creador": "Yeray Artajo",
+  "canal": "Yeray Artajo",
+  "url": "https://www.youtube.com/watch?v=enk-QHmP6DY",
+  "titulo": "Así hago Shorts de GTA 6 con IA",
+  "duracion": "7:07",
+  "duracion_s": 426.73,
+  "publicado": "2026-11-20",
+  "estilo": "motion",
+  "tipo": "estudio",
+  "idioma": "es",
+  "resolucion": "1920x1080",
+  "fps": 30
+ },
+ "resumen": "Yeray Artajo, a cámara en su cuarto (plano medio fijo, lámpara naranja a la izquierda y tira LED cian a la derecha), explica en 7:07 su sistema para que Claude Code edite Shorts de GTA 6. Arranca enseñando 10,8 s de un short ya hecho por la IA (DEMO) con rótulos encima («EDITADO AL 100 % POR CLAUDE»), pasa a un lienzo claro con rejilla en perspectiva donde se dibuja «EL SISTEMA» y un muro de +100 vídeos, y solo en 00:15.4 aparece él. El cuerpo son 4 PASOS (carpeta, herramientas, archivo .md, hablar con Claude) + RESULTADOS + EXTRA (Remote Control), cada uno abierto con una cortinilla azul y una tarjeta de PASO. Casi cada idea tiene su gráfico hecho desde cero: metáforas con iconos que se escriben palabra a palabra, ventana de editor que se teclea, árbol de carpetas, campo de prompt, micrófono que late, onda de audio, tarjeta de canción, zoom-out que enseña todo el lienzo. Los cortes de cámara casi no existen (35 cortes, 4,9/min, plano de presentador más largo 54,5 s): el ritmo lo ponen los gráficos (un cambio en pantalla cada 0,87 s de mediana), los reencuadres de cámara virtual ×1,2–1,3 y 4 golpes en blanco y negro con un ruido ancho muy fuerte. 36 tipos de animación distintos con una gramática común: subir desde máscara + desenfoque, salidas blur+fade de 3–4 f, paneos laterales de 3–4 f con desenfoque de movimiento y paleta casi negro / azul #2C6CFC / naranja #F47C24.",
+ "contexto": {
+  "quien": "Yeray Artajo, creador español de contenido sobre IA/productividad; habla solo a cámara, tono cercano («para niños pequeños», «Gracias, creador de contenido»).",
+  "donde": "Su habitación/estudio: fondo con lámpara de pie naranja (izquierda), monitor/Mac encendido detrás, pared clara con tira LED cian en diagonal a la derecha; camiseta azul marino.",
+  "objetivo": "Enseñar paso a paso cómo montar con Claude Code (FFmpeg + HyperFrames + una skill + un .md) un sistema que edite shorts verticales de GTA 6 y aprovechar el lanzamiento.",
+  "tono": "didáctico, rápido y entusiasta; humor ligero en los golpes B/N («¡Una barbaridad!», «Tranquilo»).",
+  "gancho_5s": "00:00–00:04.6: el resultado primero (un short de GTA 6 ya editado) y la frase «está editado al 100 % por Claude» escrita a la izquierda en 3 líneas que suben (EDITADO f75, AL 100 % f93, POR CLAUDE ≈ f121).",
+  "gancho_30s": "Promesa («te voy a enseñar el sistema», 00:10.9) + urgencia (GTA 6 se estrena ya, «nazcan miles de creadores», cifra que cuenta 0→3.200 MILLONES DE € con caja registradora, golpe B/N «¡Una barbaridad!» 00:31.0).",
+  "preguntas_abiertas": [
+   "¿cómo se monta el sistema? (00:10.9 → se responde por pasos 01:03–04:15)",
+   "¿qué prompt usar? (03:38.8 → «ninguno, háblale al micro» 04:14)",
+   "¿se nota la diferencia? (04:16 → RESULTADO BÁSICO vs PRO 04:26–05:27)"
+  ],
+  "giros": [
+   "04:40.3 el resultado básico es «bastante flojo» (sello FLOJO)",
+   "05:02.4 el resultado pro «ya no tiene nada que ver»",
+   "06:00.7 EXTRA: controlarlo desde el móvil"
+  ],
+  "recompensas": [
+   "dos shorts reales comparados lado a lado",
+   "la skill en la descripción (aviso 01:52.3)",
+   "Remote Control desde el móvil (06:02–06:30)"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 5,
+   "motivo": "DEMO + lienzo EL SISTEMA + muro de vídeos + subtítulos + contador 3.200 con caja registradora + B/N con golpe + 2 reencuadres; 56 cambios en pantalla"
+  },
+  {
+   "minuto": 1,
+   "nivel": 4,
+   "motivo": "cortinilla + PASO 1 + captura con zoom lento y resalte, PASO 2, LAS HERRAMIENTAS con paneos FFmpeg/HyperFrames y 90 % que cuenta, píldora de skill, B/N; 34 cambios"
+  },
+  {
+   "minuto": 2,
+   "nivel": 4,
+   "motivo": "burbujas de chat tecleadas, barra de suscripción, PASO 3, metáfora .MD palabra a palabra, ventana de editor tecleada; 49 cambios"
+  },
+  {
+   "minuto": 3,
+   "nivel": 4,
+   "motivo": "+CONCRETO, árbol de carpetas, PASO 4, campo de prompt tecleado, tarjetas MEJOR/PEOR, B/N, micrófono; 50 cambios"
+  },
+  {
+   "minuto": 4,
+   "nivel": 4,
+   "motivo": "onda + cita, tarjeta de canción, zoom-out SOLO HÁBLALE, RESULTADOS, short básico con sello FLOJO, prompt pro; 29 cambios (más tiempo de demo)"
+  },
+  {
+   "minuto": 5,
+   "nivel": 3,
+   "motivo": "25 s de short PRO junto al presentador, presentador solo 11,6 s, captura del chat, B/N 2,7 s; 40 cambios"
+  },
+  {
+   "minuto": 6,
+   "nivel": 3,
+   "motivo": "cortinilla EXTRA, captura con zoom rápido y resalte, móvil, subtítulos, ANTES/DESPUÉS, barra de suscripción, SUSCRÍBETE final; 47 cambios"
+  }
+ ],
+ "ritmo_informacion": {
+  "cambio_en_pantalla_cada_s": {
+   "mediana": 0.87,
+   "p90": 2.54,
+   "max": 13.63,
+   "n_eventos": 308,
+   "metodo": "diferencia de imagen fotograma a fotograma (96×54) agrupada en eventos; incluye entradas de gráfico, palabras nuevas y cortes (scratchpad events.txt)"
+  },
+  "eventos_por_minuto": {
+   "0": 56,
+   "1": 34,
+   "2": 49,
+   "3": 50,
+   "4": 29,
+   "5": 40,
+   "6": 47
+  },
+  "idea_nueva_cada_s": "≈ 6–8 s (cada frase importante de la voz tiene su gráfico o texto)",
+  "que_se_recorta": "no hay esperas: no se ve instalar nada ni esperar renders; los resultados se enseñan ya hechos (DEMO) y las capturas son de 8–16 s"
+ },
+ "estructura": [
+  {
+   "desde": "00:00.00",
+   "hasta": "00:10.80",
+   "parte": "cold open DEMO",
+   "que_pasa": "short de GTA 6 hecho por Claude + EDITADO AL 100 % POR CLAUDE + lista GUION/CORTES/ANIMACIONES/SUBTÍTULOS + YO: LA NOTICIA / YO: EL VISTO BUENO"
+  },
+  {
+   "desde": "00:10.83",
+   "hasta": "00:15.40",
+   "parte": "promesa: EL SISTEMA",
+   "que_pasa": "icono de Claude, diagrama con 3 ramas, muro de vídeos +100 VÍDEOS"
+  },
+  {
+   "desde": "00:15.40",
+   "hasta": "01:03.23",
+   "parte": "contexto y urgencia",
+   "que_pasa": "GTA 6, subtítulos, contador 3.200, B/N, BOOM, 2 HORAS; «vamos con el paso número 1»"
+  },
+  {
+   "desde": "01:03.23",
+   "hasta": "01:21.33",
+   "parte": "PASO 1 Claude Code + tu carpeta",
+   "que_pasa": "cortinilla, tarjeta, captura con zoom lento y resalte amarillo"
+  },
+  {
+   "desde": "01:21.33",
+   "hasta": "02:24.33",
+   "parte": "PASO 2 Instalar las herramientas",
+   "que_pasa": "reencuadre Instalar, LAS HERRAMIENTAS, FFmpeg/HyperFrames, 90 %, skill, aviso, B/N, chat; CTA a mitad (02:16.7–02:24.3 barra de suscripción)"
+  },
+  {
+   "desde": "02:24.33",
+   "hasta": "03:38.80",
+   "parte": "PASO 3 El archivo .md",
+   "que_pasa": ".MD cerebro/robot/cuaderno, editor, A TU GUSTO, +CONCRETO, árbol de carpetas con recursos/referencias"
+  },
+  {
+   "desde": "03:38.80",
+   "hasta": "04:15.87",
+   "parte": "PASO 4 Hablar con Claude",
+   "que_pasa": "campo de prompt, tarjetas, B/N Tranquilo, micro, onda, canción, zoom-out SOLO HÁBLALE"
+  },
+  {
+   "desde": "04:15.87",
+   "hasta": "05:45.93",
+   "parte": "RESULTADOS prompt básico vs prompt pro",
+   "que_pasa": "captura PROMPT BÁSICO, short básico + FLOJO, captura PROMPT + HYPERFRAMES, short pro 25 s, presentador"
+  },
+  {
+   "desde": "05:45.93",
+   "hasta": "06:01.50",
+   "parte": "resultados en el chat",
+   "que_pasa": "captura 12 s + B/N 2,7 s"
+  },
+  {
+   "desde": "06:01.50",
+   "hasta": "06:35.70",
+   "parte": "EXTRA Remote Control",
+   "que_pasa": "cortinilla, tarjeta EXTRA, captura con zoom rápido y resalte, móvil, subtítulo"
+  },
+  {
+   "desde": "06:35.70",
+   "hasta": "07:02.70",
+   "parte": "cierre",
+   "que_pasa": "ANTES/DESPUÉS, barra de suscripción (06:54.8), despedida «chao chao»"
+  },
+  {
+   "desde": "07:02.70",
+   "hasta": "07:06.73",
+   "parte": "pantalla final",
+   "que_pasa": "fundido a negro + SUSCRÍBETE letra a letra"
+  }
+ ],
+ "intro": {
+  "duracion_s": 15.4,
+  "orden": [
+   "cold open DEMO con rótulos (0–10.8)",
+   "promesa EL SISTEMA en lienzo (10.83–15.4)",
+   "primer plano hablando (15.4)"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 74,
+    "t": "00:00.00–00:02.47",
+    "que_se_ve": "short vertical de GTA 6 (DEMO) en tarjeta redondeada centrada sobre su propio vídeo desenfocado; sus propios rótulos («DETALLES QUE SE TE ESCAPARON», «DETALLE 1 DE 5»)",
+    "origen": "resultado hecho por Claude (DEMO)",
+    "camara": "fija",
+    "zoom_velocidad": "no",
+    "texto": "solo los del short",
+    "motion_graphic": "A04",
+    "sfx": "no confirmado",
+    "musica": "la del short + música de fondo desde 1 s",
+    "voz": "«Este vídeo que estás viendo en pantalla de GTA 6…»"
+   },
+   {
+    "f0": 75,
+    "f1": 137,
+    "t": "00:02.50–00:04.57",
+    "que_se_ve": "a la izquierda sube EDITADO (blanco) f75, AL 100 % (azul #5C8CFC) f93, POR CLAUDE (naranja) ≈ f121",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "no",
+    "texto": "EDITADO / AL 100 % / POR CLAUDE (A02)",
+    "motion_graphic": "A02 sube desde máscara con blur 4–5 f por línea",
+    "sfx": "no confirmado",
+    "musica": "sigue",
+    "voz": "«…está editado al 100 % por Claude» (00:03.1 «editado»)"
+   },
+   {
+    "f0": 138,
+    "f1": 248,
+    "t": "00:04.60–00:08.27",
+    "que_se_ve": "a la derecha del short se construye la lista de chips oscuros con punto azul: GUION, CORTES, ANIMACIONES, SUBTÍTULOS (uno por palabra)",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "no",
+    "texto": "lista (A03)",
+    "motion_graphic": "A03",
+    "sfx": "no confirmado",
+    "musica": "sigue",
+    "voz": "«El guión, los cortes, las animaciones y los subtítulos»"
+   },
+   {
+    "f0": 249,
+    "f1": 324,
+    "t": "00:08.30–00:10.80",
+    "que_se_ve": "el bloque izquierdo se apaga con blur y entra la variante sin caja «• YO: LA NOTICIA» (≈ 00:08.3) y «• YO: EL VISTO BUENO» (≈ 00:10.2)",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "no",
+    "texto": "YO: LA NOTICIA / YO: EL VISTO BUENO",
+    "motion_graphic": "A03 variante",
+    "sfx": "no confirmado",
+    "musica": "sigue",
+    "voz": "«Yo le doy la noticia y después le doy el visto bueno»"
+   },
+   {
+    "f0": 325,
+    "f1": 404,
+    "t": "00:10.83–00:13.47",
+    "que_se_ve": "corte seco a lienzo claro con rejilla; icono de Claude (baldosa negra con asterisco naranja) entra en el centro; título EL SISTEMA (azul) arriba; 3 ramas curvas a chips Claude Code / Herramientas / Archivo .md",
+    "origen": "gráfico",
+    "camara": "virtual: deriva lenta",
+    "zoom_velocidad": "lenta",
+    "texto": "EL SISTEMA + mono «TU SISTEMA»",
+    "motion_graphic": "A01 + A05 + A06",
+    "sfx": "no confirmado (10.70 y 10.83 descartados en espectrograma propio)",
+    "musica": "sigue",
+    "voz": "«Te voy a enseñar el sistema que hay detrás…»"
+   },
+   {
+    "f0": 405,
+    "f1": 461,
+    "t": "00:13.50–00:15.37",
+    "que_se_ve": "muro de mini-shorts que vuelan en cascada a la derecha + contador «37 → 66 → 82 → 91 → 96 → 98 → 99 → +100 VÍDEOS» y zoom-out",
+    "origen": "gráfico con miniaturas DEMO",
+    "camara": "virtual: zoom-out",
+    "zoom_velocidad": "≈ ×0,8 en 25 f",
+    "texto": "+100 VÍDEOS",
+    "motion_graphic": "A07",
+    "sfx": "pop/whoosh 00:13.89 (espectrograma propio +34 dB)",
+    "musica": "sigue",
+    "voz": "«…para poder generar todos los vídeos que quieras»"
+   },
+   {
+    "f0": 462,
+    "f1": 579,
+    "t": "00:15.40–00:19.30",
+    "que_se_ve": "corte seco al presentador a pantalla completa, nada encima",
+    "origen": "cámara",
+    "camara": "fija",
+    "zoom_velocidad": "no",
+    "texto": "no",
+    "motion_graphic": "no",
+    "sfx": "no",
+    "musica": "cambio de pista en 16 s",
+    "voz": "«El estreno de GTA 6 está siendo ya mismo…»"
+   },
+   {
+    "f0": 580,
+    "f1": 757,
+    "t": "00:19.33–00:25.23",
+    "que_se_ve": "subtítulos palabra a palabra abajo-centro: NAZCAN MILES (verde) DE CREADORES; MILLONES Y MILLONES (verde) DE VISITAS",
+    "origen": "cámara + texto",
+    "camara": "fija",
+    "zoom_velocidad": "no",
+    "texto": "A08",
+    "motion_graphic": "A08",
+    "sfx": "no",
+    "musica": "sigue",
+    "voz": "«nazcan miles de creadores… millones y millones de visitas»"
+   },
+   {
+    "f0": 768,
+    "f1": 930,
+    "t": "00:25.60–00:31.00",
+    "que_se_ve": "rótulo mono INGRESOS · PRIMER AÑO + 0 → 3.200 (cuenta f860–f890) MILLONES DE € a la izquierda de la cara",
+    "origen": "cámara + gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "no",
+    "texto": "A09",
+    "motion_graphic": "A09",
+    "sfx": "caja registradora 00:28.68–00:29.6",
+    "musica": "sigue",
+    "voz": "«…puedan ingresar hasta 3.200 millones de euros»"
+   },
+   {
+    "f0": 931,
+    "f1": 957,
+    "t": "00:31.03–00:31.90",
+    "que_se_ve": "golpe B/N + punch-in ×1,28 en 2–3 f; el 3.200 se apaga con blur",
+    "origen": "cámara",
+    "camara": "punch-in",
+    "zoom_velocidad": "golpe 2–3 f (medir_zoom 30.9–31.9: 1,00→1,28)",
+    "texto": "no",
+    "motion_graphic": "A10",
+    "sfx": "golpe de ruido ancho ≈ 0,9 s desde 00:31.29 (espectrograma propio +51 dB)",
+    "musica": "sigue",
+    "voz": "«¡Una barbaridad!»"
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "no hay cabecera con logo: la «cabecera» es EL SISTEMA en el lienzo (A05+A06+A07): título azul que sube desde máscara, icono en el centro, ramas que se dibujan y muro de vídeos con contador",
+   "fuente": "Inter / Inter Tight Black-ExtraBold con tracking negativo (ver textos)",
+   "color": "#2C6CFC sobre lienzo #F0F0F4",
+   "duracion_f": 138,
+   "sonido": "pop/whoosh en el muro (00:13.89)"
+  },
+  "primer_plano_hablando_s": 15.4
+ },
+ "catalogo_animaciones": [
+  {
+   "id": "A01",
+   "nombre": "Lienzo claro con suelo de rejilla en perspectiva (fondo de todos los gráficos a pantalla completa)",
+   "que_es": "Fondo gris muy claro casi blanco con viñeta suave más oscura en las esquinas y, en la mitad de abajo, una rejilla fina en perspectiva (suelo que se pierde hacia el horizonte), apenas visible. Todo el motion graphic a pantalla completa vive aquí.",
+   "capas_atras_adelante": [
+    "degradado radial #F4F4F4 (centro) → #DCDCE4 (esquinas)",
+    "rejilla de líneas 1 px ≈ #E4E4EC con perspectiva (punto de fuga en el centro, horizonte ≈ y 560)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco (f325, f2991) o destapado por la cortinilla azul (A12)"
+     }
+    ],
+    "permanencia": {
+     "f": "cada bloque 2–30 s",
+     "movimiento": "quieto; la rejilla se mueve solo cuando la cámara virtual del lienzo se mueve (A18, A32)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco al presentador o blur+fade del contenido 3–4 f y corte"
+     }
+    ]
+   },
+   "curva": "—",
+   "stagger_f": "—",
+   "parallax_camara": "sí: la rejilla acompaña los paneos y zoom-outs de cámara",
+   "tamano_pct_alto": "100",
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#F4F4F4",
+    "#ECECF4",
+    "#E4E4EC",
+    "#DCDCE4"
+   ],
+   "degradados": "radial claro al centro, ≈ 8 % más oscuro en esquinas",
+   "sombra": "—",
+   "borde": "—",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "—",
+   "fondo": "liso + degradado + rejilla",
+   "disparador": {
+    "palabra": "cambio de bloque (paso, explicación)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "—",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "9 bloques de lienzo en 427 s = 1,27/min (00:10.83, 01:03.50, 01:21.63, 01:39.73, 02:24.63, 02:35.53, 03:38.93, 04:16.10, 06:01.80); 86,9 s = 20,4 % del vídeo (clasificación a 0,1 s, scratchpad clasif.py)",
+   "ejemplos": [
+    "00:10.83 icono de Claude",
+    "01:39.73 LAS HERRAMIENTAS",
+    "02:35.53 .MD"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:10.80",
+    "fin": "00:15.40",
+    "por_que": "se ve la rejilla y la cámara que se mueve"
+   },
+   "medido_1f": [
+    "detalle/j04_vistobueno_corte.jpg (f325 corte)",
+    "detalle/j22_herramientas_in.jpg (f2990–3009)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<LightCanvas grid perspective>",
+    "props": {
+     "bg": "radial-gradient(circle at 50% 45%, #F5F5F7 0%, #E9E9EF 70%, #DCDCE4 100%)",
+     "grid": {
+      "lineColor": "rgba(120,120,150,.10)",
+      "cell": 80,
+      "rotateX": 70,
+      "horizonY": 560
+     }
+    },
+    "duraciones_f": {},
+    "curva": "—",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "hecho a mano (CSS)"
+   }
+  },
+  {
+   "id": "A02",
+   "nombre": "Texto apilado que sube desde una máscara con desenfoque (intro, junto al short)",
+   "que_es": "2–4 líneas en mayúsculas muy gruesas, alineadas a la izquierda, cada una de un color (blanco / azul / naranja), que entran una a una en su palabra subiendo desde una línea de corte invisible (máscara bajo la línea) y perdiendo desenfoque.",
+   "capas_atras_adelante": [
+    "fondo: short desenfocado (A04)",
+    "línea de texto con máscara rectangular propia"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f77: aparece la mitad superior de EDITADO cortada por abajo (la máscara tapa el resto)",
+      "y_px": "≈+40 respecto a su sitio",
+      "opacidad": 0.6,
+      "blur_px": 6
+     },
+     {
+      "f": 1,
+      "que_cambia": "f78: sube, ya se ve 2/3",
+      "blur_px": 5
+     },
+     {
+      "f": 2,
+      "que_cambia": "f79: letra entera, aún borrosa",
+      "blur_px": 4
+     },
+     {
+      "f": 3,
+      "que_cambia": "f80",
+      "blur_px": 2
+     },
+     {
+      "f": 4,
+      "que_cambia": "f81: nítida, últimos px de subida",
+      "blur_px": 0.5
+     },
+     {
+      "f": 5,
+      "que_cambia": "f82: asentada (x 74–437, y 337–402)",
+      "y_px": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "EDITADO f77–f237 (160 f); AL 100% f94–f237; POR CLAUDE f120–f237",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f237: empieza a desenfocarse",
+      "blur_px": 2,
+      "opacidad": 0.9
+     },
+     {
+      "f": 3,
+      "que_cambia": "f240",
+      "blur_px": 6,
+      "opacidad": 0.5
+     },
+     {
+      "f": 6,
+      "que_cambia": "f243",
+      "blur_px": 10,
+      "opacidad": 0.15
+     },
+     {
+      "f": 7,
+      "que_cambia": "f244: desaparece; las 3 líneas y la lista de chips (A03) salen a la vez",
+      "opacidad": 0
+     }
+    ]
+   },
+   "curva": "entrada ease-out 5–6 f (translateY + blur + clip); salida lineal 7 f (blur + opacidad)",
+   "stagger_f": "por palabra hablada: EDITADO f77, AL 100% f94 (+17), POR CLAUDE f120 (+26); cada una 3–5 f",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "altura de mayúscula 66 px = 6,1 % (cuerpo ≈ 92 px); interlineado 86 px (0,93 del cuerpo)",
+   "posicion": "izquierda, x 72–593, bloque y 337–573 (centro vertical ≈ 455)",
+   "colores_hex": [
+    "#FCFCFC (EDITADO)",
+    "#5C8CFC (AL 100%)",
+    "#FC8C3C (POR CLAUDE)"
+   ],
+   "degradados": "no",
+   "sombra": "sombra suave negra ≈ 0 4px 12px rgba(0,0,0,.35) (se nota sobre el fondo claro del short desenfocado)",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos[] T02 (fuente_rotulo)",
+    "peso": 800,
+    "tracking": "−2 % (letras muy juntas)",
+    "mayusculas": "sí"
+   },
+   "fondo": "bruto desenfocado (el propio short demo ampliado y con blur ≈ 40 px)",
+   "disparador": {
+    "palabra": "«editado» (EDITADO f77 = 2.57 s), «al 100%» f94, «por Claude» f120",
+    "adelanto_ms": "≈ −100 a 0 (entra con la palabra)"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 bloque en todo el vídeo (solo intro); 3 líneas",
+   "ejemplos": [
+    "00:02.57 EDITADO",
+    "00:03.13 AL 100%",
+    "00:04.00 POR CLAUDE"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:02.50",
+    "fin": "00:08.20",
+    "por_que": "entra línea a línea y sale todo junto"
+   },
+   "medido_1f": [
+    "detalle/j01_editado_in.jpg (f66–105)",
+    "detalle/k01_editado.jpg (f75–82 recorte 1:1)",
+    "detalle/j02_porclaude_lista.jpg (f112–151)",
+    "detalle/j03_salida_texto_yo.jpg (f228–257)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<MaskRiseLine text color delay>",
+    "props": {
+     "fontFamily": "Inter Tight / Inter",
+     "fontWeight": 800,
+     "fontSize": 92,
+     "letterSpacing": "-0.02em",
+     "lineHeight": 0.93,
+     "overflow": "hidden por línea"
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "salida": 7
+    },
+    "curva": "translateY: interpolate(f,[0,5],[45,0],Easing.out(Easing.cubic)); blur: [6,0]; opacidad [0.6,1]; salida: blur [0,10] + opacity [1,0] lineal 7 f",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A03",
+   "nombre": "Lista de chips oscuros con punto azul (se va construyendo)",
+   "que_es": "Chips de cristal oscuro (caja casi negra semitransparente con borde fino claro) con un punto azul y una palabra en mayúsculas blancas; se apilan uno bajo otro a la derecha del short, uno por palabra dicha.",
+   "capas_atras_adelante": [
+    "caja #0C1414–#141C1C opacidad ≈ 0,85, borde 1 px rgba(255,255,255,.12), radio ≈ 14 px",
+    "punto #2C6CFC Ø 14 px",
+    "texto blanco"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f137: sombra casi invisible",
+      "x_px": "+37",
+      "opacidad": 0.05,
+      "blur_px": 10
+     },
+     {
+      "f": 1,
+      "que_cambia": "f138: palabra muy borrosa",
+      "x_px": "+30",
+      "opacidad": 0.35,
+      "blur_px": 8
+     },
+     {
+      "f": 2,
+      "que_cambia": "f139",
+      "x_px": "+18",
+      "opacidad": 0.6,
+      "blur_px": 5
+     },
+     {
+      "f": 3,
+      "que_cambia": "f140: aparece la caja",
+      "x_px": "+10",
+      "opacidad": 0.8,
+      "blur_px": 3
+     },
+     {
+      "f": 5,
+      "que_cambia": "f142",
+      "x_px": "+3",
+      "blur_px": 1
+     },
+     {
+      "f": 7,
+      "que_cambia": "f144: asentado",
+      "x_px": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "GUION f137–f237; CORTES f158; ANIMACIONES f183; SUBTÍTULOS f207",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f237–f244: blur + fade 7 f, todos a la vez con A02",
+      "opacidad": "1→0",
+      "blur_px": "0→10"
+     }
+    ]
+   },
+   "curva": "ease-out 7 f (slide de derecha a izquierda ≈ 37 px + blur + opacidad)",
+   "stagger_f": "uno por palabra: ≈ 21–25 f entre chips",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "caja 70 px = 6,5 %; mayúscula 25 px = 2,3 %",
+   "posicion": "x 1320–1650, y 330 / 422 / 514 (paso 92 px), alineados a la izquierda",
+   "colores_hex": [
+    "#101818 (caja)",
+    "#2C6CFC (punto)",
+    "#FCFCFC (texto)"
+   ],
+   "degradados": "no",
+   "sombra": "no visible",
+   "borde": "1 px blanco ≈ 12 %",
+   "radio_esquina_px": 14,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "misma familia que A02 (sans geométrica gruesa)",
+    "peso": 700,
+    "tracking": "0",
+    "mayusculas": "sí"
+   },
+   "fondo": "bruto desenfocado",
+   "disparador": {
+    "palabra": "«el guion», «los cortes», «las animaciones», «los subtítulos» (00:04.6–00:07.0)",
+    "adelanto_ms": "0 a −100"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "2 listas en todo el vídeo (00:04.6 lista de 4 y 00:08.3 «YO: LA NOTICIA / YO: EL VISTO BUENO», versión sin caja)",
+   "ejemplos": [
+    "00:04.57 GUION",
+    "00:05.27 CORTES",
+    "00:08.30 YO: LA NOTICIA"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:04.50",
+    "fin": "00:08.20",
+    "por_que": "4 chips en cascada y salida conjunta"
+   },
+   "medido_1f": [
+    "detalle/j02_porclaude_lista.jpg (f112–151)",
+    "detalle/k02_guion.jpg (f137–144 recorte)",
+    "detalle/j03_salida_texto_yo.jpg (f228–257)",
+    "detalle/j04_vistobueno_corte.jpg (f298–337)"
+   ],
+   "variante": "YO: LA NOTICIA / YO: EL VISTO BUENO (f249 y f304): sin caja, punto azul + texto 22 px, misma entrada blur+slide 5 f; salen con fade 5 f f320–f324 antes del corte a blanco de f325",
+   "como_replicarlo": {
+    "componente_remotion": "<ChipList items delays>",
+    "props": {
+     "background": "rgba(12,20,20,.85)",
+     "border": "1px solid rgba(255,255,255,.12)",
+     "borderRadius": 14,
+     "padding": "18px 26px",
+     "dot": {
+      "size": 14,
+      "color": "#2C6CFC"
+     },
+     "fontSize": 34,
+     "fontWeight": 700
+    },
+    "duraciones_f": {
+     "entrada": 7,
+     "salida": 7
+    },
+    "curva": "translateX interpolate([0,7],[37,0],Easing.out(Easing.cubic)); blur [10,0]; opacity [0,1]",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A04",
+   "nombre": "Short vertical en tarjeta redondeada sobre su propio fondo desenfocado (DEMO)",
+   "que_es": "Marco del resultado: el short 9:16 dentro de una tarjeta con esquinas muy redondeadas y borde blanco fino, centrada, y detrás el mismo vídeo ampliado y muy desenfocado. Lo de dentro de la tarjeta es DEMO (el short que hizo Claude), no la edición del vídeo.",
+   "capas_atras_adelante": [
+    "el mismo short a pantalla completa, blur ≈ 40 px, oscurecido ≈ 60 %",
+    "tarjeta 584×1032 px con borde 2–3 px #F0F0F0 y radio ≈ 44 px",
+    "contenido del short (DEMO)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "ya está en f0 (el vídeo abre con la tarjeta); en 04:26 y 05:02 entra por corte seco junto al presentador"
+     }
+    ],
+    "permanencia": {
+     "f": "f0–f324 (10,8 s)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f325: corte seco a lienzo blanco (A05)"
+     }
+    ]
+   },
+   "curva": "—",
+   "stagger_f": "—",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "95,6 % (1032 px de alto, 584 px de ancho) en la intro; variante lateral 04:26/05:02: ≈ 72 % de alto a la izquierda del presentador",
+   "posicion": "centrada x 668–1251, y 24–1055",
+   "colores_hex": [
+    "#F0F0F0 (borde)"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "2–3 px blanco",
+   "radio_esquina_px": 44,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "—",
+   "fondo": "bruto desenfocado (el mismo short)",
+   "disparador": {
+    "palabra": "«este vídeo que estás viendo en pantalla» (frase 1)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "la música/voz del propio short suena debajo",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "3 apariciones: 00:00.0–00:10.8 (centrado), 04:25.9–04:42 (RESULTADO BÁSICO, a la izquierda) y 05:02–05:27 (RESULTADO PRO, a la izquierda)",
+   "ejemplos": [
+    "00:00.00",
+    "04:26.00",
+    "05:02.40"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:00.00",
+    "fin": "00:10.80",
+    "por_que": "la tarjeta con fondo desenfocado y los textos laterales A02/A03"
+   },
+   "medido_1f": [
+    "detalle/j01_editado_in.jpg",
+    "detalle/j04_vistobueno_corte.jpg (salida f324→f325)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ShortCard src blurBg>",
+    "props": {
+     "width": 584,
+     "height": 1032,
+     "borderRadius": 44,
+     "border": "3px solid #F0F0F0",
+     "bgBlur": 40,
+     "bgBrightness": 0.55
+    },
+    "duraciones_f": {
+     "entrada": 0,
+     "salida": 0
+    },
+    "curva": "corte seco",
+    "sonido": "audio del short",
+    "de_donde_salen_iconos_logos_imagenes": "el short que generó Claude (DEMO)"
+   }
+  },
+  {
+   "id": "A05",
+   "nombre": "Icono de app que aparece en el centro (logo de Claude) + rótulo mono",
+   "que_es": "Baldosa redondeada negra con el logo naranja de Claude, que aparece en el centro del lienzo creciendo desde pequeño y desenfocado; debajo, un rótulo diminuto en mono espaciado («TU SISTEMA»).",
+   "capas_atras_adelante": [
+    "A01",
+    "sombra suave bajo la baldosa (0 12px 30px rgba(0,0,0,.25))",
+    "baldosa #0C1414 ≈ 200×200 px radio ≈ 44",
+    "logo naranja #F47C24",
+    "rótulo mono gris 14 px espaciado 0,3 em"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f326: baldosa gris borrosa muy pequeña",
+      "escala": 0.35,
+      "opacidad": 0.15,
+      "blur_px": 10
+     },
+     {
+      "f": 2,
+      "que_cambia": "f328",
+      "escala": 0.55,
+      "opacidad": 0.5,
+      "blur_px": 7
+     },
+     {
+      "f": 4,
+      "que_cambia": "f330: ya oscura",
+      "escala": 0.8,
+      "opacidad": 0.85,
+      "blur_px": 3
+     },
+     {
+      "f": 6,
+      "que_cambia": "f332: tamaño final, nítida",
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 8,
+      "que_cambia": "f334: aparece «TU SISTEMA» debajo (fade 3 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f332–f361 sola en el centro; luego la cámara la desplaza (A06)",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "no sale: se queda como nodo del diagrama A06 hasta el corte f462"
+     }
+    ]
+   },
+   "curva": "ease-out 6 f (escala 0,35→1 + blur 10→0 + opacidad), sin rebote",
+   "stagger_f": "rótulo +8 f",
+   "parallax_camara": "sí (se mueve con la cámara del lienzo en f361–f372)",
+   "tamano_pct_alto": "baldosa 18 % (≈ 195 px) en el centro; tras el reencuadre ≈ 12 %",
+   "posicion": "centro (960, 450)",
+   "colores_hex": [
+    "#0C1414",
+    "#F47C24"
+   ],
+   "degradados": "no",
+   "sombra": "0 12px 30px rgba(0,0,0,.25)",
+   "borde": "no",
+   "radio_esquina_px": 44,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "mono tipo JetBrains Mono / Space Mono (a ojo; 14 px es demasiado pequeño para fuente_rotulo)",
+      0.0
+     ]
+    ],
+    "peso": 500,
+    "tracking": "0,3 em",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«te voy a enseñar el sistema» (00:10.9)",
+    "adelanto_ms": -60
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado (candidato #1 10.70 sin firma clara)",
+    "f": null,
+    "confirmado_en": "sfx_hoja_00 #1 (descartado)"
+   },
+   "por_minuto": "1 en el vídeo (variantes del mismo icono-baldosa en A24: cerebro, robot, documento)",
+   "ejemplos": [
+    "00:10.87 logo Claude"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:10.83",
+    "fin": "00:11.60",
+    "por_que": "pop limpio sobre lienzo vacío"
+   },
+   "medido_1f": [
+    "detalle/j04_vistobueno_corte.jpg (f298–337)",
+    "detalle/j05_icono_diagrama.jpg (f322–371)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<AppTile icon label>",
+    "props": {
+     "size": 195,
+     "radius": 44,
+     "bg": "#0C1414",
+     "shadow": "0 12px 30px rgba(0,0,0,.25)"
+    },
+    "duraciones_f": {
+     "entrada": 6,
+     "rotulo_retardo": 8
+    },
+    "curva": "scale interpolate([0,6],[0.35,1],Easing.out(Easing.cubic)); blur [10,0]; opacity [0,1]",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logo de marca (Claude)"
+   }
+  },
+  {
+   "id": "A06",
+   "nombre": "Diagrama de nodo con ramas curvas que se dibujan hacia 3 chips (EL SISTEMA)",
+   "que_es": "La cámara del lienzo se desplaza para dejar el icono a la izquierda; arriba sube el título EL SISTEMA (negro + azul) y del icono salen 3 ramas curvas finas que se dibujan hacia 3 chips blancos con icono y texto pequeño (Claude Code / Herramientas / Archivo .md).",
+   "capas_atras_adelante": [
+    "A01",
+    "ramas 2 px gris #C8C8D0",
+    "chips blancos #FFFFFF radio 999 con sombra mínima, icono + texto 18 px",
+    "título 2 líneas"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f345: línea de máscara; f346 empieza a subir EL SISTEMA arriba-izquierda",
+      "y_px": "+40",
+      "blur_px": 4
+     },
+     {
+      "f": 4,
+      "que_cambia": "f349: título asentado (EL #0C1414 + SISTEMA #2C6CFC)",
+      "y_px": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 16,
+      "que_cambia": "f361–f366: cámara se mueve: el icono pasa del centro a x≈400 y el título se reduce y baja (zoom-out ≈ ×0,9 + paneo 5 f, ease-in-out)"
+     },
+     {
+      "f": 21,
+      "que_cambia": "f366: empieza la rama 1 hacia Claude Code"
+     },
+     {
+      "f": 24,
+      "que_cambia": "f369: chip 1 entero; rama 2"
+     },
+     {
+      "f": 27,
+      "que_cambia": "f372: chip 2; rama 3 hasta f378"
+     }
+    ],
+    "permanencia": {
+     "f": "f378–f401",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "no sale: la cámara se aleja otra vez (A07) y el diagrama queda a la izquierda hasta el corte f462"
+     }
+    ]
+   },
+   "curva": "título ease-out 4 f; ramas: dibujo de trazo lineal ≈ 4 f cada una; chips fade+slide 3 f",
+   "stagger_f": "≈ 3 f entre ramas",
+   "parallax_camara": "sí (cámara virtual del lienzo)",
+   "tamano_pct_alto": "título: mayúscula ≈ 50 px (4,6 %); chips ≈ 40 px (3,7 %)",
+   "posicion": "título arriba-izquierda (x≈60, y≈180 tras el reencuadre); icono x≈400 y≈630; chips en columna x≈760, y 590/630/672 (a escala de f396)",
+   "colores_hex": [
+    "#0C1414",
+    "#2C6CFC",
+    "#FFFFFF",
+    "#C8C8D0"
+   ],
+   "degradados": "no",
+   "sombra": "chips 0 2px 6px rgba(0,0,0,.08)",
+   "borde": "no",
+   "radio_esquina_px": 999,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T01",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«el sistema» (00:12.2) y enumeración implícita",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "00:11.53 EL SISTEMA",
+    "00:12.20 rama Claude Code",
+    "00:12.40 rama Archivo .md"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:11.40",
+    "fin": "00:13.30",
+    "por_que": "título + reencuadre + ramas en 2 s"
+   },
+   "medido_1f": [
+    "detalle/j05_icono_diagrama.jpg (f322–371)",
+    "detalle/j06_muro.jpg (f396–445)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<NodeTree root branches>",
+    "props": {
+     "branchStroke": 2,
+     "branchColor": "#C8C8D0",
+     "chip": {
+      "bg": "#fff",
+      "radius": 999,
+      "fontSize": 18
+     }
+    },
+    "duraciones_f": {
+     "titulo": 4,
+     "camara": 5,
+     "rama": 4,
+     "stagger": 3
+    },
+    "curva": "evolvePath lineal por rama; cámara Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "iconos de línea tipo Lucide (carpeta, llave, documento)"
+   }
+  },
+  {
+   "id": "A07",
+   "nombre": "Muro de vídeos que vuelan en cascada + contador «N VÍDEOS» + zoom-out",
+   "que_es": "Decenas de miniaturas verticales (portadas de shorts, radio pequeño) entran en cascada a la derecha del diagrama formando columnas, mientras abajo un contador azul/negro sube «5 VÍDEOS» → «+100 VÍDEOS» y la cámara se aleja despacio.",
+   "capas_atras_adelante": [
+    "A01",
+    "miniaturas 9:16 ≈ 46×80 px (a escala final) radio 6, sombra mínima",
+    "contador abajo-centro: número #0C1414 + VÍDEOS #2C6CFC"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f402: primeras miniaturas aparecen a la derecha (fade+escala desde 0,8)"
+     },
+     {
+      "f": 14,
+      "que_cambia": "f416: aparece el contador «5 VÍDEOS» (blur→nítido 2 f)"
+     },
+     {
+      "f": 15,
+      "que_cambia": "f417–f437 el número sube 23, 37, 49, 59, 66, 73, 78, 82, 86, 89, 91, 93, 94, 96, 97, 97, 98, 99, 99, 99 (ease-out)"
+     },
+     {
+      "f": 36,
+      "que_cambia": "f438: «+100 VÍDEOS»"
+     },
+     {
+      "f": 23,
+      "que_cambia": "f425–f445: zoom-out continuo de la cámara ≈ ×1 → ×0,8 (ease-out) mientras se llenan las columnas"
+     }
+    ],
+    "permanencia": {
+     "f": "f438–f461",
+     "movimiento": "zoom-out lento hasta asentarse"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f462: corte seco al presentador"
+     }
+    ]
+   },
+   "curva": "miniaturas: stagger ≈ 1 f por miniatura (≈ 90 en 36 f), cada una fade+scale 0,8→1 en 3 f; contador ease-out ≈ 22 f; cámara ease-out ≈ 20 f",
+   "stagger_f": 1,
+   "parallax_camara": "sí",
+   "tamano_pct_alto": "miniaturas ≈ 7–9 %; contador mayúscula ≈ 40 px (3,7 %)",
+   "posicion": "miniaturas x 1050–1880, y 150–880; contador centrado bajo el muro (x≈1400, y≈1000)",
+   "colores_hex": [
+    "#0C1414",
+    "#2C6CFC"
+   ],
+   "degradados": "no",
+   "sombra": "mínima",
+   "borde": "no",
+   "radio_esquina_px": 6,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T01",
+    "peso": 800,
+    "tracking": "−2 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«para poder generar todos los vídeos que quieras» (00:13.4)",
+    "adelanto_ms": -200
+   },
+   "sonido": {
+    "tipo": "pop/whoosh corto al llegar las miniaturas",
+    "f": "00:13.90 (f417)",
+    "confirmado_en": "sfx_hoja_00 #2/#3 (raya ancha vertical en 13.9 s)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "00:13.40 primeras miniaturas",
+    "00:13.87 5 VÍDEOS",
+    "00:14.60 +100 VÍDEOS"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:13.30",
+    "fin": "00:15.40",
+    "por_que": "cascada + contador + zoom-out juntos"
+   },
+   "medido_1f": [
+    "detalle/j06_muro.jpg (f396–445)",
+    "detalle/j06b_muro_fin.jpg (f446–465)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ThumbWall count=100 counter>",
+    "props": {
+     "thumbW": 46,
+     "thumbH": 80,
+     "gap": 8,
+     "radius": 6
+    },
+    "duraciones_f": {
+     "cascada": 36,
+     "contador": 22,
+     "zoom_out": 20
+    },
+    "curva": "contador: interpolate(f,[0,22],[5,100],Easing.out(Easing.exp)); cámara scale [1,0.8] Easing.out(Easing.cubic)",
+    "sonido": "pop corto en la llegada",
+    "de_donde_salen_iconos_logos_imagenes": "portadas de shorts propios (fotogramas de GTA)"
+   }
+  },
+  {
+   "id": "A08",
+   "nombre": "Subtítulo palabra a palabra abajo-centro con palabra clave en color",
+   "que_es": "Frase corta en mayúsculas blancas muy gruesas con sombra, abajo al centro, que se va construyendo palabra a palabra al ritmo del habla; 1–2 palabras clave van en color (verde, azul, rojo o naranja). Solo en frases sueltas de énfasis, no subtítulo continuo.",
+   "capas_atras_adelante": [
+    "presentador",
+    "sombra negra difusa ≈ 0 3px 10px rgba(0,0,0,.6)",
+    "texto"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "cada palabra nueva aparece con fade+blur 2 f en su sílaba (p. ej. CREADORES f597 borroso, f599 nítido)",
+      "opacidad": "0→1",
+      "blur_px": "4→0"
+     },
+     {
+      "f": 2,
+      "que_cambia": "asentada; la frase se recentra al crecer (centrado global)"
+     }
+    ],
+    "permanencia": {
+     "f": "cada frase 1,5–5 s (NAZCAN… f580–f630; MILLONES Y MILLONES DE VISITAS f662–f757)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f755: fade 3 f (f755–f757), sin blur fuerte",
+      "opacidad": "1→0"
+     }
+    ]
+   },
+   "curva": "fade lineal 2 f por palabra; salida 3 f",
+   "stagger_f": "según la palabra hablada (≈ 6–10 f)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "mayúscula 36 px ≈ 3,3 % (bloque 478–1462 × 915–969)",
+   "posicion": "abajo, base en y ≈ 970 (90 % del alto): la frase se maqueta centrada ENTERA y cada palabra aparece ya en su sitio final (el borde izquierdo queda fijo, x ≈ 470 en NAZCAN MILES DE CREADORES); no se recentra al crecer",
+   "colores_hex": [
+    "#FCFCFC",
+    "#3CDC84 (verde: MILES, MILLONES)",
+    "#5C8CFC (azul: LA CALLE, PERRO)",
+    "#FC5C4C (rojo: EXCUSA)",
+    "#FC8C3C (naranja: PASTEL, RÁPIDO, IMPORTANTE)"
+   ],
+   "degradados": "no",
+   "sombra": "0 3px 10px rgba(0,0,0,.6)",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T03 (fuente_rotulo)",
+    "peso": 800,
+    "tracking": "−2 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "nazcan 00:18.88 → NAZCAN f580 (00:19.33); miles 00:19.38 → MILES ≈ 00:19.5",
+    "adelanto_ms": "+150 a +450 (algo detrás de la voz)"
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "7 frases en 427 s = 0,98/min (00:19.3, 00:22.0, 00:54.4, 00:57.9, 03:04.8, 06:25.0, 06:34.6)",
+   "ejemplos": [
+    "00:19.33 NAZCAN MILES DE CREADORES",
+    "00:54.43 EL PRIMERO, EL MÁS RÁPIDO",
+    "06:25.00 DESDE LA CALLE O PASEANDO AL PERRO"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:19.20",
+    "fin": "00:25.30",
+    "por_que": "dos frases seguidas con verde, construcción y salida"
+   },
+   "medido_1f": [
+    "detalle/j07_subt_in.jpg (f580–609)",
+    "detalle/j08_contador_in.jpg (f755–774 salida)",
+    "detalle/j30_subt2.jpg"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<WordBuildCaption words[{t,text,color}]>",
+    "props": {
+     "fontSize": 50,
+     "fontWeight": 800,
+     "textTransform": "uppercase",
+     "shadow": "0 3px 10px rgba(0,0,0,.6)",
+     "bottom": 110
+    },
+    "duraciones_f": {
+     "palabra": 2,
+     "salida": 3
+    },
+    "curva": "opacity+blur lineal 2 f por palabra",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A09",
+   "nombre": "Cifra que cuenta sobre el presentador (INGRESOS · PRIMER AÑO 0 → 3.200 MILLONES DE €)",
+   "que_es": "Bloque de dato arriba-izquierda sobre el plano del presentador: rótulo mono diminuto espaciado, cifra enorme blanca que cuenta con desenfoque de movimiento en los dígitos y unidad en azul debajo.",
+   "capas_atras_adelante": [
+    "presentador",
+    "rótulo mono gris claro #D4D4D4 15 px",
+    "cifra blanca",
+    "unidad azul"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f767: «0» y rótulos aparecen borrosos",
+      "opacidad": 0.3,
+      "blur_px": 8
+     },
+     {
+      "f": 2,
+      "que_cambia": "f769",
+      "opacidad": 0.8,
+      "blur_px": 3
+     },
+     {
+      "f": 4,
+      "que_cambia": "f771: nítido",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 93,
+      "que_cambia": "f860–f890: cuenta 130, 709, 1.176, 1.555, 1.863, 2.115, 2.320, 2.489, 2.627, 2.740, 2.833, 2.908, 2.970, 3.020, 3.060, 3.093, 3.118, 3.139, 3.154, 3.166, 3.175, 3.182, 3.187, 3.191, 3.194, 3.196, 3.197, 3.198, 3.199, 3.199, 3.200 (30 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f890–f930 en 3.200",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f931: corte a B/N (A10) y el bloque se desvanece con blur en 4 f (f931–f934) ya en B/N"
+     }
+    ]
+   },
+   "curva": "entrada fade+blur 4 f; cuenta ease-out muy fuerte (≈ easeOutExpo / quint, 30 f: 66 % a 1/6 del tiempo, 97 % a la mitad); dígito que cambia lleva un fantasma borroso a la derecha (motion blur vertical)",
+   "stagger_f": "rótulo, cifra y unidad juntos",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cifra: mayúscula 126 px = 11,7 %; unidad 42 px = 3,9 %; rótulo 15 px = 1,4 %",
+   "posicion": "arriba-izquierda: rótulo y≈330, cifra x 116–582 y 373–498, unidad x 112–497 y 526–567",
+   "colores_hex": [
+    "#FCFCFC (cifra)",
+    "#5C8CFC (MILLONES DE €)",
+    "#D4D4D4 (rótulo mono)"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 14px rgba(0,0,0,.45)",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T04 (fuente_rotulo sobre 3.200)",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "sí; rótulo en mono espaciado 0,3 em"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "entra en «se estima» (00:25.5); empieza a contar en «ingresar» (00:28.6) y acaba en «euros» (00:29.7)",
+    "adelanto_ms": "cuenta: −100 respecto a «hasta 3.200»"
+   },
+   "sonido": {
+    "tipo": "caja registradora / ding (ráfaga + rayas horizontales que se apagan)",
+    "f": "00:28.68–00:29.6 (f860–f888)",
+    "confirmado_en": "sfx_hoja_00 #6 y #7 (28.68 y 28.97: raya ancha + líneas tonales horizontales)"
+   },
+   "por_minuto": "1 cifra-contador sobre presentador (además el % de A19 sobre lienzo)",
+   "ejemplos": [
+    "00:25.57 aparece 0",
+    "00:28.67 empieza la cuenta",
+    "00:29.67 3.200"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:25.40",
+    "fin": "00:31.20",
+    "por_que": "entrada, espera, cuenta con sonido y salida al B/N"
+   },
+   "medido_1f": [
+    "detalle/j08_contador_in.jpg (f755–774)",
+    "detalle/j09_contador_cuenta.jpg (f855–894)",
+    "detalle/j10_bn_salida.jpg (f925–964)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CountUpStat label value unit>",
+    "props": {
+     "label": "INGRESOS · PRIMER AÑO",
+     "value": 3200,
+     "locale": "es-ES",
+     "unit": "MILLONES DE €",
+     "fontSize": 172,
+     "unitColor": "#5C8CFC"
+    },
+    "duraciones_f": {
+     "entrada": 4,
+     "cuenta": 30
+    },
+    "curva": "value = 3200*(1-Math.pow(1-t,5)) (≈ Easing.out(Easing.poly(5)))",
+    "sonido": "caja registradora al empezar a contar",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A10",
+   "nombre": "Golpe en blanco y negro del presentador (con ligero punch-in)",
+   "que_es": "Corte seco del plano del presentador a blanco y negro de contraste alto, a veces con la cara algo más grande, en una reacción («¡Una barbaridad!», «Gracias», «Tranquilo», «Y es que…»). Vuelve al color por corte seco.",
+   "capas_atras_adelante": [
+    "presentador desaturado 100 %, contraste ≈ +20 %"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f931 (o f3499): corte seco a B/N",
+      "escala": "≈ 1,0–1,12 (a ojo por el tamaño de la cara)"
+     }
+    ],
+    "permanencia": {
+     "f": "0,9–1,4 s (f931–f956 = 26 f; f3499–f3541 = 43 f)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f957 / f3542: corte seco a color"
+     }
+    ]
+   },
+   "curva": "golpe (sin transición)",
+   "stagger_f": "—",
+   "parallax_camara": "—",
+   "tamano_pct_alto": "100",
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "escala de grises"
+   ],
+   "degradados": "no",
+   "sombra": "—",
+   "borde": "—",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "—",
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "exclamación o gesto: «¡Una barbaridad!» 00:31.1; «Gracias» + pulgares 01:56.6; «Tranquilo» 03:54.3; «Y esto sería todo» 05:58.3",
+    "adelanto_ms": "≈ −100 (el corte cae justo antes de la palabra)"
+   },
+   "sonido": {
+    "tipo": "no confirmado en 3 de 4; en 05:58.3 el candidato #69 (boing) no tiene firma clara",
+    "f": null,
+    "confirmado_en": "sfx_hoja_00 #9, sfx_hoja_02 #59 y #69 (sin raya clara: descartados)"
+   },
+   "por_minuto": "4 en 427 s = 0,56/min (00:31.03, 01:56.63, 03:54.27, 05:58.30)",
+   "ejemplos": [
+    "00:31.03 ¡Una barbaridad!",
+    "01:56.63 pulgares arriba",
+    "03:54.27 Tranquilo"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:56.50",
+    "fin": "01:58.20",
+    "por_que": "pulgares en B/N, entrada y salida por corte"
+   },
+   "medido_1f": [
+    "detalle/j10_bn_salida.jpg (f925–964)",
+    "detalle/j29_bn2.jpg (f3490–3549)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<Sequence> con filter: grayscale(1) contrast(1.2) y scale 1.08",
+    "props": {
+     "filter": "grayscale(1) contrast(1.2)",
+     "scale": 1.08
+    },
+    "duraciones_f": {
+     "tipico": 30
+    },
+    "curva": "golpe",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A11",
+   "nombre": "Título lateral con reencuadre del presentador (cámara virtual que le aparta y amplía)",
+   "que_es": "El plano del presentador se amplía ≈ ×1,25 y se desplaza para dejarle en un tercio; en el hueco del otro lado entra un bloque de 2–3 líneas: rótulo pequeño (minúscula o mono), 1–2 palabras enormes en mayúsculas (blanco, rojo, azul o verde) y una línea pequeña debajo. Al acabar, el texto se desenfoca y la cámara vuelve a su sitio.",
+   "capas_atras_adelante": [
+    "presentador (escala y posición animadas)",
+    "rótulo pequeño",
+    "palabra grande (máscara + subida)",
+    "línea inferior"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "BOOM f1140: empieza el reencuadre",
+      "escala": 1.0,
+      "x_px": 0
+     },
+     {
+      "f": 5,
+      "que_cambia": "f1145: a mitad",
+      "escala": 1.09
+     },
+     {
+      "f": 10,
+      "que_cambia": "f1150: casi final; aparece «aprovecha el» (fade+blur 2 f)",
+      "escala": 1.21
+     },
+     {
+      "f": 12,
+      "que_cambia": "f1152: BOOM sale de la máscara (mitad superior visible)",
+      "escala": 1.25,
+      "y_px": "+60 (BOOM)",
+      "blur_px": 4
+     },
+     {
+      "f": 15,
+      "que_cambia": "f1155: BOOM asentado",
+      "y_px": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 17,
+      "que_cambia": "f1157: «de GTA 6» (fade 2 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "BOOM f1157–f1202 (45 f); 2 HORAS f1485–f1566 (81 f); Instalar f2629–f2671 (42 f); +CONCRETO f5662–f5751 (89 f)",
+     "movimiento": "quieto (sin zoom lento)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f1202: el bloque empieza a desenfocarse y apagarse",
+      "opacidad": 0.9,
+      "blur_px": 2
+     },
+     {
+      "f": 3,
+      "que_cambia": "f1205",
+      "opacidad": 0.4,
+      "blur_px": 8
+     },
+     {
+      "f": 5,
+      "que_cambia": "f1207: fuera; empieza la vuelta de cámara",
+      "opacidad": 0
+     },
+     {
+      "f": 14,
+      "que_cambia": "f1216: cámara de vuelta a ×1,0",
+      "escala": 1.0
+     }
+    ]
+   },
+   "curva": "reencuadre ease-in-out ≈ 12–15 f (medir_zoom 37.9–38.6: 1.00→1.26, ver zooms Z02); texto ease-out 4 f con máscara; salida texto lineal 5 f y después cámara ease-in-out 10 f",
+   "stagger_f": "rótulo +10 f tras empezar la cámara; palabra grande +12; línea inferior +17; líneas apiladas (+CONCRETO / =MEJOR / RESULTADO) cada 3 f",
+   "parallax_camara": "el texto NO sigue a la cámara (va encima, fijo)",
+   "tamano_pct_alto": "palabra grande: BOOM mayúscula 186 px = 17,2 %; 2 HORAS 148 px = 13,7 %; +CONCRETO ≈ 60 px = 5,6 % (3 líneas); rótulo pequeño 26–34 px ≈ 2,4–3,1 %",
+   "posicion": "lado contrario a la cara: BOOM a la derecha x 1092–1818 (cara a la izquierda); 2 HORAS a la izquierda x 116–905 y 400–547 (cara a la derecha); bloque centrado vertical ≈ y 330–650",
+   "colores_hex": [
+    "#FCFCFC (BOOM)",
+    "#FC5C4C (2 HORAS)",
+    "#5C8CFC (herramientas, CONCRETO, DESPUÉS, GTA 6)",
+    "#3CDC84 (RESULTADO)",
+    "#F4F4F4 (líneas pequeñas)"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 20px rgba(0,0,0,.35)",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T05 (fuente_rotulo sobre BOOM)",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "palabra grande sí; rótulo y línea inferior en minúscula de frase (Inter Medium ≈ 34 px)"
+   },
+   "fondo": "presentador detrás (ampliado)",
+   "disparador": {
+    "palabra": "la palabra que se rotula: «boom» 00:38.4, «dos horas» 00:49.0, «instalar las herramientas» 01:27.3, «más concreto» 03:08.6, «pulís la edición» 05:39.0, «antes y un después» 06:44.0",
+    "adelanto_ms": "la cámara arranca ≈ −400 ms; la palabra grande entra ≈ 0 a −100 ms"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado (en 00:39.79 y 00:48.87 los candidatos no tienen raya clara)",
+    "f": null,
+    "confirmado_en": "sfx_hoja_00 #10 #11 (descartados)"
+   },
+   "por_minuto": "6 en 427 s = 0,84/min (00:37.97, 00:48.90, 01:26.97, 03:08.10, 05:39.03, 06:43.70)",
+   "ejemplos": [
+    "00:38.00 aprovecha el BOOM de GTA 6",
+    "00:48.90 en 2 HORAS la noticia ya es vieja",
+    "03:08.10 +CONCRETO =MEJOR RESULTADO"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:37.90",
+    "fin": "00:40.70",
+    "por_que": "reencuadre + máscara + salida + vuelta, todo en 2,8 s"
+   },
+   "medido_1f": [
+    "detalle/j11_boom_in.jpg (f1135–1174)",
+    "detalle/j12_boom_out.jpg (f1194–1217)",
+    "detalle/j13_2horas_in.jpg (f1463–1492)",
+    "detalle/j14_2horas_out.jpg (f1562–1595)",
+    "detalle/j20_instalar_in.jpg",
+    "detalle/j21_instalar_out.jpg",
+    "detalle/j43_concreto.jpg (f5638–5707)",
+    "detalle/j44_concreto_out.jpg (f5740–5769)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ReframeSideTitle side='right' kicker big sub>",
+    "props": {
+     "camera": {
+      "scale": 1.25,
+      "translateX": "−18 % (cara a la izquierda) / +18 %"
+     },
+     "big": {
+      "fontSize": 250,
+      "fontWeight": 800,
+      "letterSpacing": "-0.03em"
+     },
+     "kicker": {
+      "fontSize": 40,
+      "fontWeight": 500
+     },
+     "sub": {
+      "fontSize": 40
+     }
+    },
+    "duraciones_f": {
+     "camara_in": 14,
+     "texto_in": 4,
+     "texto_out": 5,
+     "camara_out": 10
+    },
+    "curva": "cámara: interpolate con Easing.inOut(Easing.cubic); texto: translateY [60,0] Easing.out(Easing.cubic) dentro de overflow:hidden",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A12",
+   "nombre": "Cortinilla azul a pantalla completa (destapa hacia la derecha)",
+   "que_es": "Corte seco del presentador a un azul plano a pantalla completa; tras ≈ 5 f el azul se retira barriendo hacia la derecha y destapa la tarjeta de PASO sobre el lienzo claro.",
+   "capas_atras_adelante": [
+    "A01 + A13 debajo",
+    "panel azul #2C64F4 a pantalla completa"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f1897: azul entero de golpe (corte)",
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": "f1897–f1902 (5 f) azul lleno",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f1902: el borde izquierdo del azul empieza a moverse a la derecha",
+      "x_px": "≈ +60"
+     },
+     {
+      "f": 1,
+      "que_cambia": "f1903",
+      "x_px": "≈ +150"
+     },
+     {
+      "f": 2,
+      "que_cambia": "f1904: tapa el 70 % derecho",
+      "x_px": "≈ +580"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f1905: queda el 25 % derecho",
+      "x_px": "≈ +1440"
+     },
+     {
+      "f": 4,
+      "que_cambia": "f1906: franja fina en el borde",
+      "x_px": "≈ +1850"
+     },
+     {
+      "f": 5,
+      "que_cambia": "f1907: fuera",
+      "x_px": 1920
+     }
+    ]
+   },
+   "curva": "barrido ease-in-out 5 f (lento al principio, rapidísimo en medio)",
+   "stagger_f": "el contenido de la tarjeta empieza a desenfocarse-enfocar ya en f1904 (debajo del azul)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "100",
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#2C64F4 (medido #3464F4–#2C6CFC)"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "—",
+   "fondo": "liso",
+   "disparador": {
+    "palabra": "«paso número 1/2/3» o cambio de bloque",
+    "adelanto_ms": "el azul cae ≈ 0,2 s después de acabar la frase anterior"
+   },
+   "sonido": {
+    "tipo": "whoosh",
+    "f": "01:03.25, 01:21.35, 02:24.35 (espectrograma propio +33/+35 dB); 04:15.87 en sfx_hoja #66; 06:01.50 dudoso",
+    "confirmado_en": "detalle/esp_propio_1.jpg + sfx_hoja_02"
+   },
+   "por_minuto": "5 en 427 s = 0,70/min (01:03.23 PASO 1, 01:21.33 PASO 2, 02:24.33 PASO 3, 04:15.87 RESULTADOS, 06:01.50 EXTRA)",
+   "ejemplos": [
+    "01:03.23 → PASO 1",
+    "04:15.87 → RESULTADOS",
+    "06:01.50 → EXTRA"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:03.10",
+    "fin": "01:03.80",
+    "por_que": "azul + barrido + tarjeta en 0,7 s"
+   },
+   "medido_1f": [
+    "detalle/j15_cortinilla_paso1.jpg (f1893–1922)",
+    "detalle/j18_cortinilla2_paso2.jpg (f2436–2459)",
+    "detalle/j36_cortinilla3.jpg (f4318–4347)",
+    "detalle/j80_cortinilla4.jpg (f7668–7697: azul f7675–f7679, destape f7680–f7687)",
+    "detalle/j79_cortinilla5.jpg (f10838–10867: azul f10845–f10849, destape f10850–f10857)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<BlueWipe hold=5 out=5 dir='right'>",
+    "props": {
+     "color": "#2D66F6"
+    },
+    "duraciones_f": {
+     "lleno": 5,
+     "barrido": 5
+    },
+    "curva": "translateX interpolate([0,5],[0,1920],Easing.inOut(Easing.cubic))",
+    "sonido": "whoosh ≈ −4 dB respecto a la voz",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A13",
+   "nombre": "Tarjeta de PASO (PASO + número enorme + título + línea discontinua) sobre el lienzo",
+   "que_es": "Rótulo centrado en el lienzo: «PASO» naranja muy espaciado, número gigante negro, título en mayúsculas negras debajo y una línea discontinua fina gris bajo el título. Se enfoca desde borroso mientras la cortinilla azul se retira; sale desenfocándose.",
+   "capas_atras_adelante": [
+    "A01",
+    "PASO",
+    "número",
+    "título",
+    "línea discontinua 2 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f1904: PASO + número aparecen muy borrosos bajo el azul",
+      "opacidad": 0.4,
+      "blur_px": 12
+     },
+     {
+      "f": 2,
+      "que_cambia": "f1906",
+      "blur_px": 6
+     },
+     {
+      "f": 3,
+      "que_cambia": "f1907: aparece el título borroso",
+      "blur_px": "número 2 / título 8"
+     },
+     {
+      "f": 5,
+      "que_cambia": "f1909: todo nítido",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 7,
+      "que_cambia": "f1911–f1914: la línea discontinua se dibuja de izquierda a derecha (3 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "PASO 1 f1909–f1959 (50 f); PASO 2 f2452–f2501; PASO 3 f4343–f4393",
+     "movimiento": "casi quieto (zoom muy lento ≈ +1 %)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f1959: empieza a apagarse",
+      "opacidad": 0.85,
+      "blur_px": 1
+     },
+     {
+      "f": 2,
+      "que_cambia": "f1961",
+      "opacidad": 0.4,
+      "blur_px": 6
+     },
+     {
+      "f": 3,
+      "que_cambia": "f1962: casi fuera",
+      "opacidad": 0.1,
+      "blur_px": 10
+     },
+     {
+      "f": 4,
+      "que_cambia": "f1963: corte a la captura (A14) o al presentador"
+     }
+    ]
+   },
+   "curva": "entrada blur→nítido ease-out 5 f; salida lineal 4 f",
+   "stagger_f": "título 3 f después del número; línea 7 f",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "número 189 px = 17,5 %; título mayúscula 69 px = 6,4 %; PASO 27 px = 2,5 % con tracking ≈ 0,4 em",
+   "posicion": "centrado: PASO y 263–289, número y 325–513, título y 581–649 (x 335–1589), línea y ≈ 700",
+   "colores_hex": [
+    "#F47C24 (PASO / EXTRA / RESULTADOS)",
+    "#0C1414 (número y título)",
+    "#C8C8D0 (línea discontinua)"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T06 (fuente_rotulo sobre CLAUDE CODE + TU CARPETA)",
+    "peso": 800,
+    "tracking": "−3 % título; +40 % PASO",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«paso número 1» (01:02.6), «paso número 2» (01:24.0 — la tarjeta va antes: 01:21.3), «paso muy importante… crear un .md» (02:24.4)",
+    "adelanto_ms": "0 a +600 (la tarjeta puede ir justo después de la frase)"
+   },
+   "sonido": {
+    "tipo": "whoosh de la cortinilla (A12)",
+    "f": "f1897",
+    "confirmado_en": "sfx_hoja_00 #12/#13"
+   },
+   "por_minuto": "6 tarjetas en 427 s = 0,84/min (01:03.4 PASO 1, 01:21.5 PASO 2, 02:24.5 PASO 3, 03:38.9 PASO 4 HABLAR CON CLAUDE —variante grande sin número—, 04:16.0 RESULTADOS PROMPT BÁSICO VS. PROMPT PRO, 06:02.0 EXTRA REMOTE CONTROL)",
+   "ejemplos": [
+    "01:03.40 PASO 1 CLAUDE CODE + TU CARPETA",
+    "02:24.50 PASO 3 EL ARCHIVO .MD",
+    "06:02.00 EXTRA REMOTE CONTROL"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:03.20",
+    "fin": "01:05.40",
+    "por_que": "cortinilla, enfoque, línea y salida"
+   },
+   "medido_1f": [
+    "detalle/j15_cortinilla_paso1.jpg",
+    "detalle/j16_paso1_sale.jpg (f1950–1969)",
+    "detalle/j19_paso2_sale.jpg (f2496–2525)"
+   ],
+   "variantes": [
+    "PASO 4 (03:38.9): sin número; «PASO 4» mono pequeño + HABLAR CON (negro) / CLAUDE (naranja) en 2 líneas que suben de máscara, alineado a la izquierda del centro (ver A17)",
+    "RESULTADOS (04:16): rótulo naranja espaciado + «PROMPT BÁSICO VS. PROMPT PRO» + línea discontinua",
+    "EXTRA (06:02): «EXTRA» naranja + REMOTE CONTROL"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<StepCard kicker='PASO' number title>",
+    "props": {
+     "kicker": {
+      "fontSize": 30,
+      "letterSpacing": "0.4em",
+      "color": "#F47C24"
+     },
+     "number": {
+      "fontSize": 260,
+      "fontWeight": 800
+     },
+     "title": {
+      "fontSize": 96,
+      "fontWeight": 800,
+      "letterSpacing": "-0.03em"
+     },
+     "dash": {
+      "width": 500,
+      "strokeDasharray": "6 6"
+     }
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "linea": 3,
+     "salida": 4
+    },
+    "curva": "filter blur interpolate([0,5],[12,0],Easing.out(Easing.quad)); salida blur [0,10] + opacity [1,0] lineal",
+    "sonido": "whoosh (de la cortinilla)",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A14",
+   "nombre": "Grabación de pantalla oscura a pantalla completa con el presentador en PiP abajo-derecha",
+   "que_es": "Captura de la app de Claude Code (tema oscuro) a pantalla completa y, abajo a la derecha, el presentador en una ventanita con esquinas redondeadas y borde claro. El PiP no se escala aunque la captura haga zoom.",
+   "capas_atras_adelante": [
+    "captura #1A1C1A (tema oscuro)",
+    "PiP 516×291 px, radio ≈ 12, borde 3 px #E4ECEC, sombra"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f1963: corte seco desde la tarjeta de PASO (que ya se ha desenfocado) o desde el lienzo; el PiP ya está puesto en el primer fotograma"
+     }
+    ],
+    "permanencia": {
+     "f": "01:05.43–01:21.33 (16 s); 04:18.03–04:26.17; 04:50.37–05:02.43; 05:45.93–05:57.90; 06:03.73–06:12.27",
+     "movimiento": "zoom lento o rápido sobre la captura (A16); PiP fijo"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco (f2440 a la cortinilla azul; f7985 al presentador; f9073 al short)"
+     }
+    ]
+   },
+   "curva": "corte",
+   "stagger_f": "—",
+   "parallax_camara": "no (el PiP no sigue al zoom)",
+   "tamano_pct_alto": "PiP 291 px = 27 % del alto (516 px = 26,9 % del ancho)",
+   "posicion": "PiP x 1371–1887, y 753–1044 (margen derecho 33 px, inferior 36 px)",
+   "colores_hex": [
+    "#1A1C1A (fondo captura)",
+    "#E4ECEC (borde PiP)"
+   ],
+   "degradados": "no",
+   "sombra": "PiP 0 8px 24px rgba(0,0,0,.5)",
+   "borde": "3 px #E4ECEC",
+   "radio_esquina_px": 12,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "la de la app (no se rotula)",
+   "fondo": "captura",
+   "disparador": {
+    "palabra": "«entrar en Claude Code» (01:03.4), «el resultado que me ha devuelto» (04:16), «aquí tenéis un prompt» (04:50), «nos lo devuelve a través del propio chat» (05:45.8), «activar la opción de Remote Control» (06:02)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "5 bloques de captura en 427 s (0,70/min); 60,4 s en total = 14,1 % del vídeo",
+   "ejemplos": [
+    "01:05.43",
+    "04:50.37",
+    "06:03.73"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:03.70",
+    "fin": "06:12.30",
+    "por_que": "captura + zoom + resalte"
+   },
+   "medido_1f": [
+    "detalle/j16_paso1_sale.jpg (entrada f1963)",
+    "detalle/j18_cortinilla2_paso2.jpg (salida f2439→f2440)",
+    "detalle/j58_resultado_basico.jpg (salida f7984→f7985)",
+    "detalle/j61_resultado_pro.jpg (salida f9073→f9074)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ScreenWithPiP src pipSrc>",
+    "props": {
+     "pip": {
+      "x": 1371,
+      "y": 753,
+      "w": 516,
+      "h": 291,
+      "radius": 12,
+      "border": "3px solid #E4ECEC"
+     }
+    },
+    "duraciones_f": {},
+    "curva": "corte",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "grabación de pantalla real (Claude Code escritorio)"
+   }
+  },
+  {
+   "id": "A15",
+   "nombre": "Resalte amarillo redondeado sobre un elemento de la captura",
+   "que_es": "Contorno amarillo de ≈ 5 px con esquinas de píldora alrededor de una fila de la interfaz (la carpeta «GTA 6 Shorts», el interruptor «Remote Control»). Aparece de golpe y se queda hasta el corte.",
+   "capas_atras_adelante": [
+    "captura",
+    "contorno #FCD41C sin relleno"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f2329 (01:17.63): aparece entero en 1 fotograma (golpe); igual en f10990 (06:06.33)",
+      "opacidad": "0→1"
+     }
+    ],
+    "permanencia": {
+     "f": "f2329–f2439 (110 f); f10990–f11167",
+     "movimiento": "sigue al zoom de la captura (está pegado a la interfaz)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco con la captura"
+     }
+    ]
+   },
+   "curva": "golpe",
+   "stagger_f": "—",
+   "parallax_camara": "sí (se escala con la captura)",
+   "tamano_pct_alto": "112 px de alto con la captura ampliada (10,4 %); trazo ≈ 5 px",
+   "posicion": "sobre el elemento: x 586–1319, y 428–539 (01:17.6)",
+   "colores_hex": [
+    "#FCD41C"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "5 px #FCD41C",
+   "radio_esquina_px": 56,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "—",
+   "fondo": "captura",
+   "disparador": {
+    "palabra": "Shorts 01:18.24 (f2329 = 01:17.63); Remote Control/«arriba a la derecha» 06:05.5 (f10990 = 06:06.33)",
+    "adelanto_ms": "−600 / +800"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "2 en el vídeo",
+   "ejemplos": [
+    "01:17.63 GTA 6 Shorts",
+    "06:06.33 Remote Control"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:17.50",
+    "fin": "01:18.50",
+    "por_que": "golpe limpio"
+   },
+   "medido_1f": [
+    "detalle/j17_resalte.jpg (f2322–2351)",
+    "detalle/j67_resalte2_zoom.jpg (f10905–10994)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<Highlight rect radius=56 stroke=5>",
+    "props": {
+     "stroke": "#FCD41C",
+     "strokeWidth": 5
+    },
+    "duraciones_f": {
+     "entrada": 0
+    },
+    "curva": "golpe (opacity 0→1 en 1 f)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A16",
+   "nombre": "Zoom de cámara sobre la captura de pantalla (lento o rápido hacia la zona que se nombra)",
+   "que_es": "La captura se amplía hacia la zona de la que se habla (lista de carpetas, panel Entorno); el PiP del presentador queda fijo.",
+   "capas_atras_adelante": [
+    "captura (escala/posición animadas)",
+    "PiP fijo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "01:05.4–01:16 zoom LENTO (a ojo): la columna de carpetas mide ≈ 120 px de ancho en f1965 y ≈ 330 px en f2320 → ×2,7 en 355 f (≈ 0,3 %/f compuesto), casi lineal"
+     },
+     {
+      "f": 0,
+      "que_cambia": "06:04.6–06:05.3 (f10935–f10955) zoom RÁPIDO (a ojo) hacia arriba-derecha (panel Entorno): ancho del panel ≈ 330 → 610 px → ×1,85 en 20 f, ease-in-out"
+     },
+     {
+      "f": 55,
+      "que_cambia": "06:06.33: llega el resalte A15; zoom lento posterior ≈ ×1,1 hasta 06:12 (a ojo)"
+     }
+    ],
+    "permanencia": {
+     "f": "—",
+     "movimiento": "zoom continuo"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco"
+     }
+    ]
+   },
+   "curva": "lento: lineal; rápido: ease-in-out 20 f",
+   "stagger_f": "—",
+   "parallax_camara": "—",
+   "tamano_pct_alto": "100 (la captura)",
+   "posicion": "centro del zoom: la zona nombrada (carpetas ≈ (960, 500); Entorno ≈ (1500, 60))",
+   "colores_hex": [],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "—",
+   "fondo": "captura",
+   "disparador": {
+    "palabra": "«crear una carpeta» (01:06) y «arriba a la derecha» (06:05.5)",
+    "adelanto_ms": "−300"
+   },
+   "sonido": {
+    "tipo": "whoosh en el zoom rápido",
+    "f": "06:04.14",
+    "confirmado_en": "sfx_hoja_02 #70 (mancha ancha justo antes del instante) + espectrograma propio"
+   },
+   "por_minuto": "3 zooms de captura en el vídeo (01:05.4, 06:04.6, 06:06.3) = 0,42/min",
+   "ejemplos": [
+    "01:05.4 lento ×2,7",
+    "06:04.6 rápido ×1,85",
+    "06:06.3 lento ×1,1"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:04.50",
+    "fin": "06:06.50",
+    "por_que": "zoom rápido + resalte"
+   },
+   "medido_1f": [
+    "detalle/j16_paso1_sale.jpg (f1963–1969 escala inicial)",
+    "detalle/j17_resalte.jpg (f2322 escala final)",
+    "detalle/j67_resalte2_zoom.jpg (f10905–10994)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ZoomPan target scale>",
+    "props": {
+     "from": 1,
+     "to": 1.85,
+     "origin": "78% 6%"
+    },
+    "duraciones_f": {
+     "rapido": 20,
+     "lento": 355
+    },
+    "curva": "rápido Easing.inOut(Easing.cubic); lento lineal",
+    "sonido": "whoosh en el rápido",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A17",
+   "nombre": "Título grande en el lienzo que sube desde máscara (con rótulo mono encima)",
+   "que_es": "Una o dos líneas enormes en mayúsculas negras/azules/naranjas sobre el lienzo, con un rótulo mono diminuto espaciado encima («PASO 2 · INSTALAR», «PASO 4»). Las líneas suben desde una máscara a la vez o en escalera; a veces palabra a palabra con blur (A24).",
+   "capas_atras_adelante": [
+    "A01",
+    "rótulo mono gris #8C8C94 13 px, tracking 0,3 em",
+    "línea 1 (#0C1414)",
+    "línea 2 (#2C6CFC o #F47C24)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f2991: corte a lienzo vacío"
+     },
+     {
+      "f": 2,
+      "que_cambia": "f2993: asoma el borde superior de LAS y HERRAMIENTAS (máscara)",
+      "y_px": "+70",
+      "blur_px": 3
+     },
+     {
+      "f": 4,
+      "que_cambia": "f2995: media altura",
+      "y_px": "+30"
+     },
+     {
+      "f": 6,
+      "que_cambia": "f2997: casi",
+      "y_px": "+8"
+     },
+     {
+      "f": 7,
+      "que_cambia": "f2998: asentado",
+      "y_px": 0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "f2998–f3059 (61 f)",
+     "movimiento": "deriva muy lenta"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f3059: paneo rápido a la izquierda con desenfoque de movimiento (ver A18)",
+      "x_px": "0 → −1920 en 4 f",
+      "blur_px": "0 → 30 horizontal"
+     }
+    ]
+   },
+   "curva": "ease-out 7 f (translateY dentro de overflow hidden, ligera pérdida de blur)",
+   "stagger_f": "líneas a la vez (LAS HERRAMIENTAS) o +4 f (HABLAR CON f6573 → CLAUDE ≈ f6640)",
+   "parallax_camara": "sí (va en el lienzo)",
+   "tamano_pct_alto": "LAS 142 px = 13,1 %; HERRAMIENTAS 143 px = 13,2 %; HABLAR CON ≈ 9 %; .MD ≈ 10 %; rótulo mono 13 px = 1,2 %",
+   "posicion": "alineado a la izquierda: LAS x 211–558 y 403–544; HERRAMIENTAS x 210–1640 y 586–728; rótulo y≈350. HABLAR CON a la derecha del centro (x ≈ 860–1500). .MD centrado",
+   "colores_hex": [
+    "#0C1414",
+    "#2C6CFC",
+    "#F47C24",
+    "#8C8C94 (rótulo mono)"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T07 (fuente_rotulo sobre HERRAMIENTAS)",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "sí; rótulo en mono"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«las herramientas que vamos a necesitar» (01:39.8); «hablar con Claude» (03:39.1); «.md» (02:35.6); «sin prompts complicados»; «solo háblale»",
+    "adelanto_ms": "−100 a 0"
+   },
+   "sonido": {
+    "tipo": "ninguno propio (los pop de 01:41.9 y 01:42.6 van con FFmpeg, A18)",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "7 en 427 s ≈ 1,0/min (01:39.77 LAS HERRAMIENTAS, 02:35.80 .MD, 03:39.10 HABLAR CON CLAUDE, 03:57.6 SIN PROMPTS COMPLICADOS, 04:14.2 SOLO HÁBLALE, 04:16.0 PROMPT BÁSICO VS. PROMPT PRO, 06:02.0 REMOTE CONTROL)",
+   "ejemplos": [
+    "01:39.77 LAS HERRAMIENTAS",
+    "03:39.10 HABLAR CON CLAUDE",
+    "04:14.20 SOLO HÁBLALE (encima del lienzo atenuado)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:39.70",
+    "fin": "01:42.10",
+    "por_que": "entrada limpia y salida por paneo"
+   },
+   "medido_1f": [
+    "detalle/j22_herramientas_in.jpg (f2990–3009)",
+    "detalle/j23_ffmpeg.jpg (f3052–3081)",
+    "detalle/j37_md_cerebro.jpg (.MD f4660–4689)",
+    "detalle/j48_hablar_campo.jpg (f6562–6601)",
+    "detalle/j55_zoomout_solo.jpg (SOLO HÁBLALE f7626–7630)"
+   ],
+   "variantes": [
+    ".MD (02:35.8): sin máscara: aparece con blur+fade+escala 0,9→1 en 5 f (f4674–f4679) tras 8 f de lienzo vacío",
+    "SOLO HÁBLALE: entra con máscara encima del lienzo atenuado al 25 % y desenfocado (A32)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CanvasTitle kicker lines[{text,color}]>",
+    "props": {
+     "fontSize": 190,
+     "fontWeight": 800,
+     "letterSpacing": "-0.03em",
+     "lineHeight": 0.95,
+     "kicker": {
+      "font": "JetBrains Mono",
+      "size": 13,
+      "tracking": "0.3em"
+     }
+    },
+    "duraciones_f": {
+     "entrada": 7
+    },
+    "curva": "translateY interpolate([0,7],[90,0],Easing.out(Easing.cubic)) con overflow hidden",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A18",
+   "nombre": "Paneo rápido del lienzo (whip pan lateral con desenfoque de movimiento) + palabra-herramienta con mini animación",
+   "que_es": "Transición entre ideas dentro del lienzo: todo se desplaza a la izquierda en 3–4 f con desenfoque horizontal y entra lo siguiente desde la derecha. En 01:42 trae «FFmpeg» con una línea de tiempo de clips azules que se construye y un cabezal con marcas de corte rojas; en 01:43.6 trae «HyperFrames» con 3 tarjetas apiladas que se deslizan, un punto naranja que cae con rebote y 5 puntitos azules que aparecen uno a uno.",
+   "capas_atras_adelante": [
+    "A01 (se mueve con la cámara)",
+    "nombre de la herramienta (negro + azul)",
+    "subtítulo mono «CORTES · SILENCIOS · CODIFICACIÓN» / «ANIMACIONES · MOTION GRAPHICS»",
+    "mini animación"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f3059: empieza el paneo a la izquierda",
+      "x_px": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 1,
+      "que_cambia": "f3060",
+      "x_px": -120,
+      "blur_px": "10 horizontal"
+     },
+     {
+      "f": 2,
+      "que_cambia": "f3061",
+      "x_px": -700,
+      "blur_px": "30 horizontal"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f3062: solo queda «NTAS»; asoma FFmpeg arriba",
+      "x_px": -1500
+     },
+     {
+      "f": 4,
+      "que_cambia": "f3063–f3066: FFmpeg sube de la máscara y se asienta",
+      "x_px": "0 (nuevo)"
+     },
+     {
+      "f": 6,
+      "que_cambia": "f3065–f3072: bloques azules de la línea de tiempo aparecen uno a uno (≈ 2 f cada uno) sobre una barra gris"
+     },
+     {
+      "f": 14,
+      "que_cambia": "f3073–f3081: cabezal negro recorre la barra; marcas de corte rojas aparecen a su paso"
+     }
+    ],
+    "permanencia": {
+     "f": "FFmpeg f3066–f3108; HyperFrames f3116–f3146",
+     "movimiento": "cabezal en movimiento continuo; puntitos que se encienden"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f3109–f3112: mismo paneo a la izquierda 4 f con desenfoque; entra HyperFrames"
+     },
+     {
+      "f": 38,
+      "que_cambia": "f3147–f3157: zoom-out de cámara ×1 → ≈ ×0,45 que enseña LAS HERRAMIENTAS + FFmpeg + HyperFrames en fila; f3157–f3165 todo se atenúa al ≈ 15 % y se desenfoca (fondo para A19)"
+     }
+    ]
+   },
+   "curva": "paneo ease-in-out 4 f (≈ 480 px/f en el centro); entradas ease-out 4 f; punto naranja spring con rebote (cae, se pasa ≈ 15 % y se asienta en ≈ 6 f, f3115–f3121); zoom-out ease-in-out 10 f",
+   "stagger_f": "bloques de la línea de tiempo 2 f; puntitos 1,5 f",
+   "parallax_camara": "sí: todo el lienzo es una tira horizontal y la cámara se mueve por ella",
+   "tamano_pct_alto": "nombre de herramienta ≈ 85 px de mayúscula (7,9 %); bloques 22 px de alto; tarjetas ≈ 100 px",
+   "posicion": "nombre arriba-izquierda (x≈60, y≈80 en el encuadre); mini animación en el centro-derecha",
+   "colores_hex": [
+    "#0C1414",
+    "#2C6CFC",
+    "#F47C24 (punto)",
+    "#E02020 (marcas de corte)",
+    "#D8D8E0 (barra vacía)"
+   ],
+   "degradados": "tarjetas apiladas de #DCE4FC a #2C6CFC",
+   "sombra": "tarjetas 0 6px 16px rgba(44,108,252,.25)",
+   "borde": "no",
+   "radio_esquina_px": "bloques 4; tarjetas 10",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T07",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "no (FFmpeg / HyperFrames tal cual)"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«FF, MPG» (01:41.9) y «Hyperframes» (01:43.5)",
+    "adelanto_ms": "−150"
+   },
+   "sonido": {
+    "tipo": "pops/clics por cada bloque de la línea de tiempo y whoosh corto en el paneo",
+    "f": "01:41.92, 01:42.61, 01:42.95, 01:43.30, 01:43.54 (whoosh), 01:44.50, 01:44.77",
+    "confirmado_en": "sfx_hoja_00 #16, #17 (4 rayas verticales finas seguidas), #18 (whoosh), #19, #20"
+   },
+   "por_minuto": "4 paneos laterales en todo el vídeo (01:41.97, 01:43.63, 03:47.8 campo→tarjetas, 03:56.3 tarjetas→micro) + 1 paneo vertical (04:01.5) y 1 lateral (04:05.9) = 6 (0,84/min); 2 palabras-herramienta",
+   "ejemplos": [
+    "01:41.97 → FFmpeg",
+    "01:43.63 → HyperFrames",
+    "03:56.27 → micrófono"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:41.90",
+    "fin": "01:45.30",
+    "por_que": "dos paneos, dos mini animaciones y el zoom-out final"
+   },
+   "medido_1f": [
+    "detalle/j23_ffmpeg.jpg (f3052–3081)",
+    "detalle/j24_hyperframes.jpg (f3102–3131)",
+    "detalle/j25_paneo_90.jpg (f3140–3199)",
+    "detalle/j49_campo_tecleo_tarjetas.jpg (f6826–6855)",
+    "detalle/j51_micro.jpg (f7082–7121)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CanvasStrip panels> con cámara: translateX por panel + motion blur",
+    "props": {
+     "panelWidth": 1920,
+     "motionBlur": "filter: blur(Xpx) horizontal (SVG feGaussianBlur stdDeviation='30 0')"
+    },
+    "duraciones_f": {
+     "paneo": 4,
+     "entrada_titulo": 4,
+     "bloques": 8,
+     "zoom_out": 10
+    },
+    "curva": "translateX Easing.inOut(Easing.cubic) 4 f; punto: spring({damping:10,stiffness:180})",
+    "sonido": "pop suave por bloque (≈ −4 dB respecto a la voz) + whoosh corto",
+    "de_donde_salen_iconos_logos_imagenes": "formas hechas a mano (rectángulos), sin logos"
+   }
+  },
+  {
+   "id": "A19",
+   "nombre": "Porcentaje enorme que cuenta + barra de progreso degradada (90 % DE LA EDICIÓN CON CLAUDE)",
+   "que_es": "Sobre el lienzo atenuado (lo anterior al 15 % y desenfocado) entra abajo «DE LA EDICIÓN CON CLAUDE» y encima un número gigante negro con «%» azul que cuenta de 0 a 90 mientras una barra fina bajo él se llena con degradado verde→azul.",
+   "capas_atras_adelante": [
+    "A01 + paneles anteriores atenuados",
+    "barra 14 px gris claro",
+    "relleno degradado #14AC6C → #2C74EC",
+    "número #0C1414 + % #2C6CFC",
+    "línea inferior negra + CON CLAUDE naranja"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f3167: «DE LA EDICIÓN CON CLAUDE» sube de la máscara",
+      "y_px": "+40"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f3170: asentado",
+      "y_px": 0
+     },
+     {
+      "f": 8,
+      "que_cambia": "f3175: «0%» enorme muy borroso",
+      "blur_px": 12,
+      "opacidad": 0.6
+     },
+     {
+      "f": 9,
+      "que_cambia": "f3176: 0% nítido; empieza la cuenta",
+      "blur_px": 0
+     },
+     {
+      "f": 10,
+      "que_cambia": "f3177–f3196: 12, 28, 40, 51, 59, 65, 70, 74, 78, 81, 83, 84, 86, 87, 88, 88, 89, 89, 89, 90"
+     }
+    ],
+    "permanencia": {
+     "f": "f3196–f3249 en 90 %",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f3250: corte seco al presentador"
+     }
+    ]
+   },
+   "curva": "cuenta ease-out (≈ easeOutCubic/quart) 20 f; barra ligada al número",
+   "stagger_f": "línea inferior primero, número 8 f después",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "número 224 px de alto (20,7 %); línea inferior 63 px (5,8 %); barra 14 px",
+   "posicion": "centrado: número x 642–1287 y 353–577; barra x 560–1273 y 700–713; línea y 760–822",
+   "colores_hex": [
+    "#0C1414",
+    "#2C6CFC",
+    "#FC7C1C",
+    "#14AC6C",
+    "#2C74EC"
+   ],
+   "degradados": "barra lineal verde #14AC6C → azul #2C74EC",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 7,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T08",
+    "peso": 800,
+    "tracking": "−4 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "lienzo con lo anterior atenuado y desenfocado",
+   "disparador": {
+    "palabra": "«el 90% de la edición» (01:45.0)",
+    "adelanto_ms": "−300 (la cuenta llega a 90 al decir «90»)"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado (candidatos #21–#24 sin raya)",
+    "f": null,
+    "confirmado_en": "sfx_hoja_00 #21–#24 (descartados)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "01:45.83 0%",
+    "01:46.20 51%",
+    "01:46.53 90%"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:44.90",
+    "fin": "01:48.30",
+    "por_que": "zoom-out, atenuado, cuenta y barra"
+   },
+   "medido_1f": [
+    "detalle/j25_paneo_90.jpg (f3140–3199)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PercentStat to=90 label>",
+    "props": {
+     "fontSize": 300,
+     "fontWeight": 800,
+     "bar": {
+      "width": 715,
+      "height": 14,
+      "gradient": "linear-gradient(90deg,#14AC6C,#2C74EC)"
+     }
+    },
+    "duraciones_f": {
+     "cuenta": 20
+    },
+    "curva": "interpolate(f,[0,20],[0,90],Easing.out(Easing.quad))",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A20",
+   "nombre": "Píldora de comando en mono junto al presentador (MI SKILL /youtube-shorts-generator)",
+   "que_es": "Con un reencuadre suave del presentador hacia la izquierda, a su derecha aparece un rótulo mono diminuto «MI SKILL», una píldora oscura con el comando en mono blanco (la barra «/» en naranja) y una línea en sans debajo «generador de shorts».",
+   "capas_atras_adelante": [
+    "presentador reencuadrado",
+    "rótulo mono",
+    "píldora #1C1C24 al 85 % radio 8 con borde 1 px blanco 10 %",
+    "texto mono blanco",
+    "línea sans #F4F4F4"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f3290: empieza el reencuadre (≈ ×1,1, cara a la izquierda) 10 f"
+     },
+     {
+      "f": 6,
+      "que_cambia": "f3296: «MI SKILL» fade 2 f"
+     },
+     {
+      "f": 9,
+      "que_cambia": "f3299–f3301: la píldora se abre de izquierda a derecha (barra que crece en ancho, 3 f)"
+     },
+     {
+      "f": 11,
+      "que_cambia": "f3301: comando visible"
+     },
+     {
+      "f": 13,
+      "que_cambia": "f3303–f3305: «generador de shorts» fade+blur 3 f"
+     }
+    ],
+    "permanencia": {
+     "f": "f3305–f3360 (55 f)",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f3360–f3364: blur + fade 4 f",
+      "opacidad": "1→0",
+      "blur_px": "0→8"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f3363–f3368: la cámara vuelve"
+     }
+    ]
+   },
+   "curva": "píldora: scaleX ease-out 3 f desde la izquierda; textos fade 2–3 f",
+   "stagger_f": "rótulo → píldora +3 f → línea +4 f",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "píldora ≈ 50 px (4,6 %); mono 22 px; línea 34 px (3,1 %)",
+   "posicion": "x 1000–1530, y 560–700 (derecha de la cara)",
+   "colores_hex": [
+    "#1C1C24",
+    "#FCFCFC",
+    "#F47C24 (barra /)",
+    "#F4F4F4"
+   ],
+   "degradados": "no",
+   "sombra": "0 4px 12px rgba(0,0,0,.3)",
+   "borde": "1 px rgba(255,255,255,.1)",
+   "radio_esquina_px": 8,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "JetBrains Mono / IBM Plex Mono (comando, a ojo)",
+      0.0
+     ],
+     [
+      "Inter Medium (línea)",
+      0.0
+     ]
+    ],
+    "peso": "500",
+    "tracking": "0",
+    "mayusculas": "no"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«una skill que es un generador de shorts» (01:49.5)",
+    "adelanto_ms": "−200"
+   },
+   "sonido": {
+    "tipo": "whoosh suave",
+    "f": "01:49.60",
+    "confirmado_en": "sfx_hoja_01 #27 (mancha ancha que sube hacia el instante)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "01:49.67 MI SKILL /youtube-shorts-generator"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:49.60",
+    "fin": "01:52.20",
+    "por_que": "entrada y salida completas"
+   },
+   "medido_1f": [
+    "detalle/j26_skill_in.jpg (f3285–3324)",
+    "detalle/j27_aviso_in.jpg (f3340–3379)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CommandPill kicker cmd caption>",
+    "props": {
+     "font": "JetBrains Mono",
+     "cmdSize": 22,
+     "bg": "rgba(28,28,36,.85)",
+     "radius": 8
+    },
+    "duraciones_f": {
+     "camara": 10,
+     "pildora": 3,
+     "salida": 4
+    },
+    "curva": "scaleX transformOrigin left Easing.out(Easing.cubic)",
+    "sonido": "whoosh suave",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A21",
+   "nombre": "Aviso inferior en píldora oscura con icono azul (La skill está en la descripción)",
+   "que_es": "Píldora oscura translúcida centrada abajo con un icono circular azul (flecha hacia abajo) y el texto en blanco con la palabra clave en azul; una línea azul fina bajo la píldora.",
+   "capas_atras_adelante": [
+    "presentador",
+    "píldora #14141C al 80 % radio 999",
+    "icono círculo #2C6CFC con flecha blanca",
+    "texto"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f3366: aparece borrosa y un poco más abajo",
+      "y_px": "+12",
+      "opacidad": 0.4,
+      "blur_px": 6
+     },
+     {
+      "f": 2,
+      "que_cambia": "f3368: asentada",
+      "y_px": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "f3368–f3496 (128 f = 4,3 s)",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f3496–f3498: fade 3 f justo antes del corte a B/N (f3499)"
+     }
+    ]
+   },
+   "curva": "ease-out 2–3 f",
+   "stagger_f": "—",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "píldora ≈ 70 px (6,5 %); texto 30 px (2,8 %)",
+   "posicion": "centrada abajo: texto x 704–1214, y 944–986",
+   "colores_hex": [
+    "#14141C",
+    "#FCFCFC",
+    "#5C8CFC (descripción)",
+    "#2C6CFC (icono)"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 18px rgba(0,0,0,.35)",
+   "borde": "1 px rgba(255,255,255,.08)",
+   "radio_esquina_px": 999,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "Inter SemiBold (a ojo)",
+    "peso": 600,
+    "tracking": "0",
+    "mayusculas": "no"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "tras «generador de shorts» (01:52.2), sin palabra propia: aviso del editor",
+    "adelanto_ms": "—"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "01:52.20 La skill está en la descripción"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:52.10",
+    "fin": "01:56.70",
+    "por_que": "entrada y salida"
+   },
+   "medido_1f": [
+    "detalle/j27_aviso_in.jpg (f3340–3379)",
+    "detalle/j28_aviso_out.jpg",
+    "detalle/j29_bn2.jpg (f3490–3549, salida)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<BottomNotice icon text highlight>",
+    "props": {
+     "bg": "rgba(20,20,28,.8)",
+     "radius": 999,
+     "padding": "16px 28px",
+     "fontSize": 30
+    },
+    "duraciones_f": {
+     "entrada": 3,
+     "salida": 3
+    },
+    "curva": "translateY [12,0] Easing.out(Easing.quad) + blur [6,0]",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "icono de línea tipo Lucide (arrow-down-circle)"
+   }
+  },
+  {
+   "id": "A22",
+   "nombre": "Burbujas de chat junto al presentador: tu mensaje tecleado + respuesta con check",
+   "que_es": "Arriba a la derecha aparece una burbuja blanca vacía con cursor azul; se escribe letra a letra el mensaje («Instálame FFmpeg y HyperFrames») y la burbuja crece hacia la derecha. Después, debajo, entra una burbuja oscura con check verde («Listo, todo instalado»).",
+   "capas_atras_adelante": [
+    "presentador",
+    "burbuja blanca #FFFFFF radio 22 con sombra",
+    "texto #0C1414 + cursor #2C6CFC",
+    "burbuja oscura #1C1C24 al 90 % radio 18",
+    "check #3CDC84 + texto blanco"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f3686: burbuja diminuta borrosa con cursor",
+      "escala": 0.6,
+      "blur_px": 6,
+      "opacidad": 0.4
+     },
+     {
+      "f": 4,
+      "que_cambia": "f3690: burbuja nítida (solo cursor)",
+      "escala": 1,
+      "blur_px": 0,
+      "opacidad": 1
+     },
+     {
+      "f": 8,
+      "que_cambia": "f3694–f3736: tecleo ≈ 21 caracteres/s (30 caracteres en ≈ 42 f); la burbuja crece con el texto, borde izquierdo fijo en x 1230"
+     },
+     {
+      "f": 157,
+      "que_cambia": "f3843–f3846: burbuja de respuesta fade+blur+subida 3 f"
+     }
+    ],
+    "permanencia": {
+     "f": "f3736–f3939",
+     "movimiento": "cursor parpadea"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f3939–f3944: las dos burbujas blur + fade 5 f"
+     }
+    ]
+   },
+   "curva": "entrada ease-out 4 f (escala + blur); tecleo lineal; respuesta ease-out 3 f",
+   "stagger_f": "respuesta ≈ 5 s después del mensaje, en su frase («y listo, ya está»)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "burbuja 81 px (7,5 %); texto 32 px (3 %)",
+   "posicion": "burbuja 1 x 1230–1815, y 300–381; burbuja 2 x 1230–1643, y 421–502",
+   "colores_hex": [
+    "#FFFFFF",
+    "#0C1414",
+    "#2C6CFC (cursor)",
+    "#1C1C24",
+    "#3CDC84 (check)"
+   ],
+   "degradados": "no",
+   "sombra": "0 8px 24px rgba(0,0,0,.25)",
+   "borde": "no",
+   "radio_esquina_px": 22,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T09 (fuente_rotulo sobre la burbuja)",
+    "peso": 600,
+    "tracking": "0",
+    "mayusculas": "no"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«podéis conversar con Claude y decirle que las queréis instalar» (02:03)",
+    "adelanto_ms": "−300"
+   },
+   "sonido": {
+    "tipo": "tecleo (rayas verticales finas regulares)",
+    "f": "02:02.98–02:03.9",
+    "confirmado_en": "sfx_hoja_01 #28 y #29 (tren de rayas finas)"
+   },
+   "por_minuto": "1 conversación (2 burbujas)",
+   "ejemplos": [
+    "02:02.87 burbuja vacía",
+    "02:03.13 empieza el tecleo",
+    "02:08.10 Listo, todo instalado"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:02.80",
+    "fin": "02:11.50",
+    "por_que": "burbuja, tecleo, respuesta y salida"
+   },
+   "medido_1f": [
+    "detalle/k03_burbuja_in.jpg (f3650–3697 recorte)",
+    "detalle/j31_chat_in.jpg (f3690–3719)",
+    "detalle/j32_chat2_out.jpg (f3830–3859)",
+    "detalle/j33_chat_out.jpg (f3925–3954)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<ChatBubbles typed reply>",
+    "props": {
+     "bubble": {
+      "bg": "#fff",
+      "radius": 22,
+      "padding": "20px 26px",
+      "fontSize": 32
+     },
+     "reply": {
+      "bg": "rgba(28,28,36,.9)",
+      "check": "#3CDC84"
+     },
+     "cps": 21
+    },
+    "duraciones_f": {
+     "entrada": 4,
+     "tecleo": 42,
+     "respuesta": 3,
+     "salida": 5
+    },
+    "curva": "texto = slice(0, floor((f-8)*21/30))",
+    "sonido": "tecleo de teclado bajo la voz (≈ −5 dB)",
+    "de_donde_salen_iconos_logos_imagenes": "check de línea"
+   }
+  },
+  {
+   "id": "A23",
+   "nombre": "Barra de suscripción de YouTube abajo (avatar + nombre + Suscribirse → Suscrito + campana)",
+   "que_es": "Barra oscura translúcida centrada abajo que imita la de YouTube: avatar redondo azul con «Y», «Yeray» y una línea gris, botón rojo «Suscribirse» que se pulsa y pasa a gris «✓ Suscrito», y una campana que se pulsa (círculo azul).",
+   "capas_atras_adelante": [
+    "presentador",
+    "barra #14141C al 80 % radio 999",
+    "avatar #4C5CF4",
+    "botón #E8173C → #3A3A44",
+    "campana + icono"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f4144: aparece muy tenue y algo más abajo",
+      "opacidad": 0.2,
+      "y_px": "+15"
+     },
+     {
+      "f": 4,
+      "que_cambia": "f4148: nítida",
+      "opacidad": 1,
+      "y_px": 0
+     },
+     {
+      "f": 24,
+      "que_cambia": "f4168–f4172: el botón rojo se pulsa (encoge ≈ 0,92 y destella) y cambia a «✓ Suscrito» gris"
+     },
+     {
+      "f": 42,
+      "que_cambia": "f4186–f4189: campana pulsada (círculo azul)"
+     }
+    ],
+    "permanencia": {
+     "f": "f4148–f4296 (≈ 5 s)",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f4296–f4298: fade 3 f; f4300 corte"
+     }
+    ]
+   },
+   "curva": "entrada ease-out 4 f; pulsación escala 1→0,92→1 en 4 f",
+   "stagger_f": "botón +24 f, campana +18 f",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "barra ≈ 60 px (5,6 %)",
+   "posicion": "centrada abajo y ≈ 990–1050, x ≈ 520–1400",
+   "colores_hex": [
+    "#14141C",
+    "#E8173C (Suscribirse)",
+    "#4C5CF4 (avatar)",
+    "#FCFCFC"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 18px rgba(0,0,0,.35)",
+   "borde": "no",
+   "radio_esquina_px": 999,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "Inter / Roboto (imitación de YouTube, a ojo)",
+    "peso": 600,
+    "tracking": "0",
+    "mayusculas": "no"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«suscribirte al canal» (02:17.6) y «que os suscribáis» (06:55.5)",
+    "adelanto_ms": "0"
+   },
+   "sonido": {
+    "tipo": "no confirmado (no hay candidato en 02:18–02:21)",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "2 en el vídeo (02:18.13 y 06:54.80) = 0,28/min",
+   "ejemplos": [
+    "02:18.13 «suscribirte al canal»",
+    "06:54.80 «que os suscribáis»"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:18.00",
+    "fin": "02:23.30",
+    "por_que": "pulsa botón y campana"
+   },
+   "medido_1f": [
+    "detalle/j34_suscribir_in.jpg (f4130–4199)",
+    "detalle/j35_suscribir_out.jpg",
+    "detalle/j45_suscribir_sale.jpg (f4276–4305)",
+    "detalle/j72_suscribir2.jpg",
+    "detalle/j72_suscribir2.jpg (2.ª: no está en f12380–f12443, entra f12444–f12449)",
+    "detalle/t13_415.jpg (0,1 s: sigue hasta ≈ 07:01.5)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<YouTubeSubscribeBar name avatar>",
+    "props": {
+     "bg": "rgba(20,20,28,.8)",
+     "button": "#E8173C"
+    },
+    "duraciones_f": {
+     "entrada": 4,
+     "pulsar_boton": 24,
+     "pulsar_campana": 42,
+     "salida": 3
+    },
+    "curva": "ease-out",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "interfaz imitada de YouTube (hecha a mano), avatar con inicial"
+   }
+  },
+  {
+   "id": "A24",
+   "nombre": "Metáfora con icono-baldosa + frase que se escribe palabra a palabra con desenfoque",
+   "que_es": "Lienzo con un icono grande (baldosa blanca con cerebro naranja; robot negro con ojos naranjas; documento azul) a un lado y al otro una frase en mayúsculas negras/naranjas/azules que aparece PALABRA A PALABRA en su sitio, cada palabra con blur→nítido. Los bloques se encadenan con fundido cruzado y al final el documento vuela hasta el robot y le cambian los ojos (aprende).",
+   "capas_atras_adelante": [
+    "A01",
+    "icono (baldosa con sombra o icono suelto)",
+    "palabras"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "palabra nueva (p. ej. PROYECTO f4750): aparece en su sitio muy borrosa",
+      "opacidad": 0.5,
+      "blur_px": 8
+     },
+     {
+      "f": 1,
+      "que_cambia": "f4751",
+      "blur_px": 3
+     },
+     {
+      "f": 2,
+      "que_cambia": "f4752: nítida",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 0,
+      "que_cambia": "icono robot f4798: gris, borroso y algo pequeño",
+      "escala": 0.85,
+      "blur_px": 8,
+      "opacidad": 0.4
+     },
+     {
+      "f": 5,
+      "que_cambia": "f4803: robot nítido",
+      "escala": 1,
+      "blur_px": 0,
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": "bloques de 1,5–3 s",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f4766–f4769: bloque del cerebro blur+fade 4 f mientras entra IMAGINA (fundido cruzado)"
+     },
+     {
+      "f": 0,
+      "que_cambia": "f4961–f4964: frase blur+fade 4 f; el robot se queda y entra «.MD =»"
+     },
+     {
+      "f": 0,
+      "que_cambia": "f5037–f5047: el documento vuela a la derecha hasta el robot encogiendo (10 f, ease-in) y se funde con él; f5049–f5054 los ojos del robot pasan a verde"
+     },
+     {
+      "f": 0,
+      "que_cambia": "f5054–f5058: todo blur+fade 4 f; entra la ventana de editor (A25)"
+     }
+    ]
+   },
+   "curva": "palabra: fade+blur 2–3 f; icono ease-out 5 f; vuelo del documento ease-in 10 f",
+   "stagger_f": "según el habla (palabra a palabra, 4–12 f)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "frase: mayúscula ≈ 42 px (3,9 %) en 3–4 líneas; baldosa cerebro ≈ 190 px (17,6 %); robot ≈ 150 px (13,9 %)",
+   "posicion": "frase a la izquierda (x ≈ 70–560, y ≈ 200–330); icono a la derecha (x ≈ 1550–1720) o la baldosa a la izquierda del texto (cerebro)",
+   "colores_hex": [
+    "#0C1414",
+    "#F47C24 (CEREBRO, CLAUDE, TU MANERA, INSTRUCCIONES)",
+    "#2C6CFC (INTELIGENTE, .MD, documento)",
+    "#FFFFFF (baldosa)"
+   ],
+   "degradados": "no",
+   "sombra": "baldosa 0 10px 30px rgba(0,0,0,.12)",
+   "borde": "no",
+   "radio_esquina_px": "baldosa 28",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T01 (misma sans negra)",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "cada palabra en su sílaba: «el cerebro del proyecto» (02:37.6), «imagina que Claude es un robot muy inteligente» (02:39.1), «y tú quieres enseñarle… de tu manera» (02:41.6), «cuaderno de instrucciones» (02:45.8)",
+    "adelanto_ms": "0 a −60"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado (candidatos #30–#33 solo ruido de música)",
+    "f": null,
+    "confirmado_en": "sfx_hoja_01 #30–#33 (descartados)"
+   },
+   "por_minuto": "1 secuencia de 4 bloques (02:37.6–02:48.5); ≈ 30 palabras en 11 s",
+   "ejemplos": [
+    "02:37.60 EL CEREBRO DEL PROYECTO",
+    "02:39.07 IMAGINA QUE CLAUDE ES UN ROBOT INTELIGENTE",
+    "02:45.4 .MD = CUADERNO DE INSTRUCCIONES"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:39.00",
+    "fin": "02:41.80",
+    "por_que": "palabra a palabra con el robot que entra"
+   },
+   "medido_1f": [
+    "detalle/j37_md_cerebro.jpg (f4660–4689)",
+    "detalle/j38_cerebro_robot.jpg (f4745–4814)",
+    "detalle/j39_robot_doc.jpg (f4945–4974)",
+    "detalle/j40_doc_editor.jpg (f5028–5067)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<WordByWord words[{t,text,color}] icon>",
+    "props": {
+     "fontSize": 58,
+     "fontWeight": 800,
+     "lineHeight": 0.95
+    },
+    "duraciones_f": {
+     "palabra": 2,
+     "icono": 5,
+     "vuelo": 10,
+     "salida": 4
+    },
+    "curva": "filter blur [8,0] + opacity [0.5,1] lineal 2 f",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "iconos planos tipo Phosphor/Lucide rellenos (cerebro, robot, documento) recoloreados"
+   }
+  },
+  {
+   "id": "A25",
+   "nombre": "Ventana de editor (macOS) donde se teclea un .md + etiquetas laterales que salen por línea",
+   "que_es": "Ventana blanca con 3 puntos de semáforo y título «editarvideos.md», centrada, en la que se escribe en mono un markdown («# Cómo quiero mis vídeos / - Estilo profesional / - Colores: azul y ámbar …»); a su derecha aparecen chips blancos «• COLORES», «• ANIMACIONES», «• EFECTOS» cuando se teclea cada línea. Al final la ventana se va arriba-izquierda y entra «A TU GUSTO» palabra a palabra.",
+   "capas_atras_adelante": [
+    "A01",
+    "ventana #FFFFFF radio 10 sombra grande",
+    "barra de título con puntos #FC5F57 #FDBC2E #28C840",
+    "texto mono #2C6CFC (título) y #3C3C44",
+    "chips blancos con punto negro"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f5058: ventana pequeña y transparente",
+      "escala": 0.85,
+      "opacidad": 0.3
+     },
+     {
+      "f": 5,
+      "que_cambia": "f5063: tamaño final",
+      "escala": 1,
+      "opacidad": 1
+     },
+     {
+      "f": "≈ 100",
+      "que_cambia": "tecleo en mono ≈ 18–20 caracteres/s, línea a línea al ritmo de la voz (p. ej. «Colores: azul y ámbar» f5301–f5320)"
+     },
+     {
+      "f": "≈ 240",
+      "que_cambia": "f5298–f5300: chip «• COLORES» entra desde la izquierda con blur (3 f) al empezar su línea"
+     }
+    ],
+    "permanencia": {
+     "f": "f5063–f5463",
+     "movimiento": "cursor; la ventana sube un poco al crecer el texto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f5463–f5466: chips blur+fade 4 f"
+     },
+     {
+      "f": 1,
+      "que_cambia": "f5464–f5470: la ventana se va arriba-izquierda y encoge (≈ ×0,8) 6 f"
+     },
+     {
+      "f": 8,
+      "que_cambia": "f5471–f5479: A TU GUSTO palabra a palabra (A f5471, TU f5474, GUSTO f5477, 2–3 f cada una)"
+     },
+     {
+      "f": 43,
+      "que_cambia": "f5506–f5510: A TU GUSTO se apaga 4 f; f5514 corte al presentador"
+     }
+    ]
+   },
+   "curva": "ventana ease-out 5 f; tecleo lineal; chips ease-out 3 f",
+   "stagger_f": "chips ≈ 2–3 s entre sí (uno por línea)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "ventana ≈ 140 px de alto al principio (13 %) y crece; mono ≈ 14 px; chips ≈ 30 px",
+   "posicion": "centro (x 560–1360, y 480–620) y después arriba-izquierda",
+   "colores_hex": [
+    "#FFFFFF",
+    "#2C6CFC",
+    "#3C3C44",
+    "#FC5F57",
+    "#FDBC2E",
+    "#28C840",
+    "#F47C24 (TU GUSTO)"
+   ],
+   "degradados": "no",
+   "sombra": "0 20px 50px rgba(0,0,0,.12)",
+   "borde": "no",
+   "radio_esquina_px": 10,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "JetBrains Mono / SF Mono (a ojo)",
+      0.0
+     ]
+    ],
+    "peso": 400,
+    "tracking": "0",
+    "mayusculas": "no (chips sí)"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«creas un archivo llamado editarvideos.md y le escribes dentro» (02:48.5); chips en «los colores» (02:56.5), «las animaciones», «los efectos»; «esto ya cada uno como quiera» → A TU GUSTO (03:02.4)",
+    "adelanto_ms": "0"
+   },
+   "sonido": {
+    "tipo": "tecleo",
+    "f": "02:49.98–02:53.0",
+    "confirmado_en": "sfx_hoja_01 #34–#37 (trenes de rayas finas verticales)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "02:48.60 ventana",
+    "02:56.60 • COLORES",
+    "03:02.37 A TU GUSTO"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:56.30",
+    "fin": "02:58.20",
+    "por_que": "tecleo + chip"
+   },
+   "medido_1f": [
+    "detalle/j40_doc_editor.jpg (f5028–5067)",
+    "detalle/j41_tecleo_etiquetas.jpg (f5280–5319)",
+    "detalle/j42_atugusto.jpg (f5458–5517)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<EditorWindow file lines tags>",
+    "props": {
+     "width": 800,
+     "radius": 10,
+     "font": "JetBrains Mono",
+     "fontSize": 15,
+     "cps": 19
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "chip": 3,
+     "salida_chips": 4
+    },
+    "curva": "ease-out",
+    "sonido": "tecleo de teclado",
+    "de_donde_salen_iconos_logos_imagenes": "ventana imitada de macOS (hecha a mano)"
+   }
+  },
+  {
+   "id": "A26",
+   "nombre": "Árbol de carpetas que se construye junto al presentador (con insignia NUEVO)",
+   "que_es": "Con el presentador reencuadrado a la izquierda, a su derecha se escribe un árbol de archivos: «GTA 6 Shorts» con icono de carpeta y debajo, con sangría, «editarvideos.md», «herramientas», «recursos» (en azul con insignia azul «NUEVO») y dentro «referencia_1.mp4», «referencia_2.mp4».",
+   "capas_atras_adelante": [
+    "presentador reencuadrado",
+    "iconos de línea blancos",
+    "texto blanco 26 px",
+    "insignia #2C6CFC con texto blanco 12 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f6115: empieza el reencuadre (cara a la izquierda) 10 f"
+     },
+     {
+      "f": 9,
+      "que_cambia": "f6124: «GTA 6 Shorts» borroso → f6126 nítido (slide desde la izquierda ≈ 20 px + blur, 3 f)"
+     },
+     {
+      "f": 12,
+      "que_cambia": "f6127–f6129 editarvideos.md"
+     },
+     {
+      "f": 14,
+      "que_cambia": "f6129–f6131 herramientas"
+     },
+     {
+      "f": "≈ 75",
+      "que_cambia": "recursos + NUEVO (03:26), referencias (03:28): mismo efecto, uno por palabra"
+     }
+    ],
+    "permanencia": {
+     "f": "f6131–f6373",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f6373–f6377: blur + fade 4 f"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f6376–f6386: la cámara vuelve"
+     }
+    ]
+   },
+   "curva": "filas ease-out 3 f, stagger 2–3 f",
+   "stagger_f": "2–3 f entre filas del mismo golpe",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "fila ≈ 26 px (2,4 %), interlineado ≈ 44 px",
+   "posicion": "x ≈ 1100–1450, y ≈ 380–720",
+   "colores_hex": [
+    "#FCFCFC",
+    "#5C8CFC (recursos)",
+    "#2C6CFC (NUEVO)"
+   ],
+   "degradados": "no",
+   "sombra": "0 2px 8px rgba(0,0,0,.5)",
+   "borde": "no",
+   "radio_esquina_px": "insignia 4",
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "Inter SemiBold (a ojo)",
+    "peso": 600,
+    "tracking": "0",
+    "mayusculas": "no"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«dentro de la carpeta que habéis creado, creéis otra carpeta con recursos» (03:20–03:26)",
+    "adelanto_ms": "−100"
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "03:24.13 GTA 6 Shorts",
+    "03:26.0 recursos NUEVO",
+    "03:28.3 referencia_1.mp4"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:23.80",
+    "fin": "03:32.90",
+    "por_que": "entrada escalonada y salida"
+   },
+   "medido_1f": [
+    "detalle/j46_carpetas_in.jpg (f6110–6139)",
+    "detalle/j47_carpetas_out.jpg (f6362–6391)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<FileTree items[{depth,icon,label,badge,t}]>",
+    "props": {
+     "fontSize": 26,
+     "rowHeight": 44,
+     "indent": 28
+    },
+    "duraciones_f": {
+     "fila": 3,
+     "salida": 4
+    },
+    "curva": "translateX [-20,0] + blur [6,0] Easing.out(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "iconos de línea tipo Lucide (folder, file, wrench, video)"
+   }
+  },
+  {
+   "id": "A27",
+   "nombre": "Campo de prompt (input en píldora) donde se teclea una pregunta",
+   "que_es": "Input blanco con forma de píldora, sombra suave, rótulo mono «CLAUDE CODE» encima y botón circular negro con flecha a la derecha; se escribe «¿Qué prompt le envío a Claude?» letra a letra con cursor.",
+   "capas_atras_adelante": [
+    "A01",
+    "rótulo mono 11 px",
+    "input #FFFFFF radio 999 sombra",
+    "texto #0C1414 26 px",
+    "botón Ø 44 #0C1414 con flecha blanca"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f6654: paneo a la izquierda (A18): HABLAR CON CLAUDE sale con desenfoque"
+     },
+     {
+      "f": 1,
+      "que_cambia": "f6655–f6658: el input entra desde la derecha con desenfoque de movimiento"
+     },
+     {
+      "f": 9,
+      "que_cambia": "f6663: primer carácter «¿»; tecleo ≈ 12–13 caracteres/s (30 caracteres hasta ≈ f6735)"
+     }
+    ],
+    "permanencia": {
+     "f": "f6658–f6834",
+     "movimiento": "cursor"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f6835–f6839: paneo a la izquierda con desenfoque (4 f) y entran las tarjetas A28"
+     }
+    ]
+   },
+   "curva": "paneo ease-in-out 4 f; tecleo lineal",
+   "stagger_f": "—",
+   "parallax_camara": "sí (lienzo)",
+   "tamano_pct_alto": "input ≈ 64 px (5,9 %)",
+   "posicion": "centrado (x ≈ 640–1300, y ≈ 600)",
+   "colores_hex": [
+    "#FFFFFF",
+    "#0C1414",
+    "#8C8C94 (rótulo)"
+   ],
+   "degradados": "no",
+   "sombra": "0 10px 30px rgba(0,0,0,.10)",
+   "borde": "no",
+   "radio_esquina_px": 999,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "Inter Medium (a ojo)",
+    "peso": 500,
+    "tracking": "0",
+    "mayusculas": "no"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«¿qué prompt será mejor enviar a Claude?» (03:43.5)",
+    "adelanto_ms": "−1000 (el tecleo va por delante y acaba con la frase)"
+   },
+   "sonido": {
+    "tipo": "whoosh del paneo + tecleo",
+    "f": "03:41.26 (whoosh) y 03:41.69–03:44.46 (tecleo)",
+    "confirmado_en": "sfx_hoja_01 #48 (whoosh) y sfx_hoja_02 #49–#51 (tren de rayas finas)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "03:41.83 entra el input",
+    "03:42.10 empieza el tecleo"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:41.70",
+    "fin": "03:44.70",
+    "por_que": "entrada + tecleo con sonido"
+   },
+   "medido_1f": [
+    "detalle/j77_campo_in.jpg (f6636–6675)",
+    "detalle/j49_campo_tecleo_tarjetas.jpg (f6826–6855)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PromptInput label text cps=12.5>",
+    "props": {
+     "width": 660,
+     "height": 64,
+     "radius": 999,
+     "fontSize": 26
+    },
+    "duraciones_f": {
+     "entrada": 4,
+     "tecleo": 72
+    },
+    "curva": "lineal",
+    "sonido": "tecleo",
+    "de_donde_salen_iconos_logos_imagenes": "flecha de línea"
+   }
+  },
+  {
+   "id": "A28",
+   "nombre": "Tarjetas de prompt dispersas que entran en cascada + insignias MEJOR / PEOR",
+   "que_es": "6 tarjetitas blancas («PROMPT #1…#6» con líneas grises de texto falso) en dos filas desordenadas; después aparece un punto negro en la esquina de cada una y, al final, una insignia verde «MEJOR» y otra roja «PEOR» sobre dos de ellas.",
+   "capas_atras_adelante": [
+    "A01",
+    "tarjetas #FFFFFF radio 8 sombra",
+    "puntos #0C1414 Ø 10",
+    "insignias #3CDC84 / #FC4C4C con texto blanco 10 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f6838–f6855: las tarjetas entran desde la derecha (paneo) y aparecen escalonadas con fade+blur, ≈ 3 f entre tarjetas"
+     },
+     {
+      "f": "≈ 60",
+      "que_cambia": "puntos negros (03:50) uno a uno"
+     },
+     {
+      "f": "≈ 160",
+      "que_cambia": "MEJOR (03:53.5) y f7006–f7009 PEOR: pop de escala 0→1,15→1 en 3 f"
+     }
+    ],
+    "permanencia": {
+     "f": "f6855–f7027",
+     "movimiento": "deriva lenta"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f7028: corte a B/N (A10) y vuelta en f7044; f7088–f7091 paneo a la izquierda con desenfoque"
+     }
+    ]
+   },
+   "curva": "tarjetas ease-out 4 f; insignias spring con rebote (≈ 15 % de exceso, 3 f)",
+   "stagger_f": 3,
+   "parallax_camara": "sí",
+   "tamano_pct_alto": "tarjeta ≈ 5 % del alto",
+   "posicion": "repartidas en x 380–1500, y 400–700",
+   "colores_hex": [
+    "#FFFFFF",
+    "#3CDC84 (MEJOR)",
+    "#FC4C4C (PEOR)",
+    "#0C1414"
+   ],
+   "degradados": "no",
+   "sombra": "0 6px 16px rgba(0,0,0,.08)",
+   "borde": "no",
+   "radio_esquina_px": 8,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "mono 9 px para «PROMPT #n» (a ojo)",
+    "peso": 500,
+    "tracking": "0,2 em",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«¿me recomiendas algún prompt?» (03:48) / «mejores, peores» (03:53)",
+    "adelanto_ms": "−100"
+   },
+   "sonido": {
+    "tipo": "pops cortos por tarjeta",
+    "f": "03:46.96, 03:47.23, 03:47.71, 03:48.16",
+    "confirmado_en": "sfx_hoja_02 #53–#56 (rayas finas aisladas, ≈ 0,45 s entre sí)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "03:47.93 primeras tarjetas",
+    "03:53.53 MEJOR",
+    "03:53.53 PEOR"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:47.80",
+    "fin": "03:54.30",
+    "por_que": "cascada + puntos + insignias"
+   },
+   "medido_1f": [
+    "detalle/j49_campo_tecleo_tarjetas.jpg (f6826–6855)",
+    "detalle/j50_insignias.jpg (f7000–7039)",
+    "detalle/j51_micro.jpg (f7082–7091 salida)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CardScatter n=6 badges>",
+    "props": {
+     "card": {
+      "w": 180,
+      "h": 110,
+      "radius": 8
+     }
+    },
+    "duraciones_f": {
+     "tarjeta": 4,
+     "stagger": 3,
+     "insignia": 3
+    },
+    "curva": "insignia spring({damping:9,stiffness:200})",
+    "sonido": "pop por tarjeta",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A29",
+   "nombre": "Botón de micrófono con ondas de pulso + texto «SIN PROMPTS COMPLICADOS»",
+   "que_es": "Círculo negro con icono de micrófono blanco en el centro del lienzo; de él salen anillos azules finos que crecen y se apagan (pulso); al lado sube el texto SIN PROMPTS (negro) / COMPLICADOS (rojo).",
+   "capas_atras_adelante": [
+    "A01",
+    "anillo exterior fijo gris muy claro",
+    "anillo de pulso #5C8CFC 2 px",
+    "círculo #0C1414 Ø ≈ 100",
+    "icono micro blanco"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f7090: el micro entra desde la derecha con desenfoque (paneo A18)",
+      "x_px": "+400",
+      "blur_px": 10
+     },
+     {
+      "f": 3,
+      "que_cambia": "f7093: asentado en el centro"
+     },
+     {
+      "f": 8,
+      "que_cambia": "f7098–f7112: un anillo azul crece desde el círculo (×1 → ×1,6) y se apaga; se repite"
+     },
+     {
+      "f": 24,
+      "que_cambia": "f7114–f7117: SIN PROMPTS sube de la máscara a la derecha del micro; COMPLICADOS ≈ +60 f en su palabra"
+     }
+    ],
+    "permanencia": {
+     "f": "f7117–f7244",
+     "movimiento": "pulso continuo ≈ cada 15 f"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f7244–f7248: todo sube y sale por arriba (paneo vertical 4 f con desenfoque); entra la onda A30 desde abajo"
+     }
+    ]
+   },
+   "curva": "pulso: scale lineal + opacity 1→0 en 15 f; texto ease-out 4 f",
+   "stagger_f": "COMPLICADOS ≈ 60 f después",
+   "parallax_camara": "sí",
+   "tamano_pct_alto": "círculo ≈ 100 px (9 %); texto mayúscula ≈ 40 px (3,7 %)",
+   "posicion": "centro; después micro x ≈ 330 y texto x ≈ 420–800 (vista de 03:58)",
+   "colores_hex": [
+    "#0C1414",
+    "#5C8CFC",
+    "#FC4C4C (COMPLICADOS)"
+   ],
+   "degradados": "no",
+   "sombra": "0 10px 30px rgba(0,0,0,.2)",
+   "borde": "no",
+   "radio_esquina_px": 999,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T01",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«yo trabajo a través del micrófono» (03:56.6); «no tengo ningún prompt muy concreto» (03:58)",
+    "adelanto_ms": "−300"
+   },
+   "sonido": {
+    "tipo": "pops suaves en la salida vertical",
+    "f": "04:01.06, 04:01.41",
+    "confirmado_en": "sfx_hoja_02 #62 #63 (rayas finas)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "03:56.33 micro",
+    "03:58.0 SIN PROMPTS",
+    "03:59.9 COMPLICADOS"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:56.20",
+    "fin": "04:01.70",
+    "por_que": "entrada, pulso, texto y salida vertical"
+   },
+   "medido_1f": [
+    "detalle/j51_micro.jpg (f7082–7121)",
+    "detalle/j52_sinprompts_onda.jpg (f7236–7275)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<MicPulse label>",
+    "props": {
+     "size": 100,
+     "ring": {
+      "color": "#5C8CFC",
+      "width": 2,
+      "maxScale": 1.6,
+      "period": 15
+     }
+    },
+    "duraciones_f": {
+     "entrada": 3,
+     "pulso": 15
+    },
+    "curva": "pulso lineal; texto Easing.out(Easing.cubic)",
+    "sonido": "pop en la salida",
+    "de_donde_salen_iconos_logos_imagenes": "icono micrófono de línea (Lucide mic)"
+   }
+  },
+  {
+   "id": "A30",
+   "nombre": "Forma de onda de barras que se dibuja y late + cita tecleada debajo",
+   "que_es": "Una línea azul plana se convierte en una onda de barras verticales finas que crecen de izquierda a derecha y se mueven como un ecualizador; debajo se escribe entre comillas lo que se le diría a Claude («Oye Claude, en el minuto 1 hazme un zoom…»).",
+   "capas_atras_adelante": [
+    "A01",
+    "barras #2C6CFC 4 px con radio 2",
+    "cita en sans negra 18 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f7247: línea azul plana subiendo desde abajo (paneo vertical)"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f7250: empiezan las barras por la izquierda"
+     },
+     {
+      "f": 15,
+      "que_cambia": "f7262: onda completa (alturas aleatorias)"
+     },
+     {
+      "f": 59,
+      "que_cambia": "f7306: empieza la cita: ≈ 13 caracteres/s"
+     }
+    ],
+    "permanencia": {
+     "f": "f7262–f7376",
+     "movimiento": "barras animadas cada fotograma (ecualizador)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f7377–f7379: paneo a la izquierda con desenfoque 3 f; entra la tarjeta A31 por la derecha"
+     }
+    ]
+   },
+   "curva": "crecimiento de barras lineal 12 f de izquierda a derecha; alturas con ruido",
+   "stagger_f": "≈ 1 f por barra",
+   "parallax_camara": "sí",
+   "tamano_pct_alto": "onda ≈ 70 px (6,5 %), ≈ 45 barras",
+   "posicion": "centro (x ≈ 560–1360, y ≈ 450)",
+   "colores_hex": [
+    "#2C6CFC",
+    "#0C1414"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 2,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "Inter Medium (a ojo)",
+    "peso": 500,
+    "tracking": "0",
+    "mayusculas": "no"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«le hablo a través del micrófono» (04:01.8)",
+    "adelanto_ms": "−100"
+   },
+   "sonido": {
+    "tipo": "tecleo",
+    "f": "04:03.54",
+    "confirmado_en": "sfx_hoja_02 #65 (tren de rayas finas)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "04:01.57 onda",
+    "04:03.53 cita"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:01.50",
+    "fin": "04:06.00",
+    "por_que": "onda + cita"
+   },
+   "medido_1f": [
+    "detalle/j52_sinprompts_onda.jpg (f7236–7275)",
+    "detalle/j78_cita_tecleo.jpg (f7285–7314)",
+    "detalle/j53_cancion.jpg (f7370–7409 salida)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<AudioBars n=45 quote>",
+    "props": {
+     "barWidth": 4,
+     "gap": 6,
+     "maxH": 70,
+     "color": "#2C6CFC"
+    },
+    "duraciones_f": {
+     "crecer": 12
+    },
+    "curva": "altura = noise(i, f) * envolvente",
+    "sonido": "tecleo",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A31",
+   "nombre": "Tarjeta de canción (Sonando en el tráiler) + icono de refrescar + chips de versión v1/v2/v3",
+   "que_es": "Tarjeta oscura con foto del tráiler de fondo, icono de nota en cuadrado morado, «SONANDO EN EL TRÁILER», título de la canción y artistas y un ecualizador rosa; a su derecha aparecen un icono azul de refrescar y chips negros «v1 · primer vídeo», «v2 · cambia el color», «v3 · más zoom».",
+   "capas_atras_adelante": [
+    "A01",
+    "tarjeta 16:9 radio 12 con imagen del tráiler + degradado negro abajo",
+    "icono morado #9B30E8",
+    "texto blanco",
+    "icono refrescar #2C6CFC",
+    "chips #0C1414 radio 999 texto blanco 11 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f7379: la tarjeta entra por la derecha con desenfoque de movimiento",
+      "x_px": "+600",
+      "blur_px": 12
+     },
+     {
+      "f": 5,
+      "que_cambia": "f7384: asentada",
+      "x_px": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 89,
+      "que_cambia": "f7468–f7472: icono de refrescar pop (escala 0,3→1 + giro ≈ 90°, 4 f)"
+     },
+     {
+      "f": 95,
+      "que_cambia": "f7474–f7476: chip v1 (placeholder gris que se rellena, 3 f); v2 f7488; v3 f7502 (cada 14 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f7384–f7566",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f7566: zoom-out de cámara (A32)"
+     }
+    ]
+   },
+   "curva": "tarjeta ease-out 5 f; refrescar spring 4 f; chips ease-out 3 f",
+   "stagger_f": 14,
+   "parallax_camara": "sí",
+   "tamano_pct_alto": "tarjeta ≈ 210 px de alto (19 %)",
+   "posicion": "centro-izquierda (x ≈ 450–900, y ≈ 380–590)",
+   "colores_hex": [
+    "#0C1414",
+    "#9B30E8",
+    "#E83C8C (ecualizador)",
+    "#2C6CFC"
+   ],
+   "degradados": "tarjeta: imagen + degradado negro abajo",
+   "sombra": "0 14px 40px rgba(0,0,0,.25)",
+   "borde": "no",
+   "radio_esquina_px": 12,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "Inter Bold (a ojo)",
+    "peso": 700,
+    "tracking": "0",
+    "mayusculas": "rótulo sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«con el resultado que os dé» (04:05.9); «lo vais amoldando» (04:08.4) → refrescar y versiones",
+    "adelanto_ms": "−200"
+   },
+   "sonido": {
+    "tipo": "no confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "04:05.97 tarjeta",
+    "04:08.93 refrescar",
+    "04:09.13 v1"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:05.90",
+    "fin": "04:10.20",
+    "por_que": "tarjeta + versiones"
+   },
+   "medido_1f": [
+    "detalle/j53_cancion.jpg (f7370–7409)",
+    "detalle/j54_chips_version.jpg",
+    "detalle/j57_chips.jpg (f7455–7504)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<NowPlayingCard img title artists> + <VersionChips>",
+    "props": {
+     "radius": 12
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "refrescar": 4,
+     "chip": 3,
+     "stagger": 14
+    },
+    "curva": "ease-out; refrescar spring({damping:12})",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "fotograma del tráiler de GTA 6 (marca) + iconos de línea"
+   }
+  },
+  {
+   "id": "A32",
+   "nombre": "Zoom-out del lienzo que enseña todo lo anterior + atenuado + frase final encima",
+   "que_es": "La cámara se aleja de golpe y muestra en un solo encuadre todos los gráficos de la secuencia (micro, onda con cita, tarjeta y chips); después todo se atenúa y desenfoca y encima sube la conclusión (SOLO HÁBLALE). Mismo recurso en 01:45 (herramientas → 90 %).",
+   "capas_atras_adelante": [
+    "A01",
+    "todos los paneles anteriores (escala ≈ 0,45)",
+    "capa de conclusión"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f7566: empieza el zoom-out",
+      "escala": 1.0
+     },
+     {
+      "f": 5,
+      "que_cambia": "f7571",
+      "escala": 0.65
+     },
+     {
+      "f": 10,
+      "que_cambia": "f7576",
+      "escala": 0.48
+     },
+     {
+      "f": 14,
+      "que_cambia": "f7580: asentado",
+      "escala": 0.45
+     }
+    ],
+    "permanencia": {
+     "f": "f7580–f7615",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f7615–f7626: los paneles bajan a ≈ 25 % de opacidad y se desenfocan (≈ 6 px)"
+     },
+     {
+      "f": 11,
+      "que_cambia": "f7626–f7630: SOLO (negro) HÁBLALE (azul) sube de la máscara en el centro"
+     },
+     {
+      "f": 59,
+      "que_cambia": "f7674: cortinilla azul (A12)"
+     }
+    ]
+   },
+   "curva": "zoom-out ease-out 14 f; atenuado lineal 11 f",
+   "stagger_f": "—",
+   "parallax_camara": "es la cámara",
+   "tamano_pct_alto": "—",
+   "posicion": "—",
+   "colores_hex": [
+    "#0C1414",
+    "#2C6CFC"
+   ],
+   "degradados": "no",
+   "sombra": "—",
+   "borde": "—",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T01",
+    "peso": 800,
+    "tracking": "−3 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "A01",
+   "disparador": {
+    "palabra": "«no hace falta tener ningún prompt en concreto» (04:12.0) → «simplemente le podéis hablar al micrófono» (04:14.2)",
+    "adelanto_ms": "0"
+   },
+   "sonido": {
+    "tipo": "no confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "2 en el vídeo (01:44.90 y 04:12.20)",
+   "ejemplos": [
+    "01:44.90 → 90 %",
+    "04:12.20 → SOLO HÁBLALE"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:12.10",
+    "fin": "04:15.80",
+    "por_que": "zoom-out, atenuado y conclusión"
+   },
+   "medido_1f": [
+    "detalle/j55_zoomout_solo.jpg (f7560–7639)",
+    "detalle/j25_paneo_90.jpg (f3147–3165)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<CanvasCamera> scale 1→0.45 + <DimOverlay>",
+    "props": {
+     "dimOpacity": 0.25,
+     "dimBlur": 6
+    },
+    "duraciones_f": {
+     "zoom": 14,
+     "atenuado": 11,
+     "titulo": 4
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A33",
+   "nombre": "Sello rojo «FLOJO» girado sobre el short",
+   "que_es": "Sello de goma: texto rojo en mayúsculas dentro de un rectángulo con borde rojo y fondo blanco roto, girado ≈ −8°, que cae de golpe sobre el short del resultado básico.",
+   "capas_atras_adelante": [
+    "short (DEMO)",
+    "rectángulo #F4ECEC borde 4 px #E02030",
+    "texto #E02030"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f8420: grande, transparente y borroso",
+      "escala": 1.5,
+      "opacidad": 0.4,
+      "blur_px": 6,
+      "rotacion_deg": -8
+     },
+     {
+      "f": 1,
+      "que_cambia": "f8421",
+      "escala": 1.1,
+      "opacidad": 0.9
+     },
+     {
+      "f": 2,
+      "que_cambia": "f8422: asentado (golpe)",
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "f8422–f8436",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f8436–f8440: fade 4 f"
+     }
+    ]
+   },
+   "curva": "golpe 2 f (escala 1,5→1, sin rebote)",
+   "stagger_f": "—",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 60 px (5,6 %)",
+   "posicion": "sobre el short de la izquierda, a media altura (x ≈ 20–230, y ≈ 600–680)",
+   "colores_hex": [
+    "#E02030",
+    "#F4ECEC"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "4 px #E02030",
+   "radio_esquina_px": 4,
+   "glow": "no",
+   "grano": "textura de sello leve",
+   "fuente": {
+    "top3": "sans negra condensada (a ojo)",
+    "peso": 900,
+    "tracking": "0",
+    "mayusculas": "sí"
+   },
+   "fondo": "short DEMO",
+   "disparador": {
+    "palabra": "flojo 04:40.86",
+    "adelanto_ms": -190
+   },
+   "sonido": {
+    "tipo": "golpe/impacto (mancha ancha y fuerte, ≈ +3 dB sobre la voz)",
+    "f": "04:40.72",
+    "confirmado_en": "sfx_hoja_02 #67 + espectrograma propio (sonido.espectrograma_propio)"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "04:40.67 FLOJO"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:40.50",
+    "fin": "04:41.50",
+    "por_que": "golpe con sonido"
+   },
+   "medido_1f": [
+    "detalle/j59_flojo.jpg (f8405–8454)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<Stamp text='FLOJO' rotate=-8>",
+    "props": {
+     "color": "#E02030",
+     "border": 4
+    },
+    "duraciones_f": {
+     "entrada": 2,
+     "salida": 4
+    },
+    "curva": "scale [1.5,1] Easing.in(Easing.quad) 2 f",
+    "sonido": "impacto de sello",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A34",
+   "nombre": "Móvil (mockup) con la app de Claude que entra junto al presentador",
+   "que_es": "Con el presentador reencuadrado a la derecha, entra por la izquierda un móvil negro (mockup) con la app de Claude abierta mostrando el resultado; luego aparece un mensaje azul en el chat.",
+   "capas_atras_adelante": [
+    "presentador reencuadrado",
+    "móvil negro radio 40 con pantalla de la app",
+    "sombra"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f11264: empieza el reencuadre (cara a la derecha) 10 f"
+     },
+     {
+      "f": 10,
+      "que_cambia": "f11274: el móvil aparece a la izquierda borroso y transparente",
+      "x_px": "−40",
+      "opacidad": 0.3,
+      "blur_px": 8
+     },
+     {
+      "f": 13,
+      "que_cambia": "f11277",
+      "opacidad": 0.7,
+      "blur_px": 4
+     },
+     {
+      "f": 16,
+      "que_cambia": "f11280: asentado",
+      "x_px": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "f11280–f11469",
+     "movimiento": "quieto; dentro de la pantalla aparece un mensaje (06:20)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f11469–f11472: blur + fade + desliza a la izquierda 4 f"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f11472–f11478: la cámara vuelve"
+     }
+    ]
+   },
+   "curva": "ease-out 6 f",
+   "stagger_f": "—",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 58 % (≈ 620 px)",
+   "posicion": "izquierda (x ≈ 100–420, y ≈ 230–850)",
+   "colores_hex": [
+    "#0C0C0C",
+    "#2C6CFC (mensaje)"
+   ],
+   "degradados": "no",
+   "sombra": "0 20px 40px rgba(0,0,0,.45)",
+   "borde": "marco negro",
+   "radio_esquina_px": 40,
+   "glow": "no",
+   "grano": "no",
+   "fuente": "la de la app",
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«te puedes conectar desde el teléfono» (06:15)",
+    "adelanto_ms": "−300"
+   },
+   "sonido": {
+    "tipo": "no confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 en el vídeo",
+   "ejemplos": [
+    "06:15.80 móvil"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:15.40",
+    "fin": "06:16.40",
+    "por_que": "reencuadre + entrada"
+   },
+   "medido_1f": [
+    "detalle/j76_movil_in.jpg (f11250–11289)",
+    "detalle/j69_movil_out.jpg (f11450–11479)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<PhoneMockup src side='left'>",
+    "props": {
+     "w": 320,
+     "h": 620,
+     "radius": 40
+    },
+    "duraciones_f": {
+     "camara": 10,
+     "entrada": 6,
+     "salida": 4
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "captura real del móvil dentro de un marco hecho a mano"
+   }
+  },
+  {
+   "id": "A35",
+   "nombre": "Pantalla final negra «SUSCRÍBETE» letra a letra con subrayado rojo",
+   "que_es": "Fundido a negro del presentador; en negro, SUSCRÍBETE en blanco sube desde una máscara letra a letra (escalera) y debajo se dibuja un subrayado rojo fino; todo se apaga al final.",
+   "capas_atras_adelante": [
+    "negro #000000",
+    "texto #FFFFFF",
+    "línea #C8102E 3 px"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f12677–f12683: el presentador se funde a negro (6 f)"
+     },
+     {
+      "f": 15,
+      "que_cambia": "f12692: asoma la S",
+      "y_px": "+40"
+     },
+     {
+      "f": "+1,7 por letra",
+      "que_cambia": "f12692–f12711: cada letra sube en ≈ 4 f con ≈ 1,7 f de escalera (10 letras)"
+     },
+     {
+      "f": 34,
+      "que_cambia": "f12711: palabra completa; subrayado rojo se dibuja del centro hacia fuera (≈ 6 f)"
+     }
+    ],
+    "permanencia": {
+     "f": "f12711–f12784",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f12784–f12802: fade lineal a negro 18 f (fin del vídeo f12802)"
+     }
+    ]
+   },
+   "curva": "letras ease-out 4 f con stagger 1,7 f; salida lineal",
+   "stagger_f": 1.7,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "mayúscula ≈ 50 px (4,6 %)",
+   "posicion": "centrado horizontal, tercio superior (y ≈ 160–210)",
+   "colores_hex": [
+    "#000000",
+    "#FFFFFF",
+    "#C8102E"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "no",
+   "radio_esquina_px": 0,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "ver textos T01",
+    "peso": 800,
+    "tracking": "−2 %",
+    "mayusculas": "sí"
+   },
+   "fondo": "liso negro",
+   "disparador": {
+    "palabra": "«chao, chao, chao» (07:01.8)",
+    "adelanto_ms": "+700 (después de la despedida)"
+   },
+   "sonido": {
+    "tipo": "no confirmado",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "1 (cierre)",
+   "ejemplos": [
+    "07:03.07 SUSCRÍBETE"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "07:02.50",
+    "fin": "07:06.73",
+    "por_que": "fundido, letras y salida"
+   },
+   "medido_1f": [
+    "detalle/j73_final.jpg (f12675–12714)",
+    "detalle/j74_final_fin.jpg (f12775–12802)"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<LetterRise text='SUSCRÍBETE' stagger=1.7>",
+    "props": {
+     "fontSize": 70,
+     "fontWeight": 800,
+     "underline": "#C8102E"
+    },
+    "duraciones_f": {
+     "fundido_negro": 6,
+     "letra": 4,
+     "subrayado": 6,
+     "salida": 18
+    },
+    "curva": "translateY [40,0] Easing.out(Easing.cubic) por letra",
+    "sonido": "—",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A36",
+   "nombre": "Etiqueta en píldora de sección (RESULTADO BÁSICO / RESULTADO PRO / PROMPT BÁSICO / PROMPT + HYPERFRAMES)",
+   "que_es": "Píldora pequeña oscura con un punto blanco y texto en mayúsculas espaciado, pegada bajo la tarjeta del short (RESULTADO …) o junto a la captura (PROMPT …), para decir qué se está viendo. Acompaña al layout «short a la izquierda + presentador reencuadrado a la derecha».",
+   "capas_atras_adelante": [
+    "píldora #14141C al 85 % radio 999",
+    "punto blanco Ø 6",
+    "texto blanco 11 px espaciado 0,15 em"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "f7985: corte al layout short+presentador"
+     },
+     {
+      "f": 3,
+      "que_cambia": "f7988: la píldora aparece (fade+blur 2 f)"
+     },
+     {
+      "f": 0,
+      "que_cambia": "RESULTADO PRO: corte f9074, píldora f9075–f9076"
+     }
+    ],
+    "permanencia": {
+     "f": "f7988–f8446; f9076–f9815",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "f9816–f9818: fade 3 f; f9823 corte al presentador"
+     }
+    ]
+   },
+   "curva": "fade+blur 2–3 f",
+   "stagger_f": "—",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 28 px (2,6 %)",
+   "posicion": "bajo la tarjeta del short, abajo-izquierda (x ≈ 20–200, y ≈ 1040); en la captura, a la derecha del mensaje del usuario",
+   "colores_hex": [
+    "#14141C",
+    "#FFFFFF"
+   ],
+   "degradados": "no",
+   "sombra": "no",
+   "borde": "1 px rgba(255,255,255,.12)",
+   "radio_esquina_px": 999,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": "Inter Bold / mono (a ojo, 11 px)",
+    "peso": 700,
+    "tracking": "0,15 em",
+    "mayusculas": "sí"
+   },
+   "fondo": "short o captura",
+   "disparador": {
+    "palabra": "corte al resultado («vamos a ver el resultado», 05:00.1)",
+    "adelanto_ms": "+100"
+   },
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "confirmado_en": "—"
+   },
+   "por_minuto": "4 en el vídeo (04:18 PROMPT BÁSICO, 04:26.3 RESULTADO BÁSICO, 04:50.4 PROMPT + HYPERFRAMES, 05:02.5 RESULTADO PRO)",
+   "ejemplos": [
+    "04:26.27 RESULTADO BÁSICO",
+    "05:02.50 RESULTADO PRO",
+    "04:50.40 PROMPT + HYPERFRAMES"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:02.40",
+    "fin": "05:03.00",
+    "por_que": "corte + etiqueta"
+   },
+   "medido_1f": [
+    "detalle/j58_resultado_basico.jpg (f7978–7997)",
+    "detalle/j61_resultado_pro.jpg (f9065–9114)",
+    "detalle/j62_resultado_pro_out.jpg (f9808–9827)",
+    "detalle/j75_captura_hyper.jpg"
+   ],
+   "como_replicarlo": {
+    "componente_remotion": "<SectionPill text dot>",
+    "props": {
+     "fontSize": 11,
+     "letterSpacing": "0.15em",
+     "padding": "6px 12px"
+    },
+    "duraciones_f": {
+     "entrada": 2,
+     "salida": 3
+    },
+    "curva": "lineal",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  }
+ ],
+ "textos_voz": {
+  "tipos": [
+   "titulares de lienzo (A13, A17, A24, A32)",
+   "títulos laterales junto al presentador reencuadrado (A11)",
+   "subtítulos de frase suelta palabra a palabra (A08)",
+   "cifras que cuentan (A09 3.200; A19 90 %; A07 +100 VÍDEOS)",
+   "listas que se construyen (A03 chips; A26 árbol; A25 etiquetas)",
+   "texto tecleado (A22, A25, A27, A30)",
+   "etiquetas de sección (A36)",
+   "sello (A33)"
+  ],
+  "resalte_palabra": "solo por COLOR: la palabra clave va en azul #2C6CFC/#5C8CFC, naranja #F47C24, verde #3CDC84 o rojo #FC5C4C; nunca caja, subrayado ni cambio de tamaño dentro de la línea. Jerarquía por tamaño entre líneas (aprovecha el / BOOM / de GTA 6).",
+  "sobre_que": "sobre el lienzo claro ≈ 55 % de los textos; sobre el presentador ≈ 35 % (siempre en el lado libre tras reencuadre o abajo-centro); sobre captura ≈ 10 %",
+  "palabras_por_texto": {
+   "mediana": 3,
+   "rango": "1 (BOOM, .MD) – 9 (IMAGINA QUE CLAUDE ES UN ROBOT INTELIGENTE)"
+  },
+  "pct_tiempo_con_texto": "≈ 47 % (≈ 200 s de 427: lienzo 88 s + DEMO intro 10,8 + títulos laterales 20 + subtítulos ≈ 18 + contador 5,4 + píldora/aviso 6 + chat 6,8 + barras 15 + árbol 9 + etiquetas de resultado 40 − solapes; suma de intervalos medidos, subtítulos con fin estimado)",
+  "mayusculas": "todos los titulares en MAYÚSCULAS; minúsculas solo en «aprovecha el», «en», «la noticia ya es vieja», «de GTA 6», árbol de archivos, tecleos y rótulos mono espaciados"
+ },
+ "pantallas_capturas": {
+  "bloques": [
+   {
+    "t": "01:05.43–01:21.33",
+    "que": "Claude Code escritorio: crear carpeta GTA 6 Shorts",
+    "zoom": "lento ×2,7 en 355 f (a ojo) + resalte amarillo 01:17.63"
+   },
+   {
+    "t": "04:18.03–04:26.17",
+    "que": "chat con PROMPT BÁSICO",
+    "zoom": "no"
+   },
+   {
+    "t": "04:50.37–05:02.43",
+    "que": "chat con PROMPT + HYPERFRAMES",
+    "zoom": "no; scroll del chat dentro de la grabación"
+   },
+   {
+    "t": "05:45.93–05:57.90",
+    "que": "resultados devueltos en el chat",
+    "zoom": "no"
+   },
+   {
+    "t": "06:03.73–06:12.27",
+    "que": "panel Entorno → Remote Control",
+    "zoom": "rápido ×1,85 en 20 f (a ojo, f10935–f10955) con whoosh 06:04.0 + resalte 06:06.33 + lento ×1,1"
+   }
+  ],
+  "total_s": 56.8,
+  "pct_video": 13.3,
+  "marco": "ninguno: a pantalla completa, sin navegador ni inclinación 3D; el presentador en PiP abajo-derecha (516×291, radio 12, borde 3 px #E4ECEC)",
+  "inclinacion_3d_deg": 0,
+  "sombra": "solo el PiP",
+  "cursor_resaltado": "no",
+  "desenfoque_foco": "no; el foco es el contorno amarillo #FCD41C (A15)",
+  "tecleo_cps": {
+   "burbuja de chat A22": "≈ 21",
+   "editor A25": "≈ 18–20",
+   "campo de prompt A27": "≈ 12–13",
+   "cita A30": "≈ 13"
+  },
+  "mockups_hechos_a_mano": [
+   "burbujas de chat (A22)",
+   "ventana macOS de editor (A25)",
+   "campo de prompt (A27)",
+   "móvil con la app (A34)",
+   "barra de suscripción de YouTube (A23)"
+  ]
+ },
+ "presentador": {
+  "pct_tiempo": {
+   "pantalla_completa_solo": "≈ 33 % (≈ 140 s)",
+   "pantalla_completa_con_texto_pequeño_encima": "≈ 10 % (≈ 43 s: subtítulos, contador, píldora, aviso, barras de YouTube)",
+   "junto_a_grafico": "≈ 19,5 % (≈ 83 s: reencuadres A11 20 s, RESULTADOS con short 40 s, árbol 9 s, móvil 7 s, chat 7 s)",
+   "en_PiP_sobre_captura": "13,3 % (56,8 s)",
+   "sin_presentador": "≈ 24 % (lienzo 88,4 s + DEMO intro 9,5 s + final 4 s)",
+   "metodo": "clasificación de cada 0,1 s (lienzo/captura/azul/B-N/negro/cámara) + intervalos medidos a 1 f"
+  },
+  "jump_cuts": "casi ninguno visible: 35 cortes en total y solo 5 dentro del presentador (01:58.07, 03:54.80, 04:41.60, 05:27.43, 06:00.63), todos escondidos tras un golpe B/N, un gráfico o un short. Plano de presentador más largo 54,5 s; mediana de plano 8,8 s",
+  "reencuadres_medidos": [
+   {
+    "t": "00:37.9–00:38.6",
+    "escala": "1,00→1,26",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "00:40.0–00:40.6",
+    "escala": "→0,823 (vuelta)",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "00:48.85–00:49.4",
+    "escala": "1,00→1,226",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "00:52.4–00:53.0",
+    "escala": "→0,832 (vuelta)",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "01:26.7–01:27.6",
+    "escala": "1,00→1,30, dy −0,09",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "03:08.0–03:08.8",
+    "escala": "1,00→1,27, dy −0,17",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "03:23.7–03:24.4",
+    "escala": "1,00→1,235, dx −0,26 (cara a la izquierda, árbol)",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "03:32.4–03:33.0",
+    "escala": "→0,804 (vuelta)",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "05:38.9–05:39.6",
+    "escala": "1,00→1,196",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "06:15.3–06:16.0",
+    "escala": "1,00→1,20 (móvil)",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "06:43.5–06:44.3",
+    "escala": "0,947→1,212, dx −0,23 (ANTES/DESPUÉS)",
+    "fuente": "medir_zoom"
+   },
+   {
+    "t": "00:30.9–00:31.9",
+    "escala": "1,00→1,28 en 2–3 f (golpe B/N)",
+    "fuente": "medir_zoom"
+   }
+  ],
+  "curva_reencuadre": "ease-in-out 12–15 f (curva medida: 1,00 1,00 1,01 1,02 1,035 1,06 1,09 1,135 1,18 1,22 1,25 1,26 1,28 1,29 → asentado); vuelta ×0,80–0,83 en 10–12 f",
+  "encuadre_set_luz": "plano medio centrado, cabeza en el tercio superior (ojos y ≈ 330/1080), cámara fija a la altura de los ojos; luz cálida de la lámpara a la izquierda, LED cian de relleno a la derecha; fondo a ≈ 2 m algo desenfocado",
+  "paso_a_grafico_y_vuelta": [
+   {
+    "tipo": "cortinilla azul (A12)",
+    "n": 5,
+    "f": "corte a azul lleno 5 f + destape a la derecha 5–7 f",
+    "ejemplos": [
+     "01:03.23",
+     "04:15.87",
+     "06:01.50"
+    ]
+   },
+   {
+    "tipo": "corte seco a lienzo",
+    "n": 5,
+    "ejemplos": [
+     "00:10.83",
+     "01:39.73",
+     "02:35.53",
+     "03:38.93",
+     "02:24.33 (tras azul)"
+    ]
+   },
+   {
+    "tipo": "reencuadre de cámara virtual + gráfico en el lado libre (A11, A26, A34)",
+    "n": 8,
+    "f": "12–15 f ease-in-out; el gráfico entra cuando la cámara casi ha llegado"
+   },
+   {
+    "tipo": "corte seco a captura con PiP",
+    "n": 5
+   },
+   {
+    "tipo": "golpe B/N",
+    "n": 4
+   },
+   {
+    "tipo": "vuelta al presentador",
+    "como": "siempre corte seco, con los gráficos desenfocándose 3–4 f antes (blur+fade) o la cámara volviendo en 10 f"
+   }
+  ]
+ },
+ "broll_stock": {
+  "stock_memes_pelis": "0 s",
+  "imagen_ia": "0",
+  "demo_resultados": "≈ 51 s (12 %): short intro 10,8 s + básico 15,4 s + pro 24,9 s; miniaturas de shorts en el muro A07",
+  "grafico_desde_cero": "≈ 88 s de lienzo (20,7 %) + overlays sobre presentador",
+  "capturas": "56,8 s (13,3 %)",
+  "proporcion": "grafico hecho desde cero ≈ 70 % de lo que no es presentador; 0 % stock"
+ },
+ "sonido": {
+  "sfx_por_minuto_confirmados": 3.2,
+  "eventos_confirmados": 23,
+  "por_tipo": {
+   "whoosh": "6 (5 en cortinillas/paneos + 1 en zoom de captura)",
+   "golpe_ruido_ancho_BN": 4,
+   "tecleo": "5 trenes (burbuja, editor, campo, cita, + clicks FFmpeg)",
+   "pop": "4 grupos (muro, HyperFrames 2, tarjetas 4, micro 2)",
+   "caja_registradora": 1,
+   "impacto_sello": 1
+  },
+  "nivel_frente_a_voz": "golpes B/N: pico de no_vocals −3 dBFS frente a voz −16 dB RMS (≈ +13 dB, lo más fuerte del vídeo); whoosh de cortinilla: pico −10/−11 dBFS (≈ +5 dB sobre la RMS de la voz); pops y tecleo suaves, por debajo de la voz",
+  "musica": {
+   "genero": "base electrónica/lo-fi suave sin voz",
+   "nivel_db": -38.2,
+   "voz_menos_musica_db_mediana": 21.2,
+   "presencia": "87 % del tiempo",
+   "cambios_de_pista_s": [
+    16,
+    98,
+    218
+   ],
+   "sin_musica_s": [
+    "01:45–01:48",
+    "02:36–03:04 (explicación del .md)",
+    "03:46–04:02",
+    "04:06–04:16"
+   ],
+   "nivel_sin_voz_db": -32.4
+  },
+  "silencios_como_golpe": "no hay silencios totales; el golpe lo da el ruido ancho del B/N",
+  "lufs": -14.0,
+  "lra": 2.3,
+  "pico_dbtp": -0.9
+ },
+ "ritmo": {
+  "cortes_por_minuto": 4.9,
+  "n_cortes": 35,
+  "plano_mediana_s": 8.77,
+  "plano_p90_s": 28.27,
+  "plano_max_s": 54.47,
+  "elemento_nuevo_cada_s": {
+   "mediana": 0.87,
+   "p90": 2.54
+  },
+  "max_presentador_sin_nada_s": {
+   "s": 11.6,
+   "donde": "05:27.43–05:39.03",
+   "siguientes": [
+    "03:12.3–03:23.8 (11,5 s)",
+    "01:29.2–01:39.7 (10,5 s)",
+    "02:26.5–02:35.5 (9,0 s)",
+    "04:41.6–04:50.4 (8,8 s)"
+   ],
+   "comprobado_en": "detalle/hueco_327.jpg, hueco_192.jpg, hueco_89.jpg (0,5 s)"
+  },
+  "bloques_por_tipo_s": {
+   "camara": 270.6,
+   "lienzo": 86.9,
+   "cortinilla_azul": 1.5,
+   "captura": 56.8,
+   "bn": 10.0,
+   "negro": 1.0
+  }
+ },
+ "kit_creador": {
+  "paleta_hex": {
+   "tinta": "#0C1414",
+   "azul_claro_fondo": "#2C6CFC",
+   "azul_sobre_oscuro": "#5C8CFC",
+   "naranja": "#F47C24 / #FC7C1C (claro), #FC8C3C (oscuro)",
+   "verde": "#3CDC84",
+   "rojo": "#FC5C4C",
+   "amarillo_resalte": "#FCD41C",
+   "cortinilla": "#2C64F4",
+   "degradado_barra": "#14AC6C → #2C74EC",
+   "pildoras_oscuras": "#14141C / #1C1C24",
+   "lienzo": "#F4F4F4 → #DCDCE4 (viñeta)"
+  },
+  "fuentes": {
+   "titulares": "sans grotesca negra (fuente_rotulo: Inter 900 0,78–0,71; Inter Tight 800 0,70–0,75; Bricolage Grotesque 800 0,64–0,77) → a juicio: Inter Display/Inter Tight Black con tracking −3 %",
+   "rotulos_mono": "mono espaciada 0,3 em en gris (fuente_rotulo poco fiable: Courier Prime 0,28; a ojo JetBrains/Space Mono)",
+   "tecleos": "mono (editor) y sans media (campo, cita)"
+  },
+  "cajas": {
+   "pildoras": "radio 999, #14141C 80–85 %, sin borde o 1 px blanco 12 %",
+   "tarjetas": "radio 8–12, blanco, sombra 0 10px 30px rgba(0,0,0,.10)",
+   "ventanas": "radio 10 con semáforo macOS",
+   "PiP": "radio 12, borde 3 px #E4ECEC"
+  },
+  "iconografia": "iconos de línea tipo Lucide en blanco/negro + baldosas con icono relleno a color (cerebro, robot, documento); logo de Claude",
+  "fondos": "lienzo claro con rejilla en perspectiva (A01) para TODO gráfico a pantalla completa; nunca fondos oscuros salvo capturas y final",
+  "sonidos_firma": "whoosh en cortinilla azul; golpe de ruido ancho en B/N; tecleo en todo texto escrito; pops por ítem; caja registradora en cifra de dinero",
+  "gramatica_de_movimiento": "entrada = subir desde máscara 4–7 f ease-out con blur 6–10 px → 0; salida = blur+fade 3–4 f sin moverse; cambios de escena en el lienzo = paneo de cámara 3–4 f con desenfoque de movimiento; cámara virtual siempre ease-in-out 12–15 f"
+ },
+ "motion_graphics": "ver catalogo_animaciones (36 tipos, A01–A36)",
+ "cortes": {
+  "n": 35,
+  "por_minuto": 4.9,
+  "tipo": "todos secos (0 transiciones con duración en cortes.json; las construidas van aparte)",
+  "pct_menos_1s": 17,
+  "rafagas": 0,
+  "jump_cuts_presentador": 5,
+  "j_l_cuts": "la voz sigue por encima de todos los cambios (es un monólogo continuo)",
+  "insertos_cortos": "4 golpes B/N de 0,5–2,7 s",
+  "velocidad": "sin cámara rápida/lenta ni congelados",
+  "por_tramo": "0–1 min 9 planos (mediana 2,5 s, por la DEMO); 1–2 min 7 planos (mediana 9,7 s)"
+ },
+ "zooms": [
+  {
+   "tipo": "reencuadre de cámara virtual (A11/A26/A34)",
+   "escala": "1,00→1,20–1,30",
+   "duracion_f": "12–15",
+   "curva": "ease-in-out",
+   "centro": "aparta la cara al lado contrario del texto (dx ±0,23–0,26) o la sube (dy −0,09/−0,17)",
+   "disparador": "la frase que se va a rotular",
+   "extras": "sin SFX confirmado",
+   "por_minuto": 1.1,
+   "n": 8,
+   "ejemplos": [
+    "00:37.97",
+    "01:26.97",
+    "03:23.83"
+   ]
+  },
+  {
+   "tipo": "vuelta del reencuadre",
+   "escala": "→0,80–0,83",
+   "duracion_f": "10–12",
+   "curva": "ease-in-out",
+   "n": 8
+  },
+  {
+   "tipo": "punch-in de golpe en B/N",
+   "escala": "1,00→1,28",
+   "duracion_f": "2–3",
+   "curva": "golpe",
+   "n": 4,
+   "por_minuto": 0.56,
+   "ejemplos": [
+    "00:31.03",
+    "01:56.63",
+    "05:58.30"
+   ],
+   "extras": "desaturado total + golpe de ruido"
+  },
+  {
+   "tipo": "zoom lento en captura (a ojo)",
+   "escala": "×2,7 en 355 f",
+   "curva": "lineal",
+   "n": 1,
+   "ejemplos": [
+    "01:05.4"
+   ]
+  },
+  {
+   "tipo": "zoom rápido en captura (a ojo)",
+   "escala": "×1,85 en 20 f",
+   "curva": "ease-in-out",
+   "n": 1,
+   "ejemplos": [
+    "06:04.6"
+   ],
+   "extras": "whoosh 06:04.0"
+  },
+  {
+   "tipo": "zoom-out del lienzo (A07/A32)",
+   "escala": "1,0→0,45 en 14 f; muro ≈ ×0,8",
+   "curva": "ease-out",
+   "n": 3,
+   "ejemplos": [
+    "00:14.0",
+    "01:44.90",
+    "04:12.20"
+   ]
+  },
+  {
+   "tipo": "paneo de lienzo (A18)",
+   "escala": "traslación ±1 pantalla en 3–4 f con desenfoque horizontal",
+   "n": 6,
+   "ejemplos": [
+    "01:41.97",
+    "03:41.80",
+    "03:56.30"
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "id": "T01",
+   "tipo": "titular apilado de intro",
+   "ejemplo": "EDITADO / AL 100 % / POR CLAUDE",
+   "recorte": "rotulos/T01_editado.png",
+   "fuente_top3": [
+    [
+     "Bricolage Grotesque 800",
+     0.768
+    ],
+    [
+     "Outfit 900",
+     0.714
+    ],
+    [
+     "Inter Tight 800",
+     0.696
+    ]
+   ],
+   "color": "#FCFCFC / #5C8CFC / #FC8C3C",
+   "tamano_pct_alto": 6.0,
+   "ref": "A02"
+  },
+  {
+   "id": "T02",
+   "tipo": "palabra gigante junto al presentador",
+   "ejemplo": "BOOM",
+   "recorte": "rotulos/T02_boom.png",
+   "fuente_top3": [
+    [
+     "Inter 900",
+     0.779
+    ],
+    [
+     "Bricolage Grotesque 800",
+     0.728
+    ],
+    [
+     "Inter Tight 800",
+     0.694
+    ]
+   ],
+   "color": "#FCFCFC",
+   "tamano_pct_alto": 17.2,
+   "ref": "A11"
+  },
+  {
+   "id": "T03",
+   "tipo": "subtítulo de frase suelta",
+   "ejemplo": "NAZCAN MILES DE CREADORES",
+   "recorte": "rotulos/T03_subt_nazcan.png",
+   "fuente_top3": [
+    [
+     "Roboto Condensed 900",
+     0.296
+    ],
+    [
+     "Barlow Condensed",
+     0.273
+    ],
+    [
+     "Lilita One",
+     0.27
+    ]
+   ],
+   "nota": "< 0,5 no fiable (sombra y fondo de vídeo); a ojo es la misma Inter/Inter Tight Black",
+   "color": "#FCFCFC + #3CDC84",
+   "tamano_pct_alto": 4.4,
+   "ref": "A08"
+  },
+  {
+   "id": "T04",
+   "tipo": "cifra que cuenta",
+   "ejemplo": "3.200",
+   "recorte": "rotulos/T04_cifra_3200.png",
+   "fuente_top3": [
+    [
+     "Poppins",
+     0.75
+    ],
+    [
+     "Inter Tight 800",
+     0.749
+    ],
+    [
+     "Outfit 900",
+     0.736
+    ]
+   ],
+   "color": "#FCFCFC",
+   "tamano_pct_alto": 11.6,
+   "ref": "A09"
+  },
+  {
+   "id": "T05",
+   "tipo": "título de tarjeta de PASO",
+   "ejemplo": "CLAUDE CODE + TU CARPETA",
+   "recorte": "rotulos/T05_paso_titulo.png",
+   "fuente_top3": [
+    [
+     "Inter Tight 800",
+     0.701
+    ],
+    [
+     "Poppins",
+     0.67
+    ],
+    [
+     "Bricolage Grotesque 800",
+     0.66
+    ]
+   ],
+   "color": "#0C1414",
+   "tamano_pct_alto": 6.4,
+   "ref": "A13"
+  },
+  {
+   "id": "T06",
+   "tipo": "titular de lienzo",
+   "ejemplo": "LAS HERRAMIENTAS",
+   "recorte": "rotulos/T06_herramientas.png",
+   "fuente_top3": [
+    [
+     "Bricolage Grotesque 800",
+     0.641
+    ],
+    [
+     "Exo 2 900",
+     0.616
+    ],
+    [
+     "Luckiest Guy",
+     0.607
+    ]
+   ],
+   "color": "#0C1414 / #2C6CFC",
+   "tamano_pct_alto": 13.3,
+   "ref": "A17"
+  },
+  {
+   "id": "T07",
+   "tipo": "porcentaje gigante",
+   "ejemplo": "89 % (contando a 90 %)",
+   "recorte": "rotulos/T07_pct_89.png",
+   "fuente_top3": [
+    [
+     "Inter 900",
+     0.709
+    ],
+    [
+     "Montserrat 800",
+     0.632
+    ],
+    [
+     "Exo 2 900",
+     0.622
+    ]
+   ],
+   "color": "#0C1414 + % #2C6CFC",
+   "tamano_pct_alto": 20.9,
+   "ref": "A19"
+  },
+  {
+   "id": "T08",
+   "tipo": "rótulo mono espaciado (sobretítulo)",
+   "ejemplo": "PASO 2 · INSTALAR",
+   "recorte": "rotulos/T08_mono_paso2.png",
+   "fuente_top3": [
+    [
+     "Courier Prime",
+     0.276
+    ],
+    [
+     "IBM Plex Mono",
+     0.229
+    ],
+    [
+     "Space Mono",
+     0.122
+    ]
+   ],
+   "nota": "no fiable (letras de 21 px); a ojo mono geométrica tipo JetBrains/Space Mono, gris #6C6C74, tracking ≈ 0,35 em",
+   "tamano_pct_alto": 1.9,
+   "ref": "A11/A13/A17"
+  },
+  {
+   "id": "T09",
+   "tipo": "cifra/título en color junto al presentador",
+   "ejemplo": "2 HORAS",
+   "recorte": "rotulos/T09_2horas.png",
+   "fuente_top3": [
+    [
+     "Inter Tight 800",
+     0.748
+    ],
+    [
+     "Inter 900",
+     0.696
+    ],
+    [
+     "Bricolage Grotesque 800",
+     0.691
+    ]
+   ],
+   "color": "#FC5C4C",
+   "tamano_pct_alto": 11.6,
+   "ref": "A11"
+  },
+  {
+   "conclusion": "una sola familia sans grotesca negra (Inter/Inter Tight 800–900, tracking −2/−3 %) para todo; peso 900 en las palabras gigantes; mono espaciada para sobretítulos; nada condensado ni con remate"
+  }
+ ],
+ "subtitulos": {
+  "subtitula_todo": false,
+  "que_subtitula": "7 frases sueltas de énfasis (0,98/min), no el habla continua",
+  "estilo": "A08: mayúsculas blancas Inter Black con sombra, abajo-centro (base y ≈ 970), palabra clave en color",
+  "posicion": "la frase se maqueta centrada entera y cada palabra aparece ya en su sitio final (el borde izquierdo queda fijo en x ≈ 470 en NAZCAN MILES DE CREADORES)",
+  "entrada": "palabra a palabra con fade+blur 2–3 f en su sílaba",
+  "salida": "blur+fade 3–4 f o corte"
+ },
+ "sfx": {
+  "confirmados": [
+   {
+    "t": "00:13.89",
+    "tipo": "pop/whoosh corto",
+    "acompaña_a": "muro de vídeos (A07)",
+    "respecto_voz_db": "+3 (pico nv −12,7 vs voz −15,5 RMS)",
+    "confirmado_en": "espectrograma propio no_vocals +34 dB >4 kHz"
+   },
+   {
+    "t": "00:28.68–00:29.60",
+    "tipo": "caja registradora",
+    "acompaña_a": "contador 3.200 (A09)",
+    "confirmado_en": "sfx_hoja #6 #7"
+   },
+   {
+    "t": "00:31.29",
+    "tipo": "golpe de ruido ancho ≈ 0,9 s (todas las bandas hasta 15 kHz)",
+    "acompaña_a": "B/N 1 (empieza 0,26 s después del corte a B/N)",
+    "respecto_voz_db": "+12 (pico −3,2 dBFS)",
+    "confirmado_en": "espectrograma propio +51 dB"
+   },
+   {
+    "t": "01:03.25",
+    "tipo": "whoosh",
+    "acompaña_a": "cortinilla azul 1",
+    "respecto_voz_db": "+3",
+    "confirmado_en": "sfx_hoja #12 #13 + propio +35 dB"
+   },
+   {
+    "t": "01:21.35",
+    "tipo": "whoosh",
+    "acompaña_a": "cortinilla azul 2",
+    "respecto_voz_db": "+5",
+    "confirmado_en": "propio +33 dB"
+   },
+   {
+    "t": "01:41.92–01:43.30",
+    "tipo": "clicks",
+    "acompaña_a": "barras de FFmpeg (A18)",
+    "confirmado_en": "sfx_hoja #16 #17"
+   },
+   {
+    "t": "01:43.54",
+    "tipo": "whoosh",
+    "acompaña_a": "paneo a HyperFrames",
+    "confirmado_en": "sfx_hoja #18"
+   },
+   {
+    "t": "01:44.50 y 01:44.77",
+    "tipo": "pops",
+    "acompaña_a": "tarjetas de HyperFrames",
+    "confirmado_en": "sfx_hoja #19 #20"
+   },
+   {
+    "t": "01:49.60",
+    "tipo": "whoosh",
+    "acompaña_a": "píldora de skill (A20)",
+    "confirmado_en": "sfx_hoja #27"
+   },
+   {
+    "t": "01:56.65",
+    "tipo": "golpe de ruido ancho",
+    "acompaña_a": "B/N 2",
+    "respecto_voz_db": "+17 (pico −2,7 dBFS)",
+    "confirmado_en": "propio +38 dB"
+   },
+   {
+    "t": "02:02.98–02:03.90",
+    "tipo": "tecleo",
+    "acompaña_a": "burbuja de chat (A22)",
+    "confirmado_en": "sfx_hoja #28 #29"
+   },
+   {
+    "t": "02:24.35",
+    "tipo": "whoosh",
+    "acompaña_a": "cortinilla azul 3",
+    "respecto_voz_db": "+8",
+    "confirmado_en": "propio +33,5 dB"
+   },
+   {
+    "t": "02:50.70–02:53.00",
+    "tipo": "tecleo",
+    "acompaña_a": "editor .md (A25)",
+    "confirmado_en": "sfx_hoja #35–#37"
+   },
+   {
+    "t": "03:41.30",
+    "tipo": "whoosh",
+    "acompaña_a": "paneo al campo de prompt",
+    "confirmado_en": "sfx_hoja #48"
+   },
+   {
+    "t": "03:41.70–03:44.50",
+    "tipo": "tecleo",
+    "acompaña_a": "campo de prompt (A27)",
+    "confirmado_en": "sfx_hoja #49–#51"
+   },
+   {
+    "t": "03:46.96, 03:47.23, 03:47.71, 03:48.16",
+    "tipo": "pops",
+    "acompaña_a": "tarjetas de prompt (A28)",
+    "confirmado_en": "sfx_hoja #53–#56"
+   },
+   {
+    "t": "03:54.27",
+    "tipo": "golpe de ruido ancho",
+    "acompaña_a": "B/N 3 «Tranquilo»",
+    "respecto_voz_db": "+10",
+    "confirmado_en": "propio +39,7 dB"
+   },
+   {
+    "t": "04:01.06 y 04:01.41",
+    "tipo": "pops",
+    "acompaña_a": "salida vertical del micro (A29)",
+    "confirmado_en": "sfx_hoja #62 #63"
+   },
+   {
+    "t": "04:03.54",
+    "tipo": "tecleo",
+    "acompaña_a": "cita bajo la onda (A30)",
+    "confirmado_en": "sfx_hoja #65"
+   },
+   {
+    "t": "04:15.87",
+    "tipo": "whoosh",
+    "acompaña_a": "cortinilla azul 4",
+    "confirmado_en": "sfx_hoja_02 #66 (en no_vocals propio no destaca: ver dudas)"
+   },
+   {
+    "t": "04:40.72",
+    "tipo": "impacto (sello)",
+    "acompaña_a": "FLOJO (A33)",
+    "respecto_voz_db": "+12 (pico −8,2 dBFS vs voz −20)",
+    "confirmado_en": "sfx_hoja #67 + propio +35,5 dB"
+   },
+   {
+    "t": "05:58.30",
+    "tipo": "golpe de ruido ancho",
+    "acompaña_a": "B/N 4",
+    "respecto_voz_db": "+13",
+    "confirmado_en": "propio +45 dB"
+   },
+   {
+    "t": "06:04.00",
+    "tipo": "whoosh",
+    "acompaña_a": "zoom rápido en la captura (A16)",
+    "confirmado_en": "sfx_hoja #70 + propio +30,5 dB"
+   }
+  ],
+  "por_minuto": 3.2,
+  "reglas": [
+   "B/N = golpe de ruido ancho siempre (4/4), el SFX más fuerte del vídeo",
+   "cortinilla azul = whoosh (4 de 5 confirmados; la 5.ª dudosa)",
+   "todo texto que se escribe letra a letra lleva tecleo (4/4)",
+   "ítems que aparecen en serie (tarjetas, barras) = pop por ítem",
+   "cifra de dinero = caja registradora",
+   "SIN sonido: subtítulos, títulos que suben desde máscara, reencuadres, zoom-out del lienzo, etiquetas, móvil, SUSCRÍBETE"
+  ],
+  "candidatos_descartados": [
+   "00:10.70 y 00:10.83 (corte DEMO→lienzo; +10/+15 dB sin raya)",
+   "00:30.71 (+9,5 dB)",
+   "01:37.0 (+14 dB, música)",
+   "04:26.0 y 05:02.5 (cortes a RESULTADO; +19/+13 dB sin raya)",
+   "06:01.50 cortinilla 5 (+17,6 dB, banda débil; a dudas)",
+   "06:49.77 (+19 dB, raya tenue; a dudas)",
+   "07:02.90 SUSCRÍBETE (rayas a compás de la música; a dudas)",
+   "sfx_hoja #1 #4 #5 #9 #10 #11 #14 #15 #21–#26 #30–#34 #38–#47 #59 #69: ruido de música o voz sin raya propia"
+  ]
+ },
+ "musica": {
+  "tramos": [
+   {
+    "desde_s": 1,
+    "hasta_s": 105,
+    "nivel_db": -38.2
+   },
+   {
+    "desde_s": 108,
+    "hasta_s": 156,
+    "nivel_db": -38.3
+   },
+   {
+    "desde_s": 184,
+    "hasta_s": 218,
+    "nivel_db": -39.8
+   },
+   {
+    "desde_s": 219,
+    "hasta_s": 226,
+    "nivel_db": -36.4
+   },
+   {
+    "desde_s": 242,
+    "hasta_s": 246,
+    "nivel_db": -34.0
+   },
+   {
+    "desde_s": 256,
+    "hasta_s": 426,
+    "nivel_db": -39.1
+   }
+  ],
+  "cambios_de_pista_s": [
+   16,
+   98,
+   218
+  ],
+  "voz_menos_musica_db": 21.2,
+  "a_ritmo_de_cortes": "no (cortes en beat 29 %; solo 4 cortes con acento: 01:03.23, 01:21.33, 02:24.33, 03:54.27 = cortinillas y B/N, que llevan SFX)",
+  "lufs": -14.0,
+  "nota": "la música baja tanto (−38 dB) que el peso sonoro lo llevan los SFX; se quita en la explicación del .md (02:36–03:04)"
+ },
+ "broll": {
+  "proporcion_sobre_voz": "0 % b-roll grabado; lo que tapa al presentador es gráfico (20,7 %), captura (13,3 %) o DEMO (12 %)",
+  "vuelta_a_camara": "corte seco tras blur-out 3–4 f de los gráficos"
+ },
+ "voz_en_off": {
+  "hay": true,
+  "como": "la voz del presentador sigue sin cortes sobre lienzo, capturas y DEMO (≈ 37 % del tiempo sin su cara a pantalla completa); guionada y leída con ritmo continuo",
+  "mezcla": "voz −16,9 dB media, música −38 dB, LUFS −14"
+ },
+ "transiciones": [
+  {
+   "tipo": "cortinilla azul a pantalla completa (A12)",
+   "duracion_f": "5 azul lleno + 5–7 destape a la derecha",
+   "n": 5,
+   "donde": [
+    "01:03.23",
+    "01:21.33",
+    "02:24.33",
+    "04:15.87",
+    "06:01.50"
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "tipo": "paneo de lienzo con desenfoque de movimiento (A18)",
+   "duracion_f": "3–4",
+   "n": 6,
+   "donde": [
+    "01:41.97",
+    "01:43.63",
+    "03:41.80",
+    "03:47.83",
+    "03:56.30",
+    "04:05.93"
+   ]
+  },
+  {
+   "tipo": "paneo vertical (A29→A30)",
+   "duracion_f": 4,
+   "n": 1,
+   "donde": [
+    "04:01.47"
+   ]
+  },
+  {
+   "tipo": "zoom-out del lienzo (A32)",
+   "duracion_f": 14,
+   "n": 2,
+   "donde": [
+    "01:44.90",
+    "04:12.20"
+   ]
+  },
+  {
+   "tipo": "fundido cruzado con blur entre bloques de texto (A24)",
+   "duracion_f": 4,
+   "n": 3,
+   "donde": [
+    "02:38.87",
+    "02:45.37",
+    "02:48.47"
+   ]
+  },
+  {
+   "tipo": "golpe B/N (A10)",
+   "duracion_f": "corte",
+   "n": 4
+  },
+  {
+   "tipo": "fundido a negro final",
+   "duracion_f": 6,
+   "n": 1,
+   "donde": [
+    "07:02.57"
+   ]
+  },
+  {
+   "tipo": "corte seco",
+   "n": "el resto (≈ 20)"
+  }
+ ],
+ "cierre": {
+  "como_acaba": "«Esto sería todo por hoy» (06:35.7) → reencuadre ANTES/DESPUÉS (06:43.7) → CTA hablado con barra de suscripción animada (06:54.80–07:01.6) → saludo con la mano «chao, chao» → fundido a negro 6 f (07:02.57) → SUSCRÍBETE letra a letra con subrayado rojo (07:03.07–07:06.73)",
+  "cta": [
+   "barra de YouTube a mitad (02:18.13, ≈ 5 s) y al final (06:54.80)",
+   "skill en la descripción (aviso 01:52.3)"
+  ],
+  "pantalla_final_s": 4.0,
+  "siguiente_video": "solo dicho («nos vemos en el siguiente vídeo»), sin tarjeta"
+ },
+ "demo": {
+  "que_es": "shorts verticales de GTA 6 generados por Claude (resultado del sistema): NO es edición del vídeo de Yeray; no se replica su estilo",
+  "tramos": [
+   {
+    "t": "00:00.00–00:10.80",
+    "como": "centrado en tarjeta sobre su vídeo desenfocado, con rótulos de Yeray a los lados"
+   },
+   {
+    "t": "04:26.17–04:41.60",
+    "como": "RESULTADO BÁSICO: tarjeta a la izquierda + presentador reencuadrado a la derecha + sello FLOJO"
+   },
+   {
+    "t": "05:02.50–05:27.43",
+    "como": "RESULTADO PRO: igual, 25 s"
+   },
+   {
+    "t": "00:13.5–00:15.4",
+    "como": "miniaturas de shorts en el muro A07"
+   }
+  ],
+  "rotulos_dentro_del_short": "«DETALLES QUE SE TE ESCAPARON», «DETALLE 1 DE 5», «LEONIDA KEYS» (KEYS naranja), subtítulos amarillos; fuentes de marca GTA → solo en dudas",
+  "audio": "el audio del short se oye bajo la voz"
+ },
+ "para_el_estilo": [
+  "Todo gráfico a pantalla completa va sobre UN lienzo claro (#F0F0F4 con viñeta a #DCDCE4) con rejilla en perspectiva; la cámara del lienzo se mueve (paneo 3–4 f con blur de movimiento, zoom-out ×0,45 en 14 f) en vez de cortar.",
+  "Entradas de texto: subir desde máscara 4–7 f ease-out con blur 8→0 px; palabra a palabra 2–3 f por palabra en su sílaba. Salidas: blur+fade 3–4 f sin moverse.",
+  "Cada sección se abre con cortinilla azul #2C64F4 (5 f llena + destape a la derecha 5–7 f) + whoosh + tarjeta PASO/EXTRA con sobretítulo mono naranja espaciado.",
+  "Reencuadre de cámara virtual ×1,20–1,30 en 12–15 f ease-in-out apartando la cara, título en el lado libre (palabra gigante 17 % del alto + línea pequeña arriba/abajo); vuelta en 10–12 f. ≈ 1,1/min.",
+  "Golpe B/N + punch-in ×1,28 en 2–3 f + ruido ancho fuerte en las reacciones («¡Una barbaridad!», «Tranquilo»): 0,56/min.",
+  "Una palabra clave por línea en color (azul/naranja/verde/rojo), nunca caja ni subrayado; MAYÚSCULAS sans negra con tracking negativo.",
+  "Mockups hechos a mano (chat, editor macOS, campo de prompt, móvil, barra de YouTube) con texto tecleado a 12–21 caracteres/s y SFX de tecleo.",
+  "Cifras siempre cuentan con ease-out (0→3.200, 12→90 %) y llevan SFX (caja registradora).",
+  "Presentador sin nada encima como mucho ≈ 12 s; algo nuevo en pantalla cada 0,87 s de mediana (p90 2,5 s).",
+  "NO hereda: jump cuts frecuentes, zooms en cada frase, subtítulo continuo, b-roll/stock/memes, música alta: aquí hay 4,9 cortes/min, 0 stock y música a −38 dB."
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "ESCALAS": {
+   "reencuadre": [
+    1.2,
+    1.3
+   ],
+   "vuelta": [
+    0.8,
+    0.83
+   ],
+   "punch_bn": 1.28
+  },
+  "Z_DURACION_F": {
+   "reencuadre": [
+    12,
+    15
+   ],
+   "vuelta": [
+    10,
+    12
+   ],
+   "punch_bn": [
+    2,
+    3
+   ]
+  },
+  "CAMBIO_CADA": {
+   "mediana_s": 0.87,
+   "p90_s": 2.54,
+   "max_presentador_solo_s": 12
+  },
+  "Z_FUERTE": "solo en golpes B/N (0,56/min)",
+  "CORTES_POR_MIN": 4.9,
+  "SFX": {
+   "por_minuto": 3.2,
+   "bn": "ruido ancho +12 dB sobre voz",
+   "cortinilla": "whoosh +3/+8 dB",
+   "tecleo": "por debajo de la voz",
+   "pop": "por ítem"
+  },
+  "MUSICA_NIVELES": {
+   "bajo_voz_db": -38,
+   "voz_menos_musica_db": 21,
+   "lufs": -14
+  },
+  "TEXTO": {
+   "entrada_f": [
+    4,
+    7
+   ],
+   "salida_f": [
+    3,
+    4
+   ],
+   "blur_px": 8,
+   "palabra_f": [
+    2,
+    3
+   ],
+   "fuente": "Inter Tight 800 / Inter 900",
+   "tracking": -0.03
+  },
+  "TRANSICION": {
+   "cortinilla_f": [
+    10,
+    12
+   ],
+   "paneo_f": [
+    3,
+    4
+   ],
+   "zoom_out_f": 14
+  },
+  "PCT": {
+   "lienzo": 20.7,
+   "captura": 13.3,
+   "demo": 12,
+   "presentador_solo": 33
+  }
+ },
+ "tramos_01s": [
+  {
+   "t": "00:00–00:10",
+   "hoja": "detalle/t01_0.jpg",
+   "parte": "intro",
+   "visto": "DEMO + EDITADO AL 100 % POR CLAUDE (2.5–4.1) + lista de chips (4.6–7.9) + YO: LA NOTICIA (8.3)"
+  },
+  {
+   "t": "00:10–00:20",
+   "hoja": "detalle/t02_10.jpg",
+   "parte": "intro",
+   "visto": "corte a lienzo 10.8, icono 10.9, EL SISTEMA sube 11.5, ramas 12.2, muro y contador 13.4–14.9, presentador 15.4, subtítulo NAZCAN 19.3"
+  },
+  {
+   "t": "00:25–00:35",
+   "hoja": "detalle/t03_25.jpg",
+   "parte": "intro",
+   "visto": "fin subtítulo 25.2, contador 0 25.6 → cuenta 28.7–29.7 (1.176, 2.115, 2.627, 2.908, 3.060, 3.139…3.200), B/N 31.0–31.9 con punch-in"
+  },
+  {
+   "t": "01:00–01:10",
+   "hoja": "detalle/t04_60.jpg",
+   "parte": "medio",
+   "visto": "cortinilla azul 63.2–63.5 destapando a la derecha, tarjeta PASO 1 63.5–65.3 con blur-out, captura con PiP 65.4"
+  },
+  {
+   "t": "01:40–01:52",
+   "hoja": "detalle/t05_100.jpg",
+   "parte": "gráfico denso",
+   "visto": "LAS HERRAMIENTAS, paneo a FFmpeg 102.0 (barras), paneo a HyperFrames 103.7, zoom-out 105.0, % 105.9 → 90 % 106.6, corte 108.3, píldora de skill 110.1"
+  },
+  {
+   "t": "02:35–02:47",
+   "hoja": "detalle/t06_155.jpg",
+   "parte": "medio",
+   "visto": ".MD 155.8, EL CEREBRO DEL PROYECTO palabra a palabra 157.6–158.5, IMAGINA QUE CLAUDE ES UN ROBOT INTELIGENTE 159.0–160.9, Y QUIERES ENSEÑARLE A TU MANERA 161.8–164.0, .MD + documento + CUADERNO DE INSTRUCCIONES 165.3–166.9"
+  },
+  {
+   "t": "03:23–03:35",
+   "hoja": "detalle/t07_203.jpg",
+   "parte": "medio",
+   "visto": "reencuadre 203.8, árbol de carpetas 204.1–209.0 (fila a fila), sale 212.4, cámara vuelve 212.6–213.0"
+  },
+  {
+   "t": "03:40–03:52",
+   "hoja": "detalle/t08_220.jpg",
+   "parte": "gráfico denso",
+   "visto": "HABLAR CON CLAUDE 221.1, paneo 221.8, campo de prompt tecleado 222.0–225.0, paneo 227.8, tarjetas 228.0–229.0, puntos 230.1–231.1"
+  },
+  {
+   "t": "03:56–04:08",
+   "hoja": "detalle/t09_236.jpg",
+   "parte": "gráfico denso",
+   "visto": "insignias MEJOR/PEOR, paneo a micro 236.3, SIN PROMPTS 237.2, COMPLICADOS 238.9, paneo vertical 241.5, onda 241.6–242.0, cita tecleada 243.5–245.8, tarjeta de canción 246.0"
+  },
+  {
+   "t": "04:15–04:27",
+   "hoja": "detalle/t10_255.jpg",
+   "parte": "gráfico denso",
+   "visto": "SOLO HÁBLALE, cortinilla 255.8–256.3, PROMPT BÁSICO VS. PROMPT PRO 256.3–257.9, captura PROMPT BÁSICO 258.0, RESULTADO BÁSICO 266.2"
+  },
+  {
+   "t": "04:58–05:10",
+   "hoja": "detalle/t11_298.jpg",
+   "parte": "medio",
+   "visto": "captura con scroll del chat, corte a RESULTADO PRO 302.5 (short a la izquierda + presentador), short PRO con sus rótulos"
+  },
+  {
+   "t": "06:00–06:12",
+   "hoja": "detalle/t12_360.jpg",
+   "parte": "final",
+   "visto": "fin B/N 360.6, cortinilla 361.5, EXTRA REMOTE CONTROL 361.9–363.6, captura 363.7, zoom rápido 364.6–365.3, resalte 366.3"
+  },
+  {
+   "t": "06:55–07:06.7",
+   "hoja": "detalle/t13_415.jpg",
+   "parte": "final",
+   "visto": "barra de suscripción con Suscribirse→Suscrito y campana, despedida con la mano 421.6–422.5, fundido a negro 422.6–422.8, SUSCRÍBETE letra a letra 423.0–423.7, fade 426.0–426.7"
+  }
+ ],
+ "medido_a_1f": {
+  "todos_los_tipos": true,
+  "tipos": 36,
+  "nota": "las 36 entradas del catálogo tienen entrada y salida a 1 fotograma (campo medido_1f de cada una, hojas detalle/j01–j80). Medidas extra: 12 planos con medir_zoom.py, 2 zooms de captura a ojo, 2 hojas de espectrograma propio (detalle/esp_propio_1.jpg no_vocals, esp_propio_2_mezcla.jpg), 9 recortes de rótulo con fuente_rotulo.py (rotulos/)",
+  "hojas_1f": "detalle/j01_*.jpg … detalle/j80_cortinilla4.jpg"
+ },
+ "dudas": [
+  "Fuentes de marca solo nombradas, no se replican: logos y tipografía tipo Pricedown de GTA dentro de los shorts DEMO («DETALLES QUE SE TE ESCAPARON», «LEONIDA KEYS»), fotograma del tráiler en la tarjeta de canción (A31) y el logo de Claude (asterisco naranja, A05).",
+  "Fuente exacta de los titulares: fuente_rotulo reparte entre Inter 900, Inter Tight 800 y Bricolage Grotesque 800 (0,64–0,78); a ojo Inter/Inter Tight. Subtítulo (0,30) y mono (0,28) no fiables.",
+  "SFX de la cortinilla 4 (04:15.87): confirmado en sfx_hoja_02 #66 pero en el no_vocals propio no destaca (−49 dB); posible whoosh que demucs dejó en la pista de voz.",
+  "Cortinilla 5 (06:01.50) y 06:49.77: banda débil (+17/+19 dB) sin raya clara; no se cuentan.",
+  "07:02.90 SUSCRÍBETE: rayas a compás que parecen de la música, no SFX.",
+  "Golpe del B/N 1: la imagen cambia 0,26 s antes que el sonido (00:31.03 vs 00:31.29 = la palabra «barbaridad»); en los otros 3 imagen y golpe coinciden.",
+  "Fin de algunos subtítulos A08 estimado (≈ 2,5 s), por eso el % con texto es aproximado (≈ 47 %).",
+  "Zoom lento de la captura 01:05–01:16 (×2,7) y zoom rápido 06:04.6 (×1,85) medidos a ojo con el ancho de un panel.",
+  "La barra de suscripción del final entra en 06:54.80 (f12444), no en 06:52.9 como se apuntó al principio (A23 corregido)."
+ ],
+ "top5_por_minuto_medido": [
+  {
+   "id": "A01",
+   "nombre": "lienzo claro con rejilla (bloque de gráfico a pantalla completa)",
+   "n": 9,
+   "por_minuto": 1.27,
+   "tiempos": [
+    "00:10.83",
+    "01:03.50",
+    "01:21.63",
+    "01:39.73",
+    "02:24.63",
+    "02:35.53",
+    "03:38.93",
+    "04:16.10",
+    "06:01.80"
+   ]
+  },
+  {
+   "id": "A17",
+   "nombre": "titular de lienzo que sube desde máscara",
+   "n": 7,
+   "por_minuto": 0.98,
+   "tiempos": [
+    "01:39.77",
+    "02:35.80",
+    "03:39.10",
+    "03:57.60",
+    "04:14.20",
+    "04:16.20",
+    "06:02.00"
+   ]
+  },
+  {
+   "id": "A08",
+   "nombre": "subtítulo de frase suelta palabra a palabra",
+   "n": 7,
+   "por_minuto": 0.98,
+   "tiempos": [
+    "00:19.33",
+    "00:22.07",
+    "00:54.43",
+    "00:57.90",
+    "03:04.80",
+    "06:25.00",
+    "06:34.60"
+   ]
+  },
+  {
+   "id": "A11",
+   "nombre": "reencuadre de cámara virtual + título lateral (8 si se suman árbol A26 y móvil A34)",
+   "n": 6,
+   "por_minuto": 0.84,
+   "tiempos": [
+    "00:37.97",
+    "00:48.90",
+    "01:26.97",
+    "03:08.10",
+    "05:39.03",
+    "06:43.70"
+   ]
+  },
+  {
+   "id": "A13/A18",
+   "nombre": "tarjeta de PASO/EXTRA (6) y paneo de lienzo con desenfoque (6)",
+   "n": 6,
+   "por_minuto": 0.84,
+   "tiempos": [
+    "01:03.40",
+    "01:21.50",
+    "02:24.50",
+    "03:38.90",
+    "04:16.00",
+    "06:02.00"
+   ]
+  }
+ ],
+ "disparadores_medidos": [
+  {
+   "elemento": "EDITADO (A02)",
+   "palabra": "editado 00:02.70",
+   "f": 75,
+   "adelanto_ms": -200
+  },
+  {
+   "elemento": "subtítulo NAZCAN (A08)",
+   "palabra": "nazcan 00:18.88 (MILES 00:19.38)",
+   "f": 580,
+   "adelanto_ms": "+450 / +150 (va un pelo detrás de la voz)"
+  },
+  {
+   "elemento": "contador 3.200 (A09)",
+   "palabra": "3.200 ≈ 00:28.7",
+   "adelanto_ms": 0
+  },
+  {
+   "elemento": "B/N 1 (A10)",
+   "palabra": "barbaridad 00:31.30",
+   "f": 931,
+   "adelanto_ms": "−270 la imagen; el golpe de ruido cae justo en la palabra (00:31.29)"
+  },
+  {
+   "elemento": "BOOM (A11)",
+   "palabra": "boom 00:38.92",
+   "f": 1157,
+   "adelanto_ms": "−350 (el reencuadre empieza −950)"
+  },
+  {
+   "elemento": "cortinilla 1 (A12)",
+   "palabra": "número 01:02.46 … «1» ≈ 01:02.9",
+   "f": 1897,
+   "adelanto_ms": "+300 (al acabar la frase)"
+  },
+  {
+   "elemento": "resalte (A15)",
+   "palabra": "Shorts 01:18.24",
+   "f": 2329,
+   "adelanto_ms": -600
+  },
+  {
+   "elemento": "90 % (A19)",
+   "palabra": "90 01:46.24",
+   "adelanto_ms": "la cuenta empieza −340 (01:45.9) y llega a 90 en +360 (01:46.6)"
+  },
+  {
+   "elemento": "B/N 3 (A10)",
+   "palabra": "Tranquilo 03:54.26",
+   "f": 7028,
+   "adelanto_ms": 0
+  },
+  {
+   "elemento": "FLOJO (A33)",
+   "palabra": "flojo 04:40.86",
+   "f": 8420,
+   "adelanto_ms": -190
+  },
+  {
+   "elemento": "móvil (A34)",
+   "palabra": "teléfono 06:16.78",
+   "f": 11274,
+   "adelanto_ms": "−980 (reencuadre −1300)"
+  },
+  {
+   "elemento": "SUSCRÍBETE (A35)",
+   "palabra": "chao 07:01.80 (último 07:02.40)",
+   "f": 12692,
+   "adelanto_ms": "+1270 desde el primer chao"
+  }
+ ]
+}
