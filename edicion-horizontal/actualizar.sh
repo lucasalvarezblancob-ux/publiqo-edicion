@@ -57,6 +57,30 @@ else
   [ $cambio_pkg = 1 ] && (cd "$DEST/estudio" && npm install --no-audit --no-fund -q)
   [ $cambio_req = 1 ] && "$(py_venv "$DEST")" -m pip install -q -r "$DEST/herramientas/requirements.txt"
 fi
+# package.json cambiado en local (p. ej. con los paquetes de los mapas) y la plantilla trae dependencias NUEVAS: se añaden
+# las que falten, sin tocar lo demás. Sin esto se quedaba sin tocar, pero los componentes de serie sí se ponían al día e
+# importaban paquetes que no estaban: el estudio no compilaba (Windows de Lucas, vf1.2, 2026-12-09: three y
+# @remotion/three de la pieza 3d no se instalaron porque su package.json tenía maplibre-gl y topojson desde noviembre).
+if printf '%s\n' "${tocados[@]}" | grep -qx 'estudio/package.json' && command -v node >/dev/null 2>&1; then
+  faltan="$(node -e '
+    const [t, l] = process.argv.slice(1).map((p) => JSON.parse(require("fs").readFileSync(p, "utf8")));
+    const tiene = { ...(l.dependencies || {}), ...(l.devDependencies || {}) };
+    for (const [k, dev] of [["dependencies", ""], ["devDependencies", "-D "]])
+      for (const [n, v] of Object.entries(t[k] || {})) if (!(n in tiene)) console.log(dev + n + "@" + v.replace(/^[\^~]/, ""));
+  ' "$SKILL/plantilla/estudio/package.json" "$DEST/estudio/package.json" 2>/dev/null)"
+  if [ -n "$faltan" ]; then
+    echo "  La plantilla trae dependencias nuevas que tu estudio/package.json (cambiado en local) no tiene:"; printf '    · %s\n' $faltan | sed 's/· -D/· (dev)/'
+    if [ -n "$RAPIDO" ]; then
+      echo "  ⚠️  Sin ellas el estudio no compila: lanza bash .claude/skills/$NOMBRE/actualizar.sh antes de renderizar."
+    else
+      d_=(); dd_=(); while read -r x; do case "$x" in "-D "*) dd_+=("${x#-D }");; ?*) d_+=("$x");; esac; done <<< "$faltan"
+      ok_=1
+      [ ${#d_[@]} -gt 0 ] && { (cd "$DEST/estudio" && npm install --no-audit --no-fund -q --save-exact "${d_[@]}") || ok_=0; }
+      [ ${#dd_[@]} -gt 0 ] && { (cd "$DEST/estudio" && npm install --no-audit --no-fund -q --save-exact -D "${dd_[@]}") || ok_=0; }
+      [ $ok_ = 1 ] && echo "  ✓ Añadidas (lo demás de tu package.json sigue igual)." || echo "  ⚠️  npm no pudo instalarlas: el estudio no compilará hasta que estén (mira arriba)."
+    fi
+  fi
+fi
 if [ ${#respaldados[@]} -gt 0 ]; then
   echo "⚠️  ${#respaldados[@]} archivo(s) del motor estaban cambiados en local y se quedaban sin las mejoras. Puesta la versión"
   echo "   nueva; tu copia está en ${RESPALDO#$DEST/}/ (lo de cada creador va en personal/ y ajustes.py):"
