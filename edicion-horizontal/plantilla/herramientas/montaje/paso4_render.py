@@ -103,15 +103,19 @@ def tramo(i, enc, sin_capas=False):
     for a, b in ([] if sin_capas else V["rangos"]):
         if a >= T0 and b <= T1:
             cmd += ["-i", f"{TRABAJO}/capas/c{a}.mov"]
-            fc.append(f"[{n}:v]setpts=PTS-STARTPTS+{(a - T0) / FPS:.3f}/TB[g{k}];[b{k}][g{k}]overlay=enable='between(n,{a - T0},{b - T0 - 1})':eof_action=pass[b{k + 1}]"); n += 1; k += 1
+            # La capa va 0,3 fotogramas ADELANTADA (2026-12-09): overlay enseña el último fotograma de la capa con tiempo ≤ al del
+            # montaje, y los tiempos del montaje (concat de planos, en µs) no caen exactos en n/FPS. Con el desfase justo
+            # («:.3f»: 200/30 → 6,667 s) la capa llegaba un pelo DESPUÉS y salía entera 1 fotograma tarde, desde el principio o
+            # desde un cambio de plano (medido en un corte del estilo motion: capa bien, tramo 1 fotograma después).
+            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+({a - T0}-0.3)/{FPS}/TB[g{k}];[b{k}][g{k}]overlay=enable='between(n,{a - T0},{b - T0 - 1})':eof_action=pass[b{k + 1}]"); n += 1; k += 1
         else: assert b <= T0 or a >= T1, f"gráfico {a}-{b} partido por el tramo {i}"
     # persona por ENCIMA de los gráficos (detras.py, DETRAS en plan.py): el recorte con alfa lleva el mismo zoom y encuadre
     # que su plano (filtro_zoom con el tiempo del plano) y se pone solo en sus fotogramas. Sin trabajo/detras, nada.
     for v in ([] if sin_capas else tr):
         for pj in sorted(glob.glob(f"{TRABAJO}/detras/p{v['o']}_*.json")):
             P = json.load(open(pj)); cmd += ["-i", pj[:-5] + ".mov"]
-            fc.append(f"[{n}:v]setpts=PTS-STARTPTS+{(P['f0'] - v['o']) / FPS:.4f}/TB,format=rgba," + filtro_zoom(v) +
-                      f"setpts=PTS+{(v['o'] - T0) / FPS:.4f}/TB,format=yuva420p[d{k}];[b{k}][d{k}]overlay=enable='between(n,{P['f0'] - T0},{P['f1'] - T0 - 1})':eof_action=pass[b{k + 1}]")
+            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+{P['f0'] - v['o']}/{FPS}/TB,format=rgba," + filtro_zoom(v) +
+                      f"setpts=PTS+({v['o'] - T0}-0.3)/{FPS}/TB,format=yuva420p[d{k}];[b{k}][d{k}]overlay=enable='between(n,{P['f0'] - T0},{P['f1'] - T0 - 1})':eof_action=pass[b{k + 1}]")
             n += 1; k += 1
     fc.append(f"[b{k}]format=yuv420p[out]")
     fcf = o[:-4] + ".fc"; open(fcf, "w").write(";\n".join(fc))     # el filtro va en un archivo: en Windows no cabe en la línea de órdenes

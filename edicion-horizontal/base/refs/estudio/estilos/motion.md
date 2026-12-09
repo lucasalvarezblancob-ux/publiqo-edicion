@@ -37,27 +37,40 @@ Lo que no cambia entre preajustes es la forma de animar (§ 2), la sincronía co
 
 ## 2. Cómo se anima (las reglas que comparten las 16)
 
-1. **Entrada = blur-in sin rebote.** Opacidad 0 → 1, desenfoque 6–20 px → 0, escala 0,92–0,95 → 1, ease-out expo o
-   cúbica. **6 f de mediana** (4–9 f, n = 161). Es la entrada por defecto en 12 de 16 fichas. `Motion.tsx` → `entrada()`.
-2. **Rebote solo en iconos, insignias y sellos** (≈8 % de las entradas: +4–35 %). Nunca en texto ni en paneles.
-3. **Salida = blur-fade sin moverse**: 4–8 f ease-in, desenfoque 0 → 10–20. O la pieza se va con el corte. `salida()`.
-4. **Cada pieza entra en su palabra.** La mediana de las entradas es 0 ms (P25 −150 ms):
-   - palabra a palabra: 0 ± 1 f;
-   - rótulos: de −60 a −480 ms (`"antes": 0.2` en la pieza);
-   - listas: de −0,8 a −1,1 s, para que la fila esté puesta al decirla (`motion_plan.py` adelanta 0,9 s cada `en`);
-   - cifras que cuentan: arrancan entre −0,1 y −1 s y llegan cuando se dice (`"antes": 0.5`, `dur_f` hasta la palabra).
-5. **Nada se queda quieto.** Las capturas y los gráficos derivan 1–3 %/s (`deriva`, 1,5 de serie), y la cámara virtual se
-   acerca ×1,5–1,7 en 15 f ease-in-out a la zona que se nombra (`zooms` de la captura). Al presentador se le acerca un
-   1,2 %/s (`CREEP`, de +0,4 a +2,5 %/s en las refs) y vuelve en cada corte.
+**Medido a 1 fotograma sobre los originales** (14 tiras, 2026-12-09: `../_analisis/tiras_motion/<efecto>/LEEME.md`, con
+la tabla de cada curva; las imágenes de las tiras pesan 29 MB y se quedan en la rama `estudio-motion-tiras`). Las tiras corrigen a las fichas, que medían a ojo: casi todas las entradas eran más largas, sin
+escala y con menos desenfoque de lo apuntado. Si un número de aquí y el de una ficha no coinciden, vale el de la tira.
+
+1. **Entrada de un texto = ≈6 f exponenciales, sin escala y sin rebote.** Lo que falta se multiplica ×0,55 en cada
+   fotograma: opacidad 0 → 1, desenfoque 4–8 px → 0 y **sube ≈10 px** (18 la cifra). `Motion.tsx` → `entrada()`.
+   Excepciones medidas: la palabra a palabra entra ya **opaca** (solo desenfoque 6 px, ×1,05 y 15 px desde el margen,
+   3 f); la captura, con un **fundido lineal de 10 f** sin desenfoque; la fila de lista **sube 0,75 de su alto** con
+   desenfoque 25 → 0 y tarda ≈26 f.
+2. **Rebote solo en iconos y sellos.** El icono crece lineal al 100 % en 8 f, se pasa un 4,6 %, rebota al −1,4 % y queda
+   quieto a los ≈27 f. Nunca en texto ni en paneles.
+3. **Salida = 6 f de opacidad lineal** con el texto desenfocándose (→ 10 px), sin moverse. **O la pieza se va con el
+   corte**, que es lo más frecuente: dentro de un bloque que vuelve por corte, la pieza dura hasta el corte (`sin_salida`,
+   lo pone `motion_plan.py`).
+4. **Cada pieza entra en su palabra, y los retardos no son fijos**: en todas las tiras el «stagger» lo marca la voz.
+   - palabra a palabra: cada palabra **3 f antes** de sonar (mediana; 2–6 f);
+   - rótulos: el nivel pequeño al empezar la frase y la palabra clave **en su palabra** (`"texto_en": ancla`);
+   - listas: de −0,4 a −1,1 s, para que la fila esté puesta al decirla (`motion_plan.py` adelanta 0,9 s cada `en`);
+   - cifras: cuentan en 24 f desde su ancla y la unidad llega 9 f después de acabar;
+   - iconos y título de capítulo: en su palabra (`en`, `"titulo_en": ancla`).
+5. **Nada se queda quieto, pero poco.** Las capturas derivan ≈0,45 %/s (`deriva`), y la cámara virtual se acerca a la
+   zona que se nombra en **28 f ease-in-out cúbico** (×1 → ×1,79 en el ejemplo; `zooms` de la captura). Al presentador
+   se le acerca un 1,2 %/s (`CREEP`, de +0,4 a +2,5 %/s en las refs) y vuelve en cada corte.
 6. **Un acento sobre neutro.** La palabra clave en el acento (el de la marca del creador) y lo demás en blanco, negro o
-   gris. Lo que deja de nombrarse baja al 40 % (`atenuar` de la lista).
+   gris. En la lista medida lo ya dicho NO se atenúa (`"atenuar": 0.4` lo baja, como en otras refs).
 7. **Letra: grotesca de 600–800 con tracking negativo** (−1 a −5 %) para el texto; condensada para titulares (Anton en CG).
    En Motion.tsx, `F_TXT` (textos) y `F_ANCHA` (titulares) de la marca del creador.
 8. **Cajas: radio 10–40 px y o sombra suave o borde de 1 px, nunca las dos cosas** (temas de `Motion.tsx`).
 9. **La densidad cae después del gancho.** En el primer minuto, un elemento cada 0,7–1,5 s; en el cuerpo, cada 3–15 s
    (MP), o bloques cada 30 s (CG-4anos). Igual con los SFX: casi todos en el gancho.
-10. **Tamaños** (% del alto): palabra a palabra 3,3–5,6 (`tam` 0,048 de serie); rótulo 12–21; palabra gigante 9–23 (hasta
-    36 sola); píldora CTA 6,5–13; captura en panel 60–98; tarjeta de clip vertical 79–93.
+10. **Tamaños** (% del alto; medidos en las tiras): palabra a palabra 5,3 la línea pequeña y ×2,2 la palabra clave;
+    rótulo 4,4 y 9,3 (10,5 con la letra condensada); dígitos de la cifra ≈21; número de capítulo ≈14, su etiqueta 3,7 y
+    su título ≈8; burbuja de tecleo 7,6; disco de icono ≈20,5; captura en panel 81,5; tarjeta de clip vertical 88,9;
+    resaltador 1,04 em del texto; palabra gigante 9–23; píldora CTA 6,5–13.
 
 ## 3. El presentador y los bloques (`BLOQUES` en plan.py)
 
@@ -71,10 +84,10 @@ BLOQUES = [(("IMG_0001", "la clave es la proteína", 0), 6.5),                  
 
 | Modo | Qué hace (medido) |
 |---|---|
-| `pantalla` | **Blur cut** (CG): en los 5 f de ANTES del ancla el presentador se desenfoca (0 → 24, ease-in) sin fundirse; en el ancla hay **corte** al lienzo y las piezas entran con su blur-in. Al acabar, **corte** al presentador desenfocado (30) y a ×1,12, que se enfoca en 6 f expo y se **asienta** hasta ×1 en 40 f ease-out expo (CG-sano S20, CG-carbos T02). Nunca fundido cruzado. Whoosh 0,3 s antes en ≈40 % de las entradas (`"whoosh": True/False` manda). |
-| `tarjeta` | El presentador **se encoge a una tarjeta** redondeada en 5 f ease-out expo (AT-nichos A09, AT-10cosas M01): `caja` [x0, y0, x1, y1], de serie abajo a la derecha (≈1/3 del ancho). Whoosh suave. |
-| `partida` | **Pantalla partida** (AS, MP): el presentador a un `lado` en tarjeta, con disolución con desenfoque de 14 f (10–23 f, 25–40 px). |
-| `gris` | **Lavado a gris** (ARN): el presentador se funde al gris del tablero en 10 f `inOut` y los gráficos van encima. Sin `tema`, usa el tablero `gris`. |
+| `pantalla` | **Blur cut** (CG, tiras 01 y 31), igual en los dos sentidos: **6 f** de desenfoque del plano que se va (0 → 10 px, acelerando) + **corte seco** + **10 f** de enfoque del que entra (16–20 px → 0, lo que queda ×0,68 por fotograma). Sin fundido, sin escala. El gráfico entra desenfocado con el corte, **el cuadro entero** (lienzo y piezas), y se desenfoca antes del corte de vuelta. La vuelta lleva el **asentamiento**: desde el corte, el presentador va de ×1,245 a ×1 en **76 f** (90 % en 40 f, sin pasarse), con el punto fijo en el pelo; `"asienta": False` lo quita (CG lo usa en unas vueltas sí y en otras no). Golpe grave + whoosh en ≈40 % de las entradas, **3 f después del corte**; la vuelta, muda (`"whoosh": True/False`). |
+| `tarjeta` | El presentador **se encoge a una tarjeta** (AT M01, tira 18): **13 f** ease-out expo (el 92 % en 5 f). **No es una escala**: se cierra una máscara y el plano, a ×1, se desliza para dejar la cara centrada. Sin desenfoque, sin sombra y sin borde; radio ≈30 px. De serie, tarjeta alta a la izquierda (32 % del ancho, 93 % del alto; `"lado": "der"` la pasa al otro lado, `caja` [x0, y0, x1, y1] la cambia: si es más baja que el plano, el vídeo se reduce lo justo). El gráfico entra **a la vez, por detrás** de la tarjeta. **La vuelta es un corte seco** (`"vuelta": "crece"` → crece en 10 f ease-in-out, como AT-nichos). Whoosh suave con el pico en el corte. |
+| `partida` | **Pantalla partida** (AS A23, tira 18b): todo se mueve **a la vez** con una sola ease-in-out cúbica de **31 f**. El presentador **se desliza** a su tarjeta, siempre opaco y nítido (nunca se disuelve ni se desenfoca), y pasa **por encima** de lo que aparece. Tarjetas del 80 % del alto, hueco del 4 %, radio ≈18 px y filo de 1 px. Empieza 0,4 s antes del ancla y vuelve igual. Sin sonido. Con un clip vertical el reparto medido es gráfico 25 % y presentador 55 % (`caja`). |
+| `gris` | **Lavado a gris** (ARN): el presentador se funde al gris del tablero en 8–10 f y los gráficos van encima. Sin `tema`, usa el tablero `gris`. |
 
 - Las piezas de `MOTION` que caen dentro de un bloque toman su `tema` y su **zona libre** (la pantalla entera, o lo que deja
   la tarjeta). Si una pieza sigue después del final del bloque, se recorta y paso3 avisa.
@@ -103,16 +116,16 @@ catálogo de NOTAS § 4 entre paréntesis. **Imprescindibles** (salen en casi to
 
 | Tipo | Para qué | Datos principales |
 |---|---|---|
-| **`palabras`** (4) | la frase que se dice, palabra a palabra con blur-in de 3 f, en su fotograma | el ancla ES la frase (sus palabras son el texto); `clave` (palabras en el acento), `resalte: "marcador"`, `y`, `tam`, `por_linea` |
-| **`rotulo`** (8) | palabra clave junto a la cabeza, en dos niveles | `texto` («\|» parte línea), `arriba` (sobretítulo en el acento), `caja`: ninguna, oscura, clara o vidrio; `lado`, `y`, `acento` |
-| **`lista`** (11) | se construye fila a fila; lo ya dicho baja al 40 % | `filas`, `en` (un ancla por fila: entra 0,9 s antes), `check`, `numeros`, `titulo`, `atenuar` |
-| **`cifra`** (15) | cuenta hasta la cifra con ease-out expo | `hasta`, `desde`, `prefijo`, `sufijo`, `dec`, `etiqueta`, `arriba`, `dur_f`; con € o $, caja registradora |
-| **`captura`** (3+2+7+16) | captura real en panel con cámara virtual, zoom a la zona y resaltes | `img` (en `estudio/public/`), `marco`: panel, navegador o móvil; `url`, `alto`, `zooms` [[t, [x0,y0,x1,y1] o None]], `marcas` [[t, caja, "marcador"/"recuadro"/"foco"/"flecha"]], `deriva` |
-| **`clip`** (6) | vídeo vertical u horizontal en tarjeta sobre su propio fondo desenfocado (CG), o PiP (ARN) | `src` (en `estudio/public/`), `pip`, `alto`, `desde` |
-| **`iconos`** (9) | iconos o baldosas que nacen escalonados (aquí sí rebota) | `iconos` [{img o emoji, txt}], `en`, `rebote` (0 = blur-in), `baldosa`, `pops` |
-| **`tecleo`** (10) | prompt, chat o buscador que se escribe | `texto`, `cps` (30), `empieza`, `mono`, `boton` |
-| **`capitulo`** (17) | tarjeta de capítulo o puesto: número grande + título | `n`, `titulo`, `arriba`, `de` (puntos n de total), `num_en` |
-| `slam` (33) | palabra o cifra gigante sola | `texto`, `tam`, `s0` |
+| **`palabras`** (4) | la frase que se dice, palabra a palabra, en un bloque junto a la cabeza; la palabra clave, en su línea y ×2,2 (tira 04) | el ancla ES la frase (sus palabras son el texto); `clave` (palabras grandes en el acento), `lado`, `y`, `tam`, `por_linea`, `adelanto` (3 f); `centro: True` → una línea centrada abajo, como un subtítulo; `resalte: "marcador"` |
+| **`rotulo`** (8) | palabra clave junto a la cabeza, en dos niveles (tira 08) | `arriba` (el principio de la frase, pequeño), `texto` (la palabra clave, «\|» parte línea), `texto_en` (ancla de la palabra clave), `caja`: ninguna, oscura, clara o vidrio; `lado`, `y`, `acento` |
+| **`lista`** (11) | se construye fila a fila, cada una subiendo; el bloque se recentra (tira 11) | `filas`, `en` (un ancla por fila: entra 0,9 s antes), `check`, `numeros`, `titulo`, `atenuar` (0,4) |
+| **`cifra`** (15) | cuenta hasta la cifra en 24 f con ease-out expo; la unidad llega 9 f después (tira 15) | `hasta`, `desde`, `prefijo`, `sufijo`, `dec`, `etiqueta`, `arriba`, `dur_f`, `etiqueta_en`; con € o $, caja registradora |
+| **`captura`** (3+2+7+16) | captura real en panel (fundido de 10 f) con cámara virtual, zoom a la zona en 28 f y resaltes (tiras 03 y 07) | `img` (en `estudio/public/`), `marco`: panel, navegador o móvil; `url`, `alto`, `zooms` [[t, [x0,y0,x1,y1] o None]], `marcas` [[t, caja, "marcador"/"recuadro"/"foco"/"flecha"]], `deriva` |
+| **`clip`** (6) | vídeo vertical u horizontal en tarjeta (88,9 % del alto, sin borde ni sombra) sobre su propio fondo muy desenfocado y oscurecido (tira 06); sin entrada propia: va en un bloque `pantalla`. O PiP (ARN) | `src` (en `estudio/public/`), `pip`, `alto`, `desde` |
+| **`iconos`** (9) | discos con icono que nacen de un punto, cada uno en su palabra, y la fila se recentra (tira 09; aquí sí rebota) | `iconos` [{img o emoji, txt}], `en`, `tam`, `rebote` (0 = blur-in), `forma`: disco o baldosa; `baldosa: False`, `pops` |
+| **`tecleo`** (10) | burbuja de chat que crece mientras se escribe a 22,2 car./s, con cursor fijo (tira 10); con `ancho`, campo de prompt con botón | `texto`, `cps`, `empieza`, `x`, `y`, `ancho`, `mono`, `boton`, `caja` |
+| **`capitulo`** (17) | número grande, etiqueta y título apilados sobre el lienzo, que hace un paneo; el número llega 27 f después del corte (tira 17) | `n`, `arriba` (etiqueta), `titulo`, `titulo_en` (ancla), `de` (puntos n de total), `num_en`, `linea`, `sal` |
+| `slam` (33) | palabra o cifra gigante sola (sin tira: números de la ficha) | `texto`, `tam`, `s0` |
 | `sello` (34) | veredicto girado que cae | `texto`, `color`, `giro`, `x`, `y` |
 | `pildoras` (14) | chips de etiqueta o estado | `pildoras`, `en`, `activa` |
 | `cta` (25) | «enlace en la descripción», abajo al centro | `texto` |
@@ -126,9 +139,17 @@ propio del vídeo (`PROPIOS`), con las mismas reglas de § 2. Cantera: video-sho
 HyperFrames (`../_herramientas/repos_animacion.md`). Antes de escribir un componente nuevo, la skill
 `remotion-best-practices`.
 
-**3D** (tipo 20: objeto o escena protagonista, tarjetas de vidrio «premium»): **en prueba** (2026-12-09). Lucas eligió
-ver dos demos de ≈15 s, una con Three.js suelto renderizado con Playwright y otra con `@remotion/three`, y escoger. La
-receta está en `../_herramientas/tutorial_threejs.md`. Se apunta aquí cuál queda y cómo se pide en el plan.
+**3D** (tipo 20: objeto o escena protagonista, tarjetas de vidrio «premium»): **con Remotion + `@remotion/three`**
+(decisión de Lucas, 2026-12-09, tras ver una demo de 15 s de cada vía; la de Three.js suelto con Playwright queda
+descartada). Por qué: es una pieza más del estudio (mismo flujo de capas), renderiza 3 veces más rápido (0,10 s por
+fotograma a 1080p con `--gl=angle`, por GPU) y los textos van en HTML, nítidos. La demo, con su código y lo que falló por
+el camino, está en `../_herramientas/demo_3d_remotion_three/` (léela antes de escribir una escena): posproceso propio
+con el `EffectComposer` de three y sin `useFrame` (el de `@react-three/postprocessing` saca en negro el primer
+fotograma), cámara como función pura del fotograma, y el navegador fijado con `Config.setBrowserExecutable` (el
+`chrome-headless-shell` 157 que baja Remotion no dispara `requestAnimationFrame` en el Mac de Lucas). Pendiente de
+pulir antes de darla de alta como pieza (`m_3d`): más muestras en el desenfoque de los latigazos (se ven escalones), el
+primer fotograma (sale vacío) y un fondo sin tonos granates (nada de rosa). La receta de escena sigue en
+`../_herramientas/tutorial_threejs.md`.
 
 ## 6. Sonido (Lucas, 2026-12-09: «como las referencias»)
 
@@ -138,15 +159,19 @@ densidad. `motion_plan.py` pone esto solo, en `"sons"`, con el sonido de serie m
 
 | Evento | Efecto (`estudio/public/sonidos/`) | Cuándo |
 |---|---|---|
-| Entrada de bloque `pantalla` | whoosh-short 0,30 | ≈40 % de los bloques, 0,3 s antes del corte |
-| Encogido a tarjeta | whoosh-short 0,16 | 0,15 s antes |
-| Capítulo | whoosh-short 0,26 + ding 0,30 | whoosh 0,3 s antes; ding con el número (+0,7 s) |
+| Entrada de bloque `pantalla` | whoosh-short 0,30 + impact-bass-1 0,16 | ≈40 % de los bloques: el whoosh en el corte y el golpe grave 3 f después (tira 01). La vuelta, muda |
+| Encogido a tarjeta | whoosh-short 0,16 | sube 5 f antes y tiene el pico en el corte (tira 18) |
+| Pantalla partida, lavado a gris | **nada** | — (tira 18b) |
+| Capítulo | whoosh-short 0,26 + ding 0,30 | whoosh de −5 f a +2 f del corte; el golpe **5 f antes** del número (corte + 22 f; tira 17) |
 | Sello | whoosh-short 0,22 + impact-bass-1 0,34 | el impacto al caer (3 f) |
 | Slam | impact-bass-2 0,28 | al llegar |
 | Iconos en cascada (y listas con `pops`) | pop 0,10 por ítem | en cada uno |
-| Tecleo | typing 0,12 | lo que dura escribir |
-| Cifra de dinero | caja-registradora 0,22 | al llegar |
+| Tecleo | typing 0,12 | empieza 2 f antes de la primera letra y dura lo que se escribe (tira 10) |
+| Cifra de dinero | caja-registradora 0,22 | al acabar de contar (24 f) |
 | Palabra a palabra, rótulo, píldora, zoom, deriva, corte de escala, resaltado, captura | **nada** | — |
+
+Sin confirmar en las tiras (se oyen flojos o tapados por la voz; van como en las fichas): los pops de los iconos, el tic del
+contador y el final del tecleo.
 
 Si un vídeo se pasa de ≈3/min fuera del gancho, se quitan (`"mudo": True` o `"whoosh": False`). `"sons"` a mano manda:
 `[[archivo, ganancia, fotograma desde su entrada, duración?]]`.
@@ -198,7 +223,7 @@ transcripción del montaje, con qué pieza le toca (o «presentador»).
 
 ## 10. Por decidir con el primer vídeo
 
-- **3D**: qué camino queda (§ 5).
+- **3D**: decidido, Remotion + `@remotion/three` (§ 5); falta darla de alta como pieza `m_3d`.
 - **Presentador recortado delante del gráfico** (tipo 22, VQ 10,8 %): hay matte con `detras.py` (rembg), sin probar en
   este estilo.
 - **Licencias de sonido**: 9 de los sonidos de serie no tienen una licencia clara. Hay sustitutos CC0 en Openverse y

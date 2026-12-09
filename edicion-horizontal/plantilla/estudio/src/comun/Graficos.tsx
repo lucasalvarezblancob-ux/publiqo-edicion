@@ -217,7 +217,8 @@ export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extr
   usarMarca(datos.marca);      // color y cuentas del creador de ESTE vídeo (personal/<creador>/marca.json)
   usarFuentes(datos.marca); usarContorno(datos.marca);    // sus fuentes, si marca.json o MARCA de proyecto.py traen "fuentes" (si no, las de marca.ts)
   // los fondos del estilo motion (lienzo y presentador) van siempre debajo del resto de lo que esté vivo
-  const fondo = (it: Item) => (it.t === "m_lienzo" ? 2 : it.t === "m_base" ? 1 : 0);
+  // (salvo el presentador de una pantalla partida, "encima": pasa por delante de las piezas mientras se desliza)
+  const fondo = (it: Item) => (it.t === "m_lienzo" ? 2 : it.t === "m_base" ? (it.encima ? -1 : 1) : 0);
   const vivos = datos.items.filter((it) => frame >= it.f0 && frame < it.f1).sort((a, b) => fondo(b) - fondo(a));
   return (
     <AbsoluteFill style={{ fontFamily: F_RELLENO }}>
