@@ -74,7 +74,7 @@ BLOQUES = [(("IMG_0001", "la clave es la proteína", 0), 6.5),                  
 | `pantalla` | **Blur cut** (CG): en los 5 f de ANTES del ancla el presentador se desenfoca (0 → 24, ease-in) sin fundirse; en el ancla hay **corte** al lienzo y las piezas entran con su blur-in. Al acabar, **corte** al presentador desenfocado (30) y a ×1,12, que se enfoca en 6 f expo y se **asienta** hasta ×1 en 40 f ease-out expo (CG-sano S20, CG-carbos T02). Nunca fundido cruzado. Whoosh 0,3 s antes en ≈40 % de las entradas (`"whoosh": True/False` manda). |
 | `tarjeta` | El presentador **se encoge a una tarjeta** redondeada en 5 f ease-out expo (AT-nichos A09, AT-10cosas M01): `caja` [x0, y0, x1, y1], de serie abajo a la derecha (≈1/3 del ancho). Whoosh suave. |
 | `partida` | **Pantalla partida** (AS, MP): el presentador a un `lado` en tarjeta, con disolución con desenfoque de 14 f (10–23 f, 25–40 px). |
-| `gris` | **Lavado a gris** (ARN): el presentador se funde al gris del tablero en 10 f `inOut` y los gráficos van encima. |
+| `gris` | **Lavado a gris** (ARN): el presentador se funde al gris del tablero en 10 f `inOut` y los gráficos van encima. Sin `tema`, usa el tablero `gris`. |
 
 - Las piezas de `MOTION` que caen dentro de un bloque toman su `tema` y su **zona libre** (la pantalla entera, o lo que deja
   la tarjeta). Si una pieza sigue después del final del bloque, se recorta y paso3 avisa.

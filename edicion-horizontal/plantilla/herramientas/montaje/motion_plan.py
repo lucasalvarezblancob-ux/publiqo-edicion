@@ -52,7 +52,8 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
     tr = {**TRANS, **ajuste("MOTION_TRANS", {})}; k = lambda n: max(1, round(tr[n] * FPS / 30))
     items, bloques = [], []
     for nb, (a, seg, *op) in enumerate(BLOQUES):
-        o = {**pre, **(op[0] if op else {})}; f0 = L.ancla(a) + 1; D = F(seg); modo = o["modo"]; tema = o["tema"]
+        o = {**pre, **(op[0] if op else {})}; f0 = L.ancla(a) + 1; D = F(seg); modo = o["modo"]
+        tema = (op[0] if op else {}).get("tema") or ("gris" if modo == "gris" else o["tema"])      # el lavado a gris va al tablero gris (ARN) salvo que pidan otro
         lado = o.get("lado", "der"); caja = o.get("caja") or (CAJA_TARJETA if modo == "tarjeta" else ([0.52, 0.1, 0.96, 0.9] if lado == "der" else [0.04, 0.1, 0.48, 0.9]))
         card = {"x": caja[0], "y": caja[1], "w": caja[2] - caja[0], "h": caja[3] - caja[1], "r": RADIO}
         fin = D; sons = []
@@ -83,6 +84,9 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         if modo != "gris": items.append({"t": "m_lienzo", "f0": f0, "f1": f0 + lienzo_fin, "tema": tema, **({"sons": sons} if sons else {})})
         elif sons: base["sons"] = sons
         items.append(base)
+        for b_ in bloques:      # dos bloques seguidos: el anterior acaba donde entra el nuevo (y sus piezas, con él)
+            if b_["f0"] < ini < b_["f1"]:
+                print(f"AVISO MOTION: el bloque de {b_['f0'] / FPS:.1f} s duraba {(b_['f1'] - ini) / FPS:.1f} s más allá de la entrada del siguiente ({ini / FPS:.1f} s): se corta ahí"); b_["f1"] = ini
         bloques.append({"ini": ini, "f0": f0, "f1": f0 + D, "tema": tema, "zona": _zona_libre(modo, caja, lado)})
         # un bloque que empieza mientras el anterior aún vuelve (asentamiento): la vuelta se corta en el bloque nuevo
         for prev in items[:-2] if modo != "gris" else items[:-1]:
@@ -94,7 +98,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
 
     for a, seg, tipo, *op in MOTION:
         o = dict(op[0]) if op else {}; f0 = L.ancla(a) + 1 - F(o.pop("antes", 0)); it = {"t": "m_" + tipo, "f0": f0, "f1": f0 + F(seg), "idioma": idioma}
-        b = next((b for b in bloques if b["f0"] <= f0 < b["f1"]), None)
+        b = next((b for b in reversed(bloques) if b["f0"] <= f0 < b["f1"]), None)
         if b:
             it.update(tema=b["tema"], zona=b["zona"])
             if it["f1"] > b["f1"]: print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s sigue {(it['f1'] - b['f1']) / FPS:.1f} s después de su bloque: se recorta al final del bloque"); it["f1"] = b["f1"]
