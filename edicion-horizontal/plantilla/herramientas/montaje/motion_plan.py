@@ -36,6 +36,8 @@ TRANS = {
 CAJA_TARJETA = [0.0365, 0.038, 0.359, 0.964]          # AT M01: tarjeta alta a la izquierda, 620×1000 px en (70, 41): 32,3 % del ancho y 92,6 % del alto
 CAJA_PARTIDA = [0.371, 0.10, 0.923, 0.90]             # AS A23 (tira 18b): presentador 55,2 % del ancho y 80 % del alto; hueco del 4 %; la tarjeta gráfica, 25,4 % (0,077–0,331)
 CAJA_PARTIDA_MITAD = [0.50, 0.10, 0.923, 0.90]        # "reparto": "mitad" en el bloque: más sitio para el gráfico (38 %) cuando lo que va es ancho (lista, captura)
+TEMAS_REJILLA = ("claro",)                              # los temas de Motion.tsx que dibujan rejilla (en ellos se ve el paneo del lienzo)
+ACERCA_TARJETA = 1.15                                 # AT (tira 18): dentro de la tarjeta la cara ocupa el 31 % del ancho y deja 134 px de aire (a 1080p); a ×1 quedaba baja y pequeña (banco y reset-dopamina, 2026-12-09). "acerca": 1 en el bloque lo quita
 RADIO = 0.028                                         # tarjeta: ≈30 px a 1080p (AT)
 RADIO_PARTIDA = 0.0167                                # pantalla partida: ≈18 px, con filo de 1 px (AS)
 
@@ -116,13 +118,14 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         if ant and ant["modo"] == "pantalla" and modo != "pantalla" and 0 <= ini - ant["f1"] < k("vuelve"): extra["enfoca"] = [ant["f1"] - ini, tr["blur_vuelve"]]
         # …y si aún se estaba asentando (×1,245 → 1), sigue asentándose dentro de su caja: sin esto, salto de escala al empezar el bloque
         if ant and ant.get("asi") and modo != "pantalla" and 0 < ini - ant["f1"] < ant["asi"]: extra["asienta"] = [ant["f1"] - ini, ant["asi"], tr["asienta_esc"]]
-        # PARCHE LOCAL (reset-dopamina, 2026-12-09): en «pantalla» el asentamiento ocurre sobre el plano de VUELTA (f0 + D), no sobre el
-        # que queda debajo del lienzo; con la cara del arranque el punto fijo caía fuera del pelo (título: 212 px a un lado y 100 px arriba)
+        # en «pantalla» el asentamiento ocurre sobre el plano de VUELTA (f0 + D), no sobre el que queda debajo del lienzo: con la cara
+        # del arranque el punto fijo caía fuera del pelo (reset-dopamina, 2026-12-09: 212 px a un lado y 100 px arriba en la vuelta del título)
         cara = cara_en(f0 + D + 2) if modo == "pantalla" and o.get("asienta", True) else cara_en(f0 + 2)
         # la cara en el plano: centro (para centrarla en la tarjeta) y LÍNEA DEL PELO (punto fijo del asentamiento: 50 % / 16 % en CG;
         # centro de la cara − 0,61 × su ancho: con × 1 caía por encima de la cabeza, banco 2026-12-09)
         base = {"t": "m_base", "f0": ini, "f1": ini + fin, "kf": kf, "tema": tema, "ay": round(cara[1], 3) if cara else 0.38, "cx": round(cara[0], 3) if cara else 0.5,
                 "aye": round(max(0.04, cara[1] - cara[2] * 0.61 * 16 / 9), 3) if cara else 0.16, **extra}
+        if modo == "tarjeta" and float(o.get("acerca", ACERCA_TARJETA)) > 1: base["acerca"] = float(o.get("acerca", ACERCA_TARJETA))
         lienzo = None
         if modo != "gris":
             lienzo = {"t": "m_lienzo", "f0": lienzo_ini, "f1": lienzo_ini + lienzo_fin, "tema": tema, **({"sons": [[n_, g_, e_ + f0 - lienzo_ini] for n_, g_, e_ in sons]} if sons else {})}
@@ -162,15 +165,18 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
                 it["bc"] = [b["f0"] - f0, b["f1"] - f0]
                 if f0 - b["f0"] <= 1: it["sin_entrada"] = True
             if b["corte"] and it["f1"] >= b["f1"] - F(0.3): it["f1"] = b["fin"]; it["sin_salida"] = True      # se va con el bloque: con el corte, o tapada por el presentador que vuelve
-            if tipo == "capitulo":           # AT M09: el número llega 27 f después del corte, mientras la cámara del lienzo panea 994 px en 42 f (en el lienzo sin rejilla, panea su brillo)
+            if tipo == "capitulo":           # AT M09: el número llega 27 f después del corte, mientras la cámara del lienzo panea 994 px en 42 f
                 if b["modo"] == "pantalla" and b["lienzo"] and f0 - b["f0"] <= 1:
-                    it["num_en"] = round(27 * FPS / 30); b["lienzo"]["pan"] = [f0 - b["lienzo"]["f0"] + round(4 * FPS / 30), round(42 * FPS / 30), 994]
+                    b["lienzo"]["pan"] = [f0 - b["lienzo"]["f0"] + round(4 * FPS / 30), round(42 * FPS / 30), 994]
+                    # …solo donde el paneo SE VE (rejilla). En el lienzo sin rejilla esos 27 f eran 0,9 s de pantalla vacía, cuatro veces
+                    # en 3 min (reset-dopamina, 2026-12-09): ahí el número llega a los 4 f del corte, con el golpe
+                    it["num_en"] = round((27 if b["tema"] in TEMAS_REJILLA else 4) * FPS / 30)
                 else: it["num_en"] = round(10 * FPS / 30)
             if tipo == "sello" and b["tema"] in ("claro", "gris"): it["sobre_claro"] = True
         else:
             sig = min((b_["ini"] for b_ in bloques if b_["ini"] > f0), default=None)      # una pieza sobre el presentador se va antes de que él se aparte
             if sig is not None and it["f1"] > sig:
-                print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s seguía {(it['f1'] - sig) / FPS:.1f} s dentro del bloque siguiente: se recorta a su entrada"); it["f1"] = sig
+                print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s seguía {(it['f1'] - sig) / FPS:.1f} s dentro del bloque siguiente: se recorta a su entrada"); it["f1"] = sig; it["hasta_bloque"] = True
             vuelve = next((b_ for b_ in bloques if b_["f1"] <= f0 < b_["fin"]), None)
             if vuelve: print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s entra mientras el presentador aún vuelve de la pantalla partida (le quedan {vuelve['fin'] - f0} fotogramas y pasa por encima): retrásala o acorta el bloque")
             cara = cara_en(f0 + 2); it["sobre"] = "presentador"
@@ -210,7 +216,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             if not it.get("sin_salida"): it["f1"] = max(it["f1"], int(round(L.palabras[i1]["o1"])) + F(0.5))
             if not b:      # sobre el presentador: el alargue de lectura no puede meterla en el bloque siguiente (se quedaba sobre el lienzo)
                 sig = min((b_["ini"] for b_ in bloques if b_["ini"] > f0), default=None)
-                if sig is not None: it["f1"] = min(it["f1"], sig)
+                if sig is not None and it["f1"] >= sig: it["f1"] = sig; it["hasta_bloque"] = True
         if "en" in o:                # filas de lista, iconos, píldoras, nodos, barras: en su palabra; las listas 0,9 s antes
             # una lista que entra con el corte de su bloque: la primera fila llega ya subiendo (hasta 0,9 s antes del corte), como las demás antes de su palabra
             suelo = -F(0.9) if tipo == "lista" and it.get("sin_entrada") else 0

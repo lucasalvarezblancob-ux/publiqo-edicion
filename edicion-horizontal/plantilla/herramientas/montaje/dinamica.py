@@ -24,6 +24,7 @@ CARA_MAX = 1150 / 3840                # la cara no pasa del ~30 % del ancho del 
 # una pared (Lucas, prueba-3 v2, 10:25 y 10:35: «está zoomeado a su hombro, mejor ahí no tener zoom»). Si hay un sujeto
 # que merece acercarse, se hace con su centro (BROLL con (zoom, cx, cy), DETALLE, ENTRADAS sobre la cara).
 Z_SIN_CARA = ajuste("Z_SIN_CARA", 1.0)
+V_CONTINUA = ajuste("V_CONTINUA", False)               # un V pegado al plano anterior (el aire tras una frase) lo continúa, sin corte de escala
 
 
 class Caras:
@@ -80,9 +81,10 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=()):
         base = {"clip": p["clip"], "speed": p["speed"], "b": 0, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": CARA_Y}
         if p["k"] != "T" or id(p) in sin_escala:
             # un V que CONTINÚA el plano anterior (mismo bruto, seguido en el bruto y en el montaje: el aire tras una frase) no es
-            # un plano nuevo: el anterior sigue. Antes saltaba a ×1,0 y reiniciaba la deriva = un bote de 12–15 f.
+            # un plano nuevo: el anterior sigue. Si no, salta a ×1,0 y reinicia la deriva = un bote de 12–15 f. Solo con V_CONTINUA
+            # (lo enciende el estilo motion): en los demás estilos todo sale como siempre.
             u = vid[-1] if vid else None
-            if p["k"] == "V" and u and not u["b"] and u["clip"] == p["clip"] and u["speed"] == p["speed"] == 1.0 and u["in"] + u["n"] == p["in"] and u["o"] + u["n"] == p["o"]:
+            if V_CONTINUA and p["k"] == "V" and u and not u["b"] and u["clip"] == p["clip"] and u["speed"] == p["speed"] == 1.0 and u["in"] + u["n"] == p["in"] and u["o"] + u["n"] == p["o"]:
                 u["n"] += p["n"]; continue
             vid.append({**base, "in": p["in"], "n": p["n"], "o": p["o"], "z0": 1.0, "z1": 1.0}); continue
         f0, f1 = p["o"], p["o"] + p["n"]

@@ -23,6 +23,9 @@ Z_FUERTE = 1.3
 # Deriva lenta de cada plano del presentador: «la cámara nunca se para», +0,4 a +2,5 %/s (AS-drop, AT-nichos, CG-4anos,
 # CG-rajado, ARN +1,4–1,9 % en 4–6 s) → 1,2 %/s. Base: 0 (sin deriva). paso3_plan.py → CREEP.
 CREEP = 0.012
+# Un V que sigue al plano anterior (el aire que se deja tras una frase, mismo bruto y seguido) lo continúa: con deriva, el
+# corte a ×1,0 de ese resto se veía como un bote de 12–15 f (reset-dopamina, 2026-12-09). Base: False.
+V_CONTINUA = True
 
 # ---------- Efectos de sonido (paso5_audio.py; motion.md § 6) ----------
 # Lucas, 2026-12-09: densidad como las referencias (mediana ≈1,7/min, casi todo en el gancho y en transiciones).
