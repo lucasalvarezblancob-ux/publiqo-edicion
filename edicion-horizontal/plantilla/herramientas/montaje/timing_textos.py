@@ -78,7 +78,7 @@ def _motion(it):
     return out
 C = [x for it in C for x in (_motion(it) if it["t"].startswith("m_") else [it])]; C.sort(key=lambda i: i["f0"])
 textos = [it for it in C if it["t"] not in SIN_VOZ and any(it.get(k) for k in ("txt", "grande", "peq", "sub"))]
-n_av = 0
+n_av = 0; _colas = set()
 for it in textos:
     if args and it["t"] not in args: continue
     f0, f1 = it["f0"], it["f1"]; ret = it.get("_ret") or RET.get(it["t"], 0); fe = f0 + round(ret * FPS)      # fe: desde cuándo se LEE
@@ -108,6 +108,9 @@ for it in textos:
         if f1 < nec - 2: av.append(f"CORTO: se va {s(nec - f1):.1f} s antes de que se diga y se pueda leer" + (f" (su última palabra, «{ult['w']}», acaba en +{s(ult['o1'] - fe):.1f} s)" if ult else ""))
     # colas sobre un corte
     for c in ([] if it.get("_cruza") else cortes):
+        if it.get("_p"):      # una pieza motion con varios elementos (píldoras, filas): su cola se avisa una vez, no una por elemento
+            if (it["_p"], c) in _colas: continue
+            if 0 < f1 - c <= 0.3 * FPS or 0 < c - f1 <= 0.2 * FPS: _colas.add((it["_p"], c))
         if 0 < f1 - c <= 0.3 * FPS and c - f0 > 0.3 * FPS and it["t"] not in INFO: av.append(f"COLA: {f1 - c} fotogramas sobre el plano siguiente (corte en +{s(c - f0):.2f} s)")
         if 0 < c - f0 <= 0.2 * FPS and f1 - c > 0.3 * FPS and it["t"] not in INFO: av.append(f"COLA: entra {c - f0} fotogramas antes de un corte")
         if 0 < c - f1 <= 0.2 * FPS and it["t"] not in INFO: av.append(f"COLA: se va {c - f1} fotogramas antes del corte")
@@ -118,6 +121,7 @@ for it in textos:
     for o in textos:
         if o is it or {o["t"], it["t"]} <= {"trk", "sub"} or (it.get("_p") and o.get("_p") == it.get("_p")): continue      # las partes de una misma pieza motion van juntas
         if "nota" in (o["t"], it["t"]): continue                              # un comentario del editor va pegado a lo que comenta
+        if it.get("_p") and o.get("_p"): continue                             # dos piezas motion se relevan a propósito (lista + píldoras, sello → rótulo tras el corte); que no se pisen lo vigila PISA MOTION en paso3
         if 0 <= f0 - o["f1"] < 0.3 * FPS: av.append(f"PEGADO: entra {s(f0 - o['f1']):.2f} s después de «{str(o.get('txt') or o.get('grande'))[:24]}»")
         elif o["f0"] <= f0 < o["f1"] and o["t"] != "sub" and it["t"] != "sub": av.append(f"PEGADO: coincide con «{str(o.get('txt') or o.get('grande'))[:24]}» ({o['t']})")
     n_av += bool(av)

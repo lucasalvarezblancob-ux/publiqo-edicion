@@ -26,7 +26,7 @@ PREAJUSTES = {
 # base/refs/estudio/_analisis/tiras_motion/). Se escalan a los fps del vídeo.
 TRANS = {
     "sale": 6, "blur_sale": 10,                       # blur cut (CG, tira 01): el presentador se desenfoca 6 f, 0 → 10 px acelerando, y CORTE
-    "vuelve": 10, "blur_vuelve": 20,                  # vuelta: corte al presentador a 18–20 px, que enfoca en 10 f (×0,68 por fotograma)
+    "vuelve": 16, "blur_vuelve": 20,                  # vuelta: corte al presentador a 18–20 px, que enfoca ×0,75 por fotograma (a +8 f aún quedan 2 px; banco 2026-12-09)
     "asienta": 76, "asienta_esc": 1.245,              # asentamiento (CG, tira 31): ×1,245 → 1 en 76 f, 90 % en 40 f, punto fijo en el pelo
     "encoge": 14,                                      # encogido a tarjeta (AT, tira 18): 13 f ease-out expo (92 % en 5 f); máscara, no escala
     "crece": 10,                                       # vuelta creciendo (AT-nichos, tira 03): 10 f ease-in-out; por defecto, corte seco
@@ -34,7 +34,8 @@ TRANS = {
     "lava": 10,                                        # lavado a gris (ARN): 8–10 f
 }
 CAJA_TARJETA = [0.0365, 0.038, 0.359, 0.964]          # AT M01: tarjeta alta a la izquierda, 620×1000 px en (70, 41): 32,3 % del ancho y 92,6 % del alto
-CAJA_PARTIDA = [0.50, 0.10, 0.923, 0.90]              # AS A23: tarjetas del 80 % del alto, hueco del 4 %, márgenes del 7,7 % (con un clip vertical: gráfico 25 %, presentador 55 %)
+CAJA_PARTIDA = [0.371, 0.10, 0.923, 0.90]             # AS A23 (tira 18b): presentador 55,2 % del ancho y 80 % del alto; hueco del 4 %; la tarjeta gráfica, 25,4 % (0,077–0,331)
+CAJA_PARTIDA_MITAD = [0.50, 0.10, 0.923, 0.90]        # "reparto": "mitad" en el bloque: más sitio para el gráfico (38 %) cuando lo que va es ancho (lista, captura)
 RADIO = 0.028                                         # tarjeta: ≈30 px a 1080p (AT)
 RADIO_PARTIDA = 0.0167                                # pantalla partida: ≈18 px, con filo de 1 px (AS)
 
@@ -53,7 +54,7 @@ def _zona_libre(modo, caja, lado):
 
 
 def fijos_motion(plan, L, F, FPS, ajuste):
-    """Tramos [(f0, f1)] en que el presentador va en TARJETA o en PANTALLA PARTIDA. Ahí el montaje no cambia de escala ni
+    """Tramos [(f0, f1)] en que el presentador va en TARJETA o en PANTALLA PARTIDA, o se ASIENTA tras un bloque. Ahí el montaje no cambia de escala ni
     deriva (paso3_plan.py los marca «fijo» a ×1,0): dentro de su caja, un corte de escala es un salto de tamaño del
     presentador, y en las refs va a ×1 (AT M01, AS A23). Visto en el banco con bruto real, 2026-12-09."""
     pre = PREAJUSTES.get(getattr(plan, "MOTION_PREAJUSTE", None) or ajuste("MOTION_PREAJUSTE", "camara"), PREAJUSTES["camara"])
@@ -61,6 +62,7 @@ def fijos_motion(plan, L, F, FPS, ajuste):
     for a, seg, *op in getattr(plan, "BLOQUES", []):
         o = {**pre, **(op[0] if op else {})}; f0 = L.ancla(a) + 1; D = F(seg)
         if o["modo"] == "tarjeta": out.append((f0, f0 + D))
+        elif o["modo"] == "pantalla" and o.get("asienta", True): out.append((f0 + D, f0 + D + max(1, round(tr["asienta"] * FPS / 30))))      # la vuelta se asienta ×1,245 → 1 sobre un plano a ×1: ampliado, sumaba ×1,52 y cortaba al acabar
         elif o["modo"] == "partida": out.append((max(0, f0 - F(0.4)), f0 + D + max(1, round(tr["parte"] * FPS / 30)) + 1))
     return out
 
@@ -76,7 +78,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         o = {**pre, **(op[0] if op else {})}; f0 = L.ancla(a) + 1; D = F(seg); modo = o["modo"]
         tema = (op[0] if op else {}).get("tema") or ("gris" if modo == "gris" else o["tema"])      # el lavado a gris va al tablero gris (ARN) salvo que pidan otro
         lado = o.get("lado", "izq" if modo == "tarjeta" else "der")      # dónde queda el PRESENTADOR
-        caja = o.get("caja") or {"tarjeta": CAJA_TARJETA if lado == "izq" else _espejo(CAJA_TARJETA), "partida": CAJA_PARTIDA if lado == "der" else _espejo(CAJA_PARTIDA)}.get(modo, [0, 0, 1, 1])
+        caja = o.get("caja") or {"tarjeta": CAJA_TARJETA if lado == "izq" else _espejo(CAJA_TARJETA), "partida": (lambda c_: c_ if lado == "der" else _espejo(c_))(CAJA_PARTIDA_MITAD if o.get("reparto") == "mitad" else CAJA_PARTIDA)}.get(modo, [0, 0, 1, 1])
         card = {"x": caja[0], "y": caja[1], "w": caja[2] - caja[0], "h": caja[3] - caja[1], "r": RADIO_PARTIDA if modo == "partida" else RADIO}
         fin = D; sons = []; extra = {}; lienzo_ini = f0
         ini = f0      # desde cuándo hace falta el presentador limpio (el blur cut empieza ANTES del corte)
@@ -88,11 +90,11 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             # La vuelta lleva además el ASENTAMIENTO (tira 31): desde el corte, ×1,245 → 1 en 76 f. "asienta": False lo quita.
             s, e, asi = min(k("sale"), max(f0 - 1, 0)), k("vuelve"), (k("asienta") if o.get("asienta", True) else 0); ini = f0 - s      # un vídeo que abre con el gráfico: sin desenfoque de ida
             kf = [[-1, {}], [s - 1, {"blur": tr["blur_sale"]}, "quad_in"], [s, {"blur": tr["blur_sale"], "op": 0}, "lineal"],
-                  [s + D - 1, {"op": 0, "blur": tr["blur_vuelve"]}], [s + D, {"op": 1, "blur": tr["blur_vuelve"]}, "lineal"], [s + D + e, {"blur": 0}, "decae"]]
+                  [s + D - 1, {"op": 0, "blur": tr["blur_vuelve"]}], [s + D, {"op": 1, "blur": tr["blur_vuelve"]}, "lineal"], [s + D + e, {"blur": 0}, "decae_lento"]]
             if asi: extra["asienta"] = [s + D, asi, tr["asienta_esc"]]
             fin = s + D + max(asi, e); lienzo_fin = D
             # golpe grave + whoosh en ≈40 % de las entradas de bloque (CG): suena 3 f DESPUÉS del corte, con el gráfico; la vuelta, muda
-            if o.get("whoosh", nb % 5 in (0, 2)): sons += [["whoosh-short", 0.30, 0], ["impact-bass-1", 0.16, round(3 * FPS / 30)]]
+            if o.get("whoosh", nb % 5 in (0, 2)): sons += [["whoosh-short", 0.42, 0], ["impact-bass-1", 0.23, round(3 * FPS / 30)]]      # +3 dB tras el banco: a la altura de la voz, como en la ref
         elif modo == "tarjeta":
             # Encogido (AT, tira 18): la MÁSCARA se cierra en 13 f ease-out expo y el plano, a ×1, se desliza para dejar la
             # cara centrada. Sin desenfoque, sin sombra. La vuelta es un CORTE SECO ("vuelta": "crece" → crece en 10 f).
@@ -108,21 +110,33 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             fin = a0 + D + m + 1; lienzo_ini = ini; lienzo_fin = fin; extra.update(encima=True, filo=True)
         else:   # gris
             l_ = k("lava"); kf = [[0, {}], [l_, {"gris": 1, "sat": 0}, "in_out"], [D - l_, {"gris": 1, "sat": 0}], [D, {}, "in_out"]]; lienzo_fin = D
+        # Un bloque pegado a la vuelta de un bloque «pantalla» (menos de lo que tarda en enfocar): el presentador entraba
+        # NÍTIDO de golpe y se encogía en el fotograma siguiente. Entra desenfocado como en cualquier vuelta y enfoca mientras se mueve.
+        ant = bloques[-1] if bloques else None
+        if ant and ant["modo"] == "pantalla" and modo != "pantalla" and 0 <= ini - ant["f1"] < k("vuelve"): extra["enfoca"] = [ant["f1"] - ini, tr["blur_vuelve"]]
+        # …y si aún se estaba asentando (×1,245 → 1), sigue asentándose dentro de su caja: sin esto, salto de escala al empezar el bloque
+        if ant and ant.get("asi") and modo != "pantalla" and 0 < ini - ant["f1"] < ant["asi"]: extra["asienta"] = [ant["f1"] - ini, ant["asi"], tr["asienta_esc"]]
         cara = cara_en(f0 + 2)
-        # la cara en el plano: centro (para centrarla en la tarjeta) y tope del pelo (punto fijo del asentamiento: 50 % / 16 % en CG)
+        # la cara en el plano: centro (para centrarla en la tarjeta) y LÍNEA DEL PELO (punto fijo del asentamiento: 50 % / 16 % en CG;
+        # centro de la cara − 0,61 × su ancho: con × 1 caía por encima de la cabeza, banco 2026-12-09)
         base = {"t": "m_base", "f0": ini, "f1": ini + fin, "kf": kf, "tema": tema, "ay": round(cara[1], 3) if cara else 0.38, "cx": round(cara[0], 3) if cara else 0.5,
-                "aye": round(max(0.04, cara[1] - cara[2] * 16 / 9), 3) if cara else 0.16, **extra}
+                "aye": round(max(0.04, cara[1] - cara[2] * 0.61 * 16 / 9), 3) if cara else 0.16, **extra}
         lienzo = None
         if modo != "gris":
             lienzo = {"t": "m_lienzo", "f0": lienzo_ini, "f1": lienzo_ini + lienzo_fin, "tema": tema, **({"sons": [[n_, g_, e_ + f0 - lienzo_ini] for n_, g_, e_ in sons]} if sons else {})}
             if modo == "pantalla": lienzo["bc"] = [0, D]
+            if modo == "partida" and o.get("panel", True): lienzo["panel"] = _zona_libre(modo, caja, lado); lienzo["panel_r"] = RADIO_PARTIDA      # la zona gráfica es una tarjeta (AS)
             items.append(lienzo)
         elif sons: base["sons"] = sons
         items.append(base)
         for b_ in bloques:      # dos bloques seguidos: el anterior acaba donde entra el nuevo (y sus piezas, con él)
             if b_["f0"] < ini < b_["f1"]:
                 print(f"AVISO MOTION: el bloque de {b_['f0'] / FPS:.1f} s duraba {(b_['f1'] - ini) / FPS:.1f} s más allá de la entrada del siguiente ({ini / FPS:.1f} s): se corta ahí"); b_["f1"] = ini
-        bloques.append({"ini": ini, "f0": f0, "f1": f0 + D, "tema": tema, "zona": _zona_libre(modo, caja, lado), "modo": modo, "lienzo": lienzo, "corte": modo == "pantalla" or (modo == "tarjeta" and o.get("vuelta") != "crece")})
+            b_["fin"] = min(b_["fin"], max(ini, b_["f0"]))
+        bloques.append({"ini": ini, "f0": f0, "f1": f0 + D, "tema": tema, "zona": _zona_libre(modo, caja, lado), "modo": modo, "lienzo": lienzo, "asi": asi if modo == "pantalla" else 0,
+                        # hasta cuándo se ve su lienzo (en la partida, hasta que el presentador acaba de volver por encima) y si las piezas se van CON el bloque
+                        # (corte de vuelta, o el presentador que crece o vuelve y las tapa): sin fundido propio y sin lienzo vacío al final
+                        "fin": ini + fin if modo == "partida" else f0 + D, "corte": modo != "gris", "nace": ini + round(0.7 * k("parte")) if modo == "partida" else f0})
         # un bloque que empieza mientras el anterior aún vuelve (asentamiento): la vuelta se corta en el bloque nuevo
         for prev in items[:-2] if modo != "gris" else items[:-1]:
             if prev["t"] in ("m_base", "m_lienzo") and prev["f0"] < ini < prev["f1"]: prev["f1"] = ini
@@ -132,23 +146,31 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         return F(x) if isinstance(x, (int, float)) else L.ancla(x) + 1 - f0 - F(antes)
 
     for a, seg, tipo, *op in MOTION:
-        o = dict(op[0]) if op else {}; f0 = L.ancla(a) + 1 - F(o.pop("antes", 0)); it = {"t": "m_" + tipo, "f0": f0, "f1": f0 + F(seg), "idioma": idioma}
+        o = dict(op[0]) if op else {}; f0 = L.ancla(a) + 1 - F(o.pop("antes", 0)); f1 = f0 + F(seg)
+        # palabra a palabra: la pieza empieza 3 f antes de su primera palabra (el adelanto de cada palabra), para que la primera también haga su entrada
+        ad = round(3 * FPS / 30) if tipo == "palabras" else 0
+        if ad and f0 - ad >= 0 and not any(f0 - ad < x <= f0 for b_ in bloques for x in (b_["f0"], b_["f1"], b_["fin"])): f0 -= ad
         b = next((b for b in reversed(bloques) if b["f0"] <= f0 < b["f1"]), None)
+        if b and f0 < b["nace"]: f0 = b["nace"]      # pantalla partida: nada nace mientras el presentador aún le pasa por encima (su entrada no se vería)
+        it = {"t": "m_" + tipo, "f0": f0, "f1": max(f1, f0 + 1), "idioma": idioma}
         if b:
-            it.update(tema=b["tema"], zona=b["zona"])
-            if it["f1"] > b["f1"]: print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s sigue {(it['f1'] - b['f1']) / FPS:.1f} s después de su bloque: se recorta al final del bloque"); it["f1"] = b["f1"]
+            it.update(tema=b["tema"], zona=list(b["zona"]))
+            if it["f1"] > b["fin"]: print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s sigue {(it['f1'] - b['fin']) / FPS:.1f} s después de su bloque: se recorta al final del bloque"); it["f1"] = b["fin"]
             if b["modo"] == "pantalla":      # blur cut: la pieza se desenfoca con el cuadro entero; si está al corte, entra y sale CON él, sin animación propia
                 it["bc"] = [b["f0"] - f0, b["f1"] - f0]
                 if f0 - b["f0"] <= 1: it["sin_entrada"] = True
-            if b["corte"] and it["f1"] >= b["f1"] - F(0.3): it["f1"] = b["f1"]; it["sin_salida"] = True      # la vuelta es un corte: se va con él
-            if tipo == "capitulo":           # AT M09: el número llega 27 f después del corte, mientras la cámara del lienzo panea 994 px en 42 f
-                it["num_en"] = round(27 * FPS / 30)
-                if b["lienzo"] and f0 - b["f0"] <= 1 and tema_rejilla(b["tema"]): b["lienzo"]["pan"] = [f0 - b["lienzo"]["f0"] + round(4 * FPS / 30), round(42 * FPS / 30), 994]
+            if b["corte"] and it["f1"] >= b["f1"] - F(0.3): it["f1"] = b["fin"]; it["sin_salida"] = True      # se va con el bloque: con el corte, o tapada por el presentador que vuelve
+            if tipo == "capitulo":           # AT M09: el número llega 27 f después del corte, mientras la cámara del lienzo panea 994 px en 42 f (en el lienzo sin rejilla, panea su brillo)
+                if b["modo"] == "pantalla" and b["lienzo"] and f0 - b["f0"] <= 1:
+                    it["num_en"] = round(27 * FPS / 30); b["lienzo"]["pan"] = [f0 - b["lienzo"]["f0"] + round(4 * FPS / 30), round(42 * FPS / 30), 994]
                 else: it["num_en"] = round(10 * FPS / 30)
+            if tipo == "sello" and b["tema"] in ("claro", "gris"): it["sobre_claro"] = True
         else:
             sig = min((b_["ini"] for b_ in bloques if b_["ini"] > f0), default=None)      # una pieza sobre el presentador se va antes de que él se aparte
             if sig is not None and it["f1"] > sig:
                 print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s seguía {(it['f1'] - sig) / FPS:.1f} s dentro del bloque siguiente: se recorta a su entrada"); it["f1"] = sig
+            vuelve = next((b_ for b_ in bloques if b_["f1"] <= f0 < b_["fin"]), None)
+            if vuelve: print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s entra mientras el presentador aún vuelve de la pantalla partida (le quedan {vuelve['fin'] - f0} fotogramas y pasa por encima): retrásala o acorta el bloque")
             cara = cara_en(f0 + 2); it["sobre"] = "presentador"
             if tipo == "capitulo": it["num_en"] = 0
             # MOTION_LADO = "izq" | "der" en plan.py: el lado de TODO lo que va sobre el presentador en este vídeo. El lado
@@ -162,6 +184,15 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             elif tipo not in ("palabras", "cta", "titular") and "zona" not in o and "x" not in o:
                 print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s va sobre el presentador y no hay cara detectada en ese plano: cae en el centro; pon \"zona\" o \"lado\" y míralo con ver.py")
             if tipo in ("rotulo", "palabras", "tecleo") and "lado" not in o and "lado" not in it: it["lado"] = "izq" if (not cara or cara[0] >= 0.5) else "der"      # junto a la cabeza, al lado contrario
+            if tipo == "pildoras" and "zona" not in o and "zona" in it: it["zona"][3] = 0.72      # las manos: con 0,9 la última fila las tocaba (banco 2026-12-09)
+            if tipo == "rotulo":      # el rótulo se queda a ≥ 148 px de la oreja (AT A02; en el banco quedó a 71): se limita su ancho
+                lado_ = o.get("lado") or it.get("lado") or "der"; mg = o.get("margen", 0.0625); tam_ = o.get("tam", 0.105)
+                if cara and "ancho" not in o:
+                    libre = (cara[0] - cara[2] / 2 if lado_ == "izq" else 1 - cara[0] - cara[2] / 2) - mg - 0.083      # 148 px + 12 px de oreja
+                    if libre >= 0.2: it["ancho"] = round(min(0.42, libre), 3)
+                larga = max((len(w) for w in str(o.get("texto", "")).replace("|", " ").split()), default=0) * 0.45 * tam_ * 9 / 16      # ancho de la palabra más larga en la letra condensada
+                if larga > o.get("ancho", it.get("ancho", 0.42)) + 0.005:
+                    print(f"AVISO MOTION: «rotulo» en {f0 / FPS:.1f} s: «{o.get('texto')}» mide ≈{larga * 100:.0f} % del ancho y solo hay {o.get('ancho', it.get('ancho', 0.42)) * 100:.0f} % hasta la cabeza: otra palabra clave más corta o pártela en dos líneas con «|»")
         # ---- datos que dependen de la línea de voz ----
         if tipo == "palabras":       # cada palabra, en el fotograma en que se dice (alineación del paso 1)
             from comun import buscar, norm
@@ -173,9 +204,14 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             for j, i in enumerate(range(i0, i1 + 1)):
                 if j and j % por == 0: ws.append([0, "|"])
                 ws.append([int(round(L.palabras[i]["o0"])) - f0, limpia(L.palabras[i]["w"])])
-            it["ws"] = ws; it["f1"] = max(it["f1"], int(round(L.palabras[i1]["o1"])) + F(0.5))
+            it["ws"] = ws
+            if not it.get("sin_salida"): it["f1"] = max(it["f1"], int(round(L.palabras[i1]["o1"])) + F(0.5))
         if "en" in o:                # filas de lista, iconos, píldoras, nodos, barras: en su palabra; las listas 0,9 s antes
-            it["en"] = [max(0, rel(x, f0, 0.9 if tipo == "lista" else 0)) for x in o.pop("en")]
+            # una lista que entra con el corte de su bloque: la primera fila llega ya subiendo (hasta 0,9 s antes del corte), como las demás antes de su palabra
+            suelo = -F(0.9) if tipo == "lista" and it.get("sin_entrada") else 0
+            it["en"] = [max(suelo, rel(x, f0, 0.9 if tipo == "lista" else 0)) for x in o.pop("en")]
+        if tipo == "iconos" and "tam" not in o and it.get("zona"):      # la fila entera cabe en su zona (paso 1,31 × diámetro); nunca más del 20,5 % del alto de la ref
+            n_ = max(1, len(o.get("iconos", []))); it["tam"] = round(min(0.205, 0.94 * (it["zona"][2] - it["zona"][0]) * 16 / 9 / (n_ * 1.31)), 4)
         for kk in ("zooms", "marcas"):
             if kk in o: it[kk] = [[rel(z[0], f0), *z[1:]] for z in o.pop(kk)]
         for kk in ("gana_en", "num_en", "empieza", "texto_en", "titulo_en", "etiqueta_en"):
@@ -192,18 +228,24 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         # ---- sonido (motion.md § 6): casi todo mudo; suena el cambio que lo pide ----
         sons = list(o.get("sons", []))
         if not o.get("mudo"):
-            if tipo == "capitulo": sons += [["whoosh-short", 0.26, -F(0.17)], ["ding", 0.30, max(0, it.get("num_en", 0) - round(5 * FPS / 30))]]     # AT (tira 17): whoosh de −5 f a +2 f del corte; golpe 5 f ANTES del número (corte + 22 f)
+            if tipo == "capitulo":     # AT (tira 17): whoosh con el pico en el corte; golpe SECO (≈2–3 f, no una campana) 5 f ANTES del número; otro whoosh en el corte de salida
+                sons += [["whoosh-short", 0.26, -F(0.1)], ["golpe-videojuego", 0.14, max(0, it.get("num_en", 0) - round(5 * FPS / 30)), max(2, round(3 * FPS / 30))]]      # grave y seco (88 % bajo 200 Hz), recortado a 3 f; no el subgrave de la entrada del bloque: sonando a la vez se cancelaban
+                if it.get("sin_salida"): sons.append(["whoosh-short", 0.22, it["f1"] - it["f0"] - F(0.1)])
             elif tipo == "sello": sons += [["whoosh-short", 0.22, -F(0.25)], ["impact-bass-1", 0.34, 3]]
             elif tipo == "slam": sons += [["impact-bass-2", 0.28, it.get("ent", 4)]]
-            elif tipo in ("lista", "iconos") and o.get("pops", tipo == "iconos"): sons += [["pop", 0.10, e] for e in it.get("en", [])]
+            elif tipo in ("lista", "iconos") and o.get("pops", tipo == "iconos"): sons += [["pop", 0.10, e] for e in it.get("en", []) if e >= 0]
             elif tipo == "tecleo":
                 n = len(str(it.get("texto", ""))); cps = it.get("cps", 22.2)
-                sons += [["typing", 0.12, max(0, it.get("empieza", 9) - 2), max(1, round(n / cps * FPS))]]      # YA (tira 10): el teclado empieza 2 f antes de la primera letra
+                sons += [["typing", 0.20, max(0, it.get("empieza", 9) - 2), max(1, round(n / cps * FPS))]]      # YA (tira 10): el teclado empieza 2 f antes de la primera letra
             elif tipo == "cifra" and any(s in f"{it.get('prefijo', '')}{it.get('sufijo', '')}" for s in ("€", "$", "£")):
                 sons += [["caja-registradora", 0.22, it.get("dur_f", 24)]]
         if sons: it["sons"] = sons
         items.append(it)
     for it in items: it["f1"] = min(it["f1"], getattr(L, "total", it["f1"]))      # nada sigue después del último fotograma del vídeo
+    for b in bloques:      # la tarjeta de la zona gráfica sobra si lo que va dentro ya trae su panel (captura, clip, comparación)
+        if b["lienzo"] and "panel" in b["lienzo"] and any(it["t"] in ("m_captura", "m_clip", "m_comparacion") and b["f0"] <= it["f0"] < b["fin"] for it in items): del b["lienzo"]["panel"], b["lienzo"]["panel_r"]
+    for it in items:       # un sello sobre una captura (casi siempre blanca) o un lienzo claro lleva relleno oscuro (Motion.tsx): el acento claro no se lee ahí
+        if it["t"] == "m_sello" and any(c_["t"] == "m_captura" and c_["f0"] < it["f1"] and c_["f1"] > it["f0"] for c_ in items): it["sobre_claro"] = True
     # ---- dos piezas nunca comparten zona a la vez (como en la base: «nunca se renderiza con un solape») ----
     # Las que se colocan en el centro de su zona; rótulo, palabras, sello, titular y CTA tienen su propio sitio (x, y, lado).
     centro = {"m_lista", "m_cifra", "m_captura", "m_clip", "m_iconos", "m_tecleo", "m_capitulo", "m_slam", "m_pildoras", "m_comparacion", "m_diagrama", "m_barras"}
@@ -218,8 +260,6 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
     if pis: raise SystemExit("Dos piezas motion se pisan: acorta la primera, retrasa la segunda o dale a una su \"zona\" [x0, y0, x1, y1]. Nunca se renderiza con un solape.")
     return items
 
-
-def tema_rejilla(tema): return tema == "claro"      # los temas de Motion.tsx con rejilla (en ellos se ve el paneo)
 
 
 def fuentes_base(items, tramos, slug):
