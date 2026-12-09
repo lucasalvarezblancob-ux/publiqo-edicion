@@ -1,0 +1,6856 @@
+{
+ "video": {
+  "archivo": "refs/estudio/matt-penny-applied-ai/2026-10-15_claude-three-js-premium-3d-motion-graphics.mp4",
+  "creador": "matt-penny",
+  "canal": "Matt Penny | Applied AI",
+  "url": "https://www.youtube.com/watch?v=CCUSpJkAfgU",
+  "titulo": "Claude + Three.js = Premium 3D Motion Graphics",
+  "duracion": "12:19 (739,33 s)",
+  "publicado": "2026-10-15",
+  "estilo": "motion",
+  "tipo": "estudio",
+  "idioma": "en",
+  "resolucion": "1920×1080, 30 fps (1 f = 0,0333 s)",
+  "material_analizado": "transcripcion, cortes, audio, sonoridad, sfx + hojas min/intro/intro_fot/final/sfx; detalle/: 12 tramos a 0,1 s (tramo_01…12), 41 tiras a 1 f (a01–a05, b01–b14, c01–c22), 70+ fotogramas 1080p (f1080/), caras YuNet cada 0,2 s (caras.json), palabras con tiempo (palabras.json), espectrogramas (espec_*.png); rotulos/ con fuente_rotulo.py en 9 tipos de texto",
+  "advertencia": "el vídeo trata de cómo hacer estos gráficos con Claude + Three.js y él dice (8:33) que los motion graphics del propio vídeo están hechos con ese proceso"
+ },
+ "resumen": [
+  "Matt Penny, a cámara en su salón, enseña a hacer motion graphics 3D «premium» pidiéndoselos a Claude (Opus 5.5) en Three.js, y el propio vídeo está montado con gráficos hechos así.",
+  "Abre sin presentador: cabecera cinética palabra a palabra, un contador $1,000→$8,000 y una rejilla 2×2 de sus demos, todo en 8,8 s.",
+  "Los primeros 47 s son la intro más densa: 12 cortes, 19 efectos de sonido confirmados, música ambiental, subtítulos palabra a palabra con cajas moradas y un índice «In this video» animado.",
+  "Después el vídeo cambia de régimen: el 59 % del tiempo es una pantalla partida (panel 16:9 de 1290×727 a la izquierda + tarjeta del presentador 474×727 a la derecha) sobre un lienzo claro cuadriculado.",
+  "Muestra 5 demos de 15 s (habit tracker en cristal, LLM en metal líquido, RAG en arcilla, red neuronal en papel, globo holográfico) y tras cada uno el texto real del prompt en un documento «THE PROMPT».",
+  "Entre demos explica con escenas propias: título con eyebrow, objeto 3D morado que gira, tarjetas que entran de cristal esmerilado a sólido, contadores, tachados y losas 3D que se apilan.",
+  "El sistema gráfico es de una sola marca: lienzo #FBFAFD con cuadrícula de 48 px, morado #7E49F5, tinta #0B0A18, grotesca pesada apretada y eyebrows en mayúsculas espaciadas.",
+  "Desde 0:55 no hay música ni ningún efecto de sonido: solo voz (−13,1 LUFS); el ritmo lo ponen los elementos que entran sincronizados a la palabra (±150 ms).",
+  "Cierra con 50 s de presentador solo (CTA a su Mastermind) sin pantalla final."
+ ],
+ "contexto": {
+  "quien": "Matt Penny (canal «Matt Penny | Applied AI»), creador de tutoriales de IA aplicada a vídeo; vende una comunidad («Applied AI Mastermind»).",
+  "donde": "en su salón: sofá gris con cojín rojo-marrón y ventana con persiana detrás, luz natural suave lateral; camiseta oscura; plano medio fijo.",
+  "objetivo": "convencer de que con Claude + Three.js cualquiera hace motion graphics 3D de estudio casi gratis, y dar los trucos de prompt.",
+  "tono": "didáctico, entusiasta y cercano; sin humor; muy pulido visualmente.",
+  "gancho_5s": "«Design studios usually charge thousands of dollars for motion graphics like these» + contador que sube a $8,000 + rejilla de 4 demos a los 2,5 s.",
+  "gancho_30s": "«Now you can make them yourself in just minutes… it's just code… virtually free»: tachado de After Effects / programar / diseño, Claude + Three.js, «your only job is describe what you want».",
+  "preguntas_abiertas": [
+   "¿Cómo funciona? (se cierra 3:30–4:10 con el pipeline)",
+   "¿Cuánto cuesta? (6:02–7:51: 5¢ por vídeo)",
+   "¿Para qué sirve? (8:22–9:27)",
+   "¿Qué hay que poner en el prompt? (9:48–11:27, checklist)"
+  ],
+  "giros": [
+   "0:36 índice de 5 puntos que promete todo el vídeo",
+   "6:29 tacha el precio de API: con suscripción ≈ 5¢",
+   "7:16 comparación con Seedance: 30× más barato",
+   "8:33 revela que los gráficos del propio vídeo están hechos así"
+  ],
+  "recompensas": [
+   "5 demos completos con su prompt legible en pantalla (pausables)",
+   "cifras concretas (37.000 tokens, $20/M, 74¢, 5¢, 400 vídeos/semana)",
+   "checklist final de 5 puntos"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 5,
+   "motivo": "intro: 12 cortes en 47 s, 19 sfx, música, subtítulos, índice animado"
+  },
+  {
+   "minuto": 1,
+   "nivel": 3,
+   "motivo": "demo 1 + documento del prompt + escena glassmorphic; ya sin música"
+  },
+  {
+   "minuto": 2,
+   "nivel": 3,
+   "motivo": "dolly de cámara 3D, tarjetas de modelo sobre el presentador, demo vertical 2"
+  },
+  {
+   "minuto": 3,
+   "nivel": 3,
+   "motivo": "«It's all code.», pipeline con contador 0→60"
+  },
+  {
+   "minuto": 4,
+   "nivel": 3,
+   "motivo": "nudo toroidal, tiles de shaders"
+  },
+  {
+   "minuto": 5,
+   "nivel": 2,
+   "motivo": "autopromoción Mastermind, demo RAG"
+  },
+  {
+   "minuto": 6,
+   "nivel": 4,
+   "motivo": "costes: columna de cifras, contador 74¢, banner, tachado, losas 3D"
+  },
+  {
+   "minuto": 7,
+   "nivel": 3,
+   "motivo": "Seedance ×15 apilado, chips de edición, demo 4"
+  },
+  {
+   "minuto": 8,
+   "nivel": 3,
+   "motivo": "rejilla de casos de uso con tile activo"
+  },
+  {
+   "minuto": 9,
+   "nivel": 3,
+   "motivo": "demo globo, comparación específico/abierto"
+  },
+  {
+   "minuto": 10,
+   "nivel": 2,
+   "motivo": "checklist de 5 filas, una cada ≈ 10–15 s"
+  },
+  {
+   "minuto": 11,
+   "nivel": 1,
+   "motivo": "presentador solo 50 s, CTA y despedida"
+  },
+  {
+   "minuto": 12,
+   "nivel": 1,
+   "motivo": "final sin pantalla final"
+  }
+ ],
+ "ritmo_informacion": "Intro: un elemento nuevo cada ≈ 0,7 s (0–47 s). Cuerpo: elemento nuevo (texto, tarjeta, fila, tile, cifra) cada ≈ 3 s en costes, ≈ 7 s en casos de uso, ≈ 6,5–15 s en el checklist; los demos cambian de escena interna cada ≈ 3 s. No se recorta nada visible (un solo plano largo de cámara con jump cuts escasos: 36 cortes en total).",
+ "estructura": [
+  {
+   "desde": "00:00.00",
+   "hasta": "00:08.83",
+   "parte": "cold open gráfico",
+   "que_pasa": "cabecera cinética + contador $8,000 + rejilla 2×2 de demos"
+  },
+  {
+   "desde": "00:08.83",
+   "hasta": "00:47.23",
+   "parte": "gancho y promesa",
+   "que_pasa": "presentador con subtítulos y gráficos intercalados; índice «In this video»; «Let's go» 46.8"
+  },
+  {
+   "desde": "00:47.23",
+   "hasta": "01:40.47",
+   "parte": "demo 1 + prompt",
+   "que_pasa": "demo Idea→App en pantalla partida; documento del prompt con píldoras; zoom a «in Three.js»"
+  },
+  {
+   "desde": "01:40.47",
+   "hasta": "02:50.93",
+   "parte": "claves del prompt",
+   "que_pasa": "Glassmorphic, Camera movement, elegir modelo (tarjetas sobre presentador)"
+  },
+  {
+   "desde": "02:50.93",
+   "hasta": "03:30.00",
+   "parte": "demo 2",
+   "que_pasa": "vertical metal líquido"
+  },
+  {
+   "desde": "03:30.00",
+   "hasta": "05:08.00",
+   "parte": "cómo funciona",
+   "que_pasa": "HyperFrames/Remotion, «It's all code.», pipeline, Three.js, shaders"
+  },
+  {
+   "desde": "05:08.00",
+   "hasta": "05:39.03",
+   "parte": "autopromoción",
+   "que_pasa": "Applied AI Mastermind (píldoras + tiles)"
+  },
+  {
+   "desde": "05:39.03",
+   "hasta": "06:02.40",
+   "parte": "demo 3",
+   "que_pasa": "RAG en arcilla + prompt"
+  },
+  {
+   "desde": "06:02.40",
+   "hasta": "07:52.00",
+   "parte": "coste",
+   "que_pasa": "cifras, contador, tachado, banner, losas, Seedance, chips"
+  },
+  {
+   "desde": "07:52.00",
+   "hasta": "08:22.00",
+   "parte": "demo 4",
+   "que_pasa": "red neuronal en papel"
+  },
+  {
+   "desde": "08:22.00",
+   "hasta": "09:28.00",
+   "parte": "usos",
+   "que_pasa": "rejilla de casos de uso"
+  },
+  {
+   "desde": "09:28.00",
+   "hasta": "09:48.13",
+   "parte": "demo 5",
+   "que_pasa": "globo + prompt"
+  },
+  {
+   "desde": "09:48.13",
+   "hasta": "11:28.87",
+   "parte": "consejos",
+   "que_pasa": "específico vs abierto; checklist de 5"
+  },
+  {
+   "desde": "11:28.87",
+   "hasta": "12:19.33",
+   "parte": "cierre",
+   "que_pasa": "presentador solo: resumen, CTA Mastermind, «Goodbye»"
+  }
+ ],
+ "intro": {
+  "duracion_s": 47.23,
+  "orden": [
+   "cold open gráfico (cabecera + contador) 0–2,4 s",
+   "rejilla de demos 2,5–8,8 s",
+   "presentador con subtítulos 8,8–10,2",
+   "Antes/Después 10,2–13,4",
+   "presentador + subtítulos + iconos tachados 13,4–25,1",
+   "Claude + Three.js 25,1–28,4",
+   "barra de prompt sobre presentador 28,5–31,9",
+   "ojos + suscripción y rejilla 2 32,0–36,0",
+   "presentador reencuadrado + índice 36,1–46,7",
+   "«Let's go» 46,7–47,2",
+   "sin título ni logo"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 74,
+    "t": "00:00.00–00:02.47",
+    "que_se_ve": "lienzo cuadriculado, «Design studios used to charge» palabra a palabra, cifra $1,000→$8,000",
+    "origen": "gráfico propio",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "cabecera cinética (A01)",
+    "motion_graphic": "A01",
+    "sfx": "tic de contador tonal 1,6–3,1 s",
+    "musica": "pad ambiental entra a 0:00",
+    "voz": "Design studios usually charge thousands of dollars"
+   },
+   {
+    "f0": 75,
+    "f1": 264,
+    "t": "00:02.50–00:08.80",
+    "que_se_ve": "rejilla 2×2 con 4 demos; subtítulo abajo «Now you can make them yourself in just minutes» / «using [Claude] and [Three.js]»",
+    "origen": "sus demos",
+    "camara": "fija",
+    "zoom_velocidad": "tarjetas 0,93→1 en 10 f",
+    "texto": "subtítulo palabra a palabra con cajas moradas",
+    "motion_graphic": "A03, A07, A08",
+    "sfx": "2,55 pop; 6,93 pop (Claude)",
+    "musica": "pad",
+    "voz": "…for motion graphics like these. Now you can make them yourself in just minutes using Claude and Three.js"
+   },
+   {
+    "f0": 265,
+    "f1": 305,
+    "t": "00:08.83–00:10.17",
+    "que_se_ve": "primer plano del presentador",
+    "origen": "cámara",
+    "camara": "fija",
+    "zoom_velocidad": "empuje 1,0→1,157 en 36 f acelerando",
+    "texto": "subtítulo blanco palabra a palabra",
+    "motion_graphic": "A15",
+    "sfx": null,
+    "musica": "pad",
+    "voz": "and it can take your motion graphics from"
+   },
+   {
+    "f0": 306,
+    "f1": 401,
+    "t": "00:10.20–00:13.37",
+    "que_se_ve": "Antes / Después",
+    "origen": "gráfico propio",
+    "camara": "page zoom 0,5→1 en 4 f",
+    "zoom_velocidad": "—",
+    "texto": "etiquetas Before / After — real 3D + shaders",
+    "motion_graphic": "A04, A06",
+    "sfx": "10,43 y 11,55 pop",
+    "musica": "pad",
+    "voz": "looking good to looking great"
+   },
+   {
+    "f0": 402,
+    "f1": 752,
+    "t": "00:13.40–00:25.07",
+    "que_se_ve": "presentador (×1,18 → zoom-out a 1,0 en f540–f546 → punch-in ×1,15 en f690); fila de iconos tachados f573–f707",
+    "origen": "cámara",
+    "camara": "fija",
+    "zoom_velocidad": "zoom-out 6 f; punch-in en corte",
+    "texto": "subtítulos con cajas «just code.», «image models», «AI video models», «free»; píldora «YOU DON'T NEED»",
+    "motion_graphic": "A07, A08, A09, A15",
+    "sfx": "24,33 pop (free)",
+    "musica": "pad",
+    "voz": "All of what you're seeing here is just code… Plus it is virtually free as well."
+   },
+   {
+    "f0": 753,
+    "f1": 853,
+    "t": "00:25.10–00:28.43",
+    "que_se_ve": "Claude + Three.js",
+    "origen": "gráfico propio",
+    "camara": "page zoom",
+    "zoom_velocidad": "—",
+    "texto": "etiquetas moradas, código que se escribe 80 cps",
+    "motion_graphic": "A04, A10, A11, A21",
+    "sfx": "25,38 y 26,40 pop",
+    "musica": "pad",
+    "voz": "Claude handles the code, Three.js handles the 3D effects"
+   },
+   {
+    "f0": 854,
+    "f1": 958,
+    "t": "00:28.47–00:31.93",
+    "que_se_ve": "presentador con barra de prompt abajo",
+    "origen": "cámara + gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "«YOUR ONLY JOB» + prompt que se escribe 30 cps",
+    "motion_graphic": "A12, A36",
+    "sfx": "28,70 swish; 30,35 pop",
+    "musica": "pad",
+    "voz": "so your only job is describe what it is that you want"
+   },
+   {
+    "f0": 959,
+    "f1": 1080,
+    "t": "00:31.97–00:36.03",
+    "que_se_ve": "👀 + «An AI subscription»; rejilla 2 de demos (f1020–f1029, stagger 3 f)",
+    "origen": "gráfico propio",
+    "camara": "page zoom",
+    "zoom_velocidad": "—",
+    "texto": "tarjeta morada",
+    "motion_graphic": "A13, A03",
+    "sfx": "32,20 y 34,08 pop",
+    "musica": "pad",
+    "voz": "So as long as you've got eyes and AI subscription, you can create motion graphics just like these"
+   },
+   {
+    "f0": 1081,
+    "f1": 1401,
+    "t": "00:36.07–00:46.70",
+    "que_se_ve": "presentador reencuadrado ×1,25 a la izquierda + tarjeta «In this video» con 5 filas",
+    "origen": "cámara + gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "reencuadre en corte",
+    "texto": "índice",
+    "motion_graphic": "A14, A15, A36",
+    "sfx": "36,30; 38,62; 38,80; 39,88",
+    "musica": "pad",
+    "voz": "So in this video, let me show you what's possible… testing this process"
+   },
+   {
+    "f0": 1402,
+    "f1": 1416,
+    "t": "00:46.73–00:47.20",
+    "que_se_ve": "presentador plano abierto",
+    "origen": "cámara",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": null,
+    "motion_graphic": null,
+    "sfx": null,
+    "musica": "pad (cae 53–56 s)",
+    "voz": "Let's go."
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "no hay título ni logo; la «cabecera» es A01 (palabras que se entintan + contador) y el índice A14 hace de promesa",
+   "fuente": "grotesca pesada (Inter Tight 800 / Outfit 700)",
+   "color": "#0B0A18 + #7E49F5",
+   "duracion_f": 73,
+   "sonido": "tic tonal de contador"
+  },
+  "primer_plano_hablando_s": 8.83,
+  "primer_plano_frase": "«and it can take your motion graphics from looking good…» (9.0 s)"
+ },
+ "motion_graphics": "ver catalogo_animaciones (41 tipos: 36 de la edición + 5 demos del tutorial)",
+ "catalogo_animaciones": [
+  {
+   "id": "A01",
+   "nombre": "Cabecera cinética palabra a palabra + cifra",
+   "origen": "edición de su vídeo",
+   "que_es": "Primera imagen del vídeo: sobre el lienzo claro cuadriculado, una línea pequeña centrada «Design studios used to charge» se escribe palabra a palabra siguiendo la voz y debajo aparece una cifra gigante que cuenta $1,000 → $8,000.",
+   "capas_atras_adelante": [
+    "lienzo #FBFAFD con cuadrícula de 48 px (líneas 1 px #E8E7EA)",
+    "línea de cabecera (tinta #0B0A18)",
+    "cifra gigante con degradado morado y glow"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "1.ª palabra «Design» pasa de gris claro a tinta en 3–4 f y sube ≈ 2 px",
+      "x_px": 417,
+      "y_px": 259,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 12,
+      "que_cambia": "«studios» igual; cada palabra entra 0–70 ms después de decirla; las palabras ya ocupan su sitio final (línea centrada, no se recoloca)",
+      "x_px": null,
+      "y_px": 259,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 48,
+      "que_cambia": "cifra «$1,000» aparece con opacidad 0,35",
+      "x_px": 470,
+      "y_px": 388,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.35,
+      "blur_px": 0
+     },
+     {
+      "f": 50,
+      "que_cambia": "cifra a opacidad 1 (f48–f50)",
+      "x_px": 470,
+      "y_px": 388,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1.0,
+      "blur_px": 0
+     },
+     {
+      "f": 65,
+      "que_cambia": "cuenta 1000, 2000, 2800, 3600, 4300, 4900, 5400, 5900, 6300, 6700, 7000, 7200, 7400, 7600, 7700, 7800, 7900, 8000 (f48→f65, redondeo a 100)",
+      "x_px": 470,
+      "y_px": 388,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1.0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      65,
+      70
+     ],
+     "movimiento": "quieta 5 f"
+    },
+    "salida": [
+     {
+      "f": 70,
+      "que_cambia": "cabecera y cifra se funden juntas al fondo",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 73,
+      "que_cambia": "fuera; f75 entra la rejilla A03",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "palabras: ease-out 3–4 f; cifra: ease-out ≈ Easing.out(Easing.poly(2.2)) en 17 f; salida lineal 3 f",
+   "stagger_f": "palabra a palabra al ritmo de la voz (≈ 6–10 f entre palabras)",
+   "parallax_camara": "ninguno (plano 2D)",
+   "tamano_pct_alto": {
+    "cabecera": 6.8,
+    "cifra": 27.3
+   },
+   "posicion": "cabecera: centrada, caja de texto x 417–1506, y 259–332 (24 % del alto); cifra: centrada x 470–1459, y 388–683 (36–63 %)",
+   "colores_hex": [
+    "#FBFAFD",
+    "#E8E7EA",
+    "#0B0A18",
+    "#7E49F5",
+    "#9D7AFB"
+   ],
+   "degradados": "cifra con degradado vertical morado (#743CE5 → #9D7AFB) y halo morado suave debajo",
+   "sombra": "glow morado difuso bajo la cifra (≈ 40 px)",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "sí, en la cifra",
+   "grano": null,
+   "fuente": {
+    "cabecera": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    },
+    "cifra": {
+     "top3": [
+      [
+       "Luckiest Guy",
+       0.441
+      ],
+      [
+       "Outfit 900",
+       0.413
+      ],
+      [
+       "Bricolage Grotesque 800",
+       0.405
+      ]
+     ],
+     "peso": "800–900",
+     "tracking": "≈ −0,04 em",
+     "mayusculas": false,
+     "juicio": "Luckiest Guy es un falso positivo (no es redondeada): grotesca negra con cifras tabulares, tipo Outfit 900 / Inter Tight 900"
+    }
+   },
+   "fondo": "lienzo liso cuadriculado",
+   "disparador": {
+    "palabra": "cada palabra dicha («Design» 0:00.00, «studios» 0:00.40); la cifra en «thousands» (1.4 s ≈ f42) → entra f48 (+200 ms)",
+    "adelanto_ms": 200
+   },
+   "sonido": {
+    "tipo": "tic de contador tonal modulado (rayas horizontales repetidas)",
+    "f": 48,
+    "confirmado_en": "sfx_hoja_00 (≈ 1,6–3,1 s) + espectrograma espec_all.jpg"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:00.00",
+    "00:01.60",
+    "00:02.17"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:00.00",
+    "fin": "00:02.50",
+    "por_que": "única aparición; contiene palabra a palabra + contador + fundido de salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CabeceraContador words={[{t:0,text:'Design'},…]} from={1000} to={8000} />",
+    "props": {
+     "palabras": "array con el fotograma de cada palabra (de la transcripción, +0–2 f)",
+     "prefijo": "$",
+     "paso_redondeo": 100,
+     "color_inactivo": "#C9C7D3",
+     "color_activo": "#0B0A18"
+    },
+    "duraciones_f": {
+     "palabra": 4,
+     "contador": 17,
+     "permanencia": 5,
+     "salida": 3
+    },
+    "curva": "palabra: interpolate(f,[w,w+4],[0,1],{easing: Easing.out(Easing.cubic)}) para color y translateY 2→0; cifra: interpolate(f,[48,65],[1000,8000],{easing: Easing.out(Easing.poly(2.2))}) redondeado a 100",
+    "sonido": "tic tonal mientras cuenta (f48–f65)",
+    "de_donde_salen_iconos_logos_imagenes": "solo tipografía"
+   }
+  },
+  {
+   "id": "A02",
+   "nombre": "Contador de cifra",
+   "origen": "edición de su vídeo",
+   "que_es": "Número que cuenta hasta el dato que se dice: dinero, céntimos, capturas por segundo, vídeos por semana.",
+   "capas_atras_adelante": [
+    "lienzo o panel blanco",
+    "cifra (tinta o degradado morado)",
+    "etiqueta gris pequeña en mayúsculas a la derecha (p. ej. «API PRICE»)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "aparece con el primer valor (opacidad 0,35 → 1 en 2 f en la intro; directo a 1 en el resto)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": "0.35→1",
+      "blur_px": 0
+     },
+     {
+      "f": 17,
+      "que_cambia": "llega al valor final (intro: 17 f; 74¢: 15¢→37¢→52¢→63¢→69¢→73¢→74¢ en 6:23.60–6:24.30 = 21 f; 0→60 capturas: ≈ 2 por fotograma)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "hasta que cambia la escena",
+     "movimiento": "ninguno"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "sale con la escena (fundido 3–6 f) o queda tachada (A28)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out (Easing.out(Easing.poly(2.2)) medido en la intro); 0→60 casi lineal",
+   "stagger_f": null,
+   "parallax_camara": "ninguno",
+   "tamano_pct_alto": {
+    "intro": 27.3,
+    "columna_coste": "≈ 3,5 (cap ≈ 38 px)"
+   },
+   "posicion": "intro centrada; en coste, columna derecha del panel; 0→60 bajo el navegador del pipeline",
+   "colores_hex": [
+    "#0B0A18",
+    "#7E49F5",
+    "#878599"
+   ],
+   "degradados": "la de la intro con degradado morado",
+   "sombra": "glow morado en la de la intro",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "intro sí",
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Luckiest Guy",
+      0.441
+     ],
+     [
+      "Outfit 900",
+      0.413
+     ],
+     [
+      "Bricolage Grotesque 800",
+      0.405
+     ]
+    ],
+    "peso": "800–900",
+    "tracking": "≈ −0,04 em",
+    "mayusculas": false,
+    "juicio": "Luckiest Guy es un falso positivo (no es redondeada): grotesca negra con cifras tabulares, tipo Outfit 900 / Inter Tight 900"
+   },
+   "fondo": "lienzo liso o panel blanco",
+   "disparador": {
+    "palabra": "la cifra dicha: «74» 6:24.00 → el contador arranca 6:23.60 y llega a 74¢ en 6:24.30 (acaba +300 ms); «60» 4:03.80 → arranca 4:01.90 (f7257) y llega con la palabra",
+    "adelanto_ms": -400
+   },
+   "sonido": {
+    "tipo": "tic tonal solo en la intro",
+    "f": 48,
+    "confirmado_en": "sfx_hoja_00; en el resto, sin efecto"
+   },
+   "apariciones": 5,
+   "por_minuto": 0.41,
+   "ejemplos": [
+    "00:01.60",
+    "04:01.90",
+    "06:23.60"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:22.00",
+    "fin": "06:25.00",
+    "por_que": "contador 15¢→74¢ junto a la columna de cifras, con el demo RAG en bucle al lado"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Contador from to startF durF prefix suffix redondeo />",
+    "props": {
+     "redondeo": "100 en $1,000–8,000; 1 en ¢",
+     "tabularNums": true,
+     "etiqueta": "mayúsculas 0,15 em gris #878599"
+    },
+    "duraciones_f": {
+     "intro": 17,
+     "centimos": 21,
+     "capturas_0_60": 30
+    },
+    "curva": "interpolate(f,[0,dur],[from,to],{easing: Easing.out(Easing.poly(2.2))})",
+    "sonido": "ninguno fuera de la intro",
+    "de_donde_salen_iconos_logos_imagenes": "tipografía"
+   }
+  },
+  {
+   "id": "A03",
+   "nombre": "Rejilla 2×2 de clips con entrada escalonada",
+   "origen": "edición de su vídeo",
+   "que_es": "Cuatro tarjetas 16:9 con los demos (vídeos) entran en escalera desde sus esquinas exteriores formando una rejilla 2×2 que llena casi toda la pantalla; abajo, subtítulo grande.",
+   "capas_atras_adelante": [
+    "lienzo cuadriculado",
+    "4 tarjetas de vídeo con radio y sombra",
+    "subtítulo en tinta abajo (A07)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 75,
+      "que_cambia": "tarjeta arriba-izq.: opacidad 0→1, escala 0,93→1, desliza ≈ 37 px desde su esquina exterior",
+      "x_px": 203,
+      "y_px": 48,
+      "escala": "0.93→1",
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 77,
+      "que_cambia": "arriba-der. igual (x 977–1716)",
+      "x_px": 977,
+      "y_px": 48,
+      "escala": "0.93→1",
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 79,
+      "que_cambia": "abajo-izq. (y 496–911)",
+      "x_px": 203,
+      "y_px": 496,
+      "escala": "0.93→1",
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 81,
+      "que_cambia": "abajo-der.; cada una tarda ≈ 9–10 f en asentarse",
+      "x_px": 977,
+      "y_px": 496,
+      "escala": "0.93→1",
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      91,
+      258
+     ],
+     "movimiento": "las tarjetas quietas; dentro se reproducen los demos; en la 2.ª rejilla (0:34) algunas con inclinación 3D leve"
+    },
+    "salida": [
+     {
+      "f": 258,
+      "que_cambia": "toda la composición se funde al lienzo",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 264,
+      "que_cambia": "lienzo vacío; f265 corte seco al presentador",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out sin rebote (≈ 10 f)",
+   "stagger_f": 2,
+   "parallax_camara": "no (2.ª rejilla: inclinación ±3–5° por tarjeta, sin cámara)",
+   "tamano_pct_alto": 38.9,
+   "posicion": "tarjetas 738×420 px; columnas x 203–940 y 977–1716, filas y 48–468 y 496–911; hueco 37 px; subtítulo y 963–1008",
+   "colores_hex": [
+    "#FBFAFD",
+    "#E8E7EA",
+    "#FFFFFF"
+   ],
+   "degradados": null,
+   "sombra": "sombra suave difusa ≈ 30–40 px",
+   "borde": null,
+   "radio_esquina_px": "≈ 20",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Lexend 600",
+      0.173
+     ],
+     [
+      "Montserrat 600",
+      null
+     ],
+     [
+      "Work Sans 600",
+      null
+     ]
+    ],
+    "peso": "600–700",
+    "tracking": "0",
+    "mayusculas": false,
+    "juicio": "misma familia que el cuerpo, en blanco sobre el presentador y en tinta #0B0A18 sobre el lienzo"
+   },
+   "fondo": "lienzo cuadriculado",
+   "disparador": {
+    "palabra": "«these» (0:03.70) cierra la frase; la rejilla entra antes, en «dollars» (2.2 s) → f75 = 2.50 s",
+    "adelanto_ms": 300
+   },
+   "sonido": {
+    "tipo": "golpe corto ancho (pop/swish)",
+    "f": 76,
+    "confirmado_en": "sfx.json 2.55 s + sfx_hoja_00"
+   },
+   "apariciones": 2,
+   "por_minuto": 0.16,
+   "ejemplos": [
+    "00:02.50",
+    "00:34.00",
+    "00:34.97"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:02.40",
+    "fin": "00:08.83",
+    "por_que": "entrada y salida completas, stagger 2 f limpio"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RejillaClips clips={[…4]} stagger={2} />",
+    "props": {
+     "cardW": 738,
+     "cardH": 420,
+     "gap": 37,
+     "origen_x": "203",
+     "origen_y": "48",
+     "desplazamiento_px": 37,
+     "escala_inicial": 0.93
+    },
+    "duraciones_f": {
+     "entrada_tarjeta": 10,
+     "stagger": 2,
+     "salida": 6
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic) (opacidad, escala y translate a la vez)",
+    "sonido": "un pop/swish corto al entrar la primera",
+    "de_donde_salen_iconos_logos_imagenes": "renders de sus propios demos Three.js"
+   }
+  },
+  {
+   "id": "A04",
+   "nombre": "Transición «página que se acerca» (presentador → gráfico)",
+   "origen": "edición de su vídeo",
+   "que_es": "Corte seco del presentador a un lienzo blanco en el que toda la página cuadriculada con su contenido escala de ≈ 0,5 a 1 en 3–4 f, como si la cámara se acercara a una hoja; luego el primer elemento sigue entrando.",
+   "capas_atras_adelante": [
+    "lienzo cuadriculado escalando",
+    "contenido de la escena"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 306,
+      "que_cambia": "corte a blanco; la página empieza a escala ≈ 0,5",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 0.5,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 309,
+      "que_cambia": "página a escala 1",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 310,
+      "que_cambia": "1.er elemento (tarjeta «Before») entra con opacidad 0,3 → 1 en ≈ 10 f y deriva +20–32 px a la derecha (cx 498→530, f310–f320)",
+      "x_px": 498,
+      "y_px": 483,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": "0.3→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "toda la escena",
+     "movimiento": "deriva lenta del contenido +20–32 px"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "sale con A05 (fundido de escena 5–6 f) o corte seco al presentador",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "golpe rápido ease-out (3–4 f) + deriva ease-out 10 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#FBFAFD",
+    "#E8E7EA"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": null,
+   "fondo": "lienzo cuadriculado",
+   "disparador": {
+    "palabra": "inicio de frase nueva: «from looking good» (10.2 s ≈ «looking» 10.2); «Claude handles» 25.2 → f753 (−100 ms)",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": "swish/pop corto",
+    "f": 313,
+    "confirmado_en": "sfx.json 10.43 y 25.38 (+0,2–0,3 s tras el corte, con el 1.er elemento)"
+   },
+   "apariciones": 3,
+   "por_minuto": 0.24,
+   "ejemplos": [
+    "00:10.20",
+    "00:25.10",
+    "00:31.97"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:10.10",
+    "fin": "00:11.00",
+    "por_que": "se ve la página escalar y la tarjeta Before derivar"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<EntradaPagina>{escena}</EntradaPagina>",
+    "props": {
+     "escala_inicial": 0.5,
+     "dur_f": 4,
+     "deriva_px": 24
+    },
+    "duraciones_f": {
+     "escala": 4,
+     "deriva": 10
+    },
+    "curva": "interpolate(f,[0,4],[0.5,1],{easing: Easing.out(Easing.cubic)})",
+    "sonido": "swish corto en el 1.er elemento (+7 f)",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A05",
+   "nombre": "Salida por fundido de escena entera",
+   "origen": "edición de su vídeo",
+   "que_es": "Cómo se va casi todo gráfico: la escena completa (y en la pantalla partida también la tarjeta del presentador) se funde al lienzo en 4–7 f; luego corte seco o aparece de golpe el eyebrow de la siguiente escena.",
+   "capas_atras_adelante": [
+    "escena saliente",
+    "lienzo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "escena a opacidad 1",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": null,
+     "movimiento": null
+    },
+    "salida": [
+     {
+      "f": 847,
+      "que_cambia": "escena Claude+Three.js empieza a fundirse",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 852,
+      "que_cambia": "lienzo vacío",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     },
+     {
+      "f": 11159,
+      "que_cambia": "pantalla partida entera (panel + presentador) fundida f11159–f11163",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "lineal o ease-in, 4–7 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": null,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#FBFAFD"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": null,
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "final de frase (los últimos 3–6 f de la frase)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "sin efecto propio; el swish cae en lo que entra"
+   },
+   "apariciones": 16,
+   "por_minuto": 1.3,
+   "ejemplos": [
+    "00:08.60",
+    "00:28.23",
+    "06:11.97"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:28.10",
+    "fin": "00:28.50",
+    "por_que": "fundido limpio f847–f852"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<FundidoSalida durF={6} />",
+    "props": {
+     "dur_f": "4–7"
+    },
+    "duraciones_f": {
+     "salida": 6
+    },
+    "curva": "interpolate(f,[fin-6,fin],[1,0])",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "nota": "16 = recuento de salidas de bloque gráfico (≈ 1,3/min); las escenas largas de la pantalla partida cambian de contenido con este mismo fundido"
+  },
+  {
+   "id": "A06",
+   "nombre": "Antes / Después con flecha",
+   "origen": "edición de su vídeo",
+   "que_es": "Dos tarjetas: «Before» (gráfico 2D plano morado «Build it») a la izquierda y «After — real 3D + shaders» a la derecha, con un círculo con flecha entre medias.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "tarjeta Before",
+    "círculo con flecha",
+    "tarjeta After con render 3D"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 310,
+      "que_cambia": "Before: opacidad 0,3→1 y deriva +32 px (ver A04)",
+      "x_px": 152,
+      "y_px": 237,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0.3→1",
+      "blur_px": 0
+     },
+     {
+      "f": 341,
+      "que_cambia": "círculo con flecha aparece por fundido 3 f",
+      "x_px": 960,
+      "y_px": 483,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 344,
+      "que_cambia": "After: entra desaturada y a baja opacidad",
+      "x_px": 1013,
+      "y_px": 237,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 0
+     },
+     {
+      "f": 350,
+      "que_cambia": "After a color y opacidad completos",
+      "x_px": 1013,
+      "y_px": 237,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      350,
+      401
+     ],
+     "movimiento": "el render 3D de After se mueve; Before quieto"
+    },
+    "salida": [
+     {
+      "f": 401,
+      "que_cambia": "corte seco al presentador (f402)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 6–10 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 45.6,
+   "posicion": "Before x 152–907, y 237–730 (756×493); After simétrica a la derecha",
+   "colores_hex": [
+    "#7E49F5",
+    "#FFFFFF",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 24",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "etiquetas": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    }
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«looking good» → Before; «looking great» (11.4–11.6) → After f344 = 11.47 s",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": "pop/swish corto",
+    "f": 313,
+    "confirmado_en": "sfx.json 10.43 (Before) y 11.55 (After)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:10.33",
+    "00:11.37",
+    "00:11.47"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:10.20",
+    "fin": "00:13.40",
+    "por_que": "única"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<AntesDespues antes={…} despues={…} />",
+    "props": {
+     "cardW": 756,
+     "cardH": 493,
+     "flecha_d": "≈ 64 px"
+    },
+    "duraciones_f": {
+     "before": 10,
+     "flecha": 3,
+     "after": 6
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "pop en cada tarjeta",
+    "de_donde_salen_iconos_logos_imagenes": "Before = mockup 2D plano; After = render de su demo Three.js"
+   }
+  },
+  {
+   "id": "A07",
+   "nombre": "Subtítulo palabra a palabra (solo intro)",
+   "origen": "edición de su vídeo",
+   "que_es": "Subtítulo grande de una línea, anclado a la izquierda en su maquetación final, cuyas palabras aparecen una a una con la voz; la línea entera se sustituye en la frase siguiente. Solo en 0:04–0:25.",
+   "capas_atras_adelante": [
+    "presentador (o lienzo)",
+    "palabras",
+    "caja morada de palabra clave (A08)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "cada palabra: opacidad 0→1 en ≈ 3 f, sin movimiento",
+      "x_px": 206,
+      "y_px": 848,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el final de la frase",
+     "movimiento": "ninguno"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "la línea desaparece de golpe y empieza la siguiente; en el zoom-out de 0:18.00 se funde f540–f543",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "fundido 3 f por palabra",
+   "stagger_f": "1 palabra (≈ 4–9 f entre palabras, sigue la voz)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": 5.6,
+   "posicion": "x desde 206 (línea hasta 1712), y 848–908 (78–84 % del alto) sobre el presentador; sobre la rejilla y 963–1008",
+   "colores_hex": [
+    "#FFFFFF",
+    "#0B0A18",
+    "#7E49F5"
+   ],
+   "degradados": null,
+   "sombra": "sin sombra visible",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Lexend 600",
+      0.173
+     ],
+     [
+      "Montserrat 600",
+      null
+     ],
+     [
+      "Work Sans 600",
+      null
+     ]
+    ],
+    "peso": "600–700",
+    "tracking": "0",
+    "mayusculas": false,
+    "juicio": "misma familia que el cuerpo, en blanco sobre el presentador y en tinta #0B0A18 sobre el lienzo"
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "cada palabra",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "solo las palabras con caja llevan efecto (A08)"
+   },
+   "apariciones": 7,
+   "por_minuto": 0.57,
+   "ejemplos": [
+    "00:04.20",
+    "00:12.50",
+    "00:14.60"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:12.40",
+    "fin": "00:18.30",
+    "por_que": "dos frases con 3 cajas moradas y el zoom-out"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<SubtituloPalabras words={[{f,text,clave}]} x={206} y={848} />",
+    "props": {
+     "tamano_px": "≈ 60 de alto de línea (≈ 58 px de fuente)",
+     "color": "#FFFFFF sobre presentador / #0B0A18 sobre lienzo",
+     "max_ancho": 1506
+    },
+    "duraciones_f": {
+     "palabra": 3
+    },
+    "curva": "interpolate(f,[w,w+3],[0,1])",
+    "sonido": "ninguno salvo palabras clave",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "nota": "7 frases subtituladas (palabras por línea: mediana 8, rango 4–13); después de 0:25 no vuelve a haber subtítulos"
+  },
+  {
+   "id": "A08",
+   "nombre": "Caja morada en la palabra clave",
+   "origen": "edición de su vídeo",
+   "que_es": "La palabra importante del subtítulo o del documento aparece dentro de una caja morada redondeada con texto blanco; si son varias palabras seguidas, las cajas se unen en una.",
+   "capas_atras_adelante": [
+    "texto",
+    "caja #7E49F5 detrás de la palabra"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "caja y palabra entran a la vez con el fundido de la palabra (3 f); en el documento la caja aparece de golpe",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "mientras dura la línea",
+     "movimiento": "ninguno"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "con la línea",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "golpe / fundido 3 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 7 (alto de la caja ≈ 76 px)",
+   "posicion": "en línea con el texto",
+   "colores_hex": [
+    "#7E49F5",
+    "#FFFFFF"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": "≈ 8",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Lexend 600",
+      0.173
+     ],
+     [
+      "Montserrat 600",
+      null
+     ],
+     [
+      "Work Sans 600",
+      null
+     ]
+    ],
+    "peso": "600–700",
+    "tracking": "0",
+    "mayusculas": false,
+    "juicio": "misma familia que el cuerpo, en blanco sobre el presentador y en tinta #0B0A18 sobre el lienzo"
+   },
+   "fondo": "presentador o documento",
+   "disparador": {
+    "palabra": "la propia palabra: «Claude» 6.9, «just code.» 14.0, «image models» 16.1, «AI video models» 17.2, «free» 23.9, «in Three.js» 1:28.0",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "pop/swish corto",
+    "f": 208,
+    "confirmado_en": "sfx.json 6.93 (Claude) y 24.33 (free)"
+   },
+   "apariciones": 8,
+   "por_minuto": 0.65,
+   "ejemplos": [
+    "00:06.93",
+    "00:14.00",
+    "00:24.33"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:13.40",
+    "fin": "00:18.20",
+    "por_que": "tres cajas en dos frases"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PalabraClave>…</PalabraClave> dentro de <SubtituloPalabras>",
+    "props": {
+     "bg": "#7E49F5",
+     "radio": 8,
+     "padding": "≈ 4 px 12 px",
+     "color": "#FFFFFF",
+     "une_palabras_seguidas": true
+    },
+    "duraciones_f": {
+     "entrada": 3
+    },
+    "curva": "lineal 3 f",
+    "sonido": "pop solo en 2 de 6",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A09",
+   "nombre": "Fila de iconos tachados («YOU DON'T NEED»)",
+   "origen": "edición de su vídeo",
+   "que_es": "Sobre el presentador, arriba a la izquierda, una píldora morada «YOU DON'T NEED» y una fila de tiles blancos de icono (After Effects, programar, diseño) que aparecen uno a uno y se tachan con una X roja dibujada en dos trazos.",
+   "capas_atras_adelante": [
+    "presentador",
+    "píldora morada",
+    "tiles blancos con icono",
+    "etiqueta blanca debajo",
+    "X roja dibujada"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 573,
+      "que_cambia": "píldora «YOU DON'T NEED» entra por fundido f573–f576",
+      "x_px": 96,
+      "y_px": 72,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 575,
+      "que_cambia": "tile After Effects: escala 0,8→1 en ≈ 7 f con fundido de 4 f",
+      "x_px": 94,
+      "y_px": 132,
+      "escala": "0.8→1",
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 590,
+      "que_cambia": "1.er trazo de la X: arriba-izq. → abajo-der., f590–f593",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 594,
+      "que_cambia": "2.º trazo: arriba-der. → abajo-izq., f594–f597; después el icono se atenúa",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 622,
+      "que_cambia": "tile «Coding» (≈ 20.75 s), X en ≈ 21.2 s",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0.8→1",
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 669,
+      "que_cambia": "tile «Design skills» (≈ 22.3 s), X en ≈ 22.7 s",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0.8→1",
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      597,
+      701
+     ],
+     "movimiento": "flotación/inclinación 3D continua ±3°"
+    },
+    "salida": [
+     {
+      "f": 701,
+      "que_cambia": "todo se funde junto",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 707,
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out sin rebote visible (7 f); trazos de X lineales 4 f cada uno",
+   "stagger_f": "≈ 45–50 f (sigue a la voz)",
+   "parallax_camara": "inclinación ±3° continua",
+   "tamano_pct_alto": 22.3,
+   "posicion": "píldora x 96–350, y 72–112; tiles 240×241 en fila x 91–1015, y 132–373 (hueco ≈ 102 px), 1.er centro (214, 252)",
+   "colores_hex": [
+    "#7E48F5",
+    "#FFFFFF",
+    "#BB5B4F"
+   ],
+   "degradados": null,
+   "sombra": "sombra suave",
+   "borde": null,
+   "radio_esquina_px": {
+    "tile": 36,
+    "pildora": "completo"
+   },
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "pildora": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "etiqueta": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«After» 19.32 → tile 19.17 (−150 ms); la X arranca en «Effects» 19.66",
+    "adelanto_ms": -150
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ningún efecto confirmado (candidatos 23.75 / 24.11 en dudas)"
+   },
+   "apariciones": 3,
+   "por_minuto": 0.24,
+   "ejemplos": [
+    "00:19.17",
+    "00:20.75",
+    "00:22.30"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:19.00",
+    "fin": "00:23.60",
+    "por_que": "los tres tiles con sus X y la salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<IconoTachado icon label startF xStartF />",
+    "props": {
+     "tile": [
+      240,
+      241
+     ],
+     "radio": 36,
+     "x_stroke_px": 8,
+     "x_color": "#BB5B4F",
+     "linecap": "round",
+     "atenuar_icono": 0.5
+    },
+    "duraciones_f": {
+     "tile": 7,
+     "trazo": 4,
+     "pausa_entre_trazos": 1
+    },
+    "curva": "tile: spring {damping: 200, stiffness: 120, mass: 1}; X: SVG strokeDashoffset lineal",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logo de After Effects (marca) + iconos de línea genéricos (código </>, pincel)"
+   }
+  },
+  {
+   "id": "A10",
+   "nombre": "Suma de tarjetas «Claude + Three.js» con código que se escribe",
+   "origen": "edición de su vídeo",
+   "que_es": "Dos tarjetas blancas grandes con etiqueta morada encima («Claude» / «Three.js») y un «+» en círculo entre ellas; en la de Claude se escribe código, en la de Three.js crece un icosaedro morado 3D que gira.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "etiquetas moradas",
+    "tarjeta izq. con bloque de código",
+    "círculo «+»",
+    "tarjeta der. con icosaedro 3D y glow"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 753,
+      "que_cambia": "page zoom (A04)",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0.5→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 757,
+      "que_cambia": "tarjeta Claude: x 132→152 en f757–f763 con fundido",
+      "x_px": 132,
+      "y_px": 240,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 765,
+      "que_cambia": "empieza el código a ≈ 2,75 caracteres/f (≈ 80 cps)",
+      "x_px": 200,
+      "y_px": 330,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 784,
+      "que_cambia": "etiqueta «Three.js»",
+      "x_px": 991,
+      "y_px": 160,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 786,
+      "que_cambia": "tarjeta Three.js f786–f789",
+      "x_px": 991,
+      "y_px": 240,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 789,
+      "que_cambia": "icosaedro crece desde un punto f789–f793 y empieza a girar",
+      "x_px": 1380,
+      "y_px": 570,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      793,
+      847
+     ],
+     "movimiento": "icosaedro rota continuo; código completo"
+    },
+    "salida": [
+     {
+      "f": 847,
+      "que_cambia": "todo se funde",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 852,
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 4–6 f; icosaedro ease-out 4 f",
+   "stagger_f": "≈ 30 f entre tarjetas (sigue a la voz)",
+   "parallax_camara": "no (solo el objeto rota)",
+   "tamano_pct_alto": 60.8,
+   "posicion": "tarjetas x 152–927 y 991–1769, y 240–897; etiquetas ≈ 70 px de alto encima",
+   "colores_hex": [
+    "#7E49F5",
+    "#FFFFFF",
+    "#F3F1FF",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": "sombra morada suave",
+   "borde": null,
+   "radio_esquina_px": 24,
+   "glow": "glow morado alrededor del icosaedro",
+   "grano": null,
+   "fuente": {
+    "etiqueta": {
+     "top3": [
+      [
+       "Inter Tight 700",
+       0.776
+      ],
+      [
+       "Figtree 800",
+       0.773
+      ],
+      [
+       "Roboto 900",
+       0.711
+      ]
+     ],
+     "peso": "700–800",
+     "tracking": "≈ −0,03 em",
+     "mayusculas": false,
+     "juicio": "Inter Tight 700 en morado #7E49F5"
+    },
+    "codigo": {
+     "top3": [
+      [
+       "Courier Prime",
+       0.225
+      ],
+      [
+       "IBM Plex Mono",
+       0.186
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "peso": "400–500",
+     "tracking": "0",
+     "mayusculas": false,
+     "juicio": "monoespaciada limpia (SF Mono / JetBrains Mono / IBM Plex Mono), palabras clave en morado #7E49F5"
+    }
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«Claude» 25.2 → f757 (+30 ms); «Three.js» 26.4 → f786 (+100 ms)",
+    "adelanto_ms": 50
+   },
+   "sonido": {
+    "tipo": "pop/swish corto",
+    "f": 761,
+    "confirmado_en": "sfx.json 25.38 (Claude) y 26.40 (Three.js)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:25.23",
+    "00:25.50",
+    "00:26.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:25.10",
+    "fin": "00:28.43",
+    "por_que": "única; código + 3D + salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<SumaTarjetas izq={<Codigo/>} der={<Three Icosaedro/>} />",
+    "props": {
+     "codigo": "const mesh = new Mesh( new IcosahedronGeometry(1, 0), glassMaterial ); scene.add(mesh);",
+     "cps": 80,
+     "syntax_keyword": "#7E49F5",
+     "code_bg": "#F3F1FF",
+     "icosaedro": "IcosahedronGeometry(1,0), material morado brillante, rotación lenta"
+    },
+    "duraciones_f": {
+     "tarjeta": 6,
+     "objeto": 4,
+     "salida": 5
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "pop en cada tarjeta",
+    "de_donde_salen_iconos_logos_imagenes": "3D propio (Three.js) + texto de código"
+   }
+  },
+  {
+   "id": "A11",
+   "nombre": "Texto que se escribe (máquina de escribir)",
+   "origen": "edición de su vídeo",
+   "que_es": "Texto que aparece letra a letra con cursor: código (80 cps), barra de prompt (30 cps) y pie monoespaciado de la escena de shaders (≈ 18 cps).",
+   "capas_atras_adelante": [
+    "caja/tarjeta",
+    "texto",
+    "cursor morado parpadeante (en la barra)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 765,
+      "que_cambia": "código: ≈ 2,75 car/f",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 863,
+      "que_cambia": "barra: 1 car/f",
+      "x_px": 430,
+      "y_px": 870,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 9100,
+      "que_cambia": "pie «Use shaders…»: U f9100, Us f9102, Use f9104, Use s f9107, Use sh f9108, Use sha f9110, Use shad f9112, Use shade f9114 (≈ 0,6 car/f)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "hasta la salida de la escena",
+     "movimiento": "cursor parpadea"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "con la escena",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "lineal",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 2–3",
+   "posicion": "dentro de su caja",
+   "colores_hex": [
+    "#0B0A18",
+    "#7E49F5"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "codigo": {
+     "top3": [
+      [
+       "Courier Prime",
+       0.225
+      ],
+      [
+       "IBM Plex Mono",
+       0.186
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "peso": "400–500",
+     "tracking": "0",
+     "mayusculas": false,
+     "juicio": "monoespaciada limpia (SF Mono / JetBrains Mono / IBM Plex Mono), palabras clave en morado #7E49F5"
+    },
+    "barra": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "tarjeta blanca",
+   "disparador": {
+    "palabra": "«Use shaders» dicho 303.0–303.5 → escritura 5:03.33 (f9100) +300 ms; barra: «describe» 29.6 → f863 = 28.77 (−800 ms)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "sin sonido de teclado"
+   },
+   "apariciones": 3,
+   "por_minuto": 0.24,
+   "ejemplos": [
+    "00:25.50",
+    "00:28.77",
+    "05:03.33"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:28.40",
+    "fin": "00:31.00",
+    "por_que": "barra de prompt con cursor y envío"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Typewriter text cps startF cursor />",
+    "props": {
+     "cps": "80 código / 30 prompt / 18 pie",
+     "cursor": "#7E49F5, parpadeo 15 f"
+    },
+    "duraciones_f": {
+     "por_caracter": "fps/cps"
+    },
+    "curva": "lineal (text.slice(0, floor((f-startF)*cps/30)))",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A12",
+   "nombre": "Barra de prompt sobre el presentador",
+   "origen": "edición de su vídeo",
+   "que_es": "Píldora morada «YOUR ONLY JOB» y debajo una barra de chat blanca en forma de píldora con botón de enviar morado circular; el texto del prompt se escribe dentro.",
+   "capas_atras_adelante": [
+    "presentador",
+    "píldora morada",
+    "barra blanca",
+    "texto + cursor",
+    "botón enviar #7F49F5 con flecha"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 854,
+      "que_cambia": "píldora entra por fundido f854–f856",
+      "x_px": 840,
+      "y_px": 772,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 855,
+      "que_cambia": "barra: de cristal esmerilado translúcido a blanco y escala 1,04→1 (f855–f860)",
+      "x_px": 370,
+      "y_px": 830,
+      "escala": "1.04→1",
+      "rotacion_deg": 0,
+      "opacidad": "0.4→1",
+      "blur_px": "≈ 12→0"
+     },
+     {
+      "f": 863,
+      "que_cambia": "empieza la escritura a 30 cps",
+      "x_px": 430,
+      "y_px": 870,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      863,
+      925
+     ],
+     "movimiento": "ninguno"
+    },
+    "salida": [
+     {
+      "f": 925,
+      "que_cambia": "envío y fundido de barra y píldora",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 930,
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 5 f (cristal → sólido)",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 11.6,
+   "posicion": "barra x 370–1550, y 830–955 (77–88 %), centrada; píldora x 840–1080, y 772–812",
+   "colores_hex": [
+    "#7E49F5",
+    "#7F49F5",
+    "#FFFFFF",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": "sombra suave",
+   "borde": null,
+   "radio_esquina_px": {
+    "barra": "completo (63)",
+    "pildora": "completo"
+   },
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "pildora": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "texto": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«your only job» 28.7–29.1 → f854 = 28.47 (−230 ms)",
+    "adelanto_ms": -230
+   },
+   "sonido": {
+    "tipo": "swish corto (entrada) y pop (envío)",
+    "f": 861,
+    "confirmado_en": "sfx.json 28.70 y 30.35; rayas verticales en espec 28.73 y 30.4"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:28.47",
+    "00:28.77",
+    "00:30.35"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:28.40",
+    "fin": "00:31.10",
+    "por_que": "única"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<BarraPrompt label='YOUR ONLY JOB' text cps={30} />",
+    "props": {
+     "w": 1180,
+     "h": 125,
+     "radio": 63,
+     "boton_d": "≈ 86",
+     "boton_color": "#7F49F5",
+     "blur_inicial": 12
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "escritura": "len/1",
+     "salida": 5
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "swish entrada + pop envío",
+    "de_donde_salen_iconos_logos_imagenes": "icono flecha (línea)"
+   }
+  },
+  {
+   "id": "A13",
+   "nombre": "Ecuación de emoji («ojos + suscripción a IA»)",
+   "origen": "edición de su vídeo",
+   "que_es": "Escena breve: tile con el emoji de ojos que hace pop, un «+» y una tarjeta morada «An AI subscription» que entra desde la derecha.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "tile emoji 👀",
+    "«+»",
+    "tarjeta morada"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 959,
+      "que_cambia": "page zoom f959–f962",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0.5→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 966,
+      "que_cambia": "tile 👀 hace pop (muelle)",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 982,
+      "que_cambia": "«+»",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 987,
+      "que_cambia": "tarjeta «An AI subscription» desliza desde la derecha f987–f990",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      990,
+      1013
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 1013,
+      "que_cambia": "fundido",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 1018,
+      "que_cambia": "fuera",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "pop con muelle (rebote no medido a 1 f) + ease-out 4 f",
+   "stagger_f": "≈ 16 f",
+   "parallax_camara": "no",
+   "tamano_pct_alto": null,
+   "posicion": "centrado",
+   "colores_hex": [
+    "#7E49F5",
+    "#FFFFFF"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 24",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Outfit 700",
+      0.584
+     ],
+     [
+      "Inter Tight 800",
+      0.532
+     ],
+     [
+      "Inter 900",
+      0.514
+     ]
+    ],
+    "peso": "800 (extra-negrita)",
+    "tracking": "≈ −0,04 em (apretado)",
+    "mayusculas": false,
+    "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«eyes» 32.2 → f966 = 32.20 (0 ms); «AI subscription» 33.0 → f987 = 32.90 (−100 ms)",
+    "adelanto_ms": -50
+   },
+   "sonido": {
+    "tipo": "pop/swish corto",
+    "f": 966,
+    "confirmado_en": "sfx.json 32.20; raya vertical espec 32.28"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:31.97",
+    "00:32.20",
+    "00:32.90"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:31.90",
+    "fin": "00:34.00",
+    "por_que": "única"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Ecuacion a={<Emoji/>} b={<Tarjeta/>} />",
+    "props": {
+     "emoji": "👀 (Apple Color Emoji)"
+    },
+    "duraciones_f": {
+     "pop": 6,
+     "tarjeta": 4,
+     "salida": 5
+    },
+    "curva": "spring {damping: 12, stiffness: 180, mass: 1} (estimado: rebote no medido)",
+    "sonido": "pop",
+    "de_donde_salen_iconos_logos_imagenes": "emoji de Apple"
+   }
+  },
+  {
+   "id": "A14",
+   "nombre": "Tarjeta índice «In this video» que se va marcando",
+   "origen": "edición de su vídeo",
+   "que_es": "Tarjeta blanca a la derecha del presentador (reencuadrado a la izquierda ×1,25) con título y 5 filas numeradas; cada fila se activa (fondo lila) al decirla y las anteriores se marcan con un círculo de check.",
+   "capas_atras_adelante": [
+    "presentador reencuadrado ×1,25 a la izquierda",
+    "tarjeta de cristal → blanca",
+    "título",
+    "filas",
+    "fondo de fila activa #F2F0FE",
+    "círculo check #EDEBFA"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1081,
+      "que_cambia": "corte seco a la toma reencuadrada; tarjeta aparece como cristal esmerilado translúcido",
+      "x_px": 1210,
+      "y_px": 130,
+      "escala": 0.9,
+      "rotacion_deg": 0,
+      "opacidad": 0.4,
+      "blur_px": "≈ 12"
+     },
+     {
+      "f": 1090,
+      "que_cambia": "tarjeta llega a escala 1 (f1083–f1090)",
+      "x_px": 1210,
+      "y_px": 130,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1091,
+      "que_cambia": "pasa a blanca y entra el título",
+      "x_px": 1250,
+      "y_px": 160,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 1097,
+      "que_cambia": "huecos de las filas entran en escalera",
+      "x_px": 1250,
+      "y_px": 260,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      1097,
+      1395
+     ],
+     "movimiento": "fila activa cambia: 37.2, 38.5, 39.6, 41.0, 42.25 s; la anterior recibe check"
+    },
+    "salida": [
+     {
+      "f": 1395,
+      "que_cambia": "fundido f1395–f1398",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 1402,
+      "que_cambia": "corte a plano abierto (46.73)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "cristal→sólido ease-out 7–9 f",
+   "stagger_f": "≈ 3 f entre filas al entrar; activación por voz",
+   "parallax_camara": "no",
+   "tamano_pct_alto": 54.1,
+   "posicion": "x 1210–1820, y 130–714 (12–66 % del alto)",
+   "colores_hex": [
+    "#FFFFFF",
+    "#7447EE",
+    "#F2F0FE",
+    "#EDEBFA",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": "sombra suave",
+   "borde": null,
+   "radio_esquina_px": 28,
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    },
+    "filas": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«what's possible» 37.3 → fila 1 37.2; «how it works» 38.6 → 38.5; «how much it costs» 39.8 → 39.6; «use it» 41.2 → 41.0; «tips» 42.5 → 42.25 (≈ −150 ms)",
+    "adelanto_ms": -150
+   },
+   "sonido": {
+    "tipo": "pop/swish corto",
+    "f": 1089,
+    "confirmado_en": "sfx.json 36.30, 38.62, 38.80, 39.88; raya vertical espec 36.36"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:36.07",
+    "00:38.50",
+    "00:42.25"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:36.00",
+    "fin": "00:46.80",
+    "por_que": "única; índice de capítulos animado"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<IndiceCapitulos items={[…5]} activos={[f…]} />",
+    "props": {
+     "w": 610,
+     "h": 584,
+     "radio": 28,
+     "num_color": "#7447EE",
+     "activo_bg": "#F2F0FE",
+     "check_bg": "#EDEBFA",
+     "blur_inicial": 12,
+     "escala_inicial": 0.9
+    },
+    "duraciones_f": {
+     "entrada": 9,
+     "fila": 5,
+     "stagger": 3,
+     "salida": 4
+    },
+    "curva": {
+     "tipo": "spring",
+     "damping": 200,
+     "stiffness": 120,
+     "mass": 1,
+     "nota": "sin rebote: ningún fotograma medido se pasa del tamaño final"
+    },
+    "sonido": "pop por fila activada",
+    "de_donde_salen_iconos_logos_imagenes": "icono check de línea"
+   }
+  },
+  {
+   "id": "A15",
+   "nombre": "Zooms del presentador (empuje, zoom-out, punch-in, reencuadre)",
+   "origen": "edición de su vídeo",
+   "que_es": "Solo en la intro: empuje acelerado, zoom-out animado, punch-in en corte y reencuadre lateral para dejar sitio a una tarjeta. Después, presentador fijo.",
+   "capas_atras_adelante": [
+    "presentador"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 266,
+      "que_cambia": "empuje 1,0→1,157 en 1,2 s (f266–f305), acelerando: 1,0 / 1,026 / 1,029 / 1,065 / 1,102 / 1,13 / 1,157",
+      "x_px": 905,
+      "y_px": 430,
+      "escala": "1→1.157",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 540,
+      "que_cambia": "zoom-out ×1,18→1,0 en 6–7 f (f540–f546) mientras el subtítulo se funde",
+      "x_px": 905,
+      "y_px": 430,
+      "escala": "1.18→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 690,
+      "que_cambia": "punch-in por corte seco ×1,15–1,23 (cara 350→376 px hasta 24.8 s)",
+      "x_px": 905,
+      "y_px": 430,
+      "escala": "1.15",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1081,
+      "que_cambia": "reencuadre ×1,25 con la cara desplazada ≈ 220 px a la izquierda (cx 686)",
+      "x_px": 686,
+      "y_px": 430,
+      "escala": 1.25,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": null,
+     "movimiento": "resto del vídeo: fijo (medir_zoom ≈ 1,0 en 9 planos)"
+    },
+    "salida": []
+   },
+   "curva": "empuje ease-in (acelera); zoom-out ease-out 6 f; resto golpe",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "cara 305 px = 28 % del alto (base)",
+   "posicion": "cara centrada en (905, 430)",
+   "colores_hex": [],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": null,
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "empuje en «and it can take» (9.0); zoom-out en el fin de «models.» (17.7→18.0); punch-in en «Plus» 23.0",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "sin efecto"
+   },
+   "apariciones": 4,
+   "por_minuto": 0.32,
+   "ejemplos": [
+    "00:08.87",
+    "00:18.00",
+    "00:23.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:08.80",
+    "fin": "00:10.20",
+    "por_que": "empuje acelerado completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Presentador scale />",
+    "props": {
+     "empuje": [
+      1.0,
+      1.157
+     ],
+     "zoom_out": [
+      1.18,
+      1.0
+     ],
+     "punch": 1.18,
+     "reencuadre": {
+      "escala": 1.25,
+      "dx": -220
+     }
+    },
+    "duraciones_f": {
+     "empuje": 36,
+     "zoom_out": 6
+    },
+    "curva": "empuje: interpolate + Easing.in(Easing.quad); zoom-out: Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A16",
+   "nombre": "Pantalla partida: panel de gráfico + tarjeta del presentador",
+   "origen": "edición de su vídeo",
+   "que_es": "El formato principal (59 % del vídeo): sobre el lienzo cuadriculado, a la izquierda un panel 16:9 con el gráfico o demo, a la derecha una tarjeta vertical recortada del presentador, ambos redondeados y con sombra.",
+   "capas_atras_adelante": [
+    "lienzo cuadriculado",
+    "panel izq. (gráfico / demo / documento)",
+    "tarjeta der. con el presentador (vídeo recortado)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1416,
+      "que_cambia": "corte seco directo a la pantalla partida: ambos ya están; el contenido del panel entra con sus propias animaciones",
+      "x_px": 60,
+      "y_px": 176,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "10 tramos de 4–165 s",
+     "movimiento": "panel y tarjeta fijos; el presentador sigue hablando dentro (cara ≈ 206 px, cx 1639)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco al presentador completo o fundido de todo (A05)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "golpe (corte)",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 67.3,
+   "posicion": "panel x 60–1349 (1290×727), tarjeta x 1386–1859 (474×727), ambos y 176–902; hueco 36 px; márgenes 60 px. Variante documento: panel x 60–1400, tarjeta alta x 1436–1860 y 60–1020. Variante vertical: marco de móvil x 510–917, y 176–902",
+   "colores_hex": [
+    "#FBFAFD",
+    "#E8E7EA",
+    "#FFFFFF"
+   ],
+   "degradados": null,
+   "sombra": "suave ≈ 40 px hacia abajo, gris-lila muy claro",
+   "borde": "sin borde",
+   "radio_esquina_px": 24,
+   "glow": null,
+   "grano": null,
+   "fuente": null,
+   "fondo": "lienzo cuadriculado",
+   "disparador": {
+    "palabra": "«Okay, so this is the first…» (47.3) → corte 47.23 (−70 ms)",
+    "adelanto_ms": -70
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "sin efecto en el corte"
+   },
+   "apariciones": 10,
+   "por_minuto": 0.81,
+   "ejemplos": [
+    "00:47.23",
+    "02:50.93",
+    "06:58.03"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:47.10",
+    "fin": "00:50.00",
+    "por_que": "entrada seca a la primera pantalla partida con el demo 1"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PantallaPartida panel={…} presentador={<OffthreadVideo/>} />",
+    "props": {
+     "panel": {
+      "x": 60,
+      "y": 176,
+      "w": 1290,
+      "h": 727
+     },
+     "tarjeta": {
+      "x": 1386,
+      "y": 176,
+      "w": 474,
+      "h": 727
+     },
+     "radio": 24,
+     "sombra": "0 20px 40px rgba(90,70,160,0.10)",
+     "recorte_presentador": "centrado en la cara, escala ≈ 0,68 del plano completo"
+    },
+    "duraciones_f": {
+     "entrada": 0
+    },
+    "curva": "golpe",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A17",
+   "nombre": "Documento «THE PROMPT»",
+   "origen": "edición de su vídeo",
+   "que_es": "Tarjeta blanca enorme con cabecera «✦ THE PROMPT» (morado, mayúsculas espaciadas) y a la derecha el nombre del demo en gris; el prompt real en 3 columnas, con lo importante en negrita tinta y el resto en gris. Una fila de píldoras arriba resalta los puntos que se explican.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "tarjeta documento",
+    "cabecera",
+    "3 columnas de texto",
+    "píldoras de resumen arriba",
+    "tarjeta alta del presentador (variante con presentador)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1919,
+      "que_cambia": "corte seco; la tarjeta está y el texto se funde ≈ 6 f",
+      "x_px": 60,
+      "y_px": 60,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 2151,
+      "que_cambia": "píldoras (Be specific / Each scene / Timings / Three.js) se resaltan de golpe en su palabra",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "4–24 s",
+     "movimiento": "quieto (salvo A18)"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco o fundido 5 f",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "golpe",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 88.9,
+   "posicion": "tarjeta x 60–1860, y 60–1020 (sin presentador); con presentador panel x 60–1400",
+   "colores_hex": [
+    "#FFFFFF",
+    "#7E49F5",
+    "#0B0A18",
+    "#525061",
+    "#878599"
+   ],
+   "degradados": null,
+   "sombra": "suave lila",
+   "borde": null,
+   "radio_esquina_px": 24,
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "cabecera": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "texto": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«this is the prompt here» 64.1–64.7 → 63.97 (−130 ms); 9:44 «here is the prompt» 584.5",
+    "adelanto_ms": -130
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 4,
+   "por_minuto": 0.32,
+   "ejemplos": [
+    "01:03.97",
+    "05:57.77",
+    "09:43.47"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "09:43.40",
+    "fin": "09:48.20",
+    "por_que": "documento completo a pantalla entera, legible"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<DocumentoPrompt titulo demo columnas={3} texto={md} pills={[…]} />",
+    "props": {
+     "cabecera": "✦ THE PROMPT, 0,15 em, #7E49F5",
+     "negrita": "#0B0A18",
+     "normal": "#525061",
+     "cuerpo_px": "≈ 24",
+     "interlineado": 1.35
+    },
+    "duraciones_f": {
+     "entrada_texto": 6
+    },
+    "curva": "lineal",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "el texto real de su prompt"
+   }
+  },
+  {
+   "id": "A18",
+   "nombre": "Zoom a una frase del documento",
+   "origen": "edición de su vídeo",
+   "que_es": "Cámara virtual que se acerca a una línea del documento del prompt hasta que el texto es grande y resalta «in Three.js» con caja morada.",
+   "capas_atras_adelante": [
+    "documento",
+    "caja morada"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2603,
+      "que_cambia": "corte a documento a escala 1 (texto pequeño)",
+      "x_px": 60,
+      "y_px": 60,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2609,
+      "que_cambia": "empieza el zoom hacia la esquina sup.-izq. del texto",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2631,
+      "que_cambia": "llega a ≈ ×2,2 (1:27.70); caja morada en «in Three.js»",
+      "x_px": null,
+      "y_px": null,
+      "escala": 2.2,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      2631,
+      2706
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 2706,
+      "que_cambia": "fundido a blanco f2706–f2709",
+      "x_px": null,
+      "y_px": null,
+      "escala": 2.2,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 2711,
+      "que_cambia": "corte al presentador (1:30.37)",
+      "x_px": null,
+      "y_px": null,
+      "escala": null,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in-out ≈ 22 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": null,
+   "posicion": "esquina sup.-izq. del documento",
+   "colores_hex": [
+    "#7E49F5",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 8,
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Work Sans 600",
+      0.328
+     ],
+     [
+      "Figtree 600",
+      null
+     ],
+     [
+      "Roboto 500",
+      null
+     ]
+    ],
+    "peso": "500–600",
+    "tracking": "0 a +0,01 em",
+    "mayusculas": false,
+    "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+   },
+   "fondo": "documento",
+   "disparador": {
+    "palabra": "«tell it to use Three.js» 87.4–89.2",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "01:26.80",
+    "01:27.70",
+    "01:30.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:26.70",
+    "fin": "01:30.40",
+    "por_que": "único zoom de cámara virtual sobre texto"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ZoomA target={{x,y}} escala={2.2} />",
+    "props": {
+     "escala_final": 2.2
+    },
+    "duraciones_f": {
+     "zoom": 22,
+     "salida": 3
+    },
+    "curva": "interpolate + Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A19",
+   "nombre": "Tarjeta-píldora sobre el presentador (eyebrow + título)",
+   "origen": "edición de su vídeo",
+   "que_es": "Tarjetas blancas redondeadas en las esquinas superiores sobre el presentador a pantalla completa: eyebrow morado en mayúsculas («MOST IMPORTANT», «FROM MY TESTING») + título en tinta («Choose the right model», «Opus 5.5») + a veces una línea gris. También píldoras de nombre (HyperFrames / Remotion, Mastermind).",
+   "capas_atras_adelante": [
+    "presentador",
+    "tarjeta de cristal → blanca",
+    "eyebrow",
+    "título",
+    "subtítulo gris"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4396,
+      "que_cambia": "entra como cristal esmerilado translúcido, 10 px por encima",
+      "x_px": 96,
+      "y_px": 62,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.4,
+      "blur_px": "≈ 12"
+     },
+     {
+      "f": 4402,
+      "que_cambia": "blanca, asentada (baja ≈ 10 px) en 6 f",
+      "x_px": 96,
+      "y_px": 72,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "≈ 10–16 s",
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "fundido 4–6 f a la vez todas (2:43)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 6 f, sin rebote",
+   "stagger_f": "≈ 67 f entre la 1.ª y la 2.ª (por voz)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 14 (tarjeta ≈ 150 px)",
+   "posicion": "arriba-izq. (x ≈ 96) y arriba-der. (simétrica, margen ≈ 96 px), y ≈ 72",
+   "colores_hex": [
+    "#FFFFFF",
+    "#5B39A3",
+    "#0B0A18",
+    "#878599"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 24",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "eyebrow": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    },
+    "linea": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«correct» 146.60 → 146.53 (−70 ms); «Opus» 148.9 → 148.77 (−130 ms); Mastermind «Applied AI Mastermind» 316.2 → píldoras 310.8–313.2 (antes, con «Mastermind» en 5:10)",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 7,
+   "por_minuto": 0.57,
+   "ejemplos": [
+    "02:26.53",
+    "02:28.77",
+    "03:34.13"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:26.40",
+    "fin": "02:29.50",
+    "por_que": "dos tarjetas con eyebrow sobre el presentador, entrada cristal→blanco"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TarjetaEsquina eyebrow titulo linea lado />",
+    "props": {
+     "padding": "≈ 24 px 32 px",
+     "radio": 24,
+     "eyebrow_color": "#5B39A3",
+     "blur_inicial": 12,
+     "dy": -10
+    },
+    "duraciones_f": {
+     "entrada": 6,
+     "salida": 5
+    },
+    "curva": {
+     "tipo": "spring",
+     "damping": 200,
+     "stiffness": 120,
+     "mass": 1,
+     "nota": "sin rebote: ningún fotograma medido se pasa del tamaño final"
+    },
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logos de marca pequeños en las píldoras (Claude, HyperFrames, Remotion)"
+   }
+  },
+  {
+   "id": "A20",
+   "nombre": "Título de escena con eyebrow",
+   "origen": "edición de su vídeo",
+   "que_es": "Cabecera de cada bloque: eyebrow pequeño «— PREMIUM GLASS STYLE» en morado y mayúsculas espaciadas, debajo título grande en tinta con la palabra clave en morado (p. ej. «It's all code.» con «code.» morado), alineado a la izquierda.",
+   "capas_atras_adelante": [
+    "lienzo o panel",
+    "eyebrow",
+    "título",
+    "subtítulo gris opcional"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3014,
+      "que_cambia": "corte seco a la escena",
+      "x_px": 101,
+      "y_px": 189,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3015,
+      "que_cambia": "título funde f3015–f3019 (sin desplazamiento medible)",
+      "x_px": 101,
+      "y_px": 255,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "toda la escena",
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "con la escena (A05)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "fundido lineal 4–6 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": {
+    "eyebrow": 1.7,
+    "titulo": 7.9
+   },
+   "posicion": "eyebrow y 189–207; título y 254–341; margen izquierdo x ≈ 96–101 (5 % del ancho) dentro del panel",
+   "colores_hex": [
+    "#5B39A3",
+    "#0B0A18",
+    "#7E49F5",
+    "#525061"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "eyebrow": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    }
+   },
+   "fondo": "lienzo o panel blanco",
+   "disparador": {
+    "palabra": "frase que abre el tema: «no limits» 505.7 → 505.57 (−130 ms); «However there are a few things» 621.7 → 621.63 (−70 ms); «How much does it cost» 363.6 → 362.6",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 11,
+   "por_minuto": 0.89,
+   "ejemplos": [
+    "01:40.50",
+    "03:39.97",
+    "10:21.63"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "10:21.50",
+    "fin": "10:23.00",
+    "por_que": "título limpio «The prompt checklist.» sobre panel"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TituloEscena eyebrow titulo clave />",
+    "props": {
+     "eyebrow": "— + MAYÚSCULAS 0,15 em, ≈ 18 px cap, #5B39A3",
+     "titulo": "≈ 72 px, 800, −0,04 em, #0B0A18; palabra clave #7E49F5",
+     "x": 100,
+     "y_eyebrow": 189,
+     "y_titulo": 254
+    },
+    "duraciones_f": {
+     "entrada": 5
+    },
+    "curva": "interpolate(f,[0,5],[0,1])",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A21",
+   "nombre": "Objeto 3D protagonista (Three.js) que flota y gira",
+   "origen": "edición de su vídeo",
+   "que_es": "Un objeto 3D morado brillante por escena (icosaedro, nudo toroidal, esfera cromada, cámara de cine, losas, esferas) que entra creciendo desde un punto o cayendo, y luego gira o flota sin parar.",
+   "capas_atras_adelante": [
+    "fondo (lienzo o panel)",
+    "sombra de contacto",
+    "objeto 3D con material físico morado",
+    "glow"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 789,
+      "que_cambia": "icosaedro: escala 0→1 en 4 f",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 7715,
+      "que_cambia": "nudo toroidal ya presente en 4:17.05; rota ≈ 3–4° por fotograma alrededor de su eje vertical",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": "≈ 3,5/f",
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "toda la escena",
+     "movimiento": "rotación continua lenta + flotación"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "con la escena",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 4–8 f",
+   "stagger_f": null,
+   "parallax_camara": "el objeto rota; cámara fija salvo A23",
+   "tamano_pct_alto": "≈ 15–25",
+   "posicion": "centro de su tarjeta o zona derecha del panel",
+   "colores_hex": [
+    "#7E49F5",
+    "#9D7AFB",
+    "#5B2FD0"
+   ],
+   "degradados": "material morado con brillo especular blanco y sombras morado oscuro",
+   "sombra": "sombra de contacto suave",
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "glow morado suave",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "lienzo o panel blanco",
+   "disparador": {
+    "palabra": "el sustantivo que nombra lo que representa («Three.js» 26.4; «3D websites» 260.8)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 7,
+   "por_minuto": 0.57,
+   "ejemplos": [
+    "00:26.30",
+    "04:17.05",
+    "06:58.27"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:13.33",
+    "fin": "04:18.20",
+    "por_que": "nudo toroidal pasando de la tarjeta «website» a «video»"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ThreeCanvas> (@remotion/three) con <mesh> TorusKnotGeometry/IcosahedronGeometry + MeshPhysicalMaterial",
+    "props": {
+     "material": "MeshPhysicalMaterial color #7E49F5, roughness ≈ 0,25, clearcoat 1, envMap RoomEnvironment",
+     "rotacion": "useCurrentFrame()*0.06 rad",
+     "luces": "Hemisphere + Directional + rim"
+    },
+    "duraciones_f": {
+     "entrada": 6
+    },
+    "curva": "spring {damping: 200, stiffness: 120, mass: 1} en la escala",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D generado por código (Three.js)"
+   }
+  },
+  {
+   "id": "A22",
+   "nombre": "Esferas de cristal que hacen pop en escalera",
+   "origen": "edición de su vídeo",
+   "que_es": "Escena «Glassmorphic»: esferas moradas, lila y magenta aparecen de mayor a menor detrás de un panel de cristal y luego flotan.",
+   "capas_atras_adelante": [
+    "panel",
+    "esferas 3D",
+    "panel de cristal esmerilado delante",
+    "textos «Frosted / glass panes»"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3021,
+      "que_cambia": "esfera grande escala 0→1 (f3021–f3029)",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3025,
+      "que_cambia": "esfera lila",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3030,
+      "que_cambia": "esfera magenta",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3035,
+      "que_cambia": "esfera pequeña",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      3043,
+      3428
+     ],
+     "movimiento": "balanceo suave arriba-abajo; palabras «Frosted / glass panes» entran ≈ 1:43–1:45"
+    },
+    "salida": [
+     {
+      "f": 3428,
+      "que_cambia": "fundido/corte (1:54.27)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 8 f por esfera (rebote no apreciable)",
+   "stagger_f": "≈ 5 f",
+   "parallax_camara": "las esferas flotan detrás del cristal (parallax leve)",
+   "tamano_pct_alto": "≈ 10–35",
+   "posicion": "panel izq.",
+   "colores_hex": [
+    "#7E49F5",
+    "#B79CFA",
+    "#D45BE0"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": "glow suave",
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Outfit 700",
+      0.584
+     ],
+     [
+      "Inter Tight 800",
+      0.532
+     ],
+     [
+      "Inter 900",
+      0.514
+     ]
+    ],
+    "peso": "800 (extra-negrita)",
+    "tracking": "≈ −0,04 em (apretado)",
+    "mayusculas": false,
+    "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+   },
+   "fondo": "panel blanco",
+   "disparador": {
+    "palabra": "«glass morphic» 100.3 → f3021 = 100.70 (+400 ms tras la palabra, +200 tras el corte)",
+    "adelanto_ms": 400
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "01:40.70",
+    "01:40.83",
+    "01:41.17"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:40.47",
+    "fin": "01:42.00",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ThreeCanvas> esferas + <div backdrop-filter: blur(20px)> delante",
+    "props": {
+     "esferas": 4,
+     "stagger_f": 5,
+     "material": "MeshPhysicalMaterial transmission 0,9, roughness 0,4",
+     "cristal": "rgba(255,255,255,0.35) + blur 20 px"
+    },
+    "duraciones_f": {
+     "esfera": 8
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D por código"
+   }
+  },
+  {
+   "id": "A23",
+   "nombre": "Dolly de cámara 3D entre paneles",
+   "origen": "edición de su vídeo",
+   "que_es": "Escena «Camera movement»: una cámara de cine diminuta entra desde lejos acercándose, aparecen dos paneles y una trayectoria morada discontinua dibujada que los une.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "modelo 3D de cámara",
+    "paneles",
+    "trayectoria discontinua morada"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3892,
+      "que_cambia": "corte; cámara muy pequeña y lejos",
+      "x_px": null,
+      "y_px": null,
+      "escala": 0.2,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3903,
+      "que_cambia": "título funde f3903–f3909",
+      "x_px": 101,
+      "y_px": 255,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 3911,
+      "que_cambia": "panel 1 pop",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3917,
+      "que_cambia": "panel 2 pop",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0→1",
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3920,
+      "que_cambia": "la cámara sigue acercándose (dolly in) y se dibuja la trayectoria",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      3920,
+      4199
+     ],
+     "movimiento": "cámara avanza en continuo"
+    },
+    "salida": [
+     {
+      "f": 4199,
+      "que_cambia": "corte al presentador (2:19.97)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in-out",
+   "stagger_f": "6 f",
+   "parallax_camara": "sí: la cámara virtual avanza y los paneles se separan por profundidad",
+   "tamano_pct_alto": null,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#7E49F5",
+    "#FFFFFF"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "trayectoria discontinua morada ≈ 3 px",
+   "radio_esquina_px": "≈ 24",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Outfit 700",
+      0.584
+     ],
+     [
+      "Inter Tight 800",
+      0.532
+     ],
+     [
+      "Inter 900",
+      0.514
+     ]
+    ],
+    "peso": "800 (extra-negrita)",
+    "tracking": "≈ −0,04 em (apretado)",
+    "mayusculas": false,
+    "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«camera flies between» 131.8–132.2 → entra 129.73 (antes, al empezar la frase «the 3D capabilities»)",
+    "adelanto_ms": -2000
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "02:09.73",
+    "02:10.10",
+    "02:10.57"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:09.70",
+    "fin": "02:12.00",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ThreeCanvas> PerspectiveCamera animada por keyframes",
+    "props": {
+     "camara_z": "de 30 a 6",
+     "trayectoria": "SVG path strokeDasharray 8 8, dibujado con strokeDashoffset"
+    },
+    "duraciones_f": {
+     "panel": 6,
+     "dolly": 280
+    },
+    "curva": "interpolate + Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "modelo 3D de cámara (low-poly) por código"
+   }
+  },
+  {
+   "id": "A24",
+   "nombre": "Pipeline en pasos numerados con navegador oculto",
+   "origen": "edición de su vídeo",
+   "que_es": "Explicación del proceso: 4 pasos abajo con círculos numerados e iconos (AI writes code → Hidden browser → Screenshot → Stitch); arriba un navegador «localhost:5173 · headless» con píldora «Hidden» y un nudo morado; un contador 0→60 SCREENSHOTS / SECOND; el navegador se funde mientras se apila una pila de fotogramas morados; un recuadro discontinuo los selecciona.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "línea de pasos",
+    "círculos numerados 38 px",
+    "navegador mockup",
+    "contador",
+    "pila de fotogramas",
+    "recuadro discontinuo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 6989,
+      "que_cambia": "corte; pasos van apareciendo con la voz",
+      "x_px": 138,
+      "y_px": 816,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 7257,
+      "que_cambia": "contador 0→60 a ≈ 2 por fotograma",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 7262,
+      "que_cambia": "navegador se funde f7262–f7265 y se construye la pila de fotogramas",
+      "x_px": 788,
+      "y_px": 408,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     },
+     {
+      "f": 7380,
+      "que_cambia": "recuadro discontinuo de selección (≈ 4:06)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      6989,
+      7500
+     ],
+     "movimiento": "el nudo gira dentro del navegador"
+    },
+    "salida": [
+     {
+      "f": 7500,
+      "que_cambia": "corte (4:10.2)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 5 f por paso",
+   "stagger_f": "por voz (≈ 2–4 s)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": 31.5,
+   "posicion": "navegador x 788–1169, y 408–748; línea de pasos y 770–784, x 486–1380; círculos y 816–854; etiquetas y 884–912",
+   "colores_hex": [
+    "#7E49F5",
+    "#FFFFFF",
+    "#0B0A18",
+    "#878599"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": "recuadro discontinuo morado",
+   "radio_esquina_px": "≈ 16",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "etiquetas": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    },
+    "contador": {
+     "top3": [
+      [
+       "Luckiest Guy",
+       0.441
+      ],
+      [
+       "Outfit 900",
+       0.413
+      ],
+      [
+       "Bricolage Grotesque 800",
+       0.405
+      ]
+     ],
+     "peso": "800–900",
+     "tracking": "≈ −0,04 em",
+     "mayusculas": false,
+     "juicio": "Luckiest Guy es un falso positivo (no es redondeada): grotesca negra con cifras tabulares, tipo Outfit 900 / Inter Tight 900"
+    }
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«write that code» 233.3 → paso 1; «browser that you can't see» 236.8; «screenshot» 241.9 → contador 241.9; «put together» 248.1 → recuadro",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "03:53.00",
+    "04:01.90",
+    "04:06.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:53.00",
+    "fin": "04:10.20",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Pipeline pasos={[…4]} />",
+    "props": {
+     "circulo_d": 38,
+     "navegador": {
+      "w": 381,
+      "h": 340,
+      "url": "localhost:5173 · headless"
+     }
+    },
+    "duraciones_f": {
+     "paso": 5,
+     "contador": 30,
+     "fundido_nav": 3
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "iconos de línea genéricos + nudo 3D por código"
+   }
+  },
+  {
+   "id": "A25",
+   "nombre": "Mockup de navegador / tarjeta web → tarjeta vídeo",
+   "origen": "edición de su vídeo",
+   "que_es": "Tarjetas con barra de navegador (3 puntos y URL) que representan «una web»; en 4:13 el nudo morado viaja de la tarjeta «website» a la tarjeta «video».",
+   "capas_atras_adelante": [
+    "panel",
+    "tarjeta navegador",
+    "objeto 3D que viaja",
+    "tarjeta vídeo"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 7600,
+      "que_cambia": "corte; título «Three.js was built for creating 3D websites.» con «3D websites.» en morado",
+      "x_px": 101,
+      "y_px": 255,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "≈ 25 s",
+     "movimiento": "nudo gira y se traslada"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in-out en el viaje",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": null,
+   "posicion": "tarjeta abajo-izq. del panel",
+   "colores_hex": [
+    "#FFFFFF",
+    "#7E49F5"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 16",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Outfit 700",
+      0.584
+     ],
+     [
+      "Inter Tight 800",
+      0.532
+     ],
+     [
+      "Inter 900",
+      0.514
+     ]
+    ],
+    "peso": "800 (extra-negrita)",
+    "tracking": "≈ −0,04 em (apretado)",
+    "mayusculas": false,
+    "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+   },
+   "fondo": "panel",
+   "disparador": {
+    "palabra": "«3D elements on a website» 260.5–262.2",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 2,
+   "por_minuto": 0.16,
+   "ejemplos": [
+    "04:13.33",
+    "04:17.05",
+    "03:58.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:13.30",
+    "fin": "04:20.00",
+    "por_que": "título + nudo en tarjeta"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<NavegadorMock url>{children}</NavegadorMock>",
+    "props": {
+     "barra_h": "≈ 28",
+     "puntos": 3
+    },
+    "duraciones_f": {},
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D por código"
+   }
+  },
+  {
+   "id": "A26",
+   "nombre": "Tiles de shader que se rellenan (Reflections / Particles / Glows)",
+   "origen": "edición de su vídeo",
+   "que_es": "Tres tarjetas cuadradas que aparecen blancas y vacías, se tiñen con barras moradas laterales y dentro aparece el efecto (bola cromada con reflejos, partículas, brillos) con su etiqueta debajo.",
+   "capas_atras_adelante": [
+    "panel",
+    "tile blanco",
+    "barras moradas a los lados",
+    "render del efecto",
+    "etiqueta"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 8610,
+      "que_cambia": "tile blanco vacío aparece (fundido)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 8613,
+      "que_cambia": "barras moradas y fantasma de la bola",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.5,
+      "blur_px": 0
+     },
+     {
+      "f": 8614,
+      "que_cambia": "bola cromada visible",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 8619,
+      "que_cambia": "asentado",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      8619,
+      9200
+     ],
+     "movimiento": "la bola rota y refleja"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "con la escena",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 9 f",
+   "stagger_f": "por voz: 4:47.00, 4:48.87, 4:58.90",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 22",
+   "posicion": "fila de 3 en el panel, arriba-izq. hacia la derecha",
+   "colores_hex": [
+    "#FFFFFF",
+    "#7E49F5",
+    "#B79CFA",
+    "#C8C8D0"
+   ],
+   "degradados": "barras moradas con degradado vertical",
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 16",
+   "glow": "en Glows",
+   "grano": null,
+   "fuente": {
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    },
+    "etiqueta": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "panel",
+   "disparador": {
+    "palabra": "«reflections» 286.9 → 287.00 (+100 ms); «particle» 288.8 → 288.87 (+70 ms); «glows» 298.8 → 298.90 (+100 ms)",
+    "adelanto_ms": 90
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 3,
+   "por_minuto": 0.24,
+   "ejemplos": [
+    "04:47.00",
+    "04:48.87",
+    "04:58.90"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "04:46.90",
+    "fin": "04:49.50",
+    "por_que": "entrada completa a 1 f (c12b)"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TileShader effect label />",
+    "props": {
+     "efectos": [
+      "chrome sphere envMap",
+      "Points con shader",
+      "bloom"
+     ]
+    },
+    "duraciones_f": {
+     "entrada": 9
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D/shaders por código"
+   }
+  },
+  {
+   "id": "A27",
+   "nombre": "Columna de cifras de coste que se construye",
+   "origen": "edición de su vídeo",
+   "que_es": "Junto a un panel con el demo RAG en bucle, a la derecha se apilan cifras grandes en tinta con etiqueta gris pequeña en mayúsculas: 37,000 TOKENS → $20 PER MILLION · OPUS 5.5 → contador 74¢ API PRICE.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "panel con demo en bucle",
+    "cifras",
+    "etiquetas grises"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 11253,
+      "que_cambia": "«37,000» entra por fundido (6:15.10)",
+      "x_px": 1385,
+      "y_px": 180,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 11375,
+      "que_cambia": "«$20» (6:19.17)",
+      "x_px": 1385,
+      "y_px": 230,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 11508,
+      "que_cambia": "«74¢» cuenta 15→74 (6:23.60–6:24.30)",
+      "x_px": 1385,
+      "y_px": 280,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      11529,
+      12541
+     ],
+     "movimiento": "cifras quietas; demo en bucle en el panel"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "tachado (A28) y banner (A29); luego corte 6:58.03",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "fundido 4–6 f",
+   "stagger_f": "por voz (≈ 4 s)",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 3,5 (cap ≈ 38 px)",
+   "posicion": "columna derecha, x ≈ 1385, filas cada ≈ 50 px desde y ≈ 180",
+   "colores_hex": [
+    "#0B0A18",
+    "#878599"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "cifra": {
+     "top3": [
+      [
+       "Luckiest Guy",
+       0.441
+      ],
+      [
+       "Outfit 900",
+       0.413
+      ],
+      [
+       "Bricolage Grotesque 800",
+       0.405
+      ]
+     ],
+     "peso": "800–900",
+     "tracking": "≈ −0,04 em",
+     "mayusculas": false,
+     "juicio": "Luckiest Guy es un falso positivo (no es redondeada): grotesca negra con cifras tabulares, tipo Outfit 900 / Inter Tight 900"
+    },
+    "etiqueta": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    }
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«37,000» 374.6–375.2 → 375.10 (+500 ms); «$20» 378.8 → 379.17 (+370 ms); «74» 384.0 → contador −400 ms",
+    "adelanto_ms": 300
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "06:15.10",
+    "06:19.17",
+    "06:23.60"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:14.80",
+    "fin": "06:25.00",
+    "por_que": "toda la columna"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ColumnaCifras filas={[{valor,etiqueta,f}]} />",
+    "props": {
+     "etiqueta": "MAYÚSCULAS 0,15 em, #878599, ≈ 12 px cap"
+    },
+    "duraciones_f": {
+     "fila": 5
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A28",
+   "nombre": "Tachado dibujado",
+   "origen": "edición de su vídeo",
+   "que_es": "Línea roja que tacha una cifra dibujándose de izquierda a derecha (74¢ con precio de API).",
+   "capas_atras_adelante": [
+    "cifra",
+    "línea roja"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 11683,
+      "que_cambia": "línea empieza a la izquierda",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 11689,
+      "que_cambia": "llega a la derecha (7 f)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "hasta el corte",
+     "movimiento": "ninguno"
+    },
+    "salida": []
+   },
+   "curva": "lineal 7 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "trazo ≈ 4 px",
+   "posicion": "sobre la cifra, ligeramente inclinada",
+   "colores_hex": [
+    "#BA5B50"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": null,
+   "glow": null,
+   "grano": null,
+   "fuente": null,
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«you do not pay the API pricing» 389.0–390.1 → 389.43 (dentro de la frase)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "06:29.43",
+    "06:29.53",
+    "06:29.63"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:29.30",
+    "fin": "06:29.80",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Tachado startF durF={7} />",
+    "props": {
+     "color": "#BA5B50",
+     "grosor": 4,
+     "linecap": "round"
+    },
+    "duraciones_f": {
+     "trazo": 7
+    },
+    "curva": "lineal (strokeDashoffset)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "SVG"
+   }
+  },
+  {
+   "id": "A29",
+   "nombre": "Banner degradado morado",
+   "origen": "edición de su vídeo",
+   "que_es": "Barra morada ancha abajo con eyebrow blanco «WITH A CLAUDE SUBSCRIPTION» y título blanco «Lower cost»; dentro se compara 74¢ → ≈5¢ y 264 → 400 vídeos/semana.",
+   "capas_atras_adelante": [
+    "lienzo",
+    "banner degradado",
+    "textos blancos"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 11637,
+      "que_cambia": "entra como lila translúcido (cristal) a ancho completo",
+      "x_px": 60,
+      "y_px": 940,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.4,
+      "blur_px": "≈ 12"
+     },
+     {
+      "f": 11643,
+      "que_cambia": "morado sólido (≈ 6 f)",
+      "x_px": 60,
+      "y_px": 940,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      11643,
+      12541
+     ],
+     "movimiento": "quieto; dentro cambian las cifras"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte 6:58.03",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 6 f",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 8",
+   "posicion": "abajo, de margen a margen (x 60–1860)",
+   "colores_hex": [
+    "#743CE5",
+    "#9D7AFB",
+    "#7D48F3",
+    "#FFFFFF"
+   ],
+   "degradados": "lineal de #743CE5 (izq.) a #9D7AFB (der./arriba); borde inferior ≈ #7D48F3",
+   "sombra": "glow morado debajo",
+   "borde": null,
+   "radio_esquina_px": "≈ 20",
+   "glow": "sí",
+   "grano": null,
+   "fuente": {
+    "eyebrow": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    }
+   },
+   "fondo": "lienzo",
+   "disparador": {
+    "palabra": "«clawed subscription» 387.7–388.0 → 387.90 (≈ 0 ms)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "06:27.90",
+    "06:28.10",
+    "06:33.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:27.80",
+    "fin": "06:34.00",
+    "por_que": "entrada cristal→sólido"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Banner eyebrow titulo />",
+    "props": {
+     "bg": "linear-gradient(90deg,#743CE5,#9D7AFB)",
+     "sombra": "0 12px 40px rgba(126,73,245,0.35)",
+     "radio": 20
+    },
+    "duraciones_f": {
+     "entrada": 6
+    },
+    "curva": {
+     "tipo": "spring",
+     "damping": 200,
+     "stiffness": 120,
+     "mass": 1,
+     "nota": "sin rebote: ningún fotograma medido se pasa del tamaño final"
+    },
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A30",
+   "nombre": "Losas 3D que caen y se apilan",
+   "origen": "edición de su vídeo",
+   "que_es": "Comparación de costes con losas moradas 3D: una losa (5¢ Claude) cae desde arriba; luego 15 losas de Seedance (10¢ × 15) se apilan cayendo una tras otra; etiquetas «× 15», «$1.50», «30× cheaper».",
+   "capas_atras_adelante": [
+    "panel",
+    "losas 3D moradas con sombra",
+    "etiquetas"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 12548,
+      "que_cambia": "losa cae desde arriba y se asienta en f12555 (8 f)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 13099,
+      "que_cambia": "«× 15» aparece; la 1.ª losa Seedance cae f13099–f13104",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 13110,
+      "que_cambia": "siguientes losas cada 9 f: f13101, 13110, 13119, 13128, 13137, 13146",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      13146,
+      13900
+     ],
+     "movimiento": "losas flotan levemente"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "fundido de escena",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-in (caída) con asentamiento sin rebote visible, 6–8 f",
+   "stagger_f": 9,
+   "parallax_camara": "leve giro 3D de las losas",
+   "tamano_pct_alto": 12.6,
+   "posicion": "losa x 105–280, y 301–437 (tamaño 175×136) en el panel; etiquetas gris en y 269 y 490",
+   "colores_hex": [
+    "#7E49F5",
+    "#9D7AFB",
+    "#878599",
+    "#0B0A18"
+   ],
+   "degradados": "caras de la losa en degradado morado",
+   "sombra": "sombra morada suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 12",
+   "glow": "sí",
+   "grano": null,
+   "fuente": {
+    "etiqueta": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "cifra": {
+     "top3": [
+      [
+       "Luckiest Guy",
+       0.441
+      ],
+      [
+       "Outfit 900",
+       0.413
+      ],
+      [
+       "Bricolage Grotesque 800",
+       0.405
+      ]
+     ],
+     "peso": "800–900",
+     "tracking": "≈ −0,04 em",
+     "mayusculas": false,
+     "juicio": "Luckiest Guy es un falso positivo (no es redondeada): grotesca negra con cifras tabulares, tipo Outfit 900 / Inter Tight 900"
+    }
+   },
+   "fondo": "panel",
+   "disparador": {
+    "palabra": "«five US cent» 418.3 → 418.27 (−30 ms); «15 second» 436.7 → 436.63 (−70 ms)",
+    "adelanto_ms": -50
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 2,
+   "por_minuto": 0.16,
+   "ejemplos": [
+    "06:58.27",
+    "07:16.63",
+    "07:18.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "07:16.50",
+    "fin": "07:19.00",
+    "por_que": "apilado con stagger 9 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ThreeCanvas> RoundedBoxGeometry ×N con caída por spring",
+    "props": {
+     "losa": "RoundedBox 1,6×0,3×1,2 radio 0,08",
+     "caida_y": "de +3 a 0",
+     "stagger_f": 9,
+     "material": "MeshPhysicalMaterial #7E49F5"
+    },
+    "duraciones_f": {
+     "caida": 6,
+     "stagger": 9
+    },
+    "curva": "interpolate + Easing.in(Easing.quad) en la caída",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D por código"
+   }
+  },
+  {
+   "id": "A31",
+   "nombre": "Chips «Edit» que se repiten y suman coste",
+   "origen": "edición de su vídeo",
+   "que_es": "«Every change you make»: aparecen chips «Edit» en fila y una cifra que sube $3.00 → $4.50 por cada cambio.",
+   "capas_atras_adelante": [
+    "panel",
+    "chips",
+    "cifra"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 13898,
+      "que_cambia": "primer chip y cifra (7:43.27)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "≈ 7 s",
+     "movimiento": "se añaden chips"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "fundido",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 5 f",
+   "stagger_f": "por voz",
+   "parallax_camara": "no",
+   "tamano_pct_alto": null,
+   "posicion": "panel",
+   "colores_hex": [
+    "#7E49F5",
+    "#F2F0FE",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": "completo",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "top3": [
+     [
+      "Work Sans 600",
+      0.328
+     ],
+     [
+      "Figtree 600",
+      null
+     ],
+     [
+      "Roboto 500",
+      null
+     ]
+    ],
+    "peso": "500–600",
+    "tracking": "0 a +0,01 em",
+    "mayusculas": false,
+    "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+   },
+   "fondo": "panel",
+   "disparador": {
+    "palabra": "«every time you want to make a change» 462.7–463.9",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "07:43.27",
+    "07:45.20",
+    "07:47.70"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "07:43.00",
+    "fin": "07:50.00",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ChipsCoste />",
+    "props": {},
+    "duraciones_f": {
+     "chip": 5
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A32",
+   "nombre": "Rejilla de casos de uso con tile activo",
+   "origen": "edición de su vídeo",
+   "que_es": "Título «What can you use it for?» → «Basically no limits.» y una rejilla de tiles (Social media, Short-form, Podcast clips, Client-call clips, Explainers, Launches); el tile que se nombra pasa de blanco a morado sólido y el anterior vuelve a blanco; al final todos morados.",
+   "capas_atras_adelante": [
+    "panel",
+    "título",
+    "tiles blancos",
+    "tile activo morado"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 15167,
+      "que_cambia": "título funde",
+      "x_px": 101,
+      "y_px": 255,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 15276,
+      "que_cambia": "tile «Social media»: lila de cristal translúcido",
+      "x_px": 911,
+      "y_px": 651,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 0.4,
+      "blur_px": "≈ 10"
+     },
+     {
+      "f": 15280,
+      "que_cambia": "morado sólido (5 f); el anterior pasa a blanco a la vez",
+      "x_px": 911,
+      "y_px": 651,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      15280,
+      16959
+     ],
+     "movimiento": "quieto entre activaciones"
+    },
+    "salida": [
+     {
+      "f": 16959,
+      "que_cambia": "todos a morado (9:25.30)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 5 f (cristal→sólido)",
+   "stagger_f": "por voz: 8:29.30, 8:40.40, 8:56.33, 9:08.53, 9:17.67, 9:19.13",
+   "parallax_camara": "no",
+   "tamano_pct_alto": 21.1,
+   "posicion": "tiles 408×228 en rejilla dentro del panel (hueco ≈ 20 px)",
+   "colores_hex": [
+    "#FFFFFF",
+    "#7E49F5",
+    "#F2F0FE",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 20",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    },
+    "tile": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "panel",
+   "disparador": {
+    "palabra": "«social» 508.9 → 509.30 (+400 ms); «short» 520.0 → 520.40 (+400); «video calls» 548.2 → 548.53 (+330); «explainers» 557.3 → 557.67 (+370); «launches» 558.8 → 559.13 (+330)",
+    "adelanto_ms": 370
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 7,
+   "por_minuto": 0.57,
+   "ejemplos": [
+    "08:29.30",
+    "08:40.40",
+    "09:25.30"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "08:25.40",
+    "fin": "08:30.00",
+    "por_que": "título + primera activación"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<RejillaCasos items activos={[f…]} />",
+    "props": {
+     "tile": [
+      408,
+      228
+     ],
+     "activo_bg": "#7E49F5",
+     "activo_texto": "#FFFFFF"
+    },
+    "duraciones_f": {
+     "activacion": 5
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "iconos de línea genéricos"
+   }
+  },
+  {
+   "id": "A33",
+   "nombre": "Dos tarjetas de comparación + píldora de modelo",
+   "origen": "edición de su vídeo",
+   "que_es": "«Specific or open?»: dos tarjetas lado a lado («Be really specific.» / «Keep it relaxed.») y una píldora «Opus 5.5».",
+   "capas_atras_adelante": [
+    "panel",
+    "título",
+    "2 tarjetas",
+    "píldora"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 17651,
+      "que_cambia": "título",
+      "x_px": 101,
+      "y_px": 254,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 17659,
+      "que_cambia": "tarjeta izq.",
+      "x_px": 99,
+      "y_px": 417,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 17784,
+      "que_cambia": "tarjeta der.",
+      "x_px": 709,
+      "y_px": 417,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 18172,
+      "que_cambia": "píldora Opus 5.5",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      18172,
+      18649
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 18649,
+      "que_cambia": "corte de contenido al checklist",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "fundido/ease-out 5 f",
+   "stagger_f": "por voz",
+   "parallax_camara": "no",
+   "tamano_pct_alto": 36.2,
+   "posicion": "tarjeta der. x 709–1303, y 417–808 (594×391)",
+   "colores_hex": [
+    "#FFFFFF",
+    "#7E49F5",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 20",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    }
+   },
+   "fondo": "panel",
+   "disparador": {
+    "palabra": "«really specific» 590.3–591.0 → 588.63; «pretty wide open» 592.6 → 592.80 (+200); «Opus» 605.6 → 605.73 (+130)",
+    "adelanto_ms": 150
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "09:48.37",
+    "09:52.80",
+    "10:05.73"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "09:48.20",
+    "fin": "09:53.50",
+    "por_que": "único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Comparacion izq der pill />",
+    "props": {
+     "card": [
+      594,
+      391
+     ]
+    },
+    "duraciones_f": {
+     "tarjeta": 5
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "A34",
+   "nombre": "Checklist de filas numeradas",
+   "origen": "edición de su vídeo",
+   "que_es": "«The prompt checklist.»: bajo una línea divisoria, 5 filas con círculo numerado a la izquierda, texto y check a la derecha; cada fila aparece por fundido al decirla.",
+   "capas_atras_adelante": [
+    "panel",
+    "título",
+    "divisoria 1 px",
+    "filas (número, texto, check)"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 18649,
+      "que_cambia": "título",
+      "x_px": 97,
+      "y_px": 254,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 18999,
+      "que_cambia": "fila 2 empieza a fundirse (contraste 0,62 → 1 en f18999–f19012, 13 f, sin desplazamiento)",
+      "x_px": 113,
+      "y_px": 506,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      19012,
+      20666
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 20666,
+      "que_cambia": "corte seco al presentador (11:28.87)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 8–13 f (solo opacidad)",
+   "stagger_f": "por voz: ≈ 10:28.6, 10:33.47, 10:43.77, 10:59.70, ≈ 11:15.6",
+   "parallax_camara": "no",
+   "tamano_pct_alto": "≈ 4 por fila (fila 100 px)",
+   "posicion": "título y 254–337; divisoria y 373, x 96–1296; filas cada 100 px desde y 406; círculo 34 px en x 113; check en x 1254",
+   "colores_hex": [
+    "#7447EE",
+    "#EDEBFA",
+    "#0B0A18",
+    "#E8E7EA"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": "divisorias 1 px",
+   "radio_esquina_px": "completo",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    },
+    "fila": {
+     "top3": [
+      [
+       "Work Sans 600",
+       0.328
+      ],
+      [
+       "Figtree 600",
+       null
+      ],
+      [
+       "Roboto 500",
+       null
+      ]
+     ],
+     "peso": "500–600",
+     "tracking": "0 a +0,01 em",
+     "mayusculas": false,
+     "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+    }
+   },
+   "fondo": "panel",
+   "disparador": {
+    "palabra": "«professional» 633.1 → 633.47 (+370); «pretend» 643.3 → 643.77 (+470); «3D camera movements» ≈ 659.3 → 659.70",
+    "adelanto_ms": 400
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 5,
+   "por_minuto": 0.41,
+   "ejemplos": [
+    "10:33.47",
+    "10:43.77",
+    "10:59.70"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "10:33.30",
+    "fin": "10:34.00",
+    "por_que": "entrada de fila medida a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Checklist items={[{texto,f}]} />",
+    "props": {
+     "fila_h": 100,
+     "num_d": 34,
+     "num_color": "#7447EE",
+     "num_bg": "#EDEBFA"
+    },
+    "duraciones_f": {
+     "fila": 12
+    },
+    "curva": "interpolate + Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "icono check"
+   }
+  },
+  {
+   "id": "A35",
+   "nombre": "Tarjeta de su comunidad (Mastermind) con tiles",
+   "origen": "edición de su vídeo",
+   "que_es": "Autopromoción: píldoras con el nombre sobre el presentador (5:10) y luego panel «Applied AI Mastermind» con tiles Workflows / Assets / Knowledge que aparecen con la voz y una píldora «Just copy what works for me».",
+   "capas_atras_adelante": [
+    "presentador / panel",
+    "píldoras",
+    "tiles",
+    "píldora final"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 9324,
+      "que_cambia": "píldora 1 sobre presentador (5:10.80)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 9356,
+      "que_cambia": "píldora 2 (5:11.87)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     },
+     {
+      "f": 9396,
+      "que_cambia": "píldora 3 (5:13.20)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      9480,
+      9948
+     ],
+     "movimiento": "tiles en sus palabras"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte 5:31.6",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "cristal→sólido 6 f",
+   "stagger_f": "por voz",
+   "parallax_camara": "no",
+   "tamano_pct_alto": null,
+   "posicion": "esquina sup. der. sobre presentador; luego panel",
+   "colores_hex": [
+    "#7E49F5",
+    "#FFFFFF",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "≈ 20",
+   "glow": null,
+   "grano": null,
+   "fuente": {
+    "pildora": {
+     "top3": [
+      [
+       "Montserrat 600",
+       0.233
+      ],
+      [
+       "Lexend 600",
+       0.229
+      ],
+      [
+       "Libre Baskerville 700",
+       0.203
+      ]
+     ],
+     "peso": "600",
+     "tracking": "≈ +0,15 em",
+     "mayusculas": true,
+     "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+    },
+    "titulo": {
+     "top3": [
+      [
+       "Outfit 700",
+       0.584
+      ],
+      [
+       "Inter Tight 800",
+       0.532
+      ],
+      [
+       "Inter 900",
+       0.514
+      ]
+     ],
+     "peso": "800 (extra-negrita)",
+     "tracking": "≈ −0,04 em (apretado)",
+     "mayusculas": false,
+     "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+    }
+   },
+   "fondo": "presentador / panel",
+   "disparador": {
+    "palabra": "«workflows» 324.8, «assets» 325.7, «knowledge» 326.4, «copy what works» 330.4",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "05:10.80",
+    "05:24.80",
+    "05:30.40"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:10.70",
+    "fin": "05:13.60",
+    "por_que": "tres píldoras en escalera"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PildorasEsquina /> + <PanelTiles />",
+    "props": {},
+    "duraciones_f": {
+     "pildora": 6
+    },
+    "curva": {
+     "tipo": "spring",
+     "damping": 200,
+     "stiffness": 120,
+     "mass": 1,
+     "nota": "sin rebote: ningún fotograma medido se pasa del tamaño final"
+    },
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logo propio del Mastermind"
+   }
+  },
+  {
+   "id": "A36",
+   "nombre": "Entrada «cristal esmerilado → sólido» (patrón común)",
+   "origen": "edición de su vídeo",
+   "que_es": "La firma de entrada de casi todas las tarjetas, píldoras, barras y tiles: el elemento aparece translúcido y desenfocado (efecto cristal), y en 5–9 f se vuelve opaco (blanco o morado), con escala 0,9–1,04 → 1 y a veces un asentamiento de ≈ 10 px.",
+   "capas_atras_adelante": [
+    "fondo",
+    "elemento con backdrop-blur",
+    "contenido"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "opacidad ≈ 0,4, blur ≈ 10–12 px, escala 0,9 (tarjetas) o 1,04 (barra)",
+      "x_px": null,
+      "y_px": null,
+      "escala": "0.9 | 1.04",
+      "rotacion_deg": 0,
+      "opacidad": 0.4,
+      "blur_px": 12
+     },
+     {
+      "f": 6,
+      "que_cambia": "opacidad 1, blur 0, escala 1",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 8,
+      "que_cambia": "entra el contenido (título, filas)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "0→1",
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": null,
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "fundido 4–6 f",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": "1→0",
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "ease-out 5–9 f sin rebote",
+   "stagger_f": null,
+   "parallax_camara": "no",
+   "tamano_pct_alto": null,
+   "posicion": "—",
+   "colores_hex": [
+    "#FFFFFF",
+    "#7E49F5"
+   ],
+   "degradados": null,
+   "sombra": "suave",
+   "borde": null,
+   "radio_esquina_px": "20–36",
+   "glow": null,
+   "grano": null,
+   "fuente": null,
+   "fondo": "cualquiera",
+   "disparador": {
+    "palabra": "la palabra del concepto",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 15,
+   "por_minuto": 1.22,
+   "ejemplos": [
+    "00:36.10",
+    "02:26.53",
+    "08:29.20"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:36.03",
+    "fin": "00:36.40",
+    "por_que": "tarjeta «In this video» f1081–f1091"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<EntradaCristal>{children}</EntradaCristal>",
+    "props": {
+     "blur_px": 12,
+     "opacidad_inicial": 0.4,
+     "escala_inicial": 0.9,
+     "dy": -10
+    },
+    "duraciones_f": {
+     "entrada": 6,
+     "contenido_retraso": 2
+    },
+    "curva": {
+     "tipo": "spring",
+     "damping": 200,
+     "stiffness": 120,
+     "mass": 1,
+     "nota": "sin rebote: ningún fotograma medido se pasa del tamaño final"
+    },
+    "sonido": "ninguno salvo en la intro",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   }
+  },
+  {
+   "id": "D1",
+   "nombre": "Demo 1 «Idea → App» (espacio morado, cristal)",
+   "origen": "demo del tutorial",
+   "que_es": "Explicador de 15 s de un habit tracker: Describe / Plan / Build / Ship it en espacio oscuro con paneles de cristal, estela de cometa y confeti.",
+   "capas_atras_adelante": [
+    "render Three.js 15 s a 60 fps hecho por Claude (vídeo)",
+    "montado en el panel de la pantalla partida o a pantalla completa"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a la pantalla partida con el demo ya reproduciéndose",
+      "x_px": 60,
+      "y_px": 176,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "00:47.23–01:03.97",
+     "movimiento": "cámara vuela por 4 escenas, deriva lenta dentro de cada una y salto rápido (expo) entre ellas; «STEP 0X» en naranja sobre palabra blanca grande"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte o fundido; después el documento del prompt (A17)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "el propio demo: cámara con ease expo entre escenas",
+   "stagger_f": null,
+   "parallax_camara": "sí, dentro del render (cámara 3D que vuela)",
+   "tamano_pct_alto": 67.3,
+   "posicion": "panel izq. de la pantalla partida (x 60–1349, y 176–902) + presentador a la derecha",
+   "colores_hex": [
+    "#ff8a4c",
+    "#0B0820"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 24,
+   "glow": "bloom dentro del render",
+   "grano": "sí (film grain del render)",
+   "fuente": null,
+   "fondo": "render propio dentro de panel sobre lienzo",
+   "disparador": {
+    "palabra": "«let's look at the … demo»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:47.23",
+    "00:52.30",
+    "01:00.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:47.23",
+    "fin": "01:03.97",
+    "por_que": "demo completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<OffthreadVideo src='demo1.mp4'/> dentro de <PantallaPartida>",
+    "props": {
+     "del_prompt_en_pantalla": "15 s, 1920×1080, 60 fps, Three.js, glassmorphism; render fotograma a fotograma (Playwright + ffmpeg) con tiempo t; MeshPhysicalMaterial transmission, roughness ≈ 0,4, losas extruidas redondeadas; textura canvas por panel redibujada cada fotograma; SF Pro; acento #ff8a4c; escenas Describe 0–3 s, Plan 3–6, Build 6–9,5 (6 tiles de archivo de cristal en órbita, «✓ 12 tests passed»), Ship 10–12,5 (móvil de cristal, racha hasta 12, barras, confeti instanciado), Reveal 12,5–15 (alejamiento, «ONE CONVERSATION / Idea → App», píldora «Built with Claude Code»); tubo CatmullRom brillante con cabeza; esferas/anillos/icosaedros de cristal con dispersión; orbes para parallax; HDR, MSAA, bloom sutil, tone mapping neutro, aberración cromática leve, viñeta, grano"
+    },
+    "duraciones_f": {
+     "demo": 450
+    },
+    "curva": "expo entre escenas",
+    "sonido": "sfx 49.38, 50.85, 52.30 (send / respuesta / checks)",
+    "de_donde_salen_iconos_logos_imagenes": "todo 3D por código"
+   }
+  },
+  {
+   "id": "D2",
+   "nombre": "Demo 2 «How an LLM writes» (metal líquido, vertical)",
+   "origen": "demo del tutorial",
+   "que_es": "Explicador vertical en metal líquido: Tokenize / Attention / Predict / Repeat. Eyebrow «— EXAMPLE 02 · LIQUID METAL».",
+   "capas_atras_adelante": [
+    "render Three.js 15 s a 60 fps hecho por Claude (vídeo)",
+    "montado en el panel de la pantalla partida o a pantalla completa"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a la pantalla partida con el demo ya reproduciéndose",
+      "x_px": 60,
+      "y_px": 176,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "02:50.93–03:28.00",
+     "movimiento": "metal cromado líquido con reflejos; cámara entre pasos"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte o fundido; después el documento del prompt (A17)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "el propio demo: cámara con ease expo entre escenas",
+   "stagger_f": null,
+   "parallax_camara": "sí, dentro del render (cámara 3D que vuela)",
+   "tamano_pct_alto": 67.3,
+   "posicion": "marco de móvil x 510–917, y 176–902 directamente sobre el lienzo, a la izquierda de la tarjeta del presentador",
+   "colores_hex": [
+    "#C8C8D0",
+    "#7E49F5"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 24,
+   "glow": "bloom dentro del render",
+   "grano": "sí (film grain del render)",
+   "fuente": null,
+   "fondo": "render propio dentro de panel sobre lienzo",
+   "disparador": {
+    "palabra": "«let's look at the … demo»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "02:50.93",
+    "03:00.00",
+    "03:15.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:50.93",
+    "fin": "03:28.00",
+    "por_que": "demo completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<OffthreadVideo/> en marco de móvil 9:16",
+    "props": {
+     "marco": {
+      "x": 510,
+      "y": 176,
+      "w": 407,
+      "h": 727
+     }
+    },
+    "duraciones_f": {},
+    "curva": "—",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D por código"
+   }
+  },
+  {
+   "id": "D3",
+   "nombre": "Demo 3 RAG (estudio de arcilla)",
+   "origen": "demo del tutorial",
+   "que_es": "Explicador de RAG en estudio de arcilla blanco: Embed / Search / Generate; abanico de 12 tarjetas, 220 esferas en 4 grupos, burbuja de búsqueda, enlaces con guiones que fluyen, orbe «Language model».",
+   "capas_atras_adelante": [
+    "render Three.js 15 s a 60 fps hecho por Claude (vídeo)",
+    "montado en el panel de la pantalla partida o a pantalla completa"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a la pantalla partida con el demo ya reproduciéndose",
+      "x_px": 60,
+      "y_px": 176,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "05:39.03–05:57.77",
+     "movimiento": "cámara en perspectiva entre posiciones clave; disolución con ruido de bordes índigo"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte o fundido; después el documento del prompt (A17)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "el propio demo: cámara con ease expo entre escenas",
+   "stagger_f": null,
+   "parallax_camara": "sí, dentro del render (cámara 3D que vuela)",
+   "tamano_pct_alto": 67.3,
+   "posicion": "panel de la pantalla partida; vuelve en bucle dentro del panel de la escena de costes (6:02–6:46)",
+   "colores_hex": [
+    "#4f46e5",
+    "#F4EFE6"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 24,
+   "glow": "bloom dentro del render",
+   "grano": "sí (film grain del render)",
+   "fuente": null,
+   "fondo": "render propio dentro de panel sobre lienzo",
+   "disparador": {
+    "palabra": "«let's look at the … demo»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "05:39.03",
+    "05:45.00",
+    "06:22.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "05:39.03",
+    "fin": "05:57.77",
+    "por_que": "demo completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<OffthreadVideo/> en panel",
+    "props": {
+     "del_prompt_en_pantalla": "domo con degradado GLSL; ShadowMaterial con suelo de rejilla de puntos; HemisphereLight + DirectionalLight con sombras VSM + relleno + contraluz; RoomEnvironment; MeshPhysicalMaterial arcilla con sheen; pasteles melocotón/cielo/mantequilla/menta, índigo #4f46e5; texto 2D en canvas (SF Pro, mono para etiquetas, chips de paso); InstancedMesh RoundedBoxGeometry ×12; 220 esferas en 4 grupos con corchetes LineSegments; burbuja con shader fresnel; TubeGeometry Bézier con shader de guiones; orbe con 2 toros; HDR half-float, 4× MSAA, UnrealBloomPass umbral alto, tone mapping neutro, grano, viñeta, aberración leve"
+    },
+    "duraciones_f": {
+     "demo": 450
+    },
+    "curva": "—",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D por código"
+   }
+  },
+  {
+   "id": "D4",
+   "nombre": "Demo 4 «How a network learns» (papel)",
+   "origen": "demo del tutorial",
+   "que_es": "Descenso de gradiente sobre fondo de papel con puntos: 01 Guess, 02 Measure the error, 03 Step downhill, 04 Repeat.",
+   "capas_atras_adelante": [
+    "render Three.js 15 s a 60 fps hecho por Claude (vídeo)",
+    "montado en el panel de la pantalla partida o a pantalla completa"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a la pantalla partida con el demo ya reproduciéndose",
+      "x_px": 60,
+      "y_px": 176,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "07:52.00–08:21.00",
+     "movimiento": "superficie 3D de pérdida con bola que baja; pasos numerados"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte o fundido; después el documento del prompt (A17)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "el propio demo: cámara con ease expo entre escenas",
+   "stagger_f": null,
+   "parallax_camara": "sí, dentro del render (cámara 3D que vuela)",
+   "tamano_pct_alto": 67.3,
+   "posicion": "panel de la pantalla partida (sin corte de montaje: los saltos de 7:54.0, 7:56.8, 8:03.4… son cortes internos del demo, ≈ cada 3 s)",
+   "colores_hex": [
+    "#F3EEE2",
+    "#0B0A18"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 24,
+   "glow": "bloom dentro del render",
+   "grano": "sí (film grain del render)",
+   "fuente": null,
+   "fondo": "render propio dentro de panel sobre lienzo",
+   "disparador": {
+    "palabra": "«let's look at the … demo»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "07:52.00",
+    "07:54.03",
+    "08:06.23"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "07:52.00",
+    "fin": "08:21.00",
+    "por_que": "demo completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<OffthreadVideo/> en panel",
+    "props": {},
+    "duraciones_f": {},
+    "curva": "—",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "3D por código"
+   }
+  },
+  {
+   "id": "D5",
+   "nombre": "Demo 5 «How the internet sends a message» (globo holográfico)",
+   "origen": "demo del tutorial",
+   "que_es": "Globo de puntos cian con rutas: Split → Route → Reassemble → «✓ DELIVERED».",
+   "capas_atras_adelante": [
+    "render Three.js 15 s a 60 fps hecho por Claude (vídeo)",
+    "montado en el panel de la pantalla partida o a pantalla completa"
+   ],
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 0,
+      "que_cambia": "corte seco a la pantalla partida con el demo ya reproduciéndose",
+      "x_px": 60,
+      "y_px": 176,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": "09:28.00–09:43.47",
+     "movimiento": "cámara orbita el globo con latitud/longitud/distancia en keyframes y desplazamiento lateral del look-at"
+    },
+    "salida": [
+     {
+      "f": 0,
+      "que_cambia": "corte o fundido; después el documento del prompt (A17)",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   },
+   "curva": "el propio demo: cámara con ease expo entre escenas",
+   "stagger_f": null,
+   "parallax_camara": "sí, dentro del render (cámara 3D que vuela)",
+   "tamano_pct_alto": 67.3,
+   "posicion": "panel de la pantalla partida, luego documento del prompt a pantalla completa (9:43.47–9:48.13)",
+   "colores_hex": [
+    "#01040b",
+    "#ffb547",
+    "#22D3EE"
+   ],
+   "degradados": null,
+   "sombra": null,
+   "borde": null,
+   "radio_esquina_px": 24,
+   "glow": "bloom dentro del render",
+   "grano": "sí (film grain del render)",
+   "fuente": null,
+   "fondo": "render propio dentro de panel sobre lienzo",
+   "disparador": {
+    "palabra": "«let's look at the … demo»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": null,
+    "f": null,
+    "confirmado_en": "ninguno: después de 0:53 no hay ningún efecto (stem no_vocals plano a −47,8 dB hasta el final)"
+   },
+   "apariciones": 1,
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "09:28.13",
+    "09:35.00",
+    "09:40.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "09:28.13",
+    "fin": "09:43.47",
+    "por_que": "demo completo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<OffthreadVideo/> en panel",
+    "props": {
+     "del_prompt_en_pantalla": "15 s 1920×1080 60 fps; vacío azul marino #01040b con campo de estrellas de Points; globo cian y acentos ámbar #ffb547; texto 2D en canvas sobre el render tras el tone mapping (corchetes de esquina, barra mono con timecode, titulares SF Pro con glow cian); ~30.000 puntos de continentes (world-atlas land-110m + topojson, puntos Fibonacci solo en tierra) con shader propio y barrido por longitud; esfera océano con fresnel; rejilla lat/long cada 15° con fract() y fwidth(); atmósfera back-facing aditiva; arcos de gran círculo (slerp) como TubeGeometry con estela; anillos de router aditivos; HDR half-float 4× MSAA, UnrealBloomPass, ACES, pase final con scanlines, banda brillante, grano, viñeta, aberración"
+    },
+    "duraciones_f": {
+     "demo": 450
+    },
+    "curva": "—",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "datos geográficos + 3D por código"
+   }
+  }
+ ],
+ "textos_voz": {
+  "subtitulos": "solo en 0:04–0:25 (7 frases): palabra a palabra, blanco sobre el presentador / tinta sobre el lienzo, y 848–908, 8 palabras de mediana (4–13); después nunca más",
+  "resalte": "caja morada #7E49F5 radio 8 con texto blanco en la palabra clave (6 en subtítulos, 2 en documento); en títulos, la palabra clave en morado sin caja («code.», «3D websites.», «no limits.»)",
+  "tipografia_cinetica": "solo A01 (cabecera que se entinta palabra a palabra)",
+  "cifras_que_cuentan": "5 (A02)",
+  "listas_que_se_construyen": "índice (5 filas), pipeline (4 pasos), casos de uso (6 tiles), checklist (5 filas), columna de costes (3 cifras)",
+  "palabras_por_texto": {
+   "mediana": 4,
+   "rango": "1–13 (títulos 2–7; eyebrows 2–4; subtítulos 4–13)"
+  },
+  "pct_tiempo_con_texto": "≈ 72 % (todo G y S lleva al menos título; P sin nada encima ≈ 28 % del vídeo, casi todo en 1:17–2:50 y 11:28–12:19)",
+  "sobre_que": "sobre el presentador solo en la intro (subtítulos, A09, A12, A14) y en 2:26–2:43 / 3:34 / 5:10 (A19); el resto sobre el lienzo o el panel",
+  "sincronia": "entrada medida en 28 elementos: mediana +0 ms, rango −400 a +500 ms respecto a la palabra"
+ },
+ "pantallas_capturas": {
+  "grabaciones_de_pantalla": "ninguna: no hay capturas reales de Claude, navegador ni código; todo es recreado o el render final",
+  "documento_del_prompt": "4 veces el texto real del prompt maquetado (A17), sin marco de navegador, sin inclinación, sombra suave; 1 zoom virtual ×2,2 a una línea (A18, ease-in-out 22 f)",
+  "marcos": "navegador mockup dibujado (A24/A25), marco de móvil para el demo vertical (D2)",
+  "cursor": "solo el cursor morado de la barra de prompt",
+  "escritura": "80 cps código, 30 cps prompt, 18 cps pie mono",
+  "inclinacion_3d_deg": "0 en documentos; ±3–5° en tiles y en la rejilla 2"
+ },
+ "presentador": {
+  "pct_pantalla_completa": 27.0,
+  "pct_pantalla_partida": 59.1,
+  "pct_tapado_por_grafico": 13.8,
+  "medicion": "YuNet cada 0,2 s: cara ≥ 250 px = pantalla completa; cara ≈ 206 px en cx 1639 = tarjeta de la pantalla partida; sin cara = gráfico",
+  "encuadre": "plano medio centrado, cara ≈ 305 px (28 % del alto) centrada en (905, 430); sofá y ventana detrás desenfocados; luz suave de ventana a la derecha de cámara",
+  "jump_cuts": "36 cortes en todo el vídeo (2,9/min); dentro de planos de presentador casi ninguno: tramos largos de 9–50 s sin corte; ≈ 1 jump cut cada ≈ 60 palabras de presentador",
+  "punch_ins": "4, todos en la intro (A15): empuje ×1,157 acelerado 36 f (0:08.87), zoom-out ×1,18→1 en 6 f (0:18.00), punch-in en corte ×1,15–1,23 (0:23.00), reencuadre ×1,25 desplazado −220 px (0:36.07). medir_zoom ≈ 1,0 en 9 planos: 0:13.45–0:18.1, 0:18.25–0:22.9, 1:17.5–1:26.7, 1:30.4–1:40.45, 1:54.55–2:09.7, 2:19.2–2:50.9, 3:30.1–3:39.95, 6:46.1–6:58.0, 11:29–12:19",
+  "como_pasa_a_grafico": [
+   "corte seco a lienzo + page zoom 0,5→1 en 4 f (solo intro: 0:10.20, 0:25.10, 0:31.97)",
+   "corte seco a pantalla partida con todo ya colocado (10 veces)",
+   "gráfico encima del presentador entrando de cristal a sólido (A19, A12, A14)"
+  ],
+  "como_vuelve": [
+   "fundido de la escena al lienzo 4–7 f y corte seco al presentador",
+   "corte seco directo (la mayoría)"
+  ],
+  "maximo_solo_sin_nada_s": 50.4,
+  "maximo_solo_tramo": "11:28.9–12:19.3; otros: 15,3 s (1:54.5–2:09.8), ≈ 10 s (1:30.4–1:40.5), 9,4 s (1:17.4–1:26.8)"
+ },
+ "broll_stock": {
+  "stock": 0,
+  "memes": 0,
+  "clips_peliculas": 0,
+  "imagen_video_ia_generativa": 0,
+  "grafico_desde_cero_pct": 100,
+  "detalle": "el 73 % del tiempo hay gráfico propio (S + G); de ese tiempo ≈ 35 % son sus 5 demos renderizados y el resto escenas explicativas; ni un plano de archivo"
+ },
+ "sonido": {
+  "sfx_por_minuto_confirmados": 1.54,
+  "sfx_por_minuto_intro": 21.5,
+  "sfx_por_minuto_resto": 0,
+  "por_tipo": {
+   "pop/swish corto (raya vertical ancha)": 18,
+   "tic tonal de contador": 1
+  },
+  "por_evento": "entrada de gráfico o tarjeta en la intro: 14 de 16 llevan efecto; palabra con caja morada: 2 de 6; cortes al presentador: 0; después de 0:53 ningún evento lleva efecto",
+  "nivel_frente_voz_db": "no medido aislado (ver dudas)",
+  "musica": {
+   "genero": "pad ambiental tonal (≈ 520–650 Hz) con re-ataques suaves cada 1–1,5 s, sin batería",
+   "tramo": "0:00–0:53, fundido 0:53–0:56",
+   "nivel_bajo_voz_db": -18.5,
+   "cambios": "ninguno; después silencio musical total hasta el final (stem no_vocals plano a −47,8 dB)"
+  },
+  "silencios_como_golpe": "ninguno",
+  "lufs": -13.1,
+  "lra": 3.0,
+  "pico_dbtp": 0.1
+ },
+ "ritmo": {
+  "elemento_nuevo_cada_s": {
+   "mediana": 1.2,
+   "p90": 6.2,
+   "nota": "detector de cambios en tramos de gráfico (inflado por el movimiento 3D continuo); a mano: intro ≈ 0,7 s, costes ≈ 3 s, casos de uso ≈ 7 s, checklist ≈ 6,5–15 s"
+  },
+  "cortes_por_min": 2.9,
+  "s_por_plano": {
+   "mediana": 11.7,
+   "media": 19.98,
+   "p90": 48.3,
+   "max": 150.07
+  },
+  "pct_planos_menor_1s": 2.7,
+  "rafagas_por_min": 0,
+  "max_s_presentador_sin_nada": 50.4
+ },
+ "kit_creador": {
+  "paleta": {
+   "lienzo": "#FBFAFD",
+   "cuadricula": "#E8E7EA (líneas 1 px cada 48 px)",
+   "tarjeta": "#FFFFFF",
+   "morado_acento": "#7E49F5",
+   "morado_eyebrow": "#5B39A3 (medido; nominal ≈ #6B46E0)",
+   "morado_numero": "#7447EE",
+   "lila_fila_activa": "#F2F0FE",
+   "lila_check": "#EDEBFA",
+   "lila_codigo": "#F3F1FF",
+   "tinta": "#0B0A18 / #12101E",
+   "gris_cuerpo": "#525061",
+   "gris_etiqueta": "#878599",
+   "rojo_tachado": "#BB5B4F / #BA5B50",
+   "degradado_banner": "#743CE5 → #9D7AFB"
+  },
+  "fuentes": {
+   "titulos": "grotesca pesada apretada (Inter Tight 800 / Satoshi Black; fuente_rotulo: Outfit 700 0,584)",
+   "eyebrow": "sans 600 mayúsculas +0,15 em con «—» delante",
+   "cuerpo_y_subtitulos": "sans geométrica 500–600 (Satoshi / General Sans / Plus Jakarta)",
+   "codigo": "mono (SF Mono / JetBrains Mono / IBM Plex Mono)"
+  },
+  "cajas": "tarjetas blancas sin borde, radio 24 (paneles) / 28 (índice) / 36 (tiles de icono) / completo (píldoras y barras), sombra muy suave lila ≈ 40 px; entrada cristal esmerilado → sólido",
+  "iconografia": "iconos de línea finos en morado, emoji de Apple (👀), logos de marca en tiles (After Effects), objetos 3D morados brillantes como «ilustración»",
+  "fondos": "siempre el lienzo claro cuadriculado; los demos aportan los fondos oscuros/arcilla/papel",
+  "layout": "márgenes 60 px; pantalla partida 1290 + 36 + 474 px; texto alineado a la izquierda a x ≈ 100",
+  "sonidos_de_firma": "pop/swish corto en entradas solo en la intro; pad ambiental en la intro; el cuerpo sin música ni efectos"
+ },
+ "cortes": {
+  "total": 36,
+  "por_min": 2.9,
+  "s_por_plano_mediana": 11.7,
+  "p90": 48.3,
+  "max": 150.07,
+  "lista_s": [
+   8.833,
+   10.2,
+   13.4,
+   25.1,
+   28.467,
+   32.0,
+   36.067,
+   46.733,
+   47.233,
+   62.967,
+   64.0,
+   77.433,
+   86.767,
+   90.367,
+   100.5,
+   114.5,
+   129.767,
+   139.167,
+   170.967,
+   199.333,
+   210.067,
+   220.0,
+   233.0,
+   250.2,
+   253.333,
+   271.967,
+   308.6,
+   315.967,
+   339.033,
+   357.767,
+   406.067,
+   418.067,
+   568.133,
+   583.467,
+   588.133,
+   688.867
+  ],
+  "por_parte": {
+   "intro_0_47": "9 cortes en 47 s (5,2 s/plano)",
+   "cuerpo": "27 cortes en 642 s (≈ 24 s/plano)",
+   "cierre": "0 cortes en 50 s"
+  },
+  "jump_cuts": "casi ninguno: los cortes son cambios de layout (presentador ↔ gráfico ↔ pantalla partida)",
+  "j_l_cuts": "no; la voz es continua y los cortes caen entre frases",
+  "insertos_cortos": 0,
+  "speed_ramps": 0
+ },
+ "zooms": [
+  {
+   "tipo": "empuje acelerado",
+   "escala": "1,0→1,157",
+   "duracion_f": 36,
+   "curva": "ease-in",
+   "centro": "cara (905, 430)",
+   "disparador": "inicio de frase «and it can take»",
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:08.87"
+   ]
+  },
+  {
+   "tipo": "zoom-out animado",
+   "escala": "1,18→1,0",
+   "duracion_f": 6,
+   "curva": "ease-out",
+   "centro": "cara",
+   "disparador": "fin de frase («models.»)",
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:18.00"
+   ]
+  },
+  {
+   "tipo": "punch-in en corte",
+   "escala": "1,15–1,23",
+   "duracion_f": 0,
+   "curva": "golpe",
+   "centro": "cara",
+   "disparador": "«Plus»",
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:23.00",
+    "00:13.40 (entra ya a ×1,18)"
+   ]
+  },
+  {
+   "tipo": "reencuadre lateral",
+   "escala": 1.25,
+   "duracion_f": 0,
+   "curva": "golpe",
+   "centro": "cara desplazada a x 686 para dejar sitio a la tarjeta",
+   "disparador": "«So in this video»",
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "00:36.07"
+   ]
+  },
+  {
+   "tipo": "page zoom de gráfico",
+   "escala": "0,5→1",
+   "duracion_f": 4,
+   "curva": "ease-out",
+   "centro": "pantalla",
+   "disparador": "inicio de frase",
+   "por_minuto": 0.24,
+   "ejemplos": [
+    "00:10.20",
+    "00:25.10",
+    "00:31.97"
+   ]
+  },
+  {
+   "tipo": "cámara virtual sobre documento",
+   "escala": "1→2,2",
+   "duracion_f": 22,
+   "curva": "ease-in-out",
+   "centro": "esquina sup.-izq. del texto",
+   "disparador": "«use Three.js»",
+   "por_minuto": 0.08,
+   "ejemplos": [
+    "01:26.80"
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "eyebrow",
+   "fuente": {
+    "top3": [
+     [
+      "Montserrat 600",
+      0.233
+     ],
+     [
+      "Lexend 600",
+      0.229
+     ],
+     [
+      "Libre Baskerville 700",
+      0.203
+     ]
+    ],
+    "peso": "600",
+    "tracking": "≈ +0,15 em",
+    "mayusculas": true,
+    "juicio": "sans semi-negrita en mayúsculas espaciadas, precedida de un guion largo «—», color #5B39A3 medido (nominal ≈ #6B46E0)"
+   },
+   "color": "#5B39A3 / blanco en banner",
+   "tamano": "cap ≈ 18 px (1,7 %)",
+   "posicion": "y 189, x ≈ 100",
+   "entrada": "con la escena",
+   "por_minuto": 1.0,
+   "ejemplos": [
+    "01:40.50",
+    "02:50.93",
+    "10:21.63"
+   ],
+   "recorte": "rotulos/eyebrow*"
+  },
+  {
+   "tipo": "título de escena",
+   "fuente": {
+    "top3": [
+     [
+      "Outfit 700",
+      0.584
+     ],
+     [
+      "Inter Tight 800",
+      0.532
+     ],
+     [
+      "Inter 900",
+      0.514
+     ]
+    ],
+    "peso": "800 (extra-negrita)",
+    "tracking": "≈ −0,04 em (apretado)",
+    "mayusculas": false,
+    "juicio": "grotesca geométrica pesada tipo Inter Tight 800 / Satoshi Black; la palabra clave del título va en #7E49F5"
+   },
+   "color": "#0B0A18 + palabra clave #7E49F5",
+   "tamano": "≈ 85 px de caja (7,9 %)",
+   "posicion": "y 254, x ≈ 100",
+   "entrada": "fundido 4–6 f",
+   "por_minuto": 0.9,
+   "ejemplos": [
+    "01:40.50",
+    "03:39.97",
+    "08:25.57"
+   ],
+   "recorte": "rotulos/titulo_card*"
+  },
+  {
+   "tipo": "etiqueta morada de marca",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 700",
+      0.776
+     ],
+     [
+      "Figtree 800",
+      0.773
+     ],
+     [
+      "Roboto 900",
+      0.711
+     ]
+    ],
+    "peso": "700–800",
+    "tracking": "≈ −0,03 em",
+    "mayusculas": false,
+    "juicio": "Inter Tight 700 en morado #7E49F5"
+   },
+   "color": "#7E49F5",
+   "tamano": "≈ 70 px (6,5 %)",
+   "posicion": "encima de su tarjeta",
+   "entrada": "fundido 3 f",
+   "por_minuto": 0.16,
+   "ejemplos": [
+    "00:25.23",
+    "00:26.13"
+   ],
+   "recorte": "rotulos/claude_label*"
+  },
+  {
+   "tipo": "cifra",
+   "fuente": {
+    "top3": [
+     [
+      "Luckiest Guy",
+      0.441
+     ],
+     [
+      "Outfit 900",
+      0.413
+     ],
+     [
+      "Bricolage Grotesque 800",
+      0.405
+     ]
+    ],
+    "peso": "800–900",
+    "tracking": "≈ −0,04 em",
+    "mayusculas": false,
+    "juicio": "Luckiest Guy es un falso positivo (no es redondeada): grotesca negra con cifras tabulares, tipo Outfit 900 / Inter Tight 900"
+   },
+   "color": "#0B0A18 o degradado morado",
+   "tamano": "27 % (intro) / ≈ 3,5 % (columna)",
+   "posicion": "centro o columna derecha",
+   "entrada": "contador",
+   "por_minuto": 0.41,
+   "ejemplos": [
+    "00:01.60",
+    "06:15.10",
+    "06:23.60"
+   ],
+   "recorte": "rotulos/cifra*"
+  },
+  {
+   "tipo": "subtítulo",
+   "fuente": {
+    "top3": [
+     [
+      "Lexend 600",
+      0.173
+     ],
+     [
+      "Montserrat 600",
+      null
+     ],
+     [
+      "Work Sans 600",
+      null
+     ]
+    ],
+    "peso": "600–700",
+    "tracking": "0",
+    "mayusculas": false,
+    "juicio": "misma familia que el cuerpo, en blanco sobre el presentador y en tinta #0B0A18 sobre el lienzo"
+   },
+   "color": "#FFFFFF / #0B0A18",
+   "tamano": "60 px (5,6 %)",
+   "posicion": "y 848–908",
+   "entrada": "palabra a palabra 3 f",
+   "por_minuto": 0.57,
+   "ejemplos": [
+    "00:04.20",
+    "00:12.50",
+    "00:22.70"
+   ],
+   "recorte": "rotulos/subtitulo*"
+  },
+  {
+   "tipo": "cuerpo / filas",
+   "fuente": {
+    "top3": [
+     [
+      "Work Sans 600",
+      0.328
+     ],
+     [
+      "Figtree 600",
+      null
+     ],
+     [
+      "Roboto 500",
+      null
+     ]
+    ],
+    "peso": "500–600",
+    "tracking": "0 a +0,01 em",
+    "mayusculas": false,
+    "juicio": "sans geométrica media, «a» de dos pisos (familia Satoshi / General Sans / Plus Jakarta Sans); gris #525061"
+   },
+   "color": "#0B0A18 / #525061",
+   "tamano": "≈ 24–34 px",
+   "posicion": "en tarjetas",
+   "entrada": "fundido 5–13 f",
+   "por_minuto": 2.0,
+   "ejemplos": [
+    "00:37.20",
+    "10:33.47",
+    "08:29.30"
+   ],
+   "recorte": "rotulos/cuerpo*"
+  },
+  {
+   "tipo": "código",
+   "fuente": {
+    "top3": [
+     [
+      "Courier Prime",
+      0.225
+     ],
+     [
+      "IBM Plex Mono",
+      0.186
+     ],
+     [
+      null,
+      null
+     ]
+    ],
+    "peso": "400–500",
+    "tracking": "0",
+    "mayusculas": false,
+    "juicio": "monoespaciada limpia (SF Mono / JetBrains Mono / IBM Plex Mono), palabras clave en morado #7E49F5"
+   },
+   "color": "#0B0A18 + #7E49F5",
+   "tamano": "≈ 26 px",
+   "posicion": "tarjeta Claude",
+   "entrada": "máquina de escribir 80 cps",
+   "por_minuto": 0.16,
+   "ejemplos": [
+    "00:25.50",
+    "05:03.33"
+   ],
+   "recorte": "rotulos/codigo*"
+  }
+ ],
+ "subtitulos": {
+  "hay": "solo intro",
+  "tramo": "0:04–0:25",
+  "estilo": "palabra a palabra, una línea, caja morada en palabras clave",
+  "despues": "ninguno"
+ },
+ "sfx": {
+  "confirmados": [
+   {
+    "t": 1.6,
+    "tipo": "tic tonal de contador (hasta 3,1 s)",
+    "acompaña_a": "contador $1,000→$8,000 (A01)",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 2.55,
+    "tipo": "pop/swish corto",
+    "acompaña_a": "entrada de la rejilla 2×2",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 6.93,
+    "tipo": "pop corto",
+    "acompaña_a": "caja morada «Claude»",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 10.43,
+    "tipo": "pop/swish",
+    "acompaña_a": "tarjeta Before",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 11.55,
+    "tipo": "pop/swish",
+    "acompaña_a": "tarjeta After",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 24.33,
+    "tipo": "pop corto",
+    "acompaña_a": "caja morada «free»",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 25.38,
+    "tipo": "pop/swish",
+    "acompaña_a": "página Claude",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 26.4,
+    "tipo": "pop/swish",
+    "acompaña_a": "tarjeta Three.js",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 28.7,
+    "tipo": "swish (raya vertical ancha 28,73)",
+    "acompaña_a": "barra de prompt",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 30.35,
+    "tipo": "swish/pop (raya 30,4)",
+    "acompaña_a": "envío / salida de la barra",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 32.2,
+    "tipo": "swish/pop (raya 32,28)",
+    "acompaña_a": "página de los ojos",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 34.08,
+    "tipo": "swish (raya 34,1)",
+    "acompaña_a": "rejilla 2",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 36.3,
+    "tipo": "swish (raya 36,36)",
+    "acompaña_a": "tarjeta «In this video»",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 38.62,
+    "tipo": "pop",
+    "acompaña_a": "fila 2 del índice",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 38.8,
+    "tipo": "pop",
+    "acompaña_a": "check de la fila 1",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 39.88,
+    "tipo": "pop",
+    "acompaña_a": "fila 3 del índice",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 49.38,
+    "tipo": "pop/click",
+    "acompaña_a": "envío dentro del demo 1",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 50.85,
+    "tipo": "pop/click",
+    "acompaña_a": "respuesta dentro del demo 1",
+    "respecto_voz_db": null
+   },
+   {
+    "t": 52.3,
+    "tipo": "pop/click",
+    "acompaña_a": "checks dentro del demo 1",
+    "respecto_voz_db": null
+   }
+  ],
+  "por_minuto": 1.54,
+  "reglas": [
+   "en la intro, cada gráfico que entra lleva un pop/swish corto en su 1.er elemento (+0,1–0,3 s tras el corte)",
+   "las cajas moradas de palabra clave solo a veces (2 de 6)",
+   "cortes al presentador sin efecto",
+   "desde 0:53 cero efectos"
+  ],
+  "candidatos_descartados": "todos los de sfx.json después de 60 s (voz o ruido de sala, sin evento visual); 4,00 y 9,88 sin evento claro (a dudas); 23,75 y 24,11 rayas tonales sin confirmar (a dudas)"
+ },
+ "musica": {
+  "pistas": 1,
+  "tramo": "0:00–0:56 (fundido 53–56 s)",
+  "tipo": "pad ambiental tonal ≈ 520–650 Hz, sin ritmo marcado",
+  "voz_menos_musica_db": 18.5,
+  "voz_db": -16.4,
+  "musica_db": -35,
+  "a_ritmo_de_cortes": "no",
+  "silencios": "todo el cuerpo (0:56–12:19) sin música",
+  "lufs": -13.1
+ },
+ "broll": "ninguno: el único material ajeno a la cámara son sus propios renders (demos) y gráficos",
+ "voz_en_off": "no hay voz en off separada: la voz del presentador sigue sonando continua bajo gráficos y pantallas partidas (en directo, una sola toma por tramo)",
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "cuantas": 33,
+   "donde": "casi todos los cambios"
+  },
+  {
+   "tipo": "page zoom 0,5→1 en 4 f",
+   "cuantas": 3,
+   "donde": "0:10.20, 0:25.10, 0:31.97"
+  },
+  {
+   "tipo": "fundido de escena al lienzo 4–7 f + corte",
+   "cuantas": "≈ 16",
+   "donde": "salida de bloques gráficos (A05)"
+  },
+  {
+   "tipo": "zoom-out animado del presentador 6 f",
+   "cuantas": 1,
+   "donde": "0:18.00"
+  }
+ ],
+ "cierre": {
+  "como": "presentador solo 11:28.87–12:19.33 (50,4 s), sin gráficos: resumen, «I'd highly recommend playing around with it», CTA a su Mastermind, «Goodbye»",
+  "cta": "Applied AI Mastermind (verbal)",
+  "pantalla_final": "ninguna",
+  "duracion_s": 50.4
+ },
+ "para_el_estilo": [
+  "Sistema de una sola marca: lienzo #FBFAFD con cuadrícula 48 px, morado #7E49F5, tinta #0B0A18; nada de fotos ni stock: todo gráfico generado por código.",
+  "Formato base = pantalla partida 59 % del tiempo: panel 1290×727 en x 60 + tarjeta del presentador 474×727 en x 1386, y 176, radio 24, hueco 36.",
+  "Cada escena: eyebrow «— MAYÚSCULAS» y 189 + título 800 apretado y 254 con la palabra clave en morado; x ≈ 100.",
+  "Entrada firma: cristal esmerilado (opacidad 0,4, blur 12, escala 0,9) → sólido en 6 f, sin rebote; salida: fundido de toda la escena 4–7 f.",
+  "Todo elemento entra en su palabra (mediana 0 ms, rango −400/+500 ms); las listas se construyen fila a fila al decirlas.",
+  "Intro distinta del cuerpo: 47 s con 12 cortes, subtítulos palabra a palabra, page zoom, música y un pop por gráfico; el cuerpo, sin música, sin efectos y casi sin cortes.",
+  "Un objeto 3D morado brillante por escena explicativa (icosaedro, nudo, losas) que crece en 4–8 f y gira continuo.",
+  "Presentador fijo: ningún zoom después de 0:47; el dinamismo lo pone el gráfico, no la cámara.",
+  "Qué NO hace: ni b-roll, ni memes, ni subtítulos fuera de la intro, ni música en el cuerpo, ni pantalla final, ni título/logo de canal."
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "ESCALAS": [
+   1.0
+  ],
+  "Z_FUERTE": 1.157,
+  "CAMBIO_CADA": "no aplica (presentador fijo tras la intro)",
+  "SFX": {
+   "titulo": null,
+   "seccion": null,
+   "mapa": null,
+   "dato": null,
+   "golpe": null,
+   "trk": null,
+   "dinero": null,
+   "nota": "solo intro: pop/swish por gráfico (14 de 16)"
+  },
+  "MUSICA_NIVELES": {
+   "BASE": null,
+   "INTRO": -18.5,
+   "nota": "voz − música 18,5 dB solo en 0–53 s; cuerpo sin música"
+  },
+  "LUFS": -13.1
+ },
+ "dudas": [
+  "Nivel de los efectos frente a la voz: no se pudo aislar (los pops caen encima de la voz); respecto_voz_db queda vacío.",
+  "Candidatos 4,00 s y 9,88 s: hay energía, pero no hay ningún evento visual claro. ¿Son efecto o voz?",
+  "Rayas tonales a 23,75 s y 24,11 s, junto al tachado y a «free»: ¿ding o parte de la música?",
+  "Los 3 pops dentro del demo 1 (49,38 / 50,85 / 52,30): ¿son del render del demo o los añadió en el montaje?",
+  "Rebote del pop de 👀 (f966): no se midió a 1 f. Se pone un spring estimado.",
+  "Filas 1 y 5 del checklist (≈ 10:28.6 y ≈ 11:15.6): el detector no las vio. Su tiempo es estimado por la palabra.",
+  "Fuente exacta de los títulos: fuente_rotulo da Outfit 700 (0,584), pero a ojo es Inter Tight 800 o Satoshi Black.",
+  "¿Los gráficos de la propia edición se hicieron con Three.js/HyperFrames, como dice a las 8:33, o hay plantillas de Remotion o After Effects? Se cuenta como hecho por código."
+ ]
+}

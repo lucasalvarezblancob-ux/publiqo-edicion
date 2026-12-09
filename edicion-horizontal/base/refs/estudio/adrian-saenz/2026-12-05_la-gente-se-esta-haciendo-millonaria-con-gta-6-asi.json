@@ -1,0 +1,5698 @@
+{
+ "video": {
+  "archivo": "refs/estudio/adrian-saenz/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi.mp4",
+  "creador": "Adrián Sáenz",
+  "canal": "Adrián Sáenz",
+  "url": "https://www.youtube.com/watch?v=eSKtElOffVU",
+  "titulo": "La Gente Se Está Haciendo Millonaria Con GTA 6 (Así Lo Hacen)",
+  "duracion": "27:24 (1643,4 s)",
+  "publicado": "2026-12-05",
+  "estilo": "motion",
+  "tipo": "estudio",
+  "idioma": "es",
+  "resolucion": "1920×1080",
+  "fps": 25
+ },
+ "resumen": [
+  "Tutorial en español: cómo ganar dinero haciendo 'clipping' (cortar directos en clips verticales) aprovechando el tirón de GTA 6.",
+  "Adrián habla a cámara en un set fijo (camiseta negra, micro Shure en brazo, cuadro abstracto en blanco y negro, pared taupe) con dos cámaras: A frontal y B 3/4 desde la izquierda.",
+  "El gancho mete al presentador recortado dentro de un mundo GTA generado por IA (light leak, título CLIPPING detrás de él, móvil GTA, HUD con dinero).",
+  "El cuerpo alterna tres modos: cámara con tarjetas de cristal encima (35 %), pantalla partida grabación+presentador sobre fondo granate (51 %) y escenas gráficas oscuras con UI recreada (9 %).",
+  "Presenta su app gratuita 'Fábrica de Clips', la plataforma Content Rewards (de Whop) y su caso práctico: 9 cuentas de Instagram × 25 reels/día = 675 reels en 48 h, $302 frente a $0 en una mala campaña.",
+  "Cierra con automatización zernio + Claude (diagramas de nodos) y una reflexión de 'mantener el dinero' que enlaza con el patrocinio.",
+  "Patrocinio de Trade Republic (4,07 % TAE) en 8:21–9:31 con escena blanca propia y reprise en 25:42–26:11.",
+  "Sistema gráfico muy coherente: cristal esmerilado + blur-in en todo, degradado violeta→magenta→naranja para cifras ganadoras, fondo granate en pantalla partida y morado oscuro en escenas.",
+  "SFX casi inexistentes (~0,3/min confirmados) y música de fondo muy baja (−20 dB bajo la voz): el ritmo lo da lo visual, no el sonido.",
+  "Cierre sin pantalla final: like + 'soy Adrián Sáenz… chao', 72 s finales de presentador sin nada."
+ ],
+ "contexto": {
+  "quien": "Adrián Sáenz, creador español de negocios online/IA; solo él a cámara.",
+  "donde": "Estudio en casa: mesa negra, micro de brazo, mando PS5 blanco (gancho) y luego MacBook; cuadro abstracto enmarcado detrás.",
+  "objetivo": "Convencer de que se puede ganar dinero con clips de GTA 6 y enseñar el método paso a paso con su app gratis.",
+  "tono": "didáctico, cercano, entusiasta controlado; nada de humor de edición.",
+  "gancho_5s": "«La gente se está haciendo millonaria con GTA 6» + light leak al mundo GTA en f90 (3,6 s) y título CLIPPING detrás de él.",
+  "gancho_30s": "Blob al cuarto IA (20,4 s), push-in al monitor y la promesa de cobrar por cada 1.000 visitas ($0.50–$1.50) en 44–50 s.",
+  "preguntas_abiertas": [
+   "¿Cuánto se gana de verdad? → $391 mostrado / $302 real en 22:02",
+   "¿Hace falta saber editar? → app gratis 'sin IA' 3:11",
+   "¿Cómo se automatiza? → zernio 23:12"
+  ],
+  "giros": [
+   "$391 → realmente $302 (comisiones)",
+   "Misma cantidad de visitas en una mala campaña = $0 (22:05)"
+  ],
+  "recompensas": [
+   "Descarga gratis de la app (9:33)",
+   "Caso práctico con números reales (16:39)",
+   "Ejemplos de 3 campañas (20:27)"
+  ]
+ },
+ "curva_energia": [
+  {
+   "minuto": 0,
+   "nivel": 5,
+   "motivo": "light leak, mundo GTA, blob, push-in, typewriter, precios, HUD: un efecto cada 2–4 s"
+  },
+  {
+   "minuto": 1,
+   "nivel": 4,
+   "motivo": "tarjetas cristal de streamers, escena oscura con abanico de clips, Gratis"
+  },
+  {
+   "minuto": 2,
+   "nivel": 4,
+   "motivo": "lista numerada, contador 675, like, paso al ordenador"
+  },
+  {
+   "minuto": 3,
+   "nivel": 3,
+   "motivo": "pantalla partida con la app; píldora Sin IA; tarjeta de forma de onda"
+  },
+  {
+   "minuto": 4,
+   "nivel": 3,
+   "motivo": "pantalla partida, zooms en la grabación"
+  },
+  {
+   "minuto": 5,
+   "nivel": 2,
+   "motivo": "pantalla partida larga"
+  },
+  {
+   "minuto": 6,
+   "nivel": 3,
+   "motivo": "Whop/Content Rewards con logos; caja naranja en tabla"
+  },
+  {
+   "minuto": 7,
+   "nivel": 3,
+   "motivo": "tarjetas cristal Instagram + whooshes; cámara larga"
+  },
+  {
+   "minuto": 8,
+   "nivel": 4,
+   "motivo": "patrocinio: blob blanco, 4,07 %, iPhone, chips"
+  },
+  {
+   "minuto": 9,
+   "nivel": 3,
+   "motivo": "vuelta, Enlace en la descripción, descarga"
+  },
+  {
+   "minuto": 10,
+   "nivel": 2,
+   "motivo": "instalación en macOS (Finder, Terminal) en pantalla partida"
+  },
+  {
+   "minuto": 11,
+   "nivel": 2,
+   "motivo": "Chrome, URL ampliada"
+  },
+  {
+   "minuto": 12,
+   "nivel": 2,
+   "motivo": "login Claude, configuración"
+  },
+  {
+   "minuto": 13,
+   "nivel": 2,
+   "motivo": "uso de la app"
+  },
+  {
+   "minuto": 14,
+   "nivel": 2,
+   "motivo": "uso de la app"
+  },
+  {
+   "minuto": 15,
+   "nivel": 2,
+   "motivo": "uso de la app"
+  },
+  {
+   "minuto": 16,
+   "nivel": 3,
+   "motivo": "vuelta a cámara, empieza caso práctico"
+  },
+  {
+   "minuto": 17,
+   "nivel": 3,
+   "motivo": "cámara B, tarjetas"
+  },
+  {
+   "minuto": 18,
+   "nivel": 4,
+   "motivo": "badges 12 seguidores / 9 cuentas / 25 reels con móvil"
+  },
+  {
+   "minuto": 19,
+   "nivel": 4,
+   "motivo": "ecuación 75 × 9 = 675"
+  },
+  {
+   "minuto": 20,
+   "nivel": 4,
+   "motivo": "barras buena/mala campaña, $1,50 por vídeo"
+  },
+  {
+   "minuto": 21,
+   "nivel": 4,
+   "motivo": "tarjeta vistas 0→3.000"
+  },
+  {
+   "minuto": 22,
+   "nivel": 4,
+   "motivo": "$302 vs $0, Mismas visitas"
+  },
+  {
+   "minuto": 23,
+   "nivel": 4,
+   "motivo": "zernio con blob, diagrama de nodos"
+  },
+  {
+   "minuto": 24,
+   "nivel": 4,
+   "motivo": "986 clips, calendario, flujo Content Rewards"
+  },
+  {
+   "minuto": 25,
+   "nivel": 3,
+   "motivo": "GANAR DINERO detrás, reprise patrocinio"
+  },
+  {
+   "minuto": 26,
+   "nivel": 1,
+   "motivo": "cierre hablado sin nada encima (72 s)"
+  },
+  {
+   "minuto": 27,
+   "nivel": 1,
+   "motivo": "chao"
+  }
+ ],
+ "ritmo_informacion": {
+  "cada_s_algo_nuevo_mediana": 5,
+  "cada_s_algo_nuevo_p90": 14,
+  "nota": "estimado sobre hojas min_* a 2 s (elemento nuevo en pantalla aunque no haya corte); en el tutorial de instalación (10–16 min) el 'algo nuevo' es el zoom/pan de la grabación cada ~6–10 s",
+  "como_se_resume": "no hay elipsis rotuladas; los pasos largos de instalación se cuentan en pantalla partida con zooms; los datos se convierten en tarjetas"
+ },
+ "estructura": [
+  {
+   "desde": "00:00",
+   "hasta": "00:20",
+   "parte": "gancho GTA",
+   "que_pasa": "frase gancho, light leak, CLIPPING, móvil GTA, 'Concepto entendido: GTA 6'"
+  },
+  {
+   "desde": "00:20",
+   "hasta": "00:48",
+   "parte": "qué es el clipping",
+   "que_pasa": "blob a cuarto IA, push-in al monitor, typewriter, precios por 1.000 visitas"
+  },
+  {
+   "desde": "00:48",
+   "hasta": "02:11",
+   "parte": "por qué funciona",
+   "que_pasa": "HUD dinero, clips laterales, tarjetas de streamers, escena oscura de la app, Gratis"
+  },
+  {
+   "desde": "02:11",
+   "hasta": "02:49",
+   "parte": "índice del vídeo + CTA like",
+   "que_pasa": "lista numerada (fábrica / descargarla / mis números), 675 reels, like"
+  },
+  {
+   "desde": "02:49",
+   "hasta": "06:09",
+   "parte": "la Fábrica de Clips",
+   "que_pasa": "paso al ordenador, pantalla partida, sin IA, detección de gritos/palabras clave"
+  },
+  {
+   "desde": "06:09",
+   "hasta": "08:21",
+   "parte": "Content Rewards",
+   "que_pasa": "Whop, tabla de pagos con caja naranja"
+  },
+  {
+   "desde": "08:21",
+   "hasta": "09:31",
+   "parte": "patrocinio Trade Republic",
+   "que_pasa": "escena blanca, 4,07 % TAE, iPhone"
+  },
+  {
+   "desde": "09:33",
+   "hasta": "16:39",
+   "parte": "descarga e instalación",
+   "que_pasa": "tutorial en pantalla partida (Finder, Terminal, Chrome, Claude)"
+  },
+  {
+   "desde": "16:39",
+   "hasta": "20:27",
+   "parte": "caso práctico 48 h",
+   "que_pasa": "9 cuentas × 25 reels = 675; vistas"
+  },
+  {
+   "desde": "20:27",
+   "hasta": "23:12",
+   "parte": "3 campañas de ejemplo",
+   "que_pasa": "buena/mala campaña, $302 vs $0"
+  },
+  {
+   "desde": "23:12",
+   "hasta": "25:42",
+   "parte": "automatización",
+   "que_pasa": "zernio + Claude, nodos, calendario, flujo de envío"
+  },
+  {
+   "desde": "25:42",
+   "hasta": "26:11",
+   "parte": "reprise patrocinio",
+   "que_pasa": "GANAR DINERO → mantener el dinero → 4,07 %"
+  },
+  {
+   "desde": "26:11",
+   "hasta": "27:24",
+   "parte": "cierre",
+   "que_pasa": "presentador sin gráficos, like, chao"
+  }
+ ],
+ "intro": {
+  "duracion_s": 48.6,
+  "orden": [
+   "gancho hablado",
+   "light leak a mundo GTA",
+   "título CLIPPING detrás",
+   "móvil GTA",
+   "texto 'Concepto entendido'",
+   "blob al cuarto IA",
+   "push-in monitor",
+   "typewriter + precios",
+   "vuelta desenfocada al presentador"
+  ],
+  "linea_de_tiempo": [
+   {
+    "f0": 0,
+    "f1": 89,
+    "t": "00:00.00",
+    "que_se_ve": "cámara A, presentador con mando PS5",
+    "origen": "rodaje",
+    "camara": "fija",
+    "zoom_velocidad": "zoom-out 1,11→1,0 (0,90 relativo) en ~35 f, ease-out",
+    "texto": null,
+    "motion_graphic": null,
+    "sfx": null,
+    "musica": "entra desde 0 s, baja (−20 dB bajo voz)",
+    "voz": "«La gente se está haciendo millonaria con GTA 6…»"
+   },
+   {
+    "f0": 90,
+    "f1": 99,
+    "t": "00:03.15",
+    "que_se_ve": "light leak → set IA Vice City",
+    "origen": "IA + rotoscopia",
+    "camara": "fija",
+    "zoom_velocidad": "estático",
+    "texto": "CLIPPING aparece bajo el destello",
+    "motion_graphic": "A01, A02",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "—"
+   },
+   {
+    "f0": 99,
+    "f1": 236,
+    "t": "00:03.24",
+    "que_se_ve": "presentador delante de CLIPPING + logo GTA VI",
+    "origen": "IA + rotoscopia",
+    "camara": "fija",
+    "zoom_velocidad": "1,005",
+    "texto": "CLIPPING",
+    "motion_graphic": "A02",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«Primero quiero definir…» (5,6 s)"
+   },
+   {
+    "f0": 230,
+    "f1": 445,
+    "t": "00:09.05",
+    "que_se_ve": "móvil GTA sube a la derecha, detrás de la mano",
+    "origen": "mockup",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "UI Snapmatic",
+    "motion_graphic": "A03",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "explica GTA 6"
+   },
+   {
+    "f0": 421,
+    "f1": 510,
+    "t": "00:16.21",
+    "que_se_ve": "texto 'Concepto entendido: GTA 6'",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "abajo centro",
+    "motion_graphic": "A04",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«GTA 6, entendido» (16,4)"
+   },
+   {
+    "f0": 511,
+    "f1": 524,
+    "t": "00:20.11",
+    "que_se_ve": "blob desde el micro revela cuarto IA",
+    "origen": "IA",
+    "camara": "—",
+    "zoom_velocidad": "—",
+    "texto": null,
+    "motion_graphic": "A05",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«¿Qué es exactamente el clipping?» (20,2)"
+   },
+   {
+    "f0": 528,
+    "f1": 1003,
+    "t": "00:21.03",
+    "que_se_ve": "push-in ×3,09 al monitor con directos",
+    "origen": "IA + UI",
+    "camara": "virtual",
+    "zoom_velocidad": "×3,09 en 115 f ease-in-out",
+    "texto": null,
+    "motion_graphic": "A06",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "«nos van a pagar…» (34,2–39,5)"
+   },
+   {
+    "f0": 1003,
+    "f1": 1214,
+    "t": "00:40.03",
+    "que_se_ve": "typewriter POR CADA 1.000 VISITAS + chips de precio",
+    "origen": "gráfico",
+    "camara": "fija",
+    "zoom_velocidad": "—",
+    "texto": "Pricedown blanco + verde GTA",
+    "motion_graphic": "A07, A08",
+    "sfx": "pop 47,03 en $1.50",
+    "musica": "sigue",
+    "voz": "«entre 50 céntimos… dólar y medio» (44,5–50)"
+   },
+   {
+    "f0": 1215,
+    "f1": 1222,
+    "t": "00:48.15",
+    "que_se_ve": "vuelta al presentador desde desenfoque + HUD + clips laterales",
+    "origen": "rodaje",
+    "camara": "fija",
+    "zoom_velocidad": "1→0,942 en ~10 f",
+    "texto": "HUD $",
+    "motion_graphic": "A09, A10, A11",
+    "sfx": null,
+    "musica": "sigue",
+    "voz": "—"
+   }
+  ],
+  "titulo_cabecera": {
+   "como_se_construye": "palabra CLIPPING en tipografía GTA revelada por el light leak (f90–f99), detrás del presentador recortado, con logo GTA VI; sale con fundido f219–f236",
+   "fuente": "estilo Pricedown/GTA (juicio); fuente_rotulo: Anton −0.013, Barlow Condensed −0.032, Bangers −0.102",
+   "color": "#ffffff con contorno #2a0b3d y glow #a24bd6",
+   "duracion_f": 146,
+   "sonido": "ninguno confirmado"
+  },
+  "primer_plano_hablando_s": 0.0
+ },
+ "catalogo_animaciones": [
+  {
+   "capas_atras_adelante": [
+    "set IA Vice City (imagen fija con leve deriva)",
+    "título CLIPPING (A02)",
+    "presentador rotoscopiado",
+    "light leak en modo pantalla/add"
+   ],
+   "curva": "ease-in-out, 10 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#ff8a3c",
+    "#ff4f8b",
+    "#8b3dff"
+   ],
+   "degradados": "radial alargado horizontal naranja→rosa→violeta",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "es todo glow",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "presentador detrás del destello; set IA detrás del presentador",
+   "disparador": {
+    "palabra": "corte tras «…GTA 6» (gancho), en el fin de la primera frase",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:03.15"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:03.10",
+    "fin": "00:04.10",
+    "por_que": "única; abre el mundo GTA"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<LightLeakSwap>",
+    "props": {
+     "desde": "video_real",
+     "hasta": "set_ia.png",
+     "personaRecortada": "matte_presentador.webm"
+    },
+    "duraciones_f": {
+     "barrido": 10
+    },
+    "curva": "interpolate(f,[0,10],[-0.3,1.3]) con Easing.inOut(Easing.cubic) para la x del centro; opacidad bell",
+    "sonido": "whoosh suave opcional (no confirmado)",
+    "de_donde_salen_iconos_logos_imagenes": "set = imagen IA; light leak = overlay de stock (o radial-gradient animado); recorte del presentador = rotoscopia (matte)"
+   },
+   "id": "A01",
+   "nombre": "Transición light leak a set IA (intro)",
+   "que_es": "Barrido de luz cálida (naranja → rosa → violeta) de izquierda a derecha que tapa el plano real y deja al presentador recortado (rotoscopia) delante de un set generado por IA estilo Vice City (ventanales, palmeras, atardecer).",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 90,
+      "que_cambia": "entra el destello naranja por la izquierda",
+      "x_px": 0,
+      "y_px": 540,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.3,
+      "blur_px": 60
+     },
+     {
+      "f": 92,
+      "que_cambia": "destello cubre ~60 % del cuadro, rosa",
+      "x_px": 700,
+      "y_px": 540,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.9,
+      "blur_px": 80
+     },
+     {
+      "f": 94,
+      "que_cambia": "fondo ya es el set IA; CLIPPING visible a ~70 %",
+      "x_px": 1300,
+      "y_px": 540,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.6,
+      "blur_px": 80
+     },
+     {
+      "f": 97,
+      "que_cambia": "destello violeta sale por la derecha; título asentado",
+      "x_px": 1920,
+      "y_px": 540,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.1,
+      "blur_px": 60
+     },
+     {
+      "f": 99,
+      "que_cambia": "limpio",
+      "x_px": null,
+      "y_px": null,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      99,
+      236
+     ],
+     "movimiento": "set estático (medir_zoom 4–8.5 s = 1.005)"
+    },
+    "salida": [
+     {
+      "f": 236,
+      "que_cambia": "el set se mantiene; sale solo el título (A02)"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "set IA",
+    "CLIPPING + logo GTA VI",
+    "presentador rotoscopiado"
+   ],
+   "curva": "aparición bajo transición + fundido lineal de 17 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 28.7,
+   "posicion": "x 136–1684, y 110–420 (centro-arriba)",
+   "colores_hex": [
+    "#ffffff",
+    "#2a0b3d",
+    "#a24bd6"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "contorno morado oscuro ~6 px",
+   "radio_esquina_px": null,
+   "glow": "glow morado exterior ~20 px",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Anton",
+      -0.013
+     ],
+     [
+      "Barlow Condensed",
+      -0.032
+     ],
+     [
+      "Bangers",
+      -0.102
+     ]
+    ],
+    "peso": "black",
+    "tracking": "0",
+    "mayusculas": true,
+    "juicio": "tipografía propia tipo GTA/Pricedown; ninguna del top-3 encaja (puntuaciones negativas)"
+   },
+   "fondo": "set IA; presentador delante",
+   "disparador": {
+    "palabra": "«clipping»",
+    "adelanto_ms": -200
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:03.22"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:03.13",
+    "fin": "00:09.15",
+    "por_que": "título de cabecera único"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TituloDetras>",
+    "props": {
+     "texto": "CLIPPING",
+     "fuente": "Pricedown",
+     "contorno": "#2a0b3d",
+     "glow": "#a24bd6",
+     "logo": "gta6.png"
+    },
+    "duraciones_f": {
+     "total": 142,
+     "salida": 17
+    },
+    "curva": "interpolate(salida,[0,17],[1,0]) lineal",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logo oficial GTA VI; necesita matte del presentador para ir detrás"
+   },
+   "id": "A02",
+   "nombre": "Título GTA detrás del presentador (CLIPPING)",
+   "que_es": "Palabra-título enorme en tipografía bloque estilo GTA, blanca con contorno y glow morado, colocada DETRÁS del presentador recortado; logo GTA VI a la derecha.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 94,
+      "que_cambia": "aparece bajo el light leak (revelado por el destello, no se anima solo)",
+      "x_px": 910,
+      "y_px": 265,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0.7,
+      "blur_px": 0
+     },
+     {
+      "f": 97,
+      "que_cambia": "asentado",
+      "x_px": 910,
+      "y_px": 265,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      97,
+      219
+     ],
+     "movimiento": "quieto (~4,9 s)"
+    },
+    "salida": [
+     {
+      "f": 219,
+      "que_cambia": "fundido de opacidad",
+      "opacidad": 1
+     },
+     {
+      "f": 236,
+      "que_cambia": "fuera",
+      "opacidad": 0
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "set IA",
+    "móvil",
+    "presentador rotoscopiado (la mano pasa por delante)"
+   ],
+   "curva": "ease-out ~12 f, sin rebote",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 70,
+   "posicion": "derecha del presentador",
+   "colores_hex": [
+    "#f06aa6",
+    "#1a1a1a"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 40,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "set IA",
+   "disparador": {
+    "palabra": "«GTA 6» / «Instagram»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:09.05"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:09.00",
+    "fin": "00:18.00",
+    "por_que": "único mockup de móvil GTA"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<MovilSube>",
+    "props": {
+     "img": "movil_gta.png"
+    },
+    "duraciones_f": {
+     "entrada": 12
+    },
+    "curva": "spring({damping: 200, stiffness: 120}) sobre translateY 700→0 + blur vertical proporcional a la velocidad",
+    "sonido": "ninguno confirmado",
+    "de_donde_salen_iconos_logos_imagenes": "mockup de móvil GTA hecho a mano/IA"
+   },
+   "id": "A03",
+   "nombre": "Móvil GTA que sube desde abajo",
+   "que_es": "Mockup de móvil rosa al estilo del teléfono de GTA con interfaz 'Snapmatic', sube desde fuera de cuadro con desenfoque de movimiento vertical; queda DETRÁS de la mano del presentador.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 230,
+      "que_cambia": "entra por abajo",
+      "x_px": 1400,
+      "y_px": 1300,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 30
+     },
+     {
+      "f": 236,
+      "que_cambia": "a media subida, motion blur vertical",
+      "x_px": 1400,
+      "y_px": 760,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 15
+     },
+     {
+      "f": 242,
+      "que_cambia": "asentado",
+      "x_px": 1400,
+      "y_px": 600,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      242,
+      445
+     ],
+     "movimiento": "la UI del móvil cambia por dentro"
+    },
+    "salida": [
+     {
+      "f": 445,
+      "que_cambia": "se cambia/sale con blur (≈17,8 s)"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "vídeo",
+    "texto"
+   ],
+   "curva": "entrada ease-out 5 f; salida ease-in 11 f (blur 0→14 px + opacidad 1→0, sin moverse)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 4.6,
+   "posicion": "abajo centro, y 990–1040",
+   "colores_hex": [
+    "#ffffff",
+    "#d98ca4"
+   ],
+   "degradados": "",
+   "sombra": "0 2 12 rgba(0,0,0,.5)",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "vídeo",
+   "disparador": {
+    "palabra": "«entendido»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.1,
+   "ejemplos": [
+    "00:16.21",
+    "≈00:16.10"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:16.15",
+    "fin": "00:19.17",
+    "por_que": "entrada y salida completas a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TextoBlurIn>",
+    "props": {
+     "texto": "Concepto entendido: GTA 6",
+     "resalte": {
+      "GTA 6": "#d98ca4"
+     }
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "salida": 11
+    },
+    "curva": "interpolate(f,[0,5],[16,0]) blur + [0,1] opacidad, Easing.out(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "solo texto"
+   },
+   "id": "A04",
+   "nombre": "Texto inferior con blur-in (subtítulo de idea)",
+   "que_es": "Frase corta blanca abajo al centro con sombra suave, una palabra clave en rosa; entra desenfocada y se enfoca sin moverse.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 421,
+      "que_cambia": "aparece desenfocado",
+      "x_px": 960,
+      "y_px": 1015,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 0,
+      "blur_px": 16
+     },
+     {
+      "f": 426,
+      "que_cambia": "nítido",
+      "x_px": 960,
+      "y_px": 1015,
+      "escala": 1.0,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      426,
+      478
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 478,
+      "que_cambia": "último fotograma nítido",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 481,
+      "que_cambia": "blur ~4 px, opacidad ~0,9",
+      "opacidad": 0.9,
+      "blur_px": 4
+     },
+     {
+      "f": 484,
+      "que_cambia": "blur ~8 px, opacidad ~0,6",
+      "opacidad": 0.6,
+      "blur_px": 8
+     },
+     {
+      "f": 487,
+      "que_cambia": "blur ~12 px, opacidad ~0,25",
+      "opacidad": 0.25,
+      "blur_px": 12
+     },
+     {
+      "f": 489,
+      "que_cambia": "fuera",
+      "opacidad": 0,
+      "blur_px": 14
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "escena A (presentador)",
+    "escena B dentro de la máscara",
+    "franja glow en el borde"
+   ],
+   "curva": "ease-in (acelera), 13 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "nace en el centro",
+   "colores_hex": [
+    "#ff5fa8",
+    "#8f4bff"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "franja de glow rosa-violeta de ~20 px en el borde",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "presentador detrás",
+   "disparador": {
+    "palabra": "«¿Qué es exactamente el clipping?»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.15,
+   "ejemplos": [
+    "00:20.11",
+    "08:46.21 (blanco, patrocinio)",
+    "09:31.03 (blanco a la inversa, se encoge)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:20.05",
+    "fin": "00:21.05",
+    "por_que": "el más limpio y con glow"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<BlobReveal>",
+    "props": {
+     "centro": [
+      960,
+      560
+     ],
+     "color_borde": [
+      "#ff5fa8",
+      "#8f4bff"
+     ],
+     "ondas": 6
+    },
+    "duraciones_f": {
+     "total": 13
+    },
+    "curva": "radio = interpolate(f,[0,13],[0,1400],{easing: Easing.in(Easing.cubic)}); clipPath SVG con path de ruido (simplex) amplitud 6 % del radio",
+    "sonido": "whoosh suave (no confirmado en este)",
+    "de_donde_salen_iconos_logos_imagenes": "solo forma"
+   },
+   "id": "A05",
+   "nombre": "Máscara blob orgánica (revelado de escena)",
+   "que_es": "Forma orgánica con borde ondulante y franja de glow rosa-violeta que nace en un punto (micro / un elemento) y crece acelerando hasta cubrir el cuadro, revelando la escena siguiente. Variante clara (blob blanco, patrocinio) y oscura (blob morado desde un elemento, A16).",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 511,
+      "que_cambia": "nace en x 960, y 560 (micro)",
+      "x_px": 960,
+      "y_px": 560,
+      "escala": 0.02,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 516,
+      "que_cambia": "radio ~250 px, borde ondulado",
+      "escala": 0.25
+     },
+     {
+      "f": 520,
+      "que_cambia": "radio ~700 px",
+      "escala": 0.65
+     },
+     {
+      "f": 524,
+      "que_cambia": "cubre todo",
+      "escala": 1.2
+     }
+    ],
+    "permanencia": {
+     "f": [
+      524,
+      1214
+     ],
+     "movimiento": "escena IA con push-in (A06)"
+    },
+    "salida": []
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "habitación IA",
+    "UI del monitor (directos, tarjetas)"
+   ],
+   "curva": "medida: velocidad casi constante (~+0,12 de escala cada 6 f) durante el 70 % y frenada en el último 30 % (+0,03 en los últimos 6 f) → ease-out (cubic) sobre 123 f; ×3,32 total; desplazamiento acumulado x −0,56 / y −0,72 del cuadro (centro del zoom en el monitor, abajo-izquierda del centro)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "centro en el monitor",
+   "colores_hex": [],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "",
+   "disparador": {
+    "palabra": "explicación del clipping",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:21.03"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:20.11",
+    "fin": "00:26.10",
+    "por_que": "blob + push-in entero"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CamaraVirtual>",
+    "props": {
+     "img": "habitacion_ia.png",
+     "destino": "rect del monitor"
+    },
+    "duraciones_f": {
+     "total": 123
+    },
+    "curva": "interpolate(f,[0,123],[1,3.32],{easing: Easing.out(Easing.cubic)}) aplicado como transform-origin en el monitor (aprox. 44 %/64 %)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "imagen IA (habitación) + UI de directos montada en el monitor"
+   },
+   "id": "A06",
+   "nombre": "Push-in lento a través de la escena IA hasta el monitor",
+   "que_es": "Cámara virtual: escala ×3,09 en ~4,6 s sobre la habitación IA (papel de flamencos, neón 'clipping') hasta llenar el cuadro con el monitor, cuya UI ya está animada.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 524,
+      "que_cambia": "fin del blob; escala 1,00",
+      "escala": 1.0
+     },
+     {
+      "f": 549,
+      "que_cambia": "escala 1,41",
+      "escala": 1.409
+     },
+     {
+      "f": 573,
+      "que_cambia": "escala 1,96",
+      "escala": 1.955
+     },
+     {
+      "f": 598,
+      "que_cambia": "escala 2,56",
+      "escala": 2.564
+     },
+     {
+      "f": 622,
+      "que_cambia": "escala 3,06 (empieza a frenar)",
+      "escala": 3.056
+     },
+     {
+      "f": 647,
+      "que_cambia": "escala 3,32, monitor a pantalla completa",
+      "escala": 3.319
+     }
+    ],
+    "permanencia": {
+     "f": [
+      647,
+      1214
+     ],
+     "movimiento": "plano del monitor quieto; dentro entran directos, typewriter (A07) y chips (A08)"
+    },
+    "salida": [
+     {
+      "f": 1214,
+      "que_cambia": "último fotograma del cuarto IA"
+     },
+     {
+      "f": 1215,
+      "que_cambia": "CORTE a presentador desenfocado (A09)"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "UI monitor",
+    "texto"
+   ],
+   "curva": "lineal por letras, ~22 cps (1 letra cada 1,2 f)",
+   "stagger_f": 1.2,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 7,
+   "posicion": "centro-arriba",
+   "colores_hex": [
+    "#ffffff"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Pricedown (juicio)",
+      null
+     ]
+    ],
+    "peso": "black",
+    "tracking": "0",
+    "mayusculas": true
+   },
+   "fondo": "UI oscura del monitor",
+   "disparador": {
+    "palabra": "«por cada mil visitas»",
+    "adelanto_ms": -300
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:40.03"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:39.20",
+    "fin": "00:41.15",
+    "por_que": "único typewriter"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TypewriterBlur>",
+    "props": {
+     "texto": "POR CADA 1.000 VISITAS",
+     "cps": 22,
+     "fuente": "Pricedown"
+    },
+    "duraciones_f": {
+     "por_letra": 3
+    },
+    "curva": "cada letra: blur interpolate([i*1.2, i*1.2+3],[10,0]); opacidad [0,1]",
+    "sonido": "ninguno (no hay tecleo)",
+    "de_donde_salen_iconos_logos_imagenes": "fuente Pricedown (gratuita)"
+   },
+   "id": "A07",
+   "nombre": "Máquina de escribir con blur por letra (Pricedown)",
+   "que_es": "Texto en fuente GTA que aparece letra a letra; cada letra entra desenfocada y se enfoca en ~3 f.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1003,
+      "que_cambia": "primera letra 'P' blur 10→0 en 3 f",
+      "x_px": 560,
+      "y_px": 400,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 10
+     },
+     {
+      "f": 1030,
+      "que_cambia": "22 caracteres completos",
+      "x_px": 1360,
+      "y_px": 400,
+      "escala": 1,
+      "rotacion_deg": 0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      1030,
+      1214
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 1214,
+      "que_cambia": "sale con el corte"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "UI monitor",
+    "chip"
+   ],
+   "curva": "ease-out 6 f",
+   "stagger_f": 14,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 6,
+   "posicion": "fila centrada bajo el título",
+   "colores_hex": [
+    "#7fc182",
+    "#111111"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 14,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Pricedown (juicio)",
+      null
+     ]
+    ],
+    "peso": "black",
+    "mayusculas": true,
+    "tracking": "0"
+   },
+   "fondo": "UI oscura",
+   "disparador": {
+    "palabra": "«50 céntimos» / «un dólar» / «dólar y medio»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "pop",
+    "f": 1176,
+    "confirmado_en": "sfx_hoja_00 #2 (47,03 s, $1.50)"
+   },
+   "por_minuto": 0.11,
+   "ejemplos": [
+    "00:45.03",
+    "00:46.12",
+    "00:47.01"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:44.20",
+    "fin": "00:48.00",
+    "por_que": "tres chips en sus tres palabras"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ChipPrecio>",
+    "props": {
+     "valores": [
+      "$0.50",
+      "$1",
+      "$1.50"
+     ],
+     "inicio_f": [
+      0,
+      34,
+      48
+     ]
+    },
+    "duraciones_f": {
+     "entrada": 6
+    },
+    "curva": "Easing.out(Easing.cubic); translateY 12→0, blur 8→0",
+    "sonido": "pop en el último",
+    "de_donde_salen_iconos_logos_imagenes": "solo texto"
+   },
+   "id": "A08",
+   "nombre": "Chips de precio verde GTA",
+   "que_es": "Cajitas redondeadas oscuras con precio en verde GTA (Pricedown): $0.50 / $1 / $1.50, cada una en su palabra.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1128,
+      "que_cambia": "fade + sube ~12 px + blur 8→0",
+      "y_px": 612,
+      "escala": 0.96,
+      "opacidad": 0,
+      "blur_px": 8
+     },
+     {
+      "f": 1134,
+      "que_cambia": "asentado",
+      "y_px": 600,
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      1134,
+      1214
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 1214,
+      "que_cambia": "corte"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out 7 f (blur); zoom 1→0,942 en ~10 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "plano real",
+   "disparador": {
+    "palabra": "fin de la explicación gráfica",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.2,
+   "ejemplos": [
+    "00:48.15"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:48.10",
+    "fin": "00:49.15",
+    "por_que": "se ve el enfoque limpio"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<EntradaDefocus>",
+    "props": {
+     "blur": 20,
+     "escala": 1.06
+    },
+    "duraciones_f": {
+     "blur": 7,
+     "zoom": 10
+    },
+    "curva": "Easing.out(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "id": "A09",
+   "nombre": "Vuelta al presentador desde desenfoque + mini zoom-out",
+   "que_es": "Tras una escena gráfica, el plano del presentador entra desenfocado (defocus) y se enfoca a la vez que hace un zoom-out de asentamiento.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1215,
+      "que_cambia": "corte a presentador, blur ~20 px, escala 1.06",
+      "escala": 1.06,
+      "blur_px": 20,
+      "opacidad": 1
+     },
+     {
+      "f": 1222,
+      "que_cambia": "nítido",
+      "escala": 1.0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      1222,
+      1855
+     ],
+     "movimiento": "creep-in +1,5–2 % en 10 s"
+    },
+    "salida": []
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador",
+    "HUD"
+   ],
+   "curva": "barras: slide-in desde la izquierda 7 f ease-out con blur; contador: dos tramos ease-out de 18 f (0→230) y ~16 f (230→710); color verde solo mientras cuenta",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 3.5,
+   "posicion": "barras x 65–298, y 36/66/96; dinero x 1721–1829, y 29–66",
+   "colores_hex": [
+    "#e6a2b9",
+    "#68dcc5",
+    "#977df2",
+    "#7fc182",
+    "#ffffff",
+    "#2a2233"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Pricedown (juicio)",
+      null
+     ]
+    ],
+    "peso": "black",
+    "mayusculas": false,
+    "tracking": "0"
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«dinero» / «nos van a pagar»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:48.18"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:48.12",
+    "fin": "00:52.12",
+    "por_que": "entrada del HUD y las dos cuentas"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<HudGTA>",
+    "props": {
+     "dinero_de": 0,
+     "dinero_a": 710
+    },
+    "duraciones_f": {
+     "barras": 7,
+     "cuenta1": 18,
+     "pausa": 21,
+     "cuenta2": 16
+    },
+    "curva": "cada cuenta Math.round(interpolate(f,[0,18],[de,a],{easing: Easing.out(Easing.cubic)})); color = contando ? '#7fc182' : '#ffffff' con fundido de 4 f",
+    "sonido": "ninguno confirmado",
+    "de_donde_salen_iconos_logos_imagenes": "iconos tipo GTA V HUD redibujados"
+   },
+   "id": "A10",
+   "nombre": "HUD de GTA (barras + contador de dinero)",
+   "que_es": "Interfaz de GTA superpuesta al presentador: arriba izquierda tres barras con iconos (corazón rosa, rayo turquesa, ojo morado); arriba derecha contador de dinero verde Pricedown que sube de $0 a $710 y un radar circular.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1215,
+      "que_cambia": "corte a presentador (desenfocado, A09); sin HUD"
+     },
+     {
+      "f": 1217,
+      "que_cambia": "barras asoman desde la izquierda, opacidad ~0,3, blur ~8",
+      "x_px": 5,
+      "opacidad": 0.3,
+      "blur_px": 8
+     },
+     {
+      "f": 1219,
+      "que_cambia": "barras a medio camino (x −40 px)",
+      "x_px": 25,
+      "opacidad": 0.7,
+      "blur_px": 4
+     },
+     {
+      "f": 1221,
+      "que_cambia": "aparecen los iconos circulares (corazón/rayo/ojo)",
+      "x_px": 50,
+      "opacidad": 0.9,
+      "blur_px": 1
+     },
+     {
+      "f": 1224,
+      "que_cambia": "asentado: barras x 65–298, y 36/66/96",
+      "x_px": 65,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 1235,
+      "que_cambia": "contador '$0' blanco con contorno oscuro + radar circular 'b' (x 1721–1829, y 29–66)",
+      "opacidad": 1
+     },
+     {
+      "f": 1250,
+      "que_cambia": "empieza a contar: se pone verde #7fc182, $62"
+     },
+     {
+      "f": 1256,
+      "que_cambia": "$180"
+     },
+     {
+      "f": 1262,
+      "que_cambia": "$224"
+     },
+     {
+      "f": 1268,
+      "que_cambia": "$230 (frena)"
+     },
+     {
+      "f": 1271,
+      "que_cambia": "verde → blanco en 4 f"
+     },
+     {
+      "f": 1289,
+      "que_cambia": "aguanta $230 en blanco"
+     },
+     {
+      "f": 1292,
+      "que_cambia": "segunda cuenta en verde: $349"
+     },
+     {
+      "f": 1298,
+      "que_cambia": "$586"
+     },
+     {
+      "f": 1304,
+      "que_cambia": "$687"
+     },
+     {
+      "f": 1308,
+      "que_cambia": "$710, vuelve a blanco"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      1308,
+      1426
+     ],
+     "movimiento": "el arco morado del radar crece con cada cuenta (≈90° por cuenta)"
+    },
+    "salida": [
+     {
+      "f": 1426,
+      "que_cambia": "CORTE SECO a cámara B: el HUD desaparece sin animación"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador",
+    "tarjetas",
+    "etiquetas '230.000 visitas'"
+   ],
+   "curva": "ease-out 9 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 55,
+   "posicion": "x ~120–480 y ~1440–1800; y 200–800",
+   "colores_hex": [
+    "#ffffff"
+   ],
+   "degradados": "",
+   "sombra": "0 10 30 rgba(0,0,0,.4)",
+   "borde": "",
+   "radio_esquina_px": 24,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«230.000 visitas»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.07,
+   "ejemplos": [
+    "00:49.01",
+    "00:57.03",
+    "24:18.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "00:48.20",
+    "fin": "00:52.00",
+    "por_que": "par simétrico con etiquetas"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ClipLateral3D>",
+    "props": {
+     "lado": "izq|der",
+     "video": "clip.mp4",
+     "visitas": "230.000",
+     "red": "tiktok"
+    },
+    "duraciones_f": {
+     "entrada": 9
+    },
+    "curva": "Easing.out(Easing.cubic); transform: perspective(1200px) rotateY(±12deg)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "clips reales de streamers; logos TikTok/YouTube oficiales"
+   },
+   "id": "A11",
+   "nombre": "Tarjetas de clip verticales laterales con inclinación 3D",
+   "que_es": "Dos clips verticales (9:16) a izquierda y derecha del presentador, esquinas redondeadas, ligeramente girados en Y hacia el centro, con etiqueta de visitas e icono de red (TikTok/YouTube).",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1226,
+      "que_cambia": "blur 20, opacidad 0, escala 0.92",
+      "escala": 0.92,
+      "opacidad": 0,
+      "blur_px": 20,
+      "rotacion_deg": 12
+     },
+     {
+      "f": 1235,
+      "que_cambia": "nítido",
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0,
+      "rotacion_deg": 12
+     }
+    ],
+    "permanencia": {
+     "f": [
+      1235,
+      1426
+     ],
+     "movimiento": "flotación leve"
+    },
+    "salida": [
+     {
+      "f": 1426,
+      "que_cambia": "blur-out"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador",
+    "tarjeta cristal",
+    "manos del presentador (matte)"
+   ],
+   "curva": "ease-out 8 f, sin rebote",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 12,
+   "posicion": "tercio derecho o izquierdo, a la altura de la cabeza (y 250–450)",
+   "colores_hex": [
+    "#5a5454",
+    "#544e4e",
+    "#ffffff"
+   ],
+   "degradados": "ninguno en la tarjeta",
+   "sombra": "0 8 24 rgba(0,0,0,.35)",
+   "borde": "1 px blanco ~18 %",
+   "radio_esquina_px": 22,
+   "glow": "no",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "presentador detrás desenfocado a través del cristal",
+   "disparador": {
+    "palabra": "nombre propio / herramienta / cifra que dice",
+    "adelanto_ms": -100
+   },
+   "sonido": {
+    "tipo": "ding / whoosh (a veces)",
+    "f": 11771,
+    "confirmado_en": "sfx_hoja_03 #76 (470,84 s), #77-78 (473,3 / 474,3 whoosh)"
+   },
+   "por_minuto": 1.2,
+   "ejemplos": [
+    "01:08.03 (IlloJuan/Rubius)",
+    "07:50.20 (Instagram)",
+    "20:09.15 ($ campañas)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:07.20",
+    "fin": "01:14.10",
+    "por_que": "se ve entrar, quedar detrás de la mano y cruzar un corte"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TarjetaCristal>",
+    "props": {
+     "x": 1300,
+     "y": 300,
+     "w": 420,
+     "contenido": "logo+texto",
+     "detrasDeManos": true
+    },
+    "duraciones_f": {
+     "entrada": 8,
+     "salida": 6
+    },
+    "curva": "spring({damping: 200, stiffness: 160, mass: 1}) (sin rebote) para escala 0.94→1; blur interpolate [18,0]",
+    "sonido": "ding suave −12 dB en las de logo; whoosh si entran varias",
+    "de_donde_salen_iconos_logos_imagenes": "logos oficiales de marca (Instagram, Claude, ChatGPT, Whop, zernio); miniaturas de streamers"
+   },
+   "id": "A12",
+   "nombre": "Tarjeta de cristal (glassmorphism) sobre el presentador",
+   "que_es": "EL elemento de firma: tarjeta flotante translúcida con desenfoque del fondo, borde fino claro, radio grande y sombra; contiene logo + texto o miniaturas. A menudo queda DETRÁS de las manos (rotoscopia) y sobrevive a los cortes de cámara.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 1703,
+      "que_cambia": "blur 18, opacidad 0, escala 0.94",
+      "escala": 0.94,
+      "opacidad": 0,
+      "blur_px": 18
+     },
+     {
+      "f": 1707,
+      "que_cambia": "a medias",
+      "escala": 0.98,
+      "opacidad": 0.7,
+      "blur_px": 6
+     },
+     {
+      "f": 1711,
+      "que_cambia": "asentada",
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      1711,
+      1846
+     ],
+     "movimiento": "quieta; cruza el corte de 73,84 s sin moverse"
+    },
+    "salida": [
+     {
+      "f": 1846,
+      "que_cambia": "blur-out + opacidad, ~6 f"
+     }
+    ]
+   },
+   "recuento": {
+    "apariciones": 33,
+    "tiempos": [
+     "1:08",
+     "1:09",
+     "1:20",
+     "1:26",
+     "1:29",
+     "3:55",
+     "4:03",
+     "7:42",
+     "7:43",
+     "7:45",
+     "7:49",
+     "7:53",
+     "7:56",
+     "8:23",
+     "9:40",
+     "9:44",
+     "18:27",
+     "18:34",
+     "18:56",
+     "22:20",
+     "22:22",
+     "22:26",
+     "22:29",
+     "22:33",
+     "23:08",
+     "23:09",
+     "23:13",
+     "23:15",
+     "24:06",
+     "24:09",
+     "24:11",
+     "24:14",
+     "25:08"
+    ],
+    "metodo": "fotogramas a 1 s de todo el tiempo de cámara desde 0:48 (detalle/cam1s_*.jpg, 533 fotogramas), contando cada tarjeta nueva (no los cambios de contenido de una misma)"
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador",
+    "filas cristal"
+   ],
+   "curva": "ease-out 6 f por fila",
+   "stagger_f": 4,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 6,
+   "posicion": "derecha, x ~1300–1830, filas cada ~80 px",
+   "colores_hex": [
+    "#5a5454",
+    "#ffffff"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "1 px blanco 15 %; círculo número con borde 1,5 px",
+   "radio_esquina_px": 18,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«número uno / dos / tres»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "02:11.00",
+    "02:11.10"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:10.00",
+    "fin": "02:28.00",
+    "por_que": "roadmap del vídeo (fábrica / descargarla / mis números)"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ListaCristal>",
+    "props": {
+     "items": [
+      "La fábrica",
+      "Descargarla",
+      "Mis números"
+     ],
+     "inicios_f": "en la palabra de cada número"
+    },
+    "duraciones_f": {
+     "por_fila": 6
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "id": "A13",
+   "nombre": "Lista numerada de cristal que se construye",
+   "que_es": "Columna de filas de cristal (círculo con número + línea/texto) que entran una a una de arriba abajo mientras enumera ('número uno… dos… tres').",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3285,
+      "que_cambia": "fila 2: blur 16, opacidad 0, y +10",
+      "opacidad": 0,
+      "blur_px": 16
+     },
+     {
+      "f": 3289,
+      "que_cambia": "fila 2 nítida; fila 3 empieza",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3293,
+      "que_cambia": "fila 3 nítida",
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      3293,
+      3700
+     ],
+     "movimiento": "quieta; resalta la fila activa"
+    },
+    "salida": [
+     {
+      "f": 3700,
+      "que_cambia": "corte a cámara B"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "vídeo",
+    "píldora"
+   ],
+   "curva": "ease-out 6 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 5,
+   "posicion": "Sin IA: x 1530–1880, y 450–560 (derecha); Enlace: x 590–1240, y 890–964 (abajo centro)",
+   "colores_hex": [
+    "#ffffff",
+    "#5a5454"
+   ],
+   "degradados": "",
+   "sombra": "0 6 18 rgba(0,0,0,.3)",
+   "borde": "1 px blanco 15 %",
+   "radio_esquina_px": 28,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "la propia frase («sin inteligencia artificial»)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.11,
+   "ejemplos": [
+    "03:13.04",
+    "09:31.12",
+    "09:40.02"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "03:12.20",
+    "fin": "03:13.15",
+    "por_que": "entrada completa a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PildoraBlur>",
+    "props": {
+     "texto": "Sin inteligencia artificial",
+     "icono": null
+    },
+    "duraciones_f": {
+     "entrada": 6,
+     "salida": 5
+    },
+    "curva": "interpolate(f,[0,6],[20,0]) blur; escala [0.95,1] Easing.out(Easing.cubic)",
+    "sonido": "ninguno / ding en 'Descripción' (580,15)",
+    "de_donde_salen_iconos_logos_imagenes": "triángulo ▼ dibujado"
+   },
+   "id": "A14",
+   "nombre": "Píldora de texto con blur-in",
+   "que_es": "Píldora de cristal con una frase corta blanca ('Sin inteligencia artificial', 'Enlace en la descripción ▼'). Entra desenfocada y con escala 0,95→1, sin desplazamiento.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4829,
+      "que_cambia": "aparece blur 20",
+      "x_px": 1705,
+      "y_px": 505,
+      "escala": 0.95,
+      "opacidad": 0.2,
+      "blur_px": 20
+     },
+     {
+      "f": 4831,
+      "que_cambia": "",
+      "escala": 0.97,
+      "opacidad": 0.6,
+      "blur_px": 10
+     },
+     {
+      "f": 4835,
+      "que_cambia": "nítida",
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      4835,
+      4900
+     ],
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 4900,
+      "que_cambia": "blur-out ~5 f"
+     }
+    ]
+   },
+   "recuento": {
+    "apariciones": 3,
+    "tiempos": [
+     "3:13 Sin inteligencia artificial",
+     "9:31 Enlace en la descripción ▼",
+     "25:10 Programada (punto verde)"
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-in-out 20 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "pantalla completa",
+   "colores_hex": [
+    "#090713",
+    "#0e0a1d",
+    "#6f2a5f",
+    "#1b1131"
+   ],
+   "degradados": "fondo: #090713 arriba → #0e0a1d centro; elipse de glow #6f2a5f abajo-centro",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado oscuro",
+   "disparador": {
+    "palabra": "empieza a explicar la app",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.07,
+   "ejemplos": [
+    "01:42.20",
+    "09:49.13 (presentador se oscurece f14740–14750 y entra el icono .zip con blur)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:42.10",
+    "fin": "01:44.00",
+    "por_que": "se ven las tres capas a la vez"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<AEscenaOscura>",
+    "props": {
+     "glow": "#6f2a5f"
+    },
+    "duraciones_f": {
+     "total": 20
+    },
+    "curva": "opacidad del vídeo interpolate [1,0] Easing.inOut(Easing.quad); glow translateY 200→0",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "UI recreada de su propia app"
+   },
+   "id": "A15",
+   "nombre": "Presentador → escena oscura por disolución con resplandor",
+   "que_es": "Los elementos de UI aparecen con blur sobre el presentador, sube un resplandor morado desde abajo y el plano del presentador se oscurece y disuelve hacia el fondo oscuro; los elementos se quedan.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2570,
+      "que_cambia": "UI blur-in sobre el presentador"
+     },
+     {
+      "f": 2580,
+      "que_cambia": "presentador al 50 %, glow morado sube"
+     },
+     {
+      "f": 2590,
+      "que_cambia": "fondo oscuro completo"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      2590,
+      3222
+     ],
+     "movimiento": "escena gráfica oscura"
+    },
+    "salida": [
+     {
+      "f": 3222,
+      "que_cambia": "CORTE SECO a la cámara A (f3223)"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador",
+    "blob morado oscuro",
+    "elemento"
+   ],
+   "curva": "ease-in 6–9 f (blob); ease-in-out ~12 f (viaje del elemento)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 100,
+   "posicion": "nace en el elemento",
+   "colores_hex": [
+    "#0e0a1d",
+    "#6f2a5f",
+    "#e03416"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "borde difuso ~80 px",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "presentador → degradado oscuro",
+   "disparador": {
+    "palabra": "nombra la herramienta («zernio»)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.11,
+   "ejemplos": [
+    "23:21.03 (zernio)",
+    "24:18.03 (clip)",
+    "25:12.00 (loseta Claude: 'Programada' sale con blur f37800–37803, blob f37801–37808, la loseta viaja al centro y encoge f37808–37814)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "24:17.20",
+    "fin": "24:20.20",
+    "por_que": "blob + viaje del clip + entrada de 'Content Rewards'"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<BlobDesdeElemento>",
+    "props": {
+     "origen": "rect del elemento",
+     "color": "#0e0a1d"
+    },
+    "duraciones_f": {
+     "blob": 9,
+     "viaje": 12
+    },
+    "curva": "radio Easing.in(Easing.cubic); viaje spring({damping: 200})",
+    "sonido": "whoosh (no confirmado)",
+    "de_donde_salen_iconos_logos_imagenes": "logos oficiales"
+   },
+   "id": "A16",
+   "nombre": "Blob oscuro que nace de un elemento (expansión desde tarjeta)",
+   "que_es": "Una tarjeta/logo sobre el presentador (p. ej. píldora zernio, clip vertical) se queda fija mientras una mancha morada oscura de borde suave crece desde ella y tapa el plano, dejando el elemento en la escena oscura; luego el elemento viaja al centro y crece.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 35028,
+      "que_cambia": "glow morado detrás de la píldora",
+      "escala": 0.1
+     },
+     {
+      "f": 35031,
+      "que_cambia": "borde de la píldora oscurece; halo 30 px"
+     },
+     {
+      "f": 35034,
+      "que_cambia": "blob cubre 1/3 derecho",
+      "escala": 0.5
+     },
+     {
+      "f": 35037,
+      "que_cambia": "escena oscura completa",
+      "escala": 1.2
+     }
+    ],
+    "permanencia": {
+     "f": [
+      35037,
+      35100
+     ],
+     "movimiento": "la píldora va del lado al centro (x 1590→960) en ~6 f y se queda"
+    },
+    "salida": []
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out; stagger 1 f",
+   "stagger_f": 1,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 25,
+   "posicion": "arco centrado abajo",
+   "colores_hex": [],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 16,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "escena oscura",
+   "disparador": {
+    "palabra": "«clips»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "01:51.19"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:51.15",
+    "fin": "01:58.20",
+    "por_que": "entrada, oscurecido y salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<AbanicoClips>",
+    "props": {
+     "n": 12,
+     "radio_arco": 900,
+     "angulo_total": 60
+    },
+    "duraciones_f": {
+     "grupo": 12,
+     "cada_tarjeta": 14,
+     "oscurecer": 6,
+     "salida": 6
+    },
+    "curva": "spring({damping: 18, stiffness: 120}) por tarjeta con delay i*1",
+    "sonido": "ninguno confirmado",
+    "de_donde_salen_iconos_logos_imagenes": "miniaturas de clips reales"
+   },
+   "id": "A17",
+   "nombre": "Abanico de clips que salen de una barra",
+   "que_es": "El grupo de UI sube y se encoge; de los segmentos de una barra de progreso salen ~12 tarjetas verticales que crecen y se colocan en arco.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2794,
+      "que_cambia": "UI sube ~120 px y escala 1→0,8"
+     },
+     {
+      "f": 2806,
+      "que_cambia": "UI asentada; salen las tarjetas"
+     },
+     {
+      "f": 2820,
+      "que_cambia": "tarjetas a mitad del arco",
+      "escala": 0.7
+     },
+     {
+      "f": 2833,
+      "que_cambia": "arco asentado",
+      "escala": 1.0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      2833,
+      2961
+     ],
+     "movimiento": "arco quieto ~5 s; los clips de dentro se reproducen; desde f2893 el abanico baja a ~45 % de brillo (6 f) mientras habla de otra cosa"
+    },
+    "salida": [
+     {
+      "f": 2961,
+      "que_cambia": "todo nítido"
+     },
+     {
+      "f": 2964,
+      "que_cambia": "UI y abanico: blur ~10, opacidad ~0,4",
+      "opacidad": 0.4,
+      "blur_px": 10
+     },
+     {
+      "f": 2967,
+      "que_cambia": "fuera; queda solo el fondo oscuro con glow",
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out (lineal ~15/f y frenada en los 10 últimos f)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 14,
+   "posicion": "centro, entre muros 3D de reels",
+   "colores_hex": [
+    "#7e33a5",
+    "#e74e93",
+    "#ee783d",
+    "#ffffff"
+   ],
+   "degradados": "degradado vertical de texto: arriba violeta #7e33a5/#9637c5 → medio magenta #e74e93/#c6437d → abajo naranja #ee783d/#cd5b52",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "escena oscura con muros de reels en perspectiva",
+   "disparador": {
+    "palabra": "«675 reels»",
+    "adelanto_ms": -400
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.29,
+   "ejemplos": [
+    "02:29.01",
+    "21:44.03 (vistas 0→3.000)",
+    "24:06.00 (986 clips)"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:28.20",
+    "fin": "02:32.00",
+    "por_que": "cuenta + cambio a degradado"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<ContadorCifra>",
+    "props": {
+     "de": 59,
+     "a": 675,
+     "etiqueta": "reels",
+     "gradiente_al_final": true
+    },
+    "duraciones_f": {
+     "cuenta": 44
+    },
+    "curva": "Math.round(interpolate(f,[0,44],[59,675],{easing: Easing.out(Easing.quad)}))",
+    "sonido": "ninguno confirmado",
+    "de_donde_salen_iconos_logos_imagenes": "miniaturas de reels reales para los muros"
+   },
+   "id": "A18",
+   "nombre": "Contador de cifra que rueda + degradado",
+   "que_es": "Número grande que cuenta (59→675) dentro de una caja de cristal; al llegar cambia a texto con degradado violeta→magenta→naranja y sube; debajo la etiqueta ('reels') y chips de datos.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 3726,
+      "que_cambia": "59"
+     },
+     {
+      "f": 3742,
+      "que_cambia": "≈300 (+15/f)"
+     },
+     {
+      "f": 3758,
+      "que_cambia": "514"
+     },
+     {
+      "f": 3770,
+      "que_cambia": "626→675, frena"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      3770,
+      3800
+     ],
+     "movimiento": "a 675 pasa a degradado y sube ~40 px; aparecen chips '0 streams vistos', '0 ediciones' y toggle 'Automático' que se pone rosa"
+    },
+    "salida": [
+     {
+      "f": 3800,
+      "que_cambia": "corte"
+     }
+    ]
+   },
+   "recuento": {
+    "apariciones": 8,
+    "tiempos": [
+     "0:50 HUD $0→$710",
+     "2:29 59→675",
+     "8:54 0→20.000€",
+     "9:04 20.000→20.814€",
+     "18:56 147→1.718",
+     "21:44 0→3.000",
+     "21:54 0→2.032",
+     "24:06 302→1.000 clips"
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "cada loseta: blur-in 6 f ease-out; desplazamientos 3–6 f ease-in-out; apagado de color 3 f lineal",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 10,
+   "posicion": "centro; loseta central ~360×210 px, losetas de logo ~120×120 px a ±280 px del centro",
+   "colores_hex": [
+    "#1a1626",
+    "#e74e93",
+    "#9637c5",
+    "#ffffff"
+   ],
+   "degradados": "degradado vertical de texto: arriba violeta #7e33a5/#9637c5 → medio magenta #e74e93/#c6437d → abajo naranja #ee783d/#cd5b52",
+   "sombra": "0 6 20 rgba(0,0,0,.5)",
+   "borde": "1 px blanco 8 %",
+   "radio_esquina_px": 16,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "escena oscura",
+   "disparador": {
+    "palabra": "«gratis»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "02:04.10"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "01:59.00",
+    "fin": "02:09.00",
+    "por_que": "losetas, apagado, morph y corte"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<MorphLosetas>",
+    "props": {
+     "logos": [
+      "claude",
+      "chatgpt"
+     ],
+     "titulo": "Gratis",
+     "sub": "Sin suscripción"
+    },
+    "duraciones_f": {
+     "loseta": 6,
+     "hueco": 3,
+     "apagado": 3,
+     "morph": 8
+    },
+    "curva": "spring({damping: 200, stiffness: 140})",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "logos Claude y ChatGPT en gris claro"
+   },
+   "id": "A19",
+   "nombre": "Morph de iconos a tarjeta central (Gratis)",
+   "que_es": "Dos losetas oscuras con logos (Claude ✳, ChatGPT) en el centro; se separan y encogen mientras entra entre ellas una loseta mayor con 'Gratis' en degradado y 'Sin suscripción' debajo.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 2978,
+      "que_cambia": "loseta Claude (✳ naranja #d97757) blur-in en el centro x 960",
+      "x_px": 960,
+      "y_px": 540,
+      "escala": 0.95,
+      "opacidad": 0.3,
+      "blur_px": 12
+     },
+     {
+      "f": 2984,
+      "que_cambia": "asentada",
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 2987,
+      "que_cambia": "se desplaza a la izquierda (x 960→865) para dejar sitio",
+      "x_px": 865
+     },
+     {
+      "f": 2990,
+      "que_cambia": "loseta ChatGPT blur-in a la derecha (x 1055)",
+      "x_px": 1055,
+      "opacidad": 0.2,
+      "blur_px": 12
+     },
+     {
+      "f": 2996,
+      "que_cambia": "las dos asentadas, logos a color/blanco",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 3011,
+      "que_cambia": "los dos logos se apagan a gris #5a5560 en 3 f ('no hace falta pagar')"
+     },
+     {
+      "f": 3144,
+      "que_cambia": "se separan (x ±280) y encogen a ~0,7 mientras entra la loseta central 'Gratis'",
+      "escala": 0.7
+     },
+     {
+      "f": 3152,
+      "que_cambia": "loseta 'Gratis' asentada (degradado de firma) + 'Sin suscripción'",
+      "escala": 1.0,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      3152,
+      3222
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 3222,
+      "que_cambia": "último fotograma de la escena"
+     },
+     {
+      "f": 3223,
+      "que_cambia": "CORTE SECO a cámara A"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "fondo granate casi negro con brillos #4c0821",
+    "panel pantalla",
+    "panel presentador"
+   ],
+   "curva": "ease-in-out ~25 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 74.4,
+   "posicion": "pantalla x 24–1438, y 138–941; presentador x 1453–1897, y 138–941; separación 15 px",
+   "colores_hex": [
+    "#0c0205",
+    "#100206",
+    "#4c0821",
+    "#1c040d"
+   ],
+   "degradados": "brillos radiales granate #4c0821 en esquinas sup-izq e inf-der sobre #0c0205",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 16,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "degradado granate oscuro",
+   "disparador": {
+    "palabra": "«vamos al ordenador» / «os enseño»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.73,
+   "ejemplos": [
+    "02:59.15",
+    "03:19.13",
+    "10:08.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:59.10",
+    "fin": "03:00.20",
+    "por_que": "primera, completa"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PantallaPartida>",
+    "props": {
+     "pantalla": "grab.mp4",
+     "camara": "a.mp4",
+     "panelPantalla": [
+      24,
+      138,
+      1414,
+      803
+     ],
+     "panelCam": [
+      1453,
+      138,
+      444,
+      803
+     ]
+    },
+    "duraciones_f": {
+     "transicion": 25
+    },
+    "curva": "interpolate de rects con Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno confirmado",
+    "de_donde_salen_iconos_logos_imagenes": "grabación de pantalla real"
+   },
+   "id": "A20",
+   "nombre": "Cámara → pantalla partida (presentador se encoge a la derecha)",
+   "que_es": "El plano de cámara completo se encoge y se va a un panel de la derecha (444×803 px, radio 16) mientras el panel de pantalla (1414×803) entra desde la izquierda; aparece el fondo granate.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4490,
+      "que_cambia": "bordes granate asoman (escala del plano 0,99)",
+      "escala": 0.99
+     },
+     {
+      "f": 4496,
+      "que_cambia": "plano encogido ~0,9 y desplazado a la derecha; borde del panel izq asoma",
+      "escala": 0.9
+     },
+     {
+      "f": 4504,
+      "que_cambia": "panel pantalla a mitad, presentador recortado a ~0,55 del ancho"
+     },
+     {
+      "f": 4510,
+      "que_cambia": "layout casi final"
+     },
+     {
+      "f": 4515,
+      "que_cambia": "asentado"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      4515,
+      5600
+     ],
+     "movimiento": "la grabación de dentro hace zoom/pan (A21)"
+    },
+    "salida": [
+     {
+      "f": null,
+      "que_cambia": "inverso (el panel del presentador crece a pantalla completa) o corte seco"
+     }
+    ]
+   },
+   "recuento": {
+    "apariciones": 20,
+    "animadas": 17,
+    "corte": 2,
+    "sin_medir": "6:28 (entra desde la web sobre fondo oscuro, el método no la ve)",
+    "tiempos": [
+     "3:00 in",
+     "3:09 out",
+     "3:19 in",
+     "3:50 out",
+     "4:05 in",
+     "6:17 →oscuro (corte)",
+     "6:28 in (desde escena)",
+     "7:39 out",
+     "10:08 in",
+     "12:48 →blanco",
+     "13:00 in",
+     "16:34 out",
+     "16:44 in",
+     "17:29 out",
+     "17:51 in",
+     "18:22 out",
+     "19:18 in",
+     "20:00 out",
+     "20:30 in",
+     "22:07 →oscuro (corte)"
+    ],
+    "metodo": "estados.json a 2 fps + rampa del borde superior a 25 fps (fotograma a fotograma): animada = rampa de 7–9 f en el borde (25 f la transición completa), corte = salto en 1–2 f"
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-in-out 16 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 74.4,
+   "posicion": "dentro del panel",
+   "colores_hex": [],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "grabación",
+   "disparador": {
+    "palabra": "nombra la zona («Instagram», «por cada mil»)",
+    "adelanto_ms": -200
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.95,
+   "ejemplos": [
+    "06:46.05",
+    "14:53.20",
+    "20:33.10"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "06:46.00",
+    "fin": "06:47.05",
+    "por_que": "zoom limpio a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<GrabacionCamara>",
+    "props": {
+     "keyframes": [
+      {
+       "f": 0,
+       "rect": "full"
+      },
+      {
+       "f": 16,
+       "rect": "zona"
+      }
+     ]
+    },
+    "duraciones_f": {
+     "movimiento": 16
+    },
+    "curva": "Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "grabación real"
+   },
+   "id": "A21",
+   "nombre": "Zoom/pan dentro de la grabación de pantalla",
+   "que_es": "La grabación dentro del panel nunca está quieta mucho rato: cámara virtual que acerca a la zona de la que habla (tabla, botón, campo) y vuelve a abrir o se desplaza.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 10155,
+      "que_cambia": "escala 1,0",
+      "escala": 1.0
+     },
+     {
+      "f": 10163,
+      "que_cambia": "≈1,2"
+     },
+     {
+      "f": 10171,
+      "que_cambia": "≈1,5 centrado en la tabla de pagos",
+      "escala": 1.5
+     }
+    ],
+    "permanencia": {
+     "f": [
+      10171,
+      10515
+     ],
+     "movimiento": "deriva lenta"
+    },
+    "salida": [
+     {
+      "f": 32583,
+      "que_cambia": "ejemplo de pan vertical: la tabla sube ~250 px y se reduce en 16 f (32583→32599)"
+     }
+    ]
+   },
+   "recuento": {
+    "apariciones": 26,
+    "tiempos": [
+     "03:22.12",
+     "03:32.02",
+     "04:11.07",
+     "06:45.17",
+     "06:54.02",
+     "07:16.18",
+     "10:09.20",
+     "10:30.00",
+     "10:41.20",
+     "10:43.15",
+     "10:46.10",
+     "10:50.20",
+     "11:23.20",
+     "14:53.20",
+     "14:57.20",
+     "15:05.15",
+     "15:13.00",
+     "15:15.20",
+     "15:43.20",
+     "15:51.00",
+     "15:54.00",
+     "20:33.10",
+     "21:05.05",
+     "21:36.05",
+     "21:43.05",
+     "21:58.20"
+    ],
+    "por_minuto_dentro_de_pantalla_partida": 1.9,
+    "metodo": "ORB + transformación afín a 5 fps sobre el panel de pantalla (detalle/zoompan_eventos.json, 85 candidatos) y revisión visual antes/después (zoompan_verif_*.jpg): 26 movimientos de cámara virtual; los 59 restantes eran scroll, cambio de página o la cola de la transición a pantalla partida",
+    "escalas": "16 zoom-in (×1,04–×2,30) y 10 zoom-out (×0,34–×0,89); mediana |cambio| ≈ ×1,5"
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out 4–5 f (entrada y salida)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 9,
+   "posicion": "sobre la celda nombrada",
+   "colores_hex": [
+    "#de5a24",
+    "#fc7e42",
+    "#de8460"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "2 px #de5a24",
+   "radio_esquina_px": 10,
+   "glow": "0 0 12 rgba(252,126,66,.6)",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "web blanca",
+   "disparador": {
+    "palabra": "la cifra o el campo que nombra",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.47,
+   "ejemplos": [
+    "07:00.23",
+    "21:42.15",
+    "06:50.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "07:00.15",
+    "fin": "07:04.00",
+    "por_que": "entrada a 1 f y salto a otra celda"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CajaResalte>",
+    "props": {
+     "rects": "lista por palabra",
+     "color": "#fc7e42"
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "salto": 8
+    },
+    "curva": "opacidad Easing.out; salto con interpolate de rect Easing.inOut",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "id": "A22",
+   "nombre": "Caja de resalte naranja con glow",
+   "que_es": "Rectángulo redondeado con borde naranja y glow exterior que enmarca una celda de la grabación; salta de celda en celda cada ~2 s.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 10523,
+      "que_cambia": "borde fino gris aparece",
+      "opacidad": 0.3
+     },
+     {
+      "f": 10525,
+      "que_cambia": "naranja + glow a medias",
+      "opacidad": 0.7
+     },
+     {
+      "f": 10527,
+      "que_cambia": "completo",
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": [
+      10527,
+      32573
+     ],
+     "movimiento": "salta entre celdas (~50 f por celda)"
+    },
+    "salida": [
+     {
+      "f": 32573,
+      "que_cambia": "glow baja"
+     },
+     {
+      "f": 32577,
+      "que_cambia": "fuera"
+     }
+    ]
+   },
+   "recuento": {
+    "colocaciones": 13,
+    "entradas_desde_nada": 6,
+    "tiempos": [
+     "6:47",
+     "6:48",
+     "6:49",
+     "6:50",
+     "7:01",
+     "7:05",
+     "7:07",
+     "20:35",
+     "20:38",
+     "20:47",
+     "20:56",
+     "21:38",
+     "21:40"
+    ],
+    "metodo": "fotogramas a 1 s del panel de pantalla en los tramos de web (detalle/pan1s_*.jpg, 381 fotogramas)",
+    "nota": "6:47–6:50 son cajas anchas sobre las cabeceras TikTok/Instagram/YouTube/X; el resto sobre celdas de la tabla"
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out 6 f; contador ease-out",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 13,
+   "posicion": "centro del panel",
+   "colores_hex": [
+    "#424242",
+    "#ffffff",
+    "#c63648"
+   ],
+   "degradados": "",
+   "sombra": "0 10 30 rgba(0,0,0,.3)",
+   "borde": "",
+   "radio_esquina_px": 20,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "web blanca de la grabación",
+   "disparador": {
+    "palabra": "«3.000 visualizaciones»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.15,
+   "ejemplos": [
+    "21:44.03",
+    "21:56.00 (2.032 → $0)",
+    "24:20.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "21:44.00",
+    "fin": "21:48.00",
+    "por_que": "entrada + cuenta"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TarjetaVistas>",
+    "props": {
+     "thumb": "clip.jpg",
+     "objetivo": 3000,
+     "pago": "$3,00"
+    },
+    "duraciones_f": {
+     "entrada": 6,
+     "cuenta": 50
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "miniatura real del clip; icono ojo de línea"
+   },
+   "id": "A23",
+   "nombre": "Tarjeta de vistas con barra hacia objetivo",
+   "que_es": "Tarjeta gris oscura (#424242) con miniatura del clip, ojo + número de vistas que cuenta (0→…) y barra de progreso hasta un tope ('3.000') con su pago.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 32603,
+      "que_cambia": "blur 20, opacidad 0.3",
+      "blur_px": 20,
+      "opacidad": 0.3
+     },
+     {
+      "f": 32607,
+      "que_cambia": "blur 6"
+     },
+     {
+      "f": 32609,
+      "que_cambia": "nítida",
+      "blur_px": 0,
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": [
+      32609,
+      32900
+     ],
+     "movimiento": "vistas 0→3.000, barra se llena; '$3,00'"
+    },
+    "salida": []
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out 4 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 8,
+   "posicion": "sobre tarjetas, mitad izquierda del panel",
+   "colores_hex": [
+    "#424242",
+    "#e9473e",
+    "#c63648",
+    "#9637c5",
+    "#e74e93",
+    "#ee783d"
+   ],
+   "degradados": "degradado vertical de texto: arriba violeta #7e33a5/#9637c5 → medio magenta #e74e93/#c6437d → abajo naranja #ee783d/#cd5b52",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 18,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 700 (juicio)",
+      null
+     ]
+    ],
+    "peso": "800",
+    "tracking": "-2 %",
+    "mayusculas": false
+   },
+   "fondo": "grabación web",
+   "disparador": {
+    "palabra": "«cero dólares»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.1,
+   "ejemplos": [
+    "22:05.24",
+    "22:02.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "22:04.20",
+    "fin": "22:08.00",
+    "por_que": "contraste ganador/perdedor"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CifraComparada>",
+    "props": {
+     "buena": "$302",
+     "mala": "$0"
+    },
+    "duraciones_f": {
+     "entrada": 4
+    },
+    "curva": "blur interpolate [14,0] Easing.out",
+    "sonido": "ninguno confirmado",
+    "de_donde_salen_iconos_logos_imagenes": "miniaturas de las campañas reales"
+   },
+   "id": "A24",
+   "nombre": "Cifra comparada: degradado vs rojo ($302 vs $0)",
+   "que_es": "Dos tarjetas grises sobre la grabación con miniatura de campaña; en la buena aparece '$302' con el degradado de firma; en la mala '$0' en rojo; luego 'Mismas visitas'.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 33149,
+      "que_cambia": "$0 rojo blur 14, opacidad 0.4",
+      "blur_px": 14,
+      "opacidad": 0.4
+     },
+     {
+      "f": 33151,
+      "que_cambia": "blur 4"
+     },
+     {
+      "f": 33153,
+      "que_cambia": "nítido",
+      "blur_px": 0,
+      "opacidad": 1
+     }
+    ],
+    "permanencia": {
+     "f": [
+      33153,
+      33200
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": []
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out 8 f (etiqueta)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 9,
+   "posicion": "derecha sobre el presentador, x ~1340–1560 (en tira 400 px)",
+   "colores_hex": [
+    "#5a5454",
+    "#db4294",
+    "#e28b36"
+   ],
+   "degradados": "barra: violeta → #db4294 → #e28b36",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 22,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "presentador",
+   "disparador": {
+    "palabra": "«buena campaña» / «mala campaña»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.1,
+   "ejemplos": [
+    "20:10.18",
+    "20:20.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "20:09.15",
+    "fin": "20:20.00",
+    "por_que": "etiqueta + barra"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<BarraCampana>",
+    "props": {
+     "etiqueta": "Buena campaña",
+     "valor": 0.9
+    },
+    "duraciones_f": {
+     "etiqueta": 8,
+     "barra": 20
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "icono $ dibujado"
+   },
+   "id": "A25",
+   "nombre": "Tarjetas de campaña con barra ($) y etiqueta",
+   "que_es": "Dos tarjetas de cristal con icono $ en círculo y barra vacía; la etiqueta ('Buena campaña' / 'Mala campaña') entra con fundido y la barra se llena con el degradado violeta→rosa→naranja.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 30268,
+      "que_cambia": "etiqueta 'Buena campaña' opacidad 0→0.4"
+     },
+     {
+      "f": 30272,
+      "que_cambia": "0.7"
+     },
+     {
+      "f": 30276,
+      "que_cambia": "1"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      30276,
+      30500
+     ],
+     "movimiento": "barra se llena"
+    },
+    "salida": []
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "losetas blur-in 8 f ease-out; desplazamientos de grupo 15 f ease-in-out; pulso lineal 10 f",
+   "stagger_f": 6,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 12,
+   "posicion": "centro en escena oscura",
+   "colores_hex": [
+    "#0e0a1d",
+    "#e03416",
+    "#ffffff",
+    "#3ec46d"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "1 px blanco 10 %",
+   "radio_esquina_px": 16,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 600",
+      0.495
+     ],
+     [
+      "Roboto 500",
+      0.49
+     ],
+     [
+      "Inter 600",
+      0.448
+     ]
+    ],
+    "peso": "600-700",
+    "tracking": "-1 a -2 % (apretado, estilo SF Pro)",
+    "mayusculas": false
+   },
+   "fondo": "escena oscura con glow morado abajo",
+   "disparador": {
+    "palabra": "nombra cada herramienta (Claude… zernio… Instagram)",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.15,
+   "ejemplos": [
+    "23:22.00",
+    "24:10.00",
+    "24:38.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "23:20.20",
+    "fin": "23:34.00",
+    "por_que": "blob, reflow, conectores, pulsos e Instagram"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<DiagramaFlujo>",
+    "props": {
+     "nodos": [
+      "Clips",
+      "Claude",
+      "zernio",
+      "Instagram"
+     ],
+     "aristas": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    "duraciones_f": {
+     "nodo": 8,
+     "linea": 5,
+     "pulso": 10,
+     "reflow": 15
+    },
+    "curva": "nodos spring({damping: 200}); pulso = gradiente rosa que recorre la línea con interpolate lineal; reflow con Easing.inOut(Easing.cubic)",
+    "sonido": "ninguno confirmado",
+    "de_donde_salen_iconos_logos_imagenes": "logos oficiales; icono carpeta tipo macOS"
+   },
+   "id": "A26",
+   "nombre": "Diagrama de nodos y flujo con conector discontinuo",
+   "que_es": "Logos en losetas (Claude, zernio, Instagram, carpeta 'Clips') unidos por líneas que se dibujan; flujo reel → 'Enviar clip' → 'Aprobado' (verde) → $ y vistas contando. Calendario 'Prográmalo todo' con rejilla que se rellena.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 35030,
+      "que_cambia": "píldora zernio sobre el presentador; nace el blob oscuro (A16)"
+     },
+     {
+      "f": 35035,
+      "que_cambia": "escena oscura; píldora a la derecha del centro (x ~1120, y ~200 en 1080p)"
+     },
+     {
+      "f": 35105,
+      "que_cambia": "la píldora se desliza a la derecha ~15 f (ease-in-out) para dejar sitio",
+      "x_px": 1250
+     },
+     {
+      "f": 35125,
+      "que_cambia": "loseta Claude ✳ blur-in a la izquierda (8 f)",
+      "x_px": 1010,
+      "opacidad": 0,
+      "blur_px": 12
+     },
+     {
+      "f": 35130,
+      "que_cambia": "conector corto (línea 2 px gris) se dibuja entre las dos losetas",
+      "opacidad": 1
+     },
+     {
+      "f": 35142,
+      "que_cambia": "badge de engranaje pequeño en la esquina sup-izq de la loseta Claude"
+     },
+     {
+      "f": 35190,
+      "que_cambia": "PULSO: la línea se ilumina en rosa (#e74e93) y viaja Claude→zernio en ~10 f; el borde de la loseta destino se pone rosa 1 px"
+     },
+     {
+      "f": 35225,
+      "que_cambia": "segundo pulso"
+     },
+     {
+      "f": 35258,
+      "que_cambia": "tercer pulso"
+     },
+     {
+      "f": 35285,
+      "que_cambia": "todo el grupo se desplaza a la izquierda ~15 f para dejar sitio"
+     },
+     {
+      "f": 35310,
+      "que_cambia": "loseta Instagram blur-in a la derecha (8 f) con su conector"
+     },
+     {
+      "f": 35318,
+      "que_cambia": "asentado: Claude — zernio — Instagram en fila centrada"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      35318,
+      35990
+     ],
+     "movimiento": "pulsos de datos por los conectores cada ~1,3 s; después nodos '9 cuentas', carpeta 'Clips', 'Programa', '25 al día' y recuentos por día (vistos a 1 s)"
+    },
+    "salida": [
+     {
+      "f": 35990,
+      "que_cambia": "corte a cámara (≈23:59,6)"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [
+    "presentador cámara B",
+    "blob blanco",
+    "título"
+   ],
+   "curva": "título ease-out 6 f; blob ease-in 10 f; subida ease-in-out 12 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 5,
+   "posicion": "centro → arriba",
+   "colores_hex": [
+    "#ffffff",
+    "#000000"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Inter Tight 700",
+      0.704
+     ],
+     [
+      "Inter 800",
+      null
+     ],
+     [
+      "DM Sans 900",
+      null
+     ]
+    ],
+    "peso": "800",
+    "tracking": "0",
+    "mayusculas": true
+   },
+   "fondo": "presentador → blanco",
+   "disparador": {
+    "palabra": "«Trade Republic»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.07,
+   "ejemplos": [
+    "08:46.15",
+    "25:42.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "08:45.15",
+    "fin": "08:48.15",
+    "por_que": "salida de la tarjeta, título, blob y subida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<PatrocinioEntrada>",
+    "props": {
+     "marca": "TRADE REPUBLIC",
+     "logo": "tr.svg"
+    },
+    "duraciones_f": {
+     "titulo": 6,
+     "blob": 10,
+     "subida": 12
+    },
+    "curva": "blob radio Easing.in(Easing.cubic) con borde difuso 60 px",
+    "sonido": "pop en '20.000€' (533,61) dentro de la escena",
+    "de_donde_salen_iconos_logos_imagenes": "logo de la marca patrocinadora"
+   },
+   "id": "A27",
+   "nombre": "Patrocinio: título sobre presentador + blob blanco",
+   "que_es": "'TRADE REPUBLIC ≋' blanco en negrita entra con blur sobre la cámara B; un destello blanco nace arriba a la derecha y crece hasta dejar todo blanco (el texto pasa a negro); el título sube al borde superior con desenfoque de movimiento y abajo aparece '4,07 %'.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 13107,
+      "que_cambia": "cámara B; la tarjeta '3.600€' (A12) sale con blur en 3 f (8:44,29–8:44,40)"
+     },
+     {
+      "f": 13140,
+      "que_cambia": "'TRADE REPUBLIC ≋' pequeño a la derecha (x ~1500, y ~330, ~22 px de alto) blur-in 4 f",
+      "x_px": 1500,
+      "y_px": 330,
+      "opacidad": 0.5,
+      "blur_px": 10
+     },
+     {
+      "f": 13150,
+      "que_cambia": "nítido; empieza a crecer (×1,8) y viajar hacia el centro-izquierda sobre la cara en ~20 f, ease-in-out",
+      "blur_px": 0,
+      "opacidad": 1
+     },
+     {
+      "f": 13171,
+      "que_cambia": "llega a x ~700 con blur de movimiento; empieza el blob",
+      "x_px": 700
+     },
+     {
+      "f": 13173,
+      "que_cambia": "punto de luz blanca arriba-derecha"
+     },
+     {
+      "f": 13175,
+      "que_cambia": "blob blanco radio ~350 px"
+     },
+     {
+      "f": 13179,
+      "que_cambia": "casi todo blanco; el texto pasa de blanco a negro"
+     },
+     {
+      "f": 13181,
+      "que_cambia": "blanco completo; título centrado (x 960, y 540, ~40 px alto)",
+      "x_px": 960,
+      "y_px": 540
+     }
+    ],
+    "permanencia": {
+     "f": [
+      13181,
+      13199
+     ],
+     "movimiento": "título centrado negro"
+    },
+    "salida": [
+     {
+      "f": 13199,
+      "que_cambia": "el título sube con motion blur vertical"
+     },
+     {
+      "f": 13207,
+      "que_cambia": "arriba (y ~130) y escala 0,8",
+      "y_px": 130,
+      "escala": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "cada pieza blur-in 5–8 f ease-out; construcción por palabras al ritmo de la voz; salida blur 10 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 18,
+   "posicion": "centro",
+   "colores_hex": [
+    "#000000",
+    "#9a9a9a",
+    "#eeeeee"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "Rubik 700",
+      0.453
+     ]
+    ],
+    "peso": "700",
+    "tracking": "-2 %",
+    "mayusculas": false
+   },
+   "fondo": "blanco liso",
+   "disparador": {
+    "palabra": "«4,07 %»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.07,
+   "ejemplos": [
+    "08:48.09",
+    "26:00.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "08:48.05",
+    "fin": "08:54.05",
+    "por_que": "cifra, TAE, subtítulo y salida"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<CifraGigante>",
+    "props": {
+     "valor": "4,07 %",
+     "sufijo": "TAE",
+     "sub": "en tus primeros 20.000€"
+    },
+    "duraciones_f": {
+     "entrada": 8
+    },
+    "curva": "blur [25,0] Easing.out(Easing.quad)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "id": "A28",
+   "nombre": "Cifra gigante con blur-in y sufijo (4,07 % TAE)",
+   "que_es": "Número enorme negro sobre blanco que entra desenfocado; 'TAE' entra después con su propio blur; subtítulo 'en tus primeros 20.000€'; aviso legal en caja gris redondeada abajo y caja de riesgo '1/6' arriba a la derecha.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 13210,
+      "que_cambia": "'4,07 %' (negro, ~180 px de alto) blur ~25, opacidad 0,1; a la vez caja gris de aviso legal abajo (x 60–1860, y 1000–1060) y miniatura '1/6' arriba-dcha",
+      "blur_px": 25,
+      "opacidad": 0.1
+     },
+     {
+      "f": 13215,
+      "que_cambia": "blur ~8",
+      "blur_px": 8,
+      "opacidad": 0.7
+     },
+     {
+      "f": 13218,
+      "que_cambia": "nítido",
+      "blur_px": 0,
+      "opacidad": 1
+     },
+     {
+      "f": 13245,
+      "que_cambia": "'TAE' gris claro (#b0b0b0) itálica fina entra a la derecha con blur, 5 f"
+     },
+     {
+      "f": 13263,
+      "que_cambia": "'en tus primeros' fino gris debajo, blur-in 5 f"
+     },
+     {
+      "f": 13280,
+      "que_cambia": "'20.000€' negro bold blur-in 5 f"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      13285,
+      13345
+     ],
+     "movimiento": "quieto"
+    },
+    "salida": [
+     {
+      "f": 13345,
+      "que_cambia": "todo el bloque blur-out ~10 f (8:53,79–8:54,20)",
+      "blur_px": 20,
+      "opacidad": 0
+     },
+     {
+      "f": 13350,
+      "que_cambia": "a la vez sube el móvil (A29)"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "palabras blur-in 5–8 f ease-out; móvil sube/baja 10 f con motion blur; contadores ease-out",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 80,
+   "posicion": "centro",
+   "colores_hex": [
+    "#ffffff",
+    "#000000"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 40,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "blanco",
+   "disparador": {
+    "palabra": "explica la cuenta",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "pop",
+    "f": 13340,
+    "confirmado_en": "sfx_hoja #87 (533,61 s, '20.000€')"
+   },
+   "por_minuto": 0.07,
+   "ejemplos": [
+    "08:53.00",
+    "09:31.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "09:02.00",
+    "fin": "09:14.00",
+    "por_que": "Generando intereses + rejilla + Cuenta corriente sin comisiones"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<MovilMano>",
+    "props": {
+     "mano": "mano_iphone.png",
+     "pantalla": "ui.png"
+    },
+    "duraciones_f": {
+     "movil": 10,
+     "palabra": 6,
+     "saldo": 28,
+     "rejilla": 18,
+     "salida": 12
+    },
+    "curva": "Easing.in(Easing.cubic)",
+    "sonido": "pop en cada cifra",
+    "de_donde_salen_iconos_logos_imagenes": "material del patrocinador"
+   },
+   "id": "A29",
+   "nombre": "Mano con iPhone (mockup del patrocinador) + chips flotantes",
+   "que_es": "Escena blanca del patrocinio (8:54–9:31). Mano real con iPhone (UI de la app) y tipografía que se construye palabra a palabra mezclando grotesk negra bold con serif itálica gris. Orden: móvil sube y el saldo cuenta 0,00€→20.000,00€; texto lateral 'Banco 🇩🇪 alemán / Totalmente 🛡 regulado'; 'Generando intereses' + saldo 20.000→20.814€; rejilla de puntos 'Cada día'→'Cada mes' con notificaciones de intereses; 'Cuenta corriente sin comisiones' con chips (Bizum, Tarjeta, Nómina, Recibos); vuelta al presentador con blob blanco que se encoge.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 13350,
+      "que_cambia": "móvil sube desde abajo con motion blur vertical",
+      "y_px": 1300,
+      "blur_px": 20
+     },
+     {
+      "f": 13360,
+      "que_cambia": "asentado (centro, ~75 % de alto)",
+      "y_px": 560,
+      "blur_px": 0
+     },
+     {
+      "f": 13360,
+      "que_cambia": "saldo cuenta 0,00€ → 20.000,00€ en ~28 f, ease-out"
+     },
+     {
+      "f": 13388,
+      "que_cambia": "20.000,00€"
+     },
+     {
+      "f": 13555,
+      "que_cambia": "texto lateral izq 'Banco alemán / Totalmente regulado' sale con blur 5 f; el móvil se centra 15 f"
+     },
+     {
+      "f": 13585,
+      "que_cambia": "'Generando' (grotesk bold) blur-in 8 f sobre el móvil"
+     },
+     {
+      "f": 13600,
+      "que_cambia": "'intereses' (serif itálica) blur-in 5 f"
+     },
+     {
+      "f": 13603,
+      "que_cambia": "saldo cuenta 20.000→20.814€ en ~17 f"
+     },
+     {
+      "f": 13630,
+      "que_cambia": "texto sube y sale; el móvil cae con motion blur 10 f"
+     },
+     {
+      "f": 13645,
+      "que_cambia": "rejilla de puntos grises se construye de izquierda a derecha en ~18 f (stagger por columna)"
+     },
+     {
+      "f": 13657,
+      "que_cambia": "'Cada día' (Cada bold + día serif itálica gris) blur-in"
+     },
+     {
+      "f": 13677,
+      "que_cambia": "tarjeta de notificación 'Trade Republic · intereses +€' sube 5 f; se apilan más cada ~10 f"
+     },
+     {
+      "f": 13694,
+      "que_cambia": "'día' → 'mes' con giro vertical tipo rodillo 5 f"
+     },
+     {
+      "f": 13780,
+      "que_cambia": "rejilla fuera; 'Cuenta' bold blur-in"
+     },
+     {
+      "f": 13785,
+      "que_cambia": "'corriente' blur-in"
+     },
+     {
+      "f": 13797,
+      "que_cambia": "'sin' serif itálica"
+     },
+     {
+      "f": 13805,
+      "que_cambia": "'comisiones' serif itálica"
+     },
+     {
+      "f": 13835,
+      "que_cambia": "texto sube 10 f; el móvil vuelve a subir desde abajo"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      13850,
+      14275
+     ],
+     "movimiento": "chips blancos flotando ±6 px alrededor del móvil"
+    },
+    "salida": [
+     {
+      "f": 14275,
+      "que_cambia": "el móvil baja con motion blur"
+     },
+     {
+      "f": 14279,
+      "que_cambia": "el blanco se encoge como blob hacia el centro"
+     },
+     {
+      "f": 14287,
+      "que_cambia": "presentador limpio; entra la píldora 'Enlace en la descripción ▼' (A14)"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "ease-out",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 20,
+   "posicion": "derecha, detrás del hombro",
+   "colores_hex": [
+    "#e8f4ee",
+    "#ffffff"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": null,
+   "glow": "",
+   "grano": "no",
+   "fuente": {
+    "top3": [
+     [
+      "League Gothic",
+      0.617
+     ],
+     [
+      "Bebas Neue",
+      null
+     ],
+     [
+      "Anton",
+      null
+     ]
+    ],
+    "peso": "regular condensada",
+    "tracking": "+2 %",
+    "mayusculas": true
+   },
+   "fondo": "presentador delante",
+   "disparador": {
+    "palabra": "«no es únicamente ganar dinero»",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "25:47.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "25:46.10",
+    "fin": "25:50.10",
+    "por_que": "único texto detrás en el cuerpo"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<TextoDetras>",
+    "props": {
+     "arriba": "No es únicamente",
+     "abajo": "GANAR DINERO"
+    },
+    "duraciones_f": {
+     "entrada": 10
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "matte del presentador"
+   },
+   "id": "A30",
+   "nombre": "Texto condensado detrás del presentador (cámara B)",
+   "que_es": "Frase en dos niveles: línea fina cursiva arriba ('No es únicamente') y palabra grande condensada mayúscula ('GANAR DINERO') en blanco menta, detrás del presentador recortado.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 38675,
+      "que_cambia": "'No es' blur-in tenue, x ~1810 (a la derecha)",
+      "opacidad": 0.2,
+      "blur_px": 10
+     },
+     {
+      "f": 38690,
+      "que_cambia": "nítido (estimado)"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      38690,
+      38730
+     ],
+     "movimiento": "zoom-out del plano 4 % (1546,2–1549,5)"
+    },
+    "salida": [
+     {
+      "f": 38737,
+      "que_cambia": "pasa a escena blanca de billetes 'Mantener ese Dinero'"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "entrada 8 f (slide 3 f + escala 5 f, ease-out); salida 7 f ease-in",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 8,
+   "posicion": "centro del panel",
+   "colores_hex": [],
+   "degradados": "",
+   "sombra": "0 10 30 rgba(0,0,0,.4)",
+   "borde": "",
+   "radio_esquina_px": 14,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "grabación",
+   "disparador": {
+    "palabra": "dicta la dirección",
+    "adelanto_ms": 0
+   },
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "confirmado_en": null
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "11:32.00",
+    "12:48.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "11:32.10",
+    "fin": "11:39.07",
+    "por_que": "entrada y salida completas"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<LupaPantalla>",
+    "props": {
+     "rect_origen": "barra URL",
+     "escala": 2.2
+    },
+    "duraciones_f": {
+     "entrada": 8,
+     "salida": 7
+    },
+    "curva": "spring({damping: 200})",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "grabación"
+   },
+   "id": "A31",
+   "nombre": "Overlay ampliado de un detalle de la pantalla (URL)",
+   "que_es": "La barra de direcciones de Chrome ('127.0.0.1:8080', fondo blanco, radio 22 px de la caja de URL) entra desde arriba como banda blanca sobre la grabación y se agranda; la grabación baja para dejarle sitio.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 17316,
+      "que_cambia": "grabación sola"
+     },
+     {
+      "f": 17317,
+      "que_cambia": "banda blanca asoma por arriba (y −50)",
+      "y_px": -50
+     },
+     {
+      "f": 17319,
+      "que_cambia": "banda en y ~0, alto ~40 px; la grabación baja ~20 px"
+     },
+     {
+      "f": 17320,
+      "que_cambia": "la barra crece (escala 1,0)",
+      "escala": 1.0
+     },
+     {
+      "f": 17322,
+      "que_cambia": "escala ~1,15",
+      "escala": 1.15
+     },
+     {
+      "f": 17324,
+      "que_cambia": "asentada escala ~1,25 (alto ~60 px del panel, la URL ~28 px)",
+      "escala": 1.25
+     }
+    ],
+    "permanencia": {
+     "f": [
+      17324,
+      17472
+     ],
+     "movimiento": "quieta ~6 s mientras dicta la dirección"
+    },
+    "salida": [
+     {
+      "f": 17472,
+      "que_cambia": "empieza a encogerse"
+     },
+     {
+      "f": 17475,
+      "que_cambia": "barra a medias, subiendo"
+     },
+     {
+      "f": 17477,
+      "que_cambia": "fuera por arriba; la grabación vuelve a su sitio"
+     },
+     {
+      "f": 17479,
+      "que_cambia": "limpio"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "entrada 4–5 f ease-out (blur 10→0, opacidad 0→1, escala ~0,92→1); cursor 10 f ease-out; relleno del pulgar 2 f; salida 8 f ease-in (blur 0→16, opacidad 1→0, sin moverse)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 21,
+   "posicion": "abajo en el centro: x 838–1082, y 685–915 (delante de las manos, bajo el micro)",
+   "colores_hex": [
+    "#ffffff"
+   ],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 28,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "cristal: backdrop-blur ~12 px, relleno blanco ~10 %, borde 1 px blanco ~20 %",
+   "disparador": {},
+   "sonido": {
+    "tipo": "whoosh",
+    "f": 4153,
+    "confirmado_en": "sfx_hoja #15 (166,13 s) y espectrograma detalle/espec_zernio_r3.jpg (fila 2: mancha ancha 166,05–166,35)",
+    "clic": "no hay sonido de clic (el relleno cae sobre la palabra 'like')",
+    "salida": "sin sonido (el candidato 168,23 s es la 's' de 'empezamos')"
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "02:46.02"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "02:45.20",
+    "fin": "02:48.13",
+    "por_que": "único; entrada, clic y salida a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<LikeCristal>",
+    "props": {
+     "tam": [
+      245,
+      230
+     ],
+     "centro": [
+      960,
+      800
+     ],
+     "radio": 28,
+     "f_clic": 16
+    },
+    "duraciones_f": {
+     "entrada": 5,
+     "cursor": 10,
+     "relleno": 2,
+     "cursor_fuera": 4,
+     "permanencia": 46,
+     "salida": 8
+    },
+    "curva": "entrada interpolate(f,[0,5],[0,1],{easing: Easing.out(Easing.cubic)}) para opacidad/blur(10→0)/escala(0.92→1); salida Easing.in(Easing.quad) blur 0→16 + opacidad 1→0",
+    "sonido": "whoosh suave en el primer fotograma de la entrada, ~−9 dB bajo la voz",
+    "de_donde_salen_iconos_logos_imagenes": "pulgar de SF Symbols (hand.thumbsup / hand.thumbsup.fill) + cursor de macOS"
+   },
+   "id": "A32",
+   "nombre": "Tarjeta de cristal con like + cursor que lo pulsa",
+   "que_es": "Al pedir el like, abajo en el centro (delante de las manos) aparece una tarjeta de cristal cuadrada con el pulgar en contorno; un cursor de macOS sube, hace clic y el pulgar se rellena de blanco; luego se va con blur.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 4149,
+      "que_cambia": "cursor de macOS (~30 px) aparece abajo a la derecha (x 1200, y 1005) y sube",
+      "x_px": 1200,
+      "y_px": 1005,
+      "opacidad": 1
+     },
+     {
+      "f": 4153,
+      "que_cambia": "fantasma del pulgar, opacidad ~0,3, blur ~10 (whoosh en este fotograma)",
+      "opacidad": 0.3,
+      "blur_px": 10,
+      "escala": 0.92
+     },
+     {
+      "f": 4155,
+      "que_cambia": "tarjeta visible a medias",
+      "opacidad": 0.8,
+      "blur_px": 4,
+      "escala": 0.98
+     },
+     {
+      "f": 4157,
+      "que_cambia": "asentada: tarjeta ~245×230 px, centro (960, 800); pulgar en contorno blanco ~110 px",
+      "opacidad": 1,
+      "blur_px": 0,
+      "escala": 1.0
+     },
+     {
+      "f": 4160,
+      "que_cambia": "el cursor llega al pulgar (x 1015, y 885) tras 10 f ease-out",
+      "x_px": 1015,
+      "y_px": 885
+     }
+    ],
+    "permanencia": {
+     "f": [
+      4157,
+      4203
+     ],
+     "movimiento": "f4167 contorno → f4169 pulgar relleno blanco (2 f, sin rebote) = 'clic'; f4173–4177 el cursor se desvanece (4 f); la tarjeta no se mueve"
+    },
+    "salida": [
+     {
+      "f": 4203,
+      "que_cambia": "pulgar baja a gris claro",
+      "opacidad": 0.85,
+      "blur_px": 0
+     },
+     {
+      "f": 4205,
+      "que_cambia": "blur ~5",
+      "opacidad": 0.6,
+      "blur_px": 5
+     },
+     {
+      "f": 4207,
+      "que_cambia": "blur ~10",
+      "opacidad": 0.35,
+      "blur_px": 10
+     },
+     {
+      "f": 4209,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.12,
+      "blur_px": 14
+     },
+     {
+      "f": 4211,
+      "que_cambia": "fuera",
+      "opacidad": 0,
+      "blur_px": 16
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "entrada 9 f ease-out (desde la derecha +120 px, escala 1,08→1, opacidad 0→1, blur 10→0); badges 4 f blur-in sin movimiento; salida 6 f ease-in (+80 px a la derecha, blur 0→14, opacidad 1→0)",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 90,
+   "posicion": "derecha: x 1415–1850, y 60–1035; badges a su izquierda a la altura del dato que nombran",
+   "colores_hex": [],
+   "degradados": "",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 60,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "presentador",
+   "disparador": {},
+   "sonido": {
+    "tipo": "ninguno confirmado",
+    "f": null,
+    "nota": "el candidato whoosh 1103,13 s (f27578) cae en la transición por blur de antes, pero en el espectrograma (detalle/espec_r3b.jpg) ahí hay un hueco casi en silencio: no se confirma; badges y salida sin sonido"
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "18:23.00",
+    "18:36.00",
+    "18:56.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "18:22.24",
+    "fin": "19:13.05",
+    "por_que": "entrada, badges y salida a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<MovilLateral>",
+    "props": {
+     "grabacion": "ig.mp4"
+    },
+    "duraciones_f": {
+     "blur_previo": 5,
+     "entrada": 9,
+     "badge": 4,
+     "salida": 6
+    },
+    "curva": "entrada Easing.out(Easing.cubic) en x(+120→0)/escala(1.08→1)/opacidad/blur(10→0); salida Easing.in(Easing.quad) x(0→+80)/opacidad/blur(0→14)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "grabación de móvil real"
+   },
+   "id": "A33",
+   "nombre": "Móvil con perfil de Instagram junto al presentador + badges",
+   "que_es": "Móvil negro vertical a la derecha con un perfil de Instagram que hace scroll; a su izquierda badges de cristal con cifras ('12 seguidores', icono + '25', vistas 147→183→1.475→1.718).",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 27576,
+      "que_cambia": "el plano de cámara se desenfoca (transición por blur entre dos tomas)",
+      "blur_px": 3
+     },
+     {
+      "f": 27579,
+      "que_cambia": "blur máximo ~10 px; corte a la otra toma en f27580",
+      "blur_px": 10
+     },
+     {
+      "f": 27581,
+      "que_cambia": "nítido",
+      "blur_px": 0
+     },
+     {
+      "f": 27585,
+      "que_cambia": "fantasma del móvil más grande y desplazado a la derecha (x ~1535–1935, sale por el borde)",
+      "x_px": 1535,
+      "escala": 1.08,
+      "opacidad": 0.2,
+      "blur_px": 10
+     },
+     {
+      "f": 27588,
+      "que_cambia": "a medias",
+      "x_px": 1480,
+      "escala": 1.04,
+      "opacidad": 0.6,
+      "blur_px": 5
+     },
+     {
+      "f": 27591,
+      "que_cambia": "casi",
+      "x_px": 1450,
+      "escala": 1.01,
+      "opacidad": 0.9,
+      "blur_px": 1
+     },
+     {
+      "f": 27594,
+      "que_cambia": "asentado: móvil ~430×975 px en x 1415–1850, y 60–1035 (margen dcho ~70 px)",
+      "x_px": 1415,
+      "escala": 1.0,
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ],
+    "permanencia": {
+     "f": [
+      27594,
+      28818
+     ],
+     "movimiento": "grabación real del móvil (scroll del perfil); badges de cristal a su izquierda: '12 seguidores' blur-in f27667–27671 (4 f, ~200×170 px en x 1190–1390, y 170–340) y en f27672 el dato del perfil se enmarca con un borde azul 2 px; '9 cuentas' (9 en degradado de firma) blur-in f27846–27850 (4 f); después '25' y vistas 147→183→1.475→1.718 igual"
+    },
+    "salida": [
+     {
+      "f": 28810,
+      "que_cambia": "el feed hace scroll rápido (la grabación cambia cada fotograma)"
+     },
+     {
+      "f": 28818,
+      "que_cambia": "último fotograma nítido",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 28819,
+      "que_cambia": "se desplaza a la derecha ~+80 px",
+      "x_px": 1495,
+      "opacidad": 0.7,
+      "blur_px": 4
+     },
+     {
+      "f": 28821,
+      "que_cambia": "blur ~10",
+      "x_px": 1530,
+      "opacidad": 0.35,
+      "blur_px": 10
+     },
+     {
+      "f": 28823,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.1,
+      "blur_px": 14
+     },
+     {
+      "f": 28824,
+      "que_cambia": "fuera",
+      "opacidad": 0
+     },
+     {
+      "f": 28826,
+      "que_cambia": "el plano de cámara se desenfoca (~4 f) y corta a primer plano en f28829",
+      "blur_px": 10
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "cada móvil blur-in 6 f ease-out (blur 12→0, opacidad 0→1, escala 0,95→1); reflow del grupo 6 f ease-in-out; contador lineal (el que no llega, ease-out); foco por oscurecer 7 f; salida 11 f ease-out (blur 0→16, opacidad 1→0), todos a la vez",
+   "stagger_f": 88,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 28,
+   "posicion": "fila centrada en el panel de pantalla (centro x 731), bajo la tarjeta, y ~545–845",
+   "colores_hex": [
+    "#4a4a4a",
+    "#f7f7f7",
+    "#e5484d",
+    "#fc7e42"
+   ],
+   "degradados": "",
+   "sombra": "0 8px 24px rgba(0,0,0,0.18)",
+   "borde": "",
+   "radio_esquina_px": 16,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "web blanca",
+   "disparador": {},
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "nota": "ni entradas ni contadores llevan efecto (energía 6–10 kHz sin picos fuera de la voz)"
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "20:41.00",
+    "20:50.00"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "20:40.10",
+    "fin": "21:05.05",
+    "por_que": "fila completa, foco y salida a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<FilaMoviles>",
+    "props": {
+     "n": 5
+    },
+    "duraciones_f": {
+     "subida_tarjeta": 21,
+     "movil": 6,
+     "reflow": 6,
+     "contador_1000": 46,
+     "chip": 4,
+     "foco": 7,
+     "salida": 11
+    },
+    "curva": "Easing.out(Easing.cubic) en cada móvil; reflow Easing.inOut(Easing.cubic); contador lineal Math.round(interpolate(f,[0,46],[0,1000]))",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "miniaturas de clips reales"
+   },
+   "id": "A34",
+   "nombre": "Fila de mini-móviles con vistas y pago",
+   "que_es": "Tras zoom a la tarjeta de Instagram, debajo aparecen móviles pequeños (tarjetas 9:16 grises) uno a uno, cada uno con vistas y '$1,50'; algunos se apagan ($0).",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 31010,
+      "que_cambia": "la caja naranja (A22) sobre 'Pago mínimo' se apaga en 4 f"
+     },
+     {
+      "f": 31014,
+      "que_cambia": "la tarjeta de Instagram sube para dejar sitio (cámara virtual): top y 405 → 247 (−158 px) en 21 f ease-in-out",
+      "y_px": 405
+     },
+     {
+      "f": 31035,
+      "que_cambia": "tarjeta arriba",
+      "y_px": 247
+     },
+     {
+      "f": 31037,
+      "que_cambia": "mini-móvil 1 fantasma en el centro del panel",
+      "opacidad": 0.2,
+      "blur_px": 12,
+      "escala": 0.95
+     },
+     {
+      "f": 31041,
+      "que_cambia": "a medias",
+      "opacidad": 0.9,
+      "blur_px": 3
+     },
+     {
+      "f": 31043,
+      "que_cambia": "asentado: ~170×300 px, marco gris #4a4a4a ~8 px, radio ~16, sombra suave; centro x 731",
+      "opacidad": 1,
+      "blur_px": 0,
+      "escala": 1.0
+     },
+     {
+      "f": 31051,
+      "que_cambia": "vistas cuentan 0 → 1.000 lineal (~22 vistas/f) en 46 f"
+     },
+     {
+      "f": 31097,
+      "que_cambia": "1.000"
+     },
+     {
+      "f": 31099,
+      "que_cambia": "chip '$1,50' blur-in bajo el móvil (4 f)"
+     },
+     {
+      "f": 31125,
+      "que_cambia": "el móvil 1 se desliza a la izquierda ~94 px (6 f ease-in-out) y el 2 entra con blur a su derecha; el grupo queda centrado"
+     },
+     {
+      "f": 31133,
+      "que_cambia": "móvil 2 asentado; cuenta 2 → 640 con frenada (ease-out, 20 f) y se queda en '$0' gris"
+     },
+     {
+      "f": 31177,
+      "que_cambia": "la caja naranja salta a 'Pago mínimo' (4 f)"
+     },
+     {
+      "f": 31250,
+      "que_cambia": "ya hay 5 móviles (3.º, 4.º y 5.º con el mismo reflow; 4.º y 5.º casi a la vez)"
+     },
+     {
+      "f": 31363,
+      "que_cambia": "chips '$1,50' de los móviles 3–5 entran escalonados cada 4 f"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      31371,
+      31618
+     ],
+     "movimiento": "f31400 la caja salta a 'Pago máximo'; f31551–31558 FOCO: los otros 4 móviles bajan a ~45 % (7 f ease-out) y el 4.º sigue; su contador acelera 1.000→4.000 (f31562–31610) y el chip pasa a '$3,00' y '$6,00' en rojo-rosa"
+    },
+    "salida": [
+     {
+      "f": 31618,
+      "que_cambia": "último nítido",
+      "opacidad": 1,
+      "blur_px": 0
+     },
+     {
+      "f": 31620,
+      "que_cambia": "blur ~6",
+      "opacidad": 0.6,
+      "blur_px": 6
+     },
+     {
+      "f": 31622,
+      "que_cambia": "blur ~12",
+      "opacidad": 0.4,
+      "blur_px": 12
+     },
+     {
+      "f": 31625,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.12,
+      "blur_px": 16
+     },
+     {
+      "f": 31629,
+      "que_cambia": "fuera",
+      "opacidad": 0
+     },
+     {
+      "f": 31640,
+      "que_cambia": "luego zoom-out de la grabación (A21) a la página de campaña"
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "cada término blur-in 4–6 f ease-out; ancho de la caja y recentrado del grupo 6 f ease-out; '= 675' cifra a cifra cada 2 f; salida 9 f ease-in (blur 0→16, opacidad 1→0, sin escala)",
+   "stagger_f": 2,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 8,
+   "posicion": "centro-izquierda del panel de pantalla (centro x ~600, y ~420); se recentra al crecer",
+   "colores_hex": [],
+   "degradados": "degradado vertical de texto: arriba violeta #7e33a5/#9637c5 → medio magenta #e74e93/#c6437d → abajo naranja #ee783d/#cd5b52",
+   "sombra": "",
+   "borde": "",
+   "radio_esquina_px": 28,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "cristal oscuro: rgba(30,30,35,0.7) + backdrop-blur ~10, borde 1 px blanco ~10 %",
+   "disparador": {},
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "nota": "el pico agudo de 1184,24 s es la 's' de 'setenta' (espectrograma detalle/espec_r3b.jpg, fila 4)"
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "19:43.24"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "19:43.20",
+    "fin": "19:50.10",
+    "por_que": "única; entrada término a término y salida a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<Ecuacion>",
+    "props": {
+     "terminos": [
+      "75",
+      "× 9",
+      "= 675"
+     ]
+    },
+    "duraciones_f": {
+     "termino": 6,
+     "recentrado": 6,
+     "cifra": 2,
+     "salida": 9
+    },
+    "curva": "Easing.out(Easing.cubic)",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "—"
+   },
+   "id": "A35",
+   "nombre": "Ecuación que se construye (75 × 9 = 675)",
+   "que_es": "Caja de cristal oscura sobre la grabación: '75' entra con blur, luego '× 9' y '= 675' (este en degradado de firma); la caja crece hacia la derecha con cada término.",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 29599,
+      "que_cambia": "'75' blur-in en caja de cristal oscura",
+      "blur_px": 16,
+      "opacidad": 0.3
+     },
+     {
+      "f": 29605,
+      "que_cambia": "nítido; caja ~300×170 px, cifras ~115 px (cap ~82 px)",
+      "blur_px": 0,
+      "opacidad": 1
+     },
+     {
+      "f": 29655,
+      "que_cambia": "'×' fantasma a la derecha; la caja empieza a ensancharse y '75' se corre a la izquierda",
+      "opacidad": 0.4,
+      "blur_px": 8
+     },
+     {
+      "f": 29657,
+      "que_cambia": "'×' nítido"
+     },
+     {
+      "f": 29659,
+      "que_cambia": "'9' a medias",
+      "blur_px": 6,
+      "opacidad": 0.6
+     },
+     {
+      "f": 29661,
+      "que_cambia": "'75 × 9' nítido y centrado; caja ~530×180 px (el grupo se recentra ~150 px en 6 f)"
+     },
+     {
+      "f": 29704,
+      "que_cambia": "'=' fantasma"
+     },
+     {
+      "f": 29706,
+      "que_cambia": "'6'"
+     },
+     {
+      "f": 29708,
+      "que_cambia": "'7'"
+     },
+     {
+      "f": 29710,
+      "que_cambia": "'5' (una cifra cada 2 f, cada una blur-in ~4 f)"
+     },
+     {
+      "f": 29714,
+      "que_cambia": "'75 × 9 = 675' asentado y centrado; '675' en degradado de firma"
+     }
+    ],
+    "permanencia": {
+     "f": [
+      29714,
+      29750
+     ],
+     "movimiento": "la grabación de debajo sigue (scroll)"
+    },
+    "salida": [
+     {
+      "f": 29749,
+      "que_cambia": "nítido"
+     },
+     {
+      "f": 29750,
+      "que_cambia": "la caja se desvanece primero",
+      "opacidad": 0.8,
+      "blur_px": 3
+     },
+     {
+      "f": 29752,
+      "que_cambia": "blur ~8",
+      "opacidad": 0.6,
+      "blur_px": 8
+     },
+     {
+      "f": 29755,
+      "que_cambia": "blur ~14",
+      "opacidad": 0.3,
+      "blur_px": 14
+     },
+     {
+      "f": 29758,
+      "que_cambia": "casi fuera",
+      "opacidad": 0.08,
+      "blur_px": 16
+     },
+     {
+      "f": 29759,
+      "que_cambia": "fuera",
+      "opacidad": 0
+     }
+    ]
+   }
+  },
+  {
+   "capas_atras_adelante": [],
+   "curva": "vuelo 10 f ease-out (≈cubic: 52 %→75 %→90 %→97 %→100 %), fondo blur 0→14 a la vez; salida 8 f ease-in (blur + opacidad); minimizar 14 f ease-in; Finder blur-in 4–6 f",
+   "stagger_f": 0,
+   "parallax_camara": "no",
+   "tamano_pct_alto": 17,
+   "posicion": "de arriba-derecha (barra del navegador) al centro del panel de pantalla",
+   "colores_hex": [
+    "#ffffff",
+    "#1d1d1f"
+   ],
+   "degradados": "",
+   "sombra": "0 12px 32px rgba(0,0,0,0.45)",
+   "borde": "",
+   "radio_esquina_px": 14,
+   "glow": "",
+   "grano": "no",
+   "fuente": null,
+   "fondo": "grabación desenfocada",
+   "disparador": {},
+   "sonido": {
+    "tipo": "ninguno",
+    "f": null,
+    "nota": "sin picos fuera de la voz (610,0–611,0 s); en el modal de 16:29 el candidato 'error' de 989,29 s es voz"
+   },
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "10:10.05"
+   ],
+   "mejor_ejemplo": {
+    "inicio": "10:10.00",
+    "fin": "10:14.00",
+    "por_que": "vuelo, salida y minimizado a 1 f"
+   },
+   "como_replicarlo": {
+    "componente_remotion": "<FocoNotificacion>",
+    "props": {
+     "desde": [
+      1039,
+      265
+     ],
+     "hasta": [
+      731,
+      538
+     ],
+     "escala_ini": 0.52,
+     "blur_fondo": 14,
+     "oscurecer": 0.2
+    },
+    "duraciones_f": {
+     "vuelo": 10,
+     "permanencia": 38,
+     "salida": 8,
+     "minimizar": 14
+    },
+    "curva": "posición y escala interpolate(f,[0,10],…,{easing: Easing.out(Easing.cubic)}); blur del fondo con la misma curva",
+    "sonido": "ninguno",
+    "de_donde_salen_iconos_logos_imagenes": "recorte de la propia notificación del navegador (captura de la grabación)"
+   },
+   "id": "A36",
+   "nombre": "Foco: notificación que vuela al centro con el fondo desenfocado",
+   "que_es": "La notificación de descarga (.zip) de la barra del navegador vuela y crece hasta el centro del panel mientras la grabación se desenfoca y oscurece; luego se apaga con blur y la ventana se minimiza hacia el Dock. (El diálogo de 16:29 es un modal propio de la app grabada, no del montaje.)",
+   "linea_de_tiempo": {
+    "entrada": [
+     {
+      "f": 15254,
+      "que_cambia": "notificación nativa arriba a la derecha de la barra del navegador"
+     },
+     {
+      "f": 15258,
+      "que_cambia": "volando: 453×96 px en (813, 217)",
+      "escala": 0.52,
+      "x_px": 813,
+      "y_px": 217
+     },
+     {
+      "f": 15260,
+      "que_cambia": "645×137 en (573, 325); el fondo empieza a desenfocarse",
+      "escala": 0.75,
+      "x_px": 573,
+      "y_px": 325,
+      "blur_px": 4
+     },
+     {
+      "f": 15262,
+      "que_cambia": "781×166 en (402, 401)",
+      "escala": 0.9,
+      "x_px": 402,
+      "y_px": 401,
+      "blur_px": 8
+     },
+     {
+      "f": 15264,
+      "que_cambia": "839×179 en (330, 433)",
+      "escala": 0.97,
+      "x_px": 330,
+      "y_px": 433,
+      "blur_px": 11
+     },
+     {
+      "f": 15268,
+      "que_cambia": "asentada: 864×183 px en (299, 447), centrada en el panel (731, 538); fondo blur ~14 px y ~20 % más oscuro",
+      "escala": 1.0,
+      "x_px": 299,
+      "y_px": 447,
+      "blur_px": 14
+     }
+    ],
+    "permanencia": {
+     "f": [
+      15268,
+      15306
+     ],
+     "movimiento": "quieta"
+    },
+    "salida": [
+     {
+      "f": 15308,
+      "que_cambia": "la tarjeta pierde brillo",
+      "opacidad": 0.8,
+      "blur_px": 2
+     },
+     {
+      "f": 15310,
+      "que_cambia": "blur ~8",
+      "opacidad": 0.5,
+      "blur_px": 8
+     },
+     {
+      "f": 15312,
+      "que_cambia": "blur ~14",
+      "opacidad": 0.25,
+      "blur_px": 14
+     },
+     {
+      "f": 15316,
+      "que_cambia": "fuera; queda la grabación desenfocada",
+      "opacidad": 0
+     },
+     {
+      "f": 15322,
+      "que_cambia": "la ventana del navegador se encoge hacia abajo-centro (Dock) y aparece el fondo naranja de macOS",
+      "escala": 0.95
+     },
+     {
+      "f": 15328,
+      "que_cambia": "escala ~0,75",
+      "escala": 0.75
+     },
+     {
+      "f": 15330,
+      "que_cambia": "~0,45 abajo",
+      "escala": 0.45
+     },
+     {
+      "f": 15336,
+      "que_cambia": "fuera",
+      "escala": 0
+     },
+     {
+      "f": 15344,
+      "que_cambia": "ventana 'Descargas' del Finder blur-in",
+      "opacidad": 0.4,
+      "blur_px": 8
+     },
+     {
+      "f": 15348,
+      "que_cambia": "nítida",
+      "opacidad": 1,
+      "blur_px": 0
+     }
+    ]
+   }
+  }
+ ],
+ "motion_graphics": "ver catalogo_animaciones (36 tipos). Todo hecho a medida, sin plantillas reconocibles; mismo lenguaje: blur-in 5–9 f ease-out sin rebote, cristal esmerilado, degradado violeta→magenta→naranja en la cifra ganadora.",
+ "textos_voz": {
+  "tipos": [
+   "palabra/frase clave en píldora o tarjeta de cristal (blanco Inter Tight 600)",
+   "cifras grandes con degradado de firma o rojo para lo malo",
+   "contadores que cuentan (675, 0→3.000, $0→$710)",
+   "listas que se construyen (A13)",
+   "texto detrás del presentador (CLIPPING, GANAR DINERO)",
+   "typewriter con blur (solo intro)"
+  ],
+  "resalte_palabra": "color (rosa #d98ca4 en texto blanco; degradado en cifras; rojo #e9473e para $0) o caja naranja con glow sobre la grabación; nunca subrayado",
+  "sobre_que": "sobre el presentador (tarjetas al lado de la cabeza) y sobre la grabación; nunca tapa la cara",
+  "palabras_por_texto": {
+   "mediana": 3,
+   "rango": [
+    1,
+    7
+   ]
+  },
+  "pct_tiempo_con_texto": "≈55 % (estimado: casi todo el tiempo en pantalla partida hay alguna etiqueta o la UI con texto; sin contar UI de la grabación ≈25 %)",
+  "subtitulos": "no hay subtítulos de lo que dice"
+ },
+ "pantallas_capturas": {
+  "marco": "ninguno de navegador dibujado: panel redondeado (radio 16) sobre fondo granate; las webs y la app se ven tal cual",
+  "inclinacion_3d_deg": 0,
+  "sombra": "ninguna visible en el panel (el fondo es casi negro)",
+  "zoom_a_zona": {
+   "apariciones": 26,
+   "por_minuto_en_pantalla_partida": 1.9,
+   "escala": "×1,04–×2,30 (in) / ×0,34–×0,89 (out)",
+   "curva": "ease-in-out",
+   "f": 16,
+   "ejemplos": [
+    "06:46.05",
+    "14:53.20",
+    "20:33.10"
+   ]
+  },
+  "cursor_resaltado": "no; el cursor real se ve",
+  "foco_parte": "caja naranja con glow (A22, 13 colocaciones), barra de URL ampliada (A31), fondo desenfocado + modal (A36); no oscurece el resto salvo en A36",
+  "texto_letra_a_letra_cps": "no en capturas (solo el typewriter de la intro, ~22 cps)",
+  "material": [
+   "app propia Fábrica de Clips (oscura, botones degradado #f72b6d→#fa730b)",
+   "Content Rewards (web blanca, naranja)",
+   "macOS Finder/zip/Terminal 10:12–11:26",
+   "Chrome 127.0.0.1:8080 11:32–11:38",
+   "login de Claude 12:48–13:02",
+   "Instagram"
+  ],
+  "pct_tiempo": 50.7
+ },
+ "presentador": {
+  "pct_pantalla_completa": 35.4,
+  "pct_junto_a_grafico_pantalla_partida": 50.7,
+  "pct_tapado_escena_grafica": 13.9,
+  "recortado_delante_de_grafico": "intro (0:04–0:20) y GANAR DINERO (25:47); las tarjetas de cristal quedan detrás de sus manos con frecuencia",
+  "jump_cuts": "pocos: 60 cortes en total (2,2/min); cambio A↔B ~22 veces (0:57, 1:14, 1:32, 2:26, 2:48, 3:12, 7:58, 8:22, 8:42, 17:34, 19:14, 20:18, 22:10, 22:38, 23:00, 24:04, 25:04, 25:44, 26:12, 26:38, 27:08); cada ~40–60 palabras",
+  "punch_ins": "no hay punch-ins de golpe; creep-in continuo +1,5–2 % cada 7–12 s (0,13–0,28 %/s) en 61,6–73,7, 73,9–80,8, 80,95–91,3; zoom-out de apertura 1→0,90 en 1,4 s; zoom-out 4 % en 1546,2–1549,5; vuelta desde gráfico con zoom-out 1→0,942 en 0,4 s",
+  "encuadre_set_luz": "A: plano medio frontal, cabeza en tercio superior, micro al centro; B: primer plano 3/4 desde la izquierda con sillón marrón detrás; luz suave cálida, pared taupe, cuadro blanco y negro",
+  "transiciones_presentador_grafico": [
+   {
+    "tipo": "light leak",
+    "f": "90–99",
+    "ref": "A01"
+   },
+   {
+    "tipo": "blob orgánico",
+    "f": "511–524",
+    "ref": "A05"
+   },
+   {
+    "tipo": "disolución con glow a escena oscura",
+    "f": "2570–2590",
+    "ref": "A15"
+   },
+   {
+    "tipo": "blob desde elemento",
+    "f": "35028–35037",
+    "ref": "A16"
+   },
+   {
+    "tipo": "encoger a pantalla partida",
+    "f": "4490–4515",
+    "ref": "A20"
+   },
+   {
+    "tipo": "blob blanco (patrocinio)",
+    "f": "13171–13181",
+    "ref": "A27"
+   },
+   {
+    "tipo": "vuelta: corte seco desde escena oscura",
+    "f": "3222→3223"
+   },
+   {
+    "tipo": "vuelta: desenfoque + zoom-out",
+    "f": "1215–1222",
+    "ref": "A09"
+   },
+   {
+    "tipo": "vuelta: blob blanco que se encoge",
+    "f": "14278–14287",
+    "ref": "A29"
+   },
+   {
+    "tipo": "disolución a escena oscura con icono",
+    "f": "14740–14751",
+    "ref": "A15"
+   },
+   {
+    "tipo": "blob oscuro desde loseta Claude",
+    "f": "37801–37808",
+    "ref": "A16"
+   }
+  ]
+ },
+ "broll_stock": {
+  "pct_broll_stock": "≈3 % (clips de streamers/GTA dentro de tarjetas)",
+  "pct_imagen_ia": "≈1,7 % (set Vice City y cuarto de flamencos)",
+  "pct_grabacion_pantalla": 50.7,
+  "pct_grafico_desde_cero": "≈14 % a pantalla completa + capas sobre el 35 % de cámara",
+  "memes": 0,
+  "clips_peliculas": 0
+ },
+ "sonido": {
+  "sfx_por_minuto_confirmados": 0.33,
+  "por_tipo": {
+   "pop": 3,
+   "whoosh": 4,
+   "ding": 2
+  },
+  "por_evento": "pop con cifra que aparece; whoosh con tarjetas que entran en grupo o icono like; ding con tarjeta de logo",
+  "nivel_vs_voz_db": "−10 a −13 dB",
+  "musica": {
+   "genero": "lo-fi / electrónica suave instrumental",
+   "nivel_bajo_voz_db": 19.7,
+   "cambios": [
+    170,
+    362
+   ],
+   "presente_pct": 84,
+   "silencios_como_golpe": "no"
+  },
+  "lufs": -19.3,
+  "lra": 2.5,
+  "pico_dbtp": -1.8,
+  "whoosh_en_transiciones": {
+   "metodo": "espectrograma de stems/no_vocals.wav ±1,5 s comparado con vocals.wav (detalle/espec_transiciones.jpg, espec_whoosh.jpg) y energía 1,5–9 kHz en ventanas de 50 ms",
+   "confirmado": [
+    {
+     "t": 180.35,
+     "fin": 180.65,
+     "transicion": "cámara → pantalla partida (f4490–4515)",
+     "forma": "mancha ancha y suave 1–9 kHz de 0,3 s al final del deslizamiento",
+     "nivel_vs_voz_db": -10
+    }
+   ],
+   "dudoso": [
+    {
+     "t": 608.43,
+     "transicion": "cámara → pantalla partida",
+     "nota": "coincide con sibilantes de la voz"
+    }
+   ],
+   "descartado": [
+    "light leak 3,6 s (solo golpes de música)",
+    "blob 20,44 s",
+    "blob blanco 526,84 s (solo clics de 50 ms)",
+    "blanco que se encoge 571,12 s",
+    "blob desde clip 1458,1 s",
+    "pantalla partida → cámara 188,9 / 994,5 / 1101,9 s",
+    "1400,2–1400,9 s antes del blob de zernio: en el espectrograma de la mezcla (detalle/espec_zernio_r3.jpg) 1400,22–1400,50 es ruido ancho sin armónicos en la pausa de la voz = respiración, y 1400,55–1400,90 es la 's' de 'estas'; no hay ningún cambio visible entre f35000 y f35030 (detalle/i09_zernio_previo.jpg)"
+   ],
+   "regla": "las máscaras (light leak, blobs) van SIN whoosh; solo 1 de 10 transiciones revisadas lleva whoosh claro (la primera a pantalla partida)"
+  }
+ },
+ "ritmo": {
+  "elemento_nuevo_cada_s_mediana": 5,
+  "elemento_nuevo_cada_s_p90": 14,
+  "cortes_por_min": 2.2,
+  "max_s_presentador_sin_nada": {
+   "total": 72,
+   "donde": "26:12–27:24 (cierre)",
+   "antes_del_cierre": "≈29 s en 22:38–23:07"
+  },
+  "s_por_plano": {
+   "mediana": 13.48,
+   "media": 26.94,
+   "p90": 62.8,
+   "max": 174.8,
+   "pct_menor_1s": 2
+  }
+ },
+ "kit_creador": {
+  "paleta": {
+   "degradado_firma": {
+    "violeta": [
+     "#7e33a5",
+     "#9637c5"
+    ],
+    "magenta": [
+     "#e74e93",
+     "#c6437d"
+    ],
+    "naranja": [
+     "#ee783d",
+     "#cd5b52"
+    ],
+    "uso": "vertical en texto de cifras ganadoras (Gratis, 675, $302)"
+   },
+   "boton_app": "#f72b6d → #fa730b (horizontal)",
+   "barra_buena": "violeta → #db4294 → #e28b36",
+   "negativo": "#e9473e / #c63648 ($0)",
+   "acento_rosa": "#d98ca4",
+   "borde_rosa_tarjeta": "#cf4a89",
+   "fondo_escena_oscura": [
+    "#090713",
+    "#0e0a1d",
+    "#1b1131",
+    "glow #6f2a5f"
+   ],
+   "fondo_pantalla_partida": [
+    "#0c0205",
+    "#100206",
+    "#1c040d",
+    "glow #4c0821"
+   ],
+   "resalte": [
+    "#de5a24",
+    "#fc7e42"
+   ],
+   "cristal": [
+    "#5a5454",
+    "#544e4e",
+    "#424242"
+   ],
+   "texto": "#ffffff",
+   "gta_intro": {
+    "dinero": "#7fc182",
+    "barras": [
+     "#e6a2b9",
+     "#68dcc5",
+     "#977df2"
+    ]
+   },
+   "marcas": {
+    "zernio": "#e03416"
+   }
+  },
+  "fuentes": {
+   "ui": "Inter Tight / SF Pro 600-800 (Inter Tight 600 0.495)",
+   "cifras_grandes": "Inter Tight/Rubik 700-800 con tracking apretado",
+   "gta": "Pricedown (intro)",
+   "condensada_detras": "League Gothic (0.617)",
+   "serif_acento": "Cormorant Garamond itálica (solo patrocinio 'intereses')"
+  },
+  "cajas": {
+   "tarjeta_cristal": {
+    "radio_px": 22,
+    "borde": "1 px blanco 15–20 %",
+    "sombra": "0 8 24 rgba(0,0,0,.35)",
+    "relleno": "cristal esmerilado: backdrop-filter blur ~20-30 px del fondo, relleno gris translúcido (#5a5454/#544e4e medido sobre pared taupe ≈ blanco/negro 30-40 %), borde 1 px blanco ~15-20 %, sombra suave 0 8 24 rgba(0,0,0,.35)"
+   },
+   "loseta_oscura": {
+    "radio_px": 16,
+    "relleno": "#1a1626",
+    "borde": "1 px blanco 8 %"
+   },
+   "pildora": {
+    "radio_px": 28
+   },
+   "panel_pantalla_partida": {
+    "radio_px": 16,
+    "separacion_px": 15,
+    "margen_px": 24
+   }
+  },
+  "movimiento": "todo entra con blur 15–20 px → 0 + opacidad + escala 0,94–0,96 → 1 en 5–9 f ease-out, sin rebote; sale igual al revés en ~5 f; transiciones grandes con máscara (blob, light leak) de 10–13 f",
+  "iconografia": "logos oficiales de marca en gris claro dentro de losetas; iconos de línea (ojo, $ en círculo, carpeta); sin emojis",
+  "fondos": [
+   "granate casi negro con brillos en esquinas (pantalla partida)",
+   "morado-negro con elipse de glow abajo (escenas)",
+   "blanco liso (patrocinio)",
+   "IA solo en la intro temática"
+  ],
+  "sonidos_firma": "ninguno marcado: pops y dings suaves muy espaciados; música lo-fi baja"
+ },
+ "cortes": {
+  "total": 60,
+  "por_min": 2.2,
+  "s_por_plano_mediana": 13.48,
+  "media": 26.94,
+  "p90": 62.8,
+  "max": 174.8,
+  "pct_menor_1s": 2,
+  "rafagas_por_min": 0,
+  "jump_cuts": "escasos; el cambio de cámara A↔B hace de jump cut",
+  "j_l_cuts": "no medidos",
+  "match_cuts": 0,
+  "insertos_cortos": 0,
+  "velocidad": "sin cámara rápida/lenta",
+  "nota": "el detector no ve las transiciones por máscara (3,7 s light leak, 20,5 s blob, disoluciones a escena oscura)"
+ },
+ "zooms": [
+  {
+   "tipo": "zoom-out de apertura",
+   "escala": "1,11→1,0 (×0,90)",
+   "duracion_f": 35,
+   "curva": "ease-out",
+   "centro": "cara",
+   "disparador": "inicio",
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:00.02"
+   ]
+  },
+  {
+   "tipo": "creep-in lento",
+   "escala": "×1,017–×1,075 por plano (≈ +0,3 %/s, lineal)",
+   "duracion_f": "125–605 (todo el plano)",
+   "curva": "lineal",
+   "centro": "cara (ancla x ~960, y ~240)",
+   "disparador": "todo plano de cámara",
+   "por_minuto": 0.73,
+   "ejemplos": [
+    "01:01.15",
+    "01:13.23",
+    "01:20.24"
+   ],
+   "apariciones": 20,
+   "medido": "a ojo: tamaño del cuadro del fondo en el primer y el último fotograma de cada plano de cámara ≥5 s (24 planos), con ORB+afín entre los dos como apoyo",
+   "ejemplos_medidos": [
+    {
+     "plano": [
+      "02:09.00",
+      "02:26.02"
+     ],
+     "escala": 1.052,
+     "dur_s": 16.5,
+     "a_ojo": "el cuadro pasa de ~1424 a ~1500 px de ancho"
+    },
+    {
+     "plano": [
+      "22:13.05",
+      "22:37.23"
+     ],
+     "escala": 1.074,
+     "dur_s": 24.1,
+     "a_ojo": "fila y=100: borde a borde 1218 → 1312 px"
+    },
+    {
+     "plano": [
+      "01:01.13",
+      "01:13.20"
+     ],
+     "escala": 1.04,
+     "dur_s": 11.8
+    },
+    {
+     "plano": [
+      "07:39.00",
+      "07:58.05"
+     ],
+     "escala": 1.06,
+     "dur_s": 18.6
+    },
+    {
+     "plano": [
+      "26:43.15",
+      "27:08.08"
+     ],
+     "escala": 1.075,
+     "dur_s": 24.2
+    }
+   ]
+  },
+  {
+   "tipo": "zoom-out de asentamiento al volver de gráfico",
+   "escala": "1→0,942",
+   "duracion_f": 10,
+   "curva": "ease-out",
+   "centro": "centro",
+   "disparador": "vuelta",
+   "por_minuto": 0.2,
+   "ejemplos": [
+    "00:48.15"
+   ]
+  },
+  {
+   "tipo": "cámara virtual en imagen IA",
+   "escala": "×3,09",
+   "duracion_f": 115,
+   "curva": "ease-in-out",
+   "centro": "monitor",
+   "disparador": "explicación",
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "00:21.03"
+   ]
+  },
+  {
+   "tipo": "zoom/pan en grabación de pantalla",
+   "escala": "1→1,5",
+   "duracion_f": 16,
+   "curva": "ease-in-out",
+   "centro": "zona nombrada",
+   "disparador": "palabra",
+   "por_minuto": 0.95,
+   "ejemplos": [
+    "06:46.05",
+    "21:43.08"
+   ],
+   "apariciones": 26
+  },
+  {
+   "tipo": "zoom-out cámara B",
+   "escala": "−4 %",
+   "duracion_f": 82,
+   "curva": "ease-out",
+   "centro": "cara",
+   "disparador": "GANAR DINERO",
+   "por_minuto": 0.04,
+   "ejemplos": [
+    "25:46.05"
+   ]
+  },
+  {
+   "tipo": "creep-out lento",
+   "escala": "×0,95–×0,97 por plano (≈ −0,3 %/s, lineal)",
+   "duracion_f": "195–420",
+   "curva": "lineal",
+   "centro": "cara",
+   "disparador": "plano que empieza ya apretado",
+   "apariciones": 4,
+   "por_minuto": 0.15,
+   "medido": "a ojo (igual que el creep-in)",
+   "ejemplos": [
+    "00:48.15",
+    "02:50.10",
+    "17:40.00",
+    "23:04.00"
+   ]
+  },
+  {
+   "tipo": "planos de cámara sin zoom lento",
+   "apariciones": 4,
+   "nota": "≤ ±0,5 % en todo el plano (1102,5–1153,2 con el móvil A33, 995–1004,5, 230,5–245,5, 1598,4–1603,6)",
+   "medido": "a ojo"
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "título temático detrás",
+   "ref": "A02/A30",
+   "fuente": "Pricedown / League Gothic",
+   "por_minuto": 0.07
+  },
+  {
+   "tipo": "etiqueta en tarjeta/píldora de cristal",
+   "ref": "A12/A14",
+   "fuente": "Inter Tight 600",
+   "color": "#ffffff",
+   "por_minuto": 1.31
+  },
+  {
+   "tipo": "cifra grande",
+   "ref": "A18/A24/A28",
+   "fuente": "Inter Tight/Rubik 700-800",
+   "color": "degradado firma / rojo / negro",
+   "por_minuto": 0.29
+  },
+  {
+   "tipo": "texto inferior blur",
+   "ref": "A04",
+   "por_minuto": 0.1
+  },
+  {
+   "tipo": "lista numerada",
+   "ref": "A13",
+   "por_minuto": 0.1
+  }
+ ],
+ "subtitulos": "no",
+ "sfx": {
+  "confirmados": [
+   {
+    "t": 47.03,
+    "tipo": "pop",
+    "acompaña_a": "chip $1.50",
+    "respecto_voz_db": -12
+   },
+   {
+    "t": 166.13,
+    "tipo": "whoosh",
+    "acompaña_a": "icono like",
+    "respecto_voz_db": -12
+   },
+   {
+    "t": 180.35,
+    "tipo": "whoosh",
+    "acompaña_a": "primera transición cámara → pantalla partida",
+    "respecto_voz_db": -10
+   },
+   {
+    "t": 236.05,
+    "tipo": "pop",
+    "acompaña_a": "tarjeta forma de onda",
+    "respecto_voz_db": -12
+   },
+   {
+    "t": 470.84,
+    "tipo": "ding",
+    "acompaña_a": "tarjeta cristal Instagram",
+    "respecto_voz_db": -11
+   },
+   {
+    "t": 473.32,
+    "tipo": "whoosh",
+    "acompaña_a": "tarjeta Content Rewards",
+    "respecto_voz_db": -12
+   },
+   {
+    "t": 474.3,
+    "tipo": "whoosh",
+    "acompaña_a": "segunda tarjeta Content Rewards",
+    "respecto_voz_db": -12
+   },
+   {
+    "t": 533.61,
+    "tipo": "pop",
+    "acompaña_a": "'20.000€' (patrocinio)",
+    "respecto_voz_db": -10
+   },
+   {
+    "t": 580.15,
+    "tipo": "ding",
+    "acompaña_a": "tarjeta 'Descripción'",
+    "respecto_voz_db": -11
+   }
+  ],
+  "por_minuto": 0.33,
+  "reglas": [
+   "la mayoría de entradas de gráfico van SIN efecto",
+   "pop solo en cifra/precio clave",
+   "whoosh solo cuando entran tarjetas en grupo"
+  ],
+  "candidatos_descartados": "265 de 273: clics de ratón de la grabación de pantalla, golpes de la música o sin firma clara"
+ },
+ "musica": {
+  "presente_pct": 84,
+  "desde_s": 0,
+  "voz_menos_musica_db": 19.7,
+  "nivel_dbfs": "−40 a −46",
+  "cambios_pista_s": [
+   170,
+   362
+  ],
+  "acentos_por_min": 32.8,
+  "cortes_en_compas_pct": 34,
+  "lufs": -19.3,
+  "silencios": "ninguno usado como golpe"
+ },
+ "broll": "casi nulo: clips de streamers/GTA dentro de tarjetas; el resto es gráfico propio o grabación de pantalla",
+ "voz_en_off": "no; todo es voz a cámara (también sobre las escenas gráficas)",
+ "transiciones": [
+  {
+   "tipo": "light leak",
+   "duracion_f": 10,
+   "cuantas": 1,
+   "donde": [
+    "00:03.15"
+   ]
+  },
+  {
+   "tipo": "blob orgánico de color",
+   "duracion_f": 13,
+   "cuantas": 1,
+   "donde": [
+    "00:20.11"
+   ]
+  },
+  {
+   "tipo": "blob blanco (entra/sale patrocinio)",
+   "duracion_f": 10,
+   "cuantas": 4,
+   "donde": [
+    "08:46.21",
+    "09:31.03",
+    "25:49.13",
+    "26:13.00"
+   ]
+  },
+  {
+   "tipo": "corte seco",
+   "cuantas": "resto (~60)",
+   "donde": [
+    "02:08.23"
+   ]
+  },
+  {
+   "tipo": "blob oscuro desde elemento",
+   "duracion_f": 7,
+   "cuantas": 3,
+   "donde": [
+    "23:21.03",
+    "24:18.03",
+    "25:12.01"
+   ]
+  },
+  {
+   "tipo": "disolución con glow a escena oscura",
+   "duracion_f": 11,
+   "cuantas": 2,
+   "donde": [
+    "01:42.20",
+    "09:49.15"
+   ]
+  },
+  {
+   "tipo": "corte seco a escena oscura",
+   "cuantas": 3,
+   "donde": [
+    "02:35.00",
+    "06:17.07",
+    "22:06.22"
+   ]
+  },
+  {
+   "tipo": "encoger/expandir a pantalla partida",
+   "duracion_f": 25,
+   "cuantas": 18,
+   "cortes_secos": 2,
+   "donde": [
+    "02:59.15",
+    "03:19.13",
+    "10:08.00"
+   ]
+  }
+ ],
+ "cierre": {
+  "como": "presentador en cámara A/B sin gráficos 26:12–27:24, pide like y se despide «soy Adrián Sáenz… chao»",
+  "cta": [
+   "like (2:44 y final)",
+   "enlace en la descripción (9:31)"
+  ],
+  "pantalla_final": "no hay; último fotograma es el presentador 27:23",
+  "duracion_s": 72
+ },
+ "para_el_estilo": [
+  "Todo elemento entra con blur 15–20 px→0 + opacidad + escala 0,94→1 en 5–9 f ease-out, sin rebote; sale en ~5 f igual.",
+  "Tarjeta de cristal (radio 22, borde 1 px blanco 18 %, backdrop blur) al lado de la cabeza: 33 en el vídeo (1,2/min; ~3,4/min dentro del tiempo de cámara con gráficos); detrás de las manos cuando hay matte.",
+  "Pantalla partida 74 % alto: grabación 1414×803 izq + presentador 444×803 der, radio 16, fondo granate #0c0205 con brillos #4c0821; ~50 % del vídeo.",
+  "Dentro de la grabación, zoom/pan de cámara virtual (×1,5 típico) en 16 f ease-in-out: 26 en 821 s de pantalla partida (1,9/min ahí); caja naranja #fc7e42 con glow sobre la cifra (13 colocaciones).",
+  "Cifra ganadora en degradado vertical violeta→magenta→naranja; la perdedora en rojo #e9473e.",
+  "Escenas gráficas oscuras (#0e0a1d con glow #6f2a5f abajo) entradas por blob desde el elemento nombrado; salida a cámara con corte seco.",
+  "Sin punch-ins de golpe: creep-in +2 % por plano; cortes 2,2/min; SFX ~0,3/min; música −20 dB.",
+  "Intro temática distinta del cuerpo (aquí GTA con rotoscopia, título detrás, HUD): ~48 s con un efecto cada 2–4 s.",
+  "Qué NO hace: subtítulos, memes, b-roll de stock, rebotes, zooms de golpe, pantalla final."
+ ],
+ "para_la_base": [],
+ "para_el_motor": {
+  "ESCALAS": [
+   1.0,
+   1.02
+  ],
+  "CAMBIO_CADA": "creep-in por plano; cambio de cámara A/B cada ~60 s",
+  "Z_FUERTE": null,
+  "Z_SIN_CARA": 1.0,
+  "SFX": {
+   "por_min": 0.3,
+   "nivel_db_vs_voz": -12
+  },
+  "MUSICA_NIVELES": {
+   "voz_menos_musica_db": 20
+  },
+  "ENTRADA_BLUR": {
+   "blur_px": 18,
+   "duracion_f": 8,
+   "escala_inicial": 0.94,
+   "curva": "ease-out cubic"
+  },
+  "PANTALLA_PARTIDA": {
+   "pantalla": [
+    24,
+    138,
+    1414,
+    803
+   ],
+   "camara": [
+    1453,
+    138,
+    444,
+    803
+   ],
+   "radio": 16,
+   "fondo": "#0c0205"
+  }
+ },
+ "tramos_01s": [
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t01_3.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t02_15.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t03_40.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t04_66.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t05_102.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t06_124.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t07_148.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t08_192.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t09_372.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t10_404.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t11_524.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t12_542.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t13_570.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t14_1102.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t15_1182.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t16_1208.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t17_1302.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t18_1324.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t19_1400.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t20_1456.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t21_1546.jpg",
+  "refs/estudio/_analisis/2026-12-05_la-gente-se-esta-haciendo-millonaria-con-gta-6-asi/detalle/t22_1630.jpg"
+ ],
+ "dudas": [
+  "Pricedown (lo GTA: CLIPPING, precios, contador $): es de marca y no se replica; 'intereses'/'comisiones' serif itálica con puntuación baja (Cormorant Garamond a juicio).",
+  "Whoosh de 608,43 s (cámara → pantalla partida): coincide con sibilantes de la voz; sin stems no se puede separar.",
+  "Género de la música a juicio (lo-fi / electrónica suave)."
+ ],
+ "top5_por_minuto_medido": [
+  {
+   "id": "A12",
+   "nombre": "tarjeta de cristal sobre el presentador",
+   "apariciones": 33,
+   "por_minuto": 1.2
+  },
+  {
+   "id": "A21",
+   "nombre": "zoom/pan en la grabación",
+   "apariciones": 26,
+   "por_minuto": 0.95
+  },
+  {
+   "id": "A20",
+   "nombre": "cámara ↔ pantalla partida",
+   "apariciones": 20,
+   "por_minuto": 0.73
+  },
+  {
+   "id": "A22",
+   "nombre": "caja de resalte naranja",
+   "apariciones": 13,
+   "por_minuto": 0.47
+  },
+  {
+   "id": "A15+A16+corte",
+   "nombre": "entrada a escena gráfica oscura (2 disolución, 3 blob desde elemento, 3 corte)",
+   "apariciones": 8,
+   "por_minuto": 0.29
+  }
+ ]
+}
