@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, spring, staticFile, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useVideoConfig } from "remotion";
 import { ACENTO } from "./marca";
 import { F_ANCHA, F_TXT } from "./fuentes";
 
@@ -7,11 +7,13 @@ import { F_ANCHA, F_TXT } from "./fuentes";
 // base/refs/estudio/estilos/motion.md (sale de 16 referencias medidas a 1 fotograma, 2026-12-08/09; notas en
 // ../NOTAS_motion.md). Solo se usa si plan.py pide MOTION (paso3_plan.py → items "m_*").
 //
-// Reglas que comparten TODAS las piezas (motion.md § 2):
-// - Entrada = blur-in SIN rebote: opacidad 0 → 1, desenfoque ~12 px → 0, escala 0,94 → 1, ease-out, 6 f (4–9).
-//   El rebote solo en iconos e insignias (spring) y en sellos.
-// - Salida = blur-fade sin moverse: 6 f ease-in, desenfoque 0 → 14, o se va con el corte.
-// - Cada pieza entra EN su palabra (paso3 la cuelga de la palabra con "en"); listas, un poco antes.
+// Reglas que comparten TODAS las piezas (motion.md § 2), MEDIDAS a 1 fotograma sobre los originales (tiras de
+// base/refs/estudio/_analisis/tiras_motion/, 2026-12-09; corrigen a las fichas, que medían a ojo):
+// - Entrada de un texto = ≈6 f exponenciales (lo que falta ×0,55 por fotograma): opacidad 0 → 1, desenfoque 4–8 px → 0
+//   y SUBE ≈10 px. SIN escala y sin rebote. El rebote, solo en iconos (se pasan un 4,6 %) y en sellos.
+// - Salida = 6 f de opacidad lineal con el texto desenfocándose (→ 10 px), sin moverse; o se va con el corte.
+// - Cada pieza entra EN su palabra (paso3 la cuelga de la palabra con "en"); listas, 0,4–1,1 s antes.
+// - Los números de fotogramas son a 30 fps (los de refs a 25 fps están convertidos).
 // - Un acento (el de la marca) sobre neutro; la letra de la marca. Nada quieto: deriva lenta de cámara virtual.
 // Las medidas de las referencias están a 1080p: todo se multiplica por u = alto / 1080.
 
@@ -20,6 +22,11 @@ const CL = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const E = {
   expo_out: Easing.out(Easing.exp), cub_out: Easing.out(Easing.cubic), quint_out: Easing.out(Easing.poly(5)),
   in: Easing.in(Easing.cubic), in_out: Easing.inOut(Easing.cubic), quad_in_out: Easing.inOut(Easing.quad), lineal: Easing.linear,
+  quad_in: Easing.in(Easing.quad),
+  // enfoque de un plano que entra por blur cut: lo que queda ×0,68 por fotograma durante 10 f (camposgym, tira 01)
+  decae: (t: number) => (1 - Math.pow(0.68, 10 * t)) / (1 - Math.pow(0.68, 10)),
+  // asentamiento de la vuelta: ×1,245 → 1 en 76 f, 90 % en 40 f, sin pasarse (camposgym, tira 31; error < 0,001)
+  asienta: Easing.bezier(0.16, 0.14, 0, 0.97),
 };
 type Ease = keyof typeof E;
 const useU = () => { const { width: W, height: H } = useVideoConfig(); return { W, H, u: H / 1080 }; };
@@ -37,26 +44,32 @@ const TEMAS: Record<string, Tema> = {
 export const tema = (it: Item): Tema => ({ ...TEMAS[it.tema] ?? TEMAS.oscuro, ...(it.tema_extra ?? {}) });
 
 // ---------------------------------------------------------------- entradas y salidas
-// blur-in (motion.md § 2.1): p de 0 a 1 en d fotogramas con ease-out; b0 px de desenfoque a 1080p; s0 escala inicial.
-export const entrada = (f: number, u: number, d = 6, b0 = 12, s0 = 0.94, dy = 0, ease: Ease = "cub_out") => {
-  const p = interpolate(f, [0, Math.max(d, 1)], [0, 1], { ...CL, easing: E[ease] });
+// valor de una tabla medida [[fotograma, valor], …] (lineal entre puntos): así se copia una curva tal cual
+const tabla = (k: number, pts: [number, number][]) => interpolate(k, pts.map((p) => p[0]), pts.map((p) => p[1]), CL);
+// decaimiento exponencial: lo que falta se multiplica por r en cada fotograma; llega a 1 exacto en d
+const decae = (k: number, d: number, r = 0.55) => (k <= 0 ? 0 : k >= d ? 1 : (1 - Math.pow(r, k)) / (1 - Math.pow(r, d)));
+// entrada de texto (motion.md § 2.1): p de 0 a 1 en d fotogramas, exponencial; b0 px de desenfoque a 1080p; sube dy px;
+// s0 = escala inicial (1 = sin escala, lo medido).
+export const entrada = (f: number, u: number, d = 6, b0 = 8, s0 = 1, dy = 10, r = 0.55) => {
+  const p = decae(f, Math.max(d, 1), r);
   return { o: p, blur: (1 - p) * b0 * u, s: s0 + (1 - s0) * p, y: (1 - p) * dy * u };
 };
-// blur-fade de salida (§ 2.3): en los últimos d fotogramas, ease-in, desenfoque 0 → b1.
-export const salida = (f: number, dur: number, u: number, d = 6, b1 = 14) => {
-  const q = interpolate(f, [dur - d, dur], [0, 1], { ...CL, easing: E.in });
-  return { o: 1 - q, blur: q * b1 * u };
+const ENTRADA1 = { o: 1, blur: 0, s: 1, y: 0 };
+// salida (§ 2.3): en los últimos d fotogramas, opacidad lineal y desenfoque 0 → b1 acelerando.
+export const salida = (f: number, dur: number, u: number, d = 6, b1 = 10) => {
+  const q = interpolate(f, [dur - d, dur], [0, 1], CL);
+  return { o: 1 - q, blur: q * q * b1 * u };
 };
 const estilo = (a: { o: number; blur: number; s: number; y: number }, b?: { o: number; blur: number }, origen = "50% 50%"): React.CSSProperties => ({
   opacity: a.o * (b ? b.o : 1), filter: (a.blur + (b ? b.blur : 0)) > 0.05 ? `blur(${(a.blur + (b ? b.blur : 0)).toFixed(2)}px)` : undefined,
   transform: `translateY(${a.y.toFixed(2)}px) scale(${a.s.toFixed(4)})`, transformOrigin: origen,
 });
-// vida completa de una pieza: entra en 0 y sale al final (it.ent / it.sal / it.blur sobrescriben los números)
-const vida = (f: number, dur: number, u: number, it: Item, d = 6, b0 = 12, s0 = 0.94, dy = 0) =>
-  estilo(entrada(f, u, it.ent ?? d, it.blur ?? b0, it.s0 ?? s0, it.dy ?? dy), it.sin_salida ? undefined : salida(f, dur, u, it.sal ?? 6));
-// spring con sobrepaso: SOLO iconos, insignias y sellos (§ 2.2). sobre = cuánto se pasa (0,08–0,35).
-const muelle = (f: number, fps: number, sobre = 0.1, d = 9) =>
-  spring({ frame: f, fps, durationInFrames: d, config: { damping: interpolate(sobre, [0.04, 0.35], [18, 7], CL), stiffness: 220, mass: 0.6 } });
+// vida completa de una pieza: entra en 0 y sale al final. it.ent / it.sal / it.blur / it.s0 / it.dy cambian los números;
+// it.sin_entrada (entra con el corte del bloque, ya puesta) e it.sin_salida (se va con el corte) los pone paso3.
+const vida = (f: number, dur: number, u: number, it: Item, d = 6, b0 = 8, s0 = 1, dy = 10) =>
+  estilo(it.sin_entrada ? ENTRADA1 : entrada(f, u, it.ent ?? d, it.blur ?? b0, it.s0 ?? s0, it.dy ?? dy), it.sin_salida ? undefined : salida(f, dur, u, it.sal ?? 6));
+const fuera = (f: number, dur: number, u: number, it: Item, d = 6) => (it.sin_salida ? { o: 1, blur: 0 } : salida(f, dur, u, it.sal ?? d));
+
 
 // zona de la pieza: [x0, y0, x1, y1] en fracción del cuadro (la da paso3: pantalla entera, el panel de la tarjeta…)
 const zonaPx = (it: Item, W: number, H: number) => { const z = it.zona ?? [0, 0, 1, 1]; return { x: z[0] * W, y: z[1] * H, w: (z[2] - z[0]) * W, h: (z[3] - z[1]) * H }; };
@@ -84,17 +97,24 @@ const Grano: React.FC<{ f: number; nivel: number }> = ({ f, nivel }) => (
     <rect width="100%" height="100%" filter={`url(#g${f % 4})`} />
   </svg>
 );
-export const Lienzo: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
-  const { u } = useU(); const T = tema(it);
+// desenfoque: px a 1080p que le pone el blur cut (PiezaMotion). it.pan = [fotograma, duración, px]: paneo de cámara del
+// lienzo (tarjeta de capítulo de Aleix: 994 px en 42 f ease-in-out, con desenfoque de movimiento hasta 6,5 px).
+export const Lienzo: React.FC<{ it: Item; f: number; desenfoque?: number }> = ({ it, f, desenfoque = 0 }) => {
+  const { H, u } = useU(); const T = tema(it);
   const brillo = T.claro ? "transparent" : `radial-gradient(60% 55% at 50% 42%, ${ACENTO}16 0%, transparent 70%)`;
   const base = T.claro ? `radial-gradient(120% 120% at 50% 45%, ${T.fondo} 55%, ${T.fondo2} 100%)` : `radial-gradient(120% 120% at 50% 40%, ${T.fondo2} 0%, ${T.fondo} 70%)`;
   const paso = 48 * u;
   const rej = T.rejilla === "lineas" ? `linear-gradient(${T.claro ? "#E8E7EA" : "rgba(255,255,255,.05)"} ${u}px, transparent ${u}px), linear-gradient(90deg, ${T.claro ? "#E8E7EA" : "rgba(255,255,255,.05)"} ${u}px, transparent ${u}px)`
     : T.rejilla === "puntos" ? `radial-gradient(${T.claro ? "#d6d5db" : "rgba(255,255,255,.08)"} ${1.4 * u}px, transparent ${1.6 * u}px)` : "none";
+  const pan: number[] | undefined = it.pan; let dx = 0, mov = 0;
+  if (pan) { const t = Math.min(1, Math.max(0, (f - pan[0]) / pan[1])); dx = -pan[2] * u * E.in_out(t); mov = 6.5 * (t < 0.5 ? 4 * t * t : 4 * (1 - t) * (1 - t)) * (t > 0 && t < 1 ? 1 : 0); }
+  const b = desenfoque + mov; const m = 0.05 * H;     // el lienzo sobra 5 % por cada lado: al desenfocarlo no enseña el borde
   return (
-    <AbsoluteFill style={{ background: base }}>
-      {rej !== "none" ? <AbsoluteFill style={{ backgroundImage: rej, backgroundSize: `${paso}px ${paso}px`, backgroundPosition: "center center" }} /> : null}
-      <AbsoluteFill style={{ background: brillo }} />
+    <AbsoluteFill style={{ background: T.fondo }}>
+      <div style={{ position: "absolute", left: -m, top: -m, right: -m, bottom: -m, background: base, filter: b > 0.05 ? `blur(${(b * u).toFixed(2)}px)` : undefined }}>
+        {rej !== "none" ? <AbsoluteFill style={{ backgroundImage: rej, backgroundSize: `${paso}px ${paso}px`, backgroundPosition: `calc(50% + ${dx.toFixed(1)}px) 50%` }} /> : null}
+        <AbsoluteFill style={{ background: brillo }} />
+      </div>
       {T.grano ? <Grano f={f} nivel={T.grano} /> : null}
     </AbsoluteFill>
   );
@@ -102,9 +122,14 @@ export const Lienzo: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
 
 // ---------------------------------------------------------------- el presentador (montaje limpio, sin gráficos)
 // m_base: el plano del presentador tal como sale del montaje (trabajo/limpio/tNNN.mp4, enlazado en public/<slug>/limpio),
-// movido por fotogramas clave: blur cut, encogido a tarjeta (Aleix), pantalla partida (Matt/Adrián), lavado a gris
-// (Arnas), vuelta con asentamiento (camposgym). kf = [[f, {x, y, w, h, r, blur, sat, esc, op, gris}, "ease"], …] en
-// fracción del cuadro (r en fracción del alto, blur en px a 1080p); "ease" es la curva HASTA ese fotograma clave.
+// movido por fotogramas clave. kf = [[f, {x, y, w, h, r, blur, sat, esc, op, gris}, "ease"], …] en fracción del cuadro
+// (r en fracción del alto, blur en px a 1080p); "ease" es la curva HASTA ese fotograma clave.
+// Lo medido en las tiras (motion.md § 3):
+// - La caja es una MÁSCARA: el vídeo no se encoge, se recorta y se desliza para dejar la cara centrada (Aleix M01: el
+//   plano sigue a ×1,00 y se desliza 580 px). Solo si la caja es más baja que el plano, el vídeo baja de tamaño lo justo.
+// - Sin sombra y sin borde (Aleix); con "filo", 1 px claro (pantalla partida de Adrián).
+// - asienta = [fotograma, duración, escala]: vuelta con asentamiento (camposgym S20), ×1,245 → 1 en 76 f con punto fijo
+//   en el pelo (50 % / 16 %): "aye".
 type Clave = { x: number; y: number; w: number; h: number; r: number; blur: number; sat: number; esc: number; op: number; gris: number };
 const CLAVE0: Clave = { x: 0, y: 0, w: 1, h: 1, r: 0, blur: 0, sat: 1, esc: 1, op: 1, gris: 0 };
 const enClave = (kf: [number, Partial<Clave>, Ease?][], f: number): Clave => {
@@ -123,50 +148,77 @@ const enClave = (kf: [number, Partial<Clave>, Ease?][], f: number): Clave => {
 export const Base: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
   const { W, H, u } = useU(); const T = tema(it); const c = enClave(it.kf ?? [], f);
   const filtro = [c.blur > 0.05 ? `blur(${(c.blur * u).toFixed(2)}px)` : "", c.sat < 0.999 ? `saturate(${c.sat.toFixed(3)})` : ""].join(" ").trim();
-  const ax = it.ax ?? 0.5, ay = it.ay ?? 0.38;   // a dónde mira el zoom interior (la cara)
-  const tarjeta = c.w < 0.999 || c.h < 0.999;
+  const cx = it.cx ?? 0.5, cy = it.ay ?? 0.38;                 // la cara en el plano
+  const as: number[] | undefined = it.asienta;
+  const esc = c.esc * (as && f >= as[0] ? interpolate(f - as[0], [0, as[1]], [as[2], 1], { ...CL, easing: E.asienta }) : 1);
+  const cw = c.w * W, ch = c.h * H; const tarjeta = c.w < 0.999 || c.h < 0.999;
+  const sv = Math.max(c.w, Math.min(1, c.h * 1.08));           // tamaño del vídeo: ×1 mientras la caja sea casi tan alta como el plano
+  const izq = Math.min(0, Math.max(cw - sv * W, cw / 2 - cx * sv * W));                       // la cara, centrada a lo ancho
+  const t = Math.min(1, Math.max(0, (1 - sv) / 0.6)); const a0 = -c.y * H, a1 = ch * 0.42 - cy * sv * H;
+  const arr = Math.min(0, Math.max(ch - sv * H, a0 + (a1 - a0) * t));                         // a ×1 no se mueve en vertical
   return (
     <AbsoluteFill>
-      {it.lienzo ? <Lienzo it={it} f={f} /> : null}
-      <div style={{ position: "absolute", left: c.x * W, top: c.y * H, width: c.w * W, height: c.h * H, borderRadius: c.r * H, overflow: "hidden", opacity: c.op,
-        boxShadow: tarjeta ? T.sombra : undefined, outline: tarjeta && T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined }}>
-        <div style={{ position: "absolute", inset: 0, transform: `scale(${c.esc.toFixed(4)})`, transformOrigin: `${ax * 100}% ${ay * 100}%`, filter: filtro || undefined }}>
-          {/* la tarjeta recorta el plano (no lo encoge): object-fit cover centrado en la cara */}
-          <OffthreadVideo src={staticFile(it.src)} startFrom={it.desde ?? 0} muted
-            style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${(it.cx ?? 0.5) * 100}% ${ay * 100}%` }} />
+      <div style={{ position: "absolute", left: c.x * W, top: c.y * H, width: cw, height: ch, borderRadius: c.r * H, overflow: "hidden", opacity: c.op,
+        boxShadow: tarjeta && it.sombra ? T.sombra : undefined }}>
+        <div style={{ position: "absolute", left: izq, top: arr, width: sv * W, height: sv * H, transform: esc !== 1 ? `scale(${esc.toFixed(4)})` : undefined, transformOrigin: `${cx * 100}% ${(it.aye ?? 0.16) * 100}%`, filter: filtro || undefined }}>
+          <OffthreadVideo src={staticFile(it.src)} startFrom={it.desde ?? 0} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </div>
         {c.gris > 0.001 ? <AbsoluteFill style={{ background: T.fondo, opacity: c.gris }} /> : null}
+        {tarjeta && it.filo ? <AbsoluteFill style={{ borderRadius: c.r * H, boxShadow: `inset 0 0 0 ${Math.max(1, u)}px rgba(255,255,255,.55)` }} /> : null}
       </div>
     </AbsoluteFill>
   );
 };
 
 // ---------------------------------------------------------------- 4. texto palabra a palabra con blur-in
-// ws = [[f, "palabra"], …] (fotograma en que se DICE cada palabra, relativo a f0; lo calcula paso3 de la alineación).
-// clave = palabras en el acento. Cada palabra: 3 f, desenfoque 8 → 0; la frase sale entera con blur-fade de 6 f.
+// ws = [[f, "palabra"], …] (fotograma en que se DICE cada palabra, relativo a f0; lo calcula paso3 de la alineación;
+// "|" = salto de línea). Medido en Aleix M04 (tira 04):
+// - cada palabra entra 3 f ANTES de sonar ("adelanto") y ya OPACA: sin fundido; desenfoque 6 → 2,5 → 1,2 → 0 px, escala
+//   1,05 → 1 y ≈15 px desde fuera (del lado del margen), en 3 f. Las anteriores no se mueven.
+// - bloque alineado al margen, junto a la cabeza (lado contrario a la cara), no centrado abajo; la palabra clave va en
+//   SU línea, ×2,2 de tamaño, en la letra de títulos y en el acento.
+// - sale con el corte; si no hay corte, blur-fade de 5 f subiendo ≈19 px.
+// "centro": true (o "x") → una línea centrada, todas del mismo tamaño y la clave solo en color (como un subtítulo).
+const PAL_BLUR: [number, number][] = [[0, 6], [1, 2.5], [2, 1.2], [3, 0]], PAL_ESC: [number, number][] = [[0, 1.05], [1, 1.03], [2, 1.01], [3, 1]], PAL_DX: [number, number][] = [[0, 15], [1, 7], [2, 3], [3, 0]];
 export const Palabras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { W, H, u } = useU(); const T = tema(it);
-  const clave = new Set((it.clave ?? []).map(norm)); const s = salida(f, dur, u, 6, 14);
-  const tam = (it.tam ?? 0.048) * H;
-  const lineas: [number, string][][] = []; let l: [number, string][] = [];
-  (it.ws as [number, string][]).forEach(([fr, w]) => { if (w === "|") { lineas.push(l); l = []; } else l.push([fr, w]); }); lineas.push(l);
+  const clave = new Set((it.clave ?? []).map(norm)); const centro = !!it.centro || it.x !== undefined;
+  const izq = (it.lado ?? "izq") === "izq"; const dir = centro ? 0 : izq ? -1 : 1; const ad = it.adelanto ?? 3;
+  const q = it.sin_salida ? 0 : interpolate(f, [dur - 5, dur], [0, 1], CL);
+  const so = it.sin_salida ? 1 : tabla(f - (dur - 5), [[0, 1], [1, 0.55], [2, 0.27], [3, 0.14], [4, 0.05], [5, 0.02]]);
+  const tam = (it.tam ?? (centro ? 0.048 : 0.053)) * H; const grande = tam * (it.grande ?? 2.2);
+  // líneas: en el bloque lateral, las palabras clave seguidas forman su propia línea grande
+  type Pal = [number, string]; const lineas: { big: boolean; ws: Pal[] }[] = []; let l: Pal[] = [];
+  const cierra = (big = false) => { if (l.length) lineas.push({ big, ws: l }); l = []; };
+  let enClaveAhora = false;
+  (it.ws as Pal[]).forEach(([fr, w]) => {
+    if (w === "|") { cierra(enClaveAhora); enClaveAhora = false; return; }
+    const k = !centro && it.grande !== false && clave.has(norm(w));
+    if (k !== enClaveAhora) { cierra(enClaveAhora); enClaveAhora = k; }
+    l.push([fr, w]);
+  }); cierra(enClaveAhora);
+  const pos: React.CSSProperties = centro
+    ? { left: W * (it.x ?? 0.5), top: H * (it.y ?? 0.8), transform: `translate(-50%, calc(-50% - ${(q * 19 * u).toFixed(1)}px))`, width: W * (it.ancho ?? 0.8), textAlign: it.alinea ?? "center" }
+    : { [izq ? "left" : "right"]: W * (it.margen ?? 0.059), top: H * (it.y ?? 0.37), transform: `translateY(calc(-50% - ${(q * 19 * u).toFixed(1)}px))`, width: W * (it.ancho ?? 0.36), textAlign: izq ? "left" : "right" };
   return (
-    <AbsoluteFill style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined }}>
-      <div style={{ position: "absolute", left: W * (it.x ?? 0.5), top: H * (it.y ?? 0.8), transform: "translate(-50%, -50%)", width: W * (it.ancho ?? 0.8), textAlign: it.alinea ?? "center",
-        fontFamily: it.familia === "titulos" ? F_ANCHA : F_TXT, fontWeight: it.peso ?? 800, fontSize: tam, lineHeight: 1.12, letterSpacing: `${it.tracking ?? -0.01}em`, color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>
+    <AbsoluteFill style={{ opacity: so, filter: q > 0.01 ? `blur(${((5 + 5 * q) * u).toFixed(2)}px)` : undefined }}>
+      <div style={{ position: "absolute", ...pos, color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>
         {lineas.map((ln, i) => (
-          <div key={i}>{ln.map(([fr, w], j) => {
-            const a = entrada(f - fr, u, it.ent ?? 3, 8, 1);
-            const k = clave.has(norm(w));
-            const marca = k && (it.resalte === "marcador" || !acentoSeLee(it, T)) ? interpolate(f - fr, [0, 6], [0, 1], { ...CL, easing: E.quad_in_out }) : 0;
-            return (
-              <span key={j} style={{ display: "inline-block", marginRight: "0.26em", position: "relative", opacity: a.o, filter: a.blur > 0.05 ? `blur(${a.blur}px)` : undefined,
-                color: k && it.resalte !== "marcador" && acentoSeLee(it, T) ? ACENTO : undefined }}>
-                {marca ? <span style={{ position: "absolute", left: "-0.08em", right: "-0.08em", top: "0.12em", bottom: "0.04em", background: ACENTO, transform: `scaleX(${marca})`, transformOrigin: "0 50%", zIndex: -1, borderRadius: 0.06 * tam }} /> : null}
-                <span style={{ position: "relative", color: marca ? "#0b0c10" : undefined }}>{w}</span>
-              </span>
-            );
-          })}</div>
+          <div key={i} style={ln.big ? { fontFamily: F_ANCHA, fontWeight: 800, fontSize: grande, lineHeight: 0.98, letterSpacing: "-0.01em", textTransform: it.mayus === false ? undefined : "uppercase", margin: `${tam * 0.12}px 0 ${tam * 0.16}px` }
+            : { fontFamily: it.familia === "titulos" ? F_ANCHA : F_TXT, fontWeight: it.peso ?? 800, fontSize: tam, lineHeight: 1.1, letterSpacing: `${it.tracking ?? -0.015}em` }}>
+            {ln.ws.map(([fr, w], j) => {
+              const k = f - (fr - ad); const esClave = clave.has(norm(w));
+              const marca = esClave && it.resalte === "marcador" ? interpolate(k, [0, 12.6], [0, 1], { ...CL, easing: E.cub_out }) : 0;
+              const b = tabla(k, PAL_BLUR) * u;
+              return (
+                <span key={j} style={{ display: "inline-block", marginRight: j < ln.ws.length - 1 ? "0.26em" : 0, position: "relative", opacity: k < 0 ? 0 : 1, filter: b > 0.05 ? `blur(${b.toFixed(2)}px)` : undefined,
+                  transform: `translate(${(dir * tabla(k, PAL_DX) * u).toFixed(1)}px, ${(tabla(k, [[0, 3], [2, 0]]) * u).toFixed(1)}px) scale(${tabla(k, PAL_ESC).toFixed(3)})`, transformOrigin: izq ? "0 60%" : "100% 60%" }}>
+                  {marca ? <span style={{ position: "absolute", left: "-0.08em", right: "-0.08em", top: "0.1em", bottom: "0.02em", background: ACENTO, transform: `scaleX(${marca})`, transformOrigin: "0 50%", zIndex: -1, borderRadius: 1.5 * u }} /> : null}
+                  <span style={{ position: "relative", ...(marca ? { color: "#0b0c10" } : esClave ? enAcento(it, T) : {}) }}>{w}</span>
+                </span>
+              );
+            })}
+          </div>
         ))}
       </div>
     </AbsoluteFill>
@@ -174,58 +226,73 @@ export const Palabras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
 };
 
 // ---------------------------------------------------------------- 8. rótulo de palabra clave junto a la cabeza
-// Dos niveles: «arriba» pequeño en el acento (sobretítulo, espaciado) y «texto» grande. Entra en 6 f (desenfoque 14,
-// 0,94 → 1) unos 60–480 ms antes de su palabra; sale en 6 f. caja: "ninguna" | "oscura" | "clara" | "vidrio".
+// Dos niveles (Aleix A02, tira 08): «arriba» = el principio de la frase, pequeño; «texto» = la palabra clave, ×2,1.
+// - nivel 1: ≈6 f exponenciales, desenfoque 4 → 0, sube 10 px, SIN escala.
+// - nivel 2: entra EN SU PALABRA ("texto_en"; en el ejemplo, 47 f después), no con un retardo fijo: 4 f, desenfoque
+//   10 → 0, sube 9 px; con caja, la caja crece entonces.
+// - salida: 6 f de opacidad lineal; solo se desenfoca el texto.
+// - tamaños: 4,4 % y 9,3 % del alto (Inter); con la letra condensada de títulos, 10,5 % de serie.
+// caja: "ninguna" | "oscura" | "clara" (la de Aleix: blanca, radio 20, sombra larga) | "vidrio".
 export const Rotulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { W, H, u } = useU(); const T = tema(it);
-  const izq = (it.lado ?? "der") === "izq"; const grande = (it.tam ?? 0.13) * H;
+  const izq = (it.lado ?? "der") === "izq"; const grande = (it.tam ?? 0.105) * H; const t2 = it.arriba ? (it.texto_en ?? 0) : 0;
   const caja = it.caja === "vidrio" && T.claro && it.sobre !== "presentador" ? "oscura" : (it.caja ?? "ninguna");      // el vidrio es para ir sobre el presentador
   const fondo = caja === "oscura" ? "rgba(12,12,16,.82)" : caja === "clara" ? "#FFFFFF" : caja === "vidrio" ? "rgba(255,255,255,.12)" : "transparent";
-  const tinta = caja === "clara" ? "#0B0A12" : caja === "ninguna" ? colorDe(it, T) : "#FFFFFF";
+  const tinta = caja === "clara" ? "#0C0C0C" : caja === "ninguna" ? colorDe(it, T) : "#FFFFFF";
+  const s = fuera(f, dur, u, it); const a1 = it.sin_entrada ? ENTRADA1 : entrada(f, u, 6, 4, 1, 10); const a2 = entrada(f - t2, u, 4, 10, 1, 9, 0.3);
+  const txt = (a: typeof a1): React.CSSProperties => ({ opacity: a.o, filter: a.blur + s.blur > 0.05 ? `blur(${(a.blur + s.blur).toFixed(2)}px)` : undefined, transform: `translateY(${a.y.toFixed(2)}px)` });
   return (
-    <div style={{ position: "absolute", top: H * (it.y ?? 0.42), [izq ? "left" : "right"]: W * (it.margen ?? 0.06), transform: "translateY(-50%)", maxWidth: W * (it.ancho ?? 0.42) } as React.CSSProperties}>
-      <div style={{ ...vida(f, dur, u, it, 6, 14, 0.94), transformOrigin: izq ? "0% 50%" : "100% 50%", textAlign: izq ? "left" : "right",
-        background: fondo, borderRadius: caja === "ninguna" ? 0 : 0.022 * H, padding: caja === "ninguna" ? 0 : `${0.028 * H}px ${0.034 * H}px`,
-        border: caja === "vidrio" ? `${u}px solid rgba(255,255,255,.2)` : undefined, boxShadow: caja === "ninguna" ? undefined : T.sombra }}>
-        {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: grande * 0.24, letterSpacing: "0.15em", textTransform: "uppercase", color: caja === "ninguna" ? sobretitulo(it, T) : caja === "clara" && lum(ACENTO) >= 0.45 ? "#6c6c72" : ACENTO, marginBottom: grande * 0.06, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined }}>{it.arriba}</div> : null}
-        <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: grande, lineHeight: 0.98, letterSpacing: "-0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined, whiteSpace: "pre-line" }}><span style={it.acento ? (caja === "ninguna" ? enAcento(it, T) : { color: caja === "clara" && lum(ACENTO) >= 0.45 ? tinta : ACENTO }) : undefined}>{String(it.texto ?? "").replace(/\|/g, "\n")}</span></div>
+    <div style={{ position: "absolute", top: H * (it.y ?? 0.42), [izq ? "left" : "right"]: W * (it.margen ?? 0.0625), transform: "translateY(-50%)", maxWidth: W * (it.ancho ?? 0.42) } as React.CSSProperties}>
+      <div style={{ opacity: s.o * (caja === "ninguna" ? 1 : a1.o), textAlign: izq ? "left" : "right",
+        background: fondo, borderRadius: caja === "ninguna" ? 0 : 20 * u, padding: caja === "ninguna" ? 0 : `${28 * u}px ${33 * u}px`,
+        border: caja === "vidrio" ? `${u}px solid rgba(255,255,255,.2)` : undefined, boxShadow: caja === "ninguna" ? undefined : `0 ${16 * u}px ${60 * u}px rgba(0,0,0,.14)` }}>
+        {it.arriba ? <div style={{ ...txt(a1), fontFamily: F_TXT, fontWeight: it.peso ?? 700, fontSize: grande * 0.47, lineHeight: 1.1, letterSpacing: "-0.01em", color: tinta, marginBottom: grande * 0.1, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined }}>{it.arriba}</div> : null}
+        {f >= t2 || caja === "ninguna" ? <div style={{ ...txt(it.arriba ? a2 : a1), fontFamily: F_ANCHA, fontWeight: 800, fontSize: grande, lineHeight: 0.98, letterSpacing: "-0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined, whiteSpace: "pre-line" }}><span style={it.acento === false ? undefined : (caja === "ninguna" ? enAcento(it, T) : { color: caja === "clara" && lum(ACENTO) >= 0.45 ? tinta : ACENTO })}>{String(it.texto ?? "").replace(/\|/g, "\n")}</span></div> : null}
       </div>
     </div>
   );
 };
 
 // ---------------------------------------------------------------- 11. lista que se construye fila a fila
-// filas = ["texto", …]; en = [f, …] (cuándo entra cada fila; paso3 las cuelga de su palabra, ~1 s antes). Cada fila en
-// 5 f con desenfoque y 0,02 de desplazamiento; las anteriores bajan al 40 % (atenuar) o se quedan; check = casilla que
-// se dibuja al entrar. numeros = 1., 2., 3.
+// filas = ["texto", …]; en = [f, …] (cuándo entra cada fila; paso3 las cuelga de su palabra, 0,9 s antes: en la
+// referencia van 0,4–1,1 s por delante). Medido en Adrián M25 (tira 11), copiado en tabla:
+// - cada fila SUBE desde abajo 0,75 de su alto con fundido y desenfoque ≈25 → 0, todo con la misma curva (50 % en 6 f,
+//   90 % en 14 f, quieta a los ≈26 f), sin escala;
+// - las anteriores NO se atenúan: el bloque entero sube medio paso para seguir centrado (≈37 f);
+// - la casilla se marca después, ≈12 f tras entrar la fila.
+// atenuar: 0,4 → las ya dichas bajan a esa opacidad (otras refs); numeros: 1., 2., 3.
+const FILA_SUBE: [number, number][] = [[0, 1], [1.2, 0.94], [3.6, 0.79], [4.8, 0.64], [6, 0.49], [7.2, 0.39], [8.4, 0.31], [9.6, 0.25], [12, 0.17], [14.4, 0.11], [16.8, 0.07], [20.4, 0.03], [26.4, 0]];
+const FILA_OP: [number, number][] = [[0, 0], [1.2, 0.05], [2.4, 0.13], [3.6, 0.29], [4.8, 0.47], [6, 0.6], [7.2, 0.69], [9.6, 0.8], [12, 0.88], [14.4, 0.92], [16.8, 0.95], [22.8, 1]];
+const FILA_BLUR: [number, number][] = [[0, 25], [3.6, 25], [4.8, 20], [6, 16], [7.2, 13], [8.4, 11], [9.6, 9], [12, 6.5], [14.4, 5], [16.8, 4], [20.4, 2], [26.4, 0]];
+const BLOQUE_SUBE: [number, number][] = [[0, 0], [3.6, 0.05], [6, 0.15], [7.2, 0.25], [8.4, 0.38], [9.6, 0.49], [12, 0.65], [14.4, 0.75], [18, 0.85], [21.6, 0.91], [30, 0.975], [37.2, 1]];
 export const Lista: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { H, u } = useU(); const T = tema(it);
-  const filas: string[] = it.filas ?? []; const en: number[] = it.en ?? filas.map((_, i) => i * 8);
-  const tam = (it.tam ?? (it.sobre === "presentador" ? 0.052 : 0.07)) * H; const s = salida(f, dur, u);
-  const activa = en.filter((x) => f >= x).length - 1;
+  const filas: string[] = it.filas ?? []; const en: number[] = it.en ?? filas.map((_, i) => i * 30);
+  const tam = (it.tam ?? (it.sobre === "presentador" ? 0.052 : 0.07)) * H; const s = fuera(f, dur, u, it);
+  const activa = en.filter((x) => f >= x).length - 1; const alto = tam * 1.1, hueco = tam * 0.38, paso = alto + hueco;
+  const baja = filas.reduce((a, _, i) => a + (i ? (paso / 2) * (1 - tabla(f - en[i], BLOQUE_SUBE)) : 0), 0);     // filas que aún no han entrado: el bloque, centrado en las que hay
   return (
     <Zona it={it}>
-      <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, width: "fit-content", maxWidth: "88%" }}>
-        {it.titulo ? <div style={{ ...vida(f, dur, u, it), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.42, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
+      <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, width: "fit-content", maxWidth: "88%", transform: `translateY(${baja.toFixed(1)}px)` }}>
+        {it.titulo ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.42, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
         {filas.map((txt, i) => {
-          const a = entrada(f - en[i], u, it.ent ?? 5, 10, 1, 0);
-          const dx = (1 - a.o) * 0.02 * 1920 * u;
-          const apaga = it.atenuar === false ? 1 : interpolate(f - (en[i + 1] ?? 1e9), [0, 6], [1, it.atenuar ?? 0.4], CL);
-          const chk = interpolate(f - en[i] - 4, [0, 6], [0, 1], { ...CL, easing: E.cub_out });
+          const k = f - en[i]; const o = tabla(k, FILA_OP), b = k >= 0 ? tabla(k, FILA_BLUR) * u * (tam / (0.124 * H)) : 0, dy = tabla(k, FILA_SUBE) * 0.75 * alto;
+          const apaga = it.atenuar ? interpolate(f - (en[i + 1] ?? 1e9), [0, 6], [1, it.atenuar === true ? 0.4 : it.atenuar], CL) : 1;
+          const chk = interpolate(k - 12, [0, 5], [0, 1], { ...CL, easing: E.cub_out });
           return (
-            <div key={i} style={{ display: "flex", alignItems: "center", gap: tam * 0.45, marginBottom: tam * 0.38, opacity: a.o * apaga,
-              filter: a.blur > 0.05 ? `blur(${a.blur}px)` : undefined, transform: `translateX(${dx}px)` }}>
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: tam * 0.45, height: alto, marginBottom: i < filas.length - 1 ? hueco : 0, opacity: o * apaga,
+              filter: b > 0.05 ? `blur(${b.toFixed(2)}px)` : undefined, transform: `translateY(${dy.toFixed(1)}px)` }}>
               {it.check ? (
                 <svg width={tam * 0.9} height={tam * 0.9} viewBox="0 0 24 24" style={{ flex: "none" }}>
                   <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill={i <= activa ? ACENTO : "none"} stroke={i <= activa ? ACENTO : T.gris} strokeWidth="2" />
-                  <path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke={T.claro ? "#fff" : "#0b0c10"} strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - chk} />
+                  <path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#0b0c10" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - chk} />
                 </svg>
               ) : it.numeros ? (
                 <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam * 0.9, color: acentoSeLee(it, T) ? ACENTO : T.tinta, minWidth: tam * 1.1 }}>{i + 1}.</div>
               ) : (
                 <div style={{ width: tam * 0.22, height: tam * 0.22, borderRadius: "50%", background: ACENTO, flex: "none" }} />
               )}
-              <div style={{ fontFamily: F_TXT, fontWeight: it.peso ?? 800, fontSize: tam, lineHeight: 1.1, letterSpacing: "-0.01em", color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>{txt}</div>
+              <div style={{ fontFamily: F_TXT, fontWeight: it.peso ?? 800, fontSize: tam, lineHeight: 1.1, letterSpacing: "-0.01em", color: colorDe(it, T), textShadow: sombraTexto(it, u), whiteSpace: "nowrap" }}>{txt}</div>
             </div>
           );
         })}
@@ -235,21 +302,23 @@ export const Lista: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
 };
 
 // ---------------------------------------------------------------- 15. cifra que cuenta
-// desde → hasta en dur_f fotogramas (≈30) con ease-out expo, arrancando en 0 (paso3 la cuelga ~0,1–1 s antes de decirla).
-// prefijo, sufijo, dec, etiqueta (debajo), tam. Idioma del vídeo para la coma decimal y los miles.
+// Medido en Aleix A05 (tira 15): desde → hasta en 24 f, ease-out expo (Math.round de la curva da los 25 valores del
+// original: el 60 % en 4 f, el 91 % en 9 f); a la vez aparece en ≈6 f (desenfoque 8 → 0, sube 18 px, sin escala); la
+// unidad («etiqueta») llega 9 f DESPUÉS de acabar la cuenta, con su blur-in de 5 f. Dígitos de ≈21 % del alto.
+// prefijo, sufijo, dec, etiqueta (debajo), arriba, tam, dur_f. Idioma del vídeo para la coma decimal y los miles.
 export const Cifra: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
-  const { H, u } = useU(); const T = tema(it);
-  const p = interpolate(f, [0, it.dur_f ?? 30], [0, 1], { ...CL, easing: E.expo_out });
-  const v = (it.desde ?? 0) + ((it.hasta ?? 0) - (it.desde ?? 0)) * p;
+  const { H, u } = useU(); const T = tema(it); const d = it.dur_f ?? 24, dec = it.dec ?? 0;
+  const v0 = interpolate(f, [0.8, d + 0.8], [it.desde ?? 0, it.hasta ?? 0], { ...CL, easing: E.expo_out });
+  const v = dec ? v0 : Math.round(v0);
   const loc = it.idioma === "en" ? "en-US" : "es-ES";
-  const txt = (it.prefijo ?? "") + v.toLocaleString(loc, { minimumFractionDigits: it.dec ?? 0, maximumFractionDigits: it.dec ?? 0, useGrouping: (it.hasta ?? 0) >= 10000 }) + (it.sufijo ?? "");
-  const tam = (it.tam ?? 0.22) * H;
+  const txt = (it.prefijo ?? "") + v.toLocaleString(loc, { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: (it.hasta ?? 0) >= 10000 }) + (it.sufijo ?? "");
+  const tam = (it.tam ?? 0.25) * H; const s = fuera(f, dur, u, it);
   return (
     <Zona it={it} style={{ flexDirection: "column" }}>
-      <div style={{ ...vida(f, dur, u, it, 6, 10, 0.96), textAlign: "center" }}>
-        {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.16, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.04 }}>{it.arriba}</div> : null}
-        <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam, lineHeight: 1, letterSpacing: "-0.02em", color: colorDe(it, T), fontVariantNumeric: "tabular-nums", textShadow: sombraTexto(it, u) }}><span style={it.color === "tinta" ? undefined : enAcento(it, T)}>{txt}</span></div>
-        {it.etiqueta ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.2, color: colorDe(it, T), marginTop: tam * 0.08, textShadow: sombraTexto(it, u) }}>{it.etiqueta}</div> : null}
+      <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, textAlign: "center" }}>
+        {it.arriba ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 10), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.14, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.04 }}>{it.arriba}</div> : null}
+        <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 18), fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam, lineHeight: 1, letterSpacing: "-0.02em", color: colorDe(it, T), fontVariantNumeric: "tabular-nums", textShadow: sombraTexto(it, u) }}><span style={it.color === "tinta" ? undefined : enAcento(it, T)}>{txt}</span></div>
+        {it.etiqueta ? <div style={{ ...estilo(entrada(f - (it.etiqueta_en ?? d + 9), u, 5, 8, 1, 9)), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.2, color: colorDe(it, T), marginTop: tam * 0.1, textShadow: sombraTexto(it, u) }}>{it.etiqueta}</div> : null}
       </div>
     </Zona>
   );
@@ -257,8 +326,10 @@ export const Cifra: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
 
 // ---------------------------------------------------------------- 3 + 2 + 7 + 16. captura en panel con cámara virtual
 // img (public/), iw/ih (tamaño de la imagen; los pone paso3), alto (fracción del cuadro, 0,6–0,98), marco: "panel" |
-// "navegador" (barra con tres puntos) | "movil". La cámara: deriva lenta (deriva %/s, 1,5 de serie) y zooms = [[f, [x0,
-// y0, x1, y1]]] a la zona que se nombra (fracción de la imagen) en 15 f ease-in-out; [f, null] vuelve al plano entero.
+// "navegador" (barra con tres puntos) | "movil". Medido en Aleix A18 + A19 (tira 03):
+// - la captura entra con un FUNDIDO LINEAL de 10 f, sin escala ni desenfoque; panel de radio 24 px, sin borde;
+// - cámara: deriva lenta (deriva %/s, 0,45 de serie) y zooms = [[f, [x0, y0, x1, y1]]] a la zona que se nombra (fracción
+//   de la imagen) en 28 f ease-in-out cúbico (×1 → ×1,79 en el ejemplo); [f, null] vuelve al plano entero.
 // marcas = [[f, [x0, y0, x1, y1], "marcador" | "recuadro" | "foco" | "flecha"]] encima de la imagen (se mueven con ella).
 type Marca = [number, [number, number, number, number], string];
 export const Captura: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
@@ -273,18 +344,19 @@ export const Captura: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f,
   const camara = (zona: number[] | null) => { if (!zona) return { s: 1, cx: 0.5, cy: 0.5 }; const s = Math.min(1 / (zona[2] - zona[0]), 1 / (zona[3] - zona[1])) * (it.aire ?? 0.82); return { s: Math.max(s, 1), cx: (zona[0] + zona[2]) / 2, cy: (zona[1] + zona[3]) / 2 }; };
   let i = 0; while (i + 1 < zs.length && f >= zs[i + 1][0]) i++;
   const prev = camara(i > 0 ? zs[i - 1][1] : null), cur = camara(zs[i][1]);
-  const pz = i > 0 ? interpolate(f - zs[i][0], [0, it.zoom_f ?? 15], [0, 1], { ...CL, easing: E.in_out }) : 1;
-  const tDer = Math.max(0, f - zs[i][0] - (i > 0 ? (it.zoom_f ?? 15) : 0)) / 30;
-  const s = (prev.s + (cur.s - prev.s) * pz) * (1 + ((it.deriva ?? 1.5) / 100) * tDer);
+  const pz = i > 0 ? interpolate(f - zs[i][0], [0, it.zoom_f ?? 28], [0, 1], { ...CL, easing: E.in_out }) : 1;
+  const tDer = Math.max(0, f - zs[i][0] - (i > 0 ? (it.zoom_f ?? 28) : 0)) / 30;
+  const s = (prev.s + (cur.s - prev.s) * pz) * (1 + ((it.deriva ?? 0.45) / 100) * tDer);
   const cx = prev.cx + (cur.cx - prev.cx) * pz, cy = prev.cy + (cur.cy - prev.cy) * pz;
   // traslación para que (cx, cy) quede en el centro, sin enseñar fuera de la imagen
   const lim = (c: number) => Math.min(Math.max(c, 0.5 / s), 1 - 0.5 / s);
   // el origen de la escala es el punto de mira: para llevarlo al centro basta trasladar (0,5 − c) del panel (sin × s)
   const tx = (0.5 - lim(cx)) * pw, ty = (0.5 - lim(cy)) * (ph - barra);
   const marcas: Marca[] = it.marcas ?? [];
-  const radio = (it.radio ?? 0.018) * H;
+  const radio = (it.radio ?? 0.022) * H; const sa = fuera(f, dur, u, it);
+  const op = (it.sin_entrada ? 1 : interpolate(f, [0, it.ent ?? 10], [0, 1], CL)) * sa.o;
   return (
-    <div style={{ position: "absolute", left: z.x + (z.w - pw) / 2, top: z.y + (z.h - ph) / 2, width: pw, height: ph, ...vida(f, dur, u, it, 5, 8, 0.9) }}>
+    <div style={{ position: "absolute", left: z.x + (z.w - pw) / 2, top: z.y + (z.h - ph) / 2, width: pw, height: ph, opacity: op, filter: sa.blur > 0.05 ? `blur(${sa.blur.toFixed(2)}px)` : undefined }}>
       <div style={{ position: "absolute", inset: 0, borderRadius: radio, overflow: "hidden", background: T.panel, boxShadow: T.sombra, outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined }}>
         {barra ? (
           <div style={{ height: barra, background: T.claro ? "#F1F0F4" : "#1B1A1D", display: "flex", alignItems: "center", gap: barra * 0.22, paddingLeft: barra * 0.45 }}>
@@ -305,9 +377,9 @@ export const Captura: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f,
 const MarcaCaptura: React.FC<{ f: number; b: number[]; tipo: string; w: number; h: number; u: number }> = ({ f, b, tipo, w, h, u }) => {
   if (f < 0) return null;
   const [x0, y0, x1, y1] = b; const L = x0 * w, T0 = y0 * h, A = (x1 - x0) * w, Al = (y1 - y0) * h;
-  if (tipo === "marcador") {     // Arnas A15: barrido de izquierda a derecha en 6 f inOut(quad), amarillo debajo del texto
-    const p = interpolate(f, [0, 6], [0, 1], { ...CL, easing: E.quad_in_out });
-    return <div style={{ position: "absolute", left: L, top: T0, width: A, height: Al, background: ACENTO, opacity: 0.55, mixBlendMode: "multiply", transform: `scaleX(${p})`, transformOrigin: "0 50%", borderRadius: 4 * u }} />;
+  if (tipo === "marcador") {     // Arnas A15 (tira 07): barrido continuo de 0,42 s (12,6 f) ease-out cúbico, color al 100 % DETRÁS del texto, esquinas vivas
+    const p = interpolate(f, [0, 12.6], [0, 1], { ...CL, easing: E.cub_out });
+    return <div style={{ position: "absolute", left: L, top: T0, width: A, height: Al, background: ACENTO, mixBlendMode: "multiply", transform: `scaleX(${p})`, transformOrigin: "0 50%", borderRadius: 1.5 * u }} />;
   }
   if (tipo === "foco") {         // lo demás baja (0,4) en 6 f: cuatro velos alrededor de la caja
     const o = interpolate(f, [0, 6], [0, 0.6], CL); const v = { position: "absolute", background: `rgba(0,0,0,${o})` } as React.CSSProperties;
@@ -329,44 +401,52 @@ const MarcaCaptura: React.FC<{ f: number; b: number[]; tipo: string; w: number; 
 };
 
 // ---------------------------------------------------------------- 6. tarjeta de clip sobre su propio fondo desenfocado
-// src (vídeo en public/, ya recortado y revelado por motion_prep.py), vertical o no; fondo = el mismo clip desenfocado
-// 50 px y oscurecido al 0,45; la tarjeta con radio 24, entra en 6 f subiendo 20 px con desenfoque 8 (camposgym S07).
-// pip: true → en vez de a pantalla completa, tarjeta pequeña arriba a la derecha (Arnas A13).
+// src (vídeo en public/), vertical o no. Medido en camposgym S07 (tira 06): tarjeta del 88,9 % del alto, centrada, radio
+// 25 px, SIN borde y SIN sombra; fondo = el mismo clip, ampliado, con desenfoque σ ≈120 px y brillo ×0,42 (un degradado
+// sin detalle). No tiene entrada propia: aparece con el blur cut del bloque; fuera de un bloque, fundido de 6 f.
+// pip: true → tarjeta pequeña arriba a la derecha (Arnas A13).
 export const Clip: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
-  const { W, H, u } = useU(); const T = tema(it);
+  const { W, H, u } = useU();
   const vw = it.vw ?? 1080, vh = it.vh ?? 1920; const asp = vw / vh;
-  const pip = !!it.pip; const ch = pip ? 0.36 * H : (it.alto ?? 0.86) * H; const cw = ch * asp;
+  const pip = !!it.pip; const ch = pip ? 0.36 * H : (it.alto ?? 0.889) * H; const cw = ch * asp;
   const x = pip ? W * 0.965 - cw : (W - cw) / 2, y = pip ? H * 0.06 : (H - ch) / 2;
   const v = <OffthreadVideo src={staticFile(it.src)} muted startFrom={it.desde ?? 0} style={{ width: "100%", height: "100%", objectFit: "cover" }} />;
+  const a = it.bc || it.sin_entrada ? {} : vida(f, dur, u, it, 6, 8, 1, pip ? 0 : 20);
   return (
-    <AbsoluteFill>
-      {pip ? null : <AbsoluteFill style={{ filter: `blur(${50 * u}px) brightness(.45)`, transform: "scale(1.15)" }}>{v}</AbsoluteFill>}
-      <div style={{ position: "absolute", left: x, top: y, width: cw, height: ch, borderRadius: (pip ? 0.022 : 0.022) * H, overflow: "hidden", boxShadow: T.sombra,
-        border: pip ? `${8 * u}px solid #18171c` : undefined, ...vida(f, dur, u, it, pip ? 4 : 6, 8, 1, 20) }}>{v}</div>
+    <AbsoluteFill style={pip ? undefined : { background: "#000", opacity: it.bc ? 1 : (a as React.CSSProperties).opacity }}>
+      {pip ? null : <AbsoluteFill style={{ filter: `blur(${120 * u}px) brightness(.42)`, transform: "scale(1.35)" }}>{v}</AbsoluteFill>}
+      <div style={{ position: "absolute", left: x, top: y, width: cw, height: ch, borderRadius: 0.023 * H, overflow: "hidden",
+        border: pip ? `${8 * u}px solid #18171c` : undefined, ...(pip ? a : {}) }}>{v}</div>
     </AbsoluteFill>
   );
 };
 
 // ---------------------------------------------------------------- 9. iconos que nacen (con rebote: es su excepción)
-// iconos = [{img: "public/…png" | emoji: "💪", txt: "Proteína"}, …]; en = [f, …] escalonados (4 f de serie).
-// rebote: 0 → blur-in sin rebote (Adrián); 0,08–0,35 → spring con sobrepaso (camposgym, Aleix). baldosa: true → cada
-// icono en una baldosa redondeada del tema.
-export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur, fps }) => {
+// iconos = [{img: "public/…png" | emoji: "💪", txt: "Proteína"}, …]; en = [f, …]: cada uno EN SU PALABRA (la referencia no
+// usa un retardo fijo). Medido en camposgym T13 (tira 09):
+// - nace de un punto y crece lineal al 100 % en 8 f, se pasa un 4,6 % (pico a +11 f), rebota al −1,4 % (+18 f) y queda
+//   quieto a los ≈27 f. Sin fundido ni desenfoque propios.
+// - cada icono nace en su hueco, a la derecha del último, y la fila se desliza medio paso para recentrarse (≈30 f,
+//   ease-in-out). Disco de ≈20,5 % del alto; paso entre centros 1,31 × diámetro.
+// rebote: 0 → blur-in sin rebote (Adrián). baldosa: false → sin fondo. forma: "disco" | "baldosa".
+const ICONO_ESC: [number, number][] = [[-1, 0], [8, 1], [11, 1.046], [18, 0.986], [25, 1.005], [28, 1]];
+export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur }) => {
   const { H, u } = useU(); const T = tema(it); const xs: Item[] = it.iconos ?? [];
-  const en: number[] = it.en ?? xs.map((_, i) => i * 4); const tam = (it.tam ?? 0.18) * H; const s = salida(f, dur, u);
+  const en: number[] = it.en ?? xs.map((_, i) => i * 30); const tam = (it.tam ?? 0.205) * H; const s = fuera(f, dur, u, it); const hueco = tam * 0.31;
+  const corre = xs.reduce((a, _, i) => a + (i ? ((tam + hueco) / 2) * (1 - interpolate(f - en[i] + 3, [0, 30], [0, 1], { ...CL, easing: E.in_out })) : 0), 0);
   return (
     <Zona it={it}>
-      <div style={{ display: "flex", gap: tam * 0.28, opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, alignItems: "flex-start" }}>
+      <div style={{ display: "flex", gap: hueco, opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, alignItems: "flex-start", transform: `translateX(${corre.toFixed(1)}px)` }}>
         {xs.map((ic, i) => {
-          const g = f - en[i]; const reb = it.rebote ?? 0.12;
-          const a = reb ? { o: interpolate(g, [0, 3], [0, 1], CL), blur: interpolate(g, [0, 4], [8, 0], CL) * u, s: muelle(g, fps, reb), y: 0 } : entrada(g, u, 8, 18, 0.46);
+          const g = f - en[i]; const reb = it.rebote ?? 0.046;
+          const a = reb ? { o: g < 0 ? 0 : 1, blur: 0, s: 1 + (tabla(g, ICONO_ESC) - 1) * (g > 8 ? reb / 0.046 : 1), y: 0 } : entrada(g, u, 8, 18, 0.46, 0);
           return (
-            <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: tam * 0.1, ...estilo(a) }}>
-              <div style={{ width: tam, height: tam, borderRadius: tam * 0.24, display: "flex", alignItems: "center", justifyContent: "center",
+            <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: tam * 0.1 }}>
+              <div style={{ ...estilo(a), width: tam, height: tam, borderRadius: it.forma === "baldosa" ? tam * 0.24 : "50%", display: "flex", alignItems: "center", justifyContent: "center",
                 background: it.baldosa === false ? "transparent" : T.panel, boxShadow: it.baldosa === false ? undefined : T.sombra, outline: it.baldosa !== false && T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined }}>
-                {ic.img ? <Img src={staticFile(ic.img)} style={{ width: "74%", height: "74%", objectFit: "contain" }} /> : <div style={{ fontSize: tam * 0.56, lineHeight: 1 }}>{ic.emoji}</div>}
+                {ic.img ? <Img src={staticFile(ic.img)} style={{ width: "62%", height: "62%", objectFit: "contain" }} /> : <div style={{ fontSize: tam * 0.5, lineHeight: 1 }}>{ic.emoji}</div>}
               </div>
-              {ic.txt ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.17, color: colorDe(it, T), textShadow: sombraTexto(it, u), textAlign: "center", maxWidth: tam * 1.4 }}>{ic.txt}</div> : null}
+              {ic.txt ? <div style={{ ...estilo(entrada(g - 6, u, 6, 6, 1, 6)), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.17, color: colorDe(it, T), textShadow: sombraTexto(it, u), textAlign: "center", maxWidth: tam * 1.3 }}>{ic.txt}</div> : null}
             </div>
           );
         })}
@@ -376,45 +456,64 @@ export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }>
 };
 
 // ---------------------------------------------------------------- 10. texto tecleado (chat, prompt, buscador)
-// caja con blur-in de 6 f y el texto que se escribe en lineal a cps caracteres/s (30 de serie; 15 lento, 80 código);
-// cursor que parpadea (15 f encendido / 15 apagado); boton: el botón de enviar se enciende al acabar.
+// Medido en Yeray A22 (tira 10), burbuja de chat junto al presentador:
+// - la burbuja entra antes y vacía (6 f: fundido, desenfoque y sube 14 px; sin escala), con el cursor ya dentro;
+// - 3 f después empieza a escribirse a ritmo FIJO: 22,2 caracteres/s (uno cada 45 ms), cada letra entera de golpe;
+// - la burbuja CRECE con el texto, a saltos, con el borde izquierdo fijo; el cursor es una barra de 2×28 px que NO parpadea;
+// - burbuja de 7,6 % del alto, radio 23 px con una esquina de 6 (pico de mensaje), sin borde; salida de 7 f.
+// "ancho": fracción del cuadro → campo de prompt de ancho fijo con botón de enviar (Yeray A27: más lento, cps ≈10).
 export const Tecleo: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur, fps }) => {
   const { W, H, u } = useU(); const T = tema(it); const txt = String(it.texto ?? "");
-  const desde = it.empieza ?? 8; const n = Math.max(0, Math.min(txt.length, Math.floor(((f - desde) / fps) * (it.cps ?? 30))));
-  const acabado = n >= txt.length; const cursor = !acabado || Math.floor(f / 15) % 2 === 0;
-  const tam = (it.tam ?? 0.042) * H;
+  const desde = it.empieza ?? 9; const n = f < desde ? 0 : Math.max(0, Math.min(txt.length, Math.floor(((f - desde) / fps) * (it.cps ?? 22.2)) + 1));
+  const acabado = n >= txt.length; const tam = (it.tam ?? 0.03) * H; const campo = it.ancho !== undefined;
+  const clara = it.caja ? it.caja === "clara" : (T.claro || it.sobre === "presentador");
+  const tinta = clara ? "#050608" : "#F2F2F5"; const cur = !clara || lum(ACENTO) < 0.45 ? ACENTO : "#3F68DA";      // el cursor, en el acento si se lee sobre la burbuja
+  const a = estilo(it.sin_entrada ? ENTRADA1 : entrada(f, u, 6, 12, 1, 14), fuera(f, dur, u, it, 7));
+  const cursor = <span style={{ display: "inline-block", width: 2 * u, height: tam * 0.9, background: cur, marginLeft: 3 * u, verticalAlign: "-0.12em" }} />;
+  // sobre el presentador, la burbuja nace en un punto fijo (su borde izquierdo no se mueve): arriba, al lado contrario de la cara (YA: x 64 %, y 28 %)
+  const suelta = !campo && it.sobre === "presentador"; const zx = it.zona ? it.zona[0] + 0.02 : it.lado === "izq" ? 0.06 : 0.64;
+  const Caja: React.FC<{ children: React.ReactNode }> = ({ children }) => suelta
+    ? <div style={{ position: "absolute", left: W * (it.x ?? zx), top: H * (it.y ?? 0.28) }}>{children}</div>
+    : <Zona it={it} style={campo ? undefined : { justifyContent: it.alinea === "der" ? "flex-end" : it.alinea === "izq" ? "flex-start" : "center" }}>{children}</Zona>;
   return (
-    <Zona it={it}>
-      <div style={{ ...vida(f, dur, u, it, 6, 12, 0.94), width: W * (it.ancho ?? 0.6), minHeight: tam * 2.3, borderRadius: tam * 1.2, background: T.claro ? "#FFFFFF" : "#1B1A1D",
-        border: `${u}px solid ${T.claro ? "#E4E3E8" : "#3a393e"}`, boxShadow: T.sombra, display: "flex", alignItems: "center", padding: `${tam * 0.5}px ${tam * 0.8}px`, gap: tam * 0.5 }}>
-        <div style={{ flex: 1, fontFamily: it.mono ? "ui-monospace, Menlo, monospace" : F_TXT, fontWeight: 600, fontSize: tam, color: T.claro ? "#0B0A12" : "#F2F2F5", whiteSpace: "pre-wrap" }}>
-          {txt.slice(0, n)}<span style={{ opacity: cursor ? 1 : 0, color: ACENTO }}>▍</span>
+    <Caja>
+      <div style={{ ...a, width: campo ? W * it.ancho : undefined, minHeight: 0.076 * H * (tam / (0.03 * H)), borderRadius: campo ? tam * 1.4 : `${23 * u}px ${23 * u}px ${6 * u}px ${23 * u}px`, background: clara ? "#FDFDFD" : "#1B1A1D",
+        boxShadow: `0 ${10 * u}px ${30 * u}px rgba(0,0,0,.28)`, display: "flex", alignItems: "center", padding: `0 ${27 * u}px 0 ${28 * u}px`, gap: tam * 0.5, boxSizing: "border-box" }}>
+        <div style={{ flex: campo ? 1 : undefined, fontFamily: it.mono ? "ui-monospace, Menlo, monospace" : F_TXT, fontWeight: 600, fontSize: tam, color: tinta, whiteSpace: campo ? "pre-wrap" : "pre" }}>
+          {txt.slice(0, n)}{cursor}
         </div>
-        {it.boton !== false ? <div style={{ width: tam * 1.4, height: tam * 1.4, borderRadius: "50%", background: acabado ? ACENTO : (T.claro ? "#E4E3E8" : "#3a393e"), flex: "none", display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <svg width={tam * 0.7} height={tam * 0.7} viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke={acabado ? "#0b0c10" : "#fff"} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        {campo && it.boton !== false ? <div style={{ width: tam * 1.5, height: tam * 1.5, borderRadius: "50%", background: acabado ? ACENTO : (clara ? "#E4E3E8" : "#3a393e"), flex: "none", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <svg width={tam * 0.75} height={tam * 0.75} viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke={acabado ? "#0b0c10" : "#fff"} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </div> : null}
       </div>
-    </Zona>
+    </Caja>
   );
 };
 
 // ---------------------------------------------------------------- 17. tarjeta de capítulo o de puesto
-// Número grande (≈0,22 del alto) en el acento + título; entra en 4 f con desenfoque 12; la línea se dibuja en 3 f.
-// El número entra en "num_en" (Aleix: 23 f después del corte, con el golpe; 0 = a la vez). puntos: n de total.
+// Medido en Aleix M09 (tira 17): no hay caja; tres textos apilados y alineados a la izquierda sobre el lienzo.
+// - corte seco al lienzo, que hace un paneo de cámara de 42 f (lo pone paso3 en el lienzo: "pan");
+// - el NÚMERO aparece 27 f después del corte ("num_en"), con la cámara aún moviéndose: opacidad 0,54 → 1 en 4 f, escala
+//   1,19 → 1 en 3 f e inclinado 6,6° que se endereza en 13 f. El golpe suena 5 f ANTES del número;
+// - la etiqueta («arriba»), 4 f después del número: 6 f, sube 5 px; el título entra EN SU PALABRA ("titulo_en"; si no
+//   se da, 46 f después del número): 3 f, sube 7 px, sin desenfoque;
+// - salida: corte seco (con "sal", blur-fade).
+// tamaños: número ≈14 % del alto, etiqueta 3,7 %, título ≈8 %. de: n puntos de progreso (n de total). linea: true → filete.
 export const Capitulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
-  const { W, H, u } = useU(); const T = tema(it); const num = it.num_en ?? 0;
-  const a = vida(f, dur, u, it, 4, 12, 0.96); const an = estilo(entrada(f - num, u, 4, 12, 1.25), salida(f, dur, u));
-  const linea = interpolate(f - 2, [0, 3], [0, 1], CL);
+  const { W, H, u } = useU(); const T = tema(it); const num = it.num_en ?? 27, etq = num + 4, tit = it.titulo_en ?? num + 46;
+  const s = it.sal ? salida(f, dur, u, it.sal) : { o: 1, blur: 0 }; const k = f - num, kt = f - tit;
+  const an: React.CSSProperties = { opacity: k < 0 ? 0 : tabla(k, [[0, 0.54], [1, 0.8], [2, 0.92], [3, 0.97], [4, 1]]),
+    transform: `skewX(${(-tabla(k, [[0, 6.6], [1, 5.6], [2, 4.3], [4, 3.1], [6, 1.9], [8, 1.2], [10, 0.7], [13, 0]])).toFixed(2)}deg) scale(${tabla(k, [[0, 1.19], [1, 1.06], [2, 1.02], [3, 1]]).toFixed(3)})`, transformOrigin: "0% 100%" };
+  const at: React.CSSProperties = { opacity: kt < 0 ? 0 : tabla(kt, [[0, 0.53], [1, 0.83], [2, 0.94], [3, 0.98], [4, 1]]), transform: `translateY(${(tabla(kt, [[0, 7], [3, 0]]) * u).toFixed(1)}px)` };
+  const tam = (it.tam ?? 0.2) * H;
   return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 0.04 * H }}>
-        <div style={{ ...an, fontFamily: F_ANCHA, fontWeight: 800, fontSize: (it.tam ?? 0.26) * H, lineHeight: 0.9, ...enAcento(it, T), fontStyle: it.cursiva ? "italic" : undefined }}>{it.n}{it.punto ? <span style={{ color: T.tinta }}>.</span> : null}</div>
-        <div style={a}>
-          {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.03 * H, letterSpacing: "0.15em", textTransform: "uppercase", color: T.gris }}>{it.arriba}</div> : null}
-          <div style={{ width: 0.06 * W * linea, height: 0.005 * H, background: ACENTO, margin: `${0.012 * H}px 0` }} />
-          <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: 0.075 * H, lineHeight: 1, color: T.tinta, maxWidth: 0.5 * W, whiteSpace: "pre-line" }}>{String(it.titulo ?? "").replace(/\|/g, "\n")}</div>
-          {it.de ? <div style={{ display: "flex", gap: 0.008 * H, marginTop: 0.02 * H }}>{Array.from({ length: it.de }, (_, i) => <div key={i} style={{ width: 0.012 * H, height: 0.012 * H, borderRadius: "50%", background: i < it.n ? ACENTO : T.gris, opacity: i < it.n ? 1 : 0.45 }} />)}</div> : null}
-        </div>
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", maxWidth: 0.7 * W }}>
+        <div style={{ ...an, fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam, lineHeight: 0.86, ...enAcento(it, T), fontStyle: it.cursiva ? "italic" : undefined }}>{it.n}{it.punto ? <span style={{ color: T.tinta }}>.</span> : null}</div>
+        {it.arriba ? <div style={{ ...estilo(entrada(f - etq, u, 6, 0, 1, 5)), fontFamily: F_TXT, fontWeight: 600, fontSize: 0.051 * H, lineHeight: 1, color: T.gris, marginTop: 0.036 * H }}>{it.arriba}</div> : null}
+        {it.linea ? <div style={{ width: 0.06 * W * interpolate(f - etq, [0, 3], [0, 1], CL), height: 0.005 * H, background: ACENTO, marginTop: 0.016 * H }} /> : null}
+        <div style={{ ...at, fontFamily: F_ANCHA, fontWeight: 800, fontSize: (it.tam_titulo ?? 0.085) * H, lineHeight: 1, color: T.tinta, marginTop: 0.022 * H, whiteSpace: "pre-line" }}>{String(it.titulo ?? "").replace(/\|/g, "\n")}</div>
+        {it.de ? <div style={{ ...at, display: "flex", gap: 0.008 * H, marginTop: 0.026 * H }}>{Array.from({ length: it.de }, (_, i) => <div key={i} style={{ width: 0.012 * H, height: 0.012 * H, borderRadius: "50%", background: i < it.n ? (acentoSeLee(it, T) ? ACENTO : T.tinta) : T.gris, opacity: i < it.n ? 1 : 0.45 }} />)}</div> : null}
       </div>
     </AbsoluteFill>
   );
@@ -426,7 +525,7 @@ export const Slam: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, du
   const p = interpolate(f, [0, it.ent ?? 4], [0, 1], { ...CL, easing: E.in });
   return (
     <Zona it={it}>
-      <div style={{ opacity: Math.min(1, p * 2) * salida(f, dur, u).o, transform: `scale(${(it.s0 ?? 1.6) + (1 - (it.s0 ?? 1.6)) * p})`, filter: p < 1 ? `blur(${(1 - p) * 10 * u}px)` : undefined,
+      <div style={{ opacity: Math.min(1, p * 2) * fuera(f, dur, u, it).o, transform: `scale(${(it.s0 ?? 1.6) + (1 - (it.s0 ?? 1.6)) * p})`, filter: p < 1 ? `blur(${(1 - p) * 10 * u}px)` : undefined,
         fontFamily: F_ANCHA, fontWeight: 800, fontSize: (it.tam ?? 0.26) * H, lineHeight: 0.95, letterSpacing: "-0.02em", textAlign: "center", color: colorDe(it, T), textShadow: sombraTexto(it, u), whiteSpace: "pre-line" }}>
         <span style={it.acento === false ? undefined : enAcento(it, T)}>{String(it.texto ?? "").replace(/\|/g, "\n")}</span>
       </div>
@@ -452,7 +551,7 @@ export const Pildoras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
     <Zona it={it}>
       <div style={{ display: "flex", gap: tam * 0.35, flexWrap: "wrap", justifyContent: "center", maxWidth: "90%" }}>
         {xs.map((p, i) => (
-          <div key={i} style={{ ...vida(f - en[i], dur - en[i], u, it, 5, 12, 0.92), height: tam * 1.6, padding: `0 ${tam * 0.7}px`, borderRadius: tam, display: "flex", alignItems: "center",
+          <div key={i} style={{ ...vida(f - en[i], dur - en[i], u, it, 5, 10, 1, 10), height: tam * 1.6, padding: `0 ${tam * 0.7}px`, borderRadius: tam, display: "flex", alignItems: "center",
             background: i === activa ? ACENTO : (T.claro ? "#14141C" : "rgba(255,255,255,.1)"), border: i === activa || T.claro ? undefined : `${u}px solid rgba(255,255,255,.18)`,
             fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.72, color: i === activa ? "#0b0c10" : "#F2F2F5", whiteSpace: "nowrap" }}>{p}</div>
         ))}
@@ -464,7 +563,7 @@ export const Cta: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur
   const { W, H, u } = useU(); const tam = (it.tam ?? 0.08) * H;
   return (
     <div style={{ position: "absolute", left: W / 2, bottom: H * 0.07, transform: "translateX(-50%)" }}>
-      <div style={{ ...vida(f, dur, u, it, 6, 12, 0.94, 14), height: tam, padding: `0 ${tam * 0.55}px`, borderRadius: tam, background: "rgba(14,14,18,.88)", border: `${u}px solid rgba(255,255,255,.18)`,
+      <div style={{ ...vida(f, dur, u, it, 6, 10, 1, 14), height: tam, padding: `0 ${tam * 0.55}px`, borderRadius: tam, background: "rgba(14,14,18,.88)", border: `${u}px solid rgba(255,255,255,.18)`,
         display: "flex", alignItems: "center", gap: tam * 0.25, fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.36, color: "#F2F2F5", whiteSpace: "nowrap" }}>
         <div style={{ width: tam * 0.34, height: tam * 0.34, borderRadius: "50%", background: ACENTO }} />{it.texto ?? "Enlace en la descripción"}
       </div>
@@ -479,7 +578,7 @@ export const Comparacion: React.FC<{ it: Item; f: number; dur: number }> = ({ it
   const tarjeta = (x: Item, i: number) => {
     const gana = it.gana === (i ? "b" : "a"); const pierde = it.gana && !gana; const k = interpolate(f - g, [0, 8], [0, 1], { ...CL, easing: E.in_out });
     return (
-      <div style={{ ...vida(f - i * 6, dur - i * 6, u, it, 6, 12, 0.94), width: 0.3 * W, padding: 0.04 * H, borderRadius: 0.024 * H, background: T.panel, boxShadow: T.sombra,
+      <div style={{ ...vida(f - i * 6, dur - i * 6, u, it, 6, 10, 1, 12), width: 0.3 * W, padding: 0.04 * H, borderRadius: 0.024 * H, background: T.panel, boxShadow: T.sombra,
         outline: gana && k ? `${0.004 * H * k}px solid ${ACENTO}` : T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, opacity: pierde ? 1 - 0.5 * k : undefined, textAlign: "center" }}>
         <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.034 * H, color: T.gris, textTransform: "uppercase", letterSpacing: "0.12em" }}>{x.titulo}</div>
         <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: 0.12 * H, color: gana && (!T.claro || lum(ACENTO) < 0.45) ? ACENTO : T.panelTinta, margin: `${0.01 * H}px 0` }}>{x.valor}</div>
@@ -491,7 +590,7 @@ export const Comparacion: React.FC<{ it: Item; f: number; dur: number }> = ({ it
     <Zona it={it}>
       <div style={{ display: "flex", alignItems: "center", gap: 0.03 * W }}>
         {tarjeta(it.a ?? {}, 0)}
-        <div style={{ ...vida(f - 3, dur - 3, u, it, 5, 10, 0.9), fontFamily: F_ANCHA, fontWeight: 800, fontSize: 0.05 * H, color: T.gris }}>{it.vs ?? "VS"}</div>
+        <div style={{ ...vida(f - 3, dur - 3, u, it, 5, 8, 1, 8), fontFamily: F_ANCHA, fontWeight: 800, fontSize: 0.05 * H, color: T.gris }}>{it.vs ?? "VS"}</div>
         {tarjeta(it.b ?? {}, 1)}
       </div>
     </Zona>
@@ -511,7 +610,7 @@ export const Diagrama: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
           return (
             <React.Fragment key={i}>
               {i ? <div style={{ width: 0.05 * W, height: 0.005 * H, background: T.gris, position: "relative" }}><div style={{ position: "absolute", inset: 0, background: acentoSeLee(it, T) ? ACENTO : T.tinta, transform: `scaleX(${linea})`, transformOrigin: "0 50%" }} /></div> : null}
-              <div style={{ ...estilo(entrada(f - en[i], u, 6, 12, 0.9)), width: nw, padding: `${0.03 * H}px ${0.02 * H}px`, borderRadius: 0.02 * H, background: T.panel, boxShadow: T.sombra,
+              <div style={{ ...estilo(entrada(f - en[i], u, 6, 10, 1, 10)), width: nw, padding: `${0.03 * H}px ${0.02 * H}px`, borderRadius: 0.02 * H, background: T.panel, boxShadow: T.sombra,
                 outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, textAlign: "center", fontFamily: F_TXT, fontWeight: 800, fontSize: 0.042 * H, color: T.panelTinta }}>{n}</div>
             </React.Fragment>
           );
@@ -530,7 +629,7 @@ export const Barras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
     <Zona it={it}>
       <div style={{ width: 0.62 * W, opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined }}>
         {bs.map((b, i) => {
-          const p = interpolate(f - en[i], [0, it.llenado_f ?? 24], [0, 1], { ...CL, easing: E.cub_out }); const a = entrada(f - en[i], u, 5, 10, 1);
+          const p = interpolate(f - en[i], [0, it.llenado_f ?? 24], [0, 1], { ...CL, easing: E.cub_out }); const a = entrada(f - en[i], u, 5, 8, 1, 0);
           return (
             <div key={i} style={{ marginBottom: 0.035 * H, opacity: a.o, filter: a.blur > 0.05 ? `blur(${a.blur}px)` : undefined }}>
               <div style={{ display: "flex", justifyContent: "space-between", fontFamily: F_TXT, fontWeight: 700, fontSize: 0.036 * H, color: colorDe(it, T), marginBottom: 0.01 * H }}>
@@ -551,7 +650,7 @@ export const Barras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
 export const Titular: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { W, H, u } = useU(); const T = tema(it);
   return (
-    <div style={{ position: "absolute", left: W * (it.x ?? 0.07), top: H * (it.y ?? 0.1), maxWidth: W * 0.8, ...vida(f, dur, u, it, 6, 12, 0.96), transformOrigin: "0 0" }}>
+    <div style={{ position: "absolute", left: W * (it.x ?? 0.07), top: H * (it.y ?? 0.1), maxWidth: W * 0.8, ...vida(f, dur, u, it, 6, 8, 1, 10) }}>
       {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.028 * H, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: 0.01 * H }}>{it.arriba}</div> : null}
       <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: (it.tam ?? 0.075) * H, lineHeight: 1.02, letterSpacing: "-0.015em", color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>
         {String(it.texto ?? "").split(" ").map((w, i) => <React.Fragment key={i}><span style={(it.clave ?? []).map(norm).includes(norm(w)) ? enAcento(it, T) : undefined}>{w}</span>{" "}</React.Fragment>)}
@@ -563,10 +662,22 @@ export const Titular: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f,
 // ---------------------------------------------------------------- despachador
 export const TIPOS_MOTION = new Set(["m_lienzo", "m_base", "m_palabras", "m_rotulo", "m_lista", "m_cifra", "m_captura", "m_clip", "m_iconos", "m_tecleo", "m_capitulo",
   "m_slam", "m_sello", "m_pildoras", "m_cta", "m_comparacion", "m_diagrama", "m_barras", "m_titular"]);
+// Blur cut (camposgym, tira 01): en un bloque a pantalla completa TODO el cuadro (lienzo y piezas) entra desenfocado con
+// el corte, 16 px → 0 en 10 f (lo que queda ×0,68 por fotograma), y se desenfoca 6 f antes del corte de vuelta (→ 8 px,
+// acelerando). it.bc = [corte de entrada, corte de salida] en fotogramas de la pieza (lo pone paso3).
+const desenfoqueCorte = (it: Item, f: number) => {
+  const bc: number[] | undefined = it.bc; if (!bc) return 0;
+  const k = f - bc[0], q = f - (bc[1] - 7);
+  return Math.max(k >= 0 && k < 10 ? 16 * Math.pow(0.68, k) : 0, q > 0 ? 8 * Math.pow(Math.min(q, 6) / 6, 2) : 0);
+};
 export const PiezaMotion: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
-  const { fps } = useVideoConfig();
+  const { fps, height } = useVideoConfig(); const fb = desenfoqueCorte(it, f);
+  if (it.t === "m_lienzo") return <Lienzo it={it} f={f} desenfoque={fb} />;
+  const p = <PiezaSola it={it} f={f} dur={dur} fps={fps} />;
+  return fb > 0.3 ? <AbsoluteFill style={{ filter: `blur(${(fb * height / 1080).toFixed(2)}px)` }}>{p}</AbsoluteFill> : p;
+};
+const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur, fps }) => {
   switch (it.t) {
-    case "m_lienzo": return <Lienzo it={it} f={f} />;
     case "m_base": return <Base it={it} f={f} />;
     case "m_palabras": return <Palabras it={it} f={f} dur={dur} />;
     case "m_rotulo": return <Rotulo it={it} f={f} dur={dur} />;
