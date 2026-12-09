@@ -2031,9 +2031,9 @@
     "adelanto_ms": "respecto a la palabra más cercana: de −350 a +890 ms (sin relación fija)"
    },
    "sonido": {
-    "tipo": "whoosh que sube y acaba justo en el corte + golpe corto ≈0,65–0,75 s después del corte (≈ 0,25 s antes de que entre el número)",
-    "f": "08:37.60–08:38.35 whoosh; 08:38.95 golpe",
-    "confirmado_en": "espectrograma propio detalle/esp_nv_514.png y esp_nv_680.png (no_vocals): 517.60–518.35 + 518.95 y 684.5–684.65 + 685.35"
+    "tipo": "whoosh que acaba en el corte + golpe seco a +23 f (4 f antes del número)",
+    "f": "whoosh hasta el corte; golpe a corte+0,76 s",
+    "confirmado_en": "whoosh 10/10, golpe 8/10 (detalle/esp_cap/cap01–cap10.png; esp_nv_514/680.png)"
    },
    "por_minuto": 0.63,
    "conteo": {
@@ -6699,8 +6699,8 @@
   "grafico_desde_cero": "≈ 83 % del tiempo (escenas blancas + contenido junto a la tarjeta)"
  },
  "sonido": {
-  "sfx_por_minuto_confirmados": 5.83,
-  "n": 92,
+  "sfx_por_minuto_confirmados": 6.27,
+  "n": 99,
   "por_tipo": {
    "whoosh (ruido ancho, ~0,3–0,5 s)": 76,
    "whoosh corto + impacto (sellos y DECISIONES)": 6,
@@ -7269,6 +7269,22 @@
     "confirmado_en": "sfx_hoja (candidato t=28.03)"
    },
    {
+    "t": "00:54.40",
+    "t_s": 54.4,
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 1 (acaba en 00:54.40)",
+    "respecto_voz_db": null,
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap01); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap01)"
+   },
+   {
+    "t": "00:55.16",
+    "t_s": 55.16,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 1: llega la cámara a la estación; 0.76 s tras el corte, 0.13 s antes del número",
+    "respecto_voz_db": null,
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap01)"
+   },
+   {
     "t": "0:57.20",
     "t_s": 57.2,
     "tipo": "whoosh",
@@ -7319,10 +7335,10 @@
    {
     "t": "1:52.51",
     "t_s": 112.51,
-    "tipo": "whoosh",
-    "acompaña_a": "corte a escena del camino",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 2 (acaba en 01:52.67)",
     "respecto_voz_db": -9.5,
-    "confirmado_en": "sfx_hoja (candidato t=112.51)"
+    "confirmado_en": "sfx_hoja (candidato t=112.51); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap02)"
    },
    {
     "t": "1:54.06",
@@ -7399,10 +7415,10 @@
    {
     "t": "3:10.23",
     "t_s": 190.23,
-    "tipo": "whoosh",
-    "acompaña_a": "corte al camino, capítulo 2",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 3 (acaba en 03:10.40)",
     "respecto_voz_db": -10.4,
-    "confirmado_en": "sfx_hoja (candidato t=190.23)"
+    "confirmado_en": "sfx_hoja (candidato t=190.23); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap03)"
    },
    {
     "t": "3:10.96",
@@ -7455,10 +7471,18 @@
    {
     "t": "4:11.21",
     "t_s": 251.21,
-    "tipo": "whoosh",
-    "acompaña_a": "corte al camino",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 4 (acaba en 04:11.30)",
     "respecto_voz_db": -9.9,
-    "confirmado_en": "sfx_hoja (candidato t=251.21)"
+    "confirmado_en": "sfx_hoja (candidato t=251.21); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap04)"
+   },
+   {
+    "t": "04:12.06",
+    "t_s": 252.06,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 4: llega la cámara a la estación; 0.76 s tras el corte, 0.13 s antes del número",
+    "respecto_voz_db": null,
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap04)"
    },
    {
     "t": "4:16.19",
@@ -7511,10 +7535,18 @@
    {
     "t": "6:12.29",
     "t_s": 372.29,
-    "tipo": "whoosh",
-    "acompaña_a": "corte al camino, capítulo 5",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 5 (acaba en 06:12.43)",
     "respecto_voz_db": -10.0,
-    "confirmado_en": "sfx_hoja (candidato t=372.29)"
+    "confirmado_en": "sfx_hoja (candidato t=372.29); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap05)"
+   },
+   {
+    "t": "06:13.20",
+    "t_s": 373.2,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 5: llega la cámara a la estación; 0.77 s tras el corte, 0.13 s antes del número",
+    "respecto_voz_db": null,
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap05)"
    },
    {
     "t": "6:25.64",
@@ -7615,10 +7647,18 @@
    {
     "t": "7:23.90",
     "t_s": 443.9,
-    "tipo": "whoosh",
-    "acompaña_a": "paneo del camino al capítulo 6",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 6 (acaba en 07:24.07)",
     "respecto_voz_db": -12.5,
-    "confirmado_en": "sfx_hoja (candidato t=443.9)"
+    "confirmado_en": "sfx_hoja (candidato t=443.9); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap06)"
+   },
+   {
+    "t": "07:24.76",
+    "t_s": 444.76,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 6: llega la cámara a la estación; 0.69 s tras el corte, 0.13 s antes del número",
+    "respecto_voz_db": null,
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap06)"
    },
    {
     "t": "7:27.14",
@@ -7677,12 +7717,12 @@
     "confirmado_en": "sfx_hoja (candidato t=517.6)"
    },
    {
-    "t": "08:38.95",
-    "t_s": 518.95,
-    "tipo": "golpe corto (impacto ancho)",
-    "acompaña_a": "llega la cámara a la estación 7, antes del número",
+    "t": "08:39.05",
+    "t_s": 519.05,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 7: llega la cámara a la estación; 0.76 s tras el corte, 0.14 s antes del número",
     "respecto_voz_db": null,
-    "confirmado_en": "espectrograma propio detalle/esp_nv_514.png"
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap07)"
    },
    {
     "t": "8:46.78",
@@ -7767,10 +7807,18 @@
    {
     "t": "10:02.69",
     "t_s": 602.69,
-    "tipo": "whoosh",
-    "acompaña_a": "corte al camino, capítulo 8",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 8 (acaba en 10:03.03)",
     "respecto_voz_db": -8.5,
-    "confirmado_en": "sfx_hoja (candidato t=602.69)"
+    "confirmado_en": "sfx_hoja (candidato t=602.69); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap08)"
+   },
+   {
+    "t": "10:03.79",
+    "t_s": 603.79,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 8: llega la cámara a la estación; 0.76 s tras el corte, 0.14 s antes del número",
+    "respecto_voz_db": null,
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap08)"
    },
    {
     "t": "10:05.59",
@@ -7807,18 +7855,18 @@
    {
     "t": "11:24.60",
     "t_s": 684.6,
-    "tipo": "whoosh",
-    "acompaña_a": "corte al camino, capítulo 9 (684.5–684.65)",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 9 (acaba en 11:24.60)",
     "respecto_voz_db": null,
-    "confirmado_en": "detalle/esp_nv_680.png"
+    "confirmado_en": "detalle/esp_nv_680.png; espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap09)"
    },
    {
-    "t": "11:25.35",
-    "t_s": 685.35,
-    "tipo": "golpe corto (impacto ancho)",
-    "acompaña_a": "llega la cámara a la estación 9, antes del número",
+    "t": "11:25.36",
+    "t_s": 685.36,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 9: llega la cámara a la estación; 0.76 s tras el corte, 0.13 s antes del número",
     "respecto_voz_db": null,
-    "confirmado_en": "espectrograma propio detalle/esp_nv_680.png"
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap09)"
    },
    {
     "t": "11:28.56",
@@ -7895,10 +7943,18 @@
    {
     "t": "12:47.37",
     "t_s": 767.37,
-    "tipo": "whoosh",
-    "acompaña_a": "corte al camino, capítulo 10",
+    "tipo": "whoosh (rampa que acaba en el corte)",
+    "acompaña_a": "corte al camino, capítulo 10 (acaba en 12:47.47)",
     "respecto_voz_db": -7.5,
-    "confirmado_en": "sfx_hoja (candidato t=767.37)"
+    "confirmado_en": "sfx_hoja (candidato t=767.37); espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap10)"
+   },
+   {
+    "t": "12:48.29",
+    "t_s": 768.29,
+    "tipo": "golpe corto (impacto ancho: 6–11 kHz −40 dBFS que cae ≈3 dB cada 20 ms + graves <120 Hz a −22/−24 dBFS)",
+    "acompaña_a": "capítulo 10: llega la cámara a la estación; 0.82 s tras el corte, 0.0 s antes del número",
+    "respecto_voz_db": null,
+    "confirmado_en": "espectrograma propio de la mezcla (tramos/audio.m4a), bandas 6–11 kHz y <120 Hz; detalle/esp_cap/capNN.png (cap10)"
    },
    {
     "t": "13:11.75",
@@ -7989,8 +8045,8 @@
     "confirmado_en": "sfx_hoja (candidato t=919.6)"
    }
   ],
-  "n_confirmados": 92,
-  "por_minuto": 5.83,
+  "n_confirmados": 99,
+  "por_minuto": 6.27,
   "por_tipo": {
    "whoosh (ruido ancho, ~0,3–0,5 s)": 76,
    "whoosh corto + impacto (sellos y DECISIONES)": 6,
@@ -8060,8 +8116,26 @@
    "583.16 (tachado de «Eliminar»)",
    "704.30 (clics sobre avatares)",
    "920.68/920.94 (rayas finas: ¿clic o notificación?)",
-   "163.76/164.15 (stinger musical o whoosh)"
-  ]
+   "163.76/164.15 (stinger musical o whoosh)",
+   "Golpe del capítulo 2 (≈113.97): no se ve limpio; lo tapa «segundo» (114.10)",
+   "Golpe del capítulo 3 (≈191.24): arranque a −40 dB desde silencio, pero con caída demasiado rápida; puede ser la «c» de «tercer»"
+  ],
+  "firma_capitulo": {
+   "whoosh": {
+    "confirmado_en": "10/10 capítulos",
+    "forma": "rampa de ruido ancho que sube ≈15 dB en los últimos 0,3 s (6–11 kHz: −55 → −39/−42 dBFS) y se corta en el fotograma del corte (cae a −50/−58 en 0,05–0,1 s)",
+    "fin_respecto_corte_s": "−0,04 a +0,01",
+    "respecto_voz_db": "≈ −5 a −8 (medido en no_vocals de los cap. 7 y 9)",
+    "nota": "cap. 6 no tiene corte (la cámara viaja desde la vista general): la rampa acaba en 444.07, cuando empieza el viaje"
+   },
+   "golpe": {
+    "confirmado_en": "8/10 (cap. 1, 4, 5, 6, 7, 8, 9, 10); dudoso en 2 y 3 (voz encima)",
+    "tiempo": "0,69–0,82 s tras el corte (mediana 0,76 s = 23 f) y 0,13 s (4 f) antes de que entre el número rojo (cap. 10: a la vez)",
+    "forma": "6–11 kHz salta a −40 dBFS y cae ≈3 dB cada 20 ms; graves <120 Hz a −22/−24 dBFS un poco después",
+    "respecto_voz_db": "≈ −3 a −9 (no_vocals cap. 7 y 9)"
+   },
+   "para_replicar": "whoosh de 0,6–0,8 s con final cortado en el fotograma del corte → a +23 f un golpe seco (thump + crack) → a +27 f entra el número"
+  }
  },
  "musica": {
   "genero": "colchón electrónico/corporativo suave (pads + pulso ligero) en el gancho; golpes cortos de 4–6 s en los capítulos",
@@ -8198,7 +8272,7 @@
    "whoosh_db": -8.75,
    "sello_impacto_db": -1.65,
    "pops_db": -14.9,
-   "por_min": 5.83
+   "por_min": 6.27
   },
   "MUSICA_NIVELES": {
    "gancho_db": -24.3,
@@ -8580,7 +8654,7 @@
   "SFX dudosos (no puestos como confirmados): 583.16 (tachado de «Eliminar»), 704.30 (clics sobre avatares), 920.68/920.94 (rayas finas), 163.76/164.15 (¿stinger musical o whoosh?).",
   "Los iconos 3D clay y la carretera parecen renderizados (Blender/Spline o un pack 3D); no se identifica el pack.",
   "Deriva de la cámara virtual medida por correlación de fase a 128×72: velocidades aproximadas.",
-  "Golpes de capítulo: comprobados en los capítulos 7 y 9 (efecto de transición); en los otros 8 se da por la misma plantilla, pero no se ha mirado su espectrograma."
+  "Firma de capítulo: whoosh confirmado en los 10; golpe confirmado en 8 (dudoso en el 2 y el 3 porque la voz lo tapa). Comprobado en la mezcla (stems ya borrados), por bandas >6 kHz y <120 Hz."
  ],
  "tramos_01s_nota": "12 tramos de 12 s a 0,1 s, los 12 revisados imagen a imagen. Salió un tipo nuevo (M44, salida a blanco + entrada deslizando), medido a 1 f en detalle/k_blurblanco.jpg."
 }
