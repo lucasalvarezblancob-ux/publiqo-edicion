@@ -57,13 +57,13 @@ def primera(ks, f0, f1, todas=()):
 
 # ---- estilo motion (Motion.tsx): cada pieza m_* se mira como uno o varios textos, cada uno desde SU fotograma ----
 # («texto_en», «titulo_en», «en» de filas, iconos, píldoras…). La palabra a palabra no se mira: va con la voz por
-# definición. Las filas de lista entran a propósito hasta 1,1 s antes de decirse: se cuenta que se «leen» 0,6 s después.
+# definición. Las filas de lista entran a propósito hasta 1,1 s antes de decirse: el texto se teclea y se cuenta que se «leen» 0,9 s después.
 # Lo que va dentro de un bloque (sobre el lienzo) puede cruzar cortes, y lo que se va con el corte del bloque no avisa.
 def _motion(it):
     t = it["t"]; f0, f1 = it["f0"], it["f1"]; out = []
     def pon(txt, en=0, ret=0):
         if txt and str(txt).strip(): out.append({"t": t, "f0": f0 + int(en), "f1": f1, "txt": str(txt).replace("|", " "), "_p": id(it), "_ret": ret,
-                                                  "_corte": bool(it.get("sin_salida")), "_cruza": it.get("sobre") != "presentador"})
+                                                  "_corte": bool(it.get("sin_salida")), "_bloque": bool(it.get("hasta_bloque")), "_cruza": it.get("sobre") != "presentador"})
     lista = lambda k: [x if isinstance(x, str) else (x.get("txt") or x.get("titulo") or "") for x in it.get(k, [])]
     if t == "m_rotulo": pon(it.get("arriba")); pon(it.get("texto"), it.get("texto_en", 0))
     elif t == "m_capitulo": pon(it.get("titulo"), it.get("titulo_en", it.get("num_en", 0) + round(46 * FPS / 30)))
@@ -74,7 +74,7 @@ def _motion(it):
     else:
         for k in ("filas", "iconos", "pildoras", "nodos", "barras"):
             xs = lista(k); en = it.get("en") or [0] * len(xs)
-            for x, e in zip(xs, en): pon(x, e, 0.6 if t == "m_lista" else 0)
+            for x, e in zip(xs, en): pon(x, e, 0.9 if t == "m_lista" else 0)
     return out
 C = [x for it in C for x in (_motion(it) if it["t"].startswith("m_") else [it])]; C.sort(key=lambda i: i["f0"])
 textos = [it for it in C if it["t"] not in SIN_VOZ and any(it.get(k) for k in ("txt", "grande", "peq", "sub"))]
@@ -113,7 +113,7 @@ for it in textos:
             if 0 < f1 - c <= 0.3 * FPS or 0 < c - f1 <= 0.2 * FPS: _colas.add((it["_p"], c))
         if 0 < f1 - c <= 0.3 * FPS and c - f0 > 0.3 * FPS and it["t"] not in INFO: av.append(f"COLA: {f1 - c} fotogramas sobre el plano siguiente (corte en +{s(c - f0):.2f} s)")
         if 0 < c - f0 <= 0.2 * FPS and f1 - c > 0.3 * FPS and it["t"] not in INFO: av.append(f"COLA: entra {c - f0} fotogramas antes de un corte")
-        if 0 < c - f1 <= 0.2 * FPS and it["t"] not in INFO: av.append(f"COLA: se va {c - f1} fotogramas antes del corte")
+        if 0 < c - f1 <= 0.2 * FPS and it["t"] not in INFO and not it.get("_bloque"): av.append(f"COLA: se va {c - f1} fotogramas antes del corte")
     # lectura
     np_ = len([p for p in re.split(r"[\s|]+", f"{l1} {l2}".strip()) if p]); vis = s(f1 - fe)
     if np_ >= 4 and np_ / max(vis, 0.1) > 4.0: av.append(f"LECTURA: {np_} palabras en {vis:.1f} s")

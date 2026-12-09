@@ -86,6 +86,8 @@ const Zona: React.FC<{ it: Item; children: React.ReactNode; style?: React.CSSPro
 const lum = (hex: string) => { const m = /^#?([0-9a-f]{6})$/i.exec(hex); if (!m) return 0.5; const n = parseInt(m[1], 16); const c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => { const x = v / 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
 const acentoSeLee = (it: Item, T: Tema) => it.sobre === "presentador" || !T.claro || lum(ACENTO) < 0.45;
 const sobretitulo = (it: Item, T: Tema) => (acentoSeLee(it, T) ? ACENTO : T.gris);
+// mayúsculas con tilde o Ñ: la tilde sube por encima de la caja de la línea y toca la de arriba si no se le deja sitio
+const CON_TILDE = /[ÁÉÍÓÚÀÈÌÒÙÂÊÎÔÛÄËÏÖÜÑ]/;
 // texto grande «en el acento»: en color si se lee; si no, en tinta sobre una franja del acento
 const enAcento = (it: Item, T: Tema): React.CSSProperties => acentoSeLee(it, T) ? { color: ACENTO }
   : { display: "inline-block", color: T.tinta, background: ACENTO, padding: "0.04em 0.16em 0.08em", lineHeight: 1.02, borderRadius: "0.06em", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" };
@@ -165,9 +167,12 @@ export const Base: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
   // tamaño del vídeo: ×1 si la caja es casi tan alta como el plano (tarjeta); si es más baja (partida), baja con el alto de la
   // caja, de forma continua (antes se quedaba a ×1 hasta +14 f y hacía un codo)
   const hmin = Math.min(1, ...((it.kf ?? []) as [number, Partial<Clave>][]).map((k) => k[1].h ?? 1)), svFin = Math.min(1, hmin * 1.08);
-  const sv = Math.max(c.w, hmin < 0.999 ? 1 + (svFin - 1) * Math.min(1, Math.max(0, (1 - c.h) / (1 - hmin))) : 1);
+  // tarjeta con «acerca» (AT: la cara al 31 % del ancho de la tarjeta): el plano crece hasta ×acerca mientras la máscara se cierra
+  const ac: number = it.acerca ?? 1, prog = hmin < 0.999 ? Math.min(1, Math.max(0, (1 - c.h) / (1 - hmin))) : 0;
+  const sv = Math.max(c.w, ac > 1 ? 1 + (ac - 1) * prog : hmin < 0.999 ? 1 + (svFin - 1) * prog : 1);
   const izq = Math.min(0, Math.max(cw - sv * W, cw / 2 - cx * sv * W));                       // la cara, centrada a lo ancho
-  const t = Math.min(1, Math.max(0, (1 - sv) / 0.6)); const a0 = -c.y * H, a1 = ch * 0.42 - cy * sv * H;
+  // …y sube hasta dejar 134 px (a 1080p) de aire sobre la cabeza: la línea del pelo (aye) queda ≈0,036 × alto por debajo de la coronilla
+  const t = ac > 1 ? prog : Math.min(1, Math.max(0, (1 - sv) / 0.6)); const a0 = -c.y * H, a1 = ac > 1 ? (0.124 + 0.036 * sv - (it.aye ?? 0.16) * sv) * H : ch * 0.42 - cy * sv * H;
   const arr = Math.min(0, Math.max(ch - sv * H, a0 + (a1 - a0) * t));                         // a ×1 no se mueve en vertical
   return (
     <AbsoluteFill>
@@ -220,7 +225,7 @@ export const Palabras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
     <AbsoluteFill style={{ opacity: so, filter: q > 0.01 ? `blur(${((5 + 5 * q) * u).toFixed(2)}px)` : undefined }}>
       <div style={{ position: "absolute", ...pos, color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>
         {lineas.map((ln, i) => (
-          <div key={i} style={ln.big ? { fontFamily: F_ANCHA, fontWeight: 800, fontSize: grande, lineHeight: 0.98, letterSpacing: "0.01em", textTransform: it.mayus === false ? undefined : "uppercase", margin: `${tam * 0.12}px 0 ${tam * 0.16}px` }
+          <div key={i} style={ln.big ? { fontFamily: F_ANCHA, fontWeight: 800, fontSize: grande, lineHeight: 0.98, letterSpacing: "0.01em", textTransform: it.mayus === false ? undefined : "uppercase", margin: `${tam * 0.12 + (i > 0 && CON_TILDE.test(((t_) => (it.mayus === false ? t_ : t_.toUpperCase()))(ln.ws.map((x) => x[1]).join(" "))) ? grande * 0.1 : 0)}px 0 ${tam * 0.16}px` }
             : { fontFamily: it.familia === "titulos" ? F_ANCHA : F_TXT, fontWeight: it.peso ?? 800, fontSize: tam, lineHeight: 1.02, letterSpacing: `${it.tracking ?? -0.015}em` }}>
             {ln.ws.map(([fr, w], j) => {
               const k = f - (fr - ad); const esClave = clave.has(norm(w));
@@ -264,7 +269,7 @@ export const Rotulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
   const a2 = { o: k2 < 0 ? 0 : tabla(k2, [[0, 0.15], [1, 0.71], [2, 0.93], [3, 1]]), blur: tabla(k2, [[0, 10], [1, 8], [2, 4], [3, 2], [4, 1], [5, 0]]) * u, s: 1, y: tabla(k2, [[0, 9], [1, 5], [2, 3], [3, 1], [4, 1], [5, 0]]) * u };
   const txt = (a: typeof a1): React.CSSProperties => ({ opacity: a.o, filter: a.blur + s.blur > 0.05 ? `blur(${(a.blur + s.blur).toFixed(2)}px)` : undefined, transform: `translateY(${a.y.toFixed(2)}px)` });
   const texto = String(it.texto ?? "").replace(/\|/g, "\n"); const lineas2 = texto.split("\n").length;
-  const hueco = it.arriba ? grande * (0.23 + (/[ÁÉÍÓÚÀÈÌÒÙÂÊÎÔÛÄËÏÖÜÑ]/.test(texto.split("\n")[0]) ? 0.1 : 0)) : 0;
+  const hueco = it.arriba ? grande * (0.23 + (CON_TILDE.test(texto.split("\n")[0]) ? 0.1 : 0)) : 0;
   // con caja, el nivel 2 no ocupa sitio hasta su palabra y la caja crece 4 f (sin caja, su sitio está reservado desde el principio)
   const crece = caja !== "ninguna" && it.arriba ? tabla(k2, [[0, 0.3], [1, 0.62], [2, 0.84], [3, 0.95], [4, 1]]) : 1; const alto2 = hueco + lineas2 * grande * 0.98;
   return (
@@ -617,7 +622,7 @@ export const Pildoras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
   );
 };
 export const Cta: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
-  const { W, H, u } = useU(); const tam = (it.tam ?? 0.08) * H;
+  const { W, H, u } = useU(); const tam = (it.tam ?? 0.1) * H;
   return (
     <div style={{ position: "absolute", left: W / 2, bottom: H * 0.07, transform: "translateX(-50%)" }}>
       <div style={{ ...vida(f, dur, u, it, 6, 10, 1, 14), height: tam, padding: `0 ${tam * 0.55}px`, borderRadius: tam, background: "rgba(14,14,18,.88)", border: `${u}px solid rgba(255,255,255,.18)`,
@@ -708,7 +713,7 @@ export const Titular: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f,
   const { W, H, u } = useU(); const T = tema(it);
   return (
     <div style={{ position: "absolute", left: W * (it.x ?? 0.07), top: H * (it.y ?? 0.1), maxWidth: W * 0.8, ...vida(f, dur, u, it, 6, 8, 1, 10) }}>
-      {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.028 * H, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: 0.01 * H }}>{it.arriba}</div> : null}
+      {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.028 * H, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: 0.01 * H + (CON_TILDE.test(String(it.texto ?? "")) ? 0.12 * (it.tam ?? 0.075) * H : 0) }}>{it.arriba}</div> : null}
       <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: (it.tam ?? 0.075) * H, lineHeight: 1.02, letterSpacing: "-0.015em", color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>
         {String(it.texto ?? "").split(" ").map((w, i) => <React.Fragment key={i}><span style={(it.clave ?? []).map(norm).includes(norm(w)) ? enAcento(it, T) : undefined}>{w}</span>{" "}</React.Fragment>)}
       </div>
