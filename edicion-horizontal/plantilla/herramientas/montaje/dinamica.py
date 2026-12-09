@@ -79,6 +79,11 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=()):
     for p in P:
         base = {"clip": p["clip"], "speed": p["speed"], "b": 0, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": CARA_Y}
         if p["k"] != "T" or id(p) in sin_escala:
+            # un V que CONTINÚA el plano anterior (mismo bruto, seguido en el bruto y en el montaje: el aire tras una frase) no es
+            # un plano nuevo: el anterior sigue. Antes saltaba a ×1,0 y reiniciaba la deriva = un bote de 12–15 f.
+            u = vid[-1] if vid else None
+            if p["k"] == "V" and u and not u["b"] and u["clip"] == p["clip"] and u["speed"] == p["speed"] == 1.0 and u["in"] + u["n"] == p["in"] and u["o"] + u["n"] == p["o"]:
+                u["n"] += p["n"]; continue
             vid.append({**base, "in": p["in"], "n": p["n"], "o": p["o"], "z0": 1.0, "z1": 1.0}); continue
         f0, f1 = p["o"], p["o"] + p["n"]
         ws = [w for w in W if f0 <= w["o0"] < f1 and w["clip"] == p["clip"]]
