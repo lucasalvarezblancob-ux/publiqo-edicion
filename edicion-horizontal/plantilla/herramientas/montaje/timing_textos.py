@@ -67,7 +67,7 @@ def _motion(it):
     lista = lambda k: [x if isinstance(x, str) else (x.get("txt") or x.get("titulo") or "") for x in it.get(k, [])]
     if t == "m_rotulo": pon(it.get("arriba")); pon(it.get("texto"), it.get("texto_en", 0))
     elif t == "m_capitulo": pon(it.get("titulo"), it.get("titulo_en", it.get("num_en", 0) + round(46 * FPS / 30)))
-    elif t == "m_cifra": pon(it.get("etiqueta") or it.get("arriba"))
+    elif t == "m_cifra": pon(it.get("etiqueta") or it.get("arriba"), it.get("etiqueta_en", 0) if it.get("etiqueta") else 0)
     elif t == "m_tecleo": pon(it.get("texto"), 0, it.get("empieza", 9) / FPS)
     elif t in ("m_slam", "m_sello", "m_cta", "m_titular"): pon(it.get("texto"))
     elif t == "m_comparacion": pon(" ".join(str((it.get(k) or {}).get("titulo", "")) for k in ("a", "b")))
