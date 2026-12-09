@@ -422,7 +422,7 @@ def caja_texto(it, f=None):
     # (un golpe GRANDE, con "alto", no usa la caja fija del creador: su tamaño es otro; banco de pruebas 2026-11-24)
     if cj and not (t == "golpe" and it.get("alto")): return [tuple(cj[it.get("lado", "der")] if isinstance(cj, dict) else cj)]
     if t in ("titulo", "mapa", "cartela_dia") or (t == "maquina" and it.get("fondo") != "ninguno"): return [(0.0, 0.0, 1.0, 1.0)]
-    if t in ("oscurecer", "destello"): return []
+    if t in ("oscurecer", "destello") or t.startswith("m_"): return []      # m_*: estilo motion, cada bloque se compone entero y se revisa con ver.py (motion.md § 8)
     if t == "marcador":          # Juego.tsx Marcador (MrBeast): bloque centrado a 2 % del lateral y 3 % de arriba/abajo
         fs = it.get("alto", 0.097); n = len(f"{it.get('prefijo', '')}{it.get('hasta', '')}{it.get('sufijo', '')}")
         ls = s("etiqueta").split("|") if it.get("etiqueta") else []

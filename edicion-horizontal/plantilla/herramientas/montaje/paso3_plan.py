@@ -35,12 +35,14 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
   Lo que suena es el CAMBIO (casilla, vida, X): {"snd": ["ping", 0.25], "snd_en": 40} en la pieza (snd_en = fotogramas
   desde su entrada; el mismo que su `marca` o `pierde_en`).
   VACIOS     vacío antes del golpe, sin voz ni música (≤ 4 s; estilos reto/vlog): [(ancla_del_golpe, segundos)] (paso6_musica.py)
+  BLOQUES, MOTION  estilo motion (estudio; motion_plan.py y base/refs/estudio/estilos/motion.md): bloques en que el gráfico
+            manda y el presentador se aparta (blur cut, tarjeta, pantalla partida, lavado a gris) y piezas de Motion.tsx
   PROPIOS   gráficos PROPIOS del creador (su mascota, su logo…): [(ancla, segundos, "tipo", {datos})]; los pinta
             estudio/src/personal/<creador>/ y se documentan en personal/<creador>/recursos.md
 Los cortes de escala los pone dinamica.py. Al final imprime el ritmo (mediana de plano, cortes/min) y los avisos."""
 import json, os, subprocess, sys
 import numpy as np, cv2
-from comun import ALTO as AH, ANCHO as AW, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, SINCRO, TRABAJO, Linea, ajuste, bruto, buscar, caja_texto, cruce, fuera, marca, texto_dicho
+from comun import ALTO as AH, ANCHO as AW, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, SINCRO, SLUG, TRABAJO, Linea, ajuste, bruto, buscar, caja_texto, cruce, fuera, marca, texto_dicho
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
 from dinamica import Caras, Z_FUERTE, encuadre, planos_de_voz
 
@@ -497,6 +499,9 @@ for a, d, *op in ELIMINADOS:      # sin x/y en el plan, la X va sobre la persona
                 o["pos"] = [[round(float(x), 4), round(float(y), 4)] for x, y in pp]
             except Exception as ex: print(f"AVISO: no se pudo seguir a la persona para la X en {f0 / FPS:.1f} s ({ex}); queda quieta")
     items.append({"t": "eliminado", "f0": f0, "f1": f0 + F(d), **o})
+# ---- estilo MOTION (motion_plan.py → Motion.tsx): BLOQUES y piezas MOTION, solo si plan.py los pide ----
+from motion_plan import items_motion, fuentes_base
+items += items_motion(plan, L, F, FPS, ajuste, _cara_en, ESTUDIO, IDIOMA)
 # ---- ningún texto se va antes de que se haya DICHO entero y se pueda leer (comun.texto_dicho) ----
 # Se alarga solo hasta medio segundo después de su última palabra (o hasta la pausa) y nunca menos que el tiempo de
 # leerlo; sin pisar el texto siguiente. Imprime lo que alarga: si un texto crece mucho, mira si el ancla está bien.
@@ -588,6 +593,14 @@ for it in items:
     else: rangos.append([it["f0"], it["f1"]])
 os.makedirs(os.path.dirname(CAPAS_JSON), exist_ok=True)
 json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CREADOR, "marca": marca(), "items": items, "rangos": rangos}, open(CAPAS_JSON, "w", encoding="utf-8"), ensure_ascii=False)
+# ---- deriva lenta del presentador (estilo motion: «la cámara nunca se para», +0,4–2,5 %/s; motion.md § 3) ----
+# Solo con CREEP en el estilo o en los ajustes del creador (la base no lo tiene). Va al final, con los planos ya partidos:
+# cada plano del presentador sin otro zoom animado se acerca CREEP por segundo desde su primer fotograma y vuelve en el corte.
+_creep = ajuste("CREEP", 0)
+if _creep:
+    for v in vid:
+        if not v.get("b") and not v.get("t") and not v.get("anim") and v["z0"] == v["z1"] and v["n"] > F(0.8):
+            v["anim"] = {"tipo": "rampa", "desde": 0, "hasta": v["n"], "vel": _creep}
 # ---- tramos de render: ~24 s o 12 planos, sin partir ningún gráfico ----
 tramos = []; cur = []
 libre = lambda fin: not any(r[0] < fin < r[1] for r in rangos)
@@ -596,6 +609,9 @@ for v in vid:
     if (fin - cur[0]["o"] >= F(24) or len(cur) >= 12) and libre(fin): tramos.append(cur); cur = []
 if cur: tramos.append(cur)
 json.dump({"total": L.total, "tramos": tramos, "rangos": rangos}, open(f"{TRABAJO}/video.json", "w"))
+if any(it["t"] == "m_base" for it in items):      # estilo motion: el presentador de cada bloque sale del montaje limpio de su tramo
+    fuentes_base(items, tramos, SLUG)
+    json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CREADOR, "marca": marca(), "items": items, "rangos": rangos}, open(CAPAS_JSON, "w", encoding="utf-8"), ensure_ascii=False)
 dur = np.array([v["n"] / FPS for v in vid]); zs = [v for v in vid if v["z0"] != 1 or v["z1"] != 1]
 print("planos de menos de 0,5 s:", [(v["o"], v["n"]) for v in vid if v["n"] < F(0.48)])
 print(f"{len(vid)} planos, media {dur.mean():.2f} s, mediana {np.median(dur):.2f} s, {100 * (dur < 1).mean():.0f} % < 1 s, máx {dur.max():.1f} s; {len(vid) / (L.total / FPS / 60):.1f} cortes/min")
