@@ -116,7 +116,9 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         if ant and ant["modo"] == "pantalla" and modo != "pantalla" and 0 <= ini - ant["f1"] < k("vuelve"): extra["enfoca"] = [ant["f1"] - ini, tr["blur_vuelve"]]
         # …y si aún se estaba asentando (×1,245 → 1), sigue asentándose dentro de su caja: sin esto, salto de escala al empezar el bloque
         if ant and ant.get("asi") and modo != "pantalla" and 0 < ini - ant["f1"] < ant["asi"]: extra["asienta"] = [ant["f1"] - ini, ant["asi"], tr["asienta_esc"]]
-        cara = cara_en(f0 + 2)
+        # PARCHE LOCAL (reset-dopamina, 2026-12-09): en «pantalla» el asentamiento ocurre sobre el plano de VUELTA (f0 + D), no sobre el
+        # que queda debajo del lienzo; con la cara del arranque el punto fijo caía fuera del pelo (título: 212 px a un lado y 100 px arriba)
+        cara = cara_en(f0 + D + 2) if modo == "pantalla" and o.get("asienta", True) else cara_en(f0 + 2)
         # la cara en el plano: centro (para centrarla en la tarjeta) y LÍNEA DEL PELO (punto fijo del asentamiento: 50 % / 16 % en CG;
         # centro de la cara − 0,61 × su ancho: con × 1 caía por encima de la cabeza, banco 2026-12-09)
         base = {"t": "m_base", "f0": ini, "f1": ini + fin, "kf": kf, "tema": tema, "ay": round(cara[1], 3) if cara else 0.38, "cx": round(cara[0], 3) if cara else 0.5,
@@ -206,6 +208,9 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
                 ws.append([int(round(L.palabras[i]["o0"])) - f0, limpia(L.palabras[i]["w"])])
             it["ws"] = ws
             if not it.get("sin_salida"): it["f1"] = max(it["f1"], int(round(L.palabras[i1]["o1"])) + F(0.5))
+            if not b:      # sobre el presentador: el alargue de lectura no puede meterla en el bloque siguiente (se quedaba sobre el lienzo)
+                sig = min((b_["ini"] for b_ in bloques if b_["ini"] > f0), default=None)
+                if sig is not None: it["f1"] = min(it["f1"], sig)
         if "en" in o:                # filas de lista, iconos, píldoras, nodos, barras: en su palabra; las listas 0,9 s antes
             # una lista que entra con el corte de su bloque: la primera fila llega ya subiendo (hasta 0,9 s antes del corte), como las demás antes de su palabra
             suelo = -F(0.9) if tipo == "lista" and it.get("sin_entrada") else 0

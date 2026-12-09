@@ -108,7 +108,7 @@ def tramo(i, enc, sin_capas=False):
             # montaje, y los tiempos del montaje (concat de planos, en µs) no caen exactos en n/FPS. Con el desfase justo
             # («:.3f»: 200/30 → 6,667 s) la capa llegaba un pelo DESPUÉS y salía entera 1 fotograma tarde, desde el principio o
             # desde un cambio de plano (medido en un corte del estilo motion: capa bien, tramo 1 fotograma después).
-            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+({a - T0}-0.3)/{FPS}/TB[g{k}];[b{k}][g{k}]overlay=enable='between(n,{a - T0},{b - T0 - 1})':eof_action=pass[b{k + 1}]"); n += 1; k += 1
+            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+({a - T0}-0.3)/{FPS}/TB[g{k}];[b{k}][g{k}]overlay=enable='between(n,{a - T0},{b - T0 - 1})':eof_action=repeat[b{k + 1}]"); n += 1; k += 1      # PARCHE LOCAL (reset-dopamina, 2026-12-09): con «pass» y la capa 0,3 f adelantada, el ÚLTIMO fotograma de cada capa se quedaba sin gráfico (framesync da la capa por acabada 1 tick después de su último fotograma); «repeat» lo mantiene y «enable» lo apaga al acabar el rango
         else: assert b <= T0 or a >= T1, f"gráfico {a}-{b} partido por el tramo {i}"
     # persona por ENCIMA de los gráficos (detras.py, DETRAS en plan.py): el recorte con alfa lleva el mismo zoom y encuadre
     # que su plano (filtro_zoom con el tiempo del plano) y se pone solo en sus fotogramas. Sin trabajo/detras, nada.
