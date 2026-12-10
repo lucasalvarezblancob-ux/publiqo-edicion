@@ -60,6 +60,9 @@ franja, los platos con su nombre de la carta, la mesa montada y los platos salie
 - 2026-12-10 — Cerrar una oferta con urgencia en voz («Reserva ya, que te quedas sin plan de Nochevieja»); el teléfono
   va en el cartel, no en voz. (Sushi He R3)
 - 2026-12-10 — No repetir lo obvio de un buffet: ni «pides lo que quieras de la carta», ni «te lo traen a la mesa», ni «repites lo que quieras». Por qué: «es obvio que te lo traen a la mesa, en todos los buffets de sushi va igual». (Sushi He R1, R2, R4, R5)
+- 2026-12-10 — La prueba, corta y en la misma frase que el re-gancho: «Un buffet libre de sushi que tiene un 4,6 en
+  Google y en cuanto entras, entiendes por qué». Basta la nota, sin el número de reseñas. (Sushi He R1)
+- 2026-12-10 — Lo que hay en la carta, con «tienen» («Y si te cansas del sushi, tienen ramen»), no la lista sola. (Sushi He R1)
 - 2026-12-10 — Cuerpo con datos y platos concretos al estilo foodie; el de marca genérico es «bastante pobre». (Sushi He R1, R2, R4, R5)
 
 ## Guiones aprobados
