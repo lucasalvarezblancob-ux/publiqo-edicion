@@ -98,3 +98,22 @@ Reserva ya, que te quedas sin plan de Nochevieja.
 Por qué funciona: pregunta de calendario como gancho (el «por qué ahora» lo pone la fecha) → promesa con cifra redonda
 («menos de 30 €») que abre la duda → el sitio en una frase con superlativo y zona → la comida en una lista rápida →
 el precio exacto como clímax con lo que incluye → urgencia. Ni una frase sin dato nuevo.
+
+### Sushi He Jovellanos · R1 «Si estás en Plaça Catalunya» (23 s, aprobado 2026-12-10)
+Formato: gancho y pregunta a cámara (en la plaza → corte en el mismo gesto a la puerta); en medio, voz en off sobre lo
+que hace la presentadora, un plano por cada cosa que se nombra; cartel final con la dirección.
+
+Si estás en Plaça Catalunya y no sabes dónde comer…
+…a tres minutos andando tienes Sushi He.
+Un buffet libre de sushi que tiene un 4,6 en Google…
+…y en cuanto entras, entiendes por qué.
+Sashimi de salmón y atún, ostras, nigiris… y unos rolls para chuparse los dedos.
+Y por tan solo [precio] euros.
+¿Y tú con quién te vendrías?
+
+Por qué funciona: el gancho de ubicación para a quien está cerca y se resuelve en la frase siguiente con una cifra
+concreta («a tres minutos andando») → la prueba (4,6 en Google) va pegada a un re-gancho («entiendes por qué») que se
+paga enseñando el local → la comida en una lista rápida con nombre y un remate que se puede enseñar literal (se chupa
+los dedos) → el precio solo, como clímax → pregunta sin repetir nombre ni ubicación. Nada obvio de buffet; 7 frases.
+Lo pasó de la versión de marca a esta en cuatro correcciones (ver «Correcciones»).
+
