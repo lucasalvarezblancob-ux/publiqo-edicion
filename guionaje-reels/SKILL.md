@@ -22,7 +22,8 @@ reels analizados y de las correcciones de su autor) y cada **creador** le añade
     cámara, b-roll).
   - `base/ideas.md`: cómo proponer ideas. `base/adaptar.md`: cómo analizar un reel ajeno y adaptarlo.
   - `base/entrega.md`: cómo se entrega y se guarda un guion. `base/preferencias.md`: reglas aprendidas (estándar).
-  - `base/nichos/<nicho>.md`: lo propio de un nicho (vocabulario, banco de coletillas, qué vende). Solo lo que no vale
+  - `base/nichos/<nicho>.md`: lo propio de un nicho (vocabulario, banco de coletillas, qué vende; en nichos de
+    negocios, también los guiones aprobados). Hay `fitness.md` y `restaurantes.md`. Solo lo que no vale
     para todos; lo general va en los archivos de arriba.
   - `base/referencias/`: reels analizados (`INDICE.md` + `fichas/<id>.json`), de cualquier nicho.
   - `plantilla-creador/`: la plantilla del contexto de un creador. `scripts/`: análisis de vídeos.
@@ -115,6 +116,11 @@ Cada vez que corrigen un guion ("esto no", "más corto", "yo no hablo así", "el
    - Formato: `- AAAA-MM-DD — <regla en imperativo>. Por qué: <lo que dijo>. (guion: <slug>)`
 3. Si contradice una regla anterior del mismo archivo, **sustitúyela** (no acumules contradicciones).
 4. Lo que aprueban a la primera ("este me gusta", "perfecto") también se apunta, como "lo que funciona".
+   **Guion dado por acabado** ("este está acabado", "se queda tal cual", "listo"): si el creador es un **negocio de un
+   nicho** (restaurante, clínica, tienda…), el guion va **literal** a `nichos/<nicho>.md` → «Guiones aprobados» con una
+   línea de por qué funciona, y sus correcciones que valen para cualquier negocio del nicho, a «Correcciones» de ese
+   archivo (si no existe, se crea con las referencias del nicho). Así el siguiente cliente de la categoría arranca con
+   lo que ya se dio por bueno. Lo propio de ese negocio (sus datos, su tono) sigue en su `preferencias.md`.
 5. En una decisión de gusto sin regla, ofrece 2 variantes cortas en vez de adivinar.
 
 ## 5. Publicar (solo modo autor)

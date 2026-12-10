@@ -1,0 +1,95 @@
+{
+ "id": "DgA4aUVIgaI",
+ "url": "https://www.instagram.com/reel/DgA4aUVIgaI/",
+ "plataforma": "instagram",
+ "creador": "@topfoodbcn",
+ "nicho": "restaurante (buffet de sushi)",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "likes": 1207,
+ "comentarios": 50,
+ "multiplicador": null,
+ "duracion_s": 31.51,
+ "planos": 28,
+ "s_por_plano": 1.13,
+ "palabras_s": 3.79,
+ "formato": "dos foodies comiendo a cámara, rótulo del gancho en caja blanca arriba, enseñan la carta-precio, 1 corte/s",
+ "idea": "El famoso buffet de sushi con 160 platos ahora con bebida ilimitada",
+ "gancho": {
+  "voz": "En ese famoso buffet libre de sushi con más de 160 platos distintos, ahora la bebida también es ilimitada",
+  "texto_pantalla": "El sushi sin límites DE SIEMPRE, ahora con bebidas ILIMITADAS",
+  "visual": "palillos con un nigiri flambeado hacia la lente",
+  "pull": "prueba",
+  "formula": "novedad sobre algo conocido + cifra"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:04.480",
+   "voz": "Y en ese famoso buffet libre de sushi con más de 160 platos distintos, ahora la bebida"
+  },
+  {
+   "t": "00:00:04.480 --> 00:00:07.760",
+   "voz": "también es ilimitada. Sí, sí, está en pleno centro de Barcelona y de aquí sales"
+  },
+  {
+   "t": "00:00:07.760 --> 00:00:12.580",
+   "voz": "a reventar. Sale desde 17,50 de lunes a viernes, medio día, y este buffet libre se llama"
+  },
+  {
+   "t": "00:00:12.580 --> 00:00:16.940",
+   "voz": "Tsukimi. Yo me vine con Eric y pedimos todo esto. Unos de aquí soba, pollito al curry,"
+  },
+  {
+   "t": "00:00:16.940 --> 00:00:21.000",
+   "voz": "pernera picantita y muchísimos rolls sin igiris, que es lo que más me gusta personalmente"
+  },
+  {
+   "t": "00:00:21.000 --> 00:00:24.720",
+   "voz": "de aquí. Tienen varios con queso crema en la cima, unas navajas, las salitas que para"
+  },
+  {
+   "t": "00:00:24.720 --> 00:00:28.960",
+   "voz": "Eric no pueden faltar, sashimi por aquí y muchas, muchas almejitas, incluso algo de"
+  },
+  {
+   "t": "00:00:28.960 --> 00:00:31.480",
+   "voz": "carne en esta plancha. ¿Con cuantas piezas puedes?"
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–5",
+   "funcion": "cifra (160 platos) + novedad (bebida ilimitada)"
+  },
+  {
+   "bloque": "dónde + precio",
+   "t": "5–13",
+   "funcion": "«en pleno centro», «sales a reventar», desde 17,50 señalando el cartel de precios, nombre en la fachada"
+  },
+  {
+   "bloque": "lo que pedimos",
+   "t": "13–29",
+   "funcion": "lista muy concreta y personal: yakisoba, pollito al curry, ternera picantita, rolls con queso crema, navajas, almejitas, carne a la plancha; «lo que más me gusta personalmente»"
+  },
+  {
+   "bloque": "cierre",
+   "t": "29–31",
+   "funcion": "pregunta-reto"
+  }
+ ],
+ "cierre": {
+  "remate": "incluso algo de carne en esta plancha",
+  "cta": "¿Con cuántas piezas puedes?",
+  "bucle": false
+ },
+ "caption": "Sushi SIN límites, ahora con bebidas ILIMITADAS 😱 y carne a la plancha. Este BUFFET LIBRE con más de 160 platos distintos se llama @tsukimibcn 🔥 y está en pleno centro de la ciudad ⬇️\n\n@tueric y yo le dimos a esas almejitas, a unos yakisoba 🥟, pedimos varios rolls de sushi y nigiris 🍣 que estos les quedan bien ricos. Sobre todo el flambeado. Puedes pedir todo tantas veces como quieras 💥. \n\nAhhh! Y el día de tu cumpleaños si vas con 3 personas a comer, el buffet a ti te sale GRATIS! 🎂🥳 (Promo no acumulable con la oferta de bebidas ilimitadas).\n\nPor si te apetece:\n📍 C/ Mallorca, 191, Barcelona\n💰 17,50€ mediodía de lunes a viernes, las noches de lunes a jueves 23,50€ y viernes noche, findes y festivos sale a 24,95€\n\n¡Que aproveche!\n\npubIi\n\n👏🏻 👏🏻 \n\n#sushilovers #buffet #buffetlibre #barcelona #sogood",
+ "plantilla": "El famoso [cat.] con [cifra] → novedad → en pleno [zona], sales a reventar → desde [precio] (cartel) → se llama [nombre] → yo pedí todo esto: [6–8 platos concretos] → lo que más me gusta → ¿con cuántas puedes?",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}

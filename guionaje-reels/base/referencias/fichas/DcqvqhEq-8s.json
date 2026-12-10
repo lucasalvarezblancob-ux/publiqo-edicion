@@ -1,0 +1,121 @@
+{
+ "id": "DcqvqhEq-8s",
+ "url": "https://www.instagram.com/reel/DcqvqhEq-8s/",
+ "plataforma": "instagram",
+ "creador": "@santitravel21",
+ "nicho": "restaurante (buffet de sushi)",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "likes": 341,
+ "comentarios": 9,
+ "multiplicador": null,
+ "duracion_s": 24.67,
+ "planos": 24,
+ "s_por_plano": 1.03,
+ "palabras_s": 4.28,
+ "formato": "foodie con micro de mano, rótulo palabra a palabra centrado, transiciones con zoom",
+ "idea": "Uno de los bufés más famosos de Barcelona",
+ "gancho": {
+  "voz": "Este es uno de los bufés más famosos de todo Barcelona",
+  "texto_pantalla": "palabra a palabra",
+  "visual": "escalera/estructura del local espectacular",
+  "pull": "prueba",
+  "formula": "«uno de los más famosos de [ciudad]»"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:02.280",
+   "voz": "Este es uno de los bufets más famosos de todo Barcelona."
+  },
+  {
+   "t": "00:00:02.280 --> 00:00:03.780",
+   "voz": "Puedes pedir los platos que tú quieras."
+  },
+  {
+   "t": "00:00:03.780 --> 00:00:06.800",
+   "voz": "Tienen sushi, carnes, almón, ramen y muchos platos más."
+  },
+  {
+   "t": "00:00:06.800 --> 00:00:08.680",
+   "voz": "En total son más de 150 opciones."
+  },
+  {
+   "t": "00:00:08.680 --> 00:00:10.680",
+   "voz": "Estética de lugar es completamente increíble."
+  },
+  {
+   "t": "00:00:10.680 --> 00:00:12.080",
+   "voz": "Inspirada en la cultura asiática."
+  },
+  {
+   "t": "00:00:12.080 --> 00:00:14.680",
+   "voz": "Te recomiendo reservar porque es muy popular y vive demasiado lleno."
+  },
+  {
+   "t": "00:00:14.680 --> 00:00:16.240",
+   "voz": "Puedes pirito los platos a través de la tabla."
+  },
+  {
+   "t": "00:00:16.240 --> 00:00:17.240",
+   "voz": "Te los van llevando en un carrito."
+  },
+  {
+   "t": "00:00:17.240 --> 00:00:19.740",
+   "voz": "Y los precios van desde los 16 euros con 95."
+  },
+  {
+   "t": "00:00:19.740 --> 00:00:22.940",
+   "voz": "Este es el bufet libre Javi, es publicado en Zamboy a 30 minutos de la ciudad."
+  },
+  {
+   "t": "00:00:22.940 --> 00:00:24.640",
+   "voz": "No olvides seguirme para los mejores planes."
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–2",
+   "funcion": "fama"
+  },
+  {
+   "bloque": "qué es",
+   "t": "2–9",
+   "funcion": "pides lo que quieras + lista + «más de 150 opciones» (cifra)"
+  },
+  {
+   "bloque": "local",
+   "t": "9–12",
+   "funcion": "estética «completamente increíble»"
+  },
+  {
+   "bloque": "prueba social",
+   "t": "12–15",
+   "funcion": "«te recomiendo reservar, siempre está lleno»"
+  },
+  {
+   "bloque": "cómo funciona + precio",
+   "t": "15–20",
+   "funcion": "tablet, carrito, desde 16,95"
+  },
+  {
+   "bloque": "cierre",
+   "t": "20–25",
+   "funcion": "nombre y dónde + sígueme"
+  }
+ ],
+ "cierre": {
+  "remate": "K10 en Sant Boi",
+  "cta": "No olvides seguirme para los mejores planes",
+  "bucle": false
+ },
+ "caption": "El bufet más famoso de Barcelona 🤫🔥\n\n#bufet #sushi #bufetlibre #comidabarcelona\n#restaurantesbarcelona",
+ "plantilla": "Uno de los [cat.] más famosos de [ciudad] → qué hay + nº de opciones → el local → reserva, que se llena → cómo se pide + desde [precio] → [nombre] → sígueme",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}

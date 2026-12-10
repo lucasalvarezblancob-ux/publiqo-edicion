@@ -126,6 +126,18 @@ siempre es de **ubicación** (un sitio conocido, una ruta o «ya está en»).
 | `Dfaz3UkNVZf` | @hankookbbq.es | ruta andando + cerrados a 1 corte/s | ¿Sabías que si te encuentras aquí y tiras todo recto…? | 97 | 1 |
 | `Dcqg6TVNr46` | @hankookbbq.es | apertura + mapa animado | Hankook ya está en Valencia | 139 | 6 |
 
+Tanda 2 (mismo día): 5 reels de **foodies** de buffets de sushi que pasó Lucas como el nivel a seguir en el cuerpo. No
+habla el restaurante: habla alguien que lo prueba, en primera persona y comiendo a cámara. Patrones en
+`nichos/restaurantes.md`.
+
+| Ficha | Creador | Formato | Gancho | Likes | Coment. |
+|---|---|---|---|---|---|
+| `Dd8536uuQRS` | @foodbrosbcn | foodie comiendo + visita (karaoke) | Acaba de abrir y es probablemente el mejor bufé de sushi de Badalona | 2.928 | 46 |
+| `DgA4aUVIgaI` | @topfoodbcn | dos foodies + «yo pedí todo esto» | Ese famoso buffet libre de sushi con más de 160 platos… ahora la bebida también es ilimitada | 1.207 | 50 |
+| `DZdRRYGx-Fj` | @barcelona_con_alba | foodie + cola en la calle | El buffet de sushi con mejor calidad-precio de todo Barcelona | 1.182 | 35 |
+| `DcqvqhEq-8s` | @santitravel21 | foodie con micro, palabra a palabra | Este es uno de los bufés más famosos de todo Barcelona | 341 | 9 |
+| `DBBJC9vKSBl` | @elviajedeivan | foodie, rótulos grandes, robot | Hoy te traigo el nuevo buffet de sushi ilimitado más barato y viral | 3 (oculto) | 181 |
+
 ## Patrones entre nichos
 
 **Tanda 2026-12-01 (cómo hacer virales, 52 reels)** — lo que dicen casi todos y lo que hacen los que más funcionan:

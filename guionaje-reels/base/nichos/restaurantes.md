@@ -1,0 +1,80 @@
+# Nicho: restaurantes y buffets (sushi, asiático, buffet libre)
+
+> Estándar de `guionaje-reels`. Solo lo propio de reels **para un restaurante** (cliente de la agencia o foodie); lo
+> general está en `estructura.md`, `principios.md` y `ganchos.md`. Referencias: `referencias/INDICE.md` → Restaurantes.
+> **Este archivo aprende de lo que Lucas da por bueno**: los guiones que da por acabados van literales a «Guiones
+> aprobados» con lo que los hace funcionar, y sus correcciones que valen para cualquier restaurante, a «Correcciones».
+> Es lo primero que se lee para el siguiente cliente del nicho.
+
+## Dos formas de hacerlo
+
+| | **Marca** (Hankook: `Dgcd_XcT7k_`, `Dfaz3UkNVZf`, `Dcqg6TVNr46`) | **Foodie** (`Dd8536uuQRS`, `DgA4aUVIgaI`, `DZdRRYGx-Fj`, `DcqvqhEq-8s`, `DBBJC9vKSBl`) |
+|---|---|---|
+| Quién habla | un empleado con delantal, informativo | alguien que lo prueba, en primera persona («mirad», «lo que más me gusta») |
+| Likes | 76–139 | 341–2.928 |
+| Duración y ritmo | 16–24 s, corte cada 0,9–1,9 s | 25–36 s, corte cada ~1 s, 2,5–4 pal/s |
+| Cuerpo | genérico («gran variedad de platos») | **concreto**: platos con nombre, una cifra, una prueba, lo raro del sitio |
+| Lo que se queda | el formato de presentación y la ubicación | el cuerpo |
+
+Lucas (2026-12-10): los cuerpos al estilo marca son «bastante pobres». **El gancho y la ubicación pueden ser de marca,
+pero el cuerpo se escribe como foodie**: el presentador de la agencia habla como quien lo prueba (primera persona, come
+a cámara, reacciona), aunque el reel salga en la cuenta del restaurante.
+
+## Estructura del cuerpo (foodie, 25–35 s)
+
+| # | Bloque | Qué hace | Ejemplos |
+|---|---|---|---|
+| 1 | **Gancho** (0–3 s) | Superlativo o fama + categoría + zona, con la mesa llena o un plato a cámara | «El buffet de sushi con mejor calidad-precio de todo Barcelona» · «Acaba de abrir y es probablemente el mejor bufé de sushi de Badalona» · «Uno de los bufés más famosos de todo Barcelona» · «Si estás en [sitio conocido] y no sabes dónde comer…» |
+| 2 | **Prueba social** (1 frase) | Por qué creérselo, enseñado | la cola en la calle («mirad la cola… seguro que es por algo»), «siempre está lleno», reseñas de Google, «te recomiendo reservar» |
+| 3 | **Lo distinto del sitio** (1–3 cosas) | Lo que no tiene otro buffet, enseñado en plano | «la decoración parece una nave espacial», salas privadas con karaoke, lagos y mesas sobre el agua, robot que trae los platos, «más de 150 opciones» |
+| 4 | **La comida, concreta** | 5–8 platos **con nombre**, algo que no habrás probado, comiendo a cámara | «yakisoba, pollito al curry, ternera picantita, rolls con queso crema en la cima, navajas, almejitas» · «nigiris de pato, huevo de codorniz con trufa» · «mirad la calidad del pescado» |
+| 5 | **«Pero lo mejor…»** | El precio como clímax, con «solo» / «por tan solo» | «Pero lo mejor es que solo cuesta desde 16,95» · «lo mejor es que comes todo lo que quieras por tan solo 15,90» |
+| 6 | **Cierre** | Nombre + referencia de ubicación que todo el mundo conoce + pregunta | «Restaurante Kioto, muy cerca de Sagrada Familia. ¿Y vosotros con quién os vais a venir?» · «¿Con cuántas piezas puedes?» · «no te vayas sin probar sus mochis» |
+
+- **No digas lo obvio**: en un buffet libre ya se sabe que pides lo que quieras. Lo que no se sabe (te lo traen a la
+  mesa, cuántos platos hay, el precio, lo raro del sitio) es lo que va en voz.
+- **Algo nuevo en cada frase**: si una frase no añade un dato, un plato con nombre o una prueba, fuera.
+- **La lista de platos se dice rápida y con nombre propio**, un plano por plato; «gran variedad de platos» no vale.
+- **El precio es el clímax**, no la apertura (salvo como rótulo del gancho, `DZdRRYGx-Fj`). Si el cliente no lo da,
+  `[confirmar: precio]`: sin precio el cuerpo pierde su remate.
+- **CTA de pregunta** («¿con quién vienes?», «¿a quién te traes?») en vez de «sígueme»: pide etiquetar y enviar, que es
+  lo que mueve a un restaurante.
+- **Una oferta por reel** (Nochevieja sin Nochebuena dentro).
+
+## Planos que nunca faltan
+Mesa llena desde arriba · el presentador levantando un plato o los palillos hacia la lente · mordisco con reacción ·
+un plano por plato que se nombra · lo raro del local en movimiento · fachada con el nombre · prueba social (cola, comedor
+lleno, ficha de Google) · cartel o carta de precios señalada con el dedo.
+
+## Lo que pide el cliente casi siempre
+No grabar la cocina ni mesas sucias, caras de clientes nunca en primer plano. Pedir antes del rodaje: precio de cada
+franja, los platos con su nombre de la carta, la mesa montada y los platos saliendo de uno en uno, y el logo.
+
+## Correcciones de Lucas (valen para cualquier restaurante)
+- 2026-12-10 — Precio con «por tan solo» y lo que incluye **en la misma frase**, sin frase aparte de extras. (Sushi He R3)
+- 2026-12-10 — Presentar el sitio con superlativo + zona + nombre al final: «El mejor buffet libre de sushi cerca de
+  Plaça Catalunya: Sushi He». (Sushi He R3)
+- 2026-12-10 — La comida en boca del presentador («Tienen sushi, sashimi, rolls, ramen… y todo sin límite»), no
+  como descripción neutra. (Sushi He R3)
+- 2026-12-10 — Cerrar una oferta con urgencia en voz («Reserva ya, que te quedas sin plan de Nochevieja»); el teléfono
+  va en el cartel, no en voz. (Sushi He R3)
+- 2026-12-10 — No repetir lo obvio de un buffet («pides lo que quieras de la carta»). Por qué: «es redundante». (Sushi He R1)
+- 2026-12-10 — Cuerpo con datos y platos concretos al estilo foodie; el de marca genérico es «bastante pobre». (Sushi He R1, R2, R4, R5)
+
+## Guiones aprobados
+> Literales, tal como Lucas los dio por acabados. Son el modelo para el siguiente cliente del nicho: se copia la
+> estructura y el mecanismo, no las frases.
+
+### Sushi He Jovellanos · R3 «Nochevieja por 29,95 €» (25 s, aprobado 2026-12-10)
+Formato: presentador/a a cámara + atrezo (gorro de cotillón, uvas, brindis) + cerrados de comida + cartel con teléfono.
+
+¿Todavía no sabes dónde cenar en Nochevieja?
+Te dejo un plan por menos de 30 euros.
+El mejor buffet libre de sushi cerca de Plaça Catalunya: Sushi He.
+Tienen sushi, sashimi, rolls, ramen… y todo sin límite.
+Y por tan solo 29,95 euros por persona, incluyendo las 12 uvas y una copa de champán para que brindes al acabar el año.
+Reserva ya, que te quedas sin plan de Nochevieja.
+
+Por qué funciona: pregunta de calendario como gancho (el «por qué ahora» lo pone la fecha) → promesa con cifra redonda
+(«menos de 30 €») que abre la duda → el sitio en una frase con superlativo y zona → la comida en una lista rápida →
+el precio exacto como clímax con lo que incluye → urgencia. Ni una frase sin dato nuevo.

@@ -1,0 +1,83 @@
+{
+ "id": "Dd8536uuQRS",
+ "url": "https://www.instagram.com/reel/Dd8536uuQRS/",
+ "plataforma": "instagram",
+ "creador": "@foodbrosbcn",
+ "nicho": "restaurante (buffet de sushi)",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "likes": 2928,
+ "comentarios": 46,
+ "multiplicador": null,
+ "duracion_s": 35.85,
+ "planos": 40,
+ "s_por_plano": 0.9,
+ "palabras_s": 2.55,
+ "formato": "foodie comiendo a cámara (mordiscos, palillos hacia la lente), visita al local, karaoke; rótulos con palabra clave en amarillo",
+ "idea": "Acaba de abrir y es probablemente el mejor buffet de sushi de Badalona",
+ "gancho": {
+  "voz": "Acaba de abrir y es probablemente el mejor bufé de sushi de Badalona",
+  "texto_pantalla": "El mejor buffet libre de sushi de Badalona",
+  "visual": "él en la mesa llena levantando un plato hacia cámara; tirón de queso",
+  "pull": "prueba",
+  "formula": "novedad + «probablemente el mejor» + ciudad"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:03.060",
+   "voz": "Acaba de abrir y es probablemente el mejor bufe de sushi de Badalona."
+  },
+  {
+   "t": "00:00:03.060 --> 00:00:07.240",
+   "voz": "Decoración parece la de una nave espacial, en la mayor variedad de nigiris que hemos visto nunca en un bufe."
+  },
+  {
+   "t": "00:00:07.240 --> 00:00:10.320",
+   "voz": "Y hasta tienen salas privadas donde puedes hacer karaoke con tus amigos."
+  },
+  {
+   "t": "00:00:10.320 --> 00:00:28.120",
+   "voz": "Mejor nos dedicamos a comer brochetas, dimsums, platos calientes, lo que más nos sorprendió fue la variedad de nigiris que tenía."
+  },
+  {
+   "t": "00:00:28.120 --> 00:00:35.740",
+   "voz": "Puedes hacer karaoke mientras escenas ya es la guina del pastel, el restaurante se llama Kioca Badalona y están en el carrera al Progres 316."
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–3",
+   "funcion": "novedad + superlativo matizado («probablemente»)"
+  },
+  {
+   "bloque": "lo distinto ×3",
+   "t": "3–10",
+   "funcion": "decoración «parece una nave espacial», la mayor variedad de nigiris, salas privadas con karaoke (lo enseña)"
+  },
+  {
+   "bloque": "comida",
+   "t": "10–28",
+   "funcion": "«mejor nos dedicamos a comer»: brochetas, dim sums, calientes; lo que más sorprendió (nigiris de pato, codorniz con trufa), «mirad la calidad del pescado»"
+  },
+  {
+   "bloque": "cierre",
+   "t": "28–36",
+   "funcion": "karaoke «la guinda del pastel» + nombre y dirección + ¿con quién vas a venir?"
+  }
+ ],
+ "cierre": {
+  "remate": "el karaoke mientras cenas es la guinda del pastel",
+  "cta": "Y tú, ¿ya sabes con quién vas a venir?",
+  "bucle": false
+ },
+ "caption": "¿El mejor buffet libre de sushi de Badalona? Para nosotros, sí. 🍣🤯\n\n@kyoka_badalona acaba de abrir con una carta enorme: nigiris de pato, trufa con huevo de codorniz, dim sums, brochetas, platos calientes y muchísimo más. Y encima el local parece una nave espacial y tiene hasta salas privadas con karaoke. 🚀🎤\n\n💰 L-V mediodía: 17,50€\n🌙 Noches, findes y festivos: 23,95€\n📍 Carrer del Progrés, 316 — Badalona\n\n#fyp #parati #sushi #badalonafood",
+ "plantilla": "Acaba de abrir y es probablemente el mejor [cat.] de [ciudad] → 3 cosas que lo hacen distinto (local, variedad, extra) → comiendo: lo que más me sorprendió + «mirad la calidad» → la guinda → [nombre, dirección] → ¿con quién vienes?",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "id": "DBBJC9vKSBl",
+ "url": "https://www.instagram.com/reel/DBBJC9vKSBl/",
+ "plataforma": "instagram",
+ "creador": "@elviajedeivan",
+ "nicho": "restaurante (buffet de sushi)",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "likes": 3,
+ "comentarios": 181,
+ "multiplicador": null,
+ "duracion_s": 33.43,
+ "planos": 34,
+ "s_por_plano": 0.98,
+ "palabras_s": 3.98,
+ "formato": "foodie a cámara, mucho rótulo grande amarillo/blanco, reacciones exageradas, 1 corte/s",
+ "idea": "Nuevo buffet de sushi ilimitado, barato y viral (local espectacular + robot)",
+ "gancho": {
+  "voz": "Hoy te traigo el nuevo buffet de sushi ilimitado más barato y viral",
+  "texto_pantalla": "✨NUEVO BUFFET SUSHI ILIMITADO MÁS BARATO Y VIRAL✨",
+  "visual": "plano general del local con lagos y piedras",
+  "pull": "prueba",
+  "formula": "«hoy te traigo» + novedad + 3 adjetivos"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:03.720",
+   "voz": "Hoy te traigo el nuevo buffet de sushi, limitado, más barato y viral."
+  },
+  {
+   "t": "00:00:03.720 --> 00:00:05.680",
+   "voz": "Diles que no lo digo, yo flipad como se llena."
+  },
+  {
+   "t": "00:00:05.680 --> 00:00:08.720",
+   "voz": "Aquí podrás encontrar grandes espacios y lagos por donde camina."
+  },
+  {
+   "t": "00:00:08.720 --> 00:00:12.480",
+   "voz": "También mesas sobre agua donde podrás comer y zonas llenas de vegetación."
+  },
+  {
+   "t": "00:00:12.480 --> 00:00:16.280",
+   "voz": "Sí, sí, es que lo mejor es que puedes comer todo lo que quieras por tan solo 15,90."
+  },
+  {
+   "t": "00:00:16.280 --> 00:00:19.440",
+   "voz": "De más lo pedirás cómodamente, es una tablet y te lo traerá un gatito robón."
+  },
+  {
+   "t": "00:00:19.440 --> 00:00:21.640",
+   "voz": "Y el resto será disfrutar de todo su sushi."
+  },
+  {
+   "t": "00:00:21.640 --> 00:00:24.120",
+   "voz": "También de su gran variedad de platos que te sorprenderán."
+  },
+  {
+   "t": "00:00:24.120 --> 00:00:26.080",
+   "voz": "Y ya te adelanto, que son otro nivel."
+  },
+  {
+   "t": "00:00:26.080 --> 00:00:29.400",
+   "voz": "Todos sí más se encontrarás en el restaurante Amo Sushi en Tarragona."
+  },
+  {
+   "t": "00:00:29.400 --> 00:00:33.240",
+   "voz": "¡No te vayas aquí sin probar sus mochis y tu walking! ¡Te vas a traer!"
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–4",
+   "funcion": "novedad + barato + viral"
+  },
+  {
+   "bloque": "prueba social",
+   "t": "4–6",
+   "funcion": "«siempre está lleno» con comedor lleno"
+  },
+  {
+   "bloque": "lo raro del local",
+   "t": "6–12",
+   "funcion": "lagos, mesas sobre agua, vegetación: el sitio como espectáculo"
+  },
+  {
+   "bloque": "clímax de precio",
+   "t": "12–16",
+   "funcion": "«lo mejor es que comes todo lo que quieras por tan solo 15,90»"
+  },
+  {
+   "bloque": "cómo funciona",
+   "t": "16–19",
+   "funcion": "tablet + robot que lo trae"
+  },
+  {
+   "bloque": "comida",
+   "t": "19–26",
+   "funcion": "sushi, variedad, «otro nivel»"
+  },
+  {
+   "bloque": "cierre",
+   "t": "26–33",
+   "funcion": "nombre y dirección + plato que no te puedes perder (mochis) + «¿a quién te vas a traer?»"
+  }
+ ],
+ "cierre": {
+  "remate": "no te vayas sin probar sus mochis",
+  "cta": "¿A quién te vas a traer? (caption: envíaselo a esa persona)",
+  "bucle": false
+ },
+ "caption": "✨NUEVO BUFFET SUSHI ILIMITADO MÁS BARATO Y VIRAL✨\n\n😱 Siempre está LLENO\n\n💦 Grandes espacios y LAGOS PARA CAMINAR \n\n🍽️ Mesas sobre agua DÓNDE COMER\n\n🌿 Zonas llenas de VEGETACIÓN\n\n💸 Come todo ilimitado POR SOLO 15,90€\n\n📲 Pídelo todo desde UNA TABLET\n\n🤖 Te lo trae un GATITO ROBOT\n\n🍱 Disfruta de su sushi y de SU VARIEDAD DE PLATOS\n\n📍 Amo Sushi Tarragona Carrer Josep Maria Folch I  Torres, 6, 43006 Tarragona\n\n🔝 GUÁRDATE ESTE PLANAZO \n\n🤗 ¿Y tú, a quién te vas a traer?\n\n📲 ENVÍASELO A ESA PERSONA!\n\n#sushi #sushitarragona #sushibarato #buffetdesushi #comerbaratobarcelona #buffetdesushibarcelona #restaurantejaponesbarcelona #quecomerenbarcelona #nigiri #elviajedeivan #planenbarcelona #sushibarato #foodies #elviajedeivan #amosushi #sushiviralbarcelona #tarragona",
+ "plantilla": "Hoy te traigo [novedad] → siempre está lleno → [lo raro del local ×3] → lo mejor: todo lo que quieras por tan solo [precio] → cómo se pide → comida → [nombre, sitio] → no te vayas sin probar [plato] → ¿a quién te traes?",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}

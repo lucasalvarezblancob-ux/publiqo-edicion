@@ -1,0 +1,84 @@
+{
+ "id": "DZdRRYGx-Fj",
+ "url": "https://www.instagram.com/reel/DZdRRYGx-Fj/",
+ "plataforma": "instagram",
+ "creador": "@barcelona_con_alba",
+ "nicho": "restaurante (buffet de sushi)",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "likes": 1182,
+ "comentarios": 35,
+ "multiplicador": null,
+ "duracion_s": 26.37,
+ "planos": 21,
+ "s_por_plano": 1.26,
+ "palabras_s": 2.89,
+ "formato": "foodie a cámara en la mesa + cerrados de comida; rótulo del gancho en caja blanca arriba",
+ "idea": "El buffet de sushi con mejor calidad-precio de Barcelona",
+ "gancho": {
+  "voz": "El buffet de sushi con mejor calidad-precio de todo Barcelona",
+  "texto_pantalla": "El buffet de sushi con mejor CALIDAD-PRECIO de Barcelona + «Desde 16,95 €»",
+  "visual": "ella enseña a cámara una bandeja larga de sushi sobre la mesa llena",
+  "pull": "prueba",
+  "formula": "superlativo + ciudad + precio en pantalla"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:06.000",
+   "voz": "El buffet de sushi con mejor calidad-precio de todo Barcelona y mirad la cola que había para entrar."
+  },
+  {
+   "t": "00:00:06.000 --> 00:00:17.000",
+   "voz": "O sea, seguro que es por algo. Tienen muchísima variedad de platos, desde ramen, marisco, wok, carne, tartar y opciones muy originales de sushi que seguro que no habías probado antes."
+  },
+  {
+   "t": "00:00:17.000 --> 00:00:21.000",
+   "voz": "Pero lo mejor es que solo cuesta desde 16,95."
+  },
+  {
+   "t": "00:00:21.000 --> 00:00:26.000",
+   "voz": "Estamos en Restaurante Kyoto, muy cerca de Sagrada Familia. ¿Y vosotros? ¿Con qué os vais a venir?"
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–3",
+   "funcion": "superlativo concreto (calidad-precio) con el precio ya en pantalla"
+  },
+  {
+   "bloque": "prueba social",
+   "t": "3–8",
+   "funcion": "plano de la cola en la calle: «mirad la cola… seguro que es por algo»"
+  },
+  {
+   "bloque": "variedad",
+   "t": "8–17",
+   "funcion": "lista concreta (ramen, marisco, wok, carne, tartar) + «opciones de sushi que seguro que no habías probado»; ella probando"
+  },
+  {
+   "bloque": "clímax",
+   "t": "17–21",
+   "funcion": "«pero lo mejor es que solo cuesta desde 16,95»"
+  },
+  {
+   "bloque": "cierre",
+   "t": "21–26",
+   "funcion": "nombre + referencia conocida (cerca de Sagrada Familia) + pregunta"
+  }
+ ],
+ "cierre": {
+  "remate": "Restaurante Kioto, muy cerca de Sagrada Familia",
+  "cta": "¿Y vosotros con quién os vais a venir?",
+  "bucle": false
+ },
+ "caption": "🍣👀 El buffet de sushi con mejor CALIDAD-PRECIO de Barcelona y ahora entiendo por qué siempre hay cola para entrar… \n\n➡️ Tienen una barbaridad de opciones: sushi, ramen, marisco, wok, carnes, tartar y algunas combinaciones súper originales que no había probado antes 😍\n\n💸 Y lo mejor es el precio: ▫️Buffet desde 16,95€ de lunes a viernes al mediodía. ▫️Noches desde 22,95€. ▫️Fines de semana y festivos 23,95€.\n\n📍Restaurante Kioto. Carrer de la Indústria, 79, Gràcia, 08025 Barcelona. (A un paso de la Sagrada Familia)\n\n📍 Kioto Sushi | Sants Estació . Av. de Josep Tarradellas, 20, Eixample, 08029 Barcelona\n\n#buffetbarcelona #sushibarcelona #buffetsushi #comidabarcelona #restaurantebarcelona",
+ "plantilla": "El buffet de [cat.] con mejor [atributo] de [ciudad] → prueba social (cola, lleno) «seguro que es por algo» → variedad con 5 platos concretos + algo que no has probado → pero lo mejor es el precio → [nombre], cerca de [sitio conocido] → ¿con quién vendrías?",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}
