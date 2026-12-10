@@ -1,0 +1,79 @@
+{
+ "id": "DgDnL97RIZW",
+ "url": "https://www.instagram.com/reel/DgDnL97RIZW/",
+ "plataforma": "instagram",
+ "creador": "@barcelona_con_alba",
+ "nicho": "restaurante (buffet 3 en 1: sushi, chino, BBQ coreana)",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "likes": 1481,
+ "comentarios": 20,
+ "multiplicador": null,
+ "duracion_s": 26.68,
+ "planos": 25,
+ "s_por_plano": 1.07,
+ "palabras_s": 3.53,
+ "formato": "foodie en voz en off sobre lo que hace ella (servir, cocinar, tirarse una cerveza); a cámara solo el gancho y una mirada; un corte por segundo exacto, cada cosa nombrada con su plano; rótulo del gancho en caja blanca arriba todo el vídeo",
+ "idea": "El buffet viral 3 en 1 de Barcelona por 18 € con bebidas y postres incluidos",
+ "gancho": {
+  "voz": "El bufet viral, tres en uno de Barcelona por sólo 18 euros, con bebidas y postres incluidos: sushi, comida china y barbacoa coreana, todo ilimitado",
+  "texto_pantalla": "Buffet VIRAL 3 en 1 de Barcelona por SOLO 18€ + «Bebidas y postres GRATIS‼️»",
+  "visual": "ella sirviéndose en la barra de sushi → gambas y ternera crudas → la parrilla",
+  "pull": "prueba",
+  "formula": "la oferta entera en una frase: adjetivo + categoría + ciudad + «por solo» precio + lo incluido + lista"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:08.320",
+   "voz": "El bufet viral, tres en uno de Barcelona por sólo 18 euros, con bebidas y postres incluidos, sushi, comida china y barbacoa coreana, todo ilimitado."
+  },
+  {
+   "t": "00:00:08.320 --> 00:00:15.340",
+   "voz": "Y ojo a la variedad, porque puedes pedir deses asimis, hasta carne y marisco, bofiletes de ternera y gambas para cocinar directamente en la parrilla de tu mesa."
+  },
+  {
+   "t": "00:00:15.340 --> 00:00:20.820",
+   "voz": "Pero lo mejor es que tienes refrescos ilimitados, hasta 3 cervezas por persona y todos los postres que quieras."
+  },
+  {
+   "t": "00:00:20.820 --> 00:00:26.560",
+   "voz": "El restaurante es enorme a sólo 5 minutos de Plaza Cataluña. Estamos en Xiaohuangku, y tú con quien vas a venir."
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho = oferta entera",
+   "t": "0–8",
+   "funcion": "precio y lo incluido ya en el gancho; cada palabra con su plano (bebidas → máquina, postres → vitrina, sushi → bandeja, «todo ilimitado» → ella a cámara con el plato)"
+  },
+  {
+   "bloque": "«Y ojo a la variedad, porque…»",
+   "t": "8–15",
+   "funcion": "re-gancho con conector; «desde sashimi hasta carne y marisco»; lo que se cocina en tu mesa"
+  },
+  {
+   "bloque": "«Pero lo mejor es que…»",
+   "t": "15–21",
+   "funcion": "clímax con los extras (refrescos ilimitados, 3 cervezas, postres)"
+  },
+  {
+   "bloque": "cierre",
+   "t": "21–27",
+   "funcion": "tamaño + «a solo 5 minutos de Plaza Cataluña» + nombre + ¿con quién vas a venir?; último plano: su dedo sobre el cartel de precios"
+  }
+ ],
+ "cierre": {
+  "remate": "El restaurante es enorme, a solo 5 minutos de Plaza Cataluña. Estamos en Xiao Juan Cun",
+  "cta": "¿Y tú con quién vas a venir?",
+  "bucle": false
+ },
+ "caption": "🔥 El buffet viral de Barcelona 3 en 1 con bebidas y postres incluidos por solo 18 €.\n\n🍣 Sushi, BBQ coreana y comida china, ¡todo lo que quieras! Y además, puedes cocinar carne de ternera, gambas y marisco en la parrilla de tu propia mesa. 🤤\n\n🍽️ Estos son sus precios:\n\n🥩 BBQ + WOK + SUSHI:\n☀️ Lunes a viernes (mediodía): 18,95 €\n🌙 Lunes a jueves (noche): 23,95 €\n🎉 Fines de semana y festivos: 25,95 €\n\n🍜 WOK + SUSHI\n☀️ Lunes a viernes (mediodía): 15,95 € (bebida incluida).\n\n🍰 Todos los menús incluyen postres y bebidas. \n🍺🍷También cerveza y vino tinto (máximo 3 vasos por persona).\n\n👧 Menú infantil:\n✨ Menores de 3 años: GRATIS.\n✨ Niños de menos de 1,30 m: 10,95 €.\n\n➡️ Puedes llevarte un táper con lo que te sobre por solo 3€\n\n📍 XIAO JUAN CUN, Carrer de la Diputació, 221, Eixample, 08011 Barcelona\n\n.\n#buffetlivre #buffetbarcelona #buffetsushi #restaurantebarcelona #foodiebarcelona",
+ "plantilla": "El [cat.] viral de [ciudad] por solo [precio], con [incluido]: [lista], todo ilimitado → Y ojo a la variedad, porque puedes pedir desde [A] hasta [B], como [C y D] → Pero lo mejor es que [extra 1], [extra 2] y [extra 3] → El restaurante es [tamaño], a solo [N] min de [sitio conocido]. Estamos en [nombre]. ¿Y tú con quién vas a venir?",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "R2, R4, R5 en ~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}

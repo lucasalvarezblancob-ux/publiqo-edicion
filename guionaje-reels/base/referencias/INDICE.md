@@ -132,6 +132,7 @@ habla el restaurante: habla alguien que lo prueba, en primera persona y comiendo
 
 | Ficha | Creador | Formato | Gancho | Likes | Coment. |
 |---|---|---|---|---|---|
+| `DgDnL97RIZW` | @barcelona_con_alba | voz en off sobre lo que hace + 1 corte/s palabra-plano | El bufet viral 3 en 1 de Barcelona por sólo 18 euros, con bebidas y postres incluidos | 1.481 | 20 |
 | `Dd8536uuQRS` | @foodbrosbcn | foodie comiendo + visita (karaoke) | Acaba de abrir y es probablemente el mejor bufé de sushi de Badalona | 2.928 | 46 |
 | `DgA4aUVIgaI` | @topfoodbcn | dos foodies + «yo pedí todo esto» | Ese famoso buffet libre de sushi con más de 160 platos… ahora la bebida también es ilimitada | 1.207 | 50 |
 | `DZdRRYGx-Fj` | @barcelona_con_alba | foodie + cola en la calle | El buffet de sushi con mejor calidad-precio de todo Barcelona | 1.182 | 35 |

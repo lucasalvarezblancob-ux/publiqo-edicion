@@ -42,6 +42,19 @@ a cámara, reacciona), aunque el reel salga en la cuenta del restaurante.
   lo que mueve a un restaurante.
 - **Una oferta por reel** (Nochevieja sin Nochebuena dentro).
 
+## Montaje (de `DgDnL97RIZW`, la estructura más limpia de las analizadas)
+- **Voz en off sobre lo que hace el presentador** (servir, coger con los palillos, cocinar, morder, chuparse los dedos)
+  en todo el cuerpo; **a cámara solo el gancho y la pregunta final**. La voz se graba después, sin ruido: se graba mejor
+  y deja cortar a ritmo.
+- **Un corte por segundo y cada cosa que se nombra, con su plano en ese momento** («bebidas» → la máquina, «postres» →
+  la vitrina). Al escribir, cada sustantivo de la lista es un plano: si no se puede grabar, no se nombra.
+- **Conectores que hacen de re-gancho**: «Y ojo a [la variedad / al local], porque…» → «Pero lo mejor es que…». La
+  variedad, con «desde [A] hasta [B]».
+- **Oferta entera en el gancho** cuando el precio es la noticia («…por solo 18 euros, con bebidas y postres
+  incluidos»); entonces el «pero lo mejor» se guarda para otro extra.
+- **Rótulo del gancho en caja blanca arriba durante todo el vídeo** (Kioto, Tsukimi, Xiao Juan Cun) y subtítulos
+  abajo. Último plano: el dedo sobre el cartel o la carta de precios.
+
 ## Planos que nunca faltan
 Mesa llena desde arriba · el presentador levantando un plato o los palillos hacia la lente · mordisco con reacción ·
 un plano por plato que se nombra · lo raro del local en movimiento · fachada con el nombre · prueba social (cola, comedor
