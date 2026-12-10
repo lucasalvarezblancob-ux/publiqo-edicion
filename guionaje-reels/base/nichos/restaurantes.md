@@ -63,6 +63,9 @@ franja, los platos con su nombre de la carta, la mesa montada y los platos salie
 - 2026-12-10 — La prueba, corta y en la misma frase que el re-gancho: «Un buffet libre de sushi que tiene un 4,6 en
   Google y en cuanto entras, entiendes por qué». Basta la nota, sin el número de reseñas. (Sushi He R1)
 - 2026-12-10 — Lo que hay en la carta, con «tienen» («Y si te cansas del sushi, tienen ramen»), no la lista sola. (Sushi He R1)
+- 2026-12-10 — El precio solo, como remate de la lista de comida: «Y por tan solo X euros». Cierre con la pregunta y
+  nada más («¿Y tú con quién te vendrías?»): sin repetir nombre ni ubicación, que ya van en el gancho y en el cartel.
+  Fuera la frase extra de «platos calientes» si no suma. (Sushi He R1)
 - 2026-12-10 — Cuerpo con datos y platos concretos al estilo foodie; el de marca genérico es «bastante pobre». (Sushi He R1, R2, R4, R5)
 
 ## Guiones aprobados
