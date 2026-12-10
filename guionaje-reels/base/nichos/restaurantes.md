@@ -31,8 +31,9 @@ a cámara, reacciona), aunque el reel salga en la cuenta del restaurante.
 | 5 | **«Pero lo mejor…»** | El precio como clímax, con «solo» / «por tan solo» | «Pero lo mejor es que solo cuesta desde 16,95» · «lo mejor es que comes todo lo que quieras por tan solo 15,90» |
 | 6 | **Cierre** | Nombre + referencia de ubicación que todo el mundo conoce + pregunta | «Restaurante Kioto, muy cerca de Sagrada Familia. ¿Y vosotros con quién os vais a venir?» · «¿Con cuántas piezas puedes?» · «no te vayas sin probar sus mochis» |
 
-- **No digas lo obvio**: en un buffet libre ya se sabe que pides lo que quieras. Lo que no se sabe (te lo traen a la
-  mesa, cuántos platos hay, el precio, lo raro del sitio) es lo que va en voz.
+- **No digas lo obvio**: en un buffet libre de sushi todo el mundo sabe que pides lo que quieras, que te lo traen a
+  la mesa y que repites. Nada de eso va en voz. Lo que no se sabe (cuántos platos hay, el precio, los platos con nombre,
+  lo raro del sitio, las reseñas) es lo que va.
 - **Algo nuevo en cada frase**: si una frase no añade un dato, un plato con nombre o una prueba, fuera.
 - **La lista de platos se dice rápida y con nombre propio**, un plano por plato; «gran variedad de platos» no vale.
 - **El precio es el clímax**, no la apertura (salvo como rótulo del gancho, `DZdRRYGx-Fj`). Si el cliente no lo da,
@@ -58,7 +59,7 @@ franja, los platos con su nombre de la carta, la mesa montada y los platos salie
   como descripción neutra. (Sushi He R3)
 - 2026-12-10 — Cerrar una oferta con urgencia en voz («Reserva ya, que te quedas sin plan de Nochevieja»); el teléfono
   va en el cartel, no en voz. (Sushi He R3)
-- 2026-12-10 — No repetir lo obvio de un buffet («pides lo que quieras de la carta»). Por qué: «es redundante». (Sushi He R1)
+- 2026-12-10 — No repetir lo obvio de un buffet: ni «pides lo que quieras de la carta», ni «te lo traen a la mesa», ni «repites lo que quieras». Por qué: «es obvio que te lo traen a la mesa, en todos los buffets de sushi va igual». (Sushi He R1, R2, R4, R5)
 - 2026-12-10 — Cuerpo con datos y platos concretos al estilo foodie; el de marca genérico es «bastante pobre». (Sushi He R1, R2, R4, R5)
 
 ## Guiones aprobados
