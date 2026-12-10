@@ -1,0 +1,97 @@
+{
+ "id": "Dgcd_XcT7k_",
+ "url": "https://www.instagram.com/reel/Dgcd_XcT7k_/",
+ "plataforma": "instagram",
+ "creador": "@hankookbbq.es",
+ "nicho": "restaurante",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "multiplicador": null,
+ "formato": "presentador/a a cámara (empleado con delantal) + rótulos palabra a palabra centrados + cerrados de comida + cartel de marca",
+ "musica": "base animada de fondo",
+ "likes": 76,
+ "comentarios": 4,
+ "duracion_s": 24.1,
+ "planos": 13,
+ "s_por_plano": 1.85,
+ "palabras_s": 2.96,
+ "idea": "Restaurante cerca de un sitio conocido: qué es y por qué ir",
+ "gancho": {
+  "voz": "Si estás en Plaza España y buscas un lugar diferente para comer",
+  "texto_pantalla": "Plaza España (grande, arriba)",
+  "visual": "presentadora en plano general delante de Las Arenas, manos abiertas",
+  "pull": "prueba",
+  "formula": "lugar conocido + necesidad (dónde comer)"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:03.180",
+   "voz": "Si estás en Plaza España y buscas un lugar diferente para comer"
+  },
+  {
+   "t": "00:00:03.180 --> 00:00:05.840",
+   "voz": "En Hanku Barbacoa Coreana y Sushi"
+  },
+  {
+   "t": "00:00:05.840 --> 00:00:08.820",
+   "voz": "Aquí puedes disfrutar de una auténtica barbacoa coreana"
+  },
+  {
+   "t": "00:00:08.820 --> 00:00:12.420",
+   "voz": "Preparando la carne directamente en la parrilla de tu propia mesa"
+  },
+  {
+   "t": "00:00:12.420 --> 00:00:15.900",
+   "voz": "Y si eres amante del sushi también encontrarás una gran variedad"
+  },
+  {
+   "t": "00:00:15.900 --> 00:00:17.760",
+   "voz": "Hanku Barbacoa Coreana"
+  },
+  {
+   "t": "00:00:17.760 --> 00:00:21.260",
+   "voz": "Cerca de Plaza España, guardate este sitio porque vas a querer probarlo"
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–3,2",
+   "funcion": "lugar que el espectador reconoce: se siente aludido si está cerca"
+  },
+  {
+   "bloque": "respuesta",
+   "t": "3,2–6",
+   "funcion": "corte en el mismo gesto de la plaza a la puerta del local: la transición es el gancho visual"
+  },
+  {
+   "bloque": "valor",
+   "t": "6–16",
+   "funcion": "la experiencia (parrilla en tu mesa) y lo segundo (sushi), con cerrados de producto cada 1–2 s"
+  },
+  {
+   "bloque": "cierre",
+   "t": "16–21",
+   "funcion": "nombre + ubicación + «guárdate este sitio» (CTA de guardado)"
+  },
+  {
+   "bloque": "cartel",
+   "t": "21–24",
+   "funcion": "cartel con fotos de la comida y las dos direcciones"
+  }
+ ],
+ "cierre": {
+  "remate": "Hankook, cerca de Plaza España",
+  "cta": "guárdate este sitio porque vas a querer probarlo",
+  "bucle": false
+ },
+ "caption": "🥩 Diciembre trae encuentros. El de hoy puede venir con parrilla y sabores coreanos. Hankook BBQ: pide mesa, reúne al grupo y disfrutad juntos. 🔥\n\n📍 Gran Via de les Corts Catalanes, 401, Barcelona\n📍 C. Alcalde José Puertes, 26, Alfafar\n\n#HankookBBQ #KoreanBBQ #MenúInfinity",
+ "plantilla": "Si estás en [lugar conocido] y buscas [necesidad] → [corte en el gesto a la puerta] en [restaurante] → aquí puedes [experiencia 1] → y si te gusta [experiencia 2], también → [restaurante], cerca de [lugar]: guárdate este sitio → cartel",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}

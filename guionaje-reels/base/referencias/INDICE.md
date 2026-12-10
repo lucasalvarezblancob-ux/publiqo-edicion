@@ -113,6 +113,19 @@ Ejemplo de adaptación de los 15 a un creador: `ejemplos/guiones-virales-2026-11
 | `DeSLJp5AIa_` | @gerardfelipx | Confesión de autoaceptación: yo de niño vs. yo con máscara (fotos de infancia + metáforas con objetos + gym) | He tardado 21 años en aceptarme. | 153.000 | 0,9× | 49,3 |
 | `DdrZgIkNXKp` | @diegosicrex | Reflexión épica con voz en off + b-roll propio intercalado con clips de series/películas | Creo que es imposible ser realmente exitoso si no te han roto el corazón. | 108.000 | 0,4× | 22,45 |
 
+## Restaurantes — presentador/a a cámara (2026-12-10)
+
+Tres reels de @hankookbbq.es que pasó un cliente (Sushi He Jovellanos) como estilo a seguir. Pocos likes (76–139): son
+referencia de **formato** para restaurantes, no de viralidad. Patrón común: 16–24 s, un empleado con delantal habla a cámara,
+rótulos palabra a palabra centrados, un corte cada 0,9–1,9 s, cerrados de comida y cartel de marca al final. El gancho
+siempre es de **ubicación** (un sitio conocido, una ruta o «ya está en»).
+
+| Ficha | Creador | Formato | Gancho | Likes | Coment. |
+|---|---|---|---|---|---|
+| `Dgcd_XcT7k_` | @hankookbbq.es | presentador + corte en el gesto plaza → puerta | Si estás en Plaza España y buscas un lugar diferente para comer | 76 | 4 |
+| `Dfaz3UkNVZf` | @hankookbbq.es | ruta andando + cerrados a 1 corte/s | ¿Sabías que si te encuentras aquí y tiras todo recto…? | 97 | 1 |
+| `Dcqg6TVNr46` | @hankookbbq.es | apertura + mapa animado | Hankook ya está en Valencia | 139 | 6 |
+
 ## Patrones entre nichos
 
 **Tanda 2026-12-01 (cómo hacer virales, 52 reels)** — lo que dicen casi todos y lo que hacen los que más funcionan:

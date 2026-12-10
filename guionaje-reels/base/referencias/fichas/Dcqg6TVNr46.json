@@ -1,0 +1,85 @@
+{
+ "id": "Dcqg6TVNr46",
+ "url": "https://www.instagram.com/reel/Dcqg6TVNr46/",
+ "plataforma": "instagram",
+ "creador": "@hankookbbq.es",
+ "nicho": "restaurante",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "multiplicador": null,
+ "formato": "presentador/a a cámara (empleado con delantal) + rótulos palabra a palabra centrados + cerrados de comida + cartel de marca",
+ "musica": "base animada de fondo",
+ "likes": 139,
+ "comentarios": 6,
+ "duracion_s": 16.37,
+ "planos": 12,
+ "s_por_plano": 1.36,
+ "palabras_s": 3.3,
+ "idea": "Apertura de un local nuevo con el aval de la cadena",
+ "gancho": {
+  "voz": "Hankook ya está en Valencia",
+  "texto_pantalla": "palabra a palabra",
+  "visual": "empleado en la puerta del local nuevo, alfombra roja",
+  "pull": "prueba",
+  "formula": "«X ya está en Y» (novedad)"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:05.000",
+   "voz": "HANKU ya está en Valencia, la barbacoa coreana que conquistó en Bajedona y abre sus puertas en Valencia."
+  },
+  {
+   "t": "00:00:05.000 --> 00:00:07.800",
+   "voz": "Venga a disfrutar de una auténtica barbacoa coreana."
+  },
+  {
+   "t": "00:00:07.800 --> 00:00:11.300",
+   "voz": "Con una gran variedad de platos que no dejan triunfat ni en las redes."
+  },
+  {
+   "t": "00:00:11.300 --> 00:00:14.300",
+   "voz": "Calle alcalde José Puertes 26 al Fafal."
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–1,4",
+   "funcion": "novedad en 3 palabras"
+  },
+  {
+   "bloque": "prueba",
+   "t": "1,4–5",
+   "funcion": "«la que conquistó Barcelona» + mapa animado de una ciudad a otra"
+  },
+  {
+   "bloque": "valor",
+   "t": "5–11",
+   "funcion": "comedor y cerrados de producto"
+  },
+  {
+   "bloque": "cierre",
+   "t": "11–15",
+   "funcion": "dirección con pin sobre el mapa"
+  },
+  {
+   "bloque": "cartel",
+   "t": "15–16",
+   "funcion": "logo"
+  }
+ ],
+ "cierre": {
+  "remate": "dirección",
+  "cta": "ven a disfrutar",
+  "bucle": false
+ },
+ "caption": "🔥🥢 ¿Un plan donde cada uno puede comer exactamente lo que le apetece? Lo tienes en Hankook Alfafar.\n\nPrepárate para una experiencia asiática para disfrutar a tu manera: enciende la parrilla, elige tus carnes favoritas, acompáñalas con sushi y sigue descubriendo todo lo que tenemos preparado. 🇰🇷🍣\n\n🥩 Korean BBQ directamente en tu mesa\n🍣 Sushi preparado al momento\n🦐 Marisco y diferentes opciones para elegir\n🥢 Entrantes y platos calientes asiáticos\n♨️ Y todo en formato buffet libre\n\nPerfecto para venir con amigos, compartir en familia o montar una cena diferente. Aquí la idea es sencilla: elige, prueba, repite y disfruta. 🤤🔥\n\n📍 C. Alcalde José Puertes, 26, 46910 Alfafar, Valencia\n📞 +34 961 32 10 86\n🌐 Reservas: hankookbbq.es\n\nNos vemos en Hankook Alfafar. ❤️\n\n#Hankook #HankookBBQ #KoreanBBQ #Alfafar #Valencia",
+ "plantilla": "[Marca] ya está en [sitio] → la que ya conocías de [otros locales] (mapa) → [experiencia] con [variedad] → [dirección] con pin → logo",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}

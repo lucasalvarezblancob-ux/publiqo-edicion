@@ -1,0 +1,75 @@
+{
+ "id": "Dfaz3UkNVZf",
+ "url": "https://www.instagram.com/reel/Dfaz3UkNVZf/",
+ "plataforma": "instagram",
+ "creador": "@hankookbbq.es",
+ "nicho": "restaurante",
+ "idioma": "es-ES",
+ "seguidores": null,
+ "visitas": null,
+ "multiplicador": null,
+ "formato": "presentador/a a cámara (empleado con delantal) + rótulos palabra a palabra centrados + cerrados de comida + cartel de marca",
+ "musica": "base animada de fondo",
+ "likes": 97,
+ "comentarios": 1,
+ "duracion_s": 18.09,
+ "planos": 21,
+ "s_por_plano": 0.86,
+ "palabras_s": 3.3,
+ "idea": "Cómo llegar andando desde un sitio conocido",
+ "gancho": {
+  "voz": "¿Sabías que si te encuentras aquí y tiras todo recto para allá…?",
+  "texto_pantalla": "palabra a palabra",
+  "visual": "presentadora en la plaza señalando la dirección",
+  "pull": "oscuro",
+  "formula": "¿sabías que…? + ruta"
+ },
+ "guion": [
+  {
+   "t": "00:00:00.000 --> 00:00:03.480",
+   "voz": "Sabías que si te encuentras aquí y tiras todo recto para allá,"
+  },
+  {
+   "t": "00:00:03.480 --> 00:00:07.560",
+   "voz": "giras a la izquierda y encontrarás Hanku barbacoa coreana y sushi."
+  },
+  {
+   "t": "00:00:07.560 --> 00:00:10.760",
+   "voz": "Platos ilimitados y auténtica barbacoa coreana en la mesa."
+  },
+  {
+   "t": "00:00:10.760 --> 00:00:14.840",
+   "voz": "Disfruta de una gran variedad de platos y cocina tu carne al punto que más te guste."
+  }
+ ],
+ "estructura": [
+  {
+   "bloque": "gancho",
+   "t": "0–7,5",
+   "funcion": "la ruta en movimiento (cámara siguiendo, señala, gira) hasta la puerta: curiosidad por dónde acaba"
+  },
+  {
+   "bloque": "valor",
+   "t": "7,5–15",
+   "funcion": "manos y comida a un corte por segundo: platos ilimitados, parrilla"
+  },
+  {
+   "bloque": "cartel",
+   "t": "15–18",
+   "funcion": "cartel de marca"
+  }
+ ],
+ "cierre": {
+  "remate": "cocina tu carne al punto que más te guste",
+  "cta": "(sin CTA hablado)",
+  "bucle": false
+ },
+ "caption": "Una buena quedada empieza cuando alguien pone fecha. 🥢❤️ Propón Hankook, reúne a tu gente y deja que el siguiente bocado acompañe esas historias que no caben en un chat.\n\n📍 Gran Via de les Corts Catalanes, 401, Barcelona\n#HankookBBQ #KoreanBBQ #MenúInfinity",
+ "plantilla": "¿Sabías que si estás en [lugar] y vas [ruta]… encuentras [restaurante]? → [lo que lo hace distinto] → cerrados rápidos de comida → cartel",
+ "adaptaciones": {
+  "sushihe-jovellanos": {
+   "guion": "~/Projects/publiqo/clients/sushihe/reels/guiones.html",
+   "fecha": "2026-12-10"
+  }
+ }
+}
