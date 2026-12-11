@@ -137,3 +137,22 @@ una pregunta «¿Sabías que…?» → el nombre llega en la frase siguiente con
 «pero lo mejor… por tan solo» → la pregunta vuelve al número del gancho. El plano que lo hace creíble es la mesa
 llena en el fotograma 0.
 
+### Sushi He Jovellanos · R4 «La cena de grupo» (22 s, aprobado 2026-12-11)
+Formato: gancho a cámara con la mesa redonda llena girando en el fotograma 0; en medio, voz en off casi todo sobre
+platos (un plano por plato) y el grupo solo en manos y palillos; cierre a cámara enseñando el móvil. Gancho de Martí,
+cuerpo y cierre dirigidos por Lucas.
+
+Si eres quien siempre organiza la cena del grupo, guárdate este sitio.
+Porque aquí come todo el grupo… y come muchísimo.
+Bandejas de sashimi de salmón y atún, ostras, nigiris…
+…rolls de colores, ramen y [plato caliente].
+Y si os peleáis por el último roll…
+…pedís otra bandeja y se acabó la pelea.
+Y todo por tan solo [precio] euros por persona, a tres minutos de Plaça Catalunya.
+Mándaselo a tu grupo y ya tenéis plan.
+
+Por qué funciona: gancho de identidad (le habla a una persona concreta: el que organiza) → la promesa del grupo
+(«come muchísimo») → los platos en dos tandas rápidas → una escena con gracia que se puede enseñar (la pelea por el
+último roll y la bandeja nueva) en vez de explicar cómo funciona el buffet → precio con «por tan solo… por persona»
+y ubicación → cierre para mandarlo al grupo (los envíos por DM dan alcance).
+
