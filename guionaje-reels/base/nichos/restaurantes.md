@@ -79,6 +79,7 @@ franja, los platos con su nombre de la carta, la mesa montada y los platos salie
 - 2026-12-10 — El precio solo, como remate de la lista de comida: «Y por tan solo X euros». Cierre con la pregunta y
   nada más («¿Y tú con quién te vendrías?»): sin repetir nombre ni ubicación, que ya van en el gancho y en el cartel.
   Fuera la frase extra de «platos calientes» si no suma. (Sushi He R1)
+- 2026-12-11 — Adjetivo de sabor, no de aspecto, para la comida: «todos buenísimos» y no «a cuál más bonito». (Sushi He R2)
 - 2026-12-10 — Cuerpo con datos y platos concretos al estilo foodie; el de marca genérico es «bastante pobre». (Sushi He R1, R2, R4, R5)
 
 ## Guiones aprobados
@@ -116,4 +117,22 @@ concreta («a tres minutos andando») → la prueba (4,6 en Google) va pegada a 
 paga enseñando el local → la comida en una lista rápida con nombre y un remate que se puede enseñar literal (se chupa
 los dedos) → el precio solo, como clímax → pregunta sin repetir nombre ni ubicación. Nada obvio de buffet; 7 frases.
 Lo pasó de la versión de marca a esta en cuatro correcciones (ver «Correcciones»).
+
+### Sushi He Jovellanos · R2 «Más de [X] platos a 3 minutos» (22 s, aprobado 2026-12-11)
+Formato: gancho y pregunta a cámara con la mesa redonda llena girando detrás; en medio, voz en off con un plano por
+cada plato que se nombra (estructura de `DgDnL97RIZW`); el precio con su dedo sobre la carta. Gancho de Lucas, literal.
+
+¿Sabías que a tres minutos de Plaça Catalunya tienes un buffet de sushi con más de [X] platos?
+Se llama Sushi He, y te enseño los que no te puedes perder.
+Desde sashimi y nigiris hasta ostras y [plato caliente].
+Y ojo a los rolls, que hay [nº] distintos y todos buenísimos.
+Y para cuando hace frío, ramen.
+Pero lo mejor es que todo esto sale por tan solo [precio] euros.
+¿Y tú cuántos crees que podrías probar?
+
+Por qué funciona: el gancho junta dos datos que paran (la cercanía a un sitio conocido y un número de platos) en
+una pregunta «¿Sabías que…?» → el nombre llega en la frase siguiente con una promesa («los que no te puedes perder»)
+→ variedad con «desde… hasta…», «y ojo a…» antes de los rolls con otro número, el ramen como contraste → precio con
+«pero lo mejor… por tan solo» → la pregunta vuelve al número del gancho. El plano que lo hace creíble es la mesa
+llena en el fotograma 0.
 
