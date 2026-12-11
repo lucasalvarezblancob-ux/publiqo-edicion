@@ -80,6 +80,7 @@ franja, los platos con su nombre de la carta, la mesa montada y los platos salie
   nada más («¿Y tú con quién te vendrías?»): sin repetir nombre ni ubicación, que ya van en el gancho y en el cartel.
   Fuera la frase extra de «platos calientes» si no suma. (Sushi He R1)
 - 2026-12-11 — Adjetivo de sabor, no de aspecto, para la comida: «todos buenísimos» y no «a cuál más bonito». (Sushi He R2)
+- 2026-12-11 — Reel de plan en grupo (cena de amigos, de empresa): cierre que empuja a mandarlo, corto y con el beneficio («Mándaselo a tu grupo y ya tenéis plan»), mejor que una pregunta. (Sushi He R4)
 - 2026-12-10 — Cuerpo con datos y platos concretos al estilo foodie; el de marca genérico es «bastante pobre». (Sushi He R1, R2, R4, R5)
 
 ## Guiones aprobados
