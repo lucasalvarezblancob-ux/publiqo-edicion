@@ -5,9 +5,11 @@
 //     BRUTO (HDR, sin convertir) y la coloca igual; Remotion solo aporta lo que va encima (textos, subtítulos, sombras).
 // En modo capa no puede haber nada opaco DEBAJO de un bruto (fondo negro, etc.): taparía la imagen. Usa fondoCapa().
 // No admite filtros CSS ni máscaras sobre el bruto (el color del bruto no se toca; un recorte se hace con la caja).
+// Fotograma congelado: <Bruto … trimBefore={n} fijo />, NUNCA <Freeze> alrededor de <Bruto>. <Freeze> congela también el
+// reloj con el que se escribe el plan, y todos los fotogramas del congelado quedarían apuntados al primero (2026-12-13, sushihe).
 import { Video } from "@remotion/media";
 import React, { useLayoutEffect, useRef } from "react";
-import { continueRender, delayRender, Internals, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { continueRender, delayRender, Freeze, Internals, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
 export const SOLO_CAPA = process.env.REMOTION_SOLO_CAPA === "1";
 export const fondoCapa = (color = "black") => (SOLO_CAPA ? "transparent" : color);
@@ -16,10 +18,12 @@ type Props = {
   src: string; // ruta dentro de public/, p. ej. "mi-video/a.mp4" (proxy hecho con herramientas/proxy.sh)
   trimBefore?: number; // fotogramas del proxy que se saltan al empezar
   playbackRate?: number;
+  fijo?: boolean; // imagen congelada en el fotograma trimBefore del proxy
   style?: React.CSSProperties;
 };
 
-const Marca: React.FC<Props> = ({ src, trimBefore = 0, playbackRate = 1, style }) => {
+const Marca: React.FC<Props> = ({ src, trimBefore = 0, playbackRate: ritmo = 1, fijo, style }) => {
+  const playbackRate = fijo ? 0 : ritmo;
   const frame = useCurrentFrame(); // dentro de su secuencia
   const abs = Internals.useTimelinePosition(); // del vídeo entero
   const { width: w, height: h } = useVideoConfig();
@@ -61,6 +65,7 @@ const Marca: React.FC<Props> = ({ src, trimBefore = 0, playbackRate = 1, style }
 
 export const Bruto: React.FC<Props> = (props) => {
   if (SOLO_CAPA) return <Marca {...props} />;
-  const { src, trimBefore = 0, playbackRate = 1, style } = props;
-  return <Video src={staticFile(src)} trimBefore={trimBefore} playbackRate={playbackRate} muted style={{ width: "100%", height: "100%", objectFit: "cover", ...style }} />;
+  const { src, trimBefore = 0, playbackRate = 1, fijo, style } = props;
+  const video = <Video src={staticFile(src)} trimBefore={trimBefore} playbackRate={playbackRate} muted style={{ width: "100%", height: "100%", objectFit: "cover", ...style }} />;
+  return fijo ? <Freeze frame={0}>{video}</Freeze> : video; // frame 0 de su secuencia = fotograma trimBefore del proxy
 };

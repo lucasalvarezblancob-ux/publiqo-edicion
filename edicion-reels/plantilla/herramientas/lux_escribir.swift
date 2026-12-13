@@ -57,4 +57,10 @@ mIn.requestMediaDataWhenReady(on: DispatchQueue(label: "lux")) {
 }
 await withCheckedContinuation { (c: CheckedContinuation<Void, Never>) in grupo.notify(queue: .global()) { c.resume() } }
 await w.finishWriting()
+// Al reordenar el archivo (shouldOptimizeForNetworkUse) el escritor deja al lado un temporal «SALIDA.sb-…» del tamaño
+// del vídeo y no lo borra (visto el 2026-12-13): se quita aquí.
+let carpeta = salida.deletingLastPathComponent(), prefijo = salida.lastPathComponent + ".sb-"
+for n in (try? FileManager.default.contentsOfDirectory(atPath: carpeta.path)) ?? [] where n.hasPrefix(prefijo) {
+  try? FileManager.default.removeItem(at: carpeta.appendingPathComponent(n))
+}
 print(w.status == .completed ? "ok \(valores.count) valores" : "ERROR \(String(describing: w.error))")
