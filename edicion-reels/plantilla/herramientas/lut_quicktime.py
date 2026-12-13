@@ -1,3 +1,6 @@
+# ⚠️ SUSTITUIDA el 2026-12-13 por lut_hdr.py (una sola LUT, del bruto de 10 bits al SDR, sin pasar por el proxy-base):
+# aplicar esta LUT encima del proxy-base es otro paso de color en 8 bits y rompe los degradados (franjas en paredes).
+# Se conserva para rehacer vídeos antiguos.
 # lut_quicktime.py DIR SALIDA.cube "t1,t2,t3,…"   (v2, estándar desde 2026-12-13, Lucas: subject6-gymshark)
 #
 # LUT 3D proxy→bruto para que el proxy (avconvert + hdr-pantalla.cube = proxy-base.mp4) se vea en QuickTime IGUAL que el

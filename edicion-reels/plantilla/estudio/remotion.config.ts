@@ -13,6 +13,8 @@ Config.setRspack(true);
 Config.setVideoImageFormat("png");
 Config.setColorSpace("bt709");
 // SOLO_AUDIO=1: pasada de solo audio de herramientas/render_por_tramos.sh (el códec wav no admite CRF).
-if (!process.env.SOLO_AUDIO) Config.setCrf(15);
+// SIN_CRF=1 (lo pone render_por_tramos.sh cuando la salida es .mov): render en ProRes, que tampoco admite CRF (2026-12-13:
+// el render definitivo sale en ProRes para que x264 no aplaste los degradados; preferencias → COLOR, subject6).
+if (!process.env.SOLO_AUDIO && !process.env.SIN_CRF) Config.setCrf(15);
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
