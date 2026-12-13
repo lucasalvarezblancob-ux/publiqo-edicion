@@ -9,6 +9,7 @@
 #     Lucas, con el edit al lado del bruto: «yo veo bastantes diferencias» (pared 0,64 de código frente a 0,72–0,76).
 #     El cubo sube la luminancia por esa curva hasta 0,42 y de ahí al blanco la dobla (hombro): lo que en el bruto
 #     pasa del blanco normal (camiseta blanca, sol en la pared) no cabe en SDR y queda comprimido, no quemado.
+#     Los colores claros y saturados que al subir no caben se quedan con su color y algo menos de brillo (ver abajo).
 #  2) SATURACIÓN DE LO CLARO. Apple deja lo claro con menos color (croma SDR / bruto: 0,95 en 0,20 · 0,92 en 0,26 ·
 #     0,91 en 0,32 · 0,89 en 0,385 · 0,87 en 0,46): la pared crema sale gris lila (B/G +3…+5 %, R/G −2…−3 %).
 #  3) SATURACIÓN DE LO OSCURO. Al revés: Apple satura las sombras (×1,5 por debajo de 0,03; ×1,25 en 0,03–0,06;
@@ -53,11 +54,25 @@ for _ in range(4):                                         # la saturación de l
     k = 1 + s0 * m(sat / k) + s1 * m1(sat / k)
 Yn = tono(np.clip(Y, 0, 1))                                # luminancia nueva
 out = Yn[:, None] * (1 + cro / k[:, None])                 # misma croma relativa que el bruto, a la luminancia nueva
-mx = out.max(1); mn = out.min(1)                           # lo que se sale de 0–1 se acerca al gris, sin cambiar de tono
-t = np.ones_like(Yn)
-arr = mx > 1; t[arr] = np.minimum(t[arr], (1 - Yn[arr]) / np.maximum(mx[arr] - Yn[arr], 1e-9))
-aba = mn < 0; t[aba] = np.minimum(t[aba], Yn[aba] / np.maximum(Yn[aba] - mn[aba], 1e-9))
-out = Yn[:, None] + (out - Yn[:, None]) * np.clip(t, 0, 1)[:, None]
+# Lo que al subir la luminancia se saldría del blanco se trata según su saturación:
+#  · colores claros Y saturados (comida, fruta, ropa de color al sol): se baja su brillo hasta que caben, con la croma
+#    intacta. Acercarlos al gris (versión de las 20:10 del 13-dic) dejaba blanquecino un tamago amarillo bajo un foco
+#    (Sushi He, IMG_2135: R/G −22 %, B/G +95 %). Rodilla suave sobre el canal mayor: no se toca hasta
+#    max(0,85, luminancia) y de ahí tiende a 1,0 sin llegar.
+#  · colores claros poco saturados (pared con sol, ropa blanca): se acercan al blanco sin perder brillo, como hace
+#    cualquier cámara; bajarles el brillo oscurecía 3–4 % las zonas con sol de subject6.
+#  Entre los dos, transición suave según la saturación (croma relativa 0,55 → 0,80: una pared crema con sol está en
+#  0,43, el lado en sombra de una camiseta blanca llega a 0,5, el tamago a 0,81 y el salmón a 0,88). Grises y blancos
+#  no cambian.
+sat2 = np.linalg.norm(out / np.maximum(Yn, 1e-6)[:, None] - 1, axis=1)
+w = np.clip((sat2 - 0.55) / 0.25, 0, 1); w = w * w * (3 - 2 * w)
+mx = out.max(1); K = np.maximum(0.85, Yn); hueco = np.maximum(1 - K, 1e-6)
+lim = np.where(mx > K, K + hueco * (1 - np.exp(-(mx - K) / hueco)), mx)
+out = out * ((mx + w * (lim - mx)) / np.maximum(mx, 1e-9))[:, None]
+Y2 = out @ W; mx = out.max(1); mn = out.min(1); t = np.ones_like(Y2)       # lo que aún se sale se acerca al gris, sin cambiar de tono
+arr = mx > 1; t[arr] = np.minimum(t[arr], (1 - Y2[arr]) / np.maximum(mx[arr] - Y2[arr], 1e-9))
+aba = mn < 0; t[aba] = np.minimum(t[aba], Y2[aba] / np.maximum(Y2[aba] - mn[aba], 1e-9))
+out = Y2[:, None] + (out - Y2[:, None]) * np.clip(t, 0, 1)[:, None]
 out = np.clip(out, 0, 1) ** (1 / G)
 with open(sys.argv[1], 'w') as f:
     f.write('# apple-sdr-igualar: deja la conversión SDR de Apple como el bruto se ve en HDR (ver cubo_igualar_apple.py)\n')
