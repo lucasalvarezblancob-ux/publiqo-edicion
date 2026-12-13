@@ -41,7 +41,10 @@ if [[ -n "${DUR:-}" ]]; then VENTANA+=(-t "$DUR"); fi
 # ojo: con csv=p=0 ffprobe 9 devuelve "arib-std-b67," (coma final) y la comparación fallaba → proxy en HLG sin convertir (2026-11-01)
 TR=$(ffprobe -v error -select_streams v:0 -show_entries stream=color_transfer -of default=nw=1:nk=1 "$IN" | head -1 | tr -d ', \r')
 if [[ "$TR" == "arib-std-b67" || "$TR" == "smpte2084" ]]; then
-  if [[ "$(uname)" == "Darwin" ]] && ffmpeg -hide_banner -filters 2>/dev/null | grep -q scale_vt; then
+  # La lista de filtros se guarda UNA vez: con `ffmpeg -filters | grep -q` y pipefail, grep cierra la tubería al
+  # encontrar la palabra, ffmpeg muere con SIGPIPE y la condición sale falsa a veces (7 de 110 llamadas, 2026-12-13).
+  FILTROS="$(ffmpeg -hide_banner -filters 2>/dev/null || true)"
+  if [[ "$(uname)" == "Darwin" ]] && grep -q scale_vt <<<"$FILTROS"; then
     # Los fotogramas van por la GPU sin girar: el giro del iPhone se lee aparte y se aplica después de bajarlos.
     ROT=$(ffprobe -v error -select_streams v:0 -show_entries stream_side_data=rotation -of default=nw=1:nk=1 "$IN" | head -1 | tr -d ', \r')
     case "${ROT:-0}" in
@@ -54,7 +57,7 @@ if [[ "$TR" == "arib-std-b67" || "$TR" == "smpte2084" ]]; then
     [[ -f "$CROMA" ]] || { echo "ERROR: falta $CROMA (herramientas/cubo_igualar_apple.py lo genera)" >&2; exit 1; }
     VF="scale_vt=${TAM}:color_matrix=bt709:color_primaries=bt709:color_transfer=bt709,hwdownload,format=p010le,${GIRO}${FPS},scale=in_color_matrix=bt709:in_range=tv:out_range=pc,format=gbrp16le,lut3d=file=${CROMA}:interp=tetrahedral,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"
   else
-    if ! ffmpeg -hide_banner -filters 2>/dev/null | grep -q libplacebo; then
+    if ! grep -q libplacebo <<<"$FILTROS"; then
       echo "ERROR: bruto HDR y este ffmpeg no tiene scale_vt (Mac) ni libplacebo. Windows: winget install -e --id Gyan.FFmpeg" >&2; exit 1
     fi
     PRE=(-init_hw_device vulkan)
