@@ -1,11 +1,11 @@
 # 2026-12-13 (3.ª corrección): la referencia ya no es una captura de QuickTime del bruto HDR (sale oscurecida), sino el PROXY:
-# capturas .png de herramientas/captura_hdr.sh de proxy y render/export. El proxy se comprueba contra el bruto con comparar_hdr.py.
+# capturas .png de herramientas/captura_hdr.sh de proxy y render/export. Solo para vídeos de brutos SDR (los de brutos HDR se comprueban con comprobar_hdr.py).
 # comparar_bandas.py BRUTO.png OTRO.png [OTRO2.png …]   (estándar desde 2026-12-13, Lucas: subject6-gymshark)
 # ¿Se han roto los degradados? Compara, entre una captura de QuickTime del bruto y la de otra versión del mismo instante
 # (proxy, render o export de Edits), las BANDAS DE COLOR en las zonas lisas (paredes, cielo, suelo, ropa lisa).
 # Por qué: el color medio puede cuadrar a menos de 1 nivel y el vídeo verse peor que el bruto, porque los pasos de color
 # hechos en 8 bits rompen el degradado suave de una pared en franjas con tinte rosa/verde/azul («el fondo está
-# saturado», «baja la calidad»). evaluar_color.py y comparar_cara.py miran medias y no lo ven.
+# saturado», «baja la calidad»). las medias y comparar_cara.py y no lo ven.
 # - Alinea OTRO con el bruto (escala + desplazamiento por puntos SIFT: sirve con los zooms del montaje).
 # - Zonas lisas = sin bordes en el bruto, y sin nada distinto encima en OTRO (texto, una mano que se ha movido).
 # - En ellas mide las franjas de color que OTRO añade: la diferencia OTRO − bruto, píxel a píxel, en R−G y B−G, filtrada
@@ -13,7 +13,7 @@
 # - Pasa si las dos son ≤ 0,45 (proxy y render). Sale con código 1 si alguno no pasa. Para el export de Edits,
 #   LIMITE=0.75 comparar_bandas.py …: Edits añade franjas propias al recodificar (0,45–0,69 con un render de 0,19–0,31,
 #   ya en 4K · High) y eso no se puede evitar; si el render pasa y el export no llega a 0,75, no se toca más el color.
-# Capturas: herramientas/capturar_quicktime_varias.sh, instantes con pared/cielo liso y SIN texto encima de esa zona.
+# Capturas: los .png de herramientas/captura_hdr.sh, instantes con pared/cielo liso y SIN texto encima de esa zona.
 # Referencia (subject6): proxy en un paso de 16 bits y render en ProRes 0,19–0,31 · cadena antigua en 8 bits, export final 0,9–1,1 (NO PASA).
 import os, sys, cv2, numpy as np
 

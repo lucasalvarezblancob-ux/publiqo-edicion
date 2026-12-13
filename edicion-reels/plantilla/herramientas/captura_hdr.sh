@@ -3,7 +3,7 @@
 # Uso: herramientas/captura_hdr.sh ARCHIVO PREFIJO T1 [T2 …]
 #   → PREFIJO_T.png  (8 bits, recortado al blanco normal: vale para comparar dos vídeos SDR entre sí)
 #   → PREFIJO_T.npy  (float32 alto×ancho×3 en código de pantalla: 1.0 = blanco normal, > 1.0 = brillo HDR)
-# Por qué existe (2026-12-13, subject6-gymshark): una captura normal (screencapture / capturar_quicktime*.sh) de un bruto
+# Por qué existe (2026-12-13, subject6-gymshark): una captura normal (screencapture) de un bruto
 # HDR en una pantalla XDR sale OSCURECIDA; calibrar contra ella deja el edit ~1 paso más oscuro que el bruto que ve el
 # creador. Para un bruto HDR, la referencia es el .npy de aquí. Para SDR vs SDR (proxy, render, export) valen los .png.
 # No toca QuickTime: abre una ventana propia 6 s por instante (avísalo: tapa un trozo de pantalla). Varias sesiones a la vez no chocan.

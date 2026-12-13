@@ -4,7 +4,7 @@
 # compensar, en QuickTime). compensar_edits.py no sirve ahí: necesita un export hecho SIN compensar, y ya no lo hay.
 #   PREFIJO_R_<t>.png  captura de QuickTime del render SIN compensar
 #   PREFIJO_X_<t>.png  captura del export de Edits hecho con el render compensado con CUBO_ENTRADA, mismos instantes
-# (capturar_quicktime_varias.sh; con 9 instantes repartidos por el vídeo va bien). Mide lo que queda por canal y nivel y
+# (los .png de captura_hdr.sh; con 9 instantes repartidos por el vídeo va bien). Mide lo que queda por canal y nivel y
 # escribe CUBO_SALIDA = CUBO_ENTRADA seguido de la corrección de ese residuo. Con CUBO_SALIDA se vuelve a compensar el
 # render (misma receta de ffmpeg), se importa y se exporta otra vez. Medido en Sushi He (interior azul y de neón): con el
 # cubo estándar el export salía G +0,71; con el de salida, los cuatro reels quedaron entre −0,2 y −0,46 por canal.

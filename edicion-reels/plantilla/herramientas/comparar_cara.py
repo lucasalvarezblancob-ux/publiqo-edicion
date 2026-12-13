@@ -1,9 +1,9 @@
 # 2026-12-13 (3.ª corrección): la referencia ya no es una captura de QuickTime del bruto HDR (sale oscurecida), sino el PROXY:
-# capturas .png de herramientas/captura_hdr.sh de proxy y render/export. El proxy se comprueba contra el bruto con comparar_hdr.py.
+# capturas .png de herramientas/captura_hdr.sh de proxy y render/export. Solo para vídeos de brutos SDR (los de brutos HDR se comprueban con comprobar_hdr.py).
 # comparar_cara.py BRUTO.png OTRO.png [OTRO2.png …]   (estándar desde 2026-12-13, Lucas: subject6-gymshark)
 # Compara el color de la CARA entre una captura de QuickTime del bruto y la de otra versión del mismo instante
 # (proxy, proxy con LUT, render o export de Edits). Mira por separado PIEL y LABIOS, que es donde se nota la saturación:
-# evaluar_color.py daba por buena una LUT con la pared a 2 niveles mientras los labios salían bastante más rojos.
+# mirar solo la media de la imagen daba por buena una LUT con la pared a 2 niveles mientras los labios salían bastante más rojos.
 # - Detecta la cara en el bruto (OpenCV) y alinea cada OTRO con él (busca escala 0,8–1,6 y desplazamiento: sirve con los
 #   zooms del render).
 # - Labios: el 12 % de píxeles más rojos (a* de Lab) del centro de la parte baja de la cara, elegidos en cada imagen con la
