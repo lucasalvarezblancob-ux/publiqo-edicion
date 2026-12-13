@@ -1,3 +1,5 @@
+# 2026-12-13 (3.ª corrección): la referencia ya no es una captura de QuickTime del bruto HDR (sale oscurecida), sino el PROXY:
+# capturas .png de herramientas/captura_hdr.sh de proxy y render/export. El proxy se comprueba contra el bruto con comparar_hdr.py.
 # comparar_cara.py BRUTO.png OTRO.png [OTRO2.png …]   (estándar desde 2026-12-13, Lucas: subject6-gymshark)
 # Compara el color de la CARA entre una captura de QuickTime del bruto y la de otra versión del mismo instante
 # (proxy, proxy con LUT, render o export de Edits). Mira por separado PIEL y LABIOS, que es donde se nota la saturación:

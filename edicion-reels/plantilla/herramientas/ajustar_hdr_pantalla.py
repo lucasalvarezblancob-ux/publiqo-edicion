@@ -1,3 +1,6 @@
+# ⛔ RETIRADA el 2026-12-13 (3.ª corrección de subject6-gymshark): se calibraba contra capturas normales de QuickTime, y la de
+# un bruto HDR sale OSCURECIDA (el vídeo quedaba ~1,7 pasos más oscuro que el bruto). Ahora: proxy.sh (tone mapping de Apple en
+# un paso) + captura_hdr.sh + comparar_hdr.py. Se conserva solo para rehacer un edit antiguo tal como salió. Ver preferencias → COLOR.
 import numpy as np, sys
 from PIL import Image
 S=sys.argv[1]

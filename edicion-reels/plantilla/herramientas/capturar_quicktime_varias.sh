@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# ⚠️ 2026-12-13: una captura normal de un bruto HDR sale OSCURECIDA en una pantalla XDR: NO vale como referencia de color.
+# Para eso, herramientas/captura_hdr.sh (ventana propia + captura HDR, no usa QuickTime). Esto sigue valiendo para vídeos SDR.
 # Varias capturas de QuickTime de un mismo vídeo abriéndolo una sola vez (como capturar_quicktime.sh, pero en lote).
 # Uso: herramientas/capturar_quicktime_varias.sh ARCHIVO PREFIJO T1 T2 …  → PREFIJO_T1.png, PREFIJO_T2.png…
 # Para lut_quicktime.py: bruto → DIR/qb, proxy-base → DIR/qp (mismos T). Toma la pantalla unos segundos (avísalo).

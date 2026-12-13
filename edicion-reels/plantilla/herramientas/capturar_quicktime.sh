@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# ⚠️ 2026-12-13: una captura normal de un bruto HDR sale OSCURECIDA en una pantalla XDR: NO vale como referencia de color.
+# Para eso, herramientas/captura_hdr.sh (ventana propia + captura HDR, no usa QuickTime). Esto sigue valiendo para vídeos SDR.
 # Captura un instante de un vídeo tal como lo enseña QuickTime (con la gestión de color/HDR de Apple), para comparar
 # bruto vs proxy/render. Solo Mac. Toma la pantalla unos segundos (avísalo).
 # Uso: herramientas/capturar_quicktime.sh ARCHIVO SEGUNDO SALIDA.png

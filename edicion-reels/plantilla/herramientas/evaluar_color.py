@@ -1,3 +1,6 @@
+# ⛔ RETIRADA el 2026-12-13 (3.ª corrección de subject6-gymshark): se calibraba contra capturas normales de QuickTime, y la de
+# un bruto HDR sale OSCURECIDA (el vídeo quedaba ~1,7 pasos más oscuro que el bruto). Ahora: proxy.sh (tone mapping de Apple en
+# un paso) + captura_hdr.sh + comparar_hdr.py. Se conserva solo para rehacer un edit antiguo tal como salió. Ver preferencias → COLOR.
 # evaluar_color.py BRUTO.png CORREGIDO.png → diferencia en pared/techo y en PIEL (media RGB y saturación), capturas de
 # QuickTime del mismo instante (herramientas/capturar_quicktime.sh). Aprobado: dif. media ≤ 5 niveles, piel ±2 niveles por canal
 # y saturación de piel ±0,01. Mirar solo zonas neutras (pared) NO basta: una corrección puede clavar la pared y dejar la cara

@@ -1,3 +1,5 @@
+# 2026-12-13 (3.ª corrección): la referencia ya no es una captura de QuickTime del bruto HDR (sale oscurecida), sino el PROXY:
+# capturas .png de herramientas/captura_hdr.sh de proxy y render/export. El proxy se comprueba contra el bruto con comparar_hdr.py.
 # comparar_bandas.py BRUTO.png OTRO.png [OTRO2.png …]   (estándar desde 2026-12-13, Lucas: subject6-gymshark)
 # ¿Se han roto los degradados? Compara, entre una captura de QuickTime del bruto y la de otra versión del mismo instante
 # (proxy, render o export de Edits), las BANDAS DE COLOR en las zonas lisas (paredes, cielo, suelo, ropa lisa).

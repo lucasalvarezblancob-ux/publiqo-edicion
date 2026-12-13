@@ -1,55 +1,64 @@
 #!/usr/bin/env bash
-# Proxy 1440×2560 30 fps SDR con los COLORES DEL BRUTO tal como se ven en pantalla (iPhone / QuickTime).
-# Los brutos del iPhone vienen en HDR (HLG, BT.2020, 10 bits). Se pasan a SDR con:
-#   · Mac: el conversor de Apple (avconvert, mismo tone mapping que Fotos/QuickTime) + herramientas/hdr-pantalla.cube.
-#   · Windows/Linux (no hay avconvert): ffmpeg + libplacebo (GPU, Vulkan) — el mismo motor de mpv. Validado 2026-11-11
-#     (lagarto-caiman-nido): bruto vs proxy capturados en mpv → 2,7 niveles de media. ⚠️ NO uses zscale+tonemap
-#     (mobius/hable/clip): mobius salió ~20 niveles más claro y más cálido que el bruto ("mucho más brillante").
-#     hdr-pantalla.cube NO se aplica aquí: está medida contra la salida de avconvert.
-# NO usar el truco antiguo de `setparams=…bt709` sin convertir: deja la imagen lavada, menos saturada y con la piel quemada.
-# Uso: herramientas/proxy.sh BRUTO.MOV SALIDA.mp4 [ANCHO=1440] [LUT.cube]
-#   Sin LUT  → proxy PROVISIONAL (Mac: avconvert + hdr-pantalla.cube, 8 bits): para medir el color y montar el borrador.
-#   Con LUT  → proxy DEFINITIVO (Mac, desde 2026-12-13): la LUT de herramientas/lut_hdr.py aplicada UNA vez sobre el
-#              bruto de 10 bits, con el cálculo en 16 bits. Es el que va al render. Mismos fotogramas que el provisional.
+# Proxy 1440×2560 30 fps SDR con los COLORES DEL BRUTO.
+# Los brutos del iPhone vienen en HDR (HLG, BT.2020, 10 bits, Dolby Vision). Se pasan a SDR en UN paso, desde el bruto:
+#   · Mac: el tone mapping de Apple (VideoToolbox) dentro de ffmpeg, filtro scale_vt: el mismo motor con el que el
+#     iPhone, Fotos y QuickTime enseñan ese vídeo en una pantalla SDR. Conserva el tono (pared y piel a ±2 % del bruto)
+#     y baja el brillo lo justo para que quepan las luces HDR (código ×0,84–0,90). Después, en el mismo paso y en
+#     16 bits, herramientas/apple-sdr-croma.cube quita la saturación de más que Apple deja en las zonas oscuras
+#     (labios +10 %, ropa oscura +16 %; medido, ver cubo_croma_apple.py). Sin archivo intermedio: el bruto se
+#     decodifica en 10 bits y solo se codifica una vez (x264 crf 14). Vale el ffmpeg normal de brew.
+#   · Windows/Linux (no hay VideoToolbox): ffmpeg + libplacebo (GPU, Vulkan), el motor de mpv
+#     (Windows: `winget install -e --id Gyan.FFmpeg`). Medido en Mac contra el bruto en HDR (2026-12-13): mismo brillo
+#     medio, pero la pared sale menos cálida (B/G +14 %) y la piel y las sombras más oscuras (cara ×0,78 frente a ×0,90).
+#     Si el creador compara con su iPhone y lo nota, convierte los brutos en un Mac.
+#   ⚠️ NO uses zscale+tonemap (mobius salió ~20 niveles más claro y más cálido) ni `setparams=…bt709` sin convertir
+#   (imagen lavada y piel quemada).
+# Uso: herramientas/proxy.sh BRUTO.MOV SALIDA.mp4 [ANCHO=1440]      (bruto 4K → ANCHO=2160)
+#      INI=12.5 DUR=8 herramientas/proxy.sh …   → solo esa ventana del bruto (segundos), para brutos largos.
+#      REDONDEO=near …   → fps=30 con el redondeo de ffmpeg por defecto (solo para calcar los fotogramas de un proxy antiguo).
 # Salida 1440×2560 por defecto (los zooms/punch-in del montaje no pierden nitidez); en Remotion el <Video> va a 100%×100%.
-# CORRECCIÓN HDR→PANTALLA (2026-11-01, solo Mac): la conversión SDR de Apple (avconvert) sale ~16 niveles más clara y plana que como
-# QuickTime/iPhone muestran el bruto HDR. herramientas/hdr-pantalla.cube (medida comparando capturas de QuickTime bruto vs proxy
-# en 4 clips y validada en un 5.º: dif. media 16 → <4 niveles) devuelve el contraste y los negros del bruto. Solo para brutos HDR.
-# Comprobación de color: en QuickTime contra el bruto (Mac) o con herramientas/comparar_color.sh (mpv, Windows/Linux);
-# ffmpeg suelto no aplica la gestión de color de un reproductor y engaña (ver preferencias → COLOR).
-# UN SOLO PASO EN 16 BITS (2026-12-13, subject6-gymshark): el provisional y cualquier LUT aplicada encima de él trabajan en
-# 8 bits; el color medio cuadra, pero los degradados lisos (pared, cielo) se rompen en franjas con tinte de color y el
-# vídeo "se ve peor que el bruto" (Lucas: «el fondo también está saturado», «baja la calidad estos retoques»). Por eso el
-# proxy definitivo NO sale del provisional: sale del bruto, con una sola LUT. Se comprueba con comparar_bandas.py.
+# ⛔ DESDE 2026-12-13 (subject6-gymshark, 3.ª corrección; Lucas: «sigo viendo demasiado oscuro») YA NO SE USAN
+#   avconvert (8 bits a 11 Mb/s en 4K: una codificación de más), hdr-pantalla.cube ni las LUT por bruto (lut_quicktime.py, lut_hdr.py): todas se calibraban contra capturas de
+#   QuickTime, y una captura normal de un vídeo HDR en una pantalla XDR sale OSCURECIDA (macOS encoge el HDR para que
+#   quepa en una imagen SDR). Medido con captura HDR real, mismo fotograma (código de pantalla, 1,0 = blanco normal):
+#   pared 0,76 en el bruto · 0,44 en el export igualado a la captura · 0,64 con la conversión de Apple sin nada encima.
+#   Ver preferencias → COLOR.
+# Comprobación de color: herramientas/captura_hdr.sh (visor propio + captura HDR) y comparar_hdr.py, bruto vs proxy;
+# nunca una captura normal de QuickTime de un bruto HDR, y nunca un fotograma suelto de ffmpeg.
+# fps=30:round=up: con un bruto a 60 fps elige siempre el fotograma par (con round=near depende del redondeo).
 set -euo pipefail
-IN="$1"; OUT="$2"; ANCHO="${3:-1440}"; ALTO=$(( ANCHO * 16 / 9 )); LUTHDR="${4:-}"
-LUT="$(cd "$(dirname "$0")" && pwd)/hdr-pantalla.cube"
+IN="$1"; OUT="$2"; ANCHO="${3:-1440}"; ALTO=$(( ANCHO * 16 / 9 ))
+CROMA="$(cd "$(dirname "$0")" && pwd)/apple-sdr-croma.cube"; FPS="fps=30:round=${REDONDEO:-up}"
+if [[ -n "${4:-}" ]]; then echo "AVISO: el 4.º argumento (LUT por bruto) ya no se usa: el HDR se convierte sin LUT (ver cabecera)." >&2; fi
 VF="scale=${ANCHO}:${ALTO},fps=30,format=yuv420p"
-PRE=()
-TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
+PRE=(); VENTANA=()
+if [[ -n "${INI:-}" ]]; then VENTANA+=(-ss "$INI"); fi
+if [[ -n "${DUR:-}" ]]; then VENTANA+=(-t "$DUR"); fi
 # ojo: con csv=p=0 ffprobe 9 devuelve "arib-std-b67," (coma final) y la comparación fallaba → proxy en HLG sin convertir (2026-11-01)
 TR=$(ffprobe -v error -select_streams v:0 -show_entries stream=color_transfer -of default=nw=1:nk=1 "$IN" | head -1 | tr -d ', \r')
-SRC="$IN"
 if [[ "$TR" == "arib-std-b67" || "$TR" == "smpte2084" ]]; then
-  if [[ -n "$LUTHDR" ]]; then
-    # Definitivo: bruto 10 bits → R'G'B' 16 bits (matriz bt2020, sin tocar la curva HLG) → LUT → bt709 8 bits.
-    # fps=30:round=up elige los mismos fotogramas que el provisional (con round=near sale 1/60 s desplazado).
-    # setparams es obligatorio: sin él el archivo hereda las etiquetas HLG/bt2020 del bruto y QuickTime lo satura.
-    VF="scale=${ANCHO}:${ALTO}:in_color_matrix=bt2020:in_range=tv:out_range=pc,format=gbrp16le,lut3d=${LUTHDR}:interp=tetrahedral,fps=30:round=up,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv"
-  elif command -v avconvert >/dev/null; then
-    avconvert -s "$IN" -p PresetHighestQuality -o "$TMP/sdr.mov" --replace >/dev/null
-    SRC="$TMP/sdr.mov"
-    VF="scale=${ANCHO}:${ALTO}:in_color_matrix=bt709:in_range=tv,format=gbrp,lut3d=${LUT}:interp=tetrahedral,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,fps=30,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv"
+  if [[ "$(uname)" == "Darwin" ]] && ffmpeg -hide_banner -filters 2>/dev/null | grep -q scale_vt; then
+    # Los fotogramas van por la GPU sin girar: el giro del iPhone se lee aparte y se aplica después de bajarlos.
+    ROT=$(ffprobe -v error -select_streams v:0 -show_entries stream_side_data=rotation -of default=nw=1:nk=1 "$IN" | head -1 | tr -d ', \r')
+    case "${ROT:-0}" in
+      -90|270)  GIRO="transpose=1,"; TAM="w=${ALTO}:h=${ANCHO}" ;;
+      90|-270)  GIRO="transpose=2,"; TAM="w=${ALTO}:h=${ANCHO}" ;;
+      180|-180) GIRO="hflip,vflip,"; TAM="w=${ANCHO}:h=${ALTO}" ;;
+      *)        GIRO="";             TAM="w=${ANCHO}:h=${ALTO}" ;;
+    esac
+    PRE=(-hwaccel videotoolbox -hwaccel_output_format videotoolbox_vld -display_rotation 0)
+    [[ -f "$CROMA" ]] || { echo "ERROR: falta $CROMA (herramientas/cubo_croma_apple.py lo genera)" >&2; exit 1; }
+    VF="scale_vt=${TAM}:color_matrix=bt709:color_primaries=bt709:color_transfer=bt709,hwdownload,format=p010le,${GIRO}${FPS},scale=in_color_matrix=bt709:in_range=tv:out_range=pc,format=gbrp16le,lut3d=file=${CROMA}:interp=tetrahedral,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"
   else
     if ! ffmpeg -hide_banner -filters 2>/dev/null | grep -q libplacebo; then
-      echo "ERROR: bruto HDR sin avconvert y este ffmpeg no tiene libplacebo. Instala un ffmpeg 'full' (Windows: winget install Gyan.FFmpeg)." >&2; exit 1
+      echo "ERROR: bruto HDR y este ffmpeg no tiene scale_vt (Mac) ni libplacebo. Windows: winget install -e --id Gyan.FFmpeg" >&2; exit 1
     fi
     PRE=(-init_hw_device vulkan)
-    VF="libplacebo=w=${ANCHO}:h=${ALTO}:colorspace=bt709:color_primaries=bt709:color_trc=bt709:range=tv:format=yuv420p,fps=30"
+    VF="libplacebo=w=${ANCHO}:h=${ALTO}:colorspace=bt709:color_primaries=bt709:color_trc=bt709:range=tv:format=yuv420p,${FPS}"
   fi
 fi
-ffmpeg -v error -y "${PRE[@]}" -i "$SRC" -vf "$VF" -c:v libx264 -crf 14 -g 15 \
-  -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -b:a 192k "$OUT"
+ffmpeg -v error -y ${PRE[@]+"${PRE[@]}"} ${VENTANA[@]+"${VENTANA[@]}"} -i "$IN" -vf "$VF" -c:v libx264 -crf 14 -g 15 -pix_fmt yuv420p \
+  -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -c:a aac -b:a 256k -movflags +faststart "$OUT"
 # comprobación: el proxy tiene que salir en SDR bt709 (si sale HLG, Chrome/Remotion lo oscurece)
 TR_OUT=$(ffprobe -v error -select_streams v:0 -show_entries stream=color_transfer -of default=nw=1:nk=1 "$OUT" | head -1 | tr -d ', \r')
 if [[ "$TR_OUT" != "bt709" ]]; then echo "ERROR: el proxy ha salido con color_transfer=$TR_OUT (esperado bt709)" >&2; exit 1; fi
