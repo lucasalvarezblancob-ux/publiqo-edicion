@@ -123,3 +123,14 @@ Deshacer: `VOZ_LIMPIA = False` en su `ajustes.py` (ni aviso ni voz limpia).
 {"id": "G011", "fecha": "2026-12-04", "tipo": "ajuste", "nombre": "VOZ_LIMPIA", "antes": false, "ahora": true,
  "regla_antes": "No se medía el ruido de fondo ni se limpiaba la voz: el audio del bruto tal cual (paso alto suave y ganancia)."}
 ```
+
+## G012 — Texto por detrás de la persona, por iniciativa propia (2026-12-14)
+Lucas: «podríamos añadir a la skill de edición horizontal lo del texto por detrás de la persona cuando lo crea conveniente».
+`DETRAS` deja de ser solo una pieza del kit de intros que se pone si el vídeo la pide: quien edita la propone cuando el
+plano lo pide (título en el gancho, dato fuerte; 1–3 por vídeo; preferencias → Marca y estilo). Además del texto al lado de
+la persona, ahora cabe centrado detrás de la cabeza (`{"detras": "centro"}`), y la persona se recorta con un modelo de
+borde más limpio (`DETRAS_MODELO`; el de antes: `DETRAS_MODELO = "u2net_human_seg"` en `ajustes.py`).
+```json
+{"id": "G012", "fecha": "2026-12-14", "tipo": "regla", "nombre": "DETRAS_INICIATIVA",
+ "regla_antes": "El texto por detrás de la persona (DETRAS) solo se pone si el creador o el guion lo piden, nunca por iniciativa de quien edita."}
+```

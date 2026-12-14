@@ -22,7 +22,10 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
   CONTADORES cifra que sube con frenada: [(ancla, segundos, hasta, {desde, sufijo, prefijo, dec, x, y, flecha, dur_f})]
   CARTELAS_DIA cambio de día: destello → negro con texto → destello: [(ancla, "Next day", {negro: 41, flash_in: 6, flash_out: 5})]
   OSCURECER fondo al 50 % bajo un rótulo o icono: [(ancla, segundos, {nivel: 0.5, fundido: 4})]
-  DETRAS    la PERSONA por encima de los gráficos (texto por detrás de ella): [(ancla, segundos)]; luego detras.py
+  DETRAS    la PERSONA por encima de los gráficos (texto por detrás de ella): [(ancla, segundos)]; luego detras.py y
+            detras.py hoja. El golpe GRANDE de ese tramo ("alto") se coloca solo AL LADO de la persona (Nil OGT: tapa ≤ 15 %);
+            con {"detras": "centro"} en el golpe, a todo el ancho y centrado detrás de la cabeza (Rubén Holgado, «SUBJECT 6»).
+            Cuándo sí y cuándo no: base/preferencias.md → Marca y estilo → «Texto por detrás de la persona»
 JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualquier vídeo). Sin pedirlos, nada cambia:
   DESTELLOS  destello de paso: [(ancla, {f: 6, sube: 0, color: "white", nivel: 1})]   (vlog 2 f; misión: verde, sube 4, f 18)
   MARCADORES cifra fija en esquina: [(ancla, segundos, hasta, {desde, dur_f: 12 (0 = salto seco), etiqueta, esquina: "si"})]
@@ -464,6 +467,16 @@ for a, txt, *op in CARTELAS_DIA:
 for a_, d_ in getattr(plan, "DETRAS", []):
     g0 = L.ancla(a_); g1 = g0 + F(d_); cara = _cara_en(g0 + 2)
     for it in items:
+        # "detras": "centro" (Rubén Holgado «TITANIC», The Fezz, el «SUBJECT 6» del reel de Lucas; 2026-12-14): el título va A
+        # TODO EL ANCHO, centrado en la cabeza y a su altura; la cabeza tapa el centro y se lee por los extremos. Sube por
+        # detrás en 8 f, sin rebote. detras.py no lo mueve y lo juzga con su propio criterio (tapado ≤ 55 % y los dos extremos libres).
+        if it["t"] == "golpe" and it.get("detras") == "centro" and it["f1"] > g0 and it["f0"] < g1:
+            it.setdefault("alto", 0.34); it.setdefault("entrada", "sube")
+            cj = caja_texto({**it, "x": 0.5, "y": 0.1})[0]; w, h = cj[2] - cj[0], cj[3] - cj[1]
+            if "x" not in it: it["x"] = round(min(max(cara[0] if cara else 0.5, w / 2 + 0.04), 1 - w / 2 - 0.04), 3)
+            if "y" not in it: it["y"] = round(min(max(1 - (cara[1] if cara else 0.38) - h / 2, 0.04), 0.96 - h), 3)
+            print(f"DETRAS (centro): «{it.get('txt')}» centrado en x {it['x']}, base a {it['y']} del borde de abajo, alto {it['alto']}" + ("" if cara else "  (sin cara detectada: al centro; ponle x/y)"))
+            continue
         if it["t"] != "golpe" or not it.get("alto") or "x" in it or it["f1"] <= g0 or it["f0"] >= g1 or not cara: continue
         # el cuerpo (hombros, brazos) mide ~3 caras de ancho: el texto llega hasta 0,8 caras del centro: el hombro y la mano pasan por delante (5–15 %)
         izq = cara[0] >= 0.5; borde_int = cara[0] + (-1 if izq else 1) * 0.8 * cara[2]

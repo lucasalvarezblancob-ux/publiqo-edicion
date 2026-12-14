@@ -191,7 +191,7 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
    (`TRK`: el nombre de lo que se presenta o se enumera, con flecha, en su palabra; **la caja se mide con `rejilla.py` en
    el `t0` exacto, el primer segundo en que se ve ESE plano en el montaje, nunca con las fracciones del registro visual;
    medio lado ≈ medio tamaño del sujeto**: pájaro 60–80 px en 4K, perro 150–250), mapas (`MAPAS`), subtítulos solo donde se oye mal (`SUBS`), título (`TITULO`), petición de suscripción
-   (`BOTONES`: siempre el botón animado de la skill, abajo en el centro, en el idioma del vídeo y **solo**: ningún texto a la vez), matrículas (`TAPAR`), personas del fondo (`TAPAR_PERSONAS`), palabrotas (`PITIDOS`: si el creador lo pide, TODAS; lista con `palabrotas.py`), voz de quien no quiere que se le reconozca (`VOZ_DISFRAZ`: tono arriba, solo si el creador lo pide; preferencias → Audio), resalte de algo importante que se pierde en el plano (`FOCOS`: blanco y negro todo menos el
+   (`BOTONES`: siempre el botón animado de la skill, abajo en el centro, en el idioma del vídeo y **solo**: ningún texto a la vez), matrículas (`TAPAR`), personas del fondo (`TAPAR_PERSONAS`), **texto por detrás de la persona** (`DETRAS` + un golpe grande: por iniciativa propia cuando el plano lo pide —el título dentro del gancho con el creador a cámara, el dato más fuerte con el creador quieto—, 1–3 por vídeo; al lado de la persona o, con `{"detras": "centro"}`, a todo el ancho detrás de la cabeza; cuándo no: preferencias → Marca y estilo), palabrotas (`PITIDOS`: si el creador lo pide, TODAS; lista con `palabrotas.py`), voz de quien no quiere que se le reconozca (`VOZ_DISFRAZ`: tono arriba, solo si el creador lo pide; preferencias → Audio), resalte de algo importante que se pierde en el plano (`FOCOS`: blanco y negro todo menos el
    sujeto; con criterio, 1–2 por vídeo), gráficos propios del creador (`PROPIOS`) y música por ventanas
    (`PISTAS`, `VENTANAS`; pistas nuevas y planos que faltan: Shutterstock con Claude in Chrome si `personal/bancos.md`
    lo tiene —si no existe, se hace la prueba—, `base/recursos.md` § 5 bis). Los cortes de escala alternos los pone solo el motor (`dinamica.py`, con los números de
@@ -203,7 +203,9 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
    TODAS las hojas: solo la matrícula borrosa, nada más tapado; y a tamaño real los momentos en que alguien pasa por
    delante y solo asoma una esquina: también se lee). Si hay `TAPAR_PERSONAS` (personas del fondo, `personas_fondo` del
    registro visual): `tapar_persona.py` y `tapar_persona.py hoja` (mira TODAS: la persona no se reconoce en ninguna y
-   no se tapa nada más). Si hay `FOCOS`: `foco.py parches` y `foco.py hoja` (mira la
+   no se tapa nada más). Si hay `DETRAS`: `detras.py` (recorta a la persona, ~3 s por fotograma, y coloca y mide el texto;
+   atiende sus `AVISO DETRÁS`) y `detras.py hoja` (mira TODAS: pelo, orejas y manos enteros, nadie más recortado), y antes
+   de entregar el trozo en movimiento con `prueba_clip.py`. Si hay `FOCOS`: `foco.py parches` y `foco.py hoja` (mira la
    hoja: el sujeto entero y en color en todos los fotogramas).
 5. **Comprueba ANTES de renderizar** (obligatorio):
    - `timing_textos.py` → cada texto frente a la voz y a los cortes: entra EN su palabra (no al principio de la

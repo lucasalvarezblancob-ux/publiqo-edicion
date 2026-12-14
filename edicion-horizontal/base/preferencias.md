@@ -63,6 +63,42 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
 - Acento, canal y @: `personal/<creador>/marca.json`; fuentes: `estudio/src/comun/marca.ts` (todo local). De serie: amarillo-lima
   `#E6EC52`, **Unbounded 900** para todo lo grande, **Lexend** para lo pequeño. Nada de rosa. Un solo acento y una
   familia grande por vídeo.
+- 2026-12-14 — **La letra de serie NO se cambia a Anton: se queda Inter Tight** (G008). Lucas pidió probar como letra
+  de serie la del «SUBJECT 6» del reel (Anton grande + Montserrat pequeña) y, al ver la hoja de antes y después de las
+  piezas de serie: «me gusta más Inter Tight, déjalo como estaba». No volver a proponerlo. Quien quiera Anton la pone
+  en su `marca.json`, como siempre. (De la prueba, por si se retoma: Anton solo tiene un grosor y el navegador la
+  engorda de mentira con los pesos 700–900 de los gráficos, y al ser condensada ocupa 0,70 del ancho de Inter Tight
+  en los tamaños «para que quepa»; nada de eso se ha tocado.)
+- 2026-12-14 — **Texto por detrás de la persona: se usa por iniciativa propia cuando el plano lo pide** (G012; antes,
+  solo si el vídeo lo pedía). Por qué: Lucas, «podríamos añadir a la skill de edición horizontal lo del texto por
+  detrás de la persona cuando lo crea conveniente; seguro que en vídeos que haya visto habrá visto textos que salgan
+  detrás de las personas». Y los ha visto: Rubén Holgado («TITANIC» gigante que sube por detrás del busto en 8 f con
+  un punch +9 %, 1,7 s y fuera por corte; el logo de Minecraft en el cierre), Nil OGT (cifras del 18–31 % del alto
+  detrás de la cabeza o de la mano, fundido de 4 f, sin rebote; franjas y estrellas por detrás en la intro), The Fezz
+  («10 PARTICIPANTES», solo en un dato importante y con el sujeto quieto; aguanta un corte), Adrián Sáenz (título
+  detrás de la cabeza en el gancho). `refs/estudio/NOTAS_motion.md` § 22: 8 vídeos de 3 canales.
+  - **Sí**: el título del vídeo dentro del gancho, con el creador a cámara; el dato o la cifra más fuerte del vídeo,
+    con el creador quieto; un gráfico de credencial en una intro explicativa.
+  - **Cuánto**: 1–3 por vídeo, en el primer minuto y en el dato fuerte. No es la forma normal de un golpe: si todos
+    van por detrás, deja de ser un golpe de efecto (en las referencias, 1–2 por vídeo; 8 en el que más).
+  - **No**: plano a pulso con la persona moviéndose mucho o entrando y saliendo de cuadro; más gente en el plano (el
+    recorte coge a todos: mira la hoja); persona que ocupa más del ~45 % del ancho (no queda texto que leer); recursos
+    sin persona; texto de más de 2–3 palabras o de menos del 18 % del alto; más de ~3 s seguidos.
+  - **Dos colocaciones** (`GOLPES` + `DETRAS` en `plan.py`): **al lado** (de serie: un golpe con `"alto"`; `detras.py`
+    lo pone donde la persona tapa ≤ 15 % y ninguna letra más del 40 %, en todos los planos que cruza: solo la mano o el
+    hombro por delante, como Nil; en la prueba, con solo el 15 %, la cabeza tapaba la «C» entera de «CARRERA») y **centrado detrás de la
+    cabeza** (`{"detras": "centro"}`: a todo el ancho, a la altura de la cabeza, sube en 8 f; la cabeza tapa el centro
+    y se lee por los extremos, como Rubén, The Fezz y el «SUBJECT 6» del reel de Lucas). Detrás del torso no se lee:
+    siempre a la altura de la cabeza o el cuello.
+  - Entra sin rebote y sale por corte; puede cruzar un corte de escala si no se mueve.
+  - Prueba del 2026-12-14 (vídeo de la Survivor Race de Lucas, 4K): plano fijo en la cocina, bien al lado y centrado;
+    selfie a pulso en el coche con dos personas, «1 HORA» tapado al 42–53 % y `AVISO DETRÁS (centro)`: ese plano no lo lleva.
+  - **El texto va por detrás TODO lo que dura**: en la prueba, el recorte acababa 2 fotogramas antes que «MÁS EXTREMA»
+    y esos 2 fotogramas el texto tapaba la cara (Lucas: «hay un segundo al final que el texto se pone encima de la
+    cara»). `detras.py` alarga solo el tramo hasta cubrir el golpe entero y avisa si otro texto se sale del tramo.
+  - **Siempre** `detras.py` y `detras.py hoja` (pelo, orejas, manos) y el clip en movimiento antes de entregar
+    (`prueba_clip.py`): la máscara se revisa a tamaño real, no en la hoja pequeña. Modelo `birefnet-general-lite`
+    (`DETRAS_MODELO`; ~3 s por fotograma): el anterior, `u2net_human_seg`, dejaba halo y se comía brazos.
 - **Color por función**: acento = dato, número, énfasis; blanco = información; blanco en minúsculas entre *asteriscos* =
   comentario del editor. Contorno negro + sombra corta; sin cajas ni pastillas.
 - **Idioma: el del vídeo, SIEMPRE detectado del audio** (`paso0_preparar.py` lo imprime por bruto), nunca supuesto por el

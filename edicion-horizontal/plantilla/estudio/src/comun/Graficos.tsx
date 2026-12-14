@@ -116,12 +116,17 @@ export const Golpe: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur, 
   // Grande (it.alto): QUIETO, sin crecer (Nil; banco de pruebas: al crecer ×1,22 «DETRÁS» se salía por los lados) y medido con
   // el ancho real de la letra ancha (~0,92 del cuerpo por mayúscula), para que ocupe como mucho el 90 % del ancho.
   const fs = it.alto ? Math.min(H * it.alto, (W * 0.9) / (largo * 0.98)) : Math.min(H * 0.105, (W * 0.66 - largo * H * 0.006) / (largo * 0.82));
-  const esc = it.alto ? pop(f) : pop(f) * interpolate(f, [0, dur], [1, 1.22], { extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
+  // it.entrada "sube" (título por detrás de la persona, DETRAS «centro»; Rubén Holgado: sube en 8 f, sin rebote ni escala):
+  // "fundido" (Nil: 4 f). De serie, pop.
+  const sube = it.entrada === "sube", fundido = it.entrada === "fundido";
+  const esc = sube || fundido ? 1 : it.alto ? pop(f) : pop(f) * interpolate(f, [0, dur], [1, 1.22], { extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
+  const dy = sube ? interpolate(f, [0, 8], [fs * 0.55, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }) : 0;
+  const op = sube ? entra(f, 3) : fundido ? entra(f, 4) : 1;
   return (
     <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: it.x != null ? "flex-start" : "center", paddingBottom: H * (it.y ?? 0.1) }}>
       {/* it.x (centro, 0-1): el golpe GRANDE de DETRAS va al lado libre de la persona (Nil: el «24 %» al lado, solo la mano por delante) */}
-      <div style={{ fontFamily: F_ANCHA, fontWeight: 900, fontSize: fs, lineHeight: 1.12, color: ACENTO, ...contorno(H * 0.006), textAlign: "center", whiteSpace: "nowrap",
-        transform: (it.x != null ? "translateX(-50%) " : "") + "scale(" + esc + ")", transformOrigin: "50% 100%", letterSpacing: it.alto ? fs * 0.06 : H * 0.006, marginLeft: it.x != null ? W * it.x : undefined }}>
+      <div style={{ fontFamily: F_ANCHA, fontWeight: 900, fontSize: fs, lineHeight: 1.12, color: it.color ?? ACENTO, ...contorno(H * 0.006), textAlign: "center", whiteSpace: "nowrap", opacity: op,
+        transform: (it.x != null ? "translateX(-50%) " : "") + (dy ? "translateY(" + dy + "px) " : "") + "scale(" + esc + ")", transformOrigin: "50% 100%", letterSpacing: it.alto ? fs * 0.06 : H * 0.006, marginLeft: it.x != null ? W * it.x : undefined }}>
         {lineas.map((l, i) => (
           <div key={i}>{l}</div>
         ))}

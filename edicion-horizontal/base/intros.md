@@ -21,7 +21,9 @@ momento de acción o de reacción, un sitio espectacular, una promesa (algo que 
 `CONTADORES` (cifra que sube con frenada en ~28 f), `CARTELAS_DIA` (destello → negro con texto → destello) y `OSCURECER`
 (fondo al 50 % bajo un rótulo). **Texto por detrás de la persona**: `DETRAS = [(ancla, segundos)]` en el `plan.py` +
 `detras.py` (recorta a la persona desde el bruto y `paso4_render.py` la pone encima de los gráficos con el zoom de su
-plano; mirar `detras.py hoja`). Un vídeo que no los pide sale exactamente igual. Pendiente: estrobo desde el EDL,
+plano; mirar `detras.py hoja`). Al lado de la persona (de serie) o centrado detrás de la cabeza (`{"detras": "centro"}`
+en el golpe): el título dentro del gancho es su sitio natural. **Cuándo sí, cuánto y cuándo no**: `preferencias.md` →
+Marca y estilo (desde 2026-12-14 se propone por iniciativa propia, 1–3 por vídeo). Un vídeo que no los lleva sale exactamente igual. Pendiente: estrobo desde el EDL,
 cortes del tráiler pegados al acento, foto que encoge a tarjeta, zoom animado a cámara y
 comprobador de sincronía (cada ilustración en su palabra).
 Los números y la receta de cada una salen de las fichas (`refs/dinamicos/alessio-pierucci/`, `refs/dinamicos/nil-ogt/`)
