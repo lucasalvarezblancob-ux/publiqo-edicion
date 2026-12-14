@@ -122,6 +122,9 @@ export const CamaraVirtual: React.FC<{
 };
 
 // ---------------------------------------------------------------- persona por delante del texto
+// MÉTODO ANTIGUO (solo para los edits que ya lo usan: rana-pegamento, si-no-entrenas): pega encima un recorte de la
+// persona como imagen, y su color no casa del todo con el vídeo. Para texto detrás de la persona usa <Detras>
+// (comun/Detras.tsx) con herramientas/mascara_persona.py: vale también en el montaje HDR.
 export const PersonaEncima: React.FC<{ carpeta: string; frameBruto: (f: number) => number; ancho?: number }> = ({ carpeta, frameBruto }) => {
   const frame = useCurrentFrame();
   const f = Math.round(frameBruto(frame));
