@@ -24,11 +24,12 @@
 // Montaje: tomas.json → montar_tomas.py por bruto → unir_montaje.py → montaje.json. Sin música (no la ha pedido).
 import { Audio } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, Composition, Easing, interpolate, Series, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Composition, interpolate, Series, spring, staticFile, useCurrentFrame } from "remotion";
 import { Bruto, fondoCapa } from "../../comun/Bruto";
-import { Bloque, CamaraVirtual, Encuadre, Sfx, TextoBloques } from "../../comun/hablando";
+import { Detras } from "../../comun/Detras";
+import { Bloque, CamaraVirtual, Encuadre, Sfx, SinCamara, TextoBloques } from "../../comun/hablando";
+import { F_FUERTE, F_RELLENO } from "../../comun/marca";
 import { Subtitulos } from "../../comun/Subtitulos";
-import { Rotulo } from "../../comun/Rotulos";
 import montaje from "./montaje.json";
 
 const S = "subject6-gymshark";
@@ -104,19 +105,25 @@ const Sombra: React.FC<{ tramos: [number, number][] }> = ({ tramos }) => {
   return o ? <AbsoluteFill style={{ opacity: o, background: "linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.42) 20%, rgba(0,0,0,0) 34%)" }} /> : null;
 };
 
-// ------------------------------------------------------------------ nombre de la colección cuando lo dice (arriba, hasta el final)
+// ------------------------------------------------------------------ nombre de la colección cuando lo dice: DETRÁS de él
+// (2026-12-14, Lucas: «cuando digo la nueva colección Subject 6, aparezca detrás mío el Subject 6», como el ejemplo 1 de
+// TextoDetras.tsx). Sustituye al rótulo amarillo de arriba. Se queda hasta el final, quieto en la pantalla (<SinCamara>)
+// aunque la imagen corte y cambie de zoom. Máscaras: public/subject6-gymshark/detras/e2272 (404–547, 652–750, 1153–1240).
 const EN_SUBJECT = en("subject");
-const Coleccion: React.FC = () => {
-  const frame = useCurrentFrame();
-  if (frame < EN_SUBJECT) return null;
-  const e = interpolate(frame, [EN_SUBJECT, EN_SUBJECT + 8], [0.4, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.back(2.6)) });
-  const o = interpolate(frame, [EN_SUBJECT, EN_SUBJECT + 3], [0, 1], { extrapolateRight: "clamp" });
+const NEGRO = "#0e0e0e";
+const ColeccionDetras: React.FC<{ f0: number; fb: number }> = ({ f0, fb }) => {
+  const local = useCurrentFrame();
+  const frame = f0 + local;
+  if (local < 0 || frame < EN_SUBJECT) return null;
+  const e = spring({ frame: frame - EN_SUBJECT, fps: FPS, config: { damping: 16, stiffness: 120 } });
+  const r = interpolate(frame, [EN_SUBJECT + 10, EN_SUBJECT + 20], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
-    <AbsoluteFill style={{ alignItems: "center", paddingTop: 225, opacity: o }}>
-      <div style={{ transform: `scale(${e})` }}>
-        <Rotulo arriba="Gymshark × David Laid" texto="SUBJECT 6" size={140} />
-      </div>
-    </AbsoluteFill>
+    <Detras mascaras={`${S}/detras/e2272`} trimBefore={fb}>
+      <SinCamara encuadres={ENCUADRES} frame={frame}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 398, textAlign: "center", fontFamily: F_RELLENO, fontWeight: 800, fontSize: 44, letterSpacing: 7, lineHeight: 1, color: NEGRO, whiteSpace: "nowrap", opacity: r, transform: `translateY(${(1 - r) * 16}px)` }}>GYMSHARK × DAVID LAID</div>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 462, textAlign: "center", fontFamily: F_FUERTE, color: NEGRO, lineHeight: 1, whiteSpace: "nowrap", fontSize: 246, opacity: Math.min(1, e * 1.5), transform: `translateY(${(1 - e) * 90}px)` }}>SUBJECT 6</div>
+      </SinCamara>
+    </Detras>
   );
 };
 
@@ -141,18 +148,18 @@ export const Subject6Gymshark: React.FC = () => {
           {TRAMOS.map((t, i) => (
             <Series.Sequence key={i} name={`${t.clip} ${t.nota.slice(0, 40)}`} durationInFrames={durTramo(i)} premountFor={FPS}>
               <Bruto src={`${S}/${t.proxy}.mp4`} trimBefore={t.fb} />
+              {i >= 13 ? <ColeccionDetras f0={t.f0} fb={t.fb} /> : null}
               <Audio src={staticFile(`${S}/voz-${t.proxy}.wav`)} trimBefore={t.fb} volume={MEZCLA * 0.71} />
             </Series.Sequence>
           ))}
         </Series>
       </CamaraVirtual>
       <Destello en={CORTE_SALTO} />
-      <Sombra tramos={[[0, FIN_GANCHO], [EN_SUBJECT, DUR + 6]]} />
+      <Sombra tramos={[[0, FIN_GANCHO]]} />
       <TextoBloques bloques={GANCHO} pop escala={0.75} interlinea={14} />
       <AbsoluteFill style={{ opacity: frame >= FIN_GANCHO ? 1 : 0 }}>
         <Subtitulos palabras={PALABRAS.filter((p) => p.start * FPS >= FIN_GANCHO - 1)} offset={0} claves={CLAVES} maxHueco={0.35} top={1180} cortes={[CORTE_BOLSA / FPS, CORTE_SALTO / FPS]} />
       </AbsoluteFill>
-      <Coleccion />
       {/* sonido con moderación: entrada, título, las dos transiciones, nombre de la colección */}
       <Sfx en={0} src="impact-bass-2.mp3" volumen={0.1 * MEZCLA} />
       <Sfx en={1} src="whoosh-short.mp3" volumen={0.22 * MEZCLA} />

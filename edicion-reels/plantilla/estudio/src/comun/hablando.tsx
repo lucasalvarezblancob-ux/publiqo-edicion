@@ -80,14 +80,8 @@ export const TextoBloques: React.FC<{
 // Encuadre por tramos: escala y centro (en px del vídeo 1080×1920). `suave` = frames de transición (0 = corte seco).
 export type Encuadre = { desde: number; escala: number; cx?: number; cy?: number; suave?: number; empuje?: number };
 
-export const CamaraVirtual: React.FC<{
-  encuadres: Encuadre[];
-  cara?: number[][]; // [cx,cy,w,h] por frame del bruto (seguir_cara.py)
-  frameBruto?: (f: number) => number; // mapea frame del edit → frame del bruto (para la cara)
-  shake?: { desde: number; hasta: number; px: number }[];
-  children: React.ReactNode;
-}> = ({ encuadres, cara, frameBruto, shake = [], children }) => {
-  const frame = useCurrentFrame();
+// Dónde está la cámara en un frame: escala y desplazamiento (el transform de <CamaraVirtual>, sin el shake).
+export const camaraEn = (frame: number, encuadres: Encuadre[], cara?: number[][], frameBruto?: (f: number) => number) => {
   let i = 0;
   for (let k = 0; k < encuadres.length; k++) if (frame >= encuadres[k].desde) i = k;
   const e = encuadres[i];
@@ -106,6 +100,18 @@ export const CamaraVirtual: React.FC<{
   // Lleva el punto (cx,cy) hacia el centro según la escala, sin dejar bordes vacíos.
   const tx = Math.max(Math.min((540 - cx) * (escala - 1), (escala - 1) * 540), -(escala - 1) * 540);
   const ty = Math.max(Math.min((760 - cy) * (escala - 1), (escala - 1) * 960), -(escala - 1) * 960);
+  return { escala, tx, ty };
+};
+
+export const CamaraVirtual: React.FC<{
+  encuadres: Encuadre[];
+  cara?: number[][]; // [cx,cy,w,h] por frame del bruto (seguir_cara.py)
+  frameBruto?: (f: number) => number; // mapea frame del edit → frame del bruto (para la cara)
+  shake?: { desde: number; hasta: number; px: number }[];
+  children: React.ReactNode;
+}> = ({ encuadres, cara, frameBruto, shake = [], children }) => {
+  const frame = useCurrentFrame();
+  const { escala, tx, ty } = camaraEn(frame, encuadres, cara, frameBruto);
   let sx = 0, sy = 0;
   for (const s of shake) {
     if (frame >= s.desde && frame <= s.hasta) {
@@ -119,6 +125,14 @@ export const CamaraVirtual: React.FC<{
       {children}
     </AbsoluteFill>
   );
+};
+
+// Dentro de <CamaraVirtual>, deshace la cámara: lo de dentro queda quieto en la pantalla aunque la imagen haga zoom o
+// corte (p. ej. un título detrás de la persona con <Detras>: la máscara sigue a la imagen y el texto no salta).
+// `frame` = frame del vídeo entero (dentro de una <Sequence>, su inicio + useCurrentFrame()).
+export const SinCamara: React.FC<{ encuadres: Encuadre[]; frame: number; children: React.ReactNode }> = ({ encuadres, frame, children }) => {
+  const { escala, tx, ty } = camaraEn(frame, encuadres);
+  return <AbsoluteFill style={{ transform: `scale(${1 / escala}) translate(${-tx}px, ${-ty}px)`, transformOrigin: "50% 50%" }}>{children}</AbsoluteFill>;
 };
 
 // ---------------------------------------------------------------- persona por delante del texto
