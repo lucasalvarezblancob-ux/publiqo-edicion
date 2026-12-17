@@ -6,7 +6,7 @@
 #   VER   herramientas/zonas_seguras.py VIDEO|IMAGEN… [-t S …] [-n 8] [-o hoja.jpg]
 #         Hoja con la plantilla pintada encima: en rojo lo prohibido, en verde la zona segura y las franjas de gancho (G),
 #         ojos (O), subtítulos (S) e imagen de abajo (I). Sirve con un render, un still, un bruto o una referencia.
-#   MEDIR herramientas/zonas_seguras.py --capa DIR/capa.mov [--cada 2]
+#   MEDIR herramientas/zonas_seguras.py --capa DIR/capa.mov [--cada 1]   (todos los fotogramas: un «pop» se sale uno solo)
 #         Con la capa transparente de capa_hdr.sh (o cualquier vídeo/PNG con transparencia: lo que va ENCIMA de la imagen),
 #         mide en cada fotograma si algún texto o gráfico se sale de la zona segura y dice dónde, cuándo y por cuántos px.
 #         Acaba con código 1 si algo se sale. Sombras y degradados suaves no cuentan (solo lo que tapa ≥ 60 %); lo que
@@ -76,6 +76,7 @@ def ver(a):
 def medir(a):
     src = a.capa
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=r_frame_rate,pix_fmt', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().split(',')
+    if not any('/' in x for x in r): sys.exit(f'ERROR: no se puede leer {src} (¿existe? ¿es un vídeo?).')
     pix = next((x for x in r if '/' not in x), ''); num, den = next(x for x in r if '/' in x).split('/'); fps = float(num) / float(den)
     if 'a' not in pix.replace('gray', ''): sys.exit(f'{src} no tiene transparencia ({pix}): hace falta la capa de capa_hdr.sh (ProRes 4444) o un PNG con alfa.')
     w, h = W // 2, H // 2   # medio tamaño: 2 px de precisión, de sobra
@@ -129,7 +130,7 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser(description='Zonas seguras de un reel vertical: ver la plantilla encima o medir la capa de textos.')
     ap.add_argument('entradas', nargs='*'); ap.add_argument('-t', type=float, nargs='*'); ap.add_argument('-n', type=int, default=8)
     ap.add_argument('-o', default='zonas.jpg'); ap.add_argument('--columnas', type=int, default=8)
-    ap.add_argument('--capa'); ap.add_argument('--cada', type=int, default=2)
+    ap.add_argument('--capa'); ap.add_argument('--cada', type=int, default=1)
     a = ap.parse_args()
     if a.capa: sys.exit(medir(a))
     if not a.entradas: ap.error('falta el vídeo o la imagen (o --capa)')

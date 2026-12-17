@@ -40,6 +40,9 @@ const estiloCss = (e: Estilo, escala: number, color: { fuerte: string; remate: s
   }
 };
 
+// El pop se pasa de su tamaño final un fotograma (0,6 → 1,044 → 1): la línea se encoge contando con ese pico, para que
+// tampoco ese fotograma se salga de la zona segura (lo detectó zonas_seguras.py --capa --cada 1 en Sushi He, 2026-12-17).
+const POP_MAX = 1.045;
 // Texto que se construye palabra a palabra (estilo refs: entrada seca o pop de 3 frames).
 // ZONAS SEGURAS (comun/zonas.tsx, 2026-12-17): la caja mide lo que la zona segura (760 px, x 160–920). Las líneas son
 // las que marcan los `salto`; **una línea que no cabe SE ENCOGE entera hasta caber** (<Encoge>), no salta de línea ni se
@@ -69,7 +72,7 @@ export const TextoBloques: React.FC<{
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
       <div style={{ position: "absolute", top: `${(b.y ?? 0.5) * 100}%`, transform: "translateY(-50%)", left: (1080 - ancho) / 2, width: ancho, textAlign: "center" }}>
         {lineas.map((l, i) => (
-          <Encoge key={i} ancho={ancho} style={{ marginTop: i ? interlinea : 0 }}>
+          <Encoge key={i} ancho={pop ? ancho / POP_MAX : ancho} style={{ marginTop: i ? interlinea : 0 }}>
            <div style={{ display: "flex", alignItems: "baseline", gap: 18 * escala }}>
             {l.map((p, j) => {
               const visible = frame >= p.desde;
