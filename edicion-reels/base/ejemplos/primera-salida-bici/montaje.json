@@ -1,0 +1,1937 @@
+{
+ "dur": 70.033,
+ "segs": [
+  {
+   "id": "hook",
+   "clip": "1182",
+   "a": 0.16,
+   "b": 3.6933,
+   "t": 0.0,
+   "ganancia_db": -1.2,
+   "limitadas": 0
+  },
+  {
+   "id": "rafaga1",
+   "clip": null,
+   "a": 0,
+   "b": 2.2,
+   "t": 3.5333
+  },
+  {
+   "id": "recta",
+   "clip": "1183",
+   "a": 1.22,
+   "b": 2.5533,
+   "t": 5.7333,
+   "ganancia_db": -4.9,
+   "limitadas": 0
+  },
+  {
+   "id": "alma",
+   "clip": "1183",
+   "a": 3.46,
+   "b": 6.1267,
+   "t": 7.0667,
+   "ganancia_db": -4.9,
+   "limitadas": 0
+  },
+  {
+   "id": "matando",
+   "clip": "1183",
+   "a": 10.38,
+   "b": 12.6133,
+   "t": 9.7333,
+   "ganancia_db": -4.9,
+   "limitadas": 0
+  },
+  {
+   "id": "sensaciones",
+   "clip": "1184",
+   "a": 1.28,
+   "b": 2.4133,
+   "t": 11.9667,
+   "ganancia_db": 0.1,
+   "limitadas": 0
+  },
+  {
+   "id": "seis",
+   "clip": "1184",
+   "a": 2.96,
+   "b": 4.16,
+   "t": 13.1,
+   "ganancia_db": 0.1,
+   "limitadas": 0
+  },
+  {
+   "id": "ritmo",
+   "clip": "1184",
+   "a": 4.92,
+   "b": 8.6867,
+   "t": 14.3,
+   "ganancia_db": 0.1,
+   "limitadas": 0
+  },
+  {
+   "id": "grupeta",
+   "clip": "1184",
+   "a": 10.79,
+   "b": 13.99,
+   "t": 18.0667,
+   "ganancia_db": 0.1,
+   "limitadas": 932
+  },
+  {
+   "id": "amigos",
+   "clip": "1184",
+   "a": 16.61,
+   "b": 20.51,
+   "t": 21.2667,
+   "ganancia_db": 0.1,
+   "limitadas": 0
+  },
+  {
+   "id": "malo",
+   "clip": "1184",
+   "a": 20.8,
+   "b": 22.3667,
+   "t": 25.1667,
+   "ganancia_db": 0.1,
+   "limitadas": 0
+  },
+  {
+   "id": "buenisimo",
+   "clip": "1184",
+   "a": 22.92,
+   "b": 23.4867,
+   "t": 26.7333,
+   "ganancia_db": 0.1,
+   "limitadas": 1685
+  },
+  {
+   "id": "aprieta",
+   "clip": "1186",
+   "a": 21.9,
+   "b": 24.0,
+   "t": 27.3,
+   "ganancia_db": -1.4,
+   "limitadas": 0
+  },
+  {
+   "id": "lento",
+   "clip": "1186",
+   "a": 28.06,
+   "b": 29.16,
+   "t": 29.4,
+   "ganancia_db": -1.4,
+   "limitadas": 0
+  },
+  {
+   "id": "gel",
+   "clip": "1185",
+   "a": 3.33,
+   "b": 6.6967,
+   "t": 30.5,
+   "ganancia_db": 2.6,
+   "limitadas": 0
+  },
+  {
+   "id": "mirad",
+   "clip": "1185",
+   "a": 7.68,
+   "b": 8.0467,
+   "t": 33.8667,
+   "ganancia_db": 2.6,
+   "limitadas": 0
+  },
+  {
+   "id": "nave",
+   "clip": "1185",
+   "a": 8.88,
+   "b": 14.3133,
+   "t": 34.2333,
+   "ganancia_db": 2.6,
+   "limitadas": 0
+  },
+  {
+   "id": "patitas",
+   "clip": "1185",
+   "a": 15.37,
+   "b": 18.37,
+   "t": 39.6667,
+   "ganancia_db": 2.6,
+   "limitadas": 1645
+  },
+  {
+   "id": "maquina",
+   "clip": "1185",
+   "a": 20.03,
+   "b": 21.4967,
+   "t": 42.6667,
+   "ganancia_db": 2.6,
+   "limitadas": 2174
+  },
+  {
+   "id": "rafaga2",
+   "clip": null,
+   "a": 0,
+   "b": 2.1,
+   "t": 44.1333
+  },
+  {
+   "id": "km34",
+   "clip": "1246",
+   "a": 2.7,
+   "b": 4.2333,
+   "t": 46.2333,
+   "ganancia_db": 2.9,
+   "limitadas": 0
+  },
+  {
+   "id": "encantando",
+   "clip": "1246",
+   "a": 5.24,
+   "b": 9.84,
+   "t": 47.7667,
+   "ganancia_db": 2.9,
+   "limitadas": 0
+  },
+  {
+   "id": "tipo",
+   "clip": "1246",
+   "a": 10.12,
+   "b": 10.7867,
+   "t": 52.3667,
+   "ganancia_db": 2.9,
+   "limitadas": 0
+  },
+  {
+   "id": "escucha",
+   "clip": "1250",
+   "a": 3.84,
+   "b": 7.0067,
+   "t": 53.0333,
+   "ganancia_db": 1.4,
+   "limitadas": 0
+  },
+  {
+   "id": "verdad",
+   "clip": "1250",
+   "a": 7.5,
+   "b": 8.8667,
+   "t": 56.2,
+   "ganancia_db": 1.4,
+   "limitadas": 0
+  },
+  {
+   "id": "aprobado",
+   "clip": "1250",
+   "a": 13.22,
+   "b": 14.7867,
+   "t": 57.5667,
+   "ganancia_db": 1.4,
+   "limitadas": 0
+  },
+  {
+   "id": "acabado",
+   "clip": "1251",
+   "a": 4.02,
+   "b": 7.1533,
+   "t": 59.1333,
+   "ganancia_db": 1.3,
+   "limitadas": 0
+  },
+  {
+   "id": "primeravez",
+   "clip": "1251",
+   "a": 14.33,
+   "b": 15.43,
+   "t": 62.2667,
+   "ganancia_db": 1.3,
+   "limitadas": 0
+  },
+  {
+   "id": "ironman",
+   "clip": "1251",
+   "a": 15.77,
+   "b": 21.9367,
+   "t": 63.3667,
+   "ganancia_db": 1.3,
+   "limitadas": 561
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Acompáñame",
+   "start": 0.1,
+   "end": 0.74,
+   "seg": "hook",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "en",
+   "start": 0.94,
+   "end": 1.02,
+   "seg": "hook",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "mi",
+   "start": 1.06,
+   "end": 1.16,
+   "seg": "hook",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "primera",
+   "start": 1.2,
+   "end": 1.56,
+   "seg": "hook",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "ruta",
+   "start": 1.62,
+   "end": 1.96,
+   "seg": "hook",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "en",
+   "start": 2.14,
+   "end": 2.24,
+   "seg": "hook",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "bici.",
+   "start": 2.28,
+   "end": 2.68,
+   "seg": "hook",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "¡Vamos",
+   "start": 2.8,
+   "end": 2.96,
+   "seg": "hook",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "a",
+   "start": 2.98,
+   "end": 3.02,
+   "seg": "hook",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "matarlo!",
+   "start": 3.06,
+   "end": 3.46,
+   "seg": "hook",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Bueno,",
+   "start": 5.773,
+   "end": 6.013,
+   "seg": "recta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "primera",
+   "start": 6.173,
+   "end": 6.493,
+   "seg": "recta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "recta.",
+   "start": 6.553,
+   "end": 6.973,
+   "seg": "recta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Y",
+   "start": 7.107,
+   "end": 7.167,
+   "seg": "alma",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "ya",
+   "start": 7.287,
+   "end": 7.447,
+   "seg": "alma",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "no",
+   "start": 7.587,
+   "end": 7.666,
+   "seg": "alma",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "puedo",
+   "start": 7.787,
+   "end": 8.067,
+   "seg": "alma",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "con",
+   "start": 8.147,
+   "end": 8.287,
+   "seg": "alma",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "mi",
+   "start": 8.347,
+   "end": 8.467,
+   "seg": "alma",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "alma.",
+   "start": 8.527,
+   "end": 8.687,
+   "seg": "alma",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Y",
+   "start": 8.747,
+   "end": 8.807,
+   "seg": "alma",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "ya",
+   "start": 8.887,
+   "end": 8.947,
+   "seg": "alma",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "está",
+   "start": 8.987,
+   "end": 9.167,
+   "seg": "alma",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "llorando.",
+   "start": 9.187,
+   "end": 9.687,
+   "seg": "alma",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "me",
+   "start": 9.773,
+   "end": 9.833,
+   "seg": "matando",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "está",
+   "start": 9.853,
+   "end": 10.053,
+   "seg": "matando",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "matando.",
+   "start": 10.093,
+   "end": 10.733,
+   "seg": "matando",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "No",
+   "start": 10.973,
+   "end": 11.033,
+   "seg": "matando",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "aguanto",
+   "start": 11.093,
+   "end": 11.633,
+   "seg": "matando",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "ya",
+   "start": 11.713,
+   "end": 11.893,
+   "seg": "matando",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "¿Qué",
+   "start": 11.967,
+   "end": 12.087,
+   "seg": "sensaciones",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "tal?",
+   "start": 12.127,
+   "end": 12.227,
+   "seg": "sensaciones",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "¿Sensaciones?",
+   "start": 12.307,
+   "end": 13.027,
+   "seg": "sensaciones",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Llevamos",
+   "start": 13.14,
+   "end": 13.46,
+   "seg": "seis",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "seis",
+   "start": 13.5,
+   "end": 13.68,
+   "seg": "seis",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "y",
+   "start": 13.72,
+   "end": 13.78,
+   "seg": "seis",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "medio.",
+   "start": 13.84,
+   "end": 14.24,
+   "seg": "seis",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Este",
+   "start": 14.42,
+   "end": 14.66,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "hombre",
+   "start": 14.7,
+   "end": 15.08,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "me",
+   "start": 15.26,
+   "end": 15.3,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "ha",
+   "start": 15.3,
+   "end": 15.36,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "llevado",
+   "start": 15.38,
+   "end": 15.78,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "a",
+   "start": 15.86,
+   "end": 16.02,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "ritmo",
+   "start": 16.1,
+   "end": 16.48,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "bueno",
+   "start": 16.68,
+   "end": 16.98,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "y",
+   "start": 17.08,
+   "end": 17.18,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "madre",
+   "start": 17.46,
+   "end": 17.7,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "mía,",
+   "start": 17.76,
+   "end": 17.94,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "¿eh?",
+   "start": 17.98,
+   "end": 18.067,
+   "seg": "ritmo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "ritmo",
+   "start": 18.237,
+   "end": 18.437,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "oficial",
+   "start": 18.477,
+   "end": 18.877,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "de",
+   "start": 18.917,
+   "end": 18.977,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "grupeta.",
+   "start": 19.017,
+   "end": 19.497,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "30,",
+   "start": 19.697,
+   "end": 20.077,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "32",
+   "start": 20.617,
+   "end": 20.737,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "por",
+   "start": 20.797,
+   "end": 20.917,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "hora",
+   "start": 20.957,
+   "end": 21.197,
+   "seg": "grupeta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Tener",
+   "start": 21.297,
+   "end": 21.517,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "amigos",
+   "start": 21.597,
+   "end": 22.117,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "que",
+   "start": 22.177,
+   "end": 22.257,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "crean",
+   "start": 22.317,
+   "end": 22.577,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "tanto",
+   "start": 22.637,
+   "end": 22.877,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "en",
+   "start": 22.917,
+   "end": 23.037,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "ti",
+   "start": 23.097,
+   "end": 23.217,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "como",
+   "start": 23.277,
+   "end": 23.457,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "para",
+   "start": 23.537,
+   "end": 23.637,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "que",
+   "start": 23.697,
+   "end": 23.737,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "en",
+   "start": 23.757,
+   "end": 23.817,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "la",
+   "start": 23.857,
+   "end": 23.937,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "primera",
+   "start": 24.017,
+   "end": 24.357,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "te",
+   "start": 24.397,
+   "end": 24.477,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "lleven",
+   "start": 24.517,
+   "end": 24.757,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "así,",
+   "start": 24.817,
+   "end": 25.097,
+   "seg": "amigos",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "no",
+   "start": 25.247,
+   "end": 25.307,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "sé",
+   "start": 25.367,
+   "end": 25.447,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "si",
+   "start": 25.507,
+   "end": 25.547,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "es",
+   "start": 25.587,
+   "end": 25.667,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "bueno",
+   "start": 25.727,
+   "end": 25.927,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "o",
+   "start": 25.967,
+   "end": 26.007,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "es",
+   "start": 26.047,
+   "end": 26.147,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "malo,",
+   "start": 26.227,
+   "end": 26.487,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "¿eh?",
+   "start": 26.547,
+   "end": 26.647,
+   "seg": "malo",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Buenísimo,",
+   "start": 26.793,
+   "end": 27.233,
+   "seg": "buenisimo",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Aprieta",
+   "start": 27.34,
+   "end": 27.62,
+   "seg": "aprieta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "esa",
+   "start": 27.64,
+   "end": 27.8,
+   "seg": "aprieta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "piernecita.",
+   "start": 27.84,
+   "end": 28.36,
+   "seg": "aprieta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Vamos,",
+   "start": 28.42,
+   "end": 28.6,
+   "seg": "aprieta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "vamos,",
+   "start": 28.64,
+   "end": 28.82,
+   "seg": "aprieta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "vamos,",
+   "start": 28.86,
+   "end": 29.02,
+   "seg": "aprieta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "vamos.",
+   "start": 29.06,
+   "end": 29.36,
+   "seg": "aprieta",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Va",
+   "start": 29.42,
+   "end": 29.48,
+   "seg": "lento",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "un",
+   "start": 29.5,
+   "end": 29.54,
+   "seg": "lento",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "poco",
+   "start": 29.56,
+   "end": 29.72,
+   "seg": "lento",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "lento,",
+   "start": 29.78,
+   "end": 29.98,
+   "seg": "lento",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "chicos,",
+   "start": 30.06,
+   "end": 30.34,
+   "seg": "lento",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "¿eh?",
+   "start": 30.38,
+   "end": 30.46,
+   "seg": "lento",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Me",
+   "start": 30.55,
+   "end": 30.59,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "estoy",
+   "start": 30.63,
+   "end": 30.79,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "metiendo",
+   "start": 30.83,
+   "end": 31.09,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "un",
+   "start": 31.13,
+   "end": 31.189,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "gel.",
+   "start": 31.25,
+   "end": 31.53,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Se",
+   "start": 31.67,
+   "end": 31.75,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "me",
+   "start": 31.81,
+   "end": 31.85,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "está",
+   "start": 31.89,
+   "end": 32.31,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "medio",
+   "start": 32.37,
+   "end": 32.59,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "subiendo",
+   "start": 32.65,
+   "end": 32.97,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "el",
+   "start": 32.99,
+   "end": 33.05,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "cuádriceps,",
+   "start": 33.11,
+   "end": 33.79,
+   "seg": "gel",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "mirad,",
+   "start": 33.907,
+   "end": 34.207,
+   "seg": "mirad",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "esto",
+   "start": 34.293,
+   "end": 34.513,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "es",
+   "start": 34.673,
+   "end": 34.773,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "una",
+   "start": 34.813,
+   "end": 34.913,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "nave",
+   "start": 34.973,
+   "end": 35.093,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "espacial,",
+   "start": 35.133,
+   "end": 35.693,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "¿eh?",
+   "start": 35.713,
+   "end": 35.793,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Muchas",
+   "start": 35.873,
+   "end": 36.093,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "gracias",
+   "start": 36.133,
+   "end": 36.433,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "a",
+   "start": 36.493,
+   "end": 36.533,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Trek",
+   "start": 36.633,
+   "end": 36.813,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Barcelona",
+   "start": 36.873,
+   "end": 37.393,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Centre",
+   "start": 37.473,
+   "end": 37.793,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "porque",
+   "start": 37.873,
+   "end": 38.173,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "es",
+   "start": 38.293,
+   "end": 38.393,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "una",
+   "start": 38.473,
+   "end": 38.593,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "locura",
+   "start": 38.633,
+   "end": 38.973,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "lo",
+   "start": 38.993,
+   "end": 39.073,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 39.093,
+   "end": 39.173,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "me",
+   "start": 39.213,
+   "end": 39.253,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "han",
+   "start": 39.253,
+   "end": 39.353,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "dado.",
+   "start": 39.393,
+   "end": 39.613,
+   "seg": "nave",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "La",
+   "start": 39.697,
+   "end": 39.777,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "bici",
+   "start": 39.817,
+   "end": 39.997,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "es",
+   "start": 40.037,
+   "end": 40.117,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "top.",
+   "start": 40.177,
+   "end": 40.397,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Lo",
+   "start": 40.536,
+   "end": 40.617,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 40.637,
+   "end": 40.737,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "falla",
+   "start": 40.797,
+   "end": 40.957,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "aquí",
+   "start": 40.997,
+   "end": 41.257,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "son",
+   "start": 41.837,
+   "end": 41.937,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "las",
+   "start": 41.977,
+   "end": 42.097,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "patitas,",
+   "start": 42.137,
+   "end": 42.597,
+   "seg": "patitas",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Será",
+   "start": 42.677,
+   "end": 42.837,
+   "seg": "maquina",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "una",
+   "start": 42.857,
+   "end": 42.977,
+   "seg": "maquina",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "máquina,",
+   "start": 43.017,
+   "end": 43.337,
+   "seg": "maquina",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "dadle",
+   "start": 43.537,
+   "end": 43.757,
+   "seg": "maquina",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "tiempo.",
+   "start": 43.817,
+   "end": 44.077,
+   "seg": "maquina",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Llevamos",
+   "start": 46.273,
+   "end": 46.573,
+   "seg": "km34",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "ya",
+   "start": 46.613,
+   "end": 46.693,
+   "seg": "km34",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "34",
+   "start": 46.993,
+   "end": 47.193,
+   "seg": "km34",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "kilómetros.",
+   "start": 47.273,
+   "end": 47.753,
+   "seg": "km34",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "La",
+   "start": 47.807,
+   "end": 47.887,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "verdad",
+   "start": 47.907,
+   "end": 48.167,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "es",
+   "start": 48.187,
+   "end": 48.307,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 48.347,
+   "end": 48.507,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "me",
+   "start": 48.727,
+   "end": 48.787,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "está",
+   "start": 48.827,
+   "end": 49.147,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "encantando",
+   "start": 49.187,
+   "end": 49.647,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "este",
+   "start": 49.687,
+   "end": 49.827,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "deporte.",
+   "start": 49.867,
+   "end": 50.307,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "O",
+   "start": 50.407,
+   "end": 50.447,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "sea",
+   "start": 50.507,
+   "end": 50.687,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 50.727,
+   "end": 50.827,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "vais",
+   "start": 50.867,
+   "end": 51.007,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "a",
+   "start": 51.047,
+   "end": 51.087,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "ver",
+   "start": 51.127,
+   "end": 51.247,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "muchísimo",
+   "start": 51.307,
+   "end": 51.727,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "contenido",
+   "start": 51.767,
+   "end": 52.327,
+   "seg": "encantando",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "de",
+   "start": 52.387,
+   "end": 52.447,
+   "seg": "tipo",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "este",
+   "start": 52.487,
+   "end": 52.687,
+   "seg": "tipo",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "tipo",
+   "start": 52.727,
+   "end": 52.967,
+   "seg": "tipo",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "ahora",
+   "start": 53.073,
+   "end": 53.212,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 53.233,
+   "end": 53.293,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "no",
+   "start": 53.333,
+   "end": 53.393,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "me",
+   "start": 53.413,
+   "end": 53.473,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "escucha",
+   "start": 53.493,
+   "end": 53.793,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Lucas,",
+   "start": 53.893,
+   "end": 54.193,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 54.233,
+   "end": 54.313,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "por",
+   "start": 54.333,
+   "end": 54.453,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "primera",
+   "start": 54.493,
+   "end": 54.733,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "vez",
+   "start": 54.773,
+   "end": 54.893,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "va",
+   "start": 54.933,
+   "end": 54.993,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "adelante",
+   "start": 55.013,
+   "end": 55.393,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "y",
+   "start": 55.453,
+   "end": 55.533,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "en",
+   "start": 55.553,
+   "end": 55.633,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "solitario,",
+   "start": 55.693,
+   "end": 56.133,
+   "seg": "escucha",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "la",
+   "start": 56.22,
+   "end": 56.28,
+   "seg": "verdad",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "verdad",
+   "start": 56.32,
+   "end": 56.5,
+   "seg": "verdad",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 56.56,
+   "end": 56.66,
+   "seg": "verdad",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "ha",
+   "start": 57.06,
+   "end": 57.12,
+   "seg": "verdad",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "cumplido.",
+   "start": 57.18,
+   "end": 57.56,
+   "seg": "verdad",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Así",
+   "start": 57.627,
+   "end": 57.787,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "que",
+   "start": 57.827,
+   "end": 57.927,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "le",
+   "start": 57.947,
+   "end": 58.007,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "vamos",
+   "start": 58.027,
+   "end": 58.187,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "a",
+   "start": 58.207,
+   "end": 58.247,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "dar",
+   "start": 58.267,
+   "end": 58.347,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "un",
+   "start": 58.387,
+   "end": 58.447,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "aprobado,",
+   "start": 58.507,
+   "end": 58.867,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "¿vale?",
+   "start": 58.907,
+   "end": 59.107,
+   "seg": "aprobado",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Bueno,",
+   "start": 59.172,
+   "end": 59.273,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "ya",
+   "start": 59.333,
+   "end": 59.353,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "hemos",
+   "start": 59.373,
+   "end": 59.493,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "acabado.",
+   "start": 59.533,
+   "end": 59.733,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Hemos",
+   "start": 59.773,
+   "end": 59.873,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "hecho",
+   "start": 59.913,
+   "end": 60.033,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "unos",
+   "start": 60.073,
+   "end": 60.213,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "42",
+   "start": 60.573,
+   "end": 60.673,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "kilómetros.",
+   "start": 60.733,
+   "end": 61.133,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "¿Cómo",
+   "start": 61.173,
+   "end": 61.313,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "me",
+   "start": 61.333,
+   "end": 61.373,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "has",
+   "start": 61.413,
+   "end": 61.493,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "visto,",
+   "start": 61.533,
+   "end": 61.733,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Stefan?",
+   "start": 61.833,
+   "end": 62.213,
+   "seg": "acabado",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "para",
+   "start": 62.297,
+   "end": 62.457,
+   "seg": "primeravez",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "ser",
+   "start": 62.537,
+   "end": 62.677,
+   "seg": "primeravez",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "la",
+   "start": 62.717,
+   "end": 62.777,
+   "seg": "primeravez",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "primera",
+   "start": 62.797,
+   "end": 63.037,
+   "seg": "primeravez",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "vez,",
+   "start": 63.097,
+   "end": 63.317,
+   "seg": "primeravez",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "muy",
+   "start": 63.397,
+   "end": 63.497,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "bien.",
+   "start": 63.537,
+   "end": 63.717,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Le",
+   "start": 63.777,
+   "end": 63.816,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "he",
+   "start": 63.816,
+   "end": 63.857,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "dado",
+   "start": 63.897,
+   "end": 63.997,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "caña,",
+   "start": 64.057,
+   "end": 64.297,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "¿eh?",
+   "start": 64.317,
+   "end": 64.657,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  },
+  {
+   "w": "Bueno,",
+   "start": 64.697,
+   "end": 64.897,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "pues",
+   "start": 65.017,
+   "end": 65.257,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "a",
+   "start": 65.497,
+   "end": 65.557,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "seguir",
+   "start": 65.637,
+   "end": 66.037,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "y",
+   "start": 66.117,
+   "end": 66.477,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "nada,",
+   "start": 66.537,
+   "end": 66.677,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "a",
+   "start": 66.677,
+   "end": 66.697,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "prepararse",
+   "start": 66.737,
+   "end": 67.177,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "el",
+   "start": 67.197,
+   "end": 67.257,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "medio",
+   "start": 67.297,
+   "end": 67.517,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Ironman.",
+   "start": 67.597,
+   "end": 68.117,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Chao,",
+   "start": 68.497,
+   "end": 68.597,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "chao.",
+   "start": 68.677,
+   "end": 68.957,
+   "seg": "ironman",
+   "hablante": "speaker_1"
+  },
+  {
+   "w": "Chao.",
+   "start": 69.177,
+   "end": 69.457,
+   "seg": "ironman",
+   "hablante": "speaker_0"
+  }
+ ]
+}

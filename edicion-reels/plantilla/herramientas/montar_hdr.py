@@ -5,8 +5,9 @@
 # Uso:  herramientas/montar_hdr.py DIR [SALIDA.mov] [F_INI F_FIN]
 #   DIR = carpeta de herramientas/capa_hdr.sh (capa.mov, plan.jsonl, audio.wav). Salida por defecto DIR/montaje-hdr.mov
 #   (HEVC Main10 HLG 90 Mb/s, con los datos de luz del iPhone ya puestos: ver sellar_hdr.py) y DIR/lux.txt.
-# Variables: BLANCO=0.6 (luz a la que va el blanco de textos y gráficos; 0.45 ≈ blanco normal de pantalla, 0.6 ≈ ropa
-#   blanca al sol en subject6) · BITRATE=90M · HILOS=5 · AF="volume=8dB,alimiter=…" (filtro de audio al unir) · PUBLICO=estudio/public
+# Variables: BLANCO=auto (luz a la que va el blanco de textos y gráficos: por defecto se calcula sola, un 30 % por encima de
+#   las luces altas del plano más claro, entre 0,6 y 1,0 — 0,6 en interior, 1,0 a pleno sol; un número la fija a mano. 0.45 ≈ blanco
+#   normal de pantalla) · BITRATE=90M · HILOS=5 · AF="volume=8dB,alimiter=…" (filtro de audio al unir) · PUBLICO=estudio/public
 # Límites: todos los brutos de <Bruto> tienen que ser HDR HLG (iPhone); un clip SDR va dentro de la composición con
 #   <Video> normal y sale en la capa. Sin filtros ni máscaras sobre el bruto. Cada tramo se decodifica desde el principio
 #   de la ventana de su proxy: con brutos de muchos minutos, haz proxies por ventana (INI/DUR en proxy.sh).
@@ -18,7 +19,7 @@ from hdr_comun import H as HERR, leer_plan, origen, sonda, afin, cubre, compilar
 
 args = sys.argv[1:]; D = os.path.abspath(args[0]); OUT = os.path.abspath(args[1]) if len(args) > 1 and not args[1].isdigit() else os.path.join(D, 'montaje-hdr.mov')
 nums = [int(a) for a in args[1:] if a.isdigit()]
-PUBLICO = os.environ.get('PUBLICO', os.path.join(os.path.dirname(HERR), 'estudio', 'public')); BLANCO = float(os.environ.get('BLANCO', 0.6))
+PUBLICO = os.environ.get('PUBLICO', os.path.join(os.path.dirname(HERR), 'estudio', 'public')); BLANCO = os.environ.get('BLANCO', 'auto')
 CW, CH, plan = leer_plan(D)
 pr = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,nb_read_packets', '-of', 'json', D + '/capa.mov'], capture_output=True, text=True).stdout)['streams'][0]
 W, Hh, TOTAL = pr['width'], pr['height'], int(pr['nb_read_packets']); E = W / CW
@@ -33,9 +34,37 @@ def ori(src):
         if tr != 'arib-std-b67': sys.exit(f"{o['bruto']} no es HDR HLG ({tr or 'sin etiqueta'}): este vídeo va por el camino SDR (render normal de Remotion).")
         ORI[src] = o
     return ORI[src]
+NFR = {}   # src → fotogramas del proxy (Remotion se queda en el último si se pide uno más allá del final)
+def nfr(src):
+    if src not in NFR:
+        r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', os.path.join(PUBLICO, src)], capture_output=True, text=True)
+        NFR[src] = int(r.stdout.strip().split(',')[0] or 10**9)
+    return NFR[src]
 usos = {}   # src → [índice de fotograma del proxy] en orden de salida
 for f in range(F0, F1 + 1):
-    for e in plan.get(f, []): e['j'] = int(math.floor(e['n'] + 1e-4)); ori(e['src']); usos.setdefault(e['src'], []).append(e['j'])
+    for e in plan.get(f, []): e['j'] = min(int(math.floor(e['n'] + 1e-4)), nfr(e['src']) - 1); ori(e['src']); usos.setdefault(e['src'], []).append(e['j'])
+
+# ---- luz de los textos: sola, según lo que brilla la escena (2026-12-17, primera-salida-bici)
+def blanco_auto():
+    """El blanco de los textos va un 30 % por encima de las luces altas del plano MÁS claro del vídeo (p99 de la luz lineal
+    de la imagen, el mayor entre ~16 fotogramas repartidos), entre 0,6 y 1,0. En interior da 0,6 (lo de siempre); al sol
+    sube a 1,0: con 0,6 fijo, un rótulo sobre una fachada al sol quedaba MÁS OSCURO que el fondo y se veía apagado.
+    Medido en pantalla (captura_hdr.sh, 1,0 = blanco normal) con el acento lima sobre una fachada a 1,30:
+    BLANCO 0,6 → 1,03 (apagado) · 0,8 → 1,25 · 0,9 → 1,31 (igual que el fondo) · 1,0 → 1,40 (por encima: bien)."""
+    fs = [f for f in range(F0, F1 + 1) if plan.get(f)]; p99 = []
+    for f in fs[::max(1, len(fs) // 16)][:20]:
+        e = plan[f][0]
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f"{e['j'] / 30:.3f}", '-i', os.path.join(PUBLICO, e['src']), '-frames:v', '1', '-vf',
+                            'scale=270:-2:in_color_matrix=bt2020:in_range=tv:out_range=pc,format=rgb48le', '-f', 'rawvideo', '-'], capture_output=True).stdout
+        if not r: continue
+        v = np.frombuffer(r, np.uint16).astype(np.float32).reshape(-1, 3) / 65535
+        lin = np.where(v <= 0.5, v * v / 3, (np.exp((v - 0.55991073) / 0.17883277) + 0.28466892) / 12)
+        p99.append(float(np.percentile(lin @ np.array([0.2627, 0.6780, 0.0593], np.float32), 99)))
+    if not p99: return 0.6, None
+    esc = float(max(p99)); return min(1.0, max(0.6, round(esc * 1.3, 2))), esc
+if str(BLANCO).lower() == 'auto':
+    BLANCO, _esc = blanco_auto(); print(f"BLANCO auto = {BLANCO:.2f}" + (f" (luces altas de la escena: {_esc:.2f})" if _esc is not None else " (sin muestras)"), flush=True)
+else: BLANCO = float(BLANCO)
 
 class Lector:   # fotogramas de un bruto en el orden en que se piden; cada tramo creciente es un ffmpeg
     def __init__(s, src): s.src, s.o, s.cola, s.p, s.ult, s.buf = src, ORI[src], usos[src], None, None, None; s.k = 0; s.n = s.o['w'] * s.o['h'] * 6
