@@ -19,6 +19,7 @@ import { Rotulo } from "../../comun/Rotulos";
 import { Palabra, Subtitulos } from "../../comun/Subtitulos";
 import { SUBS, ZONA } from "../../comun/zonas";
 import cabeza from "./cabeza_1183.json";
+import cabezaMatando from "./cabeza_1183_matando.json";
 import montaje from "./montaje.json";
 
 const S = "primera-salida-bici";
@@ -142,17 +143,22 @@ const Ubicacion: React.FC = () => (
 // Subtítulo que sigue una cabeza: la palabra va justo encima del casco, fotograma a fotograma (cabeza_1183.json: CSRT de OpenCV
 // sobre el proxy). Lucas, 17-12: «cuando digo "y ya no puedo con mi alma" ponlo encima de mi cabeza los subtítulos con tracking de
 // mi cabeza» (él va al fondo, pequeño, en el selfie de Stefan). Mismo estilo que <Subtitulos>; el centro se corrige lo justo para
-// que la palabra no se salga de la zona segura por la izquierda.
-const SIGUE = cabeza as { desde: number; puntos: number[][] };
-const SubSeguido: React.FC<{ palabras: Palabra[]; hasta: number; proxy0: number }> = ({ palabras, hasta, proxy0 }) => {
+// que la palabra no se salga de la zona segura por los lados. El mismo día pidió lo mismo para «me está matando, no aguanto ya»
+// (cabeza_1183_matando.json): ese plano lleva zoom, así que el punto seguido se pasa por el mismo zoom (`zoom` + `origen` en px).
+type Sigue = { desde: number; puntos: number[][] };
+const ANCHO: Record<string, number> = { a: 0.61, á: 0.61, b: 0.67, c: 0.57, d: 0.67, e: 0.62, é: 0.62, f: 0.39, g: 0.68, h: 0.66, i: 0.3, í: 0.3, j: 0.31, k: 0.64, l: 0.3, m: 1, n: 0.66, ñ: 0.66, o: 0.65, ó: 0.65, p: 0.67, q: 0.67, r: 0.42, s: 0.53, t: 0.42, u: 0.66, ú: 0.66, v: 0.6, w: 0.95, x: 0.61, y: 0.6, z: 0.55 };
+const SubSeguido: React.FC<{ palabras: Palabra[]; hasta: number; proxy0: number; sigue: Sigue; zoom?: number; origen?: [number, number] }> = ({ palabras, hasta, proxy0, sigue: SIGUE, zoom = 1, origen = [540, 960] }) => {
   const frame = useCurrentFrame(); // fotograma del vídeo
   const t = frame / FPS;
   const i = palabras.findIndex((p, k) => t >= p.start && t < (palabras[k + 1]?.start ?? hasta));
   if (i < 0) return null;
   const w = palabras[i].w.replace(/[¿?¡!.,:]/g, "");
   const n = Math.max(0, Math.min(SIGUE.puntos.length - 1, proxy0 + frame - SIGUE.desde));
-  const [cx, arriba] = SIGUE.puntos[n];
-  const medio = (w.length * 52 * 0.62) / 2;
+  const cx = origen[0] + (SIGUE.puntos[n][0] - origen[0]) * zoom;
+  const arriba = origen[1] + (SIGUE.puntos[n][1] - origen[1]) * zoom;
+  // medio ancho de la palabra (anchos de Montserrat 800 en minúscula, en em) + el rebote de la entrada: con 0,62 em por letra
+  // «me» y «matando» medían de menos y se salían 12 px de la zona segura por la derecha
+  const medio = ([...w.toLowerCase()].reduce((a, c) => a + (ANCHO[c] ?? 0.66), 0) * 52 - w.length) * 0.52 + 4;
   const x = Math.max(ZONA.x0 + medio, Math.min(ZONA.x1 - medio, cx));
   const entrada = interpolate(t - palabras[i].start, [0, 0.12], [0.85, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.back(2)) });
   return (
@@ -180,9 +186,11 @@ export const PrimeraSalidaBici: React.FC = () => {
   // Barcelona Centre» y «42 kilómetros» se quitan de los subtítulos; el subtítulo anterior se corta al entrar el rótulo.
   const tramo = (re: RegExp, n: number) => { const i = TODAS.findIndex((p) => re.test(p.w)); return TODAS.slice(i, i + n); };
   const ARRIBA = [...tramo(/^mi$/, 5), ...tramo(/^Trek$/, 3), ...tramo(/^42$/, 2)];
-  const FUERA = new Set<unknown>([...ALMA, ...ARRIBA]);
+  // «Me está matando. No aguanto ya» (también Lucas al fondo): igual, encima de su cabeza
+  const MATANDO = TODAS.filter((p) => p.seg === "matando");
+  const FUERA = new Set<unknown>([...ALMA, ...MATANDO, ...ARRIBA]);
   const GRUPOS = [SUB, SUB_DE_PIE].map((top) => ({ top, palabras: TODAS.filter((p) => topDe(p.start) === top && !FUERA.has(p)) }));
-  const CORTES_SUB = [...CORTES, MI, palabra(/^Trek$/), KM42, ALMA[0].start].sort((a, b) => a - b);
+  const CORTES_SUB = [...CORTES, MI, palabra(/^Trek$/), KM42, ALMA[0].start, MATANDO[0].start].sort((a, b) => a - b);
   const finDe = (id: string) => { const i = SEGS.findIndex((s) => s.id === id); return i < SEGS.length - 1 ? SEGS[i + 1].t : M.dur; };
   return (
     <AbsoluteFill style={{ backgroundColor: fondoCapa() }}>
@@ -198,7 +206,9 @@ export const PrimeraSalidaBici: React.FC = () => {
       {GRUPOS.map((g) => (
         <Subtitulos key={g.top} palabras={g.palabras} offset={0} claves={CLAVES} cortes={CORTES_SUB} maxHueco={0.5} top={g.top} />
       ))}
-      <SubSeguido palabras={ALMA} hasta={ALMA_FIN} proxy0={f(seg("alma").a) - f(T("alma"))} />
+      <SubSeguido palabras={ALMA} hasta={ALMA_FIN} proxy0={f(seg("alma").a) - f(T("alma"))} sigue={cabeza} />
+      {/* zoom y origen = los del plano «matando» (1,08 en 50% 40%) */}
+      <SubSeguido palabras={MATANDO} hasta={finDe("matando")} proxy0={f(seg("matando").a) - f(T("matando"))} sigue={cabezaMatando} zoom={1.08} origen={[540, 768]} />
       {/* Gancho: entra cuando lo dice ("mi primera ruta en bici"), encima de las cabezas */}
       <Sequence name="Rótulo gancho" from={f(MI)} durationInFrames={f(finDe("hook")) - f(MI)}>
         <Pop top={300}>
