@@ -12,7 +12,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { ACENTO, CREMA, F_FUERTE, F_RELLENO, F_REMATE, F_SUB } from "./marca";
-import { ZONA } from "./zonas";
+import { Encoge, ZONA } from "./zonas";
 
 // Color y fuentes en ./marca.ts (local de cada carpeta). Se reexportan para los vídeos que los importan de aquí.
 export { ACENTO, CREMA, F_FUERTE, F_RELLENO, F_REMATE, F_SUB };
@@ -25,27 +25,26 @@ export type Estilo = "relleno" | "fuerte" | "remate" | "clave";
 export type PalabraEnBloque = { texto: string; desde: number; estilo: Estilo; salto?: boolean };
 export type Bloque = { desde: number; hasta: number; palabras: PalabraEnBloque[]; y?: number };
 
-// `letras` = las de la palabra más larga del trozo: una palabra sola no salta de línea, así que su tamaño se recorta para
-// que quepa en la caja (Anton ≈ 0,465 × tamaño por letra; Inter 800 ≈ 0,62; Instrument Serif cursiva ≈ 0,42).
-const estiloCss = (e: Estilo, escala: number, color: { fuerte: string; remate: string; relleno: string }, letras = 1, ancho: number = ZONA.ancho): React.CSSProperties => {
-  const cabe = (px: number, porLetra: number) => Math.min(px, Math.floor(ancho / (porLetra * letras)));
+const estiloCss = (e: Estilo, escala: number, color: { fuerte: string; remate: string; relleno: string }): React.CSSProperties => {
   switch (e) {
     case "fuerte":
-      return { fontFamily: F_FUERTE, fontSize: cabe(150 * escala, 0.475), color: color.fuerte, textTransform: "uppercase", lineHeight: 0.95, letterSpacing: 0 };
+      return { fontFamily: F_FUERTE, fontSize: 150 * escala, color: color.fuerte, textTransform: "uppercase", lineHeight: 0.95, letterSpacing: 0 };
     case "remate":
-      return { fontFamily: F_REMATE, fontStyle: "italic", fontSize: cabe(130 * escala, 0.44), color: color.remate, lineHeight: 0.95 };
+      return { fontFamily: F_REMATE, fontStyle: "italic", fontSize: 130 * escala, color: color.remate, lineHeight: 0.95 };
     case "clave":
-      return { fontFamily: F_RELLENO, fontWeight: 800, fontSize: cabe(110 * escala, 0.64), color: color.relleno, letterSpacing: -2, lineHeight: 1 };
+      return { fontFamily: F_RELLENO, fontWeight: 800, fontSize: 110 * escala, color: color.relleno, letterSpacing: -2, lineHeight: 1 };
     default:
       return { fontFamily: F_RELLENO, fontWeight: 600, fontSize: 62 * escala, color: color.relleno, letterSpacing: -1, lineHeight: 1.05 };
   }
 };
 
 // Texto que se construye palabra a palabra (estilo refs: entrada seca o pop de 3 frames).
-// ZONAS SEGURAS (comun/zonas.tsx, 2026-12-17): la caja mide lo que la zona segura (760 px, x 160–920); una línea que no
-// cabe salta de línea, no se sale, y una palabra sola más ancha que la caja se achica. Si salta sin querer, baja
-// `escala` o pon un `salto` (Anton a 150 px ≈ 10 letras por línea). `y` del bloque = su CENTRO: un gancho arriba va en y ≈ 0,22 (GANCHO.centro) y su borde
-// de arriba nunca pasa de y 240; si choca con la cabeza, se baja la cabeza con la cámara, no se sube el texto.
+// ZONAS SEGURAS (comun/zonas.tsx, 2026-12-17): la caja mide lo que la zona segura (760 px, x 160–920). Las líneas son
+// las que marcan los `salto`; **una línea que no cabe SE ENCOGE entera hasta caber** (<Encoge>), no salta de línea ni se
+// sale. `y` del bloque = su CENTRO: un gancho arriba va en y ≈ 0,22 (GANCHO.centro) y su borde de arriba nunca pasa de
+// y 240; si choca con la cabeza, se baja la cabeza con la cámara, no se sube el texto.
+// En el gancho va la idea (lo que llega, lo que pasa), no el arranque de la frase («me acaba de llegar»): eso se deja
+// fuera de los bloques y sale como subtítulo normal (ver refs/hablando a camara/CONTEXTO.md → Correcciones).
 export const TextoBloques: React.FC<{
   bloques: Bloque[];
   pop?: boolean;
@@ -68,17 +67,19 @@ export const TextoBloques: React.FC<{
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
       <div style={{ position: "absolute", top: `${(b.y ?? 0.5) * 100}%`, transform: "translateY(-50%)", left: (1080 - ancho) / 2, width: ancho, textAlign: "center" }}>
         {lineas.map((l, i) => (
-          <div key={i} style={{ display: "flex", justifyContent: "center", alignItems: "baseline", gap: 18 * escala, flexWrap: "wrap", marginTop: i ? interlinea : 0 }}>
+          <Encoge key={i} ancho={ancho} style={{ marginTop: i ? interlinea : 0 }}>
+           <div style={{ display: "flex", alignItems: "baseline", gap: 18 * escala }}>
             {l.map((p, j) => {
               const visible = frame >= p.desde;
               const s = pop ? interpolate(frame - p.desde, [0, 3], [0.6, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(2)) }) : 1;
               return (
-                <span key={j} style={{ ...estiloCss(p.estilo, escala, colores, Math.max(...p.texto.split(" ").map((w) => w.length)), ancho), opacity: visible ? 1 : 0, transform: `scale(${s})`, display: "inline-block", textShadow: sombra }}>
+                <span key={j} style={{ ...estiloCss(p.estilo, escala, colores), opacity: visible ? 1 : 0, transform: `scale(${s})`, display: "inline-block", textShadow: sombra }}>
                   {p.texto}
                 </span>
               );
             })}
-          </div>
+           </div>
+          </Encoge>
         ))}
       </div>
     </AbsoluteFill>

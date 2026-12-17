@@ -3,7 +3,7 @@
 // Medidas al píxel en dos vídeos que enseñan la plantilla y coinciden entre sí (cassie.schoonover DHlmz7kgmta y
 // robertmckeaveney Dg6x99WzwX5; Lucas, 2026-12-17). Regla en base/preferencias.md → «Zonas seguras».
 // Las mismas medidas están en herramientas/zonas_seguras.py (la comprobación): si cambias una, cambia la otra.
-import React from "react";
+import React, { useLayoutEffect, useRef } from "react";
 import { AbsoluteFill } from "remotion";
 
 // Ningún texto ni gráfico fuera de esta caja (la imagen del vídeo sí ocupa toda la pantalla).
@@ -18,6 +18,33 @@ export const SUBS = { y0: 980, y1: 1365, top: 1180, tope: 1480 } as const;
 // suben a top ≈ 1010). Nunca en los lados.
 export const IMAGEN_ARRIBA = { x0: 287, y0: 240, x1: 793, y1: 415 } as const;
 export const IMAGEN_ABAJO = { x0: 287, y0: 1157, x1: 793, y1: 1483 } as const;
+
+// Lo de dentro va en UNA línea y, si es más ancho que `ancho`, se encoge entero hasta caber: no salta de línea ni se
+// sale (Lucas, 2026-12-17: «se debería de encoger… para que no salte a la línea, para que cumpla la safe zone»). Se
+// mide el ancho real ya pintado, con la fuente cargada: si la fuente llega después, se vuelve a medir antes de pintar.
+// Centrado en su caja; ocupa de alto lo que mide ya encogido.
+export const Encoge: React.FC<{ ancho?: number; style?: React.CSSProperties; children: React.ReactNode }> = ({ ancho = ZONA.ancho, style, children }) => {
+  const ref = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const el = ref.current, caja = el?.parentElement;
+    if (!el || !caja) return;
+    const ajustar = () => {
+      const w = el.offsetWidth, h = el.offsetHeight; // lo que mide sin encoger (el transform no cuenta)
+      const k = w > ancho ? ancho / w : 1;
+      el.style.transform = `scale(${k})`;
+      caja.style.height = `${h * k}px`;
+    };
+    ajustar();
+    const ro = new ResizeObserver(ajustar); // p. ej. cuando acaba de cargar la fuente: se ajusta antes de pintar
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ancho]);
+  return (
+    <div style={{ display: "flex", justifyContent: "center", ...style }}>
+      <div ref={ref} style={{ flexShrink: 0, whiteSpace: "nowrap", transformOrigin: "50% 0" }}>{children}</div>
+    </div>
+  );
+};
 
 // Guía para el Studio y los stills: pinta la plantilla encima. Ponla la última en la composición mientras montas
 // (`{GUIAS ? <ZonasSeguras /> : null}`) y quítala o apágala antes del render. No sale nunca en la capa HDR.

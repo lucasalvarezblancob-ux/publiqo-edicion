@@ -1,0 +1,673 @@
+{
+ "fps": 30,
+ "tramos": [
+  {
+   "desde": 3.1333333333333333,
+   "hasta": 8.466666666666667,
+   "inicio_edit": 0.0,
+   "nota": "Si eres de los que entrena en invierno fuera como yo y tienes mucho frío, acabo de encontrarte la solución:"
+  },
+  {
+   "desde": 8.533333333333333,
+   "hasta": 10.033333333333333,
+   "inicio_edit": 5.3333,
+   "nota": "la Bund Brick de Siroko"
+  },
+  {
+   "desde": 18.933333333333334,
+   "hasta": 22.1,
+   "inicio_edit": 6.8333,
+   "nota": "Desde que la tengo paso muchísimo menos frío entrenando"
+  },
+  {
+   "desde": 29.3,
+   "hasta": 32.766666666666666,
+   "inicio_edit": 10.0,
+   "nota": "Porque lo que te da más frío en invierno es el viento y esta chaqueta"
+  },
+  {
+   "desde": 33.53333333333333,
+   "hasta": 34.733333333333334,
+   "inicio_edit": 13.4667,
+   "nota": "no te lo deja pasar"
+  },
+  {
+   "desde": 63.13333333333333,
+   "hasta": 66.36666666666666,
+   "inicio_edit": 14.6667,
+   "nota": "Es tan ligera y transpira tan bien que ni la noto cuando entreno"
+  },
+  {
+   "desde": 74.23333333333333,
+   "hasta": 78.0,
+   "inicio_edit": 17.9,
+   "nota": "Y si en algún momento tengo calor, la pliego en su propio bolsillo y listo"
+  },
+  {
+   "desde": 114.36666666666666,
+   "hasta": 118.13333333333334,
+   "inicio_edit": 21.6667,
+   "nota": "Tiene detalles que se agradecen, como los reflectantes por si entreno de noche"
+  },
+  {
+   "desde": 122.63333333333334,
+   "hasta": 126.43333333333334,
+   "inicio_edit": 25.4333,
+   "nota": "Y encima es preciosa, o sea, este rojo queda de lujo"
+  },
+  {
+   "desde": 143.8,
+   "hasta": 148.36666666666667,
+   "inicio_edit": 29.2333,
+   "nota": "Ahora Siroko tiene descuentos de Navidad y con mi código LUCAS10 te sale aún mejor"
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Si",
+   "start": 0.047,
+   "end": 0.087
+  },
+  {
+   "w": "eres",
+   "start": 0.127,
+   "end": 0.247
+  },
+  {
+   "w": "de",
+   "start": 0.267,
+   "end": 0.307
+  },
+  {
+   "w": "los",
+   "start": 0.347,
+   "end": 0.467
+  },
+  {
+   "w": "que",
+   "start": 0.507,
+   "end": 0.567
+  },
+  {
+   "w": "entrena",
+   "start": 0.587,
+   "end": 0.807
+  },
+  {
+   "w": "en",
+   "start": 0.827,
+   "end": 0.886
+  },
+  {
+   "w": "invierno",
+   "start": 0.926,
+   "end": 1.367
+  },
+  {
+   "w": "fuera",
+   "start": 1.447,
+   "end": 1.647
+  },
+  {
+   "w": "como",
+   "start": 1.707,
+   "end": 1.887
+  },
+  {
+   "w": "yo",
+   "start": 1.967,
+   "end": 2.107
+  },
+  {
+   "w": "y",
+   "start": 2.247,
+   "end": 2.287
+  },
+  {
+   "w": "tienes",
+   "start": 2.347,
+   "end": 2.687
+  },
+  {
+   "w": "mucho",
+   "start": 2.767,
+   "end": 3.047
+  },
+  {
+   "w": "frío,",
+   "start": 3.107,
+   "end": 3.387
+  },
+  {
+   "w": "acabo",
+   "start": 3.567,
+   "end": 3.847
+  },
+  {
+   "w": "de",
+   "start": 3.887,
+   "end": 3.927
+  },
+  {
+   "w": "encontrarte",
+   "start": 3.947,
+   "end": 4.547
+  },
+  {
+   "w": "la",
+   "start": 4.607,
+   "end": 4.667
+  },
+  {
+   "w": "solución:",
+   "start": 4.747,
+   "end": 5.267
+  },
+  {
+   "w": "la",
+   "start": 5.46,
+   "end": 5.54
+  },
+  {
+   "w": "Windbreak",
+   "start": 5.58,
+   "end": 6.18
+  },
+  {
+   "w": "de",
+   "start": 6.24,
+   "end": 6.3
+  },
+  {
+   "w": "Siroko.",
+   "start": 6.36,
+   "end": 6.78
+  },
+  {
+   "w": "Desde",
+   "start": 6.96,
+   "end": 7.18
+  },
+  {
+   "w": "que",
+   "start": 7.2,
+   "end": 7.26
+  },
+  {
+   "w": "la",
+   "start": 7.3,
+   "end": 7.38
+  },
+  {
+   "w": "tengo",
+   "start": 7.44,
+   "end": 7.7
+  },
+  {
+   "w": "paso",
+   "start": 7.84,
+   "end": 8.1
+  },
+  {
+   "w": "muchísimo",
+   "start": 8.24,
+   "end": 8.74
+  },
+  {
+   "w": "menos",
+   "start": 8.8,
+   "end": 9.08
+  },
+  {
+   "w": "frío",
+   "start": 9.14,
+   "end": 9.36
+  },
+  {
+   "w": "entrenando.",
+   "start": 9.38,
+   "end": 9.96
+  },
+  {
+   "w": "Porque",
+   "start": 10.04,
+   "end": 10.24
+  },
+  {
+   "w": "lo",
+   "start": 10.28,
+   "end": 10.34
+  },
+  {
+   "w": "que",
+   "start": 10.38,
+   "end": 10.46
+  },
+  {
+   "w": "te",
+   "start": 10.48,
+   "end": 10.54
+  },
+  {
+   "w": "da",
+   "start": 10.58,
+   "end": 10.64
+  },
+  {
+   "w": "más",
+   "start": 10.68,
+   "end": 10.82
+  },
+  {
+   "w": "frío",
+   "start": 10.86,
+   "end": 11.02
+  },
+  {
+   "w": "en",
+   "start": 11.04,
+   "end": 11.08
+  },
+  {
+   "w": "invierno",
+   "start": 11.12,
+   "end": 11.64
+  },
+  {
+   "w": "es",
+   "start": 11.8,
+   "end": 11.9
+  },
+  {
+   "w": "el",
+   "start": 11.96,
+   "end": 12.04
+  },
+  {
+   "w": "viento",
+   "start": 12.1,
+   "end": 12.48
+  },
+  {
+   "w": "y",
+   "start": 12.56,
+   "end": 12.62
+  },
+  {
+   "w": "esta",
+   "start": 12.66,
+   "end": 12.859
+  },
+  {
+   "w": "chaqueta",
+   "start": 12.9,
+   "end": 13.38
+  },
+  {
+   "w": "no",
+   "start": 13.593,
+   "end": 13.693
+  },
+  {
+   "w": "te",
+   "start": 13.733,
+   "end": 13.813
+  },
+  {
+   "w": "lo",
+   "start": 13.833,
+   "end": 13.913
+  },
+  {
+   "w": "deja",
+   "start": 13.953,
+   "end": 14.153
+  },
+  {
+   "w": "pasar.",
+   "start": 14.233,
+   "end": 14.633
+  },
+  {
+   "w": "Es",
+   "start": 14.793,
+   "end": 14.873
+  },
+  {
+   "w": "tan",
+   "start": 14.913,
+   "end": 15.013
+  },
+  {
+   "w": "ligera",
+   "start": 15.053,
+   "end": 15.373
+  },
+  {
+   "w": "y",
+   "start": 15.413,
+   "end": 15.453
+  },
+  {
+   "w": "transpira",
+   "start": 15.493,
+   "end": 15.893
+  },
+  {
+   "w": "tan",
+   "start": 15.933,
+   "end": 16.052
+  },
+  {
+   "w": "bien",
+   "start": 16.113,
+   "end": 16.333
+  },
+  {
+   "w": "que",
+   "start": 16.453,
+   "end": 16.533
+  },
+  {
+   "w": "ni",
+   "start": 16.573,
+   "end": 16.653
+  },
+  {
+   "w": "la",
+   "start": 16.693,
+   "end": 16.793
+  },
+  {
+   "w": "noto",
+   "start": 16.833,
+   "end": 17.093
+  },
+  {
+   "w": "cuando",
+   "start": 17.153,
+   "end": 17.353
+  },
+  {
+   "w": "entreno.",
+   "start": 17.373,
+   "end": 17.853
+  },
+  {
+   "w": "y",
+   "start": 18.047,
+   "end": 18.087
+  },
+  {
+   "w": "si",
+   "start": 18.127,
+   "end": 18.167
+  },
+  {
+   "w": "en",
+   "start": 18.187,
+   "end": 18.227
+  },
+  {
+   "w": "algún",
+   "start": 18.267,
+   "end": 18.407
+  },
+  {
+   "w": "momento",
+   "start": 18.447,
+   "end": 18.747
+  },
+  {
+   "w": "tengo",
+   "start": 18.807,
+   "end": 18.967
+  },
+  {
+   "w": "calor,",
+   "start": 19.007,
+   "end": 19.267
+  },
+  {
+   "w": "la",
+   "start": 19.427,
+   "end": 19.527
+  },
+  {
+   "w": "pliego",
+   "start": 19.627,
+   "end": 19.867
+  },
+  {
+   "w": "en",
+   "start": 19.907,
+   "end": 19.987
+  },
+  {
+   "w": "su",
+   "start": 20.027,
+   "end": 20.107
+  },
+  {
+   "w": "propio",
+   "start": 20.187,
+   "end": 20.427
+  },
+  {
+   "w": "bolsillo",
+   "start": 20.467,
+   "end": 20.967
+  },
+  {
+   "w": "y",
+   "start": 21.127,
+   "end": 21.167
+  },
+  {
+   "w": "listo.",
+   "start": 21.227,
+   "end": 21.587
+  },
+  {
+   "w": "Tiene",
+   "start": 21.78,
+   "end": 21.94
+  },
+  {
+   "w": "detalles",
+   "start": 21.98,
+   "end": 22.34
+  },
+  {
+   "w": "que",
+   "start": 22.36,
+   "end": 22.44
+  },
+  {
+   "w": "se",
+   "start": 22.48,
+   "end": 22.52
+  },
+  {
+   "w": "agradecen,",
+   "start": 22.54,
+   "end": 23.08
+  },
+  {
+   "w": "como",
+   "start": 23.16,
+   "end": 23.34
+  },
+  {
+   "w": "los",
+   "start": 23.38,
+   "end": 23.46
+  },
+  {
+   "w": "reflectantes",
+   "start": 23.52,
+   "end": 24.18
+  },
+  {
+   "w": "por",
+   "start": 24.26,
+   "end": 24.38
+  },
+  {
+   "w": "si",
+   "start": 24.42,
+   "end": 24.5
+  },
+  {
+   "w": "entreno",
+   "start": 24.52,
+   "end": 24.86
+  },
+  {
+   "w": "de",
+   "start": 24.88,
+   "end": 24.96
+  },
+  {
+   "w": "noche.",
+   "start": 25.0,
+   "end": 25.34
+  },
+  {
+   "w": "Y",
+   "start": 25.56,
+   "end": 25.64
+  },
+  {
+   "w": "encima",
+   "start": 25.7,
+   "end": 26.22
+  },
+  {
+   "w": "es",
+   "start": 26.28,
+   "end": 26.38
+  },
+  {
+   "w": "preciosa,",
+   "start": 26.48,
+   "end": 26.96
+  },
+  {
+   "w": "o",
+   "start": 27.0,
+   "end": 27.0
+  },
+  {
+   "w": "sea,",
+   "start": 27.06,
+   "end": 27.18
+  },
+  {
+   "w": "este",
+   "start": 27.32,
+   "end": 27.54
+  },
+  {
+   "w": "rojo",
+   "start": 27.62,
+   "end": 27.92
+  },
+  {
+   "w": "queda",
+   "start": 28.16,
+   "end": 28.42
+  },
+  {
+   "w": "de",
+   "start": 28.66,
+   "end": 28.76
+  },
+  {
+   "w": "lujo.",
+   "start": 28.8,
+   "end": 29.12
+  },
+  {
+   "w": "ahora",
+   "start": 29.353,
+   "end": 29.473
+  },
+  {
+   "w": "Siroko",
+   "start": 29.533,
+   "end": 29.833
+  },
+  {
+   "w": "tiene",
+   "start": 29.873,
+   "end": 30.033
+  },
+  {
+   "w": "descuentos",
+   "start": 30.053,
+   "end": 30.413
+  },
+  {
+   "w": "de",
+   "start": 30.433,
+   "end": 30.493
+  },
+  {
+   "w": "Navidad",
+   "start": 30.533,
+   "end": 30.933
+  },
+  {
+   "w": "y",
+   "start": 31.033,
+   "end": 31.073
+  },
+  {
+   "w": "con",
+   "start": 31.133,
+   "end": 31.233
+  },
+  {
+   "w": "mi",
+   "start": 31.273,
+   "end": 31.353
+  },
+  {
+   "w": "código",
+   "start": 31.393,
+   "end": 31.673
+  },
+  {
+   "w": "LUCAS10",
+   "start": 31.753,
+   "end": 32.313
+  },
+  {
+   "w": "ahora",
+   "start": 32.513,
+   "end": 32.773
+  },
+  {
+   "w": "te",
+   "start": 32.873,
+   "end": 32.953
+  },
+  {
+   "w": "sale",
+   "start": 33.013,
+   "end": 33.193
+  },
+  {
+   "w": "aún",
+   "start": 33.213,
+   "end": 33.313
+  },
+  {
+   "w": "mejor.",
+   "start": 33.353,
+   "end": 33.713
+  }
+ ],
+ "duracion": 33.8
+}

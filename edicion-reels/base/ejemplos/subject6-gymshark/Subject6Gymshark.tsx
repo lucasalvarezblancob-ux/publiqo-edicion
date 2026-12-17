@@ -30,6 +30,7 @@ import { Detras } from "../../comun/Detras";
 import { Bloque, CamaraVirtual, Encuadre, Sfx, SinCamara, TextoBloques } from "../../comun/hablando";
 import { F_FUERTE, F_RELLENO } from "../../comun/marca";
 import { Subtitulos } from "../../comun/Subtitulos";
+import * as ZONAS from "../../comun/zonas";
 import montaje from "./montaje.json";
 
 const S = "subject6-gymshark";
@@ -56,8 +57,10 @@ const CORTE_SALTO = TRAMOS[2].f0; // transición 2
 const CARA = { cx: 540, cy: 640 };
 const PANT = { cx: 540, cy: 1350 };
 export const ENCUADRES: Encuadre[] = [
-  { desde: 0, escala: 1.0, cx: 540, cy: 560 },
-  { desde: 2, escala: 1.18, suave: 27, empuje: 0.01, cx: 540, cy: 560 }, // zoom de entrada (centro sobre la cara: sitio al gancho)
+  { desde: 0, escala: 1.0, cx: 540, cy: 280 },
+  // zoom de entrada. Centro muy por encima de la cara: la cabeza baja ~50 px y el gancho cabe encima DENTRO de la zona
+  // segura (2026-12-17; antes cy 560 con el gancho subido a y 0,17). Sin comprobar con el bruto: se borró el 14-dic.
+  { desde: 2, escala: 1.18, suave: 27, empuje: 0.01, cx: 540, cy: 280 },
   { desde: en("así"), escala: 1.1, empuje: 0.02, ...CARA },
   { desde: en("queda") + 4, escala: 1.0, suave: 8 }, // se abre para ver la bolsa en el aire (y casar la escala con la toma siguiente)
   { desde: en("tenemos"), escala: 1.08, suave: 12, empuje: 0.02, cx: 540, cy: 800 },
@@ -89,17 +92,21 @@ export const ENCUADRES: Encuadre[] = [
 
 // ------------------------------------------------------------------ gancho: lo que dice, palabra a palabra en su frame
 const P = (texto: string, desde: number, estilo: Bloque["palabras"][number]["estilo"] = "relleno", salto = false) => ({ texto, desde, estilo, salto });
-const FIN_GANCHO = en("así");
-const GANCHO: Bloque[] = [
+// Corrección de Lucas (2026-12-17): «el "me acaba de llegar" no debería salir arriba con el gancho de texto, debería salir
+// normal como subtítulos»; y «el nuevo outfit de Gymshark por David Laid», que se salía de la zona segura, «se debería de
+// encoger… para que no salte a la línea» (lo hace <TextoBloques> con <Encoge>). Centro en y 0,22 (zonas seguras).
+export const FIN_GANCHO = en("así");
+export const EN_GANCHO = en("el"); // hasta aquí, subtítulos normales («me acaba de llegar»)
+export const GANCHO: Bloque[] = [
   {
-    desde: 0, hasta: FIN_GANCHO, y: 0.17,
-    palabras: [P("me acaba de", 1), P("llegar", en("llegar")), P("EL NUEVO", en("el"), "fuerte", true), P("OUTFIT", en("outfit"), "fuerte"),
+    desde: 0, hasta: FIN_GANCHO, y: ZONAS.GANCHO.centro - 0.015, // la letra queda centrada en la franja del gancho (y 325–522)
+    palabras: [P("EL NUEVO", en("el"), "fuerte"), P("OUTFIT", en("outfit"), "fuerte"),
       P("de Gymshark", en("de", 1), "remate", true), P("× David Laid", en("por"), "remate")],
   },
 ];
 
 // degradado oscuro arriba (pared clara) mientras hay texto arriba
-const Sombra: React.FC<{ tramos: [number, number][] }> = ({ tramos }) => {
+export const Sombra: React.FC<{ tramos: [number, number][] }> = ({ tramos }) => {
   const frame = useCurrentFrame();
   const o = Math.max(0, ...tramos.map(([a, b]) => interpolate(frame, [a, a + 6, b - 6, b], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })));
   return o ? <AbsoluteFill style={{ opacity: o, background: "linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.42) 20%, rgba(0,0,0,0) 34%)" }} /> : null;
@@ -136,8 +143,8 @@ const Destello: React.FC<{ en: number }> = ({ en: f0 }) => {
 
 // ------------------------------------------------------------------ subtítulos (después del gancho)
 const ARREGLOS: Record<string, string> = { "seis.": "6.", "bueno,": "Bueno," };
-const PALABRAS = PAL.map((p) => ({ ...p, w: ARREGLOS[p.w] ?? p.w }));
-const CLAVES = /^(outfit|guapísimos|pasada|textura|espalda|cuello|bolsillos|bordados|cremallera|subject|6|comentarios|tienda)$/i;
+export const PALABRAS = PAL.map((p) => ({ ...p, w: ARREGLOS[p.w] ?? p.w }));
+export const CLAVES = /^(outfit|guapísimos|pasada|textura|espalda|cuello|bolsillos|bordados|cremallera|subject|6|comentarios|tienda)$/i;
 
 export const Subject6Gymshark: React.FC = () => {
   const frame = useCurrentFrame();
@@ -155,10 +162,10 @@ export const Subject6Gymshark: React.FC = () => {
         </Series>
       </CamaraVirtual>
       <Destello en={CORTE_SALTO} />
-      <Sombra tramos={[[0, FIN_GANCHO]]} />
+      <Sombra tramos={[[EN_GANCHO - 6, FIN_GANCHO]]} />
       <TextoBloques bloques={GANCHO} pop escala={0.75} interlinea={14} />
-      <AbsoluteFill style={{ opacity: frame >= FIN_GANCHO ? 1 : 0 }}>
-        <Subtitulos palabras={PALABRAS.filter((p) => p.start * FPS >= FIN_GANCHO - 1)} offset={0} claves={CLAVES} maxHueco={0.35} top={1180} cortes={[CORTE_BOLSA / FPS, CORTE_SALTO / FPS]} />
+      <AbsoluteFill style={{ opacity: frame < EN_GANCHO || frame >= FIN_GANCHO ? 1 : 0 }}>
+        <Subtitulos palabras={PALABRAS.filter((p) => p.start * FPS < EN_GANCHO - 1 || p.start * FPS >= FIN_GANCHO - 1)} offset={0} claves={CLAVES} maxHueco={0.35} top={1180} cortes={[CORTE_BOLSA / FPS, CORTE_SALTO / FPS]} />
       </AbsoluteFill>
       {/* sonido con moderación: entrada, título, las dos transiciones, nombre de la colección */}
       <Sfx en={0} src="impact-bass-2.mp3" volumen={0.1 * MEZCLA} />
