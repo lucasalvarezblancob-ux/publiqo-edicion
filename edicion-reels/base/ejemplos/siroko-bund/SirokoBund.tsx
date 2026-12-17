@@ -80,12 +80,18 @@ const ENCUADRES: Encuadre[] = [
 const P = (texto: string, desde: number, estilo: Bloque["palabras"][number]["estilo"] = "relleno", salto = false) => ({ texto, desde, estilo, salto });
 const FIN_GANCHO = s(6.83);
 const GANCHO_Y = ZONAS.GANCHO.centro; // zonas seguras (2026-12-17): centro en y ≈ 0,22, nunca por encima de y 240 (antes 0,15: se metía en la cabecera)
+// Corrección de Lucas (2026-12-17): arriba SOLO lo importante. Lo demás que dice («si eres de los que entrena», «como yo y
+// tienes mucho», «acabo de encontrarte», «la») va como subtítulo normal, palabra a palabra, en el sitio de los subtítulos.
+// Cada destacado se queda hasta que entra el siguiente (si se fuera al acabar su frase, «fuera» duraría 0,26 s).
 const GANCHO: Bloque[] = [
-  { desde: 0, hasta: s(1.71), y: GANCHO_Y, palabras: [P("si eres de los que", 1), P("entrena", s(0.59)), P("EN INVIERNO", s(0.83), "fuerte", true), P("fuera", s(1.45), "remate", true)] },
-  { desde: s(1.71), hasta: s(3.57), y: GANCHO_Y, palabras: [P("como yo", s(1.71)), P("y tienes mucho", s(2.25), "relleno", true), P("FRÍO", s(3.11), "fuerte", true)] },
-  { desde: s(3.57), hasta: s(5.4), y: GANCHO_Y, palabras: [P("acabo de", s(3.57)), P("encontrarte", s(3.95)), P("LA SOLUCIÓN", s(4.75), "fuerte", true)] },
-  { desde: s(5.4), hasta: FIN_GANCHO, y: GANCHO_Y, palabras: [P("la", s(5.4)), P("BUND BRICK", s(5.58), "fuerte", true), P("de Siroko", s(6.24), "remate", true)] },
+  { desde: s(0.83), hasta: s(3.11), y: GANCHO_Y, palabras: [P("EN INVIERNO", s(0.83), "fuerte"), P("fuera", s(1.45), "remate", true)] },
+  { desde: s(3.11), hasta: s(4.61), y: GANCHO_Y, palabras: [P("FRÍO", s(3.11), "fuerte")] },
+  { desde: s(4.61), hasta: s(5.58), y: GANCHO_Y, palabras: [P("LA SOLUCIÓN", s(4.61), "fuerte")] },
+  { desde: s(5.58), hasta: FIN_GANCHO, y: GANCHO_Y, palabras: [P("BUND BRICK", s(5.58), "fuerte"), P("de Siroko", s(6.24), "remate", true)] },
 ];
+// palabras dichas que ya salen arriba (su posición en montaje.palabras): no se repiten como subtítulo
+const ARRIBA = new Set([6, 7, 8, 14, 18, 19, 21, 22, 23]); // en invierno fuera · frío · la solución · Bund Brick de Siroko
+const ENTRA_ARRIBA = [6, 14, 18, 21]; // al entrar un destacado, el subtítulo anterior se va
 
 // degradado oscuro arriba (cielo muy claro) mientras hay texto arriba
 const Sombra: React.FC<{ tramos: [number, number][] }> = ({ tramos }) => {
@@ -136,11 +142,9 @@ export const SirokoBund: React.FC = () => {
           <PlanoChaqueta p={p} />
         </Sequence>
       ))}
-      <Sombra tramos={[[0, FIN_GANCHO], [EN_CODIGO, DUR + 6]]} />
+      <Sombra tramos={[[s(0.83) - 6, FIN_GANCHO], [EN_CODIGO, DUR + 6]]} />
       <TextoBloques bloques={GANCHO} pop escala={0.8} interlinea={14} />
-      <AbsoluteFill style={{ opacity: useCurrentFrame() >= FIN_GANCHO ? 1 : 0 }}>
-        <Subtitulos palabras={PALABRAS.filter((p) => p.start * FPS >= FIN_GANCHO - 1)} offset={0} claves={CLAVES} maxHueco={0.6} top={1180} />
-      </AbsoluteFill>
+      <Subtitulos palabras={PALABRAS.filter((_, i) => !ARRIBA.has(i))} offset={0} claves={CLAVES} maxHueco={0.6} top={1180} cortes={ENTRA_ARRIBA.map((i) => PALABRAS[i].start)} />
       <Codigo />
       {/* sonido con moderación: entrada, nombre del producto, código */}
       <Sfx en={0} src="impact-bass-2.mp3" volumen={0.1} />

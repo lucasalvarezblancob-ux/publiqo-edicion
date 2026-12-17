@@ -19,6 +19,8 @@ export { ACENTO, CREMA, F_FUERTE, F_RELLENO, F_REMATE, F_SUB };
 
 // ---------------------------------------------------------------- palabras
 export type Palabra = { w: string; start: number; end: number };
+// OJO (Lucas, 2026-12-17): arriba va SOLO lo importante ("fuerte" / "remate"). Lo demás que se dice NO se pone aquí como
+// "relleno": sale como subtítulo normal en el centro (<Subtitulos>). "relleno" queda para textos que no son la voz.
 export type Estilo = "relleno" | "fuerte" | "remate" | "clave";
 
 // Una palabra en pantalla: aparece en su frame (seco o con pop) y se queda hasta que acaba su bloque.
