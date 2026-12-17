@@ -7,6 +7,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { ACENTO, SUB_FONT, TITLE_FONT } from "./marca";
+import { SUBS, ZONA } from "./zonas";
 
 // Color y fuentes en ./marca.ts (local de cada carpeta). Se reexportan para los vídeos que los importan de aquí.
 export { ACENTO, TITLE_FONT };
@@ -51,12 +52,13 @@ const paginar = (palabras: Palabra[], maxHueco = Infinity, maxPalabras = 3, minD
 // fuente: cambia la letra solo en ese vídeo (por defecto Montserrat 800). Ej. bicep-fah: Inter 600 tipo "Classic" de Instagram
 // maxPalabras: palabras por bloque. SIEMPRE 1 (palabra a palabra) desde 2026-11-01 (bicep-fah: "acuérdate de que vaya palabra a palabra"); antes 3
 // minDur: junta palabras rápidas hasta que el bloque dure ≥ minDur s. NO usar por defecto: Lucas quiere palabra a palabra estricto
+// top: y del borde de arriba. Franja válida y 980–1365 (comun/zonas.tsx → SUBS); el texto nunca acaba por debajo de y 1480.
 // cortes: s (en tiempo de `palabras`) donde ningún subtítulo puede seguir en pantalla (cambios de plano/persona)
 export const Subtitulos: React.FC<{ palabras: Palabra[]; offset: number; claves?: RegExp; top?: number; maxHueco?: number; size?: number; cortes?: number[]; maxPalabras?: number; minDur?: number; fuente?: { family: string; weight: number; tracking?: number } }> = ({
   palabras,
   offset,
   claves = CLAVE,
-  top = 1180,
+  top = SUBS.top,
   maxHueco,
   size = 52,
   cortes,
@@ -91,7 +93,7 @@ export const Subtitulos: React.FC<{ palabras: Palabra[]; offset: number; claves?
           fontSize: size,
           lineHeight: 1.1,
           textAlign: "center",
-          maxWidth: 900,
+          maxWidth: ZONA.ancho,
           transform: `scale(${entrada})`,
           textTransform: "lowercase",
           letterSpacing: fuente?.tracking ?? -1,
@@ -137,6 +139,9 @@ export const Titulo: React.FC<{ titulo: string; sub: string; top?: number }> = (
           fontFamily: TITLE_FONT,
           fontWeight: 700,
           fontSize: 92,
+          maxWidth: ZONA.ancho,
+          textAlign: "center",
+          lineHeight: 1.05,
           color: ACENTO,
           textShadow: "0 4px 24px rgba(0,0,0,0.55)",
           letterSpacing: -1,
@@ -149,6 +154,8 @@ export const Titulo: React.FC<{ titulo: string; sub: string; top?: number }> = (
           fontFamily: TITLE_FONT,
           fontWeight: 500,
           fontSize: 40,
+          maxWidth: ZONA.ancho,
+          textAlign: "center",
           color: "white",
           fontStyle: "italic",
           marginTop: 6,
@@ -176,6 +183,7 @@ export const Clave: React.FC<{ n: number | string; texto: string }> = ({ n, text
           fontFamily: TITLE_FONT,
           fontWeight: 700,
           fontSize: 54,
+          maxWidth: ZONA.ancho,
           color: "white",
           opacity: o,
           transform: `scale(${s})`,

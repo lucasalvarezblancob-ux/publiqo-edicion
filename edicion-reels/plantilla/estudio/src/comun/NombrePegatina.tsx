@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ACENTO, F_MANO as MANO } from "./marca";
+import { ZONA } from "./zonas";
 
 // Nombre a mano tipo Ariana (ref refs/voice en off/ariannarosv_DXL9LK4CH8b.mp4) para los vídeos que empiezan con
 // "Este es Lucas": las letras llegan desordenadas (giradas, grandes, desde fuera) y se colocan con muelle (~0,5 s);
@@ -34,8 +35,10 @@ export const NombrePegatina: React.FC<{ nombre: string; cabeza: { x: number; y: 
   const letras = nombre.split("");
   const ancho = letras.length * PASO + 30;
   // el nombre va encima de la cabeza, un poco a la izquierda (como Ariana)
-  const left = cabeza.x - ancho / 2 - 60;
-  const top = cabeza.y - 290;
+  // …sin salirse de la zona segura (comun/zonas.tsx): si la cabeza está tan arriba que el nombre no cabe encima,
+  // baja la cabeza con la cámara (ojos en y 620–900) en vez de dejar que el nombre la tape.
+  const left = Math.min(Math.max(cabeza.x - ancho / 2 - 60, ZONA.x0 + 45), ZONA.x1 - ancho - 100);
+  const top = Math.max(cabeza.y - 290, ZONA.y0 + 45);
   const fin = { x: left + ancho + 100, y: top + 140 }; // de donde sale la flecha
   const punta = { x: cabeza.x + 140, y: cabeza.y + 20 };
 

@@ -93,8 +93,8 @@ Un tramo es útil si:
   movimiento, un gesto completo). Se apunta el tramo, no el clip entero.
 - **Imagen limpia**: estable o a pulso controlado, enfocada, bien expuesta, sin dedos ni objetos tapando y sin gente
   cruzando por delante (salvo que eso sea la gracia).
-- **Aguanta el vertical**: el sujeto cabe en 9:16 con aire para los textos (zonas de UI de Instagram: y 0–220 y
-  1500–1920 en 1080×1920). Si el clip es horizontal, apunta si el sujeto queda centrado al recortar.
+- **Aguanta el vertical**: el sujeto cabe en 9:16 con aire para los textos (zona segura de Instagram: x 160–920, y 240–1590
+  en 1080×1920; preferencias → Zonas seguras). Si el clip es horizontal, apunta si el sujeto queda centrado al recortar.
 - **Se ve la cara cuando importa** (ganchos, cierres, reacciones). Apunta los picos de expresión: risa, esfuerzo,
   sorpresa, cara de fallo.
 - **Remates**: gestos únicos que cierran una idea (se quita la camiseta, brinda, salta, gesto de victoria, prueba el
