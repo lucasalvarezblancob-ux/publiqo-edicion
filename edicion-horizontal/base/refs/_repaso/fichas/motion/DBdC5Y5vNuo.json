@@ -1,0 +1,2959 @@
+{
+ "video": {
+  "id": "DBdC5Y5vNuo",
+  "titulo": "Qué es Claude y cómo usarlo (explicado en 4 minutos)",
+  "archivo": "2026-11-03_que-es-claude-y-como-usarlo-explicado-en-4-minutos",
+  "canal": "adrian-saenz",
+  "grupo": "motion",
+  "duracion_s": 273.2,
+  "fps": 25,
+  "formato": "1920×1080",
+  "hojas_vistas": "44 de 44 (planos_00, medio_00–05, mov_000–036), más 11 mosaicos propios de este vídeo a tamaño grande (g1–g5, h1, h2, i1, i2, j1, j2) y 3 del nuestro (n1–n3), todos en detalle/",
+  "como_se_junto": "Parte única (1 de 1). Tiempos leídos en las hojas a 1 fotograma; luz, nitidez, movimiento, relleno del lienzo y escala de cámara medidos con scripts propios guardados en detalle/ (medir_todo.py, lienzo.py, zoom_fondo.py).",
+  "fps_aviso": "La referencia va a 25 fps y la skill cuenta en 30: los fotogramas son suyos salvo donde pone «a 30». Para pasar, ×1,2."
+ },
+ "contexto": {
+  "de_que_va": "Explica qué es Claude, qué se puede hacer y en qué se diferencia de ChatGPT a quien no lo ha usado. 273 s, una idea por bloque y un dibujo por idea.",
+  "promete": "«explicarte en unos pocos minutos qué es Claude, qué puedes hacer gracias a Claude y qué lo diferencia de otras herramientas» (00:29–00:37). Lo cumple en ese orden y con las mismas tres píldoras.",
+  "a_quien": "Gente que ha oído el nombre y no sabe qué es. Por eso no da por sabido nada: compara con ChatGPT, con iPhone/Android y con pedir la cena.",
+  "bloques": [
+   {
+    "t": "00:00–00:17.48",
+    "que": "gancho: el nombre, cosas increíbles hechas con él y +1.000 h de uso",
+    "sirve": "nombra la palabra que buscas y da la prueba de que habla quien lo usa"
+   },
+   {
+    "t": "00:17.48–00:28.00",
+    "que": "el problema: mucha gente no sabe qué es ni en qué se diferencia",
+    "sirve": "la multitud con «?» eres tú"
+   },
+   {
+    "t": "00:28.00–00:41.08",
+    "que": "agenda con tres píldoras",
+    "sirve": "enseña el mapa; las píldoras vuelven como capítulo"
+   },
+   {
+    "t": "00:41.08–00:45.56",
+    "que": "cabecera con su nombre",
+    "sirve": "marca; 4,5 s sin voz"
+   },
+   {
+    "t": "00:45.56–02:01.04",
+    "que": "1. Qué es: chat, empresas, por qué nació Anthropic, normas con su porqué, criterio propio",
+    "sirve": "define con un ejemplo cotidiano y luego cuenta una historia"
+   },
+   {
+    "t": "02:01.04–03:03.92",
+    "que": "2. Qué puedes hacer: preguntar, PDF, presentación, ordenar el escritorio, web; antes y ahora",
+    "sirve": "una sola demostración encadenada con el mismo tema (Marte)"
+   },
+   {
+    "t": "03:03.96–03:46.10",
+    "que": "3. Diferencias: hacen lo mismo, como iPhone y Android; trabajo y sin anuncios",
+    "sirve": "responde a la duda del principio"
+   },
+   {
+    "t": "03:46.10–04:14.16",
+    "que": "consejo y conclusión, con la segunda cámara",
+    "sirve": "opinión: cambia el sitio desde el que habla"
+   },
+   {
+    "t": "04:14.16–04:33.20",
+    "que": "llamada al curso de +6 horas y despedida",
+    "sirve": "conversión, con el dato grande y el enlace a la vez"
+   }
+  ],
+  "como_sirve_cada_parte": "Los iconos de Claude y ChatGPT son los protagonistas de principio a fin: salen en 00:23, 00:57, 01:51, 03:07, 03:31, 03:39 y 03:51. Quien mira aprende la relación entre los dos solo por dónde están y si están encendidos.",
+  "detalle": "La voz la escribe la transcripción como «Cloud»: es «Claude». Tema de los ejemplos: Marte en toda la parte 2, así la pregunta, el PDF, la presentación, la foto y la web parecen un trabajo seguido."
+ },
+ "planos": {
+  "n_planos": 7,
+  "n_unidades": 41,
+  "segundos": 273.2,
+  "cortes": 6,
+  "cortes_por_minuto": 1.32,
+  "nota_de_suma": "7 planos de corte (6 cortes duros, uno de ellos escondido entre dos desenfoques). Lo que cambia de verdad es la UNIDAD (lo que se enseña o para qué): 41, que suman 273,20 s exactos.",
+  "por_funcion": {
+   "habla": {
+    "n": 10,
+    "segundos": 45.24,
+    "pct": 16.6,
+    "mediana_s": 4.78
+   },
+   "sitio": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null
+   },
+   "accion": {
+    "n": 8,
+    "segundos": 73.28,
+    "pct": 26.8,
+    "mediana_s": 9.55
+   },
+   "reaccion": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null
+   },
+   "detalle_nombrado": {
+    "n": 19,
+    "segundos": 133.84,
+    "pct": 49.0,
+    "mediana_s": 6.34
+   },
+   "dato": {
+    "n": 2,
+    "segundos": 12.0,
+    "pct": 4.4,
+    "mediana_s": 6.0
+   },
+   "gracia": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null
+   },
+   "respiro": {
+    "n": 1,
+    "segundos": 4.36,
+    "pct": 1.6,
+    "mediana_s": 4.36
+   },
+   "transicion": {
+    "n": 1,
+    "segundos": 4.48,
+    "pct": 1.6,
+    "mediana_s": 4.48
+   }
+  },
+  "aviso_por_funcion": "`accion` son las demostraciones de pantalla y los edificios (se ve hacer lo que se cuenta). `respiro` es el único hueco: icono solo, 4,36 s. «Habla» incluye las tres veces que hay una píldora de capítulo pequeña encima.",
+  "por_plano_de_corte": [
+   {
+    "n": 1,
+    "t0": "00:00.00",
+    "t1": "00:41.08",
+    "s": 41.08
+   },
+   {
+    "n": 2,
+    "t0": "00:41.08",
+    "t1": "02:01.04",
+    "s": 79.96
+   },
+   {
+    "n": 3,
+    "t0": "02:01.04",
+    "t1": "03:03.96",
+    "s": 62.92
+   },
+   {
+    "n": 4,
+    "t0": "03:03.96",
+    "t1": "04:01.24",
+    "s": 57.28
+   },
+   {
+    "n": 5,
+    "t0": "04:01.24",
+    "t1": "04:08.48",
+    "s": 7.24
+   },
+   {
+    "n": 6,
+    "t0": "04:08.48",
+    "t1": "04:14.16",
+    "s": 5.68
+   },
+   {
+    "n": 7,
+    "t0": "04:14.16",
+    "t1": "04:33.20",
+    "s": 19.04
+   }
+  ],
+  "por_modo_s": {
+   "cámara, con gráfico encima": 60.7,
+   "cámara, sin nada": 40.5,
+   "escenas 3D": 70.5,
+   "pantallas rehechas": 56.8,
+   "lienzo blanco con iconos": 40.2,
+   "cabecera": 4.5
+  },
+  "por_modo_pct": {
+   "cámara, con gráfico encima": 22.2,
+   "cámara, sin nada": 14.8,
+   "escenas 3D": 25.8,
+   "pantallas rehechas": 20.8,
+   "lienzo blanco con iconos": 14.7,
+   "cabecera": 1.6
+  },
+  "sin_su_cara": {
+   "segundos": 172.0,
+   "pct": 63.0,
+   "los_mas_largos_s": [
+    64.2,
+    57.3,
+    35.9,
+    10.5,
+    4.5
+   ],
+   "donde": [
+    "00:56.84–02:01.04",
+    "02:06.64–03:03.92",
+    "03:10.30–03:46.10",
+    "00:17.48–00:28.00",
+    "00:41.08–00:45.56 (cabecera)"
+   ],
+   "aviso": "Choca con la corrección de Lucas (más de 8 s hablando sin que se le vea: que salga la cara). No se propone cambiarla; ver dudas."
+  },
+  "con_y_sin_pieza": {
+   "camara_con_pieza_s": 60.7,
+   "camara_sin_nada_s": 40.5,
+   "racha_mas_larga_sin_nada_s": 17.5,
+   "donde": "04:01.20–04:18.68, con 2 cortes de cámara, un empuje de ×1,15 y una deriva: sin gráficos, pero no quieta",
+   "elemento_nuevo_cada_s": "2,24 de mediana (p90 5,6)"
+  },
+  "que_dispara_el_recurso": {
+   "regla": "La palabra. Momento en que la pieza se empieza a ver menos el inicio de la palabra; negativo = antes.",
+   "n_medidos": 57,
+   "mediana_piezas_sueltas_s": -0.3,
+   "n_piezas_sueltas": 48,
+   "mediana_listas_y_escenas_s": -1.04,
+   "n_listas_y_escenas": 9,
+   "mediana_todo_s": -0.36,
+   "rango_s": [
+    -1.14,
+    0.28
+   ],
+   "antes_de_la_palabra": "50 de 57",
+   "en_fotogramas": "pieza suelta −7 u −8 f a 25 (−9 a 30); fila de lista −24 a −28 f a 25 (−29 a −34 a 30)",
+   "precision": "±0,1 s: la palabra sale de la transcripción automática",
+   "lista": [
+    {
+     "que": "icono de Claude",
+     "t": "00:01.72",
+     "adelanto_s": -0.48
+    },
+    {
+     "que": "se enciende el nombre",
+     "t": "00:04.96",
+     "adelanto_s": -0.56
+    },
+    {
+     "que": "tarjeta de la app",
+     "t": "00:07.08",
+     "adelanto_s": -0.36
+    },
+    {
+     "que": "+1.000 h",
+     "t": "00:16.00",
+     "adelanto_s": -0.2
+    },
+    {
+     "que": "Claude (multitud)",
+     "t": "00:23.08",
+     "adelanto_s": -0.4
+    },
+    {
+     "que": "línea ✕ «diferencia»",
+     "t": "00:25.30",
+     "adelanto_s": -0.12
+    },
+    {
+     "que": "ChatGPT",
+     "t": "00:26.20",
+     "adelanto_s": -0.7
+    },
+    {
+     "que": "píldora 1",
+     "t": "00:32.56",
+     "adelanto_s": -0.38
+    },
+    {
+     "que": "píldora 2",
+     "t": "00:33.60",
+     "adelanto_s": 0.18
+    },
+    {
+     "que": "píldora 3",
+     "t": "00:35.20",
+     "adelanto_s": -0.34
+    },
+    {
+     "que": "asterisco «asistente»",
+     "t": "00:45.96",
+     "adelanto_s": -0.12
+    },
+    {
+     "que": "burbuja «escribir»",
+     "t": "00:48.84",
+     "adelanto_s": -0.42
+    },
+    {
+     "que": "respuesta «contestar»",
+     "t": "00:51.44",
+     "adelanto_s": -0.44
+    },
+    {
+     "que": "ChatGPT",
+     "t": "00:57.04",
+     "adelanto_s": -0.44
+    },
+    {
+     "que": "OpenAI",
+     "t": "01:00.00",
+     "adelanto_s": -0.36
+    },
+    {
+     "que": "Claude",
+     "t": "01:01.90",
+     "adelanto_s": -0.5
+    },
+    {
+     "que": "Anthropic",
+     "t": "01:04.40",
+     "adelanto_s": -0.26
+    },
+    {
+     "que": "«son lo mismo»",
+     "t": "01:07.50",
+     "adelanto_s": -0.18
+    },
+    {
+     "que": "chips rojos «para el mal»",
+     "t": "01:28.90",
+     "adelanto_s": -0.26
+    },
+    {
+     "que": "asterisco en el chip",
+     "t": "01:33.76",
+     "adelanto_s": 0.06
+    },
+    {
+     "que": "«No mientas» magenta",
+     "t": "01:41.90",
+     "adelanto_s": -0.06
+    },
+    {
+     "que": "se alarga «porque»",
+     "t": "01:44.16",
+     "adelanto_s": 0.0
+    },
+    {
+     "que": "SU PROPIO CRITERIO",
+     "t": "01:52.00",
+     "adelanto_s": -0.48
+    },
+    {
+     "que": "otras se encienden",
+     "t": "01:54.60",
+     "adelanto_s": -0.08
+    },
+    {
+     "que": "se apagan «pero»",
+     "t": "01:58.10",
+     "adelanto_s": -0.16
+    },
+    {
+     "que": "SELLO",
+     "t": "01:58.84",
+     "adelanto_s": -0.52
+    },
+    {
+     "que": "capítulo 2",
+     "t": "02:01.30",
+     "adelanto_s": -0.24
+    },
+    {
+     "que": "pregunta",
+     "t": "02:07.20",
+     "adelanto_s": -0.26
+    },
+    {
+     "que": "respuesta",
+     "t": "02:08.90",
+     "adelanto_s": 0.06
+    },
+    {
+     "que": "encargo",
+     "t": "02:10.60",
+     "adelanto_s": -0.1
+    },
+    {
+     "que": "presentación",
+     "t": "02:20.00",
+     "adelanto_s": -0.58
+    },
+    {
+     "que": "escritorio",
+     "t": "02:27.00",
+     "adelanto_s": -0.48
+    },
+    {
+     "que": "carpeta que se abre",
+     "t": "02:29.36",
+     "adelanto_s": -0.04
+    },
+    {
+     "que": "«Antes…»",
+     "t": "02:40.90",
+     "adelanto_s": 0.08
+    },
+    {
+     "que": "«Ahora…»",
+     "t": "02:51.20",
+     "adelanto_s": 0.28
+    },
+    {
+     "que": "Claude tras la mesa",
+     "t": "03:07.60",
+     "adelanto_s": -0.5
+    },
+    {
+     "que": "ChatGPT tras la mesa",
+     "t": "03:08.24",
+     "adelanto_s": -0.44
+    },
+    {
+     "que": "«Hacen prácticamente…»",
+     "t": "03:13.40",
+     "adelanto_s": -0.34
+    },
+    {
+     "que": "iPhone",
+     "t": "03:22.60",
+     "adelanto_s": -0.22
+    },
+    {
+     "que": "Android",
+     "t": "03:23.00",
+     "adelanto_s": -0.44
+    },
+    {
+     "que": "«Nadie ha pagado»",
+     "t": "03:44.20",
+     "adelanto_s": -0.22
+    },
+    {
+     "que": "ChatGPT cam. B",
+     "t": "03:51.20",
+     "adelanto_s": -0.46
+    },
+    {
+     "que": "línea «prueba»",
+     "t": "03:52.40",
+     "adelanto_s": -0.24
+    },
+    {
+     "que": "Claude cam. B",
+     "t": "03:53.00",
+     "adelanto_s": -0.36
+    },
+    {
+     "que": "se apagan «ninguna»",
+     "t": "03:55.90",
+     "adelanto_s": -0.62
+    },
+    {
+     "que": "PRUEBA AMBAS",
+     "t": "03:58.60",
+     "adelanto_s": 0.02
+    },
+    {
+     "que": "enlace",
+     "t": "04:18.68",
+     "adelanto_s": -0.34
+    },
+    {
+     "que": "+6 horas",
+     "t": "04:21.20",
+     "adelanto_s": -0.18
+    },
+    {
+     "que": "Redactar",
+     "t": "03:17.04",
+     "adelanto_s": -1.12
+    },
+    {
+     "que": "Programar",
+     "t": "03:18.08",
+     "adelanto_s": -0.94
+    },
+    {
+     "que": "Trabajar por ti",
+     "t": "03:19.30",
+     "adelanto_s": -0.54
+    },
+    {
+     "que": "Aplicaciones",
+     "t": "03:24.50",
+     "adelanto_s": -1.06
+    },
+    {
+     "que": "Llamar",
+     "t": "03:25.60",
+     "adelanto_s": -1.14
+    },
+    {
+     "que": "Hacer fotos",
+     "t": "03:26.84",
+     "adelanto_s": -0.88
+    },
+    {
+     "que": "primera norma",
+     "t": "01:34.48",
+     "adelanto_s": -1.1
+    },
+    {
+     "que": "anuncio",
+     "t": "03:39.00",
+     "adelanto_s": -1.04
+    },
+    {
+     "que": "órbita",
+     "t": "03:34.56",
+     "adelanto_s": -1.04
+    }
+   ],
+   "fuera_de_regla": [
+    "PDF arrastrado: 02:12.84, −1,2 s (el gesto dura 1,3 s y llega con «archivos»)",
+    "personas que salen del edificio: 01:12, −3,8 s antes de «ex trabajadores»: la escena 3D va por delante de la frase",
+    "clic en Permitir: 02:25.4, +2,5 s tras «acceso»: la demostración va a su ritmo",
+    "la web: 02:35.3, +2,4 s tras «página web»"
+   ]
+  },
+  "repeticiones": [
+   {
+    "que": "los iconos de Claude y ChatGPT",
+    "veces": "7 escenas",
+    "por_que": "son los personajes; cada vez cambian de relación: enfrentados, iguales, apagados, juntos"
+   },
+   {
+    "que": "las tres píldoras",
+    "veces": "agenda (00:32.56) y capítulos (00:45.8, 02:01.3, 03:04.24)",
+    "por_que": "mismo dibujo, icono y texto: el índice se convierte en señal de dónde estás"
+   },
+   {
+    "que": "el plano general de cámara",
+    "veces": "8 vueltas",
+    "por_que": "encuadre fijo idéntico (escala ×1,000): permite que cualquier gráfico caiga siempre en el mismo hueco"
+   },
+   {
+    "que": "la lista de cápsulas",
+    "veces": "03:17 y 03:24.5",
+    "por_que": "dos comparaciones iguales montadas igual: se entiende que iPhone es a Android lo que Claude a ChatGPT"
+   },
+   {
+    "que": "el mismo encargo, «créame una página web»",
+    "veces": "02:42.4 y 02:52.8",
+    "por_que": "solo cambia la respuesta: pasos frente a trabajo hecho"
+   }
+  ],
+  "entre_varias_tomas": "No se puede saber: la cámara A parece una sola toma y la B, otra. No hay recurso rodado.",
+  "unidades": [
+   {
+    "t0": "00:00.00",
+    "t1": "00:01.72",
+    "s": 1.72,
+    "funcion": "habla",
+    "que": "saludo; la cámara se asienta"
+   },
+   {
+    "t0": "00:01.72",
+    "t1": "00:07.08",
+    "s": 5.36,
+    "funcion": "detalle_nombrado",
+    "que": "icono de Claude y su nombre"
+   },
+   {
+    "t0": "00:07.08",
+    "t1": "00:14.90",
+    "s": 7.82,
+    "funcion": "detalle_nombrado",
+    "que": "tarjeta con una app hecha con Claude, por detrás de quien presenta"
+   },
+   {
+    "t0": "00:14.90",
+    "t1": "00:17.48",
+    "s": 2.58,
+    "funcion": "dato",
+    "que": "+1.000 h de uso"
+   },
+   {
+    "t0": "00:17.48",
+    "t1": "00:22.90",
+    "s": 5.42,
+    "funcion": "detalle_nombrado",
+    "que": "multitud 3D con «?»"
+   },
+   {
+    "t0": "00:22.90",
+    "t1": "00:28.00",
+    "s": 5.1,
+    "funcion": "detalle_nombrado",
+    "que": "Claude ✕ ChatGPT, «diferencia»"
+   },
+   {
+    "t0": "00:28.00",
+    "t1": "00:32.56",
+    "s": 4.56,
+    "funcion": "habla",
+    "que": "a cámara, sin nada"
+   },
+   {
+    "t0": "00:32.56",
+    "t1": "00:38.90",
+    "s": 6.34,
+    "funcion": "detalle_nombrado",
+    "que": "agenda: tres píldoras"
+   },
+   {
+    "t0": "00:38.90",
+    "t1": "00:41.08",
+    "s": 2.18,
+    "funcion": "habla",
+    "que": "empuje hacia la cara antes de la cabecera"
+   },
+   {
+    "t0": "00:41.08",
+    "t1": "00:45.56",
+    "s": 4.48,
+    "funcion": "transicion",
+    "que": "cabecera con su nombre en 3D"
+   },
+   {
+    "t0": "00:45.56",
+    "t1": "00:48.40",
+    "s": 2.84,
+    "funcion": "detalle_nombrado",
+    "que": "capítulo 1 y asterisco entre las manos"
+   },
+   {
+    "t0": "00:48.40",
+    "t1": "00:56.84",
+    "s": 8.44,
+    "funcion": "detalle_nombrado",
+    "que": "chat de ejemplo: la cena"
+   },
+   {
+    "t0": "00:56.84",
+    "t1": "01:09.60",
+    "s": 12.76,
+    "funcion": "detalle_nombrado",
+    "que": "iconos con sus empresas; «son lo mismo»"
+   },
+   {
+    "t0": "01:09.60",
+    "t1": "01:25.56",
+    "s": 15.96,
+    "funcion": "accion",
+    "que": "edificios: gente que sale de OpenAI y entra en Anthropic; SEGURIDAD"
+   },
+   {
+    "t0": "01:25.56",
+    "t1": "01:34.48",
+    "s": 8.92,
+    "funcion": "detalle_nombrado",
+    "que": "chips que se encienden y se ponen rojos menos uno"
+   },
+   {
+    "t0": "01:34.48",
+    "t1": "01:50.40",
+    "s": 15.92,
+    "funcion": "detalle_nombrado",
+    "que": "tres normas y el porqué de una"
+   },
+   {
+    "t0": "01:50.40",
+    "t1": "02:01.04",
+    "s": 10.64,
+    "funcion": "detalle_nombrado",
+    "que": "tres iconos: criterio y sello"
+   },
+   {
+    "t0": "02:01.04",
+    "t1": "02:06.64",
+    "s": 5.6,
+    "funcion": "habla",
+    "que": "capítulo 2, a cámara"
+   },
+   {
+    "t0": "02:06.64",
+    "t1": "02:20.00",
+    "s": 13.36,
+    "funcion": "accion",
+    "que": "pregunta, encargo y PDF"
+   },
+   {
+    "t0": "02:20.00",
+    "t1": "02:22.56",
+    "s": 2.56,
+    "funcion": "accion",
+    "que": "presentación hecha"
+   },
+   {
+    "t0": "02:22.56",
+    "t1": "02:29.36",
+    "s": 6.8,
+    "funcion": "accion",
+    "que": "permiso y escritorio que se ordena"
+   },
+   {
+    "t0": "02:29.36",
+    "t1": "02:34.40",
+    "s": 5.04,
+    "funcion": "accion",
+    "que": "busca la foto de Marte"
+   },
+   {
+    "t0": "02:34.40",
+    "t1": "02:38.20",
+    "s": 3.8,
+    "funcion": "accion",
+    "que": "la web se arma"
+   },
+   {
+    "t0": "02:38.20",
+    "t1": "02:50.50",
+    "s": 12.3,
+    "funcion": "accion",
+    "que": "ANTES: te da los pasos"
+   },
+   {
+    "t0": "02:50.50",
+    "t1": "03:03.96",
+    "s": 13.46,
+    "funcion": "accion",
+    "que": "AHORA: lo hace, con lista y web a la vez"
+   },
+   {
+    "t0": "03:03.96",
+    "t1": "03:07.60",
+    "s": 3.64,
+    "funcion": "habla",
+    "que": "capítulo 3, a cámara"
+   },
+   {
+    "t0": "03:07.60",
+    "t1": "03:17.04",
+    "s": 9.44,
+    "funcion": "detalle_nombrado",
+    "que": "los dos iconos; «lo mismo»"
+   },
+   {
+    "t0": "03:17.04",
+    "t1": "03:22.40",
+    "s": 5.36,
+    "funcion": "detalle_nombrado",
+    "que": "lista de tres"
+   },
+   {
+    "t0": "03:22.40",
+    "t1": "03:30.20",
+    "s": 7.8,
+    "funcion": "detalle_nombrado",
+    "que": "móviles y lista de tres"
+   },
+   {
+    "t0": "03:30.20",
+    "t1": "03:34.56",
+    "s": 4.36,
+    "funcion": "respiro",
+    "que": "icono solo sobre blanco mientras anuncia lo que viene"
+   },
+   {
+    "t0": "03:34.56",
+    "t1": "03:38.60",
+    "s": 4.04,
+    "funcion": "detalle_nombrado",
+    "que": "órbita de apps de trabajo"
+   },
+   {
+    "t0": "03:38.60",
+    "t1": "03:44.00",
+    "s": 5.4,
+    "funcion": "detalle_nombrado",
+    "que": "otra herramienta con anuncio"
+   },
+   {
+    "t0": "03:44.00",
+    "t1": "03:46.20",
+    "s": 2.2,
+    "funcion": "detalle_nombrado",
+    "que": "«Nadie ha pagado»"
+   },
+   {
+    "t0": "03:46.20",
+    "t1": "03:51.20",
+    "s": 5.0,
+    "funcion": "habla",
+    "que": "consejo, segunda cámara"
+   },
+   {
+    "t0": "03:51.20",
+    "t1": "03:58.20",
+    "s": 7.0,
+    "funcion": "detalle_nombrado",
+    "que": "iconos a su lado; «prueba»"
+   },
+   {
+    "t0": "03:58.20",
+    "t1": "04:01.24",
+    "s": 3.04,
+    "funcion": "detalle_nombrado",
+    "que": "PRUEBA AMBAS"
+   },
+   {
+    "t0": "04:01.24",
+    "t1": "04:08.48",
+    "s": 7.24,
+    "funcion": "habla",
+    "que": "conclusión, con empuje"
+   },
+   {
+    "t0": "04:08.48",
+    "t1": "04:14.16",
+    "s": 5.68,
+    "funcion": "habla",
+    "que": "segunda cámara: lo que destaca"
+   },
+   {
+    "t0": "04:14.16",
+    "t1": "04:18.68",
+    "s": 4.52,
+    "funcion": "habla",
+    "que": "ofrece el curso"
+   },
+   {
+    "t0": "04:18.68",
+    "t1": "04:28.10",
+    "s": 9.42,
+    "funcion": "dato",
+    "que": "enlace y +6 horas"
+   },
+   {
+    "t0": "04:28.10",
+    "t1": "04:33.20",
+    "s": 5.1,
+    "funcion": "habla",
+    "que": "despedida con empuje"
+   }
+  ]
+ },
+ "planos_vacios": {
+  "n": 0,
+  "segundos": 0,
+  "censo": [],
+  "respuesta": "NINGUNO: ni suelo, ni pared, ni techo, ni pasillo, ni cielo, ni espaldas, ni el set sin nadie. O se le ve la cara o se ve lo que está nombrando.",
+  "lo_mas_parecido": [
+   {
+    "t": "03:30.4–03:34.56",
+    "que": "icono solo en el centro de un lienzo blanco, ≈4 s (caja 5 % del lienzo)",
+    "que_se_dice": "«Algunas características que sí que me gustaría destacar sobre Claude»",
+    "por_que_se_admite": "es el cambio de tema y nombra eso mismo; aun así es su composición más vacía"
+   },
+   {
+    "t": "00:41.08–00:45.56",
+    "que": "cabecera oscura con su nombre, sin voz",
+    "que_se_dice": "nada",
+    "por_que_se_admite": "marca; 4,5 s"
+   },
+   {
+    "t": "01:36–01:41",
+    "que": "los chips con las tres normas sin cambiar, ≈4,6 s (solo deriva)",
+    "que_se_dice": "«…sino que le dijeron las normas y por qué tenía que aplicarlas»",
+    "por_que_se_admite": "hay tres frases que leer"
+   }
+  ],
+  "fallos_suyos": [
+   {
+    "t": "03:22.36–03:22.60",
+    "que": "6 fotogramas de blanco puro en el desplazamiento vertical: lo que sale se va antes de que entren los móviles",
+    "arreglo": "8 s después (03:29.9) lo hace bien: el icono ya entra por abajo a los 13 f"
+   }
+  ],
+  "lienzo_vacio": [
+   {
+    "t": "00:45.48",
+    "f": 3,
+    "que": "negro entre la cabecera y la cámara"
+   },
+   {
+    "t": "02:06.92",
+    "f": 8,
+    "que": "crema casi vacío en la disolución (el campo de mensaje se intuye)"
+   },
+   {
+    "t": "02:54.40",
+    "f": 4,
+    "que": "blanco entre el chat y el escritorio"
+   },
+   {
+    "t": "03:22.36",
+    "f": 6,
+    "que": "blanco en el desplazamiento"
+   }
+  ]
+ },
+ "humor": {
+  "n": 0,
+  "segundos": 0,
+  "momentos": [],
+  "respuesta": "No hay humor montado: ni memes, ni caras, ni sonidos de gracia. El tono es amable y limpio.",
+  "casi": [
+   "00:48.84–00:55.96 la pregunta de ejemplo es «¿qué hago de cenar hoy?» y contesta con una tortilla de patatas: cercano, sin remate",
+   "03:41–03:43.7 en la «otra herramienta» preguntas por zapatillas y te sale un anuncio patrocinado: pulla suave, sin subrayar"
+  ]
+ },
+ "letras": {
+  "resumen": "Una sola grotesca (tipo SF Pro 600–700; libre: Inter o Inter Tight) para casi todo, blanca con un degradado muy leve sobre cámara y casi negra sobre blanco. Serif solo en el nombre de la marca y en las respuestas de la interfaz. La clave va en negrita cursiva, nunca en un color de acento.",
+  "aviso_medidas": "altos a ojo sobre fotogramas grandes (±0,5 puntos); «+1.000 h» comprobado con script (12,2 %)",
+  "familias": [
+   {
+    "familia": "cifra o palabra que manda sola",
+    "alto_pct": "12–12,3",
+    "ejemplos": [
+     "+1.000 h de uso 12",
+     "+6 horas 12",
+     "SELLO DE IDENTIDAD 12,3"
+    ]
+   },
+   {
+    "familia": "texto dentro de cápsula",
+    "alto_pct": "≈4,3 la letra; 9,6–13,3 la cápsula",
+    "ejemplos": [
+     "agenda 12",
+     "capítulo 10,2",
+     "normas 9,6 («No mientas» grande 13,3)",
+     "lista 12,5",
+     "enlace 11,2"
+    ]
+   },
+   {
+    "familia": "frase bajo el dibujo",
+    "alto_pct": "≈5,5",
+    "ejemplos": [
+     "«Hacen prácticamente lo mismo»",
+     "«Nadie ha pagado por estar ahí»"
+    ]
+   },
+   {
+    "familia": "titular corto en mayúsculas cursivas",
+    "alto_pct": "6,8",
+    "ejemplos": [
+     "PRUEBA AMBAS"
+    ]
+   },
+   {
+    "familia": "etiqueta de marca o conector",
+    "alto_pct": "≈4,3",
+    "ejemplos": [
+     "OpenAI",
+     "Anthropic",
+     "«son lo mismo»",
+     "«diferencia»",
+     "«prueba»"
+    ]
+   },
+   {
+    "familia": "interfaz rehecha",
+    "alto_pct": "≈2,3; lo mínimo ≈1–1,8",
+    "ejemplos": [
+     "mensajes del chat",
+     "nombres de archivo",
+     "«PDF · 2,4 MB»"
+    ]
+   }
+  ],
+  "por_tipo": [
+   {
+    "tipo": "nombre de la marca bajo el icono",
+    "n": 1,
+    "para_que": "fijar cómo se escribe",
+    "fuente": "serif de la marca (NO copiarla)",
+    "libres": "Source Serif 4, Newsreader",
+    "peso": "400",
+    "mayusculas": false,
+    "color": "blanco; entra tenue (≈60 %) y se enciende",
+    "caja_sombra": "sin caja, sombra suave",
+    "alto_pct": "≈6 la mayúscula",
+    "sitio": "arriba a la izquierda, bajo el icono",
+    "entrada": "aparece a +7 f del icono y crece con él; a 00:04.96–05.3 crece ≈×1,2 y pasa a blanco",
+    "salida": "fundido con el encogido del icono (f166–173)",
+    "adelanto_s": -0.56,
+    "dura_s": 4.6
+   },
+   {
+    "tipo": "cifra grande sobre cámara (+1.000 h de uso)",
+    "n": 1,
+    "para_que": "prueba de experiencia",
+    "fuente": "SF Pro Display 600",
+    "libres": "Inter Tight 600",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "blanco → gris cálido en vertical",
+    "caja_sombra": "sin caja: el tercio de abajo del plano se oscurece y se desenfoca",
+    "alto_pct": 12.2,
+    "sitio": "abajo, de ≈13 a ≈85 % del ancho, con el icono delante haciendo de viñeta",
+    "entrada": "letra a letra, ≈1,2 f por letra, cada una de borrosa a nítida en 4–5 f (f399–425)",
+    "salida": "con la disolución a blanco (f438)",
+    "adelanto_s": -0.2,
+    "dura_s": 1.5
+   },
+   {
+    "tipo": "cifra grande DETRÁS de la persona (+6 horas)",
+    "n": 1,
+    "para_que": "valor de lo que regala",
+    "fuente": "SF Pro Display 600",
+    "libres": "Inter Tight 600",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "blanco con tinte cálido #ffe9dc arriba",
+    "caja_sombra": "sombra corta y oscura, casi un relieve",
+    "alto_pct": 12,
+    "sitio": "altura de la cara, de ≈7 a ≈43 % del ancho",
+    "entrada": "letra a letra con blur (04:21.2–04:22.2)",
+    "salida": "desenfoque y fundido a la vez que el enlace (04:27.6–04:28.1)",
+    "adelanto_s": -0.18,
+    "dura_s": 6.7
+   },
+   {
+    "tipo": "píldora de agenda",
+    "n": 3,
+    "para_que": "índice",
+    "fuente": "SF Pro Text 600 con icono de línea",
+    "libres": "Inter 600 + Lucide",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "blanco sobre #1c1e20",
+    "caja_sombra": "cápsula con filo claro de 1 px y sombra de 20–30 px",
+    "alto_pct": 12,
+    "sitio": "tres huecos alrededor del cuerpo, giradas unos grados",
+    "entrada": "nacen junto a la mano a ×0,3 y vuelan a su sitio: nítidas en 9–15 f",
+    "salida": "hacia fuera, escalonadas 1–2 f, con desenfoque (00:38.44–38.9)",
+    "adelanto_s": "−0,38 · +0,18 · −0,34",
+    "dura_s": "3,3–6"
+   },
+   {
+    "tipo": "píldora de capítulo",
+    "n": 3,
+    "para_que": "dónde estás",
+    "fuente": "la misma",
+    "libres": "Inter 600",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "igual",
+    "caja_sombra": "igual",
+    "alto_pct": 10.2,
+    "sitio": "arriba a la izquierda (x ≈4–27 %, y ≈12 %)",
+    "entrada": "desde el borde izquierdo con blur, ≈15 f, mientras la cámara aún se asienta",
+    "salida": "por la izquierda, ≈10–14 f",
+    "adelanto_s": -0.24,
+    "dura_s": "3,6–4"
+   },
+   {
+    "tipo": "burbujas de chat sobre cámara",
+    "n": 2,
+    "para_que": "enseñar qué es «un asistente por chat»",
+    "fuente": "SF Pro Text 500",
+    "libres": "Inter 500",
+    "peso": "500",
+    "mayusculas": false,
+    "color": "blanco sobre gris oscuro; tinta sobre blanco translúcido",
+    "caja_sombra": "radio grande, translúcidas",
+    "alto_pct": "≈3,3 la letra",
+    "sitio": "tercio inferior: la del usuario a la derecha, la respuesta a la izquierda",
+    "entrada": "usuario 9 f desde su borde derecho; respuesta tecleada ≈40 caracteres/s con la caja creciendo",
+    "salida": "blur 7 f (00:55.68)",
+    "adelanto_s": -0.43,
+    "dura_s": "4,5–7"
+   },
+   {
+    "tipo": "etiqueta de empresa sobre blanco",
+    "n": 2,
+    "para_que": "decir de quién es",
+    "fuente": "SF Pro Text 500",
+    "libres": "Inter 500",
+    "peso": "500",
+    "mayusculas": false,
+    "color": "gris #6b6b6b",
+    "caja_sombra": "nada",
+    "alto_pct": 4.3,
+    "sitio": "encima o debajo de su icono, centrada con él",
+    "entrada": "blur-in ≈9 f",
+    "salida": "con la escena",
+    "adelanto_s": -0.31,
+    "dura_s": "5–9"
+   },
+   {
+    "tipo": "palabra en la línea que une",
+    "n": 3,
+    "para_que": "decir QUÉ relación hay entre dos cosas",
+    "fuente": "SF Pro Text; la clave en 700",
+    "libres": "Inter",
+    "peso": "500/700",
+    "mayusculas": false,
+    "color": "gris o rojo oscuro #a50030 con ✕; blanca sobre cámara",
+    "caja_sombra": "línea de ≈2 px",
+    "alto_pct": 4.3,
+    "sitio": "centro, encima de la línea",
+    "entrada": "la línea crece desde el centro en 8 f y la palabra entra con blur en 10 f",
+    "salida": "con la escena",
+    "adelanto_s": "−0,12 a −0,24",
+    "dura_s": "2–2,5"
+   },
+   {
+    "tipo": "norma en píldora sobre 3D",
+    "n": 3,
+    "para_que": "los ejemplos concretos",
+    "fuente": "SF Pro Text 600",
+    "libres": "Inter 600",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "blanco sobre #1c1e20; la elegida, magenta oscuro #5c021c",
+    "caja_sombra": "cápsula",
+    "alto_pct": "9,6 → 13,3 la elegida",
+    "sitio": "tres alturas distintas alrededor del chip",
+    "entrada": "blur-in 10 f, cada 0,8 s",
+    "salida": "dos se borran; la tercera se alarga con el porqué y se hunde en el chip",
+    "adelanto_s": -1.1,
+    "dura_s": "7–14"
+   },
+   {
+    "tipo": "palabras en 3D dentro de la escena",
+    "n": 3,
+    "para_que": "conclusión del bloque",
+    "fuente": "SF Pro Display 800",
+    "libres": "Inter Tight 800",
+    "peso": "800",
+    "mayusculas": true,
+    "color": "blanco",
+    "caja_sombra": "con la luz de la escena",
+    "alto_pct": "≈5 (criterio), ≈12,3 (sello, dos líneas), ≈5 SEGURIDAD en la fachada",
+    "sitio": "encima del trío; a la derecha del icono; arriba del edificio",
+    "entrada": "de izquierda a derecha con sesgo y desenfoque, 12–18 f",
+    "salida": "con el corte",
+    "adelanto_s": -0.5,
+    "dura_s": "2,2–6"
+   },
+   {
+    "tipo": "etiqueta fija «Antes te decía qué hacer» / «Ahora lo hace por ti»",
+    "n": 2,
+    "para_que": "que sepas en qué lado de la comparación estás",
+    "fuente": "SF Pro Text 600",
+    "libres": "Inter 600",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "blanco sobre oscuro / tinta sobre crema",
+    "caja_sombra": "cápsula pequeña",
+    "alto_pct": "≈2 la letra, 4,7 la píldora (demasiado pequeña)",
+    "sitio": "esquina de abajo a la izquierda",
+    "entrada": "blur-in 8–10 f, con la pantalla ya puesta",
+    "salida": "con el carrusel",
+    "adelanto_s": "+0,08 y +0,28",
+    "dura_s": "9–12"
+   },
+   {
+    "tipo": "frase bajo los iconos",
+    "n": 2,
+    "para_que": "la idea en una línea",
+    "fuente": "SF Pro Text 500; la clave 700 cursiva",
+    "libres": "Inter",
+    "peso": "500/700 cursiva",
+    "mayusculas": false,
+    "color": "#111 sobre blanco",
+    "caja_sombra": "nada",
+    "alto_pct": 5.5,
+    "sitio": "centrada, y ≈70 %",
+    "entrada": "letra a letra a ≈21 caracteres/s, las 3–4 últimas borrosas",
+    "salida": "blur 6–8 f",
+    "adelanto_s": "−0,34 y −0,22",
+    "dura_s": "2–2,5"
+   },
+   {
+    "tipo": "lista de cápsulas con casilla",
+    "n": 6,
+    "para_que": "lo que hacen los dos",
+    "fuente": "SF Pro Text 600",
+    "libres": "Inter 600",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "blanco sobre casi negro con brillo diagonal; casilla blanca con tic oscuro",
+    "caja_sombra": "cápsula",
+    "alto_pct": 12.5,
+    "sitio": "mitad derecha, con el objeto a la izquierda",
+    "entrada": "la ya medida (tira 11)",
+    "salida": "con el desplazamiento vertical",
+    "adelanto_s": -1.0,
+    "dura_s": "1,5–4,5"
+   },
+   {
+    "tipo": "titular junto a la cara",
+    "n": 1,
+    "para_que": "el consejo",
+    "fuente": "SF Pro Display 800 cursiva",
+    "libres": "Inter Tight 800 cursiva",
+    "peso": "800",
+    "mayusculas": true,
+    "color": "blanco → gris",
+    "caja_sombra": "sin caja, sobre pared lisa y desenfocada",
+    "alto_pct": 6.8,
+    "sitio": "derecha, encima de los iconos",
+    "entrada": "letra a letra con blur, 20–22 f",
+    "salida": "con el corte",
+    "adelanto_s": 0.02,
+    "dura_s": 2.6
+   },
+   {
+    "tipo": "enlace",
+    "n": 1,
+    "para_que": "la acción",
+    "fuente": "SF Pro Text 600",
+    "libres": "Inter 600",
+    "peso": "600",
+    "mayusculas": false,
+    "color": "blanco sobre #1c1e20",
+    "caja_sombra": "cápsula con filo claro",
+    "alto_pct": 11.2,
+    "sitio": "abajo al centro, sobre la mesa",
+    "entrada": "blur-in 8 f con el gesto de señalar",
+    "salida": "blur 12 f",
+    "adelanto_s": -0.34,
+    "dura_s": 9.2
+   }
+  ],
+  "curva_comun": {
+   "forma": "Todo entra desde el desenfoque, sin rebote. Texto suelto: por letra. Cápsula: entera.",
+   "valores": "letra 4–5 f de blur a 0; cápsula 8–15 f; palabra en 3D 12–18 f"
+  },
+  "por_minuto": {
+   "piezas_de_texto_puestas": 39,
+   "media": 8.6,
+   "aviso": "sin contar los ≈75 textos fijos de las interfaces rehechas (textos.json: 118 fijos en total)"
+  },
+  "detras_de_la_persona": [
+   {
+    "t": "04:21.2–04:27.9",
+    "texto": "+6 horas",
+    "plano": "medio, cámara A, cara a ≈12 % del ancho",
+    "tapa": "el final de la «s» con el hombro; la mano pasa por delante de «as» en 04:22.4",
+    "dura_s": 6.7
+   },
+   {
+    "t": "00:07.08–00:15.0",
+    "texto": "tarjeta con la app (no es texto)",
+    "plano": "medio, reencuadrado ×1,15",
+    "tapa": "el borde derecho de la tarjeta, ≈15 %",
+    "dura_s": 7.9
+   }
+  ],
+  "sin_texto": [
+   "00:28–00:32.5 «Es por ello que he decidido preparar este vídeo»",
+   "02:05–02:06.6 «no es únicamente un chat»",
+   "03:46.9–03:51.2 «mi consejo es que no seas fan de ninguna»: opinión, a cara limpia",
+   "04:01.2–04:18.68 toda la conclusión: 17,5 s",
+   "04:28.1–04:33.2 despedida"
+  ],
+  "subtitulos": 0
+ },
+ "zooms": {
+  "n": 13,
+  "criterio": "Escala medida contra un fotograma fijo del mismo encuadre (detalle/zoom_fondo.py: manda el fondo). Entre un zoom y otro la cámara está a ×1,000 exacto: ni un 0,1 % de deriva.",
+  "por_tipo": [
+   {
+    "tipo": "asentamiento al volver a cámara",
+    "n": 8,
+    "escala": "×1,03–1,10 → 1",
+    "dur": "≈1,5–2,5 s (hasta 4,3 s el último)",
+    "curva": "ease-out largo: el 50 % en los primeros 0,4–0,6 s",
+    "centro": "el del cuadro (50 % / 50 %)",
+    "dispara": "cada vuelta a quien habla",
+    "lista": [
+     {
+      "t": "00:00.00",
+      "de": 1.087,
+      "dur_s": 2.0
+     },
+     {
+      "t": "00:14.2",
+      "de": 1.15,
+      "dur_s": 3.0,
+      "nota": "deshace el reencuadre"
+     },
+     {
+      "t": "00:45.8",
+      "de": 1.043,
+      "dur_s": 1.6,
+      "nota": "empieza antes, aún en negro"
+     },
+     {
+      "t": "02:01.04",
+      "de": 1.081,
+      "dur_s": 1.9
+     },
+     {
+      "t": "03:04.4",
+      "de": 1.044,
+      "dur_s": 1.5,
+      "nota": "empieza antes, aún desenfocado"
+     },
+     {
+      "t": "03:47.0",
+      "de": 1.027,
+      "dur_s": 1.5,
+      "nota": "cámara B"
+     },
+     {
+      "t": "04:01.28",
+      "de": 1.094,
+      "dur_s": 2.4
+     },
+     {
+      "t": "04:14.2",
+      "de": 1.104,
+      "dur_s": 4.3
+     }
+    ]
+   },
+   {
+    "tipo": "empuje antes de irse o en la frase fuerte",
+    "n": 3,
+    "escala": "×1,09 · ×1,15 · ×1,14",
+    "dur": "2,5 · 4,0 · 3 s",
+    "curva": "arranca en 6–8 f y frena largo (ease-out): el 50 % en ≈0,6 s",
+    "centro": "horizontal centrado; vertical en la línea del pelo o por encima (≈16–18 % del alto; el primero, por encima del cuadro)",
+    "dispara": "«empezamos con el vídeo», «hace lo mismo que otras…» y «nos vemos en el próximo vídeo»",
+    "lista": [
+     {
+      "t": "00:38.3–00:40.8",
+      "a": 1.091
+     },
+     {
+      "t": "04:04.2–04:08.2",
+      "a": 1.149
+     },
+     {
+      "t": "04:30.1–04:33.1",
+      "a": 1.143,
+      "nota": "no llega a pararse: el vídeo acaba en movimiento"
+     }
+    ]
+   },
+   {
+    "tipo": "reencuadre para dejar sitio",
+    "n": 1,
+    "escala": "×1,15",
+    "dur": "00:06.8–00:10.0 (90 % en 1,4 s)",
+    "curva": "ease-out",
+    "centro": "2 % del ancho y 16 % del alto: la persona se va un 7 % a la derecha y baja un 5 %",
+    "dispara": "la tarjeta que va a salir a su izquierda"
+   },
+   {
+    "tipo": "deriva lineal",
+    "n": 1,
+    "escala": "×1,046 en 5,5 s (+0,83 %/s)",
+    "dur": "04:08.52–04:14.12",
+    "curva": "lineal",
+    "centro": "centro",
+    "dispara": "plano corto de cámara B sin gráficos"
+   }
+  ],
+  "dentro_de_escenas": [
+   "01:30.2–01:33.6 empuje 3D al único chip que no está rojo",
+   "03:42.2–03:43 acercamiento ≈×1,15 al anuncio",
+   "01:20.6–01:22.6 la cámara sube por la fachada"
+  ],
+  "golpes_para_enfatizar": 0,
+  "quietos": "00:02–00:06.6, 00:10–00:14, 00:29.6–00:38.2, 00:47.6–00:56.8, 02:02.9–02:06.2, 03:05.9–03:10.1, 03:48.5–04:00.5 y 04:18.6–04:29.8: siempre que hay gráficos sobre la cámara, la cámara NO se mueve"
+ },
+ "transiciones": {
+  "cortes": 6,
+  "por_tipo": [
+   {
+    "tipo": "corte seco a negro o desde 3D",
+    "n": 2,
+    "t": [
+     "00:41.08 (con impacto)",
+     "02:01.04 (sale ampliado y se asienta)"
+    ]
+   },
+   {
+    "tipo": "corte seco entre las dos cámaras",
+    "n": 3,
+    "t": [
+     "04:01.24",
+     "04:08.48",
+     "04:14.16"
+    ],
+    "f": 0
+   },
+   {
+    "tipo": "corte escondido entre dos desenfoques",
+    "n": 1,
+    "t": [
+     "03:03.96"
+    ],
+    "f": "12 f de desenfoque de la pantalla + corte + 16–20 f de enfoque de la cámara"
+   }
+  ],
+  "sin_corte": [
+   {
+    "tipo": "disolución desenfocada hacia blanco",
+    "n": 2,
+    "f": "20–22 (blanco casi puro ≈4–5)",
+    "t": [
+     "00:17.52",
+     "03:46.04"
+    ]
+   },
+   {
+    "tipo": "la cámara se va a blanco y la primera pieza YA está entrando",
+    "n": 3,
+    "f": "12–16; la pieza entra a los 5 f o ya estaba",
+    "t": [
+     "00:56.84",
+     "02:06.64",
+     "03:10.30"
+    ]
+   },
+   {
+    "tipo": "fundido cruzado desenfocado entre dos lienzos",
+    "n": 3,
+    "f": "12–18",
+    "t": [
+     "00:27.96",
+     "01:09.60",
+     "01:25.56"
+    ]
+   },
+   {
+    "tipo": "barrido de cámara 3D que une dos escenas",
+    "n": 1,
+    "f": "≈23 de barrido + 24 de frenada",
+    "t": [
+     "01:50.00"
+    ],
+    "sonido": "soplo en 01:50.38 (confirmado)"
+   },
+   {
+    "tipo": "carrusel lateral de tarjetas",
+    "n": 3,
+    "f": "≈18–20 (encoge 4–6 f, barre 12)",
+    "t": [
+     "02:22.56",
+     "02:38.20",
+     "02:50.40"
+    ]
+   },
+   {
+    "tipo": "tarjeta que crece a pantalla o encoge",
+    "n": 5,
+    "f": "15–25",
+    "t": [
+     "02:21.4",
+     "02:24.1",
+     "02:34.4",
+     "02:37.2",
+     "02:39.7"
+    ]
+   },
+   {
+    "tipo": "desplazamiento vertical",
+    "n": 2,
+    "f": "19 de salida + 20–26 de entrada",
+    "t": [
+     "03:21.5",
+     "03:29.9"
+    ]
+   }
+  ],
+  "partida": "no hay pantalla partida en este vídeo",
+  "donde_corte_seco": "Entre cámaras y cuando la escena siguiente es de otro mundo (cabecera; vuelta del 3D). Dentro de un mismo lienzo, nunca.",
+  "sonido": "solo tres suenan: cabecera (subida + impacto) y barrido 3D. Las disoluciones, mudas."
+ },
+ "musica": {
+  "aviso": "medida, no escuchada",
+  "suena_s": 105,
+  "casi_calla_s": 168,
+  "pct_casi_calla": 61,
+  "nivel": "mediana 22 dB por debajo de la voz; −25,6 dB cuando va sola en la cabecera. Conjunto a −18,8 LUFS, rango 2,2, pico −0,3",
+  "genero_y_animo": "la etiqueta automática dice «lo-fi» en casi todos los tramos: electrónica suave, sin confirmar de oído",
+  "que_consigue": "Va a rachas de 4 a 22 s y sube solo dos veces: en la cabecera y en «PRUEBA AMBAS» (03:58.5, a 12 dB de la voz), que es el consejo del vídeo. El resto es alfombra.",
+  "silencios_con_intencion": [
+   "00:00–00:14 el gancho empieza sin música: la primera entra con «llevamos más de mil horas»",
+   "02:09–03:03 casi toda la demostración va sin música detectable: manda lo que se ve",
+   "04:02–04:19 la conclusión, sin música y sin gráficos"
+  ],
+  "fallo_suyo": "no se detecta ninguno medible",
+  "por_tramo": [
+   {
+    "desde": "00:14",
+    "hasta": "00:22",
+    "nivel_db": -44.3,
+    "voz_menos_musica_db": 22.4
+   },
+   {
+    "desde": "00:23",
+    "hasta": "00:29",
+    "nivel_db": -38.5,
+    "voz_menos_musica_db": 16.1
+   },
+   {
+    "desde": "00:38",
+    "hasta": "00:48",
+    "nivel_db": -36.8,
+    "voz_menos_musica_db": null
+   },
+   {
+    "desde": "01:06",
+    "hasta": "01:12",
+    "nivel_db": -47.0,
+    "voz_menos_musica_db": 24.1
+   },
+   {
+    "desde": "01:24",
+    "hasta": "01:33",
+    "nivel_db": -39.8,
+    "voz_menos_musica_db": 18.0
+   },
+   {
+    "desde": "01:56",
+    "hasta": "02:09",
+    "nivel_db": -44.8,
+    "voz_menos_musica_db": 22.3
+   },
+   {
+    "desde": "03:03",
+    "hasta": "03:25",
+    "nivel_db": -44.3,
+    "voz_menos_musica_db": 21.8
+   },
+   {
+    "desde": "03:34",
+    "hasta": "03:48",
+    "nivel_db": -45.3,
+    "voz_menos_musica_db": 22.2
+   },
+   {
+    "desde": "03:58",
+    "hasta": "04:02",
+    "nivel_db": -34.3,
+    "voz_menos_musica_db": 11.9
+   },
+   {
+    "desde": "04:19",
+    "hasta": "04:32",
+    "nivel_db": -47.4,
+    "voz_menos_musica_db": 24.2
+   }
+  ],
+  "efectos": [
+   {
+    "t": "00:40.63",
+    "que": "subida"
+   },
+   {
+    "t": "00:41.10",
+    "que": "impacto, con el corte a la cabecera"
+   },
+   {
+    "t": "00:43.32",
+    "que": "campanilla"
+   },
+   {
+    "t": "01:00.00",
+    "que": "tic, con «OpenAI»"
+   },
+   {
+    "t": "01:50.38",
+    "que": "soplo, en el barrido 3D"
+   },
+   {
+    "t": "01:59.16",
+    "que": "impacto, con SELLO"
+   },
+   {
+    "t": "02:14.60",
+    "que": "clic, al soltar el PDF"
+   },
+   {
+    "t": "03:58.50",
+    "que": "subida, hacia PRUEBA AMBAS"
+   }
+  ],
+  "efectos_por_minuto": 1.76,
+  "mudos": "iconos, píldoras, listas, disoluciones y carruseles: sin efecto confirmado"
+ },
+ "lo_que_no_hacemos": [
+  {
+   "prioridad": 1,
+   "que": "El dibujo se queda quieto y lo que cambia es el FONDO: la cámara se va a blanco por detrás de los iconos y ellos siguen en su sitio, listos para la escena siguiente",
+   "donde": [
+    "03:10.30–03:10.80 (12 f; los iconos no se mueven ni un píxel visible)",
+    "03:11.4–03:12.7 y solo entonces se juntan",
+    "02:06.64 el campo de mensaje aparece durante el fundido"
+   ],
+   "por_que_funciona": "No hay cambio de escena que entender: miras lo mismo y de pronto tiene sitio. Cero fotogramas vacíos.",
+   "la_skill_hoy": "No. motion.md § 3: una pieza que llega al final de su bloque «se va con él» (`sin_salida` o recorte); una pieza sobre la cámara no puede pasar al lienzo del bloque siguiente. Buscado «permanece|sobreviv|hilo» en base/ y plantilla/: nada de esto.",
+   "esfuerzo": "medio: `cruza: True` en una pieza, que se pinte por encima del lienzo y del fundido y siga viva en el bloque"
+  },
+  {
+   "prioridad": 1,
+   "que": "Preparar el plano para el texto: antes de escribir abajo, el tercio inferior se oscurece a la mitad y se desenfoca. No hay caja",
+   "donde": [
+    "00:14.3–00:15.0 para «+1.000 h» (luz de la mesa 42 → 20, −52 %; nitidez 2,7 → 1,8)",
+    "00:34.4–00:35.3 para la tercera píldora (57 → 31, −46 %)",
+    "00:46.8–00:48.4 para el chat (43 → 19, −56 %; nitidez 4,7 → 1,1)"
+   ],
+   "por_que_funciona": "El texto blanco se lee sobre cualquier cosa sin parecer un rótulo pegado, y la mesa deja de competir. Baja 0,5–1 s ANTES de la primera letra, y la pared no cambia (110 → 109).",
+   "la_skill_hoy": "No. En Motion.tsx, sobre la cámara solo hay `sombraTexto` (0 2px 14px, 55 %) o caja. Buscado «velo|degradado|viñeta»: los únicos velos son los de `foco` en una captura y la viñeta del 3D.",
+   "esfuerzo": "bajo: capa `m_velo` (degradado negro 0 → 60 % desde el 60 % del alto + desenfoque con máscara), 18–24 f antes, ligada sola a las piezas de abajo"
+  },
+  {
+   "prioridad": 1,
+   "que": "Encender y apagar: el mismo icono pasa a gris oscuro cuando la frase lo descarta y recupera el color cuando vuelve a contar",
+   "donde": [
+    "01:54.6 y 01:54.9 se encienden Gemini y ChatGPT con «otras herramientas»; 01:58.1 se apagan con «pero»",
+    "03:38.6–03:43.8 Claude en gris mientras se ve la otra app",
+    "03:55.9–03:56.2 los dos en gris con «si no utilizas ninguna»; 03:58.6 vuelven"
+   ],
+   "por_que_funciona": "Se entiende de quién se habla sin escribir nada y sin quitar a nadie del cuadro.",
+   "la_skill_hoy": "No. `Iconos` no tiene estados. Lo único parecido es `atenuar` en la lista (opacidad 0,4) y la perdedora de `Comparacion` al 50 %, que solo se apaga una vez.",
+   "esfuerzo": "bajo: `estados: [[ancla, i, \"on\"/\"off\"]]` en `iconos`, 6–8 f, gris + brillo 45 %, sin tocar la opacidad"
+  },
+  {
+   "prioridad": 1,
+   "que": "El índice nace del gesto y vuelve como capítulo: las tres píldoras salen de la mano que cuenta con los dedos y luego cada una, igual, abre su parte arriba a la izquierda sin tapar la cámara",
+   "donde": [
+    "00:32.56, 00:33.60, 00:35.20",
+    "00:45.80, 02:01.30, 03:04.24"
+   ],
+   "por_que_funciona": "La promesa se convierte en mapa y luego en señal. El capítulo cuesta 3,6–4 s de una esquina, no una pantalla entera.",
+   "la_skill_hoy": "No. `Pildoras` es una fila centrada, sin icono ni sitio por píldora; `Capitulo` es a pantalla completa con número (4 en nuestro vídeo, ≈3,5 s cada uno sin que se vea la cara).",
+   "esfuerzo": "bajo: pieza `agenda` [{txt, icono, sitio, giro, origen}] y `capitulo` con `forma: \"pildora\"`, misma cápsula"
+  },
+  {
+   "prioridad": 1,
+   "que": "Una frase se convierte en objeto: la píldora elegida cambia de color, va al centro y crece; se alarga escribiendo su porqué; y se hunde dentro del chip, que se ilumina",
+   "donde": [
+    "01:41.9–01:42.6 magenta, al centro",
+    "01:44.16–01:46.5 se alarga al decirlo",
+    "01:47.76–01:48.16 entra en el chip; 01:48.7 el borde pasa a naranja"
+   ],
+   "por_que_funciona": "«Le dijeron la norma Y el porqué» es abstracto; aquí se VE cómo el porqué entra dentro. Es lo mejor del vídeo.",
+   "la_skill_hoy": "No. `Pildoras` tiene `activa` (color fijo de serie, sin animarse). Ninguna pieza cambia de sitio, de color y de texto en su vida. `PROPIOS` lo permitiría a mano.",
+   "esfuerzo": "alto: pieza `pildora_viva` con fotogramas clave de sitio, tamaño, color y texto"
+  },
+  {
+   "prioridad": 1,
+   "que": "Antes y después con el MISMO encargo: a la izquierda del tiempo, una pantalla oscura que te da cuatro pasos; después, la clara que lo hace. Una etiqueta fija dice en qué lado estás",
+   "donde": [
+    "02:39.7–02:50.4 «Antes te decía qué hacer»",
+    "02:51.2–03:03.5 «Ahora lo hace por ti»"
+   ],
+   "por_que_funciona": "Solo cambia una variable. La oscura está quieta (4,4 y 3,1 s sin moverse); la clara no para. El ritmo también compara.",
+   "la_skill_hoy": "No. `Comparacion` son dos tarjetas con VS a la vez (título, valor y nota). No hay comparación en el tiempo.",
+   "esfuerzo": "medio: receta con dos `captura`/pantallas y `m_etiqueta` fija; lo caro es rehacer las pantallas"
+  },
+  {
+   "prioridad": 1,
+   "que": "Lista de tareas que construye algo a la vista: a la izquierda se marca la tarea y a la derecha aparece justo eso en la web",
+   "donde": [
+    "02:56.1 → 02:57.2",
+    "02:57.64 → 02:58.7",
+    "02:59.12 → 03:00.1",
+    "03:00.6 → 03:01.7"
+   ],
+   "por_que_funciona": "Cada tic tiene prueba. Bucle de ≈1,1–1,2 s: círculo que toca, marco de selección, el contenido entra desenfocado, tic con halo y tachado.",
+   "la_skill_hoy": "No. `Lista` marca la casilla sola 12 f después de entrar; no está ligada a otra pieza.",
+   "esfuerzo": "medio: `lista` con `hecho: [ancla…]` + una zona derecha con piezas que entran en esos mismos anclas. Para Lucas: tareas del plan y un calendario o un cuerpo que se va completando"
+  },
+  {
+   "prioridad": 2,
+   "que": "Empujar antes de irse: 2,5–4 s antes de cambiar de bloque o en la frase que resume, la cámara se acerca ×1,09–1,15 hacia el pelo; y al volver, entra a ×1,03–1,10 y se asienta",
+   "donde": [
+    "00:38.3 → ×1,091",
+    "04:04.2 → ×1,149",
+    "04:30.1 → ×1,143",
+    "ocho asentamientos"
+   ],
+   "por_que_funciona": "Respira: se acerca, corta, se aleja. Entre medias la cámara está clavada (×1,000), así el movimiento significa algo.",
+   "la_skill_hoy": "A medias. El asentamiento existe solo en la vuelta del modo `pantalla` (×1,245 en 76 f). El empuje, no: hay `CREEP` constante de +1,2 %/s y ≈24 cortes de escala por minuto.",
+   "esfuerzo": "bajo: `EMPUJE = [(ancla, segundos, escala)]`, ease-out, con `ZOOM_FINO` y centro en la línea del pelo"
+  },
+  {
+   "prioridad": 2,
+   "que": "Hacer hueco moviendo el encuadre: la cámara se acerca ×1,15 y la persona se va un 7 % a la derecha para que quepa la tarjeta; al acabar, vuelve",
+   "donde": [
+    "00:06.8–00:10.0",
+    "00:14.2–00:17.2"
+   ],
+   "por_que_funciona": "No se encoge a nadie en una caja: el set sigue entero y aun así hay sitio.",
+   "la_skill_hoy": "No. Para hacer sitio solo hay `tarjeta` y `partida`. Con 2560 px de salida y bruto 4K, ×1,15 no pierde nada.",
+   "esfuerzo": "bajo: modo de bloque `\"aparta\"` (escala, dx, dy) sin lienzo"
+  },
+  {
+   "prioridad": 2,
+   "que": "La tarjeta y la cifra van DETRÁS de la persona, y las manos les pasan por delante",
+   "donde": [
+    "00:07.08–00:15.0 tarjeta de la app",
+    "04:21.2–04:27.9 «+6 horas»"
+   ],
+   "por_que_funciona": "El gráfico está en la habitación. Con el hombro tapando una letra de ocho ya basta.",
+   "la_skill_hoy": "A medias. `detras.py` recorta (rembg) y se usa en la base para títulos; en motion está «sin probar» (motion.md § 11) y ninguna pieza lo pide.",
+   "esfuerzo": "medio: `detras: True` en rotulo, cifra y captura; probarlo con un plano fijo de Lucas"
+  },
+  {
+   "prioridad": 2,
+   "que": "Los gráficos salen de detrás de un borde real: los iconos suben desde detrás de la mesa",
+   "donde": [
+    "03:07.6–03:08.0 Claude",
+    "03:08.24–03:08.7 ChatGPT"
+   ],
+   "por_que_funciona": "Un recorte recto a la altura del borde de la mesa y parece que estaban ahí debajo. Con cámara fija no hace falta recortar a la persona.",
+   "la_skill_hoy": "No hay nada parecido. Buscado «mesa|máscara» en Motion.tsx y motion_plan.py: solo la máscara de la tarjeta.",
+   "esfuerzo": "bajo: `tapa_y: 0,85` (la pieza se recorta por debajo de esa línea). Solo si el plano tiene mesa"
+  },
+  {
+   "prioridad": 2,
+   "que": "Unir dos cosas con la palabra que dice su relación, escrita en la propia línea",
+   "donde": [
+    "00:25.3 ✕ «diferencia» en rojo",
+    "01:07.5 «son lo mismo»",
+    "03:52.4 «prueba», de uno a otro"
+   ],
+   "por_que_funciona": "La línea crece desde el centro en 8 f y es la conclusión de la frase. Vale para iguales, distintos y «pásate a».",
+   "la_skill_hoy": "A medias. `Diagrama` traza conectores, sin palabra; `Comparacion` pone VS.",
+   "esfuerzo": "bajo: `une: {txt, tipo: \"igual\"/\"no\"/\"flecha\", en}` en `iconos`"
+  },
+  {
+   "prioridad": 2,
+   "que": "Juntar o separar para decir la relación: «lo mismo» = se solapan; «diferencia» = a los dos lados; «prueba ambas» = uno encima de otro",
+   "donde": [
+    "00:25.0",
+    "03:11.4–03:12.7",
+    "03:58.6"
+   ],
+   "por_que_funciona": "La distancia es el mensaje: se entiende sin leer.",
+   "la_skill_hoy": "No. `Iconos` solo hace la fila y la recoloca cuando entra otro.",
+   "esfuerzo": "bajo: `junta: ancla` (hueco de 0,31 a −0,2 del icono en 18–30 f)"
+  },
+  {
+   "prioridad": 2,
+   "que": "Enseñar el uso con una conversación encima de la cámara: el asterisco que tenía entre las manos se vuelve el avatar, piensa (late) y contesta escribiendo",
+   "donde": [
+    "00:45.96–00:56.0"
+   ],
+   "por_que_funciona": "En 8 s explica qué es «un asistente por chat» sin definición, y no se deja de ver la cara.",
+   "la_skill_hoy": "A medias. `Tecleo` hace una burbuja o un campo; no hay pareja pregunta y respuesta, ni avatar, ni espera.",
+   "esfuerzo": "medio: `chat: [{quien, txt, en}]` con espera de 1–2 s"
+  },
+  {
+   "prioridad": 2,
+   "que": "Una demostración guionizada en pantallas rehechas: cursor, arrastre del PDF, clic en Permitir, archivos que vuelan a su carpeta, y todo con el mismo tema",
+   "donde": [
+    "02:12.84–02:14.2 arrastre",
+    "02:25.4 permiso",
+    "02:27.28–02:28.6 nueve archivos, uno cada ≈3 f",
+    "02:30.24 la foto vuela al chat"
+   ],
+   "por_que_funciona": "Quita la espera, los datos privados y el ruido de una grabación real; y el objeto lleva de una pantalla a otra.",
+   "la_skill_hoy": "No. `captura` acerca y marca una imagen fija; no hay cursor ni clic (los cursores de la base son las animaciones de suscripción).",
+   "esfuerzo": "alto: `cursor: [[t, x, y, \"clic\"/\"arrastra\"]]` sobre `captura` ya da la mitad"
+  },
+  {
+   "prioridad": 2,
+   "que": "Escribir la frase letra a letra, con las últimas 3–4 letras aún borrosas y lo importante en negrita cursiva",
+   "donde": [
+    "00:16.0–00:17.0",
+    "03:13.4–03:15.1 «lo mismo»",
+    "03:44.2–03:45.7 «Nadie ha pagado»",
+    "03:58.6–03:59.5"
+   ],
+   "por_que_funciona": "La línea se revela al ritmo de la voz y el énfasis no necesita color.",
+   "la_skill_hoy": "A medias. `Tecleo` y la lista sueltan letras de golpe; `palabras` desenfoca por palabra; el énfasis es siempre el acento o la letra ancha.",
+   "esfuerzo": "bajo: `revela: \"letra\"` en `rotulo` y `titular` (21 car./s, 4–5 f de blur por letra) y `clave_estilo: \"cursiva\"`"
+  },
+  {
+   "prioridad": 3,
+   "que": "Cambiar de pantalla dentro del mismo lienzo con un gesto de sistema: encoge a tarjeta y pasa a la siguiente (carrusel), o todo sube (desplazamiento)",
+   "donde": [
+    "02:22.56, 02:38.20, 02:50.40",
+    "03:21.5, 03:29.9"
+   ],
+   "por_que_funciona": "Dices «y otra cosa» sin volver a cámara ni fundir.",
+   "la_skill_hoy": "No. Buscado «carrusel|scroll»: nada. Entre piezas de un bloque: blur-fade.",
+   "esfuerzo": "medio: `pasa: \"carrusel\"/\"sube\"` entre dos piezas del bloque; lo nuevo entra ≤13 f después de empezar a salir lo viejo"
+  },
+  {
+   "prioridad": 3,
+   "que": "Muchos alrededor de uno: el icono en el centro, dos anillos y ocho apps que brotan cada 2 f y giran despacio",
+   "donde": [
+    "03:34.56–03:38.3"
+   ],
+   "por_que_funciona": "«Enfocado al trabajo» dicho con ocho cosas que ya conoces, sin leer ni una.",
+   "la_skill_hoy": "No. Buscado «órbita»: nada.",
+   "esfuerzo": "medio: `iconos` con `forma: \"orbita\"`. Para Lucas: alimentos alrededor del plato, músculos alrededor de un ejercicio"
+  },
+  {
+   "prioridad": 3,
+   "que": "Un plano 3D continuo que cuenta la frase, y un barrido lateral que pasa a la escena de al lado sin cortar",
+   "donde": [
+    "01:09.6–01:25.56 edificios (16 s, un solo plano)",
+    "01:50.0–01:51.9 barrido hacia la derecha"
+   ],
+   "por_que_funciona": "La gente sale de un edificio y entra en otro: la historia es el movimiento.",
+   "la_skill_hoy": "No. La pieza `3d` son paneles con gráfico y latigazos entre ellos.",
+   "esfuerzo": "muy alto; no lo haría. Lo aprovechable es el barrido entre dos bloques propios"
+  },
+  {
+   "prioridad": 3,
+   "que": "La segunda cámara es para opinar: cambia de sitio en «mi consejo» y en «lo que destaca», y deja la mitad derecha lisa y desenfocada para el gráfico",
+   "donde": [
+    "03:46.9–04:01.2",
+    "04:08.48–04:14.16"
+   ],
+   "por_que_funciona": "Mismo tono de voz, otro lugar: suena a confidencia. Y el hueco del 50 % ya viene dado.",
+   "la_skill_hoy": "No aparece. Buscado «segunda cámara|multicámara|otra cámara»: nada en la skill.",
+   "esfuerzo": "bajo en montaje; depende de que se grabe con dos cámaras"
+  },
+  {
+   "prioridad": 3,
+   "que": "Lienzo blanco sin rejilla con luz de estudio: degradado #fbfbfb → #e5e5e5 y sombra larga debajo de cada objeto; las cápsulas, casi negras",
+   "donde": [
+    "00:57–01:09",
+    "03:10.8–03:46"
+   ],
+   "por_que_funciona": "Parece una foto de producto y no una diapositiva. El contraste lo ponen las piezas.",
+   "la_skill_hoy": "A medias. El tema `claro` lleva rejilla de 48 px y tarjetas blancas con sombra lila; las cápsulas de lista, blancas en claro.",
+   "esfuerzo": "bajo: tema `estudio` (rejilla \"no\", sombra 0 18px 40px al 28 %, cápsula oscura)"
+  },
+  {
+   "prioridad": 3,
+   "que": "El icono da una vuelta entera sobre su eje mientras viaja y al llegar ya es otra cosa: la viñeta de la cifra",
+   "donde": [
+    "00:14.5–00:15.9 (34 f)"
+   ],
+   "por_que_funciona": "Tapa el cambio de tamaño y de papel; se ve el canto y la trasera.",
+   "la_skill_hoy": "No: iconos planos.",
+   "esfuerzo": "bajo con rotateY y dos caras; medio con canto"
+  },
+  {
+   "prioridad": 3,
+   "que": "Enseñar el contraejemplo por dentro: la otra app, su respuesta y el anuncio debajo; y la cámara se acerca al anuncio",
+   "donde": [
+    "03:39.0–03:43.7"
+   ],
+   "por_que_funciona": "«No tiene anuncios» no se puede enseñar; un anuncio, sí.",
+   "la_skill_hoy": "La skill no lo recoge como idea. `captura` con zoom lo haría.",
+   "esfuerzo": "bajo: es guion gráfico (§ 8), no código: «lo que NO tiene, se enseña en quien sí lo tiene»"
+  }
+ ],
+ "confirma": [
+  "Sin subtítulos: 0 en 273 s",
+  "Sin rebote en textos y cápsulas (motion.md § 2.2)",
+  "Listas, 0,54–1,14 s antes de la palabra: el 0,9 s de `motion_plan.py` cae dentro (mediana 1,0)",
+  "Pocos cortes en el preajuste `pantalla`: 1,3 por minuto (motion.md dice 1,9–2,9)",
+  "Pocos efectos: 8 confirmados, 1,8 por minuto, casi todos en cambios de escena",
+  "Música 12–24 dB por debajo de la voz",
+  "Lista de cápsulas (tira 11): la misma, repetida igual en 03:17 y 03:24.5",
+  "Vuelta a cámara con enfoque de 16–20 f y asentamiento",
+  "Comprobar que un movimiento es de verdad: escala clavada a ×1,000 cuando hay gráficos encima"
+ ],
+ "corrige": [
+  {
+   "que": "por dónde entra la píldora de capítulo",
+   "antes": "«desde la derecha» (ficha vieja, M11)",
+   "ahora": "desde el borde IZQUIERDO, y sale por la izquierda",
+   "donde": "00:46.0, 02:01.3, 03:04.6; salida 00:49.6 y 03:07.6"
+  },
+  {
+   "que": "barrido entre chips e iconos",
+   "antes": "«la cámara sale disparada hacia delante hasta negro» (M19)",
+   "ahora": "barrido LATERAL a la derecha, sin corte ni negro completo: la escena siguiente está al lado en el mismo mundo",
+   "donde": "01:50.0–01:51.9"
+  },
+  {
+   "que": "paso a los edificios y a los chips",
+   "antes": "disolución «a blanco» (M06)",
+   "ahora": "fundido cruzado desenfocado directo, 12–14 f, sin blanco",
+   "donde": "01:09.6 y 01:25.56"
+  },
+  {
+   "que": "empuje de la conclusión",
+   "antes": "×1,037",
+   "ahora": "×1,149 en 4 s (0,961 → 1,104)",
+   "donde": "04:04.2–04:08.2"
+  },
+  {
+   "que": "empuje de cierre",
+   "antes": "no estaba",
+   "ahora": "×1,143 en 3 s, y el vídeo acaba en movimiento",
+   "donde": "04:30.1–04:33.1"
+  },
+  {
+   "que": "empuje antes de la cabecera",
+   "antes": "×1,076",
+   "ahora": "×1,091",
+   "donde": "00:38.3–00:40.8"
+  },
+  {
+   "que": "deriva de la cámara B",
+   "antes": "+1,04 %/s",
+   "ahora": "+0,83 %/s, lineal",
+   "donde": "04:08.52–04:14.12"
+  },
+  {
+   "que": "cámara mientras habla (motion.md § 2.5: «al presentador se le acerca un 1,2 %/s»)",
+   "antes": "nunca quieta",
+   "ahora": "en este vídeo, clavada a ×1,000 en ocho tramos (≈57 s de los 101 s de cámara); se mueve al volver, al irse y en la frase fuerte. No tumba la regla (sale de otras referencias), pero dice cuándo no hace falta",
+   "donde": "00:29.6–00:38.2, 03:48.5–04:00.5, 04:18.6–04:29.8"
+  },
+  {
+   "que": "adelanto de las piezas",
+   "antes": "−0,44 s de mediana (32 casos, todo junto)",
+   "ahora": "dos medidas: pieza suelta −0,30 s (48 casos), fila de lista o escena −1,04 s (9 casos)",
+   "donde": "planos.que_dispara_el_recurso.lista"
+  },
+  {
+   "que": "música",
+   "antes": "faltaba un tramo",
+   "ahora": "también suena muy baja en 01:06–01:12 (−47 dB)",
+   "donde": "01:06–01:12"
+  }
+ ],
+ "nuevo": [
+  "Los iconos se quedan quietos mientras el fondo pasa de cámara a blanco (03:10.3)",
+  "El plano se oscurece y se desenfoca por abajo antes de escribir (tres veces, −46 a −56 % de luz)",
+  "Encendido y apagado de iconos según la frase (tres veces)",
+  "Los iconos suben desde detrás de la mesa, recortados por su borde (03:07.6)",
+  "La píldora se hunde en el chip y lo enciende (01:47.76)",
+  "Reencuadre con centro en 2 % / 16 % para dejar hueco a la izquierda (00:06.8)",
+  "El nombre «Claude» entra tenue y se enciende en «esta palabra» (00:04.96)",
+  "Bucle de 1,1 s tarea → web → tic, cuatro veces seguidas (02:56–03:01.7)",
+  "La mano pasa por delante de «+6 horas» (04:22.4)"
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando una pieza sobre la cámara sigue siendo el tema de la escena siguiente, no la quites: funde la cámara a lienzo en 12 f (15 a 30) por detrás y mueve la pieza después, a los 15–20 f.",
+   "ejemplos": [
+    "03:10.30–03:11.4 iconos quietos",
+    "02:06.64–02:07.1 el campo ya puesto en el fundido",
+    "00:56.84 el icono entra a los 5 f de empezar el fundido"
+   ]
+  },
+  {
+   "regla": "Cuando vayas a escribir en el tercio inferior sin caja, oscurece esa zona un 50 % y desenfócala, empezando 0,5–1 s antes de la primera letra; que tarde ≈18–24 f (22–29 a 30) y se quede hasta que se vaya el texto.",
+   "ejemplos": [
+    "00:14.3 → 00:16.0",
+    "00:46.8 → 00:48.84",
+    "00:34.4 → 00:35.2"
+   ]
+  },
+  {
+   "regla": "Cuando una frase descarte a alguien que ya está en pantalla, apágalo (gris oscuro, 6–8 f) en la palabra que lo descarta; no lo quites. Enciéndelo cuando vuelva a contar.",
+   "ejemplos": [
+    "01:58.1 «pero sin duda»",
+    "03:55.9 «ninguna»",
+    "03:58.6 «las dos»"
+   ]
+  },
+  {
+   "regla": "Cuando el vídeo tenga 3–5 partes, di el índice con una píldora por parte (12 % del alto, 0,3 s antes de cada una) y abre cada parte con esa misma píldora arriba a la izquierda, 10 % del alto, 3,6–4 s, sin dejar la cámara.",
+   "ejemplos": [
+    "00:32.56–00:38.9",
+    "00:45.8",
+    "02:01.3",
+    "03:04.24"
+   ]
+  },
+  {
+   "regla": "Cuando compares dos cosas, ponlas a los dos lados y escribe la relación en la línea que las une: nace en el centro, 8 f (10 a 30), y la palabra 0,1–0,25 s antes de decirla.",
+   "ejemplos": [
+    "00:25.3 «diferencia» ✕",
+    "01:07.5 «son lo mismo»",
+    "03:52.4 «prueba»"
+   ]
+  },
+  {
+   "regla": "Cuando digas que dos cosas son iguales, júntalas hasta solaparlas; cuando sean distintas, sepáralas. La distancia lo cuenta antes que el texto.",
+   "ejemplos": [
+    "03:11.4–03:12.7",
+    "03:58.6–03:59.5",
+    "00:25.0"
+   ]
+  },
+  {
+   "regla": "Cuando expliques «no solo X, también el porqué», escribe el porqué DENTRO de la misma píldora, que se alarga al decirlo, y borra las demás antes.",
+   "ejemplos": [
+    "01:41.24–01:46.5 «No mientas, porque…»",
+    "02:52.8 el encargo que se escribe y luego se cumple en la misma pantalla"
+   ]
+  },
+  {
+   "regla": "Cuando enseñes un proceso, liga cada tarea a un cambio visible: 1,1–1,2 s por tarea, el tic llega cuando el cambio ya se ve, nunca antes.",
+   "ejemplos": [
+    "02:56.1 → 02:57.2",
+    "02:57.64 → 02:58.7",
+    "02:59.12 → 03:00.1"
+   ]
+  },
+  {
+   "regla": "Cuando vuelvas a cámara, entra a ×1,04–1,10 y asiéntate en 1,5–2,5 s; cuando te vayas a ir o digas la frase que resume, empuja ×1,09–1,15 en 2,5–4 s hacia el pelo. Con gráficos encima de la cámara, quieta.",
+   "ejemplos": [
+    "02:01.04 ×1,081",
+    "04:04.2 ×1,149",
+    "00:38.3 ×1,091",
+    "00:47.6–00:56.8 quieta con el chat"
+   ]
+  },
+  {
+   "regla": "Cuando una pieza sea suelta, que se empiece a ver 0,3 s antes de su palabra (9 f a 30); si es una fila o una escena, ≈1 s antes.",
+   "ejemplos": [
+    "00:51.44 respuesta −0,44",
+    "01:00.0 OpenAI −0,36",
+    "03:17.04 Redactar −1,12",
+    "03:25.6 Llamar −1,14"
+   ]
+  },
+  {
+   "regla": "Cuando la lista vaya sobre lienzo sin que se vea la cara, ancla el otro lado con el objeto del que hablas (33 % del alto o más) y mándalo ahí 25–30 f antes de la primera fila.",
+   "ejemplos": [
+    "03:15.6–03:17.04 iconos",
+    "03:24.2–03:24.5 móviles"
+   ]
+  },
+  {
+   "regla": "Cuando algo «no lo tiene», enséñalo en quien sí lo tiene, con lo tuyo apagado al lado, y acércate ×1,15 a la prueba.",
+   "ejemplos": [
+    "03:39.0–03:43.7 el anuncio",
+    "02:40.9–02:50.4 los pasos que antes te daba"
+   ]
+  }
+ ],
+ "dudas": [
+  "POR DECIDIR (Lucas): 172 s de 273 sin que se le vea la cara (63 %; el tramo más largo, 64 s). Choca con su corrección del 9-dic (más de 8 s hablando: que salga la cara). No se propone copiarlo. Lo que sí se puede coger es dejar la cámara DETRÁS de las piezas, como hacen el chat, la agenda y los iconos tras la mesa.",
+  "POR DECIDIR (Lucas): capítulo en píldora (3,6–4 s en una esquina) en vez de los cuatro capítulos a pantalla completa. Los nuestros están aprobados: lo propondría como opción, no como cambio.",
+  "La cámara clavada entre zooms contradice en parte el `CREEP` de +1,2 %/s de motion.md, que sale de otras referencias y Lucas ya aceptó tras `ZOOM_FINO`. Habría que verlo en un vídeo nuestro.",
+  "Los iconos y nombres de las marcas son de sus dueños: no se guardan en el repo. La pieza se hace con el icono que toque en cada vídeo.",
+  "Género de la música: solo etiqueta automática. No lo he podido oír.",
+  "Tamaños de letra: a ojo sobre fotogramas grandes, ±0,5 puntos.",
+  "Adelantos: dependen de la transcripción automática, ±0,1 s.",
+  "No sé si los iconos de 03:07 llevan recorte de la mesa o si la mesa está puesta encima: el resultado es un borde recto y limpio.",
+  "No sé qué parte del 3D es render propio y cuál generado con IA: no se ven fallos que lo delaten en las hojas.",
+  "Los cuatro clics y teclas de la demostración pueden sonar flojos: solo está confirmado el de 02:14.6."
+ ],
+ "composicion": {
+  "criterio": "caja = rectángulo que encierra todo lo dibujado; celdas = parte de una rejilla de 32×18 con algo dentro (detalle/lienzo.py, 49 instantes sin cámara). Los tamaños, a ojo.",
+  "resumen": "Llena poco y a lo grande. Mediana sin cámara: caja 54 %, celdas 28 %. Sobre blanco baja a 5–31 % de caja, pero lo que hay mide 28–33 % del alto. Nunca pone algo pequeño solo en medio, salvo en las pantallas rehechas.",
+  "alineacion": "Simetría: dos objetos a izquierda y derecha del centro (x ≈29 % y ≈71 %) o uno centrado. Listas: objeto a la izquierda (x ≈12–38 %) y cápsulas a la derecha (x ≈52–84 %). La frase, siempre centrada bajo los dibujos.",
+  "niveles_de_lectura": "2 casi siempre (dibujo + una palabra); 3 en las listas; 4–5 solo en las pantallas rehechas",
+  "minimo_que_usan_pct": "Para leer, 4,3. En interfaz, 2,3; de adorno, 1–1,8 (nombres de archivo). Las etiquetas «Antes/Ahora», a 2: se quedan cortas.",
+  "fondos": [
+   "set real con cuadro y mesa, casi sin color",
+   "blanco de estudio con degradado",
+   "gris oscuro con suelo que refleja",
+   "placa de chips casi negra",
+   "crema #fbfbf8 (chat), melocotón degradado (escritorio) y #2c2c2c (la otra app)",
+   "gris medio #e0e0e0 detrás de las tarjetas"
+  ],
+  "que_lo_hace_caro": [
+   "Un solo color fuerte (el naranja del protagonista) y el resto blanco, gris y negro; el rojo, solo para «mal»",
+   "Los objetos tienen canto, luz y sombra larga hacia la misma esquina en todas las escenas",
+   "El fondo no es plano nunca: degradado, reflejo o set desenfocado",
+   "Todo entra desde el desenfoque y nada rebota",
+   "La persona va por delante o por detrás de los gráficos según toca",
+   "Las pantallas están limpias: sin barra de navegador, sin avisos y con un solo tema de ejemplo",
+   "Repite muy pocas formas: icono cuadrado redondeado, cápsula oscura y línea fina"
+  ],
+  "sus_mejores": [
+   "01:41.9–01:49.7 norma que se alarga y entra en el chip",
+   "03:07.6–03:15.6 de detrás de la mesa al blanco sin mover los iconos",
+   "02:54.3–03:03 lista y web a la vez",
+   "04:21–04:27.9 cifra detrás y enlace abajo"
+  ],
+  "sus_peores": [
+   "02:07–02:19 pantalla crema con letra al 2,3 %: celdas 13–17 %, 12 s",
+   "03:31–03:34.5 icono solo: caja 5 %, celdas 6 %",
+   "02:40.6–02:45 pantalla oscura quieta 4,4 s con la etiqueta al 2 %",
+   "03:22.36 seis fotogramas en blanco"
+  ],
+  "escenas": [
+   {
+    "t": "00:18.2–00:28.0",
+    "escena": "multitud 3D y dos iconos",
+    "caja_pct": "35–52",
+    "celdas_pct": "27–38",
+    "peso": "centro",
+    "margenes": "≈21 % a los lados",
+    "principal_pct_alto": 30,
+    "secundario_pct_alto": 4.3,
+    "niveles": 2,
+    "fondo": "blanco con niebla"
+   },
+   {
+    "t": "00:41.1–00:45.5",
+    "escena": "nombre en 3D",
+    "caja_pct": 35,
+    "celdas_pct": 27,
+    "peso": "centro",
+    "margenes": "≈8 %",
+    "principal_pct_alto": 19,
+    "secundario_pct_alto": null,
+    "niveles": 1,
+    "fondo": "negro con reflejo y brillo naranja"
+   },
+   {
+    "t": "00:56.8–01:09.6",
+    "escena": "dos iconos con su empresa",
+    "caja_pct": "8 → 25",
+    "celdas_pct": "9 → 20",
+    "peso": "izquierda y luego simétrico",
+    "margenes": "≈20 % a los lados, 28 % arriba y abajo",
+    "principal_pct_alto": 33,
+    "secundario_pct_alto": 4.3,
+    "niveles": 2,
+    "fondo": "blanco con degradado suave a gris abajo, sin rejilla"
+   },
+   {
+    "t": "01:09.6–01:25.6",
+    "escena": "edificios con gente",
+    "caja_pct": "38–59",
+    "celdas_pct": "28–48",
+    "peso": "simétrico; luego sigue a la gente",
+    "margenes": "≈12–19 %",
+    "principal_pct_alto": 62,
+    "secundario_pct_alto": 3.6,
+    "niveles": 2,
+    "fondo": "gris claro con suelo y sombras"
+   },
+   {
+    "t": "01:25.6–01:50.0",
+    "escena": "chips y normas",
+    "caja_pct": "86–91",
+    "celdas_pct": "60–65",
+    "peso": "centro",
+    "margenes": "sangra por los cuatro lados",
+    "principal_pct_alto": 37,
+    "secundario_pct_alto": "4,3 la letra; 9,6–13,3 la cápsula",
+    "niveles": 2,
+    "fondo": "placa casi negra"
+   },
+   {
+    "t": "01:51.9–02:01.0",
+    "escena": "tres iconos; sello",
+    "caja_pct": "44–49",
+    "celdas_pct": "31–33",
+    "peso": "centro; luego izquierda + texto derecha",
+    "margenes": "≈5 %",
+    "principal_pct_alto": 46,
+    "secundario_pct_alto": "5 y 12,3",
+    "niveles": 2,
+    "fondo": "gris oscuro con suelo que refleja"
+   },
+   {
+    "t": "02:07–02:20",
+    "escena": "chat de Claude",
+    "caja_pct": "54–57",
+    "celdas_pct": "13–17",
+    "peso": "columna central",
+    "margenes": "≈20 %",
+    "principal_pct_alto": 2.3,
+    "secundario_pct_alto": 1.8,
+    "niveles": 3,
+    "fondo": "crema"
+   },
+   {
+    "t": "02:20–02:22",
+    "escena": "chat y presentación",
+    "caja_pct": 87,
+    "celdas_pct": 35,
+    "peso": "dos columnas",
+    "margenes": "≈2 %",
+    "principal_pct_alto": 42,
+    "secundario_pct_alto": 2.3,
+    "niveles": 4,
+    "fondo": "crema"
+   },
+   {
+    "t": "02:24.7–02:34",
+    "escena": "escritorio con panel",
+    "caja_pct": "92–93",
+    "celdas_pct": "22–37",
+    "peso": "escritorio a la izquierda, chat a la derecha",
+    "margenes": "≈2 %",
+    "principal_pct_alto": "carpetas ≈8, archivos ≈6",
+    "secundario_pct_alto": 2.3,
+    "niveles": 4,
+    "fondo": "degradado melocotón"
+   },
+   {
+    "t": "02:40–02:50.4",
+    "escena": "la otra app: pasos",
+    "caja_pct": "75–76",
+    "celdas_pct": "12 → 27",
+    "peso": "centro",
+    "margenes": "≈2 %",
+    "principal_pct_alto": "2,4 (letra)",
+    "secundario_pct_alto": 2,
+    "niveles": 3,
+    "fondo": "gris #2c2c2c"
+   },
+   {
+    "t": "02:54.5–03:03.4",
+    "escena": "tareas y web a la vez",
+    "caja_pct": 88,
+    "celdas_pct": "34 → 53",
+    "peso": "chat a la derecha, web a la izquierda",
+    "margenes": "≈2 %",
+    "principal_pct_alto": "≈60 la web",
+    "secundario_pct_alto": 2.3,
+    "niveles": 4,
+    "fondo": "degradado melocotón"
+   },
+   {
+    "t": "03:11–03:17",
+    "escena": "iconos juntos y frase",
+    "caja_pct": "8 → 23",
+    "celdas_pct": "11 → 17",
+    "peso": "centro",
+    "margenes": "≈26 %",
+    "principal_pct_alto": 31,
+    "secundario_pct_alto": 5.5,
+    "niveles": 2,
+    "fondo": "blanco puro"
+   },
+   {
+    "t": "03:17–03:21.5",
+    "escena": "iconos y lista",
+    "caja_pct": "22 → 31",
+    "celdas_pct": "15 → 26",
+    "peso": "izquierda 1/3, derecha 1/2",
+    "margenes": "≈12–16 %",
+    "principal_pct_alto": 30,
+    "secundario_pct_alto": "12,5 la cápsula, 4,3 la letra",
+    "niveles": 3,
+    "fondo": "blanco puro"
+   },
+   {
+    "t": "03:22.6–03:29.9",
+    "escena": "móviles y lista",
+    "caja_pct": "50–51",
+    "celdas_pct": "27–32",
+    "peso": "igual",
+    "margenes": "≈9–16 %",
+    "principal_pct_alto": 68,
+    "secundario_pct_alto": "12,5 la cápsula",
+    "niveles": 3,
+    "fondo": "blanco puro"
+   },
+   {
+    "t": "03:31–03:34.5",
+    "escena": "icono solo",
+    "caja_pct": 5,
+    "celdas_pct": 6,
+    "peso": "centro",
+    "margenes": "≈42 %",
+    "principal_pct_alto": 30,
+    "secundario_pct_alto": null,
+    "niveles": 1,
+    "fondo": "blanco puro"
+   },
+   {
+    "t": "03:34.6–03:38.3",
+    "escena": "órbita",
+    "caja_pct": 41,
+    "celdas_pct": 28,
+    "peso": "centro",
+    "margenes": "≈26 % a los lados, 7 % arriba",
+    "principal_pct_alto": 29,
+    "secundario_pct_alto": "≈11 cada app",
+    "niveles": 2,
+    "fondo": "blanco puro"
+   },
+   {
+    "t": "03:39–03:43.7",
+    "escena": "ventana con anuncio",
+    "caja_pct": "68",
+    "celdas_pct": "26–35",
+    "peso": "ventana a la izquierda, icono apagado a la derecha",
+    "margenes": "≈5–10 %",
+    "principal_pct_alto": 70,
+    "secundario_pct_alto": 3,
+    "niveles": 3,
+    "fondo": "blanco puro"
+   },
+   {
+    "t": "03:44.2–03:45.8",
+    "escena": "icono y frase",
+    "caja_pct": 17,
+    "celdas_pct": 11,
+    "peso": "centro",
+    "margenes": "≈27 %",
+    "principal_pct_alto": 30,
+    "secundario_pct_alto": 5.5,
+    "niveles": 2,
+    "fondo": "blanco puro"
+   }
+  ]
+ },
+ "encadenado": {
+  "fotogramas_sin_nada": 21,
+  "segundos_sin_nada": 0.84,
+  "pct_del_video": 0.3,
+  "donde": "00:45.48 (3 f, negro), 02:06.92 (8 f, crema con el campo apenas visible), 02:54.40 (4 f), 03:22.36 (6 f)",
+  "n_casos": 13,
+  "que_permanece": "el icono de Claude. Después, el sitio: izquierda y derecha se respetan al pasar de iconos a edificios; y el tema (Marte) en las pantallas",
+  "solape": "lo nuevo empieza 5–13 f después de que lo viejo empiece a irse, y siempre antes de que acabe. El fantasma de quien presenta se ve hasta 16 f con el icono ya entrando (00:56.84–00:57.5)",
+  "que_se_mueve_mientras_habla": "en 3D, una deriva lenta de cámara; en las pantallas, el tecleo; sobre blanco, casi nada: entra una pieza y se queda. El 21,5 % de los fotogramas del vídeo están prácticamente quietos (nuestro reset-dopamina: 4,2 %)",
+  "lo_mas_quieto_s": {
+   "pantalla oscura 02:40.64": 4.4,
+   "iconos y OpenAI 00:58.24": 3.68,
+   "iconos y Anthropic 01:04.68": 3.52,
+   "chat vacío 02:07.36": 3.28,
+   "pasos 02:47.24": 3.12,
+   "icono solo 03:32.48": 2.44
+  },
+  "presentador": [
+   "se va fundido a blanco sin desenfoque cuando hay iconos que se quedan (12 f), o con desenfoque cuando no queda nada (20–22 f)",
+   "vuelve desenfocado y enfoca en 16–20 f, ya asentándose; o con corte seco desde 3D",
+   "las piezas sobre cámara van a los lados de la cara (x 4–30 % y 58–96 %), en el pecho o en la mesa: la cara (x ≈43–57 %) no se tapa nunca",
+   "para la tarjeta grande, se aparta un 7 % a la derecha y la tarjeta pasa por detrás"
+  ],
+  "casos": [
+   {
+    "t": "00:01.72–00:17.5",
+    "cadena": "icono junto a la mano → arriba a la izquierda con su nombre → insignia en la esquina de la tarjeta → vuelta sobre sí mismo → viñeta de «+1.000 h de uso»",
+    "une": "el icono: cinco papeles, 15,8 s sin salir del cuadro"
+   },
+   {
+    "t": "00:23.08–00:27.9",
+    "cadena": "icono centrado → se va a la izquierda → la línea crece en el hueco → entra el segundo icono",
+    "une": "el sitio que deja"
+   },
+   {
+    "t": "00:32.56–00:49.8",
+    "cadena": "agenda → (cabecera) → la primera píldora vuelve como capítulo",
+    "une": "la misma cápsula"
+   },
+   {
+    "t": "00:45.96–00:55.9",
+    "cadena": "asterisco entre las manos → vuela 8 f → avatar del chat → late → respuesta",
+    "une": "el asterisco"
+   },
+   {
+    "t": "00:56.84–01:12",
+    "cadena": "cámara → icono entra a los 5 f → dos iconos con empresa → edificios en los mismos lados con los mismos nombres",
+    "une": "izquierda = OpenAI, derecha = Anthropic"
+   },
+   {
+    "t": "01:27–01:51.9",
+    "cadena": "chips blancos → rojos menos uno → asterisco → normas → una se alarga → entra en el chip → borde naranja → barrido → iconos",
+    "une": "el chip y luego el movimiento de cámara"
+   },
+   {
+    "t": "02:20–02:24.7",
+    "cadena": "chat → panel → encoge a tarjeta → carrusel → la tarjeta siguiente crece",
+    "une": "la tarjeta"
+   },
+   {
+    "t": "02:29.36–02:36.5",
+    "cadena": "carpeta → ventana → la foto vuela al chat (10 f) → encargo → tarjeta de la web → pantalla completa",
+    "une": "la foto de Marte"
+   },
+   {
+    "t": "02:50.4–02:54.3",
+    "cadena": "«Antes» → carrusel → «Ahora» con el mismo encargo",
+    "une": "la frase escrita"
+   },
+   {
+    "t": "03:07.6–03:21",
+    "cadena": "detrás de la mesa → a los lados → fondo blanco → se juntan → frase → se apartan → lista",
+    "une": "los dos iconos, 13,4 s"
+   },
+   {
+    "t": "03:21.5–03:24.5",
+    "cadena": "todo sube → 6 f en blanco → móviles",
+    "une": "nada: es su fallo"
+   },
+   {
+    "t": "03:29.9–03:45.7",
+    "cadena": "el icono entra por abajo → órbita → se aparta y se apaga → anuncio → se enciende y vuelve al centro → frase",
+    "une": "el icono, 15 s"
+   },
+   {
+    "t": "03:51.2–04:01.2",
+    "cadena": "icono → línea → segundo → apagados → encendidos y juntos → PRUEBA AMBAS",
+    "une": "los dos iconos"
+   }
+  ]
+ },
+ "catalogo": [
+  {
+   "nombre": "Icono que nace de la mano y viaja",
+   "para_que": "presentar al protagonista",
+   "linea_de_tiempo": "f43 borroso a ×0,46 junto a la mano; f43–78 vuela arriba a la izquierda y crece a ×1; etiqueta desde f50 tenue; f124–132 la etiqueta crece ≈×1,2 y se enciende; f166–200 encoge a insignia (300 → 117 px)",
+   "curva": "ease-out al nacer; ease-in-out al encoger",
+   "tamano_pct": "28 el icono; 11 la insignia",
+   "colores": "naranja #bb664e con dibujo blanco; sombra larga",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:01.72",
+    "00:06.64"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`iconos` no viaja ni cambia de tamaño; nace en su sitio con rebote"
+  },
+  {
+   "nombre": "Tarjeta detrás de la persona, con reencuadre",
+   "para_que": "enseñar una app sin perder la cara",
+   "linea_de_tiempo": "f170 la cámara empieza (×1 → ×1,15 en 80 f, 90 % en 35 f); f177 cristal gris; f177–200 la tarjeta se desliza desde detrás del cuerpo hacia la izquierda; f360–375 vuelve por donde vino",
+   "curva": "ease-out",
+   "tamano_pct": "≈42 de alto y ≈41 % del ancho",
+   "colores": "cristal gris con la app oscura dentro",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:07.08–00:15.0"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`captura` va delante o en un bloque; no hay recorte de persona en motion"
+  },
+  {
+   "nombre": "Vuelta entera del icono",
+   "para_que": "cambiar de papel",
+   "linea_de_tiempo": "f362–396: 34 f, gira 360° sobre su eje vertical mientras baja",
+   "curva": "ease-in-out",
+   "tamano_pct": "11 → 16",
+   "colores": "se ven canto y trasera lisa",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:14.5"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "iconos planos"
+  },
+  {
+   "nombre": "Velo y desenfoque del tercio inferior",
+   "para_que": "preparar el plano para texto",
+   "linea_de_tiempo": "f358–376: luz 42 → 21; nitidez 2,7 → 1,9 · f1170–1212: 38 → 20; 3,5 → 1,3 · se va con la escena o en 18–24 f (f957–980)",
+   "curva": "lo que queda baja ≈×0,8 por fotograma",
+   "tamano_pct": "del 60 % del alto hacia abajo",
+   "colores": "negro, ≈50 %",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:14.3",
+    "00:34.4",
+    "00:46.8"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "solo sombra de texto"
+  },
+  {
+   "nombre": "Cifra letra a letra",
+   "para_que": "la prueba en grande",
+   "linea_de_tiempo": "f399 primera letra; ≈1,2 f por letra; cada una de borrosa a nítida en 4–5 f; f425 completa",
+   "curva": "lineal por letra",
+   "tamano_pct": "12,2",
+   "colores": "blanco → gris cálido",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:16.0",
+    "04:21.2"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`cifra` cuenta en 24 f; no revela por letra ni admite «+1.000 h de uso» con icono delante"
+  },
+  {
+   "nombre": "Disolución a blanco con la pieza ya entrando",
+   "para_que": "salir de cámara sin vacío",
+   "linea_de_tiempo": "f1421 empieza el fundido; f1426 el icono, borroso, a ×0,7; f1437 la cámara ya no se ve; f1445 icono nítido",
+   "curva": "fundido ease-in-out 12–16 f",
+   "tamano_pct": "icono 33",
+   "colores": "blanco con degradado suave a gris abajo, sin rejilla",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:56.84",
+    "02:06.64"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`pantalla` usa blur cut de 6 f + corte + 10 f"
+  },
+  {
+   "nombre": "Fondo que cambia detrás de las piezas",
+   "para_que": "pasar de cámara a lienzo",
+   "linea_de_tiempo": "f4757–4770 la cámara se va a blanco; los iconos, quietos; f4785–4817 se juntan",
+   "curva": "lineal, 12 f",
+   "tamano_pct": "iconos 24",
+   "colores": "cámara → #fdfdfd",
+   "sonido": "mudo",
+   "ejemplos": [
+    "03:10.30"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "las piezas mueren con su bloque"
+  },
+  {
+   "nombre": "Multitud con dudas",
+   "para_que": "«hay personas que no saben»",
+   "linea_de_tiempo": "f438–456 blanco; f456 emerge; alejamiento hasta f535; «?» uno a uno f487–522; f555–575 el grupo baja 20 % para dejar sitio al icono (f577)",
+   "curva": "alejamiento con frenada larga",
+   "tamano_pct": "personas ≈20–45",
+   "colores": "gris, «?» en globo blanco",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:18.24"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "escena 3D hecha a medida"
+  },
+  {
+   "nombre": "Línea con palabra",
+   "para_que": "decir la relación",
+   "linea_de_tiempo": "f633 nace en el centro; 8 f hasta los extremos; ✕ o palabra con blur en 10 f",
+   "curva": "ease-out",
+   "tamano_pct": "línea ≈0,2; palabra 4,3",
+   "colores": "rojo #a50030 (distinto), gris (igual), blanco (prueba)",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:25.32",
+    "01:07.5",
+    "03:52.4"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`diagrama` traza el conector sin palabra"
+  },
+  {
+   "nombre": "Agenda desde la mano",
+   "para_que": "índice",
+   "linea_de_tiempo": "f814 / f840 / f880: nacen a ×0,3, borrosas, junto al dedo; nítidas en 9–15 f; giradas 2–4°; f961–972 salen hacia fuera, una cada 1–2 f",
+   "curva": "ease-out; ease-in al salir",
+   "tamano_pct": "12; letra ≈4,3",
+   "colores": "blanco sobre #1c1e20, filo claro",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:32.56"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`pildoras`: fila centrada, sin icono, sitio, giro ni origen"
+  },
+  {
+   "nombre": "Píldora de capítulo",
+   "para_que": "dónde estás",
+   "linea_de_tiempo": "entra por la izquierda en 15 f con blur, con la cámara aún asentándose; quieta ≈3 s; sale por la izquierda en 10–14 f",
+   "curva": "ease-out / ease-in",
+   "tamano_pct": "10,2",
+   "colores": "igual que la agenda",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:45.8",
+    "02:01.3",
+    "03:04.24"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`capitulo` ocupa la pantalla entera"
+  },
+  {
+   "nombre": "Cabecera con nombre en 3D",
+   "para_que": "marca",
+   "linea_de_tiempo": "f1027 corte a negro con macro; f1081 1 f negro; plano general con reflejo; brillo naranja; fundido a negro hasta f1137",
+   "curva": "cámara lineal",
+   "tamano_pct": "19",
+   "colores": "metal, naranja detrás",
+   "sonido": "subida + impacto + campanilla",
+   "ejemplos": [
+    "00:41.08"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "es su marca: no se copia"
+  },
+  {
+   "nombre": "Chat sobre la cámara",
+   "para_que": "explicar un asistente",
+   "linea_de_tiempo": "f1149 asterisco entre las manos; f1210–1218 vuela a avatar; f1221–1230 burbuja de la pregunta; f1232–1283 late; f1286–1324 respuesta a ≈40 car./s con la caja creciendo; f1331 iconos; f1392–1399 fuera",
+   "curva": "ease-out; tecleo lineal",
+   "tamano_pct": "letra 3,3; pregunta ≈10 de alto",
+   "colores": "gris oscuro y blanco translúcido; asterisco #d97655",
+   "sonido": "mudo",
+   "ejemplos": [
+    "00:45.96–00:56.0"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`tecleo`: una burbuja; sin respuesta, avatar ni espera"
+  },
+  {
+   "nombre": "Dos iconos con su empresa",
+   "para_que": "quién es de quién",
+   "linea_de_tiempo": "f1426 / f1500 etiqueta / f1548 / f1610 etiqueta / f1688 línea",
+   "curva": "blur-in 9–20 f",
+   "tamano_pct": "33; etiqueta 4,3",
+   "colores": "blanco con degradado suave a gris abajo, sin rejilla",
+   "sonido": "tic en 01:00.0",
+   "ejemplos": [
+    "00:57.04–01:09.6"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`iconos` centra la fila y va en discos; etiqueta debajo al 3,5"
+  },
+  {
+   "nombre": "Edificios con gente",
+   "para_que": "contar un traspaso",
+   "linea_de_tiempo": "f1740–1754 fundido cruzado; f1800 salen; f1825–2010 la cámara los sigue a la derecha; f2015–2065 sube por la fachada hasta el letrero",
+   "curva": "cámara continua",
+   "tamano_pct": "≈62 el edificio; nombres ≈3,6",
+   "colores": "fachadas de cristal azul (OpenAI) y teja (Anthropic), gente gris, suelo gris claro; SEGURIDAD en letras sobre la azotea",
+   "sonido": "mudo",
+   "ejemplos": [
+    "01:09.6–01:25.56"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "3D a medida; no lo haría"
+  },
+  {
+   "nombre": "Todos menos uno",
+   "para_que": "«para eso hicieron algo curioso»",
+   "linea_de_tiempo": "f2175–2208 se encienden en blanco; f2222–2250 pasan a rojo todos menos uno; f2255–2340 empuje a ese; f2344–2353 se dibuja el asterisco",
+   "curva": "ease-in-out",
+   "tamano_pct": "rejilla de ≈9×6 chips; el central acaba en 37",
+   "colores": "borde blanco, rojo; al final naranja",
+   "sonido": "mudo",
+   "ejemplos": [
+    "01:27.0–01:34.1"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "serviría en plano: rejilla de cuadros que se encienden y uno que aguanta"
+  },
+  {
+   "nombre": "Píldora viva",
+   "para_que": "la norma y su porqué",
+   "linea_de_tiempo": "f2362/2382/2401 entran; f2531/2539 se van dos; f2547–2565 magenta, al centro, ×1,39; f2572–2582 vuelve a oscura; f2604–2662 se alarga tecleando; f2694–2704 se hunde en el chip; f2717–2742 el chip brilla",
+   "curva": "ease-in-out 11 f; color en 5 f",
+   "tamano_pct": "9,6 → 13,3 → 11",
+   "colores": "#1c1e20 → #5c021c → #1c1e20",
+   "sonido": "mudo",
+   "ejemplos": [
+    "01:34.48–01:49.7"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "ninguna pieza cambia de sitio, color y texto"
+  },
+  {
+   "nombre": "Barrido 3D a la escena de al lado",
+   "para_que": "unir dos bloques",
+   "linea_de_tiempo": "f2750 arranca; f2750–2773 barre a la derecha con desenfoque de movimiento; f2773–2797 frena con los iconos ya dentro",
+   "curva": "ease-in fuerte y ease-out",
+   "tamano_pct": "todo el cuadro",
+   "colores": "casi negro",
+   "sonido": "soplo en 01:50.38",
+   "ejemplos": [
+    "01:50.0"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "el latigazo de `3d` va entre paneles de la misma pieza"
+  },
+  {
+   "nombre": "Encendido y apagado",
+   "para_que": "de quién se habla",
+   "linea_de_tiempo": "f2865 y f2872 encienden (≈8 f); f2952 apagan (≈8 f) · f5898–5905 los dos · f5965 vuelven",
+   "curva": "ease-in-out",
+   "tamano_pct": "34 los laterales",
+   "colores": "color → gris #3a3a38 sin transparencia",
+   "sonido": "mudo",
+   "ejemplos": [
+    "01:54.6",
+    "01:58.1",
+    "03:55.9"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`iconos` sin estados"
+  },
+  {
+   "nombre": "Título en la escena 3D",
+   "para_que": "conclusión",
+   "linea_de_tiempo": "SU PROPIO CRITERIO f2800–2818; SELLO DE / IDENTIDAD f2971–2992, letras de izquierda a derecha con sesgo",
+   "curva": "ease-out fuerte",
+   "tamano_pct": "5 y 12,3",
+   "colores": "blanco con luz de la escena",
+   "sonido": "impacto en 01:59.16",
+   "ejemplos": [
+    "01:52.0",
+    "01:58.84"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`slam` y `titular` son planos y entran de golpe"
+  },
+  {
+   "nombre": "Pantalla rehecha con cursor",
+   "para_que": "demostrar sin grabar",
+   "linea_de_tiempo": "permiso: clic f3635 y panel lateral f3641–3652 · PDF: f3321–3355 entra arrastrado por el cursor; clic f3365 al soltarlo; se envía f3424 · panel de la presentación f3500–3518",
+   "curva": "ease-in-out; tecleo 15–40 car./s",
+   "tamano_pct": "letra 2,3",
+   "colores": "crema #fbfbf8, tinta, naranja en el botón",
+   "sonido": "clic en 02:14.6",
+   "ejemplos": [
+    "02:07–02:22",
+    "02:24.7–02:34"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`captura` es una imagen fija con zoom y marcas"
+  },
+  {
+   "nombre": "Archivos a su carpeta",
+   "para_que": "ordenar",
+   "linea_de_tiempo": "f3675 carpetas; f3682–3715 nueve archivos, uno cada ≈3 f, en arco y con desenfoque de movimiento; f3734–3741 una carpeta se abre",
+   "curva": "ease-in-out",
+   "tamano_pct": "icono ≈9",
+   "colores": "azul carpeta, blancos",
+   "sonido": "mudo",
+   "ejemplos": [
+    "02:27.0"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "nada parecido: ninguna pieza mueve objetos de un sitio a otro"
+  },
+  {
+   "nombre": "La tarjeta crece a pantalla",
+   "para_que": "entrar en lo que se ha hecho",
+   "linea_de_tiempo": "f3860 clic; f3862–3877 crece; f3882–3912 la web entra en cascada: menú, planeta, título, texto, botón, tres datos",
+   "curva": "ease-out",
+   "tamano_pct": "35 → 100",
+   "colores": "rojo óxido oscuro",
+   "sonido": "mudo",
+   "ejemplos": [
+    "02:34.4",
+    "02:24.1",
+    "02:39.7"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`captura` entra ya a su tamaño"
+  },
+  {
+   "nombre": "Carrusel de tarjetas",
+   "para_que": "otra pantalla",
+   "linea_de_tiempo": "4–6 f encoge al ≈76 %; 12 f barre a la izquierda con desenfoque horizontal; la nueva crece 15–18 f",
+   "curva": "ease-in-out",
+   "tamano_pct": "76",
+   "colores": "fondo #e0e0e0",
+   "sonido": "mudo",
+   "ejemplos": [
+    "02:22.56",
+    "02:38.20",
+    "02:50.40"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "entre piezas de un bloque solo hay blur-fade"
+  },
+  {
+   "nombre": "Antes y ahora",
+   "para_que": "comparar en el tiempo",
+   "linea_de_tiempo": "etiqueta f4022, encargo f4060–4120, cuatro pasos f4180–4245 · carrusel · etiqueta f4280, encargo f4320–4352, hace f4402–4560",
+   "curva": "tecleo lineal",
+   "tamano_pct": "letra 2,3; etiqueta 2",
+   "colores": "#2c2c2c frente a crema",
+   "sonido": "mudo",
+   "ejemplos": [
+    "02:40.9",
+    "02:51.2"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`comparacion`: dos tarjetas a la vez"
+  },
+  {
+   "nombre": "Tarea → web → tic",
+   "para_que": "trabajo hecho a la vista",
+   "linea_de_tiempo": "por vuelta (≈1,1–1,2 s): círculo 6 f, marco de selección 5–6 f, contenido con blur 8–10 f, tic con halo y tachado 6–8 f; siguiente a los ≈10 f",
+   "curva": "ease-out",
+   "tamano_pct": "letra 2,3; web 60",
+   "colores": "naranja en el tic",
+   "sonido": "mudo",
+   "ejemplos": [
+    "02:56.1",
+    "02:57.64",
+    "02:59.12",
+    "03:00.6"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`lista` marca sola, sin ligarse a nada"
+  },
+  {
+   "nombre": "Iconos desde detrás de la mesa",
+   "para_que": "que entren en la habitación",
+   "linea_de_tiempo": "f4690 y f4706: suben recortados por el borde (y ≈84 %), con blur; en su sitio a los ≈24 f",
+   "curva": "ease-out",
+   "tamano_pct": "24",
+   "colores": "con sombra sobre la pared",
+   "sonido": "mudo",
+   "ejemplos": [
+    "03:07.6",
+    "03:08.24"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "ninguna pieza se recorta contra un borde del plano"
+  },
+  {
+   "nombre": "Se juntan y se dice",
+   "para_que": "«lo mismo»",
+   "linea_de_tiempo": "f4785–4817 se acercan hasta solaparse 1/4; f4835–4878 frase a 21 car./s; f4890–4917 el grupo se aparta a la izquierda",
+   "curva": "ease-in-out",
+   "tamano_pct": "31; frase 5,5",
+   "colores": "negro sobre blanco; clave en negrita cursiva",
+   "sonido": "mudo",
+   "ejemplos": [
+    "03:11.4",
+    "03:58.6"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`iconos` no cambia el hueco entre ellos"
+  },
+  {
+   "nombre": "Lista de cápsulas con objeto",
+   "para_que": "lo que hacen los dos",
+   "linea_de_tiempo": "tira 11: sube 0,75 de su alto, blur 25 → 0 en 26 f (a 30), casilla a +12 f",
+   "curva": "la de Motion.tsx",
+   "tamano_pct": "12,5; objeto 30–68",
+   "colores": "casi negra tirando a parda, con brillo diagonal; casilla blanca con tic oscuro",
+   "sonido": "mudo",
+   "ejemplos": [
+    "03:17.04",
+    "03:24.5"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "la nuestra en claro es blanca con casilla del acento, y va sin objeto al lado"
+  },
+  {
+   "nombre": "Desplazamiento vertical",
+   "para_que": "siguiente ejemplo",
+   "linea_de_tiempo": "19 f de salida acelerando con desenfoque vertical; lo nuevo entra por abajo en 20–26 f. Bien: a los 13 f. Mal: 6 f de blanco",
+   "curva": "ease-in / ease-out",
+   "tamano_pct": "todo",
+   "colores": "blanco",
+   "sonido": "mudo",
+   "ejemplos": [
+    "03:21.5",
+    "03:29.9"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "igual: no hay paso de una pieza a otra dentro del lienzo"
+  },
+  {
+   "nombre": "Órbita",
+   "para_que": "para todo tu trabajo",
+   "linea_de_tiempo": "f5364 anillos; ocho baldosas cada ≈2 f; giro lento; f5458 fuera con blur",
+   "curva": "ease-out 18 f",
+   "tamano_pct": "centro 29; apps ≈11",
+   "colores": "baldosas casi negras con el icono en blanco, sobre blanco; solo el centro lleva color",
+   "sonido": "mudo",
+   "ejemplos": [
+    "03:34.56"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`iconos` solo hace fila"
+  },
+  {
+   "nombre": "Contraejemplo con anuncio",
+   "para_que": "lo que NO tiene",
+   "linea_de_tiempo": "f5465 el icono va a la derecha y se apaga; f5476 ventana oscura; píldora «Otras herramientas de IA»; respuesta y anuncio; f5555–5575 acercamiento ×1,15; f5595–5620 vuelve y se enciende",
+   "curva": "ease-in-out",
+   "tamano_pct": "ventana 70; icono apagado 25",
+   "colores": "ventana #2c2c2c; el icono, casi sin color (pardo grisáceo)",
+   "sonido": "mudo",
+   "ejemplos": [
+    "03:39.04"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`captura` con zoom haría la mitad"
+  },
+  {
+   "nombre": "Titular junto a la cara (cámara B)",
+   "para_que": "el consejo",
+   "linea_de_tiempo": "f5965 los iconos se encienden y se juntan; f5966–5988 PRUEBA AMBAS letra a letra",
+   "curva": "lineal por letra",
+   "tamano_pct": "6,8; iconos 20–23",
+   "colores": "blanco → gris, cursiva",
+   "sonido": "subida en 03:58.5",
+   "ejemplos": [
+    "03:58.6"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`rotulo` va con sombra y letra ancha; sin letra a letra"
+  },
+  {
+   "nombre": "Cifra detrás y enlace delante",
+   "para_que": "la llamada",
+   "linea_de_tiempo": "f6467 enlace en 8 f; f6530–6555 «+6 horas» letra a letra, detrás; f6690–6703 los dos fuera a la vez",
+   "curva": "ease-out / ease-in",
+   "tamano_pct": "12 y 11,2",
+   "colores": "blanco cálido; cápsula oscura",
+   "sonido": "mudo",
+   "ejemplos": [
+    "04:18.68–04:28.1"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`cta` existe (con punto del acento); la cifra detrás, no"
+  }
+ ],
+ "frente_al_nuestro": {
+  "nuestro": "out/2026-12-09_reset-dopamina_v2.mp4 (2560×1440, 30 fps, 182 s), aprobado por Lucas",
+  "fotogramas": "en el análisis, detalle/: n1.jpg, n2.jpg, n3.jpg, lienzo_nuestro.txt y nuestro.npy",
+  "resumen": "No se nos vacía el lienzo por fotogramas (16 sin nada; aquí, 21), sino por TAMAÑO: en nuestras escenas sin cara, caja 9 % y celdas 7 % de mediana (12 instantes), frente a 54 % y 28 % (49 instantes). Un número de 14 % solo en medio de negro pesa menos que un icono de 33 % solo en medio de blanco. En cara a la vista y en ritmo vamos mejor.",
+  "comparacion": [
+   {
+    "donde": "1:22.5–1:26 capítulo «2 · EL PLAN»",
+    "nuestro": "a pantalla completa; a 1:23, caja 3 % y celdas 3 %; con la píldora «Durante 24 horas», 14 % y 7 %. Igual en 0:59 (9 y 6), 1:51 (1 y 2) y 2:18 (7 y 6)",
+    "este_video": "el capítulo es una píldora del 10,2 % arriba a la izquierda, 3,6–4 s, con la cámara detrás (00:45.8, 02:01.3, 03:04.24)",
+    "arreglo": "o píldora sobre la cámara, o llenar: número al 40–50 % del alto y título al 14–16 %"
+   },
+   {
+    "donde": "2:24.3–2:27 «PREGÚNTATE»",
+    "nuestro": "a 2:24.4 solo hay un letrero al ≈2 %; luego el título al ≈8 % arriba, y dos tercios de la zona vacíos hasta que empieza la primera pregunta (2:25.8): ≈1,5 s",
+    "este_video": "02:06.9: el campo donde se va a escribir ya está puesto cuando acaba el fundido; en 03:15.6 el objeto se coloca antes que la lista",
+    "arreglo": "las cuatro burbujas vacías desde el principio, cada una se escribe en su palabra; o el título centrado en vertical hasta que llegue la primera"
+   },
+   {
+    "donde": "1:32–1:39 «FUERA · 24 HORAS»",
+    "nuestro": "letrero al ≈1,9 % del alto, discos de logo al 10,6 % y una sola fila (9,2 %) durante ≈6,5 s (1:32–1:38.5); el resto de la zona, vacío",
+    "este_video": "iconos al 28–33 %, cápsula al 12,5 %, y nada que haya que leer por debajo del 4,3 % fuera de las pantallas",
+    "arreglo": "letrero ≥ 4 %, logos ≥ 20 % mientras se nombran (una fila de cinco no cabe: dos filas, o crecer el que se dice) y pasar a la lista después"
+   },
+   {
+    "donde": "0:41.9–0:42.4 vuelta de «EL PROBLEMA»",
+    "nuestro": "la cámara crece por encima del panel: a 0:42.05 corta el tercer icono y su letra por la mitad; a 0:42.2, el título; a 0:42.3 ya lo tapa todo (≈12 f)",
+    "este_video": "la tarjeta se va ANTES y por detrás de la persona (00:14.4–00:15.0) mientras la cámara vuelve a su sitio; o el dibujo se queda y cambia el fondo (03:10.3)",
+    "arreglo": "apagar el panel en 8–10 f antes de que la cámara se mueva"
+   },
+   {
+    "donde": "2:48.4–2:53.3 diagrama de cierre",
+    "nuestro": "caja 6–16 %, movimiento medido 0,00 en tres tramos (1,0, 1,4 y 2,0 s) y, a 2:48.5, dos rayas grises sueltas sin caja a la que llegar",
+    "este_video": "la línea nace cuando los dos iconos ya están puestos y crece desde el centro (01:07.5); aquí también hay quietos largos, pero con objetos del 33 %",
+    "arreglo": "no pintar la pista gris del conector hasta que entre su caja; cajas al doble"
+   },
+   {
+    "donde": "1:50 «Tu objetivo es volver a pensar con claridad»",
+    "nuestro": "texto blanco al ≈4,5 % sobre la sudadera y las manos, con sombra",
+    "este_video": "00:16: la zona baja se oscurece un 52 % y se desenfoca 1 s antes; letra al 12,2 %",
+    "arreglo": "velo inferior y cuerpo al 7–8 %"
+   },
+   {
+    "donde": "0:36–0:41 tres iconos",
+    "nuestro": "tres discos iguales al ≈16 %; los tres pesan lo mismo hasta el final",
+    "este_video": "01:54.6–01:58.1: se enciende el que se nombra y se apagan los demás",
+    "arreglo": "estados en `iconos`"
+   },
+   {
+    "donde": "toda la cámara",
+    "nuestro": "≈24 cortes por minuto entre escalas y deriva constante",
+    "este_video": "1,3 cortes por minuto; cámara clavada, con asentamiento al volver y empuje al irse",
+    "arreglo": "no quitar los cortes (es el preajuste `camara`, aprobado): añadir el empuje en las 2–3 frases que resumen"
+   }
+  ],
+  "aqui_vamos_mejor": [
+   "La cara: aquí falta el 63 % del tiempo, con un tramo de 64 s; nosotros la mantenemos en los bloques largos",
+   "Nada de letra al 1–2,3 % que no se puede leer: aquí hay 57 s de pantallas así",
+   "Un cambio cada poco: solo el 4,2 % de nuestros fotogramas están quietos, frente al 21,5 %",
+   "El color del creador manda en las claves; aquí el énfasis es más tímido",
+   "Acabamos el gancho con una cifra o un título a los 7 s; aquí la primera cifra llega a los 16 s"
+  ]
+ }
+}
