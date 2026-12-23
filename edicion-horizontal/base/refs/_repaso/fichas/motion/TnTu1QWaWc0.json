@@ -1,0 +1,6888 @@
+{
+ "video": {
+  "id": "TnTu1QWaWc0",
+  "titulo": "Cómo piensa tu PC: algoritmos de ordenación y complejidad (Big O)",
+  "archivo": "2025-02-03_como-piensa-tu-pc-algoritmos-de-ordenacion-y-compl",
+  "canal": "nate-gentile",
+  "grupo": "motion",
+  "duracion_s": 1335.9,
+  "fps": 30,
+  "idioma": "es",
+  "planos_del_detector": 277,
+  "ficha_vieja": "no hay",
+  "hojas_vistas": "todas las de cada parte (la 3 y la 4, 46 de 46), más los mosaicos propios en detalle/ (p1_*, p2_*, p3_*, p4_*)",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00,00–2:58,47",
+    "planos": 72,
+    "unidades": 72,
+    "segundos": 178.47
+   },
+   {
+    "n": 2,
+    "tramo": "2:58,47–11:50,83",
+    "planos": 72,
+    "unidades": 73,
+    "segundos": 532.37
+   },
+   {
+    "n": 3,
+    "tramo": "11:50,83–17:15,63",
+    "planos": 72,
+    "unidades": 66,
+    "segundos": 324.8
+   },
+   {
+    "n": 4,
+    "tramo": "17:15,63–22:15,90",
+    "planos": 61,
+    "unidades": 67,
+    "segundos": 300.27
+   }
+  ],
+  "como_se_junto": "Unidades, segundos y adelantos sumados de las cuatro listas y medianas recalculadas sobre la lista entera. El «tramo_extra_B» de la parte 1 no se suma (es de la 2). El clip de Bogo Sort, partido entre la 2 y la 3, cuenta una vez. Movimiento y lienzo vacío se han vuelto a medir en todo el vídeo con un solo umbral, porque los de las partes 1 y 2 no estaban escritos. Donde una parte corrige a otra, queda lo corregido."
+ },
+ "contexto": {
+  "de_que_va": "Explica qué es un algoritmo a gente que no programa, con cuatro formas de ordenar una lista: Insertion, Bubble, Quick Sort y Timsort.",
+  "promesa": "0:43,6 «meterte dentro de la mente de un desarrollador de software»; se cierra en 20:25,5 con las mismas palabras",
+  "para_quien": "curiosos sin conocimientos: la fórmula siempre llega después de verla con cajas",
+  "tono": "cercano y didáctico; el humor, fuera de la lección",
+  "estructura": [
+   {
+    "t": "0:00–3:12",
+    "que": "gancho (hay código en todo), promesa, por qué importa ordenar, patrocinio y cabecera"
+   },
+   {
+    "t": "3:12–5:55",
+    "que": "una escena con cajas y un brazo; las herramientas una a una; Insertion Sort"
+   },
+   {
+    "t": "5:55–10:04",
+    "que": "cómo se mide: Big O, mejor caso, peor caso y tabla"
+   },
+   {
+    "t": "10:04–11:50",
+    "que": "Bubble Sort, comparación, veredicto y reto"
+   },
+   {
+    "t": "11:50–15:53",
+    "que": "historia de Tony Hoare y Quick Sort"
+   },
+   {
+    "t": "15:53–17:08",
+    "que": "descanso: algoritmos raros y de broma"
+   },
+   {
+    "t": "17:08–17:33",
+    "que": "Timsort, Python y anuncio de su escuela"
+   },
+   {
+    "t": "17:33–19:52",
+    "que": "Timsort con todo lo aprendido"
+   },
+   {
+    "t": "19:52–21:56",
+    "que": "reflexión y despedida, casi todo con archivo"
+   },
+   {
+    "t": "21:56–22:16",
+    "que": "pantalla final"
+   }
+  ],
+  "idea_clave": "Un solo escenario que se aprende una vez y se usa 20 minutos: mesa, cajas y brazo. Primero las herramientas, luego el proceso, luego el nombre y al final la fórmula. Cada algoritmo reutiliza lo anterior y deja su resultado en una tabla que crece hasta tener cuatro columnas.",
+  "lo_que_falla": "Cuando se acaba lo que hay que explicar se acaba el dibujo: el cierre tira de archivo de banco y ahí están los únicos planos vacíos."
+ },
+ "planos": {
+  "n_planos": 277,
+  "n_unidades": 277,
+  "segundos": 1335.9,
+  "cambios": 276,
+  "cambios_por_minuto": 12.4,
+  "mediana_s": 3.13,
+  "media_s": 4.82,
+  "por_funcion": {
+   "habla": {
+    "n": 94,
+    "s": 305.37,
+    "pct_tiempo": 22.9,
+    "mediana_s": 2.85
+   },
+   "sitio": {
+    "n": 3,
+    "s": 4.87,
+    "pct_tiempo": 0.4,
+    "mediana_s": 1.27
+   },
+   "accion": {
+    "n": 29,
+    "s": 481.23,
+    "pct_tiempo": 36.0,
+    "mediana_s": 10.3
+   },
+   "reaccion": {
+    "n": 0,
+    "s": 0,
+    "pct_tiempo": 0.0,
+    "mediana_s": null
+   },
+   "detalle_nombrado": {
+    "n": 117,
+    "s": 359.9,
+    "pct_tiempo": 26.9,
+    "mediana_s": 2.73
+   },
+   "dato": {
+    "n": 27,
+    "s": 140.4,
+    "pct_tiempo": 10.5,
+    "mediana_s": 4.43
+   },
+   "gracia": {
+    "n": 5,
+    "s": 17.73,
+    "pct_tiempo": 1.3,
+    "mediana_s": 3.43
+   },
+   "respiro": {
+    "n": 0,
+    "s": 0,
+    "pct_tiempo": 0.0,
+    "mediana_s": null
+   },
+   "transicion": {
+    "n": 2,
+    "s": 26.4,
+    "pct_tiempo": 2.0,
+    "mediana_s": 13.2
+   }
+  },
+  "por_tipo_de_imagen": {
+   "presentador": {
+    "n": 94,
+    "s": 305.37,
+    "pct_tiempo": 22.9,
+    "mediana_s": 2.85
+   },
+   "esquema": {
+    "n": 30,
+    "s": 484.67,
+    "pct_tiempo": 36.3,
+    "mediana_s": 10.23
+   },
+   "tabla_o_grafica": {
+    "n": 11,
+    "s": 79.67,
+    "pct_tiempo": 6.0,
+    "mediana_s": 6.17
+   },
+   "titulo": {
+    "n": 16,
+    "s": 63.5,
+    "pct_tiempo": 4.8,
+    "mediana_s": 4.08
+   },
+   "visualizador": {
+    "n": 14,
+    "s": 80.0,
+    "pct_tiempo": 6.0,
+    "mediana_s": 4.33
+   },
+   "captura": {
+    "n": 40,
+    "s": 121.17,
+    "pct_tiempo": 9.1,
+    "mediana_s": 2.6
+   },
+   "archivo": {
+    "n": 70,
+    "s": 175.13,
+    "pct_tiempo": 13.1,
+    "mediana_s": 2.4
+   },
+   "cabecera": {
+    "n": 2,
+    "s": 26.4,
+    "pct_tiempo": 2.0,
+    "mediana_s": 13.2
+   }
+  },
+  "criterio": "Esquema con cajas = accion; tablas, gráficas, títulos, píldoras y código = dato; visualizadores, capturas y archivo = detalle_nombrado; quien presenta = habla; cabecera y pantalla final = transicion. El tipo de imagen de la parte 1 lo he puesto yo a partir de sus descripciones.",
+  "coincidencia": "277 planos del detector y 277 unidades mías no son los mismos: el detector trocea de más los visualizadores y la pantalla final, y no ve cortes internos de los esquemas.",
+  "por_parte": [
+   {
+    "parte": 1,
+    "cambios_por_minuto": 23.9,
+    "mediana_s": 2.2,
+    "que": "gancho y ejemplos"
+   },
+   {
+    "parte": 2,
+    "cambios_por_minuto": 8.1,
+    "mediana_s": 4.43,
+    "que": "lección"
+   },
+   {
+    "parte": 3,
+    "cambios_por_minuto": 12.0,
+    "mediana_s": 3.32,
+    "que": "historia, lección y bromas"
+   },
+   {
+    "parte": 4,
+    "cambios_por_minuto": 13.2,
+    "mediana_s": 2.8,
+    "que": "anuncio (37), Timsort (7) y cierre (18)"
+   }
+  ],
+  "ritmo": "Rápido para enganchar y tres veces más lento para explicar: en la lección el movimiento está dentro del dibujo, no en el corte.",
+  "rachas_sin_su_cara": {
+   "n": 71,
+   "segundos": 1030.53,
+   "mediana_s": 10.17,
+   "mas_de_8_s": 48,
+   "mas_de_20_s": 17,
+   "las_mas_largas": [
+    "67,5 s desde 4:30,73",
+    "61,4 s desde 19:14,60",
+    "43,8 s desde 10:07,63",
+    "36,9 s desde 18:25,10",
+    "34,7 s desde 6:47,10",
+    "30,9 s desde 17:35,43",
+    "27,9 s desde 13:58,20",
+    "26,8 s desde 0:58,67",
+    "26,6 s desde 12:49,90",
+    "25,5 s desde 1:30,40",
+    "25,2 s desde 3:16,67",
+    "23,6 s desde 11:09,67"
+   ]
+  },
+  "vueltas_del_presentador": {
+   "n": 70,
+   "segundos": 305.37,
+   "mediana_s": 3.82,
+   "en_un_plano": 49,
+   "en_dos": 18,
+   "en_tres_o_mas": 3,
+   "para_que_vuelve": [
+    "resumir lo visto (3:41,83 · 5:38,27 · 13:16,47)",
+    "plantear lo siguiente (4:02,03 · 8:23,10 · 19:09,37)",
+    "preguntar (8:34,77 · 12:11,00)",
+    "concluir u opinar (9:04,80 · 11:33,30 · 17:06,57)",
+    "hablar al espectador (11:43,73 · 21:43,73)"
+   ],
+   "escala": "Solo cambia al cortar: ×1,28–1,49 al acercarse y ×0,69–0,78 al volver. El plano cerca, para la pregunta, la opinión o el remate.",
+   "regla": "Corte seco siempre. Vuelve ENTRE pasos, nunca a mitad de uno. No comparte cuadro con el esquema."
+  },
+  "que_dispara_el_recurso": {
+   "signo": "positivo = la imagen entra antes que la palabra",
+   "n": 138,
+   "mediana_f": 14.0,
+   "p10_p90_f": [
+    -5,
+    46
+   ],
+   "despues_de_la_palabra": 25,
+   "mediana_por_parte_f": {
+    "1": 9.5,
+    "2": 17.0,
+    "3": 17.5,
+    "4": 9.5
+   },
+   "por_tipo": {
+    "recurso o captura": "al empezar la frase: 5–38 f antes, y a veces 60–77",
+    "gesto del esquema": "pegado a su verbo: de −10 a +20 f",
+    "lo que prepara (llega el brazo, entra un panel)": "20–50 f antes",
+    "símbolo o cifra": "0–21 f antes",
+    "tabla o columna que hay que leer": "25–45 f antes",
+    "celda que se enciende": "8–29 f antes",
+    "título con glitch": "en la palabra o hasta 46 f antes; TIMSORT (17:08,33), 104 f antes a propósito",
+    "reacción cómica": "unos 7 f después de empezar la palabra"
+   },
+   "aviso": "tiempos de la transcripción automática, ±3 f; la palabra ancla la elige quien midió",
+   "detalle": "las listas completas, en parte_01–04.json"
+  },
+  "repeticiones": [
+   {
+    "que": "mesa, cajas y brazo",
+    "veces": "≈30 escenas",
+    "por_que": "el escenario del vídeo: cambia la pregunta, no el dibujo"
+   },
+   {
+    "que": "tabla de casos",
+    "veces": 6,
+    "donde": "9:30,03 · 9:54,57 · 10:55,97 · 14:32,93 · 15:25,60 · 17:47,50",
+    "por_que": "marcador que se llena: de una a cuatro columnas"
+   },
+   {
+    "que": "visualizadores de barras",
+    "veces": 14,
+    "por_que": "el algoritmo «de verdad»; varios son relleno (6:01,10 · 16:59,40)"
+   },
+   {
+    "que": "gráfica",
+    "veces": 2,
+    "donde": "9:07,17 y 9:45,47",
+    "por_que": "mismo resultado, otro título"
+   },
+   {
+    "que": "animación de Quick Sort",
+    "veces": 3,
+    "donde": "12:49,90 · 13:58,20 · 15:15,67",
+    "por_que": "la misma con otra explicación, y acelerada"
+   },
+   {
+    "que": "cartela de su escuela",
+    "veces": 2,
+    "donde": "17:15,63 y 21:52,03",
+    "por_que": "la segunda, recortada a 2 s"
+   },
+   {
+    "que": "captura de Amazon",
+    "veces": 2,
+    "donde": "1:30,40 y 2:08,10",
+    "por_que": "el botón conocido, ahora como problema"
+   }
+  ],
+  "entre_varias_tomas": "No se ven tomas alternativas. Dos planos seguidos de la misma persona siempre cambian de escala.",
+  "lista": [
+   {
+    "n": 1,
+    "t0": "0:00.00",
+    "t1": "0:02.83",
+    "s": 2.83,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "multitud en la calle que se deshace en código",
+    "parte": 1
+   },
+   {
+    "n": 2,
+    "t0": "0:02.83",
+    "t1": "0:04.80",
+    "s": 1.97,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "sala de control",
+    "parte": 1
+   },
+   {
+    "n": 3,
+    "t0": "0:04.80",
+    "t1": "0:07.13",
+    "s": 2.33,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "airfryer: el pollo se vuelve código",
+    "parte": 1
+   },
+   {
+    "n": 4,
+    "t0": "0:07.13",
+    "t1": "0:08.13",
+    "s": 1.0,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "airfryer blanca (clip de anuncio, con su texto en inglés)",
+    "parte": 1
+   },
+   {
+    "n": 5,
+    "t0": "0:08.13",
+    "t1": "0:09.23",
+    "s": 1.1,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "airfryer con fruta",
+    "parte": 1
+   },
+   {
+    "n": 6,
+    "t0": "0:09.23",
+    "t1": "0:11.50",
+    "s": 2.27,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "chip",
+    "parte": 1
+   },
+   {
+    "n": 7,
+    "t0": "0:11.50",
+    "t1": "0:13.97",
+    "s": 2.47,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "programadores",
+    "parte": 1
+   },
+   {
+    "n": 8,
+    "t0": "0:13.97",
+    "t1": "0:18.33",
+    "s": 4.37,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, general",
+    "parte": 1
+   },
+   {
+    "n": 9,
+    "t0": "0:18.33",
+    "t1": "0:20.00",
+    "s": 1.67,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, cerca",
+    "parte": 1
+   },
+   {
+    "n": 10,
+    "t0": "0:20.00",
+    "t1": "0:22.63",
+    "s": 2.63,
+    "funcion": "gracia",
+    "tipo": "archivo",
+    "que": "test de embarazo con Doom",
+    "parte": 1
+   },
+   {
+    "n": 11,
+    "t0": "0:22.63",
+    "t1": "0:26.63",
+    "s": 4.0,
+    "funcion": "gracia",
+    "tipo": "archivo",
+    "que": "el mismo clip, ×1,57",
+    "parte": 1
+   },
+   {
+    "n": 12,
+    "t0": "0:26.63",
+    "t1": "0:29.07",
+    "s": 2.43,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "despiece del test con etiquetas",
+    "parte": 1
+   },
+   {
+    "n": 13,
+    "t0": "0:29.07",
+    "t1": "0:30.67",
+    "s": 1.6,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, cerca",
+    "parte": 1
+   },
+   {
+    "n": 14,
+    "t0": "0:30.67",
+    "t1": "0:32.87",
+    "s": 2.2,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, general",
+    "parte": 1
+   },
+   {
+    "n": 15,
+    "t0": "0:32.87",
+    "t1": "0:34.80",
+    "s": 1.93,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "pantallas de código (2 clips, corte f1016)",
+    "parte": 1
+   },
+   {
+    "n": 16,
+    "t0": "0:34.80",
+    "t1": "0:35.73",
+    "s": 0.93,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "cara de programador",
+    "parte": 1
+   },
+   {
+    "n": 17,
+    "t0": "0:35.73",
+    "t1": "0:38.13",
+    "s": 2.4,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "manos en un portátil",
+    "parte": 1
+   },
+   {
+    "n": 18,
+    "t0": "0:38.13",
+    "t1": "0:41.73",
+    "s": 3.6,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "captura de su vídeo anterior",
+    "parte": 1
+   },
+   {
+    "n": 19,
+    "t0": "0:41.73",
+    "t1": "0:43.73",
+    "s": 2.0,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta",
+    "parte": 1
+   },
+   {
+    "n": 20,
+    "t0": "0:43.73",
+    "t1": "0:47.43",
+    "s": 3.7,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "gafas con código reflejado",
+    "parte": 1
+   },
+   {
+    "n": 21,
+    "t0": "0:47.43",
+    "t1": "0:49.37",
+    "s": 1.93,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, cerca",
+    "parte": 1
+   },
+   {
+    "n": 22,
+    "t0": "0:49.37",
+    "t1": "0:54.87",
+    "s": 5.5,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "visualizador de barras de Insertion Sort, con la fuente en pantalla",
+    "parte": 1
+   },
+   {
+    "n": 23,
+    "t0": "0:54.87",
+    "t1": "0:56.67",
+    "s": 1.8,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "portátil",
+    "parte": 1
+   },
+   {
+    "n": 24,
+    "t0": "0:56.67",
+    "t1": "0:58.67",
+    "s": 2.0,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, cerca",
+    "parte": 1
+   },
+   {
+    "n": 25,
+    "t0": "0:58.67",
+    "t1": "1:01.07",
+    "s": 2.4,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "su libro + rótulo inferior",
+    "parte": 1
+   },
+   {
+    "n": 26,
+    "t0": "1:01.07",
+    "t1": "1:03.73",
+    "s": 2.67,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "quien presenta con el libro + rótulo inferior",
+    "parte": 1
+   },
+   {
+    "n": 27,
+    "t0": "1:03.73",
+    "t1": "1:04.70",
+    "s": 0.97,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "cartela antigua The Tech Show",
+    "parte": 1
+   },
+   {
+    "n": 28,
+    "t0": "1:04.70",
+    "t1": "1:06.13",
+    "s": 1.43,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "quien presenta hace años",
+    "parte": 1
+   },
+   {
+    "n": 29,
+    "t0": "1:06.13",
+    "t1": "1:06.40",
+    "s": 0.27,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "foto antigua",
+    "parte": 1
+   },
+   {
+    "n": 30,
+    "t0": "1:06.40",
+    "t1": "1:08.10",
+    "s": 1.7,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "Megaupload",
+    "parte": 1
+   },
+   {
+    "n": 31,
+    "t0": "1:08.10",
+    "t1": "1:09.30",
+    "s": 1.2,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "red (IA)",
+    "parte": 1
+   },
+   {
+    "n": 32,
+    "t0": "1:09.30",
+    "t1": "1:10.50",
+    "s": 1.2,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "panda (Linux)",
+    "parte": 1
+   },
+   {
+    "n": 33,
+    "t0": "1:10.50",
+    "t1": "1:12.33",
+    "s": 1.83,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "bloques (Bitcoin)",
+    "parte": 1
+   },
+   {
+    "n": 34,
+    "t0": "1:12.33",
+    "t1": "1:15.73",
+    "s": 3.4,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "el libro se abre al índice; marcador sobre «¿En qué consiste programar?»",
+    "parte": 1
+   },
+   {
+    "n": 35,
+    "t0": "1:15.73",
+    "t1": "1:18.37",
+    "s": 2.63,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "tienda de aplicaciones",
+    "parte": 1
+   },
+   {
+    "n": 36,
+    "t0": "1:18.37",
+    "t1": "1:20.10",
+    "s": 1.73,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "programador de espaldas",
+    "parte": 1
+   },
+   {
+    "n": 37,
+    "t0": "1:20.10",
+    "t1": "1:21.43",
+    "s": 1.33,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "programador",
+    "parte": 1
+   },
+   {
+    "n": 38,
+    "t0": "1:21.43",
+    "t1": "1:25.50",
+    "s": 4.07,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "túnel de código y código (2 clips, corte f2487)",
+    "parte": 1
+   },
+   {
+    "n": 39,
+    "t0": "1:25.50",
+    "t1": "1:30.40",
+    "s": 4.9,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta",
+    "parte": 1
+   },
+   {
+    "n": 40,
+    "t0": "1:30.40",
+    "t1": "1:33.53",
+    "s": 3.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon: del botón «Ordenar por» a la página",
+    "parte": 1
+   },
+   {
+    "n": 41,
+    "t0": "1:33.53",
+    "t1": "1:34.00",
+    "s": 0.47,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon cargando",
+    "parte": 1
+   },
+   {
+    "n": 42,
+    "t0": "1:34.00",
+    "t1": "1:36.27",
+    "s": 2.27,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon, resultados",
+    "parte": 1
+   },
+   {
+    "n": 43,
+    "t0": "1:36.27",
+    "t1": "1:36.83",
+    "s": 0.57,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon cargando",
+    "parte": 1
+   },
+   {
+    "n": 44,
+    "t0": "1:36.83",
+    "t1": "1:39.03",
+    "s": 2.2,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon, resultados",
+    "parte": 1
+   },
+   {
+    "n": 45,
+    "t0": "1:39.03",
+    "t1": "1:39.50",
+    "s": 0.47,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon cargando",
+    "parte": 1
+   },
+   {
+    "n": 46,
+    "t0": "1:39.50",
+    "t1": "1:40.50",
+    "s": 1.0,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon, resultados",
+    "parte": 1
+   },
+   {
+    "n": 47,
+    "t0": "1:40.50",
+    "t1": "1:43.73",
+    "s": 3.23,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "anuncio de Spotify",
+    "parte": 1
+   },
+   {
+    "n": 48,
+    "t0": "1:43.73",
+    "t1": "1:48.07",
+    "s": 4.33,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "su lista de Spotify ordenándose",
+    "parte": 1
+   },
+   {
+    "n": 49,
+    "t0": "1:48.07",
+    "t1": "1:55.90",
+    "s": 7.83,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Excel (2 clips, corte f3361)",
+    "parte": 1
+   },
+   {
+    "n": 50,
+    "t0": "1:55.90",
+    "t1": "1:59.23",
+    "s": 3.33,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, cerca",
+    "parte": 1
+   },
+   {
+    "n": 51,
+    "t0": "1:59.23",
+    "t1": "2:01.37",
+    "s": 2.13,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, general",
+    "parte": 1
+   },
+   {
+    "n": 52,
+    "t0": "2:01.37",
+    "t1": "2:04.50",
+    "s": 3.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "su mesa",
+    "parte": 1
+   },
+   {
+    "n": 53,
+    "t0": "2:04.50",
+    "t1": "2:08.10",
+    "s": 3.6,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "su mesa, monitor con el editor abierto",
+    "parte": 1
+   },
+   {
+    "n": 54,
+    "t0": "2:08.10",
+    "t1": "2:11.23",
+    "s": 3.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon (mismo clip que el 40)",
+    "parte": 1
+   },
+   {
+    "n": 55,
+    "t0": "2:11.23",
+    "t1": "2:11.70",
+    "s": 0.47,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon cargando (repetido)",
+    "parte": 1
+   },
+   {
+    "n": 56,
+    "t0": "2:11.70",
+    "t1": "2:13.27",
+    "s": 1.57,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Amazon, resultados (repetido)",
+    "parte": 1
+   },
+   {
+    "n": 57,
+    "t0": "2:13.27",
+    "t1": "2:18.93",
+    "s": 5.67,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta",
+    "parte": 1
+   },
+   {
+    "n": 58,
+    "t0": "2:18.93",
+    "t1": "2:27.53",
+    "s": 8.6,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "GVGMall, portada",
+    "parte": 1
+   },
+   {
+    "n": 59,
+    "t0": "2:27.53",
+    "t1": "2:29.73",
+    "s": 2.2,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, plató del patrocinio",
+    "parte": 1
+   },
+   {
+    "n": 60,
+    "t0": "2:29.73",
+    "t1": "2:31.13",
+    "s": 1.4,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "elegir forma de pago",
+    "parte": 1
+   },
+   {
+    "n": 61,
+    "t0": "2:31.13",
+    "t1": "2:33.70",
+    "s": 2.57,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "PayPal",
+    "parte": 1
+   },
+   {
+    "n": 62,
+    "t0": "2:33.70",
+    "t1": "2:37.00",
+    "s": 3.3,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "pedido creado (entra girado y se asienta)",
+    "parte": 1
+   },
+   {
+    "n": 63,
+    "t0": "2:37.00",
+    "t1": "2:39.27",
+    "s": 2.27,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "la clave ya entregada",
+    "parte": 1
+   },
+   {
+    "n": 64,
+    "t0": "2:39.27",
+    "t1": "2:43.10",
+    "s": 3.83,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, patrocinio",
+    "parte": 1
+   },
+   {
+    "n": 65,
+    "t0": "2:43.10",
+    "t1": "2:46.40",
+    "s": 3.3,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "GVGMall, productos",
+    "parte": 1
+   },
+   {
+    "n": 66,
+    "t0": "2:46.40",
+    "t1": "2:48.07",
+    "s": 1.67,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta; cristal roto en «crack»",
+    "parte": 1
+   },
+   {
+    "n": 67,
+    "t0": "2:48.07",
+    "t1": "2:50.80",
+    "s": 2.73,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "ficha del producto",
+    "parte": 1
+   },
+   {
+    "n": 68,
+    "t0": "2:50.80",
+    "t1": "2:51.50",
+    "s": 0.7,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "la misma, ×1,65",
+    "parte": 1
+   },
+   {
+    "n": 69,
+    "t0": "2:51.50",
+    "t1": "2:52.53",
+    "s": 1.03,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, patrocinio",
+    "parte": 1
+   },
+   {
+    "n": 70,
+    "t0": "2:52.53",
+    "t1": "2:54.27",
+    "s": 1.73,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "campo del cupón",
+    "parte": 1
+   },
+   {
+    "n": 71,
+    "t0": "2:54.27",
+    "t1": "2:56.37",
+    "s": 2.1,
+    "funcion": "dato",
+    "tipo": "captura",
+    "que": "cupón NG20: 19,31 → 14,48 €",
+    "parte": 1
+   },
+   {
+    "n": 72,
+    "t0": "2:56.37",
+    "t1": "2:58.47",
+    "s": 2.1,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta, patrocinio",
+    "parte": 1
+   },
+   {
+    "n": 73,
+    "t0": "2:58,47",
+    "t1": "3:05,40",
+    "s": 6.93,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "captura: activar Windows; acaba en fundido a negro",
+    "parte": 2
+   },
+   {
+    "n": 74,
+    "t0": "3:05,40",
+    "t1": "3:11,77",
+    "s": 6.37,
+    "funcion": "transicion",
+    "tipo": "cabecera",
+    "que": "cabecera del canal; empieza con 23 f de negro (f5562–5584)",
+    "parte": 2
+   },
+   {
+    "n": 75,
+    "t0": "3:11,77",
+    "t1": "3:16,67",
+    "s": 4.9,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "vuelve con glitch de 13 f: «vamos a crearnos una escena mental»",
+    "parte": 2
+   },
+   {
+    "n": 76,
+    "t0": "3:16,67",
+    "t1": "3:28,10",
+    "s": 11.43,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "cinco cajas, números y arcos",
+    "parte": 2
+   },
+   {
+    "n": 77,
+    "t0": "3:28,10",
+    "t1": "3:31,53",
+    "s": 3.43,
+    "funcion": "gracia",
+    "tipo": "esquema",
+    "que": "cartela «BRAZO MECÁNICO / JOINS THE BATTLE!»",
+    "parte": 2
+   },
+   {
+    "n": 77,
+    "t0": "3:31,53",
+    "t1": "3:41,83",
+    "s": 10.3,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "intercambiar e insertar",
+    "parte": 2
+   },
+   {
+    "n": 78,
+    "t0": "3:41,83",
+    "t1": "3:45,53",
+    "s": 3.7,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "resume las dos acciones",
+    "parte": 2
+   },
+   {
+    "n": 79,
+    "t0": "3:45,53",
+    "t1": "4:02,03",
+    "s": 16.5,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "leer con láser y comparar",
+    "parte": 2
+   },
+   {
+    "n": 80,
+    "t0": "4:02,03",
+    "t1": "4:09,27",
+    "s": 7.23,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "con estas reglas hay que pensar los pasos",
+    "parte": 2
+   },
+   {
+    "n": 81,
+    "t0": "4:09,27",
+    "t1": "4:19,43",
+    "s": 10.17,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "la pinza es el procesador; las cajas, la memoria",
+    "parte": 2
+   },
+   {
+    "n": 82,
+    "t0": "4:19,43",
+    "t1": "4:24,57",
+    "s": 5.13,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "el objetivo",
+    "parte": 2
+   },
+   {
+    "n": 83,
+    "t0": "4:24,57",
+    "t1": "4:27,83",
+    "s": 3.27,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×1,36: volvamos al ejemplo",
+    "parte": 2
+   },
+   {
+    "n": 84,
+    "t0": "4:27,83",
+    "t1": "4:30,73",
+    "s": 2.9,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×0,735: la forma más intuitiva",
+    "parte": 2
+   },
+   {
+    "n": 85,
+    "t0": "4:30,73",
+    "t1": "5:38,27",
+    "s": 67.53,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "Insertion Sort entero",
+    "parte": 2
+   },
+   {
+    "n": 86,
+    "t0": "5:38,27",
+    "t1": "5:43,57",
+    "s": 5.3,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "resumen: caja por caja",
+    "parte": 2
+   },
+   {
+    "n": 87,
+    "t0": "5:43,57",
+    "t1": "5:52,70",
+    "s": 9.13,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×1,28: no hace falta comparar con todos",
+    "parte": 2
+   },
+   {
+    "n": 88,
+    "t0": "5:52,70",
+    "t1": "5:55,00",
+    "s": 2.3,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×0,781: se detiene al encontrar una más pequeña",
+    "parte": 2
+   },
+   {
+    "n": 89,
+    "t0": "5:55,00",
+    "t1": "5:57,73",
+    "s": 2.73,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "visualizador de Insertion Sort: «uno de los más famosos»",
+    "parte": 2
+   },
+   {
+    "n": 90,
+    "t0": "5:57,73",
+    "t1": "6:01,10",
+    "s": 3.37,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "TÍTULO «INSERTION SORT / ORDENACIÓN POR INSERCIÓN»",
+    "parte": 2
+   },
+   {
+    "n": 91,
+    "t0": "6:01,10",
+    "t1": "6:07,23",
+    "s": 6.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "el mismo visualizador: «¿qué problema tiene?… muy, muy lento»",
+    "parte": 2
+   },
+   {
+    "n": 92,
+    "t0": "6:07,23",
+    "t1": "6:13,47",
+    "s": 6.23,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cómo se juzga un algoritmo",
+    "parte": 2
+   },
+   {
+    "n": 93,
+    "t0": "6:13,47",
+    "t1": "6:17,20",
+    "s": 3.73,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "TÍTULO «COMPLEJIDAD TEMPORAL» con definición de dos líneas",
+    "parte": 2
+   },
+   {
+    "n": 94,
+    "t0": "6:17,20",
+    "t1": "6:20,47",
+    "s": 3.27,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "gráfico ajeno de Big-O (fondo blanco) con rótulo «NOTACIÓN DE LANDAU»",
+    "parte": 2
+   },
+   {
+    "n": 95,
+    "t0": "6:20,47",
+    "t1": "6:23,90",
+    "s": 3.43,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "TÍTULO «BIG O»",
+    "parte": 2
+   },
+   {
+    "n": 96,
+    "t0": "6:23,90",
+    "t1": "6:31,50",
+    "s": 7.6,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "Quick Sort en ventana sobre su propio fondo desenfocado",
+    "parte": 2
+   },
+   {
+    "n": 97,
+    "t0": "6:31,50",
+    "t1": "6:33,77",
+    "s": 2.27,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: distintos casos",
+    "parte": 2
+   },
+   {
+    "n": 98,
+    "t0": "6:33,77",
+    "t1": "6:36,17",
+    "s": 2.4,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×0,781: siempre tarda lo mismo",
+    "parte": 2
+   },
+   {
+    "n": 99,
+    "t0": "6:36,17",
+    "t1": "6:42,37",
+    "s": 6.2,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "1 caja → 10 → 50",
+    "parte": 2
+   },
+   {
+    "n": 100,
+    "t0": "6:42,37",
+    "t1": "6:44,70",
+    "s": 2.33,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: el mismo tiempo",
+    "parte": 2
+   },
+   {
+    "n": 101,
+    "t0": "6:44,70",
+    "t1": "6:47,10",
+    "s": 2.4,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×0,781: coger la segunda caja",
+    "parte": 2
+   },
+   {
+    "n": 102,
+    "t0": "6:47,10",
+    "t1": "7:21,77",
+    "s": 34.67,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "O(1), de 5 a 7 cajas, y O(n) con pantalla dividida y contador",
+    "parte": 2
+   },
+   {
+    "n": 103,
+    "t0": "7:21,77",
+    "t1": "7:25,20",
+    "s": 3.43,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "aumento proporcional",
+    "parte": 2
+   },
+   {
+    "n": 104,
+    "t0": "7:25,20",
+    "t1": "7:28,97",
+    "s": 3.77,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×1,374: ¿cuál es la de nuestro algoritmo?",
+    "parte": 2
+   },
+   {
+    "n": 105,
+    "t0": "7:28,97",
+    "t1": "7:32,43",
+    "s": 3.47,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×0,727: vamos por el mejor caso",
+    "parte": 2
+   },
+   {
+    "n": 106,
+    "t0": "7:32,43",
+    "t1": "7:38,60",
+    "s": 6.17,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "lista ya ordenada, barrido y «¡LISTA ORDENADA!»",
+    "parte": 2
+   },
+   {
+    "n": 107,
+    "t0": "7:38,60",
+    "t1": "7:42,13",
+    "s": 3.53,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "eso sería fantástico",
+    "parte": 2
+   },
+   {
+    "n": 108,
+    "t0": "7:42,13",
+    "t1": "7:51,70",
+    "s": 9.57,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "mejor caso: solo 2 de las 4 comparaciones",
+    "parte": 2
+   },
+   {
+    "n": 109,
+    "t0": "7:51,70",
+    "t1": "7:54,20",
+    "s": 2.5,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "«y así sucesivamente»",
+    "parte": 2
+   },
+   {
+    "n": 110,
+    "t0": "7:54,20",
+    "t1": "7:59,90",
+    "s": 5.7,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×1,338: solo una vez cada bloque",
+    "parte": 2
+   },
+   {
+    "n": 111,
+    "t0": "7:59,90",
+    "t1": "8:23,10",
+    "s": 23.2,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "O(n) enorme; 10 cajas = 10 s, 50 = 50 s, 100 = 100 s",
+    "parte": 2
+   },
+   {
+    "n": 112,
+    "t0": "8:23,10",
+    "t1": "8:30,13",
+    "s": 7.03,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "vámonos al peor de los casos",
+    "parte": 2
+   },
+   {
+    "n": 113,
+    "t0": "8:30,13",
+    "t1": "8:34,77",
+    "s": 4.63,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "diez cajas en orden inverso",
+    "parte": 2
+   },
+   {
+    "n": 114,
+    "t0": "8:34,77",
+    "t1": "8:36,50",
+    "s": 1.73,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "¿por qué es tan complicado?",
+    "parte": 2
+   },
+   {
+    "n": 115,
+    "t0": "8:36,50",
+    "t1": "8:47,97",
+    "s": 11.47,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "recuerdo de cómo funciona Insertion Sort",
+    "parte": 2
+   },
+   {
+    "n": 116,
+    "t0": "8:47,97",
+    "t1": "8:50,70",
+    "s": 2.73,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "todas con todas",
+    "parte": 2
+   },
+   {
+    "n": 117,
+    "t0": "8:50,70",
+    "t1": "9:04,80",
+    "s": 14.1,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "diez inversas ordenadas en 2 s; 50 cajas, «TOTAL: 2500s»",
+    "parte": 2
+   },
+   {
+    "n": 118,
+    "t0": "9:04,80",
+    "t1": "9:07,17",
+    "s": 2.37,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: crece de forma cuadrática",
+    "parte": 2
+   },
+   {
+    "n": 119,
+    "t0": "9:07,17",
+    "t1": "9:17,23",
+    "s": 10.07,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "gráfica «PEOR CASO O(n²)»",
+    "parte": 2
+   },
+   {
+    "n": 120,
+    "t0": "9:17,23",
+    "t1": "9:21,67",
+    "s": 4.43,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "una imagen mental, sin matemáticas",
+    "parte": 2
+   },
+   {
+    "n": 121,
+    "t0": "9:21,67",
+    "t1": "9:30,03",
+    "s": 8.37,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "ordenar a toda velocidad, barrido y «¡LISTA ORDENADA!»",
+    "parte": 2
+   },
+   {
+    "n": 121,
+    "t0": "9:30,03",
+    "t1": "9:33,73",
+    "s": 3.7,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "tabla de 2 filas: mejor y peor caso",
+    "parte": 2
+   },
+   {
+    "n": 122,
+    "t0": "9:33,73",
+    "t1": "9:37,63",
+    "s": 3.9,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "un caso aleatorio",
+    "parte": 2
+   },
+   {
+    "n": 123,
+    "t0": "9:37,63",
+    "t1": "9:45,47",
+    "s": 7.83,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "lista al azar; recuadro en 2-3-4-5, que ya van en orden",
+    "parte": 2
+   },
+   {
+    "n": 123,
+    "t0": "9:45,47",
+    "t1": "9:50,83",
+    "s": 5.37,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "gráfica «CASO INTERMEDIO O(n²)»",
+    "parte": 2
+   },
+   {
+    "n": 124,
+    "t0": "9:50,83",
+    "t1": "9:54,57",
+    "s": 3.73,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "habrá casos más fáciles y más difíciles",
+    "parte": 2
+   },
+   {
+    "n": 125,
+    "t0": "9:54,57",
+    "t1": "10:01,00",
+    "s": 6.43,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "tabla «INSERT SORT», 3 filas",
+    "parte": 2
+   },
+   {
+    "n": 126,
+    "t0": "10:01,00",
+    "t1": "10:03,27",
+    "s": 2.27,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cuantos más elementos, más lento",
+    "parte": 2
+   },
+   {
+    "n": 127,
+    "t0": "10:03,27",
+    "t1": "10:07,63",
+    "s": 4.37,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×1,485: no es la única forma",
+    "parte": 2
+   },
+   {
+    "n": 128,
+    "t0": "10:07,63",
+    "t1": "10:12,07",
+    "s": 4.43,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "TÍTULO «BUBBLE SORT / ORDENAMIENTO DE BURBUJA»",
+    "parte": 2
+   },
+   {
+    "n": 128,
+    "t0": "10:12,07",
+    "t1": "10:51,43",
+    "s": 39.37,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "Bubble Sort entero",
+    "parte": 2
+   },
+   {
+    "n": 129,
+    "t0": "10:51,43",
+    "t1": "10:55,97",
+    "s": 4.53,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "distinto, pero parecido en complejidad",
+    "parte": 2
+   },
+   {
+    "n": 130,
+    "t0": "10:55,97",
+    "t1": "11:07,53",
+    "s": 11.57,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "tabla «BUBBLE SORT»; a 11:03,33 se aparta y entra la columna INSERT SORT",
+    "parte": 2
+   },
+   {
+    "n": 131,
+    "t0": "11:07,53",
+    "t1": "11:09,67",
+    "s": 2.13,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cuantos más ítems, más complejo",
+    "parte": 2
+   },
+   {
+    "n": 132,
+    "t0": "11:09,67",
+    "t1": "11:15,83",
+    "s": 6.17,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "veredicto: dos píldoras; cae BUBBLE SORT, INSERTION SORT recibe medalla y corona",
+    "parte": 2
+   },
+   {
+    "n": 133,
+    "t0": "11:15,83",
+    "t1": "11:19,47",
+    "s": 3.63,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "visualizador de Bubble Sort: «no se suele usar casi nunca»",
+    "parte": 2
+   },
+   {
+    "n": 134,
+    "t0": "11:19,47",
+    "t1": "11:23,73",
+    "s": 4.27,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "código real: «muy poquitas instrucciones»",
+    "parte": 2
+   },
+   {
+    "n": 135,
+    "t0": "11:23,73",
+    "t1": "11:28,87",
+    "s": 5.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "ordenador antiguo: «un dispositivo con muy poca memoria»",
+    "parte": 2
+   },
+   {
+    "n": 136,
+    "t0": "11:28,87",
+    "t1": "11:33,30",
+    "s": 4.43,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "clase de universidad: «te lo hacen estudiar en la uni»",
+    "parte": 2
+   },
+   {
+    "n": 137,
+    "t0": "11:33,30",
+    "t1": "11:36,27",
+    "s": 2.97,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "un caso teórico interesante",
+    "parte": 2
+   },
+   {
+    "n": 138,
+    "t0": "11:36,27",
+    "t1": "11:43,73",
+    "s": 7.47,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "Bubble Sort otra vez, acelerado",
+    "parte": 2
+   },
+   {
+    "n": 139,
+    "t0": "11:43,73",
+    "t1": "11:46,27",
+    "s": 2.53,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "se puede mejorar",
+    "parte": 2
+   },
+   {
+    "n": 140,
+    "t0": "11:46,27",
+    "t1": "11:49,67",
+    "s": 3.4,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "×1,44: «te desafío a que pares este vídeo»",
+    "parte": 2
+   },
+   {
+    "n": "141–151",
+    "t0": "11:49,67",
+    "t1": "11:53,73",
+    "s": 4.07,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "visualizador de Bogo Sort (baraja al azar) bajo «un sistema más rápido que los dos»: guiño sin comentar",
+    "parte": "2 y 3"
+   },
+   {
+    "n": 152,
+    "t0": "11:53,73",
+    "t1": "11:59,03",
+    "s": 5.3,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: «¡Hala! Ya tienes un reto»",
+    "parte": 3
+   },
+   {
+    "n": 153,
+    "t0": "11:59,03",
+    "t1": "12:02,53",
+    "s": 3.5,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general (×0,695): «pausa el vídeo y cuéntamelo abajo»; acaba quieto, con las manos juntas",
+    "parte": 3
+   },
+   {
+    "n": 154,
+    "t0": "12:02,53",
+    "t1": "12:05,33",
+    "s": 2.8,
+    "funcion": "gracia",
+    "tipo": "archivo",
+    "que": "cartela «One Eternity Later» en el hueco de la voz",
+    "parte": 3
+   },
+   {
+    "n": 155,
+    "t0": "12:05,33",
+    "t1": "12:11,00",
+    "s": 5.67,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "«espero que hayas tenido éxito»; presenta el algoritmo de Tony",
+    "parte": 3
+   },
+   {
+    "n": 156,
+    "t0": "12:11,00",
+    "t1": "12:13,10",
+    "s": 2.1,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca (×1,444): «¿quién es Tony?»",
+    "parte": 3
+   },
+   {
+    "n": 157,
+    "t0": "12:13,10",
+    "t1": "12:16,10",
+    "s": 3.0,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "señor mayor en su sillón con rótulo «ANTONY HOARE / CIENTÍFICO EN COMPUTACIÓN»",
+    "parte": 3
+   },
+   {
+    "n": 158,
+    "t0": "12:16,10",
+    "t1": "12:17,00",
+    "s": 0.9,
+    "funcion": "sitio",
+    "tipo": "archivo",
+    "que": "palacio desde el aire: «la Unión Soviética»",
+    "parte": 3
+   },
+   {
+    "n": 159,
+    "t0": "12:17,00",
+    "t1": "12:19,70",
+    "s": 2.7,
+    "funcion": "sitio",
+    "tipo": "archivo",
+    "que": "busto de Lenin y, encima, la bandera en fundido",
+    "parte": 3
+   },
+   {
+    "n": 160,
+    "t0": "12:19,70",
+    "t1": "12:20,97",
+    "s": 1.27,
+    "funcion": "sitio",
+    "tipo": "archivo",
+    "que": "San Basilio: «en concreto en Moscú»",
+    "parte": 3
+   },
+   {
+    "n": 161,
+    "t0": "12:20,97",
+    "t1": "12:23,70",
+    "s": 2.73,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "aula de ordenadores antiguos, 4:3 con barras; lleva un corte interno en f22266",
+    "parte": 3
+   },
+   {
+    "n": 162,
+    "t0": "12:23,70",
+    "t1": "12:28,07",
+    "s": 4.37,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "ordenador central; entra una persona de espaldas: el tatarabuelo de Google Translate",
+    "parte": 3
+   },
+   {
+    "n": 163,
+    "t0": "12:28,07",
+    "t1": "12:32,53",
+    "s": 4.47,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "manos y teclado de un ordenador antiguo: ordenar palabras",
+    "parte": 3
+   },
+   {
+    "n": 164,
+    "t0": "12:32,53",
+    "t1": "12:38,13",
+    "s": 5.6,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "ya existían bubble e insertion",
+    "parte": 3
+   },
+   {
+    "n": 165,
+    "t0": "12:38,13",
+    "t1": "12:41,37",
+    "s": 3.23,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "paneo por armarios de ordenador: «eran lentísimos»",
+    "parte": 3
+   },
+   {
+    "n": 166,
+    "t0": "12:41,37",
+    "t1": "12:43,57",
+    "s": 2.2,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "vuelve el señor del sillón: decide inventar el suyo",
+    "parte": 3
+   },
+   {
+    "n": 167,
+    "t0": "12:43,57",
+    "t1": "12:48,00",
+    "s": 4.43,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título con glitch «QUICK SORT / ORDENAMIENTO RÁPIDO»",
+    "parte": 3
+   },
+   {
+    "n": 168,
+    "t0": "12:48,00",
+    "t1": "12:49,90",
+    "s": 1.9,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "entrada a la explicación",
+    "parte": 3
+   },
+   {
+    "n": 169,
+    "t0": "12:49,90",
+    "t1": "13:16,47",
+    "s": 26.57,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "8 cajas en cascada, pivote, reparto y visita guiada a la izquierda y la derecha",
+    "parte": 3
+   },
+   {
+    "n": 170,
+    "t0": "13:16,47",
+    "t1": "13:19,27",
+    "s": 2.8,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "con las manos: una fila, ahora dos subfilas",
+    "parte": 3
+   },
+   {
+    "n": 171,
+    "t0": "13:19,27",
+    "t1": "13:42,47",
+    "s": 23.2,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "subfilas y subsubfilas: tres pisos por copia",
+    "parte": 3
+   },
+   {
+    "n": 172,
+    "t0": "13:42,47",
+    "t1": "13:46,80",
+    "s": 4.33,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "qué queda cuando ya no se puede dividir",
+    "parte": 3
+   },
+   {
+    "n": 173,
+    "t0": "13:46,80",
+    "t1": "13:47,73",
+    "s": 0.93,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca (×1,44), 0,93 s",
+    "parte": 3
+   },
+   {
+    "n": 174,
+    "t0": "13:47,73",
+    "t1": "13:52,77",
+    "s": 5.03,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "se apaga todo menos lo definitivo y las tres filas se juntan en una",
+    "parte": 3
+   },
+   {
+    "n": 175,
+    "t0": "13:52,77",
+    "t1": "13:58,20",
+    "s": 5.43,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cierre del mecanismo y paso a «cuánto tarda»",
+    "parte": 3
+   },
+   {
+    "n": 176,
+    "t0": "13:58,20",
+    "t1": "14:26,10",
+    "s": 27.9,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "caso promedio: láser por las 8 cajas, «+1» bajo cada una y división otra vez",
+    "parte": 3
+   },
+   {
+    "n": 177,
+    "t0": "14:26,10",
+    "t1": "14:27,83",
+    "s": 1.73,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "conclusión",
+    "parte": 3
+   },
+   {
+    "n": 178,
+    "t0": "14:27,83",
+    "t1": "14:30,60",
+    "s": 2.77,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "píldora «CASO PROMEDIO [O(n log(n))]»",
+    "parte": 3
+   },
+   {
+    "n": 179,
+    "t0": "14:30,60",
+    "t1": "14:32,93",
+    "s": 2.33,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "no va a entrar en el detalle",
+    "parte": 3
+   },
+   {
+    "n": 180,
+    "t0": "14:32,93",
+    "t1": "14:37,93",
+    "s": 5.0,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "tabla «QUICK SORT», tres filas",
+    "parte": 3
+   },
+   {
+    "n": 181,
+    "t0": "14:37,93",
+    "t1": "14:39,93",
+    "s": 2.0,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: ¿queréis un vídeo?",
+    "parte": 3
+   },
+   {
+    "n": 182,
+    "t0": "14:39,93",
+    "t1": "14:43,60",
+    "s": 3.67,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general (×0,695): decídmelo en comentarios",
+    "parte": 3
+   },
+   {
+    "n": 183,
+    "t0": "14:43,60",
+    "t1": "14:46,40",
+    "s": 2.8,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "Quick Sort, barras blancas sobre negro",
+    "parte": 3
+   },
+   {
+    "n": 184,
+    "t0": "14:46,40",
+    "t1": "14:49,93",
+    "s": 3.53,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título con glitch «DIVIDE Y VENCERÁS», que se funde en «DIVIDE ET IMPERA»",
+    "parte": 3
+   },
+   {
+    "n": 185,
+    "t0": "14:49,93",
+    "t1": "14:52,07",
+    "s": 2.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "romanos",
+    "parte": 3
+   },
+   {
+    "n": 186,
+    "t0": "14:52,07",
+    "t1": "14:53,43",
+    "s": 1.37,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "romanos, segundo plano",
+    "parte": 3
+   },
+   {
+    "n": 187,
+    "t0": "14:53,43",
+    "t1": "14:55,10",
+    "s": 1.67,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "puente",
+    "parte": 3
+   },
+   {
+    "n": 188,
+    "t0": "14:55,10",
+    "t1": "15:03,73",
+    "s": 8.63,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "«1 PROBLEMA» se parte en dos «0.5 PROBLEMA»; luego «8 DATOS» y «3 DATOS»",
+    "parte": 3
+   },
+   {
+    "n": 189,
+    "t0": "15:03,73",
+    "t1": "15:07,97",
+    "s": 4.23,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "explica el peor caso",
+    "parte": 3
+   },
+   {
+    "n": 190,
+    "t0": "15:07,97",
+    "t1": "15:10,63",
+    "s": 2.67,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "píldora «PEOR CASO [O(n²)]»",
+    "parte": 3
+   },
+   {
+    "n": 191,
+    "t0": "15:10,63",
+    "t1": "15:15,67",
+    "s": 5.03,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "paso al mejor caso",
+    "parte": 3
+   },
+   {
+    "n": 192,
+    "t0": "15:15,67",
+    "t1": "15:22,47",
+    "s": 6.8,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "la misma división a toda velocidad y, encima, nace «MEJOR CASO [O(n log(n))]»",
+    "parte": 3
+   },
+   {
+    "n": 193,
+    "t0": "15:22,47",
+    "t1": "15:25,60",
+    "s": 3.13,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "y ahora, la comparación",
+    "parte": 3
+   },
+   {
+    "n": 194,
+    "t0": "15:25,60",
+    "t1": "15:32,67",
+    "s": 7.07,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "tabla de tres columnas: Quick, Insert y Bubble",
+    "parte": 3
+   },
+   {
+    "n": 195,
+    "t0": "15:32,67",
+    "t1": "15:34,03",
+    "s": 1.37,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "matiz",
+    "parte": 3
+   },
+   {
+    "n": 196,
+    "t0": "15:34,03",
+    "t1": "15:52,83",
+    "s": 18.8,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "Quick Sort de 100 a 1000 elementos, con barrido verde al final; dos saltos internos (f28078 y f28178)",
+    "parte": 3
+   },
+   {
+    "n": 197,
+    "t0": "15:52,83",
+    "t1": "15:54,97",
+    "s": 2.13,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "hay muchos más",
+    "parte": 3
+   },
+   {
+    "n": 198,
+    "t0": "15:54,97",
+    "t1": "15:57,77",
+    "s": 2.8,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "Wikipedia en desplazamiento",
+    "parte": 3
+   },
+   {
+    "n": 199,
+    "t0": "15:57,77",
+    "t1": "16:02,63",
+    "s": 4.87,
+    "funcion": "gracia",
+    "tipo": "titulo",
+    "que": "«BULBASORT»: explicación falsa y Bulbasaur a rodajas; la voz dice «bautízalo como quieras» y no nombra el chiste",
+    "parte": 3
+   },
+   {
+    "n": 200,
+    "t0": "16:02,63",
+    "t1": "16:06,03",
+    "s": 3.4,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "tabla de algoritmos de la Wikipedia inglesa",
+    "parte": 3
+   },
+   {
+    "n": 201,
+    "t0": "16:06,03",
+    "t1": "16:10,90",
+    "s": 4.87,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título con glitch «I CAN'T BELIEVE IT CAN SORT / NO PUEDO CREER QUE ESTO ORDENE»",
+    "parte": 3
+   },
+   {
+    "n": 202,
+    "t0": "16:10,90",
+    "t1": "16:16,37",
+    "s": 5.47,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "el artículo en desplazamiento, con rótulo de autor y título",
+    "parte": 3
+   },
+   {
+    "n": 203,
+    "t0": "16:16,37",
+    "t1": "16:19,07",
+    "s": 2.7,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cómo funciona",
+    "parte": 3
+   },
+   {
+    "n": 204,
+    "t0": "16:19,07",
+    "t1": "16:27,23",
+    "s": 8.17,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "brazo, 5 cajas y panel MENOR/MAYOR",
+    "parte": 3
+   },
+   {
+    "n": 205,
+    "t0": "16:27,23",
+    "t1": "16:30,10",
+    "s": 2.87,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "«Unbelievable Sort»",
+    "parte": 3
+   },
+   {
+    "n": 206,
+    "t0": "16:30,10",
+    "t1": "16:34,60",
+    "s": 4.5,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca y serio: «gente que trabaja en las universidades y no sabe qué publicar»",
+    "parte": 3
+   },
+   {
+    "n": 207,
+    "t0": "16:34,60",
+    "t1": "16:39,90",
+    "s": 5.3,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título pequeño y caja con cuatro líneas de código",
+    "parte": 3
+   },
+   {
+    "n": 208,
+    "t0": "16:39,90",
+    "t1": "16:42,13",
+    "s": 2.23,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "puente",
+    "parte": 3
+   },
+   {
+    "n": 209,
+    "t0": "16:42,13",
+    "t1": "16:50,53",
+    "s": 8.4,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "glitch «SLOW SORT» → otro glitch «MULTIPLY AND SURRENDER» → fundido a «MULTIPLICA Y RÍNDETE»",
+    "parte": 3
+   },
+   {
+    "n": 210,
+    "t0": "16:50,53",
+    "t1": "16:55,13",
+    "s": 4.6,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "Slow Sort",
+    "parte": 3
+   },
+   {
+    "n": 211,
+    "t0": "16:55,13",
+    "t1": "16:58,10",
+    "s": 2.97,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "programador con gafas que se ríe: «también tienen sentido del humor»",
+    "parte": 3
+   },
+   {
+    "n": 212,
+    "t0": "16:58,10",
+    "t1": "16:59,40",
+    "s": 1.3,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "puente",
+    "parte": 3
+   },
+   {
+    "n": 213,
+    "t0": "16:59,40",
+    "t1": "17:06,57",
+    "s": 7.17,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "Slow Sort otra vez",
+    "parte": 3
+   },
+   {
+    "n": 214,
+    "t0": "17:06,57",
+    "t1": "17:08,33",
+    "s": 1.77,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: «cuánto tiempo libre tiene la gente»",
+    "parte": 3
+   },
+   {
+    "n": 215,
+    "t0": "17:08,33",
+    "t1": "17:13,63",
+    "s": 5.3,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título con glitch «TIMSORT»",
+    "parte": 3
+   },
+   {
+    "n": 216,
+    "t0": "17:13,63",
+    "t1": "17:15,63",
+    "s": 2.0,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "logo de Python sobre blanco",
+    "parte": 3
+   },
+   {
+    "n": "217a",
+    "t0": "17:15,63",
+    "t1": "17:17,00",
+    "s": 1.37,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "cartela roja de su escuela: una flecha cruza la píldora y cambia «Mastermind» por su lema",
+    "parte": 4
+   },
+   {
+    "n": "217b",
+    "t0": "17:17,00",
+    "t1": "17:19,67",
+    "s": 2.67,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta en otro plató, dentro de la píldora que crece hasta llenar el cuadro (14 f): «tengo un curso muy bueno»",
+    "parte": 4
+   },
+   {
+    "n": 218,
+    "t0": "17:19,67",
+    "t1": "17:20,10",
+    "s": 0.43,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "web de la escuela, portada",
+    "parte": 4
+   },
+   {
+    "n": 219,
+    "t0": "17:20,10",
+    "t1": "17:24,67",
+    "s": 4.57,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "la web baja deprisa hasta el árbol de cursos: «un montón de cursos»",
+    "parte": 4
+   },
+   {
+    "n": 220,
+    "t0": "17:24,67",
+    "t1": "17:25,37",
+    "s": 0.7,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "ficha «científico de datos» en «ciencia de datos»",
+    "parte": 4
+   },
+   {
+    "n": 221,
+    "t0": "17:25,37",
+    "t1": "17:28,17",
+    "s": 2.8,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "mapa de cursos",
+    "parte": 4
+   },
+   {
+    "n": 222,
+    "t0": "17:28,17",
+    "t1": "17:29,07",
+    "s": 0.9,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "curso de Python",
+    "parte": 4
+   },
+   {
+    "n": 223,
+    "t0": "17:29,07",
+    "t1": "17:29,47",
+    "s": 0.4,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "la misma página, bajando",
+    "parte": 4
+   },
+   {
+    "n": 224,
+    "t0": "17:29,47",
+    "t1": "17:30,77",
+    "s": 1.3,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "una lección por dentro",
+    "parte": 4
+   },
+   {
+    "n": 225,
+    "t0": "17:30,77",
+    "t1": "17:31,80",
+    "s": 1.03,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "otra lección: «ROUTER»",
+    "parte": 4
+   },
+   {
+    "n": 226,
+    "t0": "17:31,80",
+    "t1": "17:33,50",
+    "s": 1.7,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «en fin, estábamos hablando de Python»",
+    "parte": 4
+   },
+   {
+    "n": 227,
+    "t0": "17:33,50",
+    "t1": "17:35,43",
+    "s": 1.93,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca (×1,44): «el algoritmo que usa Python se llama…»; acaba rompiéndose",
+    "parte": 4
+   },
+   {
+    "n": 228,
+    "t0": "17:35,43",
+    "t1": "17:40,53",
+    "s": 5.1,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título con glitch «TIMSORT» mientras dice «tienen egos tan grandes que le ponen su nombre»",
+    "parte": 4
+   },
+   {
+    "n": 229,
+    "t0": "17:40,53",
+    "t1": "17:44,47",
+    "s": 3.93,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "Tim Peters, con rótulo de nombre y oficio",
+    "parte": 4
+   },
+   {
+    "n": 230,
+    "t0": "17:44,47",
+    "t1": "17:47,50",
+    "s": 3.03,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "Timsort en barras: «se usa en muchos otros lenguajes»",
+    "parte": 4
+   },
+   {
+    "n": 231,
+    "t0": "17:47,50",
+    "t1": "18:06,37",
+    "s": 18.87,
+    "funcion": "dato",
+    "tipo": "tabla_o_grafica",
+    "que": "tabla de 4 algoritmos × 3 casos; se apaga y se va encendiendo celda a celda según habla",
+    "parte": 4
+   },
+   {
+    "n": 232,
+    "t0": "18:06,37",
+    "t1": "18:09,07",
+    "s": 2.7,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: «os voy a explicar rápidamente, ya para terminar»",
+    "parte": 4
+   },
+   {
+    "n": 233,
+    "t0": "18:09,07",
+    "t1": "18:20,90",
+    "s": 11.83,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "menos de 64: cinco cajas, el brazo las cuenta con el láser, «ELEMENTOS: 5» e «INSERT SORT»",
+    "parte": 4
+   },
+   {
+    "n": 234,
+    "t0": "18:20,90",
+    "t1": "18:25,10",
+    "s": 4.2,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «es suficientemente pequeña»",
+    "parte": 4
+   },
+   {
+    "n": "235a",
+    "t0": "18:25,10",
+    "t1": "18:30,07",
+    "s": 4.97,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "más de 64: paneo desenfocado hasta la caja 70 y llave «+64 ELEMENTOS»",
+    "parte": 4
+   },
+   {
+    "n": "235b",
+    "t0": "18:30,07",
+    "t1": "18:32,27",
+    "s": 2.2,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título con glitch «CARRERAS / RUNS»",
+    "parte": 4
+   },
+   {
+    "n": "235c",
+    "t0": "18:32,27",
+    "t1": "19:02,00",
+    "s": 29.73,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "carreras: gráfica de la tendencia, recuadros, cortes, zoom e inversión de la carrera 2",
+    "parte": 4
+   },
+   {
+    "n": 236,
+    "t0": "19:02,00",
+    "t1": "19:05,40",
+    "s": 3.4,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «ahora lo único que tiene que hacer es unirlas»; acaba rompiéndose",
+    "parte": 4
+   },
+   {
+    "n": "237a",
+    "t0": "19:05,40",
+    "t1": "19:07,37",
+    "s": 1.97,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "título con glitch «MERGE SORT»",
+    "parte": 4
+   },
+   {
+    "n": "237b",
+    "t0": "19:07,37",
+    "t1": "19:09,37",
+    "s": 2.0,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "ocho cajas en cascada, una cada 2 f",
+    "parte": 4
+   },
+   {
+    "n": 238,
+    "t0": "19:09,37",
+    "t1": "19:11,17",
+    "s": 1.8,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «cuando los unamos…»",
+    "parte": 4
+   },
+   {
+    "n": 239,
+    "t0": "19:11,17",
+    "t1": "19:14,60",
+    "s": 3.43,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca (×1,44): «no podemos unirlas de cualquier manera»",
+    "parte": 4
+   },
+   {
+    "n": 240,
+    "t0": "19:14,60",
+    "t1": "19:52,03",
+    "s": 37.43,
+    "funcion": "accion",
+    "tipo": "esquema",
+    "que": "la unión completa en un solo plano: ocho cajas bajan una a una a sus huecos",
+    "parte": 4
+   },
+   {
+    "n": 241,
+    "t0": "19:52,03",
+    "t1": "19:59,97",
+    "s": 7.93,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "Timsort en barras otra vez: «mezcla distintas estrategias»",
+    "parte": 4
+   },
+   {
+    "n": 242,
+    "t0": "19:59,97",
+    "t1": "20:03,07",
+    "s": 3.1,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "código en pantalla, sin nadie: «los lenguajes de programación»",
+    "parte": 4,
+    "sin_nadie": true
+   },
+   {
+    "n": 243,
+    "t0": "20:03,07",
+    "t1": "20:06,60",
+    "s": 3.53,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "equipo de programadores: «los sistemas, los ordenadores»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 244,
+    "t0": "20:06,60",
+    "t1": "20:10,53",
+    "s": 3.93,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "alguien señala un portátil: «según la situación»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 245,
+    "t0": "20:10,53",
+    "t1": "20:16,03",
+    "s": 5.5,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "manos en un teclado, a contraluz: «el formato de los datos»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 246,
+    "t0": "20:16,03",
+    "t1": "20:17,43",
+    "s": 1.4,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «volviendo a lo de antes»",
+    "parte": 4
+   },
+   {
+    "n": 247,
+    "t0": "20:17,43",
+    "t1": "20:25,47",
+    "s": 8.03,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "SU Explorador de archivos ordenándose por columnas: «cada vez que tu PC ordena»",
+    "parte": 4
+   },
+   {
+    "n": 248,
+    "t0": "20:25,47",
+    "t1": "20:28,90",
+    "s": 3.43,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «he querido hacer este experimento mental»",
+    "parte": 4
+   },
+   {
+    "n": 249,
+    "t0": "20:28,90",
+    "t1": "20:31,97",
+    "s": 3.07,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "programador ante varias pantallas: «cómo piensa un programador»",
+    "parte": 4
+   },
+   {
+    "n": "250a",
+    "t0": "20:31,97",
+    "t1": "20:36,10",
+    "s": 4.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "tres programadores señalan una pantalla: «problemas que tenemos que resolver»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": "250b",
+    "t0": "20:36,10",
+    "t1": "20:37,77",
+    "s": 1.67,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "red azul abstracta: «estructuras de datos»",
+    "parte": 4,
+    "vacio": true,
+    "sin_nadie": true
+   },
+   {
+    "n": "251a",
+    "t0": "20:37,77",
+    "t1": "20:40,27",
+    "s": 2.5,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "código desenfocado, sin nadie: «buscar una forma eficiente»",
+    "parte": 4,
+    "vacio": true,
+    "sin_nadie": true
+   },
+   {
+    "n": "251b",
+    "t0": "20:40,27",
+    "t1": "20:42,57",
+    "s": 2.3,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "ceros y unos azules: «trabajar con esos datos»",
+    "parte": 4,
+    "vacio": true,
+    "sin_nadie": true
+   },
+   {
+    "n": "251c",
+    "t0": "20:42,57",
+    "t1": "20:44,80",
+    "s": 2.23,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "código morado, sin nadie: «a veces es algo más sencillo»",
+    "parte": 4,
+    "vacio": true,
+    "sin_nadie": true
+   },
+   {
+    "n": "251d",
+    "t0": "20:44,80",
+    "t1": "20:47,93",
+    "s": 3.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "manos en un portátil: «chequear datos»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 252,
+    "t0": "20:47,93",
+    "t1": "20:55,67",
+    "s": 7.73,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «es bastante divertido»",
+    "parte": 4
+   },
+   {
+    "n": 253,
+    "t0": "20:55,67",
+    "t1": "20:57,23",
+    "s": 1.57,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "programador: «optimización»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 254,
+    "t0": "20:57,23",
+    "t1": "20:58,20",
+    "s": 0.97,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "oficina: «optimización de software»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 255,
+    "t0": "20:58,20",
+    "t1": "20:58,90",
+    "s": 0.7,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "alguien con un juego en pantalla: «optimización de videojuegos»",
+    "parte": 4
+   },
+   {
+    "n": 256,
+    "t0": "20:58,90",
+    "t1": "21:01,23",
+    "s": 2.33,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "dos personas y un portátil: «lo que se está haciendo por detrás»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 257,
+    "t0": "21:01,23",
+    "t1": "21:04,37",
+    "s": 3.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "visualizador",
+    "que": "otro algoritmo en barras: «elegir el algoritmo correcto»",
+    "parte": 4
+   },
+   {
+    "n": 258,
+    "t0": "21:04,37",
+    "t1": "21:06,27",
+    "s": 1.9,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «haciendo una tarea en concreto»",
+    "parte": 4
+   },
+   {
+    "n": 259,
+    "t0": "21:06,27",
+    "t1": "21:10,83",
+    "s": 4.57,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "más cerca (×1,18): «ya viene hecho de fábrica»",
+    "parte": 4
+   },
+   {
+    "n": "260a",
+    "t0": "21:10,83",
+    "t1": "21:23,33",
+    "s": 12.5,
+    "funcion": "detalle_nombrado",
+    "tipo": "captura",
+    "que": "editor en línea: pulsa Run, sale la lista ordenada, zoom ×2,6 y marcador sobre la línea `.sort()`",
+    "parte": 4
+   },
+   {
+    "n": "260b",
+    "t0": "21:23,33",
+    "t1": "21:24,70",
+    "s": 1.37,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "persona tecleando a oscuras con las gafas brillando: «rara vez un programador…»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 261,
+    "t0": "21:24,70",
+    "t1": "21:26,67",
+    "s": 1.97,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "alguien diseña una app: «creando una aplicación»",
+    "parte": 4
+   },
+   {
+    "n": 262,
+    "t0": "21:26,67",
+    "t1": "21:28,77",
+    "s": 2.1,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "manos y código: «millones de datos»",
+    "parte": 4,
+    "relleno": true
+   },
+   {
+    "n": 263,
+    "t0": "21:28,77",
+    "t1": "21:31,67",
+    "s": 2.9,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "código que baja, sin nadie: «un nuevo lenguaje de programación»",
+    "parte": 4,
+    "sin_nadie": true
+   },
+   {
+    "n": 264,
+    "t0": "21:31,67",
+    "t1": "21:34,80",
+    "s": 3.13,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: «rara vez te vas a preocupar»",
+    "parte": 4
+   },
+   {
+    "n": 265,
+    "t0": "21:34,80",
+    "t1": "21:38,27",
+    "s": 3.47,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general (×0,78): «me pareció divertido»",
+    "parte": 4
+   },
+   {
+    "n": 266,
+    "t0": "21:38,27",
+    "t1": "21:40,60",
+    "s": 2.33,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "aula: «se ve en las carreras de informática»",
+    "parte": 4
+   },
+   {
+    "n": 267,
+    "t0": "21:40,60",
+    "t1": "21:43,73",
+    "s": 3.13,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "estudiantes: «en las clases de algoritmos»",
+    "parte": 4
+   },
+   {
+    "n": 268,
+    "t0": "21:43,73",
+    "t1": "21:45,57",
+    "s": 1.83,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "cerca: «espero que te haya parecido interesante»",
+    "parte": 4
+   },
+   {
+    "n": 269,
+    "t0": "21:45,57",
+    "t1": "21:48,97",
+    "s": 3.4,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general (×0,69): like y suscripción",
+    "parte": 4
+   },
+   {
+    "n": 270,
+    "t0": "21:48,97",
+    "t1": "21:52,03",
+    "s": 3.07,
+    "funcion": "detalle_nombrado",
+    "tipo": "archivo",
+    "que": "su libro, clip vertical sobre su propio desenfoque",
+    "parte": 4
+   },
+   {
+    "n": "271a",
+    "t0": "21:52,03",
+    "t1": "21:53,23",
+    "s": 1.2,
+    "funcion": "dato",
+    "tipo": "titulo",
+    "que": "la cartela roja otra vez: «mi curso de Python»",
+    "parte": 4
+   },
+   {
+    "n": "271b",
+    "t0": "21:53,23",
+    "t1": "21:54,00",
+    "s": 0.77,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "quien presenta en la ventana, que aún no ha llenado el cuadro (0,8 s)",
+    "parte": 4
+   },
+   {
+    "n": 272,
+    "t0": "21:54,00",
+    "t1": "21:55,87",
+    "s": 1.87,
+    "funcion": "habla",
+    "tipo": "presentador",
+    "que": "general: «nos vemos en el próximo vídeo», saluda y sale con un acercamiento borroso de 3 f",
+    "parte": 4
+   },
+   {
+    "n": "273–277",
+    "t0": "21:55,87",
+    "t1": "22:15,90",
+    "s": 20.03,
+    "funcion": "transicion",
+    "tipo": "cabecera",
+    "que": "pantalla final de neón, sin voz",
+    "parte": 4
+   }
+  ]
+ },
+ "planos_vacios": {
+  "n": 4,
+  "segundos": 8.7,
+  "pct": 0.65,
+  "censo": "las 277 unidades, una a una, en las hojas",
+  "respuesta": "Cuatro, seguidos, en el minuto 20. Hasta ahí, 1.236 s sin ninguno: todo lo que sale se está nombrando. Aparecen cuando el guion pasa de explicar a reflexionar y ya no hay dibujo.",
+  "lista": [
+   {
+    "t": "20:36,10–20:37,77",
+    "s": 1.67,
+    "que": "red azul abstracta: «estructuras de datos»",
+    "por_que_es_vacio": "una red de puntos no es una estructura de datos: podría ilustrar cualquier cosa",
+    "que_poner": "la fila de cajas, que en este vídeo ES la estructura de datos"
+   },
+   {
+    "t": "20:37,77–20:40,27",
+    "s": 2.5,
+    "que": "código desenfocado, sin nadie: «buscar una forma eficiente»",
+    "por_que_es_vacio": "dice «una forma eficiente» y se ve código que no se puede leer",
+    "que_poner": "la tabla con la celda O(n log n) encendida"
+   },
+   {
+    "t": "20:40,27–20:42,57",
+    "s": 2.3,
+    "que": "ceros y unos azules: «trabajar con esos datos»",
+    "por_que_es_vacio": "ceros y unos: el tópico de «datos»",
+    "que_poner": "sus cajas con números"
+   },
+   {
+    "t": "20:42,57–20:44,80",
+    "s": 2.23,
+    "que": "código morado, sin nadie: «a veces es algo más sencillo»",
+    "por_que_es_vacio": "dice «algo más sencillo» y el código es igual de ilegible que el anterior",
+    "que_poner": "una sola caja que pasa de un estante a otro: «coger datos de un sitio y meterlos en otro»"
+   }
+  ],
+  "que_aprender": "El riesgo no está en la explicación sino en el cierre. Si no queda nada concreto que enseñar, vuelve un objeto del propio vídeo o la cara.",
+  "sin_nadie_pero_con_motivo": [
+   {
+    "t": "2:01,37–2:08,10",
+    "s": 6.73,
+    "que": "su mesa y su monitor (planos 52–53)",
+    "por_que_no": "habla de «todo lo que es un programa: botones, operaciones, servidores» y en el monitor hay un programa abierto. Es el más flojo: 6,7 s sin que cambie nada de lo que dice",
+    "parte": 1
+   },
+   {
+    "t": "1:18,37–1:20,10",
+    "s": 1.73,
+    "que": "programador de espaldas",
+    "por_que_no": "está mirando código, y la palabra es «código» (+18 f)",
+    "parte": 1
+   },
+   {
+    "t": "0:35,73–0:38,13",
+    "s": 2.4,
+    "que": "manos en un portátil",
+    "por_que_no": "«¿en qué consiste la programación?»",
+    "parte": 1
+   },
+   {
+    "t": "1:33,53 · 1:36,27 · 1:39,03 · 2:11,23",
+    "s": 1.98,
+    "que": "páginas de Amazon cargando, casi blancas",
+    "por_que_no": "es la recarga real tras pulsar «ordenar»; ≈0,5 s cada una",
+    "parte": 1
+   },
+   {
+    "t": "3:05,40–3:06,0",
+    "s": 0.6,
+    "que": "negro antes del logo (tramo B)",
+    "por_que_no": "arranque de la cabecera",
+    "parte": 1
+   },
+   {
+    "t": "3:05,40–3:06,17",
+    "s": 0.77,
+    "que": "negro antes del logo (f5562–5584)",
+    "por_que_se_admite": "arranque de la cabecera",
+    "parte": 2
+   },
+   {
+    "t": "11:23,73–11:28,87",
+    "s": 5.13,
+    "que": "ordenador antiguo con código",
+    "por_que_se_admite": "«un dispositivo que tenga muy poca memoria», +46 f. Es el más largo de archivo y no cambia nada en la imagen",
+    "parte": 2
+   },
+   {
+    "t": "11:28,87–11:33,30",
+    "s": 4.43,
+    "que": "clase de universidad",
+    "por_que_se_admite": "«te hacen estudiar en la uni», +35 f. Literal y prescindible",
+    "parte": 2
+   },
+   {
+    "t": "6:01,10–6:07,23",
+    "s": 6.13,
+    "que": "el mismo visualizador de barras, otra vez",
+    "por_que_se_admite": "dice «muy, muy lento» y se ve tardar; aun así, es relleno",
+    "parte": 2
+   },
+   {
+    "t": "12:16,10–12:17,00",
+    "s": 0.9,
+    "que": "palacio enorme desde el aire",
+    "por_que_se_admite": "«la Unión Soviética», +26 f. Dura 0,9 s. Aun así, el edificio parece el Parlamento de Bucarest (ver dudas)",
+    "parte": 3
+   },
+   {
+    "t": "12:19,70–12:20,97",
+    "s": 1.27,
+    "que": "San Basilio",
+    "por_que_se_admite": "«en concreto en Moscú», +17 f",
+    "parte": 3
+   },
+   {
+    "t": "12:38,13–12:41,37",
+    "s": 3.23,
+    "que": "paneo por armarios de ordenador, sin nadie",
+    "por_que_se_admite": "«los ordenadores eran lentísimos», +31 f; es el objeto del que habla",
+    "parte": 3
+   },
+   {
+    "t": "12:23,70–12:28,07",
+    "s": 4.37,
+    "que": "sala con ordenador central; al principio no hay nadie y luego entra una persona de espaldas",
+    "por_que_se_admite": "traducción con ordenadores; que entre alguien le da vida",
+    "parte": 3
+   },
+   {
+    "t": "16:59,40–17:06,57",
+    "s": 7.17,
+    "que": "el visualizador de Slow Sort, repetido",
+    "por_que_se_admite": "se ve lo lento que es, pero son 11,8 s de lo mismo entre los dos: relleno",
+    "parte": 3
+   },
+   {
+    "t": "19:59,97–20:03,07",
+    "s": 3.1,
+    "que": "código en pantalla",
+    "por_que_se_admite": "«los lenguajes de programación», +65 f; se lee que es código",
+    "parte": 4
+   },
+   {
+    "t": "21:28,77–21:31,67",
+    "s": 2.9,
+    "que": "código que baja",
+    "por_que_se_admite": "«un nuevo lenguaje de programación», +21 f",
+    "parte": 4
+   },
+   {
+    "t": "20:17,43–20:25,47",
+    "s": 8.03,
+    "que": "su Explorador de archivos",
+    "por_que_se_admite": "es la prueba de lo que dice y está pasando algo: se reordena",
+    "parte": 4
+   }
+  ],
+  "relleno_con_gente": {
+   "n": 10,
+   "segundos": 28.57,
+   "que": "archivo correcto pero intercambiable: gente programando mientras habla de otra cosa",
+   "lista": [
+    "20:03,07 (3,53 s)",
+    "20:06,60 (3,93 s)",
+    "20:10,53 (5,5 s)",
+    "20:31,97 (4,13 s)",
+    "20:44,80 (3,13 s)",
+    "20:55,67 (1,57 s)",
+    "20:57,23 (0,97 s)",
+    "20:58,90 (2,33 s)",
+    "21:23,33 (1,37 s)",
+    "21:26,67 (2,1 s)"
+   ]
+  },
+  "lienzo_vacio": {
+   "medida": "casillas 16×9 con detalle (>0,4 % de sus píxeles a más de 14 niveles de la mediana), a 640×360, fotograma a fotograma, en los 627,9 s de esquemas, tablas, gráficas y títulos",
+   "mediana_pct": {
+    "esquema": 50.0,
+    "tabla_o_grafica": 19.4,
+    "titulo": 18.1
+   },
+   "por_debajo_del_15_pct_s": {
+    "esquema": 4.5,
+    "tabla_o_grafica": 24.8,
+    "titulo": 29.1,
+    "total": 58.4,
+    "pct_del_grafismo": 9.3
+   },
+   "fotogramas_casi_sin_nada": 51,
+   "nota": "51 = cinco casillas o menos: casi siempre 1 f al entrar un fundido; los huecos de verdad son 13 f en 17:47,50, 10 f en 8:11,90, 8 f en 11:09,67 y 6 f en 14:16,50",
+   "lectura": "Los esquemas llenan la mitad del cuadro; lo pobre son las tablas pequeñas y los títulos sueltos."
+  }
+ },
+ "humor": {
+  "n": 16,
+  "por_min": 0.72,
+  "momentos": [
+   {
+    "t": "0:18,33–0:26,63",
+    "que": "un test de embarazo que corre Doom",
+    "como": "lo dice en serio («esto es real») y repite el clip más cerca",
+    "dura_s": 8.3,
+    "parte": 1
+   },
+   {
+    "t": "0:05,8–0:06,7",
+    "que": "el pollo de la airfryer se vuelve código",
+    "como": "el código respeta la silueta de la comida; ≈25 f",
+    "dura_s": 0.87,
+    "parte": 1
+   },
+   {
+    "t": "2:47,17–2:48,07",
+    "que": "«sin instalar un crack» → cristal roto",
+    "como": "juego de palabras literal: tres fotogramas (f5015–5017), 7 f después de empezar la palabra; se queda hasta el corte y quien presenta no se inmuta",
+    "dura_s": 0.9,
+    "parte": 1
+   },
+   {
+    "t": "3:28,20–3:31,53",
+    "que": "«BRAZO MECÁNICO / JOINS THE BATTLE!»",
+    "como": "parodia de la entrada de un personaje de Smash Bros, con sus propias líneas. Presenta la herramienta y de paso la hace memorable",
+    "dura_s": 3.43,
+    "parte": 1
+   },
+   {
+    "t": "≈4:05 y 4:08",
+    "que": "se le escapa la risa",
+    "como": "se deja en el montaje",
+    "dura_s": null,
+    "parte": 1
+   },
+   {
+    "t": "11:09,67–11:15,83",
+    "que": "veredicto de podio: BUBBLE SORT se cae por abajo, INSERTION SORT se queda con medalla «1» y corona ladeada",
+    "como": "0,8 s de caída, 0,6 s quieto, medalla, 0,3 s, corona, 1,7 s quieto; sin sonido medible",
+    "por_que": "resume una comparación técnica («un poquito más rápido») con un gesto que entiende cualquiera",
+    "parte": 2
+   },
+   {
+    "t": "11:50,83–11:53,73",
+    "que": "bajo «un sistema más rápido que los dos» se ve Bogo Sort, que ordena barajando al azar",
+    "como": "solo imagen; nadie lo comenta",
+    "por_que": "guiño para quien lo conozca; el resto no pierde nada",
+    "parte": 3
+   },
+   {
+    "t": "12:02,53–12:05,33",
+    "que": "cartela «One Eternity Later»",
+    "como": "quien presenta se queda quieto ≈0,5 s con las manos juntas, corte, 2,8 s sin su voz y sin la música del vídeo, con el sonido del clip; acaba en ≈0,5 s de silencio total (12:04,6–12:05,1) y vuelve «Bueno, espero que hayas tenido éxito»",
+    "por_que": "convierte la pausa que ha pedido en un gag y a la vez en elipsis",
+    "parte": 3
+   },
+   {
+    "t": "15:57,77–16:02,63",
+    "que": "«BULBASORT»",
+    "como": "título +8 f, se queda 1,2 s, sube 18 f y debajo aparece una explicación absurda con Bulbasaur a rodajas; la voz solo dice «bautízalo con el nombre que quieras»",
+    "por_que": "el chiste es un ejemplo de lo que dice; solo lo caza quien mira",
+    "parte": 3
+   },
+   {
+    "t": "16:06,03–16:10,90",
+    "que": "«I CAN'T BELIEVE IT CAN SORT»",
+    "como": "título serio con glitch y traducción",
+    "por_que": "el nombre real ya es gracioso: basta con enseñarlo",
+    "parte": 3
+   },
+   {
+    "t": "16:30,10–16:34,60",
+    "que": "«gente que trabaja en las universidades y no sabe qué publicar»",
+    "como": "plano cerca y cara seria, sin nada encima",
+    "por_que": "humor de tono: el plano hace de remate",
+    "parte": 3
+   },
+   {
+    "t": "16:34,60–16:39,90",
+    "que": "«el único punto positivo sería que tiene cuatro líneas de código, pero poco más»",
+    "como": "las cuatro líneas, numeradas, 37 f antes de decirlo",
+    "por_que": "la prueba está en pantalla",
+    "parte": 3
+   },
+   {
+    "t": "16:44,60–16:50,53",
+    "que": "«MULTIPLY AND SURRENDER / MULTIPLICA Y RÍNDETE»",
+    "como": "mismo rótulo y misma plantilla que «DIVIDE Y VENCERÁS» (14:46,40)",
+    "por_que": "la parodia funciona porque el original se vio dos minutos antes igual maquetado",
+    "parte": 3
+   },
+   {
+    "t": "16:55,13–16:58,10",
+    "que": "programador que se ríe",
+    "como": "imagen de archivo, 2,97 s, sobre «los programadores también tienen sentido del humor»",
+    "por_que": "literal; es el más flojo",
+    "parte": 3
+   },
+   {
+    "t": "17:06,57–17:08,33",
+    "que": "«cuánto tiempo libre tiene la gente»",
+    "como": "1,77 s, plano cerca, y corte directo a «TIMSORT»",
+    "por_que": "remate corto y a otra cosa",
+    "parte": 3
+   },
+   {
+    "t": "17:35,43–17:44,47",
+    "que": "«los programadores tienen egos tan grandes que le ponen su nombre a las cosas»",
+    "como": "lo dice con el nombre TIMSORT ya en pantalla y, al acabar la frase, corte a la cara de Tim con su rótulo (f31816)",
+    "por_que": "el rótulo de nombre y oficio, que hasta aquí daba crédito, hace de remate",
+    "parte": 4
+   }
+  ],
+  "casi_humor": [
+   "11:29,1 «te hacen estudiar en la uni, así que mira, aquí te lo suelto»",
+   "14:50,3 el imperio romano",
+   "21:10–21:17: después de 20 minutos de algoritmos, «no hace falta que tú te pongas a programar esto». Es ironía suya; el montaje la acompaña con una sola línea de código",
+   "21:23,33: persona a oscuras con las gafas brillando sobre «rara vez un programador…». Puede ser guiño al tópico o archivo sin más: no se afirma"
+  ],
+  "regla": "Va antes y después de lo difícil, nunca encima: ninguno en los 3 min 47 s de Quick Sort y siete en los 71 s siguientes. Dura 2–5 s, usa el mismo dibujo o la misma plantilla y no se explica.",
+  "que_no_copiar": "One Eternity Later y Bulbasaur tienen dueño: la idea sí, con dibujo y rótulo propios."
+ },
+ "letras": {
+  "por_minuto": "≈3 en la lección (parte 2), 4,8 en la 3 y 3,8 en la 4",
+  "detras_de_la_persona": "Ninguna en todo el vídeo.",
+  "encima_de_el": "Nunca texto suelto: solo el rótulo del libro y el cristal roto (parte 1) y un logo redondo en el anuncio.",
+  "subtitulos": "No hay.",
+  "fuentes": {
+   "principal": "futurista ancha con el cero tachado; parecida libre: Orbitron (a ojo, sin comparar)",
+   "formulas_y_codigo": "sans fina; parecida libre: Open Sans",
+   "por_que_dos": "el símbolo se distingue de las palabras"
+  },
+  "por_tipo": [
+   {
+    "tipo": "título con glitch",
+    "n": 12,
+    "t": [
+     "5:57,73",
+     "6:13,47",
+     "6:20,47",
+     "10:07,63",
+     "12:43,57",
+     "14:46,40",
+     "16:06,03",
+     "16:42,13",
+     "17:08,33",
+     "17:35,43",
+     "18:30,07",
+     "19:05,40"
+    ],
+    "alto_pct": "8,2 casi siempre (5,2–12,1)",
+    "ancho_pct": "35–85",
+    "dura_s": "2–8,4",
+    "entrada": "el plano saliente se rompe 3–5 f, corte, limpio a +6/+9 f, con golpe",
+    "uso": "solo para un término nuevo"
+   },
+   {
+    "tipo": "píldora con fórmula",
+    "n": 8,
+    "t": [
+     "6:54,30",
+     "7:01,33",
+     "7:05,93",
+     "8:03,93",
+     "14:04,93",
+     "14:27,83",
+     "15:07,97",
+     "15:19,27"
+    ],
+    "alto_pct": "caja 7–17,6; texto 3,2–6,5",
+    "entrada": "crece desde ≈25 % en 3–4 f, se pasa ≈8 % y se asienta en f+7"
+   },
+   {
+    "tipo": "tabla",
+    "n": 6,
+    "alto_pct": "1,7–2,9 (hasta 5 la fórmula en la primera)",
+    "entrada": "fundido de 8–13 f; en la última, además, luz celda a celda"
+   },
+   {
+    "tipo": "rótulo de quién es",
+    "n": 4,
+    "t": [
+     "6:17,40",
+     "12:13,10",
+     "16:10,90",
+     "17:40,53"
+    ],
+    "alto_pct": "nombre 2,0; segunda línea 1,4",
+    "entrada": "línea lima en ≈5 f y caja negra en fundido de 11–12 f"
+   },
+   {
+    "tipo": "etiquetas del esquema",
+    "alto_pct": "1,3–2,0 (≈2,4–3,6 con zoom)",
+    "ejemplos": "MENOR/MAYOR, PIVOTE, IZQUIERDA/DERECHA, CARRERA 1, CORTE"
+   },
+   {
+    "tipo": "contadores y totales",
+    "alto_pct": "2,5–2,7",
+    "ejemplos": "Nº CAJAS, TOTAL: 50s, ELEMENTOS: 70"
+   },
+   {
+    "tipo": "cartelas",
+    "n": 5,
+    "ejemplos": "BRAZO MECÁNICO (3:28), veredicto (11:09,67), BULBASORT (15:57,77) y la de su escuela, dos veces"
+   },
+   {
+    "tipo": "número de caja",
+    "alto_pct": "2,6 (5,5 con zoom)"
+   }
+  ],
+  "frases_sin_texto": "Los pasos («leemos, comparamos, insertamos»), las preguntas, los porqués, las opiniones, la historia de Hoare y toda la despedida. Se escribe solo el nombre, el símbolo, la cifra y el veredicto.",
+  "orden": "El nombre suele llegar después de la idea: Insertion Sort se rotula tras 67 s viéndolo. Va antes cuando ya hay una introducción (Bubble, Quick Sort) o entra con su palabra (los tres de Timsort).",
+  "fallos_suyos": [
+   "tablas y etiquetas del 1,3–2,9 %: ilegibles en el móvil",
+   "la misma fórmula a 3,2 % y a 4,8 % (14:27,83 y 15:07,97)",
+   "CASO PROMEDIO y CASO MEDIO para lo mismo",
+   "«(DESCENDENTE)» sobre una fila que ya sube (18:54,50)"
+  ]
+ },
+ "zooms": {
+  "en_el_esquema": {
+   "n": 28,
+   "dura_f": {
+    "mediana": 17,
+    "rango": "6–33",
+    "n_medidos": 27
+   },
+   "escala": "×1,5–2,05 (una vez ×3,07, 8:04,63)",
+   "nota": "n cuenta cada movimiento: acercarse, alejarse y un paneo corto",
+   "curva": "en S",
+   "disparador": "se acerca a lo que nombra o compara y se aleja en cuanto algo se mueve",
+   "la_segunda_vez": "más rápido: 33 → 15 f, 30 → 17, 21 → 14, 18 → 10",
+   "lista": [
+    {
+     "t": "4:43,43",
+     "que": "×1 → ×2,04 en 33 f (f8503–8536), en S; la mitad del recorrido en f8519",
+     "para_que": "mirar solo las dos cajas que compara",
+     "parte": 1
+    },
+    {
+     "t": "5:01,87",
+     "que": "×1 → ×1,95 en 15 f (f9056–9071), la segunda vez, el doble de rápido",
+     "para_que": "el espectador ya sabe adónde va",
+     "parte": 1
+    },
+    {
+     "t": "5:03,37",
+     "que": "paneo a la izquierda, ≈17 f",
+     "parte": 1
+    },
+    {
+     "t": "5:06,1",
+     "que": "se aleja en ≈14 f",
+     "parte": 1
+    },
+    {
+     "t": "6:50,10",
+     "que": "O(1): sobre la segunda caja ya cogida",
+     "escala": 1.55,
+     "f": "12303–12333",
+     "dura_f": 30,
+     "curva": "en S",
+     "parte": 2
+    },
+    {
+     "t": "6:59,87",
+     "que": "O(1) otra vez, con siete cajas, mientras el brazo baja",
+     "escala": 1.7,
+     "f": "12597–12614",
+     "dura_f": 17,
+     "curva": "en S",
+     "nota": "casi la mitad de tiempo que el primero",
+     "parte": 2
+    },
+    {
+     "t": "7:07,27",
+     "que": "O(n): la fila se acerca y se va a la izquierda a la vez que se abre la pantalla dividida",
+     "escala": 2.0,
+     "f": "12818–12844",
+     "dura_f": 26,
+     "curva": "en S",
+     "parte": 2
+    },
+    {
+     "t": "8:04,63",
+     "que": "O(n) gigante",
+     "escala": 3.07,
+     "f": "14539–14561",
+     "dura_f": 22,
+     "curva": "en S; la mitad del recorrido en f14549",
+     "parte": 2
+    },
+    {
+     "t": "8:12,07",
+     "que": "se aleja mientras nacen las diez cajas",
+     "dura_f": 16,
+     "f": "14762–14778",
+     "parte": 2
+    },
+    {
+     "t": "9:13,10",
+     "que": "a la píldora O(n²): «y esto se representa»",
+     "escala": 1.83,
+     "f": "16593–16616",
+     "dura_f": 23,
+     "curva": "en S",
+     "parte": 2
+    },
+    {
+     "t": "9:42,33",
+     "que": "al trozo ya ordenado 2-3-4-5",
+     "escala": 1.56,
+     "f": "17470–17489",
+     "dura_f": 19,
+     "curva": "en S",
+     "parte": 2
+    },
+    {
+     "t": "12:51,63",
+     "que": "al pivote, primera vez",
+     "escala": 1.9,
+     "f": "23149–23170",
+     "dura_f": 21,
+     "curva": "en S; el recuadro nace justo al llegar",
+     "parte": 3
+    },
+    {
+     "t": "12:56,67",
+     "que": "vuelta",
+     "f": "23300–23318",
+     "dura_f": 18,
+     "parte": 3
+    },
+    {
+     "t": "13:08,53",
+     "que": "al pivote en su sitio definitivo",
+     "escala": 2.05,
+     "f": "23656–23684",
+     "dura_f": 28,
+     "parte": 3
+    },
+    {
+     "t": "13:13,63",
+     "que": "abre",
+     "f": "23809–23839",
+     "dura_f": 30,
+     "parte": 3
+    },
+    {
+     "t": "13:58,93",
+     "que": "al pivote, segunda vez",
+     "f": "25168–25182",
+     "dura_f": 14,
+     "nota": "la segunda vez, un tercio más rápido",
+     "parte": 3
+    },
+    {
+     "t": "14:04,20",
+     "que": "abre",
+     "f": "25326–25342",
+     "dura_f": 16,
+     "parte": 3
+    },
+    {
+     "t": "14:12,20",
+     "que": "al pivote tras el láser",
+     "f": "25566–25583",
+     "dura_f": 17,
+     "parte": 3
+    },
+    {
+     "t": "14:14,27",
+     "que": "abre y aparecen los «+1»",
+     "f": "25628–25639",
+     "dura_f": 11,
+     "parte": 3
+    },
+    {
+     "t": "15:01,60",
+     "que": "se aleja para que quepan «8 DATOS» y «3 DATOS»",
+     "escala": 0.84,
+     "f": "27048–27054",
+     "dura_f": 6,
+     "parte": 3
+    },
+    {
+     "t": "18:51,67",
+     "que": "a la carrera 2",
+     "escala": 1.84,
+     "f": "33950–33963",
+     "dura_f": 14,
+     "curva": "en S",
+     "parte": 4
+    },
+    {
+     "t": "18:55,50",
+     "que": "se aleja",
+     "f": "34065–34080",
+     "dura_f": 16,
+     "parte": 4
+    },
+    {
+     "t": "19:16,20",
+     "que": "a los primeros de cada fila",
+     "escala": 1.67,
+     "f": "34686–34703",
+     "dura_f": 18,
+     "parte": 4
+    },
+    {
+     "t": "19:24,07",
+     "que": "se aleja sin pausa tras bajar el 2",
+     "f": "34922–34940",
+     "dura_f": 19,
+     "parte": 4
+    },
+    {
+     "t": "19:29,27",
+     "que": "al nuevo primero",
+     "escala": 1.82,
+     "f": "35078–35087",
+     "dura_f": 10,
+     "nota": "la segunda vez, casi el doble de rápido",
+     "parte": 4
+    },
+    {
+     "t": "19:33,03",
+     "que": "se aleja",
+     "f": "35191–35207",
+     "dura_f": 17,
+     "parte": 4
+    },
+    {
+     "t": "19:42,50",
+     "que": "a la fila ya unida",
+     "escala": 1.49,
+     "f": "35475–35491",
+     "dura_f": 17,
+     "parte": 4
+    },
+    {
+     "t": "19:45,13",
+     "que": "se aleja y a la vez se encienden 21 y 53",
+     "f": "35554–35571",
+     "dura_f": 18,
+     "parte": 4
+    }
+   ]
+  },
+  "paneos": [
+   {
+    "t": "6:38,87",
+    "que": "de la caja 10 a la 50",
+    "f": "11966–11989",
+    "dura_f": 24,
+    "nota": "muy desenfocado en horizontal: se nota la distancia sin poder leer",
+    "parte": 2
+   },
+   {
+    "t": "8:18,70",
+    "que": "a la 50",
+    "dura_f": 27,
+    "parte": 2
+   },
+   {
+    "t": "8:21,10",
+    "que": "de la 50 a la 100",
+    "dura_f": 36,
+    "parte": 2
+   },
+   {
+    "t": "8:59,23",
+    "que": "a la 50, inversa",
+    "dura_f": 37,
+    "parte": 2
+   },
+   {
+    "t": "13:10,47",
+    "que": "a la izquierda, ya cerca",
+    "f": "23714–23737",
+    "dura_f": 23,
+    "parte": 3
+   },
+   {
+    "t": "13:11,87",
+    "que": "a la derecha",
+    "f": "23756–23787",
+    "dura_f": 31,
+    "parte": 3
+   },
+   {
+    "t": "13:59,70",
+    "que": "recorre la fila despacio con el zoom puesto",
+    "f": "25191–25318",
+    "dura_f": 127,
+    "nota": "4,2 s: «lista semi ordenada, datos aleatorios»",
+    "parte": 3
+   },
+   {
+    "t": "18:25,10",
+    "que": "de la caja 1 a la 70, desenfocado",
+    "f": "33153–33201",
+    "dura_f": 48,
+    "parte": 4
+   }
+  ],
+  "en_capturas": [
+   {
+    "t": "1:30,40 y 2:08,10",
+    "que": "Amazon empieza a ×3,7 sobre «Ordenar por», aguanta ≈1,6 s y se aleja en ≈40 f, suave por los dos lados (f2764–2803)",
+    "para_que": "primero el botón, luego dónde está",
+    "parte": 1
+   },
+   {
+    "t": "2:33,70",
+    "que": "el pedido entra girado ≈7° y ×≈1,35 y se asienta en ≈17 f",
+    "parte": 1
+   },
+   {
+    "t": "2:50,80 y 2:54,27",
+    "que": "salto seco a ×1,65 y ×1,87 en la misma captura",
+    "parte": 1
+   },
+   {
+    "t": "2:54,9",
+    "que": "paneo de ≈14 f del cupón al total",
+    "parte": 1
+   },
+   {
+    "t": "0:26,63",
+    "que": "despiece, +1,47 %/s",
+    "parte": 1
+   },
+   {
+    "t": "21:16,20",
+    "que": "al código",
+    "escala": 2.6,
+    "f": "38286–38314",
+    "dura_f": 29,
+    "curva": "en S",
+    "nota": "la línea pasa del 1,5 al 3,7 % del alto",
+    "parte": 4
+   },
+   {
+    "t": "21:18,93",
+    "que": "se aleja",
+    "f": "38368–38405",
+    "dura_f": 38,
+    "parte": 4
+   }
+  ],
+  "sobre_quien_presenta": "Dentro del plano, 0–0,3 %/s. Solo cambia al cortar.",
+  "quietos": "Tablas, títulos y píldoras no llevan ni zoom ni deriva.",
+  "temblor": "ninguno, salvo la rotura de los glitches"
+ },
+ "transiciones": {
+  "n_cambios": 276,
+  "corte_seco": 249,
+  "con_algo": 27,
+  "como_se_sumo": "71 + 72 + 66 + 66 cambios, más la costura entre las partes 1 y 2",
+  "tipos": [
+   {
+    "tipo": "glitch de título",
+    "n": 12,
+    "linea": "rotura de 3–5 f, corte, limpio a +6/+9 f",
+    "sonido": "golpe confirmado en los doce, 7–27 dB sobre su entorno",
+    "uso": "solo para un término nuevo"
+   },
+   {
+    "tipo": "corte a lienzo vacío y fundido",
+    "n": 8,
+    "linea": "1 f vacío y ≈8–11 de fundido; una vez, 12 vacíos",
+    "uso": "tablas y gráficas"
+   },
+   {
+    "tipo": "cabecera",
+    "n": 2,
+    "linea": "fundido a negro de 8 f y glitch de salida de 13 f"
+   },
+   {
+    "tipo": "destello de la cartela del brazo",
+    "n": 1,
+    "t": "3:28,10",
+    "linea": "cámara encima y blanco en 3 f"
+   },
+   {
+    "tipo": "píldora que se vuelve ventana",
+    "n": 2,
+    "t": [
+     "17:17,00",
+     "21:53,23"
+    ],
+    "linea": "14 f"
+   },
+   {
+    "tipo": "cascada tras el título",
+    "n": 1,
+    "t": "19:07,03"
+   },
+   {
+    "tipo": "acercamiento borroso a la pantalla final",
+    "n": 1,
+    "t": "21:55,87",
+    "linea": "3 f"
+   }
+  ],
+  "dentro_del_esquema": [
+   {
+    "tipo": "barrido que cambia la escena",
+    "t": "8:16,70",
+    "f": "14901–14921",
+    "que": "una línea lima cruza el cuadro y a su paso las 10 cajas se vuelven la fila de 50",
+    "parte": 2
+   },
+   {
+    "tipo": "glitch entre dos textos, sin corte",
+    "t": "16:44,60",
+    "f": "30138–30151",
+    "que": "«SLOW SORT» se rompe 7 f y se recompone como «MULTIPLY AND SURRENDER» en 6–7 f",
+    "sonido": "golpe flojo (+5 dB): probable",
+    "parte": 3
+   },
+   {
+    "tipo": "fundido cruzado de texto en el mismo sitio",
+    "n": 2,
+    "t": [
+     "14:47,80",
+     "16:47,00"
+    ],
+    "f": "26634–26644 y 30210–30215",
+    "dura_f": "11 y 6",
+    "sonido": "ninguno medible",
+    "parte": 3
+   },
+   {
+    "tipo": "la pieza nueva crece mientras el esquema se apaga",
+    "t": "15:19,27",
+    "f": "27578–27585",
+    "que": "7 f de solape: el lienzo no llega a vaciarse. El esquema se interrumpe a medio tercer piso",
+    "parte": 3
+   },
+   {
+    "tipo": "la fila sale disparada y entra otro estado",
+    "t": "14:16,37",
+    "f": "25691–25710",
+    "que": "5 f de salida, 6 de vacío y ≈9 de fundido",
+    "parte": 3
+   },
+   {
+    "que": "la gráfica cae por abajo y la fila se recentra",
+    "t": "18:48,07",
+    "f": "33842–33855",
+    "dura_f": 14,
+    "parte": 4
+   },
+   {
+    "que": "la fila unida sube al centro y los huecos se apagan",
+    "t": "19:49,37",
+    "f": "35681–35709",
+    "dura_f": 28,
+    "parte": 4
+   },
+   {
+    "que": "la fila nueva hereda el recuadro lima y pasa a ser la de partida",
+    "t": "19:45,13",
+    "f": "35554–35571",
+    "dura_f": 18,
+    "parte": 4
+   }
+  ],
+  "donde_corte_seco": "Entre quien presenta y el gráfico, en los dos sentidos; en todo el archivo y las capturas; para salir de los títulos.",
+  "regla": "Lo vistoso significa siempre lo mismo: palabra nueva."
+ },
+ "musica": {
+  "aviso": "Pistas medidas, no oídas. Género aproximado: phonk o lo-fi suave, 117–129 pulsaciones.",
+  "tramos": [
+   {
+    "t": "0:00–3:12",
+    "que": "música continua, ≈123 pulsaciones, lo-fi o phonk, aire misterioso",
+    "voz_menos_musica_db": 11.6,
+    "nota": "sube hasta ≈3 dB por debajo de la voz en 0:06–0:14, y luego baja",
+    "parte": 1
+   },
+   {
+    "t": "3:06–3:12",
+    "que": "cabecera, sin voz",
+    "nivel_db": -22,
+    "parte": 1
+   },
+   {
+    "t": "3:12–5:08",
+    "que": "PRÁCTICAMENTE SIN MÚSICA: la pista de ritmo cae a ≈−70 dB y todo lo que no es voz a ≈−42 dB",
+    "excepcion": "3:28, la cartela del brazo",
+    "parte": 1
+   },
+   {
+    "t": "5:08–5:38 (sigue)",
+    "que": "vuelve muy baja (≈−37,5 dB)",
+    "voz_menos_musica_db": 18.5,
+    "parte": 1
+   },
+   {
+    "t": "3:12–5:08",
+    "que": "casi sin música (ritmo ≈−70 dB, con golpes sueltos)",
+    "parte": 2
+   },
+   {
+    "t": "5:08–6:05",
+    "que": "vuelve, ≈−37 dB",
+    "voz_menos_musica_db": 18.5,
+    "parte": 2
+   },
+   {
+    "t": "6:05–6:20",
+    "que": "CALLA (≈−52 dB): complejidad temporal, Landau y Big O",
+    "parte": 2
+   },
+   {
+    "t": "6:20–7:29",
+    "que": "vuelve con el título BIG O; ≈117 pulsaciones",
+    "voz_menos_musica_db": 21.1,
+    "parte": 2
+   },
+   {
+    "t": "7:29–7:45",
+    "que": "CALLA: plantea el mejor caso",
+    "parte": 2
+   },
+   {
+    "t": "7:45–8:19",
+    "que": "vuelve cuando el brazo empieza a comprobar",
+    "voz_menos_musica_db": 22.5,
+    "parte": 2
+   },
+   {
+    "t": "8:19–8:36",
+    "que": "CALLA: plantea el peor caso",
+    "parte": 2
+   },
+   {
+    "t": "8:36–9:05",
+    "que": "baja, ≈−45 dB, con un hueco en 8:57",
+    "voz_menos_musica_db": 25.0,
+    "parte": 2
+   },
+   {
+    "t": "9:05–9:21",
+    "que": "CALLA: la gráfica cuadrática",
+    "parte": 2
+   },
+   {
+    "t": "9:21–9:29",
+    "que": "baja",
+    "parte": 2
+   },
+   {
+    "t": "9:29–10:07",
+    "que": "casi nada: resumen, caso intermedio y tabla",
+    "parte": 2
+   },
+   {
+    "t": "10:08–10:50",
+    "que": "vuelve con el título BUBBLE SORT; hueco en 10:19–10:21",
+    "voz_menos_musica_db": 21.5,
+    "parte": 2
+   },
+   {
+    "t": "10:50–10:53",
+    "que": "CALLA al terminar el esquema",
+    "parte": 2
+   },
+   {
+    "t": "10:53–11:50 (sigue hasta 12:17)",
+    "que": "continua, ≈−37,5 dB: comparación, veredicto y reto",
+    "voz_menos_musica_db": 19.6,
+    "parte": 2
+   },
+   {
+    "t": "11:50–12:02,6",
+    "que": "sigue la de la parte 2 (≈117 pulsaciones, tipo phonk)",
+    "voz_menos_musica_db": 19.6,
+    "parte": 3
+   },
+   {
+    "t": "12:02,6–12:05,3",
+    "que": "CALLA: entra el sonido del clip de «One Eternity Later» y acaba en ≈0,5 s de silencio total",
+    "parte": 3
+   },
+   {
+    "t": "12:05,3–12:10,2",
+    "que": "vuelve",
+    "parte": 3
+   },
+   {
+    "t": "12:10,2–12:11,4",
+    "que": "CALLA 1,2 s justo en «¿quién es Tony?»",
+    "parte": 3
+   },
+   {
+    "t": "12:11,4–12:17,2",
+    "que": "última frase de esa pista",
+    "parte": 3
+   },
+   {
+    "t": "12:17,2–12:19,8",
+    "que": "HUECO de 2,5 s (Lenin): cambio de pista",
+    "parte": 3
+   },
+   {
+    "t": "12:19,8–13:47,2",
+    "que": "pista nueva, ≈129 pulsaciones, ≈−40 dB",
+    "voz_menos_musica_db": 21.2,
+    "parte": 3
+   },
+   {
+    "t": "13:47,2–13:49,5",
+    "que": "CALLA: «lo que tenemos que hacer es unir todas estas filas», mientras se apaga lo que sobra; vuelve ≈1 s antes de que se junten",
+    "parte": 3
+   },
+   {
+    "t": "13:49,5–15:52,2",
+    "que": "continua: caso promedio, divide y vencerás, casos y tabla",
+    "parte": 3
+   },
+   {
+    "t": "15:52,2–15:53,4",
+    "que": "CALLA 1,2 s: «dicho esto», cambio de tema",
+    "parte": 3
+   },
+   {
+    "t": "15:53,4–17:13,5",
+    "que": "la misma, ≈−38 dB, 2 dB más alta que en la lección",
+    "parte": 3
+   },
+   {
+    "t": "17:13,5 en adelante",
+    "que": "se apaga con el logo de Python: puente al anuncio",
+    "parte": 3
+   },
+   {
+    "t": "17:15,6–17:31",
+    "que": "SIN MÚSICA durante el anuncio: el ritmo cae a ≈−72 dB",
+    "voz_menos_musica_db": 29.0,
+    "parte": 4
+   },
+   {
+    "t": "17:31–19:30",
+    "que": "vuelve ≈1 s antes de que quien presenta reaparezca; ≈129 pulsaciones, ≈−41 dB; se adelgaza en 19:01–19:07 (paso a Merge Sort)",
+    "voz_menos_musica_db": 21.4,
+    "parte": 4
+   },
+   {
+    "t": "19:30,2–19:53,7",
+    "que": "CALLA 23,5 s: los pasos 2.º a 8.º de la unión y el resultado",
+    "voz_menos_musica_db": 27.4,
+    "parte": 4
+   },
+   {
+    "t": "19:53,7–20:16,7",
+    "que": "va y viene, con huecos de 5,3 · 1,9 · 7,0 s",
+    "parte": 4
+   },
+   {
+    "t": "20:16,7–21:25,6",
+    "que": "sube a ≈−37/−38 dB: reflexión con archivo; ≈117 pulsaciones",
+    "voz_menos_musica_db": 17.3,
+    "parte": 4
+   },
+   {
+    "t": "21:25,6–21:43",
+    "que": "baja y calla dos veces (4,3 y 7,2 s)",
+    "parte": 4
+   },
+   {
+    "t": "21:43–21:55,8",
+    "que": "despedida, ≈−38 dB",
+    "voz_menos_musica_db": 18.7,
+    "parte": 4
+   },
+   {
+    "t": "21:55,9–22:15,9",
+    "que": "pantalla final, sin voz: sube 24 dB, a ≈−14 dB",
+    "parte": 4
+   }
+  ],
+  "voz_menos_musica_db": "11,6 en el gancho; 17–22 en la lección; 25–29 en los tramos casi mudos",
+  "segundos_sin_base_ritmica": "≈300 de 1.336 (208 + 24 + 68)",
+  "cuando_calla": [
+   "para explicar lo nuevo (3:12–5:08)",
+   "en la pregunta difícil (6:05 · 7:29 · 8:19 · 9:05)",
+   "en el paso decisivo o en un giro, 1–2,5 s (12:10,2 · 13:47,2 · 15:52,2)",
+   "en el anuncio propio (17:15,6–17:31)",
+   "en la parte repetida de la unión (19:30,2–19:53,7)"
+  ],
+  "no_siempre": "En Quick Sort suena casi cinco minutos seguidos. Es un recurso, no una norma.",
+  "cuando_sube": "4 dB cuando la imagen es archivo (20:16,7) y 24 dB en la pantalla final",
+  "efectos": {
+   "confirmados": [
+    {
+     "t": "3:09,4–3:09,5",
+     "que": "golpe en la cabecera",
+     "prueba": "0,7 s de energía en el espectro a la vez que se agrieta el logo (f5682–5685)",
+     "parte": 1
+    },
+    {
+     "t": "3:28,0",
+     "que": "golpe de la cartela",
+     "prueba": "lo que no es voz salta de ≈−34 a −18 dB en el segundo del destello (f6243–6248)",
+     "parte": 1
+    },
+    {
+     "t": "5:57,73",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 15.8,
+     "parte": 2
+    },
+    {
+     "t": "6:13,47",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 27.2,
+     "parte": 2
+    },
+    {
+     "t": "6:20,47",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 20.7,
+     "parte": 2
+    },
+    {
+     "t": "10:07,63",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 20.0,
+     "parte": 2
+    },
+    {
+     "t": "12:43,57",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 19.3,
+     "parte": 3
+    },
+    {
+     "t": "14:46,40",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 9.4,
+     "parte": 3
+    },
+    {
+     "t": "16:06,03",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 16.7,
+     "parte": 3
+    },
+    {
+     "t": "16:42,13",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 16.8,
+     "parte": 3
+    },
+    {
+     "t": "17:08,33",
+     "que": "golpe del glitch",
+     "db_sobre_el_entorno": 21.7,
+     "parte": 3
+    },
+    {
+     "t": "17:35,43",
+     "que": "golpe del glitch TIMSORT",
+     "db_sobre_el_entorno": 7.3,
+     "parte": 4
+    },
+    {
+     "t": "18:30,07",
+     "que": "golpe del glitch CARRERAS",
+     "db_sobre_el_entorno": 11.8,
+     "parte": 4
+    },
+    {
+     "t": "19:05,40",
+     "que": "golpe del glitch MERGE SORT",
+     "db_sobre_el_entorno": 12.3,
+     "parte": 4
+    }
+   ],
+   "n": 14,
+   "por_minuto": 0.63,
+   "probables": [
+    {
+     "t": "16:44,80",
+     "que": "golpe del glitch de texto a texto",
+     "db_sobre_el_entorno": 5.1,
+     "parte": 3
+    }
+   ],
+   "el_esquema_no_suena": "94 gestos comprobados (28 + 32 + 34): ninguno sobresale de forma fiable"
+  }
+ },
+ "composicion": {
+  "criterio": "caja = ancho × alto de todo el dibujo, en % del cuadro; casillas = 16×9 con detalle",
+  "casillas_mediana_pct": {
+   "esquema": 50.0,
+   "tabla_o_grafica": 19.4,
+   "titulo": 18.1
+  },
+  "escenas": [
+   {
+    "t": "3:16,67",
+    "escena": "fila de cinco cajas",
+    "caja_pct": "100×30",
+    "casillas_pct": 30.6,
+    "nota": "fila a ≈45 % del alto; vacío abajo",
+    "parte": 1
+   },
+   {
+    "t": "3:28,20",
+    "escena": "cartela del brazo",
+    "caja_pct": "94×92",
+    "casillas_pct": 38.2,
+    "nota": "diagonal: brazo a la izquierda, letras giradas ≈−9° a la derecha",
+    "parte": 1
+   },
+   {
+    "t": "3:31,53",
+    "escena": "intercambiar e insertar",
+    "caja_pct": "100×66",
+    "casillas_pct": 35.4,
+    "nota": "el brazo entra por arriba",
+    "parte": 1
+   },
+   {
+    "t": "3:45,53",
+    "escena": "leer y comparar",
+    "caja_pct": "100×92",
+    "casillas_pct": 54.2,
+    "nota": "tres pisos: brazo, cajas, panel",
+    "parte": 1
+   },
+   {
+    "t": "4:09,27",
+    "escena": "procesador y memoria",
+    "caja_pct": "100×69",
+    "casillas_pct": 43.1,
+    "parte": 1
+   },
+   {
+    "t": "4:30,73",
+    "escena": "algoritmo",
+    "caja_pct": "100×62 en reposo, 100×92–99 con el brazo",
+    "casillas_pct": 53.5,
+    "parte": 1
+   },
+   {
+    "t": "6:36,17",
+    "escena": "1→50 cajas",
+    "caja_pct": "100×32",
+    "casillas_pct": 44.4,
+    "nota": "la fila se sale del cuadro por la derecha a propósito: hay más de lo que cabe",
+    "parte": 2
+   },
+   {
+    "t": "6:47,10",
+    "escena": "O(1)",
+    "caja_pct": "100×67",
+    "casillas_pct": 36.8,
+    "nota": "la píldora, centrada, tapa la caja 3",
+    "parte": 2
+   },
+   {
+    "t": "7:06,97",
+    "escena": "pantalla dividida",
+    "caja_pct": "100×100",
+    "casillas_pct": 51.4,
+    "nota": "línea blanca de 1–2 px en el centro; la mitad derecha al ≈25 % de brillo, con la píldora y el contador encima",
+    "parte": 2
+   },
+   {
+    "t": "8:12,07",
+    "escena": "regla de tiempo",
+    "casillas_pct": 45.8,
+    "nota": "tres pisos: cajas, regla, total",
+    "parte": 2
+   },
+   {
+    "t": "9:07,17",
+    "escena": "gráfica",
+    "caja_pct": "40×73",
+    "casillas_pct": 16.7,
+    "nota": "título y píldora encima, ejes debajo; a los lados, 30 % vacío",
+    "parte": 2
+   },
+   {
+    "t": "9:54,57",
+    "escena": "tabla de 3 filas",
+    "caja_pct": "31×30",
+    "casillas_pct": 12.5,
+    "parte": 2
+   },
+   {
+    "t": "10:12,07",
+    "escena": "Bubble",
+    "caja_pct": "100×92",
+    "casillas_pct": 54.2,
+    "nota": "brazo, cajas y panel",
+    "parte": 2
+   },
+   {
+    "t": "10:55,97",
+    "escena": "tabla doble",
+    "caja_pct": "43×42 (una columna), 65×39 (dos)",
+    "casillas_pct": 22.2,
+    "parte": 2
+   },
+   {
+    "t": "11:09,67",
+    "escena": "veredicto",
+    "caja_pct": "42×31",
+    "casillas_pct": 16.7,
+    "parte": 2
+   },
+   {
+    "t": "títulos",
+    "escena": "título",
+    "caja_pct": "78×17 · 85×19 · 35×12",
+    "casillas_pct": "8,3–27,8",
+    "parte": 2
+   },
+   {
+    "t": "12:49,90",
+    "escena": "pivote y reparto",
+    "caja_pct": "89×48",
+    "casillas_pct": 34.0,
+    "nota": "fila a media altura; con el zoom sube al 60 %",
+    "parte": 3
+   },
+   {
+    "t": "13:19,27",
+    "escena": "subfilas, de uno a tres pisos",
+    "caja_pct": "89×53 (89×75 con los tres)",
+    "casillas_pct": 48.6,
+    "nota": "cada piso, bajo el anterior; el hueco del pivote se deja vacío para que se vea la división",
+    "parte": 3
+   },
+   {
+    "t": "13:47,73",
+    "escena": "unir",
+    "caja_pct": "89×75",
+    "casillas_pct": 74.3,
+    "nota": "la escena más llena de las suyas y la más fácil de leer: solo brillan 8 cajas de 20",
+    "parte": 3
+   },
+   {
+    "t": "13:58,20",
+    "escena": "caso promedio",
+    "caja_pct": "89×39",
+    "casillas_pct": 41.0,
+    "parte": 3
+   },
+   {
+    "t": "14:55,10",
+    "escena": "1 problema → 0,5",
+    "caja_pct": "89×34",
+    "casillas_pct": 36.1,
+    "parte": 3
+   },
+   {
+    "t": "16:19,07",
+    "escena": "brazo y panel",
+    "caja_pct": "100×93",
+    "casillas_pct": 52.8,
+    "nota": "cinco cajas más separadas que las ocho de antes: misma anchura",
+    "parte": 3
+   },
+   {
+    "t": "14:27,83",
+    "escena": "píldora sola",
+    "caja_pct": "45×7",
+    "casillas_pct": 5.6,
+    "nota": "el lienzo más vacío del tramo",
+    "parte": 3
+   },
+   {
+    "t": "15:25,60",
+    "escena": "tabla de tres columnas",
+    "caja_pct": "64×31",
+    "casillas_pct": 23.6,
+    "parte": 3
+   },
+   {
+    "t": "16:34,60",
+    "escena": "título pequeño y código",
+    "caja_pct": "45×37",
+    "casillas_pct": 18.1,
+    "parte": 3
+   },
+   {
+    "t": "15:57,77",
+    "escena": "BULBASORT",
+    "caja_pct": "72×60",
+    "casillas_pct": 56.2,
+    "nota": "título, texto y tres imágenes con flechas: la única de los títulos que llena",
+    "parte": 3
+   },
+   {
+    "t": "17:47,50",
+    "escena": "tabla 4 × 3",
+    "caja_pct": "80×31",
+    "casillas_pct": 29.2,
+    "nota": "centrada, con la mitad de abajo vacía",
+    "parte": 4
+   },
+   {
+    "t": "18:09,07",
+    "escena": "menos de 64",
+    "caja_pct": "89×20 las cajas; 89×57 con contador y píldora; 89×60 con el brazo",
+    "casillas_pct": 33.3,
+    "parte": 4
+   },
+   {
+    "t": "18:25,10",
+    "escena": "más de 64",
+    "caja_pct": "100×53",
+    "casillas_pct": 48.6,
+    "nota": "la fila se sale por la izquierda; la llave mide solo lo que pasa de 64",
+    "parte": 4
+   },
+   {
+    "t": "18:32,27",
+    "escena": "carreras",
+    "caja_pct": "87×58",
+    "casillas_pct": 41.7,
+    "nota": "dos pisos alineados: cada caja, sobre su columna de la gráfica",
+    "parte": 4
+   },
+   {
+    "t": "19:14,60",
+    "escena": "unión",
+    "caja_pct": "84×34 (≈×1,8 con zoom)",
+    "casillas_pct": 46.5,
+    "nota": "arriba lo que hay, abajo los huecos de lo que habrá",
+    "parte": 4
+   },
+   {
+    "t": "17:35,43",
+    "escena": "títulos",
+    "caja_pct": "40×8 · 50×17 · 60×8",
+    "casillas_pct": "TIMSORT 5,6 · CARRERAS 15,3 · MERGE SORT 6,9",
+    "parte": 4
+   },
+   {
+    "t": "20:17,43",
+    "escena": "Explorador de archivos",
+    "caja_pct": "67×75",
+    "casillas_pct": 99.3,
+    "nota": "ventana oscura sobre fondo desenfocado",
+    "parte": 4
+   }
+  ],
+  "tamanos_pct_alto": {
+   "caja": "12,6 (21–25 con zoom)",
+   "titulo": "8,2 (5,2–12,1)",
+   "formula": "2,9–6,5",
+   "tabla": "1,7–2,9",
+   "etiquetas": "1,3–2,0",
+   "codigo": "3,1; en captura, 1,5 → 3,7 con zoom"
+  },
+  "lo_minimo_que_usan_pct_alto": 1.3,
+  "niveles_de_lectura": "Tres como mucho: lo que se mueve, el recuadro o símbolo, y su etiqueta.",
+  "fondo": "liso, #111215: sin rejilla, brillo ni grano",
+  "colores": {
+   "fondo": "#111215",
+   "acento": "#CFFF19, solo en lo que se mira",
+   "lineas": "blanco en cajas, gris medio en el brazo, gris muy oscuro en la mesa",
+   "rojo": "solo el láser",
+   "gris": "lo apagado, los huecos y lo descendente",
+   "de_otra_marca": "#F03F3F en su escuela"
+  },
+  "que_lo_hace_caro": [
+   "Tres pesos de línea que ordenan la vista",
+   "Un solo objeto en acento a la vez",
+   "Una sola forma de caja para píldora, celda y veredicto",
+   "Lo que no toca se apaga, no se quita",
+   "Los medidores nacen de las piezas: la regla de «1s» sale de cada caja y la gráfica repite la forma de los números",
+   "Los huecos y los botones apagados ya están puestos: nada aparece por sorpresa",
+   "Movimiento con peso: frena al llegar y acelera al irse"
+  ],
+  "lo_flojo": [
+   "Tablas, ejes y etiquetas ilegibles en el móvil",
+   "BIG O (8 %), TIMSORT (5,6 %) y las píldoras sueltas (5,6 %) en medio de la nada",
+   "Las píldoras tapan lo que se está explicando (6:54,30)",
+   "La carrera 2 sigue diciendo «(DESCENDENTE)» cuando ya va de menor a mayor (f34035–f34260, 7,5 s)",
+   "Las cajas cambian de números entre escenas: 4 8 13 | 3 6 9 → 2 8 13 | 3 6 9 → 3 8 13 | 2 6 9",
+   "Dice «cuál de los dos es el más grande» (19:19) y coge el más pequeño"
+  ]
+ },
+ "encadenado": {
+  "que_se_dibuja_primero": "El suelo (la mesa) en el fotograma del corte; las cajas, en cascada de 2 f; luego lo que va a hacer falta, apagado o vacío; después la acción, y al final el nombre o el símbolo. Cuando la escena ya se conoce, entra montada.",
+  "ejemplos_completos": [
+   {
+    "t": "6:47,10–7:21,77 (34,7 s, un solo plano)",
+    "pasos": [
+     {
+      "f": "12213",
+      "que": "cinco cajas ya puestas"
+     },
+     {
+      "f": "12222–12242",
+      "que": "entra el brazo"
+     },
+     {
+      "f": "12286–12302",
+      "que": "coge la segunda caja: «coger la segunda caja»"
+     },
+     {
+      "f": "12303–12333",
+      "que": "zoom ×1,55"
+     },
+     {
+      "f": "12381–12401",
+      "que": "se aleja"
+     },
+     {
+      "f": "12429–12436",
+      "que": "nace «O(1)»"
+     },
+     {
+      "f": "12511–12518",
+      "que": "la píldora sale por arriba y se repone la fila"
+     },
+     {
+      "f": "12543–12557",
+      "que": "cinco cajas pasan a siete: «si tengo 3, si tengo 5, si tengo 50»"
+     },
+     {
+      "f": "12597–12614",
+      "que": "zoom ×1,70 mientras el brazo baja a por la segunda otra vez"
+     },
+     {
+      "f": "12640–12646",
+      "que": "segunda «O(1)»: con más cajas, lo mismo"
+     },
+     {
+      "f": "12711–12734",
+      "que": "se aleja y se apaga la píldora"
+     },
+     {
+      "f": "12778–12785",
+      "que": "nace «O(n)»"
+     },
+     {
+      "f": "12809–12844",
+      "que": "se desordena la fila, sube la línea central, la píldora se va a la derecha y la fila se acerca"
+     },
+     {
+      "f": "12848–12862",
+      "que": "aparece el contador a cero"
+     },
+     {
+      "f": "12876–13253",
+      "que": "cuatro vueltas de ≈88–91 f: el brazo baja, lee, cuenta uno, sube, la fila corre un puesto y suma 1 s"
+     }
+    ],
+    "parte": 2
+   },
+   {
+    "t": "12:49,90–13:16,47 (26,6 s) y 13:19,27–13:42,47 (23,2 s): Quick Sort entero en dos planos",
+    "pasos": [
+     {
+      "f": "23097–23118",
+      "que": "mesa y ocho cajas en cascada"
+     },
+     {
+      "f": "23149–23170",
+      "que": "zoom ×1,9 a la primera; al llegar, recuadro de guiones"
+     },
+     {
+      "f": "23248–23262",
+      "que": "el recuadro crece hacia arriba y aparece «PIVOTE»"
+     },
+     {
+      "f": "23300–23318",
+      "que": "abre"
+     },
+     {
+      "f": "23367–23397",
+      "que": "todas las cajas viajan a la vez a su lado (30 f)"
+     },
+     {
+      "f": "23397–23524",
+      "que": "4,2 s quieto mientras explica qué ha pasado"
+     },
+     {
+      "f": "23524",
+      "que": "línea vertical de guiones e «IZQUIERDA / DERECHA», en fundido"
+     },
+     {
+      "f": "23656–23839",
+      "que": "visita guiada: centro, izquierda, derecha y abre, cada gesto en su palabra"
+     },
+     {
+      "f": "23894–23978",
+      "que": "vuelve quien presenta y lo repite con las manos"
+     },
+     {
+      "f": "24061–24110",
+      "que": "sube la fila, sale un segundo estante de debajo y baja una COPIA de las tres de la izquierda"
+     },
+     {
+      "f": "24188–24215",
+      "que": "se reordenan"
+     },
+     {
+      "f": "24359–24448",
+      "que": "lo mismo con las de la derecha"
+     },
+     {
+      "f": "24467–24599",
+      "que": "tercer piso: bajan todas las copias a la vez"
+     },
+     {
+      "f": "24628–24642",
+      "que": "último cambio, en 14 f"
+     }
+    ],
+    "parte": 3
+   },
+   {
+    "t": "18:32,27–19:02,00 y 19:14,60–19:52,03: carreras y unión",
+    "pasos": [
+     {
+      "f": "33369–33390",
+      "que": "fundido de ocho cajas y, debajo, una rejilla vacía con su rótulo"
+     },
+     {
+      "f": "≈33391–33466",
+      "que": "la línea se traza: sube en lima, baja en gris, sube en lima"
+     },
+     {
+      "f": "33485–33502",
+      "que": "recuadros de guiones, uno por tramo, con el color de su línea"
+     },
+     {
+      "f": "33560–33583",
+      "que": "las etiquetas suben una línea y añaden «(ASCENDENTE)» o «(DESCENDENTE)»"
+     },
+     {
+      "f": "33660–33670",
+      "que": "flecha, línea y «CORTE» en los dos cambios"
+     },
+     {
+      "f": "33842–33855",
+      "que": "la gráfica, que ya no hace falta, cae; la fila se recentra"
+     },
+     {
+      "f": "33926–33942",
+      "que": "se borran los rótulos 1 y 3: queda el que importa"
+     },
+     {
+      "f": "33950–33963",
+      "que": "zoom ×1,84 a la carrera 2"
+     },
+     {
+      "f": "34014–34035",
+      "que": "9 y 3 se cruzan por delante del 6"
+     },
+     {
+      "f": "34065–34080",
+      "que": "se aleja; 5,9 s quieto mientras concluye"
+     },
+     {
+      "f": "34638",
+      "que": "tras el título y quien presenta, la unión entra ya montada, con los huecos puestos"
+     },
+     {
+      "f": "34686–34812",
+      "que": "zoom y se apaga la flecha del elegido"
+     },
+     {
+      "f": "34900–34940",
+      "que": "baja el 2 y, sin parar, la cámara se aleja"
+     },
+     {
+      "f": "35026–35236",
+      "que": "la flecha salta al 6, zoom, vuelta y baja el 3"
+     },
+     {
+      "f": "35304–35468",
+      "que": "6, 8, 9 y 13, cada vez más seguidos"
+     },
+     {
+      "f": "35475–35571",
+      "que": "zoom a la fila nueva; al alejarse, esa fila recibe el recuadro y se encienden 21 y 53"
+     },
+     {
+      "f": "35593–35669",
+      "que": "bajan 21 y 53"
+     },
+     {
+      "f": "35681–35709",
+      "que": "la fila final sube al centro y se queda sola"
+     }
+    ],
+    "parte": 4
+   }
+  ],
+  "que_permanece": "La mesa y las cajas dentro de cada escena; cada paso en su piso (Quick Sort); los huecos (unión); y entre escenas, la plantilla de tabla, gráfica y recuadro.",
+  "como_pasa_de_una_a_otra": [
+   {
+    "que": "El símbolo viaja a la escena siguiente: la «O(n)» se aparta a la derecha y se queda (f12809)",
+    "parte": 2
+   },
+   {
+    "que": "Un barrido convierte 10 cajas en 50 (f14901–14921)",
+    "parte": 2
+   },
+   {
+    "que": "La cámara se aleja mientras nace lo nuevo (f14762–14778)",
+    "parte": 2
+   },
+   {
+    "que": "Por corte, si en medio habla quien presenta",
+    "parte": 2
+   },
+   {
+    "que": "Copia que baja y original que se queda (13:22,73 · 13:31,97 · 13:38,80 · 15:00,57)",
+    "parte": 3
+   },
+   {
+    "que": "Se apaga lo que no es definitivo y lo demás se junta (13:48,60–13:51,13)",
+    "parte": 3
+   },
+   {
+    "que": "La píldora nace encima del esquema que se apaga (15:19,27)",
+    "parte": 3
+   },
+   {
+    "que": "Una fila sale disparada y entra un estado que ya conocemos (14:16,37)",
+    "parte": 3
+   },
+   {
+    "que": "El título sube y deja sitio a lo siguiente (15:59,27: 18 f · 16:36,13: 15 f)",
+    "parte": 3
+   },
+   {
+    "que": "La luz pasa de celda en celda (17:50,03–18:03,53)",
+    "parte": 4
+   },
+   {
+    "que": "El resultado de un paso es la entrada del siguiente: la fila unida hereda el recuadro (19:45,13)",
+    "parte": 4
+   },
+   {
+    "que": "El gesto y la cámara van seguidos, sin parada entre ellos (19:23,33–19:24,67)",
+    "parte": 4
+   },
+   {
+    "que": "Lo que sobra cae y lo demás se recentra (18:48,07)",
+    "parte": 4
+   }
+  ],
+  "que_se_va": "Lo provisional (recuadros, flechas, arcos, etiquetas), en cuanto cumple. Lo viejo que aún explica algo no se va: se apaga al ≈20 % o se aparta.",
+  "movimiento": {
+   "medida": "medido otra vez en todo el vídeo con un solo umbral: >40 píxeles de 640×360 que cambian más de 10 niveles",
+   "esquema": {
+    "s": 484.7,
+    "moviendose_s": 232.1,
+    "pct": 48
+   },
+   "tabla_o_grafica": {
+    "s": 79.7,
+    "moviendose_s": 10.8,
+    "pct": 14
+   },
+   "titulo": {
+    "s": 63.5,
+    "moviendose_s": 8.1,
+    "pct": 13
+   },
+   "esquema_por_parte_pct": {
+    "2": 54,
+    "3": 45,
+    "4": 29
+   },
+   "ratos_quietos_mas_largos": "6,8 s (5:31,43) · 6,6 s (10:56,70, tabla) · 6,0 s (18:56,03) · 6,0 s (9:55,00, tabla) · 5,7 s (18:42,37) · 5,5 s (8:50,73) · 5,3 s (9:07,77) · 5,0 s (17:08,60 y 15:26,33)",
+   "aviso": "un trazo de 1–2 px no llega al umbral: parte de los ratos «quietos» tienen una línea dibujándose"
+  },
+  "fotogramas_sin_nada": 51,
+  "aceleracion": [
+   {
+    "que": "comparar una pareja en Bubble",
+    "veces_s": [
+     4.5,
+     7.4,
+     4.0,
+     1.7
+    ],
+    "nota": "la segunda lleva intercambio",
+    "parte": 2
+   },
+   {
+    "que": "deslizar el recuadro un puesto",
+    "veces_f": [
+     26,
+     19,
+     14
+    ],
+    "parte": 2
+   },
+   {
+    "que": "intercambiar",
+    "veces_f": [
+     70,
+     28
+    ],
+    "parte": 2
+   },
+   {
+    "que": "trazar la curva",
+    "veces_f": [
+     72,
+     39
+    ],
+    "parte": 2
+   },
+   {
+    "que": "zoom a la segunda caja en O(1)",
+    "veces_f": [
+     30,
+     17
+    ],
+    "parte": 2
+   },
+   {
+    "que": "baja la copia",
+    "veces_f": [
+     28,
+     33,
+     35,
+     10
+    ],
+    "nota": "la última, en el repaso del mejor caso",
+    "parte": 3
+   },
+   {
+    "que": "se reordenan tres cajas",
+    "veces_f": [
+     27,
+     9
+    ],
+    "parte": 3
+   },
+   {
+    "que": "intercambio de dos cajas",
+    "veces_f": [
+     20,
+     14,
+     7
+    ],
+    "parte": 3
+   },
+   {
+    "que": "zoom al pivote",
+    "veces_f": [
+     21,
+     14
+    ],
+    "parte": 3
+   },
+   {
+    "que": "división en pisos",
+    "veces_s": [
+     23.2,
+     9.4,
+     3.6
+    ],
+    "nota": "13:19,27; 14:16,70 (empieza ya con dos pisos); 15:15,67 (se corta al empezar el tercero)",
+    "parte": 3
+   },
+   {
+    "que": "baja una caja a su hueco",
+    "veces_f": [
+     22,
+     22,
+     15,
+     23,
+     11,
+     17,
+     14,
+     15
+    ],
+    "nota": "2, 3, 6, 8, 9, 13, 21 y 53: las que recorren más tardan más",
+    "parte": 4
+   },
+   {
+    "que": "tiempo entre una bajada y la siguiente",
+    "veces_s": [
+     10.5,
+     3.0,
+     1.6,
+     2.3,
+     1.0
+    ],
+    "nota": "2→3, 3→6, 6→8, 8→9, 9→13: la primera se explica, las demás se ven",
+    "parte": 4
+   },
+   {
+    "que": "zoom a los primeros",
+    "veces_f": [
+     18,
+     10
+    ],
+    "parte": 4
+   }
+  ],
+  "presentador": "Entra y sale por corte seco, entre pasos. Solo comparte cuadro con un gráfico en la ventana de la cartela de su escuela (0,5 s)."
+ },
+ "catalogo": [
+  {
+   "nombre": "Fila que nace en cascada",
+   "para_que": "presentar los elementos",
+   "linea_de_tiempo": "f0 mesa; f1 primera caja; una cada 2 f. Cada una: 38 → 75 → 113 → 150 px de ancho en 4 f, y 146, 144, 140, 136 en los 4 siguientes. Todo asentado en f+16",
+   "curva": "crece lineal en 4 f, se pasa un 10 % y vuelve en 4 f",
+   "tamano_pct": "caja 7,1 × 12,6",
+   "colores": "línea blanca sobre #111215",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "3:16,70",
+    "4:09,27",
+    "4:30,73"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`iconos` entra con rebote de 8 f y +4,6 %; aquí es el doble de rebote, cada 2 f y sobre un suelo que ya está",
+   "parte": 1
+  },
+  {
+   "nombre": "Brazo que intercambia dos objetos",
+   "para_que": "«cambiarlas de sitio»",
+   "linea_de_tiempo": "entran dos brazos ≈24 f; cierran la pinza ≈8 f; suben 22 f (f6389–6411); cruzan 27 f; bajan 20 f; se van 12–15 f. Versión rápida (3:57,77): 14 + 23 + 18 f, 80 f en total",
+   "curva": "entrada que frena, salida que acelera; el cruce, suave por los dos lados",
+   "tamano_pct": "brazo ≈35 de alto",
+   "colores": "brazo gris medio, cajas blancas",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "3:31,57",
+    "3:57,77"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay piezas que cojan o muevan otras",
+   "parte": 1
+  },
+  {
+   "nombre": "Insertar: coger varias y hacer hueco",
+   "para_que": "«meter una en un sitio concreto»",
+   "linea_de_tiempo": "f0 el brazo se alarga (f6570), +2 a +21 abarca tres cajas, +29 levanta, el 0 pasa por debajo, +60 asentado",
+   "curva": "suave por los dos lados",
+   "tamano_pct": "tres cajas",
+   "colores": "igual",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "3:39,0",
+    "4:45,5",
+    "5:10,6"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`lista` no reordena sus filas",
+   "parte": 1
+  },
+  {
+   "nombre": "Leer con láser",
+   "para_que": "«leer el número»",
+   "linea_de_tiempo": "el brazo baja ≈19 f; una línea roja barre la caja ≈2 s; el número aparece en el panel",
+   "curva": "barrido lineal",
+   "tamano_pct": "línea de 1–2 px",
+   "colores": "rojo, único uso en todo el esquema",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "3:48",
+    "4:34",
+    "5:06,7"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "",
+   "parte": 1
+  },
+  {
+   "nombre": "Marcador de comparación",
+   "para_que": "«¿cuál es mayor?»",
+   "linea_de_tiempo": "la escena sube ≈7 % en 9 f, a velocidad casi constante (f6891–6899); el panel entra 8 f después con «– > –» y botones apagados; valor izquierdo, valor derecho; el botón se enciende en 7 f (f7007–7014), con rebote",
+   "curva": "pequeño, pasado, normal",
+   "tamano_pct": "29 × 15,5; casillas 7,2; botones 1,9",
+   "colores": "apagado gris; encendido #CFFF19",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "3:50,2",
+    "4:42,2",
+    "4:59,4",
+    "5:08,2",
+    "19:15,83",
+    "19:26,77 (pasa al 6)",
+    "19:36,27"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`comparacion` pone dos tarjetas grandes una vez; no tiene estado apagado ni se reutiliza",
+   "parte": 1,
+   "variantes": [
+    {
+     "parte": 4,
+     "nombre": "Flecha de candidato",
+     "linea_de_tiempo": "una flecha sobre el primero de cada fila; se apaga la de la caja elegida (10 f), la caja baja, y la flecha renace sobre el siguiente",
+     "nota": "otra forma de señalar a los dos que se comparan"
+    }
+   ]
+  },
+  {
+   "nombre": "Recuadro de foco que se desliza",
+   "para_que": "«comparo esta con esta otra»",
+   "linea_de_tiempo": "aparece en ≈8 f (f8463–8471); para cambiar de pareja se parte en dos y una mitad viaja ≈18 f (f9158–9176)",
+   "curva": "suave por los dos lados",
+   "tamano_pct": "una o dos cajas",
+   "colores": "guiones lima",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "4:42,1",
+    "5:05,27",
+    "10:20,50 y siguientes"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "las `marcas` de `captura` (recuadro, foco) no viajan de un sitio a otro y solo van sobre una imagen",
+   "parte": 1,
+   "variantes": [
+    {
+     "parte": 2,
+     "nombre": "Recuadro que recorre parejas",
+     "linea_de_tiempo": "se desliza un puesto en 26, 19 y 14 f",
+     "nota": "acelera de 26 a 14 f por puesto"
+    }
+   ]
+  },
+  {
+   "nombre": "Zoom al detalle del esquema",
+   "para_que": "mirar solo la pareja",
+   "linea_de_tiempo": "primera vez ×1 → ×2,04 en 33 f (f8503–8536); segunda, ×1 → ×1,95 en 15 f (f9056–9071); se aleja en ≈14 f",
+   "curva": "en S, simétrica: mitad del recorrido a mitad de tiempo",
+   "tamano_pct": "la caja pasa de 12,6 a 25",
+   "colores": "—",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "4:43,43",
+    "5:01,87"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "la curva ya está en `captura` (28 f, ×1,79); falta poder usarla sobre un gráfico",
+   "parte": 1
+  },
+  {
+   "nombre": "Arco de destino",
+   "para_que": "adónde va la pieza",
+   "linea_de_tiempo": "se traza en ≈17 f con flecha; se queda hasta que la caja llega y se apaga con el recuadro",
+   "curva": "trazo continuo",
+   "tamano_pct": "de caja a caja",
+   "colores": "lima, 2 px",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "3:22,3",
+    "4:45,5",
+    "5:09"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "los conectores de `diagrama` son rectos y entre vecinos",
+   "parte": 1
+  },
+  {
+   "nombre": "Cambio de piel",
+   "para_que": "de la comparación a la realidad",
+   "linea_de_tiempo": "f0 un cuadrado pequeño nace dentro de la pinza (f7566), +3 ya es más grande que el final (f7569), +7 asentado (f7573)",
+   "curva": "crece, se pasa un 10 % y vuelve",
+   "tamano_pct": "procesador 12,6 × 22",
+   "colores": "gris claro",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "4:12,20",
+    "4:14,0 (números → ceros y unos, uno cada 2 f)"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay cambio de pieza en su sitio",
+   "parte": 1
+  },
+  {
+   "nombre": "Cartela de personaje",
+   "para_que": "presentar una herramienta con humor",
+   "linea_de_tiempo": "los números y cajas dejan estela y la cámara se echa encima 8 f (f6235–6242); a blanco en 3 f; f6246 la cartela se ve entre el blanco; f6248 limpia; dura ≈98 f; corte",
+   "curva": "acelera",
+   "tamano_pct": "letras 7,4 por línea, giradas ≈−9°",
+   "colores": "lima sobre #111215, subtítulo blanco",
+   "sonido": "golpe confirmado en el destello (3:28,0)",
+   "ejemplos": [
+    "3:28,20"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "se haría con PROPIOS",
+   "parte": 1
+  },
+  {
+   "nombre": "Código que se come la imagen",
+   "para_que": "«se basa en código»",
+   "linea_de_tiempo": "el código entra por las zonas oscuras y en 23–26 f sustituye a la imagen (f42–65); en la comida, recortado a su silueta (f174–200)",
+   "curva": "lineal",
+   "tamano_pct": "todo el cuadro o la silueta",
+   "colores": "turquesa",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "0:01,4",
+    "0:05,8"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "solo hay máscara de tarjeta",
+   "parte": 1
+  },
+  {
+   "nombre": "Botón primero, página después",
+   "para_que": "«este botón de ordenar»",
+   "linea_de_tiempo": "×3,7 quieto ≈1,6 s, y se aleja en 40 f",
+   "curva": "suave por los dos lados",
+   "tamano_pct": "botón ≈29 de ancho",
+   "colores": "la captura real",
+   "sonido": "no confirmado",
+   "ejemplos": [
+    "1:30,40",
+    "2:08,10"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`captura` va de serie al revés (×1 → ×1,79). Leyendo el código, `zooms: [[-28, zona], [48, null]]` con `zoom_f: 40` empezaría cerca y se alejaría; está sin probar",
+   "parte": 1
+  },
+  {
+   "nombre": "Título con glitch",
+   "para_que": "dar nombre a algo que ya se ha entendido",
+   "linea_de_tiempo": "−4 f se rompe el plano saliente en bandas; f0 corte con el título partido y duplicado; +5 casi legible; +7 limpio; quieto 3–4 s; corte",
+   "curva": "a saltos, por bandas horizontales",
+   "tamano_pct": "78 de ancho; letra 8,2 de alto; subtítulo 3,1",
+   "colores": "blanco roto y gris sobre #111215",
+   "sonido": "golpe confirmado en +1/+2 f",
+   "ejemplos": [
+    "5:57,73",
+    "6:13,47",
+    "6:20,47",
+    "10:07,63",
+    "16:44,60"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`slam`, `capitulo` y `titular` ponen el texto; ninguno rompe el plano anterior",
+   "parte": 2,
+   "variantes": [
+    {
+     "parte": 3,
+     "nombre": "Glitch de texto a texto",
+     "linea_de_tiempo": "f30138 se rompe, f30145 ya es el otro texto roto, f30151 limpio",
+     "nota": "sin corte: un texto se rompe y se recompone en otro"
+    }
+   ]
+  },
+  {
+   "nombre": "Píldora de símbolo",
+   "para_que": "poner la notación sobre lo que se acaba de ver",
+   "linea_de_tiempo": "f0 ≈25 % del tamaño; +4 ≈108 %; +7 asentada (f12778 → f12785). Sale volando por arriba en 8 f, acelerando",
+   "curva": "crece rápido, se pasa ≈8 % y vuelve",
+   "tamano_pct": "30×17,6; texto 6,5",
+   "colores": "lima con borde blanco y fondo opaco",
+   "sonido": "no medible",
+   "ejemplos": [
+    "6:54,30",
+    "7:05,93"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`pildoras` son etiquetas pequeñas en fila que entran por desenfoque; no viajan ni quedan ancladas a la escena",
+   "parte": 2
+  },
+  {
+   "nombre": "Pantalla dividida: proceso y cuenta",
+   "para_que": "ver a la vez qué hace y cuánto lleva",
+   "linea_de_tiempo": "f0 (f12809) la línea sube desde abajo, ≈24 f; a la vez la píldora va a la derecha; +9 a +35 la fila se acerca ×2; +39 a +53 aparece el contador",
+   "curva": "todo en S y solapado",
+   "tamano_pct": "mitad y mitad; contador 2,7",
+   "colores": "la mitad de la cuenta, al ≈25 % de brillo",
+   "sonido": "no medible",
+   "ejemplos": [
+    "7:06,97"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`partida` reparte entre presentador y gráfico, no entre dos gráficos",
+   "parte": 2
+  },
+  {
+   "nombre": "Contador ligado a la acción",
+   "para_que": "que cada paso sume",
+   "linea_de_tiempo": "ciclo de ≈88–91 f: baja el brazo 17–19 f, lee, sube el número de golpe, sube el brazo 15 f, la fila corre 17 f y a los 3–6 f suma 1 s",
+   "curva": "cambio seco",
+   "tamano_pct": "2,7",
+   "colores": "etiqueta blanca, valor lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "7:10,57",
+    "7:13,77",
+    "7:16,80",
+    "7:19,73"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`cifra` cuenta sola de un número a otro en 24 f; no espera a que pase algo",
+   "parte": 2
+  },
+  {
+   "nombre": "De una a muchas",
+   "para_que": "«da igual una, diez o cincuenta»",
+   "linea_de_tiempo": "f11889 una caja; f11929–11940 se aparta; una cada 2 f hasta diez; f11966–11989 paneo desenfocado hasta la 50",
+   "curva": "paneo en S",
+   "tamano_pct": "fila de 7,2×12,7 por caja",
+   "colores": "blanco y lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "6:36,17",
+    "8:18,70",
+    "8:21,10",
+    "8:59,23"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay fila que crezca más allá del cuadro",
+   "parte": 2
+  },
+  {
+   "nombre": "Barrido de comprobación",
+   "para_que": "«ya está ordenada»",
+   "linea_de_tiempo": "línea vertical lima a todo el alto cruza en 21 f (f13663–13684); 10 f después salta «¡LISTA ORDENADA!»",
+   "curva": "lineal, 4,8 % del ancho por fotograma",
+   "tamano_pct": "1 línea de 2 px",
+   "colores": "lima",
+   "sonido": "+2,4 dB: no se afirma",
+   "ejemplos": [
+    "7:35,43",
+    "9:27,97"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "el `marcador` de `captura` barre un texto, no la escena",
+   "parte": 2
+  },
+  {
+   "nombre": "Barrido que cambia la escena",
+   "para_que": "pasar de 10 a 50 sin cortar",
+   "linea_de_tiempo": "misma línea, f14901–14921; a la izquierda ya está lo nuevo y a la derecha aún lo viejo; el total se apaga a la vez",
+   "curva": "suave por los dos lados",
+   "tamano_pct": "todo el cuadro",
+   "colores": "lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "8:16,70",
+    "6:57,03 (repone la fila)"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay ninguna transición así entre dos estados de un gráfico",
+   "parte": 2
+  },
+  {
+   "nombre": "Regla de tiempo",
+   "para_que": "que la suma se vea",
+   "linea_de_tiempo": "f14793 bajan rayas lima desde cada caja, +5 f la línea y los «1s», y «TOTAL: 10s»",
+   "curva": "continua",
+   "tamano_pct": "«1s» 2,5; total 2,6",
+   "colores": "lima; TOTAL en blanco",
+   "sonido": "no medible",
+   "ejemplos": [
+    "8:13,10"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`barras` compara valores, no suma trozos",
+   "parte": 2
+  },
+  {
+   "nombre": "Gráfica que se traza",
+   "para_que": "cómo crece",
+   "linea_de_tiempo": "f16415 vacío; +1 a +8 ejes y título; curva lima a guiones f16478–16550 (72 f). La segunda vez, f17582–17621 (39 f)",
+   "curva": "en S",
+   "tamano_pct": "40×73",
+   "colores": "ejes grises, curva lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "9:07,17",
+    "9:45,47"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`3d` tiene un panel con una línea que se dibuja; en plano, `barras` y nada más",
+   "parte": 2
+  },
+  {
+   "nombre": "Tabla que crece",
+   "para_que": "ir guardando resultados y al final comparar",
+   "linea_de_tiempo": "fundido 8 f; la segunda columna entra así: f19900–19917 la tabla se aparta a la izquierda y f19907–19928 aparece la nueva",
+   "curva": "desliza suave y funde",
+   "tamano_pct": "celda 20×9,4; etiqueta 2,8",
+   "colores": "etiquetas lima, celdas con borde blanco",
+   "sonido": "no medible",
+   "ejemplos": [
+    "9:30,03",
+    "9:54,57",
+    "10:55,97"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`comparacion` es A contra B con un valor; no hay filas",
+   "parte": 2
+  },
+  {
+   "nombre": "Veredicto de podio",
+   "para_que": "«¿cuál de los dos es mejor?»",
+   "linea_de_tiempo": "f20097 nacen las dos píldoras (+3 se pasan un 10 %, +7 asentadas); f20153–20174 la perdedora cae fuera mientras la ganadora se centra; f20190–20212 la medalla sale de detrás; f20219–20224 corona",
+   "curva": "caída que acelera; medalla que frena; corona con salto",
+   "tamano_pct": "42×31; texto 3,5",
+   "colores": "lima y blanco",
+   "sonido": "no medible",
+   "ejemplos": [
+    "11:09,67"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`comparacion` resalta a la ganadora y baja la otra al 50 %; aquí la perdedora se va y a la ganadora le pasa algo",
+   "parte": 2
+  },
+  {
+   "nombre": "Resumen a toda velocidad",
+   "para_que": "lo que ya se sabe no se vuelve a explicar",
+   "linea_de_tiempo": "diez cajas se ordenan en 62 f (f16091–16153) con 5–6 brazos a la vez",
+   "curva": "—",
+   "tamano_pct": "fila entera",
+   "colores": "igual",
+   "sonido": "no medible",
+   "ejemplos": [
+    "8:56,37",
+    "9:21,67",
+    "11:36,27",
+    "14:16,70",
+    "15:15,67"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay piezas con proceso",
+   "parte": 2,
+   "variantes": [
+    {
+     "parte": 3,
+     "nombre": "Misma animación, otra explicación",
+     "linea_de_tiempo": "la división de 13:19 vuelve en 14:16,70, igual, cuando la voz explica por qué es la mitad de trabajo, y en 15:15,67 acelerada ×2,5–3 y sin acabar: la corta la píldora",
+     "nota": "la misma animación vuelve con algo nuevo encima"
+    }
+   ]
+  },
+  {
+   "nombre": "Copia que baja y original que se queda",
+   "para_que": "dividir un problema sin perder de dónde viene",
+   "linea_de_tiempo": "f24061–24080 la fila sube y sale un segundo estante de debajo; f24082–24110 bajan las copias (28 f); recuadro en fundido; f24188–24215 se reordenan",
+   "curva": "en S, sin rebote",
+   "tamano_pct": "un piso cada ≈27 de alto",
+   "colores": "blanco y lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "13:22,73",
+    "13:31,97",
+    "13:38,80",
+    "15:00,57"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay piezas con varios pisos ni objetos que se dupliquen",
+   "parte": 3
+  },
+  {
+   "nombre": "Apagar lo que sobra y juntar lo que queda",
+   "para_que": "sacar la conclusión de un esquema lleno",
+   "linea_de_tiempo": "f24858–24868 lo no definitivo baja al ≈20 % en 10 f y lo definitivo se queda con recuadro; ≈1,8 s quieto; f24921–24934 las tres filas se juntan en una (13 f)",
+   "curva": "fundido y luego deslizamiento en S",
+   "tamano_pct": "8 cajas de 20",
+   "colores": "lima y blanco contra gris oscuro",
+   "sonido": "ninguno; la música calla ahí",
+   "ejemplos": [
+    "13:48,60",
+    "13:50,70",
+    "18:48,07"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`lista` tiene `atenuar` y `captura` tiene `foco`, pero nada se recoloca después",
+   "parte": 3,
+   "variantes": [
+    {
+     "parte": 4,
+     "nombre": "Lo que sobra cae y se recentra",
+     "linea_de_tiempo": "la gráfica cae fuera del cuadro mientras la fila baja al centro, 14 f a la vez",
+     "nota": "en vez de apagarse, cae fuera del cuadro"
+    }
+   ]
+  },
+  {
+   "nombre": "Visita guiada",
+   "para_que": "enseñar tres partes de lo mismo",
+   "linea_de_tiempo": "zoom al centro 28 f, 1 s, paneo a la izquierda 23 f, 0,6 s, paneo a la derecha 31 f, 0,7 s, abre 30 f (f23656–23839)",
+   "curva": "en S",
+   "tamano_pct": "×2,05",
+   "colores": "—",
+   "sonido": "no medible",
+   "ejemplos": [
+    "13:08,53–13:14,63"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`captura` ya admite varios `zooms` seguidos, pero solo sobre una imagen; habría que poder usar esa cámara sobre las demás piezas",
+   "parte": 3
+  },
+  {
+   "nombre": "Pasada de láser y «+1»",
+   "para_que": "contar que hay que mirar cada elemento",
+   "linea_de_tiempo": "brazo baja 10 f (f25482–25492); el láser recorre 8 cajas en 52 f (f25499–25551); sale en 5 f; «+1» bajo cada caja, uno cada ≈2 f (f25643–25659)",
+   "curva": "láser lineal; «+1» en cascada",
+   "tamano_pct": "«+1» 3,0",
+   "colores": "rojo solo en el láser; «+1» lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "14:09,97",
+    "14:14,77"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`iconos` tiene cascada, pero no ligada a otros objetos",
+   "parte": 3
+  },
+  {
+   "nombre": "Corchete que se parte",
+   "para_que": "un problema pasa a ser dos",
+   "linea_de_tiempo": "corchete y «1 PROBLEMA» sobre 8 cajas; f26878–26881 se rompe en dos en 4 f; f26885–26913 las cajas se reparten (28 f)",
+   "curva": "corte seco y luego en S",
+   "tamano_pct": "etiqueta 1,9",
+   "colores": "lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "14:55,93"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "los conectores de `diagrama` son rectos y de uno a uno",
+   "parte": 3
+  },
+  {
+   "nombre": "Resultado que nace del esquema",
+   "para_que": "no vaciar el lienzo entre proceso y dato",
+   "linea_de_tiempo": "la píldora crece encima (f27578) y el esquema se funde debajo (f27579–27585)",
+   "curva": "crece 3 f hasta ≈108 % y asienta a +7 f",
+   "tamano_pct": "48×9; fórmula 4,7",
+   "colores": "lima, borde blanco",
+   "sonido": "no medible",
+   "ejemplos": [
+    "15:19,27"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`cifra` y `pildoras` entran sobre un lienzo ya limpio",
+   "parte": 3
+  },
+  {
+   "nombre": "Relevo de texto en su sitio",
+   "para_que": "lema original y traducción",
+   "linea_de_tiempo": "fundido cruzado de 11 f y 6 f en el mismo punto",
+   "curva": "lineal",
+   "tamano_pct": "5,2–5,8 de alto; 60–68 de ancho",
+   "colores": "blanco roto",
+   "sonido": "ninguno",
+   "ejemplos": [
+    "14:47,80",
+    "16:47,00"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`palabras` acumula; no cambia una frase por otra",
+   "parte": 3
+  },
+  {
+   "nombre": "Título que sube y deja sitio",
+   "para_que": "del nombre a su explicación",
+   "linea_de_tiempo": "BULBASORT: +8 f de entrada, 1,2 s solo, sube 18–20 f (f28778–28798), +5 f el resto en fundido de 11 f. Código: sube 16 f (f29883–29898) y la caja nace ya en f29896",
+   "curva": "en S",
+   "tamano_pct": "8,7 y 2,7",
+   "colores": "blanco roto; código en lima",
+   "sonido": "no medible",
+   "ejemplos": [
+    "15:59,27",
+    "16:36,13"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`titular` nace ya arriba: no se mueve para hacer sitio",
+   "parte": 3
+  },
+  {
+   "nombre": "Código numerado",
+   "para_que": "«solo cuatro líneas»",
+   "linea_de_tiempo": "la caja nace en 8 f con las cuatro líneas y un triángulo en la primera",
+   "curva": "crece y asienta",
+   "tamano_pct": "36×26; línea ≈3,1",
+   "colores": "lima sobre negro, borde gris",
+   "sonido": "no medible",
+   "ejemplos": [
+    "16:36,53"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`tecleo` escribe texto en una caja, sin números ni sangrado",
+   "parte": 3
+  },
+  {
+   "nombre": "Rótulo de quién es",
+   "para_que": "poner nombre a una cara o a un documento",
+   "linea_de_tiempo": "línea lima se traza ≈8 f; caja negra con dos líneas en fundido ≈9 f; se va con el corte",
+   "curva": "trazo y fundido",
+   "tamano_pct": "27×13 (nombre) · 45×13 (artículo)",
+   "colores": "negro, línea lima, letra blanca",
+   "sonido": "no medible",
+   "ejemplos": [
+    "12:13,10",
+    "16:10,90"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`rotulo` tiene dos niveles y caja oscura, pero es para la palabra clave junto a la cabeza; falta la variante de nombre y oficio, abajo a la izquierda, sobre un clip o una captura y con la línea que se traza",
+   "parte": 3
+  },
+  {
+   "nombre": "Cartela de elipsis",
+   "para_que": "«ha pasado un rato»",
+   "linea_de_tiempo": "quien presenta quieto ≈0,5 s, corte, 2,8 s, ≈0,5 s de silencio total, corte y «Bueno…»",
+   "curva": "corte seco",
+   "tamano_pct": "cuadro entero",
+   "colores": "los del clip",
+   "sonido": "el del clip; música del vídeo callada",
+   "ejemplos": [
+    "12:02,53"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "se puede hacer con `slam` y texto propio; el clip original es ajeno y no se copia",
+   "parte": 3
+  },
+  {
+   "nombre": "Tabla que se enciende al nombrarla",
+   "para_que": "leer una tabla entera sin perder a nadie",
+   "linea_de_tiempo": "f0–12 vacío; f12–25 fundido de la tabla completa; 51 f quieta para que se vea el tamaño; f76–85 se apaga todo menos la primera celda, su fila y su cabecera (9 f); luego cada celda se enciende en 10–17 f, con su cabecera y su fila si aún estaban apagadas; las ya dichas siguen encendidas; al final se enciende el resto en 12–17 f",
+   "curva": "fundido; en la segunda celda parece llegar de izquierda a derecha",
+   "tamano_pct": "tabla 80×31; celda 14,5×6,7; letra 1,7–2,9",
+   "colores": "celda con borde blanco y fórmula lima; apagado, ≈8–10 %",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "17:50,03 se apaga",
+    "17:51,57 QUICK, peor",
+    "17:54,57 TIMSORT, mejor",
+    "17:56,90 INSERT y BUBBLE a la vez",
+    "18:02,97 todo"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay pieza de tabla; `lista` con `atenuar` baja las filas ya dichas, justo lo contrario",
+   "parte": 4
+  },
+  {
+   "nombre": "Forma de los datos bajo los datos",
+   "para_que": "que se vea si algo sube o baja",
+   "linea_de_tiempo": "rejilla vacía en el fundido de las cajas; ≈75 f de trazo continuo; el color cambia en cada giro",
+   "curva": "lineal",
+   "tamano_pct": "87×15; trazo de 1–2 px",
+   "colores": "lima si sube, gris si baja; borde blanco",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "18:33,0–18:35,5"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`barras` compara valores sueltos; `3d` tiene un panel con línea, pero no va ligado a objetos",
+   "parte": 4
+  },
+  {
+   "nombre": "Etiqueta que crece",
+   "para_que": "añadir un matiz sin poner otra etiqueta",
+   "linea_de_tiempo": "f33560: el nombre sube una línea y debajo entra el paréntesis, en ≈12–23 f, las tres a la vez",
+   "curva": "suave",
+   "tamano_pct": "1,3 por línea",
+   "colores": "el del tramo: lima o gris",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "18:38,67"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`rotulo` tiene dos niveles que entran seguidos, pero no se puede añadir el segundo más tarde ni sobre un objeto",
+   "parte": 4
+  },
+  {
+   "nombre": "Corte señalado",
+   "para_que": "marcar dónde se parte algo",
+   "linea_de_tiempo": "flecha que sube, línea vertical entre dos cajas y «CORTE», en 11 f; los dos a la vez",
+   "curva": "ease-out",
+   "tamano_pct": "línea ≈24 de alto; letra ≈1,5",
+   "colores": "blanco",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "18:42,00"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "las `marcas` de `captura` solo van sobre una imagen",
+   "parte": 4
+  },
+  {
+   "nombre": "Inversión",
+   "para_que": "dar la vuelta a un orden",
+   "linea_de_tiempo": "los extremos se cruzan por delante del central en 22 f; antes, zoom ×1,84; después, 1 s quieto",
+   "curva": "en S",
+   "tamano_pct": "cajas de ≈23 con zoom",
+   "colores": "sin cambios",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "18:53,80"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay piezas que se muevan de sitio",
+   "parte": 4
+  },
+  {
+   "nombre": "Huecos que esperan",
+   "para_que": "anunciar el resultado y contar lo que falta",
+   "linea_de_tiempo": "los huecos de guiones están desde el corte; cada caja sale de su sitio, deja allí otro hueco y cae en el suyo: 11–23 f",
+   "curva": "en S, con frenada al llegar",
+   "tamano_pct": "hueco 7×12,6, igual que la caja",
+   "colores": "guiones grises; recuadro de origen en lima",
+   "sonido": "ninguno medible (+3,0 dB la primera, no concluyente)",
+   "ejemplos": [
+    "19:23,33 · 19:33,83 · 19:36,80 · 19:38,40 · 19:40,73 · 19:41,70 · 19:46,43 · 19:48,43"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`lista` no enseña las filas que faltan",
+   "parte": 4
+  },
+  {
+   "nombre": "Gesto y cámara seguidos",
+   "para_que": "enlazar dos cosas sin tiempo muerto",
+   "linea_de_tiempo": "la caja baja en f34900–34921 y en f34922 empieza a alejarse la cámara (19 f)",
+   "curva": "en S las dos",
+   "tamano_pct": "de ×1,67 a ×1",
+   "colores": "",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "19:23,33–19:24,67",
+    "19:45,13 (se aleja mientras se encienden 21 y 53)"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "la cámara solo existe en `captura` y `3d`",
+   "parte": 4
+  },
+  {
+   "nombre": "El resultado pasa a ser la entrada",
+   "para_que": "encadenar rondas",
+   "linea_de_tiempo": "la fila unida se queda abajo, recibe el recuadro lima y se encienden las dos cajas que faltaban, todo en 18 f",
+   "curva": "en S",
+   "tamano_pct": "",
+   "colores": "el recuadro lima marca «esto es una fila»",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "19:45,13"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "ninguna pieza cambia de papel",
+   "parte": 4
+  },
+  {
+   "nombre": "Píldora que se vuelve ventana",
+   "para_que": "pasar de una marca a quien presenta sin corte",
+   "linea_de_tiempo": "f0 píldora con logo; f5–18 una flecha la cruza y deja el lema; f32–38 salen; f41 se ve a la persona dentro; f42–55 crece hasta llenar el cuadro",
+   "curva": "ease-out: 60 % del recorrido en ≈4 f",
+   "tamano_pct": "de 52×18 a 100×100, con radio que se pierde al final",
+   "colores": "#F03F3F y negro",
+   "sonido": "nada medible",
+   "ejemplos": [
+    "17:15,63–17:17,47",
+    "21:52,03–21:53,97 (cortada antes de llenar)"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`tarjeta` ya anima una máscara alrededor de quien presenta (13–14 f), pero nace del plano entero y no de una pieza gráfica",
+   "parte": 4
+  },
+  {
+   "nombre": "Llave de lo que sobra",
+   "para_que": "medir solo la parte que importa",
+   "linea_de_tiempo": "al llegar el paneo: el contador crece en 8 f y, a la vez, la llave y su texto en fundido",
+   "curva": "ease-out",
+   "tamano_pct": "39×12; letra 2,3",
+   "colores": "lima; texto blanco",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "18:27,20"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "ninguna pieza acota objetos",
+   "parte": 4
+  },
+  {
+   "nombre": "Código: resultado, línea, resultado",
+   "para_que": "enseñar que todo cabía en una línea",
+   "linea_de_tiempo": "pulsa Run a 1,1 s; 2,4 s después sale el resultado; zoom ×2,6 (29 f); marcador que cruza la línea en 16 f; se aleja en 38 f con la línea aún marcada",
+   "curva": "zoom en S; marcador lineal",
+   "tamano_pct": "código 1,5 → 3,7",
+   "colores": "franja oscura y letra naranja sobre azul noche",
+   "sonido": "ninguno medible",
+   "ejemplos": [
+    "21:10,83–21:23,33"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "`captura` con `zooms` y `marcas: marcador` lo hace. Aviso: nuestro marcador va en modo multiplicar y sobre una captura oscura apenas se vería",
+   "parte": 4
+  }
+ ],
+ "lo_que_no_hacemos": [
+  {
+   "que": "Un escenario con memoria: el esquema se va, habla quien presenta y el esquema vuelve como estaba",
+   "donde": "3:41,83 se va con 0 1 2 9 5; 3:45,53 vuelve con 0 1 2 9 5",
+   "por_que_funciona": "no hay que volver a entender el dibujo; solo se mira qué cambia",
+   "la_skill_hoy": "no existe: ninguna pieza de Motion.tsx guarda estado entre bloques, y motion.md no menciona esquemas",
+   "esfuerzo": "medio: una pieza `escena` con lista de estados y un campo «empieza en el estado N»",
+   "parte": 1,
+   "prioridad": 1
+  },
+  {
+   "que": "Un marcador que crece por capítulos y se explica encendiendo cada celda",
+   "donde": "tabla de 2 filas (9:30,03), 3 filas (9:54,57), otro algoritmo (10:55,97) y las dos juntas (11:03,33) · 17:50,03–18:03,53: siete pasos de luz, cada uno 8–29 f antes de su dato",
+   "por_que_funciona": "cada capítulo deja algo guardado y al final la comparación ya está hecha; se ve el tamaño de la tabla, pero solo se lee una celda; al final quedan encendidas las que se han comparado y se nota quién gana",
+   "la_skill_hoy": "no hay pieza de tabla en Motion.tsx; `lista` no tiene columnas ni recuerda lo de otro bloque",
+   "esfuerzo": "medio: pieza `tabla` con filas, columnas, cuándo entra cada una y `enciende`",
+   "parte": "2 y 4",
+   "prioridad": 2
+  },
+  {
+   "que": "Enseñar los huecos del resultado antes de llenarlos",
+   "donde": "19:14,60: ocho huecos vacíos desde el primer fotograma",
+   "por_que_funciona": "se sabe cuánto falta sin decirlo y el lienzo nunca está vacío",
+   "la_skill_hoy": "`lista` hace aparecer cada fila de la nada",
+   "esfuerzo": "bajo: `huecos: true` en `lista`, con el contorno de cada fila desde el principio",
+   "parte": 4,
+   "prioridad": 3
+  },
+  {
+   "que": "Cámara que se acerca al detalle dentro del gráfico y se va con la acción en marcha",
+   "donde": "4:43,43 (33 f) y 5:01,87 (15 f)",
+   "por_que_funciona": "resuelve el tamaño: el número pasa del 2,6 al 5,5 % del alto cuando importa",
+   "la_skill_hoy": "`captura` sí tiene zooms y `3d` visita paneles; `diagrama`, `lista` y `comparacion`, no",
+   "esfuerzo": "bajo: envolver el lienzo del bloque con la curva del zoom de captura",
+   "parte": 1,
+   "prioridad": 4
+  },
+  {
+   "que": "Poner el nombre DESPUÉS de que se entienda",
+   "donde": "5:57,73 «INSERTION SORT», tras 67 s viéndolo; O(1), O(n) y O(n²), siempre después de la acción",
+   "por_que_funciona": "el rótulo cae sobre algo que ya existe en la cabeza; antes sería una palabra rara",
+   "la_skill_hoy": "motion.md pone cada pieza en su palabra, pero no dice nada del orden entre idea y nombre; `capitulo` va siempre delante",
+   "esfuerzo": "ninguno: guion y orden de bloques",
+   "parte": 2,
+   "prioridad": 5
+  },
+  {
+   "que": "Acelerar lo que se repite y reutilizar la misma animación",
+   "donde": "parejas de Bubble: 4,5 s, y al final 1,7 s; intercambio de 70 a 28 f; curva de 72 a 39 f · el pivote y la división vuelven en 13:58–14:26, con el láser y los «+1» como único añadido, y acelerados en 15:15",
+   "por_que_funciona": "la segunda vez ya no se aprende, se confirma; no hay que aprender un dibujo nuevo: toda la atención va a lo añadido",
+   "la_skill_hoy": "todas las piezas tienen duración fija",
+   "esfuerzo": "bajo: campo `vel` por pieza y la norma",
+   "parte": "2 y 3",
+   "prioridad": 6
+  },
+  {
+   "que": "Quitar o apagar lo que sobra y recolocar lo que queda",
+   "donde": "13:48,60–13:51,13: baja al 20 % lo que sobra, 1,8 s quieto y se junta lo que queda · 18:48,07",
+   "por_que_funciona": "la conclusión sale de lo que ya está en pantalla; el lienzo no se queda descolgado",
+   "la_skill_hoy": "`foco` en `captura` y `atenuar` en `lista`; no hay «quédate con estas y júntalas»",
+   "esfuerzo": "medio",
+   "parte": "3 y 4",
+   "prioridad": 7
+  },
+  {
+   "que": "Que el dato nazca encima del proceso",
+   "donde": "15:19,27: la píldora crece mientras el esquema se apaga, 7 f de solape",
+   "por_que_funciona": "no hay lienzo muerto y se ve de dónde sale",
+   "la_skill_hoy": "entre dos piezas del mismo bloque salen unas y entran otras",
+   "esfuerzo": "bajo: solapar 6–8 f",
+   "parte": 3,
+   "prioridad": 8
+  },
+  {
+   "que": "Callar la música para explicar, preguntar o dar el paso decisivo",
+   "donde": "3:12–5:08 · 6:05 (Big O), 7:29 (mejor caso), 8:19 (peor caso), 9:05 (cuadrática); vuelve cuando actúa el dibujo · 13:47,2–13:49,5 «lo que tenemos que hacer es unir»; 12:10,2 «¿quién es Tony?»; 15:52,2 «dicho esto»",
+   "por_que_funciona": "el silencio dice «atento», y su vuelta, «ya está»; el silencio separa la pregunta de la respuesta; un hueco de 1–2,5 s en cinco minutos seguidos se nota",
+   "la_skill_hoy": "motion.md dice voz−música 8–26 dB y admite ir sin música, pero no por tramos según lo difícil que sea",
+   "esfuerzo": "ninguno: con `VENTANAS`",
+   "parte": "1 y 2 y 3",
+   "prioridad": 9
+  },
+  {
+   "que": "Presentar las herramientas una a una antes del proceso",
+   "donde": "intercambiar 3:31,5 · insertar 3:39 · leer 3:48 · comparar 3:51,9; el algoritmo empieza en 4:30,7",
+   "por_que_funciona": "en el esquema largo ya no hay nada nuevo que aprender",
+   "la_skill_hoy": "no hay regla de orden para explicar",
+   "esfuerzo": "bajo: es guion y orden de bloques",
+   "parte": 1,
+   "prioridad": 10
+  },
+  {
+   "que": "Un personaje que hace la acción (el brazo), en vez de flechas y texto",
+   "donde": "3:31,57 intercambia; 3:39,0 se estira y coge tres cajas; 5:10,6 coge dos",
+   "por_que_funciona": "el verbo se ve. «Insertar» no se explica: la caja se levanta, las otras se apartan y entra",
+   "la_skill_hoy": "no existe; `diagrama` solo encadena nodos fijos con conectores",
+   "esfuerzo": "medio-alto; versión barata: mover las cajas sin brazo, con las mismas tres fases (sube, cruza, baja)",
+   "parte": 1
+  },
+  {
+   "que": "Un recuadro que se desliza y señala lo que hace especial a cada caso",
+   "donde": "4:42,1 rodea dos cajas; 5:05,27 se parte y una mitad viaja del 2 al 1 en ≈18 f · 9:41,67: recuadro en 2-3-4-5 dentro de la lista al azar, y zoom ×1,56",
+   "por_que_funciona": "dice «ahora con esta otra» sin una palabra; «parcialmente ordenada» deja de ser abstracto",
+   "la_skill_hoy": "`captura` tiene `marcas` (marcador, recuadro, foco, flecha), pero cada una nace en su sitio y no viaja; en los gráficos no hay ninguna",
+   "esfuerzo": "bajo",
+   "parte": "1 y 2"
+  },
+  {
+   "que": "Un marcador fijo que se enciende: 9 > 5, MENOR / MAYOR",
+   "donde": "3:50,3 aparece apagado; 3:53,6 se enciende MAYOR; 4:42,2 MENOR",
+   "por_que_funciona": "el resultado sale siempre en el mismo sitio y, apagado, avisa de que habrá respuesta",
+   "la_skill_hoy": "`comparacion` pone dos tarjetas y un ganador, una sola vez; no se puede reutilizar con otros valores",
+   "esfuerzo": "bajo-medio",
+   "parte": 1
+  },
+  {
+   "que": "Cambiar la piel del mismo objeto para pasar del ejemplo a la realidad",
+   "donde": "4:12,20 la pinza se vuelve procesador en 8 f (f7566–7573); 4:14,0 los números se vuelven ceros y unos",
+   "por_que_funciona": "la equivalencia se ve en el mismo sitio y el mismo tamaño; no hace falta una tabla «esto = aquello»",
+   "la_skill_hoy": "no hay cambio de una pieza por otra en su sitio",
+   "esfuerzo": "bajo: la nueva crece desde el centro de la vieja y se pasa un poco",
+   "parte": 1
+  },
+  {
+   "que": "Enseñar también cuándo NO pasa nada",
+   "donde": "5:16–5:20,5: el 4 con el 2, MAYOR, y el 4 se queda",
+   "por_que_funciona": "la regla solo se entiende si se ve también el caso en que no se aplica",
+   "la_skill_hoy": "no está escrito",
+   "esfuerzo": "ninguno: es guion",
+   "parte": 1
+  },
+  {
+   "que": "Presentar la herramienta como un personaje de videojuego",
+   "donde": "3:28,20–3:31,53",
+   "por_que_funciona": "descarga justo antes de la parte densa y hace memorable la pieza que va a salir dos minutos",
+   "la_skill_hoy": "`slam` y `sello` son texto; no hay cartela de presentación con dibujo",
+   "esfuerzo": "bajo con PROPIOS; una por vídeo",
+   "parte": 1
+  },
+  {
+   "que": "Enseñar la cantidad, no escribirla",
+   "donde": "6:36,17 una caja, diez, y un paneo hasta la 50; 8:21,10 hasta la 100",
+   "por_que_funciona": "el tamaño se nota en el cuerpo: hay que viajar para llegar",
+   "la_skill_hoy": "`cifra` cuenta hasta el número y ya; en nuestro vídeo «24 horas» y las listas son texto",
+   "esfuerzo": "medio: fila de N objetos y paneo desenfocado de 24–36 f",
+   "parte": 2
+  },
+  {
+   "que": "Proceso a un lado y cuenta al otro",
+   "donde": "7:06,97–7:21,77, cuatro vueltas",
+   "por_que_funciona": "se ve de dónde sale cada segundo",
+   "la_skill_hoy": "`partida` y `tarjeta` reparten presentador y gráfico; no hay dos gráficos enlazados",
+   "esfuerzo": "medio",
+   "parte": 2
+  },
+  {
+   "que": "Una gráfica de línea que se dibuja, sola o debajo de los datos",
+   "donde": "9:09,27 (72 f) y 9:46,07 (39 f) · 18:33,0–18:35,5",
+   "por_que_funciona": "la forma de la curva es la explicación; «ascendente» se entiende antes de leerlo",
+   "la_skill_hoy": "solo dentro de `3d` (panel con línea) o `barras`; plana, no hay",
+   "esfuerzo": "bajo-medio: un trazo SVG con ejes, alineable con una fila de piezas",
+   "parte": "2 y 4"
+  },
+  {
+   "que": "Barrido como «comprobado» y como cambio de escena",
+   "donde": "7:35,43 comprueba; 8:16,70 cambia 10 por 50",
+   "por_que_funciona": "pasa de un estado a otro sin corte ni lienzo vacío",
+   "la_skill_hoy": "no existe; entre dos piezas del mismo bloque solo hay salida y entrada",
+   "esfuerzo": "bajo: máscara con una línea, 21 f",
+   "parte": 2
+  },
+  {
+   "que": "Dejar el proceso a medias y que lo remate la voz",
+   "donde": "7:42,13–7:51,70: solo dos de las cuatro comparaciones; vuelve y dice «y así sucesivamente»",
+   "por_que_funciona": "no aburre y deja claro que el patrón se repite",
+   "la_skill_hoy": "no está escrito",
+   "esfuerzo": "ninguno: guion",
+   "parte": 2
+  },
+  {
+   "que": "Un solo efecto vistoso y solo para una cosa",
+   "donde": "el glitch con golpe: 4 veces, las 4 con un término nuevo",
+   "por_que_funciona": "al segundo ya se sabe que viene una palabra importante",
+   "la_skill_hoy": "motion.md dice cuánto suena cada pieza, no que un efecto signifique siempre lo mismo",
+   "esfuerzo": "ninguno: norma",
+   "parte": 2
+  },
+  {
+   "que": "Un veredicto en el que a los contendientes les pasa algo",
+   "donde": "11:09,67: la perdedora cae, la ganadora recibe medalla y corona",
+   "por_que_funciona": "se entiende sin leer",
+   "la_skill_hoy": "`comparacion` cambia bordes y opacidad",
+   "esfuerzo": "bajo: campo `cae` y `premio` en `comparacion`",
+   "parte": 2
+  },
+  {
+   "que": "Contraponer lo mínimo antes del caso real",
+   "donde": "6:47–7:21: O(1) es «coger una caja»; O(n), «contarlas»; después se aplica al algoritmo",
+   "por_que_funciona": "aprende la vara de medir con algo trivial",
+   "la_skill_hoy": "no está escrito",
+   "esfuerzo": "ninguno: guion",
+   "parte": 2
+  },
+  {
+   "que": "Cerrar con un reto y un cambio de escala",
+   "donde": "11:46,27: ×1,44, «te desafío a que pares este vídeo»",
+   "por_que_funciona": "es la frase para el espectador y la única en el plano más cerrado de ese tramo",
+   "la_skill_hoy": "hay `cta`, pero de suscripción o comentario; nada de parar y pensar",
+   "esfuerzo": "ninguno: guion",
+   "parte": 2
+  },
+  {
+   "que": "Guardar cada paso debajo del anterior",
+   "donde": "13:19,27–13:42,47: tres pisos, con copias que bajan",
+   "por_que_funciona": "quien se pierde puede mirar arriba y ver de dónde sale",
+   "la_skill_hoy": "`lista` guarda filas de texto; no hay pieza con pisos ni objetos que se dupliquen",
+   "esfuerzo": "medio-alto: pieza de «fila de fichas» con pisos",
+   "parte": 3
+  },
+  {
+   "que": "Explicar por capas: una, otra y todas a la vez",
+   "donde": "subfila izquierda (13:22), derecha (13:32) y las tres del último piso a la vez (13:39)",
+   "por_que_funciona": "la primera se aprende, la segunda se confirma y la tercera ya se puede hacer de golpe",
+   "la_skill_hoy": "no está escrito",
+   "esfuerzo": "ninguno: guion y orden de bloques",
+   "parte": 3
+  },
+  {
+   "que": "Repetir con las manos lo que se acaba de ver",
+   "donde": "13:16,47: «antes una única fila, ahora dos subfilas»",
+   "por_que_funciona": "dos formas de contar lo mismo, 2,8 s",
+   "la_skill_hoy": "la vuelta a cámara existe; no está escrito para qué sirve",
+   "esfuerzo": "ninguno: elegir la toma",
+   "parte": 3
+  },
+  {
+   "que": "Contar una historia corta antes de lo difícil",
+   "donde": "12:11–12:44: una persona, un lugar y un problema en 33 s y 10 imágenes",
+   "por_que_funciona": "el algoritmo deja de ser una fórmula: alguien lo necesitó",
+   "la_skill_hoy": "no está en motion.md; `clip` sirve para montarlo",
+   "esfuerzo": "bajo: guion y material libre",
+   "parte": 3
+  },
+  {
+   "que": "Descanso de humor después de lo más duro",
+   "donde": "15:53–17:08: 7 bromas en 71 s, tras 3 min 47 s sin ninguna",
+   "por_que_funciona": "recupera al que se ha cansado justo antes del anuncio",
+   "la_skill_hoy": "motion.md no habla de humor ni de carga",
+   "esfuerzo": "ninguno: escaleta",
+   "parte": 3
+  },
+  {
+   "que": "Un chiste que solo está en la imagen",
+   "donde": "15:57,77 «BULBASORT» y 11:50,83 Bogo Sort",
+   "por_que_funciona": "premia a quien mira y no frena a quien escucha",
+   "la_skill_hoy": "nada escrito",
+   "esfuerzo": "bajo; con dibujo propio, nunca con personajes ajenos",
+   "parte": 3
+  },
+  {
+   "que": "Convertir una pausa en gag",
+   "donde": "12:02,53: se queda quieto, cartela, silencio y sigue como si nada",
+   "por_que_funciona": "la elipsis se entiende y hace gracia",
+   "la_skill_hoy": "no hay cartela de elipsis",
+   "esfuerzo": "bajo: `slam` con texto propio y la música callada",
+   "parte": 3
+  },
+  {
+   "que": "Parodiar una plantilla propia",
+   "donde": "«DIVIDE Y VENCERÁS» (14:46,40) y «MULTIPLICA Y RÍNDETE» (16:47,00), con el mismo rótulo",
+   "por_que_funciona": "el parecido es el chiste",
+   "la_skill_hoy": "nada escrito",
+   "esfuerzo": "ninguno",
+   "parte": 3
+  },
+  {
+   "que": "Poner nombre y oficio a la cara o al documento",
+   "donde": "12:13,10 y 16:10,90",
+   "por_que_funciona": "da crédito y contexto sin gastar voz",
+   "la_skill_hoy": "`rotulo` es para palabras clave",
+   "esfuerzo": "bajo: variante",
+   "parte": 3
+  },
+  {
+   "que": "Que el resultado de un paso sea la entrada del siguiente",
+   "donde": "19:45,13",
+   "por_que_funciona": "«y así sucesivamente» se ve: es la misma operación con otra fila",
+   "la_skill_hoy": "cada pieza nace y muere sola",
+   "esfuerzo": "medio: entra en la pieza de escenario con estados que pide la parte 1",
+   "parte": 4
+  },
+  {
+   "que": "Unir el gesto y la cámara",
+   "donde": "19:23,33–19:24,67",
+   "por_que_funciona": "no hay parada entre «ha pasado esto» y «mira el conjunto»",
+   "la_skill_hoy": "los zooms de `captura` se fijan por palabra, no por el final de otro movimiento",
+   "esfuerzo": "bajo: ancla «al acabar la pieza anterior»",
+   "parte": 4
+  },
+  {
+   "que": "Colgar el anuncio de la última palabra de la lección y volver con ella",
+   "donde": "17:13,6 «Python» → 17:15,2 «por cierto, si queréis aprender Python…» → 17:31,8 «en fin, estábamos hablando de Python»",
+   "por_que_funciona": "no parece un corte: 16 s, otro plató, otro color y sin música, así que se sabe cuándo empieza y cuándo acaba",
+   "la_skill_hoy": "`cta` es una píldora de una línea; no hay regla para una promo propia",
+   "esfuerzo": "ninguno: guion; `clip` y `captura` valen para montarla",
+   "parte": 4
+  },
+  {
+   "que": "Una marca que se abre y deja ver a la persona",
+   "donde": "17:17,00",
+   "por_que_funciona": "presenta la marca y a quien presenta con el mismo gesto",
+   "la_skill_hoy": "la máscara de `tarjeta` existe, pero no nace de una pieza",
+   "esfuerzo": "medio; solo si el creador tiene marca propia",
+   "parte": 4
+  },
+  {
+   "que": "Cerrar el círculo con algo suyo y real",
+   "donde": "20:17,43: su carpeta del proyecto ordenándose por columnas",
+   "por_que_funciona": "el título dice «tu PC» y ahí está: el algoritmo invisible en algo que se hace a diario",
+   "la_skill_hoy": "`captura` es de imagen fija; `clip` admite una grabación de pantalla. No está escrito que convenga volver al ejemplo de casa",
+   "esfuerzo": "bajo: pedir al creador la grabación",
+   "parte": 4
+  },
+  {
+   "que": "Acabar enseñando que todo cabía en una línea",
+   "donde": "21:16,20–21:18,0",
+   "por_que_funciona": "es el alivio final y da la razón a su frase «ya viene hecho de fábrica»",
+   "la_skill_hoy": "se puede montar con `captura`; falta un marcador que funcione sobre fondo oscuro",
+   "esfuerzo": "bajo: marcador sin `multiply` cuando la captura es oscura",
+   "parte": 4
+  },
+  {
+   "que": "Un nombre que se convierte en cara",
+   "donde": "17:35,43 TIMSORT → 17:40,53 Tim Peters",
+   "por_que_funciona": "el chiste del ego y la explicación del nombre son el mismo corte",
+   "la_skill_hoy": "no está escrito",
+   "esfuerzo": "ninguno: guion y material con permiso",
+   "parte": 4
+  }
+ ],
+ "confirma": [
+  "Corte seco casi siempre: 249 de 276 cambios",
+  "Entre la cara y el gráfico, nunca un fundido",
+  "Un solo acento, y solo en lo que se mira",
+  "El rebote, para objetos y píldoras; nuestra norma de texto sin rebote no se toca",
+  "La mayoría de las piezas no suenan: 0,6 efectos por minuto y 94 gestos mudos (motion.md § 6 da una mediana de ≈1,7)",
+  "Voz − música de 17 a 22 dB en la lección (motion.md § 7: 8–26)",
+  "La cámara no tiembla",
+  "Lo dicho no se transcribe: sin subtítulos",
+  "El rótulo sale con el corte",
+  "Zoom de captura suave por los dos lados (aquí 29–40 f; el nuestro, 28)",
+  "En una lista o tabla, lo ya dicho no se atenúa (motion.md § 2): aquí se atenúa lo que aún no toca"
+ ],
+ "corrige": [
+  {
+   "que": "motion.md § 2.5 «nada se queda quieto»",
+   "antes": "deriva siempre",
+   "ahora": "el esquema se mueve el 48 % del tiempo; las tablas, el 14 %, y los títulos, el 13 %; hasta 6,8 s sin cambios",
+   "donde": "5:31,43 · 10:56,70 · 18:56,03",
+   "propuesta": "admitir la quietud solo mientras la voz lee lo que hay en pantalla; no es un visto bueno a lienzos pobres"
+  },
+  {
+   "que": "motion.md: el título de capítulo va delante del bloque",
+   "antes": "siempre delante",
+   "ahora": "un término nuevo se rotula después de verlo funcionar, o con su palabra",
+   "donde": "5:57,73 · 9:13,10 · 15:19,27"
+  },
+  {
+   "que": "motion.md § 7: huecos de música en los cambios de bloque",
+   "antes": "por cambio de bloque",
+   "ahora": "también por dificultad: calla al preguntar o en el paso decisivo",
+   "donde": "3:12 · 7:29 · 13:47,2"
+  },
+  {
+   "que": "`captura`: de la página al detalle",
+   "antes": "×1 → ×1,79",
+   "ahora": "también al revés: empieza a ×3,7 en el botón y se abre en ≈40 f",
+   "donde": "1:30,40 · 2:08,10",
+   "propuesta": "con dos `zooms` parece posible; está sin probar"
+  },
+  {
+   "que": "ficha de GTA (mismo canal): «ningún rebote» y «fondo #070708 con rejilla»",
+   "antes": "rasgos del canal",
+   "ahora": "aquí las cajas se pasan un 10 % y el fondo es liso, #111215",
+   "donde": "3:16,70",
+   "propuesta": "son rasgos de cada vídeo; lo común es la línea fina, el acento único, la memoria y el corte seco"
+  },
+  {
+   "que": "aviso de 8 s sin la cara",
+   "antes": "8 s",
+   "ahora": "48 de 71 rachas pasan de 8 s; la mayor, 67,5 s",
+   "donde": "4:30,73 · 19:14,60 · 10:07,63",
+   "propuesta": "no cambiarlo: manda la corrección de Lucas del 2026-12-09"
+  },
+  {
+   "que": "planos.json",
+   "antes": "277 planos",
+   "ahora": "trocea visualizadores y pantalla final, y no ve cortes dentro de los esquemas",
+   "donde": "11:50,83 · 21:55,87 · 18:30,07",
+   "propuesta": "en motion, contar por unidades"
+  }
+ ],
+ "rectificado_entre_partes": [
+  {
+   "que": "«las tablas son quietas» (2 y 3)",
+   "ahora": "la última se enciende celda a celda (17:50,03)"
+  },
+  {
+   "que": "«sin música en lo difícil» (1 y 2)",
+   "ahora": "es un recurso, no una norma: en Quick Sort no calla (3)"
+  },
+  {
+   "que": "«no rotula Insertion Sort» (1)",
+   "ahora": "lo rotula tarde, en 5:57,73 (2)"
+  },
+  {
+   "que": "«ni memes ni clips ajenos» (2)",
+   "ahora": "los hay en cuanto acaba la lección (3)"
+  },
+  {
+   "que": "«ningún plano vacío» (1–3)",
+   "ahora": "cuatro en el cierre (4)"
+  },
+  {
+   "que": "«escenario con memoria»",
+   "ahora": "falla en Timsort: los números cambian entre escenas (4)"
+  }
+ ],
+ "nuevo": [
+  {
+   "que": "Escenario con memoria que dura todo el capítulo (cinco apariciones en 2 min 20 s)",
+   "parte": 1
+  },
+  {
+   "que": "Primero herramientas, luego proceso",
+   "parte": 1
+  },
+  {
+   "que": "El segundo zoom igual va al doble de velocidad que el primero (15 f frente a 33)",
+   "parte": 1
+  },
+  {
+   "que": "La escena sube ≈7 % del alto en 9 f (f6891–6899) para hacer sitio al panel, que entra 8 f después",
+   "parte": 1
+  },
+  {
+   "que": "Recuadro doble que deja un hueco marcado donde estaba la caja y otro donde va (5:10,6)",
+   "parte": 1
+  },
+  {
+   "que": "Música fuera durante la explicación",
+   "parte": 1
+  },
+  {
+   "que": "El nombre después de la idea",
+   "parte": 2
+  },
+  {
+   "que": "Tabla que crece y termina en comparación",
+   "parte": 2
+  },
+  {
+   "que": "Pantalla dividida de proceso y cuenta",
+   "parte": 2
+  },
+  {
+   "que": "Regla de «1s» que nace de las cajas",
+   "parte": 2
+  },
+  {
+   "que": "Barrido que comprueba y barrido que transforma",
+   "parte": 2
+  },
+  {
+   "que": "Paneo desenfocado para que se note la cantidad",
+   "parte": 2
+  },
+  {
+   "que": "Glitch con golpe reservado a términos nuevos",
+   "parte": 2
+  },
+  {
+   "que": "La notación en otra letra",
+   "parte": 2
+  },
+  {
+   "que": "Veredicto de podio",
+   "parte": 2
+  },
+  {
+   "que": "La música calla en la pregunta y vuelve con la demostración",
+   "parte": 2
+  },
+  {
+   "que": "Esquema con pisos: la copia baja y el original se queda",
+   "parte": 3
+  },
+  {
+   "que": "Apagar lo que sobra y juntar lo que queda",
+   "parte": 3
+  },
+  {
+   "que": "Visita guiada con cámara: centro, izquierda, derecha",
+   "parte": 3
+  },
+  {
+   "que": "Misma animación con otra explicación encima, y luego acelerada",
+   "parte": 3
+  },
+  {
+   "que": "Corchete «1 PROBLEMA» que se parte en dos",
+   "parte": 3
+  },
+  {
+   "que": "«+1» bajo cada elemento tras la pasada",
+   "parte": 3
+  },
+  {
+   "que": "Historia de 33 s con archivo antes de lo técnico",
+   "parte": 3
+  },
+  {
+   "que": "Rótulo de nombre y oficio",
+   "parte": 3
+  },
+  {
+   "que": "Bloque de bromas como descanso tras lo más duro",
+   "parte": 3
+  },
+  {
+   "que": "Chiste que solo está en la imagen",
+   "parte": 3
+  },
+  {
+   "que": "Lema y parodia con la misma plantilla",
+   "parte": 3
+  },
+  {
+   "que": "Glitch de un texto a otro sin cortar",
+   "parte": 3
+  },
+  {
+   "que": "Código numerado",
+   "parte": 3
+  },
+  {
+   "que": "La luz recorre la tabla",
+   "parte": 4
+  },
+  {
+   "que": "Huecos vacíos desde el principio",
+   "parte": 4
+  },
+  {
+   "que": "La gráfica de la tendencia, alineada con los objetos",
+   "parte": 4
+  },
+  {
+   "que": "Lima sube, gris baja",
+   "parte": 4
+  },
+  {
+   "que": "Etiqueta que crece con la información",
+   "parte": 4
+  },
+  {
+   "que": "La fila unida hereda el recuadro",
+   "parte": 4
+  },
+  {
+   "que": "El gesto y la cámara, sin parada",
+   "parte": 4
+  },
+  {
+   "que": "Píldora de marca que se abre",
+   "parte": 4
+  },
+  {
+   "que": "Promo colgada de una palabra, sin música y en otro plató",
+   "parte": 4
+  },
+  {
+   "que": "El Explorador de su propio proyecto",
+   "parte": 4
+  },
+  {
+   "que": "Una línea de código para cerrar",
+   "parte": 4
+  },
+  {
+   "que": "El rótulo de nombre y oficio como remate",
+   "parte": 4
+  },
+  {
+   "que": "Cierre con archivo genérico: lo que no hay que copiar",
+   "parte": 4
+  }
+ ],
+ "reglas": [
+  {
+   "regla": "Explica un proceso con un solo escenario que se conserva; cuando vuelvas, sigue como lo dejaste y con los mismos números.",
+   "ejemplos": [
+    "3:41,83 → 3:45,53, la fila sigue igual",
+    "4:30,73–5:38,27, una sola fila",
+    "fallo suyo: 18:32,27 y 19:14,60 cambian los números"
+   ]
+  },
+  {
+   "regla": "Primero cada herramienta por separado y con el mismo dibujo; después, el proceso entero.",
+   "ejemplos": [
+    "3:31,57 intercambiar · 3:39,0 insertar · 3:48 leer · 3:51,9 comparar",
+    "6:47–7:21 lo mínimo de Big O antes de aplicarlo"
+   ]
+  },
+  {
+   "regla": "Enseña la acción y luego el nombre: el rótulo entra 0–45 f antes de decirse, sobre algo que ya se ha visto.",
+   "ejemplos": [
+    "5:57,73 INSERTION SORT",
+    "6:54,30 O(1)",
+    "9:13,10 O(n²)"
+   ]
+  },
+  {
+   "regla": "Cada gesto, en su verbo o hasta 20 f antes; lo que prepara, 20–50 f antes; lo que hay que leer, 25–45 f antes.",
+   "ejemplos": [
+    "4:12,20 «procesador» +7 f",
+    "3:46,20 baja el brazo +50 f",
+    "9:30,03 tabla +34 f"
+   ]
+  },
+  {
+   "regla": "Lo que se repite: entero la primera vez, en la mitad de tiempo la segunda y a dos ejemplos la tercera («y así sucesivamente»).",
+   "ejemplos": [
+    "10:25 intercambio de 70 y luego 28 f",
+    "7:42,13–7:51,70 corta a los dos casos",
+    "19:23,33–19:41,70 de 10,5 a 1 s entre bajadas"
+   ]
+  },
+  {
+   "regla": "Guarda cada resultado en la misma tabla. Al leerla, enséñala entera 1,5–2 s, apágala al 10 % y enciende cada celda 8–29 f antes de nombrarla.",
+   "ejemplos": [
+    "9:30,03 → 17:47,50, de una a cuatro columnas",
+    "17:50,03–18:03,53 encendido"
+   ]
+  },
+  {
+   "regla": "Cuando haya que llenar algo, dibuja los huecos o los botones apagados desde el principio.",
+   "ejemplos": [
+    "19:14,60 ocho huecos",
+    "3:50,27 MENOR / MAYOR apagado",
+    "18:32,30 rejilla vacía"
+   ]
+  },
+  {
+   "regla": "No vacíes el lienzo entre dos ideas: transforma, apaga al 20 % y recoloca, o haz nacer lo nuevo encima con 6–8 f de solape.",
+   "ejemplos": [
+    "8:16,70 barrido de 10 a 50 cajas",
+    "13:48,60 apaga y junta",
+    "15:19,27 la píldora nace encima"
+   ]
+  },
+  {
+   "regla": "Acerca la cámara (×1,5–2, 14–30 f, en S) para comparar algo pequeño y aléjala en cuanto se mueva.",
+   "ejemplos": [
+    "4:43,43 ×2,04",
+    "12:51,63 ×1,9",
+    "19:16,20 ×1,67"
+   ]
+  },
+  {
+   "regla": "Un efecto vistoso con sonido, para una sola función y nada más.",
+   "ejemplos": [
+    "los doce glitches, todos con un término nuevo: 5:57,73 · 12:43,57 · 19:05,40",
+    "94 gestos del esquema sin sonido medible"
+   ]
+  },
+  {
+   "regla": "Quien presenta vuelve entre pasos para resumir, preguntar, concluir o retar; el plano cerca, para la pregunta o el remate.",
+   "ejemplos": [
+    "8:34,77 «¿por qué es tan complicado?»",
+    "11:46,27 el reto",
+    "17:06,57 «cuánto tiempo libre tiene la gente»"
+   ]
+  },
+  {
+   "regla": "El humor y la reflexión, fuera de la lección: el humor, corto y sin explicarlo; la reflexión, con la cara o con objetos del propio vídeo, nunca con archivo de banco.",
+   "ejemplos": [
+    "15:57,77 BULBASORT tras 3 min 47 s sin bromas",
+    "20:17,43 su propia carpeta, que funciona",
+    "20:36,10–20:44,80 cuatro planos vacíos, que no"
+   ]
+  }
+ ],
+ "frente_al_nuestro": {
+  "nuestro": "out/2026-12-09_reset-dopamina_v2.mp4 (2560×1440, 30 fps, 182 s)",
+  "fotogramas": [
+   "detalle/p1_nuestro_mosaico.jpg",
+   "detalle/p2_nuestro_mosaico.jpg",
+   "detalle/p2_nuestro_grande.jpg",
+   "detalle/p3_nuestro_mosaico.jpg",
+   "detalle/p3_nuestro_grande.jpg",
+   "detalle/p4_nuestro.jpg"
+  ],
+  "medida_comun": "mismas casillas y mismo umbral; donde quien presenta sale en tarjeta, solo el lado del gráfico (parte 3)",
+  "comparacion": [
+   {
+    "donde": "1:22,5–1:26 «2 · Ahora sí · EL PLAN»",
+    "nuestro": "2 → 16 % de casillas durante 4 s; empieza con el lienzo del todo vacío",
+    "este_video": "su escena más pobre tiene 30,6 %, y solo 1 fotograma sin piezas",
+    "arreglo": "que el número entre en el fotograma del corte sobre algo que ya esté (una fila con los pasos del plan apagados)",
+    "parte": 1
+   },
+   {
+    "donde": "1:34–1:39 «FUERA · 24 HORAS»",
+    "nuestro": "51–58 %, pero casi todo es la tarjeta de quien presenta; el rótulo mide 1,8 % del alto y los logos no se conectan con la lista",
+    "este_video": "también tiene letra de 1,9 % (MENOR / MAYOR), pero la acerca a ×2 cuando importa",
+    "arreglo": "los logos caen dentro de la fila «Redes sociales» y se apagan: el verbo es «fuera», que se vea salir",
+    "parte": 1
+   },
+   {
+    "donde": "2:24,5–2:31 «PREGÚNTATE»",
+    "nuestro": "43 → 64 %: título y cuatro preguntas que se teclean; la mitad derecha, vacía",
+    "este_video": "no escribe lo que dice: mueve objetos",
+    "arreglo": "menos texto y más grande, o una pregunta cada vez",
+    "parte": 1
+   },
+   {
+    "donde": "0:41,8–0:42,3 vuelta de la tarjeta",
+    "nuestro": "quien presenta crece y tapa el tercer icono y su texto ≈0,5 s",
+    "este_video": "nunca comparten pantalla: corte seco, y el esquema se retoma luego",
+    "arreglo": "apagar el panel antes de que crezca, o cortar",
+    "parte": 1
+   },
+   {
+    "donde": "2:48,2–2:53,4 diagrama «Haz este reset → Observa cómo te sientes → Úsalo como punto de partida»",
+    "nuestro": "14 → 18 → 27 % de casillas; letra de ≈3 %; tres cajas que aparecen en fila y ratos de 1,6 a 2 s sin nada que se mueva",
+    "este_video": "sus procesos ocupan el 45–55 % y se mueven el 60–84 % del tiempo",
+    "arreglo": "que algo recorra la cadena: un punto o la propia ficha pasa de una caja a la siguiente, y la activa se enciende",
+    "parte": 2
+   },
+   {
+    "donde": "1:51,0–1:53,5 capítulo «3 · ¿Y qué haces EN SU LUGAR?»",
+    "nuestro": "empieza al 6 % y se queda en el 15 %; número 14,4 %, título 7,7 % de alto y 24 % de ancho",
+    "este_video": "sus títulos con subtítulo llenan el 24–28 % porque cruzan el 70–85 % del ancho, con letra parecida (8,2 %)",
+    "arreglo": "ensanchar el título a ≥60 % del ancho y que entre ya en el corte",
+    "parte": 2
+   },
+   {
+    "donde": "0:06,7–0:08,9 título «RESET DE DOPAMINA»",
+    "nuestro": "33 % de casillas; letra 18,1 %",
+    "este_video": "BIG O, su título más grande, 12,1 % y 8 % de casillas",
+    "arreglo": "ninguno: aquí el nuestro es mejor",
+    "parte": 2
+   },
+   {
+    "donde": "1:32–1:43 «FUERA · 24 HORAS» y 1:55–2:05 «EN SU LUGAR»",
+    "nuestro": "dos listas separadas de cinco filas, sin relación entre ellas",
+    "este_video": "pone el resultado viejo al lado del nuevo (11:03,33)",
+    "arreglo": "una sola tabla: lo que quitas se aparta a la izquierda y lo que pones entra a la derecha, fila con fila",
+    "parte": 2
+   },
+   {
+    "donde": "todo el vídeo",
+    "nuestro": "«24 horas» es una cifra",
+    "este_video": "el tiempo se cuenta con piezas («1s» bajo cada caja)",
+    "arreglo": "24 casillas que se van llenando y vuelven en cada bloque como marcador",
+    "parte": 2
+   },
+   {
+    "donde": "2:31,2–2:31,9: de «PREGÚNTATE» a «CAMBIOS REALES»",
+    "nuestro": "las cuatro preguntas desaparecen y ese lado cae del 43 al 12–13 %; durante ≈0,6 s solo queda el sobretítulo, pequeño",
+    "este_video": "15:19,27: el resultado crece encima mientras lo anterior se apaga; ni un fotograma vacío",
+    "arreglo": "que las preguntas se apaguen al 20 % y suban, y que la primera fila de «Cambios reales» entre a la vez que el sobretítulo",
+    "parte": 3
+   },
+   {
+    "donde": "2:32–2:37 lista «Reduce redes / Mejora tu alimentación / Tiempo sin interrupciones»",
+    "nuestro": "llega al 41 % y se queda; cada fila aparece y ya no le pasa nada",
+    "este_video": "cada paso sale del anterior (13:22,73) y al final se apaga lo que sobra (13:48,60)",
+    "arreglo": "que las tres salgan de las respuestas de «PREGÚNTATE»: se apaga lo demás y lo elegido baja a la lista nueva",
+    "parte": 3
+   },
+   {
+    "donde": "0:15–0:22 seis píldoras: redes, comida basura, notificaciones, vídeos cortos, series, videojuegos",
+    "nuestro": "entran una a una y se van juntas; todas pesan igual",
+    "este_video": "13:48,60: lo que no cuenta se apaga y lo que cuenta se queda con recuadro",
+    "arreglo": "volver a sacarlas, ya conocidas, en «FUERA · 24 HORAS» (1:33) e ir apagándolas; hoy ahí se escribe una lista nueva",
+    "parte": 3
+   },
+   {
+    "donde": "1:00–1:03 captura de Wikipedia",
+    "nuestro": "bien de tamaño (49–51 %), pero por la derecha asoman dos «H» cortadas de la fórmula y pasa ≈2 s casi quieta",
+    "este_video": "16:10,90: el documento se desplaza y lleva rótulo de autor y título",
+    "arreglo": "cerrar el `zooms` a la columna de texto y añadir un rótulo con la fuente",
+    "parte": 3
+   },
+   {
+    "donde": "0:57 y 2:18 capítulos «1» y «4»",
+    "nuestro": "11–12 % de casillas y título de ≈16 % del ancho en el 4",
+    "este_video": "sus títulos cruzan el 55–78 % del ancho; TIMSORT, con una sola palabra, 57 %",
+    "arreglo": "el de la parte 2 para el «3»: título a ≥60 % del ancho",
+    "parte": 3
+   },
+   {
+    "donde": "todo el vídeo",
+    "nuestro": "en las 61 muestras no se ve ningún gesto de humor",
+    "este_video": "nueve en 325 s, casi todos fuera de la explicación",
+    "arreglo": "uno o dos, propios: por ejemplo, una elipsis tras «24 horas sin móvil»",
+    "parte": 3
+   },
+   {
+    "donde": "1:55–2:05 «EN SU LUGAR»",
+    "nuestro": "cada fila aparece debajo de la anterior y el bloque se recentra; no se sabe cuántas vienen y todas acaban igual de encendidas",
+    "este_video": "19:14,60 y 17:50,03: huecos desde el principio y luz en lo que se nombra",
+    "arreglo": "cinco huecos desde el corte; la fila que dice, encendida, y las demás al 40 %; todas encendidas al terminar",
+    "parte": 4
+   },
+   {
+    "donde": "1:44 «FUERA · 24 HORAS»",
+    "nuestro": "seis filas con la misma marca verde lima de «hecho», aunque son cosas que se QUITAN",
+    "este_video": "el color significa algo: lima sube, gris baja",
+    "arreglo": "que lo que se quita pase a gris y se tache, y guardar la marca lima para «EN SU LUGAR»",
+    "parte": 4
+   },
+   {
+    "donde": "2:38–2:47 «Consume menos…», «Tu cerebro no…», «NECESITAS QUITAR»",
+    "nuestro": "la reflexión va con su cara y frases sueltas al lado",
+    "este_video": "20:28–21:31: casi todo archivo de banco, cuatro planos vacíos",
+    "arreglo": "ninguno: aquí el nuestro es mejor. Si se quiere más, que «NECESITAS QUITAR» apague la lista de 1:44, ya conocida",
+    "parte": 4
+   },
+   {
+    "donde": "≈2:54–3:00 (vista en 2:56 y 2:58): píldora «Dime en comentarios: ¿qué te ha costado más dejar?»",
+    "nuestro": "una píldora abajo, sobre quien presenta; lo pide y lo escribe",
+    "este_video": "21:44–21:55: no escribe nada, encadena libro y curso con dos imágenes en 5 s",
+    "arreglo": "mantener la pregunta, que es mejor cierre que tres peticiones; responderla enseñando las seis filas de 1:44 en pequeño, como opciones",
+    "parte": 4
+   },
+   {
+    "donde": "3:00–3:02 final",
+    "nuestro": "acaba en silencio, en plano general",
+    "este_video": "pantalla final de 20 s con dos huecos para vídeos y la música 24 dB más alta",
+    "arreglo": "solo si el creador la pide (intros.md: 8–15 s, un único CTA)",
+    "parte": 4
+   }
+  ],
+  "primero_arreglaria": [
+   "1:22,5–1:26 y 1:51–1:53,5: capítulos con el lienzo al 2–16 %; título a ≥60 % del ancho y ya puesto en el corte",
+   "1:32–2:05: «FUERA» y «EN SU LUGAR» en una sola tabla de dos columnas, con huecos desde el principio; lo que se quita, en gris y tachado",
+   "2:31,2: no borrar «PREGÚNTATE» antes de «CAMBIOS REALES»: apagarlo al 20 %",
+   "2:48,2: que algo recorra el diagrama y encienda la caja activa",
+   "0:41,8: apagar el panel antes de que crezca la tarjeta y tape el icono"
+  ],
+  "en_que_ganamos": [
+   "Su cara no desaparece: la tarjeta junto a la lista (2:24–2:38) cubre lo que en este vídeo son 11 rachas de más de 8 s sin verle. Y nuestras filas se leen en el móvil; sus tablas, no.",
+   "El cierre: el nuestro dura ≈24 s y mantiene la cara; el suyo, 2 min con 12 planos de gente programando.",
+   "0:06,7: RESET DE DOPAMINA llena el 33 % de las casillas; BIG O, el 8 %"
+  ],
+  "donde_no_copiarle": [
+   "Sus tablas (11–12 % de casillas, letra de 1,7–2,8 %) son tan pobres como nuestro 1:22. La idea sí; el tamaño, al menos el doble.",
+   "Píldora sola en medio del negro (5,6 % de casillas), tablas de 1,8–2,9 % y títulos de 5 s sin nada que se mueva.",
+   "Archivo de banco para rellenar, etiquetas del 1,3 % y 12 fotogramas vacíos al entrar la tabla."
+  ],
+  "conclusion": "No nos falta adorno. Nos falta que en el lienzo pase algo, que se quede guardado y que lo siguiente salga de ahí."
+ },
+ "por_decidir": [
+  {
+   "que": "48 rachas de más de 8 s sin la cara (67,5 · 61,4 · 43,8 s)",
+   "lucas": "2026-12-09: la cara junto al gráfico en los bloques largos",
+   "propuesta": "manda Lucas: el mismo esquema en el hueco grande de `tarjeta` o en `partida`, con seis piezas y dos pisos como mucho. `\"sin_cara\": True` solo para un proceso en el que el dibujo no pare"
+  },
+  {
+   "que": "tablas y títulos quietos 5–6 s",
+   "lucas": "le preocupa el lienzo muerto",
+   "propuesta": "no copiarlo: encender la celda que se nombra, como hace este vídeo en 17:50, o tener la cara al lado"
+  },
+  {
+   "que": "glitch con golpe para términos nuevos",
+   "propuesta": "si se prueba, una o dos veces por vídeo y siempre con la misma función"
+  },
+  {
+   "que": "filas que se encienden al nombrarlas en `lista`",
+   "propuesta": "probarlo en un vídeo antes de ponerlo de serie"
+  },
+  {
+   "que": "texto que entra con rebote",
+   "propuesta": "no se toca: motion.md lo prohíbe y aquí no aporta"
+  },
+  {
+   "que": "memes y personajes ajenos",
+   "propuesta": "no usarlos; la idea, con dibujo propio, y solo si el creador ya tiene ese tono"
+  },
+  {
+   "que": "promo propia de 16 s y pantalla final de 20 s",
+   "propuesta": "solo si el creador las pide o las graba (intros.md: pantalla final de 8–15 s)"
+  }
+ ],
+ "dudas": [
+  {
+   "que": "Claude no oye: música y efectos son medidas. Solo doy por seguros dos golpes (3:09,4 y 3:28,0).",
+   "parte": 1
+  },
+  {
+   "que": "Los tiempos marcados con ≈ están leídos en hojas o tiras, no medidos a 1 fotograma. Medidos a 1 fotograma: cascada de cajas, los dos zooms del esquema, el cristal roto, la pinza que se vuelve procesador, el destello y el encendido de MAYOR y del recuadro.",
+   "parte": 1
+  },
+  {
+   "que": "La letra «tipo Orbitron» es a ojo.",
+   "parte": 1
+  },
+  {
+   "que": "El panda de 1:09,30 cae sobre «Linux»; no sé si es una distribución concreta.",
+   "parte": 1
+  },
+  {
+   "que": "No sé si los remaches de la caja «2» están puestos para poder seguirla.",
+   "parte": 1
+  },
+  {
+   "que": "El reparto por función es mío; las capturas podrían contarse como «accion».",
+   "parte": 1
+  },
+  {
+   "que": "Claude no oye: música y efectos son medidas de la pista sin voz. Un efecto muy flojo dentro del esquema podría existir y no verse en la medida.",
+   "parte": 2
+  },
+  {
+   "que": "8:59–9:02: dice que 10 cajas son 10 s y 50 son 2.500 s. Si crece al cuadrado, 5 veces más cajas son 25 veces más tiempo: 250 s. Parece un error suyo de guion; 2.500 solo sale tomando un segundo por comparación, y entonces 10 cajas serían ≈100 s.",
+   "parte": 2
+  },
+  {
+   "que": "Tiempos con ≈ leídos en hojas; a 1 fotograma están los glitches, los zooms, las dos curvas, los barridos, la segunda columna, el veredicto y la apertura de la pantalla dividida.",
+   "parte": 2
+  },
+  {
+   "que": "El TOTAL de 100 s y el segundo de 10 s no están fechados a 1 fotograma; el de 2.500 s y los dos «¡LISTA ORDENADA!», sí (±1–2 f).",
+   "parte": 2
+  },
+  {
+   "que": "Los porcentajes de alto salen de umbral de brillo a 1080p: ±0,2 puntos.",
+   "parte": 2
+  },
+  {
+   "que": "Las fuentes son a ojo.",
+   "parte": 2
+  },
+  {
+   "que": "El reparto por función es mío: gráficas, tablas, títulos y veredicto como dato; los esquemas como accion, igual que la parte 1.",
+   "parte": 2
+  },
+  {
+   "que": "La herramienta refs/estudio/_analisis/scripts/tira.py usa `-vsync 0`, opción que el ffmpeg instalado (9.1) ya no acepta: en mi guion dio error y hubo que usar `-fps_mode passthrough`. No la he ejecutado ni tocado.",
+   "parte": 2
+  },
+  {
+   "que": "15:19,23: en el repaso rápido bajan al tercer piso 0, 2, 4 y 12, y la primera vez (13:38,80) eran 0, 1, 4, 10 y 12. No cuadra con los pivotes marcados: parece un descuido suyo, y se ve menos de medio segundo.",
+   "parte": 3
+  },
+  {
+   "que": "Claude no oye: música, silencios y golpes son medidas de las pistas separadas. En 12:02,6–12:04,6 hay señal en la pista de voz cuando quien presenta no habla: probablemente la voz del clip.",
+   "parte": 3
+  },
+  {
+   "que": "El golpe de 16:44,80 (glitch entre textos) solo sobresale 5 dB: probable, no confirmado.",
+   "parte": 3
+  },
+  {
+   "que": "12:16,10: el palacio parece el Parlamento de Bucarest, en Rumanía, que no era de la Unión Soviética. Identificado a ojo; si es ese, es un fallo de documentación suyo.",
+   "parte": 3
+  },
+  {
+   "que": "12:20,97–12:32,53: habla de los años 60 y salen ordenadores tipo Macintosh, de los 80. Es ambiente, no documento.",
+   "parte": 3
+  },
+  {
+   "que": "No sé si el señor del sillón es Hoare: lo dice el rótulo, no lo he comprobado.",
+   "parte": 3
+  },
+  {
+   "que": "Los adelantos usan los tiempos de la transcripción automática (±3 f o más) y la palabra ancla la elijo yo; los de más de 60 f son elección suya, no error de medida.",
+   "parte": 3
+  },
+  {
+   "que": "La transcripción escribe «team short» y «quick short»: es Timsort y Quick Sort.",
+   "parte": 3
+  },
+  {
+   "que": "Tiempos de animación leídos en hojas a 1 fotograma, ±1 f. Medidos además por diferencia de píxeles: relevos, BULBASORT, código, corchete, «+1» y vacíos.",
+   "parte": 3
+  },
+  {
+   "que": "El ≈20 % de lo apagado y el pasado del 8 % de las píldoras son a ojo sobre los fotogramas.",
+   "parte": 3
+  },
+  {
+   "que": "Altos de letra por umbral de brillo a 1080p: ±0,2 puntos.",
+   "parte": 3
+  },
+  {
+   "que": "Claude no oye: música y golpes son medidas. En la pantalla final la música está tan alta que no se puede saber si los glitches suenan.",
+   "parte": 4
+  },
+  {
+   "que": "Tiempos de la línea de tendencia y de las etiquetas de carrera leídos en hojas: el trazo es tan fino que el umbral de movimiento no lo ve.",
+   "parte": 4
+  },
+  {
+   "que": "La primera celda que se enciende (QUICK) parece barrer de izquierda a derecha; en las demás no lo aseguro.",
+   "parte": 4
+  },
+  {
+   "que": "No sé si la persona a oscuras de 21:23,33 es una broma o archivo sin más.",
+   "parte": 4
+  },
+  {
+   "que": "El cambio de números entre las escenas de carreras y unión puede ser a propósito (para que haya mezcla que hacer), pero no se avisa.",
+   "parte": 4
+  },
+  {
+   "que": "La frontera entre `relleno` y archivo con motivo es mía.",
+   "parte": 4
+  },
+  {
+   "que": "El fondo desenfocado de 20:17,43 parece su plató; no lo he comprobado.",
+   "parte": 4
+  },
+  {
+   "que": "El visualizador de 21:01,23 no es Timsort: arriba pone otro nombre («std::stable_sort», leído a ojo).",
+   "parte": 4
+  },
+  {
+   "que": "Altos de letra por umbral de brillo a 1080p: ±0,2 puntos; CORTE y la llave, estimados.",
+   "parte": 4
+  },
+  {
+   "que": "Los adelantos usan la transcripción automática (±3 f) y la palabra ancla la elijo yo. La transcripción escribe «team short», «merge short» y «babel»: son Timsort, Merge Sort y Bubble.",
+   "parte": 4
+  },
+  {
+   "que": "El tipo de imagen de la parte 1 está puesto a partir de sus descripciones, sin volver a mirar los 72 planos.",
+   "parte": "unión"
+  },
+  {
+   "que": "Los conteos aproximados de repeticiones («≈30 escenas», «14 visualizadores») salen de las listas de unidades.",
+   "parte": "unión"
+  }
+ ]
+}
