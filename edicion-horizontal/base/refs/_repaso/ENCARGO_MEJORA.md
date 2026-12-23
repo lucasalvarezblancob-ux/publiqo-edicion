@@ -27,6 +27,13 @@ Prepara `refs/repaso/banco/` con la misma forma que la carpeta de edición: `per
 `banco/LEEME.md`: órdenes exactas que funcionan, tiempos y lo que falla. Si a un proyecto le falta algo que ya no existe (carpeta `trabajo/` vacía, LUT), rehaz lo necesario o dilo.
 CUIDADO: una unión se quita con `rmdir`, nunca con `rm -rf`, que borraría lo de dentro.
 
+## Unidad `banco_documental`
+El estilo documental nunca se ha probado. Monta en `refs/repaso/banco/out/documental-prueba/` una pieza de **60–90 s** con material que ya esté en el ordenador: alguien hablando a cámara de
+`bruto/reset-dopamina` o `bruto/motion-banco` y planos de `Desktop\D360` como recurso (solo leer; el archivo de Reino Selva está en un disco que no está conectado). Tiene que contar algo que se entienda:
+elige frases que casen con los planos que hay o usa una voz ya grabada en D360 que hable de lo que se ve. Dos versiones con las MISMAS frases: **A**, con el `documental.md` y `.py` de `origin/main`; **B**, con lo que sale de `NOTAS_documental.md`. Compáralas con 2 referencias en los mismos
+momentos (apertura, secuencia de recurso, dato, giro, cierre). Apunta cada sitio en que tuviste que decidir sin que el estilo lo dijera: eso es lo que le falta. Resultado en `resultados/banco_documental.md`,
+con las rutas de A y B, para que Lucas las vea. Es solo una prueba en local: no se entrega ni se publica.
+
 ## Unidad `fallos`
 Fallos apuntados en `Desktop\Horizontal\out\casa-creadores\ERRORES_Y_DECISIONES.md` y `REVISION.md`: comprueba **uno a uno** cuáles siguen en la skill nueva y arregla los que sigan:
 `dinamica.py` no pone cortes de escala en las piezas V; `FUERTES` sin golpe y sin aviso; botón `b02.mp3` mudo; `comprobar_voz.py` con ratio inútil en piezas V; `vigilante.py`

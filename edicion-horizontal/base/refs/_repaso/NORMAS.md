@@ -24,6 +24,10 @@ adelante; lo de un solo estilo va sin G). Lo que choque con algo que Lucas aprob
 sobre negro que explican una idea paso a paso: qué se dibuja primero, cómo se encadena un esquema con el siguiente, qué se queda en pantalla, y cuándo vuelve el presentador.
 **Motion está aislado** (Lucas, 8-dic: «no hace falta que aprendas cosas para la skill global»): lo que sale de motion se queda en motion; a la base solo si lo confirman también los dinámicos.
 
+**Documental** (Lucas, 2026-12-23: «míratelos muy bien, porque hay bastante mejora. Fue la primera versión de documentales»): `documental.md` nunca se ha probado con un vídeo real, así que **se pone en
+duda entero**: cada regla se confirma, se corrige o se quita. También está aislado de la base (Lucas, 2026-12-01: «esto no tiene que afectar a la skill global»). Lo que él dijo entre comillas se respeta
+(vídeo antes que foto, cada clip una sola vez, el creador sale «de vez en cuando»).
+
 **Cómo se trabaja**
 - Hechos con tiempo (mm:ss.ff) y número. Lo que no se ha visto o medido se dice en `dudas`; no se rellena. Claude no oye:
   la música y los efectos son pistas medidas, y se dicen como tales.
