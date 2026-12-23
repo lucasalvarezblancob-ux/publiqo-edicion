@@ -1,0 +1,2580 @@
+{
+ "video": {
+  "id": "SJtwj_OwU-A",
+  "titulo": "YouTube Is Demonetizing These 15 Faceless Niches (DON'T Start One)",
+  "archivo": "2026-12-05_youtube-is-demonetizing-these-15-faceless-niches-d",
+  "canal": "arnas-st",
+  "grupo": "motion",
+  "preajuste": "explicador, modo gris (ARN)",
+  "duracion_s": 964.2,
+  "fps": 25,
+  "formato": "1920×1080",
+  "idioma": "inglés",
+  "hojas_vistas": "todas, en 3 partes: 43 + 43 + 44 = 130, más fotogramas en grande y hojas de cortes, sonidos y curvas (detalle/p1_*, p2_*, p3_*)",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–5:22.56",
+    "segundos": 322.56
+   },
+   {
+    "n": 2,
+    "tramo": "5:22.56–10:45.12",
+    "segundos": 322.56
+   },
+   {
+    "n": 3,
+    "tramo": "10:45.12–16:04.20",
+    "segundos": 319.08
+   }
+  ],
+  "como_se_junto": "Números y segundos sumados. La escena 5:14.72–5:27.52 y el tramo de cara 10:34.20–10:45.36 caían en dos partes y se cuentan una vez. Las medianas de escenas salen de la lista entera y la de «lleno», de una medida nueva de todo el vídeo. Donde una parte corrige a otra, queda lo corregido."
+ },
+ "contexto": {
+  "de_que_va": "YouTube está quitando la monetización a canales sin cara. Recorre 15 nichos agrupados en 5 problemas (plantilla repetida, subida automática, material ajeno, nada propio, fingir ser experto) y cierra con qué hacer.",
+  "promete": "qué 15 nichos no empezar, por qué los castigan y qué hacer en cambio",
+  "a_quien": "a quien tiene o quiere abrir un canal sin cara",
+  "tono": "serio y rápido: 3188 palabras, 198 por minuto (196, 193 y 206 en cada parte)",
+  "como_prueba": "captura real de cada afirmación (vídeo del afectado, motivo oficial, documento de YouTube, su muestra de 64 canales); nombres y caras ajenos, desenfocados",
+  "estructura": [
+   {
+    "t": "0:00–0:56",
+    "que": "gancho, sobre fondo oscuro: tres casos y la pérdida de golpe"
+   },
+   {
+    "t": "0:56–1:05",
+    "que": "el índice: 15 nichos en 5 problemas"
+   },
+   {
+    "t": "1:05–12:13",
+    "que": "los 15 puestos: puesto → caso → motivo → consejo a cámara"
+   },
+   {
+    "t": "12:13–13:09",
+    "que": "las cuentas: 52 de 64 sin cobrar y el calendario de las purgas"
+   },
+   {
+    "t": "13:09–14:58",
+    "que": "su historia, la de una alumna y qué pruebas guardar"
+   },
+   {
+    "t": "14:58–15:28",
+    "que": "la buena noticia"
+   },
+   {
+    "t": "15:28–16:04",
+    "que": "la lista vuelve apagada, petición de comentario y taller; sin pantalla final"
+   }
+  ],
+  "reparto": "hasta 12:13 la cara ocupa el 34 % del tiempo; desde ahí, el 62 %: primero prueba y al final habla"
+ },
+ "planos": {
+  "n_planos": 102,
+  "segundos": 964.2,
+  "n_planos_json": 2,
+  "criterio": "`planos.json` solo ve 2 planos porque casi todo pasa por fundidos. Cuento tramos de cara (a 1 f, al 50 % del fundido) y escenas del tablero (cada vez que se vacía o cambia de asunto, ±0,1 s). «detalle_nombrado» = la captura de lo que se acaba de decir; «dato» = cifra o dibujo que explica; «transicion» = puesto de la lista.",
+  "media_s": 9.45,
+  "mediana_s": 7.53,
+  "por_funcion": {
+   "habla": {
+    "n": 32,
+    "segundos": 396.88,
+    "pct": 41.2,
+    "mediana_s": 9.94
+   },
+   "sitio": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0,
+    "mediana_s": null
+   },
+   "accion": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0,
+    "mediana_s": null
+   },
+   "reaccion": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0,
+    "mediana_s": null
+   },
+   "detalle_nombrado": {
+    "n": 35,
+    "segundos": 310.82,
+    "pct": 32.2,
+    "mediana_s": 8.16
+   },
+   "dato": {
+    "n": 20,
+    "segundos": 177.88,
+    "pct": 18.4,
+    "mediana_s": 8.89
+   },
+   "gracia": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0,
+    "mediana_s": null
+   },
+   "respiro": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0,
+    "mediana_s": null
+   },
+   "transicion": {
+    "n": 15,
+    "segundos": 78.62,
+    "pct": 8.2,
+    "mediana_s": 4.8
+   }
+  },
+  "dentro_de_dato": {
+   "cifra": {
+    "n": 11,
+    "segundos": 75.88,
+    "pct": 7.9,
+    "mediana_s": 4.4
+   },
+   "explica": {
+    "n": 9,
+    "segundos": 102.0,
+    "pct": 10.6,
+    "mediana_s": 12.8
+   }
+  },
+  "por_parte": [
+   {
+    "parte": 1,
+    "cara_s": 129.88,
+    "tablero_s": 192.68
+   },
+   {
+    "parte": 2,
+    "cara_s": 105.36,
+    "tablero_s": 217.2
+   },
+   {
+    "parte": 3,
+    "cara_s": 161.64,
+    "tablero_s": 157.44
+   }
+  ],
+  "presentador": {
+   "n": 32,
+   "s": 396.88,
+   "pct": 41.2,
+   "tramos": [
+    {
+     "t": "0:00.00–0:00.28",
+     "s": 0.28
+    },
+    {
+     "t": "0:21.68–0:29.52",
+     "s": 7.84
+    },
+    {
+     "t": "0:35.68–0:39.16",
+     "s": 3.48
+    },
+    {
+     "t": "0:43.56–0:48.80",
+     "s": 5.24
+    },
+    {
+     "t": "0:53.80–0:56.52",
+     "s": 2.72
+    },
+    {
+     "t": "1:02.20–1:05.52",
+     "s": 3.32
+    },
+    {
+     "t": "1:22.96–1:29.44",
+     "s": 6.48
+    },
+    {
+     "t": "1:41.20–2:09.20",
+     "s": 28.0
+    },
+    {
+     "t": "2:39.72–2:59.64",
+     "s": 19.92
+    },
+    {
+     "t": "3:24.08–3:53.92",
+     "s": 29.84
+    },
+    {
+     "t": "4:12.16–4:16.84",
+     "s": 4.68
+    },
+    {
+     "t": "4:35.56–4:37.28",
+     "s": 1.72
+    },
+    {
+     "t": "4:58.36–5:14.72",
+     "s": 16.36
+    },
+    {
+     "t": "5:27.52–5:38.24",
+     "s": 10.72
+    },
+    {
+     "t": "6:19.00–6:23.84",
+     "s": 4.84
+    },
+    {
+     "t": "6:36.44–6:45.92",
+     "s": 9.48
+    },
+    {
+     "t": "7:14.92–7:30.60",
+     "s": 15.68
+    },
+    {
+     "t": "7:45.40–7:52.24",
+     "s": 6.84
+    },
+    {
+     "t": "8:10.88–8:14.68",
+     "s": 3.8
+    },
+    {
+     "t": "8:31.80–8:42.20",
+     "s": 10.4
+    },
+    {
+     "t": "9:04.48–9:07.56",
+     "s": 3.08
+    },
+    {
+     "t": "9:19.64–9:24.20",
+     "s": 4.56
+    },
+    {
+     "t": "9:37.60–9:48.72",
+     "s": 11.12
+    },
+    {
+     "t": "10:01.12–10:15.04",
+     "s": 13.92
+    },
+    {
+     "t": "10:34.20–10:45.36",
+     "s": 11.16
+    },
+    {
+     "t": "11:00.72–11:02.76",
+     "s": 2.04
+    },
+    {
+     "t": "11:24.12–11:39.60",
+     "s": 15.48
+    },
+    {
+     "t": "12:13.64–12:44.96",
+     "s": 31.32
+    },
+    {
+     "t": "13:09.24–13:51.76",
+     "s": 42.52
+    },
+    {
+     "t": "14:34.88–14:58.68",
+     "s": 23.8
+    },
+    {
+     "t": "15:08.08–15:28.44",
+     "s": 20.36
+    },
+    {
+     "t": "15:38.32–16:04.20",
+     "s": 25.88
+    }
+   ],
+   "con_tarjeta": {
+    "n": 19,
+    "s": 147.52,
+    "pct_de_la_cara": 37,
+    "lista": [
+     {
+      "t": "0:21.92",
+      "s": 7.48
+     },
+     {
+      "t": "0:35.92",
+      "s": 3.08
+     },
+     {
+      "t": "1:23.20",
+      "s": 6.12
+     },
+     {
+      "t": "1:41.48",
+      "s": 9.28
+     },
+     {
+      "t": "1:54.36",
+      "s": 8.52
+     },
+     {
+      "t": "2:39.96",
+      "s": 7.4
+     },
+     {
+      "t": "3:24.32",
+      "s": 12.36
+     },
+     {
+      "t": "3:36.80",
+      "s": 10.72
+     },
+     {
+      "t": "5:28.40",
+      "s": 9.84
+     },
+     {
+      "t": "6:36.44",
+      "s": 9.48
+     },
+     {
+      "t": "7:14.92",
+      "s": 8.72
+     },
+     {
+      "t": "8:32.28",
+      "s": 5.0
+     },
+     {
+      "t": "9:44.24",
+      "s": 4.48
+     },
+     {
+      "t": "10:01.12",
+      "s": 10.12
+     },
+     {
+      "t": "10:36.84",
+      "s": 8.28
+     },
+     {
+      "t": "11:36.56",
+      "s": 3.04
+     },
+     {
+      "t": "12:29.48",
+      "s": 4.6
+     },
+     {
+      "t": "13:39.40",
+      "s": 12.36
+     },
+     {
+      "t": "15:15.28",
+      "s": 6.64
+     }
+    ]
+   },
+   "solo_con_subtitulo_s": 249.36,
+   "mas_largos_sin_tarjeta": [
+    "13:09.24–13:39.40 (30,2 s, su historia)",
+    "15:38.32–16:04.20 (25,9 s, cierre)",
+    "14:34.88–14:58.68 (23,8 s, guardar pruebas)",
+    "4:58.36–5:14.72 (16,4 s, la regla)"
+   ],
+   "cortes_en_el_mismo_plano": {
+    "n": 78,
+    "por_min_de_cara": 11.8,
+    "t": [
+     "1:43.08",
+     "1:50.56",
+     "1:54.36",
+     "2:02.72",
+     "2:05.44",
+     "2:06.92",
+     "2:44.40",
+     "2:47.56",
+     "2:52.00",
+     "2:55.96",
+     "3:27.56",
+     "3:30.44",
+     "3:36.76",
+     "3:46.12",
+     "3:47.68",
+     "3:49.72",
+     "4:13.72",
+     "5:03.36",
+     "5:05.72",
+     "5:07.88",
+     "5:09.52",
+     "5:12.16",
+     "5:30.76",
+     "6:21.24",
+     "6:39.44",
+     "6:42.20",
+     "7:17.52",
+     "7:23.92",
+     "7:25.68",
+     "7:46.84",
+     "9:40.56",
+     "9:44.12",
+     "10:06.00",
+     "10:11.32",
+     "10:14.64",
+     "10:36.80",
+     "10:41.28",
+     "11:32.40",
+     "11:34.92",
+     "12:16.16",
+     "12:19.36",
+     "12:20.92",
+     "12:23.08",
+     "12:27.04",
+     "12:29.40",
+     "12:32.56",
+     "12:34.32",
+     "12:38.20",
+     "12:41.60",
+     "13:10.44",
+     "13:13.36",
+     "13:15.56",
+     "13:19.32",
+     "13:23.60",
+     "13:27.00",
+     "13:32.24",
+     "13:34.00",
+     "13:35.36",
+     "13:38.04",
+     "13:39.64",
+     "13:43.56",
+     "13:48.60",
+     "13:51.44",
+     "14:42.84",
+     "14:44.64",
+     "14:46.60",
+     "14:48.00",
+     "14:51.40",
+     "14:54.76",
+     "15:08.52",
+     "15:09.88",
+     "15:15.52",
+     "15:22.24",
+     "15:42.80",
+     "15:47.52",
+     "15:51.40",
+     "15:54.56",
+     "16:03.08"
+    ],
+    "nota": "saltos de postura a la misma escala, mirados uno a uno. Casi todos caen al cambiar la línea del subtítulo o la tarjeta. Hay más cuando se queda solo: 10,2, 8,5 y 15,2 por minuto en cada parte."
+   }
+  },
+  "tablero": {
+   "n": 70,
+   "s": 567.32,
+   "pct": 58.8,
+   "mediana_s": 6.92,
+   "fondo_oscuro_s": 63.25,
+   "fondo_gris_s": 504.07,
+   "escenas": [
+    {
+     "t": "0:00.28–0:03.90",
+     "s": 3.62,
+     "que": "panel de analítica y dos paneles más",
+     "funcion": "dato"
+    },
+    {
+     "t": "0:03.90–0:05.80",
+     "s": 1.9,
+     "que": "tres vídeos de afectados, en filas",
+     "funcion": "prueba"
+    },
+    {
+     "t": "0:05.80–0:13.30",
+     "s": 7.5,
+     "que": "canal → su ventana de dibujo → miniaturas → aviso, apilados",
+     "funcion": "prueba"
+    },
+    {
+     "t": "0:13.30–0:21.68",
+     "s": 8.38,
+     "que": "15.1M en 28 días y aviso de no monetizable",
+     "funcion": "dato"
+    },
+    {
+     "t": "0:29.52–0:35.68",
+     "s": 6.16,
+     "que": "«I need help» se aparta y entra el rechazo",
+     "funcion": "prueba"
+    },
+    {
+     "t": "0:39.16–0:43.56",
+     "s": 4.4,
+     "que": "tabla de 5 vídeos: On → Off a la vez",
+     "funcion": "dato"
+    },
+    {
+     "t": "0:48.80–0:53.80",
+     "s": 5.0,
+     "que": "5 miniaturas se juntan en 2 etiquetas",
+     "funcion": "explica"
+    },
+    {
+     "t": "0:56.52–1:02.20",
+     "s": 5.68,
+     "que": "lista de 15 en 3D → 5 problemas",
+     "funcion": "dato"
+    },
+    {
+     "t": "1:05.52–1:10.96",
+     "s": 5.44,
+     "que": "Problem 1 y puesto 1",
+     "funcion": "capitulo"
+    },
+    {
+     "t": "1:10.96–1:17.92",
+     "s": 6.96,
+     "que": "página de canal",
+     "funcion": "prueba"
+    },
+    {
+     "t": "1:17.92–1:22.96",
+     "s": 5.04,
+     "que": "vídeo + motivo",
+     "funcion": "prueba"
+    },
+    {
+     "t": "1:29.44–1:35.28",
+     "s": 5.84,
+     "que": "tuit grande",
+     "funcion": "prueba"
+    },
+    {
+     "t": "1:35.28–1:41.20",
+     "s": 5.92,
+     "que": "muro de miniaturas",
+     "funcion": "explica"
+    },
+    {
+     "t": "2:09.20–2:11.60",
+     "s": 2.4,
+     "que": "puesto 2",
+     "funcion": "capitulo"
+    },
+    {
+     "t": "2:11.60–2:23.84",
+     "s": 12.24,
+     "que": "vídeo + motivo + descripción",
+     "funcion": "prueba"
+    },
+    {
+     "t": "2:23.84–2:39.72",
+     "s": 15.88,
+     "que": "vídeo + 2 citas",
+     "funcion": "prueba"
+    },
+    {
+     "t": "2:59.64–3:04.44",
+     "s": 4.8,
+     "que": "puesto 3",
+     "funcion": "capitulo"
+    },
+    {
+     "t": "3:04.44–3:11.32",
+     "s": 6.88,
+     "que": "vídeo + aviso",
+     "funcion": "prueba"
+    },
+    {
+     "t": "3:11.32–3:24.08",
+     "s": 12.76,
+     "que": "página con 4 estados",
+     "funcion": "prueba"
+    },
+    {
+     "t": "3:53.92–3:59.68",
+     "s": 5.76,
+     "que": "puesto 4",
+     "funcion": "capitulo"
+    },
+    {
+     "t": "3:59.68–4:12.16",
+     "s": 12.48,
+     "que": "página → miniatura que despega → tarjeta + motivo",
+     "funcion": "prueba"
+    },
+    {
+     "t": "4:16.84–4:22.20",
+     "s": 5.36,
+     "que": "puesto 5",
+     "funcion": "capitulo"
+    },
+    {
+     "t": "4:22.20–4:35.56",
+     "s": 13.36,
+     "que": "una tarjeta → dos",
+     "funcion": "prueba"
+    },
+    {
+     "t": "4:37.28–4:41.80",
+     "s": 4.52,
+     "que": "dos capturas del trabajo a mano",
+     "funcion": "prueba"
+    },
+    {
+     "t": "4:41.80–4:58.36",
+     "s": 16.56,
+     "que": "página → copias → trabajo escondido → cita",
+     "funcion": "explica"
+    },
+    {
+     "t": "5:14.72–5:27.52",
+     "s": 12.8,
+     "que": "rejilla de 12 que abre hueco para el nombre → flujo automático → escritorio con la silla vacía",
+     "funcion": "explica"
+    },
+    {
+     "t": "5:38.24–5:45.80",
+     "s": 7.56,
+     "que": "plantilla 1: tres resaltados",
+     "funcion": "prueba",
+     "lleno_pct": 53
+    },
+    {
+     "t": "5:45.80–5:49.90",
+     "s": 4.1,
+     "que": "plantilla 2, misma maqueta",
+     "funcion": "prueba",
+     "lleno_pct": 53
+    },
+    {
+     "t": "5:49.90–5:53.46",
+     "s": 3.56,
+     "que": "plantilla 3, misma maqueta",
+     "funcion": "prueba",
+     "lleno_pct": 52
+    },
+    {
+     "t": "5:53.46–6:07.86",
+     "s": 14.4,
+     "que": "página del generador → nodo → 12 vídeos iguales → motivo oficial encima",
+     "funcion": "explica",
+     "lleno_pct": 35
+    },
+    {
+     "t": "6:07.86–6:14.46",
+     "s": 6.6,
+     "que": "documento de YouTube",
+     "funcion": "prueba",
+     "lleno_pct": 59
+    },
+    {
+     "t": "6:14.46–6:19.00",
+     "s": 4.54,
+     "que": "párrafo ampliado del mismo documento",
+     "funcion": "prueba",
+     "lleno_pct": 44
+    },
+    {
+     "t": "6:23.84–6:27.28",
+     "s": 3.44,
+     "que": "puesto 6",
+     "funcion": "capitulo",
+     "lleno_pct": 57
+    },
+    {
+     "t": "6:27.28–6:36.44",
+     "s": 9.16,
+     "que": "vídeo + Short que sale por detrás + cita",
+     "funcion": "prueba",
+     "lleno_pct": 38
+    },
+    {
+     "t": "6:45.92–6:55.30",
+     "s": 9.38,
+     "que": "canal de nombre difícil + cita + línea de tiempo",
+     "funcion": "prueba",
+     "lleno_pct": 57
+    },
+    {
+     "t": "6:55.30–7:14.92",
+     "s": 19.62,
+     "que": "64 canales → comprobador que falla con el suyo → 4 canales",
+     "funcion": "dato",
+     "lleno_pct": 26
+    },
+    {
+     "t": "7:30.60–7:45.40",
+     "s": 14.8,
+     "que": "vídeo + cita + línea de tiempo de 3 puntos (5 estados)",
+     "funcion": "prueba",
+     "lleno_pct": 50
+    },
+    {
+     "t": "7:52.24–8:00.08",
+     "s": 7.84,
+     "que": "Problem 3 y puesto 7",
+     "funcion": "capitulo",
+     "lleno_pct": 53
+    },
+    {
+     "t": "8:00.08–8:10.88",
+     "s": 10.8,
+     "que": "vídeo + motivo + línea de tiempo",
+     "funcion": "prueba",
+     "lleno_pct": 51
+    },
+    {
+     "t": "8:14.68–8:17.88",
+     "s": 3.2,
+     "que": "puesto 8",
+     "funcion": "capitulo",
+     "lleno_pct": 51
+    },
+    {
+     "t": "8:17.88–8:31.80",
+     "s": 13.92,
+     "que": "vídeo + columna de 3 tarjetas",
+     "funcion": "prueba",
+     "lleno_pct": 54
+    },
+    {
+     "t": "8:42.20–8:44.88",
+     "s": 2.68,
+     "que": "puesto 9",
+     "funcion": "capitulo",
+     "lleno_pct": 51
+    },
+    {
+     "t": "8:44.88–8:55.28",
+     "s": 10.4,
+     "que": "página de canal, cabecera ampliada encima + motivo",
+     "funcion": "prueba",
+     "lleno_pct": 41
+    },
+    {
+     "t": "8:55.28–9:04.48",
+     "s": 9.2,
+     "que": "Blender en marcha + título + dos documentos",
+     "funcion": "prueba",
+     "lleno_pct": 48
+    },
+    {
+     "t": "9:07.56–9:11.48",
+     "s": 3.92,
+     "que": "puesto 10",
+     "funcion": "capitulo",
+     "lleno_pct": 57
+    },
+    {
+     "t": "9:11.48–9:19.64",
+     "s": 8.16,
+     "que": "canal sin caja → vídeo encima → motivo",
+     "funcion": "prueba",
+     "lleno_pct": 32
+    },
+    {
+     "t": "9:24.20–9:37.60",
+     "s": 13.4,
+     "que": "los dos motivos con sus 5 y 3 miniaturas",
+     "funcion": "explica",
+     "lleno_pct": 32
+    },
+    {
+     "t": "9:48.72–10:01.12",
+     "s": 12.4,
+     "que": "Problem 4: repaso de luz por 4 puestos y puesto 11",
+     "funcion": "capitulo",
+     "lleno_pct": 51
+    },
+    {
+     "t": "10:15.04–10:20.58",
+     "s": 5.54,
+     "que": "puesto 12",
+     "funcion": "capitulo",
+     "lleno_pct": 57
+    },
+    {
+     "t": "10:20.58–10:23.84",
+     "s": 3.26,
+     "que": "tres canales: cobra uno",
+     "funcion": "dato",
+     "lleno_pct": 27
+    },
+    {
+     "t": "10:23.84–10:34.20",
+     "s": 10.36,
+     "que": "canal de 186K: la gráfica sustituye a las miniaturas",
+     "funcion": "dato",
+     "lleno_pct": 20
+    },
+    {
+     "t": "10:45.36–10:48.36",
+     "s": 3.0,
+     "que": "puesto 13",
+     "funcion": "capitulo",
+     "lleno_pct": 59
+    },
+    {
+     "t": "10:48.36–10:51.36",
+     "s": 3.0,
+     "que": "tres canales: «Zero of them», contorno en las tres insignias grises",
+     "funcion": "dato",
+     "lleno_pct": 25
+    },
+    {
+     "t": "10:51.36–11:00.72",
+     "s": 9.36,
+     "que": "canal sin caja → la miniatura del centro despega → tarjeta «302,895 views»",
+     "funcion": "prueba",
+     "lleno_pct": 24
+    },
+    {
+     "t": "11:02.76–11:05.60",
+     "s": 2.84,
+     "que": "puesto 14",
+     "funcion": "capitulo",
+     "lleno_pct": 63
+    },
+    {
+     "t": "11:05.60–11:09.12",
+     "s": 3.52,
+     "que": "tres canales: cobra uno",
+     "funcion": "dato",
+     "lleno_pct": 27
+    },
+    {
+     "t": "11:09.12–11:19.68",
+     "s": 10.56,
+     "que": "canal de 786K, que se aparta para la tarjeta «3 HOURS»",
+     "funcion": "prueba",
+     "lleno_pct": 20
+    },
+    {
+     "t": "11:19.68–11:24.12",
+     "s": 4.44,
+     "que": "el único que cobra: resalta «sarcastic commentary»",
+     "funcion": "prueba",
+     "lleno_pct": 23
+    },
+    {
+     "t": "11:39.60–11:49.60",
+     "s": 10.0,
+     "que": "Problem 5 y puesto 15; contorno en su interruptor, que sigue encendido",
+     "funcion": "capitulo",
+     "lleno_pct": 51
+    },
+    {
+     "t": "11:49.60–11:54.00",
+     "s": 4.4,
+     "que": "«Three out of three channels», contorno a la fila entera",
+     "funcion": "dato",
+     "lleno_pct": 26
+    },
+    {
+     "t": "11:54.00–12:09.40",
+     "s": 15.4,
+     "que": "vídeo de cirugías que se aparta + vídeo del «médico» de IA en marcha",
+     "funcion": "prueba",
+     "lleno_pct": 51
+    },
+    {
+     "t": "12:09.40–12:13.64",
+     "s": 4.24,
+     "que": "documento de YouTube Help, dos ejemplos resaltados",
+     "funcion": "prueba",
+     "lleno_pct": 53
+    },
+    {
+     "t": "12:44.96–12:54.60",
+     "s": 9.64,
+     "que": "«52 of 64» sobre el mosaico + tres ejemplos encima",
+     "funcion": "dato",
+     "lleno_pct": 52
+    },
+    {
+     "t": "12:54.60–13:09.24",
+     "s": 14.64,
+     "que": "calendario Sep–Dic de 2025 y 2026 que se queda mientras cambian tres pruebas",
+     "funcion": "explica",
+     "lleno_pct": 64
+    },
+    {
+     "t": "13:51.76–14:10.64",
+     "s": 18.88,
+     "que": "de una tarjeta a tres: enseñar la cara no salva",
+     "funcion": "prueba",
+     "lleno_pct": 44
+    },
+    {
+     "t": "14:10.64–14:13.20",
+     "s": 2.56,
+     "que": "aviso oscuro «remains ineligible»",
+     "funcion": "prueba",
+     "lleno_pct": 49
+    },
+    {
+     "t": "14:13.20–14:19.32",
+     "s": 6.12,
+     "que": "el vídeo del canal pequeño, con dos ampliaciones seguidas",
+     "funcion": "prueba",
+     "lleno_pct": 57
+    },
+    {
+     "t": "14:19.32–14:34.88",
+     "s": 15.56,
+     "que": "tarjeta → pantalla de un monitor → escritorio con figura encapuchada; la pantalla cambia 4 veces",
+     "funcion": "prueba",
+     "lleno_pct": 97
+    },
+    {
+     "t": "14:58.68–15:08.08",
+     "s": 9.4,
+     "que": "calle 3D de noche con ventanas encendidas + «15.1M views»",
+     "funcion": "explica",
+     "lleno_pct": 100
+    },
+    {
+     "t": "15:28.44–15:38.32",
+     "s": 9.88,
+     "que": "la lista de 15 vuelve apagada + barra de 2,090 a 2.02M",
+     "funcion": "explica",
+     "lleno_pct": 35
+    }
+   ]
+  },
+  "que_dispara_el_recurso": {
+   "regla": "La escena entra con la primera palabra de la frase: de ≈10 f antes a ≈10 f después (medido en la última parte). El resaltado, en su palabra: mediana entre −0,04 y +0,02 s.",
+   "a_la_captura": [
+    "«this channel», «this video», «one of them»: la página o el vídeo",
+    "«YouTube says», «the reason»: el motivo oficial"
+   ],
+   "al_dibujo": [
+    "un plazo («nine days later»): línea de tiempo que se estira",
+    "«how many»: contador sobre la muestra",
+    "«same template»: copias en fila"
+   ],
+   "a_la_cara": "consejo, regla, opinión, su historia y su taller: casi siempre «so» o «my read is this»",
+   "ejemplos": [
+    "11:09.20 «biggest» (+1 f)",
+    "12:00.64 «An AI character» (0 f)",
+    "13:45.80 «deleted» (+3 f)",
+    "13:02.20 «And this year» (−2 f)"
+   ]
+  },
+  "repeticiones": [
+   {
+    "que": "la lista de 15",
+    "veces": 17,
+    "donde": "0:56.8, los 15 puestos y 15:28.6"
+   },
+   {
+    "que": "tarjeta que se aparta para la siguiente",
+    "veces": 20,
+    "donde": "7 + 8 + 5; ver `catalogo`"
+   },
+   {
+    "que": "tarjeta lateral junto a la cara",
+    "veces": 19,
+    "donde": "8 + 7 + 4"
+   },
+   {
+    "que": "casos del gancho que vuelven con un dato nuevo",
+    "veces": 4,
+    "donde": "14:13.2, 14:19.4, 15:02.36 y 13:07.8"
+   }
+  ],
+  "recursos_rodados": {
+   "n": 0,
+   "s": 0,
+   "nota": "solo hay vídeo ajeno dentro de tarjetas (7:35.84, 8:55.3, 12:00.64)"
+  }
+ },
+ "planos_vacios": {
+  "n": 0,
+  "segundos": 0,
+  "censo": [],
+  "generados_sin_nadie": [
+   {
+    "t": "≈5:23–5:27.5",
+    "s": 4.5,
+    "que": "escritorio con la silla vacía",
+    "motivo": "cae sobre «nobody even checks it»"
+   },
+   {
+    "t": "14:58.68–15:02.36",
+    "s": 3.7,
+    "que": "calle 3D con ventanas encendidas",
+    "motivo": "«The viewers didn't go anywhere»; la cámara no se para y luego llega la cifra"
+   }
+  ],
+  "nota": "Ningún plano rodado sin sujeto: el censo sale a cero. Los fotogramas de gris vacío están en `encadenado`: son el paso entre escenas."
+ },
+ "humor": {
+  "n": 0,
+  "por_min": 0,
+  "momentos": [],
+  "guinos": [
+   {
+    "t": "6:46.9",
+    "que": "dice «this channel with very difficult name» y resalta el nombre en vez de intentar leerlo"
+   },
+   {
+    "t": "7:01.7",
+    "que": "el comprobador da su propio canal por «Not monetized», con el aviso de socio de YouTube debajo"
+   },
+   {
+    "t": "10:55–10:59",
+    "que": "«and guess what»: la parte 107 de la misma recopilación tiene 302.895 visitas"
+   },
+   {
+    "t": "13:33–13:35",
+    "que": "«I have silver buttons at home. I don't have the gold one.», seco, sin apoyo en pantalla"
+   }
+  ],
+  "nota": "Ninguna broma clara en 16 minutos. Los cuatro guiños son secos, van en la voz y no llevan sonido ni efecto."
+ },
+ "letras": {
+  "nota": "Alto de mayúscula en % del alto del cuadro, a ojo sobre fotogramas de 960 px (±0,3).",
+  "detras_de_la_persona": "ninguna",
+  "letra": "Montserrat 500–700",
+  "por_tipo": [
+   {
+    "tipo": "cifra protagonista",
+    "alto_pct": 10.6,
+    "ej": "0:13.5"
+   },
+   {
+    "tipo": "número de puesto",
+    "alto_pct": 8.5,
+    "ej": "1:07.4, 7:58.5, 11:45.6"
+   },
+   {
+    "tipo": "cifra que cuenta",
+    "alto_pct": "7,2–8,1",
+    "ej": "10:33.0, 13:44.0, 15:05.0"
+   },
+   {
+    "tipo": "titular con cifra",
+    "alto_pct": "5,6–6,3",
+    "ej": "6:57.8, 12:47.4, 15:34.5"
+   },
+   {
+    "tipo": "título de puesto",
+    "alto_pct": "4,0–4,2",
+    "ej": "1:07.4, 6:26.9"
+   },
+   {
+    "tipo": "«Problem N»",
+    "alto_pct": 4,
+    "ej": "7:58.5"
+   },
+   {
+    "tipo": "motivo oficial",
+    "alto_pct": 3.7,
+    "ej": "1:20.3, 6:05.9"
+   },
+   {
+    "tipo": "subtítulo",
+    "alto_pct": 3.6,
+    "ej": "toda la cara"
+   },
+   {
+    "tipo": "motivo en columna",
+    "alto_pct": 2.5,
+    "ej": "8:09.8"
+   },
+   {
+    "tipo": "línea de tiempo y calendario",
+    "alto_pct": "2,3–2,5",
+    "ej": "6:54.5, 13:01.0"
+   },
+   {
+    "tipo": "texto de la tarjeta lateral",
+    "alto_pct": "1,9–2,0",
+    "ej": "7:22.5"
+   },
+   {
+    "tipo": "rotulito de grupo",
+    "alto_pct": 2,
+    "ej": "9:36.7: se lee mal"
+   },
+   {
+    "tipo": "suscriptores dentro de una página",
+    "alto_pct": "1,0–1,7",
+    "ej": "8:04.0: ilegible sin amarillo o ampliación"
+   }
+  ],
+  "subtitulo": {
+   "que": "karaoke en los 396,88 s de cara",
+   "aspecto": "lo dicho en blanco, la palabra actual con halo, lo pendiente en gris; una línea de 3–8 palabras sobre un degradado negro",
+   "cuando": "la palabra se enciende al decirse: medianas de +1,5, +2 y +2 f sobre 399, 330 y 579 palabras (±4 f de ruido)",
+   "excepcion": "una vez sobre el tablero, 6:48.92–6:51.2"
+  },
+  "frases_sin_texto": [
+   "todo lo que se dice sobre el tablero, salvo 6:48.92: ahí el texto es la propia prueba",
+   "5:25.6 «nobody even checks it»: solo la imagen",
+   "14:58.7 «The viewers didn't go anywhere»: solo la calle"
+  ],
+  "como_entra": {
+   "titulares": "palabra a palabra con la voz, 3–4 f cada una con desenfoque; la clave, en azul",
+   "ej": [
+    "1:07.4",
+    "7:04.16",
+    "9:52.7",
+    "10:49.2",
+    "11:50.0",
+    "15:29.6"
+   ]
+  },
+  "resaltado": {
+   "n_aprox": 180,
+   "por_min_aprox": 11,
+   "dura_f": "9–11",
+   "cuando": "en su palabra; casi todos entre −0,1 y +0,1 s",
+   "color": "#f8d509",
+   "ej": [
+    "0:34.04 «zero»",
+    "1:41.68 «rejected»",
+    "6:10.28",
+    "10:58.72",
+    "14:14.28"
+   ],
+   "contorno_en_vez_de_franja": "sobre imágenes, insignias, interruptores o fondo oscuro: 1:16.44, 4:40.12, 6:34.36, 9:02.20, 11:52.04, 12:51.32, 15:16.96",
+   "se_quita": "dentro de la página, al cambiar de idea (3:11.4–3:23.7) y antes de salir (14:12.5, 15:21.5)"
+  }
+ },
+ "zooms": {
+  "presentador": {
+   "que": "un solo acercamiento por aparición: ×1,050 en ≈6 s, senoidal, y se queda ahí",
+   "n_acercamientos": 29,
+   "n_alejamientos": 2,
+   "los_cortes_no_lo_reinician": "1:47–2:06.8 con 4 cortes, 10:06–10:14.6 con 3 y 13:15–13:51 con 12: escala clavada (±0,001)",
+   "si_sale_poco": "menos de 4 s, quieto (8:10.88, 9:04.48, 11:00.72)",
+   "alejamientos": [
+    {
+     "t": "2:06.84",
+     "escala": 0.952,
+     "dura_f": 22,
+     "con": "«¿empezaría yo un canal así ahora?»"
+    },
+    {
+     "t": "14:42.72",
+     "escala": 0.952,
+     "dura_f": 23,
+     "con": "«So start keeping that proof today»"
+    }
+   ],
+   "para_que_se_aleja": "las dos veces separa la explicación de lo que toca hacer"
+  },
+  "tablero": {
+   "deriva_pct_s": "mediana 0,60 en 15 escenas medidas (de 0,10 a 1,1): nada se queda quieto",
+   "camara": [
+    {
+     "t": "1:35.3–1:40",
+     "que": "el muro se aleja a ×0,60 en dos impulsos: ×0,80 en 20 f, pausa, y otros 40 f"
+    },
+    {
+     "t": "4:46.04",
+     "que": "la página se aleja a ×0,584 en 48 f y aparecen sus vecinas"
+    },
+    {
+     "t": "4:50.68",
+     "que": "sube un 22 % del alto en 36 f y se despliegan más filas"
+    },
+    {
+     "t": "≈5:23–5:27",
+     "que": "la captura se aleja hasta ser la pantalla de un escritorio"
+    },
+    {
+     "t": "14:14.08–14:16.3",
+     "que": "la página se acerca ×1,065 en 56 f mientras se lee la franja"
+    },
+    {
+     "t": "14:19.60–14:21.8",
+     "que": "la tarjeta se aleja ×0,934 en 55 f: anuncia el alejamiento grande"
+    },
+    {
+     "t": "14:22.95–14:27.3",
+     "que": "la cámara sale del monitor y gira sin cortar; desde 14:24.88, ×0,51 en 60 f con freno, y luego se acerca muy despacio (+7 % en 7 s)"
+    },
+    {
+     "t": "11:45.6–11:47.8",
+     "que": "paneo hacia el interruptor: 5,5 % a la izquierda y 4,9 % arriba, ×1,05"
+    },
+    {
+     "t": "13:04.84–13:07.1",
+     "que": "scroll dentro de la captura: 24,8 % del alto en ≈57 f"
+    },
+    {
+     "t": "≈15:03.8–15:07",
+     "que": "sube por encima de los tejados: lo de abajo baja un 50 % del alto"
+    }
+   ]
+  }
+ },
+ "transiciones": {
+  "cortes_secos_entre_escenas": 0,
+  "lista": [
+   {
+    "tipo": "cara → gris",
+    "n": 26,
+    "como": "subtítulo fuera en 3 f, lavado de 6–7 f, 1–5 f vacíos y la tarjeta entra en 11–13 f; una vez 14 f (9:24.40) y otra 0 (11:39.7)"
+   },
+   {
+    "tipo": "gris → cara",
+    "n": 24,
+    "como": "gráfico fuera en 5–6 f, 1–5 f vacíos y la cara sale del gris en 7–9 f"
+   },
+   {
+    "tipo": "gris → gris",
+    "n": 36,
+    "como": "fundido fuera, 1–5 f vacíos y entra lo siguiente"
+   },
+   {
+    "tipo": "cara ↔ oscuro y oscuro → oscuro, en el gancho",
+    "n": 11,
+    "como": "igual, por oscuro"
+   },
+   {
+    "tipo": "escena generada ↔ cara",
+    "n": 4,
+    "t": [
+     "5:27.2",
+     "14:34.4",
+     "14:58.5",
+     "15:07.9"
+    ],
+    "como": "disolución directa de 12–15 f, sin gris"
+   }
+  ],
+  "cuenta": "101 pasos entre 102 tramos y escenas",
+  "aparte": "dentro del monitor de 14:24.84–14:30.84 hay 4 cortes de lo que enseña su pantalla; `cortes.json` contó el primero como corte del vídeo"
+ },
+ "musica": {
+  "aviso": "Claude no oye: son medidas y espectrogramas.",
+  "suena_s": 964.2,
+  "calla_s": 0,
+  "cama": "tono continuo y muy bajo, ≈20 dB bajo la voz (−37,7 frente a −17,2 dB), bajo re → si → fa# → la, ≈7 s por nota y vuelta cada ≈28 s. Plana: ni sube en el cierre ni se calla en las cifras.",
+  "por_que_no_es_la_voz": "las notas de 55 a 93 Hz están también en la mezcla original y se repiten en el mismo orden todo el vídeo",
+  "efectos": {
+   "n": 21,
+   "por_min": 1.3,
+   "campanitas": 12,
+   "clics": 9,
+   "lista": [
+    {
+     "t": "0:17.97",
+     "tipo": "campanita ≈640 Hz",
+     "con": "aparece el aviso «not currently able to earn» (0:17.80)"
+    },
+    {
+     "t": "0:57.68",
+     "tipo": "campanita ≈1760 Hz",
+     "con": "se enciende el último interruptor de los 15"
+    },
+    {
+     "t": "1:49.55",
+     "tipo": "campanita",
+     "con": "tarjeta lateral (la encontró la parte 2)"
+    },
+    {
+     "t": "2:09.79",
+     "tipo": "clic",
+     "con": "se apaga el interruptor del puesto 1"
+    },
+    {
+     "t": "2:45.79",
+     "tipo": "campanita ≈1320 y 1980 Hz",
+     "con": "«over 150,000 views» en la tarjeta"
+    },
+    {
+     "t": "3:00.19",
+     "tipo": "clic",
+     "con": "se apaga el interruptor del puesto 2"
+    },
+    {
+     "t": "3:42.03",
+     "tipo": "campanita de 5 rayas, 1300–5950 Hz",
+     "con": "el contador llega a 77,352,621"
+    },
+    {
+     "t": "4:17.19",
+     "tipo": "clic, probable",
+     "con": "se apaga el puesto 4, tapado por la voz"
+    },
+    {
+     "t": "5:25.27",
+     "tipo": "campanita",
+     "con": "se encienden los últimos nodos del flujo"
+    },
+    {
+     "t": "6:24.32",
+     "tipo": "clic",
+     "con": "se apaga el interruptor del puesto 5"
+    },
+    {
+     "t": "6:57.56",
+     "tipo": "campanita",
+     "con": "las 64 miniaturas ya tienen su insignia"
+    },
+    {
+     "t": "7:41.16",
+     "tipo": "campanita",
+     "con": "la línea de tiempo llega a «Approved»"
+    },
+    {
+     "t": "7:52.72",
+     "tipo": "clic bajo la voz",
+     "con": "se apaga el puesto 6"
+    },
+    {
+     "t": "9:49.22",
+     "tipo": "clic bajo la voz",
+     "con": "se apaga el puesto 10"
+    },
+    {
+     "t": "10:15.52",
+     "tipo": "clic",
+     "con": "se apaga el puesto 11"
+    },
+    {
+     "t": "11:03.19",
+     "tipo": "clic",
+     "con": "se apaga el puesto 13: el interruptor empieza 1 f después y tarda 5"
+    },
+    {
+     "t": "11:40.04",
+     "tipo": "clic",
+     "con": "se apaga el puesto 14: empieza 1–2 f después y tarda 5"
+    },
+    {
+     "t": "12:46.97",
+     "tipo": "campanita",
+     "con": "se apagan los 12 canales que no cobran y queda «52 of 64»"
+    },
+    {
+     "t": "15:03.47",
+     "tipo": "campanita",
+     "con": "el contador llega a 15.1M (≈3 f antes)"
+    },
+    {
+     "t": "15:16.89",
+     "tipo": "campanita",
+     "con": "contorno en «Congrats, you're a YouTube Partner!», en «approved»"
+    },
+    {
+     "t": "15:36.69",
+     "tipo": "campanita",
+     "con": "la barra llega a 2.02M subscribers"
+    }
+   ],
+   "regla": "campanita cuando algo llega a su resultado; clic cuando un puesto se apaga (1–2 f antes de que el interruptor se mueva)",
+   "mudos": "entradas de tarjeta, tarjetas que se apartan, resaltados, lavados, cambios del monitor y cifras de la tarjeta lateral de 13:40",
+   "probables": [
+    "4:17.19",
+    "7:52.72",
+    "9:49.22"
+   ],
+   "sin_clic_medible": [
+    "3:54",
+    "8:15.2",
+    "8:42.7",
+    "9:08.1",
+    "10:45.8"
+   ]
+  }
+ },
+ "composicion": {
+  "como_se_mide": "«lleno» = % del cuadro distinto del fondo gris, en 480×270; 1205 muestras de todo el vídeo, sin las escenas oscuras",
+  "lleno_mediana_pct": 49.5,
+  "lleno_p10_p90_pct": [
+   26,
+   65
+  ],
+  "por_parte_pct": [
+   51,
+   47,
+   48
+  ],
+  "escenas": [
+   {
+    "escena": "página de canal",
+    "t": "1:11.3, 3:12.0, 4:42.2",
+    "caja": "83–91 × 90–93 %",
+    "lleno_pct": "72–78"
+   },
+   {
+    "escena": "calendario + prueba",
+    "t": "13:01.0",
+    "caja": "82–84 × 92 %",
+    "lleno_pct": "64–77"
+   },
+   {
+    "escena": "documento",
+    "t": "6:12.0, 12:11.2",
+    "caja": "71–73 × 73–83 %",
+    "lleno_pct": "53–59"
+   },
+   {
+    "escena": "puesto",
+    "t": "1:05.8, 7:58.5, 11:45.6",
+    "caja": "84–85 % de ancho; se sale por abajo",
+    "lleno_pct": "50–63"
+   },
+   {
+    "escena": "tarjeta + motivo",
+    "t": "1:20.7, 3:10.0",
+    "caja": "88 × 59 %",
+    "lleno_pct": "44–56"
+   },
+   {
+    "escena": "vídeo + columna de 3",
+    "t": "8:30.5",
+    "caja": "91 × 72 %",
+    "lleno_pct": "54"
+   },
+   {
+    "escena": "tres tarjetas",
+    "t": "14:06.5",
+    "caja": "91 × 48 %",
+    "lleno_pct": "44"
+   },
+   {
+    "escena": "árbol de 12",
+    "t": "6:03.9",
+    "caja": "96 × 62 %",
+    "lleno_pct": "35"
+   },
+   {
+    "escena": "fila de canales",
+    "t": "7:12.5, 10:49",
+    "caja": "92–95 × 60 %",
+    "lleno_pct": "25–27"
+   },
+   {
+    "escena": "lo más vacío: canal sin caja",
+    "t": "10:28.0, 11:17.8",
+    "caja": "87–92 × 51–55 %",
+    "lleno_pct": "20"
+   }
+  ],
+  "tarjeta_lateral": "22–37 % del ancho y hasta 68 % del alto; margen derecho ≈3,5 %; nunca sobre la cara",
+  "fondo": "gris con centro claro, viñeta y grano; oscuro con rejilla y resplandor naranja solo en el gancho; azul noche en las escenas 3D",
+  "margenes": "lo principal llega a un 2–8 % de los bordes laterales",
+  "por_que_aguanta_lo_vacio": "aunque el lleno baje al 20 %, el conjunto ocupa ≥87 % del ancho",
+  "puntos_debiles": [
+   "9:24.9–9:37.2: 12 s al 32 %, con rotulitos del 2 %",
+   "11:09–11:24: dos canales al 20–23 %"
+  ]
+ },
+ "encadenado": {
+  "fotogramas_sin_nada": {
+   "n": 85,
+   "total_f25": 255,
+   "segundos": 10.2,
+   "mediana_f": "entre 2,5 y 3 en las tres partes",
+   "max_f": 14,
+   "max_en": "9:24.40, parece un desajuste",
+   "el_resto": "de 1 a 5 f"
+  },
+  "que_se_solapa": [
+   "la segunda tarjeta entra mientras la primera aún se aparta (3:08.52, 6:47.1, 11:14.72)",
+   "el título del puesto entra a mitad de abrirse la fila",
+   "las 4 miniaturas crecen mientras sale la tarjeta de al lado (7:03.2)",
+   "la lista entra sobre el lavado (11:39.7)"
+  ],
+  "que_permanece": [
+   "la lista de 15, en cada puesto",
+   "la escena anterior, apagada, bajo la cita (4:53.7, 6:04.1, 0:12.8)",
+   "la cabecera del canal al cambiar miniaturas por gráfica (10:30.8)",
+   "el calendario, 12 s, con tres pruebas encima (12:56.6)",
+   "«52 of 64», con tres ejemplos encima (12:50)"
+  ],
+  "cada_cuanto_pasa_algo": "sobre el tablero, algo nuevo cada ≈2,5–3,5 s; en la cara, un corte de postura cada ≈5 s",
+  "duracion_media_escena_s": 8.1
+ },
+ "catalogo": [
+  {
+   "nombre": "Tarjeta que se aparta",
+   "para_que": "juntar dos pruebas sin perder la primera",
+   "linea_de_tiempo": [
+    "f0 arranca en la palabra",
+    "mitad del recorrido a mitad del tiempo",
+    "f12–30 entra la segunda",
+    "f16–40 llega"
+   ],
+   "curva": "senoidal, medida",
+   "tamano_pct": "×0,65–0,90 y 14–26 % del ancho; se salen de ahí 8:57.3 (×0,51), 8:49.9 (×0,97) y 4:05.60 (solo 1,4 %); en 12:56.56 sube",
+   "colores": "blanco sobre gris",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "0:30.96",
+    "1:19.28",
+    "2:12.68",
+    "2:30.40",
+    "3:08.52",
+    "4:05.60",
+    "4:28.60",
+    "6:47.1",
+    "6:57.9",
+    "7:32.2",
+    "8:02.4",
+    "8:19.9",
+    "8:49.9",
+    "8:57.3",
+    "9:16.5",
+    "11:14.72",
+    "11:59.60",
+    "12:56.56",
+    "13:57.68",
+    "14:03.44"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay piezas que cedan sitio"
+  },
+  {
+   "nombre": "Tarjeta que entra",
+   "para_que": "enseñar una prueba",
+   "linea_de_tiempo": [
+    "f0 vacío",
+    "f1 15 % de opacidad y ≈38 px abajo",
+    "f4 58 %",
+    "f8 88 %",
+    "f11–13 en su sitio"
+   ],
+   "curva": "ease-out",
+   "tamano_pct": "sube 3,5 % del alto",
+   "colores": "blanca, radio 10–20 px, sombra suave",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "1:10.96",
+    "1:17.96",
+    "4:53.8"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "la nuestra es un fundido lineal de 10 f sin subir"
+  },
+  {
+   "nombre": "Resaltador",
+   "para_que": "señalar el dato",
+   "linea_de_tiempo": [
+    "f0 en la palabra",
+    "f9–11 completo"
+   ],
+   "curva": "ease-out (a ojo)",
+   "tamano_pct": "alto de la línea",
+   "colores": "#f8d509",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "0:34.04",
+    "6:10.28",
+    "10:58.72"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "misma duración; el nuestro no se puede quitar"
+  },
+  {
+   "nombre": "Contorno amarillo",
+   "para_que": "señalar una imagen, insignia o interruptor",
+   "linea_de_tiempo": [
+    "f0 en la palabra",
+    "≈4–10 f completo",
+    "se quita antes de que salga la tarjeta"
+   ],
+   "curva": "sin medir",
+   "tamano_pct": "el objeto más un margen fino",
+   "colores": "#f8d509",
+   "sonido": "campanita solo en 15:16.89",
+   "ejemplos": [
+    "1:16.44",
+    "9:02.20",
+    "11:52.04",
+    "15:16.96"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "`recuadro` lo hace en 6 f y no se quita"
+  },
+  {
+   "nombre": "Tarjeta lateral que crece",
+   "para_que": "probar sin quitar la cara",
+   "linea_de_tiempo": [
+    "f1–9 entra subiendo",
+    "en cada frase crece en ≈6–8 f y entra una fila",
+    "la fila anterior se apaga",
+    "sale en ≈6 f"
+   ],
+   "curva": "ease-out",
+   "tamano_pct": "22–37 % × hasta 68 %",
+   "colores": "blanca, sin marco; con marco oscuro solo en el gancho",
+   "sonido": "campanita si llega un resultado (2:45.79, 3:42.03)",
+   "ejemplos": [
+    "1:25.56",
+    "3:27.7",
+    "10:01.12",
+    "13:41.9"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`clip` con `pip` es un vídeo fijo de 0,36 del alto con marco"
+  },
+  {
+   "nombre": "Lista viva: la fila se abre en puesto",
+   "para_que": "capítulo sin salir de la lista",
+   "linea_de_tiempo": [
+    "el puesto anterior se apaga en 5 f",
+    "la fila se abre en 27 f",
+    "a mitad entran número y título, con la voz",
+    "≈20 f después, vistas y fecha; si la frase es corta, todo junto"
+   ],
+   "curva": "sin medir: falló el seguimiento",
+   "tamano_pct": "84–85 % del ancho; número 8,5 %, título 4 %",
+   "colores": "blanco, interruptor #0062e3, el resto al ≈35 %",
+   "sonido": "clic al apagarse el anterior, 1–2 f antes",
+   "ejemplos": [
+    "1:06.60",
+    "2:59.16",
+    "6:24.3",
+    "7:52.8",
+    "11:03.2",
+    "11:41.6"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`capitulo` va sobre lienzo vacío y `lista` no abre filas"
+  },
+  {
+   "nombre": "Lista que se presenta y vuelve apagada",
+   "para_que": "índice y cierre",
+   "linea_de_tiempo": [
+    "0:56.84 entra en perspectiva y los interruptores se encienden en cascada",
+    "0:59.1 se separa en 5 bloques",
+    "15:28.6 vuelve en dos columnas",
+    "15:31.0–15:31.6 se apaga en cascada menos el 15",
+    "15:34.0–15:36.5 barra y contador"
+   ],
+   "curva": "sin medir",
+   "tamano_pct": "84–89 × 85–92 %",
+   "colores": "blanco, gris y #0062e3",
+   "sonido": "campanita al encenderse el último y al llegar el contador",
+   "ejemplos": [
+    "0:56.8–1:01.8",
+    "15:28.6–15:37.9"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`lista` atenúa, pero no recuerda su estado"
+  },
+  {
+   "nombre": "Línea de tiempo que se estira",
+   "para_que": "enseñar un plazo",
+   "linea_de_tiempo": [
+    "f0 tarjeta casi cuadrada con un punto",
+    "al decir el plazo se ensancha en ≈12 f",
+    "la línea llega en ≈18 f; a mitad sale el plazo",
+    "f18–20 segundo punto, rótulo y fecha"
+   ],
+   "curva": "con freno (a ojo)",
+   "tamano_pct": "de 14 % a 38–45 % del ancho",
+   "colores": "línea y plazo #0062e3",
+   "sonido": "campanita al llegar al final feliz (7:41.16)",
+   "ejemplos": [
+    "6:51.04",
+    "7:33.8",
+    "8:06.76"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`diagrama` no tiene plazo, fecha ni caja que crece"
+  },
+  {
+   "nombre": "Ancla abajo, pruebas arriba",
+   "para_que": "situar varias pruebas en el tiempo sin vaciar",
+   "linea_de_tiempo": [
+    "12:56.56 las miniaturas suben (26 f) y entra el calendario",
+    "12:59.1 se encienden Sep, Oct y Nov",
+    "12:59.6 cambia la prueba de arriba",
+    "13:00.4 punto en su mes",
+    "13:02.2 otra prueba",
+    "13:03.3–13:04.5 tramo de meses"
+   ],
+   "curva": "senoidal en la subida",
+   "tamano_pct": "calendario 82 × 16 %",
+   "colores": "meses ≈#bcd8ff, trazo #0062e3",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "12:56.6–13:08.9"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "las piezas de un bloque se suceden; ninguna se queda con estado"
+  },
+  {
+   "nombre": "Serie 1 → 2 → 3",
+   "para_que": "sumar casos del mismo patrón",
+   "linea_de_tiempo": [
+    "una tarjeta grande",
+    "encoge a ×0,65 en ≈37 f y entra la segunda a ≈+30",
+    "las dos a ×0,74 en 32 f y entra la tercera"
+   ],
+   "curva": "senoidal, medida",
+   "tamano_pct": "acaban en 29 % cada una",
+   "colores": "blanco y amarillo",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "13:52.0–14:10.5"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "es la tarjeta que se aparta, dos veces"
+  },
+  {
+   "nombre": "Columna de tarjetas",
+   "para_que": "motivo, respuesta y consecuencia",
+   "linea_de_tiempo": [
+    "tarjeta 1 al apartarse el vídeo",
+    "2 y 3 en su frase",
+    "la de arriba sube para hacer sitio"
+   ],
+   "curva": "ease-out",
+   "tamano_pct": "31 % del ancho",
+   "colores": "blanco, icono rojo, amarillo",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "8:21.08, 8:24.76 y 8:28.76",
+    "8:03.24 y 8:06.76"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "una pieza por zona y sin recolocar"
+  },
+  {
+   "nombre": "Foco que cambia de sitio",
+   "para_que": "varias ideas en una captura",
+   "linea_de_tiempo": [
+    "se resalta la primera",
+    "se borra y las miniaturas se apagan",
+    "se resalta la siguiente"
+   ],
+   "curva": "—",
+   "tamano_pct": "73 % lleno",
+   "colores": "amarillo",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "3:11.4–3:23.7 (4 estados)",
+    "3:30.9–3:35.0"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "nuestras marcas no se quitan"
+  },
+  {
+   "nombre": "Ampliación encima de la página",
+   "para_que": "leer lo pequeño sin perder el contexto",
+   "linea_de_tiempo": [
+    "sale una copia ampliada sobre la original",
+    "≈f9 opaca",
+    "resaltado en la palabra",
+    "se quita en ≈6 f y sale otra en otra zona"
+   ],
+   "curva": "ease-out",
+   "tamano_pct": "20–49 % del ancho",
+   "colores": "blanco con sombra",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "8:45.9",
+    "14:13.8 y 14:17.4"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`captura` acerca la página entera"
+  },
+  {
+   "nombre": "Scroll dentro de la captura",
+   "para_que": "decir «hay cientos»",
+   "linea_de_tiempo": [
+    "f0 en la cifra",
+    "f≈28 mitad",
+    "f≈57 para",
+    "9 f después, resaltado"
+   ],
+   "curva": "senoidal, medida",
+   "tamano_pct": "24,8 % del alto del cuadro",
+   "colores": "—",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "13:04.84"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`zooms` entre dos zonas iguales ya hace un paneo de 28 f, pero el panel toma la proporción de la imagen: falta un alto de ventana propio"
+  },
+  {
+   "nombre": "Miniatura que despega",
+   "para_que": "del canal a un vídeo",
+   "linea_de_tiempo": [
+    "f1 arranca",
+    "las demás se van en ≈6 f",
+    "f17–28 entra el texto",
+    "f22–37 llega",
+    "resaltado"
+   ],
+   "curva": "senoidal, medida en 10:57",
+   "tamano_pct": "×1,5–2,0",
+   "colores": "blanco",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "4:02.40",
+    "10:57.24"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "—"
+  },
+  {
+   "nombre": "Muestra en mosaico",
+   "para_que": "cuántos de cuántos y de ahí al caso",
+   "linea_de_tiempo": [
+    "6:55.3 cuenta hasta 64 y entran en ola",
+    "7:02.95 se van 60 en ≈7 f y las 4 crecen ×3,89 en 42 f",
+    "12:45.12 cuenta 0 → 52 en ≈35 f",
+    "12:46.72 se apagan los 12 que no entran",
+    "12:50.12 baja al ≈25 % y entran 3 ejemplos encima"
+   ],
+   "curva": "senoidal, medida en 7:03",
+   "tamano_pct": "mosaico 71–72 % del ancho; ejemplos 94–95 %",
+   "colores": "verde = cobra, gris = no; 52 en #0062e3",
+   "sonido": "campanita en 6:57.56 y 12:46.97",
+   "ejemplos": [
+    "6:55.3–7:04.8",
+    "12:45.0–12:54.5"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "gráfico propio"
+  },
+  {
+   "nombre": "Copias y árbol",
+   "para_que": "una plantilla, muchos iguales",
+   "linea_de_tiempo": [
+    "el original encoge o la cámara se aleja a ×0,58–0,62",
+    "las copias nacen cada 1–4 f",
+    "se resalta a la vez lo repetido",
+    "todo se apaga y entra el motivo"
+   ],
+   "curva": "ease-in-out",
+   "tamano_pct": "de 78 % a 35–56 % lleno",
+   "colores": "conectores #0062e3",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "1:35.3–1:40.9",
+    "4:46.04",
+    "5:57.0–6:07.8"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`diagrama` es una cadena sin ramas"
+  },
+  {
+   "nombre": "Motivo oficial encima",
+   "para_que": "cerrar con la causa",
+   "linea_de_tiempo": [
+    "lo de detrás baja al ≈35 % en ≈12 f",
+    "entra la tarjeta, siempre igual y con el mismo icono",
+    "se resalta ≈11 f después"
+   ],
+   "curva": "ease-out",
+   "tamano_pct": "69 % del ancho; texto 3,7 %",
+   "colores": "blanco, icono rojo, amarillo",
+   "sonido": "campanita en 0:17.97",
+   "ejemplos": [
+    "0:12.8",
+    "4:53.7",
+    "6:04.72"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`foco` solo apaga dentro de una captura"
+  },
+  {
+   "nombre": "Cifras que se apagan y vuelven",
+   "para_que": "una caída y una remontada con el mismo dato",
+   "linea_de_tiempo": [
+    "13:39.4 cuenta 0 → 20,000",
+    "13:41.9 crece y cuenta 0 → 5 million en ≈10 f",
+    "13:45.8 a gris en ≈10 f",
+    "13:48.76 a negro en ≈6 f"
+   ],
+   "curva": "sin medir",
+   "tamano_pct": "27 × 41 %; cifra 7,2 %",
+   "colores": "negro → gris; etiquetas #0062e3",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "13:39.4–13:51.7"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`cifra` va sola, en el centro y sin estados"
+  },
+  {
+   "nombre": "Contador",
+   "para_que": "cifra que impresiona",
+   "linea_de_tiempo": [
+    "≈25–30 f",
+    "campanita al llegar"
+   ],
+   "curva": "ease-out",
+   "tamano_pct": "7–10,6 % del alto",
+   "colores": "negro sobre blanco",
+   "sonido": "campanita ≈10 dB bajo la voz (3:42.03, 15:03.47); mudo en 10:32.4 y 13:40.9",
+   "ejemplos": [
+    "0:13.5",
+    "3:40.9",
+    "10:31.3",
+    "15:02.36"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`cifra` solo suena si es dinero"
+  },
+  {
+   "nombre": "Gráfica bajo la cabecera",
+   "para_que": "ver una caída sin perder de quién es",
+   "linea_de_tiempo": [
+    "salen las miniaturas",
+    "entra la tarjeta",
+    "cuenta en 27 f y crecen las barras"
+   ],
+   "curva": "ease-out (a ojo)",
+   "tamano_pct": "77 × 48 %",
+   "colores": "de azul claro a #0062e3",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "10:31.04"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`barras` son horizontales y van sin cifra grande"
+  },
+  {
+   "nombre": "Huecos que se llenan",
+   "para_que": "reunir las pruebas del trabajo",
+   "linea_de_tiempo": [
+    "el vídeo encoge a ×0,51 en ≈26 f",
+    "título, documento 1 y documento 2, cada uno en su palabra",
+    "contorno en el vídeo"
+   ],
+   "curva": "senoidal en el vídeo",
+   "tamano_pct": "66 × 73 %",
+   "colores": "capturas oscuras",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "8:57.3–9:03.5"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`lista` lo hace solo con texto"
+  },
+  {
+   "nombre": "Tarjeta que resulta ser un monitor",
+   "para_que": "pasar del caso a quien lo hizo",
+   "linea_de_tiempo": [
+    "la tarjeta se aleja despacio",
+    "14:22.95 la cámara sale y gira: aparece el marco",
+    "14:24.88 ×0,51 en 60 f, sin cortar",
+    "la pantalla cambia en su palabra: 14:24.84, 14:27.60, 14:29.24 y 14:30.84"
+   ],
+   "curva": "arranque suave y freno largo",
+   "tamano_pct": "el monitor acaba en ≈30 % del ancho",
+   "colores": "azul noche y lámpara cálida",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "5:23–5:27.5",
+    "14:19.3–14:34.9"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`3d` son paneles de vidrio con gráfico"
+  },
+  {
+   "nombre": "Calle 3D con ventanas",
+   "para_que": "metáfora: el público sigue ahí",
+   "linea_de_tiempo": [
+    "disolución de ≈15 f",
+    "la cámara avanza",
+    "15:02.36 tarjeta que cuenta",
+    "15:03.8 sube por encima de los tejados"
+   ],
+   "curva": "ease-in-out (a ojo)",
+   "tamano_pct": "cuadro entero; tarjeta 42 × 21 %",
+   "colores": "noche azul, ventanas cálidas",
+   "sonido": "campanita en 15:03.47",
+   "ejemplos": [
+    "14:58.7–15:08.1"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "escena propia"
+  },
+  {
+   "nombre": "Montones por etiqueta",
+   "para_que": "clasificar",
+   "linea_de_tiempo": [
+    "cinco miniaturas",
+    "dos etiquetas",
+    "viajan a la suya en ≈19 f"
+   ],
+   "curva": "sin medir",
+   "tamano_pct": "dos grupos",
+   "colores": "oscuro",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "0:51.8–0:52.56"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "—"
+  },
+  {
+   "nombre": "Lavado a gris",
+   "para_que": "apartar la cara",
+   "linea_de_tiempo": [
+    "subtítulo fuera en 3 f",
+    "lavado 6–7 f",
+    "1–5 f vacíos",
+    "tarjeta 11–13 f",
+    "vuelta: 5–6 f, vacío, 7–9 f"
+   ],
+   "curva": "ease-in-out",
+   "tamano_pct": "cuadro entero",
+   "colores": "gris con viñeta",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "0:56.5",
+    "1:29.5",
+    "2:39.4"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "el nuestro dura 10 f a 30 fps; vale"
+  },
+  {
+   "nombre": "Acercamiento único de la cara",
+   "para_que": "dar vida sin saltos",
+   "linea_de_tiempo": [
+    "f0 aparece",
+    "f≈78 mitad",
+    "f≈155 ×1,050 y quieto"
+   ],
+   "curva": "senoidal",
+   "tamano_pct": "×1,050",
+   "colores": "—",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "0:21.9",
+    "4:58.7",
+    "13:09.2"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "`CREEP` va a 1,2 %/s y vuelve en cada corte"
+  },
+  {
+   "nombre": "Subtítulo karaoke",
+   "para_que": "sostener la cara sin gráfico",
+   "linea_de_tiempo": [
+    "entra ≈3–8 f después de la cara",
+    "cada palabra se enciende al decirse",
+    "cambio de línea en 2–3 f, que tapa el corte de postura"
+   ],
+   "curva": "—",
+   "tamano_pct": "3,6 %; centrado abajo",
+   "colores": "blanco y gris",
+   "sonido": "ninguno medido",
+   "ejemplos": [
+    "toda la cara"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "motion.md § 9: no hay subtítulos completos; lo decide Lucas"
+  }
+ ],
+ "lo_que_no_hacemos": [
+  {
+   "que": "La prueba anterior no se va: se encoge y cede sitio a la siguiente",
+   "donde": [
+    "0:30.96",
+    "1:19.28",
+    "2:12.68",
+    "2:30.40",
+    "3:08.52",
+    "4:05.60",
+    "4:28.60",
+    "7:32.2",
+    "8:19.9",
+    "13:57.68"
+   ],
+   "por_que_funciona": "El caso y su motivo se leen como causa y efecto. Es el gesto más repetido del vídeo: 20 veces.",
+   "la_skill_hoy": "No está: en motion_plan.py solo se aparta el presentador. Cada pieza gráfica tiene su zona y al llegar otra se va (motion.md § 8).",
+   "esfuerzo": "medio: clave `aparta` [[t, escala, dx]] en captura y clip. Es la que más daría"
+  },
+  {
+   "que": "Una lista viva como índice: la fila se abre, el puesto anterior se apaga y al final vuelve entera",
+   "donde": [
+    "0:56.8",
+    "1:06.60",
+    "6:24.3",
+    "9:49.3",
+    "11:41.6",
+    "15:28.6"
+   ],
+   "por_que_funciona": "Siempre se sabe por dónde va y cuánto queda. Sustituye a los cartones de capítulo y cierra el vídeo en 10 s.",
+   "la_skill_hoy": "No está: `capitulo` va sobre lienzo vacío y `lista` nace de cero en cada bloque.",
+   "esfuerzo": "alto: pieza nueva con estado que pasa de un bloque a otro"
+  },
+  {
+   "que": "El caso del gancho vuelve al final con el dato que faltaba",
+   "donde": [
+    "14:13.2 (de 0:04 y 0:29)",
+    "14:19.4 y 14:24.84 (de 0:06–0:13)",
+    "15:02.36 (de 0:13)",
+    "12:45.0 (de 6:55)"
+   ],
+   "por_que_funciona": "Ya se conoce: solo hay que leer lo nuevo. Y cumple lo que el gancho dejó abierto.",
+   "la_skill_hoy": "No lo he encontrado: el guion gráfico (motion.md § 8) va frase a frase y no pregunta qué imagen debe volver.",
+   "esfuerzo": "bajo: una línea de método"
+  },
+  {
+   "que": "Un ancla que se queda mientras cambia lo de arriba",
+   "donde": [
+    "12:56.6–13:08.9 (calendario, tres pruebas)",
+    "10:30.8 (la cabecera del canal)"
+   ],
+   "por_que_funciona": "No hay que recolocarse: cada prueba cae en su mes y el tablero no se vacía.",
+   "la_skill_hoy": "No está: «una pieza a la vez en cada zona». Con `zona` a mano caben dos, pero no reaccionan entre sí.",
+   "esfuerzo": "medio: pieza `calendario`"
+  },
+  {
+   "que": "El plazo se dibuja: la línea de tiempo nace pequeña y se estira al decirlo",
+   "donde": [
+    "6:51.04",
+    "7:33.8",
+    "8:06.76"
+   ],
+   "por_que_funciona": "«Nine days later» se ve como distancia y no se adelanta el final.",
+   "la_skill_hoy": "Parecida: `diagrama` (Motion.tsx, 669) encadena nodos, sin plazo ni fecha ni caja que crezca.",
+   "esfuerzo": "medio: variante `tiempo`"
+  },
+  {
+   "que": "La tarjeta junto a la cara gana una fila por frase",
+   "donde": [
+    "1:25.56",
+    "3:27.7",
+    "10:01.12",
+    "13:41.9"
+   ],
+   "por_que_funciona": "La prueba avanza sin perder la cara: cubre el 37 % de su tiempo.",
+   "la_skill_hoy": "Parecida: `clip` con `pip` es un vídeo fijo y con marco (Motion.tsx, 464).",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Cambiar el foco dentro de la misma captura: quitar un resaltado y poner otro",
+   "donde": [
+    "3:11.4–3:23.7",
+    "3:30.9–3:35.0",
+    "14:12.5 y 15:21.5 (se quita antes de salir)"
+   ],
+   "por_que_funciona": "Una página aguanta 12 s porque cada frase mueve el ojo.",
+   "la_skill_hoy": "A medias: `captura` admite varias `marcas`, pero ninguna tiene final (Motion.tsx, MarcaCaptura).",
+   "esfuerzo": "bajo: salida opcional en cada marca"
+  },
+  {
+   "que": "Ampliar un trozo encima de la página, y luego otro",
+   "donde": [
+    "8:45.9",
+    "14:13.8 y 14:17.4"
+   ],
+   "por_que_funciona": "Se lee lo pequeño y se sigue viendo de dónde sale.",
+   "la_skill_hoy": "No está: `zooms` acerca la página entera.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Las cifras se apagan cuando lo pierde todo y se encienden cuando vuelve",
+   "donde": [
+    "13:45.8 y 13:48.76"
+   ],
+   "por_que_funciona": "Dos palabras mueven el dato; no hace falta otra imagen.",
+   "la_skill_hoy": "No está: `cifra` no tiene estados después de contar (Motion.tsx, 359).",
+   "esfuerzo": "bajo: `apagar` y `encender` con ancla"
+  },
+  {
+   "que": "De muchos a unos pocos sin vaciar",
+   "donde": [
+    "7:02.95 (64 → 4)",
+    "12:46.72 (se apagan los 12 que no cuentan)",
+    "4:02.40 y 10:57.24 (la miniatura despega)"
+   ],
+   "por_que_funciona": "Se ve de dónde sale cada caso.",
+   "la_skill_hoy": "No está; motion.md § 5 manda rejillas y morph a gráfico propio.",
+   "esfuerzo": "alto"
+  },
+  {
+   "que": "Enseñar que todos son iguales: misma maqueta, copias y resaltado a la vez",
+   "donde": [
+    "1:35.3",
+    "4:46.04",
+    "5:38.4, 5:45.8 y 5:49.9",
+    "6:03.64"
+   ],
+   "por_que_funciona": "La repetición es el argumento.",
+   "la_skill_hoy": "Con tres `captura` seguidas se puede; las copias y el árbol, no. No está escrito como recurso.",
+   "esfuerzo": "bajo lo primero, alto lo segundo"
+  },
+  {
+   "que": "La escena anterior se queda detrás, apagada, y el motivo entra encima",
+   "donde": [
+    "0:12.8",
+    "4:53.7",
+    "6:04.72"
+   ],
+   "por_que_funciona": "La causa se lee en su contexto.",
+   "la_skill_hoy": "No está entre piezas: `foco` solo apaga dentro de una captura.",
+   "esfuerzo": "bajo: opción `encima`"
+  },
+  {
+   "que": "La metáfora se dibuja con las pruebas o con una escena entera",
+   "donde": [
+    "4:48.2 (el trabajo asoma y se esconde)",
+    "14:22.95 (la tarjeta era un monitor)",
+    "14:58.7 (ventanas encendidas y la cifra encima)"
+   ],
+   "por_que_funciona": "Se entiende sin leer, y la vista más abierta cae en la buena noticia.",
+   "la_skill_hoy": "No está ni como idea; `3d` son paneles de vidrio.",
+   "esfuerzo": "de medio a alto. Ojo: Lucas pidió el 3D sin decorado (motion.md § 5)"
+  },
+  {
+   "que": "Quedarse a cámara 24–30 s para lo propio y el consejo",
+   "donde": [
+    "13:09.24–13:39.40",
+    "14:34.88–14:58.68",
+    "15:38.32–16:04.20"
+   ],
+   "por_que_funciona": "Es lo que nadie más puede contar. Lo sostienen el subtítulo, un corte de postura cada ≈3–4 s y el acercamiento único.",
+   "la_skill_hoy": "Al revés: el vídeo aprobado tuvo como mucho 4,7 s solo a cámara (motion.md § 10), y § 11 lo deja abierto.",
+   "esfuerzo": "bajo, pero lo decide Lucas: aquí hay subtítulo completo"
+  },
+  {
+   "que": "Un solo acercamiento por aparición, y un alejamiento corto para cambiar de tema",
+   "donde": [
+    "1:41.6–2:06.8",
+    "13:09–13:51",
+    "2:06.84 y 14:42.72"
+   ],
+   "por_que_funciona": "Los 78 cortes de postura se notan menos porque la escala no salta.",
+   "la_skill_hoy": "Distinto: `CREEP` va a 1,2 %/s y vuelve en cada corte (motion.md, línea 65).",
+   "esfuerzo": "bajo: que dure el bloque"
+  },
+  {
+   "que": "Campanita al llegar a un resultado y clic al apagar",
+   "donde": [
+    "0:57.68",
+    "6:57.56",
+    "7:41.16",
+    "12:46.97",
+    "15:36.69",
+    "clics: 3:00.19 y 10:15.52"
+   ],
+   "por_que_funciona": "21 sonidos en 16 minutos y casi todos significan lo mismo.",
+   "la_skill_hoy": "A medias: `cifra` solo suena con dinero y no hay sonido de cambio de estado (motion.md § 6).",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Scroll dentro de la captura",
+   "donde": [
+    "13:04.84"
+   ],
+   "por_que_funciona": "La cantidad se ve pasar en la página real.",
+   "la_skill_hoy": "A medias: hay paneo entre dos `zooms` iguales, pero el panel toma la proporción de la imagen.",
+   "esfuerzo": "bajo: alto de ventana propio"
+  },
+  {
+   "que": "Huecos y filas que se anuncian antes de llenarse",
+   "donde": [
+    "8:58.0–9:01.04",
+    "9:50.4–9:51.5 (repaso de luz por 4 filas)"
+   ],
+   "por_que_funciona": "Se sabe cuánto falta y nada queda vacío.",
+   "la_skill_hoy": "A medias: `lista` tiene `atenuar` para lo ya dicho, no para lo que viene.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "El texto corrige a la voz",
+   "donde": [
+    "10:58.72 (dice 293.000 y se lee 302.895)",
+    "6:49 y 7:34.44 (pronombre)"
+   ],
+   "por_que_funciona": "Se arregla el dato sin regrabar.",
+   "la_skill_hoy": "No lo he encontrado en preferencias.md ni en motion.md.",
+   "esfuerzo": "bajo: aviso al revisar textos"
+  }
+ ],
+ "confirma": [
+  "Resaltador de ≈0,4 s que arranca en su palabra: nuestros 12,6 f a 30 fps valen",
+  "Lavado a gris sin sonido (motion.md § 6)",
+  "Resaltados y capturas, mudos (motion.md § 6)",
+  "El sonido de un contador va al acabar de contar",
+  "Nuestra `deriva` de 0,45 %/s está dentro de lo suyo (mediana 0,60)",
+  "El dato se resalta en la captura; no se reescribe en un rótulo",
+  "Tarjetas sin rebote",
+  "Azul #0062e3 y amarillo #f8d509",
+  "Música de 8 a 26 dB bajo la voz (motion.md § 7): aquí ≈20",
+  "Pocos efectos: 1,3 por minuto, cerca de nuestros ≈1,7"
+ ],
+ "corrige": [
+  {
+   "que": "Música",
+   "antes": "ficha vieja: «no hay música de fondo»; motion.md § 7: «sin música también vale (CB, ARN)»",
+   "ahora": "cama continua ≈20 dB bajo la voz, en bucle de ≈28 s, de principio a fin",
+   "donde": "medido en la mezcla y en la pista sin voz"
+  },
+  {
+   "que": "Audio de 11:03–11:09",
+   "antes": "ficha vieja: «audio del clip de ejemplo»; `musica.json`: lo-fi a 108 BPM",
+   "ahora": "la misma cama en su nota la, 2–3 dB más alta; en pantalla está el puesto 14, sin clip",
+   "donde": "11:03–11:09"
+  },
+  {
+   "que": "Efectos",
+   "antes": "ficha vieja: 0",
+   "ahora": "21: 12 campanitas y 9 clics (3 de ellos, probables)",
+   "donde": "`musica.efectos`"
+  },
+  {
+   "que": "Cortes de la cara",
+   "antes": "ficha vieja: 18, con saltos de escala de ±2–4 %",
+   "ahora": "78 cortes de postura sin salto de escala",
+   "donde": "`planos.presentador`"
+  },
+  {
+   "que": "Empuje de la cara (A36)",
+   "antes": "ficha vieja: +1,4–1,9 %",
+   "ahora": "×1,050 en ≈6 s, una vez por aparición",
+   "donde": "29 apariciones"
+  },
+  {
+   "que": "Corte seco de 14:24.80",
+   "antes": "`cortes.json`: único corte seco",
+   "ahora": "no hay corte: el alejamiento es continuo y cambia lo que enseña el monitor",
+   "donde": "14:24.76–14:24.88, a 1 f"
+  },
+  {
+   "que": "Tarjeta lateral de 15:47.7 (A13)",
+   "antes": "ficha vieja: una en el cierre",
+   "ahora": "no existe: es la mano",
+   "donde": "15:47.8, en grande"
+  },
+  {
+   "que": "Tarjeta que se aparta (A08 y A25)",
+   "antes": "ficha vieja: 3 y un encogido suelto de 15 f",
+   "ahora": "el gesto más repetido: 20 veces, 16–40 f, senoidal",
+   "donde": "`catalogo`"
+  },
+  {
+   "que": "Fila que se abre (A20)",
+   "antes": "ficha vieja: 12 f",
+   "ahora": "27 f",
+   "donde": "1:06.60, 2:59.16, 7:54.84"
+  },
+  {
+   "que": "Resaltador (A15)",
+   "antes": "ficha vieja: 6 f, de −160 a 0 ms",
+   "ahora": "9–11 f, en su palabra (±0,1 s)",
+   "donde": "≈180 casos"
+  },
+  {
+   "que": "Entrada de la tarjeta lateral (A13)",
+   "antes": "ficha vieja: 4 f, con desenfoque y marco oscuro",
+   "ahora": "9 f, sube ≥22 px, sin desenfoque; marco solo en el gancho",
+   "donde": "1:41.48"
+  },
+  {
+   "que": "Entrada de captura",
+   "antes": "motion.md § 2: fundido lineal de 10 f, sin moverse",
+   "ahora": "11–13 f con freno, y casi siempre sube 3,5 % del alto",
+   "donde": "1:10.96, 1:17.96, 4:53.8"
+  },
+  {
+   "que": "Fila con insignias (A23)",
+   "antes": "ficha vieja: escala 0,85 → 1",
+   "ahora": "las 4 miniaturas crecen desde el mosaico, ×3,89 en 42 f",
+   "donde": "7:03.12"
+  },
+  {
+   "que": "Líneas de tiempo",
+   "antes": "ficha vieja: 2",
+   "ahora": "3",
+   "donde": "6:51.04, 7:33.8, 8:06.76"
+  },
+  {
+   "que": "Máximo sin nada en pantalla",
+   "antes": "ficha vieja: 28,5 s",
+   "ahora": "30,2 s, y con subtítulo todo el rato",
+   "donde": "13:09.24–13:39.40"
+  }
+ ],
+ "nuevo": [
+  "El fondo oscuro se gasta en el gancho; desde 0:56.52 todo es gris, salvo dos escenas 3D",
+  "El cierre junta los dos casos que abren el vídeo: la barra va de 2,090 a 2.02M suscriptores",
+  "El reparto se da la vuelta: 34 % de cara hasta 12:13 y 62 % después",
+  "Más cortes de postura cuando no hay apoyo: 15,2 por minuto al final frente a 8,5 en medio",
+  "Los cortes de postura se tapan con el cambio de línea del subtítulo o de tarjeta",
+  "El motivo oficial es siempre la misma tarjeta con el mismo icono: se reconoce sin leer",
+  "La llamada a su taller va sin ningún gráfico (7:45.4 y 15:55)",
+  "Sin pantalla final ni otros vídeos: acaba hablando",
+  "Una miniatura pasa a vídeo en marcha dentro del mismo marco (7:35.84)"
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando la segunda prueba explique la primera, no la quites: encógela a ×0,65–0,86, apártala un 14–26 % del ancho en 16–40 f (senoidal) y mete la segunda entre +12 y +30 f.",
+   "ejemplos": [
+    "1:19.28 ×0,859, 23 f",
+    "7:32.2 ×0,73, 38 f",
+    "13:57.68 ×0,65, 37 f"
+   ]
+  },
+  {
+   "regla": "Cuando el vídeo sea una lista, enséñala entera al principio, vuelve a ella en cada puesto (el anterior se apaga, la fila nueva se abre en 27 f) y tráela apagada al final.",
+   "ejemplos": [
+    "0:56.8",
+    "6:24.3",
+    "15:28.6"
+   ]
+  },
+  {
+   "regla": "Cuando cierres, vuelve a las imágenes del gancho con el dato que faltaba.",
+   "ejemplos": [
+    "14:13.2 ← 0:29",
+    "14:19.4 ← 0:06",
+    "15:02.36 ← 0:13"
+   ]
+  },
+  {
+   "regla": "Cuando la voz dé un plazo, dibújalo: un punto y, al decir el tiempo, la línea que se estira hasta el segundo.",
+   "ejemplos": [
+    "6:51.04 «nine days later»",
+    "7:38.3 «30 days»",
+    "8:08.9 «2 months and 17 days»"
+   ]
+  },
+  {
+   "regla": "Cuando varias pruebas compartan fecha o dueño, deja fija esa parte y cambia solo la prueba.",
+   "ejemplos": [
+    "12:59.6 y 13:02.2, sobre el calendario",
+    "10:30.8, bajo la cabecera"
+   ]
+  },
+  {
+   "regla": "Cuando una escena pase de 8–12 s, dale un estado nuevo cada ≈3 s: quita el resaltado anterior y pon otro.",
+   "ejemplos": [
+    "3:11.4–3:23.7, 4 estados",
+    "7:30.6–7:45.4, 5 estados",
+    "8:17.9–8:31.8, 4 estados"
+   ]
+  },
+  {
+   "regla": "Cuando hables más de 6 s con una prueba, ponla en una tarjeta lateral que gane una fila por frase.",
+   "ejemplos": [
+    "1:25.56 y 1:27.12",
+    "3:27.7 y 3:28.7",
+    "13:41.9"
+   ]
+  },
+  {
+   "regla": "Cuando des el consejo o cuentes algo tuyo, quita todo: 5–16 s en el cuerpo, 24–30 s al final, con subtítulo y un corte de postura cada ≈3–5 s.",
+   "ejemplos": [
+    "4:58.4–5:14.7",
+    "7:23.64–7:30.60",
+    "13:09.24–13:39.40"
+   ]
+  },
+  {
+   "regla": "Cuando la cara vuelva, acércala una vez ×1,05 en ≈6 s y no la reinicies en los cortes; si sale menos de 4 s, déjala quieta.",
+   "ejemplos": [
+    "1:41.6–2:06.8",
+    "13:09–13:51",
+    "8:10.88, quieta"
+   ]
+  },
+  {
+   "regla": "Cuando algo llegue a su resultado, una campanita 7–10 dB bajo la voz; cuando algo se apague, un clic; lo demás, mudo.",
+   "ejemplos": [
+    "7:41.16 y 15:36.69",
+    "3:00.19 y 10:15.52"
+   ]
+  },
+  {
+   "regla": "Cuando el dato mida menos del 2 % del alto, sácalo de la página y amplíalo; el amarillo solo no basta.",
+   "ejemplos": [
+    "8:45.9",
+    "14:13.8",
+    "8:04.0, al 1 %: no se lee"
+   ]
+  },
+  {
+   "regla": "Cuando pases de la cara al tablero, deja 1–5 f vacíos; con el tablero ya en marcha, mejor ninguno.",
+   "ejemplos": [
+    "0:56.68 (4 f)",
+    "2:39.40 (4 f)",
+    "12:59.9 (0 f)"
+   ]
+  }
+ ],
+ "frente_al_nuestro": {
+  "video": "out/2026-12-09_reset-dopamina_v2.mp4 (3:02)",
+  "como_se_miro": "≈45 fotogramas sueltos entre las tres partes; nadie lo ha visto en movimiento en esta unidad. Las áreas nuestras son a ojo; las suyas, medidas.",
+  "puntos": [
+   {
+    "que": "nada vuelve al final",
+    "nuestro": "2:52: tres cajas pequeñas en fila, ≈7 % del cuadro, para cerrar; «24 HORAS» sale grande en 0:08 y después solo como rótulo mínimo",
+    "suyo": "15:28.6 y 14:13–15:08: vuelven la lista y los casos del gancho con un dato nuevo",
+    "cambiar": "traer las listas de 1:44 y 2:00 ya marcadas y poner debajo los tres pasos"
+   },
+   {
+    "que": "capítulo sobre lienzo vacío",
+    "nuestro": "1:23.5: un «2» y «Ahora sí» ocupan ≈1 % del cuadro; 1:52, igual con el «3»",
+    "suyo": "7:58.5: el puesto llena el 53 % y se ve de dónde viene y qué queda",
+    "cambiar": "meter el capítulo en la lista del plan, con lo demás atenuado"
+   },
+   {
+    "que": "panel que tarda en llenarse",
+    "nuestro": "0:34.4: panel vacío, y un icono a 0:36; 1:36: tres logos y una sola fila; 2:25: solo el título. Luego se llena (1:44, 6 filas)",
+    "suyo": "1–5 f sin nada, y los huecos ya ocupan su sitio (8:58–9:01)",
+    "cambiar": "poner desde el principio todas las filas atenuadas y encender cada una en su palabra"
+   },
+   {
+    "que": "captura",
+    "nuestro": "1:00.5: la página ocupa 61 × 75 %, cortada por la derecha y sin nada resaltado en ese fotograma",
+    "suyo": "1:11.3 y 4:42.2: 83–91 × 90–93 % y el dato en amarillo",
+    "cambiar": "panel de ≥83 % del ancho y un resaltado por frase"
+   },
+   {
+    "que": "rótulo diminuto",
+    "nuestro": "1:36: «FUERA · 24 HORAS» mide ≈1,8 % del alto",
+    "suyo": "titulares del 5,6–6,3 %; también falla en 9:36.7, con un 2 %",
+    "cambiar": "≥3,5 %, y las 24 horas como línea que se estira"
+   },
+   {
+    "que": "listas que no se conocen",
+    "nuestro": "1:44, 2:00 y 2:36: tres listas con la misma maqueta",
+    "suyo": "una sola lista viva, con pruebas distintas en medio",
+    "cambiar": "que «en su lugar» sustituya fila a fila a lo que se quitó"
+   },
+   {
+    "que": "cara sola",
+    "nuestro": "0:47, 1:27, 2:22 y 2:44: cara sin ningún texto",
+    "suyo": "cara siempre con subtítulo, y solo para consejo, opinión o historia propia",
+    "cambiar": "nada sin que Lucas decida lo del subtítulo"
+   },
+   {
+    "que": "lo que ya va bien",
+    "nuestro": "1:21 y 2:16: frase de dos pesos junto a la cabeza; 2:00: lista grande junto a la cara; 2:59: la pregunta del final, escrita",
+    "suyo": "no pone frases grandes junto a la cara ni escribe la pregunta",
+    "cambiar": "mantenerlo"
+   }
+  ],
+  "rectificado": "Las partes 1 y 2 daban por fallo que la tarjeta tapa el tercer icono en 0:42. No lo es: es la salida de la pantalla partida, y a 0:41.4 y 0:41.7 los tres se ven enteros."
+ },
+ "dudas": [
+  "No oigo: la cama y los efectos están medidos. Falta que alguien confirme la cama de oído, por ejemplo en 9:24.4. El nivel tiene ±3 dB.",
+  "4:17.19, 7:52.72 y 9:49.22 son clics probables, tapados por la voz; en 3:54, 8:15.2, 8:42.7, 9:08.1 y 10:45.8 no se ve ninguno. No sé si es a propósito.",
+  "10:54.98: un golpe en la pista sin voz sin nada en la imagen; no lo cuento.",
+  "Los ≈180 resaltados son una cuenta filtrada a mano, no exacta.",
+  "Los 78 cortes salen de un umbral y de mirarlos: puede faltar alguno suave; 5:07.88, 11:34.92, 12:16.16 y 16:03.08 son los menos claros.",
+  "La curva de la fila que se abre no está medida (falló el seguimiento).",
+  "No sé si el subtítulo sobre el tablero (6:48.92) y los 14 f vacíos (9:24.40) son a propósito.",
+  "6:49 y 7:34.44: el texto y la transcripción automática no dan el mismo pronombre; puede ser corrección o error de la transcripción.",
+  "Tamaños de letra y cajas, a ojo sobre fotogramas de 960 px.",
+  "POR DECIDIR POR LUCAS: subtítulo karaoke completo en motion (hoy § 9: no), porque sostiene los 24–30 s a cámara.",
+  "POR DECIDIR POR LUCAS: cama continua en el preajuste explicador (hoy § 7: solo en el gancho).",
+  "POR DECIDIR POR LUCAS: escenas 3D con decorado (monitor, calle), que chocan con «lo limpio» que aprobó en § 5 y § 10."
+ ]
+}
