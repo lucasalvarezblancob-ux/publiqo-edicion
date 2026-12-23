@@ -1,6 +1,6 @@
 # Segunda pasada (2026-12-23): normas para quien trabaja sin nadie delante
 
-Lucas está de viaje y no puede contestar. Ha pedido volver a ver las 70 referencias con mucho más detalle y mejorar la skill
+Lucas está de viaje y no puede contestar. Ha pedido volver a ver las 75 referencias con mucho más detalle y mejorar la skill
 `edicion-horizontal` **sin empeorarla**. Sus palabras: «la skill no edita mal […] son detalles»; «si haces una mejora global, que
 siempre sea algo que vaya mejor, que no vaya a empeorar la skill»; «los vídeos de estudio con animaciones, revísatelos súper
 bien, muy frame a frame […] sí que tienen bastante mejora»; «si tú detectas cosas que no estamos teniendo en cuenta, ya las pondrás».
@@ -20,6 +20,8 @@ Formato de cada cambio: **archivo y §** → **qué dice hoy** (literal) → **q
 **regla propuesta** → **qué código la aplica**. Si es de la base y cambia cómo salen los vídeos, además: nombre exacto del ajuste, valor de antes, valor de ahora y la regla antigua en una frase (G013 en
 adelante; lo de un solo estilo va sin G). Lo que choque con algo que Lucas aprobó o corrigió, o sea de gusto sin respaldo claro, **no se aplica**: apartado «Por decidir», con su antes/después.
 **El repo es público**: ningún fotograma, hoja, vídeo ni audio dentro de él, ni de las referencias ni de Lucas. Las imágenes se quedan en `refs/repaso/`; en el texto se cuenta lo que se ve, con medidas.
+**Nate Gentile** (5 vídeos en motion; Lucas los pidió el 2026-12-23 «para el estudio y los motion graphics y animaciones»): no tienen ficha vieja. Fíjate sobre todo en los esquemas de línea
+sobre negro que explican una idea paso a paso: qué se dibuja primero, cómo se encadena un esquema con el siguiente, qué se queda en pantalla, y cuándo vuelve el presentador.
 **Motion está aislado** (Lucas, 8-dic: «no hace falta que aprendas cosas para la skill global»): lo que sale de motion se queda en motion; a la base solo si lo confirman también los dinámicos.
 
 **Cómo se trabaja**
