@@ -1,0 +1,3117 @@
+{
+ "video": {
+  "id": "enk-QHmP6DY",
+  "titulo": "Así hago Shorts de GTA 6 con IA",
+  "slug": "2026-11-20_asi-hago-shorts-de-gta-6-con-ia",
+  "canal": "Yeray Artajo",
+  "slug_canal": "yeray-artajo",
+  "grupo": "motion",
+  "preajuste": "explicador",
+  "duracion_s": 426.77,
+  "fps": 30,
+  "resolucion": "1920×1080",
+  "publicado": "2026-11-20",
+  "hojas_vistas": 60,
+  "pasada": "segunda, en 2 partes; las hojas de cada parte se miraron todas",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–3:12.00",
+    "segundos": 192.0,
+    "hojas": 29
+   },
+   {
+    "n": 2,
+    "tramo": "3:12.00–7:06.77",
+    "segundos": 234.77,
+    "hojas": 31
+   }
+  ],
+  "como_se_ha_unido": "Segundos, medianas y cortes se recalculan desde la lista de segmentos y de cortes de las dos partes; el plano partido en 3:12 cuenta una vez. No hay medias de medias. Las ampliaciones están en detalle/p1_* y p2_*.",
+  "nota": "Tiempos en m:ss.cc; «f» = fotograma a 30 fps. Escala ×1,00 = el plano de 0:15.40."
+ },
+ "contexto": {
+  "de_que_va": "Enseña a montar un sistema para que Claude edite shorts de GTA 6 (carpeta, herramientas, skill, .md, recursos), lo prueba con un prompt básico y otro pro y añade el control desde el móvil.",
+  "promete": "Que el short que se ve en el primer segundo lo ha editado Claude «al 100 %» y que vas a poder hacer lo mismo (0:00–0:15). La prueba completa llega en 4:26–5:27.",
+  "a_quien": "A quien quiere publicar verticales sobre el estreno y no sabe de herramientas: lo explica «para niños pequeños» (2:32). Las dudas se las pone él en la boca (3:46.5, 4:41.7).",
+  "idea_de_montaje": "El resultado va primero (0:00) y vuelve como prueba (5:02). Preparar son tres pasos con tarjeta azul; hacer es el cuarto y no la lleva. Lo difícil se explica en lienzo y sin ritmo de música; lo que se opina, solo con la cara.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:10.8",
+    "parte": "El resultado, ya andando",
+    "sirve": "Prueba antes de prometer; los rótulos dicen quién hace cada cosa"
+   },
+   {
+    "t": "0:10.8–0:15.4",
+    "parte": "EL SISTEMA y el muro de vídeos",
+    "sirve": "Enseña de golpe todo lo que sale de ahí"
+   },
+   {
+    "t": "0:15.4–1:03.2",
+    "parte": "Por qué ahora: miles, millones, 3.200 M€, 2 horas",
+    "sirve": "Urgencia; cada cifra tiene su gráfico y las opiniones van solo con la cara"
+   },
+   {
+    "t": "1:03.2–1:21.3",
+    "parte": "Paso 1: la carpeta",
+    "sirve": "Lo más fácil, con pantalla real"
+   },
+   {
+    "t": "1:21.3–2:24.3",
+    "parte": "Paso 2: herramientas, skill e instalación",
+    "sirve": "Nombra dos programas y quita el miedo («lo hace casi solo»)"
+   },
+   {
+    "t": "2:24.3–3:38.9",
+    "parte": "Paso 3: el .md y la carpeta de recursos",
+    "sirve": "El concepto difícil lleva la animación más larga (28,3 s) y una metáfora con robot y cuaderno; el último consejo, el árbol de carpetas ya conocido con una línea nueva"
+   },
+   {
+    "t": "3:38.9–4:15.8",
+    "parte": "Paso 4: hablar con Claude",
+    "sirve": "Plantea la duda (seis prompts), la quita («Tranquilo») y la resuelve en tres palabras: SOLO HÁBLALE"
+   },
+   {
+    "t": "4:15.8–5:27.4",
+    "parte": "Resultados: básico frente a pro",
+    "sirve": "La prueba: mismo tráiler, dos prompts, dos shorts andando al lado de la cara"
+   },
+   {
+    "t": "5:27.4–6:01.5",
+    "parte": "Qué hacer con ello",
+    "sirve": "Baja la dificultad (solo ha sido el prompt) y anima a corregir"
+   },
+   {
+    "t": "6:01.5–6:35.7",
+    "parte": "Extra: Remote Control",
+    "sirve": "Premio para quien ha llegado; quita la última excusa"
+   },
+   {
+    "t": "6:35.7–7:06.8",
+    "parte": "Despedida",
+    "sirve": "Una idea grande (antes y después), el gesto de suscribirse y un cartel"
+   }
+  ]
+ },
+ "planos": {
+  "segmentos": [
+   {
+    "t": "0:00.00–0:10.83",
+    "s": 10.83,
+    "funcion": "detalle_nombrado",
+    "soporte": "demo",
+    "que": "El short ya hecho, cortado en 6 planos; a los lados, lo que hizo Claude y lo que hace Yeray"
+   },
+   {
+    "t": "0:10.83–0:15.40",
+    "s": 4.57,
+    "funcion": "detalle_nombrado",
+    "soporte": "lienzo",
+    "que": "EL SISTEMA: icono, título, 3 ramas, muro de miniaturas y +100"
+   },
+   {
+    "t": "0:15.40–0:25.60",
+    "s": 10.2,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "GTA 6 hará nacer miles de creadores; 2 subtítulos sueltos"
+   },
+   {
+    "t": "0:25.60–0:31.03",
+    "s": 5.43,
+    "funcion": "dato",
+    "soporte": "presentador",
+    "que": "Contador 3.200 MILLONES DE € en el hueco de la izquierda"
+   },
+   {
+    "t": "0:31.03–0:31.90",
+    "s": 0.87,
+    "funcion": "reaccion",
+    "soporte": "presentador",
+    "que": "«¡Una barbaridad!» en blanco y negro ×1,34"
+   },
+   {
+    "t": "0:31.90–0:48.97",
+    "s": 17.07,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Qué va a enseñar; reencuadre con BOOM"
+   },
+   {
+    "t": "0:48.97–0:52.73",
+    "s": 3.76,
+    "funcion": "dato",
+    "soporte": "presentador",
+    "que": "2 HORAS a la izquierda, con reencuadre"
+   },
+   {
+    "t": "0:52.73–1:03.23",
+    "s": 10.5,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Ser el primero; 2 subtítulos sueltos"
+   },
+   {
+    "t": "1:03.23–1:05.43",
+    "s": 2.2,
+    "funcion": "transicion",
+    "soporte": "tarjeta",
+    "que": "PASO 1"
+   },
+   {
+    "t": "1:05.43–1:21.33",
+    "s": 15.9,
+    "funcion": "detalle_nombrado",
+    "soporte": "captura",
+    "que": "La carpeta GTA 6 Shorts en el explorador, con la cara en una ventanita"
+   },
+   {
+    "t": "1:21.33–1:23.53",
+    "s": 2.2,
+    "funcion": "transicion",
+    "soporte": "tarjeta",
+    "que": "PASO 2"
+   },
+   {
+    "t": "1:23.53–1:39.73",
+    "s": 16.2,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Instalar herramientas; reencuadre con «Instalar las herramientas»"
+   },
+   {
+    "t": "1:39.73–1:44.80",
+    "s": 5.07,
+    "funcion": "detalle_nombrado",
+    "soporte": "lienzo",
+    "que": "LAS HERRAMIENTAS, FFmpeg y HyperFrames, paneando"
+   },
+   {
+    "t": "1:44.80–1:48.33",
+    "s": 3.53,
+    "funcion": "dato",
+    "soporte": "lienzo",
+    "que": "90 % con barra, y lo anterior de fondo"
+   },
+   {
+    "t": "1:48.33–1:56.63",
+    "s": 8.3,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "La skill de shorts; reencuadre y aviso de la descripción"
+   },
+   {
+    "t": "1:56.63–1:58.07",
+    "s": 1.44,
+    "funcion": "gracia",
+    "soporte": "presentador",
+    "que": "«Gracias, creador de contenido», en blanco y negro"
+   },
+   {
+    "t": "1:58.07–2:22.30",
+    "s": 24.23,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Pedirle a Claude que instale (burbuja) y suscripción (barra)"
+   },
+   {
+    "t": "2:22.30–2:24.33",
+    "s": 2.03,
+    "funcion": "gracia",
+    "soporte": "presentador",
+    "que": "«Gracias, chao, chao, chao» y pulgares"
+   },
+   {
+    "t": "2:24.33–2:26.53",
+    "s": 2.2,
+    "funcion": "transicion",
+    "soporte": "tarjeta",
+    "que": "PASO 3"
+   },
+   {
+    "t": "2:26.53–2:35.53",
+    "s": 9.0,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "El .md «para niños pequeños»"
+   },
+   {
+    "t": "2:35.53–3:03.80",
+    "s": 28.27,
+    "funcion": "detalle_nombrado",
+    "soporte": "lienzo",
+    "que": "El .md: cerebro, robot, cuaderno, editor y A TU GUSTO"
+   },
+   {
+    "t": "3:03.80–3:23.80",
+    "s": 20.0,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Cuanto más concreto, mejor (subtítulo suelto y ecuación con reencuadre) y otra carpeta con recursos"
+   },
+   {
+    "t": "3:23.80–3:32.97",
+    "s": 9.17,
+    "funcion": "detalle_nombrado",
+    "soporte": "presentador",
+    "que": "Árbol de carpetas a la derecha de la cara, con «recursos NUEVO» y dos referencias; reencuadre ×1,28"
+   },
+   {
+    "t": "3:32.97–3:38.93",
+    "s": 5.96,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "«Tomar esto como referencia… con eso ya lo tenéis todo»"
+   },
+   {
+    "t": "3:38.93–3:54.27",
+    "s": 15.34,
+    "funcion": "detalle_nombrado",
+    "soporte": "lienzo",
+    "que": "Paso 4: HABLAR CON CLAUDE, campo de prompt y seis tarjetas PROMPT con dudas, MEJOR y PEOR"
+   },
+   {
+    "t": "3:54.27–3:54.80",
+    "s": 0.53,
+    "funcion": "gracia",
+    "soporte": "presentador",
+    "que": "«Tranquilo.» en blanco y negro"
+   },
+   {
+    "t": "3:54.80–4:15.83",
+    "s": 21.03,
+    "funcion": "detalle_nombrado",
+    "soporte": "lienzo",
+    "que": "Tarjetas torcidas, micrófono, onda y cita, vídeo con v1–v3, vista alejada y SOLO HÁBLALE"
+   },
+   {
+    "t": "4:15.83–4:18.03",
+    "s": 2.2,
+    "funcion": "transicion",
+    "soporte": "tarjeta",
+    "que": "RESULTADOS · PROMPT BÁSICO VS. PROMPT PRO"
+   },
+   {
+    "t": "4:18.03–4:26.17",
+    "s": 8.14,
+    "funcion": "detalle_nombrado",
+    "soporte": "captura",
+    "que": "El prompt básico en el chat, con chip de punto rojo"
+   },
+   {
+    "t": "4:26.17–4:41.60",
+    "s": 15.43,
+    "funcion": "detalle_nombrado",
+    "soporte": "presentador+short",
+    "que": "El short básico andando junto a la cara; sello FLOJO"
+   },
+   {
+    "t": "4:41.60–4:50.37",
+    "s": 8.77,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "«Entonces, ¿qué hay que hacer?»: trabajar el .md"
+   },
+   {
+    "t": "4:50.37–5:02.50",
+    "s": 12.13,
+    "funcion": "detalle_nombrado",
+    "soporte": "captura",
+    "que": "El prompt pro, con chip de punto verde; al final baja el chat de verdad"
+   },
+   {
+    "t": "5:02.50–5:27.43",
+    "s": 24.93,
+    "funcion": "detalle_nombrado",
+    "soporte": "presentador+short",
+    "que": "El short pro andando junto a la cara, 25 s"
+   },
+   {
+    "t": "5:27.43–5:45.93",
+    "s": 18.5,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Solo ha sido el prompt; «Pule la edición + referencias» con reencuadre"
+   },
+   {
+    "t": "5:45.93–5:57.90",
+    "s": 11.97,
+    "funcion": "detalle_nombrado",
+    "soporte": "captura",
+    "que": "Los resultados en el chat, 12 s sin marca ni etiqueta"
+   },
+   {
+    "t": "5:57.90–6:00.63",
+    "s": 2.73,
+    "funcion": "gracia",
+    "soporte": "presentador",
+    "que": "Blanco y negro actuado: «no me gustan los vídeos que has hecho, coge otros»"
+   },
+   {
+    "t": "6:00.63–6:01.53",
+    "s": 0.9,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "«Algo que me parece una locura…»"
+   },
+   {
+    "t": "6:01.53–6:03.73",
+    "s": 2.2,
+    "funcion": "transicion",
+    "soporte": "tarjeta",
+    "que": "EXTRA · REMOTE CONTROL"
+   },
+   {
+    "t": "6:03.73–6:12.27",
+    "s": 8.54,
+    "funcion": "detalle_nombrado",
+    "soporte": "captura",
+    "que": "El interruptor de Remote Control, con empujón y recuadro amarillo"
+   },
+   {
+    "t": "6:12.27–6:15.57",
+    "s": 3.3,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "«Si dejas el ordenador encendido…»"
+   },
+   {
+    "t": "6:15.57–6:22.80",
+    "s": 7.23,
+    "funcion": "detalle_nombrado",
+    "soporte": "presentador",
+    "que": "Móvil dibujado sobre su mano, con el chat dentro; reencuadre"
+   },
+   {
+    "t": "6:22.80–6:54.80",
+    "s": 32.0,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Desde la calle, no tenéis excusa, despedida; 2 subtítulos sueltos y ANTES / DESPUÉS con reencuadre"
+   },
+   {
+    "t": "6:54.80–7:02.77",
+    "s": 7.97,
+    "funcion": "habla",
+    "soporte": "presentador",
+    "que": "Pide like y suscripción con la barra animada; «chao»"
+   },
+   {
+    "t": "7:02.77–7:06.77",
+    "s": 4.0,
+    "funcion": "detalle_nombrado",
+    "soporte": "final",
+    "que": "Fundido a negro y SUSCRÍBETE"
+   }
+  ],
+  "por_funcion": {
+   "habla": {
+    "n": 15,
+    "segundos": 192.9,
+    "pct": 45.2,
+    "mediana_s": 10.2
+   },
+   "sitio": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null
+   },
+   "accion": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null
+   },
+   "reaccion": {
+    "n": 1,
+    "segundos": 0.87,
+    "pct": 0.2,
+    "mediana_s": 0.87
+   },
+   "detalle_nombrado": {
+    "n": 16,
+    "segundos": 202.55,
+    "pct": 47.5,
+    "mediana_s": 11.4
+   },
+   "dato": {
+    "n": 3,
+    "segundos": 12.72,
+    "pct": 3.0,
+    "mediana_s": 3.76
+   },
+   "gracia": {
+    "n": 4,
+    "segundos": 6.73,
+    "pct": 1.6,
+    "mediana_s": 1.73
+   },
+   "respiro": {
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null
+   },
+   "transicion": {
+    "n": 5,
+    "segundos": 11.0,
+    "pct": 2.6,
+    "mediana_s": 2.2
+   }
+  },
+  "por_soporte": {
+   "demo": {
+    "planos": 6,
+    "segundos": 10.83,
+    "pct": 2.5,
+    "mediana_s": 0.92
+   },
+   "lienzo": {
+    "planos": 5,
+    "segundos": 77.8,
+    "pct": 18.2,
+    "mediana_s": 15.33
+   },
+   "presentador": {
+    "planos": 40,
+    "segundos": 226.1,
+    "pct": 53.0,
+    "mediana_s": 5.1
+   },
+   "tarjeta": {
+    "planos": 5,
+    "segundos": 11.0,
+    "pct": 2.6,
+    "mediana_s": 2.2
+   },
+   "captura": {
+    "planos": 5,
+    "segundos": 56.67,
+    "pct": 13.3,
+    "mediana_s": 11.97
+   },
+   "presentador+short": {
+    "planos": 2,
+    "segundos": 40.37,
+    "pct": 9.5,
+    "mediana_s": 20.18
+   },
+   "final": {
+    "planos": 1,
+    "segundos": 4.0,
+    "pct": 0.9,
+    "mediana_s": 4.0
+   }
+  },
+  "nota_funcion": "por_funcion cuenta segmentos (frases con un papel); por_soporte, planos entre corte y corte con los ocultos. El blanco y negro va dentro de «presentador». «final» es el negro con SUSCRÍBETE, que llega por fundido y no por corte.",
+  "cortes": {
+   "visibles": 35,
+   "ocultos_en_el_presentador": 27,
+   "total": 62,
+   "por_minuto": 8.7,
+   "por_minuto_del_video": {
+    "0": 17,
+    "1": 9,
+    "2": 8,
+    "3": 7,
+    "4": 5,
+    "5": 5,
+    "6": 11,
+    "7": 0
+   },
+   "nota_minutos": "el minuto 7 son solo 6,8 s",
+   "lista_ocultos": [
+    "0:21.00",
+    "0:25.40",
+    "0:42.10",
+    "0:43.93",
+    "0:46.57",
+    "0:53.30",
+    "0:57.73",
+    "0:59.30",
+    "0:59.50",
+    "1:00.83",
+    "1:34.73",
+    "2:00.90",
+    "2:09.67",
+    "2:11.63",
+    "2:16.83",
+    "2:32.20",
+    "3:17.37",
+    "3:33.60",
+    "3:36.60",
+    "5:35.50",
+    "6:24.27",
+    "6:29.03",
+    "6:30.33",
+    "6:35.77",
+    "6:43.77",
+    "6:53.07",
+    "6:54.80"
+   ],
+   "como_son": "misma toma y mismo encuadre, alternando ×1,00 y ×1,06 (medido 1,058–1,061); entre corte y corte, quieto del todo (deriva 0). Los 27 cambian de escala: no hay ni un salto a la misma escala.",
+   "fallo_suyo": [
+    "0:59.30–0:59.50: 6 f a ×1,00 entre dos tramos a ×1,06; parpadea",
+    "3:54.77: un fotograma negro suelto",
+    "3:33.60 y 6:53.07: cortan a mitad de frase"
+   ]
+  },
+  "plano_mas_largo": {
+   "presentador": "16,2 s (3:17.37–3:33.60), con el árbol de carpetas dentro",
+   "presentador_con_short": "24,9 s (5:02.50–5:27.43)",
+   "lienzo_sin_cara": "28,3 s (2:35.53–3:03.80)"
+  },
+  "presentador_por_escala": [
+   {
+    "t": "0:15.40–0:21.00",
+    "escala": 1.0
+   },
+   {
+    "t": "0:21.00–0:25.40",
+    "escala": 1.06
+   },
+   {
+    "t": "0:25.40–0:31.03",
+    "escala": 1.0
+   },
+   {
+    "t": "0:31.03–0:31.90",
+    "escala": 1.34
+   },
+   {
+    "t": "0:31.90–0:42.10",
+    "escala": 1.0
+   },
+   {
+    "t": "0:42.10–0:43.93",
+    "escala": 1.06
+   },
+   {
+    "t": "0:43.93–0:46.57",
+    "escala": 1.0
+   },
+   {
+    "t": "0:46.57–0:53.30",
+    "escala": 1.06
+   },
+   {
+    "t": "0:53.30–0:57.73",
+    "escala": 1.0
+   },
+   {
+    "t": "0:57.73–0:59.30",
+    "escala": 1.06
+   },
+   {
+    "t": "0:59.30–0:59.50",
+    "escala": 1.0
+   },
+   {
+    "t": "0:59.50–1:00.83",
+    "escala": 1.06
+   },
+   {
+    "t": "1:00.83–1:03.23",
+    "escala": 1.0
+   },
+   {
+    "t": "1:23.53–1:34.73",
+    "escala": 1.0
+   },
+   {
+    "t": "1:34.73–1:39.73",
+    "escala": 1.06
+   },
+   {
+    "t": "1:48.33–1:56.63",
+    "escala": 1.06
+   },
+   {
+    "t": "1:56.63–1:58.07",
+    "escala": 1.34
+   },
+   {
+    "t": "1:58.07–2:00.90",
+    "escala": 1.0
+   },
+   {
+    "t": "2:00.90–2:09.67",
+    "escala": 1.06
+   },
+   {
+    "t": "2:09.67–2:11.63",
+    "escala": 1.0
+   },
+   {
+    "t": "2:11.63–2:16.83",
+    "escala": 1.06
+   },
+   {
+    "t": "2:16.83–2:24.33",
+    "escala": 1.0
+   },
+   {
+    "t": "2:26.53–2:32.20",
+    "escala": 1.0
+   },
+   {
+    "t": "2:32.20–2:35.53",
+    "escala": 1.06
+   },
+   {
+    "t": "3:03.80–3:17.37",
+    "escala": 1.0
+   },
+   {
+    "t": "3:17.37–3:33.60",
+    "escala": 1.06
+   },
+   {
+    "t": "3:33.60–3:36.60",
+    "escala": 1.0
+   },
+   {
+    "t": "3:36.60–3:38.93",
+    "escala": 1.06
+   },
+   {
+    "t": "3:54.27–3:54.80",
+    "escala": 1.34
+   },
+   {
+    "t": "4:26.17–4:41.60",
+    "escala": 1.18
+   },
+   {
+    "t": "4:41.60–4:50.37",
+    "escala": 1.0
+   },
+   {
+    "t": "5:02.50–5:27.43",
+    "escala": 1.18
+   },
+   {
+    "t": "5:27.43–5:35.50",
+    "escala": 1.0
+   },
+   {
+    "t": "5:35.50–5:45.93",
+    "escala": 1.06
+   },
+   {
+    "t": "5:57.90–6:00.63",
+    "escala": 1.34
+   },
+   {
+    "t": "6:00.63–6:01.53",
+    "escala": 1.0
+   },
+   {
+    "t": "6:12.27–6:24.27",
+    "escala": 1.06
+   },
+   {
+    "t": "6:24.27–6:29.03",
+    "escala": 1.0
+   },
+   {
+    "t": "6:29.03–6:30.33",
+    "escala": 1.06
+   },
+   {
+    "t": "6:30.33–6:35.77",
+    "escala": 1.0
+   },
+   {
+    "t": "6:35.77–6:43.77",
+    "escala": 1.06
+   },
+   {
+    "t": "6:43.77–6:53.07",
+    "escala": 1.0
+   },
+   {
+    "t": "6:53.07–6:54.80",
+    "escala": 1.06
+   },
+   {
+    "t": "6:54.80–7:02.77",
+    "escala": 1.0
+   }
+  ],
+  "nota_escala": "Encima van los 9 reencuadres animados a ×1,28. Un solo encuadre grabado; cinco recortes con papel fijo: ×1,00 y ×1,06 al hablar, ×1,18 y corrida un 9 % con el short al lado, ×1,28 con un título, ×1,34 en el aparte.",
+  "corte_y_frase": {
+   "regla_medida": "El corte cae en la primera palabra de la frase, a ≤4 f en los comprobados; en la segunda parte, 9 de 11. Los otros dos, a mitad de frase, se notan.",
+   "ejemplos": [
+    "0:46.57 «Porque»",
+    "0:53.30 «Con lo cual»",
+    "2:00.90 «Para instalar»",
+    "2:11.63 «Igual»",
+    "2:16.83 «El siguiente paso»",
+    "2:32.20 «Tranquilo»",
+    "1:03.23 tarjeta en «Lo primero»",
+    "2:24.33 tarjeta en «Después»",
+    "3:17.37 «Aparte»",
+    "3:36.60 «Con eso»",
+    "6:24.27 «Y mientras»",
+    "6:43.77 «Al final»",
+    "6:54.80 «Espero»"
+   ]
+  },
+  "adelanto_a_la_palabra": {
+   "mediana_f": 3,
+   "n": 59,
+   "mediana_sin_lo_que_llega_con_la_camara_f": 2,
+   "lista": [
+    {
+     "pieza": "EDITADO",
+     "visible": "0:02.57",
+     "palabra": "0:02.70",
+     "adelanto_f": 4
+    },
+    {
+     "pieza": "AL 100 %",
+     "visible": "0:03.10",
+     "palabra": "0:03.10",
+     "adelanto_f": 0
+    },
+    {
+     "pieza": "POR CLAUDE",
+     "visible": "0:03.97",
+     "palabra": "0:03.77",
+     "adelanto_f": -6
+    },
+    {
+     "pieza": "GUION",
+     "visible": "0:04.67",
+     "palabra": "0:04.67",
+     "adelanto_f": 0
+    },
+    {
+     "pieza": "CORTES",
+     "visible": "0:05.43",
+     "palabra": "0:05.47",
+     "adelanto_f": 1
+    },
+    {
+     "pieza": "ANIMACIONES (demo)",
+     "visible": "0:06.03",
+     "palabra": "0:06.13",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "SUBTÍTULOS",
+     "visible": "0:06.97",
+     "palabra": "0:07.07",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "YO: LA NOTICIA",
+     "visible": "0:08.30",
+     "palabra": "0:08.47",
+     "adelanto_f": 5
+    },
+    {
+     "pieza": "EL VISTO BUENO",
+     "visible": "0:10.13",
+     "palabra": "0:10.27",
+     "adelanto_f": 4
+    },
+    {
+     "pieza": "NAZCAN",
+     "visible": "0:18.83",
+     "palabra": "0:18.87",
+     "adelanto_f": 1
+    },
+    {
+     "pieza": "MILES",
+     "visible": "0:19.33",
+     "palabra": "0:19.37",
+     "adelanto_f": 1
+    },
+    {
+     "pieza": "DE",
+     "visible": "0:19.67",
+     "palabra": "0:19.73",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "CREADORES",
+     "visible": "0:19.87",
+     "palabra": "0:19.93",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "MILLONES",
+     "visible": "0:21.83",
+     "palabra": "0:21.93",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "Y",
+     "visible": "0:22.60",
+     "palabra": "0:22.67",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "MILLONES 2",
+     "visible": "0:23.00",
+     "palabra": "0:23.07",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "EL PRIMERO",
+     "visible": "0:54.40",
+     "palabra": "0:54.50",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "MÁS",
+     "visible": "0:58.13",
+     "palabra": "0:58.23",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "FFmpeg",
+     "visible": "1:42.07",
+     "palabra": "1:42.33",
+     "adelanto_f": 8
+    },
+    {
+     "pieza": "HyperFrames",
+     "visible": "1:43.70",
+     "palabra": "1:43.87",
+     "adelanto_f": 5
+    },
+    {
+     "pieza": "burbuja / «conversar»",
+     "visible": "2:02.90",
+     "palabra": "2:03.13",
+     "adelanto_f": 7
+    },
+    {
+     "pieza": "Listo",
+     "visible": "2:08.17",
+     "palabra": "2:08.27",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "barra / «suscribirte»",
+     "visible": "2:18.20",
+     "palabra": "2:18.37",
+     "adelanto_f": 5
+    },
+    {
+     "pieza": ".MD",
+     "visible": "2:35.80",
+     "palabra": "2:36.03",
+     "adelanto_f": 7
+    },
+    {
+     "pieza": "CEREBRO",
+     "visible": "2:37.87",
+     "palabra": "2:37.93",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "PROYECTO",
+     "visible": "2:38.37",
+     "palabra": "2:38.47",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "IMAGINA",
+     "visible": "2:38.93",
+     "palabra": "2:39.07",
+     "adelanto_f": 4
+    },
+    {
+     "pieza": "robot",
+     "visible": "2:39.97",
+     "palabra": "2:40.23",
+     "adelanto_f": 8
+    },
+    {
+     "pieza": "cuaderno",
+     "visible": "2:45.90",
+     "palabra": "2:46.23",
+     "adelanto_f": 10
+    },
+    {
+     "pieza": "COLORES",
+     "visible": "2:56.60",
+     "palabra": "2:56.67",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "ANIMACIONES (editor)",
+     "visible": "2:58.00",
+     "palabra": "2:58.07",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "EFECTOS",
+     "visible": "3:00.40",
+     "palabra": "3:00.47",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "recursos (árbol)",
+     "visible": "3:25.17",
+     "palabra": "3:25.27",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "referencia_1.mp4 (árbol)",
+     "visible": "3:28.53",
+     "palabra": "3:28.63",
+     "adelanto_f": 3
+    },
+    {
+     "pieza": "CLAUDE",
+     "visible": "3:41.13",
+     "palabra": "3:41.33",
+     "adelanto_f": 6
+    },
+    {
+     "pieza": "MEJOR",
+     "visible": "3:53.00",
+     "palabra": "3:53.07",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "PEOR",
+     "visible": "3:53.53",
+     "palabra": "3:53.57",
+     "adelanto_f": 1
+    },
+    {
+     "pieza": "micrófono",
+     "visible": "3:56.23",
+     "palabra": "3:56.53",
+     "adelanto_f": 9
+    },
+    {
+     "pieza": "SIN PROMPTS",
+     "visible": "3:57.17",
+     "palabra": "3:57.23",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "COMPLICADOS",
+     "visible": "3:58.93",
+     "palabra": "3:59.13",
+     "adelanto_f": 6
+    },
+    {
+     "pieza": "cita tecleada",
+     "visible": "4:03.53",
+     "palabra": "4:03.57",
+     "adelanto_f": 1
+    },
+    {
+     "pieza": "v1 · primer vídeo",
+     "visible": "4:09.13",
+     "palabra": "4:09.13",
+     "adelanto_f": 0
+    },
+    {
+     "pieza": "SOLO HÁBLALE",
+     "visible": "4:14.17",
+     "palabra": "4:15.13",
+     "adelanto_f": 29
+    },
+    {
+     "pieza": "chip PROMPT BÁSICO",
+     "adelanto_f": -2
+    },
+    {
+     "pieza": "chip PROMPT + HYPERFRAMES",
+     "adelanto_f": 1
+    },
+    {
+     "pieza": "sello FLOJO",
+     "visible": "4:40.67",
+     "palabra": "4:40.83",
+     "adelanto_f": 5
+    },
+    {
+     "pieza": "recuadro de Remote Control",
+     "visible": "6:06.30",
+     "palabra": "6:06.20",
+     "adelanto_f": -3
+    },
+    {
+     "pieza": "móvil",
+     "visible": "6:15.80",
+     "palabra": "6:16.73",
+     "adelanto_f": 28
+    },
+    {
+     "pieza": "burbuja azul del móvil",
+     "visible": "6:20.10",
+     "palabra": "6:21.33",
+     "adelanto_f": 37
+    },
+    {
+     "pieza": "LA CALLE",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "PASEANDO",
+     "adelanto_f": 0
+    },
+    {
+     "pieza": "NO",
+     "adelanto_f": 1
+    },
+    {
+     "pieza": "TENÉIS",
+     "adelanto_f": 2
+    },
+    {
+     "pieza": "EXCUSA",
+     "adelanto_f": 4
+    },
+    {
+     "pieza": "ANTES",
+     "adelanto_f": 35
+    },
+    {
+     "pieza": "DESPUÉS",
+     "adelanto_f": 45
+    },
+    {
+     "pieza": "Pule la edición",
+     "adelanto_f": 84
+    },
+    {
+     "pieza": "me gusta (se enciende)",
+     "adelanto_f": 0
+    },
+    {
+     "pieza": "✓ Suscrito",
+     "visible": "6:56.10",
+     "palabra": "6:56.10",
+     "adelanto_f": 0
+    }
+   ],
+   "lectura": "Palabra escrita: 1–4 f antes de decirse. Icono o dibujo: 5–10 f. Lo que llega con la cámara: 9–84 f, porque primero se mueve el plano; por encima de 1 s ya se nota (Pule la edición, 2,8 s). Contador: arranca 5 f antes de la cifra y acaba 27 f después."
+  },
+  "presentador_solo_sin_nada_nuevo": {
+   "tramos": [
+    {
+     "t": "5:27.4–5:39.1",
+     "s": 11.7
+    },
+    {
+     "t": "3:12.2–3:23.8",
+     "s": 11.6
+    },
+    {
+     "t": "1:29.6–1:39.7",
+     "s": 10.1
+    },
+    {
+     "t": "2:26.5–2:35.5",
+     "s": 9.0
+    },
+    {
+     "t": "4:41.6–4:50.4",
+     "s": 8.8
+    },
+    {
+     "t": "0:40.6–0:48.9",
+     "s": 8.4
+    },
+    {
+     "t": "6:35.7–6:43.8",
+     "s": 8.1
+    },
+    {
+     "t": "6:46.8–6:54.8",
+     "s": 8.0
+    },
+    {
+     "t": "2:11.5–2:18.1",
+     "s": 6.7
+    },
+    {
+     "t": "6:28.1–6:34.5",
+     "s": 6.4
+    },
+    {
+     "t": "0:31.9–0:37.9",
+     "s": 6.0
+    },
+    {
+     "t": "3:33.0–3:38.9",
+     "s": 6.0
+    }
+   ],
+   "suma_s": 100.8,
+   "tramo_mas_largo_s": 11.7,
+   "lectura": "100 s, casi la cuarta parte del vídeo, y ninguno pasa de 12 s. Van detrás de lo más cargado: son el descanso. Los aguantan las manos y el cambio ×1,06; no hay deriva ni subtítulo."
+  },
+  "tomas": "No se ve elección entre encuadres: hay uno. Se elige la frase limpia: 27 saltos en 226 s de presentador.",
+  "repeticiones": [
+   {
+    "que": "El mismo trozo de tráiler en el short básico (4:30.0) y en el pro (5:10.0)",
+    "por_que": "Es la comparación: mismo material, solo cambia la edición"
+   },
+   {
+    "que": "Tarjeta de paso o bloque, 5 veces, 2,20 s cada una",
+    "por_que": "Es el índice: se reconoce a la segunda"
+   },
+   {
+    "que": "Reencuadre ×1,28 con título o dibujo, 9 veces",
+    "por_que": "Mismo gesto para «esto es lo importante»; cambia de lado"
+   },
+   {
+    "que": "Golpe en blanco y negro, 4 veces",
+    "por_que": "Aparte fuera del hilo: exclamación, chiste, alivio y personaje"
+   },
+   {
+    "que": "Lo ya visto vuelve pequeño detrás de la conclusión, 2 veces (1:44.80, 4:12.10)",
+    "por_que": "Suma sin repetir palabras"
+   },
+   {
+    "que": "El robot, 8,6 s seguidos con 3 textos",
+    "por_que": "Es Claude; el resto pasa a su alrededor"
+   },
+   {
+    "que": "La ventanita con la cara, en las 5 capturas y siempre abajo a la derecha",
+    "por_que": "El ojo aprende dónde está"
+   },
+   {
+    "que": "La barra de suscripción, 2 veces (2:18.20 y 6:54.80)",
+    "por_que": "Al pedirlo a media explicación y al despedirse"
+   }
+  ]
+ },
+ "planos_vacios": {
+  "n": 0,
+  "segundos": 0,
+  "censo": [],
+  "nota": "Ninguno en 426,8 s: ni suelo, pared, techo, pasillo, cielo ni espaldas. Lo más cercano: 15 f sueltos de lienzo sin nada (0:10.83, 1:39.73, 2:35.53 y 3:38.93), 1 f negro (3:54.77), ≈8 f de negro antes de SUSCRÍBETE (7:02.80), una ventana de editor sin texto de 2:48.6 a ≈2:51.3 (2,7 s) y dos capturas casi todas negras (1:05.4–1:21.3 y 6:05.7–6:12.3)."
+ },
+ "humor": {
+  "n": 10,
+  "segundos_marcados": 5.56,
+  "momentos": [
+   {
+    "t": "0:31.03–0:31.90",
+    "que": "«¡Una barbaridad!» tras los 3.200 M€",
+    "como": "blanco y negro y ×1,34 en 4–5 f, golpe de ruido 7 f después (−4 dB frente a la voz), vuelta por corte en la frase siguiente"
+   },
+   {
+    "t": "1:56.63–1:58.07",
+    "que": "«Gracias, creador de contenido» (no recuerda de quién es la skill)",
+    "como": "igual, con el ruido en el mismo fotograma (−3 dB), pulgares y la música callada 1:57.27–1:58.73"
+   },
+   {
+    "t": "2:22.3–2:24.3",
+    "que": "«Gracias, chao, chao, chao», pulgares a cámara",
+    "como": "sin efecto: se deja entero y lo corta la tarjeta azul"
+   },
+   {
+    "t": "2:32.3",
+    "que": "«te lo voy a explicar para niños pequeños»",
+    "como": "solo el cambio a ×1,06"
+   },
+   {
+    "t": "3:54.27–3:54.80",
+    "que": "«Tranquilo.» con media sonrisa, tras llenar la pantalla de prompts con «?»",
+    "como": "blanco y negro de 0,53 s con acercamiento y golpe de ruido (+2 dB frente a la voz); al volver, las tarjetas están torcidas: ya no importan"
+   },
+   {
+    "t": "5:57.90–6:00.63",
+    "que": "Hace de cliente pesado: «no me gustan los vídeos que has hecho, coge otros», mirando a un lado",
+    "como": "blanco y negro de 2,73 s, música callada y golpe de ruido 13 f después de la imagen, justo en «no me gustan» (+4 dB)"
+   },
+   {
+    "t": "4:40.67–4:41.27",
+    "que": "«Bastante flojo, la verdad»",
+    "como": "sello FLOJO en rojo sobre el short y golpe a nivel de la voz"
+   },
+   {
+    "t": "4:58.5",
+    "que": "«bla, bla, bla» leyendo su propio prompt",
+    "como": "sin subrayar"
+   },
+   {
+    "t": "6:34.47",
+    "que": "«no tenéis excusa»",
+    "como": "subtítulo suelto con EXCUSA en rojo"
+   },
+   {
+    "t": "7:01.8",
+    "que": "«chao, chao, chao, chao» y saludo militar",
+    "como": "sin subrayar; se deja entero y se funde a negro"
+   }
+  ],
+  "lectura": "La broma nunca se explica. Las cuatro que se marcan llevan el mismo golpe (blanco y negro, ×1,34 en 4–5 f y ruido ancho) y duran lo que dura la frase: 0,53–2,73 s, una cada ≈107 s. La música se calla en las dos que pasan de 1,4 s. El resto se deja tal cual."
+ },
+ "letras": {
+  "total_aprox": 87,
+  "por_minuto": 12.2,
+  "por_parte": "15,6 por minuto hasta 3:12; 9,5 después",
+  "nota_total": "Cuenta aproximada de textos distintos que entran (chips incluidos), no de palabras. Alto = altura de la mayúscula en % del alto del cuadro, medida en 1920×1080 (±0,3).",
+  "tipos": [
+   {
+    "tipo": "rótulo de la demo",
+    "n": 3,
+    "para_que": "Quién hace qué en el short: EDITADO AL 100 % POR CLAUDE, YO: LA NOTICIA, EL VISTO BUENO",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "900",
+    "mayusculas": "sí",
+    "color": "tinta y una clave en color",
+    "caja": "sin caja",
+    "alto_pct": "sin medir",
+    "sitio": "a la izquierda del short",
+    "entrada": "cada línea sube desde máscara en 4–5 f",
+    "salida": "desenfoque; la izquierda 3 f antes que la derecha",
+    "adelanto_f": "−6 a 5",
+    "dura_s": "1–5",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "título junto a la cara",
+    "n": 7,
+    "para_que": "La idea o la cifra de la frase",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "800–900",
+    "mayusculas": "solo la palabra clave (BOOM, 2 HORAS, +CONCRETO, ANTES / DESPUÉS)",
+    "color": "blanco; la clave en verde, rojo o azul",
+    "caja": "sin caja; sombra suave",
+    "alto_pct": "17,2 (BOOM), 11,7 (2 HORAS), 10,1 (ANTES / DESPUÉS), 7,2 (+CONCRETO), 5,6–6 (Instalar las…, Pule la edición), 3,2–3,5 (línea de apoyo)",
+    "sitio": "el tercio que deja libre la cara",
+    "entrada": "desde máscara o desenfoque, 7–14 f después de arrancar la cámara",
+    "salida": "desenfoque de 5–8 f, con la cámara ya volviendo",
+    "adelanto_f": "9–84",
+    "dura_s": "1,9–3,5",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "contador junto a la cara",
+    "n": 1,
+    "para_que": "Cifra en euros",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight; la etiqueta INGRESOS en mono espaciada",
+    "peso": "900",
+    "mayusculas": "sí",
+    "color": "blanco; unidad en azul #5C8CFC",
+    "caja": "sin caja",
+    "alto_pct": "11,7 la cifra, 3,8 la unidad, 1,7 la etiqueta",
+    "sitio": "izquierda",
+    "entrada": "la etiqueta y un 0 esperan ≈3 s; cuenta en 33 f",
+    "salida": "fundido de 4 f dentro del blanco y negro",
+    "adelanto_f": "5",
+    "dura_s": "5,4",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "árbol de carpetas",
+    "n": 6,
+    "para_que": "Dónde va lo que está nombrando",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "700",
+    "mayusculas": "no",
+    "color": "blanco; «recursos» en azul claro; insignia NUEVO blanca sobre azul",
+    "caja": "sin caja; iconos de línea y una raya que une",
+    "alto_pct": "2,7 (primer nivel), 2,3 (archivos), 1,4 (NUEVO)",
+    "sitio": "derecha de la cara",
+    "entrada": "las 3 primeras seguidas (≈4 f entre una y otra); «recursos» y las referencias, en su palabra",
+    "salida": "desenfoque de 8 f (3:32.27–3:32.53)",
+    "adelanto_f": "3",
+    "dura_s": "4–8",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "subtítulo suelto",
+    "n": 7,
+    "para_que": "Solo la frase que resume; a veces no es literal (6:25.30)",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "800–900",
+    "mayusculas": "sí",
+    "color": "blanco; la clave en verde (lo bueno), azul o rojo (no tenéis EXCUSA)",
+    "caja": "sin caja; sombra",
+    "alto_pct": "4,4",
+    "sitio": "centro, abajo (y ≈87,5 %)",
+    "entrada": "la línea ya está maquetada y cada palabra aparece en su sitio en ≈3 f",
+    "salida": "5–6 f",
+    "adelanto_f": "0–4",
+    "dura_s": "1,1–2,7",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "título de lienzo",
+    "n": 15,
+    "para_que": "El nombre de lo que se explica",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "900",
+    "mayusculas": "casi siempre",
+    "color": "tinta #0C1414 y una clave en azul, naranja o rojo; el cartel final, blanco sobre negro con raya roja",
+    "caja": "sin caja",
+    "alto_pct": "20,8 (90 %), 14,1 (HyperFrames), 13,5 (LAS HERRAMIENTAS), 12,0 (HABLAR CON CLAUDE), 11,8 (SUSCRÍBETE), ≈10 (SOLO HÁBLALE), 8,1 (EL SISTEMA, CEREBRO, SIN PROMPTS), 5,3 (apoyo)",
+    "sitio": "centro, o al lado del dibujo",
+    "entrada": "sube desde máscara en 4–9 f o crece desde borroso en 11 f; SUSCRÍBETE, letra a letra",
+    "salida": "paneo, desenfoque de 5 f o corte",
+    "adelanto_f": "1–8; 29 en SOLO HÁBLALE",
+    "dura_s": "1–4",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "tarjeta de paso o de bloque",
+    "n": 5,
+    "para_que": "Cambio de capítulo: PASO 1–3, RESULTADOS y EXTRA",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight; PASO en mono espaciada",
+    "peso": "900",
+    "mayusculas": "PASO, RESULTADOS y EXTRA con su título; los títulos de paso, no",
+    "color": "tinta sobre lienzo claro; PASO en naranja #F47C24",
+    "caja": "lienzo con suelo de rejilla",
+    "alto_pct": "16,2 el número, 5,5 el título, 1,8 PASO; sin número: 6,4 el título y 3,1 el sobretítulo",
+    "sitio": "centro",
+    "entrada": "PASO +5 f, número +7, título +10, raya +17",
+    "salida": "desenfoque de 5 f y corte",
+    "adelanto_f": "0",
+    "dura_s": "2,2",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "etiqueta o chip",
+    "n": 22,
+    "para_que": "Nombrar piezas de un esquema y decir cuál es cuál (BÁSICO / PRO, MEJOR / PEOR, v1–v3)",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "600–700",
+    "mayusculas": "según",
+    "color": "tinta sobre blanco en los esquemas; blanco sobre negro con punto rojo o verde en las comparaciones",
+    "caja": "píldora de 5,5–7 % de alto",
+    "alto_pct": "1,9–2,8; 1,4 en MEJOR / PEOR",
+    "sitio": "junto a su dibujo",
+    "entrada": "crece y se enfoca en 5–8 f",
+    "salida": "con la escena",
+    "adelanto_f": "−2 a 4",
+    "dura_s": "1–25",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "tarjeta PROMPT v1–v6",
+    "n": 6,
+    "para_que": "El lío de elegir prompt, sin texto que leer (rayas grises)",
+    "fuente": "mono espaciada",
+    "peso": "600",
+    "mayusculas": "sí",
+    "color": "blanco con sombra; «?» en disco negro",
+    "caja": "tarjeta de 17×15 % del cuadro",
+    "alto_pct": "≈1,4 a ojo",
+    "sitio": "dos filas de tres",
+    "entrada": "una cada 3,5–4 f, fundido y subida de 4–5 f",
+    "salida": "paneo",
+    "adelanto_f": "—",
+    "dura_s": "≈8",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "mono de apoyo",
+    "n": 5,
+    "para_que": "Categoría (TU SISTEMA, INGRESOS, MI SKILL)",
+    "fuente": "mono espaciada tipo JetBrains Mono",
+    "peso": "500–600",
+    "mayusculas": "sí",
+    "color": "gris #6E707A",
+    "caja": "sin caja",
+    "alto_pct": "1,7–2,0; 1,0 cuando la cámara se aleja",
+    "sitio": "encima del título",
+    "entrada": "fundido",
+    "salida": "con la escena",
+    "adelanto_f": "0–5",
+    "dura_s": "1–5",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "burbuja, aviso y barra",
+    "n": 5,
+    "para_que": "Enseñar qué se escribe, dónde está el enlace y a qué se le da",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "600–700",
+    "mayusculas": "no",
+    "color": "tinta sobre blanco; blanco sobre oscuro",
+    "caja": "caja redondeada con sombra; alto 7–9,4 %",
+    "alto_pct": "2,0–2,9",
+    "sitio": "el lado libre o abajo en el centro",
+    "entrada": "sube y se enfoca en 6–8 f",
+    "salida": "5–6 f",
+    "adelanto_f": "0–7",
+    "dura_s": "4–6,9",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "tecleo",
+    "n": 2,
+    "para_que": "La pregunta en el campo de prompt y la cita «Oye Claude, en el minuto 1 hazme un zoom…»",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "600",
+    "mayusculas": "no",
+    "color": "tinta; cursor azul",
+    "caja": "campo redondeado de 69×15 % con botón negro; la cita va sin caja",
+    "alto_pct": "≈3 el campo, a ojo; la cita, sin medir",
+    "sitio": "centro",
+    "entrada": "≈11 caracteres/s el campo, ≈20 la cita",
+    "salida": "paneo",
+    "adelanto_f": "1",
+    "dura_s": "≈5",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "editor con texto",
+    "n": 1,
+    "para_que": "El contenido del .md",
+    "fuente": "mono espaciada",
+    "peso": "500",
+    "mayusculas": "no",
+    "color": "gris oscuro; claves en azul, naranja y verde",
+    "caja": "ventana de 43×39 % del cuadro",
+    "alto_pct": "2,5",
+    "sitio": "izquierda y centro",
+    "entrada": "tecleado",
+    "salida": "la ventana encoge",
+    "adelanto_f": "2",
+    "dura_s": "≈12",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "sello",
+    "n": 1,
+    "para_que": "El veredicto del short básico",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "900",
+    "mayusculas": "sí",
+    "color": "rojo sobre blanco con borde rojo",
+    "caja": "caja girada ≈−7°",
+    "alto_pct": "5,0",
+    "sitio": "sobre el short, no sobre la cara",
+    "entrada": "llega grande y se asienta en 4–8 f",
+    "salida": "fundido de 3 f, 7 f antes del corte",
+    "adelanto_f": "5",
+    "dura_s": "0,6",
+    "detras_de_la_persona": "no"
+   },
+   {
+    "tipo": "móvil con chat",
+    "n": 1,
+    "para_que": "Enseñar que se puede hacer desde la calle",
+    "fuente": "grotesca negra apretada (tracking ≈−3 %), a ojo Inter / Inter Tight; libre parecida: Inter Tight",
+    "peso": "500–700",
+    "mayusculas": "no",
+    "color": "oscuro; «Claude» en naranja y respuesta en burbuja azul",
+    "caja": "móvil de 20×74 % del cuadro, girado ≈−4°",
+    "alto_pct": "1,2–1,5 (no se lee; tampoco hace falta)",
+    "sitio": "izquierda, encima de su mano",
+    "entrada": "con el reencuadre",
+    "salida": "desenfoque con la cámara volviendo",
+    "adelanto_f": "28",
+    "dura_s": "6,6",
+    "detras_de_la_persona": "no"
+   }
+  ],
+  "frases_sin_texto": [
+   "«cada uno que lo pueda monetizar a su manera» (0:39–0:46)",
+   "«para que así Claude tenga conocimiento de cómo editar» (1:29–1:36)",
+   "«igual tenéis que iniciar sesión en algún sitio» (2:11–2:16)",
+   "«muchas gracias y seguimos» (2:22)",
+   "«tranquilo, te lo voy a explicar para niños pequeños» (2:32)",
+   "«merece la pena perder un poquito de tiempo para afinar» (3:12)",
+   "«me gustaría que tomases esto como referencia» (3:31; el árbol ya lo enseña)",
+   "«Entonces, ¿qué hay que hacer?» (4:42)",
+   "«con lo cual es muy cómodo» (5:49)",
+   "«me parece una locura, no hace falta estar con el ordenador» (6:30)",
+   "la despedida (6:35.7–6:43.8 y 6:46.8–6:54.8)"
+  ],
+  "lectura": "Escribe cifras, nombres, pasos y lo que hay que hacer. No escribe matices, permisos, ánimos ni chistes. El color dice el bando: rojo, lo malo; verde, lo bueno; azul, la acción; naranja, Claude y los pasos. Nada pasa por detrás de la persona en todo el vídeo."
+ },
+ "zooms": {
+  "tipos": [
+   {
+    "tipo": "cambio de escala en el corte",
+    "n": 27,
+    "escala": "×1,00 ↔ ×1,06",
+    "duracion_f": 0,
+    "centro": "la cara",
+    "vuelve_a_1": "en el corte siguiente",
+    "ejemplos": [
+     "0:21.00",
+     "0:46.57",
+     "2:00.90",
+     "3:17.37",
+     "5:35.50",
+     "6:24.27"
+    ]
+   },
+   {
+    "tipo": "reencuadre animado con título o dibujo",
+    "n": 9,
+    "escala": "×1,28 absoluto (1,277–1,281), parta de ×1 o de ×1,06",
+    "duracion_f": 15,
+    "curva": "ease-in-out cúbica, ida y vuelta iguales",
+    "centro": "la cara se va ±14 % del ancho (13,6–14,3) y baja 3,6 % del alto; en el centro del cuadro son 6,2 %: es el mismo movimiento",
+    "vuelve_a_1": "sí, en 15–16 f",
+    "ejemplos": [
+     "BOOM: 0:37.93–0:38.43 y 0:40.07–0:40.57, cara a la izquierda",
+     "2 HORAS: 0:48.97–0:49.47 y 0:52.23–0:52.73, cara a la derecha",
+     "Instalar: 1:26.93–1:27.43 y 1:29.03–1:29.57, derecha",
+     "skill: 1:49.53–1:50.03 y 1:52.00–1:52.50, izquierda",
+     "+CONCRETO: 3:08.03–3:08.53 y 3:11.70–3:12.20, derecha",
+     "árbol: 3:23.80–3:24.27 y 3:32.47–3:32.97, cara a la izquierda",
+     "Pule la edición: 5:39.03–5:39.47 y 5:42.27–5:42.77, derecha",
+     "móvil: 6:15.57–6:16.03 y 6:22.30–6:22.80, derecha",
+     "ANTES / DESPUÉS: 6:43.80–6:44.20 (con el corte) y 6:46.30–6:46.80, izquierda"
+    ]
+   },
+   {
+    "tipo": "cara corrida junto al short",
+    "n": 2,
+    "escala": "×1,178 fija y +9 % a la derecha",
+    "duracion_f": 0,
+    "centro": "entre la tarjeta y el borde",
+    "vuelve_a_1": "por corte",
+    "ejemplos": [
+     "4:26.17–4:41.60",
+     "5:02.50–5:27.43"
+    ]
+   },
+   {
+    "tipo": "golpe en blanco y negro",
+    "n": 4,
+    "escala": "×1,00 → 1,02 → 1,15 → 1,31 → ×1,34 (desde ×1,06 acaba igual, en ×1,34)",
+    "duracion_f": "4–5",
+    "centro": "la cara",
+    "vuelve_a_1": "por corte, al acabar la frase",
+    "ejemplos": [
+     "0:31.03",
+     "1:56.63",
+     "3:54.27",
+     "5:57.90"
+    ]
+   },
+   {
+    "tipo": "captura: acercamiento lento",
+    "n": 4,
+    "escala": "≈2–3 % por segundo: ×1,25 en 8,7 s, ×1,257 en 8,1 s, ×1,244 en ≈10 s, ×1,22 en 12 s",
+    "duracion_f": "todo el plano o hasta el empujón",
+    "centro": "lo que se lee",
+    "vuelve_a_1": "no",
+    "ejemplos": [
+     "1:05.43",
+     "4:18.03",
+     "4:50.37",
+     "5:45.93"
+    ]
+   },
+   {
+    "tipo": "captura: empujón a lo nombrado",
+    "n": 2,
+    "escala": "carpeta: ×1,30 en ≈40 f (×1,63 en total); Remote Control: ×2,2 en ≈45 f (×2,4 en total)",
+    "duracion_f": "40–45",
+    "centro": "la fila que se nombra",
+    "vuelve_a_1": "no",
+    "ejemplos": [
+     "1:15.0–1:16.4",
+     "6:04.20–6:05.67"
+    ]
+   },
+   {
+    "tipo": "la cámara del lienzo se aleja",
+    "n": 4,
+    "escala": "el lienzo queda a ≈×0,40; lo anterior baja al ≈15–20 % de opacidad cuando llega la conclusión",
+    "duracion_f": "8–14",
+    "centro": "la pieza nueva",
+    "vuelve_a_1": "no",
+    "ejemplos": [
+     "0:11.93–0:12.20",
+     "0:14.10–0:14.53",
+     "1:44.80–1:45.27",
+     "4:12.10–4:12.53"
+    ]
+   },
+   {
+    "tipo": "deriva del título en lienzo",
+    "n": 2,
+    "escala": "×1,04 en 45 f (LAS HERRAMIENTAS) y ×0,95 en 40 f (.MD, retrocede)",
+    "duracion_f": "lo que dure",
+    "centro": "el título",
+    "vuelve_a_1": "no",
+    "ejemplos": [
+     "1:40.3–1:41.8",
+     "2:36.1–2:37.5"
+    ]
+   }
+  ],
+  "por_minuto_reencuadres": 1.27,
+  "quietos": "Entre reencuadres la cara no se mueve nada: ni deriva ni acercamiento. Tampoco se mueven las tarjetas, el 90 %, el robot, SOLO HÁBLALE ni SUSCRÍBETE."
+ },
+ "transiciones": {
+  "lista": [
+   {
+    "tipo": "corte seco",
+    "n": 52,
+    "donde": "27 ocultos, 6 en la demo, 2 al volver del blanco y negro y 17 entre cara, lienzo, captura y blanco y negro",
+    "sonido": "ninguno, salvo el golpe de ruido en los blanco y negro"
+   },
+   {
+    "tipo": "cortinilla azul a tarjeta",
+    "n": 5,
+    "donde": "1:03.23, 1:21.33, 2:24.33, 4:15.83, 6:01.53",
+    "como": "azul lleno 3 f y se destapa hacia la derecha en ≈11 f (5·13·32·69·87·95 %)",
+    "sonido": "whoosh −13, −16 y −9 dB en los tres pasos; en RESULTADOS y EXTRA no se confirma"
+   },
+   {
+    "tipo": "desenfoque de 5 f y corte",
+    "n": 5,
+    "donde": "salida de las 5 tarjetas",
+    "sonido": "ninguno"
+   },
+   {
+    "tipo": "paneo del lienzo",
+    "n": 7,
+    "donde": "1:41.90, 1:43.60, 3:41.67, 3:47.73, 3:56.23, 4:01.40 (vertical), 4:05.83",
+    "como": "6–8 f; lo nuevo entra 2–3 f antes de que salga lo viejo",
+    "sonido": "whoosh en 5 de 7 (−8, −6, −5, −3 y +1 dB)"
+   },
+   {
+    "tipo": "alejarse",
+    "n": 4,
+    "donde": "0:11.93, 0:14.10, 1:44.80, 4:12.10",
+    "como": "8–14 f",
+    "sonido": "pop en las 3 primeras (−17, −16, −9); mudo el último"
+   },
+   {
+    "tipo": "fundido a negro",
+    "n": 1,
+    "donde": "7:02.53",
+    "como": "7 f",
+    "sonido": "la música sube ≈8 dB"
+   }
+  ],
+  "nota": "52 + 5 + 5 = los 62 cortes. Paneos y alejamientos van dentro de un plano. Entre cara y lienzo no hay fundido nunca. El paso 4 es el único capítulo sin cortinilla."
+ },
+ "musica": {
+  "aviso": "medido, no oído",
+  "genero": "lo-fi suave sin voz (0,83–0,97), ánimo gracioso, 129–136 BPM",
+  "voz_menos_musica_db": "21–22",
+  "tramos": [
+   {
+    "t": "0:00–0:16",
+    "nivel": "golpes sueltos; el ritmo se apaga a ratos (−70 dB) desde 0:11 y arranca seguido en 0:15.5, con la cara"
+   },
+   {
+    "t": "0:16–1:38",
+    "genero": "lo-fi (0,83)",
+    "animo": "gracioso (0,88)",
+    "bpm": 129,
+    "voz_menos_musica_db": 21.5
+   },
+   {
+    "t": "1:45.0–1:48.5",
+    "nivel": "solo se apaga el ritmo (≈−73 dB); queda un fondo a −38…−44 dB: es el 90 %"
+   },
+   {
+    "t": "1:49–2:35",
+    "genero": "lo-fi (0,89)",
+    "animo": "gracioso (0,93)",
+    "bpm": 136,
+    "voz_menos_musica_db": 21.4
+   },
+   {
+    "t": "2:35.5–3:04.0",
+    "nivel": "ritmo apagado 28,5 s (≈−72 dB) y fondo a −39…−48 dB: es toda la explicación del .md; vuelve de golpe en 3:04.0 con la cara"
+   },
+   {
+    "t": "3:04–3:38.9",
+    "genero": "lo-fi (0,97)",
+    "animo": "gracioso (0,76)",
+    "bpm": 129,
+    "voz_menos_musica_db": 22
+   },
+   {
+    "t": "3:38.93–4:09.5",
+    "nivel": "ritmo apagado (≈−72 dB) y fondo a −38…−46 dB: es el lienzo del paso 4"
+   },
+   {
+    "t": "4:09.5–4:16.5",
+    "nivel": "casi silencio (−54…−63 dB) bajo la conclusión SOLO HÁBLALE; el ritmo vuelve en 4:16.5, con la tarjeta RESULTADOS"
+   },
+   {
+    "t": "4:16.5–5:57.75",
+    "genero": "lo-fi",
+    "bpm": 129,
+    "nivel": "−35…−41 dB",
+    "voz_menos_musica_db": 22
+   },
+   {
+    "t": "5:57.75–6:00.75",
+    "nivel": "callada (−57…−65 dB) durante el blanco y negro; vuelve con el color"
+   },
+   {
+    "t": "6:00.75–7:02.5",
+    "genero": "lo-fi",
+    "bpm": 129,
+    "nivel": "−33…−41 dB"
+   },
+   {
+    "t": "7:02.5–7:04.5",
+    "nivel": "sube a −27 dB, ≈8 dB más, cuando él ya no habla y aparece SUSCRÍBETE; se apaga hacia 7:06"
+   }
+  ],
+  "ritmo_apagado": {
+   "tramos": [
+    "1:45.0–1:48.5 el 90 %",
+    "2:35.5–3:04.0 el .md",
+    "3:38.9–4:16.5 el paso 4"
+   ],
+   "segundos": 69.6,
+   "lectura": "Los tres son explicación en lienzo. Vuelve en el corte a la cara o a la tarjeta siguiente."
+  },
+  "cuando_calla": [
+   {
+    "t": "1:57.1–1:58.7",
+    "s": 1.6,
+    "con": "blanco y negro 2"
+   },
+   {
+    "t": "4:09.5–4:16.5",
+    "s": 7.0,
+    "con": "la conclusión SOLO HÁBLALE (queda un resto a −54…−63 dB)"
+   },
+   {
+    "t": "5:57.75–6:00.75",
+    "s": 3.0,
+    "con": "blanco y negro 4"
+   }
+  ],
+  "huecos_que_no_son_decision": "La canción tiene huecos propios de 0,4–0,8 s cada pocos segundos (≈48 en el vídeo). Los de 1:01.83 y 2:16.23, que la parte 1 leía como silencio antes de algo, son de esos.",
+  "que_consigue": "Quitar solo el ritmo deja oír lo difícil sin que suene a hueco, y al volver avisa de que empieza otra cosa. Callarla del todo se guarda para los apartes. Al final ocupa el sitio de la voz.",
+  "efectos_confirmados": [
+   {
+    "t": "0:11.87",
+    "tipo": "pop",
+    "con": "EL SISTEMA",
+    "respecto_voz_db": -17
+   },
+   {
+    "t": "0:13.87",
+    "tipo": "pop",
+    "con": "muro de miniaturas",
+    "respecto_voz_db": -16
+   },
+   {
+    "t": "0:28.83",
+    "tipo": "caja registradora",
+    "con": "arranque del contador",
+    "respecto_voz_db": -17
+   },
+   {
+    "t": "0:31.27",
+    "tipo": "golpe de ruido",
+    "con": "blanco y negro 1",
+    "respecto_voz_db": -4
+   },
+   {
+    "t": "0:49.03",
+    "tipo": "whoosh",
+    "con": "reencuadre 2 HORAS",
+    "respecto_voz_db": -22
+   },
+   {
+    "t": "1:03.27",
+    "tipo": "whoosh",
+    "con": "PASO 1",
+    "respecto_voz_db": -13
+   },
+   {
+    "t": "1:21.37",
+    "tipo": "whoosh",
+    "con": "PASO 2",
+    "respecto_voz_db": -16
+   },
+   {
+    "t": "1:41.93",
+    "tipo": "whoosh",
+    "con": "paneo a FFmpeg",
+    "respecto_voz_db": -8
+   },
+   {
+    "t": "1:42.63",
+    "tipo": "chasquido",
+    "con": "1.ª marca de corte",
+    "respecto_voz_db": -4
+   },
+   {
+    "t": "1:42.93",
+    "tipo": "chasquido",
+    "con": "2.ª marca de corte",
+    "respecto_voz_db": -4
+   },
+   {
+    "t": "1:43.27",
+    "tipo": "chasquido",
+    "con": "3.ª marca de corte",
+    "respecto_voz_db": -3
+   },
+   {
+    "t": "1:43.60",
+    "tipo": "whoosh",
+    "con": "paneo a HyperFrames",
+    "respecto_voz_db": -6
+   },
+   {
+    "t": "1:44.80",
+    "tipo": "pop",
+    "con": "la cámara se aleja hacia el 90 %",
+    "respecto_voz_db": -9
+   },
+   {
+    "t": "1:56.63",
+    "tipo": "golpe de ruido",
+    "con": "blanco y negro 2",
+    "respecto_voz_db": -3
+   },
+   {
+    "t": "2:03.17–2:04.10",
+    "tipo": "tecleo",
+    "con": "burbuja",
+    "respecto_voz_db": -5
+   },
+   {
+    "t": "2:24.37",
+    "tipo": "whoosh",
+    "con": "PASO 3",
+    "respecto_voz_db": -9
+   },
+   {
+    "t": "2:46.2–2:46.5",
+    "tipo": "ráfaga tipo hojas",
+    "con": "cuaderno",
+    "respecto_voz_db": -16
+   },
+   {
+    "t": "2:51.2–2:51.8",
+    "tipo": "tecleo",
+    "con": "título del editor",
+    "respecto_voz_db": -9
+   },
+   {
+    "t": "2:53.0–2:53.6",
+    "tipo": "tecleo",
+    "con": "primera línea del editor",
+    "respecto_voz_db": -12
+   },
+   {
+    "t": "3:41.67",
+    "tipo": "whoosh",
+    "con": "paneo al campo de prompt",
+    "respecto_voz_db": -5
+   },
+   {
+    "t": "3:42.07–3:44.6",
+    "tipo": "tecleo",
+    "con": "campo de prompt",
+    "respecto_voz_db": -7
+   },
+   {
+    "t": "3:47.73",
+    "tipo": "whoosh",
+    "con": "paneo a las seis tarjetas",
+    "respecto_voz_db": -3
+   },
+   {
+    "t": "3:54.30",
+    "tipo": "golpe de ruido",
+    "con": "blanco y negro 3",
+    "respecto_voz_db": 2
+   },
+   {
+    "t": "4:01.40",
+    "tipo": "whoosh",
+    "con": "paneo vertical a la onda",
+    "respecto_voz_db": 1
+   },
+   {
+    "t": "4:03.54–4:05.6",
+    "tipo": "tecleo",
+    "con": "cita",
+    "respecto_voz_db": -10
+   },
+   {
+    "t": "4:40.73",
+    "tipo": "impacto",
+    "con": "sello FLOJO",
+    "respecto_voz_db": 0
+   },
+   {
+    "t": "5:58.33",
+    "tipo": "golpe de ruido",
+    "con": "blanco y negro 4",
+    "respecto_voz_db": 4
+   },
+   {
+    "t": "6:06.20",
+    "tipo": "clic",
+    "con": "recuadro amarillo",
+    "respecto_voz_db": -9
+   }
+  ],
+  "efectos_por_minuto": 3.9,
+  "efectos_por_tipo": {
+   "pop": 3,
+   "caja registradora": 1,
+   "golpe de ruido": 4,
+   "whoosh": 9,
+   "chasquido o clic": 4,
+   "tecleo": 5,
+   "hojas": 1,
+   "impacto": 1
+  },
+  "nota": "Suenan los objetos que harían ruido y los cambios grandes. Mudos: 8 de los 9 reencuadres, los chips, los subtítulos, el árbol, el móvil, la barra y los shorts."
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Mover la cámara para hacer sitio al título: ×1,28 en 15 f, cara al tercio contrario y vuelta igual",
+   "donde": "9 veces: 0:37.93 BOOM, 0:48.97 2 HORAS, 1:26.93, 1:49.53, 3:08.03, 3:23.80 árbol, 5:39.03, 6:15.57 móvil, 6:43.80 ANTES / DESPUÉS",
+   "por_que_funciona": "Al moverse el plano ya sabes que viene algo; lo nuevo entra 7–14 f después y cae en un hueco limpio, a 6–17 % de alto, sin tapar la cara. Sirve igual para un título, un árbol o un móvil",
+   "la_skill_hoy": "No está en motion_plan.py: los modos son pantalla, tarjeta, partida y gris. Lo más parecido es de la base: Graficos.tsx:95 y paso3_plan.py ponen una cifra junto a la cara con el plano YA reencuadrado, sin viaje de ida y vuelta",
+   "esfuerzo": "medio",
+   "orden_sugerido": 1
+  },
+  {
+   "que": "Vídeo vertical junto a la cara, con la cara corrida y a ×1,18",
+   "donde": "4:26.17–4:41.60 y 5:02.50–5:27.43",
+   "por_que_funciona": "Se ve el resultado y la reacción a la vez durante 40 s; tarjeta grande (25,6×80,5 % del cuadro) y ni la cara ni las manos quedan tapadas",
+   "la_skill_hoy": "motion.md § 3 dice que `partida` sirve para un clip vertical, pero Clip (Motion.tsx:464) ignora la zona: se centra en el cuadro entero sobre fondo negro y taparía a la persona. Solo va bien en `pantalla` o como `pip` pequeño (36 % del alto)",
+   "esfuerzo": "bajo: que Clip use zonaPx y no pinte fondo si el bloque es `partida`",
+   "orden_sugerido": 2
+  },
+  {
+   "que": "Tarjeta de paso que entra ENCIMA de la primera palabra del bloque, no antes",
+   "donde": "1:03.23 «Lo primero», 1:21.33 «Una vez», 2:24.33 «Después»; 2,20 s las tres",
+   "por_que_funciona": "El capítulo no gasta silencio: la voz sigue y a los 14 f ya se lee",
+   "la_skill_hoy": "Capitulo saca el número a los 27 f y el título a los 73 de serie (`num_en`, `titulo_en`), y sin cortinilla. Bajar esos dos números ya arregla la espera",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 3
+  },
+  {
+   "que": "Alejar la cámara y enseñar todo lo dibujado como un mapa, apagarlo y escribir encima la conclusión",
+   "donde": "4:12.10–4:15.83 (SOLO HÁBLALE) y 1:44.80–1:48.33 (el 90 % sobre FFmpeg y HyperFrames)",
+   "por_que_funciona": "La suma se entiende sola: todo lo explicado vuelve a la vez, en su sitio, y al apagarse queda solo la conclusión. No hay que repetir nombres",
+   "la_skill_hoy": "No se puede: Lienzo (Motion.tsx:109) solo tiene `pan` horizontal del fondo, y las piezas no comparten espacio ni cámara",
+   "esfuerzo": "alto",
+   "orden_sugerido": 4
+  },
+  {
+   "que": "Aparte en blanco y negro: gris + ×1,34 en 4–5 f, solo lo que dura el inciso, y sin música si pasa de 1,4 s",
+   "donde": "0:31.03–0:31.90, 1:56.63–1:58.07, 3:54.27–3:54.80, 5:57.90–6:00.63",
+   "por_que_funciona": "Separa el aparte (exclamación, chiste, alivio o personaje) sin escribir nada y vuelve por corte en la frase siguiente",
+   "la_skill_hoy": "FALLOS (paso3_plan.py:14) pone blanco y negro y satura la voz, para un fail; FOCO resalta algo. Ninguno acerca. HUECOS_MUSICA ya calla la música: falta el gris con acercamiento y la voz intacta",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 5
+  },
+  {
+   "que": "Comparar dos resultados de verdad con el mismo marco: igual sitio, igual tamaño, igual material; solo cambian la etiqueta y el punto (rojo / verde)",
+   "donde": "4:18.03–4:41.60 frente a 4:50.37–5:27.43",
+   "por_que_funciona": "La diferencia la ve el espectador; él solo pone el veredicto",
+   "la_skill_hoy": "Comparacion son dos tarjetas con título, valor y nota, sin imagen ni vídeo",
+   "esfuerzo": "medio",
+   "orden_sugerido": 6
+  },
+  {
+   "que": "Un objeto que se queda y hace lo que dice el verbo",
+   "donde": "2:39.97–2:48.60: el robot aguanta 8,6 s y 3 textos; en «le entregas al robot» el cuaderno vuela hasta él (0,5 s) y los ojos pasan de ámbar a verde",
+   "por_que_funciona": "No hay que reaprender la pantalla en cada frase, y la idea (darle instrucciones) se ve ocurrir",
+   "la_skill_hoy": "No hay pieza con estado que dure varios textos. Lo piden también las fichas 2drvLH-3o0Q y AdSRM63p9PA",
+   "esfuerzo": "alto",
+   "orden_sugerido": 7
+  },
+  {
+   "que": "Quitar solo el ritmo de la música en la parte difícil",
+   "donde": "1:45.0–1:48.5, 2:35.5–3:04.0 y 3:38.9–4:16.5: 69,6 s",
+   "por_que_funciona": "La explicación se oye limpia y al volver la cara vuelve el pulso: se nota el cambio de tema",
+   "la_skill_hoy": "paso6_musica.py tiene HUECOS_MUSICA, que calla la pista entera; por capas, no. Haría falta la música separada en pistas",
+   "esfuerzo": "medio",
+   "orden_sugerido": 8
+  },
+  {
+   "que": "Captura que se acerca sola ≈2–3 % por segundo y da un empujón a lo que se nombra",
+   "donde": "1:05.43, 4:18.03, 4:50.37, 5:45.93; empujones en 1:15.0 y 6:04.20",
+   "por_que_funciona": "Una captura de 8–12 s nunca parece una foto pegada",
+   "la_skill_hoy": "Captura lo hace todo (`deriva`, `zooms`), pero la deriva de serie es 0,45 %/s, 4–7 veces menos. Subirla solo cuando no haya nada que señalar",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 9
+  },
+  {
+   "que": "Marco de móvil",
+   "donde": "6:15.80–6:22.43",
+   "por_que_funciona": "Pone la mano como si lo sujetara: el dibujo entra en su mundo. Y antes, en la ventanita, ha enseñado su móvil de verdad (6:10.7)",
+   "la_skill_hoy": "motion.md § 5 ofrece `marco: móvil` y el comentario de Motion.tsx:379 también, pero el código solo dibuja «navegador»: pedirlo da un panel normal, sin aviso",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 10
+  },
+  {
+   "que": "Montar un problema con cosas iguales y desordenarlo cuando deja de importar",
+   "donde": "3:47.8–3:54.2 (seis tarjetas y «?») y 3:54.8–3:56.2 (torcidas)",
+   "por_que_funciona": "Seis prompts a la vez agobian más que decir «muchos»; tras «Tranquilo» el cambio se nota sin explicarlo",
+   "la_skill_hoy": "No hay tarjetas repetidas con estado; Iconos y Pildoras no cambian después de entrar",
+   "esfuerzo": "medio",
+   "orden_sugerido": 11
+  },
+  {
+   "que": "Esquema con ramas curvas que se convierte en su resultado",
+   "donde": "0:10.87–0:15.40: icono → EL SISTEMA → 3 ramas → muro de miniaturas a razón de 1 por fotograma → +100 VÍDEOS",
+   "por_que_funciona": "En 4,5 s se ve qué es, de qué está hecho y cuánto da; el hueco de la derecha está guardado para el muro",
+   "la_skill_hoy": "Diagrama es una cadena horizontal con conectores rectos: sin ramas, iconos ni muro",
+   "esfuerzo": "alto",
+   "orden_sugerido": 12
+  },
+  {
+   "que": "Ventana de editor que se teclea y un chip por cada línea que se nombra",
+   "donde": "2:48.6–3:02.4",
+   "por_que_funciona": "Enseña el archivo de verdad y lo traduce a la vez: colores, animaciones, efectos, cada uno 2 f antes de su palabra",
+   "la_skill_hoy": "Tecleo es una burbuja de chat; no hay ventana ni chips enlazados",
+   "esfuerzo": "medio",
+   "orden_sugerido": 13
+  },
+  {
+   "que": "Árbol de carpetas que crece en la palabra, con la línea nueva en color e insignia NUEVO",
+   "donde": "3:24.03–3:32.53",
+   "por_que_funciona": "Lo que ya se conoce sale de golpe; solo lo nuevo espera a la voz",
+   "la_skill_hoy": "Lista no tiene niveles, icono por fila ni insignia",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 14
+  },
+  {
+   "que": "Porcentaje con barra que se llena a la vez que sube el número",
+   "donde": "1:45.87–1:46.57",
+   "por_que_funciona": "Dos lecturas de la misma cifra; «DE LA EDICIÓN CON CLAUDE» ya está puesto 8 f antes, así que nunca hay un número sin sentido",
+   "la_skill_hoy": "Cifra cuenta (24 f, expo) pero sin barra; Barras compara varias. La curva es parecida",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 15
+  },
+  {
+   "que": "Burbuja de chat que recibe respuesta: «Listo» con su check, en la palabra",
+   "donde": "2:02.90–2:10",
+   "por_que_funciona": "Cuenta el proceso entero (pido, contesta, hecho) mientras la cara explica",
+   "la_skill_hoy": "Tecleo escribe el mensaje, sin respuesta",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 16
+  },
+  {
+   "que": "Aviso con temporizador que dice lo que la voz no dice",
+   "donde": "1:52.27–1:56.50: «La skill está en la descripción», con una línea azul que se vacía",
+   "por_que_funciona": "Da el dato útil sin cortar el discurso y se ve cuánto va a durar",
+   "la_skill_hoy": "Cta de Motion.tsx es una píldora fija abajo («Enlace en la descripción»), sin tiempo",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 17
+  },
+  {
+   "que": "Suelo de rejilla en perspectiva bajo lo importante",
+   "donde": "tarjetas de paso y 2:35.5–3:03.8",
+   "por_que_funciona": "Da profundidad y peso a un lienzo claro con una sola pieza",
+   "la_skill_hoy": "Lienzo solo dibuja rejilla plana de líneas o puntos (48 px)",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 18
+  },
+  {
+   "que": "Onda de voz y cita tecleada para decir «se lo digo hablando»",
+   "donde": "4:01.4–4:05.8",
+   "por_que_funciona": "Enseña un ejemplo real de lo que le dice, sin pararse a contarlo",
+   "la_skill_hoy": "Tecleo hace la cita; la onda no existe",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 19
+  },
+  {
+   "que": "Subir la música al callarse él y cerrar con un cartel de 4 s",
+   "donde": "7:02.5–7:06.8",
+   "por_que_funciona": "El final suena a final (+8 dB) y deja un solo mensaje",
+   "la_skill_hoy": "paso6_musica.py sube en los tramos sin voz (SINVOZ −13) y tiene CIERRE; lo del cartel, solo si el creador lo pide (intros.md § Cierre). No hay pieza de letra a letra",
+   "esfuerzo": "bajo",
+   "orden_sugerido": 20
+  },
+  {
+   "que": "Línea de tiempo con cabezal que corta: una marca roja y un chasquido por corte",
+   "donde": "1:42.17–1:43.57 (marcas en 1:42.63, 1:42.93, 1:43.27)",
+   "por_que_funciona": "Explica qué hace FFmpeg sin decirlo y con sonido exacto (−3/−4 dB)",
+   "la_skill_hoy": "No hay pieza así; solo sirve para vídeos de edición",
+   "esfuerzo": "medio",
+   "orden_sugerido": 21
+  }
+ ],
+ "confirma": [
+  "El cambio seco ×1,00 ↔ ×1,06 entre frases que motion.md da para «explicador»: aquí 27 veces en 226 s de cara, uno cada 8 s.",
+  "La palabra escrita entra 1–4 f antes de decirse (mediana de las 59 medidas: 3 f).",
+  "Lienzo claro con tinta casi negra y UNA palabra de color por escena.",
+  "Contador con frenada exponencial: 90 % del valor en 11 f y clavado hacia el 32.",
+  "Nada de fundidos entre cara, lienzo y captura: corte seco con la frase. El único fundido es el final a negro.",
+  "Tecleo a ≈22 caracteres por segundo en la burbuja y ≈11 en el campo de prompt, como ya hace Tecleo.",
+  "El sello cae en su palabra con golpe y no se queda (0,6 s).",
+  "Los efectos van con objetos que harían ruido (tecla, caja, corte, barrido); los textos entran mudos."
+ ],
+ "corrige": [
+  {
+   "que": "Cortes del vídeo entero",
+   "antes": "35, 4,9 por minuto; 5 saltos en el presentador",
+   "ahora": "62, 8,7 por minuto: 35 visibles y 27 ocultos con cambio ×1,00 ↔ ×1,06",
+   "donde": "planos.cortes de las dos partes"
+  },
+  {
+   "que": "Plano más largo del presentador",
+   "antes": "54,5 s",
+   "ahora": "16,2 s (3:17.37–3:33.60): el de 54,5 s lleva dentro 7 cortes y el fundido final",
+   "donde": "6:12.27–7:06.77"
+  },
+  {
+   "que": "Escala del reencuadre con título",
+   "antes": "×1,2–1,3 en 12–15 f y vuelta en 10–12 f",
+   "ahora": "siempre ×1,28 absoluto, parta de ×1 o de ×1,06; 15 f a la ida y 15–16 a la vuelta; ±14 % del ancho",
+   "donde": "las 9 veces (zooms); vale para motion.md"
+  },
+  {
+   "que": "Golpe en blanco y negro",
+   "antes": "×1,28 en 2–3 f",
+   "ahora": "×1,34 en 4–5 f (1,00·1,02·1,15·1,31·1,34)",
+   "donde": "0:31.03, 1:56.63, 3:54.27 y 5:57.90"
+  },
+  {
+   "que": "Zoom de la captura de la carpeta",
+   "antes": "×2,7 casi lineal, a ojo",
+   "ahora": "×1,63: deriva ×1,25 en 8,7 s, pausa y empujón ×1,30 en ≈40 f",
+   "donde": "1:05.43–1:21.33"
+  },
+  {
+   "que": "Empujón a Remote Control",
+   "antes": "×1,85 en 20 f, con whoosh en 6:04.0",
+   "ahora": "×2,2 en ≈45 f y deriva hasta ×2,4; el sonido de 6:03.93 cae en la rejilla de golpes de la música, no es un efecto",
+   "donde": "6:04.20–6:05.67"
+  },
+  {
+   "que": "Explicaciones «sin música»",
+   "antes": "«sin música»",
+   "ahora": "solo se apaga el ritmo; queda un fondo a −38…−48 dB",
+   "donde": "1:45.0, 2:35.5 y 3:38.9"
+  },
+  {
+   "que": "Whoosh de las cortinillas",
+   "antes": "en las 5",
+   "ahora": "solo en los 3 pasos; en RESULTADOS y EXTRA no se ve ninguno",
+   "donde": "4:15.83 y 6:01.53"
+  },
+  {
+   "que": "Pops",
+   "antes": "cuatro grupos: muro, HyperFrames (2), tarjetas (4) y micrófono (2)",
+   "ahora": "tres en total: EL SISTEMA (0:11.87), el muro (0:13.87) y el alejarse hacia el 90 % (1:44.80). Los de las tarjetas no se confirman y el del micrófono queda en duda",
+   "donde": "musica.efectos_confirmados"
+  },
+  {
+   "que": "Sonido del short",
+   "antes": "se oía",
+   "ahora": "va mudo: la pista sin voz queda al nivel de siempre",
+   "donde": "4:26.17–4:41.60 y 5:02.50–5:27.43"
+  },
+  {
+   "que": "Fluidez",
+   "antes": "no se decía",
+   "ahora": "la cara va a 15 imágenes por segundo (49–50 % de fotogramas repetidos) y los gráficos a 30",
+   "donde": "todo el vídeo; es un defecto, no se copia"
+  },
+  {
+   "que": "Silencios cortos antes de algo (parte 1 de este repaso)",
+   "antes": "tres, como recurso",
+   "ahora": "solo el del blanco y negro 2; los otros dos son huecos de la propia canción",
+   "donde": "1:01.83 y 2:16.23"
+  }
+ ],
+ "nuevo": [
+  "El orden dentro del reencuadre: cámara primero, lo nuevo 7–14 f después, y al salir se borra con la cámara ya volviendo.",
+  "La canción pierde solo el ritmo en las tres explicaciones de lienzo (69,6 s) y lo recupera en el corte siguiente.",
+  "Los blanco y negro largos (1,4 y 2,7 s) callan la música; los cortos no.",
+  "El paso 4 rompe el molde: sin cortinilla ni número grande, porque ya no es preparar sino hacer.",
+  "Actúa para gráficos que aún no existen: señala la barra (2:18, 6:56) y pone la mano bajo el móvil (6:16–6:24).",
+  "El contador enseña «0 MILLONES DE €» ≈3 s antes de contar: la unidad ya está leída cuando sube.",
+  "La barra de suscripción hace el gesto completo: like en «like», pulsa en «suscribáis» y «Suscrito» 3–4 f después.",
+  "Cuatro efectos que no estaban: pop en EL SISTEMA (0:11.87), whoosh en 2 HORAS (0:49.03), hojas en el cuaderno (2:46.2) y clic del recuadro (6:06.20).",
+  "La densidad baja: 15,6 textos y 5,9 efectos por minuto hasta 3:12; 9,5 y 2,3 después. Los cortes, de 10,9 a 6,9.",
+  "Fallos suyos que no hay que copiar: textos encimados («Y QUIERES» sobre «IMAGINA QUE», 2:41.5; SOLO HÁBLALE sobre lo apagado); máscaras que cortan la última S (COMPLICADOS, DESPUÉS), la «p», la «y» y las tildes (EDICIÓN, HÁBLALE); el recuadro amarillo que no sigue a la imagen y pisa la fila que señala (1:17.6 y 6:10); capturas ilegibles (12 s de chat al 1,8 %, 5:45.93); el editor vacío 2,7 s; «+ referencias», que se va 1,6 s antes de decirse (5:42.3)."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando algo vaya al lado de la cara (título, árbol, móvil), mueve antes la cámara: ×1,28 en 15 f, ease-in-out, cara a ±14 % del ancho; lo nuevo, 7–14 f después. Al salir, desenfoque de 5–8 f con la cámara ya volviendo.",
+   "ejemplos": [
+    "0:37.93 BOOM",
+    "0:48.97 2 HORAS",
+    "3:23.80 árbol",
+    "6:43.80 ANTES / DESPUÉS"
+   ]
+  },
+  {
+   "regla": "Cuando enseñes un resultado del que vas a hablar, ponlo andando junto a la cara: tarjeta del 80 % del alto a un lado, cara a ×1,18 y corrida un 9 % al otro, por corte.",
+   "ejemplos": [
+    "4:26.17 básico, 15,4 s",
+    "5:02.50 pro, 24,9 s"
+   ]
+  },
+  {
+   "regla": "Cuando compares dos cosas, repite sitio, tamaño y material, y cambia solo la etiqueta y su punto de color.",
+   "ejemplos": [
+    "RESULTADO BÁSICO 4:26.3 / RESULTADO PRO 5:02.6",
+    "PROMPT BÁSICO 4:18 / PROMPT + HYPERFRAMES 4:50"
+   ]
+  },
+  {
+   "regla": "Cuando cortes dentro de la misma toma, cambia de ×1,00 a ×1,06 (o al revés) en la primera palabra de la frase y no muevas nada más; ningún tramo de menos de 1 s.",
+   "ejemplos": [
+    "0:46.57 «Porque»",
+    "2:00.90 «Para instalar»",
+    "6:43.77 «Al final»",
+    "contraejemplos: 0:59.30, 6 f; 3:33.60, a mitad de frase"
+   ]
+  },
+  {
+   "regla": "Cuando suelte un aparte (exclamación, chiste, personaje), blanco y negro con ×1,34 en 4–5 f y vuelta por corte; si pasa de 1,4 s, calla también la música. No más de uno cada ≈100 s.",
+   "ejemplos": [
+    "0:31.03, 0,9 s",
+    "1:56.63, 1,4 s, sin música",
+    "5:57.90, 2,7 s, sin música"
+   ]
+  },
+  {
+   "regla": "Cuando empiece un capítulo, pon la tarjeta en su primera palabra, legible a los 14 f y fuera a los 2,2 s.",
+   "ejemplos": [
+    "1:03.23",
+    "2:24.33",
+    "4:15.83 RESULTADOS"
+   ]
+  },
+  {
+   "regla": "Cuando la frase sume lo anterior, aléjate en 13–14 f, deja lo anterior al 15–20 % y escribe la conclusión a 10–20 % de alto, donde no pise nada.",
+   "ejemplos": [
+    "1:44.80 el 90 %",
+    "4:12.10 SOLO HÁBLALE"
+   ]
+  },
+  {
+   "regla": "Cuando haya una cifra, enseña antes la unidad y haz que cuente en 20–33 f desde 5 f antes de decirla.",
+   "ejemplos": [
+    "0:28.67 los 3.200",
+    "1:45.87 el 90 %"
+   ]
+  },
+  {
+   "regla": "Cuando expliques algo abstracto más de 8 s, deja un objeto fijo que lo represente, cambia solo lo de alrededor y que el verbo lo haga el objeto.",
+   "ejemplos": [
+    "2:39.97 el robot: 3 textos y el cuaderno que vuela en 15 f",
+    "3:47.73 las seis tarjetas: dudas, MEJOR / PEOR y torcidas"
+   ]
+  },
+  {
+   "regla": "Cuando el gráfico ocupe toda la pantalla, que la escena montada llene del 30 al 55 % del cuadro; menos del 20 %, solo 2–3 s. Pasa de una pieza a otra con 2–3 f de solape.",
+   "ejemplos": [
+    "1:43 FFmpeg 55 %",
+    "4:15 SOLO HÁBLALE 40 %",
+    "3:47.73 paneo a las tarjetas",
+    "contraejemplo: 2:35.53, 9 f sin nada"
+   ]
+  },
+  {
+   "regla": "Cuando señales algo en una captura, acércate en 40–45 f hasta que la letra pase del 2,5 % del alto y marca al frenar, pegado a la imagen.",
+   "ejemplos": [
+    "1:15.0 empujón y 1:17.6 recuadro",
+    "6:04.20 empujón y 6:06.30 recuadro"
+   ]
+  },
+  {
+   "regla": "Cuando llegue la explicación más difícil, apaga solo el ritmo de la música y devuélvelo en el corte que la cierra.",
+   "ejemplos": [
+    "2:35.5–3:04.0 el .md",
+    "3:38.9–4:16.5 el paso 4",
+    "1:45.0–1:48.5 el 90 %"
+   ]
+  }
+ ],
+ "composicion": {
+  "como_se_mide": "caja que encierra todo lo dibujado, ancho × alto en % del cuadro",
+  "escenas": [
+   {
+    "escena": "Icono solo",
+    "t": "0:11.1",
+    "ancho_pct": 35,
+    "alto_pct": 65,
+    "caja_pct": 23,
+    "peso": "centro"
+   },
+   {
+    "escena": "EL SISTEMA con 3 ramas",
+    "t": "0:12.8",
+    "ancho_pct": 50,
+    "alto_pct": 70,
+    "caja_pct": 35,
+    "peso": "izquierda; la derecha se guarda para el muro"
+   },
+   {
+    "escena": "+100 VÍDEOS y muro",
+    "t": "0:15.0",
+    "ancho_pct": 89,
+    "alto_pct": 79,
+    "caja_pct": 71,
+    "peso": "todo el cuadro"
+   },
+   {
+    "escena": "PASO 1",
+    "t": "1:04.5",
+    "ancho_pct": 70,
+    "alto_pct": 44,
+    "caja_pct": 31,
+    "peso": "centro, algo alto"
+   },
+   {
+    "escena": "PASO 2",
+    "t": "1:22.6",
+    "ancho_pct": 51,
+    "alto_pct": 45,
+    "caja_pct": 23,
+    "peso": "centro"
+   },
+   {
+    "escena": "PASO 3",
+    "t": "2:25.6",
+    "ancho_pct": 42,
+    "alto_pct": 45,
+    "caja_pct": 19,
+    "peso": "centro"
+   },
+   {
+    "escena": "LAS HERRAMIENTAS",
+    "t": "1:41",
+    "ancho_pct": 83,
+    "alto_pct": 44,
+    "caja_pct": 37,
+    "peso": "centro"
+   },
+   {
+    "escena": "FFmpeg y línea de tiempo",
+    "t": "1:43.3",
+    "ancho_pct": 94,
+    "alto_pct": 58,
+    "caja_pct": 55,
+    "peso": "título arriba, pistas abajo"
+   },
+   {
+    "escena": "HyperFrames",
+    "t": "1:44.6",
+    "ancho_pct": 75,
+    "alto_pct": 72,
+    "caja_pct": 54,
+    "peso": "título a la izquierda, tarjetas a la derecha"
+   },
+   {
+    "escena": "90 %",
+    "t": "1:47",
+    "ancho_pct": 58,
+    "alto_pct": 57,
+    "caja_pct": 33,
+    "peso": "centro, con lo anterior de fondo"
+   },
+   {
+    "escena": ".MD",
+    "t": "2:36.5",
+    "ancho_pct": 35,
+    "alto_pct": 34,
+    "caja_pct": 12,
+    "peso": "centro"
+   },
+   {
+    "escena": "Cerebro del proyecto",
+    "t": "2:38.6",
+    "ancho_pct": 75,
+    "alto_pct": 40,
+    "caja_pct": 30,
+    "peso": "icono a la izquierda, texto a la derecha"
+   },
+   {
+    "escena": "IMAGINA QUE",
+    "t": "2:39.2",
+    "ancho_pct": 28,
+    "alto_pct": 21,
+    "caja_pct": 6,
+    "peso": "centro; ≈0,5 s"
+   },
+   {
+    "escena": "Robot y texto",
+    "t": "2:42",
+    "ancho_pct": 84,
+    "alto_pct": 48,
+    "caja_pct": 40,
+    "peso": "robot a un lado, texto al otro"
+   },
+   {
+    "escena": "Robot y cuaderno",
+    "t": "2:46.5",
+    "ancho_pct": 84,
+    "alto_pct": 64,
+    "caja_pct": 54,
+    "peso": "dos masas iguales"
+   },
+   {
+    "escena": "Editor vacío",
+    "t": "2:50",
+    "ancho_pct": 45,
+    "alto_pct": 40,
+    "caja_pct": 18,
+    "peso": "centro"
+   },
+   {
+    "escena": "Editor y chips",
+    "t": "2:58",
+    "ancho_pct": 64,
+    "alto_pct": 41,
+    "caja_pct": 26,
+    "peso": "editor a la izquierda, chips a la derecha"
+   },
+   {
+    "escena": "A TU GUSTO",
+    "t": "3:03",
+    "ancho_pct": 82,
+    "alto_pct": 62,
+    "caja_pct": 51,
+    "peso": "editor encogido a la izquierda, título a la derecha"
+   },
+   {
+    "escena": "HABLAR CON CLAUDE",
+    "t": "3:41.3",
+    "ancho_pct": 57,
+    "alto_pct": 34,
+    "caja_pct": 19,
+    "peso": "derecha; la izquierda se queda vacía ≈3 s"
+   },
+   {
+    "escena": "Campo de prompt",
+    "t": "3:45.0",
+    "ancho_pct": 69,
+    "alto_pct": 19,
+    "caja_pct": 13,
+    "peso": "centro; quieto 2,6 s"
+   },
+   {
+    "escena": "Seis tarjetas PROMPT",
+    "t": "3:54.0",
+    "ancho_pct": 65,
+    "alto_pct": 58,
+    "caja_pct": 38,
+    "peso": "dos filas de tres, a distinta altura"
+   },
+   {
+    "escena": "Micrófono y SIN PROMPTS COMPLICADOS",
+    "t": "3:59.7",
+    "ancho_pct": 71,
+    "alto_pct": 44,
+    "caja_pct": 31,
+    "peso": "disco a la izquierda, texto a la derecha"
+   },
+   {
+    "escena": "Onda sola",
+    "t": "4:03.3",
+    "ancho_pct": 49,
+    "alto_pct": 16,
+    "caja_pct": 8,
+    "peso": "algo alta: deja sitio a la cita; 1,9 s"
+   },
+   {
+    "escena": "Vídeo con v1–v3",
+    "t": "4:11.7",
+    "ancho_pct": 66,
+    "alto_pct": 44,
+    "caja_pct": 29,
+    "peso": "vídeo a la izquierda, píldoras a la derecha"
+   },
+   {
+    "escena": "Vista alejada",
+    "t": "4:13.5",
+    "ancho_pct": 90,
+    "alto_pct": 47,
+    "caja_pct": 42,
+    "peso": "mapa de lo ya visto"
+   },
+   {
+    "escena": "SOLO HÁBLALE",
+    "t": "4:15.3",
+    "ancho_pct": 86,
+    "alto_pct": 46,
+    "caja_pct": 40,
+    "peso": "centro, con el mapa apagado detrás"
+   },
+   {
+    "escena": "RESULTADOS",
+    "t": "4:17.0",
+    "ancho_pct": 77,
+    "alto_pct": 41,
+    "caja_pct": 32,
+    "peso": "centro"
+   },
+   {
+    "escena": "EXTRA",
+    "t": "6:02.7",
+    "ancho_pct": 42,
+    "alto_pct": 41,
+    "caja_pct": 17,
+    "peso": "centro"
+   },
+   {
+    "escena": "Short junto a la cara",
+    "t": "4:30.0",
+    "ancho_pct": 26,
+    "alto_pct": 81,
+    "caja_pct": 21,
+    "peso": "tarjeta a la izquierda (x 3,5–29 %), cara a la derecha"
+   },
+   {
+    "escena": "Móvil junto a la cara",
+    "t": "6:18.3",
+    "ancho_pct": 20,
+    "alto_pct": 74,
+    "caja_pct": 15,
+    "peso": "izquierda, sobre la mano"
+   },
+   {
+    "escena": "SUSCRÍBETE",
+    "t": "7:04.7",
+    "ancho_pct": 53,
+    "alto_pct": 20,
+    "caja_pct": 11,
+    "peso": "centro, sobre negro"
+   }
+  ],
+  "resumen_escenas": "29 escenas de lienzo: mediana del 31 % del cuadro; 15 por encima del 30 % y 9 por debajo del 20 % (casi todas de menos de 3 s)",
+  "tamanos_pct_alto": {
+   "principal": "8–21 (90 % 20,8; BOOM 17,2; PASO 16,2; HyperFrames 14,1; HABLAR CON CLAUDE 12,0; SUSCRÍBETE 11,8; 3.200 y 2 HORAS 11,7; ANTES 10,1; EL SISTEMA y SIN PROMPTS 8,1)",
+   "secundario": "2,7–6,4",
+   "minimo": "1,7–2,0 en mono y chips; 1,4 en MEJOR / PEOR; 1,0–1,5 en lo que no hace falta leer (dentro del móvil, tras alejarse); 1,5–2,4 en las capturas, que es poco"
+  },
+  "niveles_de_lectura": "3: palabra o cifra de color, línea de apoyo en negro, etiqueta mono en gris",
+  "margenes": "3 % en FFmpeg y el short; 5–15 % en lo demás",
+  "alineacion": "centrado si hay una sola pieza; dibujo y texto a los lados si hay dos; al concluir, siempre centrado",
+  "fondo": "claro, casi blanco: rejilla de puntos (EL SISTEMA, paso 4) o suelo en perspectiva (tarjetas y .md); negro liso solo al final",
+  "que_lo_hace_caro": [
+   "tamaños muy separados: lo principal es 3–8 veces lo de apoyo",
+   "un color por escena sobre tinta casi negra",
+   "sombras suaves y largas bajo baldosas y ventanas",
+   "profundidad: suelo, tarjetas giradas y lo anterior de fondo",
+   "todo entra desenfocado y se clava en menos de 12 f",
+   "cada bloque es UN lienzo con sitios fijos, que al final se enseña entero",
+   "los dibujos se tocan con lo real: la mano bajo el móvil, el dedo en la barra"
+  ]
+ },
+ "encadenado": {
+  "sin_nada_en_pantalla": "15 f en los 77,8 s de lienzo: 1 en 0:10.83, 2 en 1:39.73, 9 en 2:35.53 y 3 en 3:38.93; aparte, 1 f negro en 3:54.77 y ≈8 f antes del cartel final",
+  "que_se_solapa": "en los 7 paneos, 2–3 f con lo viejo y lo nuevo a la vez; robot → editor, cruce de 8 f (2:48.47–2:48.73)",
+  "que_permanece": "icono y EL SISTEMA mientras salen ramas y muro; FFmpeg y HyperFrames detrás del 90 %; el robot en 3 textos; el editor, encogido, junto a A TU GUSTO; las tarjetas PROMPT después del blanco y negro; micrófono, onda, cita y vídeo hasta la vista alejada",
+  "que_se_mueve_mientras_habla": "cabezal, rombos, tecleo, anillo del micrófono (cada 21 f), onda, el short andando y el acercamiento lento de las capturas; las tarjetas y las conclusiones, quietas",
+  "entrada_y_salida_del_presentador": "siempre por corte con la frase. En las capturas, ventanita de 27×27 % con borde blanco abajo a la derecha. Con el short, el móvil o un título, él se corre y no se tapa nada. No usa tarjeta ni pantalla partida",
+  "lienzo_mas_largo": "28,3 s seguidos sin cara (2:35.53–3:03.80), con algo nuevo cada 1–4 s salvo el editor vacío"
+ },
+ "catalogo": [
+  {
+   "nombre": "Reencuadre con título o dibujo",
+   "para_que": "Subrayar la idea sin quitar la cara; también abre sitio al árbol y al móvil",
+   "linea_de_tiempo": "f0 arranca la cámara · f7–14 asoma el título · f15 cámara parada · la vuelta arranca a los 63–110 f · al salir, cámara 15–16 f y título borrado en 5–6",
+   "curva": "ease-in-out cúbica",
+   "tamano_pct": "título 5,6–17 de alto; cara ×1,28",
+   "colores": "blanco y una clave en verde, rojo o azul",
+   "sonido": "whoosh −22 dB solo en 2 HORAS",
+   "ejemplos": [
+    "0:37.93",
+    "0:48.97",
+    "1:26.93",
+    "1:49.53",
+    "3:08.03",
+    "3:23.80",
+    "5:39.03",
+    "6:15.57",
+    "6:43.80"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "ningún modo mueve la cámara sobre el presentador"
+  },
+  {
+   "nombre": "Golpe en blanco y negro",
+   "para_que": "Exclamación, chiste, alivio o personaje",
+   "linea_de_tiempo": "f0 gris y ×1,00 · f1 1,02 · f2 1,15 · f3 1,31 · f4 ×1,34 · se queda · corte",
+   "curva": "s rápida",
+   "tamano_pct": "cuadro entero",
+   "colores": "gris",
+   "sonido": "ruido ancho, −4 a +4 dB frente a la voz; a 0–13 f de la imagen",
+   "ejemplos": [
+    "0:31.03",
+    "1:56.63",
+    "3:54.27",
+    "5:57.90"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "hay blanco y negro para fails y FOCO, sin acercamiento"
+  },
+  {
+   "nombre": "Contador junto a la cara",
+   "para_que": "Dinero",
+   "linea_de_tiempo": "f0 etiqueta y «0 MILLONES DE €» · f92 empieza: 130·709·1176·1555·1863·2115·2320… · f103 90 % · f124 clavado",
+   "curva": "exponencial de salida (lo que falta ×0,81 por fotograma)",
+   "tamano_pct": "11,7 / 3,8 / 1,7",
+   "colores": "blanco y #5C8CFC",
+   "sonido": "caja registradora −17",
+   "ejemplos": [
+    "0:25.60–0:31.90"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Cifra cuenta en 24 f y no espera en 0 con la unidad puesta"
+  },
+  {
+   "nombre": "Sistema con ramas y muro",
+   "para_que": "Qué es, de qué está hecho y qué da",
+   "linea_de_tiempo": "f0 icono a ×0,4 borroso → f10 nítido · f9 etiqueta mono · f20–27 título desde máscara · f33–41 la cámara se aleja · f40/45/49 ramas y chips · f76 primera miniatura, 1 por fotograma · f91–113 cuenta +100 · f98–111 se aleja otra vez · f137 corte",
+   "curva": "salida cúbica",
+   "tamano_pct": "título 8,1; +100 VÍDEOS 6,4; chips 2",
+   "colores": "tinta, azul, naranja, verde",
+   "sonido": "pop −17 y −16",
+   "ejemplos": [
+    "0:10.83–0:15.40"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "Diagrama es una fila con líneas rectas"
+  },
+  {
+   "nombre": "Tarjeta de paso o de bloque",
+   "para_que": "Capítulo",
+   "linea_de_tiempo": "f0–2 azul lleno · f3–13 se destapa · f5 PASO · f7 número · f10 título · f14 legible · f17 raya · f61–66 desenfoque y corte",
+   "curva": "salida rápida",
+   "tamano_pct": "16,2 / 5,5 / 1,8; sin número, 6,4 / 3,1",
+   "colores": "azul #2C6CFC, naranja #F47C24, tinta",
+   "sonido": "whoosh −9…−16 en los pasos; los bloques, sin confirmar",
+   "ejemplos": [
+    "1:03.23",
+    "1:21.33",
+    "2:24.33",
+    "4:15.83 RESULTADOS",
+    "6:01.53 EXTRA"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Capitulo no tiene cortinilla y sale mucho más tarde (27 y 73 f); falta la versión sin número"
+  },
+  {
+   "nombre": "Línea de tiempo que corta",
+   "para_que": "Qué hace FFmpeg",
+   "linea_de_tiempo": "f0 título · f3–14 entran los clips · f11 sale el cabezal · f17, f26 y f36 marca roja y chasquido · f46 se va en paneo",
+   "curva": "cabezal lineal; clips con salida cúbica",
+   "tamano_pct": "título ≈14; conjunto 94×58",
+   "colores": "azul, naranja, verde; marca #FC5C4C",
+   "sonido": "chasquidos −4/−4/−3",
+   "ejemplos": [
+    "1:42.07–1:43.60"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "pieza nueva"
+  },
+  {
+   "nombre": "HyperFrames: bola, tarjetas y rombos",
+   "para_que": "Animación con código",
+   "linea_de_tiempo": "f0 bola naranja que cae y rebota · f5/8/11 tres tarjetas apiladas · rombos cada 2–3 f · f33 la cámara se aleja",
+   "curva": "rebote y salida cúbica",
+   "tamano_pct": "título 14,1",
+   "colores": "naranja, azul, blanco",
+   "sonido": "whoosh −6 al entrar",
+   "ejemplos": [
+    "1:43.70–1:44.80"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "pieza nueva; solo sirve para este tema"
+  },
+  {
+   "nombre": "Porcentaje con barra",
+   "para_que": "Conclusión",
+   "linea_de_tiempo": "f0–14 se aleja y lo anterior baja al ≈15 % · f24 frase de apoyo · f32–53 sube el 90 y se llena la barra · quieto hasta el corte (f106)",
+   "curva": "exponencial de salida",
+   "tamano_pct": "20,8 y 5,3",
+   "colores": "tinta; barra de azul a verde",
+   "sonido": "pop −9",
+   "ejemplos": [
+    "1:44.80–1:48.33"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Cifra sin barra ni fondo con lo anterior"
+  },
+  {
+   "nombre": "Objeto que se queda y actúa",
+   "para_que": "Metáfora",
+   "linea_de_tiempo": "f0 robot · dura 259 f · textos en 3 tandas · f178 entra el cuaderno · f230–245 vuela y encoge a ×0,7 · f250–252 ojos de ámbar a verde · f255–263 cruce con el editor",
+   "curva": "entrada y salida suaves",
+   "tamano_pct": "robot y texto 84×48",
+   "colores": "ámbar → verde #3CDC84",
+   "sonido": "hojas −16",
+   "ejemplos": [
+    "2:39.97–2:48.60"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "ninguna pieza cambia de estado"
+  },
+  {
+   "nombre": "Editor que se teclea con chips",
+   "para_que": "Qué se escribe dentro del .md",
+   "linea_de_tiempo": "f0 ventana · f≈80 título tecleado · f134 primera línea · chips 2 f antes de su palabra · f405–412 la ventana encoge a la izquierda · f413–420 A TU GUSTO",
+   "curva": "tecleo lineal; ventana en ease-in-out",
+   "tamano_pct": "ventana 43×39; letra 2,5",
+   "colores": "blanco; claves azul, naranja y verde",
+   "sonido": "tecleo −9…−12 solo en el título y la 1.ª línea",
+   "ejemplos": [
+    "2:48.60–3:03.80"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Tecleo es una burbuja, sin ventana ni chips"
+  },
+  {
+   "nombre": "Burbuja con respuesta",
+   "para_que": "Lo que se le pide a Claude",
+   "linea_de_tiempo": "f0 burbuja vacía · f8–47 se teclea (≈22 caracteres/s) · f158 «Listo» con check",
+   "curva": "entrada 6 f",
+   "tamano_pct": "alto 7,4; letra ≈2,8",
+   "colores": "blanco, tinta, check verde",
+   "sonido": "tecleo −5/−8",
+   "ejemplos": [
+    "2:02.90–2:10"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "falta la respuesta"
+  },
+  {
+   "nombre": "Aviso con temporizador",
+   "para_que": "Dato que la voz no dice",
+   "linea_de_tiempo": "f0 entra · la línea azul se vacía durante 127 f · sale 4 f antes del blanco y negro",
+   "curva": "lineal",
+   "tamano_pct": "alto 7; letra 2,3",
+   "colores": "oscuro, blanco, línea azul",
+   "sonido": "sin confirmar",
+   "ejemplos": [
+    "1:52.27–1:56.50"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Cta no tiene tiempo"
+  },
+  {
+   "nombre": "Barra de suscripción",
+   "para_que": "Pedirla con el gesto",
+   "linea_de_tiempo": "2:18: f0 entra · f60 pulsa · f63 «✓ Suscrito» · f79–82 me gusta azul · f151 fuera. 6:54: f0–10 en cascada · f24 me gusta · f35 pulsa · f39 «✓ Suscrito» · f206 fuera",
+   "curva": "6–8 f",
+   "tamano_pct": "41×9,4; nombre 2,0–2,6",
+   "colores": "oscura en 6:54; botón rojo, me gusta azul",
+   "sonido": "ninguno confirmado",
+   "ejemplos": [
+    "2:18.20–2:23.23",
+    "6:54.80–7:01.67"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "no está en Motion.tsx; en la base hay BOTONES (vídeo de botón, abajo al centro) y ya cumple"
+  },
+  {
+   "nombre": "Subtítulo suelto",
+   "para_que": "Frase que resume",
+   "linea_de_tiempo": "la línea ya tiene su sitio · cada palabra aparece en ≈3 f, 1–4 f antes de decirse · sale en 5–6 f",
+   "curva": "corta",
+   "tamano_pct": "4,4",
+   "colores": "blanco; clave verde, azul o roja",
+   "sonido": "ninguno",
+   "ejemplos": [
+    "0:18.83",
+    "0:21.83",
+    "0:54.40",
+    "0:58.13",
+    "3:04.60",
+    "6:25.30",
+    "6:34.47"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "Palabras ya lo hace"
+  },
+  {
+   "nombre": "Captura con recuadro y ventanita",
+   "para_que": "Dónde está algo o qué pone",
+   "linea_de_tiempo": "f0 captura y cara · f7–267 deriva ×1,25 · quieta · f287–327 empujón ×1,30 · f366 recuadro amarillo de golpe · f464–468 se apaga · f477 corte. Remote Control: f0 quieta · f14–58 ×2,2 · f77 recuadro con clic · f246 fuera",
+   "curva": "lineal y luego frenada",
+   "tamano_pct": "cara 27×27; letra 1,5–2,4",
+   "colores": "amarillo #FCD41C",
+   "sonido": "clic −9 en 6:06.20; el resto, mudo",
+   "ejemplos": [
+    "1:05.43–1:21.33",
+    "4:18.03",
+    "4:50.37",
+    "5:45.93",
+    "6:03.73"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "Captura hace zoom y recuadro, y mejor: el nuestro va pegado a la imagen y el suyo no. No copiar el tamaño de letra"
+  },
+  {
+   "nombre": "Lienzo con sitios fijos y vista alejada",
+   "para_que": "Resumir un bloque entero",
+   "linea_de_tiempo": "f0–13 la cámara se aleja a ≈×0,40 · 38 f para mirar · f51–60 todo baja al ≈15–20 % · f62–68 sube la conclusión desde máscara · quieto hasta el corte (f112)",
+   "curva": "ease-in-out",
+   "tamano_pct": "vista 90×47; conclusión ≈10 de alto",
+   "colores": "tinta y azul",
+   "sonido": "ninguno",
+   "ejemplos": [
+    "4:12.10–4:15.83"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "Lienzo no tiene cámara para las piezas"
+  },
+  {
+   "nombre": "Árbol de carpetas",
+   "para_que": "Dónde va un archivo",
+   "linea_de_tiempo": "f0 raíz · f3 y f7 dos hijos · f34 «recursos» + NUEVO en su palabra · f135 y f142 dos referencias · f247–255 sale",
+   "curva": "salida exponencial, 5–6 f",
+   "tamano_pct": "2,7 / 2,3 / 1,4",
+   "colores": "blanco, azul claro, insignia azul",
+   "sonido": "ninguno",
+   "ejemplos": [
+    "3:24.03–3:32.53"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Lista no tiene niveles, iconos por fila ni insignia"
+  },
+  {
+   "nombre": "Título con una palabra que espera",
+   "para_que": "Abrir la escena sin decirlo todo",
+   "linea_de_tiempo": "f3 PASO 4 · f5 asoma HABLAR CON · f9 asentado · f66 CLAUDE en su palabra",
+   "curva": "salida rápida desde máscara",
+   "tamano_pct": "12,0",
+   "colores": "tinta y naranja",
+   "sonido": "ninguno",
+   "ejemplos": [
+    "3:38.93–3:41.67"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "Titular y Rotulo con `texto_en`"
+  },
+  {
+   "nombre": "Campo de prompt",
+   "para_que": "La pregunta que todos se hacen",
+   "linea_de_tiempo": "f0–8 paneo · f13–100 se teclea (30 caracteres, ≈11/s) · 78 f quieto · paneo",
+   "curva": "lineal",
+   "tamano_pct": "campo 69×15; letra ≈3 a ojo",
+   "colores": "blanco, tinta, cursor azul",
+   "sonido": "whoosh −5 y tecleo −7",
+   "ejemplos": [
+    "3:41.67–3:47.70"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "Tecleo con `ancho` ya lo hace"
+  },
+  {
+   "nombre": "Seis tarjetas con dudas",
+   "para_que": "Agobio de elegir",
+   "linea_de_tiempo": "f0–8 paneo · una tarjeta cada 3,5–4 f, completas en f28 · «?» en 4 desde f70, uno cada 2,5 f · MEJOR f158 · PEOR f174 · tras el blanco y negro, giradas ±3–5°",
+   "curva": "fundido y subida, 4–5 f",
+   "tamano_pct": "tarjeta 17×15; conjunto 65×58",
+   "colores": "blanco; verde y rojo",
+   "sonido": "whoosh −3",
+   "ejemplos": [
+    "3:47.73–3:56.20"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "no hay tarjetas repetidas que cambien de estado"
+  },
+  {
+   "nombre": "Micrófono que late",
+   "para_que": "Habla en vez de escribir",
+   "linea_de_tiempo": "f0–6 paneo · anillo que crece y se borra cada 21 f · f28 SIN PROMPTS · f81 COMPLICADOS en rojo",
+   "curva": "ease-out",
+   "tamano_pct": "disco 28 de alto; texto 8,1",
+   "colores": "tinta, azul, rojo",
+   "sonido": "sin confirmar",
+   "ejemplos": [
+    "3:56.23–4:01.40"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Iconos no late ni lleva texto al lado"
+  },
+  {
+   "nombre": "Onda y cita",
+   "para_que": "Ejemplo de lo que se dice",
+   "linea_de_tiempo": "f0–8 paneo vertical · barras de izquierda a derecha en ≈14 f · f64–128 cita a ≈20 caracteres/s",
+   "curva": "lineal",
+   "tamano_pct": "onda 49×16",
+   "colores": "azul #2C6CFC y tinta",
+   "sonido": "whoosh +1 y tecleo −10",
+   "ejemplos": [
+    "4:01.40–4:05.83"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Tecleo hace la cita; la onda no"
+  },
+  {
+   "nombre": "Vídeo con versiones",
+   "para_que": "Ir corrigiendo",
+   "linea_de_tiempo": "f0–8 paneo · barra de progreso que avanza · f92 icono de refrescar · f99, f113 y f126 v1, v2 y v3",
+   "curva": "subida de 5 f",
+   "tamano_pct": "vídeo 44×43; píldoras de 5,5 de alto",
+   "colores": "negro, blanco, azul",
+   "sonido": "ninguno",
+   "ejemplos": [
+    "4:05.83–4:12.10"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Pildoras hace la columna; falta el vídeo al lado"
+  },
+  {
+   "nombre": "Short junto a la cara",
+   "para_que": "Enseñar el resultado mientras lo comenta",
+   "linea_de_tiempo": "f0 corte con la cara ya corrida y el short andando · f2–5 etiqueta con punto · quieto · corte",
+   "curva": "ninguna",
+   "tamano_pct": "25,6×80,5; etiqueta 1,9",
+   "colores": "filo blanco; punto rojo o verde",
+   "sonido": "mudo",
+   "ejemplos": [
+    "4:26.17–4:41.60",
+    "5:02.50–5:27.43"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Clip se centra en el cuadro entero y pinta fondo negro: no sirve en `partida`"
+  },
+  {
+   "nombre": "Sello FLOJO",
+   "para_que": "Veredicto",
+   "linea_de_tiempo": "f0–2 grande · f4–8 asentado, −7° · f18–21 fuera",
+   "curva": "caída rápida",
+   "tamano_pct": "5,0",
+   "colores": "rojo sobre blanco",
+   "sonido": "impacto 0 dB",
+   "ejemplos": [
+    "4:40.67–4:41.37"
+   ],
+   "ya_existe_en_Motion_tsx": "si",
+   "diferencia": "Sello; el nuestro cae en 3 f desde ×1,55"
+  },
+  {
+   "nombre": "Móvil sobre la mano",
+   "para_que": "Se hace desde cualquier sitio",
+   "linea_de_tiempo": "f0 arranca la cámara · f7 asoma · f15 quieto, −4° · f136 burbuja azul · sale con la cámara (199 f en total)",
+   "curva": "ease-in-out",
+   "tamano_pct": "20×74",
+   "colores": "negro, naranja, azul",
+   "sonido": "ninguno",
+   "ejemplos": [
+    "6:15.57–6:22.80"
+   ],
+   "ya_existe_en_Motion_tsx": "no",
+   "diferencia": "`marco: móvil` está en motion.md pero no en el código"
+  },
+  {
+   "nombre": "Cartel final",
+   "para_que": "Un solo mensaje",
+   "linea_de_tiempo": "f0–7 fundido a negro · 8 f vacío · f16–34 SUSCRÍBETE letra a letra · f37 raya roja · quieto · 24 f de fundido",
+   "curva": "lineal",
+   "tamano_pct": "11,8",
+   "colores": "blanco y rojo",
+   "sonido": "la música sube ≈8 dB",
+   "ejemplos": [
+    "7:02.53–7:06.77"
+   ],
+   "ya_existe_en_Motion_tsx": "parecida",
+   "diferencia": "Slam entra de golpe; no hay letra a letra"
+  }
+ ],
+ "frente_al_nuestro": {
+  "video": "out/2026-12-09_reset-dopamina_v2.mp4 (2560×1440, 30 fps, 182 s)",
+  "fotogramas": [
+   "detalle/p1_nuestro.jpg",
+   "detalle/p1_nuestro_b.jpg",
+   "detalle/p2_nuestro_todo.jpg",
+   "detalle/p2_nuestro_a.jpg"
+  ],
+  "aviso": "La comparación es de tamaño y tiempo. El nuestro es oscuro y habla de hábitos: no hay que copiarle el lienzo claro ni los objetos de programación.",
+  "puntos": [
+   {
+    "t": "0:42.0",
+    "nuestro": "la cara vuelve deslizándose y tapa el tercer icono con su texto",
+    "el_suyo": "la cara vuelve siempre por corte, con el lienzo ya terminado",
+    "cambio": "acabar los iconos antes de que arranque la vuelta, o volver por corte"
+   },
+   {
+    "t": "1:01–1:04",
+    "nuestro": "captura con resaltador y sello IMPOSIBLE, que tapa la mitad derecha de unas 6 líneas y se queda hasta el corte",
+    "el_suyo": "FLOJO va sobre el vídeo, en una zona sin nada que leer, y se va a los 0,6 s",
+    "cambio": "el nuestro está bien de tamaño; ponerlo donde no tape lo resaltado ni las palabras de al lado"
+   },
+   {
+    "t": "1:22.5–1:25.0 y 2:17.5–2:19.0",
+    "nuestro": "lienzo vacío en 1:22.5; de 1:22.7 a 1:23.5 «2 / Ahora sí» ocupa el 4 % del cuadro; EL PLAN llega hacia 1:24 (9 %) y a 1:25, con la píldora, 21 %. En 2:17.5, «4 / Y ahí está»: 2 % → 5 % → 12 % en 1,5 s",
+    "el_suyo": "tarjetas legibles a los 14 f y con el 17–32 % del cuadro",
+    "cambio": "num_en ≈5 y titulo_en ≈10 en Capitulo. El número ya es parecido (≈14 % frente a 16 % de alto); lo que falta es ancho: título en una línea que llegue al 40–70 % del cuadro, no al 14–28 %"
+   },
+   {
+    "t": "1:33.0–1:37.0",
+    "nuestro": "una sola fila, «Redes sociales» (3,2 % de alto) bajo «FUERA · 24 HORAS» (1,7 %), y logos pequeños arriba sueltos; la caja sube a 41 % de la zona, pero casi todo es hueco",
+    "el_suyo": "en sus esquemas el texto de apoyo no baja de 2 % y lo principal pasa de 8 %",
+    "cambio": "logos al doble y pegados a la fila, fila a ≈5 % de alto; y quitar el ✓ de algo que está FUERA"
+   },
+   {
+    "t": "2:24.5–2:26.0",
+    "nuestro": "1 % de la zona en 2:24.5, 10 % en 2:25 y 15 % en 2:26 (CUANDO TERMINES, PREGÚNTATE y una burbuja); no llega al 50 % hasta 2:30",
+    "el_suyo": "su ventana vacía de 2,7 s cae en lo mismo, con 18 %",
+    "cambio": "título y burbuja en el primer medio segundo, centrados en la zona y al doble"
+   },
+   {
+    "t": "2:31.8",
+    "nuestro": "entre dos listas el panel se queda solo con «CAMBIOS REALES» diminuto",
+    "el_suyo": "en sus 5 paneos lo nuevo entra 2–3 f antes de que salga lo viejo",
+    "cambio": "solapar: primera fila de la lista nueva a la vez que su título"
+   },
+   {
+    "t": "2:45–2:48",
+    "nuestro": "NECESITAS QUITAR entra sin que el plano se mueva; la cara queda en el centro y el texto, arrimado al borde",
+    "el_suyo": "ANTES / DESPUÉS (6:43.8): la cámara aparta la cara un 14 % y abre el sitio",
+    "cambio": "probar el reencuadre ×1,28 en las 2 o 3 frases más importantes"
+   },
+   {
+    "t": "2:48.3–2:53.4",
+    "nuestro": "el resumen final en diagrama: 2 % del cuadro durante 1 s, 4 % otros 2 s y 10 % al acabar, con letra de ≈2,4–3,2 % (con palos), y dos rayitas sueltas antes de que lleguen sus cajas",
+    "el_suyo": "su resumen llena el 42 % en la vista alejada y el 40 % con SOLO HÁBLALE, a ≈10 % de alto",
+    "cambio": "cajas de ≥20 % de alto (hoy 8–15 %) y letra ≥4,5 %, sin conector hasta que su caja entre, o traer de vuelta lo ya visto en pequeño"
+   },
+   {
+    "t": "2:55–3:00",
+    "nuestro": "píldora «Dime en comentarios» quieta ≈5 s, con letra del 2,4–2,7 %, y fin",
+    "el_suyo": "barra que hace el gesto en la palabra y cartel final con la música arriba",
+    "cambio": "que la píldora haga algo en «comentarios» (se teclea la pregunta) y, si hay música, que suba al acabar la voz"
+   }
+  ],
+  "en_que_ganamos": [
+   "Se ve la cara mientras corre la lista; Yeray pasa 28,3 s seguidos sin ella.",
+   "La cara va fluida: 0–2 fotogramas repetidos de 89 en 0:03 y 1:50; la suya repite la mitad.",
+   "Ningún texto nuestro pisa a otro ni sale recortado en lo mirado.",
+   "Nuestras marcas van pegadas a la imagen de la captura; su recuadro se despega.",
+   "Nuestro sello se lee más tiempo.",
+   "Nuestra captura (1:01) se lee mejor: interlínea de ≈6 % del alto frente a ≈3,5 % en su chat, a ojo."
+  ],
+  "lo_primero_que_cambiaria": [
+   "bajar `num_en` y `titulo_en` en Capitulo (1:22 y 2:17)",
+   "agrandar el diagrama final (2:48)",
+   "reencuadre ×1,28 en 2 o 3 frases clave"
+  ]
+ },
+ "dudas": [
+  "Música y efectos están medidos, no oídos: el tipo («caja registradora», «hojas», «clic») es por la forma del sonido.",
+  "El fondo de ≈−40 dB cuando se apaga el ritmo podría ser una capa de la misma canción u otra pista. No parece resto de la voz.",
+  "Sonidos sin confirmar: reencuadre de la skill (1:49.60, −31 dB), micrófono (3:56.20, −19 dB) y cortinillas de RESULTADOS y EXTRA (−20 y −18 dB).",
+  "La fuente es a ojo (Inter o Inter Tight).",
+  "La escala de la captura de la carpeta sale de pocos puntos: ×1,63 con ±0,05.",
+  "La opacidad de lo que queda detrás de las conclusiones (15–20 %) es a ojo.",
+  "No se sabe si los 15 fotogramas útiles de la cara son de la grabación o del montaje.",
+  "Que Clip no respete la zona en `partida` y que el marco de móvil no exista se ha leído en el código; no se ha renderizado.",
+  "Que el paso 4 vaya sin cortinilla a propósito es una interpretación.",
+  "tira.py falla con ffmpeg 9.1 (`-vsync` ya no existe): no se ha tocado; las ampliaciones se sacaron con guiones propios.",
+  "El número de textos (87) es aproximado: depende de qué se cuente como uno."
+ ]
+}
