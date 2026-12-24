@@ -1,0 +1,4571 @@
+{
+ "video": {
+  "id": "M3oT3-4sSOY",
+  "titulo": "Simulating Africa for 100 Days",
+  "canal": "Dr. Plants",
+  "grupo": "documental",
+  "fecha": "2024-08-10",
+  "fps": 30,
+  "duracion": "12:30 (749,7 s): 741,6 s de vídeo y 8,2 s de pantalla final",
+  "hojas_vistas": "56 de 56 entre dos partes (27 + 29). Además, tiras propias a 1 fotograma de los cambios dudosos, un fotograma de cada plano de la segunda mitad, rótulos a 1080p y nueve espectrogramas.",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00–6:14.03",
+    "segundos": 374.03,
+    "planos": 210
+   },
+   {
+    "n": 2,
+    "tramo": "6:14.03–12:29.73",
+    "segundos": 375.7,
+    "planos": 199
+   }
+  ],
+  "lista_plano_a_plano": "Los 409 planos con tiempo, duración, función y qué se ve están en `planos.lista` de parte_01.json y parte_02.json (carpeta de análisis, fuera del repo).",
+  "como_se_ha_medido": "SIFT entre principio y final de cada plano (zoom digital = centro fijo y sin paralaje); cortes recontados a 1 fotograma y mirados; rótulos a 1080p; sonidos repetidos por correlación de la onda. Claude no oye."
+ },
+ "contexto": {
+  "de_que_va": "Un acuario seco de una habitación se convierte en un desierto africano. Se sueltan especies, se simulan una tormenta de arena y un monzón, y se cuenta día a día cómo cada una resuelve o provoca el problema de otra. Al final los saca a todos y rompe el tanque.",
+  "que_promete": "En el título, 100 días. A los 19 s, la pregunta: «Can life find balance in 100 days, or is it all doomed to die?»; a los 27, el tanque roto y precintado. Se contestan en 11:38 y 11:53.",
+  "a_quien": "A quien entra por el «N días» y por el bicho raro, no a quien sabe de terrarios: nunca se dicen medidas ni marcas; cada animal se presenta por lo que sabe hacer.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:29.83",
+    "parte": "cold open",
+    "sirve_para": "Prometer: 27 planos de lo mejor, la pregunta y el tanque roto."
+   },
+   {
+    "t": "0:29.83–0:59.8",
+    "parte": "construcción, DAY 1",
+    "sirve_para": "Dar confianza (esto lo ha hecho una mano) y el primer chiste."
+   },
+   {
+    "t": "0:59.8–2:06.47",
+    "parte": "escarabajos y su «superpoder»",
+    "sirve_para": "Primera promesa cumplida: se anuncia en 1:06.9 y se paga en 1:53.3, 46 s después."
+   },
+   {
+    "t": "2:06.47–2:09.47",
+    "parte": "adelanto del duelo",
+    "sirve_para": "Volver a enganchar justo cuando se cierra la primera historia."
+   },
+   {
+    "t": "2:09.47–3:08.3",
+    "parte": "hormiga reina, derméstidos y plaga",
+    "sirve_para": "Cada especie trae el problema que obliga a meter la siguiente."
+   },
+   {
+    "t": "3:08.3–4:46",
+    "parte": "geckos, su casa, y la caza de las hormigas",
+    "sirve_para": "Que te importe un animal con familia y casa antes de ponerlo en peligro."
+   },
+   {
+    "t": "4:46–5:17.8",
+    "parte": "tormenta y huevos",
+    "sirve_para": "Pico sin voz y una promesa que se queda abierta (los huevos)."
+   },
+   {
+    "t": "5:17.8–6:14.03",
+    "parte": "depredador y duelo",
+    "sirve_para": "El que cazaba pasa a ser cazado; se resuelve en la primera frase de la parte 2."
+   },
+   {
+    "t": "6:14.03–6:47.23",
+    "parte": "alivio y sequía (DAY 60)",
+    "sirve_para": "Cerrar el susto en 2,7 s y plantar la siguiente necesidad: agua."
+   },
+   {
+    "t": "6:47.23–7:22.87",
+    "parte": "monzón",
+    "sirve_para": "El pico de imagen y sonido del vídeo: 14,6 s sin voz y luego otros 6,5."
+   },
+   {
+    "t": "7:22.87–7:47.43",
+    "parte": "el río y el falso peligro (DAY 61)",
+    "sirve_para": "Subir la tensión con una amenaza que solo venía a beber."
+   },
+   {
+    "t": "7:47.43–8:08.00",
+    "parte": "nacen los peces",
+    "sirve_para": "Pagar la promesa de 5:11, dos minutos y medio después."
+   },
+   {
+    "t": "8:08.00–8:53.17",
+    "parte": "cría y noche del saltamontes (DAY 69)",
+    "sirve_para": "De «todos tienen pareja» a «él está solo», y una cita con riesgo."
+   },
+   {
+    "t": "8:53.17–9:41.90",
+    "parte": "canibalismo, puesta y hormigas (DAY 70)",
+    "sirve_para": "El giro más fuerte, contado sin decirlo, y su consecuencia: las hormigas se desbordan."
+   },
+   {
+    "t": "9:41.90–10:31.47",
+    "parte": "hormiga león",
+    "sirve_para": "La escena de caza larga: esperanza, escape y segunda caída."
+   },
+   {
+    "t": "10:31.47–11:12.80",
+    "parte": "el río y la muerte de la madre (DAY 90)",
+    "sirve_para": "Respirar, y dejar el hueco que pide otro depredador."
+   },
+   {
+    "t": "11:12.80–11:37.43",
+    "parte": "araña camello",
+    "sirve_para": "El chiste y la última caza, 12,7 s sin voz."
+   },
+   {
+    "t": "11:37.43–12:29.73",
+    "parte": "DAY 99, romper el tanque y cierre",
+    "sirve_para": "Contestar a las dos preguntas del principio y volver al mismo plano de 0:26.87."
+   }
+  ]
+ },
+ "planos": {
+  "total": 409,
+  "segundos": 741.6,
+  "mediana_s": 1.67,
+  "media_s": 1.81,
+  "p10_s": 0.8,
+  "p90_s": 3.06,
+  "planos_min": 33.1,
+  "por_mitades": [
+   {
+    "tramo": "0:00–6:14",
+    "planos": 210,
+    "mediana_s": 1.58,
+    "planos_min": 33.7
+   },
+   {
+    "tramo": "6:14–12:21.6",
+    "planos": 199,
+    "mediana_s": 1.73,
+    "planos_min": 32.5
+   }
+  ],
+  "mas_cortos_de_1s": 82,
+  "mas_de_5s": 4,
+  "mas_de_8s": [],
+  "mas_largo": {
+   "t": "2:53.15",
+   "dur_s": 7.42,
+   "que": "timelapse del pez devorado, tres días en un plano"
+  },
+  "mas_de_5s_lista": [
+   {
+    "t": "2:53.15",
+    "dur_s": 7.42,
+    "por_que": "tres días de timelapse"
+   },
+   {
+    "t": "9:58.77",
+    "dur_s": 6.0,
+    "por_que": "el mapa antes de la caza"
+   },
+   {
+    "t": "6:16.70",
+    "dur_s": 5.6,
+    "por_que": "la cámara tapa el rótulo de DAY 60"
+   },
+   {
+    "t": "6:49.10",
+    "dur_s": 5.3,
+    "por_que": "del tanque a la habitación y todo a azul"
+   }
+  ],
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Nadie habla a cámara: todo es voz en off."
+   },
+   {
+    "funcion": "sitio",
+    "n": 28,
+    "segundos": 44.9,
+    "pct": 6.1,
+    "mediana_s": 1.37,
+    "que_es": "El tanque, el barranco, el río, la arena o el cráneo como lugar; el monzón y las nieblas."
+   },
+   {
+    "funcion": "accion",
+    "n": 114,
+    "segundos": 177.0,
+    "pct": 23.9,
+    "mediana_s": 1.3,
+    "que_es": "Alguien (animal, agua, mano o pico) hace algo que avanza la historia."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 38,
+    "segundos": 48.2,
+    "pct": 6.5,
+    "mediana_s": 1.19,
+    "que_es": "Caras y ojos quietos que miran, temen o esperan."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 175,
+    "segundos": 327.4,
+    "pct": 44.1,
+    "mediana_s": 1.76,
+    "que_es": "Lo que la voz nombra o va a nombrar."
+   },
+   {
+    "funcion": "dato",
+    "n": 1,
+    "segundos": 4.5,
+    "pct": 0.6,
+    "mediana_s": 4.5,
+    "que_es": "Solo el cráneo con el contador de seis días (3:45.63)."
+   },
+   {
+    "funcion": "gracia",
+    "n": 11,
+    "segundos": 28.1,
+    "pct": 3.8,
+    "mediana_s": 2.4,
+    "que_es": "El remate visual de una broma o de un giro."
+   },
+   {
+    "funcion": "respiro",
+    "n": 13,
+    "segundos": 23.6,
+    "pct": 3.2,
+    "mediana_s": 1.9,
+    "que_es": "Aire tras una frase o una escena."
+   },
+   {
+    "funcion": "transicion",
+    "n": 29,
+    "segundos": 87.8,
+    "pct": 11.8,
+    "mediana_s": 2.97,
+    "que_es": "Rótulos de día, bajadas y subidas por la tierra, anocheceres."
+   }
+  ],
+  "ritmo_por_bloque": [
+   {
+    "bloque": "cold open",
+    "desde_s": 0,
+    "hasta_s": 29.83,
+    "planos": 27,
+    "segundos": 29.9,
+    "planos_min": 54.3,
+    "mediana_s": 1.07,
+    "max_s": 2.97
+   },
+   {
+    "bloque": "construcción (DAY 1)",
+    "desde_s": 29.83,
+    "hasta_s": 59.8,
+    "planos": 15,
+    "segundos": 30.6,
+    "planos_min": 29.4,
+    "mediana_s": 2.0,
+    "max_s": 3.8
+   },
+   {
+    "bloque": "escarabajos y gotas",
+    "desde_s": 59.8,
+    "hasta_s": 126.47,
+    "planos": 38,
+    "segundos": 66.0,
+    "planos_min": 34.5,
+    "mediana_s": 1.44,
+    "max_s": 4.83
+   },
+   {
+    "bloque": "adelanto del duelo",
+    "desde_s": 126.47,
+    "hasta_s": 129.47,
+    "planos": 4,
+    "segundos": 3.0,
+    "planos_min": 80.0,
+    "mediana_s": 0.5,
+    "max_s": 1.57
+   },
+   {
+    "bloque": "hormiga reina y derméstidos (DAY 4)",
+    "desde_s": 129.47,
+    "hasta_s": 160.6,
+    "planos": 15,
+    "segundos": 31.1,
+    "planos_min": 28.9,
+    "mediana_s": 2.17,
+    "max_s": 4.5
+   },
+   {
+    "bloque": "plaga (DAY 35–37)",
+    "desde_s": 160.6,
+    "hasta_s": 188.3,
+    "planos": 14,
+    "segundos": 27.7,
+    "planos_min": 30.3,
+    "mediana_s": 1.81,
+    "max_s": 7.42
+   },
+   {
+    "bloque": "geckos",
+    "desde_s": 188.3,
+    "hasta_s": 252.7,
+    "planos": 36,
+    "segundos": 64.4,
+    "planos_min": 33.5,
+    "mediana_s": 1.5,
+    "max_s": 4.5
+   },
+   {
+    "bloque": "caza de las hormigas",
+    "desde_s": 252.7,
+    "hasta_s": 286.0,
+    "planos": 12,
+    "segundos": 34.6,
+    "planos_min": 20.8,
+    "mediana_s": 2.72,
+    "max_s": 4.07
+   },
+   {
+    "bloque": "tormenta",
+    "desde_s": 286.0,
+    "hasta_s": 303.0,
+    "planos": 9,
+    "segundos": 15.7,
+    "planos_min": 34.3,
+    "mediana_s": 1.67,
+    "max_s": 3.47
+   },
+   {
+    "bloque": "huevos",
+    "desde_s": 303.0,
+    "hasta_s": 317.77,
+    "planos": 7,
+    "segundos": 14.8,
+    "planos_min": 28.5,
+    "mediana_s": 1.96,
+    "max_s": 4.03
+   },
+   {
+    "bloque": "depredador y espera (DAY 45)",
+    "desde_s": 317.77,
+    "hasta_s": 348.6,
+    "planos": 17,
+    "segundos": 30.8,
+    "planos_min": 33.1,
+    "mediana_s": 1.77,
+    "max_s": 3.63
+   },
+   {
+    "bloque": "duelo y huida",
+    "desde_s": 348.6,
+    "hasta_s": 374.03,
+    "planos": 16,
+    "segundos": 25.4,
+    "planos_min": 37.8,
+    "mediana_s": 1.35,
+    "max_s": 4.43
+   },
+   {
+    "bloque": "alivio y sequía (DAY 60)",
+    "desde_s": 374.03,
+    "hasta_s": 407.23,
+    "planos": 13,
+    "segundos": 33.2,
+    "planos_min": 23.5,
+    "mediana_s": 2.4,
+    "max_s": 5.6
+   },
+   {
+    "bloque": "monzón",
+    "desde_s": 407.23,
+    "hasta_s": 442.87,
+    "planos": 18,
+    "segundos": 35.6,
+    "planos_min": 30.3,
+    "mediana_s": 1.75,
+    "max_s": 5.3
+   },
+   {
+    "bloque": "el río y el falso peligro (DAY 61)",
+    "desde_s": 442.87,
+    "hasta_s": 467.43,
+    "planos": 18,
+    "segundos": 24.6,
+    "planos_min": 44.0,
+    "mediana_s": 1.23,
+    "max_s": 2.4
+   },
+   {
+    "bloque": "nacen los peces",
+    "desde_s": 467.43,
+    "hasta_s": 488.0,
+    "planos": 10,
+    "segundos": 20.6,
+    "planos_min": 29.2,
+    "mediana_s": 2.12,
+    "max_s": 2.83
+   },
+   {
+    "bloque": "cría (DAY 69)",
+    "desde_s": 488.0,
+    "hasta_s": 506.33,
+    "planos": 9,
+    "segundos": 18.3,
+    "planos_min": 29.5,
+    "mediana_s": 1.9,
+    "max_s": 3.9
+   },
+   {
+    "bloque": "la noche del saltamontes (cámara nocturna)",
+    "desde_s": 506.33,
+    "hasta_s": 533.17,
+    "planos": 14,
+    "segundos": 26.8,
+    "planos_min": 31.3,
+    "mediana_s": 1.78,
+    "max_s": 3.07
+   },
+   {
+    "bloque": "canibalismo, puesta y hormigas (DAY 70)",
+    "desde_s": 533.17,
+    "hasta_s": 581.9,
+    "planos": 24,
+    "segundos": 48.7,
+    "planos_min": 29.6,
+    "mediana_s": 1.63,
+    "max_s": 4.77
+   },
+   {
+    "bloque": "hormiga león y trampas",
+    "desde_s": 581.9,
+    "hasta_s": 631.47,
+    "planos": 27,
+    "segundos": 49.6,
+    "planos_min": 32.7,
+    "mediana_s": 1.37,
+    "max_s": 6.0
+   },
+   {
+    "bloque": "«Meanwhile»: el río",
+    "desde_s": 631.47,
+    "hasta_s": 650.73,
+    "planos": 13,
+    "segundos": 19.3,
+    "planos_min": 40.5,
+    "mediana_s": 1.56,
+    "max_s": 2.7
+   },
+   {
+    "bloque": "muere la madre (DAY 90)",
+    "desde_s": 650.73,
+    "hasta_s": 672.8,
+    "planos": 9,
+    "segundos": 22.1,
+    "planos_min": 24.5,
+    "mediana_s": 2.57,
+    "max_s": 4.24
+   },
+   {
+    "bloque": "araña camello y caza",
+    "desde_s": 672.8,
+    "hasta_s": 697.43,
+    "planos": 16,
+    "segundos": 24.6,
+    "planos_min": 39.0,
+    "mediana_s": 1.39,
+    "max_s": 2.8
+   },
+   {
+    "bloque": "DAY 99: sacar a todos",
+    "desde_s": 697.43,
+    "hasta_s": 711.37,
+    "planos": 11,
+    "segundos": 13.9,
+    "planos_min": 47.3,
+    "mediana_s": 1.43,
+    "max_s": 2.7
+   },
+   {
+    "bloque": "romper el tanque",
+    "desde_s": 711.37,
+    "hasta_s": 732.57,
+    "planos": 13,
+    "segundos": 21.2,
+    "planos_min": 36.8,
+    "mediana_s": 1.87,
+    "max_s": 3.23
+   },
+   {
+    "bloque": "cierre",
+    "desde_s": 732.57,
+    "hasta_s": 741.57,
+    "planos": 4,
+    "segundos": 9.0,
+    "planos_min": 26.7,
+    "mediana_s": 2.2,
+    "max_s": 3.06
+   }
+  ],
+  "lectura_del_ritmo": "Todo va rápido, pero no igual. Solo el cold open va a otra velocidad (54 planos/min). Después lo que acelera no es el peligro sino que haya muchas cosas a la vez: sacar a todos (47), los que llegan al río (44), los peces (40,5). Cada día nuevo arranca lento (23–25). La rotura del tanque, el clímax, va a 37 con planos iguales que se acortan a la mitad.",
+  "cortes_que_el_detector_no_vio": {
+   "total": 19,
+   "cortes_secos": [
+    "1:46.10",
+    "2:46.07",
+    "3:00.57",
+    "5:04.50",
+    "5:11.40",
+    "6:36.50",
+    "6:38.90",
+    "6:43.57",
+    "9:31.80 (corte de escala ×1,41)",
+    "11:48.90",
+    "11:49.23"
+   ],
+   "zooms_de_transicion": [
+    "0:45.35",
+    "1:53.30",
+    "2:03.73",
+    "2:42.65",
+    "2:51.45",
+    "2:53.15",
+    "5:09.93",
+    "7:49.50"
+   ],
+   "cortes_que_no_lo_eran": [
+    "7:10.27 y 7:20.87: son relámpagos dentro de un plano"
+   ],
+   "nota": "392 planos del detector + 19 − 2 = 409. Se escapan los cortes entre planos del mismo color (niebla, arena, negro bajo tierra), y los relámpagos dan cortes falsos o corridos hasta 0,3 s."
+  },
+  "que_dispara_el_recurso": {
+   "adelanto_del_plano_a_la_palabra": {
+    "medidas": 116,
+    "primera_mitad": "mediana 1,00 s en 50; ninguna tarde",
+    "segunda_mitad": "mediana 0,75 s en 66; 9 tarde, 8 de ellas ≤ 0,30 s",
+    "max_s": 4.3,
+    "mas_de_2s": 17,
+    "ejemplos": [
+     "0:04.63 «graveyard» 1,17",
+     "3:27.90 «tail» 0,03",
+     "5:56.10 «burrow» 4,29",
+     "7:49.52 «dormant» 2,65",
+     "8:26.33 «chirping» 3,05",
+     "9:58.77 «ant» 3,23"
+    ]
+   },
+   "corte_y_frase": "De 303 cortes con voz cerca, 42 (14 %) caen a ±0,35 s del inicio de una frase y 77 (25 %) de una frase, cláusula o pausa. En la segunda mitad comprobé el azar: sale lo mismo (25,8 %). El corte no mira la frase: mira lo que hace el animal.",
+   "corte_y_musica": "El 10,6 % de los cortes cae a ±0,07 s de un acento de la música; por azar saldría un 5,0 % (±1,4). Se concentra en los pozos de la hormiga león (19 % frente a 3 %) y en el monzón (22 % frente a 9 %). Medido solo en la segunda mitad.",
+   "sin_voz": "32 huecos de voz de 3 s o más: 198,6 s, el 26 % del vídeo (22 % en la primera mitad, 31 % en la segunda)."
+  },
+  "eleccion_entre_tomas": "Con el mismo sitio y la misma cámara se ruedan una toma quieta y otra con suceso, y se alternan: general de la orilla (7:35.33, 7:39.00, 7:42.50, 7:46.03) y medio (7:36.07, 7:40.10, 7:44.17) del mismo saltamontes; el pozo de cerca y de lejos (10:04.77 y 10:07.60 frente a 10:06.67 y 10:09.23). Se queda la toma en que pasa algo; la quieta solo sale si alguien mira.",
+  "mismo_encuadre_para_ver_el_cambio": [
+   {
+    "donde": "1:36.57 = 1:49.10, 1:39.00 = 1:46.10, 1:40.37 = 1:44.27 y 1:41.50 = 1:47.97",
+    "que": "Cuatro encuadres de los escarabajos quietos, primero sin niebla y luego con niebla. No hay que explicar qué ha cambiado."
+   },
+   {
+    "donde": "1:42.40 y 1:43.53",
+    "que": "La misma arena vacía con la niebla cada vez más cerca (0,70 y 0,73 s)."
+   },
+   {
+    "donde": "0:26.87 → 0:29.83",
+    "que": "Tanque roto → tanque vacío, mismo encuadre: se viaja al día 1 sin cartel."
+   },
+   {
+    "donde": "3:45.63–3:50.13",
+    "que": "Seis días del cráneo en stop-motion con el contador."
+   },
+   {
+    "donde": "11:48.03, 11:48.50, 11:48.90 y 11:49.23",
+    "que": "La misma mano y el mismo fondo con escarabajos, peces en un vaso, geckos y araña: 0,47 + 0,40 + 0,33 + 0,34 s. Una frase («move them all out») y cuatro especies recogidas."
+   },
+   {
+    "donde": "7:05.67, 7:07.93, 7:11.43, 7:14.93, 7:16.00 y 7:17.77",
+    "que": "Los mismos dos encuadres del barranco con el agua cada vez más alta. Nadie dice cuánto sube."
+   },
+   {
+    "donde": "6:36.50 (DAY 60) y 9:31.80 (DAY 70)",
+    "que": "El nido entero sobre negro: tres cámaras y luego cinco. Es la prueba de «empire»."
+   },
+   {
+    "donde": "11:51.37 y 12:12.57",
+    "que": "El tanque entero de frente, sano y roto. El segundo es el plano de 0:26.87."
+   },
+   {
+    "donde": "9:53.43 y 9:56.13",
+    "que": "La misma arena cenital sin pozos y con pozos."
+   }
+  ],
+  "repeticiones": [
+   {
+    "que": "El cold open sale del cuerpo",
+    "donde": [
+     "0:02.67 = 4:53.43",
+     "0:17.00 = 1:15.77",
+     "0:19.50 ≈ 1:44.27",
+     "0:21.57 = 4:56.70",
+     "0:24.63 ≈ 3:08.30",
+     "0:25.60 = 6:11.83",
+     "0:25.97 = 6:12.33",
+     "0:26.30 = 1:08.47"
+    ],
+    "por_que": "Es el tráiler: el resto de sus planos es de la parte 2."
+   },
+   {
+    "que": "Adelanto interno de 3,0 s",
+    "donde": [
+     "2:06.47 = 3:29.13",
+     "2:06.97 y 2:07.90 = 3:18.40 y 3:23.10"
+    ],
+    "por_que": "72 s antes de que pase."
+   },
+   {
+    "que": "La misma toma troceada en un cara a cara",
+    "donde": [
+     "3:18.40/3:23.10/3:31.67",
+     "3:21.90/3:34.57",
+     "5:26.67/5:28.83",
+     "5:51.33/6:03.23/6:06.53/6:08.33",
+     "6:05.03/6:07.63/6:08.93"
+    ],
+    "por_que": "Con dos tomas largas (una por rival) se monta un duelo entero."
+   },
+   {
+    "que": "El final vuelve al cold open",
+    "donde": [
+     "12:12.57 = 0:26.87"
+    ],
+    "por_que": "Es el flash-forward que se cumple: se reconoce sin decirlo."
+   },
+   {
+    "que": "La misma toma troceada",
+    "donde": [
+     "7:27.37/7:30.20 (escarabajo que bebe)",
+     "7:29.27/7:32.00/7:34.37/7:37.83 (gecko)",
+     "8:26.33/8:30.60/8:36.10 (el macho canta)",
+     "10:46.87/10:48.13/10:49.17 y 10:47.53/10:48.73 (los dos peces)",
+     "11:27.43/11:29.37 (escarabajo) y 11:25.60/11:28.37 (araña)",
+     "9:02.37/9:14.83 (la cabeza)"
+    ],
+    "por_que": "Con dos o tres tomas largas se monta la escena entera a contraplanos."
+   },
+   {
+    "que": "Bajadas al mismo sitio",
+    "donde": [
+     "6:29.77, 9:28.10 (hormiguero)",
+     "6:57.60, 8:13.20 (madriguera)"
+    ],
+    "por_que": "La segunda vez ya se sabe adónde se va."
+   }
+  ],
+  "resumen_repeticiones": "Fuera del cold open, del adelanto de 2:06 y del plano final, ninguna toma vuelve en otra escena. Dentro de una escena de dos (duelo, cortejo, caza), una toma vuelve de dos a cuatro veces."
+ },
+ "planos_vacios": {
+  "resumen": "68 trozos sin animal ni mano: 150.5 s, de los que 11.9 s son negros entre bloques y pantalla final. Quedan 138.6 s, el 18 % del vídeo. Es mucho y aun así ninguno parece un fallo: siempre pasa algo mientras se mira (sube el agua, llega la niebla, baja la cámara) o la voz nombra justo ese vacío. No hay ninguno con la voz hablando de otra cosa.",
+  "flojos": [
+   "9:57.43: arena con restos, 1,34 s",
+   "8:04.13: agua con crías invisibles, 1,03 s"
+  ],
+  "ninguno_es": "No hay paredes, techos, enfoques buscando, arranques de cámara ni recursos puestos para tapar.",
+  "leido_con_lupa": "El cráneo de 2:35.90–2:40 no está vacío: hay un escarabajo en la cuenca, otro entre los dientes y dos en los colmillos.",
+  "por_que_se_admiten": {
+   "la voz lo nombra": [
+    "0:03.67 «graveyard»",
+    "0:29.83 «the empty tank»",
+    "6:16.70–6:27.53 sequía",
+    "11:49.57 «end the simulation»"
+   ],
+   "la cámara está yendo a algo": [
+    "2:13.30",
+    "3:52.90",
+    "6:29.77",
+    "8:13.20",
+    "10:56.50"
+   ],
+   "el sitio cambia mientras se mira": [
+    "1:42.40 y 1:43.53 niebla",
+    "4:42.20 se pone amarillo",
+    "6:49.10–7:22.87 monzón",
+    "9:49.47–9:57.43 pozos"
+   ],
+   "alguien acaba de irse": [
+    "3:16.5",
+    "5:31.5",
+    "5:39.4",
+    "11:45.3"
+   ],
+   "negro que salta de tiempo": [
+    "2:09.30",
+    "2:40.10",
+    "5:17.33",
+    "6:16.47",
+    "8:07.43",
+    "8:26.00",
+    "8:53.17",
+    "10:50.33",
+    "11:36.87"
+   ],
+   "calma antes o después de un golpe": [
+    "0:56.23",
+    "11:51.37",
+    "12:12.57"
+   ]
+  },
+  "censo": [
+   {
+    "t": "0:00.00",
+    "dur_s": 2.1,
+    "que": "tanque entero en la habitación",
+    "encima": "«Here is Africa’s desert»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "0:02.10",
+    "dur_s": 0.57,
+    "que": "cráneo con relámpago",
+    "encima": "trueno",
+    "veredicto": "golpe"
+   },
+   {
+    "t": "0:03.67",
+    "dur_s": 3.8,
+    "que": "barranco y tanque sin plantas (3 planos)",
+    "encima": "«it was a graveyard»",
+    "veredicto": "literal: el vacío es lo que se cuenta"
+   },
+   {
+    "t": "0:13.80",
+    "dur_s": 0.97,
+    "que": "barranco inundado",
+    "encima": "«planet»",
+    "veredicto": "ambiente, luz azul"
+   },
+   {
+    "t": "0:22.50",
+    "dur_s": 1.07,
+    "que": "tanque azul con relámpago",
+    "encima": "«doomed»",
+    "veredicto": "ambiente"
+   },
+   {
+    "t": "0:29.83",
+    "dur_s": 1.03,
+    "que": "tanque vacío",
+    "encima": "«the empty tank»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "0:52.37",
+    "dur_s": 3.86,
+    "que": "cae arena: la acción es la arena (3 planos; en el segundo se ve la cuchara)",
+    "encima": "«the tank was complete»",
+    "veredicto": "acción sin mano"
+   },
+   {
+    "t": "0:56.23",
+    "dur_s": 2.2,
+    "que": "tanque terminado",
+    "encima": "sin voz",
+    "veredicto": "resultado: el premio de construir"
+   },
+   {
+    "t": "0:58.43",
+    "dur_s": 4.7,
+    "que": "árboles y cactus con cámara en movimiento",
+    "encima": "«a thriving ecosystem»",
+    "veredicto": "sitio, a punto de llenarse"
+   },
+   {
+    "t": "1:03.13",
+    "dur_s": 1.6,
+    "que": "general con «DAY 1»",
+    "encima": "«starting with»",
+    "veredicto": "cartela"
+   },
+   {
+    "t": "1:24.23",
+    "dur_s": 2.43,
+    "que": "general, cae la noche",
+    "encima": "«re-emerge»",
+    "veredicto": "cambio de luz"
+   },
+   {
+    "t": "1:42.40",
+    "dur_s": 0.7,
+    "que": "arena, llega la niebla",
+    "encima": "sin voz",
+    "veredicto": "la niebla es el sujeto"
+   },
+   {
+    "t": "1:43.53",
+    "dur_s": 0.73,
+    "que": "arena, niebla más cerca",
+    "encima": "sin voz",
+    "veredicto": "la niebla es el sujeto"
+   },
+   {
+    "t": "2:09.30",
+    "dur_s": 0.17,
+    "que": "negro (≈5 f)",
+    "encima": "nada",
+    "veredicto": "salto a DAY 4"
+   },
+   {
+    "t": "2:13.30",
+    "dur_s": 2.1,
+    "que": "superficie antes de bajar al nido (≈2:13.30–2:15.4)",
+    "encima": "«Underground»",
+    "veredicto": "la cámara está yendo a algo"
+   },
+   {
+    "t": "2:23.23",
+    "dur_s": 1.0,
+    "que": "nido saliendo por abajo",
+    "encima": "«food»",
+    "veredicto": "transición"
+   },
+   {
+    "t": "2:25.47",
+    "dur_s": 1.4,
+    "que": "general",
+    "encima": "«to introduce some»",
+    "veredicto": "preparación, 1,4 s"
+   },
+   {
+    "t": "2:40.10",
+    "dur_s": 0.5,
+    "que": "negro (≈15 f)",
+    "encima": "nada",
+    "veredicto": "salto a DAY 35"
+   },
+   {
+    "t": "3:16.5",
+    "dur_s": 0.3,
+    "que": "arena tras irse el gecko (final del plano de 3:13.80)",
+    "encima": "sin voz",
+    "veredicto": "sale de cuadro y corta"
+   },
+   {
+    "t": "3:39.47",
+    "dur_s": 2.2,
+    "que": "cráneo",
+    "encima": "«something monumental»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "3:41.67",
+    "dur_s": 1.1,
+    "que": "cráneo del que sale tierra",
+    "encima": "sin voz",
+    "veredicto": "la tierra dice que hay alguien dentro"
+   },
+   {
+    "t": "3:52.90",
+    "dur_s": 2.0,
+    "que": "superficie antes de bajar a la madriguera (aprox.)",
+    "encima": "«if we look underground»",
+    "veredicto": "la cámara está yendo a algo"
+   },
+   {
+    "t": "4:12.70",
+    "dur_s": 4.0,
+    "que": "subir de la madriguera y empezar a bajar al hormiguero (aprox.)",
+    "encima": "«on the other end of the tank»",
+    "veredicto": "literal: es el recorrido"
+   },
+   {
+    "t": "4:42.20",
+    "dur_s": 5.07,
+    "que": "cráneo y árboles que se ponen amarillos (hay un escarabajo pequeño sobre el cráneo)",
+    "encima": "«simulate a sandstorm»",
+    "veredicto": "el color es la acción"
+   },
+   {
+    "t": "4:55.10",
+    "dur_s": 1.6,
+    "que": "cráneo con viento",
+    "encima": "sin voz",
+    "veredicto": "tormenta"
+   },
+   {
+    "t": "4:57.57",
+    "dur_s": 0.73,
+    "que": "agujero vacío tras retroceder el gecko",
+    "encima": "sin voz",
+    "veredicto": "se ha escondido"
+   },
+   {
+    "t": "4:59.97",
+    "dur_s": 0.93,
+    "que": "arena con viento",
+    "encima": "sin voz",
+    "veredicto": "tormenta"
+   },
+   {
+    "t": "5:03.00",
+    "dur_s": 6.93,
+    "que": "arena roja, barranco y avance hasta los huevos (planos de 5:03.00, 5:04.50, 5:06.47 y principio de 5:07.97)",
+    "encima": "«a thin red sand… in the ravine»",
+    "veredicto": "literal, y busca los huevos"
+   },
+   {
+    "t": "5:17.33",
+    "dur_s": 0.4,
+    "que": "negro (≈12 f)",
+    "encima": "nada",
+    "veredicto": "salto a DAY 45"
+   },
+   {
+    "t": "5:31.5",
+    "dur_s": 0.6,
+    "que": "cueva tras esconderse el gecko",
+    "encima": "sin voz",
+    "veredicto": "se ha escondido"
+   },
+   {
+    "t": "5:39.4",
+    "dur_s": 0.8,
+    "que": "arena tras huir el gecko (≈0,6–1 s)",
+    "encima": "«everything began to hide»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "5:58.0",
+    "dur_s": 2.5,
+    "que": "cráneo, final de la panorámica (aprox.)",
+    "encima": "«back to his burrow»",
+    "veredicto": "enseña la meta antes de la carrera"
+   },
+   {
+    "t": "6:16.47",
+    "dur_s": 0.23,
+    "que": "negro (≈7 f)",
+    "encima": "nada",
+    "veredicto": "salto a DAY 60"
+   },
+   {
+    "t": "6:16.70",
+    "dur_s": 5.6,
+    "que": "el tanque con las hojas amarillas; dentro, DAY 60",
+    "encima": "«By day 60, the drought was at its peak. Many of the…»",
+    "veredicto": "literal: la sequía ES la planta. La cámara se mueve todo el rato y hay un rótulo que se tapa"
+   },
+   {
+    "t": "6:22.30",
+    "dur_s": 5.23,
+    "que": "hojas amarillas y cactus (3 planos: 1,63 + 1,13 + 2,47)",
+    "encima": "«leaves had turned yellow, and even the cacti were beginning to fade»",
+    "veredicto": "literal: cada planta, en su palabra"
+   },
+   {
+    "t": "6:29.77",
+    "dur_s": 2.6,
+    "que": "superficie y tierra, hasta que asoma el nido (≈6:32.4)",
+    "encima": "sin voz",
+    "veredicto": "la cámara está yendo a algo; suena arena"
+   },
+   {
+    "t": "6:43.57",
+    "dur_s": 3.67,
+    "que": "subida del nido a la superficie",
+    "encima": "«they would need to stay there for what is about to happen next»",
+    "veredicto": "la voz promete algo y la cámara va a buscarlo"
+   },
+   {
+    "t": "6:47.23",
+    "dur_s": 1.87,
+    "que": "el tanque con niebla dentro",
+    "encima": "«As clouds rolled over the tank»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "6:49.10",
+    "dur_s": 5.3,
+    "que": "el tanque en la habitación; se abre y se vuelve azul",
+    "encima": "«I was about to simulate a monsoon» y 2,5 s sin voz",
+    "veredicto": "literal, y el color cambia dentro"
+   },
+   {
+    "t": "6:54.40",
+    "dur_s": 1.23,
+    "que": "el tanque azul",
+    "encima": "sin voz",
+    "veredicto": "relámpago"
+   },
+   {
+    "t": "6:55.63",
+    "dur_s": 1.97,
+    "que": "el cráneo bajo la lluvia",
+    "encima": "sin voz",
+    "veredicto": "la lluvia es la acción"
+   },
+   {
+    "t": "6:57.60",
+    "dur_s": 2.0,
+    "que": "superficie bajo la lluvia, hasta que asoma la madriguera con los geckos",
+    "encima": "sin voz",
+    "veredicto": "la cámara está yendo a algo"
+   },
+   {
+    "t": "7:03.63",
+    "dur_s": 2.04,
+    "que": "plantas con lluvia, cambio de foco",
+    "encima": "sin voz",
+    "veredicto": "la lluvia es la acción"
+   },
+   {
+    "t": "7:05.67",
+    "dur_s": 5.75,
+    "que": "el barranco se llena (2 planos) y los cactus con un relámpago",
+    "encima": "«The tank began to flood» y sin voz",
+    "veredicto": "literal y luego tormenta"
+   },
+   {
+    "t": "7:11.43",
+    "dur_s": 1.73,
+    "que": "el agua sube",
+    "encima": "«as the water level rose»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "7:14.93",
+    "dur_s": 4.1,
+    "que": "agua, agua, árboles, agua (1,07 + 0,53 + 1,23 + 1,27)",
+    "encima": "sin voz",
+    "veredicto": "cada plano enseña más agua que el anterior"
+   },
+   {
+    "t": "7:19.03",
+    "dur_s": 3.84,
+    "que": "del río al tanque entero; el azul se va",
+    "encima": "«and just like that, the storm faded away»",
+    "veredicto": "el color es la acción"
+   },
+   {
+    "t": "7:22.87",
+    "dur_s": 1.07,
+    "que": "el río en calma",
+    "encima": "«away. The animals»",
+    "veredicto": "llega DAY 61 en la esquina; el gecko entra en el plano siguiente"
+   },
+   {
+    "t": "7:47.43",
+    "dur_s": 2.07,
+    "que": "el río por debajo",
+    "encima": "«what was happening underwater»",
+    "veredicto": "literal, y se mete hasta los huevos"
+   },
+   {
+    "t": "8:04.13",
+    "dur_s": 1.03,
+    "que": "el agua y la superficie",
+    "encima": "«and swim alongside»",
+    "veredicto": "hay puntos blancos que son crías; a tamaño de móvil parece vacío"
+   },
+   {
+    "t": "8:07.43",
+    "dur_s": 0.57,
+    "que": "negro (≈17 f)",
+    "encima": "nada",
+    "veredicto": "salto a DAY 69"
+   },
+   {
+    "t": "8:13.20",
+    "dur_s": 2.3,
+    "que": "superficie, hasta que asoma la madriguera",
+    "encima": "«and underground, the geckos»",
+    "veredicto": "la cámara está yendo a algo"
+   },
+   {
+    "t": "8:23.97",
+    "dur_s": 2.37,
+    "que": "el tanque oscurece (hay un escarabajo en la roca)",
+    "encima": "«we must wait until nightfall»",
+    "veredicto": "literal: anochece"
+   },
+   {
+    "t": "8:26.00",
+    "dur_s": 0.33,
+    "que": "negro (≈10 f)",
+    "encima": "nada",
+    "veredicto": "cae la noche"
+   },
+   {
+    "t": "8:53.17",
+    "dur_s": 0.53,
+    "que": "negro (16 f) tras un corte seco",
+    "encima": "nada",
+    "veredicto": "lo que ha pasado esa noche no se enseña"
+   },
+   {
+    "t": "9:38.10",
+    "dur_s": 3.8,
+    "que": "subida del nido a la superficie",
+    "encima": "«I needed to introduce an ant predator»",
+    "veredicto": "la voz promete y la cámara busca"
+   },
+   {
+    "t": "9:49.47",
+    "dur_s": 7.96,
+    "que": "pozos que se abren solos, en timelapse (5 planos)",
+    "encima": "«Each one begins by digging out a pit… a field of traps»",
+    "veredicto": "la arena que se hunde es la acción; el animal está debajo"
+   },
+   {
+    "t": "9:57.43",
+    "dur_s": 1.34,
+    "que": "arena con restos secos",
+    "encima": "sin voz (acaba «of traps»)",
+    "veredicto": "EL MÁS FLOJO: no se ve qué hay. Se salva porque dura 1,3 s y cae a compás"
+   },
+   {
+    "t": "10:31.47",
+    "dur_s": 2.0,
+    "que": "hojas desenfocadas y roca",
+    "encima": "«Meanwhile, the river was»",
+    "veredicto": "cambio de tema con cambio de foco"
+   },
+   {
+    "t": "10:50.33",
+    "dur_s": 0.4,
+    "que": "negro (≈12 f)",
+    "encima": "nada",
+    "veredicto": "salto a DAY 90"
+   },
+   {
+    "t": "10:56.50",
+    "dur_s": 1.6,
+    "que": "tierra negra, hasta que asoman los huevos",
+    "encima": "sin voz",
+    "veredicto": "la cámara está yendo a algo"
+   },
+   {
+    "t": "11:36.87",
+    "dur_s": 0.57,
+    "que": "negro (≈17 f)",
+    "encima": "nada",
+    "veredicto": "salto a DAY 99"
+   },
+   {
+    "t": "11:45.3",
+    "dur_s": 0.45,
+    "que": "el cráneo solo, tras irse los dos geckos",
+    "encima": "«outgrowing»",
+    "veredicto": "es la frase: el sitio se ha quedado pequeño"
+   },
+   {
+    "t": "11:49.57",
+    "dur_s": 1.8,
+    "que": "la esquina del tanque sin nadie",
+    "encima": "«and end the simulation»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "11:51.37",
+    "dur_s": 1.0,
+    "que": "el tanque de frente hasta que entra el brazo (≈11:52.4)",
+    "encima": "«once and for all»",
+    "veredicto": "la calma antes del golpe"
+   },
+   {
+    "t": "12:12.57",
+    "dur_s": 3.07,
+    "que": "el tanque roto con la cinta (los dedos se ven ≈0,5 s)",
+    "encima": "2,6 s sin voz y «This may be»",
+    "veredicto": "el mismo plano del principio: se deja leer"
+   },
+   {
+    "t": "12:15.63",
+    "dur_s": 0.8,
+    "que": "el tanque roto de cerca hasta que aterriza la mariposa",
+    "encima": "«be the end»",
+    "veredicto": "la mariposa entra en la frase"
+   },
+   {
+    "t": "12:21.57",
+    "dur_s": 8.16,
+    "que": "negro con «WATCH ANOTHER»",
+    "encima": "música",
+    "veredicto": "pantalla final para las tarjetas de YouTube"
+   }
+  ],
+  "leccion": "Un plano sin nadie se queda si contesta a una de estas tres: ¿qué viene?, ¿quién se acaba de ir?, ¿qué está cambiando? El hueco tras irse un animal dura 0,3–1 s. Si no cambia nada, 1,3 s como mucho (9:57.43, el más flojo del vídeo)."
+ },
+ "humor_resumen": "10 bromas en 12 minutos, y 9 son del montaje: la voz no las señala. Cuatro formas: el objeto que aparece, la consecuencia sin el golpe, la imagen que contradice o completa la frase, y la música que se va. Ninguna lleva efecto cómico ni rótulo.",
+ "humor": [
+  {
+   "t": "0:30.87–0:35.40",
+   "que_pasa": "La mano barre el cuadro y, a su paso, los sacos, las piedras y los cactus aparecen solos, de golpe.",
+   "antes": "tanque vacío, tono serio",
+   "remate": "cada aparición, sobre «supplies» y «cacti»",
+   "despues": "sigue sin comentarlo",
+   "como_se_subraya": "stop-motion de cámara fija; la voz no lo menciona",
+   "es_del_editor": true
+  },
+  {
+   "t": "0:42.70–0:54.40",
+   "que_pasa": "«The trees here are covered in razor-sharp spines and a poisonous sap» → la mano sale con los pinchos clavados: «Those are not coming out» → «One infection later, and the tank was complete».",
+   "antes": "el zoom a los pinchos (0:45.35) y la gota de savia preparan el dolor",
+   "remate": "0:48.57, corte seco a la mano con un golpe grave",
+   "despues": "la mano aguanta 3,8 s, el plano más largo desde el principio, con la música fuera en ≈0:49–0:50.3; la elipsis cae sobre arena cayendo",
+   "como_se_subraya": "golpe + música fuera + plano largo, y se salta la infección",
+   "es_del_editor": true
+  },
+  {
+   "t": "1:31.73–1:36.57",
+   "que_pasa": "«Even the beetle I thought was dead joined the gathering»: el escarabajo patas arriba que ya se dio por muerto en 1:15.77 se da la vuelta.",
+   "antes": "16 s antes se le había «enterrado» con dos planos y «Not all of them would make it»",
+   "remate": "mueve las patas ≈1:33.9 y se pone en pie ≈1:35.5, después de decirlo",
+   "despues": "corte a los cuatro en fila",
+   "como_se_subraya": "un solo plano quieto de 4,83 s, sin música",
+   "es_del_editor": true
+  },
+  {
+   "t": "4:01.13",
+   "que_pasa": "Un gecko se relame de frente, mirando a cámara.",
+   "antes": "tres planos de geckos en su casa",
+   "remate": "la lengua",
+   "despues": "corta a 0,97 s",
+   "como_se_subraya": "nada: sin efecto ni comentario",
+   "es_del_editor": true
+  },
+  {
+   "t": "11:12.80–11:20.90",
+   "que_pasa": "Presenta a la araña camello: «He has the mouth of a crab, the body of a spider, and the charm of my mother-in-law.»",
+   "antes": "dos rasgos serios, uno por plano (1,67 y 1,93 s), con pulsos de sonido",
+   "remate": "11:18.76, «charm», sobre la araña de frente, abierta de patas (2,4 s)",
+   "despues": "el fondo casi a cero (< −50 dB) 1,9 s desde 11:19.0; «Time to add him in» y sigue",
+   "como_se_subraya": "quitando todo el sonido, no añadiendo. Regla de tres: dos verdaderos y el tercero no",
+   "es_del_editor": false
+  },
+  {
+   "t": "10:23.53–10:31.47",
+   "que_pasa": "Solo asoma la cabeza de la hormiga; el cuadro se abre ×0,32 y un escarabajo cruza por encima: «This beetle climbs over as if nothing ever happened.»",
+   "antes": "25 s de lucha a vida o muerte",
+   "remate": "10:27.43, el escarabajo pasa sobre el pozo",
+   "despues": "otro plano del escarabajo y «Meanwhile»",
+   "como_se_subraya": "cambio de tamaño: de macro angustioso a general indiferente",
+   "es_del_editor": true
+  },
+  {
+   "t": "8:52.20–8:57.90",
+   "que_pasa": "«Their fate now lies in the dark» → negro → DAY 70 y la hembra ya comiéndose al macho. Nadie dice nada en 3,7 s; después, «He didn’t make it through the night.»",
+   "antes": "«If she doesn’t, she will eat him» (8:46.5, con 0,9 s casi sin fondo)",
+   "remate": "la imagen, no la frase",
+   "despues": "la frase llega cuando ya se ha visto",
+   "como_se_subraya": "corte seco a negro, golpe y masticación (probable)",
+   "es_del_editor": true
+  },
+  {
+   "t": "9:14.83",
+   "que_pasa": "La cabeza suelta del macho en primer plano justo sobre «he’d passed on his genes».",
+   "antes": "la puesta de huevos",
+   "remate": "0,87 s de cabeza",
+   "despues": "la hembra",
+   "como_se_subraya": "1,9 s casi sin fondo",
+   "es_del_editor": true
+  },
+  {
+   "t": "10:46.87–10:50.33",
+   "que_pasa": "Dos peces se miran a contraplanos cada vez más cortos (0,67 → 0,60 → 0,60 → 0,43 s): «He will soon be ready to breed.»",
+   "antes": "el macho se acaba de comer un camarón",
+   "remate": "el ritmo de película romántica",
+   "despues": "negro y DAY 90: muere una madre",
+   "como_se_subraya": "el mismo recurso del duelo de 6:03, ahora en broma",
+   "es_del_editor": true
+  },
+  {
+   "t": "8:36.10–8:40.17",
+   "que_pasa": "«…and he was all alone.» Pausa. «Until now»: una mano baja del cielo con una hembra.",
+   "antes": "un general con él diminuto",
+   "remate": "la mano",
+   "despues": "se acercan",
+   "como_se_subraya": "2,2 s de silencio antes de «Until now», un segundo de ellos sobre el general vacío de siempre",
+   "es_del_editor": true
+  }
+ ],
+ "letras": {
+  "total_sobre_imagen": 23,
+  "por_minuto": 1.8,
+  "reparto": "10 días en grande, 8 etiquetas de esquina y 5 nombres de animal; aparte, la pantalla final. Toda la letra es de una familia y un color.",
+  "detras_de_la_persona": "No hay persona. Diez rótulos «en grande», y seis son parte de la toma: DAY 4 y DAY 45 tapados por roca y gecko, DAY 35 pegado al escarabajo, DAY 60 tapado por el cristal, DAY 90 se desenfoca y DAY 99 encoge con el cuadro.",
+  "tipos": [
+   {
+    "tipo": "día en grande",
+    "n": 10,
+    "para": "saltar de día. La voz también lo dice, menos en DAY 70, el de la muerte",
+    "fuente": "grotesca negrita tipo Helvetica Bold, mayúsculas",
+    "parecidas_libres": [
+     "Nimbus Sans Bold",
+     "TeX Gyre Heros Bold",
+     "Arimo Bold"
+    ],
+    "color": "blanco puro",
+    "caja_o_sombra": "Sin caja. DOS tratamientos: sin sombra cuando la letra está dentro de la escena (DAY 4, 35 y 45: 0 niveles de diferencia alrededor de la letra); con sombra suave cuando va superpuesta (DAY 1 de 1:03, ≈−10 niveles; contador DAY 37–42, ≈−50 niveles a 3 px, difuminada en ≈25 px, abajo a la derecha). En la segunda mitad se ve sombra suave en DAY 69 y 70, sin medir",
+    "alto_pct": "11–26 (mayúscula); lo normal, 18–21",
+    "sitio": "donde la toma deja hueco; nunca fijo",
+    "entrada": "0 f, palabra a palabra: «DAY» y la cifra 9–15 f después, cada una de 0 a +0,17 s de su palabra. DAY 70 entra fundido en 16 f",
+    "salida": "con el corte, o con algo de la toma: tapado, desenfocado o fundido antes del zoom",
+    "duracion_s": "1,3–5,2",
+    "sonido": "un golpe breve por palabra, siempre la misma muestra",
+    "ejemplos": [
+     {
+      "t": "1:03.13–1:04.73",
+      "txt": "DAY 1"
+     },
+     {
+      "t": "2:09.90–2:11.30",
+      "txt": "DAY 4",
+      "nota": "la cifra entra en 2:10.4"
+     },
+     {
+      "t": "2:41.07–2:42.4",
+      "txt": "DAY 35"
+     },
+     {
+      "t": "3:45.63–3:50.13",
+      "txt": "DAY 37, 38, 39, 40, 41, 42",
+      "nota": "cambia de cifra cada 12–18 f; la última aguanta 1,96 s"
+     },
+     {
+      "t": "5:18.33–5:19.97",
+      "txt": "DAY 45",
+      "nota": "sigue en el plano siguiente, a la escala del nuevo encuadre (×0,685)"
+     },
+     {
+      "t": "6:17.03–≈6:22.2",
+      "txt": "DAY 60",
+      "nota": "puesto en el negro de la derecha; la cámara se desliza y el canto del cristal se lo va comiendo"
+     },
+     {
+      "t": "8:08.50–8:10.10",
+      "txt": "DAY 69",
+      "nota": "el más grande del tramo, sobre el gecko"
+     },
+     {
+      "t": "8:53.70–8:57.90",
+      "txt": "DAY 70",
+      "nota": "la voz no lo dice: calla 3,7 s"
+     },
+     {
+      "t": "10:52.27–≈10:53.95",
+      "txt": "DAY 90",
+      "nota": "el foco pasa del gecko a la madre muerta y el rótulo se desenfoca con él"
+     },
+     {
+      "t": "11:38.50–11:40.13",
+      "txt": "DAY 99",
+      "nota": "encoge ×0,81 mientras el cuadro se abre"
+     }
+    ]
+   },
+   {
+    "tipo": "día en la esquina",
+    "n": 8,
+    "para": "recordar en qué día estás mientras dura el bloque",
+    "fuente": "la misma",
+    "color": "blanco",
+    "caja_o_sombra": "sin caja, sombra suave abajo a la derecha (≈−40 niveles a 3 px, difuminada en ≈15 px)",
+    "alto_pct": "8,1",
+    "sitio": "abajo a la derecha, centro x≈90 %, y≈94 %",
+    "entrada": "0 f, con un corte",
+    "salida": "0 f, con un corte",
+    "sonido": "ninguno",
+    "suma_s": 88.1,
+    "pct_del_video": 11.8,
+    "ejemplos": [
+     {
+      "t": "0:30.87–0:43.23",
+      "txt": "DAY 1"
+     },
+     {
+      "t": "1:06.87–1:15.77",
+      "txt": "DAY 2"
+     },
+     {
+      "t": "2:13.30–2:25.47",
+      "txt": "DAY 4"
+     },
+     {
+      "t": "2:44.83–3:04.50",
+      "txt": "DAY 35 → 36 → 37"
+     },
+     {
+      "t": "3:39.47–3:45.63",
+      "txt": "DAY 37"
+     },
+     {
+      "t": "4:03.50–4:12.70",
+      "txt": "DAY 42"
+     },
+     {
+      "t": "6:34.03–6:47.23",
+      "txt": "DAY 60"
+     },
+     {
+      "t": "7:22.87–7:29.27",
+      "txt": "DAY 61",
+      "nota": "sin DAY 61 en grande: solo ha pasado una noche"
+     }
+    ],
+    "nota": "18 % del tiempo en la primera mitad, 5 % en la segunda: desde 7:29 desaparece."
+   },
+   {
+    "tipo": "nombre de animal",
+    "n": 5,
+    "para": "presentar a quien va a tener papel",
+    "fuente": "la misma",
+    "color": "blanco",
+    "caja_o_sombra": "sin caja; sombra muy leve en DARKLING y DERMESTID (≈−15 y −10 niveles), ninguna medible en DUNE GECKO",
+    "alto_pct": {
+     "DARKLING BEETLES": "≈8 por línea",
+     "DERMESTID BEETLES": "7,2 por línea",
+     "DUNE GECKO": "≈15 por línea",
+     "ANTLION": "21,3",
+     "CAMEL SPIDER": "14,3 por línea"
+    },
+    "sitio": "al lado o debajo del animal, en el hueco",
+    "entrada": "0 f, una línea por palabra, de −0,15 a +0,05 s de la palabra",
+    "salida": "con el corte",
+    "duracion_s": "1,1–3,4",
+    "sonido": "el mismo golpe (en CAMEL SPIDER no lo confirmo)",
+    "ejemplos": [
+     {
+      "t": "1:05.30–1:06.87",
+      "txt": "DARKLING / BEETLES"
+     },
+     {
+      "t": "2:28.13–2:31.57",
+      "txt": "DERMESTID / BEETLES",
+      "nota": "cruza el corte de 2:29.23 pegado al suelo: encoge ×0,72 con el cuadro"
+     },
+     {
+      "t": "3:11.33–3:12.57",
+      "txt": "DUNE / GECKO"
+     },
+     {
+      "t": "9:42.53–9:43.67",
+      "txt": "ANTLION"
+     },
+     {
+      "t": "11:13.37–11:14.90",
+      "txt": "CAMEL / SPIDER"
+     }
+    ]
+   }
+  ],
+  "aparte": [
+   {
+    "t": "12:20.60–12:29.73",
+    "que": "WATCH ANOTHER, 6,9 % del alto: entra en 16 f sobre la mariposa mientras se va a negro, y se queda abajo; arriba queda sitio para las tarjetas"
+   },
+   {
+    "t": "8:26.33–8:53.17",
+    "que": "Pantalla de cámara nocturna, 26,8 s: imagen en negativo teñida de verde azulado, REC con el punto rojo parpadeando, fecha 06/23/2024, batería, barra de zoom con + y −, y PLAY con el contador corriendo. Letra fina, 2–2,5 % del alto, con borde de color. Es decorado, no información"
+   },
+   {
+    "t": "0:20.50",
+    "que": "la misma pantalla nocturna, 1 s, en el cold open"
+   },
+   {
+    "t": "0:26.87 y 12:12.57",
+    "que": "cinta CAUTION / CUIDADO, real"
+   }
+  ],
+  "sin_texto": [
+   "cantidades («50 dermestid beetles» 2:27, «four more» 9:44)",
+   "hormiga reina, saltamontes, cráneo, peces y camarones: se nombran sin rótulo",
+   "tormenta, monzón, río",
+   "título del vídeo, creador, subtítulos y llamadas"
+  ]
+ },
+ "zooms": [
+  {
+   "tipo": "zoom lento hacia fuera (digital, sobre toma fija)",
+   "n": 44,
+   "segundos": 70.1,
+   "ritmo": "lo normal, −3,3 %/s clavado; el resto, de −1,2 a −9,3",
+   "curva": "constante, del primer al último fotograma",
+   "centro": "0,50/0,50, sin paralaje",
+   "que_lo_dispara": "tres sitios: el montaje del cold open, el animal quieto a propósito y la despedida de los vivos",
+   "ejemplos": [
+    "0:07.47–0:18.13, nueve planos seguidos",
+    "1:39.00–1:44.27, hasta que llega la niebla",
+    "11:44.03–11:49.57, adiós a todos"
+   ]
+  },
+  {
+   "tipo": "zoom lento hacia dentro (digital)",
+   "n": 11,
+   "segundos": 18.3,
+   "ritmo": "de +0,7 a +4,7 %/s",
+   "que_lo_dispara": "abrir el vídeo y, sobre todo, los muertos y lo que dejan",
+   "ejemplos": [
+    "0:00.00",
+    "9:02.37, la cabeza",
+    "10:59.07, los huevos"
+   ]
+  },
+  {
+   "tipo": "zoom largo con curva dentro del plano",
+   "n": 22,
+   "escala": "18 hacia fuera (×0,31–0,86) y 4 hacia dentro (×1,47–1,89)",
+   "duracion_s": "1,2–2,0 lo normal",
+   "curva": "arranca y frena suave (S), o entra ya lanzado y solo frena; se queda quieto antes del corte",
+   "que_lo_dispara": "hacia fuera, «hay más de lo que se veía» o «se acabó»; hacia dentro, «fíjate en este»",
+   "ejemplos": [
+    {
+     "t": "0:38.87",
+     "escala": "×0,31",
+     "para": "de una roca al tanque entero"
+    },
+    {
+     "t": "0:56.23",
+     "escala": "×0,76",
+     "para": "tanque terminado"
+    },
+    {
+     "t": "2:29.23",
+     "escala": "×0,72",
+     "para": "«bottom of the food chain»; el rótulo encoge con la escena"
+    },
+    {
+     "t": "3:39.47",
+     "escala": "×1,70",
+     "para": "hacia el cráneo, «something monumental»"
+    },
+    {
+     "t": "3:50.13",
+     "escala": "×0,60",
+     "para": "«sanctuary»"
+    },
+    {
+     "t": "5:19.97",
+     "escala": "×0,52",
+     "para": "«overpopulating»"
+    },
+    {
+     "t": "5:21.90",
+     "escala": "×0,79",
+     "para": "gecko en su cueva"
+    },
+    {
+     "t": "6:09.53",
+     "escala": "×0,50",
+     "para": "el gecko arranca a correr"
+    },
+    {
+     "t": "6:49.10",
+     "escala": "×0,82",
+     "para": "del tanque a la habitación, «I was about to simulate»"
+    },
+    {
+     "t": "7:19.03",
+     "escala": "≈×0,40",
+     "para": "del río al tanque entero: la tormenta se va"
+    },
+    {
+     "t": "7:25.37",
+     "escala": "×1,47",
+     "para": "hacia el gecko que bebe"
+    },
+    {
+     "t": "8:10.10",
+     "escala": "×0,76",
+     "para": "la pareja y el cráneo"
+    },
+    {
+     "t": "9:45.10",
+     "escala": "×0,79",
+     "para": "«four more»"
+    },
+    {
+     "t": "9:49.47",
+     "escala": "×0,74",
+     "para": "el primer pozo"
+    },
+    {
+     "t": "9:58.77",
+     "escala": "×1,89",
+     "para": "la hormiga: «One wrong move»"
+    },
+    {
+     "t": "10:23.53",
+     "escala": "×0,32",
+     "para": "de la cabeza que asoma al pozo entero: fin de la caza"
+    },
+    {
+     "t": "11:04.70",
+     "escala": "×1,65",
+     "para": "hacia el escarabajo que come"
+    },
+    {
+     "t": "11:09.10",
+     "escala": "×0,55",
+     "para": "el cuerpo solo: «one final predator»"
+    },
+    {
+     "t": "11:34.63",
+     "escala": "×0,53",
+     "para": "fin de la caza de la araña"
+    },
+    {
+     "t": "11:37.43",
+     "escala": "×0,74",
+     "para": "DAY 99"
+    },
+    {
+     "t": "11:40.13",
+     "escala": "×0,86",
+     "para": "«perfect harmony»"
+    },
+    {
+     "t": "12:12.57",
+     "escala": "×0,80",
+     "para": "el tanque roto"
+    }
+   ]
+  },
+  {
+   "tipo": "zoom de transición general ↔ macro",
+   "n": 8,
+   "ver": "`transiciones`"
+  },
+  {
+   "tipo": "corte de escala sobre la misma toma",
+   "n": 3,
+   "donde": [
+    "2:46.07 ≈×1,7",
+    "5:18.33→5:19.07 ×0,685 hacia fuera, con el rótulo encima",
+    "9:31.80 ×1,41, en la frase «an empire»"
+   ],
+   "nota": "Casi no se usa: para acercarse, corta a otra toma o hace zoom."
+  },
+  {
+   "tipo": "movimiento de cámara real",
+   "n": "≈35 planos",
+   "que": "recorridos laterales, seguimientos y cambios de foco",
+   "ejemplos": [
+    "0:58.43 y 1:00.43",
+    "3:18.40 y 3:23.10",
+    "4:27.33 de la hormiga al escarabajo",
+    "5:48.60 y 5:53.37 foco del gecko al saltamontes y vuelta",
+    "6:16.70",
+    "6:27.53 foco del gecko al escarabajo",
+    "9:00.37 foco del cuerpo a la cabeza",
+    "10:50.73 foco del gecko a la madre muerta"
+   ]
+  },
+  {
+   "tipo": "cámara clavada",
+   "que": "los duelos, la noche, los pozos y la rotura: donde ya hay pelea o golpe no se añade zoom"
+  },
+  {
+   "tipo": "punch-in sobre quien habla",
+   "n": 0,
+   "que": "nadie habla a cámara"
+  }
+ ],
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 391,
+   "nota": "409 cambios contando el paso a la pantalla final: 391 cortes secos (95,6 %), 8 zooms de transición, 8 fundidos a negro, 1 negro al revés y 1 fundido final. Relámpagos, bajadas y cambios de foco van dentro de planos y no se suman.",
+   "sonido": "el ambiente cambia en el mismo fotograma"
+  },
+  {
+   "tipo": "zoom de transición general ↔ macro",
+   "n": 8,
+   "donde": [
+    "0:45.20–0:45.47 dentro, árbol → pinchos",
+    "1:53.17–1:53.47 dentro, escarabajo → gotas",
+    "2:03.60–2:03.90 fuera, boca → escarabajo",
+    "2:42.50–2:42.80 fuera, uno → muchos",
+    "2:51.37–2:51.53 dentro, pez → arena",
+    "2:53.03–2:53.27 fuera, escarabajo → pez",
+    "5:09.77–5:10.10 dentro, barranco → huevos",
+    "7:49.40–7:49.63, del río a los huevos en la arena"
+   ],
+   "fotogramas": "9–10 f: 4–5 acelerando con desenfoque radial, 1–2 de mezcla, 4–5 frenando. Se ven los bordes en espejo en 2:03.67–2:03.70. El de 7:49.40, ≈8 f",
+   "sonido": "soplo de banda ancha en 1:53.3, 2:03.7, 2:42.6, 2:51.5 y 5:09.8",
+   "por_que": "Las dos tomas son de lo mismo, así que parece que el ojo se mete. Nunca une cosas que no están juntas."
+  },
+  {
+   "tipo": "cámara que baja o sube por la tierra hasta otra toma",
+   "n": 14,
+   "donde": [
+    "2:13.30 baja al nido",
+    "2:23.23 sube",
+    "3:52.90 baja a la madriguera",
+    "4:12.70 sube",
+    "4:15.57 baja al hormiguero",
+    "4:49.97 baja en plena tormenta",
+    "6:29.77 baja al hormiguero",
+    "6:43.57 sube",
+    "6:57.60 baja a la madriguera en la tormenta",
+    "8:13.20 baja",
+    "9:08.43 baja a ver la puesta y sube",
+    "9:28.10 baja al hormiguero",
+    "9:38.10 sube",
+    "10:56.50 baja a los huevos"
+   ],
+   "fotogramas": "2:13.30: ≈1,1 s quieto en la superficie, el nido asoma en 2:15.4 y frena hasta ≈2:17.2. Duran de 2,2 a 4,5 s",
+   "sonido": "el ambiente de abajo entra con la bajada",
+   "como_se_hace": "Dos tomas montadas una encima de otra sobre negro (el nido, con el borde fundido a negro) y un desplazamiento vertical con frenada; la escala no cambia.",
+   "por_que": "Dice «esto está pasando justo debajo» sin explicarlo, y une una causa de arriba con su efecto de abajo."
+  },
+  {
+   "tipo": "fundido a negro para saltar de día",
+   "n": 8,
+   "donde": [
+    "2:08.97–2:09.30 + ≈5 f → DAY 4",
+    "2:39.5–2:40.10 + ≈15 f → DAY 35",
+    "5:17.0–5:17.33 + ≈12 f → DAY 45",
+    "6:16.47 + ≈7 f → DAY 60",
+    "8:07.43 + 17 f → DAY 69",
+    "8:26.00 + 10 f → la noche (el fundido más lento, ≈1,5 s)",
+    "10:50.33 + 12 f → DAY 90",
+    "11:36.87 + 17 f → DAY 99"
+   ],
+   "fotogramas": "10–18 f de fundido, 5–15 f de negro y vuelta por CORTE seco",
+   "sonido": "en ese corte, la misma muestra (golpe tonal de «nuevo día»)",
+   "por_que": "Bajar despacio y volver de golpe: se cierra una historia y empieza otra."
+  },
+  {
+   "tipo": "negro AL REVÉS: corte seco a negro y entrada fundida",
+   "n": 1,
+   "donde": [
+    "8:53.17: 16 f de negro y 16 f de entrada con DAY 70 y la hembra comiendo"
+   ],
+   "por_que": "La única vez que se invierte es para una muerte: se corta la noche de golpe y la verdad aparece despacio."
+  },
+  {
+   "tipo": "relámpago que tapa el corte",
+   "n": 3,
+   "donde": [
+    "6:54.10–6:54.73",
+    "6:55.60–6:55.97",
+    "7:05.37–7:05.83"
+   ],
+   "fotogramas": "3 blanco, 3 azul, 3 blanco y 1–2 a medias; el cambio de plano cae dentro",
+   "sonido": "trueno",
+   "por_que": "el corte parece un rayo"
+  },
+  {
+   "tipo": "relámpago dentro del plano",
+   "n": 4,
+   "donde": [
+    "0:02.10",
+    "0:22.50",
+    "7:10.27–7:10.60",
+    "7:20.87–7:21.17"
+   ],
+   "fotogramas": "10 f: 3 blanco, 1 a medias, 2 azul, 1 a medias, 3 blanco; después el plano queda azul",
+   "nota": "y varios en la madriguera, 7:01.2–7:03.1"
+  },
+  {
+   "tipo": "cambio de foco como corte",
+   "n": 4,
+   "donde": [
+    "6:27.53 gecko → escarabajo",
+    "9:00.37 cuerpo → cabeza",
+    "10:31.47 hojas → roca",
+    "10:50.73 gecko → madre muerta"
+   ],
+   "por_que": "dos ideas en un plano; no se suma aquí"
+  },
+  {
+   "tipo": "mismo encuadre en dos momentos",
+   "n": 2,
+   "donde": [
+    "0:29.83 tanque roto → vacío",
+    "11:48.03–11:49.57 cuatro manos iguales"
+   ],
+   "nota": "son cortes secos; cuentan ahí"
+  },
+  {
+   "tipo": "fundido a la pantalla final",
+   "n": 1,
+   "donde": [
+    "12:20.60–≈12:21.57"
+   ]
+  },
+  {
+   "tipo": "deslizamiento, barrido, cortinilla",
+   "n": 0
+  }
+ ],
+ "musica": {
+  "aviso": "Claude no oye: géneros por clasificador (pista), niveles medidos.",
+  "voz_media_db": -26.8,
+  "mezcla_lufs": -21.1,
+  "resumen": "Unas veinte entradas de música y casi siempre un hueco de 2–25 s entre una y otra, no una mezcla. Va ≈5 dB bajo la voz (la voz está grabada baja: no copiar esa distancia) y sube solo donde no se habla. Los dos puntos más altos son la tormenta (−25,5 dB) y el monzón (−24,9), los dos sin voz.",
+  "tramos": [
+   {
+    "t": "0:00–0:31",
+    "que": "tensión, −29,6 dB (−23,4 sin voz)",
+    "consigue": "peligro desde el primer segundo"
+   },
+   {
+    "t": "0:34–1:31",
+    "que": "cama, −31,7",
+    "consigue": "construir y presentar"
+   },
+   {
+    "t": "1:36–1:52",
+    "que": "cama, −30,6",
+    "consigue": "espera"
+   },
+   {
+    "t": "1:53–2:13",
+    "que": "cama, −31,9",
+    "consigue": "la recompensa de las gotas"
+   },
+   {
+    "t": "2:24–2:36",
+    "que": "cama, −35,3",
+    "consigue": "didáctico"
+   },
+   {
+    "t": "2:40–2:51",
+    "que": "cama, −29,9",
+    "consigue": "plaga"
+   },
+   {
+    "t": "2:52–4:16",
+    "que": "cama, −31,5",
+    "consigue": "pez y geckos"
+   },
+   {
+    "t": "4:35–4:45",
+    "que": "tensión, −33,4",
+    "consigue": "viene la tormenta"
+   },
+   {
+    "t": "4:48–5:03",
+    "que": "orquestal épica, 136 BPM, −25,5",
+    "consigue": "el pico: 15 s sin voz"
+   },
+   {
+    "t": "5:14–5:22",
+    "que": "cama, −33,2",
+    "consigue": "misterio de los huevos"
+   },
+   {
+    "t": "5:25–6:13",
+    "que": "tensión, 117 BPM, −27,2",
+    "consigue": "caza"
+   },
+   {
+    "t": "6:16–6:35",
+    "que": "cama, −29,6 dB (−27,2 sin voz)",
+    "consigue": "sequía"
+   },
+   {
+    "t": "6:52–7:24",
+    "que": "tensa, 136 BPM, −24,9 (−22,7 sin voz)",
+    "consigue": "el monzón: el punto más alto del vídeo"
+   },
+   {
+    "t": "7:27–8:10",
+    "que": "tensa, −28,9 (−24,6)",
+    "consigue": "el río, el falso peligro y los peces"
+   },
+   {
+    "t": "8:26–8:33",
+    "que": "−26,6: es el canto del saltamontes, más alto que la voz",
+    "consigue": "la noche"
+   },
+   {
+    "t": "8:39–8:45",
+    "que": "−32,3",
+    "consigue": "la cita"
+   },
+   {
+    "t": "8:53–8:58",
+    "que": "−27,4 (−24,8)",
+    "consigue": "DAY 70"
+   },
+   {
+    "t": "9:23–9:35",
+    "que": "−31,9",
+    "consigue": "las hormigas y su imperio"
+   },
+   {
+    "t": "9:49–11:14",
+    "que": "103 BPM, −31,7",
+    "consigue": "trampas, caza, río y DAY 90, en una sola pista larga"
+   },
+   {
+    "t": "11:22–11:44",
+    "que": "−27,8 (−26,3)",
+    "consigue": "caza de la araña"
+   },
+   {
+    "t": "11:49–12:29",
+    "que": "−29,2 (−27,2)",
+    "consigue": "rotura y cierre"
+   }
+  ],
+  "huecos_sin_musica": [
+   "0:31–0:34",
+   "1:31–1:36",
+   "2:13–2:24",
+   "2:36–2:40",
+   "4:16–4:19",
+   "4:23–4:26",
+   "4:33–4:35",
+   "4:45–4:48",
+   "5:03–5:14",
+   "5:22–5:25",
+   "desde 6:13",
+   "6:35–6:52",
+   "7:24–7:27",
+   "8:10–8:26",
+   "8:33–8:39",
+   "8:45–8:53",
+   "8:58–9:23",
+   "9:35–9:49",
+   "11:14–11:22",
+   "11:44–11:49"
+  ],
+  "que_hay_en_los_huecos": "El segundo antes de cada pico (4:45, 6:35), los chistes (1:31, 11:14), lo delicado (la muerte, 8:58, 25 s; el alivio, 6:13; la despedida, 11:44) y lo que hay que entender sin prisa (los huevos, 5:03; la hormiga león, 9:35).",
+  "fondo_casi_a_cero": [
+   {
+    "t": "8:46.5",
+    "s": 0.9,
+    "bajo": "«If she doesn’t»"
+   },
+   {
+    "t": "9:14.5",
+    "s": 1.9,
+    "bajo": "«passed on his genes»"
+   },
+   {
+    "t": "9:16.6",
+    "s": 2.0,
+    "bajo": "la cara de la hembra"
+   },
+   {
+    "t": "11:19.0",
+    "s": 1.9,
+    "bajo": "«the charm of my mother-in-law»"
+   },
+   {
+    "t": "8:10.6 y 8:12.7",
+    "s": 1.2,
+    "bajo": "entre frases"
+   }
+  ],
+  "pausas_de_voz_de_mas_de_3s": {
+   "n": 32,
+   "segundos": 198.6,
+   "pct_del_video": 26.5,
+   "mas_de_10s": [
+    {
+     "t": "4:46.8",
+     "s": 15.3
+    },
+    {
+     "t": "6:03.5",
+     "s": 10.7
+    },
+    {
+     "t": "6:51.7",
+     "s": 14.6
+    },
+    {
+     "t": "11:25.3",
+     "s": 12.7
+    },
+    {
+     "t": "11:52.8",
+     "s": 22.4
+    }
+   ],
+   "lista": [
+    {
+     "t": "0:55.6",
+     "s": 4.2
+    },
+    {
+     "t": "1:14.0",
+     "s": 3.1
+    },
+    {
+     "t": "2:00.5",
+     "s": 3.1
+    },
+    {
+     "t": "2:06.4",
+     "s": 3.0
+    },
+    {
+     "t": "2:55.1",
+     "s": 5.0
+    },
+    {
+     "t": "3:56.2",
+     "s": 6.8
+    },
+    {
+     "t": "4:09.3",
+     "s": 4.3
+    },
+    {
+     "t": "4:27.1",
+     "s": 4.3
+    },
+    {
+     "t": "4:46.8",
+     "s": 15.3
+    },
+    {
+     "t": "5:14.4",
+     "s": 3.4
+    },
+    {
+     "t": "5:24.6",
+     "s": 9.3
+    },
+    {
+     "t": "5:39.7",
+     "s": 5.0
+    },
+    {
+     "t": "5:50.9",
+     "s": 5.2
+    },
+    {
+     "t": "6:03.5",
+     "s": 10.7
+    },
+    {
+     "t": "6:29.9",
+     "s": 4.4
+    },
+    {
+     "t": "6:51.7",
+     "s": 14.6
+    },
+    {
+     "t": "7:15.4",
+     "s": 6.5
+    },
+    {
+     "t": "7:34.3",
+     "s": 7.5
+    },
+    {
+     "t": "7:56.6",
+     "s": 3.8
+    },
+    {
+     "t": "8:53.5",
+     "s": 3.7
+    },
+    {
+     "t": "9:07.7",
+     "s": 6.8
+    },
+    {
+     "t": "9:22.8",
+     "s": 4.9
+    },
+    {
+     "t": "9:31.1",
+     "s": 4.1
+    },
+    {
+     "t": "9:56.6",
+     "s": 3.8
+    },
+    {
+     "t": "10:03.0",
+     "s": 3.4
+    },
+    {
+     "t": "10:11.7",
+     "s": 4.4
+    },
+    {
+     "t": "10:35.5",
+     "s": 3.0
+    },
+    {
+     "t": "10:41.2",
+     "s": 3.1
+    },
+    {
+     "t": "10:49.0",
+     "s": 3.0
+    },
+    {
+     "t": "10:56.0",
+     "s": 3.8
+    },
+    {
+     "t": "11:25.3",
+     "s": 12.7
+    },
+    {
+     "t": "11:52.8",
+     "s": 22.4
+    }
+   ],
+   "nota": "La de 11:52.8 sale de la transcripción: el cristal se cuela en la pista de voz. La de 10:11.7 puede ser de ≈6,5 s. No incluye los ≈9 s de pantalla final."
+  },
+  "cambios_de_pista": [
+   "0:31",
+   "1:31",
+   "2:13",
+   "2:36",
+   "4:45",
+   "5:03",
+   "5:22",
+   "6:35",
+   "6:52",
+   "7:24",
+   "8:10",
+   "8:53",
+   "9:23",
+   "9:49",
+   "11:22",
+   "11:49"
+  ],
+  "a_compas": "Sí, pero solo por ratos. Cortes a ±0,07 s de un acento: 10,6 % (azar 5,0 %). Los cinco timelapses de los pozos cortan cada 1,30–1,37 s justo en los acentos (9:52.13, 9:53.43, 9:54.80, 9:56.13, 9:57.43 y 9:58.77), y «They were not alone» en tres golpes cada ≈1,2 s (7:32.00, 7:33.20, 7:34.37). En la primera mitad no se comprobó."
+ },
+ "presencia": {
+  "n": 33,
+  "segundos": 54.6,
+  "pct_del_video": 7.3,
+  "modelo": "Solo voz y manos: ni A ni B de `documental.md` § 1.",
+  "como_sale": "Manos, antebrazos y, al final, un brazo a contraluz con un pico. Cara y cuerpo, nunca.",
+  "reparto": [
+   {
+    "para": "construir el tanque (0:30.87–0:45.3)",
+    "n": 7
+   },
+   {
+    "para": "meter a alguien o algo",
+    "n": 16
+   },
+   {
+    "para": "sacarlos a todos (11:48.03–11:49.57)",
+    "n": 4
+   },
+   {
+    "para": "romper el tanque",
+    "n": 3
+   },
+   {
+    "para": "enseñar la cinta",
+    "n": 2
+   },
+   {
+    "para": "la broma de los pinchos (0:48.57)",
+    "n": 1
+   }
+  ],
+  "racimos": [
+   "0:26.87–0:52.37 (9 apariciones: construir y la broma)",
+   "1:04.73–1:08.47",
+   "2:26.87–2:35.90",
+   "3:10.20–3:15.8",
+   "5:23.53–5:26.67",
+   "8:38.3–8:41.73",
+   "9:45.10",
+   "11:20.90–11:24.2",
+   "11:48.03–11:58.47",
+   "12:12.57"
+  ],
+  "mayor_hueco": "5:26.67–8:38.3, 191 s sin nadie",
+  "regla_que_sigue": "La mano sale cuando algo entra en el tanque o sale de él, y se va en cuanto lo suelta. Es la manera de decir «esto lo hago yo» sin decirlo.",
+  "lista": [
+   {
+    "t": "0:26.87",
+    "dur_s": 2.97,
+    "hace": "tensa la cinta CAUTION"
+   },
+   {
+    "t": "0:30.87",
+    "dur_s": 1.77,
+    "hace": "hace aparecer los sacos"
+   },
+   {
+    "t": "0:32.63",
+    "dur_s": 2.77,
+    "hace": "hace aparecer los cactus"
+   },
+   {
+    "t": "0:35.40",
+    "dur_s": 3.47,
+    "hace": "echa el sustrato, en timelapse"
+   },
+   {
+    "t": "0:38.87",
+    "dur_s": 2.37,
+    "hace": "pone una roca"
+   },
+   {
+    "t": "0:41.23",
+    "dur_s": 0.93,
+    "hace": "planta"
+   },
+   {
+    "t": "0:42.17",
+    "dur_s": 0.53,
+    "hace": "planta"
+   },
+   {
+    "t": "0:42.70",
+    "dur_s": 2.6,
+    "hace": "planta el árbol (luego, macro sin mano)"
+   },
+   {
+    "t": "0:48.57",
+    "dur_s": 3.8,
+    "hace": "la mano pinchada"
+   },
+   {
+    "t": "1:04.73",
+    "dur_s": 2.13,
+    "hace": "trae los escarabajos"
+   },
+   {
+    "t": "1:06.87",
+    "dur_s": 1.6,
+    "hace": "los suelta"
+   },
+   {
+    "t": "2:26.87",
+    "dur_s": 2.37,
+    "hace": "suelta los derméstidos"
+   },
+   {
+    "t": "2:33.43",
+    "dur_s": 2.47,
+    "hace": "pone el cráneo"
+   },
+   {
+    "t": "3:10.20",
+    "dur_s": 2.37,
+    "hace": "enseña el gecko"
+   },
+   {
+    "t": "3:12.57",
+    "dur_s": 0.63,
+    "hace": "lo suelta"
+   },
+   {
+    "t": "3:13.20",
+    "dur_s": 0.6,
+    "hace": "suelta otro"
+   },
+   {
+    "t": "3:13.80",
+    "dur_s": 2.0,
+    "hace": "suelta el tercero y se va"
+   },
+   {
+    "t": "5:23.53",
+    "dur_s": 1.33,
+    "hace": "baja la maceta"
+   },
+   {
+    "t": "5:24.87",
+    "dur_s": 1.8,
+    "hace": "la posa"
+   },
+   {
+    "t": "8:37.23",
+    "visible_s": 1.86,
+    "hace": "mete a la hembra (desde ≈8:38.3), en cámara nocturna"
+   },
+   {
+    "t": "8:40.17",
+    "visible_s": 1.57,
+    "hace": "la suelta"
+   },
+   {
+    "t": "9:45.10",
+    "visible_s": 1.2,
+    "hace": "dedos y pinzas dejan las otras hormigas león"
+   },
+   {
+    "t": "11:20.90",
+    "visible_s": 1.1,
+    "hace": "la araña sube por el antebrazo, cenital"
+   },
+   {
+    "t": "11:22.00",
+    "visible_s": 1.03,
+    "hace": "la suelta en el tanque"
+   },
+   {
+    "t": "11:23.03",
+    "visible_s": 1.2,
+    "hace": "se retira"
+   },
+   {
+    "t": "11:48.03",
+    "visible_s": 0.47,
+    "hace": "recoge los escarabajos"
+   },
+   {
+    "t": "11:48.50",
+    "visible_s": 0.4,
+    "hace": "los peces, en un vaso"
+   },
+   {
+    "t": "11:48.90",
+    "visible_s": 0.33,
+    "hace": "los geckos"
+   },
+   {
+    "t": "11:49.23",
+    "visible_s": 0.34,
+    "hace": "la araña"
+   },
+   {
+    "t": "11:51.37",
+    "visible_s": 2.2,
+    "hace": "entra el brazo con el pico y rompe el cristal"
+   },
+   {
+    "t": "11:54.60",
+    "visible_s": 1.9,
+    "hace": "golpe, de cerca"
+   },
+   {
+    "t": "11:56.50",
+    "visible_s": 1.97,
+    "hace": "golpe, de lejos"
+   },
+   {
+    "t": "12:12.57",
+    "visible_s": 0.5,
+    "hace": "dedos en la cinta"
+   }
+  ],
+  "sin_mano": "La cuchara de arena (0:53.40) y las pinzas con el pez (2:48.77–2:50.67) se ven sin mano: no cuentan. Las pinzas de 9:41.90–9:45.10 y el pico de 11:58.47–12:12.57 se ven sin mano: no cuentan."
+ },
+ "origen_del_recurso": [
+  {
+   "origen": "propio, rodado para este vídeo",
+   "segundos": 737.8,
+   "pct": 98.4
+  },
+  {
+   "origen": "negro entre bloques",
+   "segundos": 3.7,
+   "pct": 0.5
+  },
+  {
+   "origen": "pantalla final",
+   "segundos": 8.2,
+   "pct": 1.1
+  },
+  {
+   "origen": "banco, archivo, foto, mapa, gráfico o captura",
+   "segundos": 0,
+   "pct": 0
+  },
+  {
+   "como_se_igualan": "Todo sale del mismo tanque y la misma cámara. El color cuenta el suceso, no la toma: neutro de día, quemado con el calor (1:12), rosa en la noche de niebla (1:24–2:06), de amarillo a naranja en la tormenta (4:38–5:02), azul en el monzón (6:52–7:22), verde azulado en negativo en la cámara nocturna (8:26–8:53) y negro alrededor de lo que está bajo tierra.",
+   "de_donde_sale_la_variedad": "De cuatro alturas (habitación, superficie, bajo tierra, bajo el agua) y cuatro tamaños, no de más sitios."
+  }
+ ],
+ "movimiento_en_lo_quieto": {
+  "fotos_mapas_dibujos": "Ninguno en todo el vídeo.",
+  "toma_fija": "44 planos con zoom lento hacia fuera (70,1 s) y 11 hacia dentro (18,3 s). Es para el animal quieto a propósito, las listas rápidas, los muertos y las despedidas; no para toda toma fija.",
+  "stop_motion": [
+   "0:30.87–0:35.40, objetos que aparecen al paso de la mano",
+   "3:45.63–3:50.13, el cráneo día a día con la cámara clavada"
+  ],
+  "timelapse": [
+   "0:35.40–0:38.87, el sustrato",
+   "2:53.15–3:00.57, el pez en tres días",
+   "9:49.47–9:57.43, los pozos se abren solos: 8 s para algo que tarda horas",
+   "7:51.50, el embrión da saltos"
+  ],
+  "camara_lenta": [
+   "11:54.60–12:12.57: los trozos de cristal flotan (a ojo; no he medido la velocidad)"
+  ],
+  "color_que_se_mueve": [
+   "1:12–1:14: se quema la luz con «desert heat» (luminancia 147 → 174 → 150)",
+   "4:38.5–4:44.7: dos planos seguidos pasan de neutro a amarillo (rojo/azul 1,12 → 1,66)",
+   "5:01–5:02.7: vuelve de naranja a neutro en 1,7 s y la tormenta ha acabado",
+   "6:52–6:53.5: de neutro a azul dentro del plano",
+   "7:21.2–7:22.5: de azul a neutro",
+   "8:24–8:26: anochece"
+  ],
+  "nitidez_que_se_mueve": [
+   "10:53.3–10:53.95: el foco se va y se lleva el rótulo"
+  ]
+ },
+ "sonido": {
+  "efecto_de_rotulo": {
+   "que": "Un golpe breve (250 Hz–4 kHz) por cada palabra de rótulo grande. Es la MISMA muestra en diez rótulos: la onda casa 0,53–0,92.",
+   "desfase": "+0,01 a +0,17 s respecto a la palabra",
+   "nivel": "+8 a +23 dB sobre lo que había justo antes en la pista sin voz",
+   "donde": [
+    "1:05.32",
+    "2:09.92",
+    "2:28.26",
+    "2:28.93",
+    "2:41.08",
+    "2:41.46",
+    "3:11.36",
+    "3:11.76",
+    "5:18.35",
+    "6:17.05",
+    "6:17.43",
+    "8:08.52",
+    "8:08.93",
+    "9:42.55",
+    "10:52.29"
+   ],
+   "no_confirmado": "CAMEL SPIDER (0,32) y DAY 99 (nada claro): puede haber otro efecto o quedar tapado",
+   "no_suena": "en las etiquetas de la esquina"
+  },
+  "golpe_de_nuevo_dia": {
+   "que": "La misma muestra tonal al volver del negro, en el fotograma del corte",
+   "donde": [
+    "2:09.45 (probable)",
+    "2:40.60",
+    "5:17.77",
+    "6:16.72",
+    "8:08.02",
+    "10:50.73 (probable)",
+    "11:37.48 (débil)"
+   ]
+  },
+  "ambiente_propio_de_los_clips": [
+   {
+    "t": "0:00–0:27",
+    "que": "cada plano del cold open trae su sonido y cambia en el corte"
+   },
+   {
+    "t": "0:11.3–0:11.8",
+    "que": "masticar (probable), con el saltamontes comiendo"
+   },
+   {
+    "t": "0:54–0:56",
+    "que": "arena cayendo"
+   },
+   {
+    "t": "1:43–1:45.7",
+    "que": "niebla o viento"
+   },
+   {
+    "t": "1:57.6–2:01.8",
+    "que": "seis tics, uno por gota"
+   },
+   {
+    "t": "2:55.2–3:00.2",
+    "que": "roer durante todo el timelapse"
+   },
+   {
+    "t": "3:56.6–4:03.5",
+    "que": "ambiente de madriguera"
+   },
+   {
+    "t": "4:19.4–4:22.6",
+    "que": "ambiente de hormiguero"
+   },
+   {
+    "t": "4:47–5:02.5",
+    "que": "viento continuo, por debajo de la música épica"
+   },
+   {
+    "t": "5:25.5–5:32.9",
+    "que": "cinco golpes de la maceta"
+   },
+   {
+    "t": "6:11.8–6:13.6",
+    "que": "pasos en la carrera"
+   },
+   {
+    "t": "6:30.5–6:34",
+    "que": "ruido ancho que crece al bajar por la tierra"
+   },
+   {
+    "t": "6:52.5–7:22",
+    "que": "lluvia continua con chasquidos (gotas o truenos cortos) durante 30 s"
+   },
+   {
+    "t": "7:56.5–7:58",
+    "que": "tres golpes de ruido ancho al sacudirse el embrión"
+   },
+   {
+    "t": "8:26.6–8:33",
+    "que": "siete ráfagas de 6–12 kHz cada ≈0,8–0,9 s: el canto del macho. Suenan también en el general (8:31.9 y 8:32.8), y luego nada: «no one answered»"
+   },
+   {
+    "t": "8:53–8:59.8",
+    "que": "crujidos secos: masticar (probable)"
+   },
+   {
+    "t": "9:07.8, 9:13.2 y 9:14.5",
+    "que": "tres ráfagas agudas al clavar y sacar el abdomen"
+   },
+   {
+    "t": "9:49.5–9:58.8",
+    "que": "arena que cae en cada pozo; el golpe más fuerte coincide con cada corte"
+   },
+   {
+    "t": "10:33–10:50",
+    "que": "chapoteo con golpes sueltos bajo el agua, también en los contraplanos"
+   },
+   {
+    "t": "11:26–11:31",
+    "que": "patas (probable) con ritmo rápido"
+   },
+   {
+    "t": "11:52.9–12:13",
+    "que": "cristal, un estallido por golpe"
+   }
+  ],
+  "subrayados": [
+   {
+    "t": "0:27.3–0:29.8",
+    "que": "tono que se desliza, tipo sirena (probable), en el tanque roto"
+   },
+   {
+    "t": "0:48.57",
+    "que": "golpe grave en la mano con pinchos"
+   },
+   {
+    "t": "2:06.5–2:09.3",
+    "que": "subida bajo el adelanto"
+   },
+   {
+    "t": "3:10.1",
+    "que": "subida e impacto en «Meet»"
+   },
+   {
+    "t": "3:19–3:26",
+    "que": "pulsos cada ≈0,53 s (reloj o latido) en el cara a cara"
+   },
+   {
+    "t": "5:14.9–5:17",
+    "que": "pulsos graves cada ≈0,67 s bajo el huevo (latido probable)"
+   },
+   {
+    "t": "5:48.58 y 5:51.23",
+    "que": "impacto en el corte al cazador"
+   },
+   {
+    "t": "7:32.0, 7:34.37, 7:35.5, 7:36.7, 7:39.1 y 7:40.4",
+    "que": "golpes graves con cola larga cada 1,2–2,4 s en el falso peligro; se callan cuando se ve que solo bebe"
+   },
+   {
+    "t": "7:41.2–7:47.6",
+    "que": "un chasquido cada ≈0,92 s mientras bebe: tan regular que será percusión de la pista (probable), no la boca"
+   },
+   {
+    "t": "8:43.5",
+    "que": "tono que sube y baja cuando se tocan"
+   },
+   {
+    "t": "9:59.4, 9:59.8 y 10:00.2",
+    "que": "tres notas cortas mientras la hormiga anda, y silencio"
+   },
+   {
+    "t": "10:01.3–10:02.7",
+    "que": "subida bajo «the ant is doomed»"
+   },
+   {
+    "t": "11:10.8–11:12.8",
+    "que": "subida hasta «Meet the camel spider»; igual en 9:41–9:42 con la hormiga león"
+   },
+   {
+    "t": "11:30.2–11:31.0",
+    "que": "subida e impacto al atrapar; antes, un golpe en cada corte al escarabajo (11:27.4 y 11:29.4)"
+   }
+  ],
+  "silencios": [
+   "≈0:49–0:50.3 tras los pinchos",
+   "desde 6:13.6, antes de «Safe and sound»",
+   "11:19.0–11:20.9, bajo el chiste",
+   "9:14.5–9:18.6, bajo «his genes»",
+   "8:46.5, bajo «If she doesn’t»"
+  ],
+  "nivel": "Ambiente por debajo de la voz; sube solo cuando se calla. El canto y el cristal son los dos únicos sonidos que pasan por encima de la voz.",
+  "reparto_aproximado": "Casi todo es sonido de lo que se ve. Lo añadido cabe en tres cosas: golpe de rótulo, golpe de nuevo día y subidas o golpes graves antes de un depredador."
+ },
+ "historia": {
+  "pregunta_que_abre": "«Can life find balance in 100 days, or is it all doomed to die?» (0:19.4–0:24.6)",
+  "promesa": "Ver el final: el tanque roto y precintado (0:26.87).",
+  "forma": "Una cadena de problemas, no una lista de animales. Cada especie arregla algo y rompe otra cosa, y eso trae la siguiente. Encima van dos fenómenos sin voz, uno por mitad (tormenta 4:46, monzón 6:51), y un final que destruye lo construido.",
+  "bloques": [
+   {
+    "t": "0:00–0:29.83",
+    "que": "cold open",
+    "tension": "muy alta",
+    "montaje": "54 planos/min, mediana 1,07 s, zoom lento hacia fuera en casi todos, un sonido por plano"
+   },
+   {
+    "t": "0:29.83–0:59.8",
+    "que": "construir (DAY 1)",
+    "tension": "baja",
+    "montaje": "manos, stop-motion y timelapse; mediana 2,0 s; un chiste"
+   },
+   {
+    "t": "0:59.8–1:31.73",
+    "que": "escarabajos: calor, muerte, refugio, noche",
+    "tension": "media",
+    "montaje": "el color cuenta el día (quemado) y la noche (rosa)"
+   },
+   {
+    "t": "1:31.73–1:50.97",
+    "que": "espera: el «muerto» se levanta y todos se quedan quietos",
+    "tension": "sube callando",
+    "montaje": "mismos encuadres sin niebla y con niebla"
+   },
+   {
+    "t": "1:50.97–2:06.47",
+    "que": "recompensa: las gotas",
+    "tension": "pico tranquilo",
+    "montaje": "zoom de transición a macro, 8 planos macro, un tic por gota"
+   },
+   {
+    "t": "2:06.47–2:09.47",
+    "que": "adelanto del duelo y negro",
+    "tension": "tirón",
+    "montaje": "cuatro planos en 3 s, sin voz"
+   },
+   {
+    "t": "2:09.47–2:40.6",
+    "que": "DAY 4: hormiga reina y derméstidos",
+    "tension": "baja",
+    "montaje": "la cámara baja bajo tierra; planos más largos (mediana 2,17 s)"
+   },
+   {
+    "t": "2:40.6–3:08.3",
+    "que": "DAY 35: plaga",
+    "tension": "media",
+    "montaje": "zoom hacia fuera de uno a muchos; tres días en un plano"
+   },
+   {
+    "t": "3:08.3–4:12.7",
+    "que": "geckos: llegada, cara a cara, casa y familia",
+    "tension": "media",
+    "montaje": "pulsos en el cara a cara; contador de seis días; 6,8 s sin voz dentro de la madriguera"
+   },
+   {
+    "t": "4:12.7–4:46",
+    "que": "las hormigas cazan",
+    "tension": "media",
+    "montaje": "de una punta a otra del tanque por debajo de la tierra"
+   },
+   {
+    "t": "4:46–5:03",
+    "que": "tormenta",
+    "tension": "pico",
+    "montaje": "15,3 s sin voz, música épica, todo naranja"
+   },
+   {
+    "t": "5:03–5:17.8",
+    "que": "huevos bajo la arena",
+    "tension": "baja, misterio",
+    "montaje": "zoom a los huevos, latido, negro"
+   },
+   {
+    "t": "5:17.8–5:48.6",
+    "que": "DAY 45: llega el depredador",
+    "tension": "sube",
+    "montaje": "9,3 s sin voz con una maceta que tiembla"
+   },
+   {
+    "t": "5:48.6–6:14.03",
+    "que": "duelo y huida",
+    "tension": "máxima",
+    "montaje": "planos de 2,7 s a 0,6 s; se resuelve en la primera frase de la parte 2"
+   },
+   {
+    "t": "6:14–6:47",
+    "que": "alivio, sequía y el granero de las hormigas",
+    "tension": "baja, planta el problema",
+    "montaje": "mediana 2,4 s; una planta por palabra; baja al nido y sube"
+   },
+   {
+    "t": "6:47–7:23",
+    "que": "monzón",
+    "tension": "pico",
+    "montaje": "30 planos/min, 21 s sin voz en dos huecos, música en el punto más alto, relámpagos que tapan cortes"
+   },
+   {
+    "t": "7:23–7:47",
+    "que": "el río y el falso peligro",
+    "tension": "sube y se desinfla",
+    "montaje": "44 planos/min, tres cortes a compás y 7,5 s sin voz"
+   },
+   {
+    "t": "7:47–8:08",
+    "que": "nacen los peces",
+    "tension": "premio",
+    "montaje": "zoom de transición y macro extremo"
+   },
+   {
+    "t": "8:08–8:26",
+    "que": "DAY 69: todos crían",
+    "tension": "baja",
+    "montaje": "dos parejas y uno solo"
+   },
+   {
+    "t": "8:26–8:53",
+    "que": "la noche del saltamontes",
+    "tension": "sube callando",
+    "montaje": "pantalla de cámara nocturna, cámara clavada, casi sin música"
+   },
+   {
+    "t": "8:53–9:42",
+    "que": "DAY 70: canibalismo, puesta, hormigas",
+    "tension": "golpe y luego consecuencia",
+    "montaje": "negro al revés, la imagen antes que la frase, 25 s sin música"
+   },
+   {
+    "t": "9:42–10:31",
+    "que": "hormiga león",
+    "tension": "máxima",
+    "montaje": "timelapses a compás; un plano de 6 s; caza en dos intentos"
+   },
+   {
+    "t": "10:31–10:51",
+    "que": "el río",
+    "tension": "respiro con gracia",
+    "montaje": "contraplanos de peces"
+   },
+   {
+    "t": "10:51–11:13",
+    "que": "DAY 90: muere la madre",
+    "tension": "triste y breve",
+    "montaje": "cambio de foco, baja a los huevos"
+   },
+   {
+    "t": "11:13–11:37",
+    "que": "araña camello",
+    "tension": "chiste y caza",
+    "montaje": "silencio bajo el remate; 12,7 s sin voz"
+   },
+   {
+    "t": "11:37–11:51",
+    "que": "DAY 99: equilibrio y despedida",
+    "tension": "baja",
+    "montaje": "47 planos/min: cuatro manos en 1,5 s"
+   },
+   {
+    "t": "11:51–12:12.6",
+    "que": "romper el tanque",
+    "tension": "clímax",
+    "montaje": "22 s sin voz, 13 planos iguales que se acortan, cristal"
+   },
+   {
+    "t": "12:12.6–12:29.7",
+    "que": "cierre",
+    "tension": "calma",
+    "montaje": "el plano de 0:26.87, mariposa, pantalla final"
+   }
+  ],
+  "giros": [
+   {
+    "t": "0:26.87",
+    "que": "el tanque roto",
+    "hace_el_montaje": "plano de 2,97 s tras una ráfaga de planos de 0,3–0,6 s, y corte a juego al tanque vacío"
+   },
+   {
+    "t": "1:33.9",
+    "que": "el «muerto» vive",
+    "hace_el_montaje": "plano quieto de 4,83 s sin música; se mueve 1 s después de decirlo"
+   },
+   {
+    "t": "2:42.65",
+    "que": "son demasiados",
+    "hace_el_montaje": "zoom de transición hacia fuera, de uno a muchos"
+   },
+   {
+    "t": "5:48.60",
+    "que": "el cazador es la presa",
+    "hace_el_montaje": "cambio de foco del gecko al saltamontes de detrás en «hunted», sin cortar"
+   },
+   {
+    "t": "7:42.50",
+    "que": "no venía a cazar, venía a beber",
+    "hace_el_montaje": "se le ve beber 1,5 s antes de «Turns out…» y 4,3 s antes de «a drink»"
+   },
+   {
+    "t": "8:37.23",
+    "que": "«Until now»",
+    "hace_el_montaje": "2,2 s de silencio y la mano entra por arriba en el general 0,2 s antes de decirlo"
+   },
+   {
+    "t": "8:53.17",
+    "que": "la hembra se lo come",
+    "hace_el_montaje": "corte seco a negro, entrada fundida, DAY 70 sin voz"
+   },
+   {
+    "t": "9:31.80",
+    "que": "las hormigas son un imperio",
+    "hace_el_montaje": "corte de escala ×1,41 sobre el nido, ahora con cinco cámaras"
+   },
+   {
+    "t": "10:20.43",
+    "que": "«finally safe» y cae en otro pozo",
+    "hace_el_montaje": "corte del general tranquilo al pozo, 1,9 s después"
+   },
+   {
+    "t": "10:50.73",
+    "que": "la madre ha muerto",
+    "hace_el_montaje": "el foco cruza del gecko al cuerpo y borra el rótulo"
+   },
+   {
+    "t": "11:49.57",
+    "que": "el final lo decide él",
+    "hace_el_montaje": "manos, tanque vacío, tanque de frente y pico"
+   }
+  ],
+  "como_se_encadena": "Escarabajos → comida para la reina → plaga → gecko → saltamontes que lo caza → sequía → monzón → río y crías → macho solo → hembra que se lo come → cuerpo para las hormigas → demasiadas hormigas → hormiga león → muere la madre → demasiados escarabajos → araña camello → todos crecen → fuera.",
+  "promesas_y_pagos": [
+   {
+    "abre": "0:19.4",
+    "que": "¿equilibrio o muerte?",
+    "paga": "11:38"
+   },
+   {
+    "abre": "0:26.87",
+    "que": "¿quién rompe el tanque?",
+    "paga": "11:53"
+   },
+   {
+    "abre": "1:06.9",
+    "que": "el «superpoder» de los escarabajos",
+    "paga": "1:53.3"
+   },
+   {
+    "abre": "2:06.47",
+    "que": "el duelo, en 3 s",
+    "paga": "3:18.4"
+   },
+   {
+    "abre": "5:11",
+    "que": "huevos de pez, «all they needed was a little water»",
+    "paga": "7:51"
+   },
+   {
+    "abre": "5:23.5",
+    "que": "el depredador bajo la maceta",
+    "paga": "5:34"
+   },
+   {
+    "abre": "8:46.8",
+    "que": "«If she doesn’t, she will eat him»",
+    "paga": "8:53.7"
+   }
+  ],
+  "como_cierra": "En círculo: mismo plano que en 0:26.87 (12:12.57), un animal que no había salido nunca (la mariposa) y una frase que cierra este y abre el siguiente. Sin pedir suscripción. 8,2 s de pantalla final con sitio para las tarjetas.",
+  "que_deja_pendiente": [
+   "Nada del cuerpo. La última frase abre otro vídeo: «the beginning to so many more»."
+  ]
+ },
+ "patron_por_especie": {
+  "que": "Cómo entra cada animal con papel. Se repite siete veces y la skill podría copiarlo.",
+  "pasos": [
+   {
+    "paso": 1,
+    "que": "El problema que lo pide",
+    "ejemplo": "«Their population was completely unchecked, and I needed to introduce an ant predator» (9:35)"
+   },
+   {
+    "paso": 2,
+    "que": "«Meet the…» con corte en «Meet», nombre en rótulo sobre su palabra y golpe",
+    "ejemplo": "3:10.20, 9:41.90, 11:12.80"
+   },
+   {
+    "paso": 3,
+    "que": "Dos o tres rasgos, un plano por rasgo",
+    "ejemplo": "11:14.90–11:20.90; 9:43.67–9:49.47"
+   },
+   {
+    "paso": 4,
+    "que": "La mano lo suelta: 1–2,5 s",
+    "ejemplo": "1:06.87, 3:12.57, 11:22.00"
+   },
+   {
+    "paso": 5,
+    "que": "Lo que hace, sin voz: 5–13 s",
+    "ejemplo": "5:24.63, 10:14.73, 11:25.60"
+   },
+   {
+    "paso": 6,
+    "que": "La consecuencia, que es el siguiente problema",
+    "ejemplo": "2:42.65 plaga; 9:31.80 imperio"
+   }
+  ],
+  "se_salta": {
+   "saltamontes (5:23)": "no hay «Meet»: se esconde bajo una maceta y se le conoce por el miedo de los otros",
+   "hembra (8:38)": "sin nombre ni rótulo: «Until now» y la mano",
+   "peces y camarones": "llegan solos, de los huevos"
+  }
+ },
+ "secuencias": [
+  {
+   "t": "0:24.63–0:32.64",
+   "titulo": "Enseñar el final antes que el principio",
+   "que_se_dice": "«Well, we’ll have to go back to day one. With the empty tank, some supplies…»",
+   "planos": [
+    {
+     "t": "0:24.63",
+     "que_se_ve": "derméstido en la cabeza de un pez",
+     "tamano": "macro",
+     "movimiento": "deriva hacia fuera −3,3 %/s",
+     "dur_s": 0.97
+    },
+    {
+     "t": "0:25.60",
+     "que_se_ve": "gecko corre hacia el cráneo",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 0.37
+    },
+    {
+     "t": "0:25.97",
+     "que_se_ve": "gecko entra en el cráneo",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.33
+    },
+    {
+     "t": "0:26.30",
+     "que_se_ve": "escarabajos juntos",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 0.57
+    },
+    {
+     "t": "0:26.87",
+     "que_se_ve": "tanque roto; una mano tensa la cinta CAUTION",
+     "tamano": "general",
+     "movimiento": "deriva hacia fuera −1,5 %/s",
+     "dur_s": 2.97
+    },
+    {
+     "t": "0:29.83",
+     "que_se_ve": "mismo encuadre, tanque vacío («the empty tank»)",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 1.03
+    },
+    {
+     "t": "0:30.87",
+     "que_se_ve": "la mano barre el cuadro y detrás aparecen los sacos",
+     "tamano": "medio, mesa",
+     "movimiento": "stop-motion",
+     "dur_s": 1.77
+    }
+   ],
+   "por_que_este_orden": "Los planos se acortan (0,97 → 0,37 → 0,33 → 0,57 s) y chocan contra uno de casi 3 s: el tanque roto. El vacío sale con el mismo encuadre, así que se entiende que es el mismo tanque antes, sin cartel."
+  },
+  {
+   "t": "0:42.70–0:58.43",
+   "titulo": "Una broma de verdad: preparar, golpe, aguantar, saltar",
+   "que_se_dice": "«But the trees here are covered in razor-sharp spines and a poisonous sap. Those are not coming out. One infection later, and the tank was complete.»",
+   "planos": [
+    {
+     "t": "0:42.70",
+     "que_se_ve": "planta el árbol",
+     "tamano": "medio",
+     "movimiento": "zoom de transición al final",
+     "dur_s": 2.65
+    },
+    {
+     "t": "0:45.35",
+     "que_se_ve": "pinchos y gota de savia (zoom de transición)",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 3.22
+    },
+    {
+     "t": "0:48.57",
+     "que_se_ve": "la mano con los pinchos clavados («Those are not coming out»)",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 3.8
+    },
+    {
+     "t": "0:52.37",
+     "que_se_ve": "cae arena («One infection later»)",
+     "tamano": "medio",
+     "movimiento": "cae arena",
+     "dur_s": 1.03
+    },
+    {
+     "t": "0:53.40",
+     "que_se_ve": "cuchara echa arena",
+     "tamano": "medio",
+     "movimiento": "cae arena",
+     "dur_s": 1.0
+    },
+    {
+     "t": "0:54.40",
+     "que_se_ve": "cae arena sobre la roca",
+     "tamano": "medio",
+     "movimiento": "deriva hacia fuera −5,9 %/s",
+     "dur_s": 1.83
+    },
+    {
+     "t": "0:56.23",
+     "que_se_ve": "general terminado, se abre",
+     "tamano": "general",
+     "movimiento": "zoom hacia fuera ×0,76",
+     "dur_s": 2.2
+    }
+   ],
+   "por_que_este_orden": "Primero ves el pincho en macro, luego la mano ya pinchada: el momento del pinchazo no se enseña. La mano aguanta 3,8 s sin música. La infección se cuenta en dos palabras mientras cae arena."
+  },
+  {
+   "t": "1:31.73–1:50.97",
+   "titulo": "La espera: los mismos encuadres con y sin niebla",
+   "que_se_dice": "«Even the beetle I thought was dead joined the gathering. It was as if they were frozen in time… They hold their ground and angle their backs high into the air.»",
+   "planos": [
+    {
+     "t": "1:31.73",
+     "que_se_ve": "el «muerto» se levanta",
+     "tamano": "detalle",
+     "movimiento": "deriva hacia fuera −1,7 %/s",
+     "dur_s": 4.83
+    },
+    {
+     "t": "1:36.57",
+     "que_se_ve": "cuatro con el lomo en alto («frozen»)",
+     "tamano": "medio",
+     "movimiento": "deriva hacia fuera −4,9 %/s",
+     "dur_s": 2.43
+    },
+    {
+     "t": "1:39.00",
+     "que_se_ve": "estatua en la roca",
+     "tamano": "medio",
+     "movimiento": "deriva hacia fuera −3,3 %/s",
+     "dur_s": 1.37
+    },
+    {
+     "t": "1:40.37",
+     "que_se_ve": "estatua en el cactus",
+     "tamano": "detalle",
+     "movimiento": "deriva hacia fuera −3,3 %/s",
+     "dur_s": 1.13
+    },
+    {
+     "t": "1:41.50",
+     "que_se_ve": "estatua en la roca, otro",
+     "tamano": "detalle",
+     "movimiento": "deriva hacia fuera −3,3 %/s",
+     "dur_s": 0.9
+    },
+    {
+     "t": "1:42.40",
+     "que_se_ve": "arena vacía, llega la niebla",
+     "tamano": "medio",
+     "movimiento": "deriva hacia fuera −3,3 %/s",
+     "dur_s": 0.7
+    },
+    {
+     "t": "1:43.10",
+     "que_se_ve": "escarabajo quieto",
+     "tamano": "detalle",
+     "movimiento": "deriva hacia fuera −3,3 %/s",
+     "dur_s": 0.43
+    },
+    {
+     "t": "1:43.53",
+     "que_se_ve": "arena vacía, niebla más cerca",
+     "tamano": "medio",
+     "movimiento": "deriva hacia fuera −1,6 %/s",
+     "dur_s": 0.73
+    },
+    {
+     "t": "1:44.27",
+     "que_se_ve": "escarabajo en el cactus, la niebla lo tapa",
+     "tamano": "detalle",
+     "movimiento": "fijo; la niebla lo tapa",
+     "dur_s": 1.83
+    },
+    {
+     "t": "1:46.10",
+     "que_se_ve": "tres escarabajos con el lomo en alto («hold their ground»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.87
+    },
+    {
+     "t": "1:47.97",
+     "que_se_ve": "lomo en alto",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.13
+    },
+    {
+     "t": "1:49.10",
+     "que_se_ve": "niebla sobre el escarabajo",
+     "tamano": "medio",
+     "movimiento": "casi fijo",
+     "dur_s": 1.87
+    }
+   ],
+   "por_que_este_orden": "El plano largo del «muerto» frena todo. Luego cuatro estatuas que se alejan despacio, arena vacía por la que llega la niebla y otra vez las mismas estatuas, ya dentro. La deriva se para cuando llega la niebla: el movimiento pasa a la escena."
+  },
+  {
+   "t": "1:50.97–2:06.47",
+   "titulo": "La recompensa en macro",
+   "que_se_dice": "«…tiny water droplets begin to form. They’re turning the wind into water, and as it drips down their back, they finally get to drink. It looks like they have escaped death for now.»",
+   "planos": [
+    {
+     "t": "1:50.97",
+     "que_se_ve": "escarabajo inclinado en la niebla",
+     "tamano": "medio",
+     "movimiento": "zoom de transición al final",
+     "dur_s": 2.33
+    },
+    {
+     "t": "1:53.30",
+     "que_se_ve": "gotas en el lomo (zoom de transición)",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 2.63
+    },
+    {
+     "t": "1:55.93",
+     "que_se_ve": "gotas en el lomo",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 1.5
+    },
+    {
+     "t": "1:57.43",
+     "que_se_ve": "gotas en el lomo, más cerca",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 0.5
+    },
+    {
+     "t": "1:57.93",
+     "que_se_ve": "la boca bebe",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 1.3
+    },
+    {
+     "t": "1:59.23",
+     "que_se_ve": "una gota resbala",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 0.93
+    },
+    {
+     "t": "2:00.17",
+     "que_se_ve": "bebe («drink»)",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 0.63
+    },
+    {
+     "t": "2:00.80",
+     "que_se_ve": "otra gota resbala",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 0.8
+    },
+    {
+     "t": "2:01.60",
+     "que_se_ve": "bebe, macro",
+     "tamano": "macro",
+     "movimiento": "zoom de transición al final",
+     "dur_s": 2.13
+    },
+    {
+     "t": "2:03.73",
+     "que_se_ve": "el mismo escarabajo en la niebla (zoom de transición hacia fuera)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 2.74
+    }
+   ],
+   "por_que_este_orden": "Entra y sale por el mismo efecto: zoom al lomo y zoom de vuelta al mismo escarabajo en la niebla. Dentro alterna lomo y boca (gota que baja / boca que bebe) con planos de 0,5–1,5 s, y cada gota suena."
+  },
+  {
+   "t": "5:23.53–5:34.07",
+   "titulo": "El depredador que no se ve",
+   "que_se_dice": "«I needed to introduce a new predator.» (9,3 s sin voz) «He is the most dangerous animal so far»",
+   "planos": [
+    {
+     "t": "5:23.53",
+     "que_se_ve": "mano baja la maceta",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 1.33
+    },
+    {
+     "t": "5:24.87",
+     "que_se_ve": "la maceta se posa («predator»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.8
+    },
+    {
+     "t": "5:26.67",
+     "que_se_ve": "la maceta tiembla",
+     "tamano": "medio",
+     "movimiento": "fijo; la maceta tiembla",
+     "dur_s": 1.17
+    },
+    {
+     "t": "5:27.83",
+     "que_se_ve": "gecko se esconde",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.0
+    },
+    {
+     "t": "5:28.83",
+     "que_se_ve": "la maceta tiembla",
+     "tamano": "medio",
+     "movimiento": "fijo; la maceta tiembla",
+     "dur_s": 2.0
+    },
+    {
+     "t": "5:30.83",
+     "que_se_ve": "gecko se esconde",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.27
+    },
+    {
+     "t": "5:32.10",
+     "que_se_ve": "la maceta cae y sale el saltamontes",
+     "tamano": "medio",
+     "movimiento": "fijo; cae la maceta",
+     "dur_s": 1.97
+    }
+   ],
+   "por_que_este_orden": "Dice «predator» y no lo enseña: enseña la maceta y a quien le tiene miedo, dos veces. Los golpes suenan solos. Sale a los ≈8 s y la voz vuelve cuando ya lo has visto."
+  },
+  {
+   "t": "5:48.60–6:14.03",
+   "titulo": "Duelo: acortar hasta que alguien se mueve",
+   "que_se_dice": "«He is being hunted. His only chance of survival is to make a run back to his burrow. But who would make the first move?» (10,7 s sin voz)",
+   "planos": [
+    {
+     "t": "5:48.60",
+     "que_se_ve": "foco del gecko al saltamontes («hunted»)",
+     "tamano": "medio",
+     "movimiento": "fijo; el foco pasa del gecko al saltamontes",
+     "dur_s": 2.73
+    },
+    {
+     "t": "5:51.33",
+     "que_se_ve": "cara del saltamontes",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 2.03
+    },
+    {
+     "t": "5:53.37",
+     "que_se_ve": "el foco vuelve al gecko",
+     "tamano": "medio",
+     "movimiento": "fijo; el foco vuelve al gecko",
+     "dur_s": 2.73
+    },
+    {
+     "t": "5:56.10",
+     "que_se_ve": "del gecko al cráneo («back to his burrow»)",
+     "tamano": "medio",
+     "movimiento": "la cámara va del gecko al cráneo",
+     "dur_s": 4.43
+    },
+    {
+     "t": "6:00.53",
+     "que_se_ve": "foco sobre el saltamontes",
+     "tamano": "medio",
+     "movimiento": "cambio de foco",
+     "dur_s": 1.73
+    },
+    {
+     "t": "6:02.27",
+     "que_se_ve": "los dos en cuadro",
+     "tamano": "general corto",
+     "movimiento": "fijo",
+     "dur_s": 0.97
+    },
+    {
+     "t": "6:03.23",
+     "que_se_ve": "saltamontes",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.8
+    },
+    {
+     "t": "6:05.03",
+     "que_se_ve": "gecko",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.5
+    },
+    {
+     "t": "6:06.53",
+     "que_se_ve": "saltamontes",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.1
+    },
+    {
+     "t": "6:07.63",
+     "que_se_ve": "gecko",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.7
+    },
+    {
+     "t": "6:08.33",
+     "que_se_ve": "saltamontes",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.6
+    },
+    {
+     "t": "6:08.93",
+     "que_se_ve": "gecko",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.6
+    },
+    {
+     "t": "6:09.53",
+     "que_se_ve": "arranca y el cuadro se abre",
+     "tamano": "medio",
+     "movimiento": "zoom hacia fuera ×0,50 con curva en S",
+     "dur_s": 2.3
+    },
+    {
+     "t": "6:11.83",
+     "que_se_ve": "corre",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 0.5
+    },
+    {
+     "t": "6:12.33",
+     "que_se_ve": "entra en el cráneo",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.5
+    },
+    {
+     "t": "6:12.83",
+     "que_se_ve": "cae en la madriguera",
+     "tamano": "detalle, madriguera",
+     "movimiento": "fijo",
+     "dur_s": 1.2
+    }
+   ],
+   "por_que_este_orden": "Enseña quién caza a quién, dónde está la salvación (el cráneo) y la distancia, y solo entonces calla. Contraplanos de 1,80 → 1,50 → 1,10 → 0,70 → 0,60 → 0,60 s, siempre las mismas dos tomas. Al arrancar, el cuadro se abre y la carrera va en dos planos de 0,5 s."
+  },
+  {
+   "t": "6:47.23–7:09.67",
+   "titulo": "Una tormenta sin una palabra",
+   "que_se_dice": "«As clouds rolled over the tank, I was about to simulate a monsoon.» — 14,6 s sin voz — «The tank began to flood»",
+   "planos": [
+    {
+     "t": "6:47.23",
+     "que_se_ve": "tanque con niebla («clouds rolled over»)",
+     "tamano": "general",
+     "movimiento": "deriva −3,3 %/s",
+     "dur_s": 1.87
+    },
+    {
+     "t": "6:49.10",
+     "que_se_ve": "el tanque entero en la habitación, el cuadro se abre y todo vira a azul («monsoon»)",
+     "tamano": "general, habitación",
+     "movimiento": "se abre ×0,82 y frena",
+     "dur_s": 5.3
+    },
+    {
+     "t": "6:54.40",
+     "que_se_ve": "tanque azul tras el relámpago",
+     "tamano": "general",
+     "movimiento": "fijo, relámpago",
+     "dur_s": 1.23
+    },
+    {
+     "t": "6:55.63",
+     "que_se_ve": "llueve sobre el cráneo",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.97
+    },
+    {
+     "t": "6:57.60",
+     "que_se_ve": "la cámara baja a la madriguera en plena tormenta",
+     "tamano": "medio → detalle",
+     "movimiento": "baja por la tierra",
+     "dur_s": 3.9
+    },
+    {
+     "t": "7:01.50",
+     "que_se_ve": "la entrada de la madriguera mojada, con relámpagos; el gecko desenfocado",
+     "tamano": "macro",
+     "movimiento": "fijo, relámpagos",
+     "dur_s": 1.37
+    },
+    {
+     "t": "7:02.87",
+     "que_se_ve": "el gecko mira",
+     "tamano": "primer plano",
+     "movimiento": "fijo",
+     "dur_s": 0.76
+    },
+    {
+     "t": "7:03.63",
+     "que_se_ve": "lluvia en las plantas; cambio de foco",
+     "tamano": "detalle",
+     "movimiento": "cambio de foco",
+     "dur_s": 2.04
+    },
+    {
+     "t": "7:05.67",
+     "que_se_ve": "el barranco recibe la primera agua («The tank began»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 2.26
+    },
+    {
+     "t": "7:07.93",
+     "que_se_ve": "el agua corre («to flood»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.74
+    }
+   ],
+   "por_que_este_orden": "Se aleja hasta la habitación para decir «esto lo hago yo», vira a azul y desde ahí nadie habla. Va de lejos a cerca: tanque, cráneo, bajo tierra, el ojo del gecko. Los cambios de plano se esconden en los relámpagos. La voz vuelve cuando hay algo que ver: agua."
+  },
+  {
+   "t": "7:29.27–7:47.43",
+   "titulo": "El peligro que solo venía a beber",
+   "que_se_dice": "«…and for good reason. They were not alone.» — 7,5 s sin voz — «Turns out he was not looking for a meal, but a drink. He was completely unaware of…»",
+   "planos": [
+    {
+     "t": "7:29.27",
+     "que_se_ve": "el gecko bebe",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.93
+    },
+    {
+     "t": "7:30.20",
+     "que_se_ve": "el escarabajo se mueve",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.53
+    },
+    {
+     "t": "7:30.73",
+     "que_se_ve": "entra el saltamontes",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.27
+    },
+    {
+     "t": "7:32.00",
+     "que_se_ve": "el gecko levanta la cabeza",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.2
+    },
+    {
+     "t": "7:33.20",
+     "que_se_ve": "el saltamontes («not alone»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.17
+    },
+    {
+     "t": "7:34.37",
+     "que_se_ve": "el gecko, quieto",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.96
+    },
+    {
+     "t": "7:35.33",
+     "que_se_ve": "el saltamontes avanza",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 0.74
+    },
+    {
+     "t": "7:36.07",
+     "que_se_ve": "el saltamontes se asoma",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.76
+    },
+    {
+     "t": "7:37.83",
+     "que_se_ve": "el gecko huye",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.17
+    },
+    {
+     "t": "7:39.00",
+     "que_se_ve": "el saltamontes baja al agua",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 1.1
+    },
+    {
+     "t": "7:40.10",
+     "que_se_ve": "el saltamontes bebe («he was not looking»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 2.4
+    },
+    {
+     "t": "7:42.50",
+     "que_se_ve": "bebe («for a meal, but a drink»)",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 1.67
+    },
+    {
+     "t": "7:44.17",
+     "que_se_ve": "bebe, más cerca",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.86
+    },
+    {
+     "t": "7:46.03",
+     "que_se_ve": "se levanta («completely unaware»)",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 1.4
+    }
+   ],
+   "por_que_este_orden": "Tres golpes a compás (gecko, saltamontes, gecko) y la voz se calla: el que mira ya cree que hay pelea. Se alternan el gecko quieto y el saltamontes que se acerca, y el gecko huye. La respuesta la da la imagen (bebe) antes que la frase."
+  },
+  {
+   "t": "8:47.40–9:06.13",
+   "titulo": "La muerte que nadie enseña",
+   "que_se_dice": "«…she will eat him. Their fate now lies in the dark.» — negro — «He didn’t make it through the night. But his sacrifice was not in vain. The female found a soft patch of ground…»",
+   "planos": [
+    {
+     "t": "8:47.40",
+     "que_se_ve": "los dos, cara con cara («she will eat him»)",
+     "tamano": "detalle, nocturna",
+     "movimiento": "fijo",
+     "dur_s": 3.07
+    },
+    {
+     "t": "8:50.47",
+     "que_se_ve": "quietos («Their fate»)",
+     "tamano": "medio, nocturna",
+     "movimiento": "fijo",
+     "dur_s": 1.73
+    },
+    {
+     "t": "8:52.20",
+     "que_se_ve": "se alejan en lo oscuro («in the dark»); corte seco a negro",
+     "tamano": "general, nocturna",
+     "movimiento": "fijo; corte a negro",
+     "dur_s": 0.97
+    },
+    {
+     "t": "8:53.17",
+     "que_se_ve": "desde negro, DAY 70 y la hembra ya comiéndose al macho, 3,7 s sin voz",
+     "tamano": "medio",
+     "movimiento": "fijo, entra desde negro",
+     "dur_s": 4.73
+    },
+    {
+     "t": "8:57.90",
+     "que_se_ve": "la hembra come («didn't make it»)",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.1
+    },
+    {
+     "t": "8:59.00",
+     "que_se_ve": "más cerca («through the night»)",
+     "tamano": "primer plano",
+     "movimiento": "fijo",
+     "dur_s": 1.37
+    },
+    {
+     "t": "9:00.37",
+     "que_se_ve": "cae el cuerpo y el foco pasa a la cabeza suelta («his sacrifice»)",
+     "tamano": "detalle",
+     "movimiento": "cambio de foco y zoom +2,1 %/s",
+     "dur_s": 2.0
+    },
+    {
+     "t": "9:02.37",
+     "que_se_ve": "la cabeza («not in vain»)",
+     "tamano": "macro",
+     "movimiento": "zoom +1,8 %/s",
+     "dur_s": 0.86
+    },
+    {
+     "t": "9:03.23",
+     "que_se_ve": "la hembra camina («the female found a soft patch»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 2.9
+    }
+   ],
+   "por_que_este_orden": "Tres planos cada vez más lejos hasta perderlos. Corte seco a negro, y la respuesta aparece fundiendo desde el negro: DAY 70 y ella comiendo, 3,7 s sin voz. La frase confirma lo que ya se ha visto. Cae el cuerpo, el foco busca la cabeza y de ahí se pasa a para qué sirvió."
+  },
+  {
+   "t": "9:58.77–10:31.47",
+   "titulo": "La caza: escapa y vuelve a caer",
+   "que_se_dice": "«One wrong move, and the ant is doomed.» — 3,4 s — «He tries to escape, but the antlion launches sand back.» — ≈5 s — «He is finally safe. There is no way out now. This beetle climbs over as if nothing ever happened.»",
+   "planos": [
+    {
+     "t": "9:58.77",
+     "que_se_ve": "una hormiga camina entre los pozos; el cuadro se cierra ×1,89 («One wrong move»)",
+     "tamano": "medio",
+     "movimiento": "se cierra ×1,89 en el centro del plano",
+     "dur_s": 6.0
+    },
+    {
+     "t": "10:04.77",
+     "que_se_ve": "la hormiga cae",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.9
+    },
+    {
+     "t": "10:06.67",
+     "que_se_ve": "la hormiga resbala",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.93
+    },
+    {
+     "t": "10:07.60",
+     "que_se_ve": "intenta salir («He tries to escape»)",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.63
+    },
+    {
+     "t": "10:09.23",
+     "que_se_ve": "la hormiga león bajo la arena («but the antlion»)",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.77
+    },
+    {
+     "t": "10:10.00",
+     "que_se_ve": "lanza arena («launches sand back»)",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 2.47
+    },
+    {
+     "t": "10:12.47",
+     "que_se_ve": "la arena cae sobre la hormiga",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.16
+    },
+    {
+     "t": "10:13.63",
+     "que_se_ve": "forcejeo",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.1
+    },
+    {
+     "t": "10:14.73",
+     "que_se_ve": "la hormiga sube y sale",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 3.84
+    },
+    {
+     "t": "10:18.57",
+     "que_se_ve": "la hormiga fuera, plano general («finally safe»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.86
+    },
+    {
+     "t": "10:20.43",
+     "que_se_ve": "cae en el pozo de al lado",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.2
+    },
+    {
+     "t": "10:21.63",
+     "que_se_ve": "la hormiga atrapada («no way out»)",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 1.9
+    },
+    {
+     "t": "10:23.53",
+     "que_se_ve": "solo asoma la cabeza; el cuadro se abre ×0,32 hasta el pozo entero",
+     "tamano": "macro → detalle",
+     "movimiento": "se abre ×0,32 al final",
+     "dur_s": 3.9
+    },
+    {
+     "t": "10:27.43",
+     "que_se_ve": "un escarabajo pasa por encima («as if nothing ever happened»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 2.7
+    },
+    {
+     "t": "10:30.13",
+     "que_se_ve": "el escarabajo sigue su camino",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 1.34
+    }
+   ],
+   "por_que_este_orden": "Empieza con el plano más largo del tramo (6 s): se aprende el mapa y el cuadro se cierra sobre la víctima. Después, un pozo de cerca y otro de lejos, alternando hormiga y cazadora. La voz solo dice las reglas; los intentos van callados. «Finally safe» es mentira durante 1,9 s. Del macro más angustioso se abre al pozo, y pasa un escarabajo al que le da igual."
+  },
+  {
+   "t": "11:09.10–11:37.43",
+   "titulo": "El último depredador, con chiste",
+   "que_se_dice": "«…I needed to introduce one final predator. Meet the camel spider. He has the mouth of a crab, the body of a spider, and the charm of my mother-in-law. Time to add him in. And he immediately went on the hunt.» — 12,7 s sin voz",
+   "planos": [
+    {
+     "t": "11:09.10",
+     "que_se_ve": "el cuerpo de la hembra solo; se abre ×0,55 («one final predator»)",
+     "tamano": "detalle",
+     "movimiento": "se abre ×0,55",
+     "dur_s": 3.7
+    },
+    {
+     "t": "11:12.80",
+     "que_se_ve": "CAMEL SPIDER: la araña camello desde arriba («Meet the camel spider»)",
+     "tamano": "cenital",
+     "movimiento": "fijo",
+     "dur_s": 2.1
+    },
+    {
+     "t": "11:14.90",
+     "que_se_ve": "del cuerpo a la boca ×2,0 («the mouth of a crab»)",
+     "tamano": "detalle → macro",
+     "movimiento": "×2,0, probable cámara",
+     "dur_s": 1.67
+    },
+    {
+     "t": "11:16.57",
+     "que_se_ve": "el cuerpo («the body of a spider»)",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.93
+    },
+    {
+     "t": "11:18.50",
+     "que_se_ve": "la cara, de frente («the charm of my mother-in-law»)",
+     "tamano": "primer plano de frente",
+     "movimiento": "fijo",
+     "dur_s": 2.4
+    },
+    {
+     "t": "11:20.90",
+     "que_se_ve": "cenital, en otro recipiente: la araña sube por el antebrazo («Time to add him in»)",
+     "tamano": "cenital",
+     "movimiento": "fijo",
+     "dur_s": 1.1
+    },
+    {
+     "t": "11:22.00",
+     "que_se_ve": "la mano la suelta",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.03
+    },
+    {
+     "t": "11:23.03",
+     "que_se_ve": "sale corriendo («went on the hunt»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 2.57
+    },
+    {
+     "t": "11:25.60",
+     "que_se_ve": "corre",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.83
+    },
+    {
+     "t": "11:27.43",
+     "que_se_ve": "un escarabajo",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.94
+    },
+    {
+     "t": "11:28.37",
+     "que_se_ve": "la araña busca",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 1.0
+    },
+    {
+     "t": "11:29.37",
+     "que_se_ve": "el escarabajo",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.83
+    },
+    {
+     "t": "11:30.20",
+     "que_se_ve": "la araña se lanza",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 0.8
+    },
+    {
+     "t": "11:31.00",
+     "que_se_ve": "la caza",
+     "tamano": "detalle",
+     "movimiento": "se abre rápido ×0,64 (dudoso)",
+     "dur_s": 1.83
+    },
+    {
+     "t": "11:32.83",
+     "que_se_ve": "se lo come",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 0.97
+    },
+    {
+     "t": "11:33.80",
+     "que_se_ve": "la boca en macro",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 0.83
+    },
+    {
+     "t": "11:34.63",
+     "que_se_ve": "la araña come, lejos; el cuadro se abre ×0,53 y funde a negro",
+     "tamano": "medio → general",
+     "movimiento": "se abre ×0,53 y fundido",
+     "dur_s": 2.8
+    }
+   ],
+   "por_que_este_orden": "Problema, presentación desde arriba con nombre, dos rasgos con un plano cada uno y el tercero es la broma, sin fondo. Mano, suelta y corre. La caza alterna perseguidor y presa en planos de ≈0,9 s y acaba en la boca; el cuadro se abre y se va a negro."
+  },
+  {
+   "t": "11:44.03–12:21.57",
+   "titulo": "Sacar a todos, romperlo y volver al principio",
+   "que_se_dice": "«Yet, the animals were outgrowing their desert home. I decided to move them all out and end the simulation once and for all.» — 22,4 s sin voz — «This may be the end of this story, but it marks the beginning to so many more.»",
+   "planos": [
+    {
+     "t": "11:44.03",
+     "que_se_ve": "dos geckos sobre el cráneo; se van y queda vacío («outgrowing»)",
+     "tamano": "primer plano",
+     "movimiento": "deriva −3,3 %/s; se van",
+     "dur_s": 1.74
+    },
+    {
+     "t": "11:45.77",
+     "que_se_ve": "hormigas («their desert home»)",
+     "tamano": "macro",
+     "movimiento": "deriva −3,2 %/s",
+     "dur_s": 0.83
+    },
+    {
+     "t": "11:46.60",
+     "que_se_ve": "escarabajos",
+     "tamano": "medio",
+     "movimiento": "deriva −3,2 %/s",
+     "dur_s": 1.43
+    },
+    {
+     "t": "11:48.03",
+     "que_se_ve": "manos con escarabajos («move them all out»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 0.47
+    },
+    {
+     "t": "11:48.50",
+     "que_se_ve": "un vaso con los peces",
+     "tamano": "medio",
+     "movimiento": "deriva −3,2 %/s",
+     "dur_s": 0.4
+    },
+    {
+     "t": "11:48.90",
+     "que_se_ve": "los geckos en la mano",
+     "tamano": "medio",
+     "movimiento": "deriva −3,2 %/s",
+     "dur_s": 0.33
+    },
+    {
+     "t": "11:49.23",
+     "que_se_ve": "la araña en la mano, mismo encuadre",
+     "tamano": "medio",
+     "movimiento": "deriva −3,2 %/s",
+     "dur_s": 0.34
+    },
+    {
+     "t": "11:49.57",
+     "que_se_ve": "la esquina del tanque, ya sin animales («end the simulation»)",
+     "tamano": "medio, por la esquina",
+     "movimiento": "fijo",
+     "dur_s": 1.8
+    },
+    {
+     "t": "11:51.37",
+     "que_se_ve": "entra un brazo con un pico y rompe el cristal («once and for all»)",
+     "tamano": "general",
+     "movimiento": "deriva −1,6 %/s",
+     "dur_s": 3.23
+    },
+    {
+     "t": "11:54.60",
+     "que_se_ve": "el cristal estalla, a cámara lenta",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 1.9
+    },
+    {
+     "t": "11:56.50",
+     "que_se_ve": "otro golpe",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 1.97
+    },
+    {
+     "t": "11:58.47",
+     "que_se_ve": "otro golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 1.9
+    },
+    {
+     "t": "12:00.37",
+     "que_se_ve": "otro golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 1.83
+    },
+    {
+     "t": "12:02.20",
+     "que_se_ve": "otro golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 1.93
+    },
+    {
+     "t": "12:04.13",
+     "que_se_ve": "otro golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 1.87
+    },
+    {
+     "t": "12:06.00",
+     "que_se_ve": "otro golpe, más cerca",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 0.97
+    },
+    {
+     "t": "12:06.97",
+     "que_se_ve": "otro golpe, más cerca",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 0.93
+    },
+    {
+     "t": "12:07.90",
+     "que_se_ve": "otro golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 1.07
+    },
+    {
+     "t": "12:08.97",
+     "que_se_ve": "otro golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 0.83
+    },
+    {
+     "t": "12:09.80",
+     "que_se_ve": "otro golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 0.8
+    },
+    {
+     "t": "12:10.60",
+     "que_se_ve": "el último golpe",
+     "tamano": "detalle",
+     "movimiento": "fijo, cámara lenta",
+     "dur_s": 1.97
+    },
+    {
+     "t": "12:12.57",
+     "que_se_ve": "el tanque roto con la cinta CAUTION: el plano de 0:26.87 («This may be»)",
+     "tamano": "general",
+     "movimiento": "se abre ×0,80",
+     "dur_s": 3.06
+    },
+    {
+     "t": "12:15.63",
+     "que_se_ve": "el tanque roto de cerca; aterriza una mariposa («the end of this story»)",
+     "tamano": "medio",
+     "movimiento": "fijo",
+     "dur_s": 2.0
+    },
+    {
+     "t": "12:17.63",
+     "que_se_ve": "la mariposa («but it marks»)",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 1.54
+    },
+    {
+     "t": "12:19.17",
+     "que_se_ve": "la mariposa abre las alas («the beginning to so many more»); fundido a la pantalla final",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 2.4
+    }
+   ],
+   "por_que_este_orden": "Cada especie se despide con un plano que se aleja. En «move them all out», cuatro manos con el mismo encuadre en 1,5 s. Tanque sin nadie, tanque de frente, y un pico: la voz acaba y contesta el cristal. Trece planos de ≈1,9 s que bajan a ≈0,9, y el último aguanta 2 s. Entonces vuelve el plano de 0:26.87, con 2,6 s de silencio para reconocerlo, y la mariposa abre las alas en «so many more»."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Descritas plano a plano en los JSON de cada parte.",
+  "parte_01": [
+   {
+    "t": "2:06.47–2:17.80",
+    "titulo": "Cerrar, tirar del que mira y saltar de día"
+   },
+   {
+    "t": "2:48.77–3:04.50",
+    "titulo": "Tres días en un plano"
+   },
+   {
+    "t": "3:18.40–3:37.24",
+    "titulo": "Cara a cara con dos tomas"
+   },
+   {
+    "t": "3:39.47–3:57.50",
+    "titulo": "Una casa en cinco días"
+   },
+   {
+    "t": "4:38.53–5:04.50",
+    "titulo": "La tormenta"
+   }
+  ],
+  "parte_02": [
+   {
+    "t": "6:14.03–6:34.03",
+    "titulo": "Cerrar el susto y abrir la sequía"
+   },
+   {
+    "t": "7:47.43–8:08.00",
+    "titulo": "Pagar una promesa de hace dos minutos y medio"
+   },
+   {
+    "t": "8:23.97–8:41.73",
+    "titulo": "La soledad y la cita"
+   },
+   {
+    "t": "9:19.07–9:41.90",
+    "titulo": "De un cuerpo a un imperio"
+   },
+   {
+    "t": "9:41.90–9:58.77",
+    "titulo": "Presentar a un depredador que no se ve"
+   },
+   {
+    "t": "10:44.50–11:04.70",
+    "titulo": "Del cortejo a la muerte en un corte"
+   }
+  ]
+ },
+ "lo_que_no_hacemos_orden": "De más a menos valor para un documental nuestro. Los siete primeros son los que cambiarían un vídeo; de los siete, dos ya se pueden hacer hoy con `V()` y solo falta la regla. Los dos últimos ya los sabe hacer la skill: están para nombrarlos en el estilo.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Ambiente y ruido propio de cada plano de recurso",
+   "donde": "todo el cold open; gotas 1:57.6–2:01.8; roer 2:55–3:00; maceta 5:25–5:33; canto 8:26.6–8:33; arena de los pozos 9:49–9:59",
+   "por_que_funciona": "Un macro mudo parece banco de imágenes; con su ruido parece que estás ahí. Además sostiene los huecos sin voz.",
+   "la_skill_hoy": "A MEDIAS: `V()` del EDL sí lleva el sonido del clip (vol) y sirve para los huecos sin voz. Debajo de la voz, NO: `paso5_audio.py` no toma el audio del BROLL ni admite un sonido por plano.",
+   "esfuerzo": "medio: campo de sonido en BROLL (el del clip o un archivo) con ganancia, y entrada y salida en el corte. Es lo que más cambia el resultado."
+  },
+  {
+   "que": "Huecos largos sin voz contados como escena",
+   "donde": "4:46.8 (15,3 s), 6:03.5 (10,7), 6:51.7 (14,6), 11:25.3 (12,7) y 11:52.8 (22,4): el 26 % del vídeo va sin voz",
+   "por_que_funciona": "Son los momentos que se recuerdan. La voz da la regla y se aparta.",
+   "la_skill_hoy": "SÍ puede: `V(clip, t0, t1, vol, speed)` pone planos con su propio sonido y a otra velocidad. Falta decirlo: `documental.md` no da ningún % de vídeo sin voz.",
+   "esfuerzo": "ninguno en código. Regla nueva en § 10 y pedir los planos al rodar."
+  },
+  {
+   "que": "Enseñar el resultado antes de decirlo",
+   "donde": "8:53.70 (ya se lo come; «He didn’t make it» llega ≈3,5 s después), 7:40.10 (bebe; «a drink» llega a los 4,3 s), 10:53.3 (el foco llega a la madre muerta; «end», a los 2,5 s)",
+   "por_que_funciona": "El que mira lo descubre solo, y la voz se lo confirma.",
+   "la_skill_hoy": "SÍ puede: una pieza `V()` sin voz delante del `T()` de la frase. Ninguna regla lo pide; `documental.md` § 3 solo habla de adelantarse a la palabra.",
+   "esfuerzo": "ninguno en código: una regla."
+  },
+  {
+   "que": "Zoom largo con curva en S dentro del plano de recurso",
+   "donde": "0:38.87 ×0,31; 3:39.47 ×1,70; 3:50.13 ×0,60; 6:09.53 ×0,50; 7:19.03 ×0,40; 9:58.77 ×1,89; 10:23.53 ×0,32; 11:09.10 ×0,55",
+   "por_que_funciona": "Hacia fuera enseña que hay más de lo que se veía, en la palabra que lo dice («sanctuary»), o que la escena se acabó; hacia dentro elige a la víctima («One wrong move»).",
+   "la_skill_hoy": "NO en recurso: paso3_plan.py pone z0 = z1 en todo BROLL (líneas 249–260). `dinamica.filtro_zoom` ya anima z0 → z1 con frenada cúbica, pero no con arranque suave.",
+   "esfuerzo": "bajo-medio: aceptar en BROLL {«de», «a», «t»} y añadir la curva en S. Con fuente 4K, ×0,50 sale sin perder nitidez en 1080p."
+  },
+  {
+   "que": "Deriva digital lenta en el recurso cuando el animal está quieto a propósito",
+   "donde": "44 planos hacia fuera (0:07.47–0:18.13, 1:39.00–1:44.27, 11:44.03–11:49.57) y 11 hacia dentro (9:02.37, 10:59.07)",
+   "por_que_funciona": "Una estatua en trípode parece una foto; alejarse da tensión. Y pararla cuando pasa algo lo subraya.",
+   "la_skill_hoy": "NO en recurso. `CREEP` hace justo eso, pero se salta los BROLL a propósito (`if … not v.get(\"b\")`, línea 635) y solo lo usa motion.",
+   "esfuerzo": "bajo: opción por plano en BROLL, con ZOOM_FINO para que no tiemble."
+  },
+  {
+   "que": "Dejar entero un plano largo de recurso",
+   "donde": "9:58.77 (6,0 s), 6:16.70 (5,6), 9:08.43 (4,8), 10:50.73 (4,2)",
+   "por_que_funciona": "Se aprende el sitio antes de que pase algo.",
+   "la_skill_hoy": "OJO: `paso3_plan.py` parte solo todo BROLL de 3,2 s o más con un corte de escala ×1,25 a la mitad (líneas 255–257). Se evita dando encuadre (z, x, y) o usando `V()`.",
+   "esfuerzo": "bajo: no partirlo con ESTILO documental."
+  },
+  {
+   "que": "Zoom de transición de 9–10 f entre un general y un macro de lo mismo",
+   "donde": "0:45.35, 1:53.30, 2:03.73, 2:42.65, 2:51.45, 2:53.15, 5:09.93, 7:49.50",
+   "por_que_funciona": "El ojo «se mete» en el detalle: no hay que volver a situarse. De vuelta, dice «y esto estaba pasando aquí».",
+   "la_skill_hoy": "NO sabe. No he encontrado nada parecido en `montaje/` ni en `estudio/src/comun/` (el «blur cut» es del estilo motion y es para el presentador). `documental.md` § 6 lo prohíbe: «nada de… zooms de transición».",
+   "esfuerzo": "medio: ffmpeg con dos planos, escala con aceleración, desenfoque radial y borde en espejo; una entrada nueva en plan.py. Y matizar § 6: solo general ↔ macro de lo mismo, ≈1 por minuto."
+  },
+  {
+   "que": "Cámara que baja bajo tierra hasta otra toma",
+   "donde": "2:13.30, 3:52.90, 4:15.57, 4:49.97, 6:29.77, 8:13.20, 9:28.10, 10:56.50 (14 viajes en total)",
+   "por_que_funciona": "Pone dos historias en el mismo sitio: arriba y abajo, a la vez.",
+   "la_skill_hoy": "NO sabe unir dos clips en un lienzo y recorrerlo.",
+   "esfuerzo": "medio: una pieza de Remotion con dos vídeos apilados sobre negro, máscara difuminada y desplazamiento de ≈1,8 s con frenada. Solo sirve si hay dos sitios que de verdad se tocan (dentro/fuera, arriba/abajo)."
+  },
+  {
+   "que": "Rótulo que pertenece a la toma: detrás del animal, pegado al suelo, tapado al mover la cámara, desenfocado con el foco o encogiendo con el cuadro",
+   "donde": "DAY 45 (5:18.33), DERMESTID (2:28.13), DAY 60 (6:17.03–6:22.2), DAY 90 (10:53.3–10:53.95), DAY 99 (11:38.5–11:40.13)",
+   "por_que_funciona": "Parece rodado, no puesto, y se va por una razón de la escena. Es lo que da más aspecto de caro.",
+   "la_skill_hoy": "A MEDIAS: `detras.py` recorta PERSONAS (rembg), no animales ni objetos; `TRK` sigue un punto. Ningún rótulo hereda la escala ni el foco de su plano, ni cruza a otro cambiando de tamaño.",
+   "esfuerzo": "bajo para encoger con el zoom del plano y para el desenfoque; medio para un borde recto que tapa; alto para la máscara de un animal."
+  },
+  {
+   "que": "Golpe de sonido propio al volver de cada salto de día",
+   "donde": "2:40.60, 5:17.77, 6:16.72, 8:08.02 (probables 2:09.45 y 10:50.73)",
+   "por_que_funciona": "A la segunda vez ya sabes, sin leer, que ha pasado el tiempo.",
+   "la_skill_hoy": "A MEDIAS: CARTELAS_DIA cambia de día con destello, texto sobre negro y obturador; no hay «fundido a negro → corte → rótulo sobre el plano». Con ESTILO documental, SFX va vacío.",
+   "esfuerzo": "bajo: OSCURECER con nivel 1 y fundido 14 podría hacer el negro (sin probar) y «snd» en el rótulo, el golpe."
+  },
+  {
+   "que": "Contraplanos que se acortan con las mismas dos tomas",
+   "donde": "6:03.23–6:09.53: 1,80 → 1,50 → 1,10 → 0,70 → 0,60 → 0,60 s, sin voz; en broma, 10:46.87–10:49.17: 0,67 → 0,60 → 0,60 → 0,43",
+   "por_que_funciona": "El ritmo cuenta la tensión; no hace falta más material.",
+   "la_skill_hoy": "A MEDIAS: un BROLL con lista lo permite, pero UN_CLIP_UNA_VEZ lo para salvo REPETIR_CLIP_OK.",
+   "esfuerzo": "bajo: excepción escrita para el cara a cara."
+  },
+  {
+   "que": "Cortar una serie justo en los acentos de la música",
+   "donde": "9:52.13, 9:53.43, 9:54.80, 9:56.13, 9:57.43 y 9:58.77 (cada 1,30–1,37 s); 7:32.00, 7:33.20 y 7:34.37",
+   "por_que_funciona": "Seis planos sin acción propia parecen un plan en marcha.",
+   "la_skill_hoy": "A MEDIAS: `preferencias.md` lo permite en ráfagas y montajes sin voz, e `intros.md` lo tiene pendiente («cortes del tráiler pegados al acento»). No hay nada que saque los acentos de la pista elegida y ajuste los planos.",
+   "esfuerzo": "bajo-medio: reutilizar el detector de `analizar_audio.py` y mover cada corte al acento más cercano (±0,15 s)."
+  },
+  {
+   "que": "Cámara lenta o acelerada en un recurso con la voz encima",
+   "donde": "9:49.47–9:57.43 (pozos en timelapse bajo la voz); 11:54.60–12:12.57 (cristal lento, sin voz)",
+   "por_que_funciona": "Ocho segundos enseñan horas; y al revés, un golpe se puede mirar.",
+   "la_skill_hoy": "A MEDIAS: en `V()` sí hay `speed`; en `BROLL` no (paso3_plan.py fija \"speed\": 1.0, línea 249).",
+   "esfuerzo": "bajo: aceptar «vel» en la entrada de BROLL; el render ya aplica la velocidad del plano."
+  },
+  {
+   "que": "Adelanto de 3 s de lo que viene, dentro del cuerpo",
+   "donde": "2:06.47–2:09.47 enseña el duelo de 3:18.40",
+   "por_que_funciona": "Cae justo cuando se cierra una historia, que es cuando la gente se va.",
+   "la_skill_hoy": "A MEDIAS: se monta con BROLL y REPETIR_OK; ninguna regla lo pide.",
+   "esfuerzo": "ninguno en código: una regla."
+  },
+  {
+   "que": "Contador de días sobre el mismo encuadre, a saltos",
+   "donde": "3:45.63–3:50.13, DAY 37 → 42, 12–18 f por día y 1,96 s el último",
+   "por_que_funciona": "Seis días en 4,5 s: el encuadre clavado deja ver solo lo que cambia.",
+   "la_skill_hoy": "A MEDIAS: CONTADORES sube con frenada y MARCADORES va en la esquina; los planos pueden ir en lista en un BROLL. Falta atar cada cifra a su plano.",
+   "esfuerzo": "bajo: marcador con lista de valores y tiempos."
+  },
+  {
+   "que": "Etiqueta del día fija en la esquina mientras dura el bloque",
+   "donde": "88,1 s, 12 % del vídeo: 0:30.87–0:43.23, 2:44.83–3:04.50, 6:34.03–6:47.23, 7:22.87–7:29.27",
+   "por_que_funciona": "Quien se distrae sabe siempre en qué día está.",
+   "la_skill_hoy": "SÍ puede, sin probar: MARCADORES con «prefijo»: «DÍA », esquina «id» y dur_f 0 (Juego.tsx, líneas 36–50; ya lleva sombra suave). `documental.md` no lo menciona.",
+   "esfuerzo": "ninguno: escribirlo en § 9 para vídeos de «N días»."
+  },
+  {
+   "que": "Recogida en el mismo encuadre: una mano, cuatro cosas, 1,5 s",
+   "donde": "11:48.03 (0,47), 11:48.50 (0,40), 11:48.90 (0,33), 11:49.23 (0,34)",
+   "por_que_funciona": "Cuatro acciones largas en una frase, y se entiende porque solo cambia lo de la mano.",
+   "la_skill_hoy": "SÍ en el montaje: un `BROLL` con lista de fuentes. Lo que falta es tenerlo rodado.",
+   "esfuerzo": "ninguno en código: pedirlo en la lista de planos antes de grabar."
+  },
+  {
+   "que": "Negro al revés: corte seco a negro y la respuesta entra fundida",
+   "donde": "8:53.17 (16 f de negro y 16 f de entrada)",
+   "por_que_funciona": "La noche se corta como un golpe; la verdad sale despacio.",
+   "la_skill_hoy": "A MEDIAS: `documental.md` § 6 ya pide «negro + silencio de 0,5–3 s» antes de una revelación, y `OSCURECER` con nivel 1 daría el negro; no he visto entrada y salida distintas.",
+   "esfuerzo": "bajo: dos fundidos (entrada y salida) en OSCURECER."
+  },
+  {
+   "que": "Esconder el corte dentro de un relámpago",
+   "donde": "6:54.10–6:54.73, 6:55.60–6:55.97, 7:05.37–7:05.83",
+   "por_que_funciona": "El cambio de plano lo hace la tormenta.",
+   "la_skill_hoy": "A MEDIAS: `DESTELLOS` da un blanco con subida y nivel, y se puede anclar en el corte; no hace la alternancia blanco/azul de 3 en 3 ni lleva trueno de serie.",
+   "esfuerzo": "bajo: un destello con lista de colores y tiempos. Solo tiene sentido con tormenta, flash o fallo de luz de verdad."
+  },
+  {
+   "que": "Pantalla de cámara nocturna: punto REC que parpadea, contador corriendo, fecha, batería, imagen en negativo teñida",
+   "donde": "8:26.33–8:53.17 (26,8 s) y 0:20.50",
+   "por_que_funciona": "Dice «estamos espiando» sin una palabra, y justifica que la imagen sea peor.",
+   "la_skill_hoy": "NO: no hay ninguna pieza de visor en `estudio/src/comun/`.",
+   "esfuerzo": "bajo-medio: una pieza de Remotion y un filtro de color. Solo con toma de verdad oculta o nocturna: si no, es un disfraz."
+  },
+  {
+   "que": "Color que cambia dentro del plano para contar un suceso",
+   "donde": "1:12–1:14 (se quema), 4:38.5–4:44.7 (a amarillo), 6:52–6:53.5 (a azul), 7:21.2–7:22.5 (vuelve)",
+   "por_que_funciona": "La tormenta empieza antes de que se nombre y se ve terminar sin decirlo.",
+   "la_skill_hoy": "NO: no he encontrado color animado por plano en `montaje/`.",
+   "esfuerzo": "medio: curvas de ffmpeg con tiempo. Uso raro; no es prioridad."
+  },
+  {
+   "que": "Quitar todo el fondo bajo el remate de un chiste",
+   "donde": "11:19.0–11:20.9 («my mother-in-law»), 9:14.5–9:18.6 («his genes»), 8:46.5",
+   "por_que_funciona": "El silencio es la risa: avisa de que era broma.",
+   "la_skill_hoy": "SÍ: `HUECOS_MUSICA` (corta en seco y vuelve en el corte) y `VACIOS` (quita también la voz, ≤ 4 s). `documental.md` § 7 lo cuenta sin nombrar la opción.",
+   "esfuerzo": "ninguno: nombrarla en § 7."
+  },
+  {
+   "que": "Volver al final al plano exacto del cold open",
+   "donde": "0:26.87 = 12:12.57",
+   "por_que_funciona": "Se cumple la primera promesa del vídeo sin decir «como visteis al principio».",
+   "la_skill_hoy": "SÍ: § 10.5 pide el cierre en círculo y `REPETIR_OK` deja repetir la toma.",
+   "esfuerzo": "ninguno. Falta el detalle: dejarla 2–3 s sin voz para que se reconozca."
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "Enseñar el resultado antes de la frase: `V()` delante del `T()`.",
+  "Huecos de 5–20 s con el sonido del clip: varias `V()` seguidas, con `speed` si hace falta.",
+  "Silencio bajo el remate: `HUECOS_MUSICA` o `VACIOS`.",
+  "Días en pequeño: `MARCADORES` con «prefijo» (sin probar).",
+  "Cuatro manos en 1,5 s o un cara a cara: `BROLL` con lista y, si repite, `REPETIR_CLIP_OK`.",
+  "Final en círculo: `REPETIR_OK` con la toma del cold open."
+ ],
+ "confirma": [
+  "100 % voz en off y 100 % material propio: 0 fotos, 0 banco, 0 gráficos.",
+  "Del creador, solo manos: 7,3 % del vídeo (la ficha vieja, 8,1 %).",
+  "Ritmo muy alto: 33,1 planos/min y mediana 1,67 s (31,3 y 1,63).",
+  "El plano entra antes de la palabra: 107 de 116 medidas, y las otras casi a la vez.",
+  "Rótulos en grotesca negrita blanca, sin caja, palabra a palabra con la voz: 23 en 12 minutos.",
+  "Cold open de 29,8 s con pregunta, tanque roto y corte a juego al tanque vacío.",
+  "Dos fenómenos sin voz con la música en su punto más alto (4:46 y 6:51), y la rotura, 22 s sin voz.",
+  "La música se quita en los chistes, en la muerte y antes de cada pico.",
+  "Color por suceso: rosa, naranja, azul y verde azulado.",
+  "Series a compás en 7:32–7:34 y 9:52–9:59, no como norma.",
+  "Mezcla a −21,1 LUFS, sin subtítulos ni llamadas a suscribirse, y cierre en círculo."
+ ],
+ "corrige": [
+  {
+   "que": "zoom digital",
+   "antes": "«No hay zoom digital ni cortes de escala»",
+   "ahora": "55 derivas lentas, 22 zooms largos con curva, 8 zooms de transición y 3 cortes de escala",
+   "donde": "0:07.47–0:18.13, 6:09.53, 9:58.77, 10:23.53, 9:31.80"
+  },
+  {
+   "que": "transiciones",
+   "antes": "«Corte seco siempre salvo relámpagos» y tres fundidos",
+   "ahora": "95,6 % de corte seco; 8 zooms general ↔ macro, 8 fundidos a negro, 1 al revés, 14 viajes por la tierra y 3 relámpagos que tapan el corte",
+   "donde": "1:53.30, 2:40, 6:54.10, 8:53.17, 9:28.10"
+  },
+  {
+   "que": "sonido de los rótulos",
+   "antes": "Entran en silencio",
+   "ahora": "El mismo golpe breve en al menos diez de los quince grandes; la onda casa",
+   "donde": "1:05.32, 2:28.26, 5:18.35, 8:08.52, 9:42.55"
+  },
+  {
+   "que": "efectos de sonido",
+   "antes": "0,3 por minuto, solo de lo que se ve",
+   "ahora": "Además: golpe de rótulo, golpe de nuevo día, soplo de zoom y subidas antes de cada depredador",
+   "donde": "2:40.60, 1:53.3, 9:41.1, 11:10.8"
+  },
+  {
+   "que": "sombra de los rótulos",
+   "antes": "Sin sombra",
+   "ahora": "Sin sombra los metidos en la escena; suave en los superpuestos y en la esquina",
+   "donde": "sin: 2:41, 5:18; con: 3:45.63, 2:51"
+  },
+  {
+   "que": "presencia de las manos",
+   "antes": "13 apariciones, 60,9 s; «entre 05:28 y 11:21 no aparece nada de él»",
+   "ahora": "33 apariciones (una por plano), 54,6 s. Entre medias sale en 8:38.3–8:41.73 y 9:45.10. En la rotura se ven brazos ≈6 s de 20; el resto es solo el pico",
+   "donde": "8:37.23, 9:45.10, 11:51.37–12:12.57"
+  },
+  {
+   "que": "los geckos en la mano",
+   "antes": "11:46.6–11:48.0",
+   "ahora": "11:48.03–11:49.57: cuatro planos con escarabajos, peces, geckos y araña",
+   "donde": "11:48.03"
+  },
+  {
+   "que": "adelanto del plano a la palabra",
+   "antes": "Mediana 0,65 s con 12 medidas",
+   "ahora": "1,00 s (50 medidas) en la primera mitad y 0,75 (66) en la segunda",
+   "donde": "ver `planos.que_dispara_el_recurso`"
+  },
+  {
+   "que": "número de planos",
+   "antes": "392",
+   "ahora": "409: faltaban 19 cambios y sobraban 2 relámpagos",
+   "donde": "ver `planos.cortes_que_el_detector_no_vio`"
+  },
+  {
+   "que": "plano más largo",
+   "antes": "11,9 s, el timelapse del pez",
+   "ahora": "7,42 s; lo de 11,9 eran cuatro planos",
+   "donde": "2:50.67–3:02.57"
+  },
+  {
+   "que": "alto de DAY 45",
+   "antes": "0,29 de la pantalla",
+   "ahora": "0,206 (222 px de mayúscula a 1080p)",
+   "donde": "5:18.33"
+  },
+  {
+   "que": "DAY 60 y DAY 70",
+   "antes": "El 60, tapado por una planta; el 70, detrás de la pata",
+   "ahora": "El 60 lo tapa el canto del cristal; el 70 queda al lado del animal, sin taparse",
+   "donde": "6:20, 8:53.70"
+  },
+  {
+   "que": "pantalla final",
+   "antes": "9,2 s desde 12:20.5",
+   "ahora": "El rótulo entra sobre la mariposa en 12:20.60; el negro, 8,2 s desde ≈12:21.57",
+   "donde": "12:19.17"
+  }
+ ],
+ "nuevo": [
+  "La historia es una cadena de problemas: cada especie arregla uno y trae el siguiente. Por eso no parece una lista.",
+  "El corte no mira la frase: cae en inicios de frase o cláusula lo mismo que al azar. Mira lo que hace el animal.",
+  "El 26 % va sin voz, y es ahí donde están los picos.",
+  "En los giros, la imagen va delante de la frase: se ve y luego se dice.",
+  "Los rótulos de escena se van por algo que pasa en la escena: cristal, foco, zoom, roca. Esos no llevan sombra; los superpuestos, sí.",
+  "El único rótulo que la voz no dice es el de la muerte (DAY 70), y es el único que entra fundido.",
+  "El fundido a negro baja despacio y vuelve por corte con un sonido fijo: es la firma de «otro día». Solo se invierte una vez, para la muerte.",
+  "La deriva va hacia fuera con los vivos que se despiden y hacia dentro con los muertos; se para cuando empieza a pasar algo.",
+  "Los mismos contraplanos que se acortan son miedo en 6:03 y broma en 10:46.",
+  "Al depredador se le conoce por el miedo de los otros (5:24) o por el suelo que se hunde (9:49), antes de verlo actuar.",
+  "Antes y después con el mismo encuadre y sin decirlo: niebla (1:36/1:49), agua (7:05–7:17), nido con tres y cinco cámaras (6:36/9:31).",
+  "La variedad sale de cuatro alturas del mismo sitio: habitación, superficie, bajo tierra y bajo el agua."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando la escena se explique sola, calla la voz antes de lo mejor y vuelve cuando haya algo que nombrar. Entre el 20 y el 30 % del vídeo, con un hueco de 12–22 s en cada pico y ruido o música arriba.",
+   "ejemplos": [
+    "4:46.8–5:02.1, tormenta",
+    "6:51.7–7:06.3, monzón",
+    "11:52.8–12:15.2, la rotura"
+   ]
+  },
+  {
+   "regla": "Cuando haya un giro, enseña el resultado y dilo 2–4 s después.",
+   "ejemplos": [
+    "8:53.70 → 8:57.2, se lo ha comido",
+    "7:40.10 → 7:44.4, solo bebía",
+    "1:31.73–1:36.57, aquí al revés: lo dice y tarda 1 s en moverse"
+   ]
+  },
+  {
+   "regla": "Cuando remates un chiste o una frase dura, quita todo el fondo 1–2 s y no añadas nada.",
+   "ejemplos": [
+    "11:19.0–11:20.9, la suegra",
+    "9:14.5–9:16.4, «his genes»",
+    "0:48.57–0:52.37, los pinchos"
+   ]
+  },
+  {
+   "regla": "Cuando la voz diga que hay más de lo que se ve, abre el cuadro ×0,5–0,7 en 1,2–2 s con curva en S y déjalo quieto; cuando elija a uno, ciérralo ×1,5–1,9.",
+   "ejemplos": [
+    "3:50.13 ×0,60, «sanctuary»",
+    "5:19.97 ×0,52, «overpopulating»",
+    "9:58.77 ×1,89, «One wrong move»"
+   ]
+  },
+  {
+   "regla": "Cuando el animal esté quieto a propósito, aleja −3 %/s constante y centrado, y quítalo en el corte en que empieza a pasar algo. Acércalo solo si está muerto o amenaza.",
+   "ejemplos": [
+    "1:39.00–1:44.27, hasta que llega la niebla",
+    "9:02.37, la cabeza",
+    "11:44.03–11:49.57, la despedida"
+   ]
+  },
+  {
+   "regla": "Cuando pases de un general a un macro de lo mismo, únelos con un zoom de 8–10 f y un soplo, y sal igual. Nunca entre cosas distintas; menos de 1 por minuto.",
+   "ejemplos": [
+    "1:53.30 entra y 2:03.73 sale",
+    "5:09.93 y 7:49.50, los mismos huevos al prometer y al pagar"
+   ]
+  },
+  {
+   "regla": "Cuando saltes de día, funde a negro en 10–18 f, aguanta 5–17 f y vuelve por corte con un golpe siempre igual y «DÍA N» en su palabra. Al revés (corte a negro y entrada fundida) solo para lo irreparable.",
+   "ejemplos": [
+    "2:40.10 → DAY 35",
+    "6:16.47 → DAY 60",
+    "8:53.17, la muerte"
+   ]
+  },
+  {
+   "regla": "Cuando enfrentes a dos, da el mapa en un plano largo, calla la voz y alterna las mismas dos o tres tomas acortando un 15–35 % cada vez hasta 0,6 s; mete un falso final.",
+   "ejemplos": [
+    "6:02.27–6:11.83, el duelo",
+    "9:58.77–10:21.63, «finally safe» dura 1,9 s",
+    "10:46.87–10:49.17, en broma"
+   ]
+  },
+  {
+   "regla": "Cuando presentes a alguien con papel: el problema que lo pide, «Este es…» con el nombre en su palabra, dos o tres rasgos con un plano cada uno, la mano lo suelta y te callas.",
+   "ejemplos": [
+    "9:35.17–9:49.47, hormiga león",
+    "11:09.10–11:37.43, araña camello",
+    "3:10.20–3:16.83, gecko"
+   ]
+  },
+  {
+   "regla": "Cuando algo cambie en horas o días, vuelve al mismo encuadre y no digas cuánto; si no tiene acción propia, corta a compás cada 1,2–1,4 s.",
+   "ejemplos": [
+    "7:05.67–7:17.77, el agua sube",
+    "3:45.63–3:50.13, seis días",
+    "9:52.13–9:58.77, los pozos"
+   ]
+  },
+  {
+   "regla": "Cuando un plano no tenga a nadie, comprueba que algo cambie, venga o se acabe de ir; si no, 1,3 s como mucho. Tras irse un animal, corta a los 0,3–1 s.",
+   "ejemplos": [
+    "7:14.93–7:19.03, el agua",
+    "3:16.5 y 5:39.4, se han ido",
+    "9:57.43, el flojo"
+   ]
+  },
+  {
+   "regla": "Cuando cierres una historia, tira de la siguiente (3 s de la pelea que viene) o paga una promesa vieja; al final, vuelve al plano del cold open con 2–3 s sin voz.",
+   "ejemplos": [
+    "2:06.47–2:09.47",
+    "7:49.52, los huevos de 5:09.93",
+    "12:12.57 = 0:26.87"
+   ]
+  }
+ ],
+ "dudas": [
+  "Claude no oye. Que un sonido se repite está comprobado con la onda; qué es cada uno (masticar, roer, latido, patas, lluvia) es lo que sugieren la imagen y el espectrograma.",
+  "El golpe de rótulo no casa en CAMEL SPIDER ni en DAY 99, y el de nuevo día casa poco en 2:09.45, 10:50.73 y 11:37.48.",
+  "Los 22 zooms largos casan sin paralaje y frenan a cero: los doy por digitales, aunque un objetivo motorizado daría algo parecido. Fuera de la cuenta quedan 2:35.90, 10:39.83, 11:14.90 y 11:31.00, que pueden ser cámara.",
+  "La pantalla de cámara nocturna puede ser de una cámara real o una plantilla: el contador corre, pero la imagen está en negativo.",
+  "Los colores de noche y tormenta no puedo repartirlos entre luz del tanque y etalonaje. Los cambios dentro de un plano fijo sí parecen de edición.",
+  "Los tiempos de palabra son de whisper y se estiran en las pausas; cuatro están mal colocados y los he corregido a mano. El adelanto real puede ser algo mayor.",
+  "La relación entre cortes y compás, y la prueba del azar en cortes y frases, solo se midieron en la segunda mitad.",
+  "La sombra de DAY 69 y 70 la he visto, no medido; el alto de DAY 90 es a ojo (≈23–24 %). La cámara lenta de la rotura también es a ojo.",
+  "7:57.65: cuento un coletazo del embrión, no un corte. Si lo fuera, serían 410 planos.",
+  "La función de cada plano es criterio de quien lo miró, y cada mitad la miró una sesión distinta: «gracia», «respiro» y «sitio» son las más discutibles.",
+  "Lo de `lo_que_no_hacemos` está comprobado leyendo el código, no montando: OSCURECER a nivel 1 y MARCADORES con «DÍA» están sin probar."
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "corrige",
+   "por_que": "Ni A ni B. Falta el modelo «solo voz y manos»: 33 apariciones, 54,6 s (7,3 %), de 0,3 a 3,8 s, cuando algo entra en el tanque o sale de él. Hay hasta 191 s seguidos sin nadie."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y afina",
+   "por_que": "Familia rápida, algo por encima del tope: 1,67 s y 33,1/min (la guía da 1,6–2,1 y 22–31). El cold open va ×1,7. El plano largo no es «gráfico o desenlace»: es el mapa antes de la acción, un viaje de cámara o un timelapse, y ninguno pasa de 7,5 s."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma a medias",
+   "por_que": "Antes de la palabra, sí: 107 de 116. Al inicio de la frase, NO: 14 % (25 % con cláusulas) frente al 67–88 % de la guía, lo mismo que al azar. En la familia rápida manda la acción, y AVISO_ENTRADA avisaría de casi todo lo que está bien."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "confirma",
+   "por_que": "0 fotos. El movimiento lento que § 4 pide para la foto aquí lo lleva el vídeo fijo, a ≈3,3 %/s, de 4 a 10 veces más rápido."
+  },
+  {
+   "apartado": "§ 5 origen",
+   "veredicto": "confirma",
+   "por_que": "100 % propio. Falta decir que un solo decorado da para doce minutos si se rueda a cuatro alturas y en general, medio y macro."
+  },
+  {
+   "apartado": "§ 5 bis cada clip una vez",
+   "veredicto": "no se sostiene en acción",
+   "por_que": "En una escena de dos, la misma toma vuelve de dos a cuatro veces (5:51.33/6:03.23/6:06.53/6:08.33; 7:29.27/7:32.00/7:34.37/7:37.83), y repetir encuadre es la forma de enseñar un cambio. Vale para el recurso que ilustra; hace falta excepción para escenas."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "confirma el número, corrige la prohibición",
+   "por_que": "95,6 % de corte seco. Pero «nada de zooms de transición» no: hay 8 y los 8 unen general y macro de lo mismo. El fundido a negro para saltar de tiempo, confirmado, con un dato nuevo: vuelve por corte. El «negro antes de una revelación» sale en 8:53.17."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "confirma en parte",
+   "por_que": "Se quita en chistes, muerte y antes de los picos, y sube sin voz. La distancia es ≈5 dB, no 13, porque la voz está grabada baja: no copiarlo."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "no se sostiene en número",
+   "por_que": "«0–4 por vídeo» se queda muy corto. La idea sí vale: casi todo es sonido de lo que se ve. Lo añadido son tres muestras que se repiten y unas cuantas subidas."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma el número, corrige el resto",
+   "por_que": "1,8 por minuto. Pero son grandes (11–26 % del alto, no 3–6 %), van donde la toma deja hueco y no abajo a la izquierda. Falta el tipo «reloj»: día en grande al saltar y pequeño en la esquina mientras dura."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "confirma y se queda corto",
+   "por_que": "Cold open de 29,8 s (al borde de 30–75), sin tarjeta de título, de menos a más y cierre en círculo con el mismo plano. No dice cuánto va sin voz (26 %), ni que cada bloque nazca del problema del anterior, ni cómo se presenta a alguien (`patron_por_especie`)."
+  },
+  {
+   "apartado": "Qué le falta para montar un vídeo así sin preguntar nada",
+   "veredicto": "falta",
+   "lista": [
+    "Modelo C de presencia (solo voz y manos) y cuándo sale la mano.",
+    "Cadena causal: escribir para cada bloque qué problema resuelve y cuál deja.",
+    "Cuánto va sin voz, dónde y con qué sonido, y que se monta con `V()`.",
+    "Secuencias plano a plano para copiar: duelo, espera con niebla, caza con falso final, muerte por elipsis, broma física, recogida.",
+    "Zoom sobre vídeo fijo (deriva y curva en S) con ritmo, dirección y motivo, y soporte en `BROLL`.",
+    "No partir el recurso de más de 3,2 s con un corte de escala.",
+    "Excepción a «cada clip una vez» dentro de una escena de dos o para enseñar un cambio.",
+    "Sonido propio de cada recurso debajo de la voz.",
+    "El tipo de rótulo «día N», grande y de esquina, y el rótulo que pertenece a la toma.",
+    "Cuándo se admite un plano sin nadie (`planos_vacios.leccion`).",
+    "Lista de rodaje: la misma toma con y sin suceso, el mismo encuadre cada día, general de la habitación, macro de lo que se promete, la mano que mete y la que saca, un sonido por animal, y el plano final grabado para abrir el vídeo."
+   ]
+  }
+ ]
+}
