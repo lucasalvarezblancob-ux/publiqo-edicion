@@ -1,0 +1,1976 @@
+{
+ "video": {
+  "id": "T6ECYggBsA4",
+  "titulo": "24h in my luxury routine",
+  "canal": "Alessio Pierucci",
+  "grupo": "vlog",
+  "fecha": "2026-10-18",
+  "fps": 30,
+  "duracion_s": 1638.07,
+  "duracion": "27:18.07 (49 142 fotogramas)",
+  "hojas_vistas": "64 de 64 entre las dos partes (31 y 33), más mosaicos propios con un fotograma de cada uno de los 863 planos reales",
+  "partes": [
+   "1: 0:00.00–13:07.07 (787,07 s)",
+   "2: 13:07.07–27:18.07 (851,0 s)"
+  ],
+  "detalle": "refs/repaso/_analisis/2026-10-18_24h-in-my-luxury-routine/repaso/parte_01.json y parte_02.json",
+  "como_se_ha_medido": "Reparto, medianas y percentiles recalculados con los 863 planos, uno a uno; no son medias de cada parte."
+ },
+ "contexto": {
+  "de_que_va": "Un día normal de un creador en Burdeos, contado con hora: 7:43, baño, café, estirar, llamadas, desayuno, gimnasio, compra; y por la tarde paquetes, cocina, bici, llamadas, club privado, cena y rutina de noche.",
+  "que_promete": "El título promete lujo y el tráiler mudo (0:00–0:17.70) enseña un trozo de cada parte. El club, que es el lujo, llega en 22:52.83, al 84 % del vídeo.",
+  "a_quien_habla": "A quien ya le sigue o quiere vivir de crear contenido: habla en directo, sin voz grabada aparte.",
+  "como_se_sostiene": "Con la hora (12 rótulos con hora en todo el día) y con hilos pequeños que vuelven: el cargador perdido (3:35) llega (13:23.83), se abre (16:21.47) y falla (19:43.93); la ropa de Zara se espera (3:42), se recoge (17:03.50) y queda grande (18:36.07); los pasos van de 2.000 (21:38.53) a 5.000 (24:26.53).",
+  "como_avanza": "Cada etapa abre con la misma etiqueta y arranca ya haciendo la cosa. No hay resúmenes ni cartelas entre etapas.",
+  "mensaje": "«You don't need to have a perfect routine… repetition» (23:49.57–24:17.43), andando de noche, justo después del club y sin música.",
+  "cierre": "«this has been 24 hours with me» (26:58.67), «subscribe | for more» 27:14.47 con el dedo señalando, y fin seco a los 3,6 s, sin pantalla final.",
+  "escenas": [
+   "0:00.00–0:17.70 tráiler y lema",
+   "0:17.70–0:55.00 despertar y espejo",
+   "0:55.00–1:22.93 baño y vestirse",
+   "1:22.93–1:54.67 agua y café",
+   "1:54.67–2:45.60 charla en la terraza",
+   "2:45.60–3:52.27 estiramiento y bici",
+   "3:52.27–6:01.60 despacho (llamada y monólogo)",
+   "6:01.60–8:11.27 desayuno, botella y salir",
+   "8:11.27–8:25.17 trayecto",
+   "8:25.17–11:01.23 gimnasio",
+   "11:01.23–11:49.40 coche con Ben",
+   "11:49.40–12:54.73 compra",
+   "12:54.73–13:07.07 calle",
+   "13:07.07–13:19.50 taquilla de paquetes",
+   "13:19.50–13:45.03 andando a casa",
+   "13:45.03–14:28.10 cocina a trípode: el agente de IA que compra por él",
+   "14:28.10–14:38.60 selfie y reloj",
+   "14:38.60–15:13.07 montaje de cocina",
+   "15:13.07–16:02.87 comida",
+   "16:02.87–16:55.80 abrir paquetes",
+   "16:55.80–17:07.97 a por el paquete de Zara",
+   "17:07.97–18:40.40 habitación: botas y ropa",
+   "18:40.40–19:19.40 despacho y webcam",
+   "19:19.40–19:23.67 «lock in»",
+   "19:23.67–20:16.37 bici",
+   "20:16.37–20:30.70 cambio de ropa corriendo",
+   "20:30.70–20:34.70 «calls»",
+   "20:34.70–21:32.63 monólogo: marca personal",
+   "21:32.63–22:52.83 paseo, carnicería y presentación del club",
+   "22:52.83–23:39.03 club",
+   "23:39.03–24:38.60 salida, mensaje y videollamadas",
+   "24:38.60–25:14.10 cena y postre",
+   "25:14.10–25:40.80 gorro de ducha",
+   "25:40.80–26:51.20 dientes y cremas",
+   "26:51.20–27:18.07 cama y despedida"
+  ]
+ },
+ "planos": {
+  "detector": {
+   "planos": 340,
+   "cortes": 339,
+   "cortes_min": 12.4
+  },
+  "reales": {
+   "planos": 863,
+   "cortes": 862,
+   "segundos": 1638.07,
+   "cortes_min": 31.6,
+   "media_s": 1.9,
+   "mediana_s": 1.47,
+   "p10": 0.6,
+   "p90": 3.83,
+   "menos_1s": 240,
+   "mas_5s": 40,
+   "mas_8s": 5,
+   "max_s": 13.03,
+   "max_donde": "4:52.90–5:05.93",
+   "cortes_por_minuto": {
+    "0–12": [
+     52,
+     38,
+     25,
+     43,
+     21,
+     18,
+     32,
+     25,
+     23,
+     41,
+     37,
+     24,
+     28
+    ],
+    "13": 35,
+    "14–26": [
+     39,
+     41,
+     32,
+     31,
+     25,
+     36,
+     38,
+     25,
+     27,
+     47,
+     31,
+     20,
+     24
+    ],
+    "27 (18 s)": 4
+   },
+   "como_se_conto": "Diferencia entre fotogramas y revisión a ojo del antes y el después. El detector pierde 523 cortes de 862: casi todos, saltos con el mismo encuadre. Sin contar: 3 dudosos (1:39.50, 6:35.27, 11:04.23) y 3 saltos de cámara rápida (20:30.93, 20:33.57, 20:34.10)."
+  },
+  "por_funcion": {
+   "habla": {
+    "planos": 538,
+    "segundos": 1223.1,
+    "pct_tiempo": 74.7,
+    "mediana_s": 1.88,
+    "max_s": 13.03,
+    "nota": "Incluye enseñar un producto mientras habla: lo acerca a la lente, no corta a otro plano."
+   },
+   "accion": {
+    "planos": 186,
+    "segundos": 193.7,
+    "pct_tiempo": 11.8,
+    "mediana_s": 0.9,
+    "max_s": 7.0,
+    "nota": "Montajes de cocina, gimnasio, bici, despacho y cena, y 17 planos del tráiler."
+   },
+   "detalle_nombrado": {
+    "planos": 45,
+    "segundos": 76.07,
+    "pct_tiempo": 4.6,
+    "mediana_s": 1.3,
+    "max_s": 5.3
+   },
+   "detalle_sin_nombrar": {
+    "planos": 9,
+    "segundos": 7.0,
+    "pct_tiempo": 0.4,
+    "mediana_s": 0.87,
+    "max_s": 1.13
+   },
+   "dato": {
+    "planos": 3,
+    "segundos": 4.23,
+    "pct_tiempo": 0.3,
+    "mediana_s": 1.23,
+    "max_s": 2.3,
+    "nota": "La hora, siempre en un objeto suyo: móvil 7:43, reloj 10:41 y reloj 14:29."
+   },
+   "sitio": {
+    "planos": 50,
+    "segundos": 51.8,
+    "pct_tiempo": 3.2,
+    "mediana_s": 1.13,
+    "max_s": 2.53,
+    "nota": "41 de los 50 son el club (22:52.83–23:39.03); 5, el tráiler."
+   },
+   "gracia": {
+    "planos": 11,
+    "segundos": 34.33,
+    "pct_tiempo": 2.1,
+    "mediana_s": 3.37,
+    "max_s": 5.4
+   },
+   "reaccion": {
+    "planos": 5,
+    "segundos": 12.67,
+    "pct_tiempo": 0.8,
+    "mediana_s": 1.23,
+    "max_s": 5.27
+   },
+   "respiro": {
+    "planos": 5,
+    "segundos": 10.7,
+    "pct_tiempo": 0.7,
+    "mediana_s": 2.27,
+    "max_s": 3.0,
+    "nota": "Café y un trago, en la primera mitad. En la segunda no hay: el descanso son los montajes con música."
+   },
+   "transicion": {
+    "planos": 11,
+    "segundos": 24.47,
+    "pct_tiempo": 1.5,
+    "mediana_s": 1.77,
+    "max_s": 5.0,
+    "nota": "Todas en la primera mitad: lema, mano y negro, trayecto y salida de la tienda."
+   }
+  },
+  "criterio_del_reparto": "Una función por plano real, la principal, con el fotograma central y lo que se dice en él. Las fronteras habla/acción son a juicio.",
+  "ritmo_por_escena": [
+   {
+    "escena": "tráiler 0:00.00–0:17.70",
+    "planos": 28,
+    "mediana_s": 0.47,
+    "nota": "5 planos de 4–5 f, uno de 43 f, 21 de 11–58 f (10 de los 21 miden 13–15 f = 1 tiempo a 129 BPM) y el lema"
+   },
+   {
+    "escena": "monólogo del despacho 4:35.47–6:01.60",
+    "cortes": 28,
+    "s_por_plano": 3.08,
+    "palabras_por_plano": 10.2
+   },
+   {
+    "escena": "charla en la terraza 1:54.67–2:43.40",
+    "cortes": 22,
+    "s_por_plano": 2.22,
+    "palabras_por_plano": 8.3
+   },
+   {
+    "escena": "desayuno 6:01.60–7:27.00",
+    "cortes": 38,
+    "s_por_plano": 2.25,
+    "palabras_por_plano": 6.5
+   },
+   {
+    "escena": "andando por la tienda 11:49.40–12:18.00",
+    "cortes": 19,
+    "s_por_plano": 1.51,
+    "palabras_por_plano": 4.9
+   },
+   {
+    "escena": "coche con Ben 11:01.20–11:49.40",
+    "cortes": 16,
+    "s_por_plano": 3.01,
+    "palabras_por_plano": 11.8
+   },
+   {
+    "escena": "trayecto 8:11.27–8:25.17",
+    "planos": 8,
+    "duraciones_f": [
+     53,
+     51,
+     54,
+     52,
+     54,
+     52,
+     52,
+     49
+    ]
+   },
+   {
+    "escena": "montaje de espalda 9:43.53–9:57.80",
+    "duraciones_f": [
+     65,
+     29,
+     28,
+     27,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     29,
+     27,
+     29,
+     26,
+     29,
+     27,
+     54,
+     30
+    ],
+    "nota": "2 tiempos a 129 BPM = 27,9 f; la ráfaga de 7 planos suma 28 f, otros 2 tiempos"
+   },
+   {
+    "escena": "andando con los paquetes 13:17.07–13:39.47",
+    "planos": 15,
+    "s_por_plano": 1.49,
+    "palabras_por_plano": 6.1
+   },
+   {
+    "escena": "agente de IA, trípode 13:49.97–14:28.10",
+    "planos": 12,
+    "s_por_plano": 3.18,
+    "palabras_por_plano": 11.3
+   },
+   {
+    "escena": "montaje de cocina 14:38.60–15:13.07",
+    "planos": 38,
+    "duraciones_f": [
+     25,
+     34,
+     30,
+     35,
+     48,
+     16,
+     16,
+     16,
+     32,
+     17,
+     32,
+     32,
+     32,
+     34,
+     14,
+     33,
+     15,
+     17,
+     17,
+     33,
+     33,
+     15,
+     33,
+     49,
+     16,
+     32,
+     16,
+     33,
+     33,
+     17,
+     16,
+     16,
+     34,
+     32,
+     33,
+     32,
+     33,
+     33
+    ],
+    "nota": "1 tiempo ≈ 16,3 f (≈ 110 BPM): 37 de 38 planos duran 1, 2 o 3 tiempos (± 3 f)"
+   },
+   {
+    "escena": "comida 15:13.07–16:02.87",
+    "planos": 29,
+    "s_por_plano": 1.72,
+    "palabras_por_plano": 6.0
+   },
+   {
+    "escena": "paquetes 16:02.87–16:55.80",
+    "planos": 28,
+    "s_por_plano": 1.89,
+    "palabras_por_plano": 6.0
+   },
+   {
+    "escena": "habitación 17:07.97–18:40.40",
+    "planos": 48,
+    "s_por_plano": 1.93,
+    "palabras_por_plano": 7.5
+   },
+   {
+    "escena": "«lock in» 19:19.40–19:23.67",
+    "duraciones_f": [
+     21,
+     22,
+     20,
+     22,
+     43
+    ],
+    "nota": "1 tiempo a 86 BPM = 20,9 f; el último, 2"
+   },
+   {
+    "escena": "bici 19:38.30–19:43.93 y 20:07.17–20:16.37",
+    "planos": 21,
+    "nota": "20–25 f cada uno, 1 tiempo"
+   },
+   {
+    "escena": "monólogo de la marca personal 20:34.70–21:32.63",
+    "planos": 22,
+    "s_por_plano": 2.63,
+    "palabras_por_plano": 9.2
+   },
+   {
+    "escena": "paseo al club 21:32.63–22:52.83",
+    "planos": 35,
+    "s_por_plano": 2.29,
+    "palabras_por_plano": 8.8
+   },
+   {
+    "escena": "club 22:52.83–23:39.03",
+    "planos": 45,
+    "duraciones_f": [
+     27,
+     34,
+     33,
+     35,
+     34,
+     34,
+     33,
+     34,
+     34,
+     34,
+     34,
+     35,
+     34,
+     34,
+     33,
+     34,
+     35,
+     33,
+     35,
+     34,
+     33,
+     34,
+     35,
+     34,
+     34,
+     34,
+     16,
+     35,
+     35,
+     18,
+     17,
+     33,
+     34,
+     34,
+     34,
+     34,
+     34,
+     33,
+     17,
+     16,
+     17,
+     17,
+     18,
+     35,
+     32
+    ],
+    "nota": "2 tiempos a 108 BPM = 33,3 f; las parejas de 16–18 f son el mismo avance de cámara partido en dos (×1,15–1,23 entre trozo y trozo)"
+   },
+   {
+    "escena": "mensaje «repetition» 23:49.57–24:17.43",
+    "planos": 11,
+    "s_por_plano": 2.53,
+    "palabras_por_plano": 9.9
+   },
+   {
+    "escena": "cena 24:38.60–24:44.20",
+    "planos": 9,
+    "duraciones_f": [
+     17,
+     17,
+     16,
+     17,
+     17,
+     17,
+     16,
+     17,
+     34
+    ],
+    "nota": "1 tiempo a 108 BPM; el plato terminado, 2"
+   },
+   {
+    "escena": "dientes y cremas 25:40.80–26:51.20",
+    "planos": 29,
+    "s_por_plano": 2.43,
+    "palabras_por_plano": 6.6
+   }
+  ],
+  "ritmo_en_una_linea": "Andando, un salto cada 1,5 s y 5–6 palabras; sentado, cada 2,6–3,2 s y 9–11 palabras; montajes, a 1–2 tiempos de la música (0,5–1,1 s).",
+  "palabra_y_recurso": [
+   {
+    "recurso": "cafetera",
+    "t": "1:28.70",
+    "palabra": "«machine» 1:29.72",
+    "adelanto_f": 31
+   },
+   {
+    "recurso": "menú de la cafetera",
+    "t": "1:32.93",
+    "palabra": "«cappuccino» 1:33.02",
+    "adelanto_f": 3
+   },
+   {
+    "recurso": "bici",
+    "t": "3:31.87",
+    "palabra": "«woman» 3:32.44",
+    "adelanto_f": 17
+   },
+   {
+    "recurso": "Andrea en la pantalla",
+    "t": "4:09.20",
+    "palabra": "«Andrea» 4:10.71",
+    "adelanto_f": 45
+   },
+   {
+    "recurso": "móvil con la hora",
+    "t": "0:19.80",
+    "palabra": "«7» 0:21.46",
+    "adelanto_f": 50
+   },
+   {
+    "recurso": "reloj",
+    "t": "6:13.17",
+    "palabra": "«10» 6:12.77 y «.41» 6:13.33",
+    "adelanto_f": "−12 y +5"
+   },
+   {
+    "recurso": "bol",
+    "t": "6:54.93",
+    "palabra": "«beautiful» 6:55.51 (tras «look» 6:54.57)",
+    "adelanto_f": 17
+   },
+   {
+    "recurso": "Ben entrenando",
+    "t": "8:42.67",
+    "palabra": "«Ben» 8:43.60",
+    "adelanto_f": 28
+   },
+   {
+    "recurso": "posing room",
+    "t": "10:45.17",
+    "palabra": "«posing» 10:45.47",
+    "adelanto_f": 9
+   },
+   {
+    "recurso": "carne (macro)",
+    "t": "15:25.77",
+    "palabra": "«beef» 15:26.61",
+    "adelanto_f": 25
+   },
+   {
+    "recurso": "quinoa",
+    "t": "15:27.00",
+    "palabra": "«quinoa» 15:27.35",
+    "adelanto_f": 10
+   },
+   {
+    "recurso": "boniato",
+    "t": "15:27.93",
+    "palabra": "«sweet» 15:28.67",
+    "adelanto_f": 22
+   },
+   {
+    "recurso": "huevos",
+    "t": "15:29.57",
+    "palabra": "«eggs» 15:30.19",
+    "adelanto_f": 19
+   },
+   {
+    "recurso": "aguacate",
+    "t": "15:30.67",
+    "palabra": "«avocado» 15:31.47",
+    "adelanto_f": 24
+   },
+   {
+    "recurso": "ensalada",
+    "t": "15:32.07",
+    "palabra": "«salad» 15:32.09",
+    "adelanto_f": 1
+   },
+   {
+    "recurso": "caja de Zara en las piernas",
+    "t": "17:06.47",
+    "palabra": "«package» 17:07.34",
+    "adelanto_f": 26
+   },
+   {
+    "recurso": "la webcam en su monitor",
+    "t": "19:14.17",
+    "palabra": "«camera» 19:15.07",
+    "adelanto_f": 27
+   },
+   {
+    "recurso": "abuela en el móvil",
+    "t": "24:18.97",
+    "palabra": "«grandma» 24:19.61",
+    "adelanto_f": 19
+   },
+   {
+    "recurso": "botas",
+    "t": "26:54.53",
+    "palabra": "«boots» 26:55.63",
+    "adelanto_f": 33
+   },
+   {
+    "recurso": "reloj con 14:29",
+    "t": "14:32.57–14:33.57",
+    "palabra": "«2» 14:32.37 y «.29» 14:33.43",
+    "adelanto_f": "−6 y +26"
+   },
+   {
+    "recurso": "boniato aplastado",
+    "t": "15:51.77",
+    "palabra": "«look at that» 15:51.11–15:51.57",
+    "adelanto_f": -6
+   },
+   {
+    "recurso": "gorro de ducha",
+    "t": "25:35.70",
+    "palabra": "«I always have this» 25:33.80–25:34.44",
+    "adelanto_f": "−38: lo guarda para el chiste"
+   }
+  ],
+  "adelanto_resumen": "18 de 22 se ven antes de la palabra: 1–50 f, mediana 23 f. Las excepciones: los dos relojes (entran a mitad de la cifra), «look at that» (primero pide mirar) y el gorro (sorpresa).",
+  "como_elige_entre_tomas": "Habla: una sola toma y quita lo que sobra, sin cambiar de encuadre. Acción: trípode, la cámara no se mueve y salta de paso en paso (vestirse 1:16.70: 30, 30, 30, 54, 8, 8, 27 f). En el gimnasio, casi siempre un ejercicio o una máquina distinta por plano; solo las dominadas salen a dos tamaños. En el club, un rincón por plano y la cámara siempre hacia delante.",
+  "repeticiones": "El tráiler y la ráfaga del gimnasio (9:48.50) adelantan planos del cuerpo. Fuera de eso, no he visto ninguna imagen repetida.",
+  "camara_rapida": [
+   {
+    "t": "20:30.70–20:33.30",
+    "que": "«calls»: él ante el ordenador, dos ángulos; cada pocos fotogramas cambian la pantalla y la postura",
+    "seguro": true
+   },
+   {
+    "t": "20:33.30–20:34.70",
+    "que": "tercer ángulo: la postura salta, la pantalla no",
+    "seguro": false
+   },
+   {
+    "t": "19:21.50–19:22.23",
+    "que": "el monitor en «lock in»: 6 pantallas distintas en 22 f",
+    "seguro": true
+   }
+  ],
+  "continuidad": "En «lock in | 3:40pm» lleva la camiseta de tirantes de las 17:08, no la negra de la webcam que acaba de salir (18:42–19:19). No lo explica; pasa en 4,3 s y con música."
+ },
+ "planos_vacios": {
+  "total": {
+   "entradas": 70,
+   "segundos": 71.73,
+   "pct_del_video": 4.4,
+   "de_ellos_club": {
+    "planos": 41,
+    "segundos": 41.64
+   },
+   "no_copiar": {
+    "entradas": 5,
+    "segundos": 3.32
+   }
+  },
+  "resumen": "Más de la mitad es el club, que es justo lo que promete el título. Sobre la voz no hay pared, suelo ni pasillo a propósito: lo que se cuela son colas de cámara de menos de 1,2 s.",
+  "cuando_los_admite": [
+   "El sitio es la recompensa: el club (22:52.83) y la piscina del tráiler (0:05.00)",
+   "Trayecto sin voz, con música, ≤ 1,8 s y enseñando el paso siguiente (8:11.27–8:25.17)",
+   "Un tiempo suelto dentro de un montaje: calle o tranvía desde la bici (19:38.97, 20:09.30)",
+   "Es lo que nombra: la cafetera (1:28.70)",
+   "Cierre hecho a cámara: la mano y el negro (3:09.10)"
+  ],
+  "para_lucas": "Con sus normas, fuera: 3:43.97, 7:32.37, 17:29.20, 18:42.37, 21:56.07 y 25:52.90 (y, mejor recortado, 21:58.60).",
+  "censo": [
+   {
+    "t": "0:05.00",
+    "s": 1.93,
+    "que": "Piscina sin nadie",
+    "encima": "rótulo «24 hours | with me», sin voz",
+    "por_que_vale": "Sitio espectacular que sostiene el título",
+    "veredicto": "vale"
+   },
+   {
+    "t": "0:09.33",
+    "s": 0.4,
+    "que": "Armario con ropa",
+    "encima": "música",
+    "por_que_vale": "Muestra del día, 1 tiempo",
+    "veredicto": "vale"
+   },
+   {
+    "t": "0:09.73",
+    "s": 0.47,
+    "que": "Escalera con cuadros",
+    "encima": "música",
+    "por_que_vale": "Igual",
+    "veredicto": "vale"
+   },
+   {
+    "t": "0:10.20",
+    "s": 0.57,
+    "que": "Sauna vacía",
+    "encima": "música",
+    "por_que_vale": "El plano siguiente ya lleva a alguien dentro",
+    "veredicto": "vale"
+   },
+   {
+    "t": "0:11.63",
+    "s": 0.5,
+    "que": "Calle con tranvía",
+    "encima": "música",
+    "por_que_vale": "Igual",
+    "veredicto": "vale"
+   },
+   {
+    "t": "1:28.70",
+    "s": 1.8,
+    "que": "Cafetera",
+    "encima": "«We have this machine»",
+    "por_que_vale": "Es lo que nombra",
+    "veredicto": "vale"
+   },
+   {
+    "t": "3:09.10",
+    "s": 2.2,
+    "que": "Mano en el objetivo, negro (≈ 1,3 s) y barrido por suelo y techo hasta su cara",
+    "encima": "nada; acaba de decir «I try guys, I try»",
+    "por_que_vale": "Es un cierre hecho a cámara: él la tapa mirando al objetivo",
+    "veredicto": "vale el negro; el barrido es tolerable",
+    "nota": "tiempos leídos a 3 fps, ± 0,3 s"
+   },
+   {
+    "t": "3:54.60",
+    "s": 0.33,
+    "que": "Despacho vacío",
+    "encima": "nada",
+    "por_que_vale": "10 f antes de que entre",
+    "veredicto": "vale"
+   },
+   {
+    "t": "8:11.27",
+    "s": 1.77,
+    "que": "Parabrisas con lluvia",
+    "encima": "rótulo «going to | the gym»",
+    "por_que_vale": "Dice a dónde va",
+    "veredicto": "vale"
+   },
+   {
+    "t": "8:14.73",
+    "s": 1.8,
+    "que": "Gotas en la ventanilla, fondo borroso",
+    "encima": "música baja, sin voz",
+    "por_que_vale": "Acaba de hablar de la lluvia (7:32.68 y 7:41.08)",
+    "veredicto": "vale aquí"
+   },
+   {
+    "t": "8:18.27",
+    "s": 1.8,
+    "que": "Mochila en el suelo del coche",
+    "encima": "igual",
+    "por_que_vale": "La coge: hay acción y se ve su pierna",
+    "veredicto": "vale aquí"
+   },
+   {
+    "t": "8:20.07",
+    "s": 1.73,
+    "que": "Asfalto y puerta del coche",
+    "encima": "igual",
+    "por_que_vale": "Baja del coche; el plano acaba en la puerta",
+    "veredicto": "vale aquí"
+   },
+   {
+    "t": "8:23.53",
+    "s": 1.63,
+    "que": "Escalones con sus pies",
+    "encima": "igual",
+    "por_que_vale": "Sube al gimnasio; el siguiente ya es su cara dentro",
+    "veredicto": "vale aquí"
+   },
+   {
+    "t": "7:32.37",
+    "s": 0.83,
+    "que": "Cocina con él medio fuera de cuadro",
+    "encima": "«raining for»",
+    "por_que_vale": "No vale: se ha ido del cuadro mientras habla",
+    "veredicto": "no copiar"
+   },
+   {
+    "t": "3:43.97",
+    "s": 1.13,
+    "que": "Cuello y camiseta, sin cara",
+    "encima": "«I lost it also I»",
+    "por_que_vale": "No vale: baja la cámara andando",
+    "veredicto": "no copiar"
+   },
+   {
+    "t": "7:53.93",
+    "s": 0.97,
+    "que": "Perfil muy cerca contra el techo, bajando",
+    "encima": "nada",
+    "por_que_vale": "Une cocina y calle, pero no enseña nada",
+    "veredicto": "tolerable"
+   },
+   {
+    "t": "22:52.83–23:39.03",
+    "s": 41.64,
+    "planos": 41,
+    "que": "El club sin nadie, rincón a rincón",
+    "encima": "música y dos rótulos; ninguna palabra",
+    "por_que_vale": "Es lo que promete el título y se acaba de anunciar. Cada plano enseña un sitio nuevo, la cámara avanza y dura 2 tiempos. Los 5 de paso (escaleras y pasillo) unen una zona con otra.",
+    "veredicto": "vale",
+    "uno_a_uno": [
+     {
+      "t": "22:52.83",
+      "s": 0.9,
+      "que": "fachada"
+     },
+     {
+      "t": "22:53.73",
+      "s": 1.13,
+      "que": "puerta y escalera"
+     },
+     {
+      "t": "22:54.87",
+      "s": 1.1,
+      "que": "logo del club"
+     },
+     {
+      "t": "22:55.97",
+      "s": 1.17,
+      "que": "escalera con cuadros"
+     },
+     {
+      "t": "22:57.13",
+      "s": 1.13,
+      "que": "pared de cuadros y farolas"
+     },
+     {
+      "t": "22:58.27",
+      "s": 1.13,
+      "que": "escalera que sube"
+     },
+     {
+      "t": "22:59.40",
+      "s": 1.1,
+      "que": "vitrina de ropa"
+     },
+     {
+      "t": "23:00.50",
+      "s": 1.13,
+      "que": "camiseta"
+     },
+     {
+      "t": "23:01.63",
+      "s": 1.13,
+      "que": "vajilla"
+     },
+     {
+      "t": "23:02.77",
+      "s": 1.13,
+      "que": "butaca"
+     },
+     {
+      "t": "23:03.90",
+      "s": 1.13,
+      "que": "escalera que baja"
+     },
+     {
+      "t": "23:05.03",
+      "s": 1.17,
+      "que": "pasillo de madera"
+     },
+     {
+      "t": "23:06.20",
+      "s": 1.13,
+      "que": "piscina de lejos (rótulo «spa»)"
+     },
+     {
+      "t": "23:07.33",
+      "s": 1.13,
+      "que": "gradas y puerta"
+     },
+     {
+      "t": "23:10.70",
+      "s": 1.17,
+      "que": "sauna vacía"
+     },
+     {
+      "t": "23:11.87",
+      "s": 1.1,
+      "que": "sauna vacía, más dentro"
+     },
+     {
+      "t": "23:12.97",
+      "s": 1.17,
+      "que": "piscina por la ventana"
+     },
+     {
+      "t": "23:14.13",
+      "s": 1.13,
+      "que": "gradas junto al agua"
+     },
+     {
+      "t": "23:15.27",
+      "s": 1.1,
+      "que": "piscina de frente"
+     },
+     {
+      "t": "23:18.67",
+      "s": 1.13,
+      "que": "vestuario"
+     },
+     {
+      "t": "23:19.80",
+      "s": 1.13,
+      "que": "escalera que sube"
+     },
+     {
+      "t": "23:20.93",
+      "s": 1.13,
+      "que": "máquinas"
+     },
+     {
+      "t": "23:22.07",
+      "s": 0.53,
+      "que": "sala de cardio"
+     },
+     {
+      "t": "23:22.60",
+      "s": 1.17,
+      "que": "respaldo con el logo"
+     },
+     {
+      "t": "23:23.77",
+      "s": 1.17,
+      "que": "barra y banco"
+     },
+     {
+      "t": "23:24.93",
+      "s": 0.6,
+      "que": "barra"
+     },
+     {
+      "t": "23:25.53",
+      "s": 0.57,
+      "que": "barra, más cerca"
+     },
+     {
+      "t": "23:26.10",
+      "s": 1.1,
+      "que": "mesas y lámpara"
+     },
+     {
+      "t": "23:27.20",
+      "s": 1.13,
+      "que": "rincón del bar"
+     },
+     {
+      "t": "23:28.33",
+      "s": 1.13,
+      "que": "barra y gradas"
+     },
+     {
+      "t": "23:29.47",
+      "s": 1.13,
+      "que": "mancuernas y jaula"
+     },
+     {
+      "t": "23:30.60",
+      "s": 1.13,
+      "que": "jaula"
+     },
+     {
+      "t": "23:31.73",
+      "s": 1.13,
+      "que": "lámpara sobre la mesa"
+     },
+     {
+      "t": "23:32.87",
+      "s": 1.1,
+      "que": "sofá"
+     },
+     {
+      "t": "23:33.97",
+      "s": 0.57,
+      "que": "techo con cuadro"
+     },
+     {
+      "t": "23:34.53",
+      "s": 0.53,
+      "que": "techo, más cerca"
+     },
+     {
+      "t": "23:35.07",
+      "s": 0.57,
+      "que": "banco y mancuernas"
+     },
+     {
+      "t": "23:35.63",
+      "s": 0.57,
+      "que": "banco, más cerca"
+     },
+     {
+      "t": "23:36.20",
+      "s": 0.6,
+      "que": "discos con el logo"
+     },
+     {
+      "t": "23:36.80",
+      "s": 1.17,
+      "que": "mancuernas"
+     },
+     {
+      "t": "23:37.97",
+      "s": 1.07,
+      "que": "banco y sala entera"
+     }
+    ]
+   },
+   {
+    "t": "19:38.97, 19:41.83 y 20:12.27",
+    "s": 2.1,
+    "planos": 3,
+    "que": "Calle vista desde la bici",
+    "encima": "música",
+    "por_que_vale": "Es lo que él ve; 1 tiempo cada uno, entre su cara y el pedal",
+    "veredicto": "vale"
+   },
+   {
+    "t": "20:09.30",
+    "s": 0.67,
+    "planos": 1,
+    "que": "Plaza con tranvía, quemada de luz",
+    "encima": "música",
+    "por_que_vale": "Un solo tiempo dentro del paseo",
+    "veredicto": "tolerable"
+   },
+   {
+    "t": "19:38.30, 19:40.40 y 19:42.57",
+    "s": 2.07,
+    "planos": 3,
+    "que": "Manillar y asfalto desde arriba",
+    "encima": "música",
+    "por_que_vale": "Sus manos conducen: hay acción",
+    "veredicto": "vale"
+   },
+   {
+    "t": "21:58.60",
+    "s": 1.9,
+    "planos": 1,
+    "que": "Mostrador torcido con mucho suelo",
+    "encima": "nada; después, «I just bought the chicken» (22:00.33)",
+    "por_que_vale": "Dice dónde compra, pero medio cuadro es suelo",
+    "veredicto": "tolerable; mejor recortado"
+   },
+   {
+    "t": "21:56.07–21:56.60",
+    "s": 0.53,
+    "trozo": true,
+    "que": "Barrido de techo al bajar la cámara",
+    "encima": "«is one of the best»",
+    "por_que_vale": "No vale: la frase nombra la carnicería y se ve un borrón",
+    "veredicto": "no copiar"
+   },
+   {
+    "t": "17:07.97–17:08.60",
+    "s": 0.63,
+    "trozo": true,
+    "que": "Torso sin cara al apartarse de la cámara",
+    "encima": "«right guys, hi»",
+    "por_que_vale": "Entra en cuadro mientras saluda",
+    "veredicto": "tolerable"
+   },
+   {
+    "t": "17:29.20–17:29.63",
+    "s": 0.43,
+    "trozo": true,
+    "que": "Espalda agachada, se ve la lámpara",
+    "encima": "«so this is»",
+    "por_que_vale": "No vale: se podía cortar 13 f después",
+    "veredicto": "no copiar"
+   },
+   {
+    "t": "18:42.37–18:42.77",
+    "s": 0.4,
+    "trozo": true,
+    "que": "Oscuro: el hombro tapa la cámara al dejarla",
+    "encima": "nada",
+    "por_que_vale": "Cola del plano",
+    "veredicto": "no copiar"
+   },
+   {
+    "t": "25:52.90–25:54.40",
+    "s": 1.5,
+    "trozo": true,
+    "que": "Techo del baño; él, agachado, casi fuera",
+    "encima": "«dry my face, let's»",
+    "por_que_vale": "Dice que se seca la cara y se agacha a hacerlo; vuelve por abajo en el corte",
+    "veredicto": "tolerable aquí; con las normas de Lucas, fuera"
+   }
+  ],
+  "con_sujeto_no_contados": [
+   "Gimnasio desde arriba 8:33.00 (3,73 s): sitio, con rótulo y voz",
+   "Mostrador de carne 12:18.43 (1,87 s): es a quien le habla",
+   "Él contra el cielo 8:21.80 (1,73 s): está su cara",
+   "Techo de la tienda detrás de él 12:20.30–12:33.57: es un contrapicado de su cara",
+   "Taquilla 13:09.03–13:17.07: es lo que está haciendo, con su mano",
+   "Reloj 14:32.57–14:33.57: es el dato",
+   "Coge la crema del trípode 26:34.5–26:36.4: el cuerpo cruza el cuadro mientras lo cuenta",
+   "Botas 26:54.53–26:58.67: las nombra y llevan rótulo",
+   "Móvil sobre negro 24:18.97 y 24:34.3–24:37.3: hay una cara en la pantalla"
+  ],
+  "de_espaldas": {
+   "planos": 35,
+   "segundos": 37.74,
+   "lectura": "Siempre haciendo algo: dominadas, remo, llamadas, cocina. Ninguno es relleno."
+  }
+ },
+ "humor": [
+  {
+   "t": "0:31.63–0:32.87",
+   "que_pasa": "Habla del pelo y se ríe echando la cabeza atrás",
+   "remate": "la risa, 1,23 s, plano propio",
+   "subrayado": "ninguno"
+  },
+  {
+   "t": "0:58.80–1:05.33",
+   "que_pasa": "Se confiesa con el grifo abierto: cada mañana se limpia la lengua",
+   "antes": "5,4 s de explicación",
+   "remate": "«Every morning.» y saca la lengua, 1,13 s",
+   "subrayado": "solo un salto justo antes de repetir la frase; después, 17 s sin voz"
+  },
+  {
+   "t": "1:32.93–1:45.57",
+   "que_pasa": "Lee en voz alta el menú de la cafetera",
+   "remate": "la taza llenándose, sin comentario",
+   "subrayado": "ninguno"
+  },
+  {
+   "t": "3:04.37–3:12.73",
+   "que_pasa": "«That's fine, I try guys, I try», sonrisa sostenida y mano al objetivo",
+   "remate": "el negro",
+   "subrayado": "la propia mano; sin sonido añadido"
+  },
+  {
+   "t": "3:28.00–3:37.00",
+   "que_pasa": "«My insane beautiful woman… she's so fucking sexy»",
+   "antes": "su cara, sin pistas",
+   "remate": "corte a la BICI 17 f antes de «woman»; 6 planos en 5,13 s",
+   "subrayado": "solo la imagen contradice a la voz"
+  },
+  {
+   "t": "9:36.00–9:43.53",
+   "que_pasa": "Primera vez con correas de agarre",
+   "remate": "destello y ya está tirando con ellas",
+   "subrayado": "destello y música"
+  },
+  {
+   "t": "11:04.73",
+   "que_pasa": "Mano a la cara y risa en el coche con Ben",
+   "remate": "0,77 s",
+   "subrayado": "ninguno"
+  },
+  {
+   "t": "12:18.43–12:36.00",
+   "que_pasa": "Pide carne en francés con la cámara abajo («Medium. Medium. Medium, big.»)",
+   "antes": "unos 13 s de diálogo sin explicar",
+   "remate": "a cámara: «I told him that I wanted it too big»",
+   "subrayado": "ninguno: ni traduce ni rotula"
+  },
+  {
+   "t": "14:19.70–14:28.10",
+   "que_pasa": "Imita su duda al comprar («do I need it?»), confiesa que nunca compra y suelta «Oh, fuck»",
+   "antes": "9 s de explicación seguida",
+   "remate": "se ríe tapándose la cara, 3,93 s",
+   "subrayado": "la imitación lleva el único punch-in digital del vídeo (×1,20, 1,97 s); la risa, nada"
+  },
+  {
+   "t": "16:07.77–16:17.47",
+   "que_pasa": "Pidió un inflador pequeño y es enorme",
+   "antes": "«it's so big, I want something small»",
+   "remate": "3,5 s mirándolo sin decir nada",
+   "subrayado": "solo el silencio"
+  },
+  {
+   "t": "19:06.83–19:10.63",
+   "que_pasa": "Casi se le cae la webcam de 170 €",
+   "remate": "mano a la cabeza y «I almost… break it», 1,2 s",
+   "subrayado": "ninguno"
+  },
+  {
+   "t": "19:43.93–19:51.0",
+   "que_pasa": "«very, very, very bad news»: el cargador recién comprado no cargó",
+   "antes": "8 planos de bici con música, como si todo fuera bien",
+   "remate": "corte a su cara seria y la música fuera",
+   "subrayado": "el corte de la música"
+  },
+  {
+   "t": "20:16.37–20:30.70",
+   "que_pasa": "Llega sin camiseta, pegado al objetivo, con dos minutos para la llamada",
+   "remate": "«I changed fast, I didn't even shower»: ya vestido en el corte siguiente",
+   "subrayado": "ninguno"
+  },
+  {
+   "t": "25:28.07–25:40.80",
+   "que_pasa": "Explica muy serio que hay algo que se pone siempre para el pelo",
+   "antes": "7,6 s sin enseñarlo",
+   "remate": "corte a plano general con el gorro de ducha a medio poner; 2 s sin hablar, mirando a cámara",
+   "subrayado": "el rótulo de siempre, «10:00pm | Night routine», entra 81 f después del corte, a mitad del silencio"
+  },
+  {
+   "t": "26:38.40–26:48.20",
+   "que_pasa": "Teoría: si se pone crema tendrá más abdominales",
+   "remate": "se frota la barriga",
+   "subrayado": "ninguno"
+  }
+ ],
+ "humor_en_numeros": {
+  "momentos": 15,
+  "por_minuto": 0.55,
+  "con_letra": 1,
+  "con_zoom": 1,
+  "con_efecto": 1,
+  "receta": "La situación va entera y en serio. La cierra un corte (la bici, la taza, el negro, el gorro), un silencio de 2–3,5 s o la risa. Luego viene otra escena, no un comentario."
+ },
+ "letras": {
+  "total": {
+   "entradas": 30,
+   "por_minuto": 1.1,
+   "desglose": "28 etiquetas partidas, 1 cuenta de Instagram y 1 lema. 0 subtítulos"
+  },
+  "etiquetas": [
+   {
+    "texto": "Alessio | Pierucci",
+    "entra": "0:01.40",
+    "segunda": "0:01.87",
+    "sale": "0:03.67",
+    "s_en_pantalla": 2.27
+   },
+   {
+    "texto": "24 hours | with me",
+    "entra": "0:05.00",
+    "segunda": "0:05.47",
+    "sale": "0:06.93",
+    "s_en_pantalla": 1.93
+   },
+   {
+    "texto": "Bordeaux, France | 7:43am",
+    "entra": "0:21.03",
+    "segunda": "0:21.50",
+    "sale": "0:23.23",
+    "s_en_pantalla": 2.2
+   },
+   {
+    "texto": "Morning | routine",
+    "entra": "0:55.10",
+    "segunda": "0:55.57",
+    "sale": "0:56.80",
+    "s_en_pantalla": 1.7
+   },
+   {
+    "texto": "skincare | routine",
+    "entra": "1:07.90",
+    "segunda": "1:08.37",
+    "sale": "1:09.70",
+    "s_en_pantalla": 1.8
+   },
+   {
+    "texto": "Streaching out | 8:30am",
+    "entra": "3:12.83",
+    "segunda": "3:13.30",
+    "sale": "3:14.93",
+    "s_en_pantalla": 2.1
+   },
+   {
+    "texto": "calls until | 10:20am",
+    "entra": "4:36.03",
+    "segunda": "4:36.50",
+    "sale": "4:39.53",
+    "s_en_pantalla": 3.5
+   },
+   {
+    "texto": "breakfast | 10:50am",
+    "entra": "7:25.90",
+    "segunda": "7:26.37",
+    "sale": "7:27.90",
+    "s_en_pantalla": 2.0
+   },
+   {
+    "texto": "going to | the gym",
+    "entra": "8:11.37",
+    "segunda": "8:11.83",
+    "sale": "8:13.03",
+    "s_en_pantalla": 1.67
+   },
+   {
+    "texto": "Gigaarena | Bordeaux",
+    "entra": "8:33.10",
+    "segunda": "8:33.57",
+    "sale": "8:36.73",
+    "s_en_pantalla": 3.63
+   },
+   {
+    "texto": "@benjaminmace_",
+    "entra": "8:42.77",
+    "segunda": null,
+    "sale": "8:44.27",
+    "s_en_pantalla": 1.5
+   },
+   {
+    "texto": "app | getfitnow",
+    "entra": "8:57.60",
+    "segunda": "8:58.07",
+    "sale": "8:59.30",
+    "s_en_pantalla": 1.7
+   },
+   {
+    "texto": "back | workout",
+    "entra": "9:45.87",
+    "segunda": "9:46.33",
+    "sale": "9:47.60",
+    "s_en_pantalla": 1.73
+   },
+   {
+    "texto": "Cook | 2:30pm",
+    "entra": "14:38.63",
+    "segunda": "14:39.10",
+    "sale": "14:40.57",
+    "s_en_pantalla": 1.93,
+    "f_tras_el_corte": 1,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "Microwave | 10 min",
+    "entra": "14:42.83",
+    "segunda": "14:43.30",
+    "sale": "14:44.33",
+    "s_en_pantalla": 1.5,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 0
+   },
+   {
+    "texto": "unboxing | workout",
+    "entra": "16:02.97",
+    "segunda": "16:03.43",
+    "sale": "16:05.13",
+    "s_en_pantalla": 2.17,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 0
+   },
+   {
+    "texto": "Jetboots | Therabody",
+    "entra": "17:15.07",
+    "segunda": "17:15.53",
+    "sale": "17:17.00",
+    "s_en_pantalla": 1.93,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "lock in | 3:40pm",
+    "entra": "19:19.50",
+    "segunda": "19:19.97",
+    "sale": "19:21.50",
+    "s_en_pantalla": 2.0,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 2
+   },
+   {
+    "texto": "ciclying | 4:30pm",
+    "entra": "19:23.77",
+    "segunda": "19:24.23",
+    "sale": "19:25.20",
+    "s_en_pantalla": 1.43,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 0
+   },
+   {
+    "texto": "calls | 5:40pm",
+    "entra": "20:30.80",
+    "segunda": "20:31.27",
+    "sale": "20:33.30",
+    "s_en_pantalla": 2.5,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "steps | 2.000",
+    "entra": "21:38.53",
+    "segunda": "21:39.00",
+    "sale": "21:40.67",
+    "s_en_pantalla": 2.13,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "Bordeaux, France | athletic & Bath club",
+    "entra": "22:52.93",
+    "segunda": "22:53.40",
+    "sale": "22:54.87",
+    "s_en_pantalla": 1.93,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "spa | 7:40pm",
+    "entra": "23:06.30",
+    "segunda": "23:06.77",
+    "sale": "23:08.47",
+    "s_en_pantalla": 2.17,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "Steps | 5.000",
+    "entra": "24:26.53",
+    "segunda": "24:27.00",
+    "sale": "24:28.47",
+    "s_en_pantalla": 1.93,
+    "f_tras_el_corte": 81,
+    "cortes_que_cruza": 0
+   },
+   {
+    "texto": "Cook | Dinner",
+    "entra": "24:38.70",
+    "segunda": "24:39.17",
+    "sale": "24:40.83",
+    "s_en_pantalla": 2.13,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 3
+   },
+   {
+    "texto": "Ready | 9:00pm",
+    "entra": "24:43.17",
+    "segunda": "24:43.63",
+    "sale": "24:44.73",
+    "s_en_pantalla": 1.57,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "10:00pm | Night routine",
+    "entra": "25:38.40",
+    "segunda": "25:38.87",
+    "sale": "25:40.80",
+    "s_en_pantalla": 2.4,
+    "f_tras_el_corte": 81,
+    "cortes_que_cruza": 0
+   },
+   {
+    "texto": "10:30pm | Boots",
+    "entra": "26:55.73",
+    "segunda": "26:56.20",
+    "sale": "26:57.67",
+    "s_en_pantalla": 1.93,
+    "f_tras_el_corte": 10,
+    "cortes_que_cruza": 1
+   },
+   {
+    "texto": "subscribe | for more",
+    "entra": "27:14.47",
+    "segunda": "27:14.93",
+    "sale": "27:18.07",
+    "s_en_pantalla": 3.6,
+    "f_tras_el_corte": 3,
+    "cortes_que_cruza": 0
+   }
+  ],
+  "medidas": {
+   "desfase": "14 f en 28 de 28 parejas",
+   "entrada": "3 f después de un corte en 21 de 29; de golpe, 1 f, sin escala ni fundido",
+   "salida": "de golpe; en 18 de 29 cruza 1–3 cortes",
+   "duracion": "1,43–2,50 s en 26 de 29; más largas «calls until» 3,50, «Gigaarena» 3,63 y «subscribe» 3,60",
+   "posicion": "cada palabra CENTRADA en x = 13,5 % y 86,5 %, y ≈ 49,4 %; las largas se corren hacia dentro (18,8 % y 17,3 %)",
+   "letra": "blanca, sin sombra ni caja, sans de peso 500–600, ≈ 5 % del alto",
+   "cuenta": "negrita centrada, y 83,1 %, ancho 24,9 %"
+  },
+  "lema": {
+   "t": "0:14.53–0:17.70",
+   "como": "6 f de negro y ≈ 1 letra por fotograma desde 0:14.73; ancho 56 %, caja 3,7 % del alto"
+  },
+  "frente_a_la_palabra": [
+   "«7:43am»: dice «7» en 0:21.46 y la cifra sale en 0:21.50",
+   "«2.000»: lo dice en 21:38.29–21:38.69; «steps» entra a los 7 f y la cifra a los 21 f",
+   "«5.000»: la cifra está 22 f ANTES de «five» (24:27.72)",
+   "«2:30pm» (14:39.10) sale 5,5 s después de enseñar el reloj con 14:29"
+  ],
+  "detras_de_la_persona": "NINGUNA en todo el vídeo.",
+  "que_se_rotula": "Actividad, sitio y hora al empezar cada etapa; quién es (nombre, cuenta de Ben); app y marca; pasos del reloj; suscripción.",
+  "que_NO_lleva_texto": [
+   "el francés de la carnicería",
+   "«7 euros for 300 grams» (12:39)",
+   "el nombre de Andrea",
+   "la cifra de seguidores",
+   "las frases serias del monólogo (4:35–6:01)",
+   "lo que dice: 0 subtítulos",
+   "los 170 € de la webcam (14:10.73 y 16:44.67)",
+   "los ingredientes y los 200 g (15:25.77–15:33.37)",
+   "los 100k seguidores del cliente (20:47.63)",
+   "el mensaje de la repetición (24:02.70)",
+   "los precios y nombres de las cremas",
+   "las videollamadas",
+   "14 de los 15 chistes"
+  ],
+  "fallos": [
+   "Errata «Streaching out» (3:12.83)",
+   "Se lee mal sobre claro: «the gym» en la lluvia (8:11.83), «Pierucci» en el maillot blanco (0:03.07), «calls until» en el monitor (4:36.03)",
+   "«unboxing | workout» (16:02.97): la 2.ª palabra es un resto de «back | workout» (9:45.87); copió el rótulo y no lo cambió",
+   "«ciclying» (19:23.77)",
+   "Mismo rótulo con mayúscula y sin ella: «steps» y «Steps»",
+   "«Microwave» se lee mal sobre la nevera blanca (14:42.83)"
+  ]
+ },
+ "zooms": {
+  "digitales_seguros": 1,
+  "lista": [
+   {
+    "t": "14:19.70–14:21.67",
+    "s": 1.97,
+    "escala": 1.2,
+    "centro": "50 % / 50 %",
+    "entrada_y_salida": "por corte, de golpe; quieto dentro",
+    "que_lo_dispara": "cambia de voz: «Do I need it? Do I need to spend this money?»",
+    "prueba": "213 puntos del fondo encajan a ×1,202; al volver, el encuadre es el mismo de antes (×1,0003, 367 puntos)"
+   }
+  ],
+  "posibles": [
+   {
+    "t": "9:50.40, 10:06.73 y 10:07.50",
+    "que": "Dominadas: misma posición de cámara a dos tamaños (×0,59 y ×1,69) y sin cambio de perspectiva a la vista; recorte del 4K o cambio de lente"
+   }
+  ],
+  "animados": 0,
+  "comprobado": "Escala medida en los 861 cortes interiores de cada parte: ≈ 552 encajan y ≈ 467 quedan entre ×0,93 y ×1,07.",
+  "como_cambia_el_tamano": "Cortando entre selfie, trípode y detalle; plano general para enseñar la talla (18:36.07) y el gorro (25:35.70).",
+  "quietos": "Todo lo demás, incluidos los dos monólogos y 14 de los 15 chistes.",
+  "ojo": "La ficha de Capri (USAb2UK3RBQ) sí tiene 10 golpes de zoom en las bromas; aquí, en 15 bromas, uno."
+ },
+ "transiciones": [
+  {
+   "tipo": "Corte seco",
+   "cuantas": "857 de 862"
+  },
+  {
+   "tipo": "Destello",
+   "cuantas": 4,
+   "donde": [
+    "9:43.53",
+    "9:45.70",
+    "9:53.13",
+    "9:57.80"
+   ],
+   "como": "1 f del plano que sale lavado y con grano + 1 f blanco + plano nuevo",
+   "uso": "solo abre, puntúa y cierra el montaje del gimnasio"
+  },
+  {
+   "tipo": "Doble recortado",
+   "cuantas": 1,
+   "donde": [
+    "9:45.27–9:45.70"
+   ],
+   "como": "Sobre el plano que sigue (él de espaldas con camiseta) aparece en 6 f, recortado por la silueta, él mismo en tirantes haciendo el ejercicio siguiente; 7 f entero; destello; y ya está en ese plano, casi en el mismo sitio y tamaño"
+  },
+  {
+   "tipo": "Mano al objetivo",
+   "cuantas": 1,
+   "donde": [
+    "3:09.10"
+   ],
+   "como": "negro ≈ 1,3 s, barrido y corte a 3:12.73"
+  },
+  {
+   "tipo": "Micro-flash",
+   "cuantas": 2,
+   "donde": [
+    "0:00.00–0:00.73, 5 planos de 4–5 f y se queda en el sexto",
+    "9:48.50–9:49.43, 7 planos de 3–5 f"
+   ],
+   "como": "índice: el primero, del día; el segundo, de los ejercicios"
+  },
+  {
+   "tipo": "Lema sobre negro",
+   "cuantas": 1,
+   "donde": [
+    "0:14.53"
+   ]
+  }
+ ],
+ "musica": {
+  "aviso": "Claude no oye: género y BPM son del clasificador; entradas, salidas y niveles, medidos.",
+  "segundos_con_musica": 267,
+  "pct_del_video": 16,
+  "tramos": [
+   {
+    "t": "0:00.00–0:17.70",
+    "que": "129 BPM, ≈ −16 dB; corte seco"
+   },
+   {
+    "t": "0:55.00–1:22.90",
+    "que": "117 BPM; entra y sale con el corte de escena"
+   },
+   {
+    "t": "3:12.70–≈ 3:25",
+    "que": "estiramiento; entra con el corte"
+   },
+   {
+    "t": "≈ 4:02.50–4:06.50",
+    "que": "él solo en el despacho, ≈ −28 dB"
+   },
+   {
+    "t": "8:11.00–8:25.00",
+    "que": "trayecto, ≈ −31 dB"
+   },
+   {
+    "t": "9:43.53–≈ 10:03",
+    "que": "129 BPM, ≈ −12 dB; entra en el destello y se apaga bajo la voz"
+   },
+   {
+    "t": "10:04.50–10:12.93",
+    "que": "dominadas, −6 a −9 dB; sale en el corte"
+   },
+   {
+    "t": "11:01.23–11:49.40",
+    "que": "charla en el coche, ≈ −32 dB; entra y sale con la escena"
+   },
+   {
+    "t": "14:38.5–15:13.5",
+    "que": "cocina, ≈ 110 BPM, −15 a −22 dB; pista jazz con voz cantada"
+   },
+   {
+    "t": "19:19–19:24.3",
+    "que": "«lock in», 86 BPM, −12 a −25 dB; se va cuando habla"
+   },
+   {
+    "t": "19:38–19:44.2",
+    "que": "bici; se corta en la mala noticia"
+   },
+   {
+    "t": "20:07–20:16.8",
+    "que": "bici, −9 a −30 dB"
+   },
+   {
+    "t": "20:30.5–20:35.3",
+    "que": "«calls»"
+   },
+   {
+    "t": "22:52.5–23:39.3",
+    "que": "club, 108 BPM, −17 a −24 dB, sin una palabra"
+   },
+   {
+    "t": "24:38–24:44.3",
+    "que": "cena, 108 BPM"
+   }
+  ],
+  "sin_musica": "Los tres monólogos (4:35.47, 20:34.70, 23:49.57), la terraza, las comidas, la compra, los paquetes, la ropa, el paseo, la noche y la despedida: ≈ 1371 s con el sonido directo solo.",
+  "lectura": "15 entradas. 14 son acción sin palabras o casi; la única charla con música es la del coche con Ben (11:01.23). Entra y sale con el corte de escena.",
+  "sonido_de_rotulo": {
+   "que": "Un clic por palabra, el mismo archivo en todo el vídeo",
+   "prueba": "53 de 57 palabras; las otras 4, tapadas por voz o música",
+   "medida": "≈ 6 ms, pico −1,6 a −4,6 dBFS; 486–487 ms entre los dos",
+   "otros_usos": "ninguno en 27:18"
+  },
+  "silencio_como_recurso": [
+   "Baño 1:05.17–1:22.94, café 1:43.56–1:51.26, un bocado 7:27.81–7:29.94 y la caja 12:49.85–12:54.85 van sin voz; los tres últimos, solo con sonido directo.",
+   "16:12.9–16:16.4 (el inflador), 21:58.6–22:00.3 (el mostrador) y 25:36.1–25:38.1 (el gorro)."
+  ]
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Enseñar un sitio como un recorrido: en orden de paso, cámara siempre hacia delante y todos los planos iguales",
+   "donde": "22:52.83–23:39.03: fachada, puerta, logo, escaleras, vitrina, pasillo, spa, sauna, piscina, vestuario, escalera, gimnasio, bar y banco; 45 planos, casi todos de 33–35 f",
+   "por_que_funciona": "Parece que entras tú: escaleras y pasillo dejan de ser relleno porque llevan a algo, y ningún rincón sale dos veces",
+   "la_skill_hoy": "vlog.md dice que los tours llevan música y preferencias.md que el desplazamiento va en su momento; nada dice orden, dirección de cámara ni duración",
+   "esfuerzo": "bajo: regla en vlog.md → En viajes, y apuntar en el registro visual hacia dónde anda la cámara"
+  },
+  {
+   "que": "Montajes de acción a compás: cada plano dura 1, 2 o 3 tiempos de la música, y el resultado, el doble",
+   "donde": "9:45.70–9:57.80 gimnasio (2 tiempos, 27,9 f a 129 BPM); 14:38.60–15:13.07 cocina (37 de 38 planos en 1, 2 o 3 tiempos de 16,3 f); 19:38.30 y 20:07.17 bici (1 tiempo); 22:52.83–23:39.03 club (2 tiempos, 33,3 f); 24:38.60–24:44.20 cena (1 tiempo y el plato, 2)",
+   "por_que_funciona": "La acción parece ir con la canción, y el plano doble avisa de que eso ya está hecho",
+   "la_skill_hoy": "`paso6_musica.py` arranca la música en un compás entero, pero nada cuadra la duración de los planos; `intros.md` tiene pendiente «cortes del tráiler pegados al acento»",
+   "esfuerzo": "medio: con el BPM de PISTAS, redondear la duración de los planos sin voz a 1, 2 o 4 tiempos"
+  },
+  {
+   "que": "El clic en cada palabra de la etiqueta partida",
+   "donde": "53 de 57 palabras; p. ej. 7:25.90 y 7:26.37, 19:19.50 y 19:19.97",
+   "por_que_funciona": "Avisa de que empieza otra etapa aunque no mires",
+   "la_skill_hoy": "`PARTIDAS` existe, pero es muda (no está en el mapa SFX de `paso5_audio.py`), la 2.ª palabra entra a +11 f, va anclada al margen y lleva sombra",
+   "esfuerzo": "bajo: sonido por palabra, desfase 14 y centrar en 13,5 % / 86,5 %"
+  },
+  {
+   "que": "El doble recortado: la persona del plano SIGUIENTE entra recortada sobre el actual 13 f antes del destello",
+   "donde": "9:45.27–9:45.70",
+   "por_que_funciona": "Cuenta «cambio de ejercicio y de ropa» sin decirlo; como cae casi en el mismo sitio, en el corte solo cambia el fondo",
+   "la_skill_hoy": "`detras.py` recorta a la persona de su PROPIO plano para tapar un texto. No hay forma de poner la silueta de otro plano",
+   "esfuerzo": "medio: reutilizar el recorte de `detras.py` con el clip siguiente y ponerlo 13 f antes. 1 por vídeo"
+  },
+  {
+   "que": "Ráfaga-índice en mitad del vídeo: 7 planos de 3–5 f que enseñan de golpe toda la sesión",
+   "donde": "9:48.50–9:49.43; al empezar el vídeo, 0:00.00–0:00.73",
+   "por_que_funciona": "Da energía sin gastar tiempo y promete lo que viene; ocupa justo 2 tiempos, así que no rompe el pulso",
+   "la_skill_hoy": "`intros.md` lo deja como «Pendiente: estrobo desde el EDL», y solo para la intro",
+   "esfuerzo": "bajo-medio: una marca en el EDL con la lista de clips, útil también en montajes"
+  },
+  {
+   "que": "Partir un avance de cámara en dos saltos hacia delante para acelerar el final",
+   "donde": "23:24.93, 23:33.97–23:36.20: parejas de 16–18 f del mismo plano, ×1,15–1,23 entre trozo y trozo",
+   "por_que_funciona": "Dobla el ritmo sin necesitar más material; anuncia que el montaje se acaba",
+   "la_skill_hoy": "`paso3_plan.py` para el montaje si se REPITE un tramo del bruto, no por saltar hacia delante: se puede hacer, pero no está escrito",
+   "esfuerzo": "bajo: una receta en vlog.md"
+  },
+  {
+   "que": "Trayecto en planos iguales, cada uno un paso",
+   "donde": "8:11.27–8:25.17: 8 planos de 49–54 f (parabrisas, volante, ventanilla, móvil, mochila, asfalto, él andando, escalones)",
+   "por_que_funciona": "Se entiende todo el viaje en 14 s y los planos de suelo dejan de ser relleno: cada uno empuja al siguiente",
+   "la_skill_hoy": "`preferencias.md` dice cuándo va un desplazamiento, no cómo montarlo; `planos_vacios.py` seguramente marcaría los de suelo",
+   "esfuerzo": "bajo: regla en vlog.md y excepción en `VACIOS_OK`"
+  },
+  {
+   "que": "Cámara rápida de 1–4 s para el trabajo de mesa",
+   "donde": "20:30.70–20:33.30 «calls | 5:40pm»; 19:21.50–19:22.23 el monitor",
+   "por_que_funciona": "Resume dos horas de llamadas en 4 s y no hace falta enseñar qué hay en pantalla",
+   "la_skill_hoy": "`V(..., speed=)` existe en `edl_base.py`, pero `BROLL` va fijo a 1,0 (`paso3_plan.py`) y ninguna regla dice cuándo usarla",
+   "esfuerzo": "bajo: regla; medio si se quiere velocidad también en `BROLL`"
+  },
+  {
+   "que": "La imagen desmiente a la voz",
+   "donde": "3:31.87, «woman» y sale la bici; 9:43.53, «first time» y ya está tirando",
+   "por_que_funciona": "El chiste lo pone el corte y el espectador lo termina solo",
+   "la_skill_hoy": "La regla de recursos pide enseñar aquello de lo que se habla; no contempla lo contrario a propósito",
+   "esfuerzo": "bajo: criterio en preferencias y una marca para que no salte como error"
+  },
+  {
+   "que": "El rótulo serio de siempre como remate del chiste",
+   "donde": "25:38.40: «10:00pm | Night routine» sobre él callado con el gorro de ducha",
+   "por_que_funciona": "No comenta la broma: la trata como una etapa más del día, y por eso hace gracia",
+   "la_skill_hoy": "Los rótulos de etapa van al empezar la etapa; no se contempla retrasarlos a propósito",
+   "esfuerzo": "bajo: criterio en preferencias → humor"
+  },
+  {
+   "que": "La hora en un objeto suyo cuando la dice",
+   "donde": "0:19.80 móvil con 7:43; 6:13.17 reloj con 10:41; 14:32.57 reloj con 14:29, y 5,5 s después el rótulo «2:30pm»",
+   "por_que_funciona": "Prueba que es verdad y ahorra un rótulo",
+   "la_skill_hoy": "Solo hay consejos de reloj para miniaturas; no se busca en el registro visual",
+   "esfuerzo": "bajo: que el registro apunte relojes, móviles y tiques legibles"
+  },
+  {
+   "que": "Un dato que crece con el mismo rótulo",
+   "donde": "«steps | 2.000» 21:38.53 y «Steps | 5.000» 24:26.53; la meta, 10.000, la dice en 22:23.27",
+   "por_que_funciona": "Une dos horas de vídeo con un hilo pequeño. Aquí no se cierra: no vuelve a decirse",
+   "la_skill_hoy": "Hay `MARCADORES` y `CONTADORES` (cifra que se anima); no la etiqueta partida reutilizada como marcador, ni el aviso de cerrar el hilo",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Una lista hablada con un macro por cosa, encadenados",
+   "donde": "15:25.77–15:33.37: carne, quinoa, boniato, huevos, aguacate y ensalada, 0,93–1,63 s cada uno",
+   "por_que_funciona": "Seis cortes en 7,6 s sin quitarle la voz ni ponerle texto; cada uno entra 1–25 f antes de su palabra",
+   "la_skill_hoy": "`BROLL` lo permite y la regla de enseñar lo que se dice existe; falta pedir en el registro los macros del plato cuando alguien enumera",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Revisar que cada rótulo copiado cambia entero (fallo suyo)",
+   "donde": "16:02.97 «unboxing | workout»; 19:23.77 «ciclying»",
+   "por_que_funciona": "Aquí no funciona: es lo que hay que evitar",
+   "la_skill_hoy": "No he encontrado ninguna comprobación de erratas ni de textos repetidos entre rótulos en `preferencias.md`, `SKILL.md` ni `montaje/*.py`",
+   "esfuerzo": "bajo: listar los textos del plan antes de renderizar y marcar los repetidos"
+  }
+ ],
+ "confirma": [
+  "Corte seco como norma y sin voz grabada aparte.",
+  "Una sola plantilla de rótulo, «actividad | hora».",
+  "Micro-flash inicial de 5 planos de 4–5 f y tráiler a compás.",
+  "Selfie con gran angular: saltos a la misma escala.",
+  "Monólogos más lentos que el resto, sin música ni texto.",
+  "A compás solo van el tráiler y los montajes sin voz.",
+  "Final seco con «subscribe | for more», sin pantalla final."
+ ],
+ "corrige": [
+  {
+   "que": "Cortes por minuto",
+   "antes": "12,4 (ficha y vlog.md, 12,4*)",
+   "ahora": "31,6 (862 cortes en 1638,07 s)",
+   "donde": "todo el vídeo; el detector ve 340 planos y hay 863"
+  },
+  {
+   "que": "Plano mediano",
+   "antes": "1,97 s (vlog.md, 1,97*)",
+   "ahora": "1,47 s; máximo 13,03 s",
+   "donde": "4:52.90–5:05.93, el más largo"
+  },
+  {
+   "que": "Tomas largas de 81,7, 78 y 57,9 s",
+   "antes": "ritmo bimodal, «un salto cada 5–12 s»",
+   "ahora": "27, 39 y 22 planos: un salto cada 2–3 s",
+   "donde": "4:33.30, 17:07.97 y 20:34.70"
+  },
+  {
+   "que": "Música",
+   "antes": "29 % del vídeo",
+   "ahora": "≈ 16 % (267 s). Lo que sobraba parecen ruidos del sitio",
+   "donde": "13:10, 16:02–16:17, 19:04, 22:07, 24:14"
+  },
+  {
+   "que": "«CERO zoom digital»",
+   "antes": "0 (y vlog.md: alessio ×3 sin zoom digital)",
+   "ahora": "1: ×1,20 al centro, 1,97 s",
+   "donde": "14:19.70–14:21.67"
+  },
+  {
+   "que": "`CAMBIO_CADA` en vlog.py",
+   "antes": "deja fuera alessio-24h por «(9, 40: tomas largas de rutina)»",
+   "ahora": "Esas tomas no existen: p10 0,60 s, p90 3,83 s",
+   "donde": "todo el vídeo"
+  },
+  {
+   "que": "«Su novia (3:25)»",
+   "antes": "una persona",
+   "ahora": "Es la bici: un chiste",
+   "donde": "3:31.87–3:37.00"
+  },
+  {
+   "que": "Cuándo salen los rótulos",
+   "antes": "a mitad de plano",
+   "ahora": "3 f después de un corte en 21 de 29",
+   "donde": "0:55.10, 8:11.37, 19:19.50, 23:06.30"
+  },
+  {
+   "que": "Posición de las palabras",
+   "antes": "margen izquierdo de 3,6–7,4 %",
+   "ahora": "centradas en 13,5 % y 86,5 %",
+   "donde": "0:55.10, 9:45.87"
+  },
+  {
+   "que": "Música de la rutina",
+   "antes": "entra a los 0:44",
+   "ahora": "0:55.00, con el corte",
+   "donde": "0:55.00"
+  },
+  {
+   "que": "Desfase de la 2.ª palabra",
+   "antes": "14–16 f (ficha); 11 f en `Intro.tsx`",
+   "ahora": "14 f en 28 de 28",
+   "donde": "todas las parejas"
+  },
+  {
+   "que": "Sonido del rótulo",
+   "antes": "pop suave a ≈ −25 dBFS, 10 confirmados",
+   "ahora": "clic de ≈ 6 ms, pico −1,6 a −4,6 dBFS, 53 de 57 palabras",
+   "donde": "0:01.40, 7:25.90, 19:19.50, 24:43.17"
+  },
+  {
+   "que": "Cámara rápida",
+   "antes": "ninguna",
+   "ahora": "2 veces: «calls» y el monitor de «lock in»",
+   "donde": "20:30.70 y 19:21.50"
+  },
+  {
+   "que": "Planos del club",
+   "antes": "43",
+   "ahora": "45, a 2 tiempos (33–35 f), con parejas de 1 tiempo cerca del final",
+   "donde": "22:52.83–23:39.03"
+  },
+  {
+   "que": "«unboxing» a secas",
+   "antes": "una palabra",
+   "ahora": "«unboxing | workout», con un resto de otro rótulo",
+   "donde": "16:02.97"
+  },
+  {
+   "que": "Rótulo sin apuntar",
+   "antes": "—",
+   "ahora": "«Ready | 9:00pm» sobre el plato",
+   "donde": "24:43.17"
+  },
+  {
+   "que": "«Canta New York, New York»",
+   "antes": "canta él",
+   "ahora": "Parece la canción de fondo: en 14:53–15:10 solo se ven manos y platos",
+   "donde": "14:53.6–15:10"
+  },
+  {
+   "que": "Cuatro macros del plato de 1,5–2,6 s",
+   "antes": "4",
+   "ahora": "6, de 0,93–1,63 s, y otro del boniato (3,33 s)",
+   "donde": "15:25.77–15:33.37 y 15:51.77"
+  }
+ ],
+ "nuevo": [
+  "Doble recortado del plano siguiente antes del destello (9:45.27).",
+  "Segunda ráfaga de planos de 4 f, en mitad del vídeo (9:48.50).",
+  "El club está montado como un recorrido, con la cámara siempre hacia delante (22:52.83–23:39.03).",
+  "Todos los montajes van a 1, 2 o 3 tiempos por plano.",
+  "El único punch-in cae cuando se imita a sí mismo (14:19.70).",
+  "El rótulo de etapa puede llegar tarde y ser el remate (25:38.40).",
+  "Lo que nombra se ve ≈ 23 f antes de la palabra.",
+  "Cámara rápida en las llamadas (20:30.70).",
+  "Los pasos usan la etiqueta de la hora (21:38.53, 24:26.53)."
+ ],
+ "reglas": [
+  {
+   "regla": "Al hablar a cámara, quita pausas y arranques fallidos sin cambiar de encuadre: un salto cada ≈ 1,5 s andando y cada 2,5–3 s sentado o en una reflexión.",
+   "ejemplos": [
+    "11:49.40–12:18.00: cada 1,51 s",
+    "13:17.07–13:39.47: cada 1,49 s",
+    "4:35.47–6:01.60: cada 3,08 s",
+    "20:34.70–21:32.63: cada 2,63 s"
+   ]
+  },
+  {
+   "regla": "Una etiqueta «actividad | hora» al empezar cada etapa: 1.ª palabra 3 f después del corte, 2.ª a +14 f, un clic en cada una, 1,5–2,5 s; puede cruzar el corte siguiente.",
+   "ejemplos": [
+    "3:12.83 estiramiento",
+    "7:25.90 desayuno",
+    "19:19.50 «lock in»",
+    "23:06.30 «spa»"
+   ]
+  },
+  {
+   "regla": "Enseña la cosa 10–30 f antes de nombrarla. Si enumera, un detalle por cosa de 0,9–1,6 s.",
+   "ejemplos": [
+    "1:28.70 cafetera, 31 f",
+    "3:31.87 bici, 17 f",
+    "15:25.77–15:33.37: seis ingredientes, 1–25 f"
+   ]
+  },
+  {
+   "regla": "Si es una sorpresa, al revés: primero la anuncia, después la enseña y se queda callado 2–3,5 s.",
+   "ejemplos": [
+    "25:35.70 el gorro, 38 f después",
+    "16:12.9 el inflador, 3,5 s"
+   ]
+  },
+  {
+   "regla": "Para enseñar un sitio, móntalo en el orden en que se anda, con la cámara avanzando, un rincón por plano y 2 tiempos cada uno (≈ 1,1 s), sin voz.",
+   "ejemplos": [
+    "22:52.83–22:59.40: fachada, puerta, logo, escalera, vitrina",
+    "23:03.90–23:07.33: escalera, pasillo, spa"
+   ]
+  },
+  {
+   "regla": "En un montaje de acción, cada paso dura 1 o 2 tiempos de la canción y el resultado, el doble.",
+   "ejemplos": [
+    "9:45.70–9:48.50: 29, 28 y 27 f",
+    "24:38.60–24:44.20: 16–17 f y el plato, 34 f",
+    "19:19.40–19:23.67: 20–22 f y el último, 43 f"
+   ]
+  },
+  {
+   "regla": "Un plano de suelo, mochila, pasillo o ventanilla solo vale sin voz, con música, ≤ 1,8 s y si lleva al paso siguiente.",
+   "ejemplos": [
+    "8:18.27 mochila",
+    "8:23.53 escalones",
+    "23:05.03 pasillo del club"
+   ]
+  },
+  {
+   "regla": "La música entra y sale en el corte de escena, va con la acción sin palabras y se corta en seco cuando vuelve a hablar; la reflexión va sin ella.",
+   "ejemplos": [
+    "0:55.00–1:22.90",
+    "19:43.93 «very bad news»",
+    "23:49.57–24:17.43, nada"
+   ]
+  },
+  {
+   "regla": "Una acción larga con trípode se cuenta a saltos de ≈ 1 s con la cámara quieta, un paso por plano.",
+   "ejemplos": [
+    "1:16.70–1:22.93 vestirse, 7 planos",
+    "3:12.73–3:23.77 estirar, 10 planos"
+   ]
+  },
+  {
+   "regla": "Trabajo de mesa: 3–5 planos en ≈ 4 s, con cámara rápida si la pantalla cambia, y su rótulo con la hora.",
+   "ejemplos": [
+    "19:19.40 «lock in»",
+    "20:30.70 «calls»"
+   ]
+  },
+  {
+   "regla": "Al chiste no se le explica ni se le pone efecto: lo cierra un corte o un silencio. Como mucho, el rótulo serio de siempre.",
+   "ejemplos": [
+    "3:31.87 la bici",
+    "1:40.27 la taza",
+    "25:38.40 «Night routine» con el gorro"
+   ]
+  },
+  {
+   "regla": "El destello se guarda para abrir, puntuar y cerrar un montaje; no se usa entre escenas habladas.",
+   "ejemplos": [
+    "9:43.53 abre",
+    "9:57.80 cierra"
+   ]
+  }
+ ],
+ "dudas": [
+  "Dominadas (9:50.40, 10:06.73, 10:07.50): el cambio ×0,59 / ×1,69 puede ser recorte del 4K o cambio de lente.",
+  "3 cortes muy pequeños sin contar (1:39.50, 6:35.27, 11:04.23): 862 es un mínimo.",
+  "No se ha mirado si los destellos o el doble llevan un sonido propio.",
+  "`Streaching`: no se sabe si es errata o broma.",
+  "Que 14 f coincida con 1 tiempo a 129 BPM en el tráiler no prueba que el desfase salga de ahí: es igual en rótulos sin música.",
+  "Velocidad exacta de la cámara rápida: no se puede medir; el tercer plano de «calls» (20:33.30) es probable, no seguro.",
+  "La canción de la cocina: Claude no oye; que sea la pista y no él sale de la imagen y de la transcripción.",
+  "Quién es el señor mayor de la videollamada (24:34.3): no se dice.",
+  "24:47–25:10 a −30/−45 dB: parecen ruidos de cocina, no música.",
+  "Reparto por función: un fotograma por plano y una sola pasada; ± 5 planos entre habla, acción y detalle.",
+  "No se sabe si «lock in» en tirantes se grabó otro día o antes de la webcam.",
+  "Música: los segundos suman tramos con bordes a ± 0,5 s, y tres a ojo (3:25, 4:02.50 y 10:03).",
+  "El clic no se puede comprobar en «with me», el 2.º «Bordeaux», «workout» (9:46.33) y «Dinner».",
+  "La meta de 10.000 pasos se dice en 22:24.71 y el vídeo no vuelve a ella: no se sabe si es un olvido."
+ ],
+ "archivos_de_apoyo": "refs/repaso/_analisis/2026-10-18_24h-in-my-luxury-routine/detalle/: p1_* y p2_* (bordes de los 863 planos, función y escala de la parte 2, un fotograma por plano, el doble recortado, la ráfaga, la cámara rápida y el punch-in)"
+}
