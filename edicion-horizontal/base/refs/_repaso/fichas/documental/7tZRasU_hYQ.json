@@ -1,0 +1,3905 @@
+{
+ "video": {
+  "id": "7tZRasU_hYQ",
+  "titulo": "I Released Exotic Creatures Into My Giant Lagoon Vivarium",
+  "canal": "AntsCanada",
+  "grupo": "documental",
+  "fecha": "2026-07-12",
+  "fps": 29.97,
+  "duracion": "26:59.8 (1619,8 s)",
+  "hojas_vistas": "72 de 72, entre dos partes (36 + 36): planos_00–19, medio_00–33 y textos_00–17. Además 5 tiras propias, dos hojas de efectos y ≈170 fotogramas de cortes dudosos.",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00–12:16.67",
+    "segundos": 736.7,
+    "planos": 196
+   },
+   {
+    "n": 2,
+    "tramo": "12:16.67–26:59.8",
+    "segundos": 883.14,
+    "planos": 191
+   }
+  ],
+  "lista_plano_a_plano": "Los 387 planos con tiempo, duración y función están en `planos.lista` de parte_01.json y parte_02.json (carpeta de análisis, fuera del repo).",
+  "como_se_ha_medido": "Encuadres comparados con SIFT, niveles por segundo de voz y resto, transcripción por palabra y espectrograma. Los cortes que el detector no ve, mirados a mano."
+ },
+ "contexto": {
+  "de_que_va": "Primer episodio de temporada: la laguna gigante «Lumantia» se ha llenado de algas marrones; quien la cuida suelta a los primeros animales que se las comerán y luego teme que mueran en la primera marea baja.",
+  "que_promete": "Animales exóticos en una laguna (título), un «Chosen One» con una misión (0:42) y, a mitad, que alguno puede morir (DEATH BY BEACHING, 12:21.71).",
+  "a_quien": "A quien ya sigue la serie (Season 8) y a quien llega por el animal raro. No hace falta saber de acuarios: cada término se dice, se enseña y se rotula.",
+  "idea_de_montaje": "La primera mitad te encariña con los animales uno a uno; la segunda los pone en peligro. Sin la primera, la segunda no daría miedo.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–1:15.68",
+    "parte": "fábula",
+    "sirve_para": "Que te importe un cangrejo antes de saber nada: tiene nombre, opina y «no está solo»."
+   },
+   {
+    "t": "1:15.68–1:29.66",
+    "parte": "cabecera y tarjetas",
+    "sirve_para": "14 s de marca, suscripción y premio, juntos y acabados antes de empezar; no se vuelve a pedir la suscripción hasta 25:38."
+   },
+   {
+    "t": "1:29.66–4:06.08",
+    "parte": "el problema",
+    "sirve_para": "Enseñar lo limpio que estuvo y lo marrón que está. Sin esa comparación las sueltas no tienen sentido."
+   },
+   {
+    "t": "4:06.08–11:31.96",
+    "parte": "seis presentaciones y sueltas (siete especies)",
+    "sirve_para": "Es lo prometido. La misma plantilla seis veces, pero cada una con un dato raro distinto y una forma de caer distinta."
+   },
+   {
+    "t": "11:31.96–12:16.67",
+    "parte": "nombres y giro",
+    "sirve_para": "Pide nombres con motivo (son personajes) y abre el peligro: «a larger issue at hand»."
+   },
+   {
+    "t": "12:16.67–15:12.81",
+    "parte": "noche e inventario",
+    "sirve_para": "Situar a cada animal arriba (peligro) o abajo (a salvo) antes de que baje el agua. Sin ese mapa la marea no daría miedo."
+   },
+   {
+    "t": "15:12.81–19:21.13",
+    "parte": "baja el agua",
+    "sirve_para": "Dos casos seguidos: una estrella lo hace bien (alivio y explicación) y otra lo hace mal (miedo)."
+   },
+   {
+    "t": "19:21.13–21:01.26",
+    "parte": "tres horas después",
+    "sirve_para": "El punto más bajo: se ve el desastre, casi sin música, y se decide esperar."
+   },
+   {
+    "t": "21:01.26–22:22.87",
+    "parte": "vuelve el agua",
+    "sirve_para": "La recompensa: despierta, la cubre el agua, YAY!!!"
+   },
+   {
+    "t": "22:22.87–23:53.60",
+    "parte": "para qué sirve la marea",
+    "sirve_para": "Cambia el sentido de lo visto: lo que parecía un fallo era la limpieza."
+   },
+   {
+    "t": "23:53.60–25:32.36",
+    "parte": "fiesta y moraleja",
+    "sirve_para": "Prueba (menos algas, todos comiendo) y luego la idea grande."
+   },
+   {
+    "t": "25:32.36–26:59.81",
+    "parte": "suscripción, Thomas y lo siguiente",
+    "sirve_para": "Paga lo que abrió el cold open y abre el episodio siguiente."
+   }
+  ]
+ },
+ "planos": {
+  "total": 387,
+  "segundos": 1619.84,
+  "mediana_s": 3.64,
+  "media_s": 4.19,
+  "p10_s": 1.74,
+  "p90_s": 6.77,
+  "planos_min": 14.3,
+  "por_mitades": {
+   "0:00–12:16": {
+    "mediana_s": 3.35,
+    "planos_min": 16.0
+   },
+   "12:16–27:00": {
+    "mediana_s": 4.0,
+    "planos_min": 13.0
+   }
+  },
+  "mas_cortos_de_1s": 4,
+  "mas_de_5s": 103,
+  "mas_de_8s_n": 28,
+  "mas_de_8s": [
+   {
+    "t": "0:26.96",
+    "dur_s": 15.05,
+    "funcion": "accion"
+   },
+   {
+    "t": "0:51.99",
+    "dur_s": 9.41,
+    "funcion": "sitio"
+   },
+   {
+    "t": "1:15.68",
+    "dur_s": 13.98,
+    "funcion": "transicion"
+   },
+   {
+    "t": "1:29.66",
+    "dur_s": 9.34,
+    "funcion": "reaccion"
+   },
+   {
+    "t": "2:41.36",
+    "dur_s": 9.94,
+    "funcion": "detalle_nombrado"
+   },
+   {
+    "t": "3:00.95",
+    "dur_s": 10.58,
+    "funcion": "dato"
+   },
+   {
+    "t": "4:56.90",
+    "dur_s": 8.61,
+    "funcion": "accion"
+   },
+   {
+    "t": "6:18.88",
+    "dur_s": 8.01,
+    "funcion": "detalle_nombrado"
+   },
+   {
+    "t": "9:05.34",
+    "dur_s": 13.11,
+    "funcion": "accion"
+   },
+   {
+    "t": "9:58.80",
+    "dur_s": 8.64,
+    "funcion": "dato"
+   },
+   {
+    "t": "12:23.41",
+    "dur_s": 9.48,
+    "funcion": "sitio"
+   },
+   {
+    "t": "13:10.06",
+    "dur_s": 10.91,
+    "funcion": "respiro"
+   },
+   {
+    "t": "13:27.44",
+    "dur_s": 8.38,
+    "funcion": "detalle_nombrado"
+   },
+   {
+    "t": "15:02.33",
+    "dur_s": 10.48,
+    "funcion": "reaccion"
+   },
+   {
+    "t": "16:01.39",
+    "dur_s": 9.51,
+    "funcion": "accion"
+   },
+   {
+    "t": "17:11.36",
+    "dur_s": 8.11,
+    "funcion": "accion"
+   },
+   {
+    "t": "17:25.38",
+    "dur_s": 19.58,
+    "funcion": "accion"
+   },
+   {
+    "t": "18:45.22",
+    "dur_s": 12.31,
+    "funcion": "accion"
+   },
+   {
+    "t": "19:58.76",
+    "dur_s": 13.81,
+    "funcion": "detalle_nombrado"
+   },
+   {
+    "t": "22:01.75",
+    "dur_s": 8.14,
+    "funcion": "detalle_nombrado"
+   },
+   {
+    "t": "22:25.08",
+    "dur_s": 12.41,
+    "funcion": "accion"
+   },
+   {
+    "t": "22:37.49",
+    "dur_s": 9.41,
+    "funcion": "detalle_nombrado"
+   },
+   {
+    "t": "23:13.36",
+    "dur_s": 9.14,
+    "funcion": "detalle_nombrado"
+   },
+   {
+    "t": "23:33.65",
+    "dur_s": 8.48,
+    "funcion": "dato"
+   },
+   {
+    "t": "25:32.36",
+    "dur_s": 12.05,
+    "funcion": "sitio"
+   },
+   {
+    "t": "26:05.87",
+    "dur_s": 8.4,
+    "funcion": "sitio"
+   },
+   {
+    "t": "26:29.12",
+    "dur_s": 10.64,
+    "funcion": "transicion"
+   },
+   {
+    "t": "26:39.76",
+    "dur_s": 20.02,
+    "funcion": "transicion"
+   }
+  ],
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 0,
+    "segundos": 0,
+    "pct_del_tiempo": 0.0,
+    "mediana_s": null,
+    "que_es": "Nadie habla a cámara en ningún plano: todo es voz en off. Cero."
+   },
+   {
+    "funcion": "sitio",
+    "n": 36,
+    "segundos": 161.46,
+    "pct_del_tiempo": 10.0,
+    "mediana_s": 4.06,
+    "que_es": "El tanque entero, un rincón, o la persona delante: sitúa, abre bloque, da escala o acompaña una reflexión."
+   },
+   {
+    "funcion": "accion",
+    "n": 82,
+    "segundos": 383.67,
+    "pct_del_tiempo": 23.7,
+    "mediana_s": 3.85,
+    "que_es": "Pasa algo que se sigue: cae, come, se entierra, baja el agua, la estrella se mueve."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 17,
+    "segundos": 75.97,
+    "pct_del_tiempo": 4.7,
+    "mediana_s": 3.57,
+    "que_es": "La persona de espaldas cuando la voz cuenta lo que siente o decide."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 145,
+    "segundos": 548.11,
+    "pct_del_tiempo": 33.8,
+    "mediana_s": 3.44,
+    "que_es": "Se ve justo lo que la voz nombra."
+   },
+   {
+    "funcion": "dato",
+    "n": 72,
+    "segundos": 288.75,
+    "pct_del_tiempo": 17.8,
+    "mediana_s": 3.62,
+    "que_es": "La voz explica y la imagen sigue con el mismo sujeto. Nunca un gráfico."
+   },
+   {
+    "funcion": "gracia",
+    "n": 5,
+    "segundos": 19.52,
+    "pct_del_tiempo": 1.2,
+    "mediana_s": 3.54,
+    "que_es": "El plano está para el chiste: «OK, sorry», YAY!!!, «quirky personality», «Dia Thomas», «awesome again»."
+   },
+   {
+    "funcion": "respiro",
+    "n": 19,
+    "segundos": 78.3,
+    "pct_del_tiempo": 4.8,
+    "mediana_s": 3.47,
+    "que_es": "Sin voz: música e imagen."
+   },
+   {
+    "funcion": "transicion",
+    "n": 11,
+    "segundos": 64.06,
+    "pct_del_tiempo": 4.0,
+    "mediana_s": 2.6,
+    "que_es": "Tarjetas, negros, la salida del cuenco y la pantalla final (20,0 s)."
+   }
+  ],
+  "ritmo_por_bloque": [
+   {
+    "bloque": "cold open (fábula de Thomas)",
+    "desde_s": 0,
+    "hasta_s": 75.68,
+    "planos": 20,
+    "segundos": 75.7,
+    "planos_min": 15.9,
+    "mediana_s": 2.67,
+    "max_s": 15.05
+   },
+   {
+    "bloque": "título, suscripción, Webby y tarjeta THE UGLY STAGE",
+    "desde_s": 75.68,
+    "hasta_s": 89.66,
+    "planos": 1,
+    "segundos": 14.0,
+    "planos_min": 4.3,
+    "mediana_s": 13.98,
+    "max_s": 13.98
+   },
+   {
+    "bloque": "THE UGLY STAGE: problema y explicación",
+    "desde_s": 89.66,
+    "hasta_s": 246.08,
+    "planos": 48,
+    "segundos": 156.4,
+    "planos_min": 18.4,
+    "mediana_s": 2.79,
+    "max_s": 10.58
+   },
+   {
+    "bloque": "negro + ermitaños",
+    "desde_s": 246.08,
+    "hasta_s": 318.65,
+    "planos": 18,
+    "segundos": 72.6,
+    "planos_min": 14.9,
+    "mediana_s": 3.5,
+    "max_s": 8.61
+   },
+   {
+    "bloque": "estrellas",
+    "desde_s": 318.65,
+    "hasta_s": 487.32,
+    "planos": 41,
+    "segundos": 168.7,
+    "planos_min": 14.6,
+    "mediana_s": 3.94,
+    "max_s": 8.01
+   },
+   {
+    "bloque": "turbo",
+    "desde_s": 487.32,
+    "hasta_s": 534.07,
+    "planos": 13,
+    "segundos": 46.7,
+    "planos_min": 16.7,
+    "mediana_s": 3.4,
+    "max_s": 6.44
+   },
+   {
+    "bloque": "Nassarius",
+    "desde_s": 534.07,
+    "hasta_s": 636.6,
+    "planos": 23,
+    "segundos": 102.5,
+    "planos_min": 13.5,
+    "mediana_s": 3.8,
+    "max_s": 13.11
+   },
+   {
+    "bloque": "bumblebee",
+    "desde_s": 636.6,
+    "hasta_s": 664.6,
+    "planos": 9,
+    "segundos": 28.0,
+    "planos_min": 19.3,
+    "mediana_s": 3.34,
+    "max_s": 6.07
+   },
+   {
+    "bloque": "ninja star",
+    "desde_s": 664.6,
+    "hasta_s": 691.96,
+    "planos": 7,
+    "segundos": 27.4,
+    "planos_min": 15.4,
+    "mediana_s": 3.57,
+    "max_s": 6.41
+   },
+   {
+    "bloque": "nombres, montaje y giro",
+    "desde_s": 691.96,
+    "hasta_s": 736.67,
+    "planos": 16,
+    "segundos": 44.7,
+    "planos_min": 21.5,
+    "mediana_s": 2.54,
+    "max_s": 5.97
+   },
+   {
+    "bloque": "salida de noche",
+    "desde_s": 736.67,
+    "hasta_s": 741.71,
+    "planos": 1,
+    "segundos": 5.0,
+    "planos_min": 11.9,
+    "mediana_s": 5.04,
+    "max_s": 5.04
+   },
+   {
+    "bloque": "DEATH BY BEACHING",
+    "desde_s": 741.71,
+    "hasta_s": 912.81,
+    "planos": 44,
+    "segundos": 171.1,
+    "planos_min": 15.4,
+    "mediana_s": 3.03,
+    "max_s": 10.91
+   },
+   {
+    "bloque": "LOW TIDE",
+    "desde_s": 912.81,
+    "hasta_s": 1161.13,
+    "planos": 45,
+    "segundos": 248.3,
+    "planos_min": 10.9,
+    "mediana_s": 5.0,
+    "max_s": 19.58
+   },
+   {
+    "bloque": "3 HRS LATER",
+    "desde_s": 1161.13,
+    "hasta_s": 1261.26,
+    "planos": 21,
+    "segundos": 100.1,
+    "planos_min": 12.6,
+    "mediana_s": 4.2,
+    "max_s": 13.81
+   },
+   {
+    "bloque": "vuelve la marea",
+    "desde_s": 1261.26,
+    "hasta_s": 1342.87,
+    "planos": 20,
+    "segundos": 81.6,
+    "planos_min": 14.7,
+    "mediana_s": 4.06,
+    "max_s": 8.14
+   },
+   {
+    "bloque": "para qué sirve",
+    "desde_s": 1342.87,
+    "hasta_s": 1433.6,
+    "planos": 20,
+    "segundos": 90.7,
+    "planos_min": 13.2,
+    "mediana_s": 3.24,
+    "max_s": 12.41
+   },
+   {
+    "bloque": "fiesta",
+    "desde_s": 1433.6,
+    "hasta_s": 1485.15,
+    "planos": 14,
+    "segundos": 51.6,
+    "planos_min": 16.3,
+    "mediana_s": 3.54,
+    "max_s": 7.84
+   },
+   {
+    "bloque": "moraleja",
+    "desde_s": 1485.15,
+    "hasta_s": 1532.36,
+    "planos": 11,
+    "segundos": 47.2,
+    "planos_min": 14.0,
+    "mediana_s": 4.97,
+    "max_s": 6.61
+   },
+   {
+    "bloque": "suscripción y Thomas",
+    "desde_s": 1532.36,
+    "hasta_s": 1558.06,
+    "planos": 5,
+    "segundos": 25.7,
+    "planos_min": 11.7,
+    "mediana_s": 3.84,
+    "max_s": 12.05
+   },
+   {
+    "bloque": "lo siguiente",
+    "desde_s": 1558.06,
+    "hasta_s": 1589.12,
+    "planos": 8,
+    "segundos": 31.1,
+    "planos_min": 15.5,
+    "mediana_s": 3.59,
+    "max_s": 8.4
+   },
+   {
+    "bloque": "tarjetas y pantalla final",
+    "desde_s": 1589.12,
+    "hasta_s": 1619.8,
+    "planos": 2,
+    "segundos": 30.7,
+    "planos_min": 3.9,
+    "mediana_s": 15.33,
+    "max_s": 20.02
+   }
+  ],
+  "lectura_del_ritmo": "Lo más rápido es lo alegre y lo que se enumera (16–17 por minuto); lo más lento, el miedo (LOW TIDE, 10,9). La tensión se hace aguantando planos, no cortando más.",
+  "cortes_que_el_detector_no_vio": [
+   "0:01.53",
+   "0:03.54",
+   "0:13.25",
+   "2:35.26",
+   "3:19.23",
+   "3:43.52",
+   "3:47.23",
+   "5:08.41",
+   "5:13.48",
+   "6:33.99",
+   "7:51.67",
+   "10:20.45",
+   "10:27.79",
+   "10:31.13",
+   "10:57.72",
+   "11:00.09",
+   "11:03.13",
+   "12:23.41",
+   "12:32.89",
+   "12:41.39",
+   "12:47.27",
+   "13:02.01",
+   "13:10.06",
+   "13:20.97",
+   "13:24.00",
+   "13:37.92",
+   "13:55.80",
+   "14:51.96",
+   "15:32.63",
+   "17:25.38",
+   "21:45.97",
+   "21:54.75",
+   "22:18.27",
+   "24:28.80",
+   "24:32.60",
+   "24:42.05",
+   "25:55.29"
+  ],
+  "nota_cortes": "El detector da 347 planos; los reales son 387. Los 37 cortes que faltaban (17 + 20) son sobre todo cambios de escala de la misma toma y zonas oscuras; los otros 3 son la tarjeta LOW TIDE y dos encadenados. Las tarjetas que se suceden dentro de un mismo negro cuentan como un plano.",
+  "que_dispara_el_recurso": {
+   "lista_de_nombres": {
+    "adelanto_f_mediana": 8,
+    "medidas_f": [
+     8,
+     10,
+     11,
+     9,
+     -1,
+     4,
+     1,
+     10,
+     6,
+     7,
+     25,
+     13,
+     8
+    ],
+    "donde": "1:57.72–2:06, 3:21.90, 3:33.95, 3:36.15, 11:39.13–11:42",
+    "regla": "Un plano por nombre: corta ≈8 f (0,27 s) antes del nombre, en el artículo o la preposición de delante."
+   },
+   "detalle_dentro_de_una_frase": {
+    "adelanto_f_mediana": 32,
+    "n": 39,
+    "rango_f": [
+     3,
+     148
+    ],
+    "tarde": 0,
+    "regla": "≈1 s antes del nombre: el corte cae donde empieza la cláusula y el nombre llega cuando ya lo miras. En la segunda mitad, con frases más largas, 38 f."
+   },
+   "corte_y_frase": "De 341 cortes con voz cerca, 89 (26 %) caen a ±0,35 s del inicio de una frase y 173 (51 %) a ±0,35 s de una frase, cláusula o pausa. El resto va delante del grupo de palabras que se va a ver o lo manda la acción."
+  },
+  "eleccion_entre_tomas": [
+   "Mismo sujeto, mismo plano: usa la toma fija para el rótulo y la que se mueve para la explicación (cuenco 4:23.06 fijo con rótulo → 4:32.64 macro en movimiento).",
+   "Si solo hay una toma buena la parte en dos o tres escalas en vez de meter una peor: 3:38.22–3:52.07 (13,85 s en 3), 5:05.51–5:18.65 (13,15 s en 3).",
+   "Admite tomas borrosas solo si acaban en foco sobre lo nombrado (10:07.44: 4,9 s, acaba en los sifones) o si es la única toma del suceso (9:29.47, caracol enterrándose).",
+   "Si el momento solo tiene una toma, la parte: la primera estrella que baja (16:10.90–17:19.47) es UNA toma fija en 13 trozos.",
+   "Si hay dos ángulos, el que se queda para la emoción es el frontal a ras de cristal (18:38.45, 21:18.31) y el cenital es para explicar (18:24.20–18:34.05).",
+   "Admite una toma tapada por algas en 17:19.47 porque es la única del momento en que el agua deja la estrella en seco."
+  ],
+  "repeticiones": [
+   {
+    "que": "Cold open con planos del cuerpo pasados a tonos fríos",
+    "donde": [
+     "0:49.48 = 11:48.74 (478 de 519 puntos casan, ×1,008)",
+     "1:01.39 = 11:42.10 (42 de 68, ×0,995)",
+     "0:16.02 ≈ 11:46.54 (a ojo sí; solo 12 de 39 puntos)"
+    ],
+    "por_que": "Con otro color parece «otro mundo» y el reencuentro a los 11 min se lee como que Thomas ya está dentro."
+   },
+   {
+    "que": "Mismo encuadre fijo del tanque con la persona de espaldas",
+    "donde": [
+     "1:29.66",
+     "1:55.75",
+     "2:38.16",
+     "2:55.88",
+     "4:01.94"
+    ],
+    "por_que": "Es el «plató»: se vuelve a él para opinar, bromear y cerrar. No es la misma toma: cambia lo que hace la persona."
+   },
+   {
+    "que": "Misma puesta de cierre",
+    "donde": [
+     "1:08.00",
+     "11:31.96",
+     "12:16.67"
+    ],
+    "por_que": "Encuadre idéntico (≥ 99 % de los puntos casan): abre y cierra bloque."
+   },
+   {
+    "que": "Misma toma retomada tras un inciso",
+    "donde": [
+     "2:31.62 → chiste 2:38.16 → 2:41.36",
+     "5:25.99 → playa 5:32.50 → 5:37.27",
+     "5:47.58 → barreño 5:53.25 → 5:58.39"
+    ],
+    "por_que": "A–B–A: el inciso queda claro como inciso porque se vuelve exactamente a donde estabas."
+   },
+   {
+    "que": "Tomas que vuelven en otro momento del cuerpo",
+    "donde": [
+     "12:36.02 = 14:02.47 (ladera con caracoles)",
+     "12:38.36 = 13:52.93 (turbo)",
+     "13:27.44 = 13:57.17 = 14:45.82 (estrella curvada, 3 veces)",
+     "13:39.65 = 14:51.96 = 15:00.03 (estrella alta)",
+     "13:20.97 ≈ 14:50.02 (estante de los ninja)",
+     "15:36.94 = 15:52.32 (ladera)",
+     "15:46.85 = 16:01.39 = 23:29.37 (línea del agua)",
+     "22:25.08 = 23:31.48 (suciedad)",
+     "23:13.36 = 23:23.50 = 23:33.65 (algas flotando)",
+     "20:44.64 = 25:30.73 (playa, banco)",
+     "21:39.20 ≈ 25:28.69 (estrella y agua)",
+     "23:42.12 = 25:07.77 (concha)",
+     "26:02.46 ≈ raíces ya vistas"
+    ],
+    "seguridad": "a ojo en las hojas; 13:27.44, 13:57.17 y 14:45.82, seguras",
+    "por_que": "En la noche hay pocas tomas y se usan primero para enseñar («crawled up here») y luego para razonar («dry up and die»). Choca con «cada clip una sola vez» (documental.md § 5 bis): se cuenta, no se propone."
+   },
+   {
+    "que": "Mismo encuadre fijo del tanque con la persona",
+    "donde": [
+     "12:16.67",
+     "15:02.33",
+     "20:53.69",
+     "25:11.68",
+     "26:18.18",
+     "26:25.35"
+    ],
+    "por_que": "El «plató» de la primera mitad sigue: opinar, decidir, cerrar."
+   }
+  ]
+ },
+ "planos_vacios": {
+  "resumen": "Ni un plano de pared, techo, suelo de la sala o pasillo en 27 minutos. Hay muchos sin animal, pero lo vacío es casi siempre lo que se nombra (algas, agua, filtro), algo que va a entrar o acaba de salir, la costura de una transición o el cierre de un bloque. 8 flojos de 59 entradas.",
+  "flojos": [
+   {
+    "t": "3:11.52",
+    "dur_s": 3.54,
+    "por_que": "FLOJO: sin nada enfocado"
+   },
+   {
+    "t": "3:15.06",
+    "dur_s": 1.67,
+    "por_que": "FLOJO: no se sabe qué es"
+   },
+   {
+    "t": "3:21.90",
+    "dur_s": 3.77,
+    "por_que": "bien elegido, FLOJO el final"
+   },
+   {
+    "t": "9:29.47",
+    "dur_s": 8.21,
+    "por_que": "FLOJO: cuesta ver al caracol; única toma del momento"
+   },
+   {
+    "t": "10:07.44",
+    "dur_s": 4.9,
+    "por_que": "FLOJO los 3 primeros segundos"
+   },
+   {
+    "t": "14:23.10",
+    "dur_s": 3.6,
+    "por_que": "FLOJO: ni se ve qué es ni enseña un acuario normal"
+   },
+   {
+    "t": "17:19.47",
+    "dur_s": 25.49,
+    "por_que": "FLOJO en legibilidad: 25,5 s en los que hay que creer a la voz; lo salva el corte ×1,57 en 17:25.38"
+   },
+   {
+    "t": "22:46.90",
+    "dur_s": 5.97,
+    "por_que": "FLOJO el último segundo"
+   }
+  ],
+  "leccion": "Un plano sin sujeto vale si puedes decir qué se nombra en él o qué va a entrar. Los que fallan aquí no fallan por estar vacíos: fallan porque están desenfocados o porque no se ve lo que la voz dice que pasa (14:23.10, 17:19.47).",
+  "de_espaldas": "33 planos y 146,1 s son la persona de espaldas o en silueta: siempre entra, cruza, se va, reacciona o mira lo que se acaba de contar.",
+  "censo": [
+   {
+    "t": "0:00.00",
+    "dur_s": 0.03,
+    "que": "1 fotograma negro",
+    "encima": "nada",
+    "veredicto": "arranque del archivo"
+   },
+   {
+    "t": "0:16.02",
+    "dur_s": 3.04,
+    "que": "algas en azul; hay un ermitaño en el centro pero apenas se distingue",
+    "encima": "«strange food-filled domain»",
+    "veredicto": "se admite: es el sitio que nombra"
+   },
+   {
+    "t": "0:24.62",
+    "dur_s": 2.34,
+    "que": "raíz clara y agua que brilla, sin animal",
+    "encima": "«by the waves»",
+    "veredicto": "se admite: literal y con sonido de olas"
+   },
+   {
+    "t": "0:49.48",
+    "dur_s": 2.5,
+    "que": "ladera con algas; los caracoles son puntos claros",
+    "encima": "«a great world in»",
+    "veredicto": "se admite: nombra el mundo"
+   },
+   {
+    "t": "1:23.05",
+    "dur_s": 1.67,
+    "que": "negro",
+    "encima": "«Enjoy!»",
+    "veredicto": "separa la suscripción del premio"
+   },
+   {
+    "t": "1:27.22",
+    "dur_s": 0.9,
+    "que": "negro",
+    "encima": "nada",
+    "veredicto": "silencio antes de THE UGLY STAGE"
+   },
+   {
+    "t": "1:57.72",
+    "dur_s": 3.84,
+    "que": "cascada, laguna y olas (3 planos con pinta de banco de vídeo)",
+    "encima": "«fresh water from the land meets salt water from the ocean»",
+    "veredicto": "se admite: uno por nombre, 1,0–1,7 s"
+   },
+   {
+    "t": "2:01.55",
+    "dur_s": 13.85,
+    "que": "playa, llanura de barro, pozas, manglar, olas y vistas de la laguna limpia (9 planos de archivo propio)",
+    "encima": "lista de zonas y «functions completely autonomously»",
+    "veredicto": "se admite: literal, 0,97–3,1 s cada uno"
+   },
+   {
+    "t": "2:22.54",
+    "dur_s": 6.54,
+    "que": "panorámica de la laguna limpia",
+    "encima": "«once a pristine lagoon full of blues, white sands, and greenery»",
+    "veredicto": "es el ANTES: por eso dura el triple que los de al lado"
+   },
+   {
+    "t": "2:31.62",
+    "dur_s": 6.54,
+    "que": "raíces con algas",
+    "encima": "«Roots with the fur. The fur!»",
+    "veredicto": "el sujeto son las algas"
+   },
+   {
+    "t": "2:41.36",
+    "dur_s": 9.94,
+    "que": "algas, misma toma",
+    "encima": "«All of this is brown hair algae»",
+    "veredicto": "se admite; con rótulo DIATOMS dentro"
+   },
+   {
+    "t": "3:00.95",
+    "dur_s": 10.58,
+    "que": "algas moviéndose",
+    "encima": "«take advantage… this brown hair algae»",
+    "veredicto": "se admite: el movimiento del agua lo sostiene"
+   },
+   {
+    "t": "3:11.52",
+    "dur_s": 3.54,
+    "que": "algas borrosas",
+    "encima": "«quick to take advantage of all the available nutrients»",
+    "veredicto": "FLOJO: sin nada enfocado"
+   },
+   {
+    "t": "3:15.06",
+    "dur_s": 1.67,
+    "que": "oscuro y borroso",
+    "encima": "«in the waters, and»",
+    "veredicto": "FLOJO: no se sabe qué es"
+   },
+   {
+    "t": "3:16.73",
+    "dur_s": 5.17,
+    "que": "algas por todas las superficies (2 tomas)",
+    "encima": "«among the first to explode… All surfaces»",
+    "veredicto": "se admite: literal"
+   },
+   {
+    "t": "3:21.90",
+    "dur_s": 3.77,
+    "que": "cueva; la panorámica acaba ≈1 s en negro",
+    "encima": "«nooks, and caverns»",
+    "veredicto": "bien elegido, FLOJO el final"
+   },
+   {
+    "t": "3:25.67",
+    "dur_s": 36.27,
+    "que": "algas, hierba marina y raíces (9 planos)",
+    "encima": "nombre del fenómeno, qué sigue vivo y por qué ya se puede soltar",
+    "veredicto": "se admite: lo verde («seagrass… still alive») es el sujeto"
+   },
+   {
+    "t": "4:04.3",
+    "dur_s": 1.8,
+    "que": "el tanque solo, la persona ya ha salido",
+    "encima": "silencio",
+    "veredicto": "cierra bloque: «would arrive the next day»"
+   },
+   {
+    "t": "4:06.08",
+    "dur_s": 2.6,
+    "que": "negro entero",
+    "encima": "sin voz; el ruido sube",
+    "veredicto": "salto al día siguiente"
+   },
+   {
+    "t": "4:08.68",
+    "dur_s": 3.44,
+    "que": "troncos y raíces fuera del agua",
+    "encima": "«The next day, excited to finally get started»",
+    "veredicto": "sitúa: amanece en la laguna"
+   },
+   {
+    "t": "4:12.12",
+    "dur_s": 4.34,
+    "que": "superficie del agua subiendo",
+    "encima": "«waited for Lumantia’s high tide»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "4:16.46",
+    "dur_s": 1.1,
+    "que": "negro con un reflejo",
+    "encima": "«Ooh, I’ve waited so long»",
+    "veredicto": "tapa el regalo antes de enseñarlo"
+   },
+   {
+    "t": "4:56.90",
+    "dur_s": 8.61,
+    "que": "general del tanque; los cangrejos caen en ≈1 s y luego queda el agua",
+    "encima": "«I proceeded to place them into Lumantia» y 6,5 s sin voz",
+    "veredicto": "se admite: es LA suelta; zoom lento ×1,154 para que no esté quieto"
+   },
+   {
+    "t": "5:19.7 · 8:54.7 · 10:37.1 · 11:05.4",
+    "dur_s": 0.4,
+    "que": "2–3 f de negro y mesa vacía ≈0,3–0,4 s en cada tilt",
+    "encima": "«Next…» o nada",
+    "veredicto": "es la costura de la transición"
+   },
+   {
+    "t": "6:28.9 · 8:34.3 · 9:04.9 · 11:20.9",
+    "dur_s": 3.5,
+    "que": "mesa vacía al sacar el cuenco (0,5 + 1,0 + 0,4 + 1,6 s)",
+    "encima": "«Time to place the starfish in» y equivalentes",
+    "veredicto": "se admite porque la mano acaba de llevárselo; a 11:20.9 le sobra ≈1 s"
+   },
+   {
+    "t": "9:05.34",
+    "dur_s": 1.6,
+    "que": "algas borrosas antes de que caiga el primer caracol",
+    "encima": "«I dropped the Nassarius snails»",
+    "veredicto": "el encuadre espera al animal"
+   },
+   {
+    "t": "9:29.47",
+    "dur_s": 8.21,
+    "que": "caracol enterrándose, muy borroso (5,1 s), y arena ya sin caracol (3,1 s)",
+    "encima": "«they began to burrow into the sand» y 5 s sin voz",
+    "veredicto": "FLOJO: cuesta ver al caracol; única toma del momento"
+   },
+   {
+    "t": "10:07.44",
+    "dur_s": 4.9,
+    "que": "todo borroso hasta enfocar los sifones",
+    "encima": "«nutrients in the water that end up feeding the diatomes»",
+    "veredicto": "FLOJO los 3 primeros segundos"
+   },
+   {
+    "t": "12:20.2",
+    "dur_s": 1.5,
+    "que": "el tanque de noche, solo, tras irse la persona",
+    "encima": "sin voz",
+    "veredicto": "se admite: cierra bloque y da paso a la tarjeta"
+   },
+   {
+    "t": "12:21.71",
+    "dur_s": 1.7,
+    "que": "tarjeta DEATH BY BEACHING",
+    "encima": "sin voz",
+    "veredicto": "tarjeta"
+   },
+   {
+    "t": "14:23.10",
+    "dur_s": 3.6,
+    "que": "macro totalmente desenfocado",
+    "encima": "«keep these creatures in normal, straightforward marine tanks»",
+    "veredicto": "FLOJO: ni se ve qué es ni enseña un acuario normal"
+   },
+   {
+    "t": "14:26.70",
+    "dur_s": 5.64,
+    "que": "raíces oscuras, sin animal",
+    "encima": "«but Lumantia isn’t exactly a normal, straightforward marine tank»",
+    "veredicto": "se admite: es el sitio del que habla"
+   },
+   {
+    "t": "14:32.34",
+    "dur_s": 13.48,
+    "que": "la laguna limpia con marea baja (4 planos de archivo propio)",
+    "encima": "«rising and falling tides… 4 to 5 hours»",
+    "veredicto": "se admite: enseña lo que viene antes de que pase"
+   },
+   {
+    "t": "14:56.40",
+    "dur_s": 3.63,
+    "que": "costa rocosa y pozas (banco, 2 planos)",
+    "encima": "«it happens in their natural habitat, right?»",
+    "veredicto": "literal, 2,2 y 1,4 s"
+   },
+   {
+    "t": "15:07.3",
+    "dur_s": 5.5,
+    "que": "el tanque solo y fundido a negro",
+    "encima": "sin voz (9,2 s en total)",
+    "veredicto": "se admite: es la noche que pasa; ×0,87 hacia fuera para que no esté quieto"
+   },
+   {
+    "t": "15:12.81",
+    "dur_s": 2.1,
+    "que": "tarjeta LOW TIDE",
+    "encima": "sin voz",
+    "veredicto": "tarjeta"
+   },
+   {
+    "t": "15:25.46",
+    "dur_s": 2.3,
+    "que": "tuberías",
+    "encima": "«low tide mode»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "15:40.91",
+    "dur_s": 5.94,
+    "que": "sacos del filtro",
+    "encima": "«I had shut the low tide function off»",
+    "veredicto": "se admite: la máquina de la que habla; la cámara sube"
+   },
+   {
+    "t": "15:46.85",
+    "dur_s": 5.47,
+    "que": "línea del agua",
+    "encima": "«our lagoon’s first low tide phase in over a month»",
+    "veredicto": "el agua es el sujeto"
+   },
+   {
+    "t": "15:59.09",
+    "dur_s": 2.3,
+    "que": "bidón azul que se llena",
+    "encima": "«to lower at a speed so slow»",
+    "veredicto": "se admite: adónde va el agua"
+   },
+   {
+    "t": "16:01.39",
+    "dur_s": 9.51,
+    "que": "línea del agua que baja, timelapse",
+    "encima": "«I couldn’t notice the receding waterline with my eyes… This is a time lapse»",
+    "veredicto": "literal: enseña lo que el ojo no ve"
+   },
+   {
+    "t": "17:19.47",
+    "dur_s": 25.49,
+    "que": "estante de atrás tapado por algas; la estrella apenas se distingue",
+    "encima": "«the starfish at the back shelf… exposing it to the air. Then an unexpected move»",
+    "veredicto": "FLOJO en legibilidad: 25,5 s en los que hay que creer a la voz; lo salva el corte ×1,57 en 17:25.38"
+   },
+   {
+    "t": "19:21.13",
+    "dur_s": 4.1,
+    "que": "negro y tarjeta 3 HRS LATER",
+    "encima": "sin voz",
+    "veredicto": "1,46 s de negro antes de la letra: el tiempo pasa"
+   },
+   {
+    "t": "19:34.94",
+    "dur_s": 17.22,
+    "que": "panorámicas de la laguna en seco (3 planos)",
+    "encima": "«it had been a while since I’d seen this view…»",
+    "veredicto": "es la vista de la que habla; la persona va antes y después"
+   },
+   {
+    "t": "20:48.61",
+    "dur_s": 5.07,
+    "que": "raíces y agua",
+    "encima": "«So I decided not to interfere and trust that nature»",
+    "veredicto": "se admite: la naturaleza en la que se confía"
+   },
+   {
+    "t": "20:57.06",
+    "dur_s": 4.2,
+    "que": "agua que se mueve",
+    "encima": "sin voz",
+    "veredicto": "respiro de una decisión"
+   },
+   {
+    "t": "21:05.93",
+    "dur_s": 12.38,
+    "que": "el tanque, 3 planos",
+    "encima": "«A long four hours passed… returning waters»",
+    "veredicto": "entra por encadenado; el agua que vuelve es el sujeto"
+   },
+   {
+    "t": "22:25.08",
+    "dur_s": 12.41,
+    "que": "suciedad que flota y se va, timelapse",
+    "encima": "«exactly what to do in Lumantia’s dynamic world…» y 6 s sin voz",
+    "veredicto": "se admite: enseña la suciedad 13 s antes de nombrarla"
+   },
+   {
+    "t": "22:37.49",
+    "dur_s": 9.41,
+    "que": "superficie desde abajo, con partículas",
+    "encima": "«the sludge on the water’s surface»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "22:46.90",
+    "dur_s": 5.97,
+    "que": "partículas; el último segundo es solo marrón",
+    "encima": "«nooks and crannies of the lagoon»",
+    "veredicto": "FLOJO el último segundo"
+   },
+   {
+    "t": "22:52.87",
+    "dur_s": 4.47,
+    "que": "filtro y espumador (2 planos)",
+    "encima": "«draining into the sump and is extracted… through the skimmer»",
+    "veredicto": "una máquina por nombre, 1,9 y 2,6 s"
+   },
+   {
+    "t": "22:57.34",
+    "dur_s": 10.71,
+    "que": "raíces con menos pelusa (3 planos)",
+    "encima": "«the roots with the fur. The fur weren’t as furry»",
+    "veredicto": "las algas son el sujeto y el chiste"
+   },
+   {
+    "t": "23:08.05",
+    "dur_s": 14.45,
+    "que": "hierba marina y algas flotando, del aire al agua",
+    "encima": "«More of the seagrass was visible too. All the dead diatomes…»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "23:22.50",
+    "dur_s": 19.62,
+    "que": "algas flotando, olas del mar (banco), línea del agua, suciedad (6 planos)",
+    "encima": "«biofilm and dead diatoms would be washed out into the ocean…»",
+    "veredicto": "literal, pero 4 de los 6 ya habían salido"
+   },
+   {
+    "t": "24:50.12",
+    "dur_s": 9.25,
+    "que": "algas en primer plano (2 planos)",
+    "encima": "«these diatomes are important in nature…»",
+    "veredicto": "son lo nombrado"
+   },
+   {
+    "t": "25:32.36",
+    "dur_s": 12.05,
+    "que": "panorámica del vivario",
+    "encima": "«our Vivarium is merely a replica. AC Family, do remember to subscribe…»",
+    "veredicto": "se admite: fondo tranquilo para el botón SUBSCRIBE"
+   },
+   {
+    "t": "25:58.06",
+    "dur_s": 20.11,
+    "que": "algas, raíces y general (5 trozos)",
+    "encima": "«the battle against all these diatomes was not done… the War Against the Brown Fur»",
+    "veredicto": "literal; encadenado en 26:05.5"
+   },
+   {
+    "t": "26:25.35",
+    "dur_s": 3.77,
+    "que": "el tanque solo",
+    "encima": "«AC Family, welcome to Season 8, let’s go!»",
+    "veredicto": "cierra: ×0,93 hacia fuera"
+   },
+   {
+    "t": "26:29.12",
+    "dur_s": 10.64,
+    "que": "negro y 4 tarjetas",
+    "encima": "«Vote in my community tab to affect this story!»",
+    "veredicto": "tarjetas de cierre"
+   }
+  ]
+ },
+ "humor": [
+  {
+   "t": "2:31.62–2:41.36",
+   "que_pasa": "Describe las raíces en serio, se le va («Roots with the fur. The fur!») y se corta: «OK, sorry».",
+   "antes": "2,9 s de punch-in ×1,35 (2:35.26) justo cuando empieza a repetirse",
+   "remate": "2:38.16: corte al tanque con la persona lejos, pequeña y pegada al borde derecho",
+   "despues": "el plano se aguanta 3,2 s; tras «sorry» queda ≈1,2 s sin nada",
+   "como_se_subraya": "silencio: el fondo cae a −49/−62 dB entre 2:39 y 2:41 (el resto del bloque va a ≈−40) y vuelve de golpe en 2:41.1; sin texto, sin sonido añadido. Después se retoma la MISMA toma de algas.",
+   "lo_feo_que_se_deja": "un plano casi negro con la persona diminuta: la gracia es lo lejos y lo solo que se ve"
+  },
+  {
+   "t": "1:45.71–1:50.71",
+   "que_pasa": "«carpeted all surfaces. Oh man!»",
+   "remate": "1:48.98: silueta con las manos en la cabeza, 1,74 s",
+   "como_se_subraya": "solo el gesto; plano quieto (×1,000), uno de los pocos sin zoom"
+  },
+  {
+   "t": "0:00–1:15",
+   "que_pasa": "La fábula: Thomas «picked away at the tufts of food» y dice «I quite love it here, actually», frases muy formales sobre un cangrejo comiendo",
+   "como_se_subraya": "corta entre dos escalas de la misma toma como si fueran dos cámaras de una entrevista (0:01.53 ×1,50, 0:03.54 ×0,67, 0:06.01 ×0,55); chasquidos de masticar en 0:12.3–0:12.9"
+  },
+  {
+   "t": "6:03.40",
+   "que_pasa": "«Look at that baby!»",
+   "como_se_subraya": "macro de la estrella pequeña que llena el cuadro, 4,7 s"
+  },
+  {
+   "t": "10:52.99",
+   "que_pasa": "«oh heck yes» al decir que comen plagas",
+   "como_se_subraya": "punch-out ×0,82 de 1,17 s, el plano más corto del bloque"
+  },
+  {
+   "t": "3:52.07",
+   "que_pasa": "«this brown furry monster»",
+   "como_se_subraya": "nada: lo dice la voz sobre las algas"
+  },
+  {
+   "t": "16:49–17:11",
+   "que_pasa": "Explica que una estrella no tiene cerebro: «Think of a starfish like an office without a boss».",
+   "como_se_subraya": "nada: la imagen sigue siendo la estrella; alterna general y ×1,7–2,0 por dentro de la explicación",
+   "nota": "la metáfora se oye y no se ilustra: ni oficina, ni dibujo, ni rótulo"
+  },
+  {
+   "t": "17:57–17:58",
+   "que_pasa": "«further from the water. What?»",
+   "como_se_subraya": "corte de escala ×0,59 justo después (17:58.54): se abre para que veas adónde ha ido"
+  },
+  {
+   "t": "21:45.54–21:57.13",
+   "que_pasa": "El agua cubre a la estrella y sale YAY!!! :*)",
+   "antes": "11,6 s sin voz en total; 6,4 s antes del texto",
+   "remate": "21:51.21 punch-in ×2,02 y el texto 0,7 s después",
+   "despues": "4,2 s de texto, que cruza el corte de 21:54.75",
+   "como_se_subraya": "texto con carita y música; la voz no dice nada: el rótulo es la reacción"
+  },
+  {
+   "t": "22:18.27–22:22.87",
+   "que_pasa": "«who knew that a brainless starfish could have such a quirky personality?»",
+   "como_se_subraya": "corta al animal entero y quieto 4,6 s, el plano más cómico por serio"
+  },
+  {
+   "t": "23:03.28–23:08.05",
+   "que_pasa": "Vuelve el chiste de 2:35: «the roots with the fur. The fur weren’t as furry»",
+   "antes": "20 min 28 s desde la primera vez",
+   "como_se_subraya": "punch-in ×1,31 en «roots with the fur», como en 2:35.26 (×1,35), y plano de 1,6 s para el remate; sin silencio esta vez"
+  },
+  {
+   "t": "24:03.41–24:16.19",
+   "que_pasa": "«all the creatures were out in a celebratory fiesta»",
+   "como_se_subraya": "4 planos de cangrejos comiendo que entran y salen (×1,70, ×0,59, ×1,66)"
+  },
+  {
+   "t": "25:52.22–25:58.06",
+   "que_pasa": "«I decided to name it Thomas, Dia Thomas» (diatoms)",
+   "antes": "corte ×0,67 hacia fuera en 25:55.29, 0,5 s antes del nombre",
+   "despues": "≈0,2 s: la voz sigue enseguida",
+   "como_se_subraya": "vuelve el color frío del cold open"
+  },
+  {
+   "t": "26:17.89–26:21",
+   "que_pasa": "«to make Lumantia greater, I mean awesome again»",
+   "remate": "26:18.18: corta a la persona de espaldas",
+   "como_se_subraya": "la música se corta en seco de ≈26:19.1 a 26:20.4 (1,3 s) sobre «I mean awesome» y vuelve con un golpe de ruido; mismo truco que «OK, sorry» de 2:39",
+   "seguridad": "medido en el espectrograma"
+  }
+ ],
+ "letras": {
+  "total_sobre_imagen": 14,
+  "por_minuto": 0.52,
+  "detras_de_la_persona": "Ninguna en todo el vídeo.",
+  "donde_estan": "12 de las 14, antes de 11:39: cuando los animales ya están presentados deja de haber rótulos.",
+  "tipos": [
+   {
+    "tipo": "nombre de especie",
+    "n": 7,
+    "para": "nombre común y nombre científico, una vez por especie",
+    "fuente": "grotesca ancha en negrita, mayúsculas, con textura gastada (como sello)",
+    "parecidas_libres": [
+     "Archivo Expanded 700",
+     "Chakra Petch 700 (medida +0,53)",
+     "Michroma"
+    ],
+    "latin": "extendida fina, mayúsculas, cursiva",
+    "color": "blanco",
+    "caja_o_sombra": "sin caja; sombra suave (se nota sobre el azul claro del barreño)",
+    "alto_pct": {
+     "nombre_letra": 3.1,
+     "nombre_caja": "4,3–5,4",
+     "latin": "2,4–3"
+    },
+    "sitio": "abajo a la izquierda, x ≈2 %, y ≈93 % (latín ≈96,5 %)",
+    "entrada": "fundido de 15–20 f (0,5–0,65 s), solo opacidad",
+    "salida": "fundido de 9–12 f",
+    "retraso_s": [
+     0.2,
+     0.2,
+     1.1,
+     0.6,
+     1.0,
+     2.3,
+     1.7
+    ],
+    "retraso_mediana_s": 1.0,
+    "dura_s": "3,0–4,4",
+    "ejemplos": [
+     {
+      "t": "4:24.33–4:27.53",
+      "txt": "HALLOWEEN HERMIT CRABS / CILIOPAGURUS STRIGATUS"
+     },
+     {
+      "t": "5:43.38–5:46.38",
+      "txt": "CHOCOLATE CHIP STARFISH / PROTOREASTER NODOSUS"
+     },
+     {
+      "t": "6:20.51–6:24.08",
+      "txt": "LINCKIA STARFISH / LINCKIA SP."
+     },
+     {
+      "t": "8:14.23–8:18.13",
+      "txt": "TURBO SNAILS / TURBINIDAE"
+     },
+     {
+      "t": "8:56.70–9:00.64",
+      "txt": "NASAURIUS SNAILS / NASAURIUS SP. (falta suya: es Nassarius)"
+     },
+     {
+      "t": "10:40.77–10:44.71",
+      "txt": "BUMBLEBEE SNAILS / ENGINA MENDICARIA"
+     },
+     {
+      "t": "11:09.14–11:13.14",
+      "txt": "NINJA STAR SNAILS / LITHOPOMA PHOBIUM (parece falta suya)"
+     }
+    ],
+    "en_que_plano": "En el segundo de la presentación (el cercano), no en el que descubre el cuenco: primero miras, luego lees."
+   },
+   {
+    "tipo": "concepto",
+    "n": 1,
+    "ejemplos": [
+     {
+      "t": "2:45.90–2:50.24",
+      "txt": "DIATOMS / MICROALGAE"
+     }
+    ],
+    "retraso_s": 0.7,
+    "igual_que": "nombre de especie"
+   },
+   {
+    "tipo": "lugar (logo)",
+    "n": 1,
+    "ejemplos": [
+     {
+      "t": "1:51.71–1:54.95",
+      "txt": "Lumantia / GIANT LAGOON VIVARIUM"
+     }
+    ],
+    "retraso_s": 0.4,
+    "nota": "letra dorada propia de la serie; cae sobre «This is Lumantia»"
+   },
+   {
+    "tipo": "redes",
+    "n": 1,
+    "ejemplos": [
+     {
+      "t": "1:30.99–1:36.53",
+      "txt": "ADD ME + redes"
+     }
+    ],
+    "nota": "5,5 s encima de la entrada de la persona, sin que la voz lo diga"
+   },
+   {
+    "tipo": "petición",
+    "n": 2,
+    "ejemplos": [
+     {
+      "t": "7:28.05–7:32.49",
+      "txt": "HIT THE ‘THUMBS UP’ IF YOU FIND THESE STARFISH CUTE!",
+      "sitio": "arriba, centrado",
+      "nota": "en pleno respiro sin voz, atado a lo que se ve; cruza el corte de 7:30.88"
+     },
+     {
+      "t": "11:35.63–11:38.83",
+      "txt": "LEAVE YOUR NAME SUGGESTIONS IN THE COMMENTS!",
+      "sitio": "abajo, centrado",
+      "nota": "a la vez que lo pide la voz"
+     }
+    ],
+    "nota": "En la segunda mitad la petición es el botón SUBSCRIBE (25:38.57)."
+   },
+   {
+    "tipo": "comentario sin voz",
+    "n": 1,
+    "ejemplos": [
+     {
+      "t": "21:51.91–21:56.15",
+      "txt": "YAY!!! :*)"
+     }
+    ],
+    "fuente": "la misma grotesca ancha gastada",
+    "color": "blanco con sombra corta",
+    "sitio": "centro, y 86 %",
+    "alto_letra_pct": 3.7,
+    "entrada": "fundido 17 f",
+    "salida": "fundido 11 f",
+    "dura_s": 4.24,
+    "cuando": "0,7 s después del punch-in, en pleno silencio de voz"
+   },
+   {
+    "tipo": "botón",
+    "n": 1,
+    "ejemplos": [
+     {
+      "t": "25:38.57–25:43.98",
+      "txt": "SUBSCRIBE"
+     }
+    ],
+    "sitio": "centro (x 56 %, y 50 %)",
+    "alto_pct": 8.5,
+    "ancho_pct": 38,
+    "entrada": "fundido 16 f",
+    "salida": "fundido 6 f",
+    "retraso_s": 0.3,
+    "dura_s": 5.41,
+    "cuando": "0,3 s después de decir «subscribe», sobre una panorámica sin nada que tapar"
+   },
+   {
+    "tipo": "tarjeta a pantalla completa",
+    "n": 11,
+    "no_cuenta_en_sobre_imagen": true,
+    "entrada": "corte seco, 0 f",
+    "color": "blanco sobre negro",
+    "ejemplos": [
+     {
+      "t": "1:15.68–1:18.51",
+      "txt": "título, letra gastada roja y cian"
+     },
+     {
+      "t": "1:18.51–1:23.05",
+      "txt": "Please SUBSCRIBE + campana en 1:20.11"
+     },
+     {
+      "t": "1:24.72–1:27.22",
+      "txt": "premios Webby"
+     },
+     {
+      "t": "1:28.12–1:29.66",
+      "txt": "THE UGLY STAGE, 7,4 % de alto, centro, 1,53 s"
+     },
+     {
+      "t": "12:21.71–12:23.41",
+      "txt": "DEATH BY BEACHING",
+      "dura_s": 1.7,
+      "alto_pct": 7.4
+     },
+     {
+      "t": "15:12.81–15:14.91",
+      "txt": "LOW TIDE",
+      "dura_s": 2.1,
+      "alto_pct": 10.4
+     },
+     {
+      "t": "19:22.59–19:25.23",
+      "txt": "3 HRS LATER",
+      "dura_s": 2.64,
+      "alto_pct": 9.8,
+      "nota": "1,46 s de negro antes"
+     },
+     {
+      "t": "26:30.36–26:33.09",
+      "txt": "TO BE CONTINUED…",
+      "dura_s": 2.73
+     },
+     {
+      "t": "26:33.09–26:35.76",
+      "txt": "UP NEXT / OPERATION: FISH",
+      "dura_s": 2.67
+     },
+     {
+      "t": "26:35.76–26:38.63",
+      "txt": "VOTE IN MY COMMUNITY TAB TO AFFECT THIS STORY!",
+      "dura_s": 2.87,
+      "nota": "lo dice también la voz: única tarjeta leída"
+     },
+     {
+      "t": "26:38.63–26:39.76",
+      "txt": "agradecimientos",
+      "dura_s": 1.13,
+      "nota": "no da tiempo a leerla"
+     }
+    ],
+    "capitulos": "THE UGLY STAGE 1,53 s · DEATH BY BEACHING 1,70 · LOW TIDE 2,10 · 3 HRS LATER 2,64; letra del 7,4–10,4 % del alto, centro"
+   },
+   {
+    "tipo": "pantalla final",
+    "n": 1,
+    "ejemplos": [
+     {
+      "t": "26:39.76–26:59.75",
+      "txt": "A BRAND NEW ANT VIDEO UPLOADED EVERY WEEK! · SUBSCRIBE · ANT STUFF"
+     }
+    ],
+    "dura_s": 19.99
+   }
+  ],
+  "sin_texto": [
+   "medidas y cifras («up to a foot in diameter», 5:58)",
+   "datos de comportamiento (atacan caracoles por la concha, 4:32; «zombie snails», 10:22)",
+   "exclamaciones y chistes («The fur!», «Look at that baby!»)",
+   "el resto de zonas de la lista literal (1:57–2:06): el plano ya lo dice",
+   "«4 to 5 hours» (14:40), «Almost three hours later» y «Millions of years»: ninguna cifra se rotula",
+   "«This is a time lapse» (16:09.5): se dice, no se escribe",
+   "sump, skimmer, biofilm: término técnico con su plano y sin rótulo",
+   "ningún nombre de especie: ya se presentaron en la primera mitad",
+   "la explicación de cómo funciona una estrella (16:41–17:11): 30 s sin gráfico"
+  ]
+ },
+ "zooms": [
+  {
+   "tipo": "zoom lento hacia dentro (digital, sobre toma fija)",
+   "n": 85,
+   "de": "126 tomas fijas medibles",
+   "escala": "mediana ×1,042 por plano (×1,01–1,28)",
+   "ritmo": "mediana 1,3 %/s; cuanto más corto el plano, más rápido",
+   "curva": "lineal, del primer fotograma al último, sin frenada",
+   "centro": "el centro del cuadro",
+   "que_lo_dispara": "mirar, presentar, preocuparse",
+   "ejemplos": [
+    "1:29.66 ×1,096 en 9,3 s",
+    "4:56.90 ×1,154 en 8,6 s",
+    "4:23.06 ×1,062 en 4,8 s",
+    "18:45.22 ×1,279 en 12,3 s (el agua deja en seco la playa)",
+    "16:01.39 ×1,102 en 9,5 s",
+    "19:52.16 ×1,122 en 6,6 s (la persona mira)"
+   ]
+  },
+  {
+   "tipo": "zoom lento hacia fuera (digital)",
+   "n": 20,
+   "escala": "mediana ×0,948 (×0,896–0,989)",
+   "ritmo": "mediana −1,45 %/s",
+   "curva": "lineal",
+   "que_lo_dispara": "cerrar, irse, decidir; casi siempre el general con la persona",
+   "ejemplos": [
+    "1:13.31 ×0,897 en 2,4 s (último plano del cold open)",
+    "1:08.00 ×0,919",
+    "4:01.94 ×0,918 («would arrive the next day»)",
+    "20:53.69 ×0,946 («take its course»)",
+    "25:11.68 ×0,930",
+    "25:44.41 ×0,920",
+    "26:18.18 ×0,896 («awesome again»)"
+   ]
+  },
+  {
+   "tipo": "corte de escala en la misma toma",
+   "n": 81,
+   "pct_de_los_cortes": 21.0,
+   "escala": "dentro (46) mediana ×1,48; fuera (35) mediana ×0,65; más fuertes en la segunda mitad (×1,62 / ×0,61)",
+   "duracion": "0 f",
+   "que_lo_dispara": "(a) se nombra un detalle; (b) una toma larga y única que hay que sostener; (c) sigue una acción; (d) una reacción («What?», YAY!!!)",
+   "cada_cuanto": "3 por minuto de media, en racimos: 9 en la suelta de estrellas (6:31–7:00), 11 en la estrella que baja (16:16–17:11) y 6 en la rosa (17:50–18:14)",
+   "lista": [
+    "0:01.53 ×1,50",
+    "0:03.54 ×0,67",
+    "0:06.01 ×0,55",
+    "0:13.25 ×0,67",
+    "0:22.69 ×1,89",
+    "1:45.71 ×1,36",
+    "2:35.26 ×1,35",
+    "3:33.95 ×1,32",
+    "3:43.52 ×1,40",
+    "3:47.23 ×0,72",
+    "4:23.06 ×1,52",
+    "4:30.07 ×1,46",
+    "5:08.41 ×1,29",
+    "5:13.48 ×0,77",
+    "6:12.77 ×1,39",
+    "6:31.52 ×1,82",
+    "6:33.99 ×0,53",
+    "6:38.20 ×1,31",
+    "6:41.83 ×0,73",
+    "6:45.97 ×1,48",
+    "6:50.38 ×0,65",
+    "6:53.35 ×1,47",
+    "6:57.25 ×0,64",
+    "6:59.85 ×1,46",
+    "8:18.33 ×1,38",
+    "8:22.00 ×0,72",
+    "8:30.18 ×0,81",
+    "8:37.48 ×1,47",
+    "8:42.36 ×0,68",
+    "8:50.66 ×1,34",
+    "9:55.73 ×1,35",
+    "10:12.35 ×0,82",
+    "10:20.45 ×0,78",
+    "10:27.79 ×1,45",
+    "10:49.38 ×1,22",
+    "10:52.99 ×0,82",
+    "12:32.89 ×1,41",
+    "12:47.27 ×2,46",
+    "13:02.01 ×1,28",
+    "13:10.06 ×0,66",
+    "13:24.00 ×1,41",
+    "15:32.63 ×0,62",
+    "16:16.14 ×1,94",
+    "16:21.75 ≈×0,50",
+    "16:29.72 ×1,37",
+    "16:33.76 ×0,66",
+    "16:41.10 ×1,59",
+    "16:47.27 ×0,63",
+    "16:49.11 ×1,71",
+    "16:53.51 ×0,56",
+    "16:56.65 ×1,99",
+    "17:07.36 ×0,77",
+    "17:11.36 ×0,56",
+    "17:25.38 ×1,57",
+    "17:50.57 ×0,63",
+    "17:53.41 ×1,62",
+    "17:58.54 ×0,59",
+    "18:03.35 ×2,07",
+    "18:09.52 ×0,45",
+    "18:14.06 ×1,66",
+    "18:29.04 ×1,87",
+    "18:34.05 ×0,53",
+    "18:57.54 ×1,48",
+    "19:00.77 ×0,60",
+    "19:10.15 ×0,74",
+    "19:40.81 ×1,50",
+    "19:45.95 ×0,67",
+    "21:20.55 ×1,67",
+    "21:39.20 ×1,48",
+    "21:45.97 ×0,63",
+    "21:51.21 ×2,02",
+    "21:54.75 ≈×0,6",
+    "22:00.32 ×1,59",
+    "22:01.75 ×0,55",
+    "22:14.43 ×1,64",
+    "23:03.28 ×1,31",
+    "24:05.51 ×1,70",
+    "24:07.78 ×0,59",
+    "24:12.52 ×1,66",
+    "24:42.05 ×1,44",
+    "25:55.29 ×0,67"
+   ]
+  },
+  {
+   "tipo": "recorte que baja siguiendo al animal",
+   "n": 5,
+   "escala": "×1,31–1,82 sobre la toma fija",
+   "recorrido": "baja 46–55 % del alto del cuadro en 2,5–4,4 s, hasta que la estrella toca el fondo",
+   "ejemplos": [
+    "6:31.52",
+    "6:38.20",
+    "6:45.97",
+    "6:53.35",
+    "6:59.85"
+   ],
+   "nota": "Giro 0 y mismo instante en el corte: compatible con un recorte animado en montaje, no con otra cámara."
+  },
+  {
+   "tipo": "quieto del todo",
+   "n": 21,
+   "ejemplos": [
+    "0:00.00",
+    "0:13.25",
+    "0:42.01",
+    "1:48.98 («Oh man!»)",
+    "11:40.23",
+    "12:12.40",
+    "12:52.74, 13:50.10, 20:20.92, 23:53.60 (la persona de espaldas)",
+    "17:50.57, 17:58.54, 18:09.52 (los generales de la estrella rosa, mientras los cercanos sí empujan: 18:03.35 ×1,075, 18:14.06 ×1,051)",
+    "21:20.55, 21:21.98, 21:35.33 (la estrella despierta)"
+   ],
+   "cuando": "dentro ya pasa algo que hay que leer (un gesto, un brazo que se despega) o es un general que alterna con cercanos que empujan"
+  },
+  {
+   "tipo": "salto en la misma toma sin cambiar de escala",
+   "n": 3,
+   "ejemplos": [
+    "17:00.65 (×0,99)",
+    "20:40.04 y 20:41.04 (×1,00; un trozo de 1,0 s en medio)"
+   ],
+   "nota": "en timelapse o con agua moviéndose, el salto parece paso del tiempo"
+  },
+  {
+   "tipo": "sin zoom añadido porque ya se mueve la cámara",
+   "cuando": "macro a pulso, panorámica o tilt (el resto de planos no quietos: 3:00.95, 5:05.51, 7:58.01, 9:58.80…)"
+  }
+ ],
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": "todas menos ≈20 de 386",
+   "sonido": "ninguno propio"
+  },
+  {
+   "tipo": "tilt acuario → negro → cuenco, con el corte escondido",
+   "n": 4,
+   "donde": [
+    "5:18.65",
+    "8:54.07",
+    "10:36.60",
+    "11:04.60"
+   ],
+   "fotogramas": "5:18.65: 12 f de arranque, 17 f acelerando, 3 f de negro, 42 f frenando = 2,4 s. 10:36.60: 9 f quieto, 8 bajando, 2–3 de negro, mesa en +12, cuenco en +24, asienta en +51 ≈ 2,0 s",
+   "sonido": "el ruido ancho sube antes (5:16.7–5:18.7, 8:50.1–8:54, 10:36): platillo de la música o efecto, sin confirmar",
+   "como_se_hace": "Dos tomas con el mismo gesto: la cámara baja del tanque al hueco oscuro de debajo, y otra baja desde lo oscuro a la mesa. Se cortan en el negro.",
+   "por_que": "Lleva de «ya están dentro» a «los siguientes» sin tarjeta y dice que el cuenco está debajo del mismo tanque.",
+   "nota": "4:16.46 usa solo la segunda mitad (arranca en negro). Los turbo (8:07.32) entran por corte seco: no lo hace siempre."
+  },
+  {
+   "tipo": "sacar el cuenco de cuadro",
+   "n": 4,
+   "donde": [
+    "6:26.89 (2,57 s)",
+    "8:33.51 (1,77 s)",
+    "9:04.31 (1,03 s)",
+    "11:19.01 (3,54 s)"
+   ],
+   "como": "una mano se lo lleva por la derecha, queda la mesa vacía 0,4–1,6 s y corte seco al tanque, donde los animales ya caen",
+   "por_que": "une mesa y tanque por la acción; el vertido no se enseña nunca"
+  },
+  {
+   "tipo": "encadenado",
+   "n": 2,
+   "donde": [
+    "21:05.4–21:06.6 (≈36 f): la persona se va y aparece el tanque, sobre «four hours passed»",
+    "26:05.5–26:06.3 (≈24 f): de las raíces al tanque entero, sobre «I had other recruits»"
+   ],
+   "sonido": "ninguno",
+   "por_que": "Los dos dicen «pasa el tiempo». No hemos visto más en todo el vídeo."
+  },
+  {
+   "tipo": "cuerpo que tapa el objetivo",
+   "n": 3,
+   "donde": [
+    "12:23.41–12:25.7 (≈66 f; la espalda se aparta de izquierda a derecha)",
+    "19:25.23 (arranca pegado al objetivo y camina hacia el tanque)",
+    "23:53.60 (la cabeza tapa y se aleja)"
+   ],
+   "por_que": "Abre bloque justo después de un negro o un salto de tiempo: llegas con esa persona."
+  },
+  {
+   "tipo": "fundido a negro + tarjeta",
+   "n": 1,
+   "donde": [
+    "15:10.4–15:12.1 (≈50 f) → LOW TIDE 15:12.81"
+   ],
+   "sonido": "la música se apaga con la imagen y la nueva entra de golpe con la tarjeta",
+   "por_que": "una noche entera"
+  },
+  {
+   "tipo": "negro o tarjeta por corte",
+   "n": 6,
+   "donde": [
+    "1:23.05 (1,67 s)",
+    "1:27.22 (0,9 s)",
+    "4:06.08 (2,6 s)",
+    "12:21.71 (sin negro previo)",
+    "19:21.13 (1,46 s de negro)",
+    "26:29.12 (1,24 s de negro)"
+   ],
+   "para": "separar tarjetas, saltar al día siguiente o tres horas",
+   "sonido": "12:21.71: la música corta y su cola se apaga en ≈1,6 s, lo que dura la tarjeta; 19:20.5 y 26:28.5: el ruido ancho sube y muere en el negro (platillo o efecto)"
+  },
+  {
+   "tipo": "whoosh, zoom de transición, deslizamiento",
+   "n": 0
+  }
+ ],
+ "musica": {
+  "aviso": "Claude no oye: géneros por clasificador (pista), niveles medidos por segundo (voz / resto).",
+  "voz_media_db": -20.4,
+  "tramos": [
+   {
+    "t": "0:00–0:31",
+    "que": "casi solo voz; cama a ≈−33 dB",
+    "consigue": "cuento al oído"
+   },
+   {
+    "t": "0:31–1:26",
+    "que": "entra justo tras «he wasn’t alone here»; pico −12 dB en 0:36; 1:01–1:15 sin voz a −11/−15",
+    "animo": "tensión, suspense (pista)",
+    "consigue": "revela a la estrella y abre el tamaño del sitio"
+   },
+   {
+    "t": "1:29–2:31",
+    "que": "cama −30/−37 bajo la voz",
+    "animo": "étnica (pista)"
+   },
+   {
+    "t": "2:31–4:01",
+    "que": "muy baja; se ven notas en el espectrograma de 2:46–4:01",
+    "consigue": "explicación"
+   },
+   {
+    "t": "4:01–5:19",
+    "que": "golpe grave en el corte a la silueta (4:01.94); subida de ruido 4:07.2–4:09.4 que acaba con el amanecer",
+    "consigue": "cambio de día"
+   },
+   {
+    "t": "5:19–12:16",
+    "que": "cama −32/−45 con voz, −15/−27 sin voz",
+    "animo": "étnica o ambiental (pista)",
+    "consigue": "cada suelta tiene su minuto musical"
+   },
+   {
+    "t": "12:16–12:22",
+    "que": "−23 → −19, golpes cada vez más juntos desde 12:19.6; corta con la tarjeta",
+    "animo": "tensión (pista)"
+   },
+   {
+    "t": "12:24–13:28",
+    "que": "−25/−29 con voz, casi pegada a ella; −14/−16 en la pausa de 13:12",
+    "animo": "suspense (pista)",
+    "consigue": "la noche da miedo aunque los animales estén bien"
+   },
+   {
+    "t": "13:29–15:03",
+    "que": "cama −30/−40",
+    "animo": "lo-fi (pista, dudosa)",
+    "consigue": "explicación del riesgo"
+   },
+   {
+    "t": "15:07–15:14",
+    "que": "−19 → −34 con el fundido y −15/−16 de golpe con LOW TIDE, percusión en todo el ancho",
+    "consigue": "empieza la acción"
+   },
+   {
+    "t": "16:20–17:04",
+    "que": "−34/−47: casi nada",
+    "consigue": "se ve y se explica la estrella"
+   },
+   {
+    "t": "17:11–17:18",
+    "que": "−13/−16 sin voz",
+    "consigue": "premio: la primera se salva"
+   },
+   {
+    "t": "17:43–17:46",
+    "que": "de −38 a −14/−17 justo tras «Then an unexpected move»",
+    "consigue": "giro"
+   },
+   {
+    "t": "18:50–19:20",
+    "que": "−14/−16: lo más alto y más largo sin voz (14,1 + 15,6 s)",
+    "consigue": "el agua se va"
+   },
+   {
+    "t": "19:21–19:25",
+    "que": "−22 → −34 bajo negro y tarjeta",
+    "consigue": "tres horas"
+   },
+   {
+    "t": "19:26–20:08",
+    "que": "−47/−59: solo la voz",
+    "consigue": "el desastre se cuenta a solas"
+   },
+   {
+    "t": "20:09–20:15 y 20:50–20:54",
+    "que": "−27/−29 en la pausa; −45/−54 en «not to interfere»",
+    "consigue": "la decisión, otra vez a solas"
+   },
+   {
+    "t": "20:56–21:08",
+    "que": "sube a −21/−24",
+    "consigue": "pasa el tiempo"
+   },
+   {
+    "t": "21:46–21:56",
+    "que": "−18/−25 sin voz",
+    "consigue": "celebración"
+   },
+   {
+    "t": "22:49–24:45",
+    "que": "cama −28/−45",
+    "animo": "alegre, cómica (pista)"
+   },
+   {
+    "t": "26:18–26:29",
+    "que": "−24/−26, corte a silencio 26:19.1–26:20.4, y −17/−18 en «let’s go!»",
+    "consigue": "chiste y despedida arriba"
+   }
+  ],
+  "bpm": "El clasificador da 112–144 según el tramo; sin confirmar y sin uso: no se corta a compás.",
+  "subida_sin_voz": {
+   "cuanto": "12–18 dB más que con voz en la primera mitad; hasta 30 en la segunda",
+   "en_cuanto": "≤ 1 s, también en pausas de 1–2 s",
+   "niveles": [
+    "4:59–5:05 −20",
+    "6:35–7:02 −21/−25",
+    "7:16–7:34 −19/−24",
+    "7:52–8:02 −20/−25",
+    "8:42–8:53 de −29 a −16",
+    "9:08–9:18 −26/−30",
+    "9:33–9:41 −15/−28",
+    "10:55–11:04 −24/−30",
+    "13:12 −14/−16",
+    "17:11–17:18 −13/−16",
+    "18:50–19:05 −14/−16",
+    "19:11–19:20 −14/−17",
+    "21:46–21:56 −18/−25",
+    "22:31–22:35 −19/−24"
+   ]
+  },
+  "pausas_de_voz_de_mas_de_3s": {
+   "n": 29,
+   "segundos": 281.7,
+   "pct_del_video": 17.4,
+   "lista": [
+    {
+     "t": "0:31.5",
+     "s": 9.7
+    },
+    {
+     "t": "1:00.5",
+     "s": 22.6
+    },
+    {
+     "t": "1:23.5",
+     "s": 8.1
+    },
+    {
+     "t": "4:05.0",
+     "s": 3.8
+    },
+    {
+     "t": "4:59.1",
+     "s": 6.5
+    },
+    {
+     "t": "5:17.0",
+     "s": 3.5
+    },
+    {
+     "t": "6:35.2",
+     "s": 27.3
+    },
+    {
+     "t": "7:16.1",
+     "s": 17.9
+    },
+    {
+     "t": "7:52.1",
+     "s": 10.3
+    },
+    {
+     "t": "8:41.7",
+     "s": 12.2
+    },
+    {
+     "t": "9:08.3",
+     "s": 10.1
+    },
+    {
+     "t": "9:22.8",
+     "s": 7.0
+    },
+    {
+     "t": "9:33.3",
+     "s": 8.2
+    },
+    {
+     "t": "10:55.4",
+     "s": 9.2
+    },
+    {
+     "t": "12:14.7",
+     "s": 9.2
+    },
+    {
+     "t": "12:29.7",
+     "s": 5.9
+    },
+    {
+     "t": "12:40.0",
+     "s": 3.8
+    },
+    {
+     "t": "12:57.0",
+     "s": 4.9
+    },
+    {
+     "t": "13:11.7",
+     "s": 8.6
+    },
+    {
+     "t": "15:06.8",
+     "s": 9.2
+    },
+    {
+     "t": "17:10.8",
+     "s": 8.6
+    },
+    {
+     "t": "17:42.4",
+     "s": 4.6
+    },
+    {
+     "t": "18:49.9",
+     "s": 14.1
+    },
+    {
+     "t": "19:10.1",
+     "s": 15.6
+    },
+    {
+     "t": "20:08.0",
+     "s": 7.0
+    },
+    {
+     "t": "20:55.8",
+     "s": 9.2
+    },
+    {
+     "t": "21:45.5",
+     "s": 11.6
+    },
+    {
+     "t": "22:30.4",
+     "s": 6.0
+    },
+    {
+     "t": "26:28.8",
+     "s": 7.0
+    }
+   ]
+  },
+  "calla_del_todo": [
+   "2:39–2:41, tras «OK, sorry» (−49/−62 dB)",
+   "negros de 1:23 y 1:27 entre tarjetas",
+   "12:22.3–12:23.4, cola de la tarjeta",
+   "19:26–20:08 (42 s a −47/−59: prácticamente nada)",
+   "20:50–20:54",
+   "26:19.1–26:20.4, en el chiste"
+  ],
+  "la_caida": "De −14/−16 (19:11–19:20) a −47/−52 (19:26–19:31): unos 33 dB en 6 s. Es el contraste más grande del vídeo y cae justo cuando se enseña el desastre.",
+  "cambios_de_pista": [
+   "1:00",
+   "9:04",
+   "12:22",
+   "15:12.8 (con LOW TIDE)",
+   "18:50",
+   "19:04"
+  ],
+  "a_compas": "No: 39 % de los cortes en beat, lo esperable al azar.",
+  "efectos_confirmados": [
+   {
+    "t": "1:18.53",
+    "que": "impacto con la tarjeta de suscripción"
+   },
+   {
+    "t": "1:20.14",
+    "que": "campana"
+   },
+   {
+    "t": "1:23.67",
+    "que": "golpe grave en negro"
+   },
+   {
+    "t": "4:01.94",
+    "que": "golpe grave con la silueta (probable de la propia pista)"
+   },
+   {
+    "t": "26:33.10",
+    "que": "golpe corto (≈0,3 s, todo el ancho) con UP NEXT / OPERATION: FISH"
+   }
+  ],
+  "efectos_probables": [
+   {
+    "t": "0:12.3–0:12.9",
+    "que": "4 chasquidos justo en la pausa de voz sobre el cangrejo comiendo"
+   },
+   {
+    "t": "1:29.5–1:29.8",
+    "que": "dos golpes con el corte a la persona"
+   },
+   {
+    "t": "17:37.6–17:38.6",
+    "que": "ruido ancho sobre «exposing it»: platillo, agua o efecto"
+   },
+   {
+    "t": "19:20.4–19:21.1",
+    "que": "subida de ruido que acaba en el negro"
+   },
+   {
+    "t": "21:11.4–21:13.0",
+    "que": "entrada de golpe de ruido ancho, 1,6 s, en la pausa de voz antes de «and I ran in»: podría ser el agua que vuelve"
+   },
+   {
+    "t": "26:18.4 y 26:20.8",
+    "que": "dos golpes de ruido a los lados del silencio del chiste"
+   },
+   {
+    "t": "26:28.4–26:29.6",
+    "que": "redoble que muere en el negro (puede ser la pista)"
+   }
+  ]
+ },
+ "presencia": {
+  "n": 33,
+  "segundos": 146.1,
+  "pct_del_video": 9.0,
+  "mediana_s": 3.97,
+  "como_sale": "Siempre de espaldas, de lado a contraluz o en silueta. Nunca habla a cámara ni se le ve la cara de frente.",
+  "cuando_entra": "Al abrir o cerrar un bloque, al saltar en el tiempo y en lo que siente o decide. Nunca encima de un dato con imagen propia.",
+  "ausencias": [
+   "4:06–11:32 (7 min 26 s), las sueltas",
+   "15:12.81–19:25.23 (4 min 12 s), baja el agua",
+   "21:06–23:53.60 (2 min 48 s), vuelve el agua"
+  ],
+  "con_que_vuelve_el_recurso": "Con un plano del agua a la altura de sus ojos: 1:29 persona → 1:57 lo que mira; 2:29 cruza → 2:31 las raíces. Con lo que está mirando, a su altura: 12:32.89 → ladera de caracoles; 19:52.16 → caracoles en seco; 20:20.92 → la estrella.",
+  "solo_manos": [
+   "4:39.35 sostiene un cangrejo",
+   "5:53.25 un dedo señala una estrella",
+   "6:26.89, 8:33.51, 9:04.31 y 11:19.01 se lleva el cuenco",
+   "11:22.55–11:28.8 coloca los ninja star"
+  ],
+  "como_se_nota_que_hay_alguien": "Exclamaciones (en primera persona: «Man, I’m so pumped», «So cool!», «Ooh, I’ve waited so long for this!»), las manos y el inciso del chiste. Primera persona y exclamaciones sueltas en presente dentro de un relato en pasado: «What?» (17:57), «No way!» (21:29), «So funny» (22:16).",
+  "lista": [
+   {
+    "t": "1:04.53",
+    "dur_s": 3.47,
+    "hace": "mira el tanque",
+    "voz": "sin voz (fin del cold open)"
+   },
+   {
+    "t": "1:08.00",
+    "dur_s": 5.31,
+    "hace": "de pie ante el tanque",
+    "voz": "sin voz"
+   },
+   {
+    "t": "1:29.66",
+    "dur_s": 9.34,
+    "hace": "entra andando por la derecha (1:31)",
+    "voz": "«anxious, worried, excited»"
+   },
+   {
+    "t": "1:39.00",
+    "dur_s": 3.57,
+    "hace": "mira",
+    "voz": "«I stared at the world below the waters»"
+   },
+   {
+    "t": "1:42.57",
+    "dur_s": 3.14,
+    "hace": "nuca en primer término",
+    "voz": "«thickest beards of brown growths»"
+   },
+   {
+    "t": "1:45.71",
+    "dur_s": 3.27,
+    "hace": "asoma en el borde, punch-in",
+    "voz": "«carpeted all surfaces»"
+   },
+   {
+    "t": "1:48.98",
+    "dur_s": 1.74,
+    "hace": "manos a la cabeza",
+    "voz": "«Oh man!»"
+   },
+   {
+    "t": "1:50.71",
+    "dur_s": 5.04,
+    "hace": "baja las manos de la cabeza: sigue el gesto de 1:48.98 en plano general, con el logo",
+    "voz": "«This is Lumantia»"
+   },
+   {
+    "t": "1:55.75",
+    "dur_s": 1.97,
+    "hace": "sale por la derecha",
+    "voz": "«the intertidal zone where»"
+   },
+   {
+    "t": "2:15.40",
+    "dur_s": 3.14,
+    "hace": "cruza (archivo)",
+    "voz": "«my greatest biological reconstruction»"
+   },
+   {
+    "t": "2:29.08",
+    "dur_s": 2.54,
+    "hace": "cruza de izquierda a derecha",
+    "voz": "«now just brown»"
+   },
+   {
+    "t": "2:38.16",
+    "dur_s": 3.2,
+    "hace": "lejos, al borde",
+    "voz": "«OK, sorry»"
+   },
+   {
+    "t": "2:51.30",
+    "dur_s": 4.57,
+    "hace": "entra por la izquierda y camina",
+    "voz": "«a process where we need to allow…»"
+   },
+   {
+    "t": "2:55.88",
+    "dur_s": 5.07,
+    "hace": "camina hacia la derecha",
+    "voz": "«…beneficial microbes»"
+   },
+   {
+    "t": "4:01.94",
+    "dur_s": 4.14,
+    "hace": "se va por la izquierda y deja el tanque solo",
+    "voz": "«would arrive the next day»"
+   },
+   {
+    "t": "11:31.96",
+    "dur_s": 2.24,
+    "hace": "de pie",
+    "voz": "«were in! By the way guys»"
+   },
+   {
+    "t": "12:13.77",
+    "dur_s": 2.9,
+    "hace": "ante el tanque de noche",
+    "voz": "«new creatures»"
+   },
+   {
+    "t": "12:16.67",
+    "dur_s": 5.04,
+    "hace": "se va por la izquierda; el tanque queda solo desde ≈12:20.2",
+    "voz": "sin voz"
+   },
+   {
+    "t": "12:23.41",
+    "dur_s": 9.48,
+    "hace": "aparta la espalda del objetivo y va al tanque",
+    "voz": "«Night fell in Lumantia, and I approached the lagoon, nervous…»"
+   },
+   {
+    "t": "12:32.89",
+    "dur_s": 3.13,
+    "hace": "mira, más cerca (×1,41)",
+    "voz": "«…what was up ahead»"
+   },
+   {
+    "t": "12:52.74",
+    "dur_s": 1.77,
+    "hace": "pega la cabeza al cristal",
+    "voz": "«to this end. So»"
+   },
+   {
+    "t": "13:50.10",
+    "dur_s": 2.84,
+    "hace": "silueta que se va",
+    "voz": "«Low tide was scheduled»"
+   },
+   {
+    "t": "15:02.33",
+    "dur_s": 10.48,
+    "hace": "se va por la izquierda (15:05–15:07); tanque solo y fundido",
+    "voz": "«the biggest surprise the next day» y 9,2 s sin voz"
+   },
+   {
+    "t": "19:25.23",
+    "dur_s": 5.27,
+    "hace": "arranca junto al objetivo y camina hacia el tanque",
+    "voz": "«Almost three hours later… I approached the tank»"
+   },
+   {
+    "t": "19:30.50",
+    "dur_s": 4.44,
+    "hace": "de lado, mirando",
+    "voz": "«with my heart beating in my ears»"
+   },
+   {
+    "t": "19:52.16",
+    "dur_s": 6.61,
+    "hace": "manos a la espalda, sin moverse",
+    "voz": "«so many creatures were living here»"
+   },
+   {
+    "t": "20:20.92",
+    "dur_s": 3.17,
+    "hace": "al borde derecho",
+    "voz": "«broke my heart into a million pieces»"
+   },
+   {
+    "t": "20:53.69",
+    "dur_s": 3.37,
+    "hace": "entra por la derecha",
+    "voz": "«would take its course»"
+   },
+   {
+    "t": "21:01.26",
+    "dur_s": 4.6,
+    "hace": "se gira y se va; encadenado",
+    "voz": "«A long four hours passed»"
+   },
+   {
+    "t": "23:53.60",
+    "dur_s": 5.87,
+    "hace": "la cabeza tapa el objetivo y se aleja",
+    "voz": "«later that evening, I returned»"
+   },
+   {
+    "t": "25:16.92",
+    "dur_s": 5.97,
+    "hace": "ante la laguna limpia (archivo)",
+    "voz": "«such a close replica of Mother Nature»"
+   },
+   {
+    "t": "25:44.41",
+    "dur_s": 3.97,
+    "hace": "de espaldas",
+    "voz": "«exciting plans up ahead»"
+   },
+   {
+    "t": "26:18.18",
+    "dur_s": 5.41,
+    "hace": "de espaldas",
+    "voz": "«I mean awesome again, and I call it Operation Fish»"
+   }
+  ]
+ },
+ "origen_del_recurso": [
+  {
+   "origen": "propio, rodado para este vídeo",
+   "segundos": 1493.49,
+   "pct": 92.2
+  },
+  {
+   "origen": "archivo propio de episodios anteriores",
+   "segundos": 46.95,
+   "pct": 2.9,
+   "donde": "2:01.55–2:29.08, 14:32.34–14:45.82 y 25:16.92"
+  },
+  {
+   "origen": "banco de vídeo",
+   "segundos": 24.24,
+   "pct": 1.5,
+   "donde": "1:57.72, 1:59.45, 2:00.42, 5:32.50, 14:56.40, 14:58.60, 20:44.64, 23:24.74, 25:30.73 y el pez de 26:23.58 (dudoso)"
+  },
+  {
+   "origen": "tarjetas y negro",
+   "segundos": 35.14,
+   "pct": 2.2
+  },
+  {
+   "origen": "pantalla final",
+   "segundos": 20.02,
+   "pct": 1.2
+  },
+  {
+   "origen": "foto, mapa, ilustración, infografía o captura",
+   "segundos": 0,
+   "pct": 0.0
+  },
+  {
+   "como_se_igualan": "No se igualan: el banco dura 1–5 s, solo para naturaleza de fuera del tanque, dentro de una lista o como inciso. El color dice la hora o el mundo, no el origen: verde azulado el cuento (0:00–1:15 y otra vez 25:48–25:58), ámbar de día, azul de noche. Sin grano, barras ni viñeta añadidos que se vean."
+  }
+ ],
+ "movimiento_en_lo_quieto": {
+  "fotos_mapas_dibujos": "Ninguno en todo el vídeo.",
+  "tarjetas": "Quietas: entran y salen por corte; en la de suscripción la campana aparece 1,6 s después que el botón.",
+  "lo_que_hace_las_veces": "La toma fija se trata como una foto: 105 de 126 tomas fijas medibles (83 %) llevan zoom digital lineal, 85 hacia dentro y 20 hacia fuera.",
+  "timelapse": {
+   "segundos_aprox": 160,
+   "velocidad": "no se puede medir desde el vídeo",
+   "se_avisa": "una sola vez y con la voz (16:09.5)",
+   "como_se_monta": "toma fija + zoom lento + cortes de escala; entre trozo y trozo salta el tiempo y no se nota porque cambia el tamaño"
+  },
+  "donde_hay_timelapse": [
+   "15:46.85",
+   "16:01.39–17:44.96",
+   "18:45.22–19:21.13",
+   "22:25.08"
+  ]
+ },
+ "sonido": {
+  "ambiente_propio_de_los_clips": [
+   {
+    "t": "0:24.6–0:27.2",
+    "que": "olas",
+    "con": "«by the waves»"
+   },
+   {
+    "t": "1:57.72–1:59.45",
+    "que": "cascada: empieza y acaba con el plano"
+   },
+   {
+    "t": "1:59.2–2:00.3",
+    "que": "cantos de ave sobre la laguna"
+   },
+   {
+    "t": "2:00.42–2:01.6",
+    "que": "olas"
+   },
+   {
+    "t": "0:12.3–0:12.9",
+    "que": "chasquidos al comer",
+    "seguro": "probable, no seguro"
+   },
+   {
+    "t": "21:11.4–21:13.0",
+    "que": "ruido ancho de golpe en la pausa de voz",
+    "con": "el agua que vuelve",
+    "seguro": "probable, no seguro"
+   }
+  ],
+  "nivel": "Por debajo de la voz, sin que la voz baje. Solo dura lo que dura el plano: entra y sale con el corte.",
+  "en_el_agua": "No se distingue sonido de agua ni en las sueltas ni con la marea: con la música casi a cero (19:26–20:08) el fondo queda a −47/−59 dB.",
+  "donde_baja_la_musica_para_oirlo": "En ningún sitio confirmado: baja para dejar sola la voz, no el ambiente.",
+  "silencios": [
+   "2:39–2:41 tras «OK, sorry»",
+   "1:23–1:24 y 1:27–1:28 en negro",
+   "19:26–20:08 (42 s) solo voz",
+   "20:50–20:54 «not to interfere and trust that nature»",
+   "26:19.1–26:20.4 en el chiste"
+  ]
+ },
+ "historia": {
+  "preguntas_que_abren": [
+   "¿Quién más hay en la laguna y para qué han elegido a Thomas? (0:26.96 «he wasn’t alone here»; 0:42 «a Chosen One»)",
+   "¿Sabrán seguir al agua? (12:21.71 DEATH BY BEACHING; 14:32.34 «I just hope the creatures would know what to do»)"
+  ],
+  "promesa": "Un equipo de animales salvará un mundo… si sobrevive a la primera marea baja.",
+  "forma": "Cuento → problema → presentaciones y sueltas → peligro → caso bueno → caso malo → silencio → alivio → para qué servía → moraleja → el nombre del principio → siguiente.",
+  "bloques": [
+   {
+    "t": "0:00–1:15.68",
+    "que": "fábula de Thomas",
+    "tension": "baja → sube en 0:31 (música y estrella) → 22,6 s sin voz desde 1:00.5 que enseñan el sitio entero",
+    "montaje": "zoom hacia fuera en los tres últimos planos medibles (1:04.53, 1:08.00, 1:13.31); el último vuelve al cangrejo"
+   },
+   {
+    "t": "1:15.68–1:29.66",
+    "que": "título, suscripción, premio, capítulo",
+    "tension": "pausa",
+    "montaje": "todo corte seco con dos negros"
+   },
+   {
+    "t": "1:29.66–2:31.62",
+    "que": "cómo era y cómo está",
+    "tension": "cae en «now just brown»",
+    "montaje": "8 planos de ≈1 s de cosas bonitas, 6,5 s de laguna limpia y corte a la persona cruzando por delante de lo marrón (2:29.08)"
+   },
+   {
+    "t": "2:31.62–4:06.08",
+    "que": "por qué ha pasado y por qué es buena noticia",
+    "tension": "chiste, explicación, esperanza («still alive under there»)",
+    "montaje": "macros largos de algas; el verde entra en 3:25–3:36 y lleva a la solución"
+   },
+   {
+    "t": "4:06.08–11:31.96",
+    "que": "seis tandas: ermitaños, estrellas (dos especies), turbo, Nassarius, bumblebee y ninja",
+    "tension": "dientes de sierra: presentar (voz) → soltar → respiro sin voz",
+    "montaje": "cada tanda más corta salvo la estrella y el Nassarius, los dos con comportamiento que enseñar: 72,6 / 168,7 / 46,7 / 102,5 / 28,0 / 27,4 s"
+   },
+   {
+    "t": "11:31.96–12:16.67",
+    "que": "nombres, sueño cumplido y peligro",
+    "tension": "sube en «But as exciting as all of this was»",
+    "montaje": "lista literal de los grupos, montaje bonito, y de vuelta a la persona sola ante el tanque de noche"
+   },
+   {
+    "t": "12:16.67–15:12.81",
+    "que": "noche: dónde está cada uno y por qué es peligroso",
+    "tension": "miedo sin que pase nada",
+    "montaje": "noche azul, planos medianos de 3,0 s; repite tomas al razonar; acaba con 9,2 s sin voz y fundido a negro"
+   },
+   {
+    "t": "15:12.81–17:19.47",
+    "que": "baja el agua y la primera estrella la sigue",
+    "tension": "sube y se alivia en 16:33.76 («It did know what to do!»)",
+    "montaje": "una sola toma fija en 13 trozos; la explicación va encima"
+   },
+   {
+    "t": "17:19.47–19:21.13",
+    "que": "la segunda no la sigue y se queda en seco",
+    "tension": "la máxima",
+    "montaje": "plano de 25,5 s, luego entra y sale de la estrella; la cámara baja hasta el agua para enseñar la distancia (18:18.20); 29,7 s casi sin voz con la música arriba"
+   },
+   {
+    "t": "19:21.13–21:01.26",
+    "que": "el desastre y la decisión de no tocar",
+    "tension": "baja de volumen, sube de pena",
+    "montaje": "negro, tarjeta y 42 s de voz casi sola; alterna persona, estrella, caracoles"
+   },
+   {
+    "t": "21:01.26–22:22.87",
+    "que": "vuelve el agua; despierta",
+    "tension": "alivio y risa",
+    "montaje": "encadenado, 10 trozos seguidos de la estrella que acaban en 11,6 s sin voz y YAY!!!"
+   },
+   {
+    "t": "22:22.87–25:32.36",
+    "que": "para qué sirve la marea, la fiesta y la moraleja",
+    "tension": "baja; interés",
+    "montaje": "un plano por eslabón: suciedad → filtro → espumador → mar"
+   },
+   {
+    "t": "25:32.36–26:59.81",
+    "que": "suscripción, Thomas, episodio siguiente",
+    "tension": "sube al final",
+    "montaje": "color del principio, chiste con silencio, pez de 1,8 s, tarjetas"
+   }
+  ],
+  "giros": [
+   {
+    "t": "0:26.96",
+    "que": "no está solo",
+    "hace_el_montaje": "plano de 15 s que pasa de la concha a la estrella; música en 0:31"
+   },
+   {
+    "t": "2:29.08",
+    "que": "de limpio a marrón",
+    "hace_el_montaje": "corte seco, vuelve la persona, sin efecto"
+   },
+   {
+    "t": "4:01.94",
+    "que": "llega mañana",
+    "hace_el_montaje": "golpe grave, la persona se va, tanque solo 1,8 s, negro 2,6 s"
+   },
+   {
+    "t": "11:59.85",
+    "que": "«a larger issue at hand»",
+    "hace_el_montaje": "música tensa, ritmo de 1,2–1,4 s en 12:11–12:13 y vuelve la persona"
+   },
+   {
+    "t": "17:41.84",
+    "que": "«Then an unexpected move»: va hacia el lado contrario",
+    "hace_el_montaje": "la voz calla 4,6 s y la música sube de −38 a −15 en 3 s"
+   },
+   {
+    "t": "19:21.13",
+    "que": "tres horas después, todo en seco",
+    "hace_el_montaje": "negro 1,5 s, tarjeta 2,6 s, entra la persona y la música desaparece"
+   },
+   {
+    "t": "20:48.61",
+    "que": "decide no meter la mano",
+    "hace_el_montaje": "voz sola; luego 9,2 s sin voz"
+   },
+   {
+    "t": "21:21.98",
+    "que": "despierta",
+    "hace_el_montaje": "macro de 5,2 s quieto y «No way!» en el plano siguiente"
+   },
+   {
+    "t": "22:37.49",
+    "que": "la marea era la limpieza",
+    "hace_el_montaje": "la suciedad se enseña 13,4 s antes de nombrarla"
+   },
+   {
+    "t": "25:52.22",
+    "que": "el cangrejo se llama Thomas",
+    "hace_el_montaje": "vuelve el color frío del minuto 0"
+   }
+  ],
+  "promesas_y_cuando_se_pagan": [
+   "0:42 «Chosen One» → 25:52.22, Dia Thomas (25 min)",
+   "6:08 pies de estrella → 7:34.05 (82 s)",
+   "9:00 «once they’re in» → 9:41 (41 s)",
+   "12:06 el experimento arriesgado → 21:21.98 (9 min)",
+   "2:35 «the fur» → 23:03.28 y 26:14.27"
+  ],
+  "que_deja_pendiente": [
+   "26:02.46: «I had other recruits» → Operation Fish",
+   "26:23.58: un pez de 1,8 s, sin nombrarlo ni explicarlo",
+   "26:35.76: votar cambia la historia"
+  ],
+  "como_cierra": "En círculo y en tres pasos: la frase que explica el nombre del principio (Thomas = Dia Thomas), el enemigo con nombre de guerra («War Against the Brown Fur», el chiste de 2:35 hecho título) y el avance. 51 s desde Thomas hasta la pantalla final, sin «gracias por ver»."
+ },
+ "patron_por_especie": {
+  "que": "La plantilla que se repite 6 veces y que la skill podría copiar tal cual.",
+  "pasos": [
+   {
+    "paso": 1,
+    "que": "Descubrir el recipiente desde el negro o bajando la cámara",
+    "dur_s": "3,3–7,3",
+    "voz": "«Next up…»"
+   },
+   {
+    "paso": 2,
+    "que": "Más cerca del mismo recipiente, con el rótulo",
+    "dur_s": "2,3–8,0",
+    "voz": "nombre de la especie"
+   },
+   {
+    "paso": 3,
+    "que": "1–6 macros, uno por dato",
+    "dur_s": "1,7–6,7",
+    "voz": "qué come, por qué se llama así, el dato raro"
+   },
+   {
+    "paso": 4,
+    "que": "La mano se lleva el recipiente y queda la mesa",
+    "dur_s": "1,0–3,5",
+    "voz": "«Time to place…»"
+   },
+   {
+    "paso": 5,
+    "que": "General fijo del tanque: caen",
+    "dur_s": "2,1–8,6",
+    "voz": "media frase y se calla"
+   },
+   {
+    "paso": 6,
+    "que": "Macro a ras de suelo: qué hacen",
+    "dur_s": "2–13",
+    "voz": "poca o nada"
+   },
+   {
+    "paso": 7,
+    "que": "Respiro sin voz, música arriba",
+    "dur_s": "6,5–27,3",
+    "voz": "ninguna"
+   }
+  ],
+  "se_salta": {
+   "ermitaños (4:55.33)": "el paso 4 es un plano del cuenco sin mano",
+   "turbo (8:07.32)": "el paso 1 entra por corte seco",
+   "bumblebee (10:54.15)": "sin paso 4: de «oh heck yes» al fondo",
+   "ninja (11:22.55)": "los coloca la mano, no caen"
+  }
+ },
+ "secuencias": [
+  {
+   "t": "0:26.96–0:42.01",
+   "titulo": "Un solo plano que cambia de personaje",
+   "que_se_dice": "«But little did he know, he wasn’t alone here. In fact,» y 9,7 s sin voz",
+   "planos": [
+    {
+     "que_se_ve": "concha que sale de cuadro (≈0:31.5), borroso (0:32–0:34) y estrella enfocada desde ≈0:35.5",
+     "tamano": "detalle",
+     "movimiento": "panorámica lenta con cambio de foco",
+     "dur_s": 15.05
+    }
+   ],
+   "por_que_este_orden": "La frase acaba en 0:30.7 y la música entra en 0:31. El enfoque es la respuesta; un corte la habría regalado. Por eso es el plano más largo de la primera mitad."
+  },
+  {
+   "t": "1:55.75–2:06.79",
+   "titulo": "Lista literal",
+   "que_se_dice": "«the intertidal zone where fresh water from the land meets salt water from the ocean, with a beach, mud flats, tide pools, mangroves, and waves»",
+   "planos": [
+    {
+     "que_se_ve": "la persona sale por la derecha del tanque",
+     "tamano": "general",
+     "movimiento": "zoom fuera ×0,965",
+     "dur_s": 1.97
+    },
+    {
+     "que_se_ve": "cascada (banco)",
+     "tamano": "general",
+     "movimiento": "la del clip",
+     "dur_s": 1.74
+    },
+    {
+     "que_se_ve": "laguna (banco)",
+     "tamano": "general",
+     "movimiento": "casi fija",
+     "dur_s": 0.97
+    },
+    {
+     "que_se_ve": "olas (banco)",
+     "tamano": "general",
+     "movimiento": "la del clip",
+     "dur_s": 1.13
+    },
+    {
+     "que_se_ve": "arena y roca del vivario: la playa",
+     "tamano": "medio",
+     "movimiento": "deriva lateral",
+     "dur_s": 0.97
+    },
+    {
+     "que_se_ve": "orilla de barro bajo la roca",
+     "tamano": "medio",
+     "movimiento": "deriva lateral",
+     "dur_s": 1.07
+    },
+    {
+     "que_se_ve": "pozas entre rocas",
+     "tamano": "medio",
+     "movimiento": "baja un poco",
+     "dur_s": 1.1
+    },
+    {
+     "que_se_ve": "raíces de mangle",
+     "tamano": "medio",
+     "movimiento": "deriva lateral",
+     "dur_s": 1.07
+    },
+    {
+     "que_se_ve": "la superficie del vivario moviéndose, vista desde el agua",
+     "tamano": "medio",
+     "movimiento": "la del agua",
+     "dur_s": 1.03
+    }
+   ],
+   "por_que_este_orden": "Primero la naturaleza de verdad y luego su copia en el vivario, con el mismo ritmo de ≈1 s: el montaje dice «es lo mismo en pequeño». La cascada dura más porque su nombre es el más largo."
+  },
+  {
+   "t": "2:31.62–2:51.30",
+   "titulo": "El chiste como inciso",
+   "que_se_dice": "«mangrove roots were covered in this fur. Roots with the fur. The fur! OK, sorry. All of this is brown hair algae…»",
+   "planos": [
+    {
+     "que_se_ve": "raíces peludas",
+     "tamano": "detalle",
+     "movimiento": "a pulso",
+     "dur_s": 3.64
+    },
+    {
+     "que_se_ve": "las mismas, ×1,35",
+     "tamano": "detalle",
+     "movimiento": "a pulso",
+     "dur_s": 2.9
+    },
+    {
+     "que_se_ve": "persona lejos, al borde derecho",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,042",
+     "dur_s": 3.2
+    },
+    {
+     "que_se_ve": "las mismas raíces, con rótulo DIATOMS",
+     "tamano": "detalle",
+     "movimiento": "a pulso",
+     "dur_s": 9.94
+    }
+   ],
+   "por_que_este_orden": "Se acerca cuando la voz insiste, se aleja todo lo posible cuando se da cuenta, calla el sonido y retoma la misma toma: la explicación sigue donde estaba."
+  },
+  {
+   "t": "4:01.94–4:23.06",
+   "titulo": "Cambio de día",
+   "que_se_dice": "«The creatures would arrive the next day.» / «The next day, excited to finally get started, I waited for Lumantia’s high tide… Ooh, I’ve waited so long for this!»",
+   "planos": [
+    {
+     "que_se_ve": "silueta que se va; el tanque queda solo",
+     "tamano": "general",
+     "movimiento": "zoom fuera ×0,918",
+     "dur_s": 4.14
+    },
+    {
+     "que_se_ve": "negro",
+     "tamano": "—",
+     "movimiento": "—",
+     "dur_s": 2.6
+    },
+    {
+     "que_se_ve": "troncos y raíces fuera del agua",
+     "tamano": "general",
+     "movimiento": "deriva",
+     "dur_s": 3.44
+    },
+    {
+     "que_se_ve": "superficie del agua que sube",
+     "tamano": "medio",
+     "movimiento": "fijo a ras de agua",
+     "dur_s": 4.34
+    },
+    {
+     "que_se_ve": "negro con un reflejo → cuenco de conchas",
+     "tamano": "general cenital",
+     "movimiento": "la cámara baja y frena",
+     "dur_s": 6.61
+    }
+   ],
+   "por_que_este_orden": "La persona sale y se lleva el día. El negro son horas. Vuelve por arriba (aire), baja al agua y del negro sale el regalo."
+  },
+  {
+   "t": "4:23.06–5:18.65",
+   "titulo": "Ermitaños: la plantilla entera",
+   "que_se_dice": "nombre, por qué se llama así, atacan caracoles por la concha, comen algas y hojas; «I proceeded to place them into Lumantia»",
+   "planos": [
+    {
+     "que_se_ve": "cuenco de conchas con rótulo (mismo tiro, ×1,52)",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,062",
+     "dur_s": 4.77
+    },
+    {
+     "que_se_ve": "concha y patas rayadas",
+     "tamano": "detalle",
+     "movimiento": "zoom dentro",
+     "dur_s": 2.24
+    },
+    {
+     "que_se_ve": "las patas, ×1,46",
+     "tamano": "macro",
+     "movimiento": "zoom dentro",
+     "dur_s": 2.57
+    },
+    {
+     "que_se_ve": "conchas; el foco pasa de una a otra",
+     "tamano": "macro",
+     "movimiento": "a pulso",
+     "dur_s": 6.71
+    },
+    {
+     "que_se_ve": "una mano sostiene un cangrejo",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 3.57
+    },
+    {
+     "que_se_ve": "conchas y una pata naranja",
+     "tamano": "macro",
+     "movimiento": "zoom dentro",
+     "dur_s": 2.94
+    },
+    {
+     "que_se_ve": "concha a rayas",
+     "tamano": "macro",
+     "movimiento": "zoom dentro",
+     "dur_s": 1.74
+    },
+    {
+     "que_se_ve": "concha verde y ocre",
+     "tamano": "macro",
+     "movimiento": "zoom dentro",
+     "dur_s": 2.17
+    },
+    {
+     "que_se_ve": "hoja de mangle que cae por el agua",
+     "tamano": "detalle",
+     "movimiento": "la sigue",
+     "dur_s": 5.57
+    },
+    {
+     "que_se_ve": "el cuenco sobre la mesa",
+     "tamano": "medio",
+     "movimiento": "zoom dentro",
+     "dur_s": 1.57
+    },
+    {
+     "que_se_ve": "general del tanque: caen",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,154",
+     "dur_s": 8.61
+    },
+    {
+     "que_se_ve": "conchas en el fondo",
+     "tamano": "detalle",
+     "movimiento": "panorámica a ras de suelo",
+     "dur_s": 2.9
+    },
+    {
+     "que_se_ve": "la misma toma, ×1,29",
+     "tamano": "detalle",
+     "movimiento": "panorámica a ras de suelo",
+     "dur_s": 5.07
+    },
+    {
+     "que_se_ve": "la misma toma, abierta ×0,77",
+     "tamano": "detalle",
+     "movimiento": "panorámica a ras de suelo",
+     "dur_s": 5.17
+    }
+   ],
+   "por_que_este_orden": "Todo → parte → detalle que da el nombre («striped… legs») → prueba en la mano → comida → vuelta al todo → dentro. La hoja enseña ya el agua: prepara el salto de la mesa al tanque."
+  },
+  {
+   "t": "6:26.89–7:02.76",
+   "titulo": "La suelta: una cámara fija que parece tres",
+   "que_se_dice": "«Time to place the starfish in. I carefully released the starfish one by one as they each floated down onto the lagoon floor.» y 27,3 s sin voz",
+   "planos": [
+    {
+     "que_se_ve": "barreño; la mano lo retira y queda la mesa",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 2.57
+    },
+    {
+     "que_se_ve": "tanque entero",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,02",
+     "dur_s": 2.07
+    },
+    {
+     "que_se_ve": "la primera estrella cayendo, ×1,82",
+     "tamano": "medio",
+     "movimiento": "el recorte baja con ella",
+     "dur_s": 2.47
+    },
+    {
+     "que_se_ve": "tanque entero",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,047",
+     "dur_s": 4.2
+    },
+    {
+     "que_se_ve": "otra cae, ×1,31",
+     "tamano": "medio",
+     "movimiento": "baja 46 %",
+     "dur_s": 3.64
+    },
+    {
+     "que_se_ve": "tanque entero",
+     "tamano": "general",
+     "movimiento": "×1,042",
+     "dur_s": 4.14
+    },
+    {
+     "que_se_ve": "otra cae, ×1,48",
+     "tamano": "medio",
+     "movimiento": "baja",
+     "dur_s": 4.4
+    },
+    {
+     "que_se_ve": "tanque entero",
+     "tamano": "general",
+     "movimiento": "×1,060",
+     "dur_s": 2.97
+    },
+    {
+     "que_se_ve": "la amarilla cae, ×1,47",
+     "tamano": "medio",
+     "movimiento": "baja",
+     "dur_s": 3.9
+    },
+    {
+     "que_se_ve": "tanque entero",
+     "tamano": "general",
+     "movimiento": "×1,053",
+     "dur_s": 2.6
+    },
+    {
+     "que_se_ve": "la Linckia cae, ×1,46",
+     "tamano": "medio",
+     "movimiento": "baja 55 %",
+     "dur_s": 2.9
+    }
+   ],
+   "por_que_este_orden": "General = entra una; recorte = la acompañas hasta el suelo. El montón de abajo crece de plano en plano y sirve de contador. La voz se calla después de «floor»."
+  },
+  {
+   "t": "16:01.39–17:19.47",
+   "titulo": "Una sola toma que parece una escena",
+   "que_se_dice": "«This is a time lapse. First to be affected was this starfish… It did know what to do!… starfish don’t even have a brain… like an office without a boss…» y 8 s sin voz",
+   "planos": [
+    {
+     "que_se_ve": "la línea del agua baja",
+     "tamano": "medio",
+     "movimiento": "timelapse, zoom dentro ×1,102",
+     "dur_s": 9.51
+    },
+    {
+     "que_se_ve": "estrella entera y línea del agua",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,035",
+     "dur_s": 5.24
+    },
+    {
+     "que_se_ve": "los dos brazos de arriba, ×1,94",
+     "tamano": "detalle",
+     "movimiento": "×1,038",
+     "dur_s": 5.61
+    },
+    {
+     "que_se_ve": "entera, ≈×0,50",
+     "tamano": "general",
+     "movimiento": "×1,047",
+     "dur_s": 7.97
+    },
+    {
+     "que_se_ve": "más cerca, ×1,37",
+     "tamano": "medio",
+     "movimiento": "×1,087",
+     "dur_s": 4.04
+    },
+    {
+     "que_se_ve": "entera, ×0,66",
+     "tamano": "general",
+     "movimiento": "×1,08",
+     "dur_s": 7.34
+    },
+    {
+     "que_se_ve": "centro y brazos, ×1,59",
+     "tamano": "medio",
+     "movimiento": "×1,03",
+     "dur_s": 6.17
+    },
+    {
+     "que_se_ve": "entera, ×0,63",
+     "tamano": "general",
+     "movimiento": "×1,02",
+     "dur_s": 1.84
+    },
+    {
+     "que_se_ve": "brazos, ×1,71",
+     "tamano": "detalle",
+     "movimiento": "casi quieto",
+     "dur_s": 4.4
+    },
+    {
+     "que_se_ve": "entera, ×0,56",
+     "tamano": "general",
+     "movimiento": "×1,038",
+     "dur_s": 3.14
+    },
+    {
+     "que_se_ve": "brazos, ×1,99",
+     "tamano": "detalle",
+     "movimiento": "×1,042",
+     "dur_s": 4.0
+    },
+    {
+     "que_se_ve": "sigue igual de cerca, salta el tiempo",
+     "tamano": "detalle",
+     "movimiento": "×1,111",
+     "dur_s": 6.71
+    },
+    {
+     "que_se_ve": "algo más abierto, ×0,77",
+     "tamano": "medio",
+     "movimiento": "×1,038",
+     "dur_s": 4.0
+    },
+    {
+     "que_se_ve": "entera, ×0,56; acaba saliendo por abajo",
+     "tamano": "general",
+     "movimiento": "×1,113",
+     "dur_s": 8.11
+    }
+   ],
+   "por_que_este_orden": "Alterna dónde está (general) y qué hace (cerca). Cada cambio de tamaño esconde un salto en el tiempo. La explicación se monta encima porque la estrella, mientras, sigue moviéndose. El último trozo se queda sin voz hasta que la estrella se salva."
+  },
+  {
+   "t": "17:44.96–18:24.20",
+   "titulo": "La que va al revés",
+   "que_se_dice": "«The starfish began to move, but strangely, not downward towards the water, but back towards the glass further from the water. What? There it remained… it was so far from the water»",
+   "planos": [
+    {
+     "que_se_ve": "estrella rosa fuera del agua",
+     "tamano": "medio",
+     "movimiento": "casi fijo",
+     "dur_s": 5.61
+    },
+    {
+     "que_se_ve": "más abierta, ×0,63",
+     "tamano": "general",
+     "movimiento": "quieto",
+     "dur_s": 2.84
+    },
+    {
+     "que_se_ve": "cerca, ×1,62",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,05",
+     "dur_s": 5.14
+    },
+    {
+     "que_se_ve": "abierta tras «What?», ×0,59",
+     "tamano": "general",
+     "movimiento": "quieto",
+     "dur_s": 4.8
+    },
+    {
+     "que_se_ve": "muy cerca, ×2,07",
+     "tamano": "detalle",
+     "movimiento": "zoom dentro ×1,075",
+     "dur_s": 6.17
+    },
+    {
+     "que_se_ve": "abierta, ×0,45",
+     "tamano": "general",
+     "movimiento": "quieto",
+     "dur_s": 4.54
+    },
+    {
+     "que_se_ve": "cerca, ×1,66",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,051",
+     "dur_s": 4.14
+    },
+    {
+     "que_se_ve": "de la estrella baja hasta el agua",
+     "tamano": "general → detalle",
+     "movimiento": "la cámara baja",
+     "dur_s": 6.01
+    }
+   ],
+   "por_que_este_orden": "Los generales, quietos: ahí está. Los cercanos, empujando: me preocupa. Y para «so far from the water» no corta: recorre la distancia en un solo plano."
+  },
+  {
+   "t": "18:45.22–19:34.94",
+   "titulo": "Del ruido al silencio",
+   "que_se_dice": "«The water level continued to drop…», 14,1 s sin voz, «The baby starfish… also decided to move down», 15,6 s sin voz; «Almost three hours later… I approached the tank with my heart beating in my ears»",
+   "planos": [
+    {
+     "que_se_ve": "la playa se queda en seco",
+     "tamano": "general",
+     "movimiento": "timelapse, zoom dentro ×1,279",
+     "dur_s": 12.31
+    },
+    {
+     "que_se_ve": "caracoles en seco, ×1,48",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,107",
+     "dur_s": 3.24
+    },
+    {
+     "que_se_ve": "abierto, ×0,60",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,082",
+     "dur_s": 3.47
+    },
+    {
+     "que_se_ve": "estrella bebé en el cristal",
+     "tamano": "detalle",
+     "movimiento": "timelapse",
+     "dur_s": 5.91
+    },
+    {
+     "que_se_ve": "más abierta, ×0,74",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,078",
+     "dur_s": 6.54
+    },
+    {
+     "que_se_ve": "sigue la línea del agua",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,079",
+     "dur_s": 4.44
+    },
+    {
+     "que_se_ve": "negro 1,46 s y 3 HRS LATER",
+     "tamano": "—",
+     "movimiento": "quieta",
+     "dur_s": 4.1
+    },
+    {
+     "que_se_ve": "la persona arranca junto al objetivo y va al tanque",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,061",
+     "dur_s": 5.27
+    },
+    {
+     "que_se_ve": "de lado, mirando",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,061",
+     "dur_s": 4.44
+    }
+   ],
+   "por_que_este_orden": "30 s casi sin palabras con la música en lo más alto; negro; y al volver no hay música. Los ≈33 dB de caída dicen lo que ha pasado antes de verlo."
+  },
+  {
+   "t": "20:12.58–21:01.26",
+   "titulo": "Dudar",
+   "que_se_dice": "«The starfish at the back lay motionless. Was it dying? The sight broke my heart… Now a part of me wanted to go in and save it and all the exposed snails, but another part of me told me to wait… So I decided not to interfere and trust that nature would take its course.»",
+   "planos": [
+    {
+     "que_se_ve": "caracol en el cristal, en seco",
+     "tamano": "detalle",
+     "movimiento": "zoom dentro ×1,04",
+     "dur_s": 3.14
+    },
+    {
+     "que_se_ve": "la estrella, desde arriba",
+     "tamano": "detalle",
+     "movimiento": "casi quieto",
+     "dur_s": 5.21
+    },
+    {
+     "que_se_ve": "la persona, al borde derecho",
+     "tamano": "general",
+     "movimiento": "quieto",
+     "dur_s": 3.17
+    },
+    {
+     "que_se_ve": "la estrella («save it»)",
+     "tamano": "detalle",
+     "movimiento": "quieto",
+     "dur_s": 3.0
+    },
+    {
+     "que_se_ve": "caracoles («exposed snails»)",
+     "tamano": "medio",
+     "movimiento": "deriva",
+     "dur_s": 4.1
+    },
+    {
+     "que_se_ve": "la estrella («wait»)",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 5.31
+    },
+    {
+     "que_se_ve": "brazo y caracol en la línea del agua, en 3 trozos",
+     "tamano": "detalle",
+     "movimiento": "dos saltos sin cambiar de escala",
+     "dur_s": 8.14
+    },
+    {
+     "que_se_ve": "estrellas en una playa (banco)",
+     "tamano": "medio",
+     "movimiento": "suave",
+     "dur_s": 3.97
+    },
+    {
+     "que_se_ve": "raíces y agua",
+     "tamano": "medio",
+     "movimiento": "deriva",
+     "dur_s": 5.07
+    },
+    {
+     "que_se_ve": "la persona entra por la derecha",
+     "tamano": "general",
+     "movimiento": "zoom fuera ×0,946",
+     "dur_s": 3.37
+    },
+    {
+     "que_se_ve": "agua que se mueve, sin voz",
+     "tamano": "medio",
+     "movimiento": "la del agua",
+     "dur_s": 4.2
+    }
+   ],
+   "por_que_este_orden": "Mira, le duele, vuelve a mirar. Cada «una parte de mí» tiene su animal. El argumento (millones de años) sale fuera del tanque un momento y vuelve; y la decisión se deja sola."
+  },
+  {
+   "t": "21:01.26–21:57.35",
+   "titulo": "Vuelve el agua",
+   "que_se_dice": "«A long four hours passed before high tide mode kicked in… the starfish at the back woke up and began to crawl towards the water. No way!… the water line rose, enveloping the starfish…» y 11,6 s sin voz",
+   "planos": [
+    {
+     "que_se_ve": "la persona se gira y se va; encadenado al tanque",
+     "tamano": "general",
+     "movimiento": "×0,908 y encadenado de ≈36 f",
+     "dur_s": 9.01
+    },
+    {
+     "que_se_ve": "el tanque",
+     "tamano": "general",
+     "movimiento": "zoom dentro ×1,069",
+     "dur_s": 3.74
+    },
+    {
+     "que_se_ve": "el agua que vuelve",
+     "tamano": "medio",
+     "movimiento": "deriva",
+     "dur_s": 4.3
+    },
+    {
+     "que_se_ve": "estrella de frente",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,028",
+     "dur_s": 2.24
+    },
+    {
+     "que_se_ve": "×1,67",
+     "tamano": "detalle",
+     "movimiento": "quieto",
+     "dur_s": 1.43
+    },
+    {
+     "que_se_ve": "el brazo se despega",
+     "tamano": "macro",
+     "movimiento": "quieto",
+     "dur_s": 5.24
+    },
+    {
+     "que_se_ve": "va hacia el agua («No way!»)",
+     "tamano": "medio",
+     "movimiento": "zoom dentro ×1,037",
+     "dur_s": 4.14
+    },
+    {
+     "que_se_ve": "la punta del brazo",
+     "tamano": "macro",
+     "movimiento": "zoom dentro ×1,069",
+     "dur_s": 3.97
+    },
+    {
+     "que_se_ve": "el agua la alcanza",
+     "tamano": "medio",
+     "movimiento": "quieto",
+     "dur_s": 3.87
+    },
+    {
+     "que_se_ve": "queda cubierta, ×1,48",
+     "tamano": "detalle",
+     "movimiento": "quieto",
+     "dur_s": 6.77
+    },
+    {
+     "que_se_ve": "abierto, ×0,63; ya sin voz",
+     "tamano": "medio",
+     "movimiento": "quieto",
+     "dur_s": 5.24
+    },
+    {
+     "que_se_ve": "×2,02 con YAY!!! :*)",
+     "tamano": "detalle",
+     "movimiento": "quieto",
+     "dur_s": 3.54
+    },
+    {
+     "que_se_ve": "abierto, sigue el texto",
+     "tamano": "medio",
+     "movimiento": "quieto",
+     "dur_s": 2.6
+    }
+   ],
+   "por_que_este_orden": "El único hueco grande de tiempo se salta con un encadenado. Luego diez trozos sin salir de la estrella, cada uno un paso: despierta, se mueve, toca, se cubre. Se calla para celebrarlo y el rótulo dice lo que la voz no dice."
+  },
+  {
+   "t": "25:32.36–26:29.12",
+   "titulo": "Cierre en círculo y siguiente",
+   "que_se_dice": "«do remember to subscribe… I smiled watching one of the crabs happily munching carefree on diatomes, and I decided to name it Thomas, Dia Thomas. But the battle… was not done… the War Against the Brown Fur to make Lumantia greater, I mean awesome again, and I call it Operation Fish. AC Family, welcome to Season 8, let’s go!»",
+   "planos": [
+    {
+     "que_se_ve": "panorámica del vivario con botón SUBSCRIBE",
+     "tamano": "general",
+     "movimiento": "panorámica",
+     "dur_s": 12.05
+    },
+    {
+     "que_se_ve": "persona de espaldas",
+     "tamano": "general",
+     "movimiento": "zoom fuera ×0,92",
+     "dur_s": 3.97
+    },
+    {
+     "que_se_ve": "cangrejo comiendo, color frío del principio",
+     "tamano": "macro",
+     "movimiento": "zoom dentro ×1,026",
+     "dur_s": 3.84
+    },
+    {
+     "que_se_ve": "patas y boca",
+     "tamano": "macro",
+     "movimiento": "fijo",
+     "dur_s": 3.07
+    },
+    {
+     "que_se_ve": "abierto, ×0,67: «Thomas, Dia Thomas»",
+     "tamano": "detalle",
+     "movimiento": "fijo",
+     "dur_s": 2.77
+    },
+    {
+     "que_se_ve": "algas",
+     "tamano": "detalle",
+     "movimiento": "deriva",
+     "dur_s": 1.27
+    },
+    {
+     "que_se_ve": "algas",
+     "tamano": "detalle",
+     "movimiento": "deriva",
+     "dur_s": 3.14
+    },
+    {
+     "que_se_ve": "raíces oscuras",
+     "tamano": "detalle",
+     "movimiento": "deriva",
+     "dur_s": 3.41
+    },
+    {
+     "que_se_ve": "encadenado al tanque entero",
+     "tamano": "general",
+     "movimiento": "fijo",
+     "dur_s": 8.4
+    },
+    {
+     "que_se_ve": "algas («Brown Fur»)",
+     "tamano": "detalle",
+     "movimiento": "la del agua",
+     "dur_s": 3.9
+    },
+    {
+     "que_se_ve": "persona de espaldas («awesome again»)",
+     "tamano": "general",
+     "movimiento": "zoom fuera ×0,896",
+     "dur_s": 5.41
+    },
+    {
+     "que_se_ve": "pez amarillo",
+     "tamano": "medio",
+     "movimiento": "la del pez",
+     "dur_s": 1.77
+    },
+    {
+     "que_se_ve": "el tanque solo",
+     "tamano": "general",
+     "movimiento": "zoom fuera ×0,931",
+     "dur_s": 3.77
+    }
+   ],
+   "por_que_este_orden": "Pide la suscripción antes de los dos premios (el nombre y el avance), no después. El pez sale 1,8 s, sin explicar: es el gancho del siguiente."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Descritas plano a plano en los JSON de cada parte.",
+  "parte_01": [
+   {
+    "t": "2:18.54–2:31.62",
+    "titulo": "De lo bonito al golpe"
+   },
+   {
+    "t": "5:18.65–6:03.40",
+    "titulo": "Estrellas: presentación con inciso"
+   },
+   {
+    "t": "7:34.05–8:07.32",
+    "titulo": "La promesa cumplida: pies de estrella"
+   },
+   {
+    "t": "8:33.51–8:58.44",
+    "titulo": "Turbo: colocar, mirar y pasar al siguiente"
+   },
+   {
+    "t": "9:18.46–9:58.80",
+    "titulo": "Nassarius: desaparecen y solo queda el sifón"
+   },
+   {
+    "t": "10:36.60–11:08.63",
+    "titulo": "Bumblebee: la plantilla en 28 s"
+   }
+  ],
+  "parte_02": [
+   {
+    "t": "12:16.67–12:38.36",
+    "titulo": "Cae la noche"
+   },
+   {
+    "t": "14:56.40–15:19.12",
+    "titulo": "La pregunta tonta y una noche en negro"
+   }
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  "Por acción: el cuenco sale por la derecha y los animales ya caen (6:26.89, 8:33.51).",
+  "Por gesto: manos a la cabeza en corto (1:48.98), las baja en el general (1:50.71).",
+  "Por mirada: la persona mira y el siguiente plano está a la altura de sus ojos (19:52.16 → 19:58.76).",
+  "Por tamaño: misma toma, entera y cerca; esconde saltos de tiempo (16:10.90–17:19.47).",
+  "Por negro: tilt hasta lo oscuro (5:18.65) o tarjeta y espalda negra que se aparta (12:21.71–12:25.7).",
+  "Por color: vuelve el frío del cuento con Thomas (25:48.38).",
+  "Se queda en uno cuando enseña una distancia (18:18.20) o cuando el enfoque es la respuesta (0:26.96); corta deprisa solo al enumerar (1:57.72, 2:18.54)."
+ ],
+ "lo_que_no_hacemos": [
+  {
+   "que": "Zoom lento digital en toda toma fija de recurso, con dirección según el sentido: hacia dentro al presentar u observar, hacia fuera al cerrar o irse",
+   "donde": "105 de 126 tomas fijas medibles; dentro 1:29.66, 4:56.90, 18:45.22; fuera 1:13.31, 4:01.94, 20:53.69, 26:18.18",
+   "por_que_funciona": "Un trípode de 5–9 s sin animal en movimiento parece una foto; a 1,3 %/s no se nota como zoom pero el plano respira. La dirección cuenta: entrar es mirar, salir es despedirse.",
+   "la_skill_hoy": "NO sabe. En paso3_plan.py todo BROLL lleva z0 = z1 («sin zoom lento», línea 257). documental.md § 4 pide Ken Burns solo para fotos, y no he encontrado en el motor cómo hacerlo. `preferencias.md` dice «Nada de zoom lento sostenido», pero ahí habla de quien habla a cámara.",
+   "esfuerzo": "medio: dinamica.filtro_zoom ya interpola z0→z1 con ZOOM_FINO; falta aceptarlo en BROLL (p. ej. {\"deriva\": 0.013}) y encenderlo solo con ESTILO = \"documental\""
+  },
+  {
+   "que": "Corte de escala en el recurso, puesto en la palabra que nombra el detalle y con vuelta",
+   "donde": "81 veces; 4:30.07 «striped… legs», 6:12.77 «purple tube feet», 9:55.73 «breathe and smell», 23:03.28 «roots with the fur»",
+   "por_que_funciona": "Dirige el ojo al detalle sin buscar otra toma y alarga una toma buena.",
+   "la_skill_hoy": "A MEDIAS: paso3 parte solo todo recurso de ≥ 3,2 s al 52 % de su duración y siempre a ×1,25. No sabe en qué palabra va, no llega a ×1,4 y no hace ida y vuelta en tres trozos.",
+   "esfuerzo": "bajo: que el BROLL acepte el ancla del corte de escala y la escala; hoy se puede imitar con la lista [(clip, t, dur, (zoom, cx, cy)), …]"
+  },
+  {
+   "que": "Convertir una toma fija y larga en una escena: 13 trozos que alternan general y cerca, con el tiempo saltando en cada corte",
+   "donde": "16:10.90–17:19.47 (68,6 s, una toma); 17:44.96–18:18.20 (33,2 s, 7 trozos)",
+   "por_que_funciona": "El cambio de tamaño tapa el salto de tiempo y cada trozo tiene una pregunta: dónde está / qué hace. Con un trípode se llenan 69 s sin repetir ni aburrir.",
+   "la_skill_hoy": "A MEDIAS: el motor YA puede: BROLL acepta (ancla, [(clip, segundo, duración, (zoom, cx, cy)), …]) y los trozos pegados del mismo clip cuentan como un solo uso. Pero lo que hace solo es partir una vez, al 52 %, a ×1,25 (paso3_plan.py:257), y ningún .md dice cuándo ni cómo usar la lista así.",
+   "esfuerzo": "bajo: escribir la regla y un ejemplo; si acaso, un ayudante que alterne entera y cerca y reparta los saltos"
+  },
+  {
+   "que": "Timelapse para enseñar lo que el ojo no ve moverse",
+   "donde": "15:46.85, 16:01.39, 16:10.90–17:44.96, 18:45.22–19:21.13, 22:25.08",
+   "por_que_funciona": "El agua baja tan lento que la voz lo dice («I couldn’t notice…»); acelerarlo lo vuelve suceso. Se avisa una vez, con la voz, sin rótulo.",
+   "la_skill_hoy": "A MEDIAS: el motor acelera las piezas V (`speed`), pero en BROLL la velocidad está fija a 1,0 (paso3_plan.py:249): sobre la voz solo entra un clip que ya venga acelerado. Ni documental.md ni preferencias.md hablan de timelapse.",
+   "esfuerzo": "bajo si se graba ya en timelapse (regla y línea de rodaje: «trípode fijo 1–3 h en lo que cambia despacio»); medio si se quiere `speed` en BROLL"
+  },
+  {
+   "que": "Recorte que acompaña al animal dentro de una toma fija",
+   "donde": "6:31.52, 6:38.20, 6:45.97, 6:53.35, 6:59.85",
+   "por_que_funciona": "Una cámara quieta en 4K da el general y el seguimiento. Alternarlos hace que cada caída sea un suceso.",
+   "la_skill_hoy": "NO. El seguimiento existe para rótulos (TRK) y para resaltar (foco.py), no para mover el encuadre del recurso; el zoom de BROLL es fijo.",
+   "esfuerzo": "medio: usar `seguir()` de paso3 para sacar la trayectoria, suavizarla y pasarla como cx/cy animados"
+  },
+  {
+   "que": "Callarse después de la suelta",
+   "donde": "6:35.2 (27,3 s), 7:16.1 (17,9), 8:41.7 (12,2), 19:10.1 (15,6), 18:49.9 (14,1), 21:45.5 (11,6)",
+   "por_que_funciona": "Se promete el momento y se deja verlo. 29 pausas y 282 s: el 17 % del vídeo.",
+   "la_skill_hoy": "NO está escrito para este estilo: documental.md no dice cuánto aire dejar. El motor sí lo aguanta (piezas V y música SINVOZ).",
+   "esfuerzo": "bajo: una regla y un aviso si tras una acción prometida la voz vuelve antes de 6 s"
+  },
+  {
+   "que": "La caída: lo más alto de la música, negro, y nada",
+   "donde": "19:10–19:20 a −14/−17 → 19:26–20:08 a −47/−59",
+   "por_que_funciona": "El contraste cuenta que ha salido mal antes de enseñarlo. 42 s de voz a solas obligan a escuchar.",
+   "la_skill_hoy": "A MEDIAS: § 7 dice que se quita en lo delicado y paso6 tiene HUECOS_MUSICA y VACIOS, pero no dice que antes haya que subir ni que la tarjeta sea la bisagra.",
+   "esfuerzo": "bajo: regla de «sube–negro–nada» para el peor momento, una vez por vídeo"
+  },
+  {
+   "que": "Silencio de 1,3–2 s como remate de un chiste, con la persona de espaldas",
+   "donde": "2:39–2:41 «OK, sorry» y 26:19.1–26:20.4 «I mean awesome»",
+   "por_que_funciona": "La vergüenza se oye porque no se oye nada más.",
+   "la_skill_hoy": "SÍ sabe (HUECOS_MUSICA y VACIOS en paso6), pero documental.md lo cuenta en media línea y no dice que haya que combinarlo con el plano más lejano.",
+   "esfuerzo": "bajo: regla"
+  },
+  {
+   "que": "Plantilla fija para presentar cada cosa de una serie, que se acelera al repetirse",
+   "donde": "6 veces entre 4:16.46 y 11:31.96: de 72,6 s la primera a 28,0 y 27,4 s las dos últimas",
+   "por_que_funciona": "A la segunda ya sabes qué viene; lo que cambia (el dato, cómo cae) destaca más.",
+   "la_skill_hoy": "NO: documental.md § 10 habla de bloques, no de cómo es un bloque por dentro.",
+   "esfuerzo": "bajo: copiar `patron_por_especie` a documental.md"
+  },
+  {
+   "que": "Transición en cámara por lo oscuro (tilt acuario → cuenco)",
+   "donde": "5:18.65, 8:54.07, 10:36.60, 11:04.60",
+   "por_que_funciona": "Une dos sitios sin tarjeta y se vuelve marca del vídeo a la segunda vez.",
+   "la_skill_hoy": "NO. documental.md § 6 solo conoce corte, fundido a negro y negro con silencio. No se puede fabricar después: hay que grabarla.",
+   "esfuerzo": "bajo en montaje (corte dentro del negro); va a la lista de lo que se le pide grabar a quien crea: «baja la cámara hasta lo oscuro al acabar y empieza lo siguiente desde lo oscuro»"
+  },
+  {
+   "que": "Sacar el objeto de cuadro y cortar a donde aparece",
+   "donde": "6:26.89, 8:33.51, 9:04.31, 11:19.01",
+   "por_que_funciona": "La acción empieza en un sitio y acaba en otro: nadie echa de menos el vertido.",
+   "la_skill_hoy": "NO aparece como recurso de montaje en base/ ni en plantilla/.",
+   "esfuerzo": "bajo: regla y etiqueta «sale de cuadro / entra en cuadro» en el registro visual"
+  },
+  {
+   "que": "La persona arranca tapando el objetivo para abrir bloque",
+   "donde": "12:23.41, 19:25.23, 23:53.60",
+   "por_que_funciona": "Sale del negro sin efecto y entras en la escena con esa persona. Las tres veces abre un bloque tras un salto de tiempo.",
+   "la_skill_hoy": "NO: no aparece en base/ ni en plantilla/. Hay que grabarlo.",
+   "esfuerzo": "bajo en montaje; una línea en la lista de rodaje: «empieza con la espalda pegada a la cámara y camina hacia el sitio»"
+  },
+  {
+   "que": "Encadenado solo para «pasan horas»",
+   "donde": "21:05.4 («A long four hours passed») y 26:05.5",
+   "por_que_funciona": "Con todo lo demás a corte seco, un fundido de ≈1 s se lee como tiempo sin tarjeta.",
+   "la_skill_hoy": "NO: ni documental.md § 6 lo nombra ni he encontrado encadenado entre planos en paso4_render.py (no hay xfade).",
+   "esfuerzo": "medio: xfade opcional entre dos V o dos BROLL"
+  },
+  {
+   "que": "Mover la cámara de una cosa a otra para enseñar una distancia",
+   "donde": "18:18.20 «so far from the water» (6,0 s)",
+   "por_que_funciona": "Con dos planos habría que creérselo; recorriéndolo se mide.",
+   "la_skill_hoy": "NO está escrito: documental.md no dice cuándo conviene no cortar.",
+   "esfuerzo": "bajo: regla y línea de rodaje"
+  },
+  {
+   "que": "Prometer un detalle y pagarlo más tarde",
+   "donde": "6:08 → 7:34 (pies de estrella); 9:00 → 9:41 (sifón)",
+   "por_que_funciona": "Da un motivo pequeño para seguir dentro de cada bloque.",
+   "la_skill_hoy": "NO lo mira nadie. Se puede comprobar en la transcripción («you’ll see», «ya veréis»).",
+   "esfuerzo": "bajo: buscar promesas en la transcripción y exigir su plano"
+  },
+  {
+   "que": "Un chiste que vuelve y acaba siendo el nombre del enemigo",
+   "donde": "2:35 «the fur» → 23:03 «weren’t as furry» → 26:14 «War Against the Brown Fur»",
+   "por_que_funciona": "Premia a quien se ha quedado y ata el principio con el final.",
+   "la_skill_hoy": "A MEDIAS: § 10 pide cierre en círculo; nadie busca en la transcripción qué broma se puede retomar.",
+   "esfuerzo": "bajo: apuntar en ficha_documental.md las bromas y dónde vuelven, con el mismo gesto de montaje"
+  },
+  {
+   "que": "Enseñar la causa antes de nombrarla",
+   "donde": "22:25.08: la suciedad flota 13,4 s antes de que se diga «sludge» (22:38.5)",
+   "por_que_funciona": "La ves, te extraña, y la voz te contesta.",
+   "la_skill_hoy": "NO: la skill busca plano para la palabra, nunca plano para la pregunta.",
+   "esfuerzo": "bajo: regla"
+  },
+  {
+   "que": "Rótulo que habla cuando la voz calla",
+   "donde": "21:51.91 YAY!!! :*)",
+   "por_que_funciona": "Es la reacción de quien edita, en el único sitio donde no estorba.",
+   "la_skill_hoy": "A MEDIAS: la «nota del editor» existe en la base, pero documental.md § 9 solo admite nombres y capítulos.",
+   "esfuerzo": "bajo: permitir 1–2 por vídeo, solo en pausa de voz"
+  },
+  {
+   "que": "Sonido propio del clip mientras se habla, solo lo que dura el plano",
+   "donde": "cascada 1:57.72, aves 1:59.2, olas 2:00.42 y 0:24.6",
+   "por_que_funciona": "Tres sitios en 4 s se distinguen también con el oído.",
+   "la_skill_hoy": "NO: un BROLL entra mudo; solo suenan las piezas V del montaje.",
+   "esfuerzo": "medio: volumen opcional por BROLL ({\"son\": -14}) mezclado en paso5_audio con fundido de 3–5 f"
+  },
+  {
+   "que": "Color distinto para el cuento",
+   "donde": "0:00–1:15 en tonos fríos; los mismos clips en ámbar en 11:42–11:51",
+   "por_que_funciona": "Separa lo narrado de lo real sin rótulo y permite repetir planos.",
+   "la_skill_hoy": "A MEDIAS: LOOK es uno para todo el vídeo (paso4_render.py:99 lo pone igual en cada tramo).",
+   "esfuerzo": "medio: LOOK por ventana en paso4"
+  },
+  {
+   "que": "Avance del siguiente en un plano que no se explica",
+   "donde": "26:23.58, pez, 1,8 s, entre dos frases",
+   "por_que_funciona": "Se ve antes que la tarjeta UP NEXT; quien mira hace la pregunta.",
+   "la_skill_hoy": "NO aparece en documental.md § 10.",
+   "esfuerzo": "bajo: regla, si hay material del siguiente"
+  }
+ ],
+ "confirma": [
+  "Voz en off al 100 %; la persona, siempre de espaldas, el 9,0 % (la ficha vieja: 9,3 %).",
+  "El plano llega antes que la palabra: 1 tarde de 52 medidas, y por 1 fotograma (2:02.52).",
+  "0 fotos, 0 mapas y 0 gráficos en 27 minutos.",
+  "Muy poco texto: 14 rótulos sobre imagen (0,52 por minuto), sin cifras ni subtítulos.",
+  "29 pausas de voz de más de 3 s, 281,7 s (17,4 % del vídeo).",
+  "La música sube cuando calla la voz; no se corta a compás.",
+  "Efectos seguros, solo en cabecera y tarjetas de cierre (1:18.53, 1:20.14, 1:23.67, 26:33.10).",
+  "Cold open de 75,7 s que es una historia aparte, título de 2,8 s y cierre en círculo en 25:48–25:58."
+ ],
+ "corrige": [
+  {
+   "que": "cortes de escala",
+   "antes": "«Ninguno a la vista; probable error de medida»",
+   "ahora": "81 (21 % de los cortes): 46 hacia dentro, mediana ×1,48, y 35 hacia fuera, ×0,65",
+   "donde": "4:23.06, 6:12.77, 6:31–7:00, 16:10–17:19, 17:45–18:18"
+  },
+  {
+   "que": "los dos «errores de medida» (3:38.2–3:52.1 y 17:19.5–17:45.0)",
+   "antes": "algas o agua moviéndose",
+   "ahora": "cortes de escala de verdad: 3:43.52 ×1,40, 3:47.23 ×0,72 y 17:25.38 ×1,57",
+   "donde": "3:38.22–3:52.07 y 17:19.47–17:44.96"
+  },
+  {
+   "que": "número de cortes y ritmo",
+   "antes": "347 planos, 12,9 por minuto, mediana 3,94 s",
+   "ahora": "387 planos, 14,3 por minuto, mediana 3,64 s; 16,0 en la primera mitad y 13,0 en la segunda",
+   "donde": "todo el vídeo"
+  },
+  {
+   "que": "zoom lento",
+   "antes": "≈1 de cada 3 planos medidos",
+   "ahora": "105 de 126 tomas fijas medibles (83 %); 85 dentro y 20 fuera",
+   "donde": "zooms"
+  },
+  {
+   "que": "transiciones",
+   "antes": "solo corte seco y fundidos a negro",
+   "ahora": "además 4 tilts con el corte escondido, 4 salidas del cuenco, 2 encadenados (21:05.4 y 26:05.5) y 3 entradas tapando el objetivo",
+   "donde": "transiciones"
+  },
+  {
+   "que": "12:23.5",
+   "antes": "revelado de luz con máscara de izquierda a derecha",
+   "ahora": "la espalda de la persona, pegada al objetivo, se aparta",
+   "donde": "12:23.41–12:25.7"
+  },
+  {
+   "que": "plano 0:26.96",
+   "antes": "concha de Thomas con zoom hacia fuera ×0,914",
+   "ahora": "panorámica con cambio de foco: la concha sale y aparece la estrella",
+   "donde": "0:26.96–0:42.01"
+  },
+  {
+   "que": "fundido de los rótulos",
+   "antes": "0,2 s",
+   "ahora": "15–20 f al entrar (0,5–0,65 s) y 9–12 f al salir",
+   "donde": "textos_00–08"
+  },
+  {
+   "que": "tiempos de rótulos",
+   "antes": "chocolate chip 5:47.6–5:53.3; Halloween 4:24.8–4:27.1",
+   "ahora": "5:43.38–5:46.38 y 4:24.33–4:27.53",
+   "donde": "planos 84 y 68"
+  },
+  {
+   "que": "huecos sin música",
+   "antes": "43 % del vídeo sin música; 2:32–4:01 y 6:23–7:27 en silencio",
+   "ahora": "entre 6:35 y 7:02 hay sonido a −21/−25 dB con notas claras en el espectrograma, y de 2:46 a 4:01 se ven notas. Parece música muy baja bajo la voz, no silencio",
+   "donde": "detalle/espectro_p1.jpg",
+   "seguridad": "alta en 6:35–7:02, media en 2:46–4:01"
+  },
+  {
+   "que": "chasquidos de 0:12.3",
+   "antes": "descartados",
+   "ahora": "cuatro golpes limpios justo en la única pausa de voz sobre el cangrejo comiendo: probable efecto añadido",
+   "donde": "0:12.3–0:12.9",
+   "seguridad": "media"
+  },
+  {
+   "que": "otros planos largos",
+   "antes": "13:08.2–13:27.4 (19,2 s) y 12:21.7–12:36.0 (14,3 s) de una pieza",
+   "ahora": "cuatro trozos (13:10.06, 13:20.97, 13:24.00) y tarjeta + dos trozos (12:23.41, 12:32.89)",
+   "donde": "planos 189 y 182"
+  },
+  {
+   "que": "timelapse",
+   "antes": "16:10.9–16:41.1",
+   "ahora": "sigue hasta 17:44.96 y hay más: 15:46.85, 16:01.39, 18:45.22–19:21.13 y 22:25.08",
+   "donde": "movimiento_en_lo_quieto"
+  },
+  {
+   "que": "3 HRS LATER",
+   "antes": "tarjeta de 4,1 s",
+   "ahora": "1,46 s de negro y 2,64 s de letra",
+   "donde": "19:21.13–19:25.23"
+  },
+  {
+   "que": "fundido antes de LOW TIDE",
+   "antes": "15:10.8–15:12.4",
+   "ahora": "≈15:10.4–15:12.1 (≈50 f)",
+   "donde": "15:10",
+   "seguridad": "media: el tanque ya es casi negro"
+  },
+  {
+   "que": "créditos y tarjetas del cierre",
+   "antes": "TO BE CONTINUED 2,5 s, UP NEXT 3 s, VOTE 2,5 s, créditos 1,3 s",
+   "ahora": "2,73 / 2,67 / 2,87 / 1,13 s",
+   "donde": "26:30.36–26:39.76"
+  },
+  {
+   "que": "alto del YAY!!!",
+   "antes": "0,12",
+   "ahora": "3,7 % la letra",
+   "donde": "21:51.91"
+  },
+  {
+   "que": "música de 14:02 a 16:24",
+   "antes": "una sola cama que entra con LOW TIDE",
+   "ahora": "cama −30/−40 hasta 15:03, se apaga con el fundido y entra otra a −15 con la tarjeta",
+   "donde": "15:12.81"
+  },
+  {
+   "que": "lo que no se hereda (para_el_estilo)",
+   "antes": "«sin punch-ins ni cortes de escala»; ESCALAS = [1.0]",
+   "ahora": "en este vídeo sí hay, y muchos, pero sobre el recurso; nunca sobre quien habla, porque nadie habla a cámara",
+   "donde": "zooms"
+  }
+ ],
+ "nuevo": [
+  "Un solo dispositivo da general y seguimiento: tomas fijas recortadas (6:31–7:00).",
+  "El zoom lento tiene sentido narrativo: dentro para mirar, fuera para cerrar.",
+  "17 % del vídeo sin voz, casi todo justo después de lo prometido: sueltas, marea y despertar.",
+  "Plantilla de especie de 7 pasos repetida 6 veces y cada vez más corta.",
+  "Corte por continuidad de gesto: manos a la cabeza en plano corto (1:48.98) y las baja en el general (1:50.71).",
+  "Incisos A–B–A que vuelven a la misma toma.",
+  "Cold open con clips del cuerpo en otro color.",
+  "Sonido propio en los planos de cascada, aves y olas, que dura lo que el plano.",
+  "El rótulo de petición («thumbs up») se pone en un respiro sin voz, atado a lo que se ve.",
+  "Una toma fija de 69 s partida en 13 trozos y tres tamaños.",
+  "Dos encadenados, los dos para decir que pasa el tiempo.",
+  "Caída de ≈33 dB en 6 s al enseñar el desastre.",
+  "Tres entradas con el cuerpo tapando el objetivo, las tres abriendo bloque.",
+  "Los generales quietos y los cercanos con empuje en la escena de más miedo (17:50–18:18).",
+  "Un recorrido de cámara para medir una distancia (18:18.20).",
+  "El chiste de «the fur» vuelve a los 20 min con el mismo punch-in.",
+  "Corte de música de 1,3 s en «I mean awesome».",
+  "La metáfora («an office without a boss») se dice y no se ilustra.",
+  "Un pez de 1,8 s como avance, sin explicarlo.",
+  "La segunda mitad va más lenta (13,0 planos por minuto frente a 16,0) y lo de más miedo, a 10,9."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando la voz enumere, un plano por nombre de 0,9–1,7 s, cortando 6–11 f antes de cada nombre. Cuando el nombre va dentro de una frase, corta al empezar la cláusula, ≈1 s antes.",
+   "ejemplos": [
+    "lista: 1:57.72–2:06.79 (8 planos), 11:39.13–11:44.60",
+    "frase: 6:12.77 → «purple» 30 f, 23:03.28 → «roots» 26 f"
+   ]
+  },
+  {
+   "regla": "Toda toma fija de recurso de más de 1 s lleva zoom lento lineal de 1–2 %/s (×1,02–1,06; hasta ×1,15 si pasa de 8 s): hacia dentro para mirar, hacia fuera para cerrar o decidir. Si la cámara se mueve o dentro ya pasa algo que hay que leer, nada.",
+   "ejemplos": [
+    "dentro: 1:29.66 ×1,096, 19:52.16 ×1,122",
+    "fuera: 4:01.94 ×0,918, 20:53.69 ×0,946, 26:18.18 ×0,896",
+    "quieto: 1:48.98, 21:21.98"
+   ]
+  },
+  {
+   "regla": "Si una toma buena dura más de 7 s, pártela en 2–3 tamaños (×1,3–1,6 y vuelta) en la palabra del detalle o en inicio de cláusula; no metas una toma peor para romperla.",
+   "ejemplos": [
+    "3:38.22–3:52.07 en 5,3 + 3,7 + 4,8 s",
+    "5:05.51–5:18.65 en 2,9 + 5,1 + 5,2 s",
+    "22:09.90–22:22.87"
+   ]
+  },
+  {
+   "regla": "Si un suceso solo tiene una toma fija larga, haz la escena con ella: trozos de 2–8 s alternando entera y cerca (×1,4–2,0), saltando el tiempo en cada cambio. Si algo cae, el trozo cercano lo sigue hasta que para.",
+   "ejemplos": [
+    "16:10.90–17:19.47 (13 trozos)",
+    "17:44.96–18:18.20 (7 trozos)",
+    "6:31.52–7:02.76 (el recorte baja con cada estrella)"
+   ]
+  },
+  {
+   "regla": "Después de lo prometido, 6–12 s sin voz con la música 12–18 dB más alta; en lo más importante, hasta 27 s.",
+   "ejemplos": [
+    "6:35.2 (27,3 s)",
+    "8:41.7 (12,2 s)",
+    "21:45.5 (11,6 s)"
+   ]
+  },
+  {
+   "regla": "En el peor momento: música arriba 10–15 s sin voz, negro de ≈1,5 s con tarjeta, y al volver 30–40 s de voz casi sola. Una vez por vídeo.",
+   "ejemplos": [
+    "19:10–20:08 (de −15 a −50 dB)",
+    "en pequeño: 20:50–20:54 «not to interfere»"
+   ]
+  },
+  {
+   "regla": "Un chiste de la voz se remata cortando a la persona de espaldas y quitando la música 1,3–2 s; luego se sigue como si nada.",
+   "ejemplos": [
+    "2:38.16 «OK, sorry»",
+    "26:18.18 «I mean awesome again»"
+   ]
+  },
+  {
+   "regla": "La persona, de espaldas, solo sale haciendo algo (llegar, cruzar, irse, un gesto) al abrir o cerrar bloque o en lo que siente; nunca encima de un dato con imagen propia. Tras un salto de tiempo, entra tapando el objetivo.",
+   "ejemplos": [
+    "1:48.98 «Oh man!»",
+    "12:23.41, 19:25.23 y 23:53.60 (tapando el objetivo)",
+    "ausente de 4:06 a 11:32"
+   ]
+  },
+  {
+   "regla": "Para presentar varias cosas del mismo tipo: recipiente, más cerca con el nombre, un macro por dato, la mano se lo lleva, cae, respiro. Siempre en ese orden y cada vez más corto; alarga solo si hay un comportamiento que enseñar.",
+   "ejemplos": [
+    "ermitaños 72,6 s → bumblebee 28,0 → ninja 27,4",
+    "excepciones con motivo: estrellas 168,7, Nassarius 102,5"
+   ]
+  },
+  {
+   "regla": "Rotula solo nombres, una vez, en el segundo plano (el cercano), 0,2–1 s después de decirlo, con fundido de 15–20 f y 3–4,4 s. Cifras, máquinas y procesos se dicen y se enseñan, no se escriben.",
+   "ejemplos": [
+    "4:24.33 ermitaños (+0,2 s)",
+    "8:14.23 turbo (+0,6 s)",
+    "sin rótulo: 14:40 «4 to 5 hours», 22:52.87 sump, 22:54.74 skimmer"
+   ]
+  },
+  {
+   "regla": "Para cambiar de sitio o de hora: saca el objeto de cuadro, baja la cámara a lo oscuro o pon negro con tarjeta; el encadenado (24–36 f), solo para «han pasado horas».",
+   "ejemplos": [
+    "8:33.51 → 8:35.28 y 5:18.65",
+    "15:10.4 → LOW TIDE; 19:21.13",
+    "21:05.4 «A long four hours passed»"
+   ]
+  },
+  {
+   "regla": "Un plano sin sujeto solo vale si es lo que se nombra o si algo va a entrar o acaba de salir; si además está desenfocado, fuera.",
+   "ejemplos": [
+    "bien: 4:12.12 «high tide», 16:01.39 la línea del agua",
+    "mal: 3:15.06, 14:23.10"
+   ]
+  }
+ ],
+ "dudas": [
+  "Los 81 cortes de escala son compatibles con recorte digital (giro 0, mismo instante). Que el original sea de más de 1080p es deducción.",
+  "Sin contar por dudosos: 0:49.08, 9:06.95 y 9:39.88 (posibles saltos) y los cambios de escala de 7:06.69, 7:11.26, 7:51.67 y 14:37.91.",
+  "Escalas estimadas a ojo: 16:21.75 (≈×0,50) y 21:54.75 (≈×0,6). La de 12:47.27 (×2,46) sale con pocos puntos.",
+  "Géneros, ánimos y BPM de la música: solo clasificador. No oigo.",
+  "Ruidos anchos medidos y sin identificar (platillo, agua o efecto): 5:16.7, 8:50.1, 10:36, 17:37.6, 19:20.4, 21:11.4, 26:18.4, 26:20.8 y 26:28.4. Los golpes de 4:01.94 y 1:29.5 pueden ser de la música.",
+  "El reparto por función es criterio nuestro (mismo en las dos partes): un macro con explicación es «dato» si la frase no nombra lo que se ve.",
+  "El origen (banco o archivo propio) es a ojo. Dudosos: la playa de 5:32.50 y el pez de 26:23.58 y de la pantalla final.",
+  "Las repeticiones de toma de la segunda mitad están comparadas a ojo: pueden ser otro trozo del mismo bruto.",
+  "La velocidad de los timelapse no se puede medir.",
+  "Los encadenados los vimos mirando; el detector no los da. Podría haber alguno más corto, también en la primera mitad.",
+  "Los latinos están copiados del rótulo y alguno parece mal escrito (Nasaurius por Nassarius; Lithopoma phobium).",
+  "PARA LUCAS: el vídeo vuelve a usar ≈13 tomas en el cuerpo de la segunda mitad. Choca con «cada clip una sola vez»; se deja como dato, no como propuesta. Lo que sí conviene decidir es si volver a la misma toma tras un inciso corto (A–B–A, 2:38, 5:32, 5:53) cuenta como repetir.",
+  "HERRAMIENTA: refs/estudio/_analisis/scripts/tira.py falla con el ffmpeg instalado («Unrecognized option vsync»); conviene pasarla a -fps_mode passthrough.",
+  "HERRAMIENTA: el detector deja fuera el 10 % de los cortes (cambios de escala, zonas oscuras) y los encadenados."
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "corrige",
+   "por_que": "Falta un modelo C: voz en off y persona solo de espaldas. 33 apariciones, 146,1 s (9,0 %), mediana 4,0 s: por debajo del 10–20 % y de los 5–12 s del modelo A. No va cada 40–60 s: va en racimos y desaparece 7 min 26 s, 4 min 12 s y 2 min 48 s. Emoción y arranque de bloque se confirman; «entra en la primera palabra», no. «ESCALAS = [1.0]» vale para quien habla a cámara, no para el recurso."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "corrige",
+   "por_que": "14,3 planos/min y mediana 3,64 s: familia media, sí. El cold open NO va más rápido (15,9/min frente a 16,0 de su mitad). La regla de «más de 10 s solo si es gráfico o desenlace» no se sostiene: de los 28 planos de más de 8 s, 25 son animales, agua, recorridos o la persona. Con el miedo el ritmo baja a 10,9."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma y afina",
+   "por_que": "Antes de la palabra, sí (51 de 52). «Al inicio de la frase», no: 26 % de los cortes con voz, 51 % si se cuentan cláusulas y pausas. Falta distinguir lista (8 f) de detalle dentro de frase (≈32 f). AVISO_ENTRADA debería medir cláusulas, o avisará de cortes buenos."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "confirma",
+   "por_que": "0 fotos. Pero el movimiento lento que § 4 da solo a la foto aquí lo lleva el vídeo de trípode, y más rápido: 1,3 %/s de mediana frente a +0,3–0,9 %/s."
+  },
+  {
+   "apartado": "§ 5 origen",
+   "veredicto": "confirma",
+   "por_que": "92,2 % propio de este vídeo, 2,9 % archivo propio y 1,5 % de banco, solo para naturaleza que no está en el tanque."
+  },
+  {
+   "apartado": "§ 5 bis cada clip una vez",
+   "veredicto": "no se cumple en este vídeo",
+   "por_que": "La primera mitad casi no repite (solo vuelve a la misma toma tras un inciso, 3 veces); la segunda repite ≈13 tomas. La regla es de Lucas y se mantiene. Una toma partida en trozos seguidos ya cuenta como un solo uso. El inciso A–B–A (volver a la misma toma tras menos de 10 s) hoy para el motor con MISMO CLIP, salvo REPETIR_CLIP_OK: que decida Lucas si es repetir."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "corrige",
+   "por_que": "Corte seco y negros, sí. Faltan las hechas en cámara (tilt por lo oscuro, 4; objeto que sale, 4; cuerpo que tapa el objetivo, 3) y el encadenado para horas (2)."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "confirma y afina",
+   "por_que": "Fondo 12–25 dB por debajo de la voz y subida al callar, en 1 s o menos. Huecos largos, sí (42 s casi a cero en 19:26). Falta cuánto aire sin voz dejar (17 % del vídeo) y el orden del peor momento: subir, negro, nada. «Suena el 50–80 % del tiempo» no se puede sostener: parte de los huecos parecen música muy baja."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "confirma",
+   "por_que": "4 seguros en 27 minutos, todos en tarjetas. Falta el sonido propio de los clips de naturaleza (0:24.6, 1:57.72, 1:59.2, 2:00.42), que no es un efecto y sí está."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma y afina",
+   "por_que": "0,52 por minuto, nombre abajo a la izquierda, letra del 3,1 % del alto. El retraso normal es +1,0 s (0,2–2,3), no −0,1 ni +0,5; fundido de 15–20 f. Capítulo en tarjeta negra de 1,5–2,6 s. Falta el comentario sin voz (YAY!!!)."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "confirma y se queda corto",
+   "por_que": "Cold open de 75,7 s, título de 2,8 s, bloques que abren el siguiente y cierre en círculo: sí. No dice cómo es un bloque por dentro (`patron_por_especie`) ni la curva de un peligro (`historia.forma`)."
+  },
+  {
+   "apartado": "Qué le falta para montar un vídeo así sin preguntar nada",
+   "veredicto": "falta",
+   "lista": [
+    "Modelo C de presencia (voz en off y persona de espaldas) y qué se le pide grabar.",
+    "Secuencias plano a plano: general → medio → detalle, inciso A–B–A, lista literal, suelta, suceso lento, duda.",
+    "Zoom lento sobre vídeo fijo, con ritmo y dirección, y soporte en el motor.",
+    "Corte de escala anclado a la palabra y recorte que sigue al sujeto; y cuándo partir una toma en muchos trozos (el motor ya puede con la lista de BROLL).",
+    "Cuánto aire sin voz dejar tras cada acción y cómo se cuenta el peor momento.",
+    "Encadenado y cuándo usarlo.",
+    "Sonido propio del clip por plano.",
+    "Plantilla para presentar una serie de cosas y cómo se acorta.",
+    "Lista de rodaje: toma fija larga y ancha para recortar, timelapse con trípode, tilt hasta lo oscuro, mano que saca el objeto, llegada tapando el objetivo, recorrido que mide una distancia, el detalle que se promete, un plano del siguiente vídeo.",
+    "Cuándo se admite un plano sin sujeto (`planos_vacios.leccion`).",
+    "Qué promesas, bromas y nombres se retoman, y dónde."
+   ]
+  }
+ ]
+}
