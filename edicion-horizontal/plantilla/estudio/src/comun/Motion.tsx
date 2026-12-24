@@ -14,7 +14,7 @@ import { Pieza3D } from "./motion3d/Pieza3D";
 //   y SUBE ≈10 px. Se VE desde su primer fotograma, con todo el desenfoque y toda la subida (banco, 2026-12-09: con
 //   opacidad 0 en el primero, todo iba 1 f tarde y a la mitad). SIN escala y sin rebote: eso, solo iconos y sellos.
 // - Salida = 6 f de opacidad lineal con el texto desenfocándose (→ 10 px), sin moverse; o se va con el corte.
-// - Cada pieza entra EN su palabra (paso3 la cuelga de la palabra con "en"); listas, 0,4–1,1 s antes.
+// - Cada pieza entra EN su palabra (paso3 la cuelga de la palabra con "en"); listas, 0,4–1,1 s antes (0,2 con los huecos puestos).
 // - Los números de fotogramas son a 30 fps (los de refs a 25 fps están convertidos).
 // - Un acento (el de la marca) sobre neutro; la letra de la marca. Nada quieto: deriva lenta de cámara virtual.
 // Las medidas de las referencias están a 1080p: todo se multiplica por u = alto / 1080.
@@ -296,6 +296,10 @@ export const Rotulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
 // - las anteriores NO se atenúan: el bloque entero sube medio paso para seguir centrado (≈37 f);
 // - la casilla se marca después, ≈12 f tras entrar la fila.
 // atenuar: 0,4 → las ya dichas bajan a esa opacidad (otras refs); numeros: 1., 2., 3.
+// huecos (paso3: MOTION_LISTA_HUECOS; Matt Penny 0:36, Adrián 2:11, Nate Gentile 34:43): todas las filas están en su sitio desde el primer
+// fotograma, vacías (contorno, casilla o número y una barra donde irá el texto, en el gris del tema). Cada una se llena en su palabra (0,2 s
+// antes) y NADA se mueve: ni sube, ni el bloque se recentra. Sin huecos, lo de arriba.
+// logos = [[{img, en, fondo, ocupa}, …] por fila]: dentro de su fila, a la derecha, cada uno en su palabra (nacen como los de «iconos»).
 const FILA_SUBE: [number, number][] = [[0, 1], [1.2, 0.94], [3.6, 0.79], [4.8, 0.64], [6, 0.49], [7.2, 0.39], [8.4, 0.31], [9.6, 0.25], [12, 0.17], [14.4, 0.11], [16.8, 0.07], [20.4, 0.03], [26.4, 0]];
 const FILA_OP: [number, number][] = [[0, 0], [1.2, 0.05], [2.4, 0.13], [3.6, 0.29], [4.8, 0.47], [6, 0.6], [7.2, 0.69], [9.6, 0.8], [12, 0.88], [14.4, 0.92], [16.8, 0.95], [22.8, 1]];
 const FILA_BLUR: [number, number][] = [[0, 25], [3.6, 25], [4.8, 20], [6, 16], [7.2, 13], [8.4, 11], [9.6, 9], [12, 6.5], [14.4, 5], [16.8, 4], [20.4, 2], [26.4, 0]];
@@ -307,43 +311,53 @@ export const Lista: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
   const capsula = (it.forma ?? (it.sobre === "presentador" ? "texto" : "capsula")) === "capsula"; const check = it.check ?? (capsula && !it.numeros);
   const tam = (it.tam ?? (it.sobre === "presentador" ? 0.052 : capsula ? 0.063 : 0.07)) * H; const s = fuera(f, dur, u, it);
   const activa = en.filter((x) => f >= x).length - 1; const alto = capsula ? tam * 1.97 : tam * 1.1, hueco = capsula ? alto * 0.21 : tam * 0.38, paso = alto + hueco;
-  const baja = filas.reduce((a, _, i) => a + (i ? (paso / 2) * (1 - tabla(f - en[i], BLOQUE_SUBE)) : 0), 0);     // filas que aún no han entrado: el bloque, centrado en las que hay
+  const huecos = !!it.huecos, gris = it.sobre === "presentador" ? "#D6D6DA" : T.claro ? TEMAS.claro.gris : T.gris;      // el gris del tema «gris» no se despega de su lienzo
+  const baja = huecos ? 0 : filas.reduce((a, _, i) => a + (i ? (paso / 2) * (1 - tabla(f - en[i], BLOQUE_SUBE)) : 0), 0);     // filas que aún no han entrado: el bloque, centrado en las que hay
   const tintaFila = capsula ? (T.claro ? T.panelTinta : "#FDFBF7") : colorDe(it, T);
   return (
     <Zona it={it}>
       <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, width: "fit-content", maxWidth: capsula ? "96%" : "88%", transform: `translateY(${baja.toFixed(1)}px)` }}>
-        {it.titulo ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.5, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
+        {it.titulo ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, huecos ? 0 : 10), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.5, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
         {filas.map((txt, i) => {
           // todas las filas recorren lo mismo (0,75 de su alto); en las filas 2+ parte de ese recorrido lo pone el bloque al recentrarse
-          const k = f - en[i]; const o = tabla(k, FILA_OP), b = k >= 0 ? tabla(k, FILA_BLUR) * u * (alto / (0.124 * H)) : 0;
+          const k = f - en[i]; const ll = huecos ? decae(k + 1, 8) : 1;      // ll: 0 = hueco, 1 = llena
+          const o = tabla(k, FILA_OP), b = k >= 0 ? tabla(k, FILA_BLUR) * u * (alto / (0.124 * H)) : 0;
           const dy = tabla(k, FILA_SUBE) * 0.75 * alto - (i ? (paso / 2) * (1 - tabla(k, BLOQUE_SUBE)) : 0);
           const apaga = it.atenuar ? interpolate(f - (en[i + 1] ?? 1e9), [0, 6], [1, it.atenuar === true ? 0.4 : it.atenuar], CL) : 1;
           const chk = interpolate(k - 12, [0, 5], [0, 1], { ...CL, easing: E.cub_out }); const cr = interpolate(k - 9, [0, 4], [0, 1], { ...CL, easing: E.cub_out });
-          const n = capsula && it.tecleado !== false ? Math.max(0, Math.min(txt.length, Math.floor((k - 5) * (25 / 30)))) : txt.length;     // ≈1 letra por fotograma, con la caja ya llegando
+          const n = capsula && it.tecleado !== false ? Math.max(0, Math.min(txt.length, Math.floor((huecos ? k + 1 : k - 5) * (25 / 30)))) : k >= 0 || !huecos ? txt.length : 0;     // ≈1 letra por fotograma, con la caja ya llegando (con hueco, ya está)
+          const llena: React.CSSProperties = { background: T.claro ? T.panel : "linear-gradient(180deg, #47474C 0%, #343438 50%, #232327 100%)", boxShadow: T.claro ? T.sombra : `inset 0 ${Math.max(1, u)}px 0 rgba(255,255,255,.14)` };
+          const vacia: React.CSSProperties = { position: "relative", isolation: "isolate", background: T.claro ? "rgba(0,0,0,.035)" : "rgba(255,255,255,.045)", boxShadow: `inset 0 0 0 ${Math.max(1, 1.5 * u)}px ${gris}66` };
           return (
-            <div key={i} style={{ display: "flex", alignItems: "center", gap: capsula ? alto * 0.21 : tam * 0.45, height: alto, marginBottom: i < filas.length - 1 ? hueco : 0, opacity: o * apaga,
-              filter: b > 0.05 ? `blur(${b.toFixed(2)}px)` : undefined, transform: `translateY(${dy.toFixed(1)}px)`,
-              ...(capsula ? { boxSizing: "border-box" as const, padding: `0 ${alto * 0.4}px 0 ${alto * 0.27}px`, borderRadius: alto / 2, background: T.claro ? T.panel : "linear-gradient(180deg, #47474C 0%, #343438 50%, #232327 100%)",
-                boxShadow: T.claro ? T.sombra : `inset 0 ${Math.max(1, u)}px 0 rgba(255,255,255,.14)` } : {}) }}>
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: capsula ? alto * 0.21 : tam * 0.45, height: alto, marginBottom: i < filas.length - 1 ? hueco : 0,
+              ...(huecos ? ((v) => ({ ...v, opacity: Number(v.opacity) * apaga }))(vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 0))
+                : { opacity: o * apaga, filter: b > 0.05 ? `blur(${b.toFixed(2)}px)` : undefined, transform: `translateY(${dy.toFixed(1)}px)` }),
+              ...(capsula ? { boxSizing: "border-box" as const, padding: `0 ${alto * 0.4}px 0 ${alto * 0.27}px`, borderRadius: alto / 2, ...(huecos ? vacia : llena) } : {}) }}>
+              {huecos && capsula ? <div style={{ position: "absolute", inset: 0, zIndex: -1, borderRadius: alto / 2, ...llena, opacity: ll }} /> : null}
               {check && capsula ? (
                 <svg width={alto * 0.54} height={alto * 0.54} viewBox="0 0 24 24" style={{ flex: "none" }}>
-                  <circle cx="12" cy="12" r="2.6" fill={T.claro ? "rgba(0,0,0,.25)" : "rgba(0,0,0,.5)"} />
+                  {huecos ? <circle cx="12" cy="12" r="11" fill="none" stroke={gris} strokeWidth="1.8" /> : <circle cx="12" cy="12" r="2.6" fill={T.claro ? "rgba(0,0,0,.25)" : "rgba(0,0,0,.5)"} />}
                   <circle cx="12" cy="12" r={12 * cr} fill={ACENTO} />
                   <path d="M6.8 12.6l3.5 3.5 7-7.6" fill="none" stroke="#0b0c10" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - chk} />
                 </svg>
               ) : check ? (
                 <svg width={tam * 0.9} height={tam * 0.9} viewBox="0 0 24 24" style={{ flex: "none" }}>
-                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill={i <= activa ? ACENTO : "none"} stroke={i <= activa ? ACENTO : T.gris} strokeWidth="2" />
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill={i <= activa ? ACENTO : "none"} stroke={i <= activa ? ACENTO : huecos ? gris : T.gris} strokeWidth="2" />
                   <path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#0b0c10" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - chk} />
                 </svg>
               ) : it.numeros ? (
-                <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam * 0.9, color: acentoSeLee(it, T) || (capsula && !T.claro) ? ACENTO : T.tinta, minWidth: tam * 1.1 }}>{i + 1}.</div>
+                <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam * 0.9, color: huecos && k < 0 ? gris : acentoSeLee(it, T) || (capsula && !T.claro) ? ACENTO : T.tinta, minWidth: tam * 1.1 }}>{i + 1}.</div>
               ) : (
-                <div style={{ width: tam * 0.22, height: tam * 0.22, borderRadius: "50%", background: ACENTO, flex: "none" }} />
+                <div style={{ width: tam * 0.22, height: tam * 0.22, borderRadius: "50%", background: huecos && k < 0 ? gris : ACENTO, flex: "none" }} />
               )}
-              <div style={{ fontFamily: F_TXT, fontWeight: it.peso ?? (capsula ? 700 : 800), fontSize: tam, lineHeight: 1.1, letterSpacing: "-0.01em", color: tintaFila, textShadow: capsula ? undefined : sombraTexto(it, u), whiteSpace: "nowrap" }}>
-                {txt.slice(0, n)}<span style={{ opacity: 0 }}>{txt.slice(n)}</span>
+              <div style={{ fontFamily: F_TXT, fontWeight: it.peso ?? (capsula ? 700 : 800), fontSize: tam, lineHeight: 1.1, letterSpacing: "-0.01em", color: tintaFila, textShadow: capsula ? undefined : sombraTexto(it, u), whiteSpace: "nowrap", position: huecos ? "relative" : undefined }}>
+                {huecos && (k < 0 || (ll < 1 && n < txt.length)) ? <span style={{ position: "absolute", left: 0, top: "50%", width: "72%", height: tam * 0.2, marginTop: -tam * 0.1, borderRadius: tam, background: gris, opacity: 0.4 * (1 - ll) }} /> : null}
+                {huecos ? <span style={{ opacity: ll }}>{txt.slice(0, n)}</span> : txt.slice(0, n)}<span style={{ opacity: 0 }}>{txt.slice(n)}</span>
               </div>
+              {it.logos?.[i]?.length ? <div style={{ display: "flex", gap: alto * 0.12, marginLeft: "auto" }}>{(it.logos[i] as Item[]).map((lg, j) => (
+                <div key={j} style={{ width: alto * 0.68, height: alto * 0.68, borderRadius: "50%", overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center", background: lg.fondo, transform: `scale(${tabla(f - lg.en, ICONO_ESC).toFixed(4)})` }}>
+                  <Img src={staticFile(lg.img)} style={{ width: `${(lg.ocupa ?? it.ocupa ?? 1) * 100}%`, height: `${(lg.ocupa ?? it.ocupa ?? 1) * 100}%`, objectFit: "contain" }} />
+                </div>))}</div> : null}
             </div>
           );
         })}

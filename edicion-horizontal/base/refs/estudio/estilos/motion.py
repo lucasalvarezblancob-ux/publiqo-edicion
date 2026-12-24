@@ -20,6 +20,12 @@ MOTION_PREAJUSTE = "camara"
 # antes de que su tarjeta la pise (Matt Penny, Aleix, Adrián; motion_plan.py). Antes, 0: la tapaba encendida (reset-dopamina 0:42).
 MOTION_TRANS = {"vacia": 7}
 
+# ---------- Listas (motion_plan.py → "huecos"; Motion.tsx → Lista) ----------
+# True: todas las filas en su sitio y vacías desde el primer fotograma; cada una se llena 0,2 s antes de su palabra y nada se recoloca
+# (Matt Penny 0:36, Adrián 2:11 y 5:16, Nate Gentile 34:43, Caffeinated 1:48). Por pieza, "huecos": False para una lista que se
+# descubre paso a paso. Antes, False: subían de una en una, 0,9 s antes, y el bloque se recentraba con cada una (reset-dopamina 1:32: 6 s con una sola fila).
+MOTION_LISTA_HUECOS = True
+
 # ---------- El presentador (dinamica.py / paso3_plan.py) ----------
 # Cortes de escala ×1,20–1,30 con vuelta a ×1 (CG ×4, VQ; CG-4anos 7,22/min). 2026-12-24: CG ×1,18–1,25; Nate Gentile, medianas ×1,19 y ×1,26. Base: [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, …].
 # En «explicador» las refs van a ×1,04–1,07 (AT, ARN): ESCALAS = [1.0, 1.06, 1.0, 1.05] en plan.py (manda sobre esto).

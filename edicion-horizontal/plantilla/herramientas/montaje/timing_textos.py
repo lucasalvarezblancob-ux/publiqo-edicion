@@ -57,7 +57,8 @@ def primera(ks, f0, f1, todas=()):
 
 # ---- estilo motion (Motion.tsx): cada pieza m_* se mira como uno o varios textos, cada uno desde SU fotograma ----
 # («texto_en», «titulo_en», «en» de filas, iconos, píldoras…). La palabra a palabra no se mira: va con la voz por
-# definición. Las filas de lista entran a propósito hasta 1,1 s antes de decirse: el texto se teclea y se cuenta que se «leen» 0,9 s después.
+# definición. Las filas de lista entran a propósito hasta 1,1 s antes de decirse: el texto se teclea y se cuenta que se «leen» 0,9 s después
+# (con huecos entran 0,2 s antes, y eso es lo que se cuenta).
 # Lo que va dentro de un bloque (sobre el lienzo) puede cruzar cortes, y lo que se va con el corte del bloque no avisa.
 def _motion(it):
     t = it["t"]; f0, f1 = it["f0"], it["f1"]; out = []
@@ -77,7 +78,7 @@ def _motion(it):
     else:
         for k in ("filas", "iconos", "pildoras", "nodos", "barras"):
             xs = lista(k); en = it.get("en") or [0] * len(xs)
-            for x, e in zip(xs, en): pon(x, e, 0.9 if t == "m_lista" else 0)
+            for x, e in zip(xs, en): pon(x, e, (0.2 if it.get("huecos") else 0.9) if t == "m_lista" else 0)
     return out
 C = [x for it in C for x in (_motion(it) if it["t"].startswith("m_") else [it])]; C.sort(key=lambda i: i["f0"])
 textos = [it for it in C if it["t"] not in SIN_VOZ and any(it.get(k) for k in ("txt", "grande", "peq", "sub"))]

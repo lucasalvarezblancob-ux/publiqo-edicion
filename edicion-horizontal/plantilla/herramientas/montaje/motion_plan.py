@@ -12,7 +12,7 @@ Solo actúa si plan.py los pide; sin ellos, paso3_plan.py no cambia nada. Reglas
            tecleo, capitulo, slam, sello, pildoras, cta, comparacion, diagrama, barras, titular, 3d (motion.md § 5).
            Dentro de un BLOQUE toman su tema y su zona libre; fuera, van sobre el presentador (al lado contrario de la cara).
            Tiempos dentro de una pieza: un número = segundos desde su entrada; un ancla = esa palabra (las filas de una
-           lista, 0,9 s antes: «en»; los zooms y marcas de una captura, en la palabra).
+           lista, 0,9 s antes, o 0,2 con huecos: «en»; los zooms y marcas de una captura, en la palabra).
 El presentador de un bloque sale del montaje LIMPIO (paso4_render.py lo saca antes de las capas: trabajo/limpio/tNNN.mp4)."""
 import os, subprocess
 import cv2
@@ -38,6 +38,7 @@ TRANS = {
 CAJA_TARJETA = [0.0365, 0.038, 0.359, 0.964]          # AT M01: tarjeta alta a la izquierda, 620×1000 px en (70, 41): 32,3 % del ancho y 92,6 % del alto
 CAJA_PARTIDA = [0.371, 0.10, 0.923, 0.90]             # AS A23 (tira 18b): presentador 55,2 % del ancho y 80 % del alto; hueco del 4 %; la tarjeta gráfica, 25,4 % (0,077–0,331)
 CAJA_PARTIDA_MITAD = [0.50, 0.10, 0.923, 0.90]        # "reparto": "mitad" en el bloque: más sitio para el gráfico (38 %) cuando lo que va es ancho (lista, captura)
+ADELANTO_LISTA, ADELANTO_HUECO = 0.9, 0.2             # s: cuánto antes de su palabra entra una fila; con el hueco ya puesto basta mucho menos (MP 0,1–0,2; AS 0,25–0,4)
 SIN_CARA_MAX = 8                                      # s: un bloque a pantalla completa más largo avisa (motion.md § 3)
 TEMAS_REJILLA = ("claro",)                              # los temas de Motion.tsx que dibujan rejilla (en ellos se ve el paneo del lienzo)
 ACERCA_TARJETA = 1.15                                 # AT (tira 18): dentro de la tarjeta la cara ocupa el 31 % del ancho y deja 134 px de aire (a 1080p); a ×1 quedaba baja y pequeña (banco y reset-dopamina, 2026-12-09). "acerca": 1 en el bloque lo quita
@@ -256,10 +257,17 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             elif b["modo"] == "partida": print(f"AVISO MOTION: «3d» en {f0 / FPS:.1f} s en pantalla partida: la zona libre es estrecha (25 %); mejor un bloque «tarjeta» o «pantalla»")
             if (not b or b["modo"] == "pantalla") and it["f1"] - f0 > F(SIN_CARA_MAX) and not o.get("sin_cara"):
                 print(f"AVISO MOTION: «3d» de {(it['f1'] - f0) / FPS:.1f} s sin que se le vea (más de {SIN_CARA_MAX} s): bloque «tarjeta», o \"sin_cara\": True si es a propósito")
-        if "en" in o:                # filas de lista, iconos, píldoras, nodos, barras: en su palabra; las listas 0,9 s antes
-            # una lista que entra con el corte de su bloque: la primera fila llega ya subiendo (hasta 0,9 s antes del corte), como las demás antes de su palabra
-            suelo = -F(0.9) if tipo == "lista" and it.get("sin_entrada") else 0
-            it["en"] = [max(suelo, rel(x, f0, 0.9 if tipo == "lista" else 0)) for x in o.pop("en")]
+        antes = 0
+        if tipo == "lista":          # MOTION_LISTA_HUECOS (estilos/motion.py), o "huecos" en la pieza: todas las filas puestas y vacías desde el primer fotograma, sin que nada se recoloque
+            antes = ADELANTO_LISTA
+            if o.pop("huecos", ajuste("MOTION_LISTA_HUECOS", False)): it["huecos"] = True; antes = ADELANTO_HUECO
+        if "en" in o:                # filas de lista, iconos, píldoras, nodos, barras: en su palabra; las listas, «antes»
+            # una lista que entra con el corte de su bloque: la primera fila llega ya subiendo (hasta «antes» del corte), como las demás antes de su palabra
+            suelo = -F(antes) if tipo == "lista" and it.get("sin_entrada") else 0
+            it["en"] = [max(suelo, rel(x, f0, antes)) for x in o.pop("en")]
+        if tipo == "lista" and any(isinstance(x, dict) for x in o.get("filas", [])):      # fila con logos: {"txt": "Redes sociales", "logos": [{"img", "en"}, …]}; sin «en», con su fila
+            fs = [x if isinstance(x, dict) else {"txt": x} for x in o["filas"]]; o["filas"] = [x["txt"] for x in fs]
+            it["logos"] = [[{**lg, "en": rel(lg["en"], f0) if "en" in lg else it.get("en", [i * 30 for i in range(len(fs))])[n_]} for lg in x.get("logos", [])] for n_, x in enumerate(fs)]
         if tipo == "iconos" and "tam" not in o and it.get("zona"):      # la fila entera cabe en su zona (paso 1,31 × diámetro); nunca más del 20,5 % del alto de la ref
             n_ = max(1, len(o.get("iconos", []))); it["tam"] = round(min(0.205, 0.94 * (it["zona"][2] - it["zona"][0]) * 16 / 9 / (n_ * 1.31)), 4)
         for kk in ("zooms", "marcas"):
@@ -300,7 +308,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
                 sons += [["caja-registradora", 0.22, it.get("dur_f", 24)]]
         if sons: it["sons"] = sons
         if it.get("vacia"):      # lo que acaba de entrar se tiene que poder leer antes de apagarse
-            enc = it["f1"] - it["vacia"] - f0 - max([0, *(e for e in it.get("en", [])), *(it.get(k_, 0) for k_ in ("texto_en", "titulo_en", "etiqueta_en")), *(w_[0] for w_ in it.get("ws", []))])
+            enc = it["f1"] - it["vacia"] - f0 - max([0, *(e for e in it.get("en", [])), *(lg["en"] for x in it.get("logos", []) for lg in x), *(it.get(k_, 0) for k_ in ("texto_en", "titulo_en", "etiqueta_en")), *(w_[0] for w_ in it.get("ws", []))])
             if enc < F(0.5 if tipo == "palabras" else 1): print(f"AVISO MOTION: «{tipo}» en {f0 / FPS:.1f} s: lo último que entra se ve solo {max(0, enc) / FPS:.1f} s antes de que la zona se apague para que él vuelva: alarga el bloque o ponle \"vuelta\": \"corte\"")
         items.append(it)
     for it in items: it["f1"] = min(it["f1"], getattr(L, "total", it["f1"]))      # nada sigue después del último fotograma del vídeo
