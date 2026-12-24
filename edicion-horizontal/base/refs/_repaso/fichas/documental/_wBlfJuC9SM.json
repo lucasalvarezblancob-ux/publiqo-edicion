@@ -1,0 +1,3649 @@
+{
+ "video": {
+  "id": "_wBlfJuC9SM",
+  "slug": "2026-07-11_why-the-deadliest-predator-in-the-ocean-refuses-to",
+  "titulo": "Why The Deadliest Predator in the Ocean Refuses to Kill Us",
+  "canal": "BeyondTheBlue",
+  "grupo": "documental",
+  "duracion": "21:49.4 (1309,4 s)",
+  "resolucion": "1920×1080, 59,94 fps",
+  "partes": "3: 0:00–7:51.24, 7:51.24–15:03.70 y 15:03.70–21:49.4",
+  "hojas_vistas": {
+   "planos": "20 de 20",
+   "medio": "28 de 28",
+   "textos": "42 de 42",
+   "trans": "1 de 1",
+   "ademas": "hojas de detalle propias (detalle/p1_*, p2_* y p3_*) y tres sfx_hoja"
+  },
+  "como_se_ha_medido": "planos.json se salta los cortes en agua oscura (353 planos). Se han buscado a 60 fps con la luz normalizada y los dudosos se han mirado uno a uno: 486. Textos y gráficos, con tiras a 1 fotograma. Música, golpes, pitidos y voces, en los stems y su espectrograma: Claude no oye."
+ },
+ "contexto": {
+  "de_que_va": "Por qué las orcas salvajes no matan personas. Prueba cinco explicaciones (son simpáticas, sabemos mal, tienen cultura, no sonamos a comida, se contienen), saca los dos hechos que lo desmienten y acaba con una sospecha: quizá nos temen.",
+  "promete": "0:52.14 «why do… absolutely refuse to want to eat us?», y el título en pantalla en 1:02.20.",
+  "a_quien": "Público general del canal: segunda persona, chistes secos, ninguna palabra técnica sin su dibujo.",
+  "quien": "Voz en off guionada, 174 palabras por minuto de media. Se le ve dos veces, 5,74 s en total, con la cara difuminada.",
+  "donde": "Nada rodado para el vídeo salvo esos dos planos: archivo de orcas, stock de buceadores, noticias, fotos de prensa, grabados y 62 gráficos propios.",
+  "como_sirve_cada_parte": [
+   "0:00–7:51: engancha y derriba las respuestas fáciles.",
+   "7:51–15:03: explica las buenas (cultura, sonido, cerebro) y contesta a quien dude.",
+   "15:03–21:49: cuenta historias (la caza, la mordedura, Noruega) y le da la vuelta al título."
+  ],
+  "idea_general": "Tres capas que se turnan: archivo oscurecido que corre a 1,9 s por plano, dibujos propios que se quedan 7 s para lo que nadie ha filmado, y stock corriente para la broma."
+ },
+ "planos": {
+  "total": 486,
+  "segundos": 1309.33,
+  "planos_min": 22.3,
+  "mediana_s": 2.12,
+  "p10_s": 1.03,
+  "p90_s": 4.89,
+  "mediana_sin_graficos_s": 1.9,
+  "mediana_graficos_s": 6.38,
+  "graficos_propios": {
+   "planos": 62,
+   "segundos": 402.31,
+   "pct": 30.7,
+   "cada_s": 21.1,
+   "que": "38 siluetas, 17 recortes 3D, 4 mapas, 2 cerebros 3D y 1 tarjeta"
+  },
+  "por_funcion": {
+   "respiro": {
+    "planos": 183,
+    "segundos": 384.7,
+    "pct": 29.4,
+    "mediana_s": 1.89
+   },
+   "detalle_nombrado": {
+    "planos": 154,
+    "segundos": 310.22,
+    "pct": 23.7,
+    "mediana_s": 1.69
+   },
+   "accion": {
+    "planos": 69,
+    "segundos": 243.94,
+    "pct": 18.6,
+    "mediana_s": 2.55
+   },
+   "dato": {
+    "planos": 39,
+    "segundos": 204.74,
+    "pct": 15.6,
+    "mediana_s": 4.77
+   },
+   "gracia": {
+    "planos": 20,
+    "segundos": 87.36,
+    "pct": 6.7,
+    "mediana_s": 3.99
+   },
+   "sitio": {
+    "planos": 9,
+    "segundos": 43.66,
+    "pct": 3.3,
+    "mediana_s": 2.92
+   },
+   "transicion": {
+    "planos": 10,
+    "segundos": 28.95,
+    "pct": 2.2,
+    "mediana_s": 1.92
+   },
+   "habla": {
+    "planos": 2,
+    "segundos": 5.74,
+    "pct": 0.4,
+    "mediana_s": 2.87
+   },
+   "reaccion": {
+    "planos": 0,
+    "segundos": 0.0,
+    "pct": 0.0,
+    "mediana_s": null
+   }
+  },
+  "nota_funcion": "«respiro» es ambiente bajo un argumento (orca, dron, buceador), no una pausa: la voz no para. No hay planos de reacción. Reparto a ojo, plano a plano; los segundos, medidos.",
+  "por_origen": {
+   "vídeo de archivo o stock": {
+    "planos": 350,
+    "segundos": 741.32,
+    "pct": 56.6,
+    "mediana_s": 1.9
+   },
+   "silueta o gráfico plano propio": {
+    "planos": 38,
+    "segundos": 244.12,
+    "pct": 18.6,
+    "mediana_s": 6.22
+   },
+   "recorte 3D de animal sobre lienzo": {
+    "planos": 17,
+    "segundos": 109.33,
+    "pct": 8.3,
+    "mediana_s": 6.54
+   },
+   "foto fija o lámina": {
+    "planos": 50,
+    "segundos": 96.58,
+    "pct": 7.4,
+    "mediana_s": 1.67
+   },
+   "mapa": {
+    "planos": 4,
+    "segundos": 35.94,
+    "pct": 2.7,
+    "mediana_s": 8.22
+   },
+   "anatomía 3D de stock": {
+    "planos": 5,
+    "segundos": 14.88,
+    "pct": 1.1,
+    "mediana_s": 3.39
+   },
+   "noticia de televisión": {
+    "planos": 8,
+    "segundos": 13.93,
+    "pct": 1.1,
+    "mediana_s": 1.78
+   },
+   "imagen de broma": {
+    "planos": 4,
+    "segundos": 12.43,
+    "pct": 0.9,
+    "mediana_s": 2.9
+   },
+   "cerebro 3D sobre lienzo": {
+    "planos": 2,
+    "segundos": 11.95,
+    "pct": 0.9,
+    "mediana_s": 5.97
+   },
+   "pantalla partida": {
+    "planos": 3,
+    "segundos": 9.74,
+    "pct": 0.7,
+    "mediana_s": 2.47
+   },
+   "captura de pantalla": {
+    "planos": 1,
+    "segundos": 8.01,
+    "pct": 0.6,
+    "mediana_s": 8.01
+   },
+   "presentador": {
+    "planos": 2,
+    "segundos": 5.74,
+    "pct": 0.4,
+    "mediana_s": 2.87
+   },
+   "negro o tarjeta": {
+    "planos": 2,
+    "segundos": 5.38,
+    "pct": 0.4,
+    "mediana_s": 2.69
+   }
+  },
+  "por_tamano": {
+   "gráfico": {
+    "planos": 63,
+    "segundos": 410.32,
+    "pct": 31.3,
+    "mediana_s": 6.41
+   },
+   "medio": {
+    "planos": 190,
+    "segundos": 408.87,
+    "pct": 31.2,
+    "mediana_s": 1.84
+   },
+   "general": {
+    "planos": 180,
+    "segundos": 388.14,
+    "pct": 29.6,
+    "mediana_s": 2.05
+   },
+   "detalle": {
+    "planos": 53,
+    "segundos": 102.0,
+    "pct": 7.8,
+    "mediana_s": 1.69
+   }
+  },
+  "nota_tamano": "A ojo: general, el animal ocupa menos de un tercio; detalle, se sale. Los gráficos van aparte en las tres partes.",
+  "por_bloque": [
+   {
+    "bloque": "arranque en frío (0:00–1:05.25)",
+    "planos": 23,
+    "segundos": 65.24,
+    "planos_min": 21.1,
+    "mediana_s": 2.74
+   },
+   {
+    "bloque": "¿son simpáticas? (–2:33.09)",
+    "planos": 27,
+    "segundos": 87.8,
+    "planos_min": 18.4,
+    "mediana_s": 3.05
+   },
+   {
+    "bloque": "¿y si nos cazaran? (–4:01.54)",
+    "planos": 30,
+    "segundos": 88.46,
+    "planos_min": 20.4,
+    "mediana_s": 2.83
+   },
+   {
+    "bloque": "¿es que sabemos mal? (–5:43.33)",
+    "planos": 29,
+    "segundos": 101.79,
+    "planos_min": 17.1,
+    "mediana_s": 3.1
+   },
+   {
+    "bloque": "los tiburones tiran la teoría (–7:19.89)",
+    "planos": 40,
+    "segundos": 96.55,
+    "planos_min": 24.9,
+    "mediana_s": 1.87
+   },
+   {
+    "bloque": "cultura, hasta el corte de la parte (–7:51.24)",
+    "planos": 12,
+    "segundos": 31.35,
+    "planos_min": 23.0,
+    "mediana_s": 2.5
+   },
+   {
+    "bloque": "la cultura: comen lo que les enseñaron (7:51.24–8:56.87)",
+    "planos": 27,
+    "segundos": 65.63,
+    "planos_min": 24.7,
+    "mediana_s": 1.89
+   },
+   {
+    "bloque": "la ecolocalización: no sonamos a comida (–10:32.30)",
+    "planos": 34,
+    "segundos": 95.43,
+    "planos_min": 21.4,
+    "mediana_s": 1.65
+   },
+   {
+    "bloque": "la cautividad: el contraargumento (–12:00.04)",
+    "planos": 37,
+    "segundos": 87.74,
+    "planos_min": 25.3,
+    "mediana_s": 2.14
+   },
+   {
+    "bloque": "los veleros: el otro contraargumento (–13:46.96)",
+    "planos": 40,
+    "segundos": 106.92,
+    "planos_min": 22.4,
+    "mediana_s": 1.61
+   },
+   {
+    "bloque": "el cerebro: por qué pueden contenerse (–15:03.70)",
+    "planos": 32,
+    "segundos": 76.74,
+    "planos_min": 25.0,
+    "mediana_s": 1.69
+   },
+   {
+    "bloque": "cola del cerebro: ¿nos reconocen? (15:03.70–15:14.91)",
+    "planos": 5,
+    "segundos": 11.21,
+    "planos_min": 26.8,
+    "mediana_s": 1.63
+   },
+   {
+    "bloque": "¿o saben algo de nosotros?: la caza y el miedo (–16:52.78)",
+    "planos": 33,
+    "segundos": 97.86,
+    "planos_min": 20.2,
+    "mediana_s": 2.45
+   },
+   {
+    "bloque": "la única mordedura en libertad, 1972 (–18:25.79)",
+    "planos": 33,
+    "segundos": 93.01,
+    "planos_min": 21.3,
+    "mediana_s": 2.05
+   },
+   {
+    "bloque": "nadar con ellas: Noruega (–19:56.88)",
+    "planos": 36,
+    "segundos": 91.09,
+    "planos_min": 23.7,
+    "mediana_s": 1.86
+   },
+   {
+    "bloque": "la conclusión y la ironía (–21:23.00)",
+    "planos": 40,
+    "segundos": 86.12,
+    "planos_min": 27.9,
+    "mediana_s": 1.97
+   },
+   {
+    "bloque": "despedida (–21:49.38)",
+    "planos": 8,
+    "segundos": 26.38,
+    "planos_min": 18.2,
+    "mediana_s": 2.29
+   }
+  ],
+  "ritmo_lectura": "No hay un ritmo sino dos: lo real corre y el dibujo se queda. Lo más rápido son la conclusión (27,9 por minuto), la cautividad (25,3) y los tiburones (24,9); lo más lento, la teoría de las calorías (17,1). El arranque no corre más que el resto (21,1).",
+  "mas_largos": [
+   {
+    "t": "17:17.39",
+    "dur_s": 14.63,
+    "que": "mapa gris: tarjeta «Point Sur», tarjeta «Hans Kretschmer» y la orca que entra",
+    "origen": "mapa"
+   },
+   {
+    "t": "17:39.89",
+    "dur_s": 13.41,
+    "que": "la orca con el surfista en la boca, casi quieta; lo suelta y se va",
+    "origen": "silueta o gráfico plano propio"
+   },
+   {
+    "t": "16:04.46",
+    "dur_s": 11.38,
+    "que": "la cría sola, entra la matriarca, «80 Years old» y la cámara sube hasta un grabado de caza",
+    "origen": "silueta o gráfico plano propio"
+   },
+   {
+    "t": "9:23.50",
+    "dur_s": 11.13,
+    "que": "radar: ondas, y los salmones devuelven las suyas",
+    "origen": "silueta o gráfico plano propio"
+   },
+   {
+    "t": "16:18.64",
+    "dur_s": 10.63,
+    "que": "la matriarca habla a tres crías: «Don't touch the humans!»",
+    "origen": "recorte 3D de animal sobre lienzo"
+   },
+   {
+    "t": "13:03.87",
+    "dur_s": 10.61,
+    "que": "persona y orca: «Good day!», «Sorry for the boat!»",
+    "origen": "recorte 3D de animal sobre lienzo"
+   },
+   {
+    "t": "10:21.85",
+    "dur_s": 10.44,
+    "que": "buceador, foca y pez; al final asoma la orca",
+    "origen": "silueta o gráfico plano propio"
+   },
+   {
+    "t": "6:20.85",
+    "dur_s": 10.31,
+    "que": "lámina de anatomía, hígado, escualeno",
+    "origen": "silueta o gráfico plano propio"
+   },
+   {
+    "t": "12:11.33",
+    "dur_s": 10.03,
+    "que": "mapa de la península con dos recortes de prensa",
+    "origen": "mapa"
+   },
+   {
+    "t": "15:34.93",
+    "dur_s": 9.93,
+    "que": "fotos y grabados antiguos tumbados como sobre una mesa; cae uno más",
+    "origen": "silueta o gráfico plano propio"
+   }
+  ],
+  "mas_cortos": [
+   {
+    "t": "9:38.34",
+    "dur_s": 0.53,
+    "que": "buzo lejísimos"
+   },
+   {
+    "t": "6:35.76",
+    "dur_s": 0.57,
+    "que": "orca y resto"
+   },
+   {
+    "t": "0:03.42",
+    "dur_s": 0.63,
+    "que": "tiburón blanco quieto"
+   },
+   {
+    "t": "15:01.02",
+    "dur_s": 0.63,
+    "que": "orca junto a la grava"
+   },
+   {
+    "t": "17:08.83",
+    "dur_s": 0.63,
+    "que": "placas de hielo desde arriba"
+   },
+   {
+    "t": "13:29.19",
+    "dur_s": 0.67,
+    "que": "la orca sobre rocas, sin rótulo"
+   },
+   {
+    "t": "6:02.55",
+    "dur_s": 0.73,
+    "que": "boca de tiburón en superficie"
+   },
+   {
+    "t": "6:18.43",
+    "dur_s": 0.73,
+    "que": "dron: orca sobre el tiburón (repetida)"
+   }
+  ],
+  "mas_de_10s": {
+   "planos": 9,
+   "todos_graficos": true
+  },
+  "corte_y_frase": {
+   "al_inicio_de_clausula": "361 de 486 (74 %)",
+   "al_inicio_de_frase": "230 de 486 (47 %)",
+   "margen_s": 0.3,
+   "nota": "Si la frase es larga corta en la coma, no en el punto."
+  },
+  "palabra_que_dispara": {
+   "medidas": 136,
+   "mediana_ms": -880,
+   "mediana_fotogramas_60": -53,
+   "antes_de_la_palabra": "121 de 136 (89 %)",
+   "distancias": [
+    "sitio o escena entera: 1–3,4 s antes (3:55.20 supermercado −1,66; 11:20.06 piscina −2,12; 18:34.38 Noruega −3,42)",
+    "objeto con nombre: 0,2–1,7 s antes (9:50.44 neopreno −0,32; 5:41.02 hamburguesa −1,20; 19:50.01 cono −1,72)",
+    "lista rápida o frase que empieza por el verbo: en la palabra (11:55.05 freedom −0,01; 15:47.60 harpooning −0,06; 18:48.96 jump 0)"
+   ],
+   "tarde_a_proposito": [
+    "0:38.79 US, +0,68 s: primero se dice y luego se ve",
+    "3:08.00 «teeth that look like this», +1,10 s",
+    "14:39.80 icono de la inteligencia emocional, +0,44 s: espera a que salga el anterior"
+   ],
+   "que_no_dispara": "Los verbos de razonar (think, choose, make sense): ahí hay ambiente.",
+   "ejemplos": [
+    {
+     "t": "0:25.43",
+     "que_se_ve": "dron: orca sobre un tiburón",
+     "palabra": "great",
+     "dicha_en": "0:26.75",
+     "dif_ms": -1320,
+     "dif_fotogramas_60": -79
+    },
+    {
+     "t": "1:13.01",
+     "que_se_ve": "partida orca / panda: do i look wet?",
+     "palabra": "pandas",
+     "dicha_en": "1:14.70",
+     "dif_ms": -1690,
+     "dif_fotogramas_60": -101
+    },
+    {
+     "t": "3:22.52",
+     "que_se_ve": "bosque de algas",
+     "palabra": "kelp",
+     "dicha_en": "3:22.66",
+     "dif_ms": -140,
+     "dif_fotogramas_60": -8
+    },
+    {
+     "t": "3:55.20",
+     "que_se_ve": "supermercado con la cara tapada",
+     "palabra": "grocery",
+     "dicha_en": "3:56.86",
+     "dif_ms": -1660,
+     "dif_fotogramas_60": -100
+    },
+    {
+     "t": "5:41.02",
+     "que_se_ve": "hamburguesa",
+     "palabra": "junk",
+     "dicha_en": "5:42.22",
+     "dif_ms": -1200,
+     "dif_fotogramas_60": -72
+    },
+    {
+     "t": "8:35.65",
+     "que_se_ve": "foca y ola verde",
+     "palabra": "seals",
+     "dicha_en": "8:35.88",
+     "dif_ms": -232,
+     "dif_fotogramas_60": -14
+    },
+    {
+     "t": "9:50.44",
+     "que_se_ve": "dos buceadores con neopreno",
+     "palabra": "wetsuit",
+     "dicha_en": "9:50.76",
+     "dif_ms": -320,
+     "dif_fotogramas_60": -19
+    },
+    {
+     "t": "11:20.06",
+     "que_se_ve": "el mismo tanque desde arriba",
+     "palabra": "pool",
+     "dicha_en": "11:22.18",
+     "dif_ms": -2117,
+     "dif_fotogramas_60": -127
+    },
+    {
+     "t": "11:55.05",
+     "que_se_ve": "dos aletas",
+     "palabra": "freedom",
+     "dicha_en": "11:55.06",
+     "dif_ms": -12,
+     "dif_fotogramas_60": -1
+    },
+    {
+     "t": "12:26.13",
+     "que_se_ve": "foto: velero roto, otra vez",
+     "palabra": "this to it",
+     "dicha_en": "12:26.28",
+     "dif_ms": -151,
+     "dif_fotogramas_60": -9
+    },
+    {
+     "t": "14:18.59",
+     "que_se_ve": "el mismo corte ×1,26 con la hendidura señalada",
+     "palabra": "paralimbic",
+     "dicha_en": "14:18.58",
+     "dif_ms": 11,
+     "dif_fotogramas_60": 1
+    },
+    {
+     "t": "15:47.60",
+     "que_se_ve": "foto en blanco y negro: arponero y aleta",
+     "palabra": "harpooning",
+     "dicha_en": "15:47.66",
+     "dif_ms": -63,
+     "dif_fotogramas_60": -4
+    },
+    {
+     "t": "17:12.40",
+     "que_se_ve": "la orca sale junto al hielo y el plano pasa a blanco y negro en «Yes»",
+     "palabra": "yes",
+     "dicha_en": "17:12.62",
+     "dif_ms": -222,
+     "dif_fotogramas_60": -13
+    },
+    {
+     "t": "18:48.96",
+     "que_se_ve": "buceador con palo y orcas",
+     "palabra": "jump",
+     "dicha_en": "18:48.96",
+     "dif_ms": 1,
+     "dif_fotogramas_60": 0
+    },
+    {
+     "t": "19:50.01",
+     "que_se_ve": "conos de tráfico en el asfalto",
+     "palabra": "cone",
+     "dicha_en": "19:51.72",
+     "dif_ms": -1715,
+     "dif_fotogramas_60": -103
+    },
+    {
+     "t": "20:26.12",
+     "que_se_ve": "espectáculo: salpicadura",
+     "palabra": "captured",
+     "dicha_en": "20:26.32",
+     "dif_ms": -195,
+     "dif_fotogramas_60": -12
+    }
+   ],
+   "lista_entera": "las 136 medidas están en los JSON de cada parte"
+  },
+  "como_se_elige_entre_tomas": [
+   "Si se pudo filmar, la toma real y la acción exacta, en el orden en que pasa (la ola, 2:18.34–2:28.93).",
+   "Si no se pudo filmar, dibujo propio: el golpe al tiburón (1:35.90), la onda (9:23.50), el cuerpo (11:04.51), la mordedura (17:39.89).",
+   "Si es un hecho de actualidad o discutido, la noticia real con su logo (10:50.77) o la foto de prensa (12:03.41, 17:53.31).",
+   "Si es el pasado, foto o grabado en sepia (15:44.86); si es hoy, vídeo azul.",
+   "Si la frase habla de ellas, orca; si habla de nosotros, buceador. Así se sabe de quién se habla sin rótulo.",
+   "Si es broma, stock corriente y literal: panda, supermercado, hamburguesa, sofá, cono."
+  ],
+  "repeticiones": {
+   "clips": 32,
+   "repeticiones": 41,
+   "segundos_repetidos": 80.86,
+   "pct": 6.2,
+   "las_que_aportan": [
+    "0:34.02: la misma foto, más cerca y sin color, en JUST FOR FUN",
+    "10:45.41 → 11:20.06 → 11:34.64: el tanque, cada vez más cerca, hasta «insane»",
+    "12:26.13: el velero roto como remate de «this to it»",
+    "20:06.96: los buceadores del bloque del sonido vuelven en el resumen",
+    "20:32.30: el grabado de la matanza vuelve en «extinction»"
+   ],
+   "las_que_sobran": [
+    "6:07.72 y 7:14.10, relleno de 0,88 y 1,02 s",
+    "14:53.16, 2,75 s de orcas borrosas ya vistas",
+    "20:34.12–21:09.40: ocho planos repetidos en 35 s, en plena conclusión"
+   ],
+   "mas_repetido": "el apneísta con el propulsor: 6 planos entre 18:31.01 y 20:51.20",
+   "lectura": "La mitad larga de las repeticiones (17 de 41) cae en el último tercio: se queda sin material. Lucas pide cada clip una sola vez y se mantiene; aportan las que vuelven cambiadas o como remate."
+  }
+ },
+ "planos_vacios": {
+  "resumen": {
+   "momentos": 48,
+   "segundos": 74.09,
+   "pct": 5.7,
+   "fallos": {
+    "momentos": 11,
+    "segundos": 23.94
+   },
+   "flojos": {
+    "momentos": 16,
+    "segundos": 22.69
+   },
+   "a_proposito_o_valen": {
+    "momentos": 21,
+    "segundos": 27.46
+   }
+  },
+  "suelo_pared_techo_pasillo": "Ninguno. Tampoco espaldas de quien graba.",
+  "criterio": "Todo momento sin sujeto reconocible: agua o cielo solos, negro, lienzo sin nada, o imagen tan oscura que no se ve.",
+  "censo": [
+   {
+    "t": "0:54.79–0:55.71",
+    "dur_s": 0.92,
+    "que": "mar con espuma; una aleta solo al principio",
+    "dice": "most intelligent",
+    "veredicto": "flojo, pero dura menos de un segundo dentro de una lista de tres adjetivos"
+   },
+   {
+    "t": "1:05.25–1:05.80",
+    "dur_s": 0.55,
+    "que": "negro",
+    "dice": "nada",
+    "veredicto": "a propósito: cierra el arranque. Detrás, fundido de entrada de ≈0,7 s"
+   },
+   {
+    "t": "1:24.9–1:25.72",
+    "dur_s": 0.8,
+    "que": "lienzo negro con PACIFIST, la orca ya ha salido",
+    "dice": "pacifist",
+    "veredicto": "vale: el sujeto es la palabra"
+   },
+   {
+    "t": "1:31.86–1:33.41",
+    "dur_s": 1.55,
+    "que": "mar abierto con una salpicadura muy lejos",
+    "dice": "that's genuinely hard",
+    "veredicto": "flojo: la violencia que promete la frase no se ve"
+   },
+   {
+    "t": "2:25.2–2:25.88",
+    "dur_s": 0.7,
+    "que": "solo espuma al caer la foca",
+    "dice": "into the water, and",
+    "veredicto": "vale: es el final de la acción"
+   },
+   {
+    "t": "2:28.93–2:29.5",
+    "dur_s": 0.6,
+    "que": "mar antes de que salgan las aletas",
+    "dice": "These animals are",
+    "veredicto": "vale: respiro tras la muerte de la foca"
+   },
+   {
+    "t": "3:00.65–3:02.0",
+    "dur_s": 1.4,
+    "que": "mar vacío antes de que la orca salga disparada",
+    "dice": "An orca can casually cruise",
+    "veredicto": "muy bueno: el vacío es la rampa de la velocidad; la orca cruza y sale ≈ 35 MPH"
+   },
+   {
+    "t": "3:22.52–3:23.47",
+    "dur_s": 0.95,
+    "que": "bosque de algas sin animal",
+    "dice": "kelp forests",
+    "veredicto": "vale: es lo que nombra"
+   },
+   {
+    "t": "3:51.83–3:53.45",
+    "dur_s": 1.62,
+    "que": "dron casi negro, la orca se adivina",
+    "dice": "If they wanted to hunt us",
+    "veredicto": "fallo de luz"
+   },
+   {
+    "t": "4:24.23–4:28.99",
+    "dur_s": 4.75,
+    "que": "iceberg sin animal, foto",
+    "dice": "in the freezing cold ocean, the only thing that actually matters is calories",
+    "veredicto": "vale: sitio literal y fondo limpio para la palabra calories; se aleja despacio"
+   },
+   {
+    "t": "5:20.17–5:20.8",
+    "dur_s": 0.6,
+    "que": "lienzo antes de que entre el esqueleto",
+    "dice": "a bony",
+    "veredicto": "vale: es la entrada"
+   },
+   {
+    "t": "5:26.01–5:27.2",
+    "dur_s": 1.2,
+    "que": "azul casi negro hasta que asoman las orcas",
+    "dice": "just a waste of time",
+    "veredicto": "a medias: la espera casa con la frase, pero está tan oscuro (luz 14 de 255) que parece un corte de imagen"
+   },
+   {
+    "t": "5:31.43–5:34.50",
+    "dur_s": 3.07,
+    "que": "dron casi negro",
+    "dice": "bones and processing the completely useless rubber wetsuit",
+    "veredicto": "fallo de luz"
+   },
+   {
+    "t": "5:38.54–5:41.02",
+    "dur_s": 2.49,
+    "que": "dron casi negro",
+    "dice": "makes complete logical sense",
+    "veredicto": "fallo de luz"
+   },
+   {
+    "t": "5:43.33–5:44.31",
+    "dur_s": 0.98,
+    "que": "negro con BUT WAIT",
+    "dice": "But wait",
+    "veredicto": "a propósito: es el giro"
+   },
+   {
+    "t": "5:51.08–5:53.44",
+    "dur_s": 2.35,
+    "que": "dron casi negro",
+    "dice": "suddenly stops making sense the second you",
+    "veredicto": "fallo de luz"
+   },
+   {
+    "t": "5:53.44–5:55.34",
+    "dur_s": 1.9,
+    "que": "cabo rocoso de Sudáfrica, sin animal",
+    "dice": "look at the coast of South Africa",
+    "veredicto": "vale: sitio nombrado"
+   },
+   {
+    "t": "5:55.34–5:57.21",
+    "dur_s": 1.87,
+    "que": "mar vacío",
+    "dice": "Because over the last few years",
+    "veredicto": "fallo: relleno puro; bastaba con adelantar las orcas de la bahía"
+   },
+   {
+    "t": "6:36.33–6:38.63",
+    "dur_s": 2.3,
+    "que": "orca lejísimos, casi invisible en el azul",
+    "dice": "then completely abandon the rest of the shark's",
+    "veredicto": "a medias: la lejanía casa con «abandon», pero no se distingue"
+   },
+   {
+    "t": "7:09.2–7:09.8",
+    "dur_s": 0.6,
+    "que": "lienzo casi vacío cuando se va la orca recortada",
+    "dice": "in the wetsuit",
+    "veredicto": "vale: remate del chiste"
+   },
+   {
+    "t": "8:16.63–8:18.03",
+    "dur_s": 1.4,
+    "que": "orca lejana y borrosa",
+    "dice": "literally starving",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "9:21.26–9:23.50",
+    "dur_s": 2.24,
+    "que": "mar desde el aire con una orca diminuta",
+    "dice": "incredibly precise",
+    "veredicto": "flojo: el sujeto no se ve en el móvil"
+   },
+   {
+    "t": "9:38.34–9:38.88",
+    "dur_s": 0.53,
+    "que": "buzo lejísimos en azul",
+    "dice": "Well, we",
+    "veredicto": "flojo, pero medio segundo"
+   },
+   {
+    "t": "9:53.6–9:56.0",
+    "dur_s": 2.4,
+    "que": "lienzo casi negro con la onda",
+    "dice": "the neoprene in a way that creates",
+    "veredicto": "a propósito: se viaja con la onda"
+   },
+   {
+    "t": "10:14.21–10:15.70",
+    "dur_s": 1.48,
+    "que": "banco de peces casi negro (luz 17 de 255)",
+    "dice": "Fish are streamlined",
+    "veredicto": "flojo: no se ve lo que se nombra"
+   },
+   {
+    "t": "11:36.80–11:37.96",
+    "dur_s": 1.17,
+    "que": "dron casi negro (luz 29)",
+    "dice": "Which, (yeah)",
+    "veredicto": "vale: va en la única pausa larga"
+   },
+   {
+    "t": "11:37.96–11:38.76",
+    "dur_s": 0.8,
+    "que": "orcas borrosas",
+    "dice": "yeah,",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "12:08.2–12:10.5",
+    "dur_s": 2.3,
+    "que": "agua sin orcas",
+    "dice": "wild orcas are absolutely attacking people",
+    "veredicto": "fallo: la frase más grave del bloque, sin nada en cuadro"
+   },
+   {
+    "t": "12:38.42–12:39.23",
+    "dur_s": 0.8,
+    "que": "dos orcas lejos",
+    "dice": "It sounds like",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "12:44.9–12:45.45",
+    "dur_s": 0.55,
+    "que": "cola que termina de salir",
+    "dice": "boat sinkings",
+    "veredicto": "vale: sale con la frase"
+   },
+   {
+    "t": "13:34.8–13:35.5",
+    "dur_s": 0.7,
+    "que": "agua casi vacía",
+    "dice": "theory",
+    "veredicto": "vale: medio segundo al final del plano"
+   },
+   {
+    "t": "14:20.13–14:21.01",
+    "dur_s": 0.88,
+    "que": "piernas de gente, sin caras",
+    "dice": "In humans",
+    "veredicto": "vale: es literal y dura menos de 1 s"
+   },
+   {
+    "t": "14:47.05–14:50.12",
+    "dur_s": 3.07,
+    "que": "orca casi invisible (luz 24)",
+    "dice": "Their entire existence is built around their family",
+    "veredicto": "fallo: 3 s de cuadro negro"
+   },
+   {
+    "t": "14:53.16–14:55.91",
+    "dur_s": 2.75,
+    "que": "orcas borrosas, repetidas",
+    "dice": "complex dialects",
+    "veredicto": "fallo"
+   },
+   {
+    "t": "15:01.02–15:01.65",
+    "dur_s": 0.63,
+    "que": "orca junto a la grava, apenas se ve",
+    "dice": "feeling",
+    "veredicto": "flojo, pero corto"
+   },
+   {
+    "t": "16:48.41–16:49.76",
+    "dur_s": 1.35,
+    "que": "costa y cielo al atardecer, sin animal",
+    "dice": "The apex predator of",
+    "veredicto": "fallo: nombra al depredador y no está"
+   },
+   {
+    "t": "16:49.76–16:51.21",
+    "dur_s": 1.45,
+    "que": "cielo naranja y mar",
+    "dice": "the entire ocean is",
+    "veredicto": "vale: es literal, pero son dos cielos seguidos"
+   },
+   {
+    "t": "16:55.56–16:57.73",
+    "dur_s": 2.17,
+    "que": "acantilado y fiordo, sin animal ni persona",
+    "dice": "someone had to make a mistake. You'd",
+    "veredicto": "fallo: relleno"
+   },
+   {
+    "t": "17:08.83–17:09.46",
+    "dur_s": 0.63,
+    "que": "placas de hielo desde arriba",
+    "dice": "So has",
+    "veredicto": "vale: medio segundo, y en el plano siguiente las orcas salen de ese hielo"
+   },
+   {
+    "t": "18:00.66–18:01.93",
+    "dur_s": 1.27,
+    "que": "agua verde casi negra",
+    "dice": "In the murky water,",
+    "veredicto": "vale: la oscuridad es lo que se cuenta"
+   },
+   {
+    "t": "18:23.70–18:25.79",
+    "dur_s": 2.09,
+    "que": "mar gris con tres aletas diminutas",
+    "dice": "rather than break the rules of their pod",
+    "veredicto": "flojo: en un móvil es agua"
+   },
+   {
+    "t": "18:36.88–18:38.67",
+    "dur_s": 1.79,
+    "que": "costa nevada",
+    "dice": "You can just go to Norway",
+    "veredicto": "vale: sitio nombrado"
+   },
+   {
+    "t": "18:39.64–18:40.54",
+    "dur_s": 0.9,
+    "que": "peces casi negros (luz 7 de 255)",
+    "dice": "massive schools of",
+    "veredicto": "fallo de luz, corto"
+   },
+   {
+    "t": "19:16.92–19:18.27",
+    "dur_s": 1.35,
+    "que": "lomo casi negro (luz 15)",
+    "dice": "they don't. Instead,",
+    "veredicto": "flojo: es la respuesta del bloque y no se ve"
+   },
+   {
+    "t": "19:53.18–19:55.43",
+    "dur_s": 2.25,
+    "que": "orca que se adivina en agua gris",
+    "dice": "just an object in their environment",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "20:10.83–20:12.74",
+    "dur_s": 1.92,
+    "que": "orcas casi negras (luz 22)",
+    "dice": "their bizarre acoustic signature",
+    "veredicto": "flojo: es la única de las cuatro razones que no se distingue"
+   },
+   {
+    "t": "20:52.80–20:54.04",
+    "dur_s": 1.23,
+    "que": "mar desde el aire con una orca diminuta",
+    "dice": "us live",
+    "veredicto": "flojo y repetido"
+   },
+   {
+    "t": "21:09.40–21:12.19",
+    "dur_s": 2.79,
+    "que": "barco pequeño solo en un fiordo",
+    "dice": "but actively chooses to leave us alone",
+    "veredicto": "vale: el barco solo es la frase"
+   }
+  ],
+  "por_que_se_admite": [
+   "Va a llenarse: 3:00.65, 1,4 s de mar y la orca cruza disparada con ≈ 35 MPH.",
+   "Es el sitio que se nombra: 5:53.44 Sudáfrica, 18:36.88 Noruega.",
+   "Es puntuación: el negro de 1:05.25, BUT WAIT en 5:43.33.",
+   "La frase habla de vacío u oscuridad: 9:53.6 la onda que viaja, 21:09.40 el barco solo."
+  ],
+  "leccion": "Nunca es un plano sin intención de un vlog: es archivo demasiado oscuro o al que se le ha ido el sujeto. Los fallos duran 0,9–3,1 s y casi todos están en frases de paso. Por debajo de 1 s no molesta. La luz media sola no decide: en Noruega hay planos con luz 13–17 de 255 donde la orca se ve por sus manchas blancas."
+ },
+ "humor_resumen": "27 momentos (1,2 por minuto) y bajando: 1,8 por minuto en el primer tercio, 1,1 en el segundo y 0,7 en el último. Están en la imagen o en el rótulo; la voz no se ríe ni se para. Caen justo después de lo más duro, nunca durante las muertes (ninguno de 10:36 a 11:36). Aquí van los 17 más claros; el resto, en las partes.",
+ "humor": [
+  {
+   "t": "0:34.02–0:35.19",
+   "que_pasa": "JUST FOR FUN en rojo sobre la foto de la orca con el delfín.",
+   "antes": "la misma foto a color, 3,52 s",
+   "remate": "sale con el corte, 1,17 s",
+   "subraya": "foto más cerca, sin color y con desenfoque de 12 f"
+  },
+  {
+   "t": "1:13.01–1:15.48",
+   "que_pasa": "«oversized wet pandas»: pantalla partida de orca y panda mojado.",
+   "antes": "1,6 s sin rótulo para que se vea el parecido",
+   "remate": "«do i look wet?» sobre el panda, 0,87 s",
+   "subraya": "rótulo en minúscula, 0,19 s después de «wet»"
+  },
+  {
+   "t": "3:27.51–3:33.40",
+   "que_pasa": "La orca de silueta se queda mirando al buceador en «chicken nugget».",
+   "antes": "persecuciones de 1–1,5 s por plano",
+   "remate": "5,89 s casi quietos",
+   "subraya": "el cambio de velocidad"
+  },
+  {
+   "t": "3:55.20–4:01.54",
+   "que_pasa": "«grocery store»: pasillo de supermercado; luego, orca oscura en «You are the groceries».",
+   "antes": "cuatro cosas que no sabemos hacer",
+   "remate": "«You're cooked»",
+   "subraya": "stock literal 1,66 s antes de la palabra"
+  },
+  {
+   "t": "4:02.64–4:08.46",
+   "que_pasa": "«lol» junto a un buceador recostado.",
+   "antes": "—",
+   "remate": "5,82 s",
+   "subraya": "sobra: la imagen ya era la broma"
+  },
+  {
+   "t": "4:46.74–4:48.91",
+   "que_pasa": "Cuerpo 3D de atleta en «my Beyond the Blue viewers are in absolute peak condition».",
+   "antes": "holograma serio",
+   "remate": "2,17 s",
+   "subraya": "la voz, seria"
+  },
+  {
+   "t": "5:20.17–5:22",
+   "que_pasa": "Esqueleto con traje que nada.",
+   "antes": "el material del traje",
+   "remate": "entra 0,63 s antes de «skeleton»",
+   "subraya": "un golpe grave"
+  },
+  {
+   "t": "5:41.02–5:44.31",
+   "que_pasa": "Hamburguesa en «biological junk food», y BUT / WAIT la tapa a medias.",
+   "antes": "la teoría parece cerrada",
+   "remate": "dos golpes, 0,98 s",
+   "subraya": "texto que borra la imagen"
+  },
+  {
+   "t": "7:00.67–7:09.80",
+   "que_pasa": "La orca piensa «How do i eat it?», muerde, escupe el traje y se va.",
+   "antes": "el hígado arrancado, en serio",
+   "remate": "se va y queda el lienzo 0,6 s",
+   "subraya": "corte más cerca en «bite us in half»"
+  },
+  {
+   "t": "11:36.80–11:39.93",
+   "que_pasa": "«Which, yeah, fair enough».",
+   "antes": "«slowly insane»",
+   "remate": "la pausa más larga del bloque, 0,80 s",
+   "subraya": "silencio; le sobran dos planos oscuros"
+  },
+  {
+   "t": "12:24.68–12:27.15",
+   "que_pasa": "«and do, well, this to it».",
+   "antes": "la orca y el timón",
+   "remate": "la foto del velero roto cae 0,15 s antes de «this»",
+   "subraya": "la voz se corta y termina la imagen"
+  },
+  {
+   "t": "13:06.80–13:08.80",
+   "que_pasa": "«Good day!» y «Sorry for the boat!», celestes, sobre la persona y la orca.",
+   "antes": "velero hundido y gente flotando",
+   "remate": "0,85 y 0,90 s",
+   "subraya": "rótulo mudo mientras la voz sigue seria"
+  },
+  {
+   "t": "13:24.87–13:29.19",
+   "que_pasa": "«TikTok trend»: orca en un sofá con el móvil.",
+   "antes": "teorías serias sobre los veleros",
+   "remate": "4,32 s quieta",
+   "subraya": "imagen fija 1,39 s antes de la palabra"
+  },
+  {
+   "t": "16:23.68–16:29.27",
+   "que_pasa": "La matriarca riñe a las crías: «Don't touch the humans! / Because if you touch one of them... / they'll come back and kill all of us.»",
+   "antes": "la matanza y «They saw what happened»",
+   "remate": "5,6 s en tres rótulos; el narrador calla 6 s",
+   "subraya": "voz filtrada, única vez en el vídeo"
+  },
+  {
+   "t": "18:13.19–18:17.66",
+   "que_pasa": "«That taste weird» cuando suelta al surfista.",
+   "antes": "la mordedura",
+   "remate": "1,02 s",
+   "subraya": "mal: gris sobre gris y con falta"
+  },
+  {
+   "t": "19:50.01–19:53.18",
+   "que_pasa": "«a traffic cone on the sidewalk»: conos en el asfalto.",
+   "antes": "orcas cazando entre la gente",
+   "remate": "3,17 s",
+   "subraya": "sale del agua por única vez en el bloque"
+  },
+  {
+   "t": "21:18.31–21:23.00",
+   "que_pasa": "«they have better manners than we do».",
+   "antes": "una aleta que viene hacia ti",
+   "remate": "la frase cierra el vídeo",
+   "subraya": "nada: orca lejos y mar rosa"
+  }
+ ],
+ "letras": {
+  "total": 51,
+  "por_minuto": 2.3,
+  "por_parte": "3,2 · 2,2 · 1,5 por minuto: cada vez menos",
+  "segundos_con_letra": 132.15,
+  "pct_del_tiempo": 10.1,
+  "duracion_mediana_s": 1.8,
+  "dif_con_su_palabra": {
+   "medidas": 46,
+   "mediana_ms": 25,
+   "a_menos_de_300_ms": 28,
+   "antes": 21,
+   "lectura": "La palabra de golpe cae en su palabra o hasta 0,24 s después; el nombre de un sitio se adelanta 1–3 s; la segunda cifra espera a que la orca haya cruzado (+0,33 s)."
+  },
+  "tipos": [
+   {
+    "tipo": "palabra de golpe",
+    "cuantos": 10,
+    "segundos": 11.66,
+    "para_que": "da la vuelta a lo que se venía diciendo",
+    "como": "15–37 % del alto las del primer tercio y ≈9 % FAST; centro; 0,7–1,4 s; golpe seco"
+   },
+   {
+    "tipo": "frase de tesis",
+    "cuantos": 7,
+    "segundos": 17.14,
+    "para_que": "la idea del bloque o su pregunta",
+    "como": "6,7–7,4 % por línea; centro; 2–3 s; palabra a palabra o con parpadeo"
+   },
+   {
+    "tipo": "término o nombre propio",
+    "cuantos": 9,
+    "segundos": 19.12,
+    "para_que": "lo que no sabrías escribir o reconocer",
+    "como": "2,6–9,1 %; pegado a lo que nombra, o centro con el corte"
+   },
+   {
+    "tipo": "voz o pensamiento del animal",
+    "cuantos": 8,
+    "segundos": 10.27,
+    "para_que": "el chiste o la escena",
+    "como": "≈4–5 %; minúscula; celeste desde 13:06; golpe seco"
+   },
+   {
+    "tipo": "dato",
+    "cuantos": 5,
+    "segundos": 15.76,
+    "para_que": "solo si se compara o si es la prueba",
+    "como": "4,4–9,8 %; siempre con «≈» o con cota"
+   },
+   {
+    "tipo": "nombre en mapa o tarjeta",
+    "cuantos": 5,
+    "segundos": 40.11,
+    "para_que": "sitio o persona",
+    "como": "≈4 %; viaja con la tarjeta"
+   },
+   {
+    "tipo": "nombre pegado al animal",
+    "cuantos": 3,
+    "segundos": 7.45,
+    "para_que": "quién es quién en un relevo",
+    "como": "≈2–3 %; celeste"
+   },
+   {
+    "tipo": "broma",
+    "cuantos": 2,
+    "segundos": 7.08,
+    "para_que": "comentario",
+    "como": "3,7–5,5 %"
+   },
+   {
+    "tipo": "título",
+    "cuantos": 1,
+    "segundos": 3.05,
+    "para_que": "la pregunta del vídeo",
+    "como": "14,8 % en dos líneas; 3,05 s; máscara desde el centro, 30 f"
+   },
+   {
+    "tipo": "despedida",
+    "cuantos": 1,
+    "segundos": 9.24,
+    "para_que": "gracias",
+    "como": "funde en ≈24 f"
+   }
+  ],
+  "lista": [
+   {
+    "t": "0:07.60",
+    "texto": "YOU ARE COMPLETELY DEFENSELESS",
+    "tipo": "frase de tesis",
+    "dur_s": 2.18,
+    "dif_ms": -390,
+    "entrada": "palabra a palabra (7,60 · 7,75 · 7,90 · 8,03 s), fundido con frenada; va por delante de la voz y crece hasta ≈91 % del ancho",
+    "color": "blanco"
+   },
+   {
+    "t": "0:24.21",
+    "texto": "...YOU'RE ...SAFE?",
+    "tipo": "palabra de golpe",
+    "dur_s": 1.22,
+    "dif_ms": 200,
+    "entrada": "golpe seco, dos pasos; el plano se oscurece debajo",
+    "color": "blanco y SAFE? verde lima ≈ #B8F53C"
+   },
+   {
+    "t": "0:34.02",
+    "texto": "JUST FOR FUN",
+    "tipo": "palabra de golpe",
+    "dur_s": 1.17,
+    "dif_ms": -90,
+    "entrada": "golpe con desenfoque que se limpia en 12 f, foto y letra a la vez",
+    "color": "rojo ≈ #FF2020"
+   },
+   {
+    "t": "0:38.79",
+    "texto": "US",
+    "tipo": "palabra de golpe",
+    "dur_s": 0.95,
+    "dif_ms": 680,
+    "entrada": "golpe con desenfoque de 12 f",
+    "color": "verde lima"
+   },
+   {
+    "t": "1:02.20",
+    "texto": "Why Orcas refuse to hunt Humans?",
+    "tipo": "título",
+    "dur_s": 3.05,
+    "dif_ms": 270,
+    "entrada": "máscara que abre desde el centro con brillo, 30 f",
+    "color": "blanco con resplandor"
+   },
+   {
+    "t": "1:14.61",
+    "texto": "do i look wet?",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 0.87,
+    "dif_ms": 190,
+    "entrada": "golpe seco",
+    "color": "blanco"
+   },
+   {
+    "t": "1:23.40",
+    "texto": "doesn't somehow make you a PACIFIST",
+    "tipo": "frase de tesis",
+    "dur_s": 2.32,
+    "dif_ms": 0,
+    "entrada": "palabra a palabra, con giros y alturas distintas",
+    "color": "blanco"
+   },
+   {
+    "t": "1:49.95",
+    "texto": "TONIC IMMOBILITY",
+    "tipo": "término o nombre propio",
+    "dur_s": 1.31,
+    "dif_ms": 50,
+    "entrada": "fundido con frenada subiendo un poco",
+    "color": "blanco"
+   },
+   {
+    "t": "2:38.05",
+    "texto": "WHAT WOULD ACTUALLY HAPPEN…",
+    "tipo": "frase de tesis",
+    "dur_s": 3.11,
+    "dif_ms": -550,
+    "entrada": "fundido con parpadeo, 33 f",
+    "color": "blanco"
+   },
+   {
+    "t": "2:56.92",
+    "texto": "MICHAEL PHELPS",
+    "tipo": "término o nombre propio",
+    "dur_s": 1.12,
+    "dif_ms": -100,
+    "entrada": "fundido con parpadeo",
+    "color": "blanco"
+   },
+   {
+    "t": "2:59.25",
+    "texto": "≈ 6 MPH",
+    "tipo": "dato",
+    "dur_s": 1.4,
+    "dif_ms": 50,
+    "entrada": "fundido con parpadeo",
+    "color": "blanco"
+   },
+   {
+    "t": "3:02.93",
+    "texto": "≈ 35 MPH",
+    "tipo": "dato",
+    "dur_s": 1.4,
+    "dif_ms": 330,
+    "entrada": "fundido con parpadeo, cuando la orca ya ha cruzado",
+    "color": "blanco"
+   },
+   {
+    "t": "3:05.10",
+    "texto": "6 t ≈ 6,000 kg",
+    "tipo": "dato",
+    "dur_s": 2.9,
+    "dif_ms": -280,
+    "entrada": "la cota crece del centro a los lados (3:04.5–3:05.4) y el texto funde",
+    "color": "blanco roto"
+   },
+   {
+    "t": "3:35.98",
+    "texto": "MATHEMATICALLY / TRUE",
+    "tipo": "frase de tesis",
+    "dur_s": 1.94,
+    "dif_ms": 240,
+    "entrada": "dos golpes con fundido y frenada; TRUE a los 39 f",
+    "color": "blanco"
+   },
+   {
+    "t": "4:02.64",
+    "texto": "lol",
+    "tipo": "broma",
+    "dur_s": 5.82,
+    "dif_ms": -560,
+    "entrada": "golpe seco",
+    "color": "blanco"
+   },
+   {
+    "t": "4:14.55",
+    "texto": "TERRIBLE MEAL",
+    "tipo": "broma",
+    "dur_s": 1.26,
+    "dif_ms": -190,
+    "entrada": "golpe seco",
+    "color": "blanco"
+   },
+   {
+    "t": "4:28.15",
+    "texto": "calories",
+    "tipo": "palabra de golpe",
+    "dur_s": 0.84,
+    "dif_ms": 30,
+    "entrada": "golpe seco",
+    "color": "blanco"
+   },
+   {
+    "t": "4:30.42",
+    "texto": "FAT",
+    "tipo": "palabra de golpe",
+    "dur_s": 0.73,
+    "dif_ms": 80,
+    "entrada": "golpe seco",
+    "color": "blanco"
+   },
+   {
+    "t": "5:10.50",
+    "texto": "SYNTHETIC RUBBER",
+    "tipo": "término o nombre propio",
+    "dur_s": 1.2,
+    "dif_ms": 80,
+    "entrada": "línea que sube y dobla, el texto sale de ella; se recoge al revés 0,2 s antes del corte",
+    "color": "blanco"
+   },
+   {
+    "t": "5:43.33",
+    "texto": "BUT / WAIT",
+    "tipo": "palabra de golpe",
+    "dur_s": 0.98,
+    "dif_ms": 150,
+    "entrada": "golpe seco en dos pasos, WAIT a los 15 f; BUT tapa media hamburguesa y WAIT el resto",
+    "color": "BUT rojo oscuro ≈ #A00000, WAIT blanco"
+   },
+   {
+    "t": "6:26.20",
+    "texto": "Shark Liver",
+    "tipo": "término o nombre propio",
+    "dur_s": 4.96,
+    "dif_ms": null,
+    "entrada": "línea y texto cuando entra el hígado",
+    "color": "blanco"
+   },
+   {
+    "t": "6:28.20",
+    "texto": "Squalene (ficha con la molécula)",
+    "tipo": "término o nombre propio",
+    "dur_s": 2.96,
+    "dif_ms": -360,
+    "entrada": "la ficha baja desde arriba, 60 f",
+    "color": "blanco"
+   },
+   {
+    "t": "7:03.35",
+    "texto": "How do i eat it?",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 1.36,
+    "dif_ms": null,
+    "entrada": "golpe seco, como pensamiento de la orca",
+    "color": "blanco"
+   },
+   {
+    "t": "7:43.20",
+    "texto": "The Southern Resident Killer Whales (tarjeta con foto)",
+    "tipo": "nombre en mapa o tarjeta",
+    "dur_s": 3.23,
+    "dif_ms": -1320,
+    "entrada": "la tarjeta entra por la derecha en ≈ 80 f",
+    "color": "blanco"
+   },
+   {
+    "t": "7:50.12",
+    "texto": "Chinook Salmon",
+    "tipo": "término o nombre propio",
+    "dur_s": 1.12,
+    "dif_ms": 280,
+    "entrada": "golpe seco con el corte del plano",
+    "color": "blanco"
+   },
+   {
+    "t": "7:54.29",
+    "texto": "Mama orca",
+    "tipo": "nombre pegado al animal",
+    "dur_s": 3.11,
+    "dif_ms": -310,
+    "entrada": "con el corte",
+    "color": "celeste"
+   },
+   {
+    "t": "7:57.60",
+    "texto": "Grandma orca",
+    "tipo": "nombre pegado al animal",
+    "dur_s": 1.8,
+    "dif_ms": 900,
+    "entrada": "con su orca",
+    "color": "celeste"
+   },
+   {
+    "t": "7:59.52",
+    "texto": "Great-Grandma Orca",
+    "tipo": "nombre pegado al animal",
+    "dur_s": 2.54,
+    "dif_ms": 500,
+    "entrada": "con su orca",
+    "color": "celeste"
+   },
+   {
+    "t": "8:29.30",
+    "texto": "Trancient Orcas",
+    "tipo": "nombre en mapa o tarjeta",
+    "dur_s": 3.5,
+    "dif_ms": -2040,
+    "entrada": "con la tarjeta",
+    "color": "gris sobre gris"
+   },
+   {
+    "t": "9:05.98",
+    "texto": "FAST",
+    "tipo": "palabra de golpe",
+    "dur_s": 0.75,
+    "dif_ms": 140,
+    "entrada": "golpe seco, 0 f",
+    "color": "blanco"
+   },
+   {
+    "t": "9:08.28",
+    "texto": "echolocation",
+    "tipo": "término o nombre propio",
+    "dur_s": 1.39,
+    "dif_ms": -240,
+    "entrada": "con el corte",
+    "color": "blanco"
+   },
+   {
+    "t": "10:49.97",
+    "texto": "But…",
+    "tipo": "palabra de golpe",
+    "dur_s": 0.8,
+    "dif_ms": 50,
+    "entrada": "golpe seco, 0 f",
+    "color": "blanco"
+   },
+   {
+    "t": "11:10.30",
+    "texto": "extreme psychological breakdown",
+    "tipo": "frase de tesis",
+    "dur_s": 2.27,
+    "dif_ms": -120,
+    "entrada": "parpadeo de ≈39 f",
+    "color": "gris claro"
+   },
+   {
+    "t": "12:11.33",
+    "texto": "Iberian Peninsula",
+    "tipo": "nombre en mapa o tarjeta",
+    "dur_s": 10.03,
+    "dif_ms": -970,
+    "entrada": "con el corte",
+    "color": "blanco"
+   },
+   {
+    "t": "13:06.80",
+    "texto": "Good day!",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 0.85,
+    "dif_ms": null,
+    "entrada": "golpe seco",
+    "color": "celeste"
+   },
+   {
+    "t": "13:07.90",
+    "texto": "Sorry for the boat!",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 0.9,
+    "dif_ms": null,
+    "entrada": "golpe seco",
+    "color": "celeste"
+   },
+   {
+    "t": "13:58.20",
+    "texto": "15lbs (6.8kg)",
+    "tipo": "dato",
+    "dur_s": 5.36,
+    "dif_ms": -1200,
+    "entrada": "la línea crece desde el centro en ≈1,1 s",
+    "color": "blanco"
+   },
+   {
+    "t": "14:04.89",
+    "texto": "GYRIFICATION",
+    "tipo": "término o nombre propio",
+    "dur_s": 4.01,
+    "dif_ms": -1050,
+    "entrada": "con la tarjeta",
+    "color": "la de la tarjeta"
+   },
+   {
+    "t": "14:09.19",
+    "texto": "more folds equals more brainpower.",
+    "tipo": "frase de tesis",
+    "dur_s": 2.56,
+    "dif_ms": 470,
+    "entrada": "parpadeo de ≈0,7 s",
+    "color": "blanco"
+   },
+   {
+    "t": "14:33.46",
+    "texto": "Spindle neurons",
+    "tipo": "término o nombre propio",
+    "dur_s": 1.05,
+    "dif_ms": 120,
+    "entrada": "con el corte",
+    "color": "blanco"
+   },
+   {
+    "t": "14:55.91",
+    "texto": "Or really…..",
+    "tipo": "palabra de golpe",
+    "dur_s": 1.09,
+    "dif_ms": 210,
+    "entrada": "con el corte",
+    "color": "blanco"
+   },
+   {
+    "t": "15:28.19",
+    "texto": "they know exactly what we're capable of?",
+    "tipo": "frase de tesis",
+    "dur_s": 2.76,
+    "dif_ms": 170,
+    "entrada": "palabra a palabra, golpe seco en cada una",
+    "color": "blanco roto"
+   },
+   {
+    "t": "16:08.30",
+    "texto": "80 Years old",
+    "tipo": "dato",
+    "dur_s": 4.7,
+    "dif_ms": -640,
+    "entrada": "fundido de ≈0,55 s",
+    "color": "blanco"
+   },
+   {
+    "t": "16:23.68",
+    "texto": "Don't touch the humans!",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 1.49,
+    "dif_ms": -20,
+    "entrada": "golpe seco",
+    "color": "celeste"
+   },
+   {
+    "t": "16:25.32",
+    "texto": "Because if you touch one of them...",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 1.48,
+    "dif_ms": 20,
+    "entrada": "golpe seco, tras ≈9 f sin texto",
+    "color": "celeste"
+   },
+   {
+    "t": "16:26.97",
+    "texto": "they'll come back and kill all of us.",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 2.3,
+    "dif_ms": 150,
+    "entrada": "golpe seco, tras ≈10 f sin texto",
+    "color": "celeste"
+   },
+   {
+    "t": "17:17.39",
+    "texto": "Point Sur",
+    "tipo": "nombre en mapa o tarjeta",
+    "dur_s": 14.63,
+    "dif_ms": -2990,
+    "entrada": "con el corte, diminuto; crece con la cámara",
+    "color": "blanco"
+   },
+   {
+    "t": "17:23.30",
+    "texto": "Hans Kretschmer",
+    "tipo": "nombre en mapa o tarjeta",
+    "dur_s": 8.72,
+    "dif_ms": 360,
+    "entrada": "con la tarjeta, que entra por la izquierda",
+    "color": "blanco"
+   },
+   {
+    "t": "18:13.69",
+    "texto": "That taste weird",
+    "tipo": "voz o pensamiento del animal",
+    "dur_s": 1.02,
+    "dif_ms": null,
+    "entrada": "golpe seco",
+    "color": "gris azulado"
+   },
+   {
+    "t": "20:20.87",
+    "texto": "KILLER WHALE",
+    "tipo": "palabra de golpe",
+    "dur_s": 3.13,
+    "dif_ms": -130,
+    "entrada": "fundido con parpadeo, ≈26 f",
+    "color": "blanco"
+   },
+   {
+    "t": "21:25.55",
+    "texto": "Thank You! (con la captura de un comentario)",
+    "tipo": "despedida",
+    "dur_s": 9.24,
+    "dif_ms": -190,
+    "entrada": "fundido de ≈24 f; sale en ≈13 f",
+    "color": "blanco"
+   }
+  ],
+  "fuente_y_color": {
+   "a": "Raleway ExtraBold/Black casi seguro (W cruzada y cifras bajas): frases, datos y diálogo",
+   "b": "grotesca negra parecida a Archivo Black: golpes y términos",
+   "libres": "las dos están en Google Fonts",
+   "color": "Blanco para el narrador, celeste para la orca, verde lima = a salvo (SAFE?, US), rojo = crueldad o freno. Sombra dura, sin caja.",
+   "mayusculas": "Golpe, dato y término en mayúsculas al principio; desde la mitad, casi todo en minúscula."
+  },
+  "entradas": {
+   "golpe_seco": "0 f, casi todas las palabras de golpe y todo lo que dice el animal",
+   "golpe_con_desenfoque": "12 f: US y JUST FOR FUN",
+   "fundido_con_frenada": "50 % a los 5–8 f, 90 % a los 25–30 y 100 % a los ≈45 (60 fps)",
+   "parpadeo": "sube en ≈33–42 f con un bajón de 3 f cada 9",
+   "linea": "SYNTHETIC RUBBER: 0,25 s para salir y 0,2 s para recogerse antes del corte",
+   "cota": "crece del centro a los lados en ≈1 s"
+  },
+  "salida": "Con el corte en casi todas; se recoge SYNTHETIC RUBBER y se funde Thank You!.",
+  "detras_de_la_persona": "Ninguna.",
+  "sin_texto": [
+   "subtítulos: ninguno",
+   "«There has never been a single fatal attack» (0:41.41), la frase del vídeo",
+   "«is scared of us» (16:51.21), la del giro",
+   "cifras que no se comparan: 30 años, 100 millas, 1972, seis toneladas",
+   "las cuatro razones del resumen (20:06.96)"
+  ],
+  "fallos": [
+   "«Trancient» por Transient (8:29.30) y «That taste weird» (18:13.69)",
+   "gris sobre gris (11:10.30 y 18:13.69)",
+   "encima de otra cosa: etiquetas de la lámina (14:09.19), aleta (3:05.10), piernas (15:29.6)",
+   "la cota de 15 lb sale de cuadro por el acercamiento (≈14:02.8)"
+  ]
+ },
+ "zooms": [
+  {
+   "tipo": "vídeo",
+   "escala": "ninguna",
+   "nota": "Ni un zoom añadido en los clips medidos; ningún punch-in sobre archivo."
+  },
+  {
+   "tipo": "foto lenta",
+   "n": "casi todas las 50 fotos y láminas; quietas del todo, solo las de 0:39.74 y 0:41.41",
+   "escala": "×1,02–1,27",
+   "curva": "lineal",
+   "pct_por_s": "1,5–5,4: 1,5–1,6 en la caza de ballenas (las más tristes), ≈2,2 en noticias y láminas, 3,9–5,4 en el primer tercio"
+  },
+  {
+   "tipo": "foto con golpe",
+   "n": 2,
+   "donde": [
+    "0:03.42 ×1,11 en 0,63 s",
+    "0:04.05 ×1,16 en 0,85 s"
+   ],
+   "pct_por_s": "18–19",
+   "regla": "solo en el arranque"
+  },
+  {
+   "tipo": "presentador",
+   "n": 2,
+   "donde": [
+    "8:56.87 ×1,075",
+    "9:57.43 ×1,095"
+   ],
+   "pct_por_s": 2.9
+  },
+  {
+   "tipo": "cámara en gráficos",
+   "escala": "×1,1–4,3 al acercarse y ×0,31–0,93 al alejarse",
+   "regla": "Se acerca a un solo objeto, a un sitio o al peligro (17:39.89, ×1,9 mientras muerde). Se aleja cuando va a entrar alguien más (9:23.50, 10:21.85, 16:04.46) o cuando el peligro acaba (17:48.8)."
+  },
+  {
+   "tipo": "corte más cerca sobre lo mismo",
+   "n": 3,
+   "donde": [
+    "0:34.02 la foto del delfín",
+    "7:04.71 el recorte 3D en «bite us in half»",
+    "14:18.59 la lámina del cerebro, ×1,258, en «paralimbic»"
+   ],
+   "regla": "hace de flecha o de golpe"
+  }
+ ],
+ "transiciones": {
+  "cambios": 485,
+  "en_seco": 484,
+  "pct_en_seco": 99.8,
+  "la_otra": "1:05.25: negro de 0,55 s y fundido de ≈0,7 s. Cierra el arranque y se lleva la música.",
+  "sonido": "ninguno en los cortes",
+  "giro_a_media_imagen": "5:43.33: BUT tapa media hamburguesa y WAIT, 15 f después, el resto.",
+  "cambios_dentro_del_plano": [
+   {
+    "t": "2:26.97",
+    "que": "el vídeo se congela y pasa a blanco y negro hasta 2:28.93 (1,95 s)",
+    "dice": "you know the rest"
+   },
+   {
+    "t": "4:09.85",
+    "que": "igual, 1,95 s hasta 4:11.80",
+    "dice": "Is it just because we taste terrible?"
+   },
+   {
+    "t": "0:24.21",
+    "que": "el plano se oscurece para dejar sitio a YOU'RE SAFE?",
+    "dice": "You're safe?"
+   },
+   {
+    "t": "7:54.29",
+    "que": "relevo de tres orcas sin corte",
+    "dice": "mothers… grandmothers… great-grandmothers"
+   },
+   {
+    "t": "9:03–9:06.7",
+    "que": "el fondo se apaga hasta casi negro (luz 10)",
+    "dice": "the ocean gets dark. Fast."
+   },
+   {
+    "t": "11:44.1",
+    "que": "orca y persona pasan de gris a rosa en 2,1 s",
+    "dice": "trauma response / pushed way past its limit"
+   },
+   {
+    "t": "13:40.8",
+    "que": "salen velero y persona y queda la orca",
+    "dice": "cognitive restraint"
+   },
+   {
+    "t": "14:27.87",
+    "que": "el amarillo se extiende por el cerebro en 2,0 s",
+    "dice": "expanded and extended out into the rest of the cortex"
+   },
+   {
+    "t": "15:40.0–15:43.5",
+    "que": "cae una quinta foto sobre las otras cuatro",
+    "dice": "the way humans hunted orcas was incredibly brutal"
+   },
+   {
+    "t": "16:11.6–16:14.5",
+    "que": "la cámara sube por el lienzo, deja a la matriarca y llega a un grabado de caza",
+    "dice": "alive during the height of commercial whaling"
+   },
+   {
+    "t": "17:12.63",
+    "que": "el vídeo pasa a blanco y negro en un fotograma, sin pararse",
+    "dice": "Yes,"
+   },
+   {
+    "t": "20:23.0–20:24.4",
+    "que": "la cámara se va de lado hasta un cuadro antiguo",
+    "dice": "an entire mythology around them"
+   }
+  ],
+  "lectura": "El cambio que otros hacen con una transición, este lo hace dentro del plano: congelar, apagar el fondo, teñir, relevar, vaciar o mover la cámara por el lienzo. 12 veces.",
+  "de_trans_00_jpg": "Las tres que marca la hoja no son transiciones del editor: 11:01.44 es un destello de la noticia, 15:20.24 la cámara del clip saliendo del agua y 21:34.79 un corte seco."
+ },
+ "musica": {
+  "aviso": "Medida en el stem sin voz y en audio.json. El género que da la etiqueta automática no es fiable.",
+  "tramos": [
+   {
+    "t": "0:00–0:28",
+    "nivel_dbfs": -20,
+    "bajo_la_voz_db": 0
+   },
+   {
+    "t": "0:32–1:09",
+    "nivel_dbfs": -27.3,
+    "bajo_la_voz_db": 5.5
+   },
+   {
+    "t": "1:14–4:11",
+    "nivel_dbfs": -35.6,
+    "bajo_la_voz_db": 14.3
+   },
+   {
+    "t": "4:10–4:15",
+    "nivel_dbfs": -50,
+    "bajo_la_voz_db": null
+   },
+   {
+    "t": "4:30–5:58",
+    "nivel_dbfs": -34.5,
+    "bajo_la_voz_db": 11
+   },
+   {
+    "t": "6:12–7:01",
+    "nivel_dbfs": -43.5,
+    "bajo_la_voz_db": 20
+   },
+   {
+    "t": "7:11–7:32",
+    "nivel_dbfs": -48,
+    "bajo_la_voz_db": 25.5
+   },
+   {
+    "t": "7:58–8:02",
+    "nivel_dbfs": -39.7,
+    "bajo_la_voz_db": 15.2
+   },
+   {
+    "t": "8:05–8:12",
+    "nivel_dbfs": -43.6,
+    "bajo_la_voz_db": 19.1
+   },
+   {
+    "t": "8:24–8:30",
+    "nivel_dbfs": -44,
+    "bajo_la_voz_db": 20.6
+   },
+   {
+    "t": "8:48–8:56",
+    "nivel_dbfs": -42.5,
+    "bajo_la_voz_db": 19
+   },
+   {
+    "t": "9:12–9:53",
+    "nivel_dbfs": -40.3,
+    "bajo_la_voz_db": 17.1
+   },
+   {
+    "t": "10:00–10:22",
+    "nivel_dbfs": -41.3,
+    "bajo_la_voz_db": 18.3
+   },
+   {
+    "t": "10:25–10:36",
+    "nivel_dbfs": -40.2,
+    "bajo_la_voz_db": 16.7
+   },
+   {
+    "t": "10:36–13:57",
+    "nivel_dbfs": -50,
+    "bajo_la_voz_db": 27
+   },
+   {
+    "t": "13:57–14:41",
+    "nivel_dbfs": -45.1,
+    "bajo_la_voz_db": 21.7
+   },
+   {
+    "t": "15:04–15:25",
+    "nivel_dbfs": -45.5,
+    "bajo_la_voz_db": 22.2
+   },
+   {
+    "t": "15:26–15:50",
+    "nivel_dbfs": -40.6,
+    "bajo_la_voz_db": 16.7
+   },
+   {
+    "t": "15:52–16:24",
+    "nivel_dbfs": -49.8,
+    "bajo_la_voz_db": 26.2
+   },
+   {
+    "t": "16:29–16:47",
+    "nivel_dbfs": -48.4,
+    "bajo_la_voz_db": 24.6
+   },
+   {
+    "t": "16:48–17:07",
+    "nivel_dbfs": -43.4,
+    "bajo_la_voz_db": 20.1
+   },
+   {
+    "t": "17:09–17:16",
+    "nivel_dbfs": -58.5,
+    "bajo_la_voz_db": 34.9
+   },
+   {
+    "t": "17:18–18:12",
+    "nivel_dbfs": -45.8,
+    "bajo_la_voz_db": 22.3
+   },
+   {
+    "t": "18:13–18:35",
+    "nivel_dbfs": -39.4,
+    "bajo_la_voz_db": 16.1
+   },
+   {
+    "t": "18:37–19:30",
+    "nivel_dbfs": -48.2,
+    "bajo_la_voz_db": 24.9
+   },
+   {
+    "t": "19:31–20:00",
+    "nivel_dbfs": -49.6,
+    "bajo_la_voz_db": 26.3
+   },
+   {
+    "t": "20:00–20:35",
+    "nivel_dbfs": -47.1,
+    "bajo_la_voz_db": 24.1
+   },
+   {
+    "t": "20:36–21:23",
+    "nivel_dbfs": -49.0,
+    "bajo_la_voz_db": 25.4
+   },
+   {
+    "t": "21:24–21:47",
+    "nivel_dbfs": -48.1,
+    "bajo_la_voz_db": 24.4
+   }
+  ],
+  "forma": "Una escalera: a la par de la voz en el gancho (0:00–0:28), 5 dB por debajo hasta el título, 11–14 hasta 5:58, 15–21 explicando y 22–27 en lo serio y en todo el final. Solo dos subidas después: 15:26 (la sospecha) y 18:13 (el alivio tras la mordedura).",
+  "donde_calla_a_proposito": [
+   "1:05.25, con el negro",
+   "4:10–4:15, en «terrible meal»",
+   "6:20–6:30, en la lámina del hígado",
+   "10:36–13:57, los dos contraargumentos: 27 dB por debajo",
+   "17:09–17:16, en «has an orca ever… bitten a human? Yes»: 35 dB por debajo, el hueco más hondo"
+  ],
+  "como_vuelve": "Con el tema nuevo, no a mitad de frase: 13:57 con el cerebro, 17:17 con el mapa, subiendo unos 5 s.",
+  "voz": "174 palabras por minuto casi sin pausas: 1,7 s en 0:03.3, 1,4 s en 1:04.6 y, ya en el cuerpo, 0,80 s como mucho (11:37.08).",
+  "sonoridad": "−19,1 LUFS en el vídeo entero; los −14 de la skill se mantienen."
+ },
+ "sonido": {
+  "aviso": "Medido, no oído.",
+  "efectos_confirmados": [
+   {
+    "que": "golpe grave de 20–100 Hz con lo que aparece o se mueve dentro de un gráfico",
+    "veces": 25,
+    "donde": "1:05–5:44, 5,4 por minuto en ese tramo; ninguno claro después",
+    "ejemplos": [
+     "2:46.38 la orca sube",
+     "5:34.86 y 5:36.62 las barras",
+     "5:43.62 WAIT"
+    ]
+   },
+   {
+    "que": "pitido de sonar de ≈1.755 Hz",
+    "veces": 10,
+    "donde": "solo en los tres gráficos de ondas, 9:09.72–9:54.68"
+   },
+   {
+    "que": "voz de la orca: otra voz sin graves (42 dB menos entre 60 y 200 Hz) y 5 dB más baja",
+    "veces": 1,
+    "donde": "16:23.7–16:29.0"
+   }
+  ],
+  "sonido_del_recurso_probable": [
+   "0:20.8 chillido en «squeaks»",
+   "2:01.97 agua mientras dura el plano submarino",
+   "2:13.7 dos soplidos junto al hielo",
+   "6:33.5 y 7:36.3 chasquidos como clics",
+   "10:39.46 ruido del delfinario",
+   "20:29.8–20:31.4 público o agua que se corta en seco al pasar a la foto de la caza"
+  ],
+  "sin_efecto": [
+   "los cortes: 65 golpes más medidos desde 7:51 son el pulso de la música o caen al azar (9 de 65 cerca de un corte)",
+   "los rótulos, salvo FAT y WAIT",
+   "el mordisco (17:32) y el hundimiento (12:34)"
+  ],
+  "ocasion_perdida": "19:24.45 «scan the humans with their echolocation»: el pitido que ya había enseñado no vuelve."
+ },
+ "presencia": {
+  "apariciones": 2,
+  "segundos": 5.74,
+  "pct": 0.4,
+  "lista": [
+   {
+    "t": "8:56.87",
+    "dur_s": 2.57,
+    "dice": "But how do they even know we aren't on the menu?",
+    "papel": "abre el bloque con la pregunta"
+   },
+   {
+    "t": "9:57.43",
+    "dur_s": 3.17,
+    "dice": "To an orca, a human doesn't sound like a fish.",
+    "papel": "lo cierra con la conclusión"
+   }
+  ],
+  "como_es": "Plano medio sentado, cara difuminada, manos que acompañan, acercamiento de 2,9 %/s. Entra con la frase y sale al acabarla.",
+  "como_se_nota_sin_salir": [
+   "primera persona y guiños al canal (1:01.9, 4:43)",
+   "rótulos con voz propia (lol, do i look wet?)",
+   "comentario de un espectador que agradece que la voz no sea de una IA (21:25.57)"
+  ],
+  "para_lucas": "Encaja con «de vez en cuando»: abre un bloque con la pregunta y lo cierra con la conclusión. Otros sitios buenos: 5:43.33 («But wait»), 10:39.41 («I've been saying… but»), 16:51.21 («scared of us»), 17:12.40 («Yes») y la despedida."
+ },
+ "origen_del_recurso": {
+  "reparto": {
+   "vídeo de archivo o stock": 56.6,
+   "silueta o gráfico plano propio": 18.6,
+   "recorte 3D de animal sobre lienzo": 8.3,
+   "foto fija o lámina": 7.4,
+   "mapa": 2.7,
+   "anatomía 3D de stock": 1.1,
+   "noticia de televisión": 1.1,
+   "imagen de broma": 0.9,
+   "cerebro 3D sobre lienzo": 0.9,
+   "pantalla partida": 0.7,
+   "captura de pantalla": 0.6,
+   "presentador": 0.4,
+   "negro o tarjeta": 0.4
+  },
+  "creditos": "Ninguno; solo el logo que ya trae cada noticia.",
+  "como_parecen_del_mismo_video": "Oscurece y pone viñeta a casi todo: 112 vídeos medidos en el primer tercio, luz mediana 55 de 255 y esquinas al 0,62 del centro; el mismo fotograma pasa de luz 70 a 49. Une, pero se pasa: hay planos que no se ven.",
+  "para_lo_que_no_existe": "dibujo propio antes que foto",
+  "aviso": "Todo es ajeno y sin citar: se estudia la idea, no se copia ninguna imagen."
+ },
+ "movimiento_en_lo_quieto": {
+  "foto": "Siempre un acercamiento lineal; 1,1–4,5 s en pantalla. Cuanto más corta o más tensa, más rápido; cuanto más triste, más lento.",
+  "varias_fotos": "15:34.93: cuatro grabados tumbados como sobre una mesa, cámara ×1,13, y otro que cae encima en 3,5 s, frenando.",
+  "ventana": "0:39.74–0:46.30: dos fotos quietas en un marco de esquinas redondas; lo quieto es el énfasis.",
+  "lamina": "6:20.85, 10,31 s en cinco pasos: llega de lejos (2,3 s), se queda, se aparta a la izquierda (1,2 s), entra el tiburón con el hígado rojo y baja la ficha de la molécula.",
+  "silueta": "Nunca más de ≈2 s sin que cambie algo, salvo 17:39.89: 9 s casi quietos en «it stopped».",
+  "relevo": "7:54.29: tres orcas; la que se va pasa por detrás de la que llega, 0,25 s de solape, entrada de ≈0,7 s con frenada.",
+  "color": "11:44.1: de gris a rojo en 2,1 s. 14:27.87: el amarillo se extiende por el cerebro en 2,0 s.",
+  "mapas": "Acercamiento de 2–6 s al sitio, círculos que laten y después las tarjetas (≈3 s más tarde). El mejor suma personajes: 17:17.39 sitio, persona, orca. Los dos primeros señalan mal el sitio.",
+  "onda": "9:09.67: un círculo cada ≈0,5 s; el que vuelve es más grueso. 9:51.39: la cámara viaja con él.",
+  "limite": "El zoom tiene que acabar donde el dato todavía cabe (≈14:02.8)."
+ },
+ "historia": {
+  "pregunta_que_abre": "«You just fell into the open ocean» (0:00): te mete a ti en el agua. La pregunta llega a 0:52.14.",
+  "promesa": "0:52.14 «So why do… absolutely refuse to want to eat us?» y a 1:02.20 el título en pantalla con casi la misma pregunta.",
+  "bloques": [
+   {
+    "t": "0:00–1:05.25",
+    "que": "arranque: indefenso, llega la orca, lo que mata, a nosotros no, pregunta y título"
+   },
+   {
+    "t": "1:05.25–2:33.09",
+    "que": "¿son simpáticas? No: tres cacerías"
+   },
+   {
+    "t": "2:33.09–4:01.54",
+    "que": "¿y si nos cazaran? Tamaño, velocidad, peso; «You're cooked»"
+   },
+   {
+    "t": "4:01.54–5:43.33",
+    "que": "¿sabemos mal? Teoría redonda, valle de tensión"
+   },
+   {
+    "t": "5:43.33–7:19.89",
+    "que": "BUT WAIT: los tiburones tampoco tienen grasa y se los comen"
+   },
+   {
+    "t": "7:19.89–8:56.87",
+    "que": "la cultura: comen lo que les enseñó su madre"
+   },
+   {
+    "t": "8:56.87–10:32.30",
+    "que": "no sonamos ni nos movemos como comida"
+   },
+   {
+    "t": "10:32.30–12:00.04",
+    "que": "contraargumento 1: la cautividad"
+   },
+   {
+    "t": "12:00.04–13:46.96",
+    "que": "contraargumento 2: los veleros"
+   },
+   {
+    "t": "13:46.96–15:14.91",
+    "que": "el cerebro: pueden contenerse"
+   },
+   {
+    "t": "15:14.91–16:52.78",
+    "que": "¿o nos temen? La caza de ballenas"
+   },
+   {
+    "t": "16:52.78–18:25.79",
+    "que": "la única mordedura, 1972"
+   },
+   {
+    "t": "18:25.79–19:56.88",
+    "que": "nadar con ellas en Noruega"
+   },
+   {
+    "t": "19:56.88–21:23.00",
+    "que": "las cuatro razones, la ironía y el círculo"
+   },
+   {
+    "t": "21:23.00–21:49.4",
+    "que": "despedida"
+   }
+  ],
+  "motor": "Pregunta → respuesta creíble → un hecho la rompe. Cada bloque acaba redondo y el siguiente empieza con «But», «So if» o «What happens when». Ninguna tarjeta de capítulo en 21 minutos.",
+  "giros": [
+   "5:43.33 BUT WAIT",
+   "10:39.41 «I've been saying that orcas never kill humans, but…»: saca él los hechos que lo desmienten",
+   "16:51.21 «is scared of us»",
+   "20:20.20 «We named them killer whales»: los asesinos somos nosotros"
+  ],
+  "tension": "Sube con las cacerías (hasta 2:27), baja en las calorías (4:15–5:43), sube a las muertes (10:47–11:12) y los hundimientos (12:27), descansa en el cerebro, y tiene su pico en la mordedura (17:17–17:53). De ahí al final solo baja.",
+  "que_hace_el_montaje_en_cada_giro": [
+   "5:43.33: corta la imagen a la mitad con dos palabras y un golpe.",
+   "2:26.97 y 4:09.85: congela y quita el color cuando la frase calla algo.",
+   "10:36: quita la música durante 3 min 21 s.",
+   "17:09: casi silencio en la pregunta, y la pista nueva sube con la respuesta.",
+   "17:32–17:39: cinco planos en 7,9 s entre uno de 14,63 y otro de 13,41."
+  ],
+  "deja_pendiente": "La respuesta: da una razón por bloque y dice que no basta («biology isn't the whole answer», 7:14).",
+  "cierre": "En círculo: «floating in the open ocean» (21:13.12) y un chiste (21:20.98). Después, 26,4 s de despedida; tras la última palabra quedan 0,46 s."
+ },
+ "secuencias": [
+  {
+   "t": "0:00.00–0:13.53",
+   "titulo": "Estás indefenso",
+   "que_se_dice": "de «Watch this, you just fell…» a «the easiest meal on Earth»",
+   "segundos": 13.52,
+   "planos": [
+    {
+     "t": "0:00.00",
+     "que_se_ve": "silueta humana cae al agua y flota (silueta propia)",
+     "tamano": "general",
+     "movimiento": "la silueta cae (0,3–0,9 s), salpica y se queda flotando",
+     "dur_s": 3.42
+    },
+    {
+     "t": "0:03.42",
+     "que_se_ve": "tiburón blanco quieto (foto)",
+     "tamano": "medio",
+     "movimiento": "acercamiento de golpe, ×1,11 en 0,63 s",
+     "dur_s": 0.63
+    },
+    {
+     "t": "0:04.05",
+     "que_se_ve": "orca bajo la superficie (foto)",
+     "tamano": "medio",
+     "movimiento": "acercamiento de golpe, ×1,16 en 0,85 s",
+     "dur_s": 0.85
+    },
+    {
+     "t": "0:04.90",
+     "que_se_ve": "buceador a contraluz (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.27
+    },
+    {
+     "t": "0:06.17",
+     "que_se_ve": "buceador que nada a la izquierda (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.38
+    },
+    {
+     "t": "0:07.56",
+     "que_se_ve": "buceador pequeño en el azul (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.22
+    },
+    {
+     "t": "0:09.78",
+     "que_se_ve": "tiburón muerde junto a la jaula (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 3.75
+    }
+   ],
+   "por_que_este_orden": "Te mete en el agua con un dibujo que puede ser cualquiera, enseña dos amenazas en 1,5 s y vuelve a ti, cada vez más pequeño, hasta el mordisco.",
+   "como_se_unen": "Caída → dos fotos con golpe → buceadores que se alejan: el tamaño de la persona baja de plano en plano y el siguiente que entra es una boca."
+  },
+  {
+   "t": "1:34.49–2:00.52",
+   "titulo": "Cómo mata a un tiburón",
+   "que_se_dice": "de «When they hunt sharks» a «until it suffocates»",
+   "segundos": 26.02,
+   "planos": [
+    {
+     "t": "1:34.49",
+     "que_se_ve": "tiburón desde abajo (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.4
+    },
+    {
+     "t": "1:35.90",
+     "que_se_ve": "silueta: orca sube y golpea al tiburón (silueta propia)",
+     "tamano": "medio",
+     "movimiento": "la cámara sigue a la orca, ×2,04",
+     "dur_s": 7.22
+    },
+    {
+     "t": "1:43.12",
+     "que_se_ve": "silueta: el tiburón se da la vuelta (silueta propia)",
+     "tamano": "medio",
+     "movimiento": "acercamiento ×1,47 mientras gira",
+     "dur_s": 3.37
+    },
+    {
+     "t": "1:46.49",
+     "que_se_ve": "tiburón 3D boca arriba: TONIC IMMOBILITY (recorte 3D)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento, ×1,11; el rótulo funde",
+     "dur_s": 4.77
+    },
+    {
+     "t": "1:51.26",
+     "que_se_ve": "tiburón boca abajo con buceadores (foto)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento, ×1,27",
+     "dur_s": 4.52
+    },
+    {
+     "t": "1:55.78",
+     "que_se_ve": "silueta: orca sujeta al tiburón, se pone rojo (silueta propia)",
+     "tamano": "medio",
+     "movimiento": "acercamiento ×1,24; el tiburón se pone rojo a los 3 s",
+     "dur_s": 4.74
+    }
+   ],
+   "por_que_este_orden": "Vídeo, dos dibujos, término, foto y otro dibujo. Enseña al animal de verdad, explica lo que nadie ha filmado, le pone nombre y prueba con una foto que ocurre.",
+   "como_se_unen": "El tiburón conserva la postura: boca arriba en la silueta, en el 3D, en la foto y otra vez en la silueta."
+  },
+  {
+   "t": "2:13.32–2:33.08",
+   "titulo": "La ola contra la foca",
+   "que_se_dice": "de «ice flows» a «completely ruthless»",
+   "segundos": 19.76,
+   "planos": [
+    {
+     "t": "2:13.32",
+     "que_se_ve": "orcas junto al hielo (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.92
+    },
+    {
+     "t": "2:16.24",
+     "que_se_ve": "orca asoma en el hielo (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.1
+    },
+    {
+     "t": "2:18.34",
+     "que_se_ve": "dron: orcas en línea hacia la foca (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 3.59
+    },
+    {
+     "t": "2:21.93",
+     "que_se_ve": "la ola rompe sobre el hielo (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.43
+    },
+    {
+     "t": "2:23.36",
+     "que_se_ve": "la foca cae (vídeo)",
+     "tamano": "detalle",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.52
+    },
+    {
+     "t": "2:25.88",
+     "que_se_ve": "orca y foca bajo el agua, congelado en B/N (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del clip; a los 1,1 s se congela y pasa a blanco y negro",
+     "dur_s": 3.05
+    },
+    {
+     "t": "2:28.93",
+     "que_se_ve": "dron: orcas se alejan en gris (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 4.15
+    }
+   ],
+   "por_que_este_orden": "Sitio, intento, plan, golpe, caída, bajo el agua. Son siete planos montados como una sola cacería. La muerte no se enseña: se congela en gris en «you know the rest».",
+   "como_se_unen": "Continuidad de acción: la línea de orcas va hacia el hielo, la ola rompe, la foca cae, y el plano siguiente ya está debajo del agua."
+  },
+  {
+   "t": "2:54.61–3:11.22",
+   "titulo": "Velocidad, peso y dientes",
+   "que_se_dice": "de «Michael Phelps» a «easily crush bone»",
+   "segundos": 16.62,
+   "planos": [
+    {
+     "t": "2:54.61",
+     "que_se_ve": "Michael Phelps (foto)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento, ×1,16; el nombre entra a los 2,3 s",
+     "dur_s": 3.44
+    },
+    {
+     "t": "2:58.04",
+     "que_se_ve": "nadador bajo el agua: ≈ 6 MPH (foto)",
+     "tamano": "medio",
+     "movimiento": "foto que baja un 15 %",
+     "dur_s": 2.6
+    },
+    {
+     "t": "3:00.65",
+     "que_se_ve": "dron: la orca sale disparada: ≈ 35 MPH (vídeo)",
+     "tamano": "general",
+     "movimiento": "1,4 s de mar vacío; la orca cruza y sale la cifra",
+     "dur_s": 3.69
+    },
+    {
+     "t": "3:04.33",
+     "que_se_ve": "silueta de orca con cota: 6 t (silueta propia)",
+     "tamano": "medio",
+     "movimiento": "la silueta flota y la cota crece del centro a los lados",
+     "dur_s": 3.67
+    },
+    {
+     "t": "3:08.00",
+     "que_se_ve": "esqueleto con dientes (foto)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento, ×1,15",
+     "dur_s": 3.22
+    }
+   ],
+   "por_que_este_orden": "El humano más rápido primero, con nombre y cara, para que 6 MPH parezca mucho. Luego 1,4 s de mar vacío y la orca cruza: 35 MPH. Después peso y dientes.",
+   "como_se_unen": "Mismo formato de cifra, mismo tamaño y mismo sitio en dos planos separados: el ojo compara solo."
+  },
+  {
+   "t": "6:08.60–7:00.67",
+   "titulo": "El hígado",
+   "que_se_dice": "de «the orcas aren't eating the whole shark» a «how to eat a human»",
+   "segundos": 52.06,
+   "planos": [
+    {
+     "t": "6:08.60",
+     "que_se_ve": "tiburón de lado (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.89
+    },
+    {
+     "t": "6:10.49",
+     "que_se_ve": "recorte 3D: dos orcas giran al tiburón (recorte 3D)",
+     "tamano": "medio",
+     "movimiento": "entran dos orcas recortadas por la izquierda y el tiburón gira a los ≈3 s; la cámara, quieta",
+     "dur_s": 7.94
+    },
+    {
+     "t": "6:18.43",
+     "que_se_ve": "dron: orca sobre el tiburón (repetida) (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 0.73
+    },
+    {
+     "t": "6:19.16",
+     "que_se_ve": "tiburón lejos (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.69
+    },
+    {
+     "t": "6:20.85",
+     "que_se_ve": "lámina de anatomía, hígado, escualeno (silueta propia)",
+     "tamano": "medio",
+     "movimiento": "viene de lejos, se aparta, entra el hígado rojo y baja la ficha",
+     "dur_s": 10.31
+    },
+    {
+     "t": "6:31.16",
+     "que_se_ve": "orca con la boca abierta (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.58
+    },
+    {
+     "t": "6:32.74",
+     "que_se_ve": "cabeza de tiburón (vídeo)",
+     "tamano": "detalle",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.87
+    },
+    {
+     "t": "6:34.61",
+     "que_se_ve": "dron: rastro en el agua (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.15
+    },
+    {
+     "t": "6:35.76",
+     "que_se_ve": "orca y resto (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 0.57
+    },
+    {
+     "t": "6:36.33",
+     "que_se_ve": "orca lejos en azul (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.3
+    },
+    {
+     "t": "6:38.63",
+     "que_se_ve": "colas que se alejan (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.05
+    },
+    {
+     "t": "6:40.68",
+     "que_se_ve": "orcas nadan (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.87
+    },
+    {
+     "t": "6:43.55",
+     "que_se_ve": "silueta: orca y hígado (silueta propia)",
+     "tamano": "medio",
+     "movimiento": "la cámara se aleja, ×0,72",
+     "dur_s": 4.47
+    },
+    {
+     "t": "6:48.02",
+     "que_se_ve": "orcas con una presa (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.82
+    },
+    {
+     "t": "6:49.84",
+     "que_se_ve": "orca de cerca con presa (vídeo)",
+     "tamano": "detalle",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.02
+    },
+    {
+     "t": "6:51.86",
+     "que_se_ve": "orca de frente (vídeo)",
+     "tamano": "detalle",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.77
+    },
+    {
+     "t": "6:53.63",
+     "que_se_ve": "silueta: exprimen el tiburón y sale el hígado (silueta propia)",
+     "tamano": "medio",
+     "movimiento": "dos orcas aprietan y el hígado sale por arriba",
+     "dur_s": 4.07
+    },
+    {
+     "t": "6:57.70",
+     "que_se_ve": "buceador de lado (vídeo)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.58
+    },
+    {
+     "t": "6:59.29",
+     "que_se_ve": "buceador lejos (vídeo)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.38
+    }
+   ],
+   "por_que_este_orden": "Pregunta (no se lo comen entero), giro del tiburón en 3D, prueba real de 0,73 s, lámina de 10,31 s, reconstrucción en siete planos cortos de vídeo y vuelta al dibujo que lo resume. La conclusión llega con un buceador.",
+   "como_se_unen": "El hígado rojo es lo único con color en la lámina y en las dos siluetas, así que se sigue la pieza aunque entre medias haya siete planos reales. El recorte 3D del principio enseña el giro, pero no el corte ni el hígado."
+  },
+  {
+   "t": "9:23.50–10:00.60",
+   "titulo": "Sonamos mal",
+   "que_se_dice": "de «An orca can use echolocation» a «doesn't sound like a fish»",
+   "segundos": 37.1,
+   "planos": [
+    {
+     "t": "9:23.50",
+     "que_se_ve": "radar: ondas, y los salmones devuelven las suyas (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "la cámara se aleja, ×0,37 en 11,1 s; los salmones asoman a ≈9:27.6 y emiten sus círculos",
+     "dur_s": 11.13
+    },
+    {
+     "t": "9:34.62",
+     "que_se_ve": "aleta contra el hielo (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.08
+    },
+    {
+     "t": "9:35.71",
+     "que_se_ve": "cabeza de orca, cerca (vídeo de archivo o stock)",
+     "tamano": "detalle",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.64
+    },
+    {
+     "t": "9:38.34",
+     "que_se_ve": "buzo lejísimos (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 0.53
+    },
+    {
+     "t": "9:38.88",
+     "que_se_ve": "buzo de frente (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.9
+    },
+    {
+     "t": "9:40.78",
+     "que_se_ve": "dos buceadores a contraluz (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.67
+    },
+    {
+     "t": "9:42.45",
+     "que_se_ve": "silueta humana: pulmones, luego foca y pez (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "los pulmones aparecen en 9:43.3–9:44.1; la cámara se aleja, ×0,31; foca y pez entran en 9:47.0",
+     "dur_s": 6.47
+    },
+    {
+     "t": "9:48.92",
+     "que_se_ve": "buceador con botella (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.52
+    },
+    {
+     "t": "9:50.44",
+     "que_se_ve": "dos buceadores con neopreno (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 0.95
+    },
+    {
+     "t": "9:51.39",
+     "que_se_ve": "la onda viaja de la orca al buceador (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "la cámara viaja con la onda (9:53–9:54) y luego abre, ×0,53",
+     "dur_s": 6.04
+    },
+    {
+     "t": "9:57.43",
+     "que_se_ve": "presentador a cámara, cara difuminada (presentador)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento, ×1,095 (2,9 %/s)",
+     "dur_s": 3.17
+    }
+   ],
+   "por_que_este_orden": "Tres gráficos separados por planos reales: salmones, cuerpo humano, buceador con botella. El presentador cierra con la conclusión.",
+   "como_se_unen": "El mismo dibujo (onda que va y vuelve) y el mismo pitido en el primero y el tercero."
+  },
+  {
+   "t": "10:45.41–11:12.57",
+   "titulo": "El contraargumento",
+   "que_se_dice": "de «that's technically not true» a «psychological breakdown»",
+   "segundos": 27.16,
+   "planos": [
+    {
+     "t": "10:45.41",
+     "que_se_ve": "orca sola en un tanque, desde arriba (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.49
+    },
+    {
+     "t": "10:47.90",
+     "que_se_ve": "orca nadando, imagen vieja, con «But…» (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.87
+    },
+    {
+     "t": "10:50.77",
+     "que_se_ve": "KSAT: la orca se lanza (noticia de televisión)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.92
+    },
+    {
+     "t": "10:52.69",
+     "que_se_ve": "KUSI: camilla y ambulancia (noticia de televisión)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.12
+    },
+    {
+     "t": "10:54.80",
+     "que_se_ve": "KGTV: orca en la plataforma con entrenadora (noticia de televisión)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.35
+    },
+    {
+     "t": "10:56.16",
+     "que_se_ve": "KGTV: tanque desde el aire (noticia de televisión)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.64
+    },
+    {
+     "t": "10:58.79",
+     "que_se_ve": "KGTV: entrenador (noticia de televisión)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.63
+    },
+    {
+     "t": "11:00.43",
+     "que_se_ve": "KSAT: entrenador en el agua (noticia de televisión)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.02
+    },
+    {
+     "t": "11:01.44",
+     "que_se_ve": "KSAT: entrenador, tras un destello (noticia de televisión)",
+     "tamano": "medio",
+     "movimiento": "destello blanco de 6 fotogramas que ya venía en la noticia",
+     "dur_s": 0.93
+    },
+    {
+     "t": "11:02.38",
+     "que_se_ve": "entrenador montado en la orca (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.14
+    },
+    {
+     "t": "11:04.51",
+     "que_se_ve": "la orca empuja un cuerpo, lo suelta y se va (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "la orca empuja hasta 11:07.5, se va en 11:07.7–11:09.2 y la cámara la sigue; ×1,29",
+     "dur_s": 8.06
+    }
+   ],
+   "por_que_este_orden": "El tanque desde arriba en «not true», el «But…» escrito, siete planos de noticias reales y por fin el dibujo de lo que nadie enseñaría.",
+   "como_se_unen": "La prueba es la noticia con su logo; el momento de la muerte solo se dibuja, sin sangre, y con la orca que se va."
+  },
+  {
+   "t": "13:50.01–14:40.86",
+   "titulo": "El cerebro",
+   "que_se_dice": "de «inside their brains» a «emotional intelligence»",
+   "segundos": 50.85,
+   "planos": [
+    {
+     "t": "13:50.01",
+     "que_se_ve": "foto: boca abierta (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.55
+    },
+    {
+     "t": "13:51.56",
+     "que_se_ve": "la orca y, a su lado, la tarjeta de resonancias (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "la tarjeta entra por la derecha en 13:54.9–13:56.6, frenando",
+     "dur_s": 6.41
+    },
+    {
+     "t": "13:57.97",
+     "que_se_ve": "cerebro 3D con la cota de 15 lb (cerebro 3D sobre lienzo)",
+     "tamano": "gráfico",
+     "movimiento": "la cota crece desde el centro en 13:58.2–13:59.3 y el acercamiento la saca de cuadro en ≈14:02.8",
+     "dur_s": 5.59
+    },
+    {
+     "t": "14:03.56",
+     "que_se_ve": "orca pequeña de frente (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.33
+    },
+    {
+     "t": "14:04.89",
+     "que_se_ve": "tarjetas: GYRIFICATION, cortes y frase (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "una tarjeta empuja a la otra en 14:07.7–14:08.97; salto de tamaño ×1,26 en 14:09.16",
+     "dur_s": 6.86
+    },
+    {
+     "t": "14:11.75",
+     "que_se_ve": "foto: tres cerebros con su peso (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.1
+    },
+    {
+     "t": "14:12.85",
+     "que_se_ve": "foto: cerebro de orca y de humano (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.77
+    },
+    {
+     "t": "14:14.62",
+     "que_se_ve": "lámina con tabla de pesos (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.03
+    },
+    {
+     "t": "14:15.65",
+     "que_se_ve": "la orca que baja, otra vez (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.85
+    },
+    {
+     "t": "14:17.51",
+     "que_se_ve": "foto: corte de cerebro (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.08
+    },
+    {
+     "t": "14:18.59",
+     "que_se_ve": "el mismo corte ×1,26 con la hendidura señalada (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "corte al mismo cuadro, ×1,258",
+     "dur_s": 1.53
+    },
+    {
+     "t": "14:20.13",
+     "que_se_ve": "piernas de gente que camina (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 0.88
+    },
+    {
+     "t": "14:21.01",
+     "que_se_ve": "esquema del cerebro humano (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.38
+    },
+    {
+     "t": "14:22.39",
+     "que_se_ve": "cabezas 3D con el cerebro (foto fija o lámina)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 2.35
+    },
+    {
+     "t": "14:24.75",
+     "que_se_ve": "el cerebro de la orca se tiñe de amarillo (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "la mancha amarilla crece en 14:27.87–14:29.9; ×1,71",
+     "dur_s": 6.82
+    },
+    {
+     "t": "14:31.57",
+     "que_se_ve": "neuronas en blanco y negro (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.89
+    },
+    {
+     "t": "14:33.46",
+     "que_se_ve": "foto con «Spindle neurons» (foto fija o lámina)",
+     "tamano": "detalle",
+     "movimiento": "acercamiento lento añadido (≈2 %/s)",
+     "dur_s": 1.05
+    },
+    {
+     "t": "14:34.51",
+     "que_se_ve": "cerebro 3D y tres iconos, uno por idea (cerebro 3D sobre lienzo)",
+     "tamano": "gráfico",
+     "movimiento": "tres iconos seguidos con ≈0,3 s de hueco; ×1,76",
+     "dur_s": 6.36
+    }
+   ],
+   "por_que_este_orden": "Boca, resonancia, peso, pliegues, comparación con el nuestro, hendidura, neuronas, emociones: de fuera adentro. Ningún dato se queda más de 7 s.",
+   "como_se_unen": "Fotos de 1–1,8 s entre gráficos de 5,6–6,9 s; el mismo corte más cerca para señalar la hendidura."
+  },
+  {
+   "t": "15:25.94–16:00.31",
+   "titulo": "Saben de lo que somos capaces",
+   "que_se_dice": "de «What if they don't eat us because…» a «slaughter the entire family»",
+   "segundos": 34.37,
+   "planos": [
+    {
+     "t": "15:25.94",
+     "que_se_ve": "la orca asoma ante una persona de pie en un muelle; frase palabra a palabra (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "texto palabra a palabra; ×1,08",
+     "dur_s": 5.0
+    },
+    {
+     "t": "15:30.95",
+     "que_se_ve": "basura flotando, desde arriba (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.35
+    },
+    {
+     "t": "15:32.30",
+     "que_se_ve": "basura en el mar (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.64
+    },
+    {
+     "t": "15:34.93",
+     "que_se_ve": "fotos y grabados antiguos tumbados como sobre una mesa; cae uno más (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "cuatro imágenes tumbadas y una quinta que cae frenando en 15:40.0–15:43.5; ×1,13",
+     "dur_s": 9.93
+    },
+    {
+     "t": "15:44.86",
+     "que_se_ve": "foto sepia: bote y ballena (foto fija o lámina)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 2.74
+    },
+    {
+     "t": "15:47.60",
+     "que_se_ve": "foto en blanco y negro: arponero y aleta (foto fija o lámina)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 3.12
+    },
+    {
+     "t": "15:50.72",
+     "que_se_ve": "foto en blanco y negro: grupo de orcas (foto fija o lámina)",
+     "tamano": "general",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 1.92
+    },
+    {
+     "t": "15:52.64",
+     "que_se_ve": "foto en blanco y negro: orcas (foto fija o lámina)",
+     "tamano": "general",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 2.47
+    },
+    {
+     "t": "15:55.10",
+     "que_se_ve": "foto en blanco y negro: aleta enorme y bote (foto fija o lámina)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 2.45
+    },
+    {
+     "t": "15:57.56",
+     "que_se_ve": "grabado sepia: orcas y botes (foto fija o lámina)",
+     "tamano": "general",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 2.75
+    }
+   ],
+   "por_que_este_orden": "La sospecha con un dibujo y texto, dos planos de basura para «hundreds of years», la mesa de fotos para la época y seis imágenes antiguas que cuentan la cacería en orden: cría, arpón, madre, manada, rescate, matanza.",
+   "como_se_unen": "Seis fotos de 1,9–3,1 s con la misma lentitud y el mismo sepia: se leen como una sola escena."
+  },
+  {
+   "t": "17:17.39–17:53.31",
+   "titulo": "Point Sur, 1972",
+   "que_se_dice": "de «The most famous case» a «swam away as fast as it could»",
+   "segundos": 35.92,
+   "planos": [
+    {
+     "t": "17:17.39",
+     "que_se_ve": "mapa gris: tarjeta «Point Sur», tarjeta «Hans Kretschmer» y la orca que entra (mapa)",
+     "tamano": "gráfico",
+     "movimiento": "acercamiento ×2,4 hasta 17:23; entra la segunda tarjeta por la izquierda (17:23.3–17:24) y la orca por la derecha (17:27.3–17:29.3)",
+     "dur_s": 14.63
+    },
+    {
+     "t": "17:32.02",
+     "que_se_ve": "borda de una zódiac roja y salpicadura (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.08
+    },
+    {
+     "t": "17:33.10",
+     "que_se_ve": "manchas blancas de orca que se acercan, casi negro (vídeo de archivo o stock)",
+     "tamano": "detalle",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.84
+    },
+    {
+     "t": "17:34.94",
+     "que_se_ve": "buceador a contraluz desde arriba (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.77
+    },
+    {
+     "t": "17:36.71",
+     "que_se_ve": "manchas verdes bajo la superficie (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.02
+    },
+    {
+     "t": "17:37.72",
+     "que_se_ve": "orcas en espejo bajo la superficie (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.17
+    },
+    {
+     "t": "17:39.89",
+     "que_se_ve": "la orca con el surfista en la boca, casi quieta; lo suelta y se va (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "casi quieto; ×1,9 hasta 17:48.8; lo suelta y pasa por debajo en 17:49.0–17:50.6; la cámara se aleja",
+     "dur_s": 13.41
+    }
+   ],
+   "por_que_este_orden": "Un mapa que va juntando sitio, persona y orca; cinco planos cortos y confusos para el mordisco (1,02–2,17 s) y un dibujo largo donde todo se para.",
+   "como_se_unen": "14,63 s de presentación → 7,87 s en cinco planos → 13,41 s casi quietos. El ritmo es el susto."
+  },
+  {
+   "t": "19:10.38–19:46.72",
+   "titulo": "No pasa nada",
+   "que_se_dice": "de «If there was ever a time» a «zero aggression»",
+   "segundos": 36.34,
+   "planos": [
+    {
+     "t": "19:10.38",
+     "que_se_ve": "dos orcas se cruzan delante de un buceador en silueta (recorte 3D de animal sobre lienzo)",
+     "tamano": "gráfico",
+     "movimiento": "dos orcas se cruzan y se separan por delante del buceador",
+     "dur_s": 6.54
+    },
+    {
+     "t": "19:16.92",
+     "que_se_ve": "cola casi negra (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.35
+    },
+    {
+     "t": "19:18.27",
+     "que_se_ve": "orca pequeña de frente en negro (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 3.2
+    },
+    {
+     "t": "19:21.48",
+     "que_se_ve": "apneísta y orca detrás (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.79
+    },
+    {
+     "t": "19:23.26",
+     "que_se_ve": "apneísta que mira a la orca (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.18
+    },
+    {
+     "t": "19:24.45",
+     "que_se_ve": "orca a la altura de la cámara (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.59
+    },
+    {
+     "t": "19:27.03",
+     "que_se_ve": "orca que llega desde lejos (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 3.45
+    },
+    {
+     "t": "19:30.49",
+     "que_se_ve": "orcas de frente en azul (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.4
+    },
+    {
+     "t": "19:31.89",
+     "que_se_ve": "buceador y orcas con un haz de luz (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.58
+    },
+    {
+     "t": "19:33.47",
+     "que_se_ve": "orca entre dos buceadores (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.52
+    },
+    {
+     "t": "19:34.99",
+     "que_se_ve": "orca casi negra de lado (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.47
+    },
+    {
+     "t": "19:36.46",
+     "que_se_ve": "orca en el banco, casi negra (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.42
+    },
+    {
+     "t": "19:37.88",
+     "que_se_ve": "orcas que se zambullen (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.74
+    },
+    {
+     "t": "19:39.61",
+     "que_se_ve": "buceador en silueta quieto; la orca lo cruza tres veces (recorte 3D de animal sobre lienzo)",
+     "tamano": "gráfico",
+     "movimiento": "cruza hacia la izquierda (≈19:40), hacia la derecha (≈19:43) y asoma de frente (≈19:45.7); ×1,10",
+     "dur_s": 7.11
+    }
+   ],
+   "por_que_este_orden": "El dibujo plantea el peor momento posible; siguen doce planos de 1,2–3,5 s donde la orca llega, se para, mira y se va; y otro dibujo la deja cruzar tres veces delante de alguien que no se mueve.",
+   "como_se_unen": "Cada verbo tiene su plano: swim up, stop, hover, scan, look, swim around, go back."
+  },
+  {
+   "t": "20:20.20–20:42.72",
+   "titulo": "La ironía",
+   "que_se_dice": "de «We named them killer whales» a «choose not to»",
+   "segundos": 22.52,
+   "planos": [
+    {
+     "t": "20:20.20",
+     "que_se_ve": "la orca, «KILLER WHALE» y la cámara que se va a un cuadro antiguo (silueta o gráfico plano propio)",
+     "tamano": "gráfico",
+     "movimiento": "KILLER WHALE funde y a 20:23.0–20:24.4 la cámara se va de lado a un cuadro",
+     "dur_s": 5.92
+    },
+    {
+     "t": "20:26.12",
+     "que_se_ve": "espectáculo: salpicadura (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.13
+    },
+    {
+     "t": "20:27.26",
+     "que_se_ve": "orca en un tanque pequeño (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.53
+    },
+    {
+     "t": "20:28.79",
+     "que_se_ve": "espectáculo con público (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.57
+    },
+    {
+     "t": "20:31.36",
+     "que_se_ve": "foto en blanco y negro: orca que baja (foto fija o lámina)",
+     "tamano": "medio",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 0.93
+    },
+    {
+     "t": "20:32.30",
+     "que_se_ve": "el mismo grabado, otra vez (foto fija o lámina)",
+     "tamano": "general",
+     "movimiento": "acercamiento lento añadido (1,5–3,2 %/s)",
+     "dur_s": 1.82
+    },
+    {
+     "t": "20:34.12",
+     "que_se_ve": "dos aletas cerca, otra vez (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.5
+    },
+    {
+     "t": "20:36.62",
+     "que_se_ve": "orca en la superficie y cielo, otra vez (vídeo de archivo o stock)",
+     "tamano": "general",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.87
+    },
+    {
+     "t": "20:38.49",
+     "que_se_ve": "orca bajo agua turquesa (vídeo de archivo o stock)",
+     "tamano": "medio",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 2.69
+    },
+    {
+     "t": "20:41.17",
+     "que_se_ve": "cabeza de orca, otra vez (vídeo de archivo o stock)",
+     "tamano": "detalle",
+     "movimiento": "el del propio clip, sin zoom añadido",
+     "dur_s": 1.55
+    }
+   ],
+   "por_que_este_orden": "Un verbo nuestro por plano: named, captured, put, forced, hunted. Después, tres orcas tranquilas y la cabeza más cerca de todas en «choose not to».",
+   "como_se_unen": "Cinco verbos en 14 s; el grabado de la matanza vuelve en «extinction»."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Plano a plano en los JSON de cada parte.",
+  "parte_01": [
+   "0:13.53–0:25.42 Y entonces la ves",
+   "0:25.43–0:39.74 Lo que mata, menos a nosotros",
+   "1:09.65–1:29.69 No son simpáticas",
+   "2:00.52–2:13.31 Cómo ahoga a una cría",
+   "2:33.09–2:54.61 ¿Y si nos cazaran?",
+   "3:11.22–3:33.40 Un delfín, una foca… y tú",
+   "5:08.76–5:44.31 El peor desayuno",
+   "7:00.67–7:09.80 How do i eat it?"
+  ],
+  "parte_02": [
+   "7:51.24–8:02.06 Tres madres en un solo lienzo",
+   "8:02.06–8:27.92 La foca en la cara",
+   "8:27.92–8:41.40 Las otras orcas",
+   "8:56.87–9:19.79 ¿Cómo lo saben?",
+   "10:12.71–10:32.30 Nos movemos mal",
+   "11:12.57–11:36.80 Cien millas y una piscina",
+   "11:39.93–12:00.04 Rojo y libertad",
+   "12:00.04–12:36.82 Los veleros",
+   "12:45.45–13:14.48 La gente en el agua",
+   "8:41.40–8:56.87 La cultura manda",
+   "10:32.30–10:45.41 Fuera de su sitio",
+   "13:29.19–13:46.96 Solo el barco",
+   "14:40.86–15:03.70 Piensan y sienten"
+  ],
+  "parte_03": [
+   "16:00.31–16:29.27 La regla de la matriarca",
+   "16:52.78–17:13.32 Alguien tuvo que equivocarse",
+   "17:53.31–18:17.66 Un error",
+   "18:25.79–19:01.47 Vete a Noruega",
+   "19:46.72–19:56.88 El cono",
+   "19:56.88–20:20.20 Las cuatro razones",
+   "20:42.72–20:58.31 Y decide dejarnos vivir",
+   "21:12.19–21:49.37 En círculo y despedida",
+   "16:29.27–16:52.78 Nos tienen miedo",
+   "20:58.31–21:12.19 Vida inteligente"
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  "Por acción: línea de orcas → ola → foca que cae → bajo el agua (2:18.34–2:28.93).",
+  "Por postura: el tiburón boca arriba en silueta, 3D, foto y silueta (1:43.12–2:00.52).",
+  "Por color: el hígado rojo en la lámina y en las dos siluetas (6:20.85–6:57.70); sepia y naranja para el pasado (15:44.86–16:18.64).",
+  "Por tamaño: orca que llena el cuadro → tanque diminuto (11:19 → 11:20.06); de un azul oscuro a US (0:38.79).",
+  "Por contraste de velocidad: foca que esquiva → buceador quieto (3:23.47 → 3:26.47).",
+  "Por quién habla la frase: orca si son ellas, buceador si somos nosotros.",
+  "Por frase repetida: «don't look / sound / act like prey» (10:21.85), «Every winter» dos veces (18:38.67 y 18:46.16).",
+  "Por objeto que vuelve: velero, tanque, apneísta, grabado.",
+  "Por cámara: del animal al grabado sin cortar (16:11.6).",
+  "Lo que no cuida: la luz ni la dirección de nado. No molesta cuando la frase cambia de sujeto; sí cuando pasa de negro a verde claro sin motivo (14:50.12)."
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos provecho: primero lo que hace falta en casi cualquier documental, luego lo barato y al final lo vistoso de una vez.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Dibujar con siluetas propias lo que nadie ha filmado, entre dos planos reales.",
+   "donde": "38 planos, 244 s, el 19 % del vídeo: 1:35.90, 6:53.63, 11:04.51, 12:27.15, 17:39.89…",
+   "por_que_funciona": "Explica una mecánica en 4–8 s y se cree porque el plano de antes y el de después son de verdad. Además permite contar una muerte sin enseñarla.",
+   "la_skill_hoy": "No hay siluetas ni personajes en estudio/src/comun ni en motion_plan.py; documental.md no contempla «no existe el vídeo».",
+   "esfuerzo": "alto (pieza nueva: 6–8 siluetas con tres gestos; empezar por escala y por golpe)"
+  },
+  {
+   "que": "Un solo dibujo que cambia con cada frase: entra algo, se tiñe, crece, se releva o se vacía.",
+   "donde": "6:20.85 (cinco pasos), 7:54.29 (relevo), 11:44.1 (rojo), 14:27.87 (amarillo que crece), 14:34.51 (un icono por idea), 13:40.8 (se van todos menos la orca)",
+   "por_que_funciona": "La idea avanza a la vista y el plano de 10 s no pesa. Lo que se quita cuenta tanto como lo que entra.",
+   "la_skill_hoy": "`diagrama` y `lista` entran por pasos en motion; ninguna pieza tiñe, releva ni vacía. El § 2 permite más de 10 s en gráfico sin decir cada cuánto cambia.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Sonido propio del gráfico: golpe grave con lo que aparece y un pitido que solo suena en un tema.",
+   "donde": "25 golpes en 1:05–5:44; 10 pitidos en 9:09.72–9:54.68",
+   "por_que_funciona": "Da peso a un dibujo plano, y el pitido avisa de que se vuelve a la misma explicación.",
+   "la_skill_hoy": "documental.py lleva todos los SFX a None y el § 8 pone 0–4 por vídeo. El motor ya puede: `snd` y `snd_en`.",
+   "esfuerzo": "bajo (una excepción en el § 8)"
+  },
+  {
+   "que": "Quitar la música en la pregunta que el vídeo lleva esperando y devolverla subiendo con la respuesta.",
+   "donde": "17:07–17:17; también 10:36–13:57 en los contraargumentos",
+   "por_que_funciona": "«has an orca ever… bitten a human? Yes» se oye casi en silencio.",
+   "la_skill_hoy": "El § 7 la quita en remates y en lo delicado; no habla de la pregunta decisiva ni de cómo vuelve.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Comparar tamaños con la persona sola primero y lo grande subiendo a su lado.",
+   "donde": "2:44.03 (1,8 s de persona sola); vuelve la idea en 15:03.70 y 20:54.04",
+   "por_que_funciona": "Fija la medida que conoces; el hueco ya anuncia algo enorme.",
+   "la_skill_hoy": "`comparacion` enseña dos cosas a la vez y del mismo tamaño.",
+   "esfuerzo": "medio (dos siluetas y su alto en metros)"
+  },
+  {
+   "que": "Que el animal hable: rótulos en su color y, una sola vez, con voz.",
+   "donde": "13:06.80 mudo; 16:23.68–16:29.27 con voz filtrada y el narrador callado",
+   "por_que_funciona": "Suelta la tensión sin que la voz haga la broma, y convierte la teoría más rara en una escena.",
+   "la_skill_hoy": "Solo hay mascota con burbuja en el ejemplo de Ramon. paso5_audio.py:94 filtra voz, pero solo en FALLOS.",
+   "esfuerzo": "bajo (rótulos; sacar el filtro a una lista propia)"
+  },
+  {
+   "que": "Mapa que va sumando personajes: sitio, persona con foto y nombre, animal que entra.",
+   "donde": "17:17.39–17:32.02; más simple, 12:11.33",
+   "por_que_funciona": "Quedan colocados antes de que pase nada; después se puede cortar deprisa.",
+   "la_skill_hoy": "MapaSatelite.tsx no admite fotos, tarjetas ni figuras.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Largo, corto, largo para un susto, y el último casi quieto.",
+   "donde": "14,63 s de mapa → cinco planos en 7,88 s → 13,41 s en «it stopped»",
+   "por_que_funciona": "El frenazo se nota en el cuerpo y no hace falta sangre.",
+   "la_skill_hoy": "Ninguna regla de ritmo dentro de una escena; la de «algo cada 2 s» diría lo contrario.",
+   "esfuerzo": "bajo (es montaje)"
+  },
+  {
+   "que": "Cámara que viaja por un lienzo más grande que el cuadro.",
+   "donde": "9:51.39 con la onda; 16:11.6 de la matriarca al grabado; 20:23.0 de KILLER WHALE al cuadro",
+   "por_que_funciona": "Une causa y efecto, o dos épocas, en un solo movimiento.",
+   "la_skill_hoy": "`pan` en Motion.tsx solo mueve el fondo de la tarjeta de capítulo (motion_plan.py:250).",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Resumen con un plano por razón y vuelta al título con un plano por verbo.",
+   "donde": "20:06.96–20:17.77 y 20:20.20–20:34.12",
+   "por_que_funciona": "Recoge 20 minutos en 11 s sin lista, y la nota final sube sin dato nuevo.",
+   "la_skill_hoy": "El § 10 salta de los bloques al círculo; el «plano por verbo» solo está en intros.md:45, para el avance.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Dejar oír el recurso solo mientras se ve.",
+   "donde": "0:20.8, 2:01.97, 2:13.7, 20:29.8",
+   "por_que_funciona": "El chillido contesta a «squeaks»; el ruido que se corta con el plano hace de golpe.",
+   "la_skill_hoy": "No hay opción para que un BROLL traiga su sonido.",
+   "esfuerzo": "medio (ganancia y fundidos de 0,15 s en BROLL)"
+  },
+  {
+   "que": "Quitar color, con o sin congelar, en la frase que calla o que contesta.",
+   "donde": "2:26.97 y 4:09.85 (congelado ≈1,95 s); 17:12.63 en «Yes,» sin parar",
+   "por_que_funciona": "Marca el punto sin letra ni efecto, y evita enseñar una muerte.",
+   "la_skill_hoy": "`bn` solo existe para FALLOS y arrastra la voz saturada; no hay congelado.",
+   "esfuerzo": "bajo, pero toca el color: decide Lucas"
+  },
+  {
+   "que": "Cifras gemelas: mismo tamaño, mismo sitio, menos de 4 s entre una y otra.",
+   "donde": "2:59.25 ≈ 6 MPH y 3:02.93 ≈ 35 MPH",
+   "por_que_funciona": "La segunda se lee sobre el recuerdo de la primera, y cada una lleva su prueba detrás.",
+   "la_skill_hoy": "El § 9 dice que las cifras casi nunca se rotulan.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Señalar sin flecha: cortar a la misma lámina más cerca, o una línea que sale de la pieza y se recoge.",
+   "donde": "14:18.59 (×1,258 en «paralimbic»); 5:10.35 SYNTHETIC RUBBER",
+   "por_que_funciona": "No tapa nada y avisa de que se va.",
+   "la_skill_hoy": "En documental ESCALAS=[1.0]; el corte de escala existe para la persona, no para una lámina.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Objeto dibujado que vuelve en otro estado.",
+   "donde": "velero en 12:27.15 embestido, 12:45.45 hundido y 13:39.42 desaparece",
+   "por_que_funciona": "Hace de personaje: no hay que volver a situar.",
+   "la_skill_hoy": "Cada pieza es independiente.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Fotos antiguas tumbadas como sobre una mesa, y otra que cae en la palabra dura.",
+   "donde": "15:34.93–15:44.86",
+   "por_que_funciona": "Da la época de una vez, y la que cae pesa como prueba.",
+   "la_skill_hoy": "El § 4 solo conoce la foto suelta.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Pantalla partida de dos recursos para un parecido o una pregunta.",
+   "donde": "1:13.01 y 2:33.89",
+   "por_que_funciona": "El parecido se ve en menos de 1 s.",
+   "la_skill_hoy": "`comparacion` es de motion; en documental no hay partida.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Romper el bloque a media imagen.",
+   "donde": "5:43.33 BUT / WAIT",
+   "por_que_funciona": "La teoría queda literalmente cortada.",
+   "la_skill_hoy": "`slam` existe en motion; en documental el giro es negro y silencio.",
+   "esfuerzo": "bajo (una vez por vídeo)"
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "El orden largo–corto–largo en un ataque o un susto.",
+  "Quitar la música antes de la pregunta decisiva.",
+  "Un plano por verbo (19:18.27–19:37.88) y lista a un plano por palabra (11:53.10–11:55.80).",
+  "Orca o buceador según de quién hable la frase.",
+  "Sacar uno mismo el contraargumento, con la noticia real.",
+  "Dejar 1–1,5 s de cuadro vacío si el animal va a cruzarlo.",
+  "Presentador en la pregunta que abre y en la frase que cierra.",
+  "Las cifras gemelas y el resumen con un plano de cada bloque.",
+  "El golpe grave con `snd` en una pieza."
+ ],
+ "confirma": [
+  "§ 3: el recurso entra antes que la palabra en 121 de 136; mediana −0,88 s. El 74 % de los cortes cae al empezar una cláusula.",
+  "§ 2: familia rápida, y los nueve planos de más de 10 s son gráficos.",
+  "§ 4: foto solo donde no hay vídeo: 7,4 % del tiempo.",
+  "§ 6: 484 de 485 cambios en seco.",
+  "§ 7: bloques enteros casi sin música y silencio en remates.",
+  "§ 9: ni un subtítulo.",
+  "§ 10: bloques que acaban en pregunta o en «pero», y cierre en círculo.",
+  "Ficha vieja: ritmo (495 cortes, 22,7 por minuto), dos apariciones y ningún subtítulo."
+ ],
+ "corrige": [
+  {
+   "antes": "planos.json: 353 planos",
+   "ahora": "486; 22,3 por minuto",
+   "donde": "cortes en agua oscura"
+  },
+  {
+   "antes": "Ficha vieja: un solo efecto confirmado (0,05 por minuto)",
+   "ahora": "25 golpes graves, 10 pitidos de sonar y una segunda voz",
+   "donde": "`sonido`"
+  },
+  {
+   "antes": "Ficha vieja: silencio a propósito de 4,8 s en 16:24.4",
+   "ahora": "no es silencio: habla la orca, con voz filtrada, y dice los tres rótulos",
+   "donde": "16:23.7–16:29.0"
+  },
+  {
+   "antes": "Ficha vieja y audio.json: sin música de 16:59 a 17:53",
+   "ahora": "solo calla de 17:09 a 17:16",
+   "donde": "stem sin voz"
+  },
+  {
+   "antes": "Ficha vieja: adelanto −685 ms y 73 % antes (22 medidas)",
+   "ahora": "−880 ms y 89 % antes (136 medidas)",
+   "donde": "las tres partes"
+  },
+  {
+   "antes": "Ficha vieja: rótulos ≈2,1 por minuto que entran −0,1 s",
+   "ahora": "2,3 por minuto; mediana 25 ms",
+   "donde": "`letras`"
+  },
+  {
+   "antes": "Ficha vieja: presentador sin zoom",
+   "ahora": "acercamiento de 2,9 %/s",
+   "donde": "8:56.87 y 9:57.43"
+  },
+  {
+   "antes": "Ficha vieja: letra tipo Montserrat o Figtree",
+   "ahora": "Raleway y una parecida a Archivo Black",
+   "donde": "detalle/p1_fuentes.jpg"
+  },
+  {
+   "antes": "Ficha vieja: microfundidos en 11:01.4 y 15:20.2",
+   "ahora": "un destello de la noticia y la cámara del clip saliendo del agua",
+   "donde": "a 60 y a 20 fps"
+  },
+  {
+   "antes": "Ficha vieja: «mapa 3D del Pacífico NE»",
+   "ahora": "el mapa marca el lado de Asia: es un error del vídeo",
+   "donde": "7:40.03 y 8:27.92"
+  },
+  {
+   "antes": "documental.md § 2: el arranque va ×1,5–2 más rápido",
+   "ahora": "aquí no: 21,1 por minuto frente a 22,3",
+   "donde": "0:00–1:05.25"
+  },
+  {
+   "antes": "documental.md § 4: foto a +0,3–0,9 % por segundo",
+   "ahora": "1,5–5,4, porque duran 1–4 s y no 5–8",
+   "donde": "`zooms`"
+  },
+  {
+   "antes": "documental.md § 7: ≈13 dB bajo la voz",
+   "ahora": "11–14 solo en el primer tercio; 15–27 después",
+   "donde": "`musica.tramos`"
+  },
+  {
+   "antes": "documental.md § 8: 0–4 efectos por vídeo",
+   "ahora": "35, todos del contenido de un gráfico; ninguno en cortes",
+   "donde": "`sonido`"
+  }
+ ],
+ "nuevo": [
+  "Dos velocidades a la vez: 1,9 s lo real y 6,4 s el dibujo. La mediana global no describe ninguna.",
+  "El dibujo nunca va solo: real → dibujo → término → foto real (1:34.49–2:00.52).",
+  "La cámara se acerca con el peligro y se aleja cuando pasa o cuando entra alguien.",
+  "El color dice de quién es el texto (blanco, narrador; celeste, orca) y de cuándo es la imagen (sepia, pasado; azul, hoy).",
+  "El dato y el chiste usan el mismo dibujo: por eso la broma no rompe el tono.",
+  "La muerte se cuenta con noticia para el contexto y dibujo para el momento.",
+  "Rótulos, chistes y música bajan a la vez, tercio a tercio, según el tema se pone más serio.",
+  "La última imagen ya es del vídeo siguiente (21:42.80)."
+ ],
+ "fallos_suyos": [
+  {
+   "t": "7:40.03 y 8:27.92",
+   "que": "Los mapas señalan el Pacífico de Asia al hablar de la costa de Norteamérica.",
+   "leccion": "Buscar las coordenadas antes de dibujar."
+  },
+  {
+   "t": "8:29.30 y 18:13.69",
+   "que": "Dos rótulos con faltas.",
+   "leccion": "Releer todo texto."
+  },
+  {
+   "t": "13:58.20–14:15.65",
+   "que": "Tres pesos distintos para el mismo cerebro en 17 s (6,8 kg, 5.000 g y 6.215 g).",
+   "leccion": "Las cifras de la foto, igual que las de la voz, o tapadas."
+  },
+  {
+   "t": "5:26.01–5:53.44, 14:47.05, 19:16.92",
+   "que": "Orcas que no se ven de tan oscuras; dos en la frase que importa.",
+   "leccion": "El plano más claro, para la respuesta."
+  },
+  {
+   "t": "12:08.2–12:10.5",
+   "que": "Agua vacía en «absolutely attacking people».",
+   "leccion": "Cortar cuando el sujeto sale."
+  },
+  {
+   "t": "16:48.41–16:51.21",
+   "que": "Dos cielos en «The apex predator of the entire ocean».",
+   "leccion": "En el giro, el protagonista en cuadro."
+  },
+  {
+   "t": "20:34.12–21:09.40",
+   "que": "Ocho planos repetidos en la conclusión.",
+   "leccion": "Guardar material bueno para el final."
+  },
+  {
+   "t": "0:41.41",
+   "que": "La frase del vídeo («never been a single fatal attack») pasa sobre una foto quieta sin nada que la marque.",
+   "leccion": "Decidir antes de montar cuál es la frase y darle algo."
+  }
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando lo que se cuenta no se ha podido filmar, haz un dibujo de 4–8 s entre dos planos reales de lo mismo.",
+   "ejemplos": [
+    "1:35.90 entre 1:34.49 y 1:51.26",
+    "9:23.50 entre 9:21.26 y 9:34.62"
+   ]
+  },
+  {
+   "regla": "Cuando un gráfico pase de 5 s, que entre, cambie o se vaya algo con cada frase; solo se queda quieto si la historia se para.",
+   "ejemplos": [
+    "6:20.85, cinco pasos en 10,31 s",
+    "17:39.89, 9 s quietos en «it stopped»"
+   ]
+  },
+  {
+   "regla": "Cuando nombres algo, enséñalo antes: un sitio 1–3 s, un objeto 0,2–1,7 s, y en una lista o un verbo, en la palabra.",
+   "ejemplos": [
+    "11:20.06 piscina −2,12 s",
+    "9:50.44 neopreno −0,32 s",
+    "11:55.05 freedom −0,01 s"
+   ]
+  },
+  {
+   "regla": "Cuando enumeres, un plano por palabra o por verbo, de 0,75–1,2 s las palabras y 1,2–3,5 s los verbos.",
+   "ejemplos": [
+    "11:53.10–11:55.80 space, family, freedom",
+    "19:18.27–19:37.88 swim up, stop, hover, scan"
+   ]
+  },
+  {
+   "regla": "Cuando cuentes un ataque: presentación de 10–15 s, 4–6 planos de 1–2 s y un plano largo casi quieto. Si hay muerte o daño, noticia para el contexto y dibujo sin detalle para el momento.",
+   "ejemplos": [
+    "17:17.39 → 17:32.02 → 17:39.89",
+    "10:50.77–11:12.57"
+   ]
+  },
+  {
+   "regla": "Cuando haya un hecho que te contradice, sácalo tú, con la prueba real, y contéstalo en el mismo bloque.",
+   "ejemplos": [
+    "10:39.41 cautividad",
+    "12:03.18 veleros"
+   ]
+  },
+  {
+   "regla": "Cuando llegue la pregunta que el vídeo lleva esperando, deja la música casi a cero 5–8 s y que la nueva suba con la respuesta; en un bloque serio, bájala entero.",
+   "ejemplos": [
+    "17:07–17:17",
+    "10:36–13:57"
+   ]
+  },
+  {
+   "regla": "Cuando algo aparezca dentro de un gráfico, un golpe grave de 0,2–0,6 s que empiece como mucho 0,1 s después; ninguno en cortes. Tope propuesto, 4 por minuto.",
+   "ejemplos": [
+    "2:46.38 la orca sube",
+    "5:34.86 y 5:36.62 las barras"
+   ]
+  },
+  {
+   "regla": "Cuando el remate sea una imagen, 1–1,6 s para reconocerla antes del rótulo y corte 0,8–1,2 s después. Ponlo tras lo más duro, nunca durante.",
+   "ejemplos": [
+    "1:13.01 → 1:14.61 → 1:15.48",
+    "19:50.01 tras la cacería de Noruega"
+   ]
+  },
+  {
+   "regla": "Cuando compares dos cifras, rotúlalas iguales, en el mismo sitio y a menos de 4 s; las demás, solo en la voz.",
+   "ejemplos": [
+    "2:59.25 ≈ 6 MPH",
+    "3:02.93 ≈ 35 MPH"
+   ]
+  },
+  {
+   "regla": "Cuando el sujeto sale del cuadro o no se distingue, corta: un plano oscuro vale solo si el animal tiene algo claro, y nunca en la respuesta de un bloque.",
+   "ejemplos": [
+    "12:08.2, 2,3 s de agua vacía",
+    "19:27.03 vale; 19:16.92 no"
+   ]
+  },
+  {
+   "regla": "Cuando cierres: un plano de 1,3–2,3 s por razón, la vuelta al título y la situación del segundo 0.",
+   "ejemplos": [
+    "20:06.96–20:17.77",
+    "20:20.20 y 21:13.12"
+   ]
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "confirma el papel, no la cantidad",
+   "que": "0,4 %: 2,57 y 3,17 s, muy por debajo del 10–20 % y de los 5–12 s. Sale para la pregunta y para la conclusión, y con acercamiento de 2,9 %/s donde el apartado dice «ninguno».",
+   "falta": "Un modelo C, sin cara o casi: lo que hace de presentador es un gráfico propio cada ≈21 s. Es una referencia: no cambia el valor por defecto."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma la familia rápida y corrige el arranque",
+   "que": "22,3 por minuto, mediana 2,12 s. El arranque no corre más (21,1).",
+   "falta": "Dar dos ritmos, el de lo real (1,9 s) y el del gráfico (6,4 s), y el orden largo–corto–largo dentro de una escena."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma",
+   "que": "121 de 136 antes; mediana −880 ms; 74 % al inicio de cláusula.",
+   "falta": "Tres distancias (sitio, objeto, lista) y los casos en que llega tarde a propósito: remate y «this»."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "confirma el tope; el movimiento no se sostiene",
+   "que": "7,4 % de foto. Se mueve a 1,5–5,4 % por segundo, no a 0,3–0,9.",
+   "falta": "Que la velocidad dependa de lo que dura: 1–2 s, ≈2 %; 3–5 s, 4–5 %; triste, 1,5 %; más de 6 s, la cifra de hoy."
+  },
+  {
+   "apartado": "§ 5 de dónde sale",
+   "veredicto": "le faltan casos; no vale como modelo de derechos",
+   "que": "Archivo ajeno sin un crédito.",
+   "falta": "El paso «no existe el vídeo → dibujo propio», antes que la foto; cuándo hace falta la noticia real; y grabados históricos libres para el pasado."
+  },
+  {
+   "apartado": "§ 5 bis cada clip una vez",
+   "veredicto": "no lo cumple; se mantiene la regla de Lucas",
+   "que": "32 clips repetidos, 41 veces, 80,86 s (6,2 %), y se nota en la conclusión.",
+   "falta": "La excepción: la misma toma más cerca, la foto transformada como remate y un plano del bloque dentro del resumen. Y guardar material para el final."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "confirma",
+   "que": "484 de 485 en seco. Mapas de 4,87 a 14,63 s; el apartado dice 6–12.",
+   "falta": "El cambio dentro del plano: congelar, teñir, relevar, vaciar o mover la cámara."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "confirma los huecos y corrige el nivel",
+   "que": "De 0 a 35 dB por debajo de la voz, en escalera.",
+   "falta": "Escribirla como escalera (gancho a la par, explicar a 14, lo serio a 22 o más) y decir dónde calla y con qué vuelve."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "confirma en cortes y textos; corrige el tope",
+   "que": "35 sonidos, todos del contenido de un gráfico.",
+   "falta": "Separar «efecto de edición» (sigue prohibido) de «sonido del gráfico», que se cuenta por escena, y del sonido propio del recurso."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "corrige",
+   "que": "2,3 por minuto; casi todos en el centro o pegados a lo que nombran, ninguno abajo a la izquierda. Hay tesis, golpes y voz del animal.",
+   "falta": "La cifra se rotula si se compara. Palabra de golpe, como mucho una cada dos minutos. El color dice quién habla."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "confirma y amplía",
+   "que": "Arranque de 65 s, título de 3 s dentro de un plano, bloques que se rompen con «But» y cierre en círculo. Ninguna tarjeta de capítulo.",
+   "falta": "El bloque de contraargumentos a mitad, el resumen con un plano por razón y la vuelta al título antes del círculo."
+  },
+  {
+   "apartado": "qué falta para montar uno así sin preguntar",
+   "veredicto": "faltan piezas y marcas en el guion",
+   "que": "Ritmo, entrada, cortes y música ya se pueden hacer. El 31 % del tiempo es dibujo que hoy no sabemos hacer.",
+   "falta": "Por orden: silueta con escala y gesto, dibujo que cambia por pasos (teñir, relevar, vaciar), mapa con tarjetas y figuras, cámara por el lienzo y sonido del recurso. En la ficha del vídeo, marcar tres cosas: qué frases no se han filmado, cuál es LA frase y cuál es la pregunta que va en silencio."
+  }
+ ],
+ "dudas": [
+  "Claude no oye: música, golpes, pitidos y voces son medidas. No se sabe si la voz de la orca la hace la misma persona.",
+  "Las oleadas de ruido de 12:03, 12:28, 18:45 y 19:28 pueden ser mar, sonido del clip o música.",
+  "La función y el tamaño de cada plano están puestos a ojo; los segundos, medidos. El límite entre «respiro» y «detalle nombrado» es criterio propio.",
+  "Raleway y Archivo Black son por parecido: no se han superpuesto.",
+  "Algunos clips pueden repetirse más de lo contado: drones verdes de 4:59.67, 5:31.43, 5:38.54 y 5:51.08, y la orca pequeña de 8:50.48 y 14:03.56.",
+  "El tope de 4 golpes por minuto y las velocidades de foto por duración son propuestas a partir de este vídeo, no medidas de varios.",
+  "Quitar color y oscurecer el recurso tocan el color: decide Lucas.",
+  "No se ha comprobado con fuentes externas ni la biología, ni los datos del cerebro, ni el caso de 1972.",
+  "La altura de unos diez rótulos no se ha medido."
+ ]
+}
