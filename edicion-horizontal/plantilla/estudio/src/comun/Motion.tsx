@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, getInputProps, Img, interpolate, OffthreadVideo, staticFile, useVideoConfig } from "remotion";
 import { ACENTO } from "./marca";
 import { F_ANCHA, F_TXT, useLetra } from "./fuentes";
 import { ancho, mayuscula, Pieza3D } from "./motion3d/Pieza3D";
@@ -174,7 +174,7 @@ export const Base: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
   const bl = ((c.blur + (enf && f >= enf[0] && f - enf[0] < 16 ? enf[1] * Math.pow(0.75, f - enf[0]) : 0)) * u) / esc, entero = c.w >= 0.999 && c.h >= 0.999, idf = `mbase${it.f0}`;
   const filtro = [bl > 0.05 ? (entero ? `url(#${idf})` : `blur(${bl.toFixed(2)}px)`) : "", c.sat < 0.999 ? `saturate(${c.sat.toFixed(3)})` : ""].join(" ").trim();
   const cx = it.cx ?? 0.5, cy = it.ay ?? 0.38;                 // la cara en el plano
-  if (c.op <= 0.001) return null;                              // tapado por el gráfico (bloque «pantalla»): ni se pide el fotograma del vídeo
+  if (c.op <= 0.001 || getInputProps().sin_presentador) return null;      // tapado por el gráfico (bloque «pantalla»), o ver.py --lienzo, que solo mide los gráficos: ni se pide el fotograma del vídeo
   const cw = c.w * W, ch = c.h * H; const tarjeta = c.w < 0.999 || c.h < 0.999;
   // tamaño del vídeo: ×1 si la caja es casi tan alta como el plano (tarjeta); si es más baja (partida), baja con el alto de la
   // caja, de forma continua (antes se quedaba a ×1 hasta +14 f y hacía un codo)

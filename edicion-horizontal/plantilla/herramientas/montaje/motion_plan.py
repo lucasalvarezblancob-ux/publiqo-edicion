@@ -6,6 +6,7 @@ Solo actúa si plan.py los pide; sin ellos, paso3_plan.py no cambia nada. Reglas
                  "tarjeta"   el presentador se encoge a una tarjeta redondeada en "caja" [x0, y0, x1, y1] (Aleix Treso)
                  "partida"   pantalla partida: el presentador a un "lado" en tarjeta, el gráfico en el otro (Matt Penny, Adrián)
                  "gris"      el presentador se lava a gris y el gráfico va encima (Arnas St)
+           vacio_ok  True: el lienzo casi vacío es a propósito (sin AVISO LIENZO)
            vuelta  "partida" vuelve deslizándose y "tarjeta" por corte; "corte" (partida) o "crece" (tarjeta) lo cambian
            tema  "oscuro" | "claro" | "gris" (Motion.tsx TEMAS). Sin modo ni tema, los del preajuste (MOTION_PREAJUSTE).
   MOTION   piezas: [(ancla, segundos, "tipo", {datos})], tipo = palabras, rotulo, lista, cifra, captura, clip, iconos,
@@ -40,6 +41,9 @@ CAJA_PARTIDA = [0.371, 0.10, 0.923, 0.90]             # AS A23 (tira 18b): prese
 CAJA_PARTIDA_MITAD = [0.50, 0.10, 0.923, 0.90]        # "reparto": "mitad" en el bloque: más sitio para el gráfico (38 %) cuando lo que va es ancho (lista, captura)
 ADELANTO_LISTA, ADELANTO_HUECO = 0.9, 0.2             # s: cuánto antes de su palabra entra una fila; con el hueco ya puesto basta mucho menos (MP 0,1–0,2; AS 0,25–0,4)
 SIN_CARA_MAX = 8                                      # s: un bloque a pantalla completa más largo avisa (motion.md § 3)
+# Lienzo casi vacío (solo avisa; medido a 1 f en reset-dopamina v2 y en 8 refs, 2026-12-24). titulo: s con un título y nada más; quieto: s sin nada nuevo; hueco: s sin nada al
+# entrar o al salir del bloque (en las refs, casi siempre ≤ 10 f); casillas y seguido: el medidor de ver.py --lienzo (menos de esa parte de la zona con detalle, durante más de esos s)
+LIENZO = {"titulo": 1.0, "quieto": 6.0, "hueco": 0.34, "casillas": 0.10, "seguido": 1.5}
 TEMAS_REJILLA = ("claro",)                              # los temas de Motion.tsx que dibujan rejilla (en ellos se ve el paneo del lienzo)
 ACERCA_TARJETA = 1.15                                 # AT (tira 18): dentro de la tarjeta la cara ocupa el 31 % del ancho y deja 134 px de aire (a 1080p); a ×1 quedaba baja y pequeña (banco y reset-dopamina, 2026-12-09). "acerca": 1 en el bloque lo quita
 RADIO = 0.028                                         # tarjeta: ≈30 px a 1080p (AT)
@@ -214,6 +218,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         if modo != "gris":
             lienzo = {"t": "m_lienzo", "f0": lienzo_ini, "f1": lienzo_ini + lienzo_fin, "tema": tema, **({"sons": [[n_, g_, e_ + f0 - lienzo_ini] for n_, g_, e_ in sons]} if sons else {})}
             if modo == "pantalla": lienzo["bc"] = [0, D]
+            if o.get("vacio_ok"): lienzo["vacio_ok"] = True      # el lienzo casi vacío es a propósito: ni lienzo_vacio ni ver.py --lienzo avisan
             if modo == "partida" and o.get("panel", True): lienzo["panel"] = zona; lienzo["panel_r"] = RADIO_PARTIDA      # la zona gráfica es una tarjeta (AS)
             if vac and "panel" in lienzo: lienzo["vacia"] = [pisa - lienzo_ini, vac]      # el panel se apaga con sus piezas
             items.append(lienzo)
@@ -418,6 +423,56 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             elif y["t"] in ("m_palabras", "m_rotulo", "m_sello", "m_cta", "m_titular"): print(f"AVISO MOTION: «{y['t'][2:]}» en {y['f0'] / FPS:.1f} s sale a la vez que un capítulo que llena el cuadro y puede caerle encima: dale su \"zona\", retrásalo, o ponle \"lleno\": False al capítulo")
     return items
 
+
+
+def zonas_lienzo(items):
+    """[(f0, f1, [x0, x1], piezas, vacio_ok)] de cada bloque con lienzo: sus fotogramas sin contar la vuelta del presentador, la franja del cuadro que no tapa su tarjeta y lo que va dentro."""
+    out = []
+    for l in (x for x in items if x["t"] == "m_lienzo"):
+        b = next((x for x in items if x["t"] == "m_base" and x["f0"] == l["f0"]), {}); kf = b.get("kf", []); f0, f1, x = l["f0"], l["f1"], [0, 1]
+        if len(kf) > 1 and "w" in kf[1][1]:      # tarjeta o partida
+            c = kf[1][1]; x = [c["x"] + c["w"], 1] if c["x"] < 1 - c["x"] - c["w"] else [0, c["x"]]
+            if len(kf) > 2: f1 = min(f1, l["f0"] + kf[2][0])
+            if b.get("filo"): f0 += kf[1][0]      # partida: mientras él se desliza ya se mueve algo (en tarjeta, a los 5 f está puesto)
+        out.append((f0, f1, x, [p for p in items if p["t"] not in ("m_lienzo", "m_base") and p["f0"] < f1 and p["f1"] > f0], bool(l.get("vacio_ok"))))
+    return out
+
+
+def lienzo_vacio(items, FPS):
+    """AVISO LIENZO, sin cambiar nada: un bloque que enseña solo un título, que se queda sin nada o en el que no pasa nada nuevo (LIENZO). Con los items ya cerrados: paso3 lo llama
+    al final, para contar también los PROPIOS y los finales alargados. Lo que está puesto pero es pequeño no se sabe hasta pintarlo: eso lo mide ver.py --lienzo."""
+    zs = zonas_lienzo(items); av = []
+    di = lambda a, b, que: av.append((a, f"AVISO LIENZO: {a / FPS:.1f}-{b / FPS:.1f} s: {que}"))
+    titulo = lambda p: p["t"] == "m_titular" or p["t"] == "m_capitulo" and not p.get("lleno")
+    # desde cuándo enseña algo: con su primera fila, icono o nodo (una lista con huecos ya enseña sus filas vacías)
+    desde = lambda p: p["f0"] + (max(0, min(p["en"])) if p.get("en") and not p.get("huecos") else 0)
+    for f0, f1, _, ps, a_proposito in zs:
+        if a_proposito: continue
+        def sin(tramos):      # los ratos del bloque que esos tramos no cubren
+            out, f = [], f0
+            for a, b in sorted(tramos):
+                if a > f: out.append((f, min(a, f1)))
+                f = max(f, b)
+            return out + ([(f, f1)] if f < f1 else [])
+        algo = [(p["f0"] if p["t"] == "m_lista" and p.get("titulo") else desde(p), p["f1"]) for p in ps]
+        for a, b in sin(algo):
+            if a > f0 and b < f1: di(a, b, f"{b - a} fotogramas sin nada en el lienzo entre dos piezas: que la primera dure hasta que entra la segunda")
+            elif b - a > LIENZO["hueco"] * FPS: di(a, b, f"{(b - a) / FPS:.1f} s sin nada en el lienzo: " + ("el bloque no tiene piezas" if (a, b) == (f0, f1) else "adelanta la primera pieza al corte" if a == f0 else "alarga la última pieza o acorta el bloque"))
+        for a, b in sin([(desde(p), p["f1"]) for p in ps if not titulo(p)]):
+            if b - a > LIENZO["titulo"] * FPS and any(x < b and y > a for x, y in algo): di(a, b, f"{(b - a) / FPS:.1f} s con solo un título en el lienzo: adelanta lo que va con él, hazlo grande (capítulo «lleno», slam) o empieza el bloque más tarde")
+        if any(p["t"] in ("m_clip", "m_3d") for p in ps): continue      # un clip y la escena 3D no paran
+        ev = {f0, f1}
+        for p in ps:
+            t = [0, p["f1"] - p["f0"], *(p.get("en") or []), *(w[0] for w in p.get("ws", [])), *(z[0] for k in ("zooms", "marcas") for z in p.get(k, [])), *(g["en"] for x in p.get("logos", []) for g in x),
+                 *(p[k] for k in ("num_en", "titulo_en", "texto_en", "etiqueta_en", "gana_en") if k in p)]
+            if p["t"] == "m_tecleo": t.append(p.get("empieza", 9) + round(len(str(p.get("texto", ""))) / p.get("cps", 22.2) * FPS))
+            ev |= {p["f0"] + x for x in t}
+        ev = sorted(e for e in ev if f0 <= e <= f1)
+        for a, b in zip(ev, ev[1:]):
+            if b - a > LIENZO["quieto"] * FPS: di(a, b, f"{(b - a) / FPS:.1f} s sin nada nuevo en el lienzo: marca o acerca lo que se está diciendo, añade la pieza que falta o vuelve antes a él")
+    for _, x in sorted(av): print(x)
+    if zs: print(f"lienzo: {len(av)} aviso{'s' * (len(av) != 1)} en {len(zs)} bloques. Lo que está puesto pero es pequeño solo se ve pintado: ver.py --lienzo (≈1 min)")
+    return len(av)
 
 
 def fuentes_base(items, tramos, slug):

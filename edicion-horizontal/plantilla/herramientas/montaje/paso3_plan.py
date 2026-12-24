@@ -544,7 +544,7 @@ for a, d, *op in ELIMINADOS:      # sin x/y en el plan, la X va sobre la persona
             except Exception as ex: print(f"AVISO: no se pudo seguir a la persona para la X en {f0 / FPS:.1f} s ({ex}); queda quieta")
     items.append({"t": "eliminado", "f0": f0, "f1": f0 + F(d), **o})
 # ---- estilo MOTION (motion_plan.py → Motion.tsx): BLOQUES y piezas MOTION, solo si plan.py los pide ----
-from motion_plan import items_motion, fuentes_base
+from motion_plan import items_motion, fuentes_base, lienzo_vacio
 items += items_motion(plan, L, F, FPS, ajuste, _cara_en, ESTUDIO, IDIOMA)
 # Las piezas motion van con los cortes del montaje (banco con bruto real, 2026-12-09; solo con MOTION, no toca la base):
 _cm = sorted({v["o"] for v in vid})
@@ -667,7 +667,7 @@ for v in vid:
 if cur: tramos.append(cur)
 json.dump({"total": L.total, "tramos": tramos, "rangos": rangos}, open(f"{TRABAJO}/video.json", "w"))
 if any(it["t"] == "m_base" for it in items):      # estilo motion: el presentador de cada bloque sale del montaje limpio de su tramo
-    fuentes_base(items, tramos, SLUG)
+    lienzo_vacio(items, FPS); fuentes_base(items, tramos, SLUG)
     json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CREADOR, "marca": marca(), "items": items, "rangos": rangos}, open(CAPAS_JSON, "w", encoding="utf-8"), ensure_ascii=False)
 dur = np.array([v["n"] / FPS for v in vid]); zs = [v for v in vid if v["z0"] != 1 or v["z1"] != 1]
 print("planos de menos de 0,5 s:", [(v["o"], v["n"]) for v in vid if v["n"] < F(0.48)])

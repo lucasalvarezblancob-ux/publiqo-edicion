@@ -237,7 +237,7 @@ export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extr
   return (
     <AbsoluteFill style={{ fontFamily: F_RELLENO }}>
       {vivos.map((it) => {
-        const f = frame - it.f0, dur = it.f1 - it.f0, k = `${it.t}${it.f0}`;
+        const f = frame - it.f0, dur = it.f1 - it.f0, k = `${it.t}${it.f0}-${datos.items.indexOf(it)}`;      // con su puesto en la lista: dos piezas del mismo tipo que entran a la vez compartían clave y una se quedaba pintada al irse (2026-12-24)
         if (it.t === "titulo") return <Titulo key={k} f={f} dur={dur} it={it} />;
         if (it.t === "seccion") return <Seccion key={k} f={f} dur={dur} it={it} />;
         if (it.t === "trk") return <Seguido key={k} f={f} dur={dur} it={it} />;
