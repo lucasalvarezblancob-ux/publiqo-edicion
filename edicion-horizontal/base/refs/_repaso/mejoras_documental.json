@@ -1,0 +1,288 @@
+[
+ {
+  "id": "recurso-suena",
+  "titulo": "Lo que se ve, se oye: un recurso puede llevar su propio sonido",
+  "que": "En `plan.py`, `SUENA = [(ancla, dB)]`: el recurso de `BROLL` que empieza en esa ancla suena con el audio de su propio clip, desde el mismo segundo que la imagen y hasta su corte (fundido de 2–3 f en cada borde). `dB` es la distancia a la voz: de serie −12 con voz encima y −9 si en ese rato nadie habla. Avisa, y no lo pone, si el clip no tiene pista, si ese tramo está casi mudo o si su transcripción tiene palabras ahí (otra voz debajo de la voz). Sin `SUENA`, el audio sale idéntico al de ahora. Un rato sin voz ya suena: es una pieza `V(…)` del EDL.",
+  "por_que": "Comprobado en el código: `paso2_voz.py` solo monta el sonido de las piezas del EDL y `paso5_audio.py` no conoce `BROLL`, así que todo recurso puesto sobre la voz sale mudo. En 8 de 13 refs (6 canales) se oye lo que se ve. Lucas ya pidió algo parecido: «está muteado el audio, yo pondría como pone el agua algo zoomeado y el principio de lo que dice después por encima» (alimentacion, 2026-11-17).",
+  "refs": [
+   "Casual Geographic · 5JCOqYdS9PY · 9:25,2 — barca, ≈12–13 dB bajo la voz; también 8:16 (archivo) y 3:37,55 (nutrias, 5,9 s sin voz ni música)",
+   "BBC Earth · vZnMcN1fz_4 · 6:29,24 — el sonido entra y sale con el corte; también 17:13,60",
+   "Dr. Plants · M3oT3-4sSOY · 1:57,6 — seis tics para seis gotas; también 5:25,5",
+   "AntsCanada · 7tZRasU_hYQ · 1:57,72 — cascada, aves y olas, cada una con su plano hasta 2:01",
+   "Free Documentary · wPWizlEtfKE · 6:23,96 — la concha; el hueso en 14:21,84",
+   "BeyondTheBlue · _wBlfJuC9SM · 2:01,97 — también 2:13,7 y 20:29,8 (probable)"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/paso5_audio.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio. Un clip con viento, motor o gente hablando ensucia la voz: por eso es a petición, plano a plano, y con aviso de palabras. El stock suele venir mudo: avisa y sigue. Claude no oye: se miden niveles y bordes, y el visto bueno del sonido es de Lucas.",
+  "prueba": "Banco, 8–10 s de alguien hablando con dos recursos de `Desktop\\D360` que suenen (agua, pasos). Medir: el sonido empieza y acaba en el fotograma del corte (±1), queda 11–13 dB bajo la voz y no hay chasquido en los bordes; la voz, igual que antes. Sin `SUENA`, el mismo audio muestra a muestra. Dejar el antes y el después para que Lucas los oiga.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "sin-zoom-automatico",
+  "titulo": "En documental, el motor no hace zooms que nadie ha pedido",
+  "que": "Dos ajustes con nombre, con el valor de serie de ahora: `RECURSO_PARTE = 3.2` (segundos a partir de los cuales un recurso se parte solo en ×1,0 → ×1,25; 0 = nunca) y `ABRE_SECCION = 1.4` (el zoom hacia fuera con que abre cada capítulo quien habla; 1.0 = ninguno). En `documental.py`, 0 y 1.0. El corte de escala sigue estando cuando se pide: `(None, cx, cy)` en `BROLL` lo hace hacia el sujeto. De paso, el texto «refs: 67–88 %» de `AVISO_ENTRADA` pasa a «con voz seguida, 62–80 %», y las dos citas de `paso3_plan.py` a `documental.md` cambian de número (§ 5 bis → § 2, § 3 → § 5).",
+  "por_que": "El estilo pide planos de 2,9–4 s de mediana y dice «sin jump cuts ni cambios de escala», pero el motor parte solo todo recurso de 3,2 s o más: la mitad de los planos. Y `ESCALAS = [1.0]` no apaga el zoom de apertura de capítulo: probado con el código, una frase que abre sección arranca en ×1,14 con una cara mediana (hasta ×1,4 si es pequeña) y baja a ×1,0 en 0,48 s. En 11 de 13 refs hay 8 cortes de escala o menos sobre recurso en todo el vídeo.",
+  "refs": [
+   "BBC Earth · vZnMcN1fz_4 · 2:30 — dos planos enteros que suman 47 s; 0 cortes de escala en 538 planos",
+   "Free Documentary · wPWizlEtfKE · 21:11 — planos de 2,6 y 3,7 s enteros en el golpe; 8 cortes de escala en 784 planos",
+   "Ze Frank · 1UAPjmFD6Go · 3:12,73 — 24,5 s sin partir, porque pasa algo dentro; 0 en todo el vídeo",
+   "BeyondTheBlue · _wBlfJuC9SM · 17:17 — 14,6 s presentando al animal; 3 en 486 planos",
+   "Bizarre Beasts · uWallOyZvn0 · 6:08,83 — el único zoom sobre quien habla es ×1,25 en el giro; ninguno al abrir bloque"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/dinamica.py",
+   "base/refs/estudio/estilos/documental.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo. La base («si pasa de ~3 s, corte de escala a la mitad») no cambia: los demás estilos se quedan con 3.2 y 1.4. AntsCanada sí parte tomas (81 y 25 veces), pero en la palabra y elegidas: eso se sigue pudiendo pedir. Un recurso flojo de 6 s se notará más: es un problema de elección de plano, no de zoom.",
+  "prueba": "Banco: `paso3_plan.py` con y sin `ESTILO = \"documental\"`. En documental, ningún recurso partido salvo los pedidos y ningún zoom al abrir capítulo; en `casa-creadores` y `reset-dopamina`, los mismos JSON que en `banco/antes/`. Un recurso de 5 s, antes y después, a fotogramas seguidos.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "recurso-deriva",
+  "titulo": "Lo quieto se mueve despacio: zoom lento para una foto o un plano de trípode",
+  "que": "Campo opcional al final de un recurso de `BROLL`: `{\"deriva\": \"dentro\" | \"fuera\"}` (y, si hace falta, el punto). La velocidad la pone el motor según lo que dura: ×1,04 de recorrido en menos de 2,5 s, ×1,05 hasta 3,5 s y ×1,06 de ahí en adelante, con tope de ×1,08; recta de principio a fin, sin frenada. Con el filtro fino (`perspective`, el de `ZOOM_FINO`) también hacia fuera, que hoy cae en el que tiembla. Nunca automático. Aviso si el plano ya se mueve (cámara en mano o barrido). Una foto se pasa antes a clip (`ffmpeg -loop 1`).",
+  "por_que": "§ 4 pide «Ken Burns lentísimo» y el motor no lo hace: `BROLL` pone siempre `z0 == z1`. En 10 de 13 refs (6 canales) lo quieto se mueve, con un recorrido casi igual dure lo que dure (×1,04–1,08) y con sentido: dentro para mirar a uno, fuera para el grupo, la despedida o la pérdida.",
+  "refs": [
+   "AntsCanada · 7tZRasU_hYQ · 4:23,06 — tomas fijas con zoom lento: 105 de 126, ×1,042 de mediana",
+   "Casual Geographic · 5JCOqYdS9PY · 12:48,52 — aquí hacia fuera, «full recovery»; 73 de 88 fotos hacia dentro, ×1,059 de mediana, duren 1,1 u 8 s",
+   "BeyondTheBlue · _wBlfJuC9SM · 15:34,93 — 48 de 50 fotos y láminas, en línea recta; va más rápido (1,5–5,4 %/s)",
+   "Dr. Plants · M3oT3-4sSOY · 11:44,03 — 55 planos de trípode; aquí, hacia fuera, la despedida",
+   "Bizarre Beasts · uWallOyZvn0 · 5:04,67 — hacia fuera, −0,55 %/s; los marcos, 0,4–1,1",
+   "Moth Light Media · rAUxjX23euE · 8:11,04 — 11 fotos, 0,34–0,77 %/s, recorrido ×1,02–1,09"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/dinamica.py",
+   "base/refs/estudio/estilos/documental.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: el temblor. Ya pasó en motion (Lucas, reset-dopamina: «durante todo el vídeo la cámara tiembla») y por eso va con el filtro fino o no va. En una foto pequeña, el zoom enseña los píxeles: aviso si la fuente no llega al tamaño del lienzo.",
+  "prueba": "Banco: una foto (un fotograma de D360 pasado a clip) y un plano de trípode, 4 s cada uno, dentro y fuera. Seguir tres puntos fotograma a fotograma: movimiento liso, sin saltos de más de 0,3 px frente a la recta, y recorrido total el pedido. Sin `deriva`, el mismo filtro que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "vertical-entero",
+  "titulo": "Un vídeo de móvil sale entero, con los lados desenfocados",
+  "que": "Opción por recurso: `{\"entero\": True}` en `BROLL`. Un clip que no es 16:9 (vertical, 4:3) sale completo en el centro, a la altura del lienzo, sobre el mismo clip ampliado, desenfocado y algo oscurecido. Sin la opción, como ahora (recorte al centro). `hoja_recursos.py` lo enseña igual que el render.",
+  "por_que": "§ 4 lo pide desde el primer día y el motor hace lo contrario: `RECORTE_169` corta al centro todo lo que no es 16:9, y de un vertical 9:16 deja menos de un tercio de la imagen. Es como entra casi todo lo grabado con móvil en Casual Geographic.",
+  "refs": [
+   "Casual Geographic · 5JCOqYdS9PY · 3:32,09 — 68 planos, 292 s, sobre su propio desenfoque",
+   "Casual Geographic · JmPv79OiIug · 0:13,60 — 61 planos, 261 s; en qc5nK6_9VBs, 22",
+   "Casual Geographic · ALs7qzmTrgo · 0:02,46 — vertical entero, y a veces el dato en los laterales (17:50,0)",
+   "Ze Frank · 1UAPjmFD6Go · 5:36,46 — 4:3 entero con los lados negros: no lo recorta"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/dinamica.py",
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/paso4_render.py",
+   "plantilla/herramientas/montaje/hoja_recursos.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo-medio. Lo del desenfoque es de un canal (CG); ZF deja el clip entero sobre negro: lo que respaldan los dos es no recortarlo. La copia `_h` recortada a mano que ya usamos (2026-11-19) sigue siendo mejor cuando el sujeto cabe en una franja. Dos escalados por plano: medir lo que tarda.",
+  "prueba": "Banco: un trozo de D360 recortado a 9:16 y otro a 4:3, 3 s cada uno, antes y después. El sujeto entero, sin deformar, sin borde visible entre el clip y el fondo, y la hoja igual que el render. Un 16:9 con la opción puesta, sin cambios.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "ritmo-por-bloques",
+  "titulo": "Aviso de ritmo: dónde nada cambia, dónde no calla la voz",
+  "que": "Al final de `paso3_plan.py`, una tabla por bloque: planos por minuto, plano más largo, segundos seguidos de voz sin una pausa de 0,6 s y repeticiones. Avisa si tres bloques seguidos llevan el mismo ritmo o si en todo el vídeo no hay un solo rato sin voz.",
+  "por_que": "La historia es lo que más separa a las refs de lo que haríamos hoy, y nadie la mira. Pero las deudas, el fallo y el cierre no se miden con código: son criterio al escribir el EDL.",
+  "refs": [
+   "BeyondTheBlue · _wBlfJuC9SM · 17:17 — largo, corto, largo en 36 s",
+   "Casual Geographic · JmPv79OiIug · 4:18,1 — 13,7 s sin voz",
+   "BBC Earth · vZnMcN1fz_4 · 2:30 — dos planos largos en lo decisivo"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Un aviso que casi siempre salta deja de leerse.",
+  "prueba": "El primer documental de verdad, con y sin la tabla delante.",
+  "aplicar": false,
+  "motivo_si_no": "No hay un antes/después que se vea: cambia cómo se escribe el montaje, no cómo sale. La historia va como regla en `documental.md` (§§ 1, 4 y 6) y la pone a prueba la unidad `banco_documental`."
+ },
+ {
+  "id": "encadenado-tiempo",
+  "titulo": "Encadenado para «ha pasado el tiempo»",
+  "que": "Transición a petición entre dos planos: encadenado de 1,2–1,9 s, solo cuando pasa el tiempo en el mismo sitio.",
+  "por_que": "El motor solo corta. En las refs hay pocos y siempre significan lo mismo.",
+  "refs": [
+   "AntsCanada · _tnYeNgIWfo · 6:46,84 — de marea baja a lleno; 3 en el vídeo",
+   "AntsCanada · 7tZRasU_hYQ · 21:05,4 — «four hours passed»; 2 en el vídeo",
+   "Casual Geographic · ALs7qzmTrgo · 14:57,15 — fundido de ≈10 f"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso4_render.py",
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Obliga a que un plano siga vivo debajo del siguiente: toca el reparto de tramos del render.",
+  "prueba": "El mismo sitio antes y después, 6 s, por corte y encadenado.",
+  "aplicar": false,
+  "motivo_si_no": "Es de gusto y en 13 vídeos hay muy pocos (5 entre los dos de AntsCanada). El corte con el mismo encuadre dice lo mismo sin tocar el motor."
+ },
+ {
+  "id": "empujon-dos-pruebas",
+  "titulo": "Empujón entre dos pruebas de lo mismo",
+  "que": "Un plano empuja a otro en 4–16 f cuando los dos enseñan lo mismo (dos titulares, dos especies).",
+  "por_que": "Une una lista de pruebas sin que parezcan temas distintos.",
+  "refs": [
+   "Casual Geographic · 5JCOqYdS9PY · 8:14 — 10 en el vídeo",
+   "Casual Geographic · qc5nK6_9VBs · 2:27,94 — 9 en el vídeo",
+   "Casual Geographic · ALs7qzmTrgo · 10:07,57 — tres en el cuerpo"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso4_render.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Lucas pidió un documental de cortes; esto lo acerca a los vlogs.",
+  "prueba": "Tres pruebas seguidas, con corte y con empujón.",
+  "aplicar": false,
+  "motivo_si_no": "Es de un solo canal (no pasa el primer filtro) y el estilo dice hoy «ni deslizamientos entre planos». Que lo decida Lucas."
+ },
+ {
+  "id": "senal-entre-historias",
+  "titulo": "Una señal propia, siempre igual, entre historias",
+  "que": "Una pieza de 0,3–1,5 s que solo sale al cambiar de historia (la marca del creador, su silueta, un detalle del tema).",
+  "por_que": "Es lo que hace que un vídeo de varias historias se entienda sin tarjetas ni números.",
+  "refs": [
+   "BBC Earth · vZnMcN1fz_4 · 3:28,48 — anillo de 26 f, 10 veces: nueve cambian de historia",
+   "Bizarre Beasts · uWallOyZvn0 · 3:27,33 — reloj de arena de 17–23 f, 5 veces: cambia de apartado",
+   "Free Documentary · wPWizlEtfKE · 3:19,28 — 7–15 f de cielo, 8 veces: cambia de sitio"
+  ],
+  "archivos": [
+   "personal/<creador>/recursos/marca/"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Sin una marca hecha para esto, parece de plantilla.",
+  "prueba": "Dos historias seguidas con y sin la señal.",
+  "aplicar": false,
+  "motivo_si_no": "Depende de la marca de cada creador, que Claude no inventa. Queda como opción en el estilo (§ 10) y se le pregunta al primero que lo use."
+ },
+ {
+  "id": "credito-automatico",
+  "titulo": "De quién es la imagen, pequeño y solo",
+  "que": "Rótulo de 2–3 % del alto con la fuente, sacado del `INDICE.md` del clip, que cruza los cortes si varios planos son de la misma.",
+  "por_que": "Da confianza y deja claro qué no es nuestro cuando el recurso no es de banco.",
+  "refs": [
+   "Casual Geographic · JmPv79OiIug · 1:59,24 — fuente y frase subrayada",
+   "Bizarre Beasts · uWallOyZvn0 · 2:35,12 — pie que cruza los cortes hasta 2:44,71",
+   "Ze Frank · 1UAPjmFD6Go · 6:13,29 — artículo con su cita"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/estudio/src/comun/"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Tres planos seguidos de la misma fuente.",
+  "aplicar": false,
+  "motivo_si_no": "Los bancos que usa Lucas no obligan a citar y § 5 deja lo demás en manos de quien edita. Hoy se puede hacer con un rótulo normal; automatizarlo sin un caso real es trabajo inventado."
+ },
+ {
+  "id": "marco-archivo",
+  "titulo": "Un marco propio para lo ajeno, lo viejo o lo de poca calidad",
+  "que": "El clip malo o ajeno sale dentro de un marco (televisor, papel, tarjeta de museo) en vez de a pantalla completa.",
+  "por_que": "Convierte la mala calidad en decisión y deja claro qué es material de otro.",
+  "refs": [
+   "Bizarre Beasts · uWallOyZvn0 · 10:36,50 — marco con placa en fotos, webs y PDF",
+   "Moth Light Media · rAUxjX23euE · 7:53,36 — foto enmarcada en su lienzo gris",
+   "Ze Frank · 1UAPjmFD6Go · 5:36,46 — 4:3 con lados negros"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/personal/<creador>/"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Es diseño: sin la marca del creador queda genérico.",
+  "prueba": "Un clip viejo a pantalla completa y con marco.",
+  "aplicar": false,
+  "motivo_si_no": "Diseño de cada creador. `vertical-entero` cubre lo principal: que el clip salga completo."
+ },
+ {
+  "id": "dibujo-por-capas",
+  "titulo": "Dibujo propio que se monta con la frase cuando no existe el vídeo",
+  "que": "Un gráfico hecho para ese vídeo: primero el escenario vacío, una pieza por palabra (llega en 4–17 f y frena) y 1,5 s quieto para leerlo.",
+  "por_que": "Es la salida buena de las refs cuando lo que se explica no se puede grabar.",
+  "refs": [
+   "BeyondTheBlue · _wBlfJuC9SM · 1:34,49 — 38 siluetas, 18,6 % del tiempo",
+   "Moth Light Media · rAUxjX23euE · 0:09 — 20 gráficos",
+   "Casual Geographic · ALs7qzmTrgo · 1:50,94 — por capas",
+   "Bizarre Beasts · uWallOyZvn0 · 9:25 — pieza a pieza"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Una pieza a medida por dibujo; las siluetas necesitan ilustración con licencia.",
+  "prueba": "El mismo mecanismo contado con y sin dibujo.",
+  "aplicar": false,
+  "motivo_si_no": "No es un ajuste, es una pieza nueva cada vez. Se decide cuando un guion la pida; el estilo ya dice cuándo toca (§ 2)."
+ },
+ {
+  "id": "presentador-recortado",
+  "titulo": "Quien presenta, recortado sobre el recurso y cambiando de lado",
+  "que": "Modelo B entero: recorte limpio, en el lado que deja libre el sujeto, y cambio de lado al empezar otra idea.",
+  "por_que": "Lo hacen los cuatro vídeos de Casual Geographic durante el 26–35 % del tiempo.",
+  "refs": [
+   "Casual Geographic · qc5nK6_9VBs · 9:23 — 7 cambios de lado sin corte en el vídeo",
+   "Casual Geographic · ALs7qzmTrgo · 16:29 — pasa por delante de los carteles",
+   "Casual Geographic · JmPv79OiIug · 13:08,37 — se aparta cuando manda la historia"
+  ],
+  "archivos": [
+   "plantilla/herramientas/recortar_persona.py",
+   "plantilla/herramientas/montaje/paso4_render.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Sin croma, el borde del pelo se ve.",
+  "prueba": "10 s con y sin recorte.",
+  "aplicar": false,
+  "motivo_si_no": "Un solo canal (no pasa el primer filtro) y depende de cómo se grabe. Es el punto 1 de «Por decidir»."
+ },
+ {
+  "id": "clip-unico-en-v",
+  "titulo": "«Cada clip una sola vez» también para los ratos sin voz",
+  "que": "`UN_CLIP_UNA_VEZ` cuenta también los clips de archivo puestos como pieza `V(…)`, no solo los de `BROLL`.",
+  "por_que": "Comprobado en el código: un clip de stock usado en una escena sin voz y otra vez como recurso no se detecta. Al meter escenas sin voz en el estilo, el hueco se hará más grande.",
+  "refs": [
+   "Lucas, 2026-12-03: «a poder ser, que no se repitan vídeos de stock o planos durante el vídeo: es mejor que haya variedad»"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Hay que distinguir un clip de archivo de la toma larga de quien habla, que sale decenas de veces; mal hecho, para el montaje sin motivo.",
+  "prueba": "Un plan con el mismo clip en `V` y en `BROLL`.",
+  "aplicar": false,
+  "motivo_si_no": "No hay ningún vídeo con el que medir los avisos falsos. Si `banco_documental` tropieza con ello, que lo aplique; hasta entonces, regla escrita en § 2."
+ },
+ {
+  "id": "recurso-sin-color",
+  "titulo": "Quitar el color u oscurecer el plano en lo grave",
+  "que": "Un recurso a petición sin color, que lo pierde poco a poco, u oscurecido con un gráfico encima.",
+  "por_que": "Sale suelto en Casual Geographic, cada vez para una cosa distinta.",
+  "refs": [
+   "Casual Geographic · qc5nK6_9VBs · 9:16,31 — todo pierde el color en 3 s menos una hiena, en «disappears»",
+   "Casual Geographic · JmPv79OiIug · 3:31,04 — archivo en blanco y negro con rayas de película",
+   "Casual Geographic · 5JCOqYdS9PY · 1:39,35 — vídeo oscurecido bajo unas barras"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso4_render.py",
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Toca el color.",
+  "prueba": "El mismo plano con y sin.",
+  "aplicar": false,
+  "motivo_si_no": "Un solo canal (no pasa el primer filtro) y el color lo decide Lucas. En la base, el blanco y negro ya significa «fallo» (`FALLOS`): usarlo aquí para otra cosa se cruza con eso."
+ }
+]
