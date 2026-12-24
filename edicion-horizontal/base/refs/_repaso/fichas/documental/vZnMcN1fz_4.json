@@ -1,0 +1,5049 @@
+{
+ "video": {
+  "id": "vZnMcN1fz_4",
+  "titulo": "Nature's Most Ingenious Hunting Tactics in 4K | BBC Earth",
+  "canal": "BBC Earth",
+  "grupo": "documental",
+  "fecha": "2026-11-13",
+  "fps": 25,
+  "duracion": "40:02.56 (60 064 fotogramas)",
+  "hojas_vistas": "95 de 95 entre las tres partes (30, 32 y 33), más hojas propias: los 10 anillos a 1 fotograma, los cortes que no vio el detector y los planos dudosos en grande.",
+  "partes": [
+   {
+    "n": 1,
+    "t": "0:00.00–14:39.16",
+    "segundos": 879.16,
+    "planos": 191,
+    "planos_detector": 126
+   },
+   {
+    "n": 2,
+    "t": "14:39.16–24:05.12",
+    "segundos": 565.96,
+    "planos": 164,
+    "planos_detector": 126
+   },
+   {
+    "n": 3,
+    "t": "24:05.12–40:02.56",
+    "segundos": 957.44,
+    "planos": 183,
+    "planos_detector": 133
+   }
+  ],
+  "lista_plano_a_plano": "refs/repaso/_analisis/2026-11-13_nature-s-most-ingenious-hunting-tactics-in-4k-bbc/repaso/parte_01.json, parte_02.json y parte_03.json, en `planos.lista`",
+  "como_se_ha_medido": "Cortes: cambio entre fotogramas a 25 fps y repaso a ojo de todo lo que no vio el detector (385 planos según él; son 538). Voz: pista separada cruzada con la transcripción, rehecha por trozos donde fallaba. Sonido: niveles de la pista sin voz; nadie lo ha oído. Cámara: seguimiento de puntos, solo donde es fiable (la mitad de los planos). Repetidos: contra todo el vídeo. Las sumas salen de las tres listas; no hay medias de medias."
+ },
+ "contexto": {
+  "de_que_va": "Recopilación de diez historias de caza y supervivencia de varias series de la BBC, unidas sin presentador, sin índice y sin una palabra entre ellas. Cada una tiene su protagonista: cría de ñu, iguana, pulpo, tiburones, hormiga del desierto, delfines, sepia, osa, frailecillo y hormigas legionarias.",
+  "que_promete": "Tácticas ingeniosas de caza (título). No lo repite: ni gancho ni cabecera. Cada historia lo cumple con una rareza (el pulpo anda, la larva hace avalanchas, la sepia hipnotiza), pero lo que retiene es otra cosa: si el protagonista llega, come o se salva.",
+  "a_quien": "A cualquiera, sin saber de animales: el nombre raro sale con el animal delante y hay una idea por frase.",
+  "como_sirve_cada_parte": [
+   "S1 ñus (0:00–3:28): el que va a ser comido. Te encariñas durante 1:32 con una cría que no sabe andar y luego la persiguen.",
+   "S2 iguana (3:28–7:30): cazador de algas contra reloj; el enemigo es el frío y el mar. Es la única sin sangre, y de las más lentas (6,02 s de mediana, como la osa).",
+   "S3 pulpo (7:30–11:15): el cazador raro. Se presenta por trozos y la caza se cuenta desde los dos lados.",
+   "S4 tiburones (11:15–14:18): la táctica como plano de batalla, visto desde el aire, y después el caos a ras de agua.",
+   "S5 Namib (14:18–17:44): la pequeña contra el sitio y contra un cazador escondido. Aquí la táctica ingeniosa es del enemigo.",
+   "S6 delfines (17:44–21:15): táctica de grupo contada como un plan: cuándo, dónde, cómo y a qué precio.",
+   "S7 sepia (21:15–25:09): falla tres veces, enseña el truco, se cruza un tiburón y lo repite hasta comer.",
+   "S8 osa (25:09–28:19): la táctica es irse donde nadie pesca. El precio lo paga la cría.",
+   "S9 frailecillo (28:19–36:00): la más larga y la más de personaje: casa, viaje, robo y vuelta. 7:41 para llevar unos peces a casa.",
+   "S10 hormigas (36:00–39:43): sin héroe. La colonia se presenta como un cuerpo y luego se le ve comer.",
+   "Cartela (39:43–40:02): marca y dirección, en silencio."
+  ]
+ },
+ "planos": {
+  "total": 538,
+  "segundos": 2402.56,
+  "mediana_s": 3.6,
+  "media_s": 4.47,
+  "p10_s": 1.64,
+  "p90_s": 7.89,
+  "planos_min": 13.4,
+  "contenido": {
+   "nota": "Sin la cartela final (19,08 s).",
+   "planos": 537,
+   "segundos": 2383.48,
+   "mediana_s": 3.6,
+   "planos_min": 13.5
+  },
+  "por_partes": {
+   "parte 1": "191 planos, 879,16 s, mediana 3,56 s",
+   "parte 2": "164 planos, 565,96 s, mediana 3,00 s",
+   "parte 3": "183 planos, 957,44 s, mediana 4,36 s"
+  },
+  "mas_corto": "17:54.08 (0,40 s, ostras; parece un resto de montaje). Menos de 1 s hay 8.",
+  "mas_largo": "0:50.20 (24,48 s, la cría aprende a andar) y 2:30.00 (24,40 s, la hiena corre).",
+  "de_10s_o_mas": {
+   "n": 31,
+   "segundos": 453.12,
+   "donde": [
+    {
+     "t": "0:33.04",
+     "dur_s": 11.76,
+     "que": "la cría se pone en pie y se cae de espaldas, patas arriba (0:43.2–0:44.6)"
+    },
+    {
+     "t": "0:50.20",
+     "dur_s": 24.48,
+     "que": "toma larga: aprende a andar al lado de la madre"
+    },
+    {
+     "t": "2:30.00",
+     "dur_s": 24.4,
+     "que": "intento 4: la hiena corre dentro de la manada; un solo seguimiento con cuerpos que cruzan"
+    },
+    {
+     "t": "3:02.20",
+     "dur_s": 22.32,
+     "que": "la madre embiste a la hiena; el cuadro se va cerrando"
+    },
+    {
+     "t": "4:20.92",
+     "dur_s": 11.8,
+     "que": "fondo cubierto de peces; la iguana no se distingue hasta ~4:28"
+    },
+    {
+     "t": "6:33.40",
+     "dur_s": 14.44,
+     "que": "se agarra a la roca y se cae (6:46.5–6:47.8)"
+    },
+    {
+     "t": "7:04.12",
+     "dur_s": 14.16,
+     "que": "trepa; la cámara sube con ella hasta el sol"
+    },
+    {
+     "t": "7:18.28",
+     "dur_s": 11.8,
+     "que": "asoma al borde y sale"
+    },
+    {
+     "t": "7:39.28",
+     "dur_s": 12.68,
+     "que": "un charco; la cámara baja, cruza la línea del agua (7:44–7:46.6) y descubre al pulpo"
+    },
+    {
+     "t": "8:16.24",
+     "dur_s": 10.36,
+     "que": "el pulpo entre las algas"
+    },
+    {
+     "t": "8:26.60",
+     "dur_s": 11.68,
+     "que": "sale del agua: primero un tentáculo"
+    },
+    {
+     "t": "9:54.60",
+     "dur_s": 14.6,
+     "que": "roca sola ~1,4 s y entran los tentáculos"
+    },
+    {
+     "t": "17:01.36",
+     "dur_s": 12.24,
+     "que": "cráter: sube, cae al fondo (~17:05) y vuelve a subir, sin cortar"
+    },
+    {
+     "t": "23:29.08",
+     "dur_s": 14.2,
+     "que": "el cambio de color entero en una toma: de oscura a pálida (~23:32.4–23:35.5) y pulsos"
+    },
+    {
+     "t": "24:39.08",
+     "dur_s": 14.16,
+     "que": "la sepia late delante del cangrejo, en una sola toma"
+    },
+    {
+     "t": "24:58.72",
+     "dur_s": 10.28,
+     "que": "la sepia se aleja con el cangrejo por el arrecife"
+    },
+    {
+     "t": "25:44.64",
+     "dur_s": 13.6,
+     "que": "andan por la ladera, entre hojas, junto a la cascada"
+    },
+    {
+     "t": "26:11.00",
+     "dur_s": 12.72,
+     "que": "la osa en lo alto de la cascada; la cámara la deja y busca al osezno por la corriente vacía"
+    },
+    {
+     "t": "26:23.72",
+     "dur_s": 15.0,
+     "que": "la corriente lo arrastra; sale y trepa a un tronco"
+    },
+    {
+     "t": "26:45.28",
+     "dur_s": 17.96,
+     "que": "otra vez en el agua: la cabeza sale y se hunde"
+    },
+    {
+     "t": "27:05.76",
+     "dur_s": 15.4,
+     "que": "arrastrado otra vez; llega la madre, sale a la orilla y se sacude"
+    },
+    {
+     "t": "27:44.72",
+     "dur_s": 20.24,
+     "que": "embiste y saca el salmón (hacia 27:53.8)"
+    },
+    {
+     "t": "28:19.28",
+     "dur_s": 14.64,
+     "que": "acantilado enorme, moteado de aves"
+    },
+    {
+     "t": "28:33.92",
+     "dur_s": 14.4,
+     "que": "otro lado del acantilado; la cámara se aleja"
+    },
+    {
+     "t": "28:55.44",
+     "dur_s": 12.04,
+     "que": "un agujero en el musgo; asoma y sale un frailecillo"
+    },
+    {
+     "t": "30:29.80",
+     "dur_s": 12.76,
+     "que": "baja en lo azul"
+    },
+    {
+     "t": "31:16.76",
+     "dur_s": 18.84,
+     "que": "carrera sobre el agua y despegue, en una sola toma"
+    },
+    {
+     "t": "32:06.20",
+     "dur_s": 12.32,
+     "que": "persecución larga; cae al agua y queda solo, diminuto"
+    },
+    {
+     "t": "32:35.12",
+     "dur_s": 12.92,
+     "que": "dos págalos contra uno"
+    },
+    {
+     "t": "33:27.76",
+     "dur_s": 13.8,
+     "que": "varios contra uno"
+    },
+    {
+     "t": "36:30.60",
+     "dur_s": 11.12,
+     "que": "soldados con las pinzas abiertas"
+    }
+   ],
+   "lectura": "Ninguno es gráfico. Casi todos son un intento que puede salir mal, visto entero; los demás, un truco sin cortes o el sitio que abre una historia."
+  },
+  "reparto": [
+   {
+    "funcion": "accion",
+    "n": 330,
+    "segundos": 1482.88,
+    "pct_del_video": 61.7,
+    "mediana_s": 3.42,
+    "que_es": "El animal hace algo que mueve la historia."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 91,
+    "segundos": 368.8,
+    "pct_del_video": 15.4,
+    "mediana_s": 3.48,
+    "que_es": "El animal, la parte o la cosa que se nombra."
+   },
+   {
+    "funcion": "sitio",
+    "n": 53,
+    "segundos": 306.04,
+    "pct_del_video": 12.7,
+    "mediana_s": 5.2,
+    "que_es": "Dónde pasa; muchas veces, el enemigo (mar, arena, rápidos)."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 43,
+    "segundos": 126.68,
+    "pct_del_video": 5.3,
+    "mediana_s": 2.32,
+    "que_es": "Alguien mira, espera, se asusta o aguanta quieto."
+   },
+   {
+    "funcion": "gracia",
+    "n": 10,
+    "segundos": 46.0,
+    "pct_del_video": 1.9,
+    "mediana_s": 3.96,
+    "que_es": "Momentos con gracia (ver `humor`)."
+   },
+   {
+    "funcion": "respiro",
+    "n": 10,
+    "segundos": 53.08,
+    "pct_del_video": 2.2,
+    "mediana_s": 4.72,
+    "que_es": "Pausa sin dato nuevo."
+   },
+   {
+    "funcion": "transicion",
+    "n": 1,
+    "segundos": 19.08,
+    "pct_del_video": 0.8,
+    "mediana_s": 19.08,
+    "que_es": "Solo la cartela final. El anillo va encima de los planos."
+   },
+   {
+    "funcion": "habla",
+    "n": 0,
+    "segundos": 0.0,
+    "pct_del_video": 0.0,
+    "mediana_s": null,
+    "que_es": "Nadie a cámara."
+   },
+   {
+    "funcion": "dato",
+    "n": 0,
+    "segundos": 0.0,
+    "pct_del_video": 0.0,
+    "mediana_s": null,
+    "que_es": "Ni un gráfico: las cifras se dicen sobre el animal."
+   }
+  ],
+  "reparto_aviso": "Función a ojo, una por plano. «accion» y «detalle_nombrado» se rozan: ±20 planos en todo el vídeo.",
+  "por_tamano": [
+   {
+    "tamano": "general",
+    "n": 147,
+    "segundos": 837.72,
+    "pct_del_video": 34.9,
+    "mediana_s": 4.96
+   },
+   {
+    "tamano": "medio",
+    "n": 259,
+    "segundos": 1177.0,
+    "pct_del_video": 49.0,
+    "mediana_s": 3.48
+   },
+   {
+    "tamano": "detalle",
+    "n": 132,
+    "segundos": 387.84,
+    "pct_del_video": 16.1,
+    "mediana_s": 2.64
+   }
+  ],
+  "por_tamano_lectura": "El tamaño lo decide el animal: grande, de lejos y largo; pequeño, de cerca y corto.",
+  "por_duracion": [
+   {
+    "de_s": 0,
+    "a_s": 1,
+    "n": 8,
+    "segundos": 6.08
+   },
+   {
+    "de_s": 1,
+    "a_s": 2,
+    "n": 87,
+    "segundos": 134.12
+   },
+   {
+    "de_s": 2,
+    "a_s": 3,
+    "n": 112,
+    "segundos": 279.52
+   },
+   {
+    "de_s": 3,
+    "a_s": 5,
+    "n": 162,
+    "segundos": 629.36
+   },
+   {
+    "de_s": 5,
+    "a_s": 8,
+    "n": 117,
+    "segundos": 703.12
+   },
+   {
+    "de_s": 8,
+    "a_s": 12,
+    "n": 27,
+    "segundos": 256.96
+   },
+   {
+    "de_s": 12,
+    "a_s": null,
+    "n": 25,
+    "segundos": 393.4
+   }
+  ],
+  "ritmo_por_bloque": [
+   {
+    "historia": "S1",
+    "que": "ñus y sus cazadores",
+    "t": "0:00.00–3:28.48",
+    "planos": 40,
+    "segundos": 208.48,
+    "mediana_s": 3.36,
+    "planos_min": 11.5,
+    "mas_largo_s": 24.48,
+    "voz_s": 74.0,
+    "voz_pct": 35.5,
+    "tamanos": {
+     "general": 16,
+     "medio": 20,
+     "detalle": 4
+    }
+   },
+   {
+    "historia": "S2",
+    "que": "iguana marina",
+    "t": "3:28.48–7:30.08",
+    "planos": 36,
+    "segundos": 241.6,
+    "mediana_s": 6.02,
+    "planos_min": 8.9,
+    "mas_largo_s": 14.44,
+    "voz_s": 83.6,
+    "voz_pct": 34.6,
+    "tamanos": {
+     "general": 18,
+     "medio": 16,
+     "detalle": 2
+    }
+   },
+   {
+    "historia": "S3",
+    "que": "pulpo que anda",
+    "t": "7:30.08–11:15.80",
+    "planos": 61,
+    "segundos": 225.72,
+    "mediana_s": 2.8,
+    "planos_min": 16.2,
+    "mas_largo_s": 14.6,
+    "voz_s": 68.2,
+    "voz_pct": 30.2,
+    "tamanos": {
+     "general": 9,
+     "medio": 26,
+     "detalle": 26
+    }
+   },
+   {
+    "historia": "S4",
+    "que": "tiburones y jureles",
+    "t": "11:15.80–14:18.92",
+    "planos": 48,
+    "segundos": 183.12,
+    "mediana_s": 3.72,
+    "planos_min": 15.7,
+    "mas_largo_s": 9.64,
+    "voz_s": 58.5,
+    "voz_pct": 31.9,
+    "tamanos": {
+     "general": 23,
+     "medio": 21,
+     "detalle": 4
+    }
+   },
+   {
+    "historia": "S5",
+    "que": "Namib: hormiga y larva",
+    "t": "14:18.92–17:44.20",
+    "planos": 57,
+    "segundos": 205.28,
+    "mediana_s": 3.08,
+    "planos_min": 16.7,
+    "mas_largo_s": 12.24,
+    "voz_s": 80.8,
+    "voz_pct": 39.4,
+    "tamanos": {
+     "general": 15,
+     "medio": 21,
+     "detalle": 21
+    }
+   },
+   {
+    "historia": "S6",
+    "que": "delfines que se tiran a la orilla",
+    "t": "17:44.20–21:15.12",
+    "planos": 62,
+    "segundos": 210.92,
+    "mediana_s": 2.78,
+    "planos_min": 17.6,
+    "mas_largo_s": 8.52,
+    "voz_s": 75.9,
+    "voz_pct": 36.0,
+    "tamanos": {
+     "general": 18,
+     "medio": 28,
+     "detalle": 16
+    }
+   },
+   {
+    "historia": "S7",
+    "que": "sepia",
+    "t": "21:15.12–25:09.00",
+    "planos": 65,
+    "segundos": 233.88,
+    "mediana_s": 3.16,
+    "planos_min": 16.7,
+    "mas_largo_s": 14.2,
+    "voz_s": 63.2,
+    "voz_pct": 27.0,
+    "tamanos": {
+     "general": 18,
+     "medio": 27,
+     "detalle": 20
+    }
+   },
+   {
+    "historia": "S8",
+    "que": "osa y cría",
+    "t": "25:09.00–28:19.28",
+    "planos": 27,
+    "segundos": 190.28,
+    "mediana_s": 6.04,
+    "planos_min": 8.5,
+    "mas_largo_s": 20.24,
+    "voz_s": 41.4,
+    "voz_pct": 21.8,
+    "tamanos": {
+     "general": 4,
+     "medio": 17,
+     "detalle": 6
+    }
+   },
+   {
+    "historia": "S9",
+    "que": "frailecillo",
+    "t": "28:19.28–36:00.52",
+    "planos": 82,
+    "segundos": 461.24,
+    "mediana_s": 5.06,
+    "planos_min": 10.7,
+    "mas_largo_s": 18.84,
+    "voz_s": 117.0,
+    "voz_pct": 25.4,
+    "tamanos": {
+     "general": 21,
+     "medio": 56,
+     "detalle": 5
+    }
+   },
+   {
+    "historia": "S10",
+    "que": "hormigas legionarias",
+    "t": "36:00.52–39:43.48",
+    "planos": 59,
+    "segundos": 222.96,
+    "mediana_s": 3.28,
+    "planos_min": 15.9,
+    "mas_largo_s": 11.12,
+    "voz_s": 109.9,
+    "voz_pct": 49.3,
+    "tamanos": {
+     "general": 4,
+     "medio": 27,
+     "detalle": 28
+    }
+   },
+   {
+    "historia": "cartela",
+    "que": "marca de la casa",
+    "t": "39:43.48–40:02.56",
+    "planos": 1,
+    "segundos": 19.08,
+    "mediana_s": 19.08,
+    "planos_min": 3.1,
+    "mas_largo_s": 19.08,
+    "voz_s": 0,
+    "voz_pct": 0.0,
+    "tamanos": {
+     "general": 1,
+     "medio": 0,
+     "detalle": 0
+    }
+   }
+  ],
+  "ritmo_lectura": "No hay un ritmo del vídeo: hay diez. De 2,78 s de mediana (delfines) a más de 6 (iguana y osa). Lo pone el tamaño del animal y lo que tarda su esfuerzo. Dentro de cada historia el dibujo se repite: abre lento, corta deprisa al aparecer el peligro y se clava en una toma larga cuando se decide. Los tirones más fuertes: 22:22.80–22:44.80 (16 planos, mediana 1,22 s) y, 44 s después, uno de 14,20 s; y 38:47.24–39:01.36 (ocho de 1,64–1,88 s) tras 22 s de quietud.",
+  "que_dispara_el_recurso": {
+   "frases_medidas": 205,
+   "como": "arranque de voz tras 0,7 s o más de silencio",
+   "reparto": {
+    "corte a 0,3 s o menos de la frase": 17,
+    "de 0,3 a 1,5 s antes": 87,
+    "de 1,5 a 4 s antes": 69,
+    "más de 4 s antes": 32
+   },
+   "imagen_ya_puesta_mediana_s": "≈1,5 (104 de 205 frases llevan 1,5 s o menos). Por partes: 1,64, 1,09 y 1,60",
+   "cortes_con_voz_sonando": 119,
+   "cortes_totales": 535,
+   "lectura": "La frase no trae la imagen: se apoya en una que ya está. Solo 17 de 205 frases (8 %) empiezan a 0,3 s o menos de un corte y solo el 22 % de los cortes cae con la voz sonando. La excepción son las hormigas legionarias, donde cada palabra trae su plano.",
+   "ejemplos": [
+    "5:43.6 entra el lobo marino; se nombra a 5:49",
+    "11:15.80 tiburón; «Blacktip reef sharks» a 11:18.3",
+    "16:03.65 «minefield»: el vuelo sobre los cráteres lleva 4 s",
+    "17:10.79 «cone of death»: la hormiga lleva 9,4 s en la cuesta",
+    "26:11.8 «Rapids.»: los rápidos llevan 9,4 s en pantalla (dos planos)",
+    "24:40.9 «A new target»: el cangrejo ya se había enseñado a 24:22.32, 18,6 s antes"
+   ]
+  },
+  "como_elige_entre_tomas": "Por quién falta y no por qué se nombra: si acabas de ver quién tira la arena, toca quién la recibe; si acabas de ver a la cría, toca la madre. Alterna dentro y fuera, cazador y presa, el que hace y el que mira. Y cuando una toma tiene principio y final, la deja sola.",
+  "repeticiones": [
+   "Una sola toma repetida en 538 planos: el ataque de la larva (16:17.40 y 16:42.52, 24,96 s después).",
+   "Mismo encuadre con otro trozo, unas diez veces: 17:13–17:40 (el cráter), 28:55–35:30 (la puerta y el nido del frailecillo) o 38:25.36 y 38:39.60 (el insecto palo). No molesta; en el frailecillo es el cierre.",
+   "Motivos que vuelven: el ojo del pulpo (7 planos), el de la sepia (4) y el frailecillo que mira (3). Hacen de cara que piensa."
+  ],
+  "cambios_de_tamano": {
+   "general→general": 48,
+   "general→medio": 69,
+   "medio→medio": 127,
+   "medio→general": 67,
+   "general→detalle": 25,
+   "detalle→general": 24,
+   "medio→detalle": 59,
+   "detalle→medio": 58,
+   "detalle→detalle": 48,
+   "lectura": "Entre planos seguidos de la misma historia (525). 302 (58 %) cambian de tamaño."
+  }
+ },
+ "planos_vacios": {
+  "resumen": "40 planos enteros sin animal o casi (188,36 s, 7,8 % del vídeo) y 40 trozos vacíos antes de que entre o después de que salga (62,42 s). Ninguno de pared, techo, pasillo o suelo por descuido en 40 minutos. Fallo, 1 (17:54.08); flojos, 7.",
+  "totales": {
+   "enteros_n": 40,
+   "enteros_s": 188.36,
+   "partes_n": 40,
+   "partes_s": 62.42
+  },
+  "censo": [
+   {
+    "parte": 1,
+    "t": "1:32.52",
+    "dur_s": 5.68,
+    "sin_sujeto_s": 5.68,
+    "tipo": "entero",
+    "que": "horizonte: la manada, desenfocada, es una línea; delante solo hierba",
+    "encima": "nada (hueco de 16 s)",
+    "veredicto": "bien: es el aviso; en el plano siguiente dos ñus levantan la cabeza y en el otro ya hay una hiena"
+   },
+   {
+    "parte": 1,
+    "t": "2:16.72",
+    "dur_s": 1.24,
+    "sin_sujeto_s": 0.4,
+    "tipo": "parte",
+    "que": "hierba antes de que cruce el guepardo",
+    "encima": "nada",
+    "veredicto": "bien: hueco de entrada; hace que parezca más rápido"
+   },
+   {
+    "parte": 1,
+    "t": "3:24.52",
+    "dur_s": 2.64,
+    "sin_sujeto_s": 1.7,
+    "tipo": "parte",
+    "que": "hierba, cuando las patas de la cría ya han salido",
+    "encima": "final de «the planet's highest density of predators»",
+    "veredicto": "bien: hueco de salida; se ha escapado del cuadro y del cazador"
+   },
+   {
+    "parte": 1,
+    "t": "3:28.48",
+    "dur_s": 3.36,
+    "sin_sujeto_s": 0.7,
+    "tipo": "parte",
+    "que": "blanco: la ola tapa la lente",
+    "encima": "nada",
+    "veredicto": "bien: esconde el corte"
+   },
+   {
+    "parte": 1,
+    "t": "3:31.84",
+    "dur_s": 2.12,
+    "sin_sujeto_s": 2.12,
+    "tipo": "entero",
+    "que": "acantilado y mar",
+    "encima": "nada",
+    "veredicto": "bien: presenta a la fuerza que hay que vencer"
+   },
+   {
+    "parte": 1,
+    "t": "3:33.96",
+    "dur_s": 4.84,
+    "sin_sujeto_s": 4.84,
+    "tipo": "entero",
+    "que": "explosión de la ola",
+    "encima": "«the only lizard in the world that gets its food from the sea»",
+    "veredicto": "bien: el mar es lo que se nombra"
+   },
+   {
+    "parte": 1,
+    "t": "3:47.52",
+    "dur_s": 4.96,
+    "sin_sujeto_s": 4.96,
+    "tipo": "entero",
+    "que": "la ola por debajo",
+    "encima": "nada (hueco de 13 s)",
+    "veredicto": "bien, justo: se entiende porque la iguana acaba de saltar"
+   },
+   {
+    "parte": 1,
+    "t": "3:57.00",
+    "dur_s": 4.24,
+    "sin_sujeto_s": 0.5,
+    "tipo": "parte",
+    "que": "azul, tras salir la iguana",
+    "encima": "«The seaweed…»",
+    "veredicto": "bien: hueco de salida"
+   },
+   {
+    "parte": 1,
+    "t": "4:01.24",
+    "dur_s": 4.6,
+    "sin_sujeto_s": 4.6,
+    "tipo": "entero",
+    "que": "ola rompiendo",
+    "encima": "«…brought by the Cromwell Current»",
+    "veredicto": "bien: enseña la corriente que se dice"
+   },
+   {
+    "parte": 1,
+    "t": "4:20.92",
+    "dur_s": 11.8,
+    "sin_sujeto_s": 7.0,
+    "tipo": "parte",
+    "que": "fondo lleno de peces; la iguana no se distingue",
+    "encima": "«his muscles will seize up and he'll drown»",
+    "veredicto": "flojo: se habla de él y hay que buscarlo"
+   },
+   {
+    "parte": 1,
+    "t": "5:15.40",
+    "dur_s": 9.56,
+    "sin_sujeto_s": 1.4,
+    "tipo": "parte",
+    "que": "algas, tras salir el cormorán",
+    "encima": "final de «goes back to the surface»",
+    "veredicto": "bien: el cormorán ya respira y él sigue abajo"
+   },
+   {
+    "parte": 1,
+    "t": "6:09.76",
+    "dur_s": 6.92,
+    "sin_sujeto_s": 6.92,
+    "tipo": "entero",
+    "que": "la costa, lejos, y una ola",
+    "encima": "nada; «Dry land is now just 30 meters away» entra a los 3,6 s",
+    "veredicto": "bien: es la meta, vista a su distancia"
+   },
+   {
+    "parte": 1,
+    "t": "6:16.68",
+    "dur_s": 8.36,
+    "sin_sujeto_s": 1.5,
+    "tipo": "parte",
+    "que": "espuma",
+    "encima": "nada",
+    "veredicto": "bien: el mar se lo traga"
+   },
+   {
+    "parte": 1,
+    "t": "6:25.04",
+    "dur_s": 4.2,
+    "sin_sujeto_s": 4.2,
+    "tipo": "entero",
+    "que": "olas contra la pared",
+    "encima": "nada; sigue «The surging water now fights against him»",
+    "veredicto": "bien: la imagen va antes que la frase"
+   },
+   {
+    "parte": 1,
+    "t": "6:57.96",
+    "dur_s": 6.16,
+    "sin_sujeto_s": 6.16,
+    "tipo": "entero",
+    "que": "el acantilado entero",
+    "encima": "nada (hueco de 42 s)",
+    "veredicto": "bien: enseña cuánto queda por subir"
+   },
+   {
+    "parte": 1,
+    "t": "7:18.28",
+    "dur_s": 11.8,
+    "sin_sujeto_s": 1.7,
+    "tipo": "parte",
+    "que": "borde de la roca",
+    "encima": "nada",
+    "veredicto": "bien: hueco de entrada; se espera a que asome"
+   },
+   {
+    "parte": 1,
+    "t": "7:30.08",
+    "dur_s": 3.68,
+    "sin_sujeto_s": 3.68,
+    "tipo": "entero",
+    "que": "cascadas del arrecife",
+    "encima": "«Northern Australia has the highest tides…»",
+    "veredicto": "bien: sitio nombrado al abrir historia"
+   },
+   {
+    "parte": 1,
+    "t": "7:33.76",
+    "dur_s": 5.52,
+    "sin_sujeto_s": 5.52,
+    "tipo": "entero",
+    "que": "llanura de marea baja",
+    "encima": "«…expose vast areas of shoreline»",
+    "veredicto": "bien: lo mismo, más ancho"
+   },
+   {
+    "parte": 1,
+    "t": "7:39.28",
+    "dur_s": 12.68,
+    "sin_sujeto_s": 7.3,
+    "tipo": "parte",
+    "que": "charco visto desde fuera",
+    "encima": "«And here lives a truly extraordinary…»",
+    "veredicto": "bien: la cámara lo descubre bajo el agua mientras se le anuncia"
+   },
+   {
+    "parte": 1,
+    "t": "8:09.48",
+    "dur_s": 5.08,
+    "sin_sujeto_s": 5.08,
+    "tipo": "entero",
+    "que": "un charco aislado",
+    "encima": "«…imprisoned in their rocky pools»",
+    "veredicto": "bien: es la cárcel que se nombra"
+   },
+   {
+    "parte": 1,
+    "t": "8:41.48",
+    "dur_s": 5.88,
+    "sin_sujeto_s": 5.88,
+    "tipo": "entero",
+    "que": "roca por la que pasa solo la sombra del pulpo",
+    "encima": "nada (hueco de 32 s)",
+    "veredicto": "muy bien: enseña al cazador sin enseñarlo"
+   },
+   {
+    "parte": 1,
+    "t": "9:39.44",
+    "dur_s": 2.4,
+    "sin_sujeto_s": 2.4,
+    "tipo": "entero",
+    "que": "charco sin nadie",
+    "encima": "«this one is empty»",
+    "veredicto": "muy bien: el vacío es el dato"
+   },
+   {
+    "parte": 1,
+    "t": "9:54.60",
+    "dur_s": 14.6,
+    "sin_sujeto_s": 1.4,
+    "tipo": "parte",
+    "que": "roca antes de que entre el tentáculo",
+    "encima": "nada",
+    "veredicto": "muy bien: el primer tentáculo entra con el golpe de música (9:56.0)"
+   },
+   {
+    "parte": 1,
+    "t": "10:11.32",
+    "dur_s": 4.56,
+    "sin_sujeto_s": 2.4,
+    "tipo": "parte",
+    "que": "ondas en el charco, tras el salto del cangrejo",
+    "encima": "«…a safe refuge»",
+    "veredicto": "bien: hueco de salida; queda dónde está escondido"
+   },
+   {
+    "parte": 1,
+    "t": "11:06.76",
+    "dur_s": 9.04,
+    "sin_sujeto_s": 1.8,
+    "tipo": "parte",
+    "que": "roca, cuando el pulpo ya se ha metido debajo",
+    "encima": "nada",
+    "veredicto": "bien: hueco de salida; cierra la historia"
+   },
+   {
+    "parte": 1,
+    "t": "13:25.92",
+    "dur_s": 4.48,
+    "sin_sujeto_s": 4.48,
+    "tipo": "entero",
+    "que": "orilla con salpicaduras, casi sin animal",
+    "encima": "nada (frenesí)",
+    "veredicto": "flojo: el único que de verdad sobra; lo salvan la música y los planos de alrededor"
+   },
+   {
+    "parte": 1,
+    "t": "14:10.08",
+    "dur_s": 8.84,
+    "sin_sujeto_s": 2.92,
+    "tipo": "parte",
+    "que": "arena y burbujas",
+    "encima": "nada",
+    "veredicto": "bien: hueco de salida; la música se va con el último tiburón"
+   },
+   {
+    "parte": 1,
+    "t": "14:18.92",
+    "dur_s": 2.96,
+    "sin_sujeto_s": 2.96,
+    "tipo": "entero",
+    "que": "sol entre dunas",
+    "encima": "nada",
+    "veredicto": "bien: abre historia"
+   },
+   {
+    "parte": 1,
+    "t": "14:21.88",
+    "dur_s": 5.24,
+    "sin_sujeto_s": 5.24,
+    "tipo": "entero",
+    "que": "dunas y cielo",
+    "encima": "«one of the most exposed places on Earth»",
+    "veredicto": "bien: sitio nombrado"
+   },
+   {
+    "parte": 1,
+    "t": "14:30.32",
+    "dur_s": 4.2,
+    "sin_sujeto_s": 4.2,
+    "tipo": "entero",
+    "que": "sol alto",
+    "encima": "«As the sun climbs high…»",
+    "veredicto": "bien: es el sujeto de la frase"
+   },
+   {
+    "parte": 1,
+    "t": "14:36.36",
+    "dur_s": 2.8,
+    "sin_sujeto_s": 1.0,
+    "tipo": "parte",
+    "que": "arena, cuando el lagarto ya se ha enterrado",
+    "encima": "nada",
+    "veredicto": "bien: hueco de salida"
+   },
+   {
+    "parte": 2,
+    "t": "14:39.16",
+    "dur_s": 3.08,
+    "sin_sujeto_s": 2.0,
+    "tipo": "parte",
+    "que": "un lagarto se zambulle en la arena y se entierra; quedan ~2 s de arena sola",
+    "encima": "«Everybody except…»",
+    "veredicto": "bien: hueco de salida; un animal se esconde y en el plano siguiente sale otro"
+   },
+   {
+    "parte": 2,
+    "t": "14:42.24",
+    "dur_s": 4.6,
+    "sin_sujeto_s": 0.9,
+    "tipo": "parte",
+    "que": "la hormiga sale cavando de la arena (~0,9 s vacío al entrar) y se va por arriba",
+    "encima": "«…the hot rod ant.»",
+    "veredicto": "bien: hueco de entrada; se mueve la arena antes que la hormiga"
+   },
+   {
+    "parte": 2,
+    "t": "15:02.12",
+    "dur_s": 5.08,
+    "sin_sujeto_s": 0.6,
+    "tipo": "parte",
+    "que": "piedra (~0,6 s vacía); entra la hormiga y se levanta sobre las patas",
+    "encima": "«The sand can reach a scorching 70 centigrade.»",
+    "veredicto": "bien: hueco de entrada"
+   },
+   {
+    "parte": 2,
+    "t": "15:07.20",
+    "dur_s": 4.08,
+    "sin_sujeto_s": 4.08,
+    "tipo": "entero",
+    "que": "duna y sol, sin animal",
+    "encima": "«…70 centigrade»",
+    "veredicto": "bien: el sol es el enemigo y es lo que se dice"
+   },
+   {
+    "parte": 2,
+    "t": "15:47.32",
+    "dur_s": 5.32,
+    "sin_sujeto_s": 0.9,
+    "tipo": "parte",
+    "que": "la hormiga arrastra una presa de su talla y sale; ~0,9 s de arena sola",
+    "encima": "«Perfect.»",
+    "veredicto": "bien: remata «Perfect.» y se va"
+   },
+   {
+    "parte": 2,
+    "t": "15:52.64",
+    "dur_s": 2.68,
+    "sin_sujeto_s": 0.4,
+    "tipo": "parte",
+    "que": "una hormiga con su presa cruza hacia la izquierda; ~0,4 s vacío",
+    "encima": "«Back to the nest before they also die.»",
+    "veredicto": "bien: hueco de salida"
+   },
+   {
+    "parte": 2,
+    "t": "15:59.68",
+    "dur_s": 7.72,
+    "sin_sujeto_s": 7.72,
+    "tipo": "entero",
+    "que": "vuelo sobre un campo de cráteres, sin animal",
+    "encima": "nada hasta «But they've strayed into a minefield», 4 s después del corte",
+    "veredicto": "bien: primero la inquietud y luego la palabra; se ve el campo entero"
+   },
+   {
+    "parte": 2,
+    "t": "16:29.76",
+    "dur_s": 1.08,
+    "sin_sujeto_s": 1.08,
+    "tipo": "entero",
+    "que": "el cráter quieto, sin nadie",
+    "encima": "«tiny ambush predators…»",
+    "veredicto": "bien: la trampa sola, entre dos planos de pinzas"
+   },
+   {
+    "parte": 2,
+    "t": "17:40.48",
+    "dur_s": 3.72,
+    "sin_sujeto_s": 0.8,
+    "tipo": "parte",
+    "que": "sale y se va del cuadro; queda el hoyo y entra el anillo",
+    "encima": "nada",
+    "veredicto": "bien: ha escapado; queda el hoyo y entra el anillo"
+   },
+   {
+    "parte": 2,
+    "t": "17:48.88",
+    "dur_s": 5.2,
+    "sin_sujeto_s": 5.2,
+    "tipo": "entero",
+    "que": "canales de marea desde arriba, sin animal",
+    "encima": "«…around low tide when the mud banks are exposed»",
+    "veredicto": "bien: es lo que se nombra"
+   },
+   {
+    "parte": 2,
+    "t": "17:54.08",
+    "dur_s": 0.4,
+    "sin_sujeto_s": 0.4,
+    "tipo": "entero",
+    "que": "ostras muy de cerca (0,40 s; los 2 primeros fotogramas son de otro encuadre)",
+    "encima": "nada",
+    "veredicto": "fallo: 0,40 s y con dos fotogramas de otro encuadre; no da tiempo a verlo"
+   },
+   {
+    "parte": 2,
+    "t": "17:54.48",
+    "dur_s": 0.48,
+    "sin_sujeto_s": 0.48,
+    "tipo": "entero",
+    "que": "ostras con agua corriendo",
+    "encima": "nada",
+    "veredicto": "flojo: 0,48 s, se nota como un parpadeo"
+   },
+   {
+    "parte": 2,
+    "t": "18:00.08",
+    "dur_s": 3.56,
+    "sin_sujeto_s": 3.56,
+    "tipo": "entero",
+    "que": "ostras a ras de agua, la cámara avanza",
+    "encima": "«Beaching here could be lethal»",
+    "veredicto": "bien: es el peligro del que se habla"
+   },
+   {
+    "parte": 2,
+    "t": "18:03.64",
+    "dur_s": 2.64,
+    "sin_sujeto_s": 2.64,
+    "tipo": "entero",
+    "que": "ostras y hierba, la cámara avanza",
+    "encima": "nada",
+    "veredicto": "justo: tercer plano de ostras; se salva porque la cámara avanza"
+   },
+   {
+    "parte": 2,
+    "t": "18:08.68",
+    "dur_s": 4.0,
+    "sin_sujeto_s": 4.0,
+    "tipo": "entero",
+    "que": "orilla de barro, la cámara avanza",
+    "encima": "nada",
+    "veredicto": "justo: orilla sin más, 4 s; prepara la búsqueda"
+   },
+   {
+    "parte": 2,
+    "t": "18:16.12",
+    "dur_s": 8.52,
+    "sin_sujeto_s": 8.52,
+    "tipo": "entero",
+    "que": "la orilla sin parar de avanzar, buscando la pendiente",
+    "encima": "«…just the right slope. Too level…»",
+    "veredicto": "bien: 8,52 s, la cámara busca la pendiente mientras se explica"
+   },
+   {
+    "parte": 2,
+    "t": "18:28.92",
+    "dur_s": 1.68,
+    "sin_sujeto_s": 0.5,
+    "tipo": "parte",
+    "que": "una garceta despega; ~0,5 s vacío",
+    "encima": "«Too steep and they can't force their prey from the water.»",
+    "veredicto": "bien: se ha ido"
+   },
+   {
+    "parte": 2,
+    "t": "18:30.60",
+    "dur_s": 2.64,
+    "sin_sujeto_s": 0.4,
+    "tipo": "parte",
+    "que": "barro (~0,4 s vacío) y aterriza una gaviota",
+    "encima": "cola de la frase anterior",
+    "veredicto": "bien: hueco de entrada"
+   },
+   {
+    "parte": 2,
+    "t": "18:53.60",
+    "dur_s": 2.64,
+    "sin_sujeto_s": 0.5,
+    "tipo": "parte",
+    "que": "la cabeza asoma y se hunde; ~0,5 s de agua sola",
+    "encima": "nada",
+    "veredicto": "bien: hueco de salida"
+   },
+   {
+    "parte": 2,
+    "t": "19:50.16",
+    "dur_s": 4.28,
+    "sin_sujeto_s": 4.28,
+    "tipo": "entero",
+    "que": "la marisma desde el aire, sin animal",
+    "encima": "«Herons and gulls follow every hunt»",
+    "veredicto": "justo: hace de pausa, pero no se ve ni un ave"
+   },
+   {
+    "parte": 2,
+    "t": "20:18.56",
+    "dur_s": 2.64,
+    "sin_sujeto_s": 0.4,
+    "tipo": "parte",
+    "que": "pasa por un canal; ~0,4 s vacío",
+    "encima": "nada",
+    "veredicto": "bien: hueco de entrada"
+   },
+   {
+    "parte": 2,
+    "t": "20:23.68",
+    "dur_s": 2.6,
+    "sin_sujeto_s": 0.9,
+    "tipo": "parte",
+    "que": "las gaviotas huyen, ~0,9 s de barro solo, irrumpen",
+    "encima": "nada",
+    "veredicto": "bien: huyen las gaviotas y ya sabes quién viene"
+   },
+   {
+    "parte": 2,
+    "t": "21:15.12",
+    "dur_s": 6.04,
+    "sin_sujeto_s": 6.04,
+    "tipo": "entero",
+    "que": "islas desde el aire (entra por el anillo)",
+    "encima": "nada",
+    "veredicto": "bien: abre historia"
+   },
+   {
+    "parte": 2,
+    "t": "21:21.16",
+    "dur_s": 7.24,
+    "sin_sujeto_s": 7.24,
+    "tipo": "entero",
+    "que": "vuelo entre peñones",
+    "encima": "«In a far corner of Southeast Asia lies the Coral Triangle»",
+    "veredicto": "bien: abre historia y dice dónde"
+   },
+   {
+    "parte": 2,
+    "t": "22:09.88",
+    "dur_s": 3.96,
+    "sin_sujeto_s": 3.96,
+    "tipo": "entero",
+    "que": "arrecife, sin animal claro",
+    "encima": "«…a place full of opportunity»",
+    "veredicto": "justo: arrecife vivo, sin nadie a quien mirar; el plano siguiente es el ojo de la sepia"
+   },
+   {
+    "parte": 2,
+    "t": "22:50.40",
+    "dur_s": 2.4,
+    "sin_sujeto_s": 0.8,
+    "tipo": "parte",
+    "que": "arrecife (~0,8 s sin nadie) y aparece la galera",
+    "encima": "nada",
+    "veredicto": "bien: hueco de entrada"
+   },
+   {
+    "parte": 2,
+    "t": "22:54.04",
+    "dur_s": 1.16,
+    "sin_sujeto_s": 0.9,
+    "tipo": "parte",
+    "que": "la galera ya no está; ~0,9 s vacío",
+    "encima": "nada",
+    "veredicto": "bien: ha desaparecido, y ese es el dato"
+   },
+   {
+    "parte": 2,
+    "t": "22:55.20",
+    "dur_s": 2.16,
+    "sin_sujeto_s": 1.2,
+    "tipo": "parte",
+    "que": "se mete en el agujero; ~1,2 s de hueco negro",
+    "encima": "nada",
+    "veredicto": "bien: el agujero negro es el final de la caza"
+   },
+   {
+    "parte": 2,
+    "t": "22:57.36",
+    "dur_s": 6.08,
+    "sin_sujeto_s": 2.0,
+    "tipo": "parte",
+    "que": "cangrejo grande; sale y quedan ~2 s de arrecife solo",
+    "encima": "«But a large crab is a dangerous quarry.»",
+    "veredicto": "flojo: 2 s de arrecife solo después de que salga el cangrejo"
+   },
+   {
+    "parte": 3,
+    "t": "25:58.24",
+    "dur_s": 4.16,
+    "sin_sujeto_s": 4.16,
+    "tipo": "entero",
+    "que": "la cascada de cerca, sin animal",
+    "encima": "nada",
+    "veredicto": "bien: el sitio es el enemigo; el agua se mueve"
+   },
+   {
+    "parte": 3,
+    "t": "26:02.40",
+    "dur_s": 7.12,
+    "sin_sujeto_s": 7.12,
+    "tipo": "entero",
+    "que": "los rápidos, la cámara avanza, sin animal",
+    "encima": "«But there's a reason they have this place to themselves»",
+    "veredicto": "bien: el peligro se ve 9,4 s antes de que lo nombren («Rapids.»)"
+   },
+   {
+    "parte": 3,
+    "t": "26:11.00",
+    "dur_s": 12.72,
+    "sin_sujeto_s": 6.9,
+    "tipo": "parte",
+    "que": "la osa en lo alto de la cascada; la cámara la deja y busca al osezno por la corriente vacía",
+    "encima": "«Rapids.»",
+    "veredicto": "bien: la cámara busca al osezno que no está; el hueco es el susto"
+   },
+   {
+    "parte": 3,
+    "t": "26:45.28",
+    "dur_s": 17.96,
+    "sin_sujeto_s": 4.0,
+    "tipo": "parte",
+    "que": "otra vez en el agua: la cabeza sale y se hunde",
+    "encima": "«But the inexperienced mother coaxes him straight back in.»",
+    "veredicto": "bien: la cabeza se hunde y vuelve a salir (≈26:52–26:56); la cámara no corta"
+   },
+   {
+    "parte": 3,
+    "t": "28:55.44",
+    "dur_s": 12.04,
+    "sin_sujeto_s": 1.0,
+    "tipo": "parte",
+    "que": "un agujero en el musgo; asoma y sale un frailecillo",
+    "encima": "«A puffin.» / «He's a fisherman and»",
+    "veredicto": "bien: hueco de entrada, un agujero y luego una cara"
+   },
+   {
+    "parte": 3,
+    "t": "29:35.60",
+    "dur_s": 3.16,
+    "sin_sujeto_s": 1.2,
+    "tipo": "parte",
+    "que": "el pollo se mete al fondo y desaparece",
+    "encima": "nada",
+    "veredicto": "bien: hueco de salida; el pollo se esconde"
+   },
+   {
+    "parte": 3,
+    "t": "29:47.16",
+    "dur_s": 5.44,
+    "sin_sujeto_s": 0.3,
+    "tipo": "parte",
+    "que": "vuela y sale de cuadro",
+    "encima": "nada",
+    "veredicto": "bien: hueco de salida"
+   },
+   {
+    "parte": 3,
+    "t": "30:23.56",
+    "dur_s": 6.24,
+    "sin_sujeto_s": 1.1,
+    "tipo": "parte",
+    "que": "flota y se zambulle; queda el remolino",
+    "encima": "«Once there, they plunge into another world.»",
+    "veredicto": "bien: hueco de salida; queda el remolino y el corte siguiente es debajo del agua"
+   },
+   {
+    "parte": 3,
+    "t": "31:35.60",
+    "dur_s": 5.92,
+    "sin_sujeto_s": 5.92,
+    "tipo": "entero",
+    "que": "el acantilado; las aves son puntos",
+    "encima": "nada, tras «it's a long way home»",
+    "veredicto": "bien: es la casa a la que hay que volver; las aves son puntos"
+   },
+   {
+    "parte": 3,
+    "t": "31:54.00",
+    "dur_s": 2.76,
+    "sin_sujeto_s": 0.3,
+    "tipo": "parte",
+    "que": "un págalo en el cielo; sale",
+    "encima": "«But there»",
+    "veredicto": "bien: hueco de salida"
+   },
+   {
+    "parte": 3,
+    "t": "31:56.76",
+    "dur_s": 2.2,
+    "sin_sujeto_s": 0.3,
+    "tipo": "parte",
+    "que": "el págalo desde abajo; sale",
+    "encima": "«are pirates on this coast.»",
+    "veredicto": "bien: hueco de salida"
+   },
+   {
+    "parte": 3,
+    "t": "33:20.92",
+    "dur_s": 6.84,
+    "sin_sujeto_s": 1.2,
+    "tipo": "parte",
+    "que": "otro se estrella; salpicaduras",
+    "encima": "nada",
+    "veredicto": "bien: solo la estela del que se ha estrellado"
+   },
+   {
+    "parte": 3,
+    "t": "34:34.64",
+    "dur_s": 3.4,
+    "sin_sujeto_s": 0.6,
+    "tipo": "parte",
+    "que": "con peces en el pico, sobre cielo limpio; sale por abajo",
+    "encima": "nada",
+    "veredicto": "bien: hueco de salida; ya está a salvo"
+   },
+   {
+    "parte": 3,
+    "t": "35:14.72",
+    "dur_s": 8.96,
+    "sin_sujeto_s": 0.6,
+    "tipo": "parte",
+    "que": "dentro: suelta los peces y se va; quedan en el suelo",
+    "encima": "nada",
+    "veredicto": "bien: el adulto se va y quedan los peces en el suelo, que es lo que importa"
+   },
+   {
+    "parte": 3,
+    "t": "37:14.04",
+    "dur_s": 5.16,
+    "sin_sujeto_s": 5.16,
+    "tipo": "entero",
+    "que": "el bosque a ras de suelo, un tronco; no se distingue animal",
+    "encima": "fin de «…flush out its wildlife» y pausa",
+    "veredicto": "bien: abre el sitio de la caza"
+   },
+   {
+    "parte": 3,
+    "t": "37:29.60",
+    "dur_s": 5.4,
+    "sin_sujeto_s": 5.4,
+    "tipo": "entero",
+    "que": "la cámara avanza por encima del musgo; no se distinguen hormigas",
+    "encima": "«It doesn't use scouts…», 4,6 s después del corte",
+    "veredicto": "flojo: la cámara avanza bien, pero no se ve qué sigue"
+   },
+   {
+    "parte": 3,
+    "t": "37:52.80",
+    "dur_s": 3.0,
+    "sin_sujeto_s": 3.0,
+    "tipo": "entero",
+    "que": "hojas del suelo; no se ve animal",
+    "encima": "«…of anything alive»",
+    "veredicto": "bien: buscan algo vivo y no se ve nada vivo"
+   },
+   {
+    "parte": 3,
+    "t": "37:55.80",
+    "dur_s": 4.6,
+    "sin_sujeto_s": 4.6,
+    "tipo": "entero",
+    "que": "el suelo del bosque; no se ve animal",
+    "encima": "nada",
+    "veredicto": "bien: lo mismo, más abierto; prepara a la mantis"
+   },
+   {
+    "parte": 3,
+    "t": "38:03.36",
+    "dur_s": 9.08,
+    "sin_sujeto_s": 9.08,
+    "tipo": "entero",
+    "que": "el suelo del bosque; la cámara avanza; no se ve animal",
+    "encima": "«They spread out along a 10-metre front…»",
+    "veredicto": "flojo: 9,08 s de frente de hormigas sin que se vea una"
+   },
+   {
+    "parte": 3,
+    "t": "38:19.56",
+    "dur_s": 5.8,
+    "sin_sujeto_s": 5.8,
+    "tipo": "entero",
+    "que": "hojarasca desde arriba; no se distingue animal",
+    "encima": "«…the most successful hide-and-seek player in the forest…»",
+    "veredicto": "flojo: habla del cazador sobre hojas donde no se le distingue"
+   }
+  ],
+  "racha": "La más larga, 16,5 s (7:30.08–7:46.6): costa y charco hasta que la cámara descubre al pulpo, con la voz explicando el sitio. Después, 13,3 s (21:15.12, islas) y 11,3 s (25:58.24, los rápidos). Sin voz, un plano así dura como mucho unos 6 s.",
+  "por_que_se_admiten": {
+   "sitio que se nombra o que abre historia": [
+    "7:30.08",
+    "7:33.76",
+    "8:09.48",
+    "14:18.92",
+    "14:21.88",
+    "14:30.32",
+    "17:48.88",
+    "21:15.12",
+    "21:21.16",
+    "31:35.60",
+    "37:14.04"
+   ],
+   "el enemigo es el sitio": [
+    "3:31.84",
+    "3:33.96",
+    "3:47.52",
+    "4:01.24",
+    "6:09.76",
+    "6:25.04",
+    "6:57.96",
+    "15:07.20",
+    "15:59.68",
+    "16:29.76",
+    "18:00.08",
+    "18:03.64",
+    "18:16.12",
+    "25:58.24",
+    "26:02.40"
+   ],
+   "va a entrar alguien": [
+    "2:16.72",
+    "7:18.28",
+    "7:39.28",
+    "9:54.60",
+    "14:42.24",
+    "15:02.12",
+    "18:30.60",
+    "20:18.56",
+    "20:23.68",
+    "22:50.40",
+    "28:55.44"
+   ],
+   "acaba de salir alguien": [
+    "3:24.52",
+    "3:57.00",
+    "5:15.40",
+    "10:11.32",
+    "11:06.76",
+    "14:10.08",
+    "14:36.36",
+    "14:39.16",
+    "15:47.32",
+    "15:52.64",
+    "17:40.48",
+    "18:28.92",
+    "18:53.60",
+    "29:35.60",
+    "29:47.16",
+    "30:23.56",
+    "31:54.00",
+    "31:56.76",
+    "33:20.92",
+    "34:34.64"
+   ],
+   "el vacío es lo que se dice o lo que se teme": [
+    "1:32.52",
+    "8:41.48",
+    "9:39.44",
+    "22:54.04",
+    "22:55.20",
+    "26:11.00",
+    "26:45.28",
+    "37:52.80",
+    "37:55.80"
+   ],
+   "pausa entre dos golpes": [
+    "19:50.16"
+   ],
+   "sin buena excusa": [
+    "17:54.08",
+    "17:54.48",
+    "18:08.68",
+    "22:09.88",
+    "22:57.36",
+    "37:29.60",
+    "38:03.36",
+    "38:19.56",
+    "4:20.92",
+    "13:25.92"
+   ],
+   "queda lo que importa": [
+    "35:14.72"
+   ]
+  },
+  "leccion": "Un plano sin animal vale si contesta a una de estas preguntas: dónde estamos, contra qué lucha, quién va a entrar, quién se ha ido, o dónde está el que falta. Algo tiene que moverse dentro o moverse la cámara, y si van varios seguidos la cámara avanza. No vale cuando la voz habla del animal y no se ve: 4:20.92, 38:03.36 y 38:19.56. Un bicho que no se distingue cuenta como vacío.",
+  "ojo_con_las_sumas": "La parte 2 dejó fuera tres planos con el animal casi invisible (15:27.12, 17:24.28 y 18:47.04)."
+ },
+ "humor_resumen": "Doce momentos en 40 minutos (10 planos marcados como gracia, 46,00 s). Siempre es un animal que hace algo de persona, o una frase seca que llega cuando ya lo has visto. El hueco es el chiste: de 1,4 a 4 s sin que nadie diga nada. Ni efecto, ni zoom, ni texto. Casi nunca con el protagonista en peligro; la excepción es la osa que vuelve a meter a la cría (26:44.9).",
+ "humor": [
+  {
+   "parte": 1,
+   "t": "0:33.04–0:50.20",
+   "que_pasa": "La cría logra ponerse en pie y se cae de espaldas con las patas arriba; luego se cae dos veces más.",
+   "antes": "10,2 s de plano sostenido viendo cómo lo intenta",
+   "remate": "la caída, 0:43.2–0:44.6; la frase «though some need a little more time to find their feet» entra encima, a 0:43.9",
+   "despues": "1,6 s desde que empieza a caer hasta el corte; el chiste sigue en otros dos planos (2,72 y 2,68 s)",
+   "subraya": "solo la frase, que se queda corta a propósito; ni zoom, ni efecto, ni texto"
+  },
+  {
+   "parte": 1,
+   "t": "9:34.56–9:36.84",
+   "que_pasa": "«Apart from a rather startled fish…»: un pececillo mira a cámara, quieto, y huye.",
+   "antes": "el pulpo entra en el charco (9 s de tensión)",
+   "remate": "1,4 s quieto mirando y se va",
+   "despues": "corte al ojo del pulpo, que mira como si lo buscara",
+   "subraya": "montaje: cara del pez y ojo del pulpo parecen un diálogo"
+  },
+  {
+   "parte": 1,
+   "t": "9:39.44–9:41.84",
+   "que_pasa": "«…this one is empty»: el charco vacío, y otra vez el ojo del pulpo.",
+   "antes": "ojo",
+   "remate": "2,40 s de nada",
+   "despues": "2,40 s de ojo, sin voz",
+   "subraya": "plano, contraplano y silencio"
+  },
+  {
+   "parte": 1,
+   "t": "14:27.12–14:30.32",
+   "que_pasa": "Un geco se lame el ojo mirando a cámara, tras «one of the most exposed places on Earth».",
+   "antes": "dos planos solemnes de dunas",
+   "remate": "el lametón, sin voz",
+   "despues": "vuelve el sol y sigue la frase",
+   "subraya": "el contraste de tamaño: de la duna enorme a una cara que llena el cuadro"
+  },
+  {
+   "parte": 2,
+   "t": "15:35.91–15:41.80",
+   "que_pasa": "Un escarabajo muerto, demasiado enterrado para llevárselo, sirve para refrescarse: la hormiga se sube a su pata.",
+   "antes": "«the creatures that have collapsed from heat stroke»",
+   "remate": "«but a good place to cool off», 15:37.38, 0,18 s después del corte a la hormiga subida",
+   "despues": "2,8 s de plano después de la frase",
+   "subraya": "solo la frase"
+  },
+  {
+   "parte": 2,
+   "t": "15:44.28–15:52.64",
+   "que_pasa": "«Too big?» sobre un escarabajo enorme. «Perfect.» sobre una presa de su talla.",
+   "antes": "la pregunta llega 0,97 s después del corte",
+   "remate": "3,72 s de silencio entre las dos: 1,28 s más del grande, corte, y 2,44 s viendo a la otra arrastrar su presa. La palabra solo confirma lo que ya ves",
+   "despues": "la hormiga sale de cuadro y quedan ~0,9 s de arena",
+   "subraya": "el hueco; ni zoom, ni efecto, ni texto"
+  },
+  {
+   "parte": 2,
+   "t": "21:55.96–21:59.84",
+   "que_pasa": "«rivalry for space»: un blenio sale de su agujero y echa de un empujón a una babosa de mar.",
+   "antes": "~1 s de babosa en la puerta",
+   "remate": "el empujón, ~21:57.0, 0,9 s después de «for space»",
+   "despues": "2,8 s con el pez en la puerta",
+   "subraya": "tres chasquidos cortos en la pista sin voz (21:57.0–21:57.3)"
+  },
+  {
+   "parte": 2,
+   "t": "22:43.12–22:50.40",
+   "que_pasa": "Falla con el cangrejo y, 2,7 s después, la voz dice: «It specializes in hunting crabs.»",
+   "antes": "nube de arena y el cangrejo que se va",
+   "remate": "la frase, sobre la sepia pequeña que se aleja",
+   "despues": "0,9 s y aparece la presa siguiente",
+   "subraya": "nada; que sea a propósito es lectura mía"
+  },
+  {
+   "parte": 3,
+   "t": "26:38.72–27:03.24",
+   "que_pasa": "La cría acaba de salvarse por los pelos y la madre la vuelve a llamar.",
+   "antes": "plano de la madre arriba, quieta (6,56 s)",
+   "remate": "«But the inexperienced mother coaxes him straight back in» empieza a 26:44.9; 0,4 s después, corte al osezno en mitad del agua",
+   "despues": "unos 14 s sin voz viéndolo hundirse y salir",
+   "subraya": "el corte; humor negro que en seguida asusta"
+  },
+  {
+   "parte": 3,
+   "t": "29:12.64–29:23.92",
+   "que_pasa": "«He has a mate for life»: la pareja se frota el pico y un tercero se planta delante a mirar.",
+   "antes": "6 s de plano abierto; el tercero entra por la derecha hacia 29:16",
+   "remate": "corte a los dos picos de cerca (29:18.72) con el tercero todavía metido en la esquina",
+   "despues": "3,4 s sin voz antes de la frase siguiente",
+   "subraya": "nadie lo comenta. Vuelve a salir igual a 35:23.68, seis minutos después"
+  },
+  {
+   "parte": 3,
+   "t": "29:38.76–29:47.16",
+   "que_pasa": "«It's Dad's turn»: uno despega y el que se queda abre el pico como si le gritara.",
+   "antes": "la frase acaba 2,5 s antes del corte",
+   "remate": "primer plano del que se queda (29:43.12, 4,04 s)",
+   "despues": "corte al padre volando sobre el mar",
+   "subraya": "la pista de voz separada recoge ahí algo parecido a una llamada (29:43.7–29:46.9); no lo he oído"
+  },
+  {
+   "parte": 3,
+   "t": "38:12.44–38:25.36",
+   "que_pasa": "«The irony is that this, the most successful hide-and-seek player in the forest, is almost completely blind.»",
+   "antes": "se ha contado que solo encuentran por el tacto",
+   "remate": "«completely blind», hacia 38:27, ya sobre el insecto palo",
+   "despues": "2,7 s",
+   "subraya": "solo la frase; la imagen no ayuda"
+  }
+ ],
+ "letras": {
+  "por_minuto": 0,
+  "n": 1,
+  "tipos": [
+   {
+    "tipo": "marca del canal (fija)",
+    "que": "BBC en tres cajas blancas translúcidas",
+    "alto_pct": 5,
+    "sitio": "arriba a la izquierda, x 7,2 % e y 7,5 %",
+    "entrada_salida": "ninguna; está encima de los tres primeros anillos y el cuarto, el de la cartela, la tapa",
+    "problema": "casi desaparece sobre cielo o agua clara (30:27, 32:14)"
+   },
+   {
+    "tipo": "cartela final",
+    "que": "cajas BBC grandes, EARTH y bbcearth.com sobre mar desde el aire",
+    "t": "39:43.48–40:02.56",
+    "dur_s": 19.08,
+    "como": "las cajas crecen desde una línea (≈39:43.8–39:44.2), EARTH aparece letra a letra subiendo y la dirección entra a ≈39:44.4 en 8–10 fotogramas. Luego no se mueve nada más que el agua",
+    "sonido": "ninguno; silencio digital desde ≈39:45"
+   }
+  ],
+  "detras_de_la_persona": "No hay nadie ni hay letra: ninguna.",
+  "sin_texto": [
+   "Ninguna especie se escribe: ni marine iguana, ni hot rod ant, ni Arctic skuas.",
+   "Ningún sitio: Serengeti, Northern Australia, Namib, Coral Triangle.",
+   "Ninguna cifra: over a million, 30 minutes, 70 centigrade, 50 kilometres, two million antennae.",
+   "Ningún cambio de historia: solo el anillo.",
+   "Varios animales no se nombran ni con la voz: la galera, los caballitos, la mantis, el insecto palo."
+  ],
+  "lectura": "Se entiende sin una letra porque la voz nombra con el animal ya en pantalla y las cifras son pocas y redondas. En un vídeo de Lucas con especies raras, el nombre rotulado sigue ayudando; las cifras, no."
+ },
+ "zooms": [
+  {
+   "tipo": "zoom de montaje sobre el recurso",
+   "n": 0,
+   "nota": "Ninguno en 538 planos, ni un corte a la misma toma más cerca."
+  },
+  {
+   "tipo": "cámara que avanza en planos de sitio",
+   "n": 11,
+   "donde": [
+    "18:00.08 ×2,85",
+    "18:03.64 ×1,99",
+    "18:16.12 ×1,92",
+    "21:21.16 ×4,02",
+    "21:28.40 ×2,43",
+    "21:39.76 ×2,00",
+    "37:19.20 ×1,26",
+    "37:24.52 ×1,38",
+    "37:29.60 ×1,73",
+    "37:35.00 ×1,11",
+    "37:40.12 ×1,18"
+   ],
+   "como": "a ras de agua, por el aire o a ras de musgo; de ×1,1 a ×4",
+   "lectura": "Convierte el paisaje en búsqueda. Con el animal delante la cámara casi no se mueve."
+  },
+  {
+   "tipo": "zoom de la propia toma en el momento de vida o muerte",
+   "n": 1,
+   "donde": [
+    "3:02.20–3:24.52, ≈×3 en 22,3 s"
+   ]
+  },
+  {
+   "tipo": "cámara que busca",
+   "n": 2,
+   "donde": [
+    "26:11.00",
+    "25:44.64"
+   ],
+   "como": "deja al animal y recorre el sitio (26:11), o lo pierde entre hojas y lo vuelve a encontrar (25:44)"
+  },
+  {
+   "tipo": "cambio de foco",
+   "n": 2,
+   "donde": [
+    "36:05.68 (de borroso a nítido tras las hojas)",
+    "37:00.12 (de una hormiga a otra)"
+   ]
+  },
+  {
+   "tipo": "cámara fija",
+   "n": 126,
+   "segundos": 467.12,
+   "nota": "De los 270 planos que se pueden medir."
+  }
+ ],
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 527,
+   "pct": 98.1,
+   "nota": "537 cambios. Cuenta los dos que caen en el límite entre partes (14:39.16 y 24:05.12)."
+  },
+  {
+   "tipo": "corte escondido (dentro de los 527)",
+   "n": 3,
+   "donde": [
+    "2:59.72: un ñu cruza por delante y al pasar es otro plano",
+    "3:31.84: la ola deja la lente en blanco",
+    "13:46.60: la salpicadura del tiburón que viene a cámara (plano de 13:41.52)"
+   ],
+   "como": "corta en el fotograma más tapado, no al principio ni al final",
+   "sonido": "ninguno"
+  },
+  {
+   "tipo": "anillo",
+   "n": 10,
+   "donde": [
+    "3:28.48",
+    "7:30.08",
+    "11:15.80",
+    "14:18.92",
+    "17:44.20",
+    "21:15.12",
+    "25:09.00",
+    "28:19.28",
+    "36:00.52",
+    "39:43.48"
+   ],
+   "fotogramas": 26,
+   "segundos": 1.04,
+   "para_que": "Nueve para cambiar de historia y uno para salir a la cartela. Es la única señal de capítulo.",
+   "como": "No es un círculo que se abre: es un anillo. La imagen nueva aparece como un aro centrado; el agujero de dentro, con la imagen vieja, se cierra mientras el aro crece por fuera hasta tapar las esquinas.",
+   "diametro_exterior_pct_del_alto_por_fotograma": [
+    20,
+    29,
+    40,
+    53,
+    67,
+    81,
+    93,
+    104,
+    115,
+    124,
+    132,
+    140,
+    147,
+    153,
+    159,
+    163,
+    168,
+    172,
+    177,
+    180,
+    183,
+    186,
+    190,
+    194,
+    198,
+    201,
+    202
+   ],
+   "agujero": "13 % del alto en el primer fotograma y 0 entre el 17 y el 20",
+   "curva": "Arranca en unos 4 fotogramas y frena muy largo: la mitad del recorrido en 7 fotogramas y el resto en 19. Para copiarla: ease-out (tipo cúbica), 26 fotogramas a 25 fps.",
+   "borde": "limpio, sin sombra, brillo ni color",
+   "video": "los dos lados siguen en movimiento",
+   "marca_bbc": "no se mueve ni la tapa, menos en el último: el anillo de la cartela sí la tapa",
+   "sonido": "Sin whoosh. Lo que hace el corte es el sonido: el lecho se apaga alrededor del cambio (−47 a −59 dB en siete de los diez; no en 3:28, 25:09 ni 28:19) y el sitio nuevo sube en ~1,3 s. A 25:09 pisa 0,4 s de voz."
+  },
+  {
+   "tipo": "fundidos, negros y cortinillas",
+   "n": 0,
+   "nota": "Ninguno."
+  }
+ ],
+ "musica": {
+  "aviso": "Claude no oye. Nivel (dB RMS) de la pista sin voz, que junta música y sonido del sitio. Mezcla total a −21,7 LUFS, rango 12,7 LU. No doy género, ánimo ni BPM: no están medidos con fiabilidad.",
+  "tramos": [
+   {
+    "parte": 1,
+    "t": "0:00–0:16",
+    "nivel_db": "−49 → −30",
+    "que": "entra desde casi nada",
+    "consigue": "abre como una mañana"
+   },
+   {
+    "parte": 1,
+    "t": "0:16–2:11",
+    "nivel_db": "≈ −30 bajo la voz",
+    "que": "cama continua",
+    "consigue": "cariño por la cría"
+   },
+   {
+    "parte": 1,
+    "t": "2:11–2:52",
+    "nivel_db": "≈ −20, pico −13 en 2:52",
+    "que": "sube 10 dB cuando la voz se calla",
+    "consigue": "la persecución la cuenta la música"
+   },
+   {
+    "parte": 1,
+    "t": "3:04–3:21",
+    "nivel_db": "−18 → −33 → −50 → −62",
+    "que": "baja sin parar durante 13 s hasta el silencio",
+    "consigue": "con la madre y la hiena luchando y «only one in ten… will survive», das por muerta a la cría"
+   },
+   {
+    "parte": 1,
+    "t": "3:20.9–3:24",
+    "nivel_db": "−57 → −20 en 1,5 s",
+    "que": "vuelve de golpe",
+    "consigue": "llega cuando la cría se suelta (3:21.6): la música da la noticia antes que la imagen y sin que nadie la diga"
+   },
+   {
+    "parte": 1,
+    "t": "3:28–7:27",
+    "nivel_db": "−21 a −40",
+    "que": "sube y baja con el agua",
+    "consigue": "que mande el mar"
+   },
+   {
+    "parte": 1,
+    "t": "7:30–9:54",
+    "nivel_db": "−52 al abrir; −49/−54 en 9:52–9:56",
+    "que": "casi nada",
+    "consigue": "curiosidad y espera"
+   },
+   {
+    "parte": 1,
+    "t": "9:56.1, 10:01.4, 10:06.7",
+    "nivel_db": "de −49 a −21 (≈ +28) el primero; −39 a −21 el segundo",
+    "que": "tres golpes, uno cada 5,3 s",
+    "consigue": "el primero cae con el primer tentáculo que entra (9:56.0): el pulpo pasa de simpático a cazador"
+   },
+   {
+    "parte": 1,
+    "t": "10:28–10:50",
+    "nivel_db": "≈ −20/−24",
+    "que": "alta, sin voz",
+    "consigue": "la caza"
+   },
+   {
+    "parte": 1,
+    "t": "10:50.5–10:53",
+    "nivel_db": "−20 → −37",
+    "que": "se va en 2 s al atrapar al cangrejo",
+    "consigue": "el final de la caza es un silencio, no un golpe"
+   },
+   {
+    "parte": 1,
+    "t": "13:24–13:48",
+    "nivel_db": "≈ −16/−18",
+    "que": "lo más alto y sostenido del tramo",
+    "consigue": "frenesí"
+   },
+   {
+    "parte": 1,
+    "t": "14:14–14:19",
+    "nivel_db": "pierde los agudos en 14:16.4 y cae a −42/−47",
+    "que": "se va con el último tiburón",
+    "consigue": "cierra antes del anillo"
+   },
+   {
+    "parte": 2,
+    "t": "14:39–15:55",
+    "nivel_db": "≈ −30",
+    "que": "cama baja con la voz",
+    "consigue": "paseo; nada amenaza"
+   },
+   {
+    "parte": 2,
+    "t": "15:55–16:02",
+    "nivel_db": "−46 a −56",
+    "que": "casi silencio, 7 s, en las carreras y el vuelo sobre los cráteres",
+    "consigue": "algo va mal antes de decir «minefield»"
+   },
+   {
+    "parte": 2,
+    "t": "16:18.1–16:18.5",
+    "nivel_db": "−34 → −15",
+    "que": "golpe con el ataque",
+    "consigue": "susto; otro a 16:21.0"
+   },
+   {
+    "parte": 2,
+    "t": "16:33.7–16:54.8",
+    "nivel_db": "−43 → −24 en 0,8 s y luego −22/−25",
+    "que": "sube justo cuando acaba la voz",
+    "consigue": "la lucha la cuenta el sonido"
+   },
+   {
+    "parte": 2,
+    "t": "16:55.5",
+    "nivel_db": "→ −40",
+    "que": "cae al soltarse la hormiga",
+    "consigue": "2 s de descanso y otra vez"
+   },
+   {
+    "parte": 2,
+    "t": "17:25–17:43",
+    "nivel_db": "−20/−27 y, desde 17:40, −20 → −43 en 3 s",
+    "que": "alta en la avalancha; se va con la hormiga",
+    "consigue": "la salida se entiende sin voz"
+   },
+   {
+    "parte": 2,
+    "t": "17:53–18:30",
+    "nivel_db": "−23 a −34",
+    "que": "cama continua mientras se explican las condiciones",
+    "consigue": "que hablar de orillas dé tensión"
+   },
+   {
+    "parte": 2,
+    "t": "18:57–19:06",
+    "nivel_db": "−47 a −55",
+    "que": "9 s casi mudos",
+    "consigue": "espera"
+   },
+   {
+    "parte": 2,
+    "t": "19:06.5–19:08.2",
+    "nivel_db": "−48 → −13",
+    "que": "el golpe más fuerte del tramo",
+    "consigue": "el ataque; el pico cae 0,8 s antes del corte al bulto bajo la ola"
+   },
+   {
+    "parte": 2,
+    "t": "19:12–19:50",
+    "nivel_db": "picos de −15 a −20",
+    "que": "alta",
+    "consigue": "la caza sale bien"
+   },
+   {
+    "parte": 2,
+    "t": "21:06–21:15",
+    "nivel_db": "−37 a −46",
+    "que": "se va apagando con los dientes gastados",
+    "consigue": "tristeza sin decirla"
+   },
+   {
+    "parte": 2,
+    "t": "22:14–22:44",
+    "nivel_db": "picos de −20 en los disparos y las huidas (22:22, 22:26, 22:43.4)",
+    "que": "persecución",
+    "consigue": "cada fallo tiene su golpe"
+   },
+   {
+    "parte": 2,
+    "t": "22:56–23:03",
+    "nivel_db": "−36 a −44",
+    "que": "baja en el agujero vacío y sigue baja con el cangrejo grande",
+    "consigue": "esto es otra cosa"
+   },
+   {
+    "parte": 2,
+    "t": "23:24–24:05",
+    "nivel_db": "−31 → −24 y se queda en −20/−24",
+    "que": "sube con el cambio de color y aguanta",
+    "consigue": "el truco dura; aún no hay golpe final"
+   },
+   {
+    "parte": 3,
+    "t": "24:50–24:57",
+    "nivel_db": "−18 a −23",
+    "que": "alta mientras la sepia late",
+    "consigue": "el truco parece imparable"
+   },
+   {
+    "parte": 3,
+    "t": "24:57.2–24:58.9",
+    "nivel_db": "−26 → −62 en 1,7 s",
+    "que": "se corta justo cuando atrapa al cangrejo",
+    "consigue": "el golpe es el silencio, no un ruido"
+   },
+   {
+    "parte": 3,
+    "t": "25:20–25:28",
+    "nivel_db": "−46 a −55",
+    "que": "casi nada mientras pescan otros",
+    "consigue": "envidia tranquila"
+   },
+   {
+    "parte": 3,
+    "t": "25:44–27:12",
+    "nivel_db": "−16 a −33",
+    "que": "alta y continua; el agua lo llena todo (no separo música de agua)",
+    "consigue": "no hay descanso en los rápidos"
+   },
+   {
+    "parte": 3,
+    "t": "27:24–27:38",
+    "nivel_db": "−36 a −46",
+    "que": "baja en la decisión de la madre",
+    "consigue": "se oye pensar"
+   },
+   {
+    "parte": 3,
+    "t": "27:42.6–27:43.0",
+    "nivel_db": "−28 → −16",
+    "que": "sube 0,4 s antes del corte a la salpicadura",
+    "consigue": "el sonido abre el ataque y la imagen llega después"
+   },
+   {
+    "parte": 3,
+    "t": "28:22–29:10",
+    "nivel_db": "−43 a −53",
+    "que": "48 s casi sin nada debajo de la voz",
+    "consigue": "los acantilados, grandes y lejanos"
+   },
+   {
+    "parte": 3,
+    "t": "33:00–34:30",
+    "nivel_db": "−22 a −33",
+    "que": "alta y seguida en la persecución",
+    "consigue": "une 20 planos de aves distintas"
+   },
+   {
+    "parte": 3,
+    "t": "34:30.9–34:31.8",
+    "nivel_db": "−37 → −23",
+    "que": "baja para «and he's made it» y sube al acabar la frase",
+    "consigue": "la victoria la canta la música"
+   },
+   {
+    "parte": 3,
+    "t": "37:03.0–37:03.5",
+    "nivel_db": "−51 → −32",
+    "que": "entra con el soldado de guardia",
+    "consigue": "se acaba la descripción y empieza la caza"
+   },
+   {
+    "parte": 3,
+    "t": "37:14.0",
+    "nivel_db": "−35 → −21",
+    "que": "salta en el corte al bosque",
+    "consigue": "abre el sitio"
+   },
+   {
+    "parte": 3,
+    "t": "38:46.6–38:50.3",
+    "nivel_db": "−51 → −15 en 3,7 s",
+    "que": "sube sin parar desde «will give it away» hasta que el saltamontes está cubierto",
+    "consigue": "el ataque llega con el oído antes que con el ojo"
+   },
+   {
+    "parte": 3,
+    "t": "39:39–39:45",
+    "nivel_db": "−19 → −120",
+    "que": "se apaga antes de la cartela",
+    "consigue": "fin; 19 s sin nada"
+   }
+  ],
+  "lo_importante": "El sonido no acompaña: cuenta. Hace cuatro cosas. Sube en el segundo en que se calla la voz (16:33.7, 34:30.9). Se va antes de lo peor para que lo temas y vuelve antes que la buena noticia (3:04–3:21). Calla 7–10 s antes del golpe (15:55, 18:57). Y se corta cuando el cazador atrapa (10:50.5, 24:57.2).",
+  "voz": {
+   "segundos": 772.5,
+   "de": 2402.56,
+   "pct": 32.2,
+   "voz_db": -27.0,
+   "lecho_bajo_voz_db": -37.6,
+   "distancia_mediana_db": 11.2,
+   "distancia_p10_p90_db": [
+    1.9,
+    20.7
+   ],
+   "lecho_sin_voz_db": -29.3,
+   "lecho_sin_voz_p90_db": -21.0,
+   "como": "todo el vídeo medido otra vez igual: ventanas de 0,5 s, habladas al menos en un 80 %. En la parte 2, la voz se ha situado con la transcripción automática. Por eso no coincide con las cifras sueltas de cada parte.",
+   "planos_sin_voz": {
+    "n": 241,
+    "segundos": 922.32
+   },
+   "huecos_de_10s_o_mas": [
+    {
+     "t": "0:47.9",
+     "dur_s": 11.7,
+     "que_pasa": "la cría aprende a andar"
+    },
+    {
+     "t": "1:16.7",
+     "dur_s": 10.1,
+     "que_pasa": "trota con la madre"
+    },
+    {
+     "t": "1:30.7",
+     "dur_s": 15.9,
+     "que_pasa": "aparecen los cazadores"
+    },
+    {
+     "t": "2:11.3",
+     "dur_s": 58.7,
+     "que_pasa": "persecución y captura"
+    },
+    {
+     "t": "3:40.3",
+     "dur_s": 12.9,
+     "que_pasa": "salto al mar"
+    },
+    {
+     "t": "5:49.4",
+     "dur_s": 24.0,
+     "que_pasa": "lobos marinos"
+    },
+    {
+     "t": "6:19.7",
+     "dur_s": 10.2,
+     "que_pasa": "marejada"
+    },
+    {
+     "t": "6:44.9",
+     "dur_s": 41.8,
+     "que_pasa": "se cae, vuelve y trepa"
+    },
+    {
+     "t": "8:25.4",
+     "dur_s": 32.4,
+     "que_pasa": "el pulpo sale del agua"
+    },
+    {
+     "t": "9:20.6",
+     "dur_s": 11.7,
+     "que_pasa": "entra en el charco"
+    },
+    {
+     "t": "9:54.2",
+     "dur_s": 17.3,
+     "que_pasa": "llega el cazador"
+    },
+    {
+     "t": "10:28.8",
+     "dur_s": 39.6,
+     "que_pasa": "caza del cangrejo"
+    },
+    {
+     "t": "11:41.6",
+     "dur_s": 14.9,
+     "que_pasa": "tiburones al borde"
+    },
+    {
+     "t": "12:09.9",
+     "dur_s": 18.3,
+     "que_pasa": "esperan"
+    },
+    {
+     "t": "13:06.0",
+     "dur_s": 11.4,
+     "que_pasa": "ataque desde los dos lados"
+    },
+    {
+     "t": "13:22.1",
+     "dur_s": 31.1,
+     "que_pasa": "frenesí"
+    },
+    {
+     "t": "14:06.8",
+     "dur_s": 13.7,
+     "que_pasa": "se retiran; anillo"
+    },
+    {
+     "t": "16:33.85",
+     "dur_s": 21.6,
+     "que_pasa": "la larva zarandea a la hormiga y esta se suelta"
+    },
+    {
+     "t": "17:25.34",
+     "dur_s": 19.7,
+     "que_pasa": "aguanta la avalancha, asoma y se va; anillo"
+    },
+    {
+     "t": "18:03.16",
+     "dur_s": 10.4,
+     "que_pasa": "la cámara recorre la orilla"
+    },
+    {
+     "t": "18:32.99",
+     "dur_s": 12.2,
+     "que_pasa": "el agua se revuelve y asoman aletas"
+    },
+    {
+     "t": "18:51.39",
+     "dur_s": 22.8,
+     "que_pasa": "aves quietas y golpe"
+    },
+    {
+     "t": "19:28.12",
+     "dur_s": 14.0,
+     "que_pasa": "pelea por el pescado"
+    },
+    {
+     "t": "19:54.04",
+     "dur_s": 12.7,
+     "que_pasa": "otra carga, entera, y barro volando"
+    },
+    {
+     "t": "20:16.44",
+     "dur_s": 12.6,
+     "que_pasa": "cuatro subidas más a la orilla"
+    },
+    {
+     "t": "22:14.43",
+     "dur_s": 31.7,
+     "que_pasa": "la sepia acecha y falla con el crustáceo y con el cangrejo"
+    },
+    {
+     "t": "23:31.42",
+     "dur_s": 10.3,
+     "que_pasa": "cambia de color"
+    },
+    {
+     "t": "23:45.15",
+     "dur_s": 22.8,
+     "que_pasa": "el cangrejo mira y la sepia late; llega el tiburón"
+    },
+    {
+     "t": "24:19.90",
+     "dur_s": 16.6,
+     "que_pasa": "el tiburón pasa y la sepia se hace coral"
+    },
+    {
+     "t": "24:44.80",
+     "dur_s": 16.3,
+     "que_pasa": "el ataque y el paseo con la presa"
+    },
+    {
+     "t": "25:28.70",
+     "dur_s": 10.0,
+     "que_pasa": "pescan los demás"
+    },
+    {
+     "t": "25:43.50",
+     "dur_s": 21.9,
+     "que_pasa": "suben junto a la cascada"
+    },
+    {
+     "t": "26:12.80",
+     "dur_s": 21.4,
+     "que_pasa": "la cría salta y la corriente se la lleva"
+    },
+    {
+     "t": "26:49.10",
+     "dur_s": 35.3,
+     "que_pasa": "segunda vez en la corriente, hasta la orilla"
+    },
+    {
+     "t": "27:38.60",
+     "dur_s": 34.3,
+     "que_pasa": "la madre acecha, embiste y pesca"
+    },
+    {
+     "t": "29:40.60",
+     "dur_s": 22.8,
+     "que_pasa": "sale a pescar: vuelo"
+    },
+    {
+     "t": "30:13.10",
+     "dur_s": 12.1,
+     "que_pasa": "se posan en el agua"
+    },
+    {
+     "t": "31:11.30",
+     "dur_s": 19.5,
+     "que_pasa": "los dos bucean y salen con peces; despegue"
+    },
+    {
+     "t": "31:33.00",
+     "dur_s": 14.2,
+     "que_pasa": "la casa y la familia que espera"
+    },
+    {
+     "t": "32:03.20",
+     "dur_s": 25.6,
+     "que_pasa": "los págalos roban a los primeros"
+    },
+    {
+     "t": "32:32.10",
+     "dur_s": 26.4,
+     "que_pasa": "dos págalos contra uno"
+    },
+    {
+     "t": "33:03.30",
+     "dur_s": 38.6,
+     "que_pasa": "persecuciones, golpes y espera"
+    },
+    {
+     "t": "33:44.50",
+     "dur_s": 20.9,
+     "que_pasa": "despega y casi lo cogen"
+    },
+    {
+     "t": "34:06.30",
+     "dur_s": 18.1,
+     "que_pasa": "la persecución"
+    },
+    {
+     "t": "34:30.90",
+     "dur_s": 26.7,
+     "que_pasa": "llega; la pareja despierta"
+    },
+    {
+     "t": "35:11.30",
+     "dur_s": 16.5,
+     "que_pasa": "entra en el agujero y deja los peces"
+    },
+    {
+     "t": "37:54.00",
+     "dur_s": 12.4,
+     "que_pasa": "suelo sin bichos a la vista y una mantis que se gira"
+    }
+   ],
+   "huecos_n": 47,
+   "huecos_s": 976.1,
+   "huecos_lectura": "El 41 % del vídeo son silencios de voz de 10 s o más. El mayor, 58,7 s (2:11.3–3:10.0). La cartela muda no está contada."
+  }
+ },
+ "sonido": {
+  "resumen": "Cada plano suena a su sitio, y cambia en el mismo corte. El ruido va pegado al gesto y crece cuanto más cerca está la cámara. No puedo decir qué parte es rodada y cuál añadida, ni oírlo.",
+  "efectos_confirmados": [],
+  "ambiente_en_el_corte": [
+   {
+    "que": "la cámara entra en el agua (S2)",
+    "cambio_de_agudos_db": {
+     "3:42.40": -9,
+     "4:05.84": -5,
+     "6:29.24": -18,
+     "6:47.84": -12,
+     "6:16.68": 1
+    },
+    "nota": "6:16.68 es la única excepción"
+   },
+   {
+    "que": "la cámara sale del agua (S2)",
+    "cambio_de_agudos_db": {
+     "4:01.24": 5,
+     "6:05.28": 10,
+     "6:25.04": 17,
+     "6:33.40": 11,
+     "6:51.28": 7
+    }
+   },
+   {
+    "que": "pulpo (S3)",
+    "cambio_de_agudos_db": {
+     "7:39.28": -18,
+     "8:26.60": 22
+    }
+   },
+   {
+    "que": "otros cambios en el corte",
+    "cambio_de_agudos_db": {
+     "0:05.20": 19,
+     "3:24.52": 14,
+     "10:50.32": -19,
+     "12:53.28": 19,
+     "14:18.92": -25
+    }
+   },
+   {
+    "que": "arena y larva (S5)",
+    "cambio_de_agudos_db": {
+     "16:33.64": 20.5,
+     "17:01.36": -11.3,
+     "17:13.60": 23.3,
+     "17:17.36": 14.0
+    }
+   },
+   {
+    "que": "delfines (S6)",
+    "cambio_de_agudos_db": {
+     "18:33.24": -12.2,
+     "20:15.84": 11.7,
+     "20:44.48": -12.6,
+     "20:48.76": 12.8
+    }
+   },
+   {
+    "que": "sepia y arrecife (S7)",
+    "cambio_de_agudos_db": {
+     "21:44.36": 17.4,
+     "22:09.88": 13.7,
+     "22:54.04": -30.6,
+     "22:55.20": -33.4
+    }
+   },
+   {
+    "que": "bajo el agua y fuera, río (S8)",
+    "cambio_de_agudos_db": {
+     "25:15.12": -8.1,
+     "25:17.28": 14.7,
+     "25:23.32": -11.5,
+     "25:25.00": 9.0
+    },
+    "nota": "los cuatro con el signo esperado: baja al hundirse, sube al salir"
+   },
+   {
+    "que": "entra en el mar (S9)",
+    "cambio_de_agudos_db": {
+     "30:29.80": -5.4,
+     "30:42.56": -12.9,
+     "31:09.20": 18.4,
+     "31:16.76": 2.6
+    },
+    "nota": "30:42.56, con los araos, −13; los demás no siguen un patrón claro"
+   },
+   {
+    "que": "dentro y fuera del nido (S9)",
+    "cambio_de_agudos_db": {
+     "29:23.92": -11.1,
+     "29:35.60": 9.5,
+     "35:14.72": 0.1,
+     "35:23.68": 20.0
+    }
+   },
+   {
+    "que": "hormigas (S10)",
+    "cambio_de_agudos_db": {
+     "38:47.24": 18.2,
+     "38:54.24": 10.3,
+     "39:01.36": 11.5,
+     "39:28.92": 8.9
+    }
+   },
+   {
+    "que": "referencia: todos los cortes, sin signo (medianas por parte)",
+    "mediana_db": "4,1, 3,4 y 3,2"
+   }
+  ],
+  "donde_no_es_tan_claro": "Sumando S3 y S4 ya no es tan claro (entra 10 de 18, sale 11 de 15 con el signo esperado): ahí la música tapa el sitio.",
+  "sonido_del_gesto": [
+   {
+    "t": "15:57–16:00",
+    "que": "ruidos cortos y seguidos con las hormigas corriendo"
+   },
+   {
+    "t": "16:18.1 y 16:21.0",
+    "que": "las dos sacudidas de la larva"
+   },
+   {
+    "t": "21:57.0–21:57.3",
+    "que": "tres chasquidos con el empujón del blenio"
+   },
+   {
+    "t": "22:22, 22:43.4 y 22:53.3",
+    "que": "los tres disparos de la sepia"
+   },
+   {
+    "t": "22:54.4",
+    "que": "la huida de la galera, ~0,5 s entre dos casi silencios"
+   }
+  ],
+  "sonido_que_se_adelanta": [
+   {
+    "t": "18:29.9",
+    "que": "algo con dibujo de graznido, 0,7 s antes del corte a la gaviota"
+   },
+   {
+    "t": "27:42.6",
+    "que": "sube 12 dB unos 0,4 s antes del corte a la salpicadura"
+   }
+  ],
+  "silencios": [
+   {
+    "parte": 1,
+    "t": "3:15.5–3:20.5",
+    "nivel_db": "−52 a −62",
+    "que": "la cría parece perdida"
+   },
+   {
+    "parte": 1,
+    "t": "9:52–9:56",
+    "nivel_db": "−49 a −54",
+    "que": "antes de que llegue el pulpo"
+   },
+   {
+    "parte": 1,
+    "t": "11:12–11:15.8",
+    "nivel_db": "−46 a −57",
+    "que": "fin de S3"
+   },
+   {
+    "parte": 1,
+    "t": "14:18–14:19",
+    "nivel_db": "−42 a −47",
+    "que": "fin de S4"
+   },
+   {
+    "parte": 2,
+    "t": "15:55–16:02",
+    "nivel_db": "−46 a −56",
+    "que": "antes del campo de minas"
+   },
+   {
+    "parte": 2,
+    "t": "17:44.5",
+    "nivel_db": "−54",
+    "que": "debajo del anillo"
+   },
+   {
+    "parte": 2,
+    "t": "18:57–19:06",
+    "nivel_db": "−47 a −55",
+    "que": "antes del golpe de los delfines"
+   },
+   {
+    "parte": 2,
+    "t": "22:56.5–22:59.5",
+    "nivel_db": "−38 a −44",
+    "que": "el agujero vacío y la entrada del cangrejo grande"
+   },
+   {
+    "parte": 3,
+    "t": "24:58–24:58.9",
+    "nivel_db": "−52 a −62",
+    "que": "acaba de atrapar al cangrejo"
+   },
+   {
+    "parte": 3,
+    "t": "25:26–25:28",
+    "nivel_db": "−51 a −55",
+    "que": "otros pescan"
+   },
+   {
+    "parte": 3,
+    "t": "37:01–37:03",
+    "nivel_db": "−49 a −53",
+    "que": "antes de que salga la columna"
+   },
+   {
+    "parte": 3,
+    "t": "39:45–40:02",
+    "nivel_db": "−102 a −120",
+    "que": "la cartela"
+   }
+  ],
+  "sin_efecto": [
+   "los 10 anillos",
+   "los 3 cortes escondidos",
+   "los planos a cámara lenta",
+   "la cartela"
+  ],
+  "sin_resolver": [
+   "3:07–3:21, con la música yéndose: no sé si se oyen los animales.",
+   "12:53.28: +19 dB al pasar a la piel del tiburón; puede ser agua o un golpe de música.",
+   "18:29.9: el dibujo de graznidos antes de la gaviota; no sé si es ella o el ambiente.",
+   "La subida de 23:24–23:32 puede ser música o el sonido del cambio de color.",
+   "25:44–27:12: el agua lo tapa todo; no separo música y río.",
+   "29:43.7–29:46.9: algo parecido a una llamada de ave en la pista de voz."
+  ]
+ },
+ "presencia": {
+  "apariciones": 0,
+  "segundos": 0,
+  "solo_voz": true,
+  "voz_s": 772.5,
+  "voz_pct": 32.2,
+  "como_se_nota_que_hay_alguien": [
+   "Trata al animal de persona: «he», «a fisherman and a father», «patient partner».",
+   "Opina poco y seco: «Too big?» «Perfect.», «a rather startled fish», «brutal baptism».",
+   "Golpes de una o dos palabras: «Rapids.», «A near miss.»",
+   "Compara con la vida de la gente: «undersea cities», «minefield», «pirates».",
+   "Se calla cuando ya se ve."
+  ],
+  "nombre": "No se rotula ni se presenta a quien narra."
+ },
+ "origen_del_recurso": {
+  "reparto": [
+   {
+    "origen": "video de archivo propio (BBC)",
+    "n": 537,
+    "segundos": 2383.48,
+    "que_es": "Series de la propia casa, remontadas (deducido de la marca y del canal; el vídeo no dice cuáles)."
+   },
+   {
+    "origen": "cartela de marca",
+    "n": 1,
+    "segundos": 19.08
+   },
+   {
+    "origen": "stock, foto, ilustración, captura o gráfico",
+    "n": 0,
+    "segundos": 0
+   }
+  ],
+  "como_parecen_del_mismo_video": [
+   "Dentro de una historia, un sitio y una luz.",
+   "Cada historia tiene su color y no se igualan: el cambio de color avisa del cambio de historia.",
+   "La misma voz, la misma marca y el mismo anillo."
+  ],
+  "para_quien_monta_con_stock": "Las que mejor se copian con clips sueltos: la sepia (cazadora por un lado, presas por otro, 1,2 s cada uno), el frailecillo (un testigo que mira y una música seguida unen aves distintas) y las legionarias (una comparación que da sentido a macros parecidos). No se pueden hacer con stock: la hiena, la osa y los delfines, que viven de tomas largas del mismo animal."
+ },
+ "movimiento_en_lo_quieto": {
+  "n": 1,
+  "nota": "No hay fotos, mapas, dibujos ni infografías. Lo único animado es la cartela: cajas que crecen desde una línea en ≈10 fotogramas, letras en fundido subiendo y dirección en 8–10. Después, 18 s quieta."
+ },
+ "historia": {
+  "forma": "Diez historias cerradas, de 3:03 a 7:41. Ninguna se enlaza con la siguiente: ni hablado, ni escrito.",
+  "pregunta_que_abre": "No hay pregunta de vídeo. Cada historia abre la suya, siempre de personaje: ¿sobrevivirá la cría?, ¿volverá la iguana antes de agarrotarse?, ¿llegará a casa con los peces?",
+  "promesa": "Va en el título. Dentro, la primera frase da el sitio, la escala o el problema, nunca la táctica.",
+  "molde": [
+   "Sitio y protagonista, con algo que le quieras (cariño, casa, pollo).",
+   "Qué lo impide: un reloj, unas condiciones o un enemigo.",
+   "Fallo: suyo (iguana, sepia, hormiga, osa) o de otros delante de él (ñus, frailecillo).",
+   "Silencio de voz y clímax en una o dos tomas largas, o a cortes de 1–2 s si es pequeño.",
+   "Frase corta que vale para todos los de su clase, o lo que cuesta.",
+   "Baja el sonido y entra el anillo."
+  ],
+  "bloques": [
+   {
+    "parte": 1,
+    "t": "0:00.00–1:32.52",
+    "que": "S1: nacen y aprenden a andar",
+    "funcion": "cariño",
+    "planos": 15
+   },
+   {
+    "parte": 1,
+    "t": "1:32.52–2:13.16",
+    "que": "S1: cazadores, uno a uno",
+    "funcion": "amenaza",
+    "planos": 13
+   },
+   {
+    "parte": 1,
+    "t": "2:13.16–3:28.48",
+    "que": "S1: tres intentos y la hiena",
+    "funcion": "clímax y alivio",
+    "planos": 12
+   },
+   {
+    "parte": 1,
+    "t": "3:28.48–4:32.72",
+    "que": "S2: salta; tiene 30 minutos",
+    "funcion": "reloj",
+    "planos": 12
+   },
+   {
+    "parte": 1,
+    "t": "4:32.72–5:33.48",
+    "que": "S2: come; el cormorán hace lo mismo y se va",
+    "funcion": "comparación",
+    "planos": 9
+   },
+   {
+    "parte": 1,
+    "t": "5:33.48–6:33.40",
+    "que": "S2: vuelta; lobos marinos y marejada",
+    "funcion": "obstáculos",
+    "planos": 9
+   },
+   {
+    "parte": 1,
+    "t": "6:33.40–7:30.08",
+    "que": "S2: se cae y trepa",
+    "funcion": "fallo y logro",
+    "planos": 6
+   },
+   {
+    "parte": 1,
+    "t": "7:30.08–8:26.60",
+    "que": "S3: marea baja; debería estar preso",
+    "funcion": "la norma",
+    "planos": 12
+   },
+   {
+    "parte": 1,
+    "t": "8:26.60–9:15.92",
+    "que": "S3: sale y anda",
+    "funcion": "la excepción",
+    "planos": 12
+   },
+   {
+    "parte": 1,
+    "t": "9:15.92–9:54.60",
+    "que": "S3: primer charco, vacío",
+    "funcion": "fallo",
+    "planos": 15
+   },
+   {
+    "parte": 1,
+    "t": "9:54.60–11:15.80",
+    "que": "S3: el cangrejo",
+    "funcion": "clímax",
+    "planos": 22
+   },
+   {
+    "parte": 1,
+    "t": "11:15.80–11:56.28",
+    "que": "S4: tiburones, fuertes pero lentos",
+    "funcion": "problema",
+    "planos": 7
+   },
+   {
+    "parte": 1,
+    "t": "11:56.28–12:58.96",
+    "que": "S4: se juntan con los jureles; los tiburones se varan",
+    "funcion": "la táctica",
+    "planos": 18
+   },
+   {
+    "parte": 1,
+    "t": "12:58.96–14:18.92",
+    "que": "S4: entre dos bocas; llegan las gaviotas",
+    "funcion": "frenesí y calma",
+    "planos": 23
+   },
+   {
+    "parte": 1,
+    "t": "14:18.92–14:39.16",
+    "que": "S5: Namib, calor extremo",
+    "funcion": "sitio (sigue en la parte 2)",
+    "planos": 6
+   },
+   {
+    "parte": 2,
+    "t": "14:39.16–15:07.20",
+    "que": "S5: sale la hormiga y limpia el nido",
+    "funcion": "presentación",
+    "planos": 7
+   },
+   {
+    "parte": 2,
+    "t": "15:07.20–15:32.40",
+    "que": "S5: 70 grados; si se para, se fríe",
+    "funcion": "reloj",
+    "planos": 6
+   },
+   {
+    "parte": 2,
+    "t": "15:32.40–15:59.68",
+    "que": "S5: busca comida; una es demasiado grande y otra, perfecta",
+    "funcion": "meta y humor",
+    "planos": 8
+   },
+   {
+    "parte": 2,
+    "t": "15:59.68–16:17.40",
+    "que": "S5: el campo de minas",
+    "funcion": "amenaza",
+    "planos": 6
+   },
+   {
+    "parte": 2,
+    "t": "16:17.40–16:56.24",
+    "que": "S5: la larva la atrapa y se suelta",
+    "funcion": "primer combate",
+    "planos": 11
+   },
+   {
+    "parte": 2,
+    "t": "16:56.24–17:44.20",
+    "que": "S5: avalancha; cae, trepa y sale",
+    "funcion": "clímax y alivio",
+    "planos": 13
+   },
+   {
+    "parte": 2,
+    "t": "17:44.20–18:33.24",
+    "que": "S6: tres horas y una orilla que valga",
+    "funcion": "las condiciones",
+    "planos": 16
+   },
+   {
+    "parte": 2,
+    "t": "18:33.24–18:56.24",
+    "que": "S6: rodean el banco",
+    "funcion": "la táctica",
+    "planos": 9
+   },
+   {
+    "parte": 2,
+    "t": "18:56.24–19:08.96",
+    "que": "S6: las aves esperan",
+    "funcion": "silencio antes del golpe",
+    "planos": 3
+   },
+   {
+    "parte": 2,
+    "t": "19:08.96–19:41.84",
+    "que": "S6: la ola y los peces en la orilla",
+    "funcion": "clímax",
+    "planos": 8
+   },
+   {
+    "parte": 2,
+    "t": "19:41.84–20:05.12",
+    "que": "S6: las aves roban; otra carga",
+    "funcion": "quién más gana",
+    "planos": 6
+   },
+   {
+    "parte": 2,
+    "t": "20:05.12–20:26.28",
+    "que": "S6: suben demasiado",
+    "funcion": "riesgo",
+    "planos": 8
+   },
+   {
+    "parte": 2,
+    "t": "20:26.28–21:15.12",
+    "que": "S6: siempre el lado derecho; se gastan los dientes",
+    "funcion": "rareza y precio",
+    "planos": 12
+   },
+   {
+    "parte": 2,
+    "t": "21:15.12–22:13.84",
+    "que": "S7: el arrecife es una ciudad: sitio, comida y pareja",
+    "funcion": "sitio y norma",
+    "planos": 14
+   },
+   {
+    "parte": 2,
+    "t": "22:13.84–22:57.36",
+    "que": "S7: la sepia falla tres veces",
+    "funcion": "fallo",
+    "planos": 23
+   },
+   {
+    "parte": 2,
+    "t": "22:57.36–23:23.16",
+    "que": "S7: el cangrejo grande y sus pinzas",
+    "funcion": "problema",
+    "planos": 6
+   },
+   {
+    "parte": 2,
+    "t": "23:23.16–24:05.12",
+    "que": "S7: el talento: cambia de color",
+    "funcion": "solución (sigue en la parte 3)",
+    "planos": 8
+   },
+   {
+    "parte": 3,
+    "t": "24:05.12–24:35.52",
+    "que": "S7: el tiburón come sepias; se esconde",
+    "funcion": "amenaza",
+    "planos": 9
+   },
+   {
+    "parte": 3,
+    "t": "24:35.52–25:09.00",
+    "que": "S7: vuelve a cazar y lo atrapa",
+    "funcion": "clímax y premio",
+    "planos": 5
+   },
+   {
+    "parte": 3,
+    "t": "25:09.00–25:38.00",
+    "que": "S8: los buenos sitios están cogidos",
+    "funcion": "problema",
+    "planos": 8
+   },
+   {
+    "parte": 3,
+    "t": "25:38.00–26:09.52",
+    "que": "S8: río arriba, solos",
+    "funcion": "la táctica y su peligro",
+    "planos": 4
+   },
+   {
+    "parte": 3,
+    "t": "26:09.52–26:45.28",
+    "que": "S8: la corriente se lleva a la cría",
+    "funcion": "primer susto",
+    "planos": 4
+   },
+   {
+    "parte": 3,
+    "t": "26:45.28–27:21.16",
+    "que": "S8: otra vez, y hasta la orilla",
+    "funcion": "segundo susto y alivio",
+    "planos": 3
+   },
+   {
+    "parte": 3,
+    "t": "27:21.16–28:19.28",
+    "que": "S8: la madre pesca y la cría come",
+    "funcion": "clímax y premio",
+    "planos": 8
+   },
+   {
+    "parte": 3,
+    "t": "28:19.28–28:55.44",
+    "que": "S9: ciudades de aves en el acantilado",
+    "funcion": "sitio",
+    "planos": 3
+   },
+   {
+    "parte": 3,
+    "t": "28:55.44–29:43.12",
+    "que": "S9: el frailecillo, su pareja y su pollo",
+    "funcion": "cariño y lo que hay en juego",
+    "planos": 8
+   },
+   {
+    "parte": 3,
+    "t": "29:43.12–30:23.56",
+    "que": "S9: 50 km mar adentro",
+    "funcion": "viaje",
+    "planos": 6
+   },
+   {
+    "parte": 3,
+    "t": "30:23.56–31:16.76",
+    "que": "S9: bucea y pesca",
+    "funcion": "primera prueba",
+    "planos": 9
+   },
+   {
+    "parte": 3,
+    "t": "31:16.76–31:54.00",
+    "que": "S9: vuelta; en casa esperan",
+    "funcion": "meta a la vista",
+    "planos": 4
+   },
+   {
+    "parte": 3,
+    "t": "31:54.00–33:41.56",
+    "que": "S9: los piratas roban a los demás",
+    "funcion": "amenaza",
+    "planos": 22
+   },
+   {
+    "parte": 3,
+    "t": "33:41.56–34:38.04",
+    "que": "S9: su turno",
+    "funcion": "clímax",
+    "planos": 15
+   },
+   {
+    "parte": 3,
+    "t": "34:38.04–35:35.84",
+    "que": "S9: en casa; el pollo come",
+    "funcion": "premio",
+    "planos": 11
+   },
+   {
+    "parte": 3,
+    "t": "35:35.84–36:00.52",
+    "que": "S9: el mar está cambiando",
+    "funcion": "aviso",
+    "planos": 4
+   },
+   {
+    "parte": 3,
+    "t": "36:00.52–37:03.72",
+    "que": "S10: la colonia es un cuerpo",
+    "funcion": "presentación",
+    "planos": 13
+   },
+   {
+    "parte": 3,
+    "t": "37:03.72–38:25.36",
+    "que": "S10: sale a buscar, a ciegas",
+    "funcion": "la táctica",
+    "planos": 18
+   },
+   {
+    "parte": 3,
+    "t": "38:25.36–38:47.24",
+    "que": "S10: si no te mueves, vives",
+    "funcion": "la regla",
+    "planos": 5
+   },
+   {
+    "parte": 3,
+    "t": "38:47.24–39:19.00",
+    "que": "S10: el saltamontes y la presa negra",
+    "funcion": "clímax",
+    "planos": 16
+   },
+   {
+    "parte": 3,
+    "t": "39:19.00–39:43.48",
+    "que": "S10: hasta las avispas se van",
+    "funcion": "escala y cierre",
+    "planos": 7
+   },
+   {
+    "parte": 3,
+    "t": "39:43.48–40:02.56",
+    "que": "cartela",
+    "funcion": "marca",
+    "planos": 1
+   }
+  ],
+  "giros": [
+   {
+    "parte": 1,
+    "t": "1:32.52",
+    "giro": "de guardería a coto de caza",
+    "montaje": "la voz se calla 16 s, horizonte casi vacío, dos ñus levantan la cabeza y entra la hiena"
+   },
+   {
+    "parte": 1,
+    "t": "3:21.6",
+    "giro": "la cría se suelta",
+    "montaje": "silencio de música desde 3:16, vuelta en 3:20.9, patas que salen de cuadro y hierba sola"
+   },
+   {
+    "parte": 1,
+    "t": "6:46.5",
+    "giro": "la iguana se cae",
+    "montaje": "plano de 14,44 s sin cortar; nadie lo comenta"
+   },
+   {
+    "parte": 1,
+    "t": "8:26.60",
+    "giro": "el pulpo sale del agua",
+    "montaje": "«this is no ordinary octopus» y 32 s sin voz"
+   },
+   {
+    "parte": 1,
+    "t": "9:56.0",
+    "giro": "el pulpo ya es el cazador",
+    "montaje": "roca sola, golpe de música y tentáculo"
+   },
+   {
+    "parte": 1,
+    "t": "11:56.28",
+    "giro": "tiburones y jureles se juntan",
+    "montaje": "aérea con los dos juntos y «join forces»"
+   },
+   {
+    "parte": 2,
+    "t": "16:03.65",
+    "giro": "de la comida al campo de minas",
+    "montaje": "7 s casi en silencio, vuelo sobre cráteres y la palabra «minefield» a los 4 s de plano"
+   },
+   {
+    "parte": 2,
+    "t": "16:17.40",
+    "giro": "la larva ataca",
+    "montaje": "golpe de sonido a 16:18.1 (de −34 a −15 dB) en un macro de 3,80 s"
+   },
+   {
+    "parte": 2,
+    "t": "16:55.49",
+    "giro": "se suelta, pero hay otro truco",
+    "montaje": "el sonido cae 15–20 dB, vuelve la voz y la misma frase se tuerce: «but the antlion has other tricks»"
+   },
+   {
+    "parte": 2,
+    "t": "19:06.9",
+    "giro": "las garcetas vuelan",
+    "montaje": "tras unos 10 s de aves quietas y unos 9 casi mudos"
+   },
+   {
+    "parte": 2,
+    "t": "20:42.34",
+    "giro": "«But this has a cost»",
+    "montaje": "el truco que acabas de admirar pasa a ser el problema"
+   },
+   {
+    "parte": 2,
+    "t": "23:16.74",
+    "giro": "«has a remarkable talent»",
+    "montaje": "después de tres fallos; el truco no se ve entero hasta 23:32"
+   },
+   {
+    "parte": 3,
+    "t": "24:07.5",
+    "giro": "la cazadora pasa a ser presa",
+    "montaje": "la frase «a shark is bigger» llega con la sepia cambiando de color; el tiburón ya había entrado"
+   },
+   {
+    "parte": 3,
+    "t": "26:11.8",
+    "giro": "«Rapids.»",
+    "montaje": "una palabra, 3,3 s después de «…this place to themselves», con el osezno ya en el agua"
+   },
+   {
+    "parte": 3,
+    "t": "26:44.9",
+    "giro": "la madre lo vuelve a meter",
+    "montaje": "frase y corte al agua 0,4 s después"
+   },
+   {
+    "parte": 3,
+    "t": "31:56.1",
+    "giro": "«But there are pirates on this coast»",
+    "montaje": "el cielo azul con un ave sola 2,1 s antes; justo después de decir que casi ha llegado"
+   },
+   {
+    "parte": 3,
+    "t": "33:41.9",
+    "giro": "le toca a él",
+    "montaje": "38,6 s sin voz de robos ajenos y un plano de 6 s quieto en el agua"
+   },
+   {
+    "parte": 3,
+    "t": "35:37.5",
+    "giro": "no siempre acaba bien",
+    "montaje": "mismos animales al sol; cambia solo la frase"
+   },
+   {
+    "parte": 3,
+    "t": "38:47.24",
+    "giro": "el escondido se ha movido",
+    "montaje": "no se ve: suena (−51 → −15 dB) y aparecen las hormigas"
+   }
+  ],
+  "tension": "Montañas sueltas: de calma a clímax y vuelta a calma, sin juntar nunca dos clímax. La suben tres cosas: la repetición del peligro (osa, hormiga), ver caer a otros (frailecillo) y una regla sencilla (hormigas: si te mueves, mueres).",
+  "que_deja_pendiente": [
+   "0:36–1:06: ¿aprenderá a andar?",
+   "4:08–6:40: 30 minutos o se ahoga; el reloj se recuerda en 5:11.8 («with the clock ticking») y 5:35.4",
+   "8:15.6: por qué no es un pulpo cualquiera (se contesta a 8:57.8, 42 s después)",
+   "11:25.5: son más lentos que su presa, ¿cómo la cogen? (se contesta a 11:56)",
+   "15:21–15:49: si se para, se fríe; ¿encontrará algo a tiempo?",
+   "16:33–16:55: ¿se suelta?",
+   "18:21–19:07: ni plana ni empinada; ¿la encontrarán?",
+   "20:42–20:52: el precio se anuncia unos 9 s antes de decir cuál es",
+   "21:53–22:07: la lista «for space… for food… for a partner» queda abierta unos 5 s cada vez",
+   "23:15–23:32: el talento se anuncia antes de verlo"
+  ],
+  "como_cierra": "Cada historia, con comida o a salvo y una frase corta. El vídeo no se despide: acaba la última, 1,8 s, anillo y 19 s de cartela muda, sin llamada a nada."
+ },
+ "secuencias": [
+  {
+   "parte": 1,
+   "t": "0:33.04–1:14.68",
+   "titulo": "Aprender a andar",
+   "que_se_dice": "«Calves stand up within a few minutes of being born… though some need a little more time to find their feet»; «But a mother won't let her calf suckle until it's mastered a few physical skills»",
+   "segundos": 41.64,
+   "planos": [
+    {
+     "t": "0:33.04",
+     "que_se_ve": "la cría se pone en pie y se cae de espaldas, patas arriba (0:43.2–0:44.6)",
+     "tamano": "medio",
+     "movimiento": "sube (13 % del alto)",
+     "dur_s": 11.76,
+     "entra_por": "seco"
+    },
+    {
+     "t": "0:44.80",
+     "que_se_ve": "tambaleo visto por detrás",
+     "tamano": "medio",
+     "movimiento": "gira a la izquierda (16 % del ancho); sube (19 % del alto)",
+     "dur_s": 2.72,
+     "entra_por": "seco"
+    },
+    {
+     "t": "0:47.52",
+     "que_se_ve": "se cae otra vez y desaparece en la hierba",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 2.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "0:50.20",
+     "que_se_ve": "toma larga: aprende a andar al lado de la madre",
+     "tamano": "general",
+     "movimiento": "gira a la derecha (271 % del ancho); sube (30 % del alto); se acerca ×1,03",
+     "dur_s": 24.48,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "La norma, la excepción graciosa, dos caídas cortas y una toma de 24 s en la que aprende de verdad."
+  },
+  {
+   "parte": 1,
+   "t": "2:30.00–3:28.48",
+   "titulo": "El intento que cuenta",
+   "que_se_dice": "(sin voz hasta 3:10.0) «Only one in ten wildebeest calves will survive to adulthood… But that is enough»",
+   "segundos": 58.48,
+   "planos": [
+    {
+     "t": "2:30.00",
+     "que_se_ve": "intento 4: la hiena corre dentro de la manada; un solo seguimiento con cuerpos que cruzan",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 24.4,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:54.40",
+     "que_se_ve": "la cría corre",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 5.32,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:59.72",
+     "que_se_ve": "la hiena la alcanza (corte escondido al paso de un ñu)",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.48,
+     "entra_por": "corte escondido al paso de un ñu"
+    },
+    {
+     "t": "3:02.20",
+     "que_se_ve": "la madre embiste a la hiena; el cuadro se va cerrando",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 22.32,
+     "entra_por": "seco"
+    },
+    {
+     "t": "3:24.52",
+     "que_se_ve": "las patas de la cría salen y quedan ~1,7 s de hierba sola",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 2.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "3:27.16",
+     "que_se_ve": "madre y cría huyen juntas",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.32,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "De los seis planos en 17 s de antes, a dos planos que suman 47 s: al decidirse, deja de cortar. El detalle de las patas y la hierba sola dicen que ha escapado; el último plano lo confirma."
+  },
+  {
+   "parte": 1,
+   "t": "8:26.60–8:59.12",
+   "titulo": "Sale del agua, por partes",
+   "que_se_dice": "(sin voz, 32 s) «It's the only one specially adapted to walk on land»",
+   "segundos": 32.52,
+   "planos": [
+    {
+     "t": "8:26.60",
+     "que_se_ve": "sale del agua: primero un tentáculo",
+     "tamano": "medio",
+     "movimiento": "gira a la izquierda (87 % del ancho); sube (26 % del alto)",
+     "dur_s": 11.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "8:38.28",
+     "que_se_ve": "ventosas a contraluz",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.2,
+     "entra_por": "seco"
+    },
+    {
+     "t": "8:41.48",
+     "que_se_ve": "solo su sombra cruza la roca",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 5.88,
+     "entra_por": "seco"
+    },
+    {
+     "t": "8:47.36",
+     "que_se_ve": "un tentáculo pasa por un hueco",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 3.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "8:50.88",
+     "que_se_ve": "ventosas vistas desde dentro de la grieta",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 4.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "8:55.56",
+     "que_se_ve": "el pulpo andando, de frente",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 3.56,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Tentáculo, ventosas, sombra, tentáculo, ventosas y por fin el cuerpo. La frase llega 2,2 s después de verlo andar."
+  },
+  {
+   "parte": 1,
+   "t": "10:30.52–11:04.84",
+   "titulo": "La caza del cangrejo",
+   "que_se_dice": "(sin voz, 40 s)",
+   "segundos": 34.32,
+   "planos": [
+    {
+     "t": "10:30.52",
+     "que_se_ve": "el cuerpo baja por la roca",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.76,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:32.28",
+     "que_se_ve": "entra bajo el agua",
+     "tamano": "medio",
+     "movimiento": "gira a la derecha (16 % del ancho); baja (30 % del alto); se aleja ×0,93",
+     "dur_s": 3.4,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:35.68",
+     "que_se_ve": "el cangrejo",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 2.48,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:38.16",
+     "que_se_ve": "ventosas que avanzan",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 1.28,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:39.44",
+     "que_se_ve": "el ojo detrás del coral",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.32,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:41.76",
+     "que_se_ve": "una ventosa cruza pegada a la lente",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:43.44",
+     "que_se_ve": "el cangrejo escondido bajo el coral",
+     "tamano": "medio",
+     "movimiento": "gira a la derecha (36 % del ancho)",
+     "dur_s": 2.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:45.56",
+     "que_se_ve": "lo persigue",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.0,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:48.56",
+     "que_se_ve": "lo envuelve",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.76,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:50.32",
+     "que_se_ve": "las ventosas tapan la lente: lo que ve la presa",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:51.84",
+     "que_se_ve": "el ojo, quieto",
+     "tamano": "detalle",
+     "movimiento": "se acerca ×1,04",
+     "dur_s": 4.24,
+     "entra_por": "seco"
+    },
+    {
+     "t": "10:56.08",
+     "que_se_ve": "comiendo",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 8.76,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Cazador y presa alternados; el plano más corto (1,28 s) en mitad de la caza. Las ventosas tapan la lente y, tras eso, un ojo quieto de 4,24 s: ya está."
+  },
+  {
+   "parte": 2,
+   "t": "17:44.20–18:33.24",
+   "titulo": "Una orilla que valga",
+   "que_se_dice": "«Hunting is only possible for three hours around low tide when the mud banks are exposed. Razor-sharp oysters cover much of the shore. Beaching here could be lethal. The hunters need to find a stretch of shoreline with just the right slope. Too level and the dolphins risk stranding. Too steep and they can't force their prey from the water.»",
+   "segundos": 49.04,
+   "planos": [
+    {
+     "t": "17:44.20",
+     "que_se_ve": "orilla desde el aire con delfines pequeños",
+     "tamano": "general",
+     "movimiento": "desde el aire, casi quieta (a ojo)",
+     "dur_s": 4.68,
+     "entra_por": "anillo"
+    },
+    {
+     "t": "17:48.88",
+     "que_se_ve": "canales de marea desde arriba, sin animal",
+     "tamano": "general",
+     "movimiento": "sube (46 % del alto); se acerca ×1,05",
+     "dur_s": 5.2,
+     "entra_por": "seco"
+    },
+    {
+     "t": "17:54.08",
+     "que_se_ve": "ostras muy de cerca (0,40 s; los 2 primeros fotogramas son de otro encuadre)",
+     "tamano": "detalle",
+     "movimiento": "sube (10 % del alto); se aleja ×0,80",
+     "dur_s": 0.4,
+     "entra_por": "seco"
+    },
+    {
+     "t": "17:54.48",
+     "que_se_ve": "ostras con agua corriendo",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 0.48,
+     "entra_por": "seco"
+    },
+    {
+     "t": "17:54.96",
+     "que_se_ve": "banco de ostras; las gaviotas levantan el vuelo",
+     "tamano": "general",
+     "movimiento": "se acerca ×1,24",
+     "dur_s": 1.4,
+     "entra_por": "seco"
+    },
+    {
+     "t": "17:56.36",
+     "que_se_ve": "aleta y lomo pasan pegados a las ostras",
+     "tamano": "medio",
+     "movimiento": "gira a la derecha (90 % del ancho)",
+     "dur_s": 3.72,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:00.08",
+     "que_se_ve": "ostras a ras de agua, la cámara avanza",
+     "tamano": "general",
+     "movimiento": "sube (10 % del alto); la cámara avanza ×2,85",
+     "dur_s": 3.56,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:03.64",
+     "que_se_ve": "ostras y hierba, la cámara avanza",
+     "tamano": "medio",
+     "movimiento": "la cámara avanza ×1,99",
+     "dur_s": 2.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:06.28",
+     "que_se_ve": "una garza y una gaviota esperan",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.4,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:08.68",
+     "que_se_ve": "orilla de barro, la cámara avanza",
+     "tamano": "general",
+     "movimiento": "la cámara avanza (a ojo)",
+     "dur_s": 4.0,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:12.68",
+     "que_se_ve": "los delfines pasan delante de la hierba",
+     "tamano": "general",
+     "movimiento": "gira a la izquierda (14 % del ancho); se acerca ×1,17",
+     "dur_s": 3.44,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:16.12",
+     "que_se_ve": "la orilla sin parar de avanzar, buscando la pendiente",
+     "tamano": "general",
+     "movimiento": "gira a la izquierda (9 % del ancho); sube (22 % del alto); la cámara avanza ×1,92",
+     "dur_s": 8.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:24.64",
+     "que_se_ve": "asoma una aleta",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.24,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:25.88",
+     "que_se_ve": "orilla plana, un delfín pequeño al fondo",
+     "tamano": "general",
+     "movimiento": "se aleja ×0,97",
+     "dur_s": 3.04,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:28.92",
+     "que_se_ve": "una garceta despega; ~0,5 s vacío",
+     "tamano": "medio",
+     "movimiento": "se acerca ×1,05",
+     "dur_s": 1.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:30.60",
+     "que_se_ve": "barro (~0,4 s vacío) y aterriza una gaviota",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 2.64,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Cuándo, dónde y qué lo impide. Cada condición lleva su imagen: ostras, orilla buena, demasiado plana, demasiado empinada. Cuando empieza la caza ya sabes por qué es ahí."
+  },
+  {
+   "parte": 2,
+   "t": "18:43.64–19:21.68",
+   "titulo": "Rodear, esperar y golpear",
+   "que_se_dice": "«Working as a team, the dolphins surround the fish, driving them towards the shore. Attacking in perfect synchrony, the dolphins create a bow wave.»",
+   "segundos": 38.04,
+   "planos": [
+    {
+     "t": "18:43.64",
+     "que_se_ve": "desde arriba, un delfín gira",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.36,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:45.00",
+     "que_se_ve": "desde arriba, tres en círculo",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.04,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:47.04",
+     "que_se_ve": "desde arriba, el banco de peces: una mancha turbia",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:49.68",
+     "que_se_ve": "desde arriba, coletazo que empuja a los peces",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:53.60",
+     "que_se_ve": "la cabeza asoma y se hunde; ~0,5 s de agua sola",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:56.24",
+     "que_se_ve": "una gaviota quieta",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 3.16,
+     "entra_por": "seco"
+    },
+    {
+     "t": "18:59.40",
+     "que_se_ve": "la cabeza de una garceta, quieta",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 2.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "19:02.04",
+     "que_se_ve": "tres garcetas esperan 4,9 s; a ~19:07.0 vuelan y entran los delfines",
+     "tamano": "general",
+     "movimiento": "se acerca ×1,11",
+     "dur_s": 6.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "19:08.96",
+     "que_se_ve": "un bulto bajo la ola y el estallido",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.48,
+     "entra_por": "seco"
+    },
+    {
+     "t": "19:11.44",
+     "que_se_ve": "garceta quieta, sube la ola y el lomo del delfín llena medio cuadro",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "19:12.56",
+     "que_se_ve": "la ola que empujan, a cámara lenta (a ojo)",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 7.04,
+     "entra_por": "seco"
+    },
+    {
+     "t": "19:19.60",
+     "que_se_ve": "salen con la ola",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.08,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "La táctica se entiende desde arriba (4 planos). Luego no pasa casi nada durante unos 10 s. La primera garceta abre las alas (19:06.9) unos 0,3 s antes de que asome un lomo por la derecha: el aviso lo dan ellas. El golpe son dos planos cortos y uno de 7 s a cámara lenta."
+  },
+  {
+   "parte": 2,
+   "t": "22:13.84–22:50.40",
+   "titulo": "La sepia falla dos veces",
+   "que_se_dice": "«It specializes in hunting crabs.»",
+   "segundos": 36.56,
+   "planos": [
+    {
+     "t": "22:13.84",
+     "que_se_ve": "el ojo de la sepia tras los corales blandos",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.04,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:16.88",
+     "que_se_ve": "disfrazada, acecha a un crustáceo y dispara (~22:21.9): falla",
+     "tamano": "medio",
+     "movimiento": "gira a la izquierda (10 % del ancho); sube (15 % del alto)",
+     "dur_s": 5.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:22.80",
+     "que_se_ve": "los peces se esconden",
+     "tamano": "general",
+     "movimiento": "fija",
+     "dur_s": 0.76,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:23.56",
+     "que_se_ve": "una galera (camarón mantis) se asoma",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 0.96,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:24.52",
+     "que_se_ve": "la sepia a contraluz por un hueco",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.16,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:25.68",
+     "que_se_ve": "la galera huye",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 0.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:26.32",
+     "que_se_ve": "sigue huyendo",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.0,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:27.32",
+     "que_se_ve": "silueta de la sepia",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 3.2,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:30.52",
+     "que_se_ve": "un cangrejo escondido",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:32.04",
+     "que_se_ve": "la sepia mira por el hueco",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.6,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:33.64",
+     "que_se_ve": "el cangrejo escondido, más lejos",
+     "tamano": "general",
+     "movimiento": "fija",
+     "dur_s": 1.36,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:35.00",
+     "que_se_ve": "sifón y ojo de la sepia",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.36,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:36.36",
+     "que_se_ve": "el cangrejo baja y salta",
+     "tamano": "general",
+     "movimiento": "fija",
+     "dur_s": 2.24,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:38.60",
+     "que_se_ve": "los brazos de la sepia",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.24,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:39.84",
+     "que_se_ve": "el cangrejo corre",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:40.96",
+     "que_se_ve": "el ojo",
+     "tamano": "detalle",
+     "movimiento": "gira a la derecha (10 % del ancho)",
+     "dur_s": 1.2,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:42.16",
+     "que_se_ve": "el cangrejo de frente",
+     "tamano": "detalle",
+     "movimiento": "se acerca ×1,13",
+     "dur_s": 0.96,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:43.12",
+     "que_se_ve": "ataque; el cangrejo escapa en una nube: falla",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "22:44.80",
+     "que_se_ve": "plano general; la sepia, pequeña, se aleja",
+     "tamano": "general",
+     "movimiento": "se aleja ×0,91",
+     "dur_s": 5.6,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Un intento en una toma y otro troceado entre cazadora y presas: 16 planos con 1,22 s de mediana. Acaba en un general de 5,60 s con la sepia pequeña, y ahí la voz dice que es especialista en cangrejos."
+  },
+  {
+   "parte": 3,
+   "t": "25:44.64–26:45.28",
+   "titulo": "Rápidos: ¿dónde está?",
+   "que_se_dice": "«But there's a reason they have this place to themselves» · «Rapids.» · «For the cub, it's a brutal baptism» · «But the inexperienced mother coaxes him…»",
+   "segundos": 60.64,
+   "planos": [
+    {
+     "t": "25:44.64",
+     "que_se_ve": "andan por la ladera, entre hojas, junto a la cascada",
+     "tamano": "general",
+     "movimiento": "cámara que gira y busca",
+     "dur_s": 13.6,
+     "entra_por": "seco"
+    },
+    {
+     "t": "25:58.24",
+     "que_se_ve": "la cascada de cerca, sin animal",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 4.16,
+     "entra_por": "seco"
+    },
+    {
+     "t": "26:02.40",
+     "que_se_ve": "los rápidos, la cámara avanza, sin animal",
+     "tamano": "general",
+     "movimiento": "se acerca ×1,11, gira o sigue",
+     "dur_s": 7.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "26:09.52",
+     "que_se_ve": "el osezno salta al agua",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.48,
+     "entra_por": "seco"
+    },
+    {
+     "t": "26:11.00",
+     "que_se_ve": "la osa en lo alto de la cascada; la cámara la deja y busca al osezno por la corriente vacía",
+     "tamano": "general",
+     "movimiento": "cámara que gira y busca",
+     "dur_s": 12.72,
+     "entra_por": "seco"
+    },
+    {
+     "t": "26:23.72",
+     "que_se_ve": "la corriente lo arrastra; sale y trepa a un tronco",
+     "tamano": "medio",
+     "movimiento": "cámara que gira y busca",
+     "dur_s": 15.0,
+     "entra_por": "seco"
+    },
+    {
+     "t": "26:38.72",
+     "que_se_ve": "la madre mira desde arriba",
+     "tamano": "medio",
+     "movimiento": "gira o sigue",
+     "dur_s": 6.56,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Primero el sitio (dos planos sin animal), luego el salto, la madre que no puede hacer nada y la corriente. La palabra llega cuando ya lo has entendido.",
+   "como_se_unen": "Por la búsqueda: la cámara sale de la madre y el plano siguiente encuentra a la cría."
+  },
+  {
+   "parte": 3,
+   "t": "32:18.52–33:41.56",
+   "titulo": "Ver caer a los demás",
+   "que_se_dice": "«All around, returning parents are being robbed» · «The skua's long, raked-back wings make them faster and more manoeuvrable» · 38,6 s callados",
+   "segundos": 83.04,
+   "planos": [
+    {
+     "t": "32:18.52",
+     "que_se_ve": "un frailecillo flota con peces en el pico y mira",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:20.64",
+     "que_se_ve": "un págalo en el cielo",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.36,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:22.00",
+     "que_se_ve": "otro págalo, con la cámara detrás",
+     "tamano": "medio",
+     "movimiento": "gira o sigue",
+     "dur_s": 3.72,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:25.72",
+     "que_se_ve": "el frailecillo del agua, otra vez, mirando",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.16,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:27.88",
+     "que_se_ve": "uno vuela pegado a la roca",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:30.52",
+     "que_se_ve": "el págalo gira",
+     "tamano": "medio",
+     "movimiento": "gira o sigue",
+     "dur_s": 4.6,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:35.12",
+     "que_se_ve": "dos págalos contra uno",
+     "tamano": "general",
+     "movimiento": "sin medida fiable",
+     "dur_s": 12.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:48.04",
+     "que_se_ve": "un págalo viene hacia cámara",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.88,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:50.92",
+     "que_se_ve": "lo sigue",
+     "tamano": "medio",
+     "movimiento": "gira o sigue",
+     "dur_s": 3.32,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:54.24",
+     "que_se_ve": "quiebro",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.6,
+     "entra_por": "seco"
+    },
+    {
+     "t": "32:57.84",
+     "que_se_ve": "las alas del págalo",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:00.36",
+     "que_se_ve": "un arao perseguido",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:03.88",
+     "que_se_ve": "lo derriban",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 8.72,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:12.60",
+     "que_se_ve": "el frailecillo del agua mira",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:14.28",
+     "que_se_ve": "otro ataque, de lejos",
+     "tamano": "general",
+     "movimiento": "gira o sigue",
+     "dur_s": 6.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:20.92",
+     "que_se_ve": "otro se estrella; salpicaduras",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 6.84,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:27.76",
+     "que_se_ve": "varios contra uno",
+     "tamano": "general",
+     "movimiento": "gira o sigue",
+     "dur_s": 13.8,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Testigo, robo, testigo, robo más grande, golpe, testigo, derrota de lejos. El que mira une aves que no son la misma.",
+   "como_se_unen": "Por la mirada: después de él, lo que ve."
+  },
+  {
+   "parte": 3,
+   "t": "33:41.56–34:38.04",
+   "titulo": "Su turno",
+   "que_se_dice": "«Puffins must choose their moment wisely» · «A near miss» · «A last desperate burst of speed» · «And he's made it»",
+   "segundos": 56.48,
+   "planos": [
+    {
+     "t": "33:41.56",
+     "que_se_ve": "el frailecillo aletea, para y espera; un ave cruza por delante",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 6.0,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:47.56",
+     "que_se_ve": "pasa un págalo",
+     "tamano": "medio",
+     "movimiento": "gira o sigue",
+     "dur_s": 1.56,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:49.12",
+     "que_se_ve": "echa a correr sobre el agua",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.96,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:53.08",
+     "que_se_ve": "despega",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:54.72",
+     "que_se_ve": "vuela",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.8,
+     "entra_por": "seco"
+    },
+    {
+     "t": "33:57.52",
+     "que_se_ve": "el págalo detrás",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.48,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:00.00",
+     "que_se_ve": "vuela bajo",
+     "tamano": "medio",
+     "movimiento": "gira o sigue",
+     "dur_s": 2.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:02.52",
+     "que_se_ve": "quiebro",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.96,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:04.48",
+     "que_se_ve": "casi lo cogen",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:08.40",
+     "que_se_ve": "sigue",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.56,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:10.96",
+     "que_se_ve": "pegados los dos",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 6.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:17.08",
+     "que_se_ve": "hacia la orilla, con la costa detrás",
+     "tamano": "general",
+     "movimiento": "se acerca ×1,56, gira o sigue",
+     "dur_s": 7.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:24.20",
+     "que_se_ve": "último tirón",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 4.52,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:28.72",
+     "que_se_ve": "cruza la rompiente, muy pequeño",
+     "tamano": "general",
+     "movimiento": "se aleja ×0,87, gira o sigue",
+     "dur_s": 5.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "34:34.64",
+     "que_se_ve": "con peces en el pico, sobre cielo limpio; sale por abajo",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.4,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "6 s quieto, 9 planos de 1,6–4 s, uno de 6 s con los dos pegados, la costa que aparece y el último tirón. La victoria es un punto cruzando la espuma y, después, él de cerca con los peces.",
+   "como_se_unen": "Por dirección, y porque la costa se va acercando."
+  },
+  {
+   "parte": 3,
+   "t": "36:00.52–37:14.04",
+   "titulo": "Un cuerpo hecho de hormigas",
+   "que_se_dice": "«Army ants» · «…the colony acts as one» · «a super-organism with a sensory system of two million antennae» · esqueleto, defensa, digestión, basura · «…transcend individual size»",
+   "segundos": 73.52,
+   "planos": [
+    {
+     "t": "36:00.52",
+     "que_se_ve": "el nido vivo, colgado de un tronco",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 5.16,
+     "entra_por": "anillo"
+    },
+    {
+     "t": "36:05.68",
+     "que_se_ve": "desenfoque que se aclara: el nido detrás de las hojas",
+     "tamano": "medio",
+     "movimiento": "se aleja ×0,97",
+     "dur_s": 5.88,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:11.56",
+     "que_se_ve": "el borde del nido, cuerpos enganchados",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 2.44,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:14.00",
+     "que_se_ve": "una hormiga entre las demás",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 2.4,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:16.40",
+     "que_se_ve": "antenas",
+     "tamano": "detalle",
+     "movimiento": "gira o sigue",
+     "dur_s": 7.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:24.32",
+     "que_se_ve": "la cadena de cuerpos",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 3.08,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:27.40",
+     "que_se_ve": "una colgada, aguantando a otras",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 3.2,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:30.60",
+     "que_se_ve": "soldados con las pinzas abiertas",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 11.12,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:41.72",
+     "que_se_ve": "comida que pasa por dentro del nido",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 5.8,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:47.52",
+     "que_se_ve": "desechos",
+     "tamano": "detalle",
+     "movimiento": "se aleja ×0,81, gira o sigue",
+     "dur_s": 5.16,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:52.68",
+     "que_se_ve": "una hormiga con un resto a cuestas",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 3.48,
+     "entra_por": "seco"
+    },
+    {
+     "t": "36:56.16",
+     "que_se_ve": "un soldado",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 3.96,
+     "entra_por": "seco"
+    },
+    {
+     "t": "37:00.12",
+     "que_se_ve": "cambio de foco de una hormiga a otra",
+     "tamano": "detalle",
+     "movimiento": "se aleja ×0,96",
+     "dur_s": 3.6,
+     "entra_por": "seco"
+    },
+    {
+     "t": "37:03.72",
+     "que_se_ve": "una de guardia",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 2.32,
+     "entra_por": "seco"
+    },
+    {
+     "t": "37:06.04",
+     "que_se_ve": "el nido se remueve",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 2.8,
+     "entra_por": "seco"
+    },
+    {
+     "t": "37:08.84",
+     "que_se_ve": "cuerpos moviéndose",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.48,
+     "entra_por": "seco"
+    },
+    {
+     "t": "37:11.32",
+     "que_se_ve": "la columna sale por un tronco",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 2.72,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Del bulto a la hormiga, luego un órgano por plano, y al final el cuerpo se levanta y sale.",
+   "como_se_unen": "Por la palabra: aquí, y casi solo aquí, manda la frase."
+  },
+  {
+   "parte": 3,
+   "t": "38:25.36–39:12.60",
+   "titulo": "Si te mueves, mueres",
+   "que_se_dice": "«As long as an animal remains still, it is safe» · «But the slightest twitch will give it away» · «Within seconds the prey is pinned down. Within minutes it's torn apart at its joints»",
+   "segundos": 47.24,
+   "planos": [
+    {
+     "t": "38:25.36",
+     "que_se_ve": "un insecto palo, quieto",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 5.56,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:30.92",
+     "que_se_ve": "su cabeza",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 3.32,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:34.24",
+     "que_se_ve": "las hormigas le pasan entre las patas",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 5.36,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:39.60",
+     "que_se_ve": "el insecto palo sigue quieto",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 3.68,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:43.28",
+     "que_se_ve": "un saltamontes verde, escondido detrás de una hoja",
+     "tamano": "medio",
+     "movimiento": "se acerca ×1,03",
+     "dur_s": 3.96,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:47.24",
+     "que_se_ve": "hormigas que levantan la cabeza en el musgo",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.76,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:49.00",
+     "que_se_ve": "la tromba baja por las ramas",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.72,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:50.72",
+     "que_se_ve": "el saltamontes, cubierto",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 1.88,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:52.60",
+     "que_se_ve": "el bulto entero, de lejos",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:54.24",
+     "que_se_ve": "le sujetan las patas",
+     "tamano": "detalle",
+     "movimiento": "fija",
+     "dur_s": 1.84,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:56.08",
+     "que_se_ve": "un soldado con las pinzas abiertas",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.64,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:57.72",
+     "que_se_ve": "queda un trozo verde",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 1.88,
+     "entra_por": "seco"
+    },
+    {
+     "t": "38:59.60",
+     "que_se_ve": "lo arrastran",
+     "tamano": "medio",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.76,
+     "entra_por": "seco"
+    },
+    {
+     "t": "39:01.36",
+     "que_se_ve": "casi no queda nada, de lejos",
+     "tamano": "medio",
+     "movimiento": "fija",
+     "dur_s": 3.28,
+     "entra_por": "seco"
+    },
+    {
+     "t": "39:04.64",
+     "que_se_ve": "un bulto negro de hormigas",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.44,
+     "entra_por": "seco"
+    },
+    {
+     "t": "39:06.08",
+     "que_se_ve": "tiran, muy de cerca",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.6,
+     "entra_por": "seco"
+    },
+    {
+     "t": "39:07.68",
+     "que_se_ve": "otra vez, más abajo",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.2,
+     "entra_por": "seco"
+    },
+    {
+     "t": "39:08.88",
+     "que_se_ve": "una presa negra asoma y se retuerce",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 1.28,
+     "entra_por": "seco"
+    },
+    {
+     "t": "39:10.16",
+     "que_se_ve": "la pata con pinchos de la presa",
+     "tamano": "detalle",
+     "movimiento": "sin medida fiable",
+     "dur_s": 2.44,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Primero quien cumple la regla y se salva; luego quien no. Las hormigas entran por el sonido y el ataque va a pulso parejo, abriéndose hasta que no queda nada verde.",
+   "como_se_unen": "Por la regla: el segundo bicho paga lo que el primero evitó."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Doce de 35. Las otras 23, plano a plano, están en las tres partes.",
+  "parte_01": [
+   "1:32.52–2:06.40 Presentar a los cazadores",
+   "2:13.16–2:30.00 Tres intentos que no cuentan",
+   "3:28.48–4:05.84 Salto al mar",
+   "6:33.40–7:30.08 Caerse y volver a subir",
+   "7:51.96–8:26.60 La norma: un pulpo respira bajo el agua",
+   "9:26.72–9:47.40 El charco vacío",
+   "9:54.60–10:21.76 Llega el cazador",
+   "12:58.96–13:16.60 Entre dos bocas"
+  ],
+  "parte_02": [
+   "15:32.40–15:59.68 De compras: demasiado grande, perfecta, a casa",
+   "15:59.68–16:17.40 El campo de minas",
+   "16:17.40–16:56.24 La atrapan y se suelta",
+   "16:56.24–17:44.20 La avalancha",
+   "20:26.28–21:15.12 Siempre el derecho, y lo que cuesta",
+   "21:15.12–22:13.84 La ciudad",
+   "22:50.40–22:57.36 Tercer fallo: la galera",
+   "22:57.36–24:05.12 El talento"
+  ],
+  "parte_03": [
+   "24:35.52–25:09.00 El truco funciona",
+   "26:45.28–28:19.28 La segunda vez y el salmón",
+   "28:19.28–29:43.12 Esta es su casa",
+   "29:43.12–30:42.56 Cincuenta kilómetros y otro mundo",
+   "31:16.76–32:18.52 Casi en casa, y los piratas",
+   "34:38.04–36:00.52 Unos peces en el suelo",
+   "37:14.04–38:25.36 La marcha a ciegas"
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  {
+   "por": "causa",
+   "donde": "17:13.60–17:35.44, tira arena y cae arena",
+   "que": "el siguiente plano enseña a quien le pasa"
+  },
+  {
+   "por": "mirada",
+   "donde": "10:39.44 (ojo del pulpo), 22:32.04 (la sepia por un hueco), 32:18.52 (el frailecillo)",
+   "que": "lo que viene después es lo que ve, aunque sea otra toma"
+  },
+  {
+   "por": "quién falta",
+   "donde": "26:11–27:21, cría y madre; 31:41.52, el nido",
+   "que": "el que espera dice lo que hay en juego"
+  },
+  {
+   "por": "dirección",
+   "donde": "15:52.64–15:59.68, tres hormigas hacia la izquierda; 33:49–34:28, hacia la costa",
+   "que": "varios animales parecen uno que viaja"
+  },
+  {
+   "por": "cámara que va igual",
+   "donde": "37:19.20–37:45.52, cinco planos hacia delante",
+   "que": "el suelo se lee como una marcha"
+  },
+  {
+   "por": "dentro y fuera",
+   "donde": "9:26.72, 9:29.52 y 9:31.20; 30:23.56 → 30:29.80",
+   "que": "el agua hace de puerta y el sonido cambia con ella"
+  },
+  {
+   "por": "algo que tapa el cuadro",
+   "donde": "2:59.72, 3:31.84 y 13:46.60",
+   "que": "dos tomas parecen una; solo 3 veces"
+  },
+  {
+   "por": "encuadre que vuelve",
+   "donde": "29:12.64 → 35:23.68",
+   "que": "reconoces la casa y sabes que ha llegado"
+  },
+  {
+   "por": "la palabra",
+   "donde": "36:16.40–36:56.16",
+   "que": "la excepción: aquí la frase trae su plano"
+  },
+  {
+   "por": "el anillo",
+   "donde": "solo entre historias",
+   "que": "se aprende a la primera"
+  }
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos valor para nuestro estilo documental.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Montar por historias pequeñas y no por frases: quién quiere qué, qué lo impide, los fallos y el intento que cuenta",
+   "donde": "Las diez historias. La más clara, 0:00–3:28: 1:32 de cría que aprende a andar, 34 s de cazadores, tres intentos que fallan y uno contado entero",
+   "por_que_funciona": "Cuando empieza la persecución ya sabes quién corre, por qué y quién la espera. No hace falta explicar nada más.",
+   "la_skill_hoy": "No está. `documental.md` § 3 elige cada plano por la palabra que suena; ni el estilo ni el registro visual hablan de secuencias.",
+   "esfuerzo": "medio: regla nueva y una tabla por secuencia (qué quiere, qué lo impide, intentos, desenlace) antes de buscar clips"
+  },
+  {
+   "que": "Callarse de 10 a 59 s mientras la acción se cuenta sola",
+   "donde": "47 huecos de 10 s o más, 976,1 s en total. 2:11.3 (58,7 s), 6:44.9 (41,8 s), 33:03.3 (38,6 s)",
+   "por_que_funciona": "La voz prepara lo que hay que mirar y se quita. El espectador deduce, y eso engancha más que oírlo.",
+   "la_skill_hoy": "Al revés: el montaje sale del texto. `documental.md` § 7 dice que la música sube sin voz, pero no cuándo callar ni cuánto. Con una voz grabada seguida, nadie abre esos huecos.",
+   "esfuerzo": "medio: marcar en el guion los «aquí nadie habla» y que el montaje acepte tramos solo de recurso"
+  },
+  {
+   "que": "Que el recurso suene: al sitio, al gesto y según lo cerca que esté la cámara; y a veces un poco antes de verse",
+   "donde": "6:29.24 (−18 dB de agudos al hundirse), 8:26.60 (+22 al asomar), 17:13.60 (+23 la arena de cerca), 25:15–25:25 (4 de 4 en el río); se adelanta en 27:42.6 (0,4 s)",
+   "por_que_funciona": "Un corte seco parece un cambio de sitio de verdad, y un bicho de un centímetro pesa porque suena. Es lo que más separa esto de un montaje de stock con música.",
+   "la_skill_hoy": "No. El recurso (`BROLL`) va mudo: `paso5_audio.py` no lo nombra y `paso2_voz.py` solo usa el sonido de los planos de la línea. `documental.md` § 8 dice «casi ninguno» sin separar un whoosh del ruido de lo que se ve.",
+   "esfuerzo": "medio: una opción por recurso para dejar su sonido, o un ambiente por sitio con entrada en el corte. Es lo primero que haría"
+  },
+  {
+   "que": "Dejar entero el plano largo",
+   "donde": "313 de los 537 planos duran 3,2 s o más (1911,48 s) y ninguno lleva corte de escala; 31 pasan de 10 s",
+   "por_que_funciona": "Si el animal hace algo, el corte a ×1,25 rompe el gesto y recuerda que hay alguien montando.",
+   "la_skill_hoy": "Lo hace mal en este estilo: `paso3_plan.py:277` parte todo recurso de 3,2 s o más en ×1,0 y ×1,25, y `documental.py` no lo apaga (`ESCALAS=[1.0]` es para quien habla). Se esquiva dando a mano un zoom fijo a cada uno.",
+   "esfuerzo": "bajo: un interruptor en `documental.py`"
+  },
+  {
+   "que": "Que falle antes de ganar, o que vea fallar a otros",
+   "donde": "Falla quien protagoniza: 6:46.5 (iguana), 22:21.9, 22:43.4 y 22:53.3 (sepia), 26:09 y 26:45 (osezno). Fallan otros delante de él: 2:13–2:26 (cazadores), 32:06–33:27 (aves), con el frailecillo mirando a 32:18.52, 32:25.72 y 33:12.60",
+   "por_que_funciona": "Sin un fallo antes, ganar no vale nada. Y ver caer a otros enseña las reglas sin gastar al protagonista.",
+   "la_skill_hoy": "No está. § 10 ordena de menos a más, pero no pide fallos ni testigo.",
+   "esfuerzo": "bajo: una línea en el guion y guardar las tomas que salen mal"
+  },
+  {
+   "que": "Mover la música con la historia: irse antes de lo peor, cortarse al atrapar y subir al acabar la frase",
+   "donde": "3:04–3:21 (−18 → −62 dB en 13 s, y vuelve 0,7 s antes de que la cría se suelte); 10:50.5 y 24:57.2 (−26 → −62 en 1,7 s); 16:33.7 y 34:30.9; 38:46.6 (+36 dB en 3,7 s)",
+   "por_que_funciona": "El oído se entera antes que el ojo, y el silencio marca el final mejor que un golpe.",
+   "la_skill_hoy": "A medias: `VACIOS` quita la música antes de un golpe, en seco y 4 s como mucho, para reto y vlog (`paso3_plan.py:40`, `paso6_musica.py:104`), y la devuelve en él. No hay bajada larga ni corte EN el golpe, y `base/preferencias.md:723` pide música en todo plano sin voz.",
+   "esfuerzo": "bajo-medio: un silencio con bajada de 8–13 s y otro que empiece en el ancla; excepción escrita para documental"
+  },
+  {
+   "que": "Cortar a quien espera o mira",
+   "donde": "26:11–27:21, la cría en el agua y la madre arriba (26:38.72, 27:03.24); 31:41.52, pareja y pollo en el nido mientras vuelve; 34:51.04–35:06.44, la pareja dormida, el que llega y la cara",
+   "por_que_funciona": "La cara del que espera dice lo que hay en juego sin una palabra, y permite saltarse trozos del viaje.",
+   "la_skill_hoy": "No está: ni «acción paralela» ni «quien espera» salen en `base/` ni en `documental.md`, que elige el plano por la palabra (§ 3).",
+   "esfuerzo": "bajo: regla y buscar, por cada protagonista, 2–3 clips de quien lo espera"
+  },
+  {
+   "que": "Cazador y presa alternados deprisa, sin compartir plano",
+   "donde": "22:22.80–22:44.80: 16 planos, mediana 1,22 s; 10:32.28–10:51.84: 9 planos, con uno desde los ojos de la presa",
+   "por_que_funciona": "Con clips sueltos de cada animal sale una persecución. Mirar por un hueco dice quién acecha.",
+   "la_skill_hoy": "No está. Se puede montar a mano con `BROLL`, pero ninguna regla lo propone.",
+   "esfuerzo": "bajo: regla y ejemplo. Es la más rentable con stock"
+  },
+  {
+   "que": "Quietud larga y, de golpe, el ataque",
+   "donde": "18:56.24–19:08.96: aves quietas y 9 s a −47/−55 dB; 15:55–16:02 antes del campo de minas; 38:25.36–38:47.24 y luego ocho planos de 1,64–1,88 s",
+   "por_que_funciona": "El golpe se mide contra lo que había justo antes. Y ocho planos casi iguales se sienten como una máquina.",
+   "la_skill_hoy": "A medias: `VACIOS` llega a 4 s y no está pensado para documental. § 2 habla de peleas a 1–2 s, no de parar antes.",
+   "esfuerzo": "bajo-medio: dejar 9–10 s en documental y pedir un plano de testigo en la búsqueda"
+  },
+  {
+   "que": "Usar el cuadro vacío: entra, sale o no aparece",
+   "donde": "Entra: 2:16.72, 9:54.60, 28:55.44 (0,4–1,7 s). Sale: 3:24.52, 14:10.08, 30:23.56 (1–2,9 s). No aparece: 26:11.00, 6,9 s de cámara buscando al osezno",
+   "por_que_funciona": "El hueco crea espera, deja pensar o asusta. Además tapa que el clip empieza y acaba ahí.",
+   "la_skill_hoy": "No está, y hoy se corregiría como plano vacío. `planos_vacios.py` no mira los recursos.",
+   "esfuerzo": "bajo: excepción escrita en el estilo, con segundos"
+  },
+  {
+   "que": "Explicar antes lo que puede fallar: desde arriba, y con el caso bueno y los malos",
+   "donde": "11:32–12:20, la táctica desde el aire; 18:13.60–18:32.99, pendiente justa, demasiado plana y demasiado empinada",
+   "por_que_funciona": "Cuando llega la caza ya sabes quién está dónde y qué puede salir mal.",
+   "la_skill_hoy": "No está. Hay mapas y gráficos, pero ninguna regla de «primero de arriba, luego dentro» ni de montar en pareja lo que vale y lo que no.",
+   "esfuerzo": "bajo: regla de guion y de búsqueda"
+  },
+  {
+   "que": "Cerrar cada historia en casa: el mismo encuadre, lo que trae y un «pero»",
+   "donde": "29:12.64 → 35:23.68; los peces en el suelo a 35:22.6; «But where fish numbers are in decline…» a 35:37.5; «But this has a cost» a 20:42.34",
+   "por_que_funciona": "Reconocer el sitio es haber llegado. Y el aviso, después del final feliz, no suena a sermón.",
+   "la_skill_hoy": "§ 10 pide volver al principio al acabar el vídeo, no cada bloque, y no pide el «pero». `UN_CLIP_UNA_VEZ` pararía otro trozo de la misma toma (hay salida: `REPETIR_CLIP_OK`).",
+   "esfuerzo": "bajo: dos preguntas fijas del guion: «¿qué trae?» y «¿y esto qué le cuesta?»"
+  },
+  {
+   "que": "Una comparación o una lista con una escena por palabra",
+   "donde": "36:16.40–36:56.16, la colonia como un cuerpo (antenas, esqueleto, defensa, digestión, basura); 21:53.57–22:08.03, «for space… for food… for a partner»",
+   "por_que_funciona": "Cada palabra se demuestra sola y la frase queda abierta 2,5–5 s. Planos parecidos se vuelven distintos.",
+   "la_skill_hoy": "Al revés: con la voz seguida, § 3 cambia de plano en cada nombre y la lista pasa en 2 s.",
+   "esfuerzo": "medio: hay que grabar la lista con pausas, o abrirlas en el montaje"
+  },
+  {
+   "que": "Enseñar sin comentar lo que va a importar",
+   "donde": "24:22.32, el cangrejo, 18,6 s antes de «A new target»; 15:59.68, los cráteres, 4 s antes de «minefield»",
+   "por_que_funciona": "Cuando lo nombran ya lo has visto y la escena no tiene que pararse a presentarlo.",
+   "la_skill_hoy": "Al revés: `documental.md` § 3 pide que el plano entre justo antes de su palabra y `AVISO_ENTRADA` avisa si llega demasiado pronto.",
+   "esfuerzo": "bajo: excepción de § 3 para una siembra por bloque, de 1–3 s"
+  },
+  {
+   "que": "Presentar al raro por partes",
+   "donde": "8:26.60–8:55.56: tentáculo, ventosas a contraluz, sombra, tentáculo por un hueco, ventosas desde la grieta y, a los 29 s, el cuerpo andando",
+   "por_que_funciona": "Cada plano contesta un poco y pregunta más. Un clip normal del pulpo no daría para 29 s.",
+   "la_skill_hoy": "No hay regla. El registro visual y la búsqueda de stock piden «lo exacto que se nombra», o sea, el animal entero.",
+   "esfuerzo": "bajo: pedir por protagonista un juego de ojo, piel, pata, sombra y rastro"
+  },
+  {
+   "que": "Juntar clips que se mueven igual",
+   "donde": "15:52.64–15:59.68, tres hormigas hacia la izquierda y del mismo tamaño; 37:19.20–37:45.52, cinco planos de cámara que avanza",
+   "por_que_funciona": "El ojo une lo que va hacia el mismo lado: tres animales son un viaje, y cinco suelos, una marcha.",
+   "la_skill_hoy": "No hay ninguna regla de dirección ni de movimiento de cámara en `base/`.",
+   "esfuerzo": "bajo: apuntar en el registro hacia qué lado va cada clip y cómo se mueve la cámara"
+  },
+  {
+   "que": "Pregunta, hueco y respuesta que ya se ha visto",
+   "donde": "15:45.25 «Too big?», 3,72 s de silencio con un corte en medio, y «Perfect.» a 15:49.76",
+   "por_que_funciona": "Contestas tú antes que el narrador.",
+   "la_skill_hoy": "A medias: § 2 dice que el chiste va sobre un plano sostenido, pero no pide hueco ni que la imagen conteste antes.",
+   "esfuerzo": "bajo: regla con números"
+  },
+  {
+   "que": "Una transición propia solo para cambiar de historia",
+   "donde": "Diez anillos idénticos: 3:28.48, 7:30.08, 11:15.80…",
+   "por_que_funciona": "Siempre significa lo mismo. Sustituye a la tarjeta de capítulo.",
+   "la_skill_hoy": "`documental.md` § 6 la cita («círculo de 1 s») pero no existe: no hay anillo, iris ni máscara circular entre planos en `Motion.tsx`, `comun.py`, `motion_plan.py` ni `paso3_plan.py`.",
+   "esfuerzo": "medio-bajo: una máscara con la curva medida arriba. Mejor con una forma propia que copiar la suya"
+  },
+  {
+   "que": "Un plano lento en mitad del caos y un corte escondido detrás de algo",
+   "donde": "Lento (a ojo): 12:45.20, 12:53.28, 13:46.60, 14:06.84 y 19:12.56. Escondido: 2:59.72, 3:31.84 y 13:46.60",
+   "por_que_funciona": "Tras varios golpes que casi no se ven, uno deja ver. Y tapar el corte une dos tomas.",
+   "la_skill_hoy": "No: `paso3_plan.py:269` pone todos los recursos a velocidad 1,0, y nadie apunta cuándo algo tapa el cuadro.",
+   "esfuerzo": "bajo: elegir clips ya lentos y apuntar en el registro cuándo se tapa el cuadro"
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "Volver al encuadre del principio con otro trozo de la misma toma: `REPETIR_CLIP_OK = [(\"clip\", \"por qué\")]` en `plan.py`.",
+  "Que un recurso largo no se parta: darle un zoom fijo a mano (el tercer dato del recurso).",
+  "Que un animal se oiga: ponerlo como plano V con su sonido, no como recurso; `paso6_musica.py` ya no lo cuenta como hueco mudo.",
+  "Música más alta sin voz: ya sale sola (`SINVOZ`)."
+ ],
+ "confirma": [
+  "§ 2: mediana de 3,60 s, dentro de la familia media (2,9–4,0). Lo grande se sigue en plano largo y lo pequeño se corta a 1–2 s.",
+  "§ 3: la imagen va antes que la palabra (≈1,5 s).",
+  "§ 4: vídeo al 100 %, sin fotos.",
+  "§ 5 bis: una sola toma repetida en 538 planos.",
+  "§ 6: corte seco en el 98,1 % (527 de 537).",
+  "§ 7: música más alta sin voz, y silencios que cuentan.",
+  "§ 8: ningún efecto de montaje confirmado.",
+  "§ 9: BBC, cero textos.",
+  "Ficha vieja: sin presentador, sin cabecera y sin tarjetas; la única señal de cambio de historia es la transición circular; casi 9 s mudos antes del golpe de los delfines y 19 s de silencio con la cartela."
+ ],
+ "corrige": [
+  {
+   "antes": "Ficha vieja: 496 cortes, 497 planos",
+   "ahora": "537 cortes, 538 planos. El detector solo daba 385 planos: se le escapan los cortes entre planos del mismo color",
+   "donde": "todo; sobre todo pulpo, sepia, persecución y hormigas"
+  },
+  {
+   "antes": "`documental.md` § 2: los planos de más de 10 s son gráficos o el general del desenlace",
+   "ahora": "31 planos de 10 s o más y ningún gráfico: casi todos son un intento visto entero",
+   "donde": "ver `planos.de_10s_o_mas`"
+  },
+  {
+   "antes": "`documental.md` § 3: el corte cae al inicio de la frase (67–88 %)",
+   "ahora": "En un documental de escenas, no: 17 de 205 frases (8 %)",
+   "donde": "todo, menos 36:16–36:56"
+  },
+  {
+   "antes": "`documental.md` § 6: BBC usa un «círculo de 1 s»",
+   "ahora": "Es un anillo de 26 fotogramas que arranca deprisa y frena, con el agujero que se cierra",
+   "donde": "los 10; medidas en `transiciones`"
+  },
+  {
+   "antes": "`documental.md` § 10: avance, título, bloques con tarjeta y cierre en círculo",
+   "ahora": "No hay nada de eso a escala de vídeo. El orden va por historia (ver `historia.molde`)",
+   "donde": "todo"
+  },
+  {
+   "antes": "Ficha vieja: la hiena caza a la cría",
+   "ahora": "La cría se salva. La hiena la alcanza (2:59.72), la madre la embiste (3:06–3:21), la cría se suelta en 3:21.6 y huyen juntas",
+   "donde": "3:02.20–3:28.48, visto cada 15 fotogramas"
+  },
+  {
+   "antes": "Ficha vieja: el círculo se abre acelerando (ease-in)",
+   "ahora": "Es un anillo que arranca en 4 fotogramas y frena; 26 fotogramas",
+   "donde": "3:28.48, 7:30.08, 11:15.80, 14:18.92"
+  },
+  {
+   "antes": "Ficha vieja: hueco de voz de 60,8 s hasta 3:11.8",
+   "ahora": "58,7 s, hasta 3:10.0: la transcripción se dejó «Only one in ten»",
+   "donde": "2:11.3–3:10.0"
+  },
+  {
+   "antes": "Ficha vieja: «he's made it» en 6:39",
+   "ahora": "7:26.7, después de 42 s sin voz. En 6:40 dice que ha perdido las fuerzas",
+   "donde": "6:39.2–7:27.9"
+  },
+  {
+   "antes": "Ficha vieja: la iguana sale y ya",
+   "ahora": "Se agarra, se cae (6:46.5–6:47.8), se hunde y sale al segundo intento",
+   "donde": "6:33.40–7:27"
+  },
+  {
+   "antes": "Ficha vieja: la hiena corre unos 30 s en un plano",
+   "ahora": "24,40 s, y luego otros 22,32 s en el ataque",
+   "donde": "2:30.00 y 3:02.20"
+  },
+  {
+   "antes": "Ficha vieja: primera aérea de llanura vacía",
+   "ahora": "Está moteada de miles de animales; hay que mirarla en grande",
+   "donde": "0:00.00"
+  },
+  {
+   "antes": "Ficha vieja: a 19:11.4 y 19:12.0 hay dos planos de 0,5 y 0,6 s (garza y delfín)",
+   "ahora": "Es un solo plano de 1,12 s: la garceta quieta y la ola que sube por delante",
+   "donde": "19:11.44–19:12.56, visto fotograma a fotograma"
+  },
+  {
+   "antes": "Ficha vieja: «It has powerful claws» a 23:01.0, tras 43,4 s sin voz",
+   "ahora": "Se dice a 23:09.35. La transcripción se dejó «It specializes in hunting crabs» (22:46.15): el hueco es de 31,7 s",
+   "donde": "22:14.43–22:46.15"
+  },
+  {
+   "antes": "Ficha vieja: 7 planos de menos de 1 s en todo el vídeo",
+   "ahora": "Son 8: siete en la parte 2 (de 0,40 a 0,96 s) y 25:16.36 (0,92 s)",
+   "donde": "16:13.28, 17:54.08, 17:54.48, 22:22.80, 22:23.56, 22:25.68 y 22:42.16 y 25:16.36"
+  },
+  {
+   "antes": "Ficha vieja: zoom de ×1,39 a 18:20",
+   "ahora": "No es un zoom de montaje: la cámara avanza por la orilla, ×1,92 en 8,52 s",
+   "donde": "18:16.12"
+  },
+  {
+   "antes": "Ficha vieja: de 38:47.2 a 38:57.7 hay seis planos seguidos de 1,6–1,9 s",
+   "ahora": "Son ocho, hasta 39:01.36, de 1,64 a 1,88 s",
+   "donde": "38:47.24–39:01.36"
+  },
+  {
+   "antes": "Ficha vieja: a 38:50 se ve al saltamontes que se mueve, cubierto de hormigas",
+   "ahora": "No se le ve moverse: está escondido (38:43.28), vienen dos planos de hormigas y ya está cubierto (38:50.72). El movimiento lo pone la frase",
+   "donde": "38:43.28–38:52.60"
+  },
+  {
+   "antes": "Ficha vieja: 27:54, primer salmón del osezno",
+   "ahora": "A 27:53.8 lo pesca la madre; el osezno come desde 28:11.40",
+   "donde": "27:44.72 y 28:11.40"
+  },
+  {
+   "antes": "Ficha vieja: el silencio más largo de S9 empieza a 33:05.2 (37,3 s)",
+   "ahora": "33:03.3–33:41.9: 38,6 s. Es el mayor de mi tramo",
+   "donde": "S9"
+  },
+  {
+   "antes": "Ficha vieja: el avance de las hormigas (37:14–37:58) es cámara rápida",
+   "ahora": "Lo que se mide es que la cámara avanza en cinco planos. Las hormigas salen emborronadas (38:16), así que puede ser cámara rápida, pero no lo doy por visto",
+   "donde": "37:19.20–37:45.52"
+  },
+  {
+   "antes": "Ficha vieja: «Rapids» lleva 0,55 s de imagen por delante",
+   "ahora": "Los rápidos llevan 9,4 s en pantalla cuando se dice; 0,55–0,8 s es lo que lleva el plano de la madre",
+   "donde": "26:02.40–26:11.8"
+  }
+ ],
+ "nuevo": [
+  "El sonido cambia con la cámara al entrar y salir del agua, en el mismo corte.",
+  "La música baja 13 s hasta el silencio y vuelve 0,7 s antes de que la cría se suelte.",
+  "La música se corta cuando el cazador atrapa (10:50.5 y 24:57.2).",
+  "Un testigo: aves que se mueven antes del golpe, o un frailecillo que ve caer a tres antes que él.",
+  "Quien espera sale en la prueba: la madre, la pareja, el pollo.",
+  "La cámara busca en la corriente a quien falta (6,9 s).",
+  "Condición buena y malas, cada una con su plano.",
+  "Una escena de unos 5 s por cada palabra de una lista, o un plano por cada «órgano» de la colonia.",
+  "Lo que va a importar se enseña antes, sin comentario (24:22.32).",
+  "Presentar por partes: 29 s hasta ver andar al pulpo.",
+  "El final no es la victoria, sino lo que cuesta o lo que está en peligro (20:42.34, 35:37.5).",
+  "El trozo que faltaba de la presentación cierra seis minutos después.",
+  "Tres hormigas distintas hacia el mismo lado hacen un solo viaje.",
+  "Ocho planos de casi la misma duración tras 22 s de quietud."
+ ],
+ "fallos_suyos": [
+  "4:20.92: 7 s de «sus músculos se agarrotarán y se ahogará» sin que se distinga a la iguana entre los peces.",
+  "13:25.92: 4,48 s de orilla casi sin animal en pleno frenesí.",
+  "13:06–13:24: en 17 s hay siete planos parecidos de salpicaduras; se pierde quién ataca a quién.",
+  "«As the sun climbs high, everybody takes cover» lleva un lagarto que se entierra, pero el geco de antes no tiene que ver con ninguna frase: parece puesto por la gracia.",
+  "17:54.08: 0,40 s de ostras y los dos primeros fotogramas son de otro encuadre más cerrado. Parece un resto de montaje.",
+  "16:42.52: repiten la toma del ataque; se nota si acabas de verla.",
+  "15:27.12: «They must keep moving» sobre grava en la que casi no se ven las hormigas.",
+  "17:24.28: 3,68 s de arena desenfocada en la que no se sabe qué miras.",
+  "19:50.16: «Herons and gulls follow every hunt» sobre una marisma sin un ave.",
+  "Garzas, garcetas y gaviotas salen en unos 17 de los 62 planos de los delfines; a mi juicio, hacia 19:48 ya no añaden nada.",
+  "La galera falla, huye y desaparece sin que nadie diga qué animal es.",
+  "38:03.36 y 38:19.56: 14,9 s de hojarasca mientras la voz habla de un frente de hormigas que no se distingue.",
+  "32:27–34:34: aves distintas (araos y frailecillos) hacen de víctima y cuesta saber si seguimos al mismo.",
+  "33:00.36: «The skua's long, raked-back wings…» acaba sobre un arao que huye.",
+  "31:47.2 dice que este frailecillo «nearly made it» y dos minutos después sigue esperando en el agua: no queda claro que sea el mismo.",
+  "19 s de cartela sin sonido ni otro vídeo al que ir: es tiempo perdido para quien haya llegado al final.",
+  "25:09.0: la última frase de la sepia sigue 0,4 s con el anillo ya abierto.",
+  "La marca BBC casi desaparece sobre cielo o agua clara (7:33.76, 20:10.5, 30:27, 32:14)."
+ ],
+ "reglas": [
+  {
+   "regla": "Monta por historias pequeñas: antes de la acción, di quién es, qué quiere y qué puede fallar. Gasta en eso entre un tercio y la mitad.",
+   "ejemplos": [
+    "S1: 1:32 de 3:28 antes del primer cazador",
+    "S3: el pulpo no caza hasta 9:16 (47 %)",
+    "18:13.60–18:32.99: la orilla buena y las dos malas"
+   ],
+   "por_que": "Sin eso, una persecución son animales corriendo."
+  },
+  {
+   "regla": "Cuando empiece lo importante, calla la voz entre 10 y 60 s. La última frase dice qué hay que mirar.",
+   "ejemplos": [
+    "2:11.3–3:10.0, tras «make the most of this brief superabundance of life»",
+    "6:44.9–7:26.7, tras «he's lost his strength»",
+    "27:38.6–28:12.9, tras «fortune favours the brave»"
+   ],
+   "por_que": "Explicarlo encima lo mata."
+  },
+  {
+   "regla": "Pon el plano 1–4 s antes de nombrarlo; no busques que el corte coincida con la frase. Y una vez por bloque, enseña sin comentar algo que importará 15–20 s después.",
+   "ejemplos": [
+    "11:15.80, tiburón, nombrado a los 2,5 s",
+    "26:02.40, rápidos, nombrados a los 9,4 s",
+    "24:22.32, el cangrejo, 18,6 s antes"
+   ],
+   "por_que": "Primero sorprende y luego se explica. Vale para voz con pausas; con voz continua manda el § 3 de hoy."
+  },
+  {
+   "regla": "Antes de ganar, dos o tres fallos: suyos, o de otros con el protagonista mirando.",
+   "ejemplos": [
+    "22:21.9, 22:43.4 y 22:53.3: tres disparos perdidos",
+    "6:46.5: se cae de la roca",
+    "32:06–33:27: caen otras aves; él mira a 32:18.52, 32:25.72 y 33:12.60"
+   ],
+   "por_que": "Sin fallos, ganar no significa nada."
+  },
+  {
+   "regla": "Lo que puede salir mal, o el truco, en una sola toma sin corte de escala, aunque dure 25 s.",
+   "ejemplos": [
+    "2:30.00 (24,40 s)",
+    "23:29.08 (14,20 s)",
+    "27:44.72 (20,24 s)"
+   ],
+   "por_que": "Que no haya corte es la prueba de que ha pasado."
+  },
+  {
+   "regla": "Con clips sueltos, alterna cazador y presa a 1–1,5 s, de 9 a 16 planos, y acaba en un general de 5 s o más.",
+   "ejemplos": [
+    "22:22.80–22:50.40: 16 planos y general de 5,60 s",
+    "10:32.28–10:51.84: 9 planos, con uno desde los ojos de la presa"
+   ],
+   "por_que": "Se lee como una escena aunque no compartan plano."
+  },
+  {
+   "regla": "Antes del golpe más fuerte, 8–20 s de quietud y casi sin sonido. El golpe entra cuando el quieto se mueve.",
+   "ejemplos": [
+    "18:56.24–19:08.96 (12,7 s; de −55 a −13 dB)",
+    "38:25.36–38:47.24 (21,9 s) y ocho planos de 1,64–1,88 s"
+   ],
+   "por_que": "El golpe se mide contra lo que había justo antes."
+  },
+  {
+   "regla": "Mueve la música con la historia: sube cuando acaba la frase, baja 8–13 s cuando todo parezca perdido y córtala en menos de 2 s cuando atrape.",
+   "ejemplos": [
+    "16:33.7 (−43 → −24 en 0,8 s) y 34:30.9 (−37 → −23)",
+    "3:04–3:21 (−18 → −62) y vuelta 0,7 s antes",
+    "24:57.2 (−26 → −62 en 1,7 s)"
+   ],
+   "por_que": "El oído se entera antes que el ojo."
+  },
+  {
+   "regla": "Un plano sin animal solo entra si dice dónde estamos, contra qué lucha, quién entra, quién se ha ido o dónde está el que falta. Entrar: 0,4–1,7 s. Salir: 1–2,9 s. Entero y sin voz, unos 6 s. Y que algo se mueva.",
+   "ejemplos": [
+    "9:39.44, «this one is empty» (2,40 s)",
+    "26:11.00, 6,9 s buscando al osezno",
+    "3:24.52, 1,7 s de hierba tras irse"
+   ],
+   "por_que": "Es la diferencia entre un plano vacío y una espera."
+  },
+  {
+   "regla": "En una prueba larga, corta 2–6 s a quien espera o mira, una vez por intento.",
+   "ejemplos": [
+    "26:38.72 (6,56 s) y 27:03.24 (2,52 s), la madre",
+    "31:41.52 (5,44 s), pareja y pollo"
+   ],
+   "por_que": "Su cara dice qué se pierde si sale mal."
+  },
+  {
+   "regla": "Que el recurso suene a su sitio, y cámbialo en el mismo fotograma del corte: apagado bajo el agua, abierto fuera, más fuerte de cerca.",
+   "ejemplos": [
+    "6:29.24 (−18 dB de agudos) y 6:33.40 (+11)",
+    "17:13.60 (+23), la arena de cerca",
+    "25:15.12 (−8) y 25:17.28 (+15)"
+   ],
+   "por_que": "Hace creíble el corte seco."
+  },
+  {
+   "regla": "Cierra cada historia en su casa y con un «pero», y solo entonces usa la transición especial: una, siempre igual, sin whoosh.",
+   "ejemplos": [
+    "29:12.64 → 35:23.68, y «But where fish numbers are in decline…» a 35:37.5",
+    "20:42.34 «But this has a cost»",
+    "los 10 anillos de 26 fotogramas"
+   ],
+   "por_que": "Reconocer el sitio es haber llegado; la señal se aprende a la primera."
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "no aplica",
+   "que": "Cero apariciones en 40 minutos.",
+   "falta": "La variante «solo voz y escenas»: huecos, sonido del sitio y planos largos."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y corrige",
+   "que": "Mediana de 3,60 s, pero por historia va de 2,78 a más de 6. 31 planos de 10 s o más y ninguno es gráfico.",
+   "falta": "Elegir el ritmo por el tamaño del animal; el tirón (parar y luego 1–2 s); la toma larga para lo que puede salir mal."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma la primera mitad; la segunda no se sostiene aquí",
+   "que": "Antes de la palabra, sí. Al inicio de la frase, 17 de 205. `AVISO_ENTRADA` marcaría casi todo este vídeo.",
+   "falta": "Decir para qué voz vale cada regla: continua (§ 3 de hoy) o con pausas (plano ya puesto). Y la siembra."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "confirma",
+   "que": "100 % vídeo.",
+   "falta": "Nada."
+  },
+  {
+   "apartado": "§ 5 de dónde sale",
+   "veredicto": "no aplica",
+   "que": "Todo es archivo propio.",
+   "falta": "Buscar por juegos: del mismo animal y la misma luz, un general, un medio, tres detalles, un hueco de entrada o salida y alguien que mira. Hoy se busca plano a plano."
+  },
+  {
+   "apartado": "§ 5 bis cada clip una vez",
+   "veredicto": "confirma",
+   "que": "Una toma repetida en 538, y se nota. La regla de Lucas se queda como está.",
+   "falta": "El único caso con sentido: cerrar en el encuadre del principio con otro trozo (`REPETIR_CLIP_OK`)."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "confirma y corrige",
+   "que": "98,1 % seco. El «círculo de 1 s» es un anillo medido fotograma a fotograma, y no existe en la skill.",
+   "falta": "La pieza, con forma propia, y los cortes escondidos."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "confirma y se queda corto",
+   "que": "Bajo la voz, unos 11 dB de distancia de mediana, con el sonido del sitio dentro.",
+   "falta": "Cuándo: subir al acabar la frase, bajar 8–13 s antes del giro, cortar al atrapar. Choca con «ningún plano sin voz se queda sin música»."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "confirma y se queda corto",
+   "que": "Cero efectos de montaje, pero todo suena.",
+   "falta": "Separar el efecto de montaje (casi ninguno) del ruido de lo que se ve (siempre)."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma",
+   "que": "Cero en las historias; solo la marca y la cartela.",
+   "falta": "Nada."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "no se sostiene aquí",
+   "que": "Ni avance, ni título, ni tarjetas, ni patrocinio, ni círculo.",
+   "falta": "El molde por historia (ver `historia.molde`)."
+  },
+  {
+   "apartado": "lo que falta para montar uno así sin preguntar",
+   "veredicto": "falta",
+   "que": "Hoy saldría un vídeo de voz seguida con un plano mudo por frase.",
+   "falta": "1) una tabla por historia (qué quiere, qué lo impide, fallos, final); 2) dónde se calla la voz; 3) sonido del recurso; 4) apagar el corte a ×1,25; 5) cuándo vale un plano vacío; 6) quien espera y quien mira; 7) música con curva; 8) hacia dónde va cada clip y cómo se mueve la cámara."
+  }
+ ],
+ "dudas": [
+  "Claude no oye: qué es música y qué es sonido del sitio sale de medidas, no de escuchar.",
+  "Función y tamaño de plano, a ojo: uno por plano y puestos en tres sesiones, así que el criterio puede bailar un poco de una parte a otra.",
+  "268 de los 538 planos no tienen medida fiable del movimiento de cámara (animales o agua llenan el cuadro). El umbral no es el mismo en las tres partes: 50 % de puntos en la 1 y 55 % en la 3.",
+  "Los trozos sin sujeto tienen ±0,3 s; el de 26:45.28, ±1 s.",
+  "La cámara lenta de 12:45, 12:53, 13:46, 14:06 y 19:12 es a ojo. En 37:19–38:20 las hormigas salen emborronadas: puede ser cámara rápida.",
+  "La curva del anillo se midió en la parte 1; en las otras dos se comprobó que es igual a ojo, a 1 fotograma.",
+  "Voz dudosa que no se cuenta: 13:23.2–13:25.8, 21:35.94–21:37.47 y los ratos de agua de 26:52–27:01 y 27:53–28:00.",
+  "19:14.24: la primera palabra puede ser «Attacking» o «Moving». 32:58.5: «raked-back wings» es lectura nuestra.",
+  "No está claro que el frailecillo que flota, el que despega y el que llega sean el mismo.",
+  "35:23.68 parece la misma toma que 29:12.64, unos segundos después; no hay un fotograma común.",
+  "1:43.32 parecen licaones; 22:16.88, un crustáceo sin identificar; 39:04–39:12, una presa negra que no distingo.",
+  "No sé de qué series salen las historias: el vídeo no lo dice."
+ ],
+ "zooms_lectura": "Nadie acerca la imagen en el montaje. Lo que se mueve es la cámara de la toma, y sobre todo en los planos de sitio.",
+ "transiciones_lectura": "Dos formas y nada más: seco dentro de la historia, anillo entre historias. Ninguna con ruido propio."
+}
