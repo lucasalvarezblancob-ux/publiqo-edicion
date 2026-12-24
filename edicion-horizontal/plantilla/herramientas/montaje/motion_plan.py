@@ -265,6 +265,11 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             # una lista que entra con el corte de su bloque: la primera fila llega ya subiendo (hasta «antes» del corte), como las demás antes de su palabra
             suelo = -F(antes) if tipo == "lista" and it.get("sin_entrada") else 0
             it["en"] = [max(suelo, rel(x, f0, antes)) for x in o.pop("en")]
+        # MOTION_DIAGRAMA_PISTA = False (estilos/motion.py), o "pista" en la pieza: ninguna raya sale antes que su caja y el grupo va centrado (Motion.tsx → DiagramaCadena).
+        # Si entra con el corte de su bloque, la primera caja ya está puesta en él: ni un fotograma de lienzo vacío
+        if tipo == "diagrama" and not o.pop("pista", ajuste("MOTION_DIAGRAMA_PISTA", True)):
+            it["pista"] = False
+            if it.get("sin_entrada") and it.get("en"): it["en"][0] = 0
         if tipo == "lista" and any(isinstance(x, dict) for x in o.get("filas", [])):      # fila con logos: {"txt": "Redes sociales", "logos": [{"img", "en"}, …]}; sin «en», con su fila
             fs = [x if isinstance(x, dict) else {"txt": x} for x in o["filas"]]; o["filas"] = [x["txt"] for x in fs]
             it["logos"] = [[{**lg, "en": rel(lg["en"], f0) if "en" in lg else it.get("en", [i * 30 for i in range(len(fs))])[n_]} for lg in x.get("logos", [])] for n_, x in enumerate(fs)]

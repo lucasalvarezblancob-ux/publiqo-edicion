@@ -32,6 +32,11 @@ MOTION_LISTA_HUECOS = True
 # Antes, "medido": número al 14 % del alto y título al 8 %, que llegaba en su palabra (reset-dopamina 1:22: 1,4 s después del corte, en el 14 % del ancho).
 MOTION_CAPITULO = "lleno"
 
+# ---------- Diagramas (motion_plan.py → "pista"; Motion.tsx → DiagramaCadena) ----------
+# False: ninguna raya sale antes que su caja, y lo que hay va siempre centrado y grande: el grupo se aparta para hacer sitio a la siguiente (Adrián
+# 23:32, camposgym 1:20). Por pieza, "pista": True. Antes, True: las rayas grises de todas las cajas se veían desde el principio, solas (reset-dopamina 2:48).
+MOTION_DIAGRAMA_PISTA = False
+
 # ---------- El presentador (dinamica.py / paso3_plan.py) ----------
 # Cortes de escala ×1,20–1,30 con vuelta a ×1 (CG ×4, VQ; CG-4anos 7,22/min). 2026-12-24: CG ×1,18–1,25; Nate Gentile, medianas ×1,19 y ×1,26. Base: [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, …].
 # En «explicador» las refs van a ×1,04–1,07 (AT, ARN): ESCALAS = [1.0, 1.06, 1.0, 1.05] en plan.py (manda sobre esto).

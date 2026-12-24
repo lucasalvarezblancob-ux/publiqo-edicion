@@ -747,6 +747,52 @@ export const Diagrama: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
   );
 };
 
+// pista: false (paso3: MOTION_DIAGRAMA_PISTA). Con la pista gris puesta desde el principio, el diagrama empezaba con dos rayas sueltas y sin cajas
+// (reset-dopamina 2:48). Aquí una raya nunca sale antes que su caja: Adrián 1:07 y 23:26, Nate Gentile 12:16.
+// - cada raya se traza en 8 f, sin pista, DESDE que entra la caja a la que va;
+// - lo que hay va siempre centrado: en los 23 f anteriores a cada caja, el grupo se aparta y encoge para hacerle sitio (Adrián 23:32: 19 f a 25 fps,
+//   ×0,95; camposgym 1:20) y la caja nueva aparece ya en el suyo. Con pocas cajas, más grandes: hasta CADENA.esc veces, sin pasar de CADENA.caja del ancho;
+// - las cajas, iguales de alto, con la letra más grande que quepa (o hasta un 20 % menor, nunca por debajo del 3 % de mayúscula, si así se ahorra una
+//   línea). Si en fila no llega a ese 3 % (zona estrecha: tarjeta, partida; o muchas cajas), van en columna si así la letra sale mayor. Todo, dentro de su zona.
+const CADENA = { caja: 0.36, une: 0.05, une_col: 0.07, tam: 0.075, min: 0.03, esc: 1.3 };
+const DiagramaCadena: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
+  const { W, H, u } = useU(); useLetra(F_TXT); const T = tema(it); const ns: string[] = it.nodos ?? []; const en: number[] = it.en ?? ns.map((_, i) => i * 14);
+  const N = Math.max(ns.length, 1), z = zonaPx(it, W, H), px = 0.022 * H; const s = fuera(f, dur, u, it);
+  const an = (x: string) => ancho(x, F_TXT, 800, 100) / 100;      // en em
+  const lineas = (t: string, max: number) => { let n = 1, l = ""; for (const w of t.split(" ")) { const j = l ? `${l} ${w}` : w; if (l && an(j) > max) { n++; l = w; } else l = j; } return n; };
+  const largo = Math.max(...ns.flatMap((t) => t.split(" ")).map(an), 0.1), min = (CADENA.min * H) / mayuscula(F_TXT, 800).alto;
+  const mide = (col: boolean) => {
+    const zw = (col ? 0.88 : 0.96) * z.w, zh = 0.92 * z.h, py = (col ? 0.022 : 0.036) * H; const tope = CADENA.caja * W, une = col ? Math.min(CADENA.une_col * H, (0.3 * zh) / N) : CADENA.une * W;
+    const a = Math.min(tope, col ? zw : (zw - (N - 1) * une) / N), hm = col ? (zh - (N - 1) * une) / N : zh; let v = { tam: 0.012 * H, h: 0.1 * H, n: 99, max: 99 }, t0 = 0;
+    for (let tam = CADENA.tam * H; tam > 0.012 * H && (!t0 || tam > Math.max(0.8 * t0, min)); tam *= 0.98) {
+      const max = (0.99 * (a - 2 * px)) / tam, ls = ns.map((t) => lineas(t, max)), n = ls.reduce((x, y) => x + y, 0), h = Math.max(...ls, 1) * tam * 1.2 + 2 * py;
+      if (largo <= max && Math.max(...ls) <= 3 && h <= hm && n < v.n) { v = { tam, h, n, max }; t0 = t0 || tam; }
+    }
+    const total = (k: number) => k * (col ? v.h : a) + (k - 1) * une;
+    const esc = (k: number) => Math.min(CADENA.esc, tope / a, zw / (col ? a : total(k)), zh / (col ? total(k) : v.h));      // con k cajas a la vista; con todas, 1
+    return { ...v, col, une, a, esc, hueco: (k: number) => (esc(k) * (total(N) - total(k))) / 2 };
+  };
+  const fila = mide(false), colu = mide(true); const d = fila.tam >= Math.min(min, colu.tam) ? fila : colu;
+  const sitio = (v: (k: number) => number) => ns.reduce((r, _, i) => (i ? r + (v(i + 1) - v(i)) * interpolate(f - en[i], [-23, 0], [0, 1], { ...CL, easing: E.in_out }) : r), v(1));
+  return (
+    <Zona it={it}>
+      <div style={{ display: "flex", flex: "none", flexDirection: d.col ? "column" : "row", alignItems: "center", opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined,
+        transform: `translate${d.col ? "Y" : "X"}(${sitio(d.hueco).toFixed(2)}px) scale(${sitio(d.esc).toFixed(5)}) rotate(0.035deg)` }}>{/* el giro no se ve: sin él la letra va a saltitos de hasta 1 px al encoger, y con 0,02° también (como en CapituloLleno, pero más giro) */}
+        {ns.map((n, i) => {
+          const p = interpolate(f - en[i], [0, 8], [0, 1], { ...CL, easing: E.in_out }), g = 0.005 * H;
+          return (
+            <React.Fragment key={i}>
+              {i ? <div style={{ flex: "none", width: d.col ? g : d.une, height: d.col ? d.une : g, background: acentoSeLee(it, T) ? ACENTO : T.tinta, transform: `rotate(-0.035deg) ${d.col ? `scaleY(${p})` : `scaleX(${p})`}`, transformOrigin: "0 0" }} /> : null}{/* la raya, sin el giro del grupo: se le veía un escalón de 1 px */}
+              <div style={{ ...estilo(i === 0 && it.sin_entrada ? ENTRADA1 : entrada(f - en[i], u, 6, 10, 1, 10)), flex: "none", boxSizing: "border-box", width: d.a, height: d.h, padding: `0 ${px}px`, borderRadius: 0.02 * H, background: T.panel, boxShadow: T.sombra,
+                outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", fontFamily: F_TXT, fontWeight: 800, fontSize: d.tam, lineHeight: 1.2, color: T.panelTinta }}><span style={{ textWrap: lineas(n, d.max) === 2 ? "balance" : undefined } as React.CSSProperties}>{n}</span></div>
+            </React.Fragment>
+          );
+        })}
+      </div>
+    </Zona>
+  );
+};
+
 // ---------------------------------------------------------------- 19. barras que se llenan
 // barras = [{txt, valor (0–100), etiqueta}]; en = [f, …]; cada una se llena en 24 f ease-out; la mayor en el acento.
 export const Barras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
@@ -823,7 +869,7 @@ const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = (
     case "m_pildoras": return <Pildoras it={it} f={f} dur={dur} />;
     case "m_cta": return <Cta it={it} f={f} dur={dur} />;
     case "m_comparacion": return <Comparacion it={it} f={f} dur={dur} />;
-    case "m_diagrama": return <Diagrama it={it} f={f} dur={dur} />;
+    case "m_diagrama": return it.pista === false ? <DiagramaCadena it={it} f={f} dur={dur} /> : <Diagrama it={it} f={f} dur={dur} />;
     case "m_barras": return <Barras it={it} f={f} dur={dur} />;
     case "m_titular": return <Titular it={it} f={f} dur={dur} />;
     case "m_3d": { const T = tema(it); return <Pieza3D it={it} f={f} C={{ claro: T.claro, tinta: T.tinta, gris: T.gris, panelTinta: T.panelTinta, fondo: T.fondo, seLee: acentoSeLee(it, T) }} />; }      // escena 3D (motion3d/)
