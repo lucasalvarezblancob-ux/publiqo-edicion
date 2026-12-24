@@ -155,6 +155,12 @@ def ancho_real(txt, fs, familia=None, peso=900, espaciado=0.0):
     return fnt.getlength(txt) / 200 * fs + espaciado * max(len(txt) - 1, 0)
 
 
+def alto_mayuscula(familia, peso=900):
+    """Alto de una mayúscula de esa letra, en partes del cuerpo (0,7 si no se puede medir)."""
+    if not ancho_real("H", 200, familia, peso): return 0.7
+    c = _MEDIDAS[(familia, peso)].getbbox("H"); return (c[3] - c[1]) / 200
+
+
 def sin_tildes(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
 

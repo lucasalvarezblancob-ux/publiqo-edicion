@@ -69,6 +69,67 @@ def _pisa(caja, zona, m, exp):
     return m
 
 
+def letra_minima(it, m, donde):
+    """MOTION_LETRA_MIN (estilos/motion.py), o "letra_min" en la pieza: ningún texto secundario (sobretítulo, pie de icono, píldora, etiqueta, CTA, nodo)
+    con la mayúscula por debajo de m (parte del alto; 0,03 = 32 px a 1080p). Deja en it["letra_min"] el CUERPO que lo da con la letra del creador, sin
+    pasar de lo que cabe (Motion.tsx → cuerpo, sobre: nunca encoge lo que ya iba más grande), y avisa si no llega. Un sobretítulo largo aprieta antes su
+    espaciado (de 0,15 a 0,04 em) que partirse. Se mide con el peso 900, algo más ancho que el que se pinta. Todo, en partes del alto."""
+    from comun import ALTO, ANCHO, alto_mayuscula, ancho_real, marca
+    t = it["t"][2:]; fam = (marca().get("fuentes") or {}).get("textos") or "Lexend"; fam = fam.get("familia") if isinstance(fam, dict) else fam
+    may = alto_mayuscula(fam); c = m / may; em = lambda x: ancho_real(x, 1, fam) or len(x) * 0.62
+    palabra = lambda xs: max((em(w) for x in xs for w in str(x or "").split()), default=0.1)
+    W = ANCHO / ALTO; z = it.get("zona") or [0, 0, 1, 1]; zw, zh = (z[2] - z[0]) * W, z[3] - z[1]; cabe, antes, que = 9, 0, ""
+    if t in ("lista", "palabras") and it.get("tam", 1) < 0.95 * c: print(f"AVISO LETRA: «{t}» en {donde}: con \"tam\": {it['tam']} la letra sale al {it['tam'] * may * 100:.1f} % del alto (mínimo, {m * 100:.0f} %) y en un móvil no se lee: súbelo a {c:.3f} o quita algo")
+    if t in ("lista", "titular", "cifra"):
+        s = str(it.get("titulo" if t == "lista" else "arriba") or "").upper()
+        if s: it["letra_tr"] = round(min(0.15, max(0.04, ((0.95 - it.get("x", 0.07)) * W if t == "titular" else 0.96 * zw) / (c * len(s)) - em(s) / len(s))), 3)
+    elif t == "iconos":
+        ps = [palabra([x.get("txt")]) for x in it.get("iconos", [])] or [0.1]      # cada palabra, en su paso; y entre dos pies seguidos, 0,45 em de aire (si no, se leen como una frase)
+        cabe = it.get("tam", 0.205) * min(1.27 / max(ps), 1.31 / (max((a + b for a, b in zip(ps, ps[1:])), default=0) / 2 + 0.45)); antes = 0.17 * it.get("tam", 0.205); que = "el pie de los iconos" if any(x.get("txt") for x in it.get("iconos", [])) else ""
+    elif t == "cta":
+        tam = it.get("tam", 0.1); cabe = (0.92 * W - 1.69 * tam) / em(str(it.get("texto", "Enlace en la descripción"))); antes = 0.36 * tam; que = "el texto"
+    elif t == "pildoras":      # crece la letra DENTRO de la píldora (Motion.tsx → Pildoras: alto 1,6, aire 0,7 a cada lado y hueco 0,35 de tam; la letra, hasta 1,05)
+        tam = it.get("tam", 0.045)
+        def filas(x, k=1.0):      # cuántas salen con ese cuerpo; 99 si no cabe en su zona
+            u = max(tam, x / 1.05); n, l = 1, 0
+            for p in it.get("pildoras", []):
+                a = k * em(p) * x + 1.4 * u
+                if a > 0.9 * zw: return 99
+                if l and l + 0.35 * u + a > 0.9 * zw: n += 1; l = a
+                else: l += a + (0.35 * u if l else 0)
+            return n if (1.95 * n - 0.35) * u <= zh else 99
+        antes = 0.72 * tam; que = "la letra"; hay = filas(antes, 0.95)      # sin filas nuevas: sobre el presentador, la sexta bajaba hasta tapar los dedos (reset-dopamina 0:21)
+        def busca(tope):
+            x = c
+            while x > antes and filas(x) > tope: x *= 0.99
+            return x
+        cabe = busca(hay)
+        if cabe < 0.9 * c and it.get("sobre") != "presentador": cabe = max(cabe, busca(98))      # en un bloque no hay manos que tapar
+    elif t == "tecleo" and "ancho" not in it:
+        cabe = ((0.95 - it.get("x", z[0] + 0.02)) * W - 0.055 if it.get("sobre") == "presentador" else 0.98 * zw - 0.055) / em(str(it.get("texto") or "x")); antes = it.get("tam", 0.03); que = "la burbuja"
+    elif t == "diagrama":
+        ns = it.get("nodos", []); n = max(len(ns), 1)
+        if it.get("pista") is False:      # DiagramaCadena ya busca la letra más grande que cabe: aquí solo se comprueba si llega (en fila o en columna)
+            def entra(col):
+                hw, hh = (0.88 if col else 0.96) * zw, 0.92 * zh; une = min(0.07, 0.3 * hh / n) if col else 0.05 * W
+                a = min(0.36 * W, hw if col else (hw - (n - 1) * une) / n); mx = (0.99 * a - 0.044) / (0.95 * c); ls = []
+                for x in ns:
+                    k, l = 1, ""
+                    for w in str(x).split():
+                        j = f"{l} {w}".strip()
+                        if l and em(j) > mx: k += 1; l = w
+                        else: l = j
+                    ls.append(k)
+                return palabra(ns) <= mx and max(ls, default=1) <= 3 and max(ls, default=1) * 1.14 * c + (0.044 if col else 0.072) <= ((hh - (n - 1) * une) / n if col else hh)
+            if not (entra(False) or entra(True)): print(f"AVISO LETRA: «diagrama» en {donde}: con {n} cajas en esa zona la letra baja del {m * 100:.0f} % del alto y en un móvil no se lee: menos cajas, menos palabras o un bloque «pantalla»")
+            return
+        cabe = (min(0.22 * W, 0.86 * W / n - 0.04 * W) - 0.04) / palabra(ns); antes = 0.042; que = "los nodos"
+    elif t == "comparacion": cabe = (0.3 * W - 0.08) / max(palabra(str(it.get(k, {}).get("titulo", "")).upper() for k in "ab") * 1.15, palabra(it.get(k, {}).get("nota") for k in "ab")); antes = 0.03; que = "los textos pequeños"
+    elif t not in ("rotulo", "barras"): return
+    it["letra_min"] = round(min(c, cabe), 5); sale = max(it["letra_min"], antes)
+    if que and sale < 0.9 * c: print(f"AVISO LETRA: «{t}» en {donde}: {que} se queda al {sale * may * 100:.1f} % del alto (mínimo, {m * 100:.0f} %) porque no cabe más grande, y en un móvil se lee mal: texto más corto, menos cosas o más zona")
+
+
 def fijos_motion(plan, L, F, FPS, ajuste):
     """Tramos [(f0, f1)] en que el presentador va en TARJETA o en PANTALLA PARTIDA, o se ASIENTA tras un bloque. Ahí el montaje no cambia de escala ni
     deriva (paso3_plan.py los marca «fijo» a ×1,0): dentro de su caja, un corte de escala es un salto de tamaño del
@@ -279,6 +340,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             if sg not in (None, "no", "si"): raise SystemExit(f"MOTION {tipo} en {f0 / FPS:.1f} s: «signo» es \"no\" (✕, lo que se quita) o \"si\" (✓), no {sg!r}")
         if tipo == "iconos" and "tam" not in o and it.get("zona"):      # la fila entera cabe en su zona (paso 1,31 × diámetro); nunca más del 20,5 % del alto de la ref
             n_ = max(1, len(o.get("iconos", []))); it["tam"] = round(min(0.205, 0.94 * (it["zona"][2] - it["zona"][0]) * 16 / 9 / (n_ * 1.31)), 4)
+        minimo = o.pop("letra_min", ajuste("MOTION_LETRA_MIN", 0))
         for kk in ("zooms", "marcas"):
             if kk in o: it[kk] = [[rel(z[0], f0), *z[1:]] for z in o.pop(kk)]
         # MOTION_CAPITULO = "lleno" (estilos/motion.py), o "lleno" en la pieza: número y título llenan el cuadro (Motion.tsx → CapituloLleno) y el título
@@ -298,6 +360,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             if not r: raise SystemExit(f"MOTION clip: no encuentro estudio/public/{o['src']}")
             it["vw"], it["vh"] = (int(x) for x in r.split(",")[:2])
         it.update(o)
+        if minimo: letra_minima(it, minimo, f"{f0 / FPS:.1f} s")
         # ---- sonido (motion.md § 6): casi todo mudo; suena el cambio que lo pide ----
         sons = list(o.get("sons", []))
         if not o.get("mudo"):

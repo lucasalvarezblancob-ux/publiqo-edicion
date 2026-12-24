@@ -92,6 +92,16 @@ const CON_TILDE = /[ÁÉÍÓÚÀÈÌÒÙÂÊÎÔÛÄËÏÖÜÑ]/;
 // texto grande «en el acento»: en color si se lee; si no, en tinta sobre una franja del acento
 const enAcento = (it: Item, T: Tema): React.CSSProperties => acentoSeLee(it, T) ? { color: ACENTO }
   : { display: "inline-block", color: T.tinta, background: ACENTO, padding: "0.04em 0.16em 0.08em", lineHeight: 1.02, borderRadius: "0.06em", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" };
+// letra_min (paso3: MOTION_LETRA_MIN → motion_plan.letra_minima): el cuerpo más pequeño que puede llevar un texto SECUNDARIO de la pieza (sobretítulo, pie,
+// etiqueta, píldora), en partes del alto y ya limitado a lo que cabe. Nunca encoge: si el texto ya iba más grande, se queda. Sin letra_min, lo de siempre.
+const cuerpo = (it: Item, antes: number, H: number) => Math.max(antes, (it.letra_min ?? 0) * H);
+// lo mismo, para un texto que puede saltar de línea: si se agranda, sus líneas se reparten (que no quede una palabra suelta)
+const chico = (it: Item, antes: number, H: number) => { const c = cuerpo(it, antes, H); return { fontSize: c, ...(c > antes ? { textWrap: "balance" } : {}) } as React.CSSProperties; };
+// un sobretítulo que se agranda crece hacia ARRIBA: ocupa el mismo alto que antes y lo de debajo no se mueve. letra_tr: espaciado más corto para que quepa en una línea
+const sobre = (it: Item, antes: number, H: number): React.CSSProperties => {
+  const c = cuerpo(it, antes, H);
+  return { ...chico(it, antes, H), fontFamily: F_TXT, fontWeight: 700, letterSpacing: `${c > antes ? it.letra_tr ?? 0.15 : 0.15}em`, textTransform: "uppercase", ...(c > antes ? { lineHeight: 1, marginTop: 1.22 * antes - c } : {}) };
+};
 const colorDe = (it: Item, T: Tema) => (it.sobre === "presentador" ? "#FFFFFF" : T.tinta);
 const sombraTexto = (it: Item, u: number) => (it.sobre === "presentador" ? `0 ${2 * u}px ${14 * u}px rgba(0,0,0,.55)` : undefined);
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ%]/g, "");
@@ -279,7 +289,7 @@ export const Rotulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
       <div style={{ opacity: s.o * (caja === "ninguna" ? 1 : a1.o), textAlign: izq ? "left" : "right",
         background: fondo, borderRadius: caja === "ninguna" ? 0 : 20 * u, padding: caja === "ninguna" ? 0 : `${28 * u}px ${33 * u}px`,
         border: caja === "vidrio" ? `${u}px solid rgba(255,255,255,.2)` : undefined, boxShadow: caja === "ninguna" ? undefined : `0 ${16 * u}px ${60 * u}px rgba(0,0,0,.14)` }}>
-        {it.arriba ? <div style={{ ...txt(a1), fontFamily: F_TXT, fontWeight: it.peso ?? 700, fontSize: grande * 0.47, lineHeight: 1.1, letterSpacing: "-0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined }}>{it.arriba}</div> : null}
+        {it.arriba ? <div style={{ ...txt(a1), fontFamily: F_TXT, fontWeight: it.peso ?? 700, ...chico(it, grande * 0.47, H), lineHeight: 1.1, letterSpacing: "-0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined }}>{it.arriba}</div> : null}
         {f >= t2 || caja === "ninguna" ? <div style={{ height: crece < 1 ? alto2 * crece : undefined, overflow: crece < 1 ? "hidden" : undefined, paddingTop: hueco, boxSizing: "border-box" }}><div style={{ ...txt(it.arriba ? a2 : a1), fontFamily: F_ANCHA, fontWeight: 800, fontSize: grande, lineHeight: 0.98, letterSpacing: "0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined, whiteSpace: "pre-line" }}><span style={it.acento === false ? undefined : (caja === "ninguna" ? enAcento(it, T) : { color: caja === "clara" && lum(ACENTO) >= 0.45 ? tinta : ACENTO })}>{texto}</span></div></div> : null}
       </div>
     </div>
@@ -332,7 +342,7 @@ export const Lista: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
   return (
     <Zona it={it}>
       <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, width: "fit-content", maxWidth: capsula ? "96%" : "88%", transform: `translateY(${baja.toFixed(1)}px)` }}>
-        {it.titulo ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, huecos ? 0 : 10), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.5, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
+        {it.titulo ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, huecos ? 0 : 10), ...sobre(it, tam * 0.5, H), color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
         {filas.map((txt, i) => {
           // todas las filas recorren lo mismo (0,75 de su alto); en las filas 2+ parte de ese recorrido lo pone el bloque al recentrarse
           const k = f - en[i]; const ll = huecos ? decae(k + 1, 8) : 1;      // ll: 0 = hueco, 1 = llena
@@ -403,9 +413,9 @@ export const Cifra: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
   return (
     <Zona it={it} style={{ flexDirection: "column" }}>
       <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, textAlign: "center" }}>
-        {it.arriba ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 10), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.14, letterSpacing: "0.15em", paddingLeft: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.04 }}>{it.arriba}</div> : null}
+        {it.arriba ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 10), ...sobre(it, tam * 0.14, H), paddingLeft: sobre(it, tam * 0.14, H).letterSpacing, color: sobretitulo(it, T), marginBottom: tam * 0.04 }}>{it.arriba}</div> : null}
         <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 18), fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam, lineHeight: 1, letterSpacing: "-0.02em", paddingRight: "0.02em", color: colorDe(it, T), fontVariantNumeric: "tabular-nums", textShadow: sombraTexto(it, u) }}><span style={it.color === "tinta" ? undefined : enAcento(it, T)}>{txt}</span></div>
-        {it.etiqueta ? <div style={{ ...estilo(entrada(f - (it.etiqueta_en ?? d + 9), u, 5, 8, 1, 9)), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.22, color: colorDe(it, T), marginTop: tam * 0.32, textShadow: sombraTexto(it, u) }}>{it.etiqueta}</div> : null}
+        {it.etiqueta ? <div style={{ ...estilo(entrada(f - (it.etiqueta_en ?? d + 9), u, 5, 8, 1, 9)), fontFamily: F_TXT, fontWeight: 700, ...chico(it, tam * 0.22, H), color: colorDe(it, T), marginTop: tam * 0.32, textShadow: sombraTexto(it, u) }}>{it.etiqueta}</div> : null}
       </div>
     </Zona>
   );
@@ -552,7 +562,7 @@ export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }>
               {no ? <div style={{ ...estilo(a), position: "relative", width: tam, height: tam, flex: "none" }}>{cara}
                 <svg width={tam * 1.6} height={tam * 1.6} viewBox="0 0 24 24" style={{ position: "absolute", left: -tam * 0.3, top: -tam * 0.3, filter: colorDe(it, T) === T.tinta && T.claro ? undefined : `drop-shadow(0 0 ${(tam * 0.02).toFixed(1)}px rgba(0,0,0,.8))` }}><Aspa k={g - 12} color={colorDe(it, T)} grosor={0.85} /></svg>
               </div> : cara}
-              {ic.txt ? <div style={{ ...estilo(entrada(g - 6, u, 6, 6, 1, 6), no ? { o: op, blur: 0 } : undefined), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.17, color: colorDe(it, T), textShadow: sombraTexto(it, u), textAlign: "center", width: tam * 1.3, flex: "none" }}>{ic.txt}</div> : null}
+              {ic.txt ? <div style={{ ...estilo(entrada(g - 6, u, 6, 6, 1, 6), no ? { o: op, blur: 0 } : undefined), fontFamily: F_TXT, fontWeight: 700, ...chico(it, tam * 0.17, H), color: colorDe(it, T), textShadow: sombraTexto(it, u), textAlign: "center", width: tam * 1.3, ...(cuerpo(it, tam * 0.17, H) > tam * 0.17 ? { maxWidth: tam * 1.3 - 0.45 * cuerpo(it, tam * 0.17, H), minWidth: "min-content" } : {}), flex: "none" }}>{ic.txt}</div> : null}
             </div>
           );
         })}
@@ -571,7 +581,7 @@ export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }>
 export const Tecleo: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur, fps }) => {
   const { W, H, u } = useU(); const T = tema(it); const txt = String(it.texto ?? "");
   const desde = it.empieza ?? 9; const n = f < desde ? 0 : Math.max(0, Math.min(txt.length, Math.floor(((f - desde) / fps) * (it.cps ?? 22.22) + 1.148)));
-  const acabado = n >= txt.length; const tam = (it.tam ?? 0.03) * H; const campo = it.ancho !== undefined;
+  const acabado = n >= txt.length; const tam = cuerpo(it, (it.tam ?? 0.03) * H, H); const campo = it.ancho !== undefined;
   const clara = it.caja ? it.caja === "clara" : (T.claro || it.sobre === "presentador");
   const tinta = clara ? "#050608" : "#F2F2F5"; const cur = !clara || lum(ACENTO) < 0.45 ? ACENTO : "#3F68DA";      // el cursor, en el acento si se lee sobre la burbuja
   const sa = fuera(f, dur, u, it, 7);      // salida de 7 f acelerando: opacidad 1 − q² (0,98 · 0,92 · 0,82 · 0,67 · 0,49 · 0,27)
@@ -702,14 +712,14 @@ export const Sello: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
 // ---------------------------------------------------------------- 14 + 25. píldoras y CTA
 export const Pildoras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { H, u } = useU(); const T = tema(it); const xs: string[] = it.pildoras ?? []; const en: number[] = it.en ?? xs.map((_, i) => i * 5);
-  const tam = (it.tam ?? 0.045) * H; const activa: number = it.activa ?? -1;
+  const base = (it.tam ?? 0.045) * H; const letra = cuerpo(it, base * 0.72, H), tam = Math.max(base, letra / 1.05); const activa: number = it.activa ?? -1;
   return (
     <Zona it={it}>
       <div style={{ display: "flex", gap: tam * 0.35, flexWrap: "wrap", justifyContent: "center", maxWidth: "90%" }}>
         {xs.map((p, i) => (
           <div key={i} style={{ ...vida(f - en[i], dur - en[i], u, it, 5, 10, 1, 10), height: tam * 1.6, padding: `0 ${tam * 0.7}px`, borderRadius: tam, display: "flex", alignItems: "center",
             background: i === activa ? ACENTO : (T.claro ? "#14141C" : "rgba(255,255,255,.1)"), border: i === activa || T.claro ? undefined : `${u}px solid rgba(255,255,255,.18)`,
-            fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.72, color: i === activa ? "#0b0c10" : "#F2F2F5", whiteSpace: "nowrap" }}>{p}</div>
+            fontFamily: F_TXT, fontWeight: 700, fontSize: letra, color: i === activa ? "#0b0c10" : "#F2F2F5", whiteSpace: "nowrap" }}>{p}</div>
         ))}
       </div>
     </Zona>
@@ -720,7 +730,7 @@ export const Cta: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur
   return (
     <div style={{ position: "absolute", left: W / 2, bottom: H * 0.07, transform: "translateX(-50%)" }}>
       <div style={{ ...vida(f, dur, u, it, 6, 10, 1, 14), height: tam, padding: `0 ${tam * 0.55}px`, borderRadius: tam, background: "rgba(14,14,18,.88)", border: `${u}px solid rgba(255,255,255,.18)`,
-        display: "flex", alignItems: "center", gap: tam * 0.25, fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.36, color: "#F2F2F5", whiteSpace: "nowrap" }}>
+        display: "flex", alignItems: "center", gap: tam * 0.25, fontFamily: F_TXT, fontWeight: 700, fontSize: cuerpo(it, tam * 0.36, H), color: "#F2F2F5", whiteSpace: "nowrap" }}>
         <div style={{ width: tam * 0.34, height: tam * 0.34, borderRadius: "50%", background: ACENTO }} />{it.texto ?? "Enlace en la descripción"}
       </div>
     </div>
@@ -735,10 +745,10 @@ export const Comparacion: React.FC<{ it: Item; f: number; dur: number }> = ({ it
     const gana = it.gana === (i ? "b" : "a"); const pierde = it.gana && !gana; const k = interpolate(f - g, [0, 8], [0, 1], { ...CL, easing: E.in_out });
     return (
       <div style={{ ...vida(f - i * 6, dur - i * 6, u, it, 6, 10, 1, 12), width: 0.3 * W, padding: 0.04 * H, borderRadius: 0.024 * H, background: T.panel, boxShadow: T.sombra,
-        outline: gana && k ? `${0.004 * H * k}px solid ${ACENTO}` : T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, opacity: pierde ? 1 - 0.5 * k : undefined, textAlign: "center" }}>
-        <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.034 * H, color: T.gris, textTransform: "uppercase", letterSpacing: "0.12em" }}>{x.titulo}</div>
+        outline: gana && k ? `${0.004 * H * k}px solid ${ACENTO}` : T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, opacity: pierde ? 1 - 0.5 * k : undefined, textAlign: "center", alignSelf: it.letra_min ? "stretch" : undefined }}>
+        <div style={{ fontFamily: F_TXT, fontWeight: 700, ...chico(it, 0.034 * H, H), color: T.gris, textTransform: "uppercase", letterSpacing: "0.12em" }}>{x.titulo}</div>
         <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: 0.12 * H, color: gana && (!T.claro || lum(ACENTO) < 0.45) ? ACENTO : T.panelTinta, margin: `${0.01 * H}px 0` }}>{x.valor}</div>
-        {x.nota ? <div style={{ fontFamily: F_TXT, fontWeight: 600, fontSize: 0.03 * H, color: T.panelTinta }}>{x.nota}</div> : null}
+        {x.nota ? <div style={{ fontFamily: F_TXT, fontWeight: 600, ...chico(it, 0.03 * H, H), color: T.panelTinta }}>{x.nota}</div> : null}
       </div>
     );
   };
@@ -767,7 +777,7 @@ export const Diagrama: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
             <React.Fragment key={i}>
               {i ? <div style={{ width: 0.05 * W, height: 0.005 * H, background: T.gris, position: "relative" }}><div style={{ position: "absolute", inset: 0, background: acentoSeLee(it, T) ? ACENTO : T.tinta, transform: `scaleX(${linea})`, transformOrigin: "0 50%" }} /></div> : null}
               <div style={{ ...estilo(entrada(f - en[i], u, 6, 10, 1, 10)), width: nw, padding: `${0.03 * H}px ${0.02 * H}px`, borderRadius: 0.02 * H, background: T.panel, boxShadow: T.sombra,
-                outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, textAlign: "center", fontFamily: F_TXT, fontWeight: 800, fontSize: 0.042 * H, color: T.panelTinta }}>{n}</div>
+                outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, textAlign: "center", fontFamily: F_TXT, fontWeight: 800, fontSize: cuerpo(it, 0.042 * H, H), color: T.panelTinta }}>{n}</div>
             </React.Fragment>
           );
         })}
@@ -834,7 +844,7 @@ export const Barras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
           const p = interpolate(f - en[i], [0, it.llenado_f ?? 24], [0, 1], { ...CL, easing: E.cub_out }); const a = entrada(f - en[i], u, 5, 8, 1, 0);
           return (
             <div key={i} style={{ marginBottom: 0.035 * H, opacity: a.o, filter: a.blur > 0.05 ? `blur(${a.blur}px)` : undefined }}>
-              <div style={{ display: "flex", justifyContent: "space-between", fontFamily: F_TXT, fontWeight: 700, fontSize: 0.036 * H, color: colorDe(it, T), marginBottom: 0.01 * H }}>
+              <div style={{ display: "flex", justifyContent: "space-between", fontFamily: F_TXT, fontWeight: 700, fontSize: cuerpo(it, 0.036 * H, H), color: colorDe(it, T), marginBottom: 0.01 * H }}>
                 <span>{b.txt}</span><span style={{ fontVariantNumeric: "tabular-nums" }}>{b.etiqueta ?? Math.round((b.valor ?? 0) * p)}</span>
               </div>
               <div style={{ height: 0.03 * H, borderRadius: 0.015 * H, background: T.claro ? "#E4E3E8" : "rgba(255,255,255,.1)", overflow: "hidden" }}>
@@ -853,7 +863,7 @@ export const Titular: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f,
   const { W, H, u } = useU(); const T = tema(it);
   return (
     <div style={{ position: "absolute", left: W * (it.x ?? 0.07), top: H * (it.y ?? 0.1), maxWidth: W * 0.8, ...vida(f, dur, u, it, 6, 8, 1, 10) }}>
-      {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.028 * H, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: 0.01 * H + (CON_TILDE.test(String(it.texto ?? "")) ? 0.12 * (it.tam ?? 0.075) * H : 0) }}>{it.arriba}</div> : null}
+      {it.arriba ? <div style={{ ...sobre(it, 0.028 * H, H), color: sobretitulo(it, T), marginBottom: 0.01 * H + (CON_TILDE.test(String(it.texto ?? "")) ? 0.12 * (it.tam ?? 0.075) * H : 0) }}>{it.arriba}</div> : null}
       <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: (it.tam ?? 0.075) * H, lineHeight: 1.02, letterSpacing: "-0.015em", color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>
         {String(it.texto ?? "").split(" ").map((w, i) => <React.Fragment key={i}><span style={(it.clave ?? []).map(norm).includes(norm(w)) ? enAcento(it, T) : undefined}>{w}</span>{" "}</React.Fragment>)}
       </div>
