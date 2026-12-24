@@ -230,6 +230,7 @@ def cortar(f):   # parte el plano que contiene el frame f
 #   (zoom, cx, cy): zoom fijo a ese punto del bruto. (None, cx, cy): el corte de escala a la mitad de un recurso largo
 #                   (×1,0 -> ×1,25) se cierra hacia (cx, cy) en vez de al centro: hacia el SUJETO (Lucas, 2026-11-17: el
 #                   ×1,25 al centro dejaba la tortuga abajo, tapada por el rótulo: «el zoom un poco más centrado en la tortuga»).
+#                   RECURSO_PARTE (ajuste): segundos desde los que un recurso se parte SOLO; 0 = nunca (documental), solo con (None, cx, cy).
 #   (ancla, [(clip, segundo, duración[, (zoom, cx, cy)]), …]): VARIOS planos seguidos sobre la misma voz (montaje). Para
 #                   el tráiler-resumen: «más de 100 animales» con tres animales distintos de 1,5–2 s, no un plano de 6 s.
 #   (ancla, "@sync:<clip>", duración | None[, zoom]): la OTRA CÁMARA en el MISMO instante que suena la voz (SINCRO en
@@ -238,6 +239,7 @@ def cortar(f):   # parte el plano que contiene el frame f
 #                   Por qué: vaciamos-estanque-2 (2026-11-19), «hay lag con mi voz y mis labios»: un plano de la Sony puesto
 #                   a ojo iba 0,47 s adelantado y otros dos eran de otra toma de la misma frase.
 nb = 0; _caras = Caras(TRABAJO); _entradas = []   # (frame, clip) de cada BROLL, para AVISO ENTRADA
+RECURSO_PARTE = ajuste("RECURSO_PARTE", 3.2) or 1e9      # segundos; 0 = nunca
 _suena = {L.ancla(a): [None if not op or op[0] is None else -abs(op[0]), op[1] if len(op) > 1 else ""] for a, *op in SUENA}      # frame del ancla → [dB bajo la voz (None: los de serie), por qué vale]
 def pegar(f):   # nada de planos de un puñado de frames: el recurso se pega al corte más cercano
     cs = [v["o"] for v in vid] + [L.total]; c_ = min(cs, key=lambda x: abs(x - f)); return c_ if abs(c_ - f) <= F(0.48) else f
@@ -278,7 +280,7 @@ for b_ in BROLL:
             z = zz[0] if zz and zz[0][0] else None
             nuevos.append({**base, "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}); o += m
     elif zz and zz[0][0]: nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": zz[0][0], "z1": zz[0][0], "cx": zz[0][1], "cy": zz[0][2]}]   # zoom al sujeto
-    elif n >= F(3.2):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
+    elif n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
         h = round(n * 0.52); cx2, cy2 = (zz[0][1], zz[0][2]) if zz else (None, None)
         nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": h, "o": f0, "z0": 1.0, "z1": 1.0}, {**base, "clip": c, "in": round(t * FPS) + h, "n": n - h, "o": f0 + h, "z0": 1.25, "z1": 1.25, "cx": cx2, "cy": cy2}]
     else: nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": 1.0, "z1": 1.0}]
@@ -372,11 +374,11 @@ if ajuste("UN_CLIP_UNA_VEZ", False):
     _mc = [f"MISMO CLIP: {c} sale {len(ap)} veces de recurso ({', '.join(_mm(a) for a, _ in ap)})" for c, ap in _veces.items() if len(ap) > 1 and c not in _okc]
     for r_ in _mc: print(r_)
     if _mc: parar("Hay clips de recurso que salen más de una vez: pon otro clip del mismo tema (trabajo/stock_candidatos.md) o, "
-                  "si de verdad no hay más, REPETIR_CLIP_OK = [(clip, 'por qué')] en plan.py (documental.md § 5 bis)")
+                  "si de verdad no hay más, REPETIR_CLIP_OK = [(clip, 'por qué')] en plan.py (documental.md § 2)")
 # ---- el recurso entra al INICIO de la frase que lo nombra (estilo documental: AVISO_ENTRADA; Lucas, 2026-12-03) ----
-# Medido en las 13 refs (documental.md § 3): el plano de lo que se nombra entra ANTES de la palabra en los 13 (mediana
-# −0,14 a −1,9 s), casi nunca tarde (0–2 de cada 15–30), y el corte cae al inicio de la frase (Ze Frank 88 % a ±0,3 s;
-# Casual Geographic 67 % a ±0,2 s de la cláusula, 14 % por azar). Aviso, no para: a veces es a propósito (el segundo
+# Medido en las 13 refs (documental.md § 5): el plano de lo que se nombra entra ANTES de la palabra en los 13 (mediana
+# −0,14 a −1,9 s), casi nunca tarde (0–2 de cada 15–30), y con voz seguida el corte cae al inicio de la frase (62–80 % a ±0,3 s;
+# donde la voz calla y manda lo que pasa, 8–26 %). Aviso, no para: a veces es a propósito (el segundo
 # nombre de una frase larga, en su artículo; un gag). Inicio de frase = tras . ? ! … ; : , o una pausa de ≥ 0,35 s.
 if ajuste("AVISO_ENTRADA", False):
     _pw = L.palabras; _ini = []
@@ -395,7 +397,7 @@ if ajuste("AVISO_ENTRADA", False):
         txt = " ".join(w_["w"].strip() for w_ in _pw if s0 <= w_["o0"])[:45]
         print(f"AVISO ENTRADA: el recurso {c_} en {_mm(f_)} entra {d:+.1f} s respecto al inicio de su frase («{txt}…»): "
               + ("tarde, a mitad de frase: adelántalo al inicio de la frase" if d > 0.3 else "demasiado pronto, en la frase anterior"))
-    if _tot: print(f"Recurso al inicio de su frase: {100 * _bien // _tot} % de {_tot} (refs: 67–88 %; documental.md § 3)")
+    if _tot: print(f"Recurso al inicio de su frase: {100 * _bien // _tot} % de {_tot} (con voz seguida, 62–80 %; documental.md § 5)")
 # ---- tráiler-resumen: planos cortos y variados ----
 # Lucas, 2026-11-17: «el primer clip se ve muy largo… si la intro es un recap, los clips tienen que ser llamativos para la
 # retención». Un recurso del tráiler de más de 2,6 s se monta con varios planos (BROLL con lista).
@@ -691,5 +693,6 @@ for i, e in enumerate(esp):
     _sin.append(f"  {_mm(e['f0'])} «{txt}»: {por}")
 if _fz: print(f"frases fuertes: {len(_fz) - len(_sin)} de {len(_fz)} con golpe" + (". SIN GOLPE (elige otra frase, o dale el remate con un GOLPE o un VAIVÉN):\n" + "\n".join(_sin) if _sin else ""))
 print("especiales:", [(e["tipo"], e["f0"], e["f1"]) for e in sorted(esp, key=lambda e: e["f0"]) if e["tipo"] in ("entra", "detalle", "fijo")])
-print("planos > 5 s (¿falta un recurso o un corte de escala?):", [(round(v["o"] / FPS), round(v["n"] / FPS, 1), v["clip"], v["b"]) for v in vid if v["n"] > F(5)])
+_ent = RECURSO_PARTE == 1e9      # con el recurso entero (documental), uno de 5–10 s es lo normal: solo se dice el que pasa de 10
+print(f"planos > 5 s{' (de recurso, > 10 s)' if _ent else ''} (¿falta un recurso o un corte de escala?):", [(round(v["o"] / FPS), round(v["n"] / FPS, 1), v["clip"], v["b"]) for v in vid if v["n"] > F(10 if _ent and v["b"] else 5)])
 print("Antes de renderizar: timing_textos.py (cada texto frente a la voz y los cortes), hoja_recursos.py (mirar TODOS los recursos) y ver.py en los frames con texto o zoom.")

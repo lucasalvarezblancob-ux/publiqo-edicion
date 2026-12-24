@@ -1,8 +1,8 @@
 # Números del motor para el estilo «documental» (estudio: una persona quieta a cámara + mucho recurso).
 # Mismos nombres que personal/<creador>/ajustes.py; solo se cargan con ESTILO = "documental" en proyecto.py, y el
 # creador sigue mandando por encima. De 13 vídeos de 9 canales: medidos el 2026-12-02 (../NOTAS_documental.md) y otra vez,
-# plano a plano, el 2026-12-24 (../../_repaso/NOTAS_documental.md, que manda si no coinciden). En la segunda pasada NINGÚN
-# valor cambia: las medidas nuevas los confirman. Cambian los porqués. Aún no se ha usado en un vídeo real.
+# plano a plano, el 2026-12-24 (../../_repaso/NOTAS_documental.md, que manda si no coinciden). En la segunda pasada los
+# valores se confirman; cambian los porqués y se añaden dos: ABRE_SECCION y RECURSO_PARTE. Aún no se ha usado en un vídeo real.
 # Lo que no está aquí se queda como en la base. Medido y sin cambio (por eso no va):
 #   LUFS  las refs van de −15,9 a −24,7 (mediana ≈ −19,5) porque no remasterizan; YouTube normaliza a −14  = base -14
 #   CONTADOR_CAPITULOS  0 de 13 lo usan                                                                    = base False
@@ -11,10 +11,11 @@
 # Bizarre Beasts (el único con presentador a pantalla completa): una cámara fija, 0 jump cuts y 0 cambios de escala fuera
 # de los dos giros. Casual Geographic ×4 lo lleva recortado y tampoco le hace zoom (su tamaño sí cambia de un plano a otro,
 # hasta ×1,5 en un vídeo). El ritmo lo pone el recurso. Vale también para la charla de las piezas V (V_CHARLA no hace falta).
-# OJO: esto no apaga el zoom hacia fuera con que el motor abre cada capítulo si se le ve la cara (hasta ×1,4 → ×1,0 en
-# 0,48 s) ni el corte a ×1,25 de todo recurso de ≥ 3,2 s: los dos van en la mejora `sin-zoom-automatico`, que añade aquí sus
-# ajustes si se queda. Base: [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, 1.0, 1.35, 1.0, 1.5, 1.0, 1.25].
+# Base: [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, 1.0, 1.35, 1.0, 1.5, 1.0, 1.25].
 ESCALAS = [1.0]
+# ESCALAS no apaga el zoom hacia fuera con que el motor abre cada capítulo si se le ve la cara (hasta ×1,4 → ×1,0 en 0,48 s):
+# en Bizarre Beasts, 13 apariciones y ninguno; en Casual Geographic ×4, 260 y tampoco. 1.0 = ninguno. Base: 1.4.
+ABRE_SECCION = 1.0
 # Bizarre Beasts: 2 punch-in ×1,25 en 15 min, en seco y los dos en la frase del giro (6:08,83 y 8:08,12). Base: 1.65.
 Z_FUERTE = 1.25
 
@@ -36,6 +37,13 @@ SFX = {"titulo": None, "seccion": None, "mapa": None, "dato": None, "golpe": Non
 #       Documentary, 4–8) → −9. Base: -13.
 # SECCION: tarjeta de capítulo sin voz, si la hay (10 de 13 cambian de bloque sin tarjeta): como SINVOZ. Base: -15.
 MUSICA_NIVELES = {"BASE": -21.5, "SINVOZ": -9.0, "SECCION": -9.0}
+
+# ---------- El recurso, entero (paso3_plan.py) ----------
+# El motor parte solo todo recurso de ≥ 3,2 s (×1,0 → ×1,25 a la mitad): aquí serían la mitad de los planos (mediana 2,9–4 s).
+# BBC, 313 planos de ≥ 3,2 s y ninguno partido; en 11 de 13 refs, 8 cortes de escala o menos en todo el vídeo. AntsCanada, 81 y
+# 25, pero con motivo (el detalle que se nombra, la acción que sigue), a ×1,4–1,5 y con vuelta. 0 = nunca solo; se pide en el
+# BROLL: (None, cx, cy) a mitad del plano, o la lista con la misma toma en dos trozos, para cortar donde toca. Base: 3.2.
+RECURSO_PARTE = 0
 
 # ---------- Variedad del recurso (paso3_plan.py) ----------
 # Lucas, 2026-12-03: «que no se repitan vídeos de stock o planos durante el vídeo… si encuentras suficientes, no repitas

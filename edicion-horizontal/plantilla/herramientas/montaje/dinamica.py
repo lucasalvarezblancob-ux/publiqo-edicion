@@ -16,6 +16,7 @@ NIVELES = getattr(sys.modules.get("plan"), "ESCALAS", None) or ajuste("ESCALAS",
 #   # G002: vuelta a ×1,0 entre escalas (13 de 13 refs)
 VUELTA = ajuste("ESCALAS_VUELTA", True)
 Z_FUERTE = ajuste("Z_FUERTE", 1.65)
+ABRE_SECCION = ajuste("ABRE_SECCION", 1.4)             # zoom hacia fuera al abrir un capítulo con quien habla (hasta esta escala → ×1,0 en 0,48 s); 1.0 = ninguno
 SEG_MIN, SEG_MAX = (F(s) for s in ajuste("CAMBIO_CADA", (2.48, 4.48)))   # segundos entre cambios de escala
 CARA_Y = ajuste("CARA_Y", 0.38)                         # la cara queda al 38 % del alto
 PAUSA = round(0.14 * FPS, 3)         # pausa entre palabras (en frames) que vale como límite de frase
@@ -123,7 +124,7 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=(), oidas=None):
             if e and e[1]["tipo"] == "fijo": pass
             elif e and e[1]["tipo"] in ("entra", "detalle"): v.update(z0=1.0, z1=min(e[1]["z"], tope), t=e[1].get("t", F(0.32)))
             elif e: v.update(z0=min(e[1]["z"], tope), z1=min(e[1]["z"], tope), ax=e[1].get("ax", 0.5))
-            elif cara and a in ini_seccion and b - a > F(1.2) and not charla: v.update(z0=min(1.4, tope), z1=1.0, t=F(0.48))   # abre la sección
+            elif ABRE_SECCION > 1 and cara and a in ini_seccion and b - a > F(1.2) and not charla: v.update(z0=min(ABRE_SECCION, tope), z1=1.0, t=F(0.48))   # abre la sección
             elif charla and sum(a <= w["o0"] < b for w in charla) < V_CHARLA * (b - a) / FPS: pass      # aquí hacen algo: se ve entero
             else:
                 k = ks[p["k"]] + 1; z = min(NIVELES[k % len(NIVELES)], tope)
