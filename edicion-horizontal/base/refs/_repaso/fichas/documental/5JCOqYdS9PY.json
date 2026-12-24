@@ -1,0 +1,4976 @@
+{
+ "video": {
+  "id": "5JCOqYdS9PY",
+  "titulo": "Why the Amazon Makes Australia Look Like a Joke",
+  "canal": "Casual Geographic",
+  "grupo": "documental",
+  "fecha": "2026-03-27",
+  "fps": "23,976 (24000/1001)",
+  "duracion": "24:01 (1441,0 s, 34.550 fotogramas); con voz de 0:11.32 a 23:33.72",
+  "hojas_vistas": "Todas las de las tres partes. Parte 1: 32 de 32: planos_00–05, medio_00–09, textos_00–13 y trans_00–01. Además, 13 láminas propias a 1–16 fotogramas en `detalle/p1_*.jpg`. Parte 2: 32 de 32 y 14 láminas propias. Parte 3: 32 de 32 y 19 láminas propias.",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–7:43.30",
+    "segundos": 463.3,
+    "planos": 127
+   },
+   {
+    "n": 2,
+    "tramo": "7:43.30–16:03.96",
+    "segundos": 500.67,
+    "planos": 116
+   },
+   {
+    "n": 3,
+    "tramo": "16:03.96–24:01.00",
+    "segundos": 477.06,
+    "planos": 114
+   }
+  ],
+  "lista_plano_a_plano": "Los 357 planos, con tiempo, duración, función, origen y qué se ve, están en `planos.lista` de parte_01, 02 y 03.json (carpeta de análisis, fuera del repo).",
+  "como_se_ha_medido": "Cortes rehechos con la diferencia entre fotogramas y los dudosos mirados a ojo. Quien presenta, textos y transiciones: a 1 fotograma. Zoom de fotos: entre el primer, el central y el último fotograma. Sonido: voz y resto separados, nivel y espectrograma. Función y tamaño de plano: a ojo."
+ },
+ "contexto": {
+  "de_que_va": "Réplica a la fama de Australia: el Amazonas es peor, y lo peor no es el animal famoso. Pasan 22 animales, de mamíferos a insectos, y el número uno es un empate entre el mosquito y nosotros.",
+  "que_promete": "«The most dangerous animals in it… may, no, will surprise you» (0:46.96). Se cobra a 21:38 (mosquito) y a 22:30 (ser humano).",
+  "a_quien": "A quien teme al animal de las películas. En cada bloque se lo desmonta y le da otro que no conocía.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:11.64",
+    "parte": "teaser",
+    "sirve_para": "Un jaguar comiendo, sin voz, y un capibara que mira. Enseña el tono: peligro y chiste."
+   },
+   {
+    "t": "0:11.64–0:57.18",
+    "parte": "tesis",
+    "sirve_para": "Australia contra el Amazonas en 18 planos. Acaba en la promesa."
+   },
+   {
+    "t": "0:57.18–1:10.78",
+    "parte": "respiro",
+    "sirve_para": "Negro y seis planos del jaguar con música sola. Es su cabecera, sin título."
+   },
+   {
+    "t": "1:10.78–3:37.55",
+    "parte": "jaguar",
+    "sirve_para": "Lo infla (salto, mordida, dos ataques) y luego lo desinfla con 84 ataques en 75 años."
+   },
+   {
+    "t": "3:37.55–5:07.10",
+    "parte": "nutria gigante",
+    "sirve_para": "Primero se la oye. Es más dura que el jaguar y aun así casi no ataca."
+   },
+   {
+    "t": "5:07.10–6:22.38",
+    "parte": "oso hormiguero",
+    "sirve_para": "El giro: el que se defiende mata más que el que caza (la «predator paradox», 5:47–6:16)."
+   },
+   {
+    "t": "6:22.38–7:00.55",
+    "parte": "pecarí",
+    "sirve_para": "La misma idea en manada. Es el clip borroso de 0:46.96, ahora nítido."
+   },
+   {
+    "t": "7:00.55–7:43.30",
+    "parte": "vampiro",
+    "sirve_para": "De la fuerza a la enfermedad. Sigue en la parte 2."
+   },
+   {
+    "t": "7:43.30–8:21.96",
+    "parte": "vampiro (sigue)",
+    "sirve_para": "Reparte la culpa: muerden a gente porque les quitamos la presa. Y los defiende (chocolate, tequila)."
+   },
+   {
+    "t": "8:21.96–8:31.05",
+    "parte": "puente",
+    "sirve_para": "Cierra los mamíferos con un guiño y abre los reptiles."
+   },
+   {
+    "t": "8:31.05–9:01.83",
+    "parte": "caimán, la víctima",
+    "sirve_para": "Siete verdugos en 31 s. Prepara el contraste con el siguiente."
+   },
+   {
+    "t": "9:01.83–10:06.06",
+    "parte": "caimán negro",
+    "sirve_para": "«Except there's one caiman…»: el que no es víctima. 66 ataques y 19 muertes; acaba en que el monstruo somos nosotros."
+   },
+   {
+    "t": "10:06.06–10:20.41",
+    "parte": "aviso de serpientes",
+    "sirve_para": "Ficha de videojuego y un minuto al que saltar. Es servicio y es chiste."
+   },
+   {
+    "t": "10:20.41–11:41.78",
+    "parte": "anaconda",
+    "sirve_para": "La infla (tamaño, abrazo, boca) y la desinfla: cero casos de comerse a alguien."
+   },
+   {
+    "t": "11:41.78–13:25.85",
+    "parte": "víbora lanceolada y cascabel muda",
+    "sirve_para": "La peligrosa de verdad. El bloque más largo y más serio: dos niñas."
+   },
+   {
+    "t": "13:25.85–14:39.46",
+    "parte": "rana venenosa",
+    "sirve_para": "De venenosa por mordisco a venenosa por tacto. La dosis va subiendo hasta la muerte."
+   },
+   {
+    "t": "14:39.46–15:11.16",
+    "parte": "arapaima, tiburón toro y pacú",
+    "sirve_para": "Repaso rápido: tres peces en 32 s."
+   },
+   {
+    "t": "15:11.16–15:50.20",
+    "parte": "candirú",
+    "sirve_para": "Cuenta la leyenda entera y luego la tira abajo con el estudio."
+   },
+   {
+    "t": "15:50.20–16:03.96",
+    "parte": "pirañas",
+    "sirve_para": "Mismo molde, mala prensa. Sigue en la parte 3."
+   },
+   {
+    "t": "16:03.96–16:22.73",
+    "parte": "piraña y pacú (sigue)",
+    "sirve_para": "Tres desmentidos seguidos, uno por plano, y pregunta por el pez de verdad."
+   },
+   {
+    "t": "16:22.73–17:10.82",
+    "parte": "anguila eléctrica",
+    "sirve_para": "Paga el misterio de 8:45. Lo que mata no es la descarga: es desmayarse en el agua."
+   },
+   {
+    "t": "17:10.82–17:25.79",
+    "parte": "puente y ficha de arañas",
+    "sirve_para": "Repasa los cuatro grupos vistos y abre el último. El aviso llega tarde a propósito."
+   },
+   {
+    "t": "17:25.79–18:07.71",
+    "parte": "tarántula goliat",
+    "sirve_para": "La que asusta y no hace nada: el patrón del vídeo en 42 s."
+   },
+   {
+    "t": "18:07.71–19:09.65",
+    "parte": "araña errante",
+    "sirve_para": "La que sí. Anécdota, efecto vergonzoso y la cifra que calma: menos de 20 muertes."
+   },
+   {
+    "t": "19:09.65–19:42.26",
+    "parte": "escolopendra",
+    "sirve_para": "La caza de verdad, en siete planos prestados, y un niño muerto contado sin imagen."
+   },
+   {
+    "t": "19:42.26–20:31.36",
+    "parte": "hormiga bala",
+    "sirve_para": "Pregunta al espectador, escala del dolor y rito. No ha matado a nadie."
+   },
+   {
+    "t": "20:31.36–20:37.95",
+    "parte": "resumen y giro",
+    "sirve_para": "Pone a los tres juntos para decir que no son ellos."
+   },
+   {
+    "t": "20:37.95–21:31.37",
+    "parte": "chinche besucona",
+    "sirve_para": "El bicho feo que nadie conoce y que mata a miles. Y puede que a Darwin, que ya salió a 0:40."
+   },
+   {
+    "t": "21:31.37–22:30.85",
+    "parte": "mosquito",
+    "sirve_para": "La respuesta. Antes, collage de todos los sospechosos."
+   },
+   {
+    "t": "22:30.85–22:55.37",
+    "parte": "ser humano",
+    "sirve_para": "El empate: deforestación y 1.700 activistas asesinados."
+   },
+   {
+    "t": "22:55.37–23:14.94",
+    "parte": "recuento y tesis",
+    "sirve_para": "Cinco animales en 6 s para decir que ni juntos. «Is another human»."
+   },
+   {
+    "t": "23:14.94–23:34.75",
+    "parte": "cierre",
+    "sirve_para": "Respeto y miedo; vuelven el jaguar y el capibara del arranque."
+   },
+   {
+    "t": "23:34.75–24:01.00",
+    "parte": "post-créditos",
+    "sirve_para": "Quién era el hombre con animales en la boca de 13:47.62."
+   }
+  ]
+ },
+ "planos": {
+  "total": 357,
+  "segundos": 1435.0,
+  "estatica_y_negro": "5 trozos, 6,05 s: dos estáticas y tres negros; no cuentan como planos",
+  "mediana_s": 3.5,
+  "media_s": 4.02,
+  "planos_min": 14.9,
+  "por_partes": [
+   {
+    "tramo": "0:00.00–7:43.30",
+    "planos": 127,
+    "planos_min": 16.5,
+    "mediana_s": 3.13
+   },
+   {
+    "tramo": "7:43.30–16:03.96",
+    "planos": 116,
+    "planos_min": 13.9,
+    "mediana_s": 4.02
+   },
+   {
+    "tramo": "16:03.96–24:01.00",
+    "planos": 114,
+    "planos_min": 14.5,
+    "mediana_s": 3.61
+   }
+  ],
+  "mas_cortos_de_1s": 14,
+  "mas_de_5s": 95,
+  "mas_de_10s": [
+   {
+    "t": "6:30.18",
+    "dur_s": 10.55,
+    "que": "pecaríes que cercan a quien graba"
+   },
+   {
+    "t": "11:58.97",
+    "dur_s": 12.68,
+    "que": "víbora que saca la lengua, con la tabla de mordeduras y muertes"
+   },
+   {
+    "t": "12:32.25",
+    "dur_s": 10.8,
+    "que": "víbora enroscada"
+   },
+   {
+    "t": "15:31.43",
+    "dur_s": 10.59,
+    "que": "candirú en un tubo; encima, el estudio con «1997» subrayado"
+   },
+   {
+    "t": "18:25.90",
+    "dur_s": 10.18,
+    "que": "araña dentro de una bolsa de plátanos"
+   },
+   {
+    "t": "18:36.07",
+    "dur_s": 11.43,
+    "que": "la misma araña con la rana, abierta sobre una hoja"
+   },
+   {
+    "t": "21:06.22",
+    "dur_s": 11.3,
+    "que": "huevos y crías de chinche; encima salta y se va el retrato de Darwin"
+   },
+   {
+    "t": "22:45.24",
+    "dur_s": 10.14,
+    "que": "voluntarios que plantan y contador «1,700»"
+   },
+   {
+    "t": "23:34.75",
+    "dur_s": 22.19,
+    "que": "post-créditos: el hombre que se saca una rana y una serpiente de la boca, con su historia escrita"
+   }
+  ],
+  "mas_de_8s": 23,
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Quien presenta a pantalla completa: nunca. Va recortado encima, el 32,8 % del vídeo."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 174,
+    "segundos": 678.65,
+    "pct": 47.1,
+    "mediana_s": 3.52,
+    "que_es": "El animal, la parte o la persona que se nombra."
+   },
+   {
+    "funcion": "accion",
+    "n": 112,
+    "segundos": 428.04,
+    "pct": 29.7,
+    "mediana_s": 3.29,
+    "que_es": "El animal hace algo: caza, muerde, nada, pica."
+   },
+   {
+    "funcion": "dato",
+    "n": 31,
+    "segundos": 175.64,
+    "pct": 12.2,
+    "mediana_s": 5.76,
+    "que_es": "Cifra, estudio, titular, comparación de tamaño o prueba."
+   },
+   {
+    "funcion": "sitio",
+    "n": 19,
+    "segundos": 77.65,
+    "pct": 5.4,
+    "mediana_s": 3.8,
+    "que_es": "Dónde pasa: río, selva, tala, incendio."
+   },
+   {
+    "funcion": "gracia",
+    "n": 12,
+    "segundos": 53.27,
+    "pct": 3.7,
+    "mediana_s": 2.27,
+    "que_es": "Broma visual, incluido el post-créditos (22,2 s)."
+   },
+   {
+    "funcion": "respiro",
+    "n": 6,
+    "segundos": 13.04,
+    "pct": 0.9,
+    "mediana_s": 2.15,
+    "que_es": "Solo en el arranque: jaguar sin voz (0:00 y 0:57)."
+   },
+   {
+    "funcion": "transicion",
+    "n": 2,
+    "segundos": 5.42,
+    "pct": 0.4,
+    "mediana_s": 2.71,
+    "que_es": "Las dos fichas TRIGGER WARNING."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 1,
+    "segundos": 3.29,
+    "pct": 0.2,
+    "mediana_s": 3.29,
+    "que_es": "El capibara que mira (0:07.92)."
+   }
+  ],
+  "reparto_aviso": "Una función por plano, la que manda. Los segundos se han sumado de las tres partes; los % son sobre 1441 s.",
+  "ritmo_por_bloque": [
+   {
+    "bloque": "teaser",
+    "desde_s": 0,
+    "hasta_s": 11.64,
+    "planos": 4,
+    "segundos": 11.64,
+    "planos_min": 20.6,
+    "mediana_s": 2.85,
+    "max_s": 3.29,
+    "presentador_s": 0,
+    "presentador_pct": 0.0,
+    "palabras_min": 5
+   },
+   {
+    "bloque": "tesis",
+    "desde_s": 11.64,
+    "hasta_s": 57.18,
+    "planos": 18,
+    "segundos": 45.54,
+    "planos_min": 23.7,
+    "mediana_s": 2.38,
+    "max_s": 4.88,
+    "presentador_s": 10.9,
+    "presentador_pct": 23.8,
+    "palabras_min": 208
+   },
+   {
+    "bloque": "respiro",
+    "desde_s": 57.18,
+    "hasta_s": 70.78,
+    "planos": 6,
+    "segundos": 13.6,
+    "planos_min": 26.5,
+    "mediana_s": 2.15,
+    "max_s": 2.92,
+    "presentador_s": 0,
+    "presentador_pct": 0.0,
+    "palabras_min": 4
+   },
+   {
+    "bloque": "jaguar",
+    "desde_s": 70.78,
+    "hasta_s": 217.55,
+    "planos": 38,
+    "segundos": 146.77,
+    "planos_min": 15.5,
+    "mediana_s": 3.46,
+    "max_s": 8.93,
+    "presentador_s": 41.4,
+    "presentador_pct": 28.2,
+    "palabras_min": 210
+   },
+   {
+    "bloque": "nutria",
+    "desde_s": 217.55,
+    "hasta_s": 307.1,
+    "planos": 22,
+    "segundos": 89.55,
+    "planos_min": 14.7,
+    "mediana_s": 3.63,
+    "max_s": 9.97,
+    "presentador_s": 25.0,
+    "presentador_pct": 27.9,
+    "palabras_min": 198
+   },
+   {
+    "bloque": "oso hormiguero",
+    "desde_s": 307.1,
+    "hasta_s": 382.38,
+    "planos": 20,
+    "segundos": 75.28,
+    "planos_min": 15.9,
+    "mediana_s": 3.21,
+    "max_s": 9.93,
+    "presentador_s": 27.3,
+    "presentador_pct": 36.3,
+    "palabras_min": 212
+   },
+   {
+    "bloque": "pecarí",
+    "desde_s": 382.38,
+    "hasta_s": 420.55,
+    "planos": 9,
+    "segundos": 38.17,
+    "planos_min": 14.1,
+    "mediana_s": 2.92,
+    "max_s": 10.55,
+    "presentador_s": 22.2,
+    "presentador_pct": 58.1,
+    "palabras_min": 225
+   },
+   {
+    "bloque": "vampiro",
+    "desde_s": 420.55,
+    "hasta_s": 501.96,
+    "planos": 21,
+    "segundos": 81.41,
+    "planos_min": 15.5,
+    "mediana_s": 3.21,
+    "max_s": 8.59,
+    "presentador_s": 29.2,
+    "presentador_pct": 35.9,
+    "palabras_min": 204
+   },
+   {
+    "bloque": "puente: de mamíferos a reptiles",
+    "desde_s": 501.96,
+    "hasta_s": 511.05,
+    "planos": 2,
+    "segundos": 9.09,
+    "planos_min": 13.2,
+    "mediana_s": 4.54,
+    "max_s": 7.05,
+    "presentador_s": 2.5,
+    "presentador_pct": 27.1,
+    "palabras_min": 224
+   },
+   {
+    "bloque": "caimán, la víctima",
+    "desde_s": 511.05,
+    "hasta_s": 541.83,
+    "planos": 11,
+    "segundos": 30.78,
+    "planos_min": 21.4,
+    "mediana_s": 2.84,
+    "max_s": 4.59,
+    "presentador_s": 12.1,
+    "presentador_pct": 39.3,
+    "palabras_min": 226
+   },
+   {
+    "bloque": "caimán negro",
+    "desde_s": 541.83,
+    "hasta_s": 606.06,
+    "planos": 16,
+    "segundos": 64.23,
+    "planos_min": 14.9,
+    "mediana_s": 3.42,
+    "max_s": 7.76,
+    "presentador_s": 26.2,
+    "presentador_pct": 40.8,
+    "palabras_min": 220
+   },
+   {
+    "bloque": "aviso de serpientes",
+    "desde_s": 606.06,
+    "hasta_s": 620.41,
+    "planos": 4,
+    "segundos": 14.35,
+    "planos_min": 16.7,
+    "mediana_s": 3.75,
+    "max_s": 4.17,
+    "presentador_s": 8.3,
+    "presentador_pct": 58.1,
+    "palabras_min": 213
+   },
+   {
+    "bloque": "anaconda",
+    "desde_s": 620.41,
+    "hasta_s": 701.78,
+    "planos": 19,
+    "segundos": 81.37,
+    "planos_min": 14.0,
+    "mediana_s": 4.5,
+    "max_s": 6.84,
+    "presentador_s": 22.5,
+    "presentador_pct": 27.7,
+    "palabras_min": 222
+   },
+   {
+    "bloque": "víbora lanceolada y cascabel muda",
+    "desde_s": 701.78,
+    "hasta_s": 805.85,
+    "planos": 19,
+    "segundos": 104.07,
+    "planos_min": 11.0,
+    "mediana_s": 5.17,
+    "max_s": 12.68,
+    "presentador_s": 45.6,
+    "presentador_pct": 43.8,
+    "palabras_min": 238
+   },
+   {
+    "bloque": "rana venenosa",
+    "desde_s": 805.85,
+    "hasta_s": 879.46,
+    "planos": 16,
+    "segundos": 73.61,
+    "planos_min": 13.0,
+    "mediana_s": 4.38,
+    "max_s": 7.42,
+    "presentador_s": 22.5,
+    "presentador_pct": 30.5,
+    "palabras_min": 205
+   },
+   {
+    "bloque": "peces: arapaima, tiburón toro, pacú",
+    "desde_s": 879.46,
+    "hasta_s": 911.16,
+    "planos": 9,
+    "segundos": 31.7,
+    "planos_min": 17.0,
+    "mediana_s": 2.79,
+    "max_s": 6.97,
+    "presentador_s": 3.5,
+    "presentador_pct": 11.2,
+    "palabras_min": 221
+   },
+   {
+    "bloque": "candirú",
+    "desde_s": 911.16,
+    "hasta_s": 950.2,
+    "planos": 5,
+    "segundos": 39.04,
+    "planos_min": 7.7,
+    "mediana_s": 7.51,
+    "max_s": 10.59,
+    "presentador_s": 14.3,
+    "presentador_pct": 36.6,
+    "palabras_min": 214
+   },
+   {
+    "bloque": "pirañas",
+    "desde_s": 950.2,
+    "hasta_s": 982.73,
+    "planos": 8,
+    "segundos": 32.53,
+    "planos_min": 14.8,
+    "mediana_s": 4.05,
+    "max_s": 6.01,
+    "presentador_s": 6.01,
+    "presentador_pct": 18.5,
+    "palabras_min": 209
+   },
+   {
+    "bloque": "anguila eléctrica",
+    "desde_s": 982.73,
+    "hasta_s": 1030.82,
+    "planos": 14,
+    "segundos": 48.09,
+    "planos_min": 17.5,
+    "mediana_s": 3.21,
+    "max_s": 9.22,
+    "presentador_s": 17.98,
+    "presentador_pct": 37.4,
+    "palabras_min": 237
+   },
+   {
+    "bloque": "puente y ficha de arañas",
+    "desde_s": 1030.82,
+    "hasta_s": 1045.79,
+    "planos": 2,
+    "segundos": 14.97,
+    "planos_min": 8.0,
+    "mediana_s": 4.23,
+    "max_s": 5.71,
+    "presentador_s": 9.47,
+    "presentador_pct": 63.2,
+    "palabras_min": 140
+   },
+   {
+    "bloque": "tarántula goliat",
+    "desde_s": 1045.79,
+    "hasta_s": 1087.71,
+    "planos": 13,
+    "segundos": 41.92,
+    "planos_min": 18.6,
+    "mediana_s": 2.5,
+    "max_s": 9.05,
+    "presentador_s": 12.64,
+    "presentador_pct": 30.1,
+    "palabras_min": 233
+   },
+   {
+    "bloque": "araña errante",
+    "desde_s": 1087.71,
+    "hasta_s": 1149.65,
+    "planos": 10,
+    "segundos": 61.94,
+    "planos_min": 9.7,
+    "mediana_s": 5.79,
+    "max_s": 11.43,
+    "presentador_s": 25.11,
+    "presentador_pct": 40.5,
+    "palabras_min": 207
+   },
+   {
+    "bloque": "escolopendra",
+    "desde_s": 1149.65,
+    "hasta_s": 1182.26,
+    "planos": 11,
+    "segundos": 32.62,
+    "planos_min": 20.2,
+    "mediana_s": 2.34,
+    "max_s": 8.13,
+    "presentador_s": 22.81,
+    "presentador_pct": 69.9,
+    "palabras_min": 226
+   },
+   {
+    "bloque": "hormiga bala",
+    "desde_s": 1182.26,
+    "hasta_s": 1231.36,
+    "planos": 11,
+    "segundos": 49.09,
+    "planos_min": 13.4,
+    "mediana_s": 4.21,
+    "max_s": 7.67,
+    "presentador_s": 18.35,
+    "presentador_pct": 37.4,
+    "palabras_min": 208
+   },
+   {
+    "bloque": "resumen de los tres y giro",
+    "desde_s": 1231.36,
+    "hasta_s": 1237.95,
+    "planos": 2,
+    "segundos": 6.59,
+    "planos_min": 18.2,
+    "mediana_s": 3.29,
+    "max_s": 5.8,
+    "presentador_s": 1.79,
+    "presentador_pct": 27.2,
+    "palabras_min": 219
+   },
+   {
+    "bloque": "chinche besucona",
+    "desde_s": 1237.95,
+    "hasta_s": 1291.37,
+    "planos": 12,
+    "segundos": 53.43,
+    "planos_min": 13.5,
+    "mediana_s": 3.48,
+    "max_s": 11.3,
+    "presentador_s": 22.4,
+    "presentador_pct": 41.9,
+    "palabras_min": 194
+   },
+   {
+    "bloque": "collage y mosquito",
+    "desde_s": 1291.37,
+    "hasta_s": 1350.85,
+    "planos": 14,
+    "segundos": 59.48,
+    "planos_min": 14.1,
+    "mediana_s": 4.54,
+    "max_s": 7.97,
+    "presentador_s": 9.97,
+    "presentador_pct": 16.8,
+    "palabras_min": 184
+   },
+   {
+    "bloque": "ser humano",
+    "desde_s": 1350.85,
+    "hasta_s": 1375.37,
+    "planos": 5,
+    "segundos": 24.52,
+    "planos_min": 12.2,
+    "mediana_s": 3.84,
+    "max_s": 10.14,
+    "presentador_s": 2.54,
+    "presentador_pct": 10.4,
+    "palabras_min": 188
+   },
+   {
+    "bloque": "recuento y tesis",
+    "desde_s": 1375.37,
+    "hasta_s": 1394.94,
+    "planos": 8,
+    "segundos": 19.56,
+    "planos_min": 24.5,
+    "mediana_s": 0.88,
+    "max_s": 8.17,
+    "presentador_s": 8.17,
+    "presentador_pct": 41.8,
+    "palabras_min": 206
+   },
+   {
+    "bloque": "cierre",
+    "desde_s": 1394.94,
+    "hasta_s": 1414.75,
+    "planos": 7,
+    "segundos": 19.81,
+    "planos_min": 21.2,
+    "mediana_s": 2.25,
+    "max_s": 5.84,
+    "presentador_s": 1.88,
+    "presentador_pct": 9.5,
+    "palabras_min": 200
+   },
+   {
+    "bloque": "post-créditos",
+    "desde_s": 1414.75,
+    "hasta_s": 1436.94,
+    "planos": 1,
+    "segundos": 22.19,
+    "planos_min": 2.7,
+    "mediana_s": 22.19,
+    "max_s": 22.19,
+    "presentador_s": 0.0,
+    "presentador_pct": 0.0,
+    "palabras_min": 0
+   }
+  ],
+  "lectura_del_ritmo": "El paso lo marca el tipo de frase, no el animal. Enumerar: 19–25 planos por minuto (tesis, palizas al caimán, caza de la escolopendra, lista final). Explicar o contar algo grave: 8–13 (víbora, candirú, araña errante). El vídeo se hace más lento en el centro (mediana 3,1 → 4,0 s) y vuelve a apretar al final (3,6 s).",
+  "cortes_del_detector": {
+   "cuenta": "318 del detector; sobraban 12 y faltaban unos 55. Quedan 357 planos, dos estáticas y tres negros.",
+   "donde_falla": "Entre dos planos oscuros o del mismo color, en los empujones, cuando un plano se vuelve composición y en móviles que saltan (esos los cuenta de más)."
+  },
+  "que_dispara_el_recurso": {
+   "la_frase": "De 342 cortes con voz, 229 (67 %) caen a ±0,20 s del inicio de una frase o cláusula y 249 (73 %) a ±0,30 s. Por partes: 69, 72 y 60 %. En las partes 1 y 2, contando lo que la transcripción no puntúa, sube a 80–83 %.",
+   "la_palabra": "280 de 342 (82 %) caen a ±0,15 s del inicio de alguna palabra: no parte palabras.",
+   "adelanto": "El corte cae encima de la primera sílaba de la frase (desfase mediano 0,01–0,02 s) y lo nombrado llega 0,1–2,5 s después (3–60 fotogramas).",
+   "ejemplos": [
+    {
+     "palabra": "Darien",
+     "corte": "0:16.56",
+     "adelanto_s": 0.56,
+     "fotogramas": 13
+    },
+    {
+     "palabra": "Serengeti",
+     "corte": "0:18.23",
+     "adelanto_s": 0.75,
+     "fotogramas": 18
+    },
+    {
+     "palabra": "cities",
+     "corte": "0:37.16",
+     "adelanto_s": 0.62,
+     "fotogramas": 15
+    },
+    {
+     "palabra": "Darwin",
+     "corte": "0:40.04",
+     "adelanto_s": 0.66,
+     "fotogramas": 16
+    },
+    {
+     "palabra": "skull",
+     "corte": "1:34.64",
+     "adelanto_s": 0.67,
+     "fotogramas": 16
+    },
+    {
+     "palabra": "turtle",
+     "corte": "1:47.44",
+     "adelanto_s": 1.06,
+     "fotogramas": 25,
+     "nota": "la tortuga ya se ve en el plano anterior, 1:45.86"
+    },
+    {
+     "palabra": "caiman",
+     "corte": "1:51.69",
+     "adelanto_s": 1.01,
+     "fotogramas": 24
+    },
+    {
+     "palabra": "claw hammer",
+     "corte": "2:09.09",
+     "adelanto_s": 1.81,
+     "fotogramas": 43
+    },
+    {
+     "palabra": "vampire",
+     "corte": "7:05.55",
+     "adelanto_s": 0.17,
+     "fotogramas": 4,
+     "nota": "justo: es la revelación"
+    },
+    {
+     "palabra": "tequila",
+     "corte": "8:14.41",
+     "adelanto_s": 1.38,
+     "fotogramas": 33
+    },
+    {
+     "palabra": "jaguars",
+     "corte": "8:39.56",
+     "adelanto_s": 1.07,
+     "fotogramas": 26
+    },
+    {
+     "palabra": "otters",
+     "corte": "8:41.44",
+     "adelanto_s": 0.91,
+     "fotogramas": 22
+    },
+    {
+     "palabra": "anaconda",
+     "corte": "8:43.11",
+     "adelanto_s": 1.16,
+     "fotogramas": 28
+    },
+    {
+     "palabra": "heron",
+     "corte": "8:48.36",
+     "adelanto_s": 2.21,
+     "fotogramas": 53
+    },
+    {
+     "palabra": "rodents",
+     "corte": "8:51.20",
+     "adelanto_s": 0.87,
+     "fotogramas": 21
+    },
+    {
+     "palabra": "predator",
+     "corte": "8:52.78",
+     "adelanto_s": 3.29,
+     "fotogramas": 79,
+     "nota": "la foto da la respuesta 3,3 s antes de que acabe la frase, y la voz no dice que es el ser humano"
+    },
+    {
+     "palabra": "black caiman",
+     "corte": "9:04.29",
+     "adelanto_s": 0.12,
+     "fotogramas": 3
+    },
+    {
+     "palabra": "tail",
+     "corte": "9:42.08",
+     "adelanto_s": 0.73,
+     "fotogramas": 18
+    },
+    {
+     "palabra": "capybara",
+     "corte": "9:58.31",
+     "adelanto_s": 1.7,
+     "fotogramas": 41
+    },
+    {
+     "palabra": "reticulated python",
+     "corte": "10:20.41",
+     "adelanto_s": 2.07,
+     "fotogramas": 50
+    },
+    {
+     "palabra": "windpipe",
+     "corte": "11:00.12",
+     "adelanto_s": 0.28,
+     "fotogramas": 7
+    },
+    {
+     "palabra": "shoulders",
+     "corte": "11:09.79",
+     "adelanto_s": 0.25,
+     "fotogramas": 6
+    },
+    {
+     "palabra": "common lancehead",
+     "corte": "11:51.34",
+     "adelanto_s": 0.22,
+     "fotogramas": 5,
+     "nota": "guarda el nombre: corta en mitad de «the most infamous is | the common lancehead»"
+    },
+    {
+     "palabra": "quarter",
+     "corte": "13:37.57",
+     "adelanto_s": 2.15,
+     "fotogramas": 52
+    },
+    {
+     "palabra": "Bushmaster",
+     "corte": "13:18.63",
+     "adelanto_s": 3.61,
+     "fotogramas": 87,
+     "nota": "la serpiente correcta entra en un recuadro a 13:22.3, con la palabra"
+    },
+    {
+     "palabra": "arapaima",
+     "corte": "14:46.43",
+     "adelanto_s": 0.15,
+     "fotogramas": 4
+    },
+    {
+     "palabra": "bull sharks",
+     "corte": "14:51.60",
+     "adelanto_s": 0.0,
+     "fotogramas": 0
+    },
+    {
+     "palabra": "pacu",
+     "corte": "15:06.16",
+     "adelanto_s": 0.22,
+     "fotogramas": 5
+    },
+    {
+     "palabra": "1997",
+     "corte": "15:31.43",
+     "adelanto_s": 5.09,
+     "fotogramas": 122,
+     "nota": "el estudio sale a 15:33.85 y se subraya a 15:34.3, 2,2 s antes de decirlo"
+    },
+    {
+     "palabra": "headlines",
+     "corte": "16:00.58",
+     "adelanto_s": 1.32,
+     "fotogramas": 32,
+     "nota": "los dos titulares sí van en la palabra: 16:01.84 y 16:02.34"
+    },
+    {
+     "palabra": "electric eel",
+     "corte": "16:25.36",
+     "adelanto_s": 2.54,
+     "fotogramas": 61,
+     "nota": "el animal se ve antes de que acabe la adivinanza"
+    },
+    {
+     "palabra": "catfish",
+     "corte": "16:29.11",
+     "adelanto_s": 1.11,
+     "fotogramas": 27,
+     "nota": "el rótulo"
+    },
+    {
+     "palabra": "jump",
+     "corte": "16:48.72",
+     "adelanto_s": 0.98,
+     "fotogramas": 23
+    },
+    {
+     "palabra": "organs",
+     "corte": "17:03.23",
+     "adelanto_s": 1.57,
+     "fotogramas": 38,
+     "nota": "«electric organs»"
+    },
+    {
+     "palabra": "rats",
+     "corte": "17:33.59",
+     "adelanto_s": 0.64,
+     "fotogramas": 15
+    },
+    {
+     "palabra": "soup",
+     "corte": "17:38.77",
+     "adelanto_s": 3.16,
+     "fotogramas": 76
+    },
+    {
+     "palabra": "hairs",
+     "corte": "17:54.28",
+     "adelanto_s": 1.37,
+     "fotogramas": 33
+    },
+    {
+     "palabra": "coati",
+     "corte": "18:01.96",
+     "adelanto_s": 1.55,
+     "fotogramas": 37
+    },
+    {
+     "palabra": "delicacy",
+     "corte": "18:05.33",
+     "adelanto_s": 1.56,
+     "fotogramas": 37
+    },
+    {
+     "palabra": "Brazilian",
+     "corte": "18:10.13",
+     "adelanto_s": 0.0,
+     "fotogramas": 0,
+     "nota": "la estática separa «is a different ballgame» del nombre"
+    },
+    {
+     "palabra": "Die Hard",
+     "corte": "19:09.65",
+     "adelanto_s": 0.5,
+     "fotogramas": 12
+    },
+    {
+     "palabra": "birds",
+     "corte": "19:19.87",
+     "adelanto_s": 0.54,
+     "fotogramas": 13,
+     "nota": "dice pájaros y enseña un ratón, que llega a «rats» 1,7 s después"
+    },
+    {
+     "palabra": "glove",
+     "corte": "20:11.75",
+     "adelanto_s": 0.96,
+     "fotogramas": 23
+    },
+    {
+     "palabra": "This",
+     "corte": "20:37.95",
+     "adelanto_s": 0.03,
+     "fotogramas": 1,
+     "nota": "la respuesta sale con la palabra"
+    },
+    {
+     "palabra": "mosquito",
+     "corte": "21:38.17",
+     "adelanto_s": 0.17,
+     "fotogramas": 4,
+     "nota": "igual: la respuesta espera"
+    },
+    {
+     "palabra": "anacondas",
+     "corte": "22:57.46",
+     "adelanto_s": 0.02,
+     "fotogramas": 0
+    },
+    {
+     "palabra": "caiman",
+     "corte": "22:58.29",
+     "adelanto_s": 0.0,
+     "fotogramas": 0
+    },
+    {
+     "palabra": "venomous snakes",
+     "corte": "22:59.00",
+     "adelanto_s": 0.14,
+     "fotogramas": 3
+    },
+    {
+     "palabra": "spiders",
+     "corte": "22:59.75",
+     "adelanto_s": 0.0,
+     "fotogramas": 0
+    },
+    {
+     "palabra": "panther",
+     "corte": "23:16.48",
+     "adelanto_s": 0.24,
+     "fotogramas": 6
+    },
+    {
+     "palabra": "respect",
+     "corte": "23:26.61",
+     "adelanto_s": 0.89,
+     "fotogramas": 21
+    }
+   ],
+   "cuando_no_se_adelanta": [
+    "Revelación: 7:05.55 «vampire bat» (0,17 s), 20:37.95 «This is.» (0,03 s), 21:38.17 «mosquito» (0,17 s). La imagen y la palabra, juntas.",
+    "Lista rápida: 22:57.46–22:59.75, a ≤ 0,14 s de cada nombre.",
+    "Montaje prestado: caza y rito (19:19.87–19:34.13 y 20:07.71–20:24.26) guardan los cortes del documental de origen."
+   ],
+   "sin_voz": "0:00–0:11.32, 0:57.00–1:10.51, 3:37.29–3:43.22, las dos fichas (10:09.4 y 17:22.4) y el final desde 23:33.72."
+  },
+  "entre_tomas_de_lo_mismo": "No alarga una toma: cambia de fuente. La anaconda pasa por terrario, hierba, orilla, anillos, foto y agua en 45 s (10:23–11:08); la tortuga, por cámara trampa, foto y playa (1:45.86–1:51.69). Solo se queda en una fuente cuando la acción ya viene montada (19:19.87–19:34.13).",
+  "repeticiones": {
+   "resumen": "15 vueltas en 24 minutos. Casi todas con otro tramo y con motivo: pagar una promesa, sacar una moraleja o cerrar el círculo. Un solo tramo sale dos veces (la chinche) y es la única sin motivo.",
+   "lista": [
+    {
+     "que": "pecaríes que se acercan",
+     "donde": [
+      "0:46.96 (1,75 s, desenfocado del todo)",
+      "6:30.18 (10,55 s, nítido)"
+     ],
+     "por_que": "Esconde la respuesta de la promesa y la enseña 5 min 43 s después.",
+     "seguro": "Sí, a ojo: mismo animal de morro claro, misma mata y el segundo entra por la derecha igual (`detalle/p1_borroso_pecari.jpg`)."
+    },
+    {
+     "que": "nutrias alrededor de un caimán",
+     "donde": [
+      "4:03.53 (2,46 s)",
+      "4:56.38 (4,55 s, otro tramo)"
+     ],
+     "por_que": "Cierra el bloque con quien presenta encima.",
+     "seguro": "sí, a ojo"
+    },
+    {
+     "que": "jaguar contra oso hormiguero de noche",
+     "donde": [
+      "5:21.86 (9,93 s)",
+      "6:13.50 (2,88 s, otro tramo)"
+     ],
+     "por_que": "Vuelve en la moraleja: «you fear the prey more than the predator».",
+     "seguro": "sí, a ojo"
+    },
+    {
+     "que": "TikTok de la chica en la orilla",
+     "donde": [
+      "3:38.13 (5,76 s)",
+      "3:43.89 (6,05 s, congelado y ×1,29 más cerca)"
+     ],
+     "por_que": "Comenta lo que acaba de sonar sin que la imagen compita.",
+     "seguro": "sí"
+    },
+    {
+     "que": "caimán que nada de lado",
+     "donde": [
+      "9:11.05 (4,38 s, de la cabeza hacia atrás)",
+      "9:42.08 (3,34 s, la cola con crestas)"
+     ],
+     "por_que": "Guarda la cola para «the force of their tail».",
+     "seguro": "sí, a ojo: mismo reflejo verde y misma luz (`detalle/p2_dudas_c.jpg`)"
+    },
+    {
+     "que": "barca verde de pescadores",
+     "donde": [
+      "9:25.23 (5,30 s, saca un pez)",
+      "9:34.41 (3,50 s, el caimán se acerca)"
+     ],
+     "por_que": "Primero el sitio de los ataques, luego la prueba de «attack anything that moves».",
+     "seguro": "sí, a ojo"
+    },
+    {
+     "que": "archivo del vampiro en la pierna",
+     "donde": [
+      "8:16.41 (2,92 s)",
+      "8:20.79 (1,17 s, se oscurece)"
+     ],
+     "por_que": "Vuelve a la pierna para cerrar «aren't zero».",
+     "seguro": "sí, a ojo"
+    },
+    {
+     "que": "víbora enroscada",
+     "donde": [
+      "13:06.49 (3,29 s, recula)",
+      "13:09.79 (6,63 s, repta)"
+     ],
+     "por_que": "Parece el mismo animal en dos momentos; van seguidos.",
+     "seguro": "probable"
+    },
+    {
+     "que": "capibara que mira",
+     "donde": [
+      "0:07.92 (3,29 s, pequeño, sobre marco azul)",
+      "23:28.03 (0,88 s, a pantalla completa)"
+     ],
+     "por_que": "Cierra en círculo: de testigo en un marco a protagonista.",
+     "seguro": "sí: mismo encuadre (`detalle/p3_repes.jpg`)"
+    },
+    {
+     "que": "jaguar con un caimán entre ramas",
+     "donde": [
+      "0:00.00–0:07.92, en marco",
+      "23:26.61 (1,42 s)"
+     ],
+     "por_que": "Vuelve la escena del arranque para «both are worthy of our respect».",
+     "seguro": "probable: parece otro momento de la misma escena"
+    },
+    {
+     "que": "el hombre con animales en la boca",
+     "donde": [
+      "13:47.62 (1,92 s)",
+      "23:34.75 (22,19 s)"
+     ],
+     "por_que": "Queda sin explicar 10 minutos y se paga después del final.",
+     "seguro": "sí"
+    },
+    {
+     "que": "araña errante con una rana",
+     "donde": [
+      "18:10.13 (7,22 s, de cerca)",
+      "18:36.07 (11,43 s, abierta)",
+      "22:59.75 (0,83 s)",
+      "23:00.59, dentro de la cuadrícula"
+     ],
+     "por_que": "Es el retrato del animal; en la lista basta con reconocerlo.",
+     "seguro": "sí"
+    },
+    {
+     "que": "chinche en película vieja",
+     "donde": [
+      "20:43.66 (9,26 s, cálida)",
+      "21:22.53 (8,84 s, casi sin color y con una línea negra)"
+     ],
+     "por_que": "No hay motivo a la vista: parece falta de material, disimulada con el color.",
+     "seguro": "sí: mismos gestos"
+    },
+    {
+     "que": "araña errante en el suelo",
+     "donde": [
+      "18:47.50 (4,92 s)",
+      "20:31.36 (0,80 s) y el tríptico"
+     ],
+     "por_que": "Vuelve en el resumen de los tres.",
+     "seguro": "probable"
+    },
+    {
+     "que": "chinche en la placa",
+     "donde": [
+      "20:55.55",
+      "20:57.88",
+      "21:02.43 y 21:03.76, bajo las fotos"
+     ],
+     "por_que": "Fondo de las fotos de pacientes.",
+     "seguro": "sí, a ojo"
+    }
+   ]
+  },
+  "vestidos": {
+   "resumen": "El 66 % de los planos va limpio. El resto se viste según lo que es: móvil, archivo o ajeno.",
+   "lista": [
+    {
+     "vestido": "limpio",
+     "n": 236,
+     "segundos": 932.52
+    },
+    {
+     "vestido": "lados desenfocados",
+     "n": 68,
+     "segundos": 292.41
+    },
+    {
+     "vestido": "marco oscuro con motas",
+     "n": 17,
+     "segundos": 69.73
+    },
+    {
+     "vestido": "tres verticales con borde blanco",
+     "n": 4,
+     "segundos": 21.94
+    },
+    {
+     "vestido": "rayas de película",
+     "n": 5,
+     "segundos": 18.26
+    },
+    {
+     "vestido": "película vieja en blanco y negro",
+     "n": 2,
+     "segundos": 13.72
+    },
+    {
+     "vestido": "marco azul con destellos",
+     "n": 4,
+     "segundos": 11.21
+    },
+    {
+     "vestido": "fondo blanco",
+     "n": 2,
+     "segundos": 11.14
+    },
+    {
+     "vestido": "en blanco y negro",
+     "n": 3,
+     "segundos": 10.96
+    },
+    {
+     "vestido": "los cuatro bordes desenfocados",
+     "n": 2,
+     "segundos": 10.17
+    },
+    {
+     "vestido": "barras negras finas",
+     "n": 2,
+     "segundos": 9.09
+    },
+    {
+     "vestido": "pantalla completa",
+     "n": 3,
+     "segundos": 6.67
+    },
+    {
+     "vestido": "película vieja al final",
+     "n": 1,
+     "segundos": 5.92
+    },
+    {
+     "vestido": "collage 2×2 sobre fondo oscuro con motas",
+     "n": 1,
+     "segundos": 4.71
+    },
+    {
+     "vestido": "viñeta",
+     "n": 1,
+     "segundos": 3.63
+    },
+    {
+     "vestido": "fondo oscuro con motas",
+     "n": 1,
+     "segundos": 3.5
+    },
+    {
+     "vestido": "cuadrícula 2×2 con cruz blanca",
+     "n": 1,
+     "segundos": 3.46
+    },
+    {
+     "vestido": "collage",
+     "n": 1,
+     "segundos": 2.21
+    },
+    {
+     "vestido": "bandas negras a los lados",
+     "n": 1,
+     "segundos": 1.75
+    },
+    {
+     "vestido": "díptico con línea blanca",
+     "n": 1,
+     "segundos": 1.08
+    },
+    {
+     "vestido": "cuadrícula 2×2 y tarjeta en el centro",
+     "n": 1,
+     "segundos": 0.92
+    }
+   ]
+  }
+ },
+ "planos_vacios": {
+  "resumen": "47 trozos sin animal a la vista o donde casi no se ve, 119,39 s sumados (8,3 % del vídeo). Ningún techo, pasillo ni espaldas de relleno. Las dos paredes (10:20.41 y 18:21.10) son de móviles donde el animal aparece a los 2 s.",
+  "n": 47,
+  "segundos": 119.39,
+  "por_veredicto": {
+   "a propósito": {
+    "n": 24,
+    "segundos": 59.93
+   },
+   "literal": {
+    "n": 7,
+    "segundos": 19.8
+   },
+   "fallo suyo": {
+    "n": 1,
+    "segundos": 1.5
+   },
+   "flojo": {
+    "n": 15,
+    "segundos": 38.16
+   }
+  },
+  "censo": [
+   {
+    "t": "0:11.22",
+    "dur_s": 0.42,
+    "que": "estática de televisor",
+    "encima": "nada: corta el meme a media frase",
+    "veredicto": "a propósito",
+    "por_que": "rompe el teaser"
+   },
+   {
+    "t": "0:25.9",
+    "dur_s": 1.7,
+    "que": "agua oscura después de que se trague el pez",
+    "encima": "«factory of nonsense on the planet»",
+    "veredicto": "a propósito",
+    "por_que": "lo que asusta es que ya no se ve el pez"
+   },
+   {
+    "t": "0:37.16",
+    "dur_s": 1.46,
+    "que": "geoglifos desde el aire",
+    "encima": "«has swallowed cities»",
+    "veredicto": "literal",
+    "por_que": "son las ciudades"
+   },
+   {
+    "t": "0:46.96",
+    "dur_s": 1.75,
+    "que": "clip desenfocado hasta no reconocerse",
+    "encima": "«but the most dangerous animals in it»",
+    "veredicto": "a propósito",
+    "por_que": "esconde al pecarí de 6:30"
+   },
+   {
+    "t": "0:53.60",
+    "dur_s": 3.59,
+    "que": "selva inundada desde una barca, sin animal; acaba en negro",
+    "encima": "«what better way to start than with the actual king of the jungle?»",
+    "veredicto": "a propósito",
+    "por_que": "es la entrada al sitio y prepara el negro"
+   },
+   {
+    "t": "0:57.18",
+    "dur_s": 0.54,
+    "que": "negro",
+    "encima": "sin voz",
+    "veredicto": "a propósito",
+    "por_que": "separa la tesis de la entrada del jaguar"
+   },
+   {
+    "t": "2:03.5",
+    "dur_s": 1.5,
+    "que": "suelo de la barca, una cuerda y unos zapatos",
+    "encima": "«you'd have no chance if John Whiskers…»",
+    "veredicto": "fallo suyo",
+    "por_que": "arranque del clip sin recortar: el jaguar del árbol tarda ≈ 2 s"
+   },
+   {
+    "t": "2:43.9",
+    "dur_s": 0.5,
+    "que": "la cámara trampa cuando el jaguar ya ha salido",
+    "encima": "«what many people would fear»",
+    "veredicto": "flojo",
+    "por_que": "medio segundo de cola"
+   },
+   {
+    "t": "2:44.37",
+    "dur_s": 2.6,
+    "que": "copa de un árbol, no se distingue nada",
+    "encima": "«most in the jungle, but the humbling part is»",
+    "veredicto": "flojo",
+    "por_que": "el salto llega al final, pero nada avisa de que haya que mirar"
+   },
+   {
+    "t": "3:03.64",
+    "dur_s": 4.1,
+    "que": "orilla oscurecida y luego clara, sin animal",
+    "encima": "«that we know of. Not only is that…»",
+    "veredicto": "a propósito",
+    "por_que": "primero es fondo del rótulo; desde 3:05.06 lo tapa quien presenta y a ≈ 3:07.7 salta el jaguar"
+   },
+   {
+    "t": "3:28.58",
+    "dur_s": 1.7,
+    "que": "selva quieta",
+    "encima": "«And while none of that's any solace if you do get…»",
+    "veredicto": "a propósito",
+    "por_que": "a 3:30.3, con «pressed», algo pardo carga y la cámara huye"
+   },
+   {
+    "t": "3:37.55",
+    "dur_s": 0.58,
+    "que": "agua muy oscurecida, con el crédito",
+    "encima": "sin voz",
+    "veredicto": "a propósito",
+    "por_que": "entrada al grito"
+   },
+   {
+    "t": "4:42.66",
+    "dur_s": 9.63,
+    "que": "foso de agua casi negra; una nutria pequeña lo cruza",
+    "encima": "la muerte del sargento Hollenbach",
+    "veredicto": "a propósito",
+    "por_que": "no hay imagen del hecho: enseña el sitio, en blanco y negro, y deja que lo cuente la voz"
+   },
+   {
+    "t": "5:52.77",
+    "dur_s": 2.75,
+    "que": "maleza; el jaguar casi no se ve",
+    "encima": "«Remember, with predators, you gotta earn their concern»",
+    "veredicto": "flojo",
+    "por_que": "cuesta encontrarlo"
+   },
+   {
+    "t": "5:57.61",
+    "dur_s": 2.09,
+    "que": "hojas; el jaguar apenas asoma",
+    "encima": "«jaguars are big enough to not care»",
+    "veredicto": "flojo",
+    "por_que": "lo salva quien presenta, que entra a la vez"
+   },
+   {
+    "t": "6:36.3",
+    "dur_s": 0.6,
+    "que": "suelo mientras quien graba se gira",
+    "encima": "«the most in the amazon»",
+    "veredicto": "literal",
+    "por_que": "es el susto de quien graba"
+   },
+   {
+    "t": "7:00.55",
+    "dur_s": 5.0,
+    "que": "tres personas en una barca al atardecer",
+    "encima": "«in a study interviewing over 120 people»",
+    "veredicto": "literal",
+    "por_que": "son los entrevistados; deja la imagen en calma antes del vampiro"
+   },
+   {
+    "t": "8:00.02",
+    "dur_s": 4.13,
+    "que": "bosque ardiendo, sin animal",
+    "encima": "«driven out by human activity»",
+    "veredicto": "literal",
+    "por_que": "es la causa de la que habla"
+   },
+   {
+    "t": "8:15.8",
+    "dur_s": 0.6,
+    "que": "la flor de cactus, cuando el murciélago ya se ha ido",
+    "encima": "«or tequila»",
+    "veredicto": "literal",
+    "por_que": "la flor es de lo que habla"
+   },
+   {
+    "t": "8:20.79",
+    "dur_s": 1.17,
+    "que": "archivo: la pierna casi a oscuras",
+    "encima": "«aren't zero»",
+    "veredicto": "a propósito",
+    "por_que": "cierra la escena apagándola"
+   },
+   {
+    "t": "10:20.41",
+    "dur_s": 1.9,
+    "que": "móvil que se mueve: una pared rosa y un casco; la pitón no se distingue hasta ≈10:22.3",
+    "encima": "«Not the longest, that would be»",
+    "veredicto": "flojo",
+    "por_que": "la serpiente se ve justo antes de su nombre (10:22.48); hasta ahí no se sabe qué se mira"
+   },
+   {
+    "t": "11:04.08",
+    "dur_s": 4.09,
+    "que": "agua turbia, casi no se ve nada",
+    "encima": "«so Stevie Wonder could see how…»",
+    "veredicto": "flojo",
+    "por_que": "puede ser el chiste (no se ve nada), pero nada lo señala"
+   },
+   {
+    "t": "11:39.2",
+    "dur_s": 2.5,
+    "que": "la anaconda ya se ha perdido en la oscuridad del agua",
+    "encima": "«not the snake to be afraid of in the Amazon»",
+    "veredicto": "a propósito",
+    "por_que": "se va el animal que deja de dar miedo, con quien presenta delante"
+   },
+   {
+    "t": "11:48.33",
+    "dur_s": 3.0,
+    "que": "río oscuro en la selva, sin animal",
+    "encima": "«There's a lot of venomous snakes in the Amazon,»",
+    "veredicto": "a propósito",
+    "por_que": "abre bloque: enseña el sitio y dice que ahí hay algo. A los 3 s, la serpiente con nombre"
+   },
+   {
+    "t": "13:25.85",
+    "dur_s": 7.42,
+    "que": "de noche, una mesa y el suelo; la serpiente es una raya pequeña",
+    "encima": "«it's not just the venomous occupants…»",
+    "veredicto": "flojo",
+    "por_que": "dura demasiado para lo que cuesta verla"
+   },
+   {
+    "t": "13:40.19",
+    "dur_s": 1.2,
+    "que": "una hoja vacía antes de que salte la rana",
+    "encima": "«has enough toxins to»",
+    "veredicto": "a propósito",
+    "por_que": "el salto llega con «one shot»"
+   },
+   {
+    "t": "14:11.35",
+    "dur_s": 0.58,
+    "que": "negro",
+    "encima": "fin de «and death.»",
+    "veredicto": "a propósito",
+    "por_que": "la imagen se muere con la palabra; quien presenta vuelve ya sobre el negro (14:11.73)"
+   },
+   {
+    "t": "14:39.46",
+    "dur_s": 6.97,
+    "que": "bajo el agua, a contraluz; una silueta al fondo",
+    "encima": "«Getting in the water is different, because you'd likely never see it coming»",
+    "veredicto": "a propósito",
+    "por_que": "la frase va de que no ves lo que viene"
+   },
+   {
+    "t": "14:46.43",
+    "dur_s": 2.46,
+    "que": "gente agachada en la hierba; el pez no se distingue",
+    "encima": "«The arapaima is a several hundred pound…»",
+    "veredicto": "flojo",
+    "por_que": "se entiende en el plano siguiente (14:48.89)"
+   },
+   {
+    "t": "14:54.39",
+    "dur_s": 1.58,
+    "que": "la proa de un kayak y agua",
+    "encima": "«and the closest to the stereotype»",
+    "veredicto": "a propósito",
+    "por_que": "da paso al bulto gris de 14:55.98"
+   },
+   {
+    "t": "15:02.90",
+    "dur_s": 3.25,
+    "que": "agua clara con hipopótamos; asoma una aleta en el centro y luego otra a la derecha",
+    "encima": "«murky river water is the best place to become a shark statistic»",
+    "veredicto": "flojo",
+    "por_que": "es un tiburón cerca de hipopótamos y encaja con «shark», pero la aleta mide un 1 % del ancho y el sitio no es el Amazonas (la parte 2 lo daba por fallo)"
+   },
+   {
+    "t": "15:50.20",
+    "dur_s": 2.25,
+    "que": "un ave blanca desenfocada entre ramas, con rayas de cinta de vídeo",
+    "encima": "«The piranha is another fish with bad PR»",
+    "veredicto": "flojo",
+    "por_que": "nombra la piraña y no se ve ningún pez hasta 15:52.45"
+   },
+   {
+    "t": "16:07.1",
+    "dur_s": 1.1,
+    "que": "agua oscura cuando la piraña ya se ha ido",
+    "encima": "«…and shallow water»",
+    "veredicto": "flojo",
+    "por_que": "un segundo de cola; se habría podido cortar antes"
+   },
+   {
+    "t": "16:22.73",
+    "dur_s": 2.63,
+    "que": "río entre selva, sin animal",
+    "encima": "«So what’s the scariest fish in the Amazon?»",
+    "veredicto": "a propósito",
+    "por_que": "enseña el sitio mientras pregunta, con quien presenta delante, y la anguila sale 2,6 s después con un zoom"
+   },
+   {
+    "t": "17:35.0",
+    "dur_s": 0.3,
+    "que": "suelo oscuro entre el roedor y el ataque",
+    "encima": "«sometimes snakes»",
+    "veredicto": "flojo",
+    "por_que": "casi no se ve nada en 2,8 s, contando los dos planos de noche"
+   },
+   {
+    "t": "17:53.4",
+    "dur_s": 0.9,
+    "que": "el agujero cuando la araña ya se ha metido",
+    "encima": "«they’re terrified of humans»",
+    "veredicto": "a propósito",
+    "por_que": "que se esconda es la prueba de la frase"
+   },
+   {
+    "t": "18:09.71",
+    "dur_s": 0.42,
+    "que": "estática de televisor",
+    "encima": "«is a different ballgame. | The Brazilian…»",
+    "veredicto": "a propósito",
+    "por_que": "cambia de «canal»: la araña inofensiva se acaba aquí"
+   },
+   {
+    "t": "18:21.10",
+    "dur_s": 2.0,
+    "que": "pared, suelo y la pata de un mueble",
+    "encima": "«they also hide in dark crevices»",
+    "veredicto": "a propósito",
+    "por_que": "quien graba busca y tú buscas con él; la araña se distingue en la tabla desde ≈18:23"
+   },
+   {
+    "t": "18:25.4",
+    "dur_s": 0.5,
+    "que": "otra vez pared y suelo: la araña ha saltado",
+    "encima": "«…jump scare from people»",
+    "veredicto": "a propósito",
+    "por_que": "el susto ocurre: la cámara se va con él"
+   },
+   {
+    "t": "19:01.68",
+    "dur_s": 2.4,
+    "que": "hierba; la araña es una mota abajo a la izquierda",
+    "encima": "«animals don’t love to waste venom»",
+    "veredicto": "flojo",
+    "por_que": "no se sabe qué se mira hasta que entra el dedo (≈19:04.0)"
+   },
+   {
+    "t": "20:36.9",
+    "dur_s": 1.0,
+    "que": "la columna central, sin araña",
+    "encima": "«those aren’t the bites you fear the most»",
+    "veredicto": "flojo",
+    "por_que": "el clip se queda vacío debajo de su rótulo"
+   },
+   {
+    "t": "22:05.99",
+    "dur_s": 4.05,
+    "que": "puntos borrosos sobre una red",
+    "encima": "«mosquitoes could easily be way worse»",
+    "veredicto": "flojo",
+    "por_que": "apenas se reconocen; lo salva quien presenta, en el centro"
+   },
+   {
+    "t": "22:34.69",
+    "dur_s": 4.21,
+    "que": "zona talada",
+    "encima": "«deforestation has killed half a million people»",
+    "veredicto": "literal",
+    "por_que": "es de lo que habla"
+   },
+   {
+    "t": "22:38.90",
+    "dur_s": 3.8,
+    "que": "bosque que arde",
+    "encima": "«20 years… heat stress»",
+    "veredicto": "literal",
+    "por_que": "es la causa"
+   },
+   {
+    "t": "22:42.69",
+    "dur_s": 2.54,
+    "que": "sendero desde el aire",
+    "encima": "«human-caused deaths can be even more direct»",
+    "veredicto": "a propósito",
+    "por_que": "puente, con quien presenta; las personas son puntos"
+   },
+   {
+    "t": "23:28.91",
+    "dur_s": 5.84,
+    "que": "la selva al atardecer, que funde a negro",
+    "encima": "«the reality of a world where they’re not here»",
+    "veredicto": "a propósito",
+    "por_que": "el mejor vacío del vídeo: la frase habla de un mundo sin ellos y no hay ninguno"
+   },
+   {
+    "t": "23:56.94",
+    "dur_s": 4.09,
+    "que": "negro final",
+    "encima": "sin voz",
+    "veredicto": "a propósito",
+    "por_que": "deja que se apague la música"
+   }
+  ],
+  "los_flojos": "Se repiten tres defectos: no recortar la cola cuando el animal ya se ha ido (2:43.9, 16:07.1, 20:36.9), clips donde cuesta encontrarlo (5:52.77, 13:25.85, 19:01.68) y arranques sin recortar (2:03.5, 2:44.37).",
+  "leccion": "Un vacío se admite por cuatro motivos: la frase habla de no ver o de la ausencia (14:39.46, 23:28.91); algo entra antes de 2 s (3:28.58, 13:40.19); enseña el sitio justo antes del animal (11:48.33, 16:22.73); o no hay imagen del hecho y el sitio basta (4:42.66)."
+ },
+ "humor_resumen": "47 momentos entre las tres partes; aquí van los que enseñan algo distinto. Tras el remate deja 0,5–1 s y corta. Fuera del meme de 0:08.3, los dos pitidos y la alarma de las fichas, no usa sonidos de broma: subraya con silencio, con un corte que acaba la frase o con quien presenta.",
+ "humor": [
+  {
+   "t": "0:07.92–0:11.64",
+   "que_pasa": "El capibara mira la matanza y suena un meme de voz: «Boy, ain't no way».",
+   "antes": "7,9 s de jaguar con música, que se corta a 5,46",
+   "remate": "suena a 8,3–9,3 s; la segunda vez (10,7) la corta la estática a media frase",
+   "se_subraya": "testigo quieto, voz ajena y corte brusco"
+  },
+  {
+   "t": "0:18.23–0:19.77",
+   "que_pasa": "Un turista sonríe con leonas detrás.",
+   "antes": "nada: es una más de la lista",
+   "remate": "«DOES HE KNOW?» de golpe con el corte, 1,54 s",
+   "se_subraya": "texto amarillo; la voz no lo comenta"
+  },
+  {
+   "t": "0:51.28–0:53.04",
+   "que_pasa": "Se corrige en directo: «may, no, will surprise you».",
+   "antes": "—",
+   "remate": "al llegar a «will» (0:52.14) salta de derecha a izquierda sin cortar el fondo",
+   "se_subraya": "el salto hace de segunda persona"
+  },
+  {
+   "t": "1:13.20–1:14.95",
+   "que_pasa": "HE / WHO / 💀 / WITH / ONE / LEAP, palabra a palabra, mientras el jaguar salta.",
+   "antes": "1,5 s del mismo plano sin texto",
+   "remate": "LEAP cae con «leap» (−0,02 s) y se queda 0,5 s",
+   "se_subraya": "la calavera sustituye a «kills»"
+  },
+  {
+   "t": "3:36.51–3:49.94",
+   "que_pasa": "«For example,» y se calla. Cuatro gritos de nutria. «You'll probably never hear a sound like that».",
+   "antes": "5,93 s sin voz ni música",
+   "remate": "la imagen se congela a 3:43.89, 0,7 s después de volver la voz",
+   "se_subraya": "silencio de todo lo demás"
+  },
+  {
+   "t": "5:34.25–5:36.25",
+   "que_pasa": "«An anteater attacked, no, defended itself».",
+   "antes": "un muerto contado en serio",
+   "remate": "entre «no» y «defended» (5:36.25) desaparece quien presenta y cambia el plano",
+   "se_subraya": "el corte hace la corrección"
+  },
+  {
+   "t": "5:48.68–5:50.81",
+   "que_pasa": "El jaguar mira cómo se va el oso hormiguero: «Nah fam, delete that».",
+   "antes": "7,7 s de la misma escena",
+   "remate": "2,1 s de texto, y 2 s más de plano",
+   "se_subraya": "amarillo encima de quien «habla»; la voz sigue con otra cosa"
+  },
+  {
+   "t": "6:12.29–6:13.50",
+   "que_pasa": "«Good thing this one is playing» mientras cuenta una muerte real.",
+   "antes": "5,9 s de una cuidadora jugando, sin música",
+   "remate": "1,21 s, sobre «ultimately killed her»",
+   "se_subraya": "avisa de que esa cuidadora no es la víctima; es gracia y es aclaración"
+  },
+  {
+   "t": "8:31.05–8:35.18",
+   "que_pasa": "«No reptile displays the insanity of the Amazon more than the caiman. I feel so bad for the caiman».",
+   "antes": "caimán amenazante, a ras de agua",
+   "remate": "la música cae en seco a 8:35.2 y sale quien presenta",
+   "se_subraya": "1 s de silencio y foto de un jaguar comiéndoselo"
+  },
+  {
+   "t": "8:39.56–8:52.78",
+   "que_pasa": "Seis palizas seguidas, cada una con otro verdugo: jaguar, nutria, anaconda, «un animal que no debería tener ese poder», garza y roedores.",
+   "antes": "«evolving on a winning team»",
+   "remate": "de 1,6 a 3,3 s por paliza; no explica ninguna",
+   "se_subraya": "la acumulación, y verdugos cada vez más ridículos"
+  },
+  {
+   "t": "8:52.78–8:57.37",
+   "que_pasa": "«The most dangerous predator of all time»: una canoa cargada de caimanes muertos.",
+   "antes": "viene de huevos y garzas",
+   "remate": "la foto está desde el principio de la frase; la voz nunca dice «el ser humano»",
+   "se_subraya": "foto antigua en marco oscuro; la imagen da la respuesta"
+  },
+  {
+   "t": "10:06.06–10:12.07",
+   "que_pasa": "«…a reputation worse than the caiman, and it's…» y salta la ficha «TRIGGER WARNING: A new foe!».",
+   "antes": "3,3 s de caimán que se aleja",
+   "remate": "2,4 s sin voz, con seis ondas de sonido iguales",
+   "se_subraya": "interfaz de videojuego en vez del nombre"
+  },
+  {
+   "t": "11:20.97–11:26.77",
+   "que_pasa": "«Zero cases. Let me say that again. It's never happened…» «that we know of».",
+   "antes": "una anaconda muerde un brazo con sangre, tachada con «This is STAGED. NOT REAL!!»",
+   "remate": "0,4 s de pausa, ficha a pantalla completa de 1,25 s y se acabó",
+   "se_subraya": "KNOW en rojo; es la frase de su camiseta y ya salió a 3:03.64"
+  },
+  {
+   "t": "11:37.28–11:48.33",
+   "que_pasa": "«This is not the snake to be afraid of in the Amazon.» Pausa. «That would be.»",
+   "antes": "la anaconda se pierde en lo oscuro",
+   "remate": "0,6 s de silencio y corte a otra serpiente que abre la boca ante un dedo",
+   "se_subraya": "el corte acaba la frase: no la nombra hasta 11:51.56"
+  },
+  {
+   "t": "13:40.19–13:49.54",
+   "que_pasa": "«20 personas, 20.000 ratones y dos elefantes africanos.» «There are no elephants in the Amazon.» «Built like a biblical punishment.»",
+   "antes": "cifras en serio, una a una",
+   "remate": "0,8 s tras «elephants» se corrige; a 13:47.62, un hombre con animales en la boca, 1,92 s",
+   "se_subraya": "la tercera cifra, en rojo y con BULL en mayúsculas"
+  },
+  {
+   "t": "14:10.62–14:16.52",
+   "que_pasa": "«…and death.» Negro. «To add insult to permanent inactivity, it's not even their poison».",
+   "antes": "5 s de foto que se va volviendo película vieja",
+   "remate": "0,58 s de negro; quien presenta aparece antes que el plano (14:11.73)",
+   "se_subraya": "el corte a negro es la muerte y el chiste va encima"
+  },
+  {
+   "t": "15:06.16–15:11.16",
+   "que_pasa": "El pacú: «human teeth… nicknamed the ball cutter. No further comment».",
+   "antes": "—",
+   "remate": "0,8 s de silencio con los dientes en pantalla (15:09.32)",
+   "se_subraya": "la foto se acerca y nadie habla"
+  },
+  {
+   "t": "16:14.26–16:18.06",
+   "que_pasa": "«You’re much more likely to accidentally eat a piranha than the other way around», y se ve a un caimán que se come un pez naranja.",
+   "antes": "6 s de desmentido histórico",
+   "remate": "el mordisco está en el primer fotograma del plano",
+   "se_subraya": "la imagen lleva la frase al extremo sin comentarla"
+  },
+  {
+   "t": "17:15.56–17:17.33",
+   "que_pasa": "«That only leaves the most dangerous group of all.» Pausa. «Kinda.»",
+   "antes": "el repaso de los cuatro grupos",
+   "remate": "0,92 s de silencio y una palabra",
+   "se_subraya": "él solo, sobre una anguila que no hace nada"
+  },
+  {
+   "t": "17:17.33–17:25.79",
+   "que_pasa": "Cinco segundos de colmillos gigantes y entonces: «Oh, yep, spider warning. Sorry.» Y sale la ficha.",
+   "antes": "«…they’re going in this section»",
+   "remate": "0,78 s entre «warning» y «Sorry»; ficha de 2,75 s con la misma alarma que la de serpientes",
+   "se_subraya": "el aviso llega tarde: repite la pieza de 10:09.40 y rompe su regla"
+  },
+  {
+   "t": "18:43.2–18:55.01",
+   "que_pasa": "«Google priapism and you’ll understand why this is the number one middle finger».",
+   "antes": "lista de síntomas en serio",
+   "remate": "no lo explica ni lo enseña: te manda a buscarlo",
+   "se_subraya": "araña quieta 4,9 s"
+  },
+  {
+   "t": "19:07.94–19:11.98",
+   "que_pasa": "«You better have antivenom. I love Die Hard, not enough to live it».",
+   "antes": "«you’re almost guaranteed to be fine»",
+   "remate": "salta al centro en «That being said» y a los 1,7 s entra el cartel",
+   "se_subraya": "un cartel de cine de 2,34 s en medio de bichos"
+  },
+  {
+   "t": "20:28.9–20:31.36",
+   "que_pasa": "«Bullet ants have never killed a person.» Silencio. «Yeah.»",
+   "antes": "16 s de rito",
+   "remate": "1,6 s callado, la pausa más larga con él en pantalla; la música sigue",
+   "se_subraya": "más adentro del plano y sin espejo: mira de frente"
+  },
+  {
+   "t": "20:36.15–20:39.32",
+   "que_pasa": "«Those aren’t the bites you fear the most. This is.»",
+   "antes": "tres bichos horribles juntos",
+   "remate": "música a −55/−70 dB y tres chinches de museo sobre blanco",
+   "se_subraya": "el silencio y lo limpio de la foto"
+  },
+  {
+   "t": "21:33.46–21:38.17",
+   "que_pasa": "«Isn’t a jaguar, anaconda, caiman, or even unethical Viagra».",
+   "antes": "un jaguar que nada hacia ti",
+   "remate": "la araña cae la última, con su mote",
+   "se_subraya": "los otros llevan su nombre; ella, el chiste de hace 3 minutos"
+  },
+  {
+   "t": "23:36.75–23:56.4",
+   "que_pasa": "«No animals were harmed, just very confused», en rojo, bajo la historia del Snake Ninja.",
+   "antes": "13 s de párrafo serio sobre activismo",
+   "remate": "sale cuando ya has podido leer el párrafo",
+   "se_subraya": "otro color y abajo"
+  }
+ ],
+ "letras": {
+  "total_del_creador": 43,
+  "por_minuto": 1.8,
+  "por_partes": "14, 18 y 11 (1,8 · 2,2 · 1,4 por minuto). Cada cosa que se lee, una vez; los créditos, aparte.",
+  "fuente": "Pixelada de videojuego, blanca con borde negro, en casi todo. Parecida libre: habría que buscarla en Google Fonts entre las de píxel; no la he pasado por el identificador. Excepciones con motivo: máquina de escribir en «Ariranha», cursiva en «Black caiman», western en «13:32», serifa amarilla en los apartes y la de cada periódico en los titulares.",
+  "codigo_de_color": "Blanco para nombres y cifras; naranja o amarillo para la segunda línea, los apartes y las correcciones; rojo para muertes, KNOW, BULL y la broma final.",
+  "tipos": [
+   {
+    "tipo": "tecleo con cursor",
+    "n": 10,
+    "para": "nombres raros, nombre científico y notas",
+    "entra": "2–3 fotogramas por letra; ≈ 1 s en total; con clics de tecla",
+    "frente_a_la_palabra": "de 1,1 s antes (Anopheles) a 0,05 s después (Black caiman); lo normal, a la vez",
+    "donde": [
+     "0:16.56",
+     "1:28.25",
+     "3:03.64",
+     "3:58",
+     "9:04.46",
+     "11:51.34",
+     "12:01",
+     "14:58.19",
+     "19:52.0",
+     "21:45.4"
+    ]
+   },
+   {
+    "tipo": "de golpe",
+    "n": 15,
+    "para": "bromas, palabras sueltas, titulares y correcciones",
+    "entra": "0–4 fotogramas",
+    "frente_a_la_palabra": "+0,02 a +0,15 s en HE WHO…; 13:32, con «timestamp»",
+    "donde": [
+     "0:18.23",
+     "1:13.20",
+     "4:18.47–4:19.30",
+     "10:15.57",
+     "10:31.01",
+     "11:25.52",
+     "15:33.85",
+     "16:29.5",
+     "21:06.72",
+     "23:49.85"
+    ]
+   },
+   {
+    "tipo": "fundido",
+    "n": 10,
+    "para": "recuentos, recortes y rótulos de varias especies",
+    "entra": "6–15 fotogramas",
+    "frente_a_la_palabra": "de −0,4 a +0,3 s",
+    "donde": [
+     "2:55.13",
+     "7:25.61",
+     "8:04.7",
+     "9:20.06",
+     "11:22.2",
+     "14:24.82",
+     "20:32.86",
+     "22:16.13"
+    ]
+   },
+   {
+    "tipo": "con muelle o estirón",
+    "n": 4,
+    "para": "las dos fichas de aviso, las cifras de la rana y los titulares de la piraña",
+    "entra": "5–8 fotogramas",
+    "frente_a_la_palabra": "+0,3 a +0,64 s",
+    "donde": [
+     "10:09.40",
+     "13:42.24",
+     "16:01.84",
+     "17:23.04"
+    ]
+   },
+   {
+    "tipo": "contador que sube",
+    "n": 2,
+    "para": "la cifra que es el argumento",
+    "entra": "≈ 1,5 s, con tictac y fondo oscurecido",
+    "frente_a_la_palabra": "278: −0,9 s · 1,700: empieza al acabar de decirlo",
+    "donde": [
+     "22:25.97",
+     "22:46.1"
+    ]
+   },
+   {
+    "tipo": "gráfico de barras y párrafo",
+    "n": 2,
+    "para": "fuerza de mordida; historia del Snake Ninja",
+    "entra": "ver `movimiento_en_lo_quieto`; el párrafo, en fundido",
+    "donde": [
+     "1:39.35",
+     "23:36.75"
+    ]
+   }
+  ],
+  "tamano": "El mayor: «13:32» (≈ 17 % del alto) y HE WHO… (11–12 %). Cifras: 7–11 %. Rótulos: 3–7 %. Apartes y párrafo final: ≈ 3 %, casi ilegibles. Salvo los dos primeros, a ojo.",
+  "se_acumulan": "Cifras una debajo de otra sobre un plano que no se corta: 2:55.13 (periodo, ataques, muertes), 12:01 (mordeduras y muertes) y 13:42 (personas, ratones, elefantes).",
+  "la_voz_no_lo_dice": [
+   "3:03.64 y 11:25.52 «That we know of»",
+   "4:18.47 titulares",
+   "13:15.71 «Especially when some of these farmers can't afford the proper boots…»",
+   "14:16.52 «Which is why they're non-toxic in captivity»",
+   "14:58.19 «bull sharks having the highest testosterone… is actually a myth»",
+   "11:22.2 «This is STAGED. NOT REAL!!»",
+   "21:06.72 «*has erased»: corrige la voz",
+   "23:36.75 la historia del post-créditos"
+  ],
+  "cruzan_un_corte": [
+   "10:15.57 13:32 (4,84 s)",
+   "13:15.71 aparte de las botas (2,92 s)"
+  ],
+  "creditos": [
+   "1:39.35–1:43.5 los tres científicos del gráfico, amarillo, ≈ 3 % del alto",
+   "1:53.32 Nature on PBS",
+   "2:26.98 Big Cat Rescue",
+   "3:37.55 @lexie.limitless via TikTok",
+   "8:45.15 Timmy Sulejmani",
+   "8:57.37 Jhonatha Barros Cabral (se sale por la derecha)",
+   "10:42.48 ▶ Nat Geo",
+   "14:48.89 ▶ Paul Cuffaro",
+   "19:19.87–19:34.13 ▶ Nat Geo Wild",
+   "20:07.71–20:24.2 ▶ Discovery UK"
+  ],
+  "creditos_como": "Pequeños, arriba a la derecha, con ▶ si es YouTube. Nueve fuentes con crédito, más los tres científicos del gráfico. En las escenas prestadas cruza todos los cortes.",
+  "detras_de_la_persona": "Ninguna. Una vez al revés: a 20:36.15 quien presenta tapa el rótulo de la escolopendra.",
+  "ya_venian_en_el_clip": [
+   "pregunta del TikTok (3:38–3:50)",
+   "datos de las cámaras trampa (1:45.86, 2:41.54)",
+   "firma de Darwin (0:40)",
+   "subtítulos de New Scientist (16:51.68)",
+   "cartel «A Good Day to Die Hard» (19:09.65)",
+   "ficha del índice de Schmidt (20:00.03)"
+  ],
+  "sin_texto": [
+   "los animales que abren bloque, salvo el caimán negro, la víbora y los que van en cuadrícula o tríptico",
+   "las tesis (0:46.96 y 23:01.51)",
+   "«over 1,000 people have died» (7:34)",
+   "«five times a year» y las demás cifras de la anaconda",
+   "«7 million people infected» (20:43.66)",
+   "«half a million people in the last 20 years» (22:36)",
+   "ningún subtítulo de la voz"
+  ]
+ },
+ "zooms": [
+  {
+   "tipo": "acercamiento lento en foto",
+   "n": 73,
+   "escala_total_mediana": 1.059,
+   "curva": "casi recta, de principio a fin y siempre al centro",
+   "regla": "Recorrido fijo, no velocidad: 34 de 73 acaban entre ×1,05 y ×1,08, duren 1,1 u 8 s. La parte 1 lo daba en %/s; pasado a recorrido, sale lo mismo.",
+   "excepciones": [
+    "11:26.77 ×1,144, la que más recorre"
+   ]
+  },
+  {
+   "tipo": "alejamiento en foto",
+   "n": 5,
+   "donde": [
+    "12:48.52 ×0,841 «full recovery»",
+    "17:29.17 ×0,919 «rarely prey on birds»",
+    "18:55.01 ×0,914 «less than 20 deaths»",
+    "19:14.61 ×0,941, con un bolígrafo para la escala",
+    "23:16.48 ×0,920 «past tense»"
+   ],
+   "que_lo_dispara": "alivio, despedida o tamaño"
+  },
+  {
+   "tipo": "foto quieta",
+   "n": 2,
+   "donde": [
+    "0:21.15",
+    "13:18.63"
+   ],
+   "nota": "Se mueven las rayas o las motas de encima."
+  },
+  {
+   "tipo": "sin medir",
+   "n": 8,
+   "nota": "Muy cortas o tapadas por rótulos."
+  },
+  {
+   "tipo": "salto de tamaño con el congelado",
+   "n": 1,
+   "donde": "3:43.89",
+   "escala": "×1,29 de golpe",
+   "que_lo_dispara": "se acaba el grito y empieza el comentario"
+  },
+  {
+   "tipo": "sobre quien presenta",
+   "n": 0,
+   "nota": "Nunca. Tres veces se corre hacia dentro (6:42.86, 12:52.90, 13:20.93) y una sale al ≈ 70 % (22:17.67)."
+  },
+  {
+   "tipo": "en vídeo",
+   "n": 0,
+   "nota": "No añade zoom a los clips."
+  }
+ ],
+ "transiciones": {
+  "resumen": "361 cambios: 332 a corte seco (92,0 %) y 29 con algo. Las 29 dicen qué relación hay entre los dos planos; ninguna es de adorno.",
+  "tipos": [
+   {
+    "tipo": "corte seco",
+    "n": 332,
+    "pct": 92.0
+   },
+   {
+    "tipo": "empujón lateral",
+    "n": 10,
+    "pct": 2.8,
+    "fotogramas": "4–11",
+    "donde": [
+     "1:47.27",
+     "3:10.36",
+     "4:27.73",
+     "5:12.94",
+     "5:57.40",
+     "6:27.05",
+     "8:14.41",
+     "8:41.44",
+     "17:36.43",
+     "17:38.77"
+    ],
+    "como": "El nuevo empuja al viejo, sin costura; arranca y frena suave. Ocho desde la izquierda y dos desde la derecha.",
+    "donde_si": "Entre dos pruebas de lo mismo o dos lados de una comparación.",
+    "sonido": "Dos con soplo (5:57 dudoso, 8:14 seguro); el resto, sin confirmar o mudos."
+   },
+   {
+    "tipo": "el plano se convierte en composición",
+    "n": 5,
+    "pct": 1.4,
+    "fotogramas": "8–14",
+    "donde": [
+     "16:29.11",
+     "20:32.15",
+     "21:33.46",
+     "22:15.58",
+     "23:00.59"
+    ],
+    "donde_si": "De uno a varios: familia, resumen, descarte."
+   },
+   {
+    "tipo": "a negro o desde negro",
+    "n": 5,
+    "pct": 1.4,
+    "donde": [
+     "0:56.9",
+     "14:09.2",
+     "14:11.93",
+     "23:31.4",
+     "23:56.4"
+    ],
+    "donde_si": "Entrada del primer animal, la palabra «death» y los dos finales."
+   },
+   {
+    "tipo": "zoom con desenfoque",
+    "n": 2,
+    "fotogramas": "6 y ≈ 14",
+    "donde": [
+     "16:25.23",
+     "21:44.6"
+    ],
+    "donde_si": "Entrar: del río al pez, del mosquito a la especie.",
+    "sonido": "Soplo grave en el primero."
+   },
+   {
+    "tipo": "estática",
+    "n": 2,
+    "fotogramas": "10",
+    "donde": [
+     "0:11.22",
+     "18:09.71"
+    ],
+    "donde_si": "Cambio de canal: del teaser a la voz y de la araña mansa a la peligrosa.",
+    "sonido": "Ruido, a la vez."
+   },
+   {
+    "tipo": "destello de luz",
+    "n": 2,
+    "fotogramas": "9–15",
+    "donde": [
+     "2:03.16",
+     "11:58.8"
+    ],
+    "donde_si": "Hacia una prueba o un dato."
+   },
+   {
+    "tipo": "tira de película",
+    "n": 1,
+    "fotogramas": "24",
+    "donde": [
+     "2:11.80"
+    ],
+    "donde_si": "«In 2010»: salto al pasado."
+   },
+   {
+    "tipo": "línea que parte la pantalla",
+    "n": 1,
+    "fotogramas": "6 + 8 + 6",
+    "donde": [
+     "7:58.6"
+    ],
+    "donde_si": "«birds like Guan or Tinamou»."
+   },
+   {
+    "tipo": "fondo que se oscurece y se aclara",
+    "n": 1,
+    "fotogramas": "10–12",
+    "donde": [
+     "3:03.64"
+    ],
+    "donde_si": "Para leer un rótulo sin cambiar de plano."
+   }
+  ],
+  "sin_contar": "Un recuadro que entra deslizando (13:22.3) y dos cambios de fondo bajo una foto quieta (21:02.43 y 21:05.64)."
+ },
+ "musica": {
+  "aviso": "Claude no oye: niveles medidos en la pista sin voz. Género y BPM son del clasificador (lo-fi al principio, hip hop o phonk instrumental después).",
+  "tramos": [
+   {
+    "t": "0:00–0:05.46",
+    "nivel_db": -25,
+    "que": "sola",
+    "consigue": "arranque; se corta en seco con el tercer plano"
+   },
+   {
+    "t": "0:05.46–0:11.9",
+    "nivel_db": -30,
+    "que": "sin música, con el ambiente del clip",
+    "consigue": "deja sitio al meme"
+   },
+   {
+    "t": "0:11.9–0:57",
+    "nivel_db": "−31 a −38",
+    "que": "cama",
+    "consigue": "la tesis"
+   },
+   {
+    "t": "0:57.7–1:10",
+    "nivel_db": "−24 a −26",
+    "que": "sola y arriba",
+    "consigue": "entra el jaguar"
+   },
+   {
+    "t": "1:11–3:14",
+    "nivel_db": "hasta −41",
+    "que": "cama; baja en 1 s cuando vuelve la voz",
+    "consigue": "datos y ataques"
+   },
+   {
+    "t": "3:14–3:31",
+    "nivel_db": "cae a −55/−68",
+    "que": "se deshace y se apaga",
+    "consigue": "«humans nearly wiped them out»: el jaguar deja de dar miedo"
+   },
+   {
+    "t": "3:31–3:58.75",
+    "nivel_db": "nada",
+    "que": "silencio",
+    "consigue": "el grito, y 7 s de voz pelada después"
+   },
+   {
+    "t": "3:58.75–5:23",
+    "nivel_db": "cama",
+    "que": "pista nueva con «an army of…»; hueco 4:13–4:16",
+    "consigue": "vuelve con la amenaza, no con el corte"
+   },
+   {
+    "t": "5:26.0–5:59",
+    "nivel_db": -28,
+    "que": "entra de golpe con «In 2012…» y con quien presenta; se rehace a 5:43.5",
+    "consigue": "marca que empieza un caso"
+   },
+   {
+    "t": "6:07–6:22",
+    "nivel_db": "casi nada",
+    "que": "silencio",
+    "consigue": "la muerte de la cuidadora y la moraleja"
+   },
+   {
+    "t": "6:24–7:05",
+    "nivel_db": -39,
+    "que": "cama",
+    "consigue": "pecarí"
+   },
+   {
+    "t": "7:05.6–7:07.0",
+    "nivel_db": "−60 a −72",
+    "que": "hueco exacto",
+    "consigue": "la foto del vampiro: dura lo mismo que ella"
+   },
+   {
+    "t": "7:07–7:43",
+    "nivel_db": "cama",
+    "que": "vuelve con el corte",
+    "consigue": "vampiro"
+   },
+   {
+    "t": "7:43–8:16",
+    "nivel_db": -38,
+    "que": "cama sin batería",
+    "consigue": "sigue el vampiro"
+   },
+   {
+    "t": "8:16–8:35",
+    "nivel_db": -36,
+    "que": "entra ritmo con el archivo en blanco y negro",
+    "consigue": "«it'd also be a lie…»: vuelve la amenaza"
+   },
+   {
+    "t": "8:35.2–8:37.3",
+    "nivel_db": -60,
+    "que": "silencio",
+    "consigue": "«I feel so bad for the caiman»"
+   },
+   {
+    "t": "8:38–9:50",
+    "nivel_db": -43,
+    "que": "pista nueva, 123 BPM, lo-fi",
+    "consigue": "las palizas y el caimán negro: la misma para los dos"
+   },
+   {
+    "t": "9:50–10:09",
+    "nivel_db": "−40 → −51",
+    "que": "se queda sin batería y se va",
+    "consigue": "«humans being the real monsters»"
+   },
+   {
+    "t": "10:09.4–10:11.9",
+    "nivel_db": "−24 a −26",
+    "que": "seis ondas iguales, una cada 0,4 s, sin voz",
+    "consigue": "la ficha de aviso; lo más fuerte del tramo"
+   },
+   {
+    "t": "10:12.5–11:41",
+    "nivel_db": -45,
+    "que": "pista nueva, 99 BPM; sin batería a 11:10–11:17",
+    "consigue": "anaconda; se vacía en «But there is a catch»"
+   },
+   {
+    "t": "11:41–12:06",
+    "nivel_db": -44,
+    "que": "sigue la misma",
+    "consigue": "el cambio de serpiente no cambia la música"
+   },
+   {
+    "t": "12:06.3–12:12.8",
+    "nivel_db": -53,
+    "que": "cae",
+    "consigue": "los 766 muertos y «I don't believe it»"
+   },
+   {
+    "t": "12:18.8–12:25.8",
+    "nivel_db": -61,
+    "que": "silencio",
+    "consigue": "«internal hemorrhaging… to keep you bleeding»"
+   },
+   {
+    "t": "12:25.8–13:32",
+    "nivel_db": -40,
+    "que": "vuelve con «And it happens fast», 129 BPM",
+    "consigue": "las niñas y el resto de la víbora"
+   },
+   {
+    "t": "13:33.3–13:37.8",
+    "nivel_db": -68,
+    "que": "silencio con un pitido dentro",
+    "consigue": "presenta a la rana"
+   },
+   {
+    "t": "13:38.5–14:43.5",
+    "nivel_db": -41,
+    "que": "pista nueva, 136 BPM",
+    "consigue": "cifras, dosis y Navalni, con más golpe"
+   },
+   {
+    "t": "14:44.3–14:46.3",
+    "nivel_db": -65,
+    "que": "silencio",
+    "consigue": "«So what is the scariest fish…?»"
+   },
+   {
+    "t": "14:46.4–16:04",
+    "nivel_db": -43,
+    "que": "cama sin batería con picos sueltos; hueco a 15:17–15:20",
+    "consigue": "peces, candirú y pirañas"
+   },
+   {
+    "t": "16:04–16:23.5",
+    "nivel_db": -42,
+    "que": "sigue la cama de la piraña",
+    "consigue": "desmentidos"
+   },
+   {
+    "t": "16:23.5–16:25",
+    "nivel_db": -53,
+    "que": "hueco",
+    "consigue": "la pregunta del pez; vuelve con la anguila"
+   },
+   {
+    "t": "16:25–16:49",
+    "nivel_db": "−43 a −50",
+    "que": "cama muy baja",
+    "consigue": "explica"
+   },
+   {
+    "t": "16:49–17:21",
+    "nivel_db": -37,
+    "que": "cama plana, algo más arriba",
+    "consigue": "el experimento y el puente"
+   },
+   {
+    "t": "17:23–17:25.5",
+    "nivel_db": "−29 a −33",
+    "que": "la alarma de la ficha, siete ondas",
+    "consigue": "el aviso"
+   },
+   {
+    "t": "17:26–18:09",
+    "nivel_db": "−22 a −30",
+    "que": "pista nueva al nivel de la voz; baja a ratos (18:00.5, 18:05, 18:16)",
+    "consigue": "goliat: lo más alto de todo el vídeo debajo de la voz"
+   },
+   {
+    "t": "18:10–19:05",
+    "nivel_db": "−30 a −43",
+    "que": "baja por escalones; huecos a 18:16, 18:20.5 y 18:23.5",
+    "consigue": "araña errante: más seria, más baja"
+   },
+   {
+    "t": "19:05–19:27",
+    "nivel_db": "−41 a −52",
+    "que": "casi se va",
+    "consigue": "antídoto, Die Hard y escolopendra"
+   },
+   {
+    "t": "19:27.5–20:25",
+    "nivel_db": "−46 → −30",
+    "que": "vuelve a subir poco a poco",
+    "consigue": "del dolor de la escolopendra al rito"
+   },
+   {
+    "t": "20:25–20:37",
+    "nivel_db": "−35 a −45",
+    "que": "baja",
+    "consigue": "«Yeah.» y el resumen"
+   },
+   {
+    "t": "20:37.5–20:39.5",
+    "nivel_db": "−55 a −70",
+    "que": "silencio",
+    "consigue": "«This is.»"
+   },
+   {
+    "t": "20:39.5–22:29",
+    "nivel_db": "−26 a −39",
+    "que": "pista con más cuerpo, 96 BPM según el clasificador",
+    "consigue": "chinche y mosquito"
+   },
+   {
+    "t": "22:29–22:55",
+    "nivel_db": "−33 a −45",
+    "que": "baja",
+    "consigue": "el ser humano"
+   },
+   {
+    "t": "22:55–23:12",
+    "nivel_db": "−28 a −34",
+    "que": "sube",
+    "consigue": "lista y tesis"
+   },
+   {
+    "t": "23:12–23:33",
+    "nivel_db": "−35 a −52",
+    "que": "se retira",
+    "consigue": "cierre"
+   },
+   {
+    "t": "23:33.7–24:01",
+    "nivel_db": "−30 a −42",
+    "que": "sola, con el ruido del clip; se apaga desde 23:58.5",
+    "consigue": "post-créditos"
+   }
+  ],
+  "segundos_casi_sin_musica": "107,5 s por debajo de −50 dB (7,5 % del vídeo): 49 en la parte 1, 50,5 en la 2 y solo 8 en la 3.",
+  "que_se_consigue": "Tres usos del silencio: separar bloques (8:35, 13:33, 14:44), quitar la broma a lo grave (3:14–3:31, 6:07–6:22, 12:18.8) y señalar una respuesta (7:05.6, 20:37.5).",
+  "donde_cambia": "Con la idea, no con el corte ni con cada animal. En la parte 2, las cuatro pistas nuevas entran tras un hueco de 1–4,5 s. Al final casi no calla y sube: la goliat va a 1 dB de la voz y chinche, mosquito y tesis a 6–8.",
+  "pausas_de_voz": {
+   "mas_de_0_6_s": [
+    "0:57.00 (13,51 s)",
+    "3:37.29 (5,93 s)",
+    "7:51.76 (0,86 s)",
+    "10:09.4 (2,4 s, la ficha)",
+    "11:40.3 (0,7 s, «…That would be»)",
+    "14:28.08 (0,68 s, «by… yeah»)",
+    "15:09.32 (0,80 s, tras «No further comment»)",
+    "16:24.36 (0,64 s, tras la pregunta)",
+    "17:15.56 (0,92 s, «Kinda.»)",
+    "17:21.28 (0,78 s, «Sorry.»)",
+    "17:22.38 (3,59 s, la ficha)",
+    "19:53.59 (0,62 s)",
+    "20:28.91 (1,60 s, «Yeah.»)"
+   ],
+   "palabras_por_minuto": 210,
+   "nota": "Contando los huecos. Por bloques, de 181 a 238: donde más corre es en la víbora y la anguila."
+  },
+  "voz_menos_musica_db": {
+   "tesis": 11.3,
+   "jaguar 1:11–3:10": 12.9,
+   "nutria y oso 3:59–5:22": 11.9,
+   "oso 5:26–5:58": 9.7,
+   "pecarí": 14.3,
+   "vampiro": 14.1,
+   "archivo y puente": 12.7,
+   "caimán": 18.6,
+   "anaconda": 19.2,
+   "víbora hasta 12:07": 20.7,
+   "víbora desde 12:25": 15.0,
+   "cascabel muda": 13.8,
+   "rana": 14.3,
+   "peces": 14.9,
+   "candirú": 17.2,
+   "pirañas": 18.1,
+   "piraña y pacú": 15.8,
+   "anguila": 14.8,
+   "puente": 10.7,
+   "goliat": 1.1,
+   "araña errante": 11.4,
+   "escolopendra": 16.2,
+   "hormiga bala": 9.1,
+   "resumen": 13.8,
+   "chinche": 6.9,
+   "mosquito": 6.0,
+   "ser humano": 10.6,
+   "recuento y tesis": 8.1,
+   "cierre": 11.3,
+   "nota": "Mediana donde suenan a la vez; la voz ronda −25 dB."
+  }
+ },
+ "sonido": {
+  "resumen": "Ocho tipos confirmados, todos unidos a algo que se ve. Nada en cortes, rótulos de golpe ni entradas de quien presenta.",
+  "confirmados": [
+   {
+    "que": "teclas",
+    "donde": [
+     "0:16.9",
+     "1:28.4",
+     "11:51.65",
+     "12:02.9",
+     "12:06.15",
+     "19:52.06",
+     "21:46.0"
+    ],
+    "como": "clics finos con el tecleo; no en todos los tecleos"
+   },
+   {
+    "que": "pitido de 1.000 Hz",
+    "donde": [
+     "7:41.2",
+     "13:36.3"
+    ],
+    "como": "0,26–0,3 s, −18/−21 dB; tapa la palabrota entera y la frase sigue"
+   },
+   {
+    "que": "alarma de la ficha",
+    "donde": [
+     "10:09.45",
+     "17:23.04"
+    ],
+    "como": "6–7 ondas iguales con armónicos, −24 y −30 dB, durante toda la ficha"
+   },
+   {
+    "que": "estática",
+    "donde": [
+     "0:11.25",
+     "18:09.55"
+    ],
+    "como": "ruido ancho con la imagen"
+   },
+   {
+    "que": "tictac del contador",
+    "donde": [
+     "22:26.5–22:27.5",
+     "22:46.3–22:47.6"
+    ],
+    "como": "≈ 15 toques por segundo; para cuando llega la cifra"
+   },
+   {
+    "que": "soplo",
+    "donde": [
+     "8:14.28 (0,05 s)",
+     "16:25.3 (0,2 s, grave)"
+    ],
+    "como": "con un empujón y con un zoom borroso"
+   },
+   {
+    "que": "golpe",
+    "donde": [
+     "0:07.9"
+    ],
+    "como": "−19 dB, al entrar el capibara"
+   },
+   {
+    "que": "meme de voz",
+    "donde": [
+     "0:08.3",
+     "0:10.7, cortado"
+    ],
+    "como": "«Boy, ain’t no way», según el transcriptor"
+   }
+  ],
+  "ambiente": [
+   {
+    "t": "3:37.55–3:43.89",
+    "que": "gritos de nutria a ≈ 3:38.9, 3:40.2, 3:42.0 y 3:43.3",
+    "nivel_db": "−31 a −37",
+    "nota": "El único momento en que se oye a un animal. Se calla todo lo demás."
+   },
+   {
+    "t": "0:05.46–0:11.2",
+    "que": "ambiente del clip del jaguar",
+    "nivel_db": -30
+   },
+   {
+    "t": "8:16.41–8:21.2",
+    "que": "sonido que entra con el corte al archivo y se va con él",
+    "nivel_db": -34,
+    "nota": "Puede ser la banda del propio clip."
+   },
+   {
+    "t": "9:25.2–9:30.4",
+    "que": "agua o motor de la barca",
+    "nivel_db": -35,
+    "nota": "Ruido ancho que empieza y acaba con el clip: su sonido real, debajo de la voz."
+   },
+   {
+    "t": "23:34.75–23:56.9",
+    "que": "ruido continuo que entra con el corte al post-créditos",
+    "nivel_db": -34,
+    "nota": "Es la banda del propio clip, con la música debajo."
+   }
+  ],
+  "cuando_baja_todo_para_oirlo": "Una vez: los gritos de la nutria, 3:37.55–3:43.89, sin voz ni música.",
+  "candidatos_sin_resolver": [
+   "5:57.47–5:57.67, soplo con el empujón",
+   "4:18.43 y 4:18.66, dos ráfagas agudas junto a los dos primeros titulares",
+   "6:05.5, golpe suelto",
+   "14:10.95–14:11.15, ráfaga rayada justo al irse a negro (¿freno de cinta?)",
+   "9:04.55 y 9:05.55, clics muy flojos con «Black caiman»",
+   "13:22.6 y 13:23.5, dos golpes junto al recuadro de la cascabel muda",
+   "15:36.15 y 15:36.35, dos golpes en «claiming that a candiru jumped…»",
+   "15:07.7 y 15:14.9, dos picos de −27 dB",
+   "17:36.4 y 17:38.6–17:38.9, ráfagas junto a los dos empujones",
+   "21:34.85 y 21:35.35, dos toques con el caimán y la araña del collage"
+  ]
+ },
+ "presencia": {
+  "n": 90,
+  "segundos": 472.73,
+  "pct_del_video": 32.8,
+  "mediana_s": 4.15,
+  "max_s": 20.19,
+  "modelo": "B de `documental.md` § 1: recortado sobre el recurso, nunca a pantalla completa.",
+  "por_partes": "31,1 · 33,8 · 33,4 %; mediana 3,2 · 5,0 · 4,3 s",
+  "lados": {
+   "izquierda": 60,
+   "derecha": 10,
+   "centro": 4,
+   "arriba_o_asomado": 2,
+   "cambian_de_lado": 14
+  },
+  "cada_cuanto_s": 13.7,
+  "huecos_mas_largos": [
+   {
+    "desde": "21:31.37",
+    "hasta": "22:05.99",
+    "dur_s": 34.62
+   },
+   {
+    "desde": "10:42.48",
+    "hasta": "11:15.26",
+    "dur_s": 32.78
+   },
+   {
+    "desde": "19:48.27",
+    "hasta": "20:17.09",
+    "dur_s": 28.82
+   },
+   {
+    "desde": "13:25.85",
+    "hasta": "13:54.46",
+    "dur_s": 28.61
+   },
+   {
+    "desde": "11:48.33",
+    "hasta": "12:16.57",
+    "dur_s": 28.24
+   },
+   {
+    "desde": "0:53.60",
+    "hasta": "1:20.79",
+    "dur_s": 27.19
+   }
+  ],
+  "como_sale": "Medio cuerpo, abajo, tono rojizo, ≈ 0,45–0,50 del alto. A la izquierda va en espejo para mirar al centro: su camiseta («THAT WE KNOW OF») se lee al revés.",
+  "entra": "De golpe, en la primera palabra de una frase o cláusula. 53 con el corte y 37 con el plano ya en marcha.",
+  "sale": "De golpe y con el corte: 90 de 90.",
+  "cambio_de_lado": "16 en total: 9 con corte y 7 sin cortar el fondo. Siempre con un «pero» o una idea nueva: 0:52.14 «will», 6:37.02, 11:18.51 «And even though», 19:07.94 «That being said».",
+  "para_que": "Opinar, preguntar, corregirse, sacar la moraleja, girar y contar lo que no tiene imagen (17,35 s con las dos niñas a 12:25.70 y 20,19 s sobre la escolopendra a 19:22.08).",
+  "cuando_se_aparta": "En las respuestas grandes, en las listas y en casi todas las cifras. Se va a 23:20.02 y el final es de los animales.",
+  "tamano": "Igual en 89 de 90. A 22:17.67, al ≈ 70 %, asomado por la primera columna del tríptico para no tapar nombres.",
+  "con_que_vuelve_el_recurso": "Con otro plano del mismo tema, con el dato que acaba de anunciar (9:18.72) o con la respuesta (20:37.95).",
+  "lista": [
+   {
+    "t": "0:27.65",
+    "dur_s": 3.42,
+    "lado": "izquierda",
+    "para": "tesis: «Because Australia is not that bad»"
+   },
+   {
+    "t": "0:36.24",
+    "dur_s": 0.92,
+    "lado": "centro-derecha",
+    "para": "«This is a jungle that…»: abre la lista y se va en 0,9 s"
+   },
+   {
+    "t": "0:40.04",
+    "dur_s": 4.55,
+    "lado": "izquierda",
+    "para": "chiste de Darwin"
+   },
+   {
+    "t": "0:51.63",
+    "dur_s": 1.97,
+    "lado": "derecha→izquierda",
+    "para": "promesa con corrección"
+   },
+   {
+    "t": "1:20.79",
+    "dur_s": 3.04,
+    "lado": "derecha→izquierda",
+    "para": "opinión: «better than any big cat ever should»"
+   },
+   {
+    "t": "1:31.84",
+    "dur_s": 2.8,
+    "lado": "asomado, arriba a la izquierda",
+    "para": "comparación: «pound for pound»"
+   },
+   {
+    "t": "1:43.56",
+    "dur_s": 2.3,
+    "lado": "derecha",
+    "para": "chiste sobre las barras"
+   },
+   {
+    "t": "1:51.69",
+    "dur_s": 1.63,
+    "lado": "izquierda",
+    "para": "dato nuevo: «They also flatline caiman»"
+   },
+   {
+    "t": "2:02.29",
+    "dur_s": 0.96,
+    "lado": "izquierda",
+    "para": "«So safe to say,»"
+   },
+   {
+    "t": "2:06.46",
+    "dur_s": 2.63,
+    "lado": "izquierda",
+    "para": "moraleja de los ataques"
+   },
+   {
+    "t": "2:23.18",
+    "dur_s": 3.8,
+    "lado": "izquierda",
+    "para": "el rescate, que no tiene imagen"
+   },
+   {
+    "t": "2:38.24",
+    "dur_s": 3.3,
+    "lado": "izquierda",
+    "para": "las heridas, que no tienen imagen"
+   },
+   {
+    "t": "2:52.51",
+    "dur_s": 2.62,
+    "lado": "izquierda",
+    "para": "chiste del leopardo"
+   },
+   {
+    "t": "3:05.06",
+    "dur_s": 5.51,
+    "lado": "derecha",
+    "para": "matiza la cifra de muertes"
+   },
+   {
+    "t": "3:16.78",
+    "dur_s": 11.8,
+    "lado": "izquierda",
+    "para": "tesis del bloque (tres planos)"
+   },
+   {
+    "t": "3:36.51",
+    "dur_s": 1.04,
+    "lado": "izquierda",
+    "para": "«For example,» y calla"
+   },
+   {
+    "t": "3:53.57",
+    "dur_s": 9.96,
+    "lado": "izquierda→derecha→izquierda",
+    "para": "tamaño y fuerza de la nutria"
+   },
+   {
+    "t": "4:25.47",
+    "dur_s": 5.47,
+    "lado": "derecha",
+    "para": "mote y dato"
+   },
+   {
+    "t": "4:37.65",
+    "dur_s": 5.01,
+    "lado": "derecha",
+    "para": "amenaza y caso real"
+   },
+   {
+    "t": "4:56.38",
+    "dur_s": 4.55,
+    "lado": "izquierda",
+    "para": "moraleja del bloque"
+   },
+   {
+    "t": "5:14.56",
+    "dur_s": 3.76,
+    "lado": "derecha",
+    "para": "«I lied»"
+   },
+   {
+    "t": "5:25.91",
+    "dur_s": 5.88,
+    "lado": "derecha",
+    "para": "caso de 2012"
+   },
+   {
+    "t": "5:34.25",
+    "dur_s": 2.0,
+    "lado": "izquierda",
+    "para": "caso de 2010, hasta la corrección"
+   },
+   {
+    "t": "5:43.89",
+    "dur_s": 8.88,
+    "lado": "izquierda",
+    "para": "«the first red flag»"
+   },
+   {
+    "t": "5:57.61",
+    "dur_s": 2.08,
+    "lado": "izquierda",
+    "para": "«…and jaguars are big enough to not care»"
+   },
+   {
+    "t": "6:04.53",
+    "dur_s": 1.84,
+    "lado": "izquierda",
+    "para": "«they don't get safer in captivity»"
+   },
+   {
+    "t": "6:13.50",
+    "dur_s": 2.88,
+    "lado": "izquierda",
+    "para": "moraleja: teme más a la presa"
+   },
+   {
+    "t": "6:27.18",
+    "dur_s": 13.55,
+    "lado": "izquierda→derecha→izquierda",
+    "para": "opinión: «the mammal that scares me the most»"
+   },
+   {
+    "t": "6:42.86",
+    "dur_s": 5.71,
+    "lado": "izquierda, corrido hacia dentro",
+    "para": "pista forense del jaguar muerto"
+   },
+   {
+    "t": "6:52.37",
+    "dur_s": 2.92,
+    "lado": "izquierda",
+    "para": "«the worst mammalian jump scare»"
+   },
+   {
+    "t": "7:12.97",
+    "dur_s": 11.31,
+    "lado": "izquierda→derecha",
+    "para": "del ganado a los humanos y primer brote"
+   },
+   {
+    "t": "7:28.74",
+    "dur_s": 2.92,
+    "lado": "izquierda",
+    "para": "cifras de 2004 y 2005"
+   },
+   {
+    "t": "7:40.08",
+    "dur_s": 3.22,
+    "lado": "izquierda",
+    "para": "opinión: «I feel bad»"
+   },
+   {
+    "t": "7:53.56",
+    "dur_s": 3.29,
+    "lado": "centro",
+    "para": "rabia: «is only thanks to us», la culpa es nuestra"
+   },
+   {
+    "t": "8:07.90",
+    "dur_s": 8.51,
+    "lado": "izquierda→derecha",
+    "para": "el estudio de 2016 y, al cambiar de lado, la defensa del murciélago"
+   },
+   {
+    "t": "8:26.55",
+    "dur_s": 2.46,
+    "lado": "izquierda",
+    "para": "guiño: «well, most of the mammals, wink wink»"
+   },
+   {
+    "t": "8:35.18",
+    "dur_s": 4.38,
+    "lado": "izquierda",
+    "para": "opinión: «I feel so bad for the caiman»"
+   },
+   {
+    "t": "8:45.11",
+    "dur_s": 3.25,
+    "lado": "izquierda",
+    "para": "chiste: «an animal that has no business having that power»"
+   },
+   {
+    "t": "8:57.37",
+    "dur_s": 6.92,
+    "lado": "derecha→izquierda",
+    "para": "chiste del servidor y, al cambiar de lado, «Except there's one caiman…»"
+   },
+   {
+    "t": "9:10.97",
+    "dur_s": 7.75,
+    "lado": "izquierda",
+    "para": "tesis: «the black caiman might be THE apex predator»"
+   },
+   {
+    "t": "9:28.32",
+    "dur_s": 2.21,
+    "lado": "derecha",
+    "para": "giro: «the scariest thing is their personalities»"
+   },
+   {
+    "t": "9:37.91",
+    "dur_s": 4.17,
+    "lado": "izquierda",
+    "para": "«I promise you're not ready…»"
+   },
+   {
+    "t": "9:45.42",
+    "dur_s": 6.75,
+    "lado": "izquierda",
+    "para": "matiz: «But unlike crocodiles…»"
+   },
+   {
+    "t": "9:55.43",
+    "dur_s": 2.88,
+    "lado": "izquierda",
+    "para": "moraleja: casi lo extinguimos"
+   },
+   {
+    "t": "10:12.07",
+    "dur_s": 8.34,
+    "lado": "izquierda",
+    "para": "explica el aviso: su madre y el minuto al que saltar"
+   },
+   {
+    "t": "10:26.00",
+    "dur_s": 5.01,
+    "lado": "izquierda",
+    "para": "matiz: las exageraciones de tamaño"
+   },
+   {
+    "t": "10:37.30",
+    "dur_s": 5.18,
+    "lado": "izquierda",
+    "para": "cómo mata: «You probably know…»"
+   },
+   {
+    "t": "11:15.26",
+    "dur_s": 5.71,
+    "lado": "derecha→izquierda",
+    "para": "«very, very rare» y, al cambiar de lado, «And even though…»"
+   },
+   {
+    "t": "11:23.39",
+    "dur_s": 2.13,
+    "lado": "izquierda",
+    "para": "«Let me say that again. It's never happened»"
+   },
+   {
+    "t": "11:37.28",
+    "dur_s": 4.5,
+    "lado": "izquierda",
+    "para": "giro: «this is not the snake to be afraid of»"
+   },
+   {
+    "t": "11:44.87",
+    "dur_s": 3.46,
+    "lado": "derecha",
+    "para": "consejo en broma: «pick a higher power and start a conversation»"
+   },
+   {
+    "t": "12:16.57",
+    "dur_s": 3.96,
+    "lado": "izquierda",
+    "para": "cómo actúa el veneno"
+   },
+   {
+    "t": "12:25.70",
+    "dur_s": 17.35,
+    "lado": "izquierda",
+    "para": "las dos niñas: no hay imagen, y dice que no la va a enseñar"
+   },
+   {
+    "t": "12:48.52",
+    "dur_s": 8.13,
+    "lado": "izquierda, y se corre hacia dentro",
+    "para": "la mayoría se recupera; «And the fact that…»"
+   },
+   {
+    "t": "13:06.49",
+    "dur_s": 3.3,
+    "lado": "izquierda",
+    "para": "matiz: la serpiente amaga antes de morder"
+   },
+   {
+    "t": "13:16.42",
+    "dur_s": 9.43,
+    "lado": "izquierda→derecha, y se corre hacia dentro",
+    "para": "moraleja y mención a la cascabel muda"
+   },
+   {
+    "t": "13:54.46",
+    "dur_s": 10.97,
+    "lado": "izquierda→derecha",
+    "para": "qué hace la toxina, de poco a mucho"
+   },
+   {
+    "t": "14:11.73",
+    "dur_s": 4.79,
+    "lado": "izquierda",
+    "para": "remate: «it's not even their poison»"
+   },
+   {
+    "t": "14:30.54",
+    "dur_s": 6.71,
+    "lado": "izquierda",
+    "para": "puntúa la rana: «pretty low»"
+   },
+   {
+    "t": "14:42.88",
+    "dur_s": 3.55,
+    "lado": "derecha",
+    "para": "pregunta que abre los peces"
+   },
+   {
+    "t": "15:11.16",
+    "dur_s": 6.09,
+    "lado": "centro",
+    "para": "abre el candirú: «the most infamous fish»"
+   },
+   {
+    "t": "15:42.02",
+    "dur_s": 8.18,
+    "lado": "izquierda→derecha",
+    "para": "desmiente la leyenda en dos pasos"
+   },
+   {
+    "t": "16:08.26",
+    "dur_s": 6.01,
+    "lado": "izquierda",
+    "para": "desmentido: «the whole piranha flesh-stripping a cow thing was a psyop»"
+   },
+   {
+    "t": "16:22.73",
+    "dur_s": 5.05,
+    "lado": "izquierda",
+    "para": "la pregunta que abre el bloque y su respuesta"
+   },
+   {
+    "t": "16:32.57",
+    "dur_s": 7.47,
+    "lado": "izquierda",
+    "para": "opinión y tercer «middle finger»"
+   },
+   {
+    "t": "16:46.13",
+    "dur_s": 2.59,
+    "lado": "izquierda",
+    "para": "aclara de qué se muere: «getting knocked out in water and drowning knee-deep»"
+   },
+   {
+    "t": "17:03.23",
+    "dur_s": 2.88,
+    "lado": "izquierda",
+    "para": "remata el dato: el 80 % restante es para la electricidad"
+   },
+   {
+    "t": "17:10.82",
+    "dur_s": 6.51,
+    "lado": "izquierda",
+    "para": "puente: repasa los grupos vistos y abre el último"
+   },
+   {
+    "t": "17:20.08",
+    "dur_s": 2.96,
+    "lado": "izquierda",
+    "para": "chiste: «Oh, yep, spider warning. Sorry.»"
+   },
+   {
+    "t": "17:29.17",
+    "dur_s": 4.42,
+    "lado": "derecha",
+    "para": "ironía: el que le puso el nombre"
+   },
+   {
+    "t": "17:51.49",
+    "dur_s": 8.22,
+    "lado": "izquierda",
+    "para": "aviso: lo peligroso son los pelos en los ojos"
+   },
+   {
+    "t": "18:17.35",
+    "dur_s": 3.75,
+    "lado": "izquierda",
+    "para": "explica por qué pica: «they’re also afraid of people»"
+   },
+   {
+    "t": "18:25.90",
+    "dur_s": 10.18,
+    "lado": "izquierda",
+    "para": "cuenta la anécdota de la tienda de Austria"
+   },
+   {
+    "t": "18:41.45",
+    "dur_s": 6.05,
+    "lado": "izquierda",
+    "para": "el efecto secundario: priapismo"
+   },
+   {
+    "t": "19:00.68",
+    "dur_s": 1.0,
+    "lado": "izquierda",
+    "para": "inciso de un segundo: «Mostly because, again,»"
+   },
+   {
+    "t": "19:05.52",
+    "dur_s": 4.13,
+    "lado": "derecha→centro",
+    "para": "tranquiliza y, al cambiar de sitio, le da la vuelta: «you better have antivenom»"
+   },
+   {
+    "t": "19:11.98",
+    "dur_s": 2.63,
+    "lado": "izquierda",
+    "para": "opinión: prefiere la araña a la escolopendra"
+   },
+   {
+    "t": "19:22.08",
+    "dur_s": 20.19,
+    "lado": "izquierda→derecha",
+    "para": "la escolopendra entera: presa, dolor y el niño de Venezuela"
+   },
+   {
+    "t": "19:44.18",
+    "dur_s": 4.09,
+    "lado": "izquierda",
+    "para": "pregunta al espectador: «Would you rather…?»"
+   },
+   {
+    "t": "20:17.09",
+    "dur_s": 14.26,
+    "lado": "izquierda",
+    "para": "lo que hace el rito, «never killed a person», pausa y «Yeah.»"
+   },
+   {
+    "t": "20:36.15",
+    "dur_s": 1.79,
+    "lado": "izquierda",
+    "para": "giro: «those aren’t the bites you fear the most»"
+   },
+   {
+    "t": "20:48.79",
+    "dur_s": 6.76,
+    "lado": "derecha→izquierda",
+    "para": "por qué mata: el parásito y las heces"
+   },
+   {
+    "t": "21:03.76",
+    "dur_s": 2.46,
+    "lado": "izquierda",
+    "para": "resume la enfermedad"
+   },
+   {
+    "t": "21:12.35",
+    "dur_s": 10.18,
+    "lado": "izquierda",
+    "para": "la sospecha sobre Darwin"
+   },
+   {
+    "t": "21:28.37",
+    "dur_s": 3.0,
+    "lado": "izquierda",
+    "para": "giro: «That spot goes to the deadliest animal of all time»"
+   },
+   {
+    "t": "22:05.99",
+    "dur_s": 4.05,
+    "lado": "centro",
+    "para": "«And the worst part is, mosquitoes could easily be way worse»"
+   },
+   {
+    "t": "22:17.63",
+    "dur_s": 5.92,
+    "lado": "arriba a la izquierda, pequeño",
+    "para": "la especulación y la culpa: «it might be our own fault»"
+   },
+   {
+    "t": "22:42.69",
+    "dur_s": 2.54,
+    "lado": "izquierda",
+    "para": "puente: las muertes pueden ser más directas"
+   },
+   {
+    "t": "23:01.51",
+    "dur_s": 8.17,
+    "lado": "izquierda",
+    "para": "la tesis: «is another human»"
+   },
+   {
+    "t": "23:18.15",
+    "dur_s": 1.88,
+    "lado": "izquierda",
+    "para": "«and many, many more»: última vez"
+   }
+  ]
+ },
+ "origen_del_recurso": [
+  {
+   "origen": "video",
+   "planos": 258,
+   "segundos": 1085.96,
+   "pct": 75.4,
+   "mediana_s": 3.63,
+   "nota": "Todo ajeno: documental, banco, drones, móviles, redes y cámaras trampa. No hay material propio."
+  },
+  {
+   "origen": "foto",
+   "planos": 88,
+   "segundos": 303.12,
+   "pct": 21.0,
+   "mediana_s": 2.85,
+   "nota": "Fotos, carteles, grabados y una web. Vestidas y en movimiento."
+  },
+  {
+   "origen": "composicion",
+   "planos": 11,
+   "segundos": 45.92,
+   "pct": 3.2,
+   "mediana_s": 3.5,
+   "nota": "Hecho en edición: fichas, barras, trípticos, cuadrículas y collage."
+  },
+  {
+   "origen": "como_parecen_del_mismo_video",
+   "nota": "No iguala el color. Une cuatro cosas: lados con su propio desenfoque en los verticales (68 planos, 292,4 s), marco oscuro con motas para lo viejo o ajeno (17 planos, 69,7 s), la misma letra pixelada y la misma persona delante con el mismo tono."
+  },
+  {
+   "origen": "historia_real",
+   "nota": "Lo que no tiene imagen va en blanco y negro de película vieja (4:42.66 y 4:52.29) o a cámara."
+  },
+  {
+   "origen": "material_escenificado",
+   "nota": "11:20.97: lo avisa en pantalla mientras se ve."
+  },
+  {
+   "origen": "material_medico",
+   "nota": "21:00.88 y 21:03.76: dos pacientes, uno niño, sin crédito ni aviso."
+  }
+ ],
+ "movimiento_en_lo_quieto": {
+  "fotos": "88 fotos, 303,12 s (21,0 %), mediana 2,85 s. 73 se acercan, cinco se alejan, dos quietas.",
+  "fichas": "1:28.25: tres animales a la vez, sin entrada. Se teclean nombre, largo y peso en ≈ 1 s; las medidas en pies y libras, en amarillo y pequeño, llegan en fundido a 1:29.5.",
+  "barras": "1:39.35, todo en 2,7 s y en este orden: ejes que crecen desde el origen (27 f, frenando), números del eje detrás de la punta, las cuatro barras a la vez (≈ 32 f), título en fundido (11 f), miniatura y nombre, y los valores al final. Detrás, una boca de jaguar en vídeo, oscurecida.",
+  "titulares": "4:18.47: tres recortes blancos, uno encima de otro, a +5°, 0° y −4°, separados 8 y 12 f. Al entrar, la foto se desenfoca.",
+  "circulos": "2:49.00: cinco felinos en círculos, quietos 3,5 s. Se mueven las motas del fondo.",
+  "rayas": "0:21.15 y 4:14.84: rayas y polvo de película encima de una foto. A 0:21.15 la foto está quieta y se mueve solo eso.",
+  "congelado": "3:43.89: fotograma del clip anterior, aclarado, ×1,29 más cerca y acercándose 1,2 %/s.",
+  "recuento": "2:55.13–3:03.64: las líneas se suman sobre un plano que sigue vivo, 8,5 s sin cortar.",
+  "ficha_de_aviso": "10:09.40, 2,67 s: círculo rojo desde el primer fotograma; las letras naranjas se despliegan de arriba abajo en ≈ 7 f; «A new foe!» entra girando dos vueltas en 8 f; la serpiente, en fundido de ≈ 8 f. Todo en 1 s; el resto, quieta.",
+  "staged": "11:22.2–11:25.52: el clip se oscurece, le salen rayas y el texto parpadea cinco veces (3 f apagado cada ≈ 12,6 f). Todo lo contrario de esconderlo.",
+  "tabla": "11:59.7–12:11.65: el título sube desde una línea invisible (≈ 14 f), se queda grande 1 s, se encoge y sube a hacer de cabecera (≈ 15 f). Debajo se teclean «Bites» y su cifra; «Deaths» y la suya, en rojo. La víbora sigue sacando la lengua detrás.",
+  "foto_que_se_muere": "14:05.43: 3,75 s de rana roja que se acerca; desde ≈ 14:09.2 pierde el color, le salen rayas y se va a negro a 14:10.93, con «death».",
+  "cifras_de_la_rana": "13:42.24, 13:43.36 y 13:44.62: cada línea cae estirada en vertical y se asienta en 7 f. La rana salta en cámara lenta detrás.",
+  "recortes": "8:04.7: el artículo entra en 15 f y crece ≈ 1 %/s. 14:24.82: el titular, 12 f y 0,95 %/s. 15:33.85: el estudio entra en 2–4 f y un marcador naranja cruza «1997». 16:01.84: dos titulares que crecen en 5–6 f.",
+  "cuadricula_de_peces": "16:29.11: la foto de la anguila se encoge hacia su cuadrante en ≈ 14 f; los otros tres crecen desde un punto del centro; luego se dibuja una cruz blanca y salen los nombres.",
+  "tripticos": "20:32.15 y 22:15.58: el plano se estrecha a la columna del medio en ≈ 8 f, los otros dos entran por los lados y al final sale el borde blanco. Dentro, los tres clips siguen vivos.",
+  "collage": "21:33.46: fondo oscuro con motas; el jaguar se encoge a la esquina en ≈ 8 f. Anaconda (21:33.8), caimán (21:34.67) y araña (21:35.3) entran grandes, delante de todo, y se van a su hueco. Completo a 21:36.7.",
+  "recuento_final": "22:55.37–23:01.51: cinco planos a pantalla completa, uno por nombre; el quinto se encoge con marco blanco y detrás aparecen los otros cuatro. La suma se ve justo en «combined».",
+  "darwin": "21:10.10: el retrato salta desde un punto en 6 f, se queda 7 s sobre las crías de chinche y se va encogiendo en ≈ 8 f (21:17.1).",
+  "fotos_de_pacientes": "21:00.88: entra en fundido de 14 f con sombra; se queda quieta y cambia el fondo dos veces.",
+  "contadores": "278X y 1,700: cifra sola en el centro con el fondo oscurecido; la de los activistas aguanta 2 s parada."
+ },
+ "historia": {
+  "forma": "Una lista de menos a más disfrazada de viaje: mamíferos, reptiles, anfibios, peces y bichos. Cada animal quita miedo al anterior y el último no es un animal salvaje.",
+  "pregunta_que_abre": "No pregunta: compara. «If Australia is Satan’s sandbox, then the Amazon is its older brother» (0:11.32). La primera pregunta llega a 0:53.",
+  "promesa": "0:46.96–0:53.04, con la respuesta desenfocada debajo: los más peligrosos te van a sorprender.",
+  "bloques": [
+   {
+    "t": "0:00.00–0:11.64",
+    "que": "teaser",
+    "montaje": "20,6 planos/min, mediana 2,85 s, quien presenta 0,0 %"
+   },
+   {
+    "t": "0:11.64–0:57.18",
+    "que": "tesis",
+    "montaje": "23,7 planos/min, mediana 2,38 s, quien presenta 23,8 %"
+   },
+   {
+    "t": "0:57.18–1:10.78",
+    "que": "respiro",
+    "montaje": "26,5 planos/min, mediana 2,15 s, quien presenta 0,0 %"
+   },
+   {
+    "t": "1:10.78–3:37.55",
+    "que": "jaguar",
+    "montaje": "15,5 planos/min, mediana 3,46 s, quien presenta 28,2 %"
+   },
+   {
+    "t": "3:37.55–5:07.10",
+    "que": "nutria",
+    "montaje": "14,7 planos/min, mediana 3,63 s, quien presenta 27,9 %"
+   },
+   {
+    "t": "5:07.10–6:22.38",
+    "que": "oso hormiguero",
+    "montaje": "15,9 planos/min, mediana 3,21 s, quien presenta 36,3 %"
+   },
+   {
+    "t": "6:22.38–7:00.55",
+    "que": "pecarí",
+    "montaje": "14,1 planos/min, mediana 2,92 s, quien presenta 58,1 %"
+   },
+   {
+    "t": "7:00.55–8:21.96",
+    "que": "vampiro",
+    "montaje": "15,5 planos/min, mediana 3,21 s, quien presenta 35,9 %"
+   },
+   {
+    "t": "8:21.96–8:31.05",
+    "que": "puente: de mamíferos a reptiles",
+    "montaje": "13,2 planos/min, mediana 4,54 s, quien presenta 27,1 %"
+   },
+   {
+    "t": "8:31.05–9:01.83",
+    "que": "caimán, la víctima",
+    "montaje": "21,4 planos/min, mediana 2,84 s, quien presenta 39,3 %"
+   },
+   {
+    "t": "9:01.83–10:06.06",
+    "que": "caimán negro",
+    "montaje": "14,9 planos/min, mediana 3,42 s, quien presenta 40,8 %"
+   },
+   {
+    "t": "10:06.06–10:20.41",
+    "que": "aviso de serpientes",
+    "montaje": "16,7 planos/min, mediana 3,75 s, quien presenta 58,1 %"
+   },
+   {
+    "t": "10:20.41–11:41.78",
+    "que": "anaconda",
+    "montaje": "14,0 planos/min, mediana 4,5 s, quien presenta 27,7 %"
+   },
+   {
+    "t": "11:41.78–13:25.85",
+    "que": "víbora lanceolada y cascabel muda",
+    "montaje": "11,0 planos/min, mediana 5,17 s, quien presenta 43,8 %"
+   },
+   {
+    "t": "13:25.85–14:39.46",
+    "que": "rana venenosa",
+    "montaje": "13,0 planos/min, mediana 4,38 s, quien presenta 30,5 %"
+   },
+   {
+    "t": "14:39.46–15:11.16",
+    "que": "peces: arapaima, tiburón toro, pacú",
+    "montaje": "17,0 planos/min, mediana 2,79 s, quien presenta 11,2 %"
+   },
+   {
+    "t": "15:11.16–15:50.20",
+    "que": "candirú",
+    "montaje": "7,7 planos/min, mediana 7,51 s, quien presenta 36,6 %"
+   },
+   {
+    "t": "15:50.20–16:22.73",
+    "que": "pirañas",
+    "montaje": "14,8 planos/min, mediana 4,05 s, quien presenta 18,5 %"
+   },
+   {
+    "t": "16:22.73–17:10.82",
+    "que": "anguila eléctrica",
+    "montaje": "17,5 planos/min, mediana 3,21 s, quien presenta 37,4 %"
+   },
+   {
+    "t": "17:10.82–17:25.79",
+    "que": "puente y ficha de arañas",
+    "montaje": "8,0 planos/min, mediana 4,23 s, quien presenta 63,2 %"
+   },
+   {
+    "t": "17:25.79–18:07.71",
+    "que": "tarántula goliat",
+    "montaje": "18,6 planos/min, mediana 2,5 s, quien presenta 30,1 %"
+   },
+   {
+    "t": "18:07.71–19:09.65",
+    "que": "araña errante",
+    "montaje": "9,7 planos/min, mediana 5,79 s, quien presenta 40,5 %"
+   },
+   {
+    "t": "19:09.65–19:42.26",
+    "que": "escolopendra",
+    "montaje": "20,2 planos/min, mediana 2,34 s, quien presenta 69,9 %"
+   },
+   {
+    "t": "19:42.26–20:31.36",
+    "que": "hormiga bala",
+    "montaje": "13,4 planos/min, mediana 4,21 s, quien presenta 37,4 %"
+   },
+   {
+    "t": "20:31.36–20:37.95",
+    "que": "resumen de los tres y giro",
+    "montaje": "18,2 planos/min, mediana 3,29 s, quien presenta 27,2 %"
+   },
+   {
+    "t": "20:37.95–21:31.37",
+    "que": "chinche besucona",
+    "montaje": "13,5 planos/min, mediana 3,48 s, quien presenta 41,9 %"
+   },
+   {
+    "t": "21:31.37–22:30.85",
+    "que": "collage y mosquito",
+    "montaje": "14,1 planos/min, mediana 4,54 s, quien presenta 16,8 %"
+   },
+   {
+    "t": "22:30.85–22:55.37",
+    "que": "ser humano",
+    "montaje": "12,2 planos/min, mediana 3,84 s, quien presenta 10,4 %"
+   },
+   {
+    "t": "22:55.37–23:14.94",
+    "que": "recuento y tesis",
+    "montaje": "24,5 planos/min, mediana 0,88 s, quien presenta 41,8 %"
+   },
+   {
+    "t": "23:14.94–23:34.75",
+    "que": "cierre",
+    "montaje": "21,2 planos/min, mediana 2,25 s, quien presenta 9,5 %"
+   },
+   {
+    "t": "23:34.75–23:56.94",
+    "que": "post-créditos",
+    "montaje": "2,7 planos/min, mediana 22,19 s, quien presenta 0,0 %"
+   }
+  ],
+  "tension": "Tres subidas: tesis (23,7 planos/min), palizas al caimán (21,4) y final (24,5). Entre medias, valles largos: víbora con las dos niñas (104 s), candirú (7,7 planos/min) y araña errante (9,7). Lo más seco son los muertos con nombre: 4:42.66, 12:25.70 y 19:34.13.",
+  "giros": [
+   {
+    "t": "0:57.18",
+    "que": "de la tesis al primer animal",
+    "hace_el_montaje": "fundido a negro, 13 f en negro, garra en detalle y 13,5 s sin voz con la música arriba"
+   },
+   {
+    "t": "2:44.37–3:03.64",
+    "que": "«the humbling part is…»: el jaguar es el que menos ataca",
+    "hace_el_montaje": "árbol, cinco círculos quietos y un recuento que se suma sin cortar"
+   },
+   {
+    "t": "3:37.55",
+    "que": "aparece la nutria",
+    "hace_el_montaje": "5,9 s sin voz ni música, solo los gritos; se la oye antes de verla (3:49.94)"
+   },
+   {
+    "t": "5:47.35–6:16.38",
+    "que": "la «predator paradox»: teme más a la presa",
+    "hace_el_montaje": "deja la música casi en nada en el caso de la cuidadora y repite la pelea nocturna como prueba"
+   },
+   {
+    "t": "8:35.18",
+    "que": "el caimán pasa de amenaza a víctima",
+    "hace_el_montaje": "música fuera 2 s, quien presenta y un verdugo por plano, a 21,4 planos/min"
+   },
+   {
+    "t": "10:06.06–10:12.07",
+    "que": "el siguiente enemigo",
+    "hace_el_montaje": "frase sin acabar, 2,4 s sin voz y ficha de videojuego en lugar del nombre"
+   },
+   {
+    "t": "11:37.28–11:48.33",
+    "que": "«This is not the snake to be afraid of. That would be.»",
+    "hace_el_montaje": "la anaconda se pierde en lo oscuro, 0,7 s de silencio y corte a otra serpiente"
+   },
+   {
+    "t": "12:18.8–12:43.05",
+    "que": "de la cifra a la persona",
+    "hace_el_montaje": "música fuera al explicar cómo mata; vuelve con «And it happens fast» y quien presenta se queda 17,35 s"
+   },
+   {
+    "t": "15:31.43",
+    "que": "la leyenda del candirú se cae",
+    "hace_el_montaje": "tubo de laboratorio, estudio con el año subrayado y quien presenta que desmiente en dos lados"
+   },
+   {
+    "t": "16:25.36",
+    "que": "la anguila, por fin",
+    "hace_el_montaje": "hueco de música en la pregunta, zoom borroso con soplo y quien presenta quieto delante"
+   },
+   {
+    "t": "17:15.56–17:25.79",
+    "que": "del agua a los bichos",
+    "hace_el_montaje": "silencio, «Kinda.», colmillos sin explicar, disculpa y ficha"
+   },
+   {
+    "t": "18:09.71",
+    "que": "de la araña inofensiva a la peligrosa",
+    "hace_el_montaje": "10 fotogramas de estática en mitad de la frase"
+   },
+   {
+    "t": "20:28.91–20:37.95",
+    "que": "«never killed a person»… «those aren’t the bites you fear the most»",
+    "hace_el_montaje": "1,6 s callado, los tres juntos en un tríptico y música fuera"
+   },
+   {
+    "t": "21:28.37–21:38.17",
+    "que": "el número uno",
+    "hace_el_montaje": "jaguar que nada hacia ti, collage de descartados uno a uno y un mosquito de microscopio en «mosquito»"
+   },
+   {
+    "t": "22:30.85",
+    "que": "«it’s humans that are tied»",
+    "hace_el_montaje": "baja la música y una canoa entra donde antes iba un animal"
+   },
+   {
+    "t": "22:55.37–23:09.68",
+    "que": "«is another human»",
+    "hace_el_montaje": "cinco animales en 6 s, encogidos en una cuadrícula, y después 8,2 s de una sola canoa vista desde arriba"
+   }
+  ],
+  "que_hace_el_montaje_en_un_giro": "Quita una cosa y cambia otra. Quita la música o la voz (0,6–2 s) y cambia el tipo de imagen: ficha, tríptico, foto sobre blanco o estática. Quien presenta cambia de lado o desaparece.",
+  "como_se_encadena": "Cada bloque acaba con el siguiente a medio decir: «much worse things…» (3:32), «and it’s…» (10:06), «That would be.» (11:41), «Getting in the water is different» (14:39), «Kinda.» (17:16), «This is.» (20:38), «But not number one» (21:27). No hay tarjetas de capítulo, salvo las dos fichas.",
+  "forma_de_cada_bloque": "Fama → lo que hace → caso real o cifra → límite («casi nunca», «cero casos») → de quién es la culpa. En chinche, mosquito y ser humano se invierte: no da miedo → mata a miles.",
+  "que_deja_pendiente": [
+   {
+    "abre": "0:46.96 los más peligrosos, borrosos",
+    "paga": "6:30.18 el pecarí, nítido; 21:38.17 mosquito y 22:30.85 ser humano"
+   },
+   {
+    "abre": "0:40.04 Darwin, como chiste",
+    "paga": "21:10.10 Darwin, como posible víctima"
+   },
+   {
+    "abre": "8:45.11 «electrocuted by an animal that has no business having that power»",
+    "paga": "16:25.36 la anguila"
+   },
+   {
+    "abre": "13:33 «the second biggest [pitido] you of the forest»",
+    "paga": "16:37 el tercero y 18:49 el primero"
+   },
+   {
+    "abre": "13:47.62 el hombre con animales en la boca, sin explicar",
+    "paga": "23:34.75 el post-créditos"
+   },
+   {
+    "abre": "3:03.64 «That We KNOW Of»",
+    "paga": "11:25.52, y en su camiseta todo el vídeo"
+   }
+  ],
+  "moraleja": "El peligro lo ponemos nosotros. La siembra seis veces antes de decirla: jaguares cazados (3:14), presas que faltan (8:00), caimanes muertos (8:52.78), la clínica que llega tarde (12:43), los jornaleros sin botas (13:15.71) y la tala (22:23.55).",
+  "como_cierra": "Tesis a cámara («is another human», 23:01.51), culpa, los animales del arranque a pantalla completa (23:26.61 y 23:28.03) y la selva vacía con «a world where they’re not here», que funde a negro. Sin CTA. Después, 22 s de post-créditos y 4 s de negro."
+ },
+ "secuencias": [
+  {
+   "t": "0:00.00–0:13.43",
+   "titulo": "El teaser roto por un meme",
+   "que_se_dice": "Sin voz hasta «If Australia is Satan's sandbox»",
+   "planos": [
+    {
+     "t": "0:00.00",
+     "que_se_ve": "jaguar con una presa entre ramas, en la orilla [marco azul con destellos]",
+     "tamano": "medio",
+     "movimiento": "el de la toma; destellos rojos en el fondo",
+     "dur_s": 2.21
+    },
+    {
+     "t": "0:02.21",
+     "que_se_ve": "el jaguar tira de la presa [marco azul con destellos]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 3.25
+    },
+    {
+     "t": "0:05.46",
+     "que_se_ve": "el jaguar y el caimán, más cerca [marco azul con destellos]",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 2.46
+    },
+    {
+     "t": "0:07.92",
+     "que_se_ve": "un capibara quieto en la hierba mira a cámara [marco azul con destellos]",
+     "tamano": "general",
+     "movimiento": "casi quieto; los destellos crecen al final",
+     "dur_s": 3.29
+    },
+    {
+     "t": "0:11.22",
+     "que_se_ve": "estática de televisor",
+     "tamano": "—",
+     "movimiento": "quieto",
+     "dur_s": 0.42
+    },
+    {
+     "t": "0:11.64",
+     "que_se_ve": "canguro, demonio de Tasmania y casuario a la vez [tres verticales con borde blanco]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 1.79
+    }
+   ],
+   "por_que_este_orden": "Presa, tirón, más cerca y testigo. El capibara dice lo que piensa quien mira. La estática corta el chiste antes de que se gaste y suelta el tríptico, que ya es la tesis."
+  },
+  {
+   "t": "0:53.60–1:14.95",
+   "titulo": "Entra el rey",
+   "que_se_dice": "«What better way to start than with the actual king of the jungle?» … «He who kills with one leap»",
+   "planos": [
+    {
+     "t": "0:53.60",
+     "que_se_ve": "selva inundada desde una barca; se va a negro [lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "la barca avanza; fundido a negro de 7 f",
+     "dur_s": 3.59
+    },
+    {
+     "t": "0:57.18",
+     "que_se_ve": "negro",
+     "tamano": "—",
+     "movimiento": "quieto",
+     "dur_s": 0.54
+    },
+    {
+     "t": "0:57.72",
+     "que_se_ve": "la pata del jaguar",
+     "tamano": "detalle",
+     "movimiento": "el de la toma",
+     "dur_s": 2.79
+    },
+    {
+     "t": "1:00.52",
+     "que_se_ve": "jaguar entre la maleza",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 1.46
+    },
+    {
+     "t": "1:01.98",
+     "que_se_ve": "jaguar en la orilla",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 1.58
+    },
+    {
+     "t": "1:03.56",
+     "que_se_ve": "dos jaguares tumbados",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 1.58
+    },
+    {
+     "t": "1:05.15",
+     "que_se_ve": "avanza de frente entre las hojas",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 2.92
+    },
+    {
+     "t": "1:08.07",
+     "que_se_ve": "jaguar de perfil",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 2.71
+    },
+    {
+     "t": "1:10.78",
+     "que_se_ve": "la cara detrás de dos troncos",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 0.96
+    },
+    {
+     "t": "1:11.74",
+     "que_se_ve": "el jaguar salta del talud al agua",
+     "tamano": "general",
+     "movimiento": "la cámara sigue el salto hasta el agua",
+     "dur_s": 3.21
+    }
+   ],
+   "por_que_este_orden": "Sitio, negro y garra. Del trozo al animal: pata, bulto en la maleza, entero, dos juntos, de frente y cara. El nombre llega con la cara y el salto traduce el nombre. Seis planos sin voz de 1,5 a 2,9 s."
+  },
+  {
+   "t": "2:49.00–3:16.78",
+   "titulo": "Desmontar el miedo con cifras",
+   "que_se_dice": "«…the least likely, other than snow leopards… only 84 recorded jaguar attacks… with 13 deaths, that we know of»",
+   "planos": [
+    {
+     "t": "2:49.00",
+     "que_se_ve": "cinco grandes felinos en círculos [fondo oscuro con motas]",
+     "tamano": "primer plano",
+     "movimiento": "quieto",
+     "dur_s": 3.5
+    },
+    {
+     "t": "2:52.51",
+     "que_se_ve": "leopardo de las nieves",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 2.63
+    },
+    {
+     "t": "2:55.13",
+     "que_se_ve": "jaguar que nada, con el recuento de ataques",
+     "tamano": "primer plano",
+     "movimiento": "nada; las cifras se suman arriba",
+     "dur_s": 8.51
+    },
+    {
+     "t": "3:03.64",
+     "que_se_ve": "orilla oscurecida con «That We KNOW Of»; luego el jaguar salta",
+     "tamano": "general",
+     "movimiento": "orilla oscura que se aclara; salto a ≈ 3:07.7",
+     "dur_s": 6.92
+    },
+    {
+     "t": "3:10.57",
+     "que_se_ve": "cara de jaguar",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 6.21
+    }
+   ],
+   "por_que_este_orden": "Cinco felinos para comparar, el único que ataca menos y el recuento sobre un jaguar tranquilo. «That We KNOW Of» frena la cifra con fondo oscuro. Al aclararse, el jaguar aparece y se va: justo lo que cuenta."
+  },
+  {
+   "t": "3:28.58–3:53.57",
+   "titulo": "Oír antes de ver",
+   "que_se_dice": "«…if you do get pressed by a jaguar, there's actually much worse things… For example,» [gritos] «you'll probably never hear a sound like that»",
+   "planos": [
+    {
+     "t": "3:28.58",
+     "que_se_ve": "selva quieta; a 3:30.3 algo pardo carga y la cámara huye [lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "quieta 1,7 s y latigazo",
+     "dur_s": 3.5
+    },
+    {
+     "t": "3:32.09",
+     "que_se_ve": "jaguar que muerde bajo el agua [lados desenfocados]",
+     "tamano": "primer plano",
+     "movimiento": "se acerca 1.01 %/s",
+     "dur_s": 5.46
+    },
+    {
+     "t": "3:37.55",
+     "que_se_ve": "TikTok: agua oscurecida [lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 0.58
+    },
+    {
+     "t": "3:38.13",
+     "que_se_ve": "TikTok: una chica escucha en la orilla [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 5.76
+    },
+    {
+     "t": "3:43.89",
+     "que_se_ve": "fotograma congelado del TikTok, más cerca y más claro [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "congelado; salta ×1,29 y se acerca 1,2 %/s",
+     "dur_s": 6.05
+    },
+    {
+     "t": "3:49.94",
+     "que_se_ve": "nutrias gigantes en el río [viñeta]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 3.63
+    }
+   ],
+   "por_que_este_orden": "Carga, mordisco y silencio. La chica escucha igual que tú. Al congelarla, manda la voz. Solo entonces salen las nutrias, y de lejos: el sonido ya ha hecho el trabajo."
+  },
+  {
+   "t": "4:37.65–5:04.93",
+   "titulo": "Una muerte real",
+   "que_se_dice": "«Because after rescuing a child that had fallen into the otter den at a zoo, Sergeant Silvio Hollenbach was swarmed… defense of recently born otter pups»",
+   "planos": [
+    {
+     "t": "4:37.65",
+     "que_se_ve": "nutria con la boca abierta",
+     "tamano": "medio",
+     "movimiento": "quieto",
+     "dur_s": 2.67
+    },
+    {
+     "t": "4:40.32",
+     "que_se_ve": "monumento al sargento Hollenbach [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "quieto",
+     "dur_s": 2.34
+    },
+    {
+     "t": "4:42.66",
+     "que_se_ve": "foso de agua oscura; una nutria cruza [película vieja en blanco y negro]",
+     "tamano": "general",
+     "movimiento": "la nutria cruza el foso",
+     "dur_s": 9.63
+    },
+    {
+     "t": "4:52.29",
+     "que_se_ve": "familia de nutrias [película vieja en blanco y negro]",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 4.09
+    },
+    {
+     "t": "4:56.38",
+     "que_se_ve": "otro tramo de las nutrias con el caimán de 4:03.53",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.55
+    },
+    {
+     "t": "5:00.93",
+     "que_se_ve": "jaguar camuflado en la orilla, con las nutrias enfrente [lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.0
+    }
+   ],
+   "por_que_este_orden": "Amenaza, estatua (quién), foso (dónde), familia (por qué). No enseña el ataque ni lo imita. El blanco y negro de película separa el caso del resto. Vuelve al color con la moraleja."
+  },
+  {
+   "t": "8:31.05–9:01.83",
+   "titulo": "Siete verdugos para un caimán",
+   "que_se_dice": "«no reptile displays the insanity of the Amazon more than the caiman. I feel so bad for the caiman… wigs split by jaguars… mauled by otters… squeezed… electrocuted… attacked on titan by heron, or ravished by rodents… the most dangerous predator of all time»",
+   "planos": [
+    {
+     "t": "8:31.05",
+     "que_se_ve": "caimán con los ojos a ras de agua [barras negras finas]",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 4.13
+    },
+    {
+     "t": "8:35.18",
+     "que_se_ve": "jaguar con un caimán en el agua",
+     "tamano": "medio",
+     "movimiento": "se acerca, ×1.068 en total",
+     "dur_s": 1.21
+    },
+    {
+     "t": "8:36.39",
+     "que_se_ve": "anaconda enrollada a un caimán [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 3.17
+    },
+    {
+     "t": "8:39.56",
+     "que_se_ve": "jaguar con un caimán en la hierba",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 1.88
+    },
+    {
+     "t": "8:41.44",
+     "que_se_ve": "nutria que come",
+     "tamano": "medio",
+     "movimiento": "se acerca, ×1.048 en total",
+     "dur_s": 1.67
+    },
+    {
+     "t": "8:43.11",
+     "que_se_ve": "cabeza de caimán rodeada por una serpiente oscura, casi quieto",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 2.0
+    },
+    {
+     "t": "8:45.11",
+     "que_se_ve": "caimán en la orilla (con crédito) [lados desenfocados]",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 3.25
+    },
+    {
+     "t": "8:48.36",
+     "que_se_ve": "garza con una cría en el pico",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 2.84
+    },
+    {
+     "t": "8:51.20",
+     "que_se_ve": "huevos en la tierra",
+     "tamano": "detalle",
+     "movimiento": "se acerca, ×1.039 en total",
+     "dur_s": 1.58
+    },
+    {
+     "t": "8:52.78",
+     "que_se_ve": "foto antigua: una canoa cargada de caimanes muertos [marco oscuro con motas]",
+     "tamano": "general",
+     "movimiento": "se acerca, ×1.071 en total",
+     "dur_s": 4.59
+    },
+    {
+     "t": "8:57.37",
+     "que_se_ve": "dron: un caimán en agua gris (con crédito) [marco oscuro con motas]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.46
+    }
+   ],
+   "por_que_este_orden": "Primero impone y, con el silencio, se da la vuelta. Un verdugo por plano, de mayor a menor; el último es el ser humano y es una foto antigua: el chiste se pone serio sin avisar."
+  },
+  {
+   "t": "10:06.06–10:37.30",
+   "titulo": "Aviso, minuto y tamaño",
+   "que_se_dice": "«there's one reptile that has a reputation worse than the caiman, and it's… This trigger warning is only because my mom's afraid of snakes, and if you're like her, go to this timestamp… the heavyweight title goes to the green anaconda… 20 feet… 550 pounds»",
+   "planos": [
+    {
+     "t": "10:06.06",
+     "que_se_ve": "un caimán se aleja",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 3.34
+    },
+    {
+     "t": "10:09.40",
+     "que_se_ve": "ficha «TRIGGER WARNING: A new foe!»",
+     "tamano": "—",
+     "movimiento": "ver `movimiento_en_lo_quieto`",
+     "dur_s": 2.67
+    },
+    {
+     "t": "10:12.07",
+     "que_se_ve": "esqueleto de serpiente con luz morada que se mueve [rayas de película]",
+     "tamano": "entero",
+     "movimiento": "se acerca, ×1.072 en total",
+     "dur_s": 4.17
+    },
+    {
+     "t": "10:16.24",
+     "que_se_ve": "otro esqueleto, con el minuto «13:32» enorme [rayas de película]",
+     "tamano": "entero",
+     "movimiento": "se acerca, ×1.071 en total",
+     "dur_s": 4.17
+    },
+    {
+     "t": "10:20.41",
+     "que_se_ve": "sacan una pitón de un techo [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 2.79
+    },
+    {
+     "t": "10:23.21",
+     "que_se_ve": "cabeza de anaconda de frente",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 2.79
+    },
+    {
+     "t": "10:26.00",
+     "que_se_ve": "anaconda en una roca",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 5.0
+    },
+    {
+     "t": "10:31.01",
+     "que_se_ve": "anaconda que cruza la hierba, con largo y peso [lados desenfocados]",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 6.3
+    }
+   ],
+   "por_que_este_orden": "Deja la frase sin acabar y el nombre lo da la ficha. Mientras se decide si te vas, solo hay esqueletos: la primera serpiente viva sale después de «Last warning». Y no es la suya, es la pitón, para descartarla."
+  },
+  {
+   "t": "12:20.53–13:01.95",
+   "titulo": "Dos niñas y lo que no se enseña",
+   "que_se_dice": "«…to keep you bleeding. And it happens fast. One 10-year-old girl was bit… Another girl was struck… a black stick. You can look it up if you want, I'm sure as hell not going to show it here… originally treated with traditional medicine… a majority of bite victims end up making a full recovery»",
+   "planos": [
+    {
+     "t": "12:20.53",
+     "que_se_ve": "víbora de frente, a contraluz",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 5.17
+    },
+    {
+     "t": "12:25.70",
+     "que_se_ve": "víbora en el suelo",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 6.55
+    },
+    {
+     "t": "12:32.25",
+     "que_se_ve": "víbora enroscada",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 10.8
+    },
+    {
+     "t": "12:43.05",
+     "que_se_ve": "colmillo en un recuadro fino [marco oscuro con motas]",
+     "tamano": "detalle",
+     "movimiento": "se acerca, ×1.094 en total",
+     "dur_s": 5.46
+    },
+    {
+     "t": "12:48.52",
+     "que_se_ve": "víbora con una mariposa en la cabeza",
+     "tamano": "primer plano",
+     "movimiento": "se aleja, ×0.841 en total",
+     "dur_s": 8.13
+    },
+    {
+     "t": "12:56.65",
+     "que_se_ve": "víbora junto a una balaustrada verde",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 5.3
+    }
+   ],
+   "por_que_este_orden": "Sin música y de frente la víbora. En las niñas no hay foto ni dramatización: la serpiente quieta, quien presenta 17 s y planos de 6,5 y 10,8 s. El colmillo en recuadro separa la historia. La buena noticia llega con la única foto que se aleja y una mariposa."
+  },
+  {
+   "t": "17:08.11–17:36.43",
+   "titulo": "El aviso que llega tarde",
+   "que_se_dice": "Ya hemos visto cuatro grupos. Queda el peor. Más o menos.",
+   "planos": [
+    {
+     "t": "17:08.11",
+     "que_se_ve": "anguila sobre negro",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "dur_s": 9.22
+    },
+    {
+     "t": "17:17.33",
+     "que_se_ve": "colmillos al microscopio",
+     "tamano": "detalle",
+     "movimiento": "foto que se acerca",
+     "dur_s": 5.71
+    },
+    {
+     "t": "17:23.04",
+     "que_se_ve": "ficha TRIGGER WARNING",
+     "tamano": "—",
+     "movimiento": "se despliega",
+     "dur_s": 2.75
+    },
+    {
+     "t": "17:25.79",
+     "que_se_ve": "goliat en la mano",
+     "tamano": "entero",
+     "movimiento": "foto que se acerca",
+     "dur_s": 3.38
+    },
+    {
+     "t": "17:29.17",
+     "que_se_ve": "goliat con un pájaro",
+     "tamano": "medio",
+     "movimiento": "foto que se aleja",
+     "dur_s": 4.42
+    },
+    {
+     "t": "17:33.59",
+     "que_se_ve": "roedor a oscuras",
+     "tamano": "medio",
+     "movimiento": "corre",
+     "dur_s": 1.71
+    },
+    {
+     "t": "17:35.30",
+     "que_se_ve": "la araña ataca",
+     "tamano": "medio",
+     "movimiento": "salto",
+     "dur_s": 1.13
+    }
+   ],
+   "por_que_este_orden": "La primera ficha (10:09) avisaba antes de enseñar nada. Aquí ya has visto cinco segundos de algo que no sabías qué era: el chiste funciona porque conoces la regla."
+  },
+  {
+   "t": "20:31.36–20:43.66",
+   "titulo": "No son estos",
+   "que_se_dice": "Araña, escolopendra, hormiga… no son las picaduras que hay que temer. Es esta.",
+   "planos": [
+    {
+     "t": "20:31.36",
+     "que_se_ve": "araña errante",
+     "tamano": "primer plano",
+     "movimiento": "quieta",
+     "dur_s": 0.79
+    },
+    {
+     "t": "20:32.15",
+     "que_se_ve": "tríptico con nombres",
+     "tamano": "medio",
+     "movimiento": "tres clips vivos",
+     "dur_s": 5.8
+    },
+    {
+     "t": "20:37.95",
+     "que_se_ve": "tres chinches sobre blanco",
+     "tamano": "entero",
+     "movimiento": "foto que se acerca",
+     "dur_s": 1.38
+    },
+    {
+     "t": "20:39.32",
+     "que_se_ve": "chinche en la piel",
+     "tamano": "primer plano",
+     "movimiento": "foto que se acerca",
+     "dur_s": 4.34
+    }
+   ],
+   "por_que_este_orden": "Junta lo que da miedo, quita la música y enseña algo soso. El bajón es el golpe."
+  },
+  {
+   "t": "21:31.37–21:52.10",
+   "titulo": "Descartar uno a uno",
+   "que_se_dice": "No es el jaguar, ni la anaconda, ni el caimán, ni la araña.",
+   "planos": [
+    {
+     "t": "21:31.37",
+     "que_se_ve": "jaguar que nada hacia cámara",
+     "tamano": "primer plano",
+     "movimiento": "avanza",
+     "dur_s": 2.09
+    },
+    {
+     "t": "21:33.46",
+     "que_se_ve": "collage que se llena por nombres",
+     "tamano": "medio",
+     "movimiento": "cada uno cae a su hueco",
+     "dur_s": 4.71
+    },
+    {
+     "t": "21:38.17",
+     "que_se_ve": "cabeza de mosquito",
+     "tamano": "detalle",
+     "movimiento": "foto que se acerca",
+     "dur_s": 1.13
+    },
+    {
+     "t": "21:39.30",
+     "que_se_ve": "mosquito al microscopio, vivo",
+     "tamano": "primer plano",
+     "movimiento": "mueve las antenas",
+     "dur_s": 5.55
+    },
+    {
+     "t": "21:44.85",
+     "que_se_ve": "mosquito que se llena de sangre",
+     "tamano": "primer plano",
+     "movimiento": "zoom borroso de entrada",
+     "dur_s": 7.26
+    }
+   ],
+   "por_que_este_orden": "Resume 20 minutos en cinco segundos y pone el nombre solo cuando ya no queda sitio en el collage."
+  },
+  {
+   "t": "22:55.37–23:34.75",
+   "titulo": "Todos juntos no llegan",
+   "que_se_dice": "Más que jaguares, anacondas, caimanes, víboras y arañas juntos. Lo más peligroso es otra persona.",
+   "planos": [
+    {
+     "t": "22:55.37",
+     "que_se_ve": "jaguar",
+     "tamano": "primer plano",
+     "movimiento": "bosteza",
+     "dur_s": 2.09
+    },
+    {
+     "t": "22:57.46",
+     "que_se_ve": "anaconda",
+     "tamano": "medio",
+     "movimiento": "repta",
+     "dur_s": 0.83
+    },
+    {
+     "t": "22:58.29",
+     "que_se_ve": "caimán",
+     "tamano": "medio",
+     "movimiento": "nada",
+     "dur_s": 0.71
+    },
+    {
+     "t": "22:59.00",
+     "que_se_ve": "víbora",
+     "tamano": "primer plano",
+     "movimiento": "quieta",
+     "dur_s": 0.75
+    },
+    {
+     "t": "22:59.75",
+     "que_se_ve": "araña",
+     "tamano": "entero",
+     "movimiento": "quieta",
+     "dur_s": 0.83
+    },
+    {
+     "t": "23:00.59",
+     "que_se_ve": "la araña se encoge sobre los otros cuatro",
+     "tamano": "medio",
+     "movimiento": "se encoge",
+     "dur_s": 0.92
+    },
+    {
+     "t": "23:01.51",
+     "que_se_ve": "canoa desde el aire",
+     "tamano": "general",
+     "movimiento": "aéreo",
+     "dur_s": 8.17
+    },
+    {
+     "t": "23:09.68",
+     "que_se_ve": "indígenas",
+     "tamano": "medio",
+     "movimiento": "casi quietos",
+     "dur_s": 5.26
+    },
+    {
+     "t": "23:16.48",
+     "que_se_ve": "jaguar que ruge",
+     "tamano": "primer plano",
+     "movimiento": "foto que se aleja",
+     "dur_s": 3.55
+    },
+    {
+     "t": "23:26.61",
+     "que_se_ve": "jaguar y caimán",
+     "tamano": "medio",
+     "movimiento": "arrastra",
+     "dur_s": 1.42
+    },
+    {
+     "t": "23:28.03",
+     "que_se_ve": "capibara del arranque",
+     "tamano": "medio",
+     "movimiento": "mira",
+     "dur_s": 0.88
+    },
+    {
+     "t": "23:28.91",
+     "que_se_ve": "selva al atardecer",
+     "tamano": "general",
+     "movimiento": "funde a negro",
+     "dur_s": 5.84
+    }
+   ],
+   "por_que_este_orden": "Cinco golpes de 0,8 s, una suma y ocho segundos de calma. Después desaparece él, vuelven los animales del principio y queda la selva sin nadie."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Descritas plano a plano en el JSON de cada parte (carpeta de análisis).",
+  "parte_01": [
+   {
+    "t": "0:16.56–0:27.65",
+    "titulo": "Una lista: un plano por cosa"
+   },
+   {
+    "t": "1:34.64–1:57.87",
+    "titulo": "Del cráneo a la prueba"
+   },
+   {
+    "t": "2:09.09–2:49.00",
+    "titulo": "Dos ataques sin imágenes del ataque"
+   },
+   {
+    "t": "4:03.53–4:20.80",
+    "titulo": "El caimán desaparece"
+   },
+   {
+    "t": "5:04.93–5:21.86",
+    "titulo": "El que asusta al que asusta"
+   },
+   {
+    "t": "5:40.97–5:59.69",
+    "titulo": "Un chiste con la escena entera"
+   },
+   {
+    "t": "7:00.55–7:17.56",
+    "titulo": "De la calma al susto"
+   }
+  ],
+  "parte_02": [
+   {
+    "t": "7:56.85–8:21.96",
+    "titulo": "La culpa es nuestra, y además son útiles"
+   },
+   {
+    "t": "9:18.72–9:45.42",
+    "titulo": "De la cifra a la personalidad"
+   },
+   {
+    "t": "10:56.70–11:33.61",
+    "titulo": "Puede con todo menos con tus hombros"
+   },
+   {
+    "t": "11:37.28–12:13.32",
+    "titulo": "«That would be»"
+   },
+   {
+    "t": "13:06.49–13:37.57",
+    "titulo": "La que no ves"
+   },
+   {
+    "t": "13:33.27–13:54.46",
+    "titulo": "Pequeña y capaz de matar elefantes"
+   },
+   {
+    "t": "13:54.46–14:20.90",
+    "titulo": "La dosis sube hasta el negro"
+   },
+   {
+    "t": "14:39.46–15:11.16",
+    "titulo": "Tres peces en medio minuto"
+   },
+   {
+    "t": "15:11.16–15:52.45",
+    "titulo": "La leyenda, el estudio y el desmentido"
+   }
+  ],
+  "parte_03": [
+   {
+    "t": "16:18.06–16:32.57",
+    "titulo": "La pregunta, el zoom y la familia"
+   },
+   {
+    "t": "16:44.04–17:08.11",
+    "titulo": "Te mata el agua, no la descarga"
+   },
+   {
+    "t": "18:07.71–18:36.07",
+    "titulo": "Buscarla debajo del mueble"
+   },
+   {
+    "t": "18:47.50–19:14.61",
+    "titulo": "Del pánico a la calma"
+   },
+   {
+    "t": "19:14.61–19:42.26",
+    "titulo": "Una caza entera"
+   },
+   {
+    "t": "19:48.27–20:31.36",
+    "titulo": "Dolor que se puede elegir"
+   },
+   {
+    "t": "20:55.55–21:31.37",
+    "titulo": "La cara hinchada y Darwin"
+   },
+   {
+    "t": "22:14.62–22:45.24",
+    "titulo": "De la picadura a la culpa"
+   }
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  {
+   "por": "de lejos a cerca",
+   "donde": "1:10.78 → 1:13.20",
+   "que": "jaguar de perfil y luego el salto; el texto lleva el compás"
+  },
+  {
+   "por": "de la prueba al hecho",
+   "donde": "1:34.64 → 1:47.44",
+   "que": "cráneo, barras y tortuga mordida"
+  },
+  {
+   "por": "mismo gesto",
+   "donde": "5:12.94, empujón",
+   "que": "garra con garra"
+  },
+  {
+   "por": "un verdugo por plano",
+   "donde": "8:39.56 → 8:52.78",
+   "que": "la víctima es siempre el caimán; cambia quién lo mata"
+  },
+  {
+   "por": "el corte acaba la frase",
+   "donde": "11:41.78",
+   "que": "«That would be.» y entra otra serpiente"
+  },
+  {
+   "por": "la imagen se muere y vuelve",
+   "donde": "14:05.43 → 14:11.93",
+   "que": "color, película vieja, negro y quien presenta antes que el plano"
+  },
+  {
+   "por": "del mundo al animal",
+   "donde": "16:22.73 → 16:25.36",
+   "que": "zoom borroso con quien presenta quieto"
+  },
+  {
+   "por": "de uno a varios",
+   "donde": "20:31.36 → 20:32.15",
+   "que": "el plano se estrecha y es la columna del medio"
+  },
+  {
+   "por": "causa y efecto",
+   "donde": "22:15.58 → 22:23.55 → 22:25.97",
+   "que": "mosquitos, motosierra, mosquitos ×278"
+  },
+  {
+   "por": "del animal a la persona",
+   "donde": "23:00.59 → 23:01.51",
+   "que": "cinco animales en una cuadrícula y una canoa sola"
+  }
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos valor para un documental nuestro. Los seis primeros cambiarían un vídeo entero, y los dos primeros cuestan poco.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Abrir misterios y pagarlos mucho después",
+   "donde": "0:46.96 → 6:30.18 y 21:38.17 · 8:45.11 → 16:25.36 · 13:47.62 → 23:34.75 · 0:40.04 → 21:10.10",
+   "por_que_funciona": "Siempre hay algo sin resolver. La respuesta se ve (borrosa) o se oye (sin nombre), y quien lo recuerda recibe un premio.",
+   "la_skill_hoy": "`documental.md` § 10 pide acabar los bloques en pregunta, no llevar una lista de lo que queda abierto. Un desenfoque de plano entero no existe; `REPETIR_CLIP_OK` ya permite la vuelta.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Recapitular con los planos ya vistos antes de la respuesta",
+   "donde": "21:33.46 (cuatro descartados), 22:55.37–23:01.51 (cinco en 6 s) y 20:32.15 (tres)",
+   "por_que_funciona": "Quien llega al final repasa todo el vídeo en 5 s y siente que ha recorrido algo. Y hace más grande lo que viene.",
+   "la_skill_hoy": "`UN_CLIP_UNA_VEZ` lo impediría: hace falta `REPETIR_CLIP_OK`. No hay regla que pida un recuento antes del número uno.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "El plano que ves se encoge y pasa a ser una pieza de la comparación",
+   "donde": "16:29.11, 20:32.15, 21:33.46, 22:15.58 y 23:00.59; parecido, el díptico con línea de 7:58.6",
+   "por_que_funciona": "No hay que volver a situarse: el animal que mirabas es ahora uno de cuatro. Un corte a una cuadrícula obliga a buscarlo.",
+   "la_skill_hoy": "En motion está `m_comparacion`; `documental.md` no contempla componer varios recursos y el montaje no tiene ese paso.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Quien presenta recortado, que se coloca según la frase",
+   "donde": "90 apariciones; 16 cambios de lado, 7 sin cortar el fondo (0:52.14, 11:18.51, 19:07.94); se corre a 12:52.90; al ≈ 70 % a 22:17.67",
+   "por_que_funciona": "El salto marca el «pero», tapa el empalme de voz y permite planos de 8 s que no se hacen largos.",
+   "la_skill_hoy": "`documental.md` § 1 describe el modelo B, pero no hay pieza que lo monte: `detras.py` solo pone a la persona sobre los gráficos de su plano. El cambio de lado y el de tamaño no están escritos.",
+   "esfuerzo": "alto"
+  },
+  {
+   "que": "Clip vertical o pequeño entero sobre su propio desenfoque",
+   "donde": "68 planos, 292,4 s (20 % del vídeo): 0:53.60, 1:57.87, 6:30.18, 18:25.90, 20:43.66…",
+   "por_que_funciona": "Se ve el animal entero y la pantalla está llena.",
+   "la_skill_hoy": "`documental.md` § 4 lo pide, pero el montaje no lo hace: `dinamica.py` (`RECORTE_169`) recorta al centro. Solo hay algo parecido en motion (`m_clip`).",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Zoom de foto por distancia fija, con sentido",
+   "donde": "73 fotos que se acercan ≈ ×1,06, duren 1 u 8 s; cinco que se alejan con alivio, despedida o tamaño (12:48.52, 18:55.01, 23:16.48…)",
+   "por_que_funciona": "Todas respiran igual. Y como casi todas se acercan, alejarse se nota.",
+   "la_skill_hoy": "`documental.md` § 4 da velocidad (0,3–0,9 %/s): una foto de 2 s apenas se mueve. No he encontrado un paso que mueva fotos de recurso ni nada sobre la dirección.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Callarlo todo para oír al animal, y verlo después",
+   "donde": "3:37.55–3:43.89 (5,9 s sin voz ni música) → nutrias a 3:49.94",
+   "por_que_funciona": "Un sonido sin dueño obliga a esperar. Es el único animal que se oye en 7:43.",
+   "la_skill_hoy": "`documental.md` § 8 admite el sonido propio del contenido, pero nada dice cuándo parar por él. El motor puede (plano sin voz y `VACIOS`, hasta 4 s).",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Avisar de lo que puede molestar y dar el minuto al que saltar",
+   "donde": "10:09.40–10:20.41: ficha de aviso, «13:32» enorme en «timestamp» y esqueletos en vez de serpientes hasta «Last warning»",
+   "por_que_funciona": "Quien tiene fobia no cierra el vídeo: salta 3 min 20 s y sigue. Para el resto es expectación. Y el minuto demuestra que el vídeo está pensado.",
+   "la_skill_hoy": "No está en `base/` ni en los estilos; `NOTAS_documental.md` solo cita el jingle. El minuto se puede sacar solo: `capitulos.py` ya da el tiempo final de cada bloque.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Decir en pantalla que una imagen es un montaje",
+   "donde": "11:20.97–11:25.52: mordisco con sangre, oscurecido, y «Note: This is STAGED. NOT REAL!!» que parpadea cinco veces",
+   "por_que_funciona": "Usa la imagen más fuerte sin engañar, justo mientras dice que nunca ha pasado. Gana credibilidad donde otros la pierden.",
+   "la_skill_hoy": "Ninguna regla sobre material escenificado o generado. `documental.md` § 3 solo pide que no contradiga la frase. El motor tiene `OSCURECER` y `NOTAS`; falta el parpadeo.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Cifra que se construye delante de ti",
+   "donde": "2:55.13 (tres líneas y una duda), 11:59.7 (título que se vuelve cabecera), 13:42.24 (blanco, naranja, rojo) y 22:25.97 (contador con tictac)",
+   "por_que_funciona": "La cifra se entiende al compararla. El plano no se corta y por eso suena seria.",
+   "la_skill_hoy": "Hay `contador` y `OSCURECER`; no hay recuento por líneas ni tictac. `documental.md` § 9 desaconseja rotular cifras: haría falta la excepción «si es el argumento».",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Prueba en papel sobre el animal",
+   "donde": "4:18.47 (tres titulares torcidos en 0,8 s), 8:04.7 y 15:33.85 (estudio con «1997» subrayado), 14:24.82 (Navalni)",
+   "por_que_funciona": "Demuestra que existe sin parar. El marcador dice dónde mirar.",
+   "la_skill_hoy": "`m_captura` lo hace en motion. En documental no hay nada y § 9 no lo menciona.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Marco oscuro con motas para clips viejos, pequeños o ajenos",
+   "donde": "9 planos, 43,2 s: 0:31.07, 1:53.32, 2:26.98, 3:53.57, 5:40.97, 7:07.09…",
+   "por_que_funciona": "Un clip malo a pantalla completa parece un error; enmarcado parece una prueba. Y deja sitio fuera para el crédito y el rótulo (3:58).",
+   "la_skill_hoy": "No está en `base/` ni en `estudio/src`.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Cerrar con el primer plano del vídeo, cambiado",
+   "donde": "0:07.92 → 23:28.03 (capibara) y 0:00 → 23:26.61 (jaguar con caimán)",
+   "por_que_funciona": "El mismo capibara era un chiste a los 8 s y a los 23 min es de quien hablas.",
+   "la_skill_hoy": "`documental.md` § 10 ya pide el cierre en círculo; no dice que el plano vuelva distinto ni que quien presenta desaparezca antes.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Plano vacío que ilustra la ausencia",
+   "donde": "23:28.91: la selva sin animales con «a world where they’re not here», y funde a negro",
+   "por_que_funciona": "Es la única frase del vídeo en la que un paisaje vacío es lo literal.",
+   "la_skill_hoy": "`planos_vacios.py` avisa de paredes y deja apuntar lo hecho a propósito (`VACIOS_OK`), pero solo mira el plano principal, no el recurso.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Escribir lo que la voz se salta o dice mal",
+   "donde": "13:15.71 (botas), 14:16.52 (cautividad), 14:58.19 (mito de la testosterona), 21:06.72 («*has erased»)",
+   "por_que_funciona": "La voz no pierde ritmo, no hay que regrabar y quien sabe del tema no puede corregirle.",
+   "la_skill_hoy": "`NOTAS` lo puede pintar, pero está pensada para bromas. No hay regla para matices ni erratas. Ojo: los suyos son demasiado pequeños (≈ 3 % del alto).",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Empujón lateral entre dos pruebas de lo mismo",
+   "donde": "1:47.27, 3:10.36, 4:27.73, 5:12.94, 5:57.40, 6:27.05, 8:14.41, 8:41.44, 17:36.43 y 17:38.77",
+   "por_que_funciona": "4–11 fotogramas dicen «y además esto». El corte seco dice «otra cosa».",
+   "la_skill_hoy": "No existe en el motor y `documental.md` § 6 prohíbe los deslizamientos entre planos.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Matar la imagen a la vez que la frase",
+   "donde": "14:09.2–14:11.93: color → película vieja → blanco y negro → negro, con «suffocation, cardiac arrest, and death»",
+   "por_que_funciona": "Cuenta la muerte sin enseñar ninguna. Y el negro deja sitio al chiste, que empieza antes de que vuelva la imagen.",
+   "la_skill_hoy": "`FALLOS` pone un tramo en blanco y negro de golpe y satura la voz: es para cuando algo se rompe. No hay pérdida de color gradual ni rayas. `VACIOS` da el hueco sin voz ni música.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Medida pequeña con un objeto de bolsillo antes de la cifra grande",
+   "donde": "13:37.57 rana y moneda; 15:17.25 candirú y dedo; 9:04.29 hombre y caimán; 11:33.61 buzo y anaconda",
+   "por_que_funciona": "El tamaño se ve, no se lee. Las cifras vienen después y ya tienen con qué chocar.",
+   "la_skill_hoy": "No está escrito; se puede pedir ya al buscar stock («con una mano, con una moneda»). Va bien en `documental.md` § 5 bis.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Repetir la broma rompiendo su regla",
+   "donde": "17:17.33–17:25.79 frente a 10:06.06–10:20.41",
+   "por_que_funciona": "La primera vez el aviso es servicio; la segunda llega tarde y se disculpa. Solo hace gracia si te acuerdas.",
+   "la_skill_hoy": "No hay regla de broma en dos tiempos en documental; en `preferencias.md` se habla de no repetir.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Post-créditos que paga una imagen sin explicar",
+   "donde": "13:47.62 (1,92 s) → 23:34.75 (22,19 s)",
+   "por_que_funciona": "Premia a quien se queda, sin pedir nada. Y deja contar una historia que habría frenado el bloque de la rana.",
+   "la_skill_hoy": "No aparece en `base/` ni en `documental.md`: § 10 acaba en el cierre.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Congelar el último fotograma, más cerca, para comentar lo que acaba de sonar",
+   "donde": "3:43.89 (6,05 s, ×1,29 y 1,2 %/s)",
+   "por_que_funciona": "La voz recupera el mando sin cambiar de tema ni dejar que el clip distraiga.",
+   "la_skill_hoy": "Ni `preferencias.md` ni los estilos ni el motor hablan de congelar un plano. Solo sale en notas de canales.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Zoom con desenfoque para entrar en un tema",
+   "donde": "16:25.23–16:25.48 y 21:44.6–21:45.2",
+   "por_que_funciona": "Dos en 24 min. Uno lleva del sitio al animal; el otro, del grupo a la especie. Con quien presenta quieto delante, parece que el mundo se mueve.",
+   "la_skill_hoy": "`documental.md` § 6 prohíbe los zooms de transición. No existe en el montaje.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Transición de tira de película solo para saltar al pasado",
+   "donde": "2:11.80–2:12.76, en «In 2010»",
+   "por_que_funciona": "Cambia de tiempo verbal sin rótulo de año. Sale una vez, y por eso se nota.",
+   "la_skill_hoy": "No existe. `documental.md` § 6 deja usar una transición propia, sin decir cuál ni con qué motivo.",
+   "esfuerzo": "medio"
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "`HUECOS_MUSICA`: silencio en la respuesta (20:37.5) y al cambiar de bloque (14:44.3).",
+  "`VACIOS`: negro antes del primer animal (0:57.18) y pausa de broma (20:28.9).",
+  "`PITIDOS`: 1 kHz sobre la palabra entera (7:41.2, 13:36.3).",
+  "`OSCURECER`: fondo bajo un rótulo o una cifra (3:03.64, 11:22.2, 22:46.1).",
+  "`REPETIR_CLIP_OK`: para la promesa borrosa, la recapitulación y el cierre en círculo, con el porqué escrito.",
+  "`NOTAS`: matiz de experto y corrección de la voz (14:58.19, 21:06.72).",
+  "Crédito pequeño arriba a la derecha que cruza los cortes de la misma escena (19:19.87)."
+ ],
+ "confirma": [
+  "§ 1, modelo B: 32,8 % del vídeo (ficha vieja, 32,4 %), casi siempre a la izquierda y en espejo, de golpe y sin zoom.",
+  "§ 2: familia media: mediana 3,5 s y 14,9 planos por minuto.",
+  "§ 2: la tesis va a ×1,5 del cuerpo (23,7 frente a 14–16).",
+  "§ 3: el corte va con la frase (67 % a ±0,20 s; el estilo dice 67 %).",
+  "§ 5: crédito pequeño arriba a la derecha solo en nueve fuentes; color sin igualar.",
+  "§ 7: huecos en lo grave, en las respuestas y entre bloques.",
+  "§ 9: 1,8 textos por minuto y ningún subtítulo.",
+  "§ 10: cold open, bloques encadenados de menos a más y cierre en círculo sin CTA.",
+  "Ficha vieja: post-créditos con el Snake Ninja y música más cerca de la voz al final."
+ ],
+ "corrige": [
+  {
+   "antes": "Ficha vieja: corte seco ≈ 98 %",
+   "ahora": "92,0 % (332 de 361).",
+   "donde": "`transiciones`"
+  },
+  {
+   "antes": "`documental.md` § 6: 96–99 % y nada de deslizamientos ni zooms",
+   "ahora": "29 transiciones con significado: 10 empujones, cinco composiciones, dos zooms borrosos…",
+   "donde": "`transiciones`"
+  },
+  {
+   "antes": "Ficha vieja: fotos a ≈ 0,55 %/s; § 4: 0,3–0,9 %/s",
+   "ahora": "Recorrido fijo de ≈ ×1,06: entre 0,55 y 6 %/s según lo que dure.",
+   "donde": "`zooms`"
+  },
+  {
+   "antes": "§ 4: fotos ≤ 10 %",
+   "ahora": "88 fotos, 21,0 % del tiempo (16, 26 y 20 % por partes). Lucas prefiere vídeo y eso manda; lo útil es cómo las mueve.",
+   "donde": "`origen_del_recurso`"
+  },
+  {
+   "antes": "Ficha vieja: 88 apariciones, mediana 4,4 s",
+   "ahora": "90 apariciones, mediana 4,15 s.",
+   "donde": "`presencia`"
+  },
+  {
+   "antes": "§ 1: izquierda 75–85 %",
+   "ahora": "60 de 90 (67 %) fijas a la izquierda; 14 cambian de lado.",
+   "donde": "`presencia`"
+  },
+  {
+   "antes": "§ 1: cada 14–18 s",
+   "ahora": "De inicio a inicio, mediana 13,7 s.",
+   "donde": "`presencia`"
+  },
+  {
+   "antes": "§ 7: ≈ 13 dB bajo la voz",
+   "ahora": "De 1 a 21 dB. Muy baja en caimán y anaconda (19) y casi al nivel de la voz en la goliat (1).",
+   "donde": "`musica`"
+  },
+  {
+   "antes": "§ 8 y ficha vieja: casi ningún efecto",
+   "ahora": "Ocho tipos en unos 20 sitios, siempre con algo que se ve.",
+   "donde": "`sonido`"
+  },
+  {
+   "antes": "§ 9: las cifras casi nunca se rotulan",
+   "ahora": "Nueve momentos con cifra en pantalla cuando es el argumento, más las fichas y las barras de 1:28–1:45.",
+   "donde": "2:55.13, 7:25.61, 9:20.06, 10:31.01, 11:59.7, 13:42.24, 15:33.85, 22:25.97, 22:46.1"
+  },
+  {
+   "antes": "Parte 2: 15:02.90 es un fallo, hipopótamos sin tiburón",
+   "ahora": "Asoma una aleta entre los hipopótamos: es un tiburón. Flojo, no fallo.",
+   "donde": "`detalle/p3_1502.jpg`"
+  },
+  {
+   "antes": "Partes 1 y 2: una sola foto que se aleja y empujones siempre desde la izquierda",
+   "ahora": "Cinco fotos y dos empujones desde la derecha.",
+   "donde": "17:29.17, 18:55.01, 19:14.61, 23:16.48; 17:36.43 y 17:38.77"
+  },
+  {
+   "antes": "Ficha vieja: 0:00–0:11 con música sola",
+   "ahora": "La música se corta a 0:05.46 y suena un meme de voz.",
+   "donde": "0:05.46–0:11.2"
+  },
+  {
+   "antes": "Detector: 318 planos",
+   "ahora": "357, más dos estáticas y tres negros.",
+   "donde": "`planos.cortes_del_detector`"
+  }
+ ],
+ "nuevo": [
+  "El ritmo va con el tipo de frase: enumerar 19–25 planos por minuto, explicar o contar algo grave 8–13.",
+  "En las tres respuestas grandes no hay adelanto ni rótulo: imagen, palabra y silencio a la vez (7:05.55, 20:37.95, 21:38.17).",
+  "La promesa puede llevar imagen: la respuesta, desenfocada (0:46.96).",
+  "El jaguar es la vara de medir: vuelve en los bloques siguientes y en las dos recapitulaciones.",
+  "Casi nada se usa una sola vez en la historia, aunque el plano sea nuevo: Darwin, la electricidad, el Snake Ninja, «That we know of».",
+  "La moraleja se siembra seis veces antes de decirla.",
+  "Un silencio de 1–4 s y música nueva hacen de tarjeta de capítulo.",
+  "Caso real sin imágenes: sitio en blanco y negro, plano largo y quien presenta más tiempo (4:42.66, 12:25.70, 19:34.13).",
+  "La broma del aviso va en dos tiempos: primero sirve (10:06), luego llega tarde (17:17).",
+  "Si el clip prestado ya viene montado, respeta sus cortes y deja el crédito puesto.",
+  "El mismo fondo oscuro con motas hace de ficha, de marco y de mesa para el collage.",
+  "La dirección del zoom de foto tiene significado: acercarse asusta, alejarse alivia o mide.",
+  "Quien presenta se va 14 s antes de que acabe la voz: el final es de los animales."
+ ],
+ "fallos_suyos": [
+  "21:22.53: 8,84 s de la misma película de 39 s antes, con otro color.",
+  "20:36.15: quien presenta tapa el rótulo de la escolopendra y la columna de la araña se queda vacía.",
+  "15:50.20: nombra la piraña sobre un ave blanca desenfocada.",
+  "13:25.85: 7,42 s de noche con la serpiente casi invisible.",
+  "2:03.5 y 2:44.37: arranques de clip sin recortar.",
+  "5:52.77, 5:57.61 y 19:01.68: el animal cuesta de encontrar.",
+  "10:31.01: «550lbs» sale 4,5 s antes de decirse; «13 Deaths» (3:01.72), 0,77 s.",
+  "13:32: el minuto prometido cae 1,3 s antes de que acabe el bloque.",
+  "17:23.04: la segunda ficha no da ningún minuto.",
+  "13:15.71 y 23:36.75: letra de ≈ 3 % del alto; no da tiempo o cansa.",
+  "8:57.37: el crédito se sale por la derecha.",
+  "7:43.30, 8:31.05 y 9:06.71: barras negras sin rellenar.",
+  "8:59 y 14:11.85: sobre negro se ve el rectángulo gris del recorte.",
+  "17:26–18:09: la música va a 1 dB de la voz.",
+  "21:00.88 y 21:03.76: fotos de pacientes, uno niño, sin crédito ni aviso."
+ ],
+ "reglas": [
+  {
+   "regla": "Corta en la primera sílaba de la frase o la cláusula. Dentro de ella, solo si enumeras o guardas la última palabra.",
+   "ejemplos": [
+    "67 % de 342 cortes a ±0,20 s",
+    "enumera: 0:16.56–0:22.40",
+    "guarda: 5:07.10 «giant anteater»"
+   ],
+   "por_que": "El corte se nota menos y el nombre llega con la imagen ya puesta."
+  },
+  {
+   "regla": "En una respuesta grande no adelantes nada: plano, palabra y silencio de música a la vez.",
+   "ejemplos": [
+    "7:05.55",
+    "20:37.95",
+    "21:38.17"
+   ],
+   "por_que": "Adelantarla la regala."
+  },
+  {
+   "regla": "Ritmo por frase: si enumeras, 0,7–3 s por cosa; si explicas o es grave, 5–12 s.",
+   "ejemplos": [
+    "8:39.56–8:52.78, seis verdugos",
+    "22:57.46–22:59.75, cuatro a 0,7–0,8 s",
+    "12:25.70–12:43.05, dos planos"
+   ],
+   "por_que": "El cambio de paso dice qué es lista y qué es historia."
+  },
+  {
+   "regla": "Si prometes algo, enséñalo tapado o sin nombre, apunta el minuto y págalo.",
+   "ejemplos": [
+    "0:46.96 → 6:30.18",
+    "8:45.11 → 16:25.36",
+    "13:47.62 → 23:34.75"
+   ],
+   "por_que": "Siempre queda algo por saber."
+  },
+  {
+   "regla": "Plano sin nada: solo si la frase habla de no ver o de la ausencia, si algo entra antes de 2 s o si es el sitio justo antes del animal.",
+   "ejemplos": [
+    "14:39.46",
+    "3:28.58",
+    "11:48.33",
+    "23:28.91",
+    "mal: 2:44.37 y 13:25.85"
+   ],
+   "por_que": "Lo demás es relleno."
+  },
+  {
+   "regla": "Para pasar de uno a varios, encoge el plano que ya está en pantalla (8–14 fotogramas) y mete los demás alrededor.",
+   "ejemplos": [
+    "16:29.11",
+    "20:32.15",
+    "22:15.58"
+   ],
+   "por_que": "El ojo no se pierde."
+  },
+  {
+   "regla": "Antes del número uno, repasa los descartados, uno por palabra, y júntalos al final.",
+   "ejemplos": [
+    "21:33.46–21:38.17",
+    "22:55.37–23:01.51"
+   ],
+   "por_que": "Hace balance y agranda la respuesta."
+  },
+  {
+   "regla": "Foto: ×1,05–1,08 de principio a fin, dure lo que dure. Aléjala si la frase alivia, despide o habla de tamaño.",
+   "ejemplos": [
+    "8:35.18 (1,21 s) ×1,068",
+    "10:51.53 (5,17 s) ×1,068",
+    "18:55.01 ×0,914"
+   ],
+   "por_que": "Ninguna parece parada."
+  },
+  {
+   "regla": "Entre dos pruebas de lo mismo, empujón de 4–11 fotogramas. Entre dos ideas, corte seco.",
+   "ejemplos": [
+    "1:47.27",
+    "5:12.94",
+    "17:36.43"
+   ],
+   "por_que": "La unión dice qué relación tienen."
+  },
+  {
+   "regla": "Cambia de bloque con 1–4 s sin música y una pista nueva que entra con la frase.",
+   "ejemplos": [
+    "8:35.2 → 8:38",
+    "13:33.3 → 13:38.5",
+    "14:44.3 → 14:46.4"
+   ],
+   "por_que": "Hace de tarjeta sin parar el vídeo."
+  },
+  {
+   "regla": "Quien presenta cambia de lado o se corre solo cuando empieza otra idea, y siempre se va con el corte.",
+   "ejemplos": [
+    "0:52.14 «will»",
+    "11:18.51 «And even though»",
+    "19:07.94 «That being said»"
+   ],
+   "por_que": "Es el punto y aparte de un plano largo."
+  },
+  {
+   "regla": "Lo que no es verdad, es de un montaje o la voz dice mal, se arregla por escrito en menos de 1,5 s y a ≥ 4 % del alto.",
+   "ejemplos": [
+    "11:22.2 STAGED",
+    "14:58.19 nota del mito",
+    "21:06.72 «*has erased»"
+   ],
+   "por_que": "Te adelantas al comentario. Los suyos son pequeños: el 4 % es nuestro mínimo propuesto, no medido."
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "confirma y completa",
+   "que": "Modelo B: 32,8 %, mediana 4,15 s. Izquierda fija el 67 %, no el 75–85 %. Falta: 16 cambios de lado con idea nueva, una aparición más pequeña, hasta 17–20 s para lo que no se enseña y retirarse antes del cierre."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y completa",
+   "que": "Familia media (3,5 s). Falta la regla por tipo de frase. «Más de 10 s solo si es un gráfico» no se sostiene: de 9 planos, tres llevan cifra o estudio encima; el resto son historias, acción o anécdotas."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma con matiz",
+   "que": "67 % a ±0,20 s. El corte cae encima de la primera sílaba, no antes, y el nombre llega 0,1–2,5 s después. Falta la excepción: en una revelación y en una lista rápida, a la vez."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "corrige los números",
+   "que": "21,0 % en foto. Lucas manda: vídeo primero. Cambiar la velocidad por un recorrido (×1,05–1,08). Los lados desenfocados están escritos, pero el montaje recorta."
+  },
+  {
+   "apartado": "§ 5 origen",
+   "veredicto": "confirma",
+   "que": "Crédito arriba a la derecha y color sin igualar. Falta: material escenificado (se avisa en pantalla) y fotos de pacientes (no las usaría)."
+  },
+  {
+   "apartado": "§ 5 bis un clip una vez",
+   "veredicto": "matiz",
+   "que": "Lucas manda. Las vueltas que mejoran son tres tipos: promesa que se paga, recapitulación y cierre. Caben en `REPETIR_CLIP_OK`. La película repetida de 21:22 le da la razón."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "corrige",
+   "que": "92,0 % de corte seco, no 96–99. Los deslizamientos y zooms sí salen, 12 en 24 min, y siempre dicen algo."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "corrige",
+   "que": "De 1 a 21 dB bajo la voz y sonando el 92 % del tiempo, no el 50–80. Los huecos cortos sí están bien puestos. No copiaría la mezcla del último tercio."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "corrige",
+   "que": "Unos 20 en 24 min, no 0–4. La regla útil: solo con algo que se ve (tecla, alarma, estática, contador, pitido)."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "corrige",
+   "que": "1,8 por minuto, dentro de lo escrito. Pero rotula cifras al menos nueve veces y casi nunca al animal que abre bloque. Falta el matiz escrito que la voz no dice."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "confirma y completa",
+   "que": "Cold open de 71 s en tres piezas (teaser, tesis y respiro), sin título. Sin patrocinio. Falta: misterios abiertos con su pago, recapitulación, respuesta doble, vacío final y post-créditos."
+  },
+  {
+   "apartado": "falta para montar uno sin preguntar",
+   "veredicto": "nuevo",
+   "que": "1) Pieza que monte a quien presenta recortado, con lado y salto. 2) Lados desenfocados y marco para clips pequeños. 3) Paso que mueva fotos por recorrido. 4) Plano que se vuelve composición. 5) Ritmo por tipo de frase. 6) Lista de misterios abiertos y pagados. 7) Qué hacer con lo duro, lo escenificado y las fobias."
+  }
+ ],
+ "dudas": [
+  "No oigo: música, alarma, tictac, soplos y el meme de 0:08.3 son medidas o transcripciones.",
+  "23:26.61: creo que es otro momento de la escena del arranque; el capibara de 23:28.03 sí es el mismo clip.",
+  "20:43.66 y 21:22.53: iguales a ojo, no medidos fotograma contra fotograma.",
+  "17:36.4 y 17:38.6: no sé si los empujones llevan soplo; la voz los tapa. Lo mismo a 5:57.5.",
+  "11:04.08: no sé si el agua turbia es parte del chiste.",
+  "15:50.20: el ave puede llevar una piraña en el pico, no se distingue.",
+  "15:02.90: es una aleta por la forma; no sé de dónde es el clip.",
+  "3:30.3: lo que carga parece un jaguar, pero va movido.",
+  "Las cifras y las especies son las que dice él; no las he comprobado.",
+  "La letra pixelada no se ha pasado por el identificador de fuentes.",
+  "Función, tamaño de plano y altos de letra (salvo HE WHO… y 13:32) son a ojo.",
+  "El zoom de la parte 3 se midió con fotogramas de 192×108 (error estimado ±0,005), porque el equipo iba al 98 % por la cola de refs.",
+  "No he ejecutado nada del motor: lo que digo que falta sale de buscar en `base/` y `plantilla/`.",
+  "`refs/estudio/_analisis/scripts/tira.py` usa `-vsync 0`; el ffmpeg 9.1 instalado no lo aceptó en un script de la parte 1. Conviene probarlo."
+ ]
+}
