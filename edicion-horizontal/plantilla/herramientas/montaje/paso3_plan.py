@@ -13,6 +13,9 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
             esc: tamaño (comun.BOTON_ESC, 0,34 de serie: un tercio del ancho)
   FALLOS    [(ancla_inicio, ancla_fin)]: un fail (se cae la cámara, se va la luz, se le cae algo): el tramo en BLANCO Y NEGRO
             y la voz algo saturada (paso5_audio.py), hasta que se recupera («¡hemos vuelto!»)
+  SUENA     [(ancla, dB, "por qué vale")]: el recurso de BROLL de ESA misma ancla se oye, con el sonido de su clip, de corte a corte
+            y dB por debajo de la voz (sin dB o None: −12 con voz encima, −9 si nadie habla). Lo mezcla paso5_audio.py, que no lo
+            pone si ahí habla alguien; el 3.er elemento, solo si una persona lo ha escuchado y vale igual
   REPETIR_OK [(clip, segundo)]: tramos del bruto que salen dos veces A PROPÓSITO (si no, paso3 se para: «REPETIDO»)
   REPETIR_CLIP_OK [(clip, "por qué")]: con UN_CLIP_UNA_VEZ (estilo documental), clips de recurso que salen más de una vez
             porque no hay más (si no, paso3 se para: «MISMO CLIP»)
@@ -53,7 +56,7 @@ g = lambda n, d: getattr(plan, n, d)
 BROLL, TRK, DETALLE, MAPAS, SUBS = g("BROLL", []), g("TRK", []), set(g("DETALLE", ())), g("MAPAS", []), g("SUBS", [])
 FUERTES, ENTRADAS, DATOS, GOLPES, NOTAS = g("FUERTES", []), g("ENTRADAS", []), g("DATOS", []), g("GOLPES", []), g("NOTAS", [])
 TITULO, SUSCRIBE, BOTONES, PROPIOS = g("TITULO", None), g("SUSCRIBE", None), g("BOTONES", []), g("PROPIOS", [])
-FALLOS, REPETIR_OK = g("FALLOS", []), g("REPETIR_OK", [])
+FALLOS, REPETIR_OK, SUENA = g("FALLOS", []), g("REPETIR_OK", []), g("SUENA", [])
 PARTIDAS, MAQUINA, CONTADORES, CARTELAS_DIA, OSCURECER = g("PARTIDAS", []), g("MAQUINA", []), g("CONTADORES", []), g("CARTELAS_DIA", []), g("OSCURECER", [])
 DESTELLOS, MARCADORES, BARRAS, LISTAS, VIDAS, ELIMINADOS = (g(k, []) for k in ("DESTELLOS", "MARCADORES", "BARRAS", "LISTAS", "VIDAS", "ELIMINADOS"))
 VAIVENES, ZOOM_REMATE = g("VAIVENES", []), g("ZOOM_REMATE", [])
@@ -235,10 +238,11 @@ def cortar(f):   # parte el plano que contiene el frame f
 #                   Por qué: vaciamos-estanque-2 (2026-11-19), «hay lag con mi voz y mis labios»: un plano de la Sony puesto
 #                   a ojo iba 0,47 s adelantado y otros dos eran de otra toma de la misma frase.
 nb = 0; _caras = Caras(TRABAJO); _entradas = []   # (frame, clip) de cada BROLL, para AVISO ENTRADA
+_suena = {L.ancla(a): [None if not op or op[0] is None else -abs(op[0]), op[1] if len(op) > 1 else ""] for a, *op in SUENA}      # frame del ancla → [dB bajo la voz (None: los de serie), por qué vale]
 def pegar(f):   # nada de planos de un puñado de frames: el recurso se pega al corte más cercano
     cs = [v["o"] for v in vid] + [L.total]; c_ = min(cs, key=lambda x: abs(x - f)); return c_ if abs(c_ - f) <= F(0.48) else f
 for b_ in BROLL:
-    a = b_[0]; f0 = L.ancla(a); sync = None
+    a = b_[0]; f0 = L.ancla(a); sync = None; oye = _suena.pop(f0, None)
     if isinstance(b_[1], str) and b_[1].startswith("@sync:"):
         sync = b_[1][6:]
         if sync not in SINCRO: raise SystemExit(f"BROLL {b_[1]}: falta {sync!r} en SINCRO de proyecto.py (mídelo con sincro.py)")
@@ -266,7 +270,7 @@ for b_ in BROLL:
         if not cara: print(f"AVISO SYNC: @sync:{sync} en {f0 / FPS:.1f} s: sin cara detectada en {sync} {t:.1f} s; encuadre arriba al centro (míralo en hoja_recursos.py)")
     cortar(f0); cortar(f1); _entradas.append((f0, fuentes[0][0] if fuentes else c))
     i0 = next(i for i, v in enumerate(vid) if v["o"] == f0); i1 = next((i for i, v in enumerate(vid) if v["o"] == f1), len(vid))
-    n = f1 - f0; base = {"speed": 1.0, "b": 1, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": 0.5}
+    n = f1 - f0; base = {"speed": 1.0, "b": 1, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": 0.5, **({} if oye is None else {"suena": oye})}
     if fuentes:     # montaje: cada plano su duración; el último se ajusta a lo que queda
         nuevos = []; o = f0
         for k, (c, t, d, *zz) in enumerate(fuentes):
@@ -279,6 +283,7 @@ for b_ in BROLL:
         nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": h, "o": f0, "z0": 1.0, "z1": 1.0}, {**base, "clip": c, "in": round(t * FPS) + h, "n": n - h, "o": f0 + h, "z0": 1.25, "z1": 1.25, "cx": cx2, "cy": cy2}]
     else: nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": 1.0, "z1": 1.0}]
     vid[i0:i1] = nuevos; nb += 1
+if _suena: raise SystemExit(f"SUENA: ningún recurso de BROLL empieza en {', '.join(f'{f / FPS:.1f} s' for f in _suena)}: pon la misma ancla que lleva en BROLL")
 assert all(vid[i]["o"] + vid[i]["n"] == vid[i + 1]["o"] for i in range(len(vid) - 1)) and vid[-1]["o"] + vid[-1]["n"] == L.total
 # ---- la otra cámara sobre la voz: ¿va en el MISMO instante? (los @sync ya lo van; esto pilla los puestos a mano) ----
 for v in vid:

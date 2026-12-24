@@ -1,10 +1,10 @@
 """Paso 5: audio final SIN música = voz montada + efectos de sonido puntuales, filtrado suave y -14 LUFS.
 Efectos: SOLO pegados a gráficos (título, capítulo, rótulo, mapa, cifra…), nunca en cada corte («a veces»).
 El mapa tipo -> (sonido, ganancia) se puede cambiar o vaciar en plan.py con SFX = {...}; los sonidos están en
-estudio/public/sonidos/. Salida: trabajo/mezcla.wav (sin normalizar, para el paso 6) y trabajo/audio_final.wav."""
+estudio/public/sonidos/. Y lo que se ve: el sonido propio de los recursos de SUENA (plan.py). Salida: trabajo/mezcla.wav (sin normalizar, para el paso 6) y trabajo/audio_final.wav."""
 import json, os, subprocess
 import numpy as np, soundfile as sf
-from comun import CAPAS_JSON, ESTUDIO, FPS, TRABAJO, ajuste
+from comun import CAPAS_JSON, ESTUDIO, F, FPS, TRABAJO, ajuste
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
 
 SR = 48000; SND = f"{ESTUDIO}/public/sonidos"
@@ -27,6 +27,8 @@ SFX = {"titulo": ("impact-bass-1", 0.30), "seccion": ("whoosh-short", 0.22), "tr
 SFX = {**SFX, **ajuste("SFX", {})}                 # personal/<creador>/ajustes.py: cambia o quita (None) el de un tipo
 SFX = {k: v for k, v in {"boton": SFX["boton"], **getattr(plan, "SFX", SFX)}.items() if v}   # plan.py del vídeo: sustituye el mapa entero, menos el clic del botón (se quita con "boton": None)
 LUFS = ajuste("LUFS", -14)
+VOZ = "highpass=f=80,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=160:makeup=2"      # la voz en la mezcla: paso alto 80 Hz + compresión suave
+SUENA_DB = ajuste("SUENA_DB", (-12, -9))      # recursos de SUENA sin dB en el plan: respecto a la voz, con ella encima y si nadie habla
 import re
 DINERO = re.compile(r"[€$£¥]|\b(euros?|d[oó]lares?|dollars?|pesos?|d[ií]rhams?|libras?)\b", re.I)
 
@@ -39,6 +41,50 @@ def normalizar(entrada, salida):
                     f"loudnorm=I={LUFS}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true",
                     "-ar", str(SR), salida], check=True)
     return m
+
+
+def lo_que_se_ve(fx, y):
+    """SUENA de plan.py: cada recurso pedido suena con el audio de SU clip, desde el mismo segundo que la imagen y de corte a corte
+    (2 f de fundido), a los dB que se pidan por debajo de la voz de alrededor. paso3 lo deja en el plano («suena»). La voz no se toca.
+    No se pone, y se avisa, lo que ensucia: sin pista, casi mudo, con alguien hablando o si ya suena por ser la toma de la voz. Si
+    alguien habla lo dicen la transcripción y un detector de voz: la transcripción sola se salta a la gente del fondo.
+    Por qué: en 8 de 13 documentales (6 canales) se oye lo que se ve, y nuestro recurso sobre la voz salía mudo (2026-12-24)."""
+    from comun import SINCRO, Linea, bruto, palabras, video
+    from faster_whisper.vad import VadOptions, get_speech_timestamps
+    from scipy.signal import resample_poly
+    seg = []
+    for v in video():
+        if "suena" not in v: continue
+        u = seg[-1] if seg else None
+        if u and (u["clip"], u["o"] + u["n"], u["in"] + u["n"]) == (v["clip"], v["o"], v["in"]): u["n"] += v["n"]      # corte de escala: sigue siendo el mismo plano
+        else: seg.append(dict(v))
+    if not seg:
+        if getattr(plan, "SUENA", []): print("AVISO SUENA: no hay ningún recurso marcado en trabajo/video.json: lanza antes paso3_plan.py")
+        return
+    L = Linea(); db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); R = 16000; dichas = [(w["o0"], w["o1"]) for w in L.palabras if "o0" in w]
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f"{TRABAJO}/voz_fx_pre.wav", "-af", VOZ, "-ar", str(R), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    voz = np.frombuffer(raw, np.float32).reshape(-1, y.shape[1])      # como queda en la mezcla: contra eso se mide
+    def dicho(a, b): return [(max(p, a), min(q, b)) for p, q in dichas if min(q, b) - max(p, a) > 0]
+    for s in seg:
+        c, f0, n, t, (pide, vale) = s["clip"], s["o"], s["n"], s["in"] / FPS, s["suena"]; donde = f"{int(f0 / FPS // 60)}:{f0 / FPS % 60:04.1f} {c} ({t:.1f} s)"
+        p = next((p for p in L.piezas if p["o"] <= f0 < p["o"] + p["n"]), None); par = SINCRO.get(c)
+        off = None if not p or p["speed"] != 1 or not p["vol"] else 0 if p["clip"] == c else par[1] * FPS if par and par[0] == p["clip"] else None
+        if off is not None and abs(p["in"] + f0 - p["o"] + off - s["in"]) < 0.5 * FPS: print(f"AVISO SUENA: {donde}: es la misma toma que la voz y ya se oye; no se pone otra vez"); continue
+        raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{t:.4f}", "-t", f"{n / FPS:.4f}", "-i", bruto(c), "-map", "0:a:0", "-af", "highpass=f=80", "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
+        x = np.frombuffer(raw, np.float32).reshape(-1, 2)[:n * SR // FPS].copy(); w = int(0.4 * SR)
+        if not len(x): print(f"AVISO SUENA: {donde}: el clip no tiene pista de sonido ahí; sale mudo"); continue
+        if db(x) < -50: print(f"AVISO SUENA: {donde}: ese trozo está casi mudo ({db(x):.0f} dB); subirlo solo sacaría soplido: no se pone"); continue
+        try: dice = " ".join(q["p"].strip() for q in palabras(c) if min(q["fin"], t + n / FPS) - max(q["t"], t) > 0.1)
+        except SystemExit: dice = ""      # sin transcribir: queda el detector
+        oye = sum(q["end"] - q["start"] for q in get_speech_timestamps(resample_poly(x.mean(1), 1, 3).astype(np.float32), VadOptions(min_speech_duration_ms=250, speech_pad_ms=0))) / 16000
+        if (dice or oye >= 0.3) and not vale: print(f"AVISO SUENA: {donde}: ahí habla alguien ({f'«{dice[:60]}»' if dice else f'{oye:.1f} s según el detector de voz'}): no se pone. Otro trozo u otro clip; si lo ha escuchado una persona y vale, (ancla, dB, \"por qué\")"); continue
+        nivel = max(db(x), max(db(x[i:i + w]) for i in range(0, max(1, len(x) - w), w // 4)) - 6)      # un golpe suelto no pasa de 6 dB por encima de lo pedido
+        habla = sum(b - a for a, b in dicho(f0, f0 + n)) >= F(0.3); pide = SUENA_DB[0 if habla else 1] if pide is None else pide
+        cerca = next((d for d in (dicho(f0 - m, f0 + n + m) for m in (0, F(5), F(20))) if sum(b - a for a, b in d) >= F(1)), dichas)
+        g = (db(np.concatenate([voz[int(a * R / FPS):int(b * R / FPS)] for a, b in cerca])) if cerca else -18) + pide - nivel; real = pide + db(x) - nivel
+        k = min(2 * SR // FPS, len(x) // 4); x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
+        o = f0 * SR // FPS; x = x[:len(fx) - o]; fx[o:o + len(x)] += x * 10 ** (g / 20)
+        print(f"suena {donde}, {n / FPS:.1f} s, a {real:.0f} dB de la voz ({'con voz encima' if habla else 'sin voz'}{f'; pedidos {pide:.0f}, pero lleva un golpe fuerte' if real < pide - 1.5 else ''}); el clip, {g:+.0f} dB" + (f". Escuchado: {vale}" if vale else ""))
 
 
 if __name__ == "__main__":
@@ -168,10 +214,9 @@ if __name__ == "__main__":
                 o = (it["f0"] + m_) * SR // FPS
                 if o >= len(fx): continue
                 s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += nombre not in mudos
-    sf.write(f"{TRABAJO}/voz_fx_pre.wav", y, SR); sf.write(f"{TRABAJO}/fx.wav", fx, SR)
-    # voz: paso alto 80 Hz + compresión suave; luego mezcla con efectos
+    sf.write(f"{TRABAJO}/voz_fx_pre.wav", y, SR); lo_que_se_ve(fx, y); sf.write(f"{TRABAJO}/fx.wav", fx, SR)
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{TRABAJO}/voz_fx_pre.wav", "-i", f"{TRABAJO}/fx.wav", "-filter_complex",
-                    "[0:a]highpass=f=80,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=160:makeup=2[v];[v][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]", f"{TRABAJO}/mezcla.wav"], check=True)
+                    f"[0:a]{VOZ}[v];[v][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]", f"{TRABAJO}/mezcla.wav"], check=True)
     m = normalizar(f"{TRABAJO}/mezcla.wav", f"{TRABAJO}/audio_final.wav")
     print(f"{n} efectos; entrada {m['input_i']} LUFS, LRA {m['input_lra']}")
     r = subprocess.run(["ffmpeg", "-nostdin", "-i", f"{TRABAJO}/audio_final.wav", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr

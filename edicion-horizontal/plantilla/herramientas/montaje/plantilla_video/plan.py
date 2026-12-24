@@ -23,6 +23,9 @@ A = "C0001"
 BROLL = [
     # ((A, "de lo que se habla", -1), A, 230.0, 2.6),
 ]
+# Lo que se ve, se oye: el recurso de ESA misma ancla suena con el sonido de su clip, bajo la voz: (ancla[, dB[, "por qué vale"]]).
+# Solo los que lo merecen (agua, pasos, un golpe). paso5 avisa y no lo pone si ahí habla alguien o casi no suena; con música puesta, no lo sabe.
+SUENA = []           # [((A, "de lo que se habla", -1),)]   sin dB: −12 con voz encima, −9 si nadie habla
 
 # ---- Rótulo anclado a un sujeto que se mueve: (clip, t0, t1 del bruto, [cx, cy, medio lado] de la caja inicial, "GRANDE", "pequeño", "izq"|"der")
 # Con un 8.º elemento, ancla del frame de salida, el rótulo va sobre un plano de RECURSO (BROLL con zoom fijo) que enseña ese
