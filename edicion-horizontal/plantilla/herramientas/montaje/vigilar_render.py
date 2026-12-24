@@ -75,10 +75,12 @@ def recortar(pids):
 
 def render_vivo(ps=None):
     """Procesos de render vivos, sin contar este ni sus padres (en Windows el python de la venv es un lanzador: hay dos con
-    la misma línea de órdenes)."""
+    la misma línea de órdenes). Solo cuentan los python, que son los que renderizan: Git Bash corta la cadena de padres en
+    cada «timeout», «env» o «bash -c», y el envoltorio de ESTA MISMA orden, que lleva su texto, pasaba por otro render en
+    marcha (casa-creadores, 2026-11-25: «timeout … render_todo.py» no arrancaba)."""
     ps = procesos() if ps is None else ps; padre = {p[0]: p[3] for p in ps}; mios = set(); x = os.getpid()
     while x and x not in mios: mios.add(x); x = padre.get(x, 0)
-    return [p for p in ps if p[0] not in mios and RENDER.search(p[2]) and "vigilar_render" not in p[2]]
+    return [p for p in ps if p[0] not in mios and p[1].startswith("python") and RENDER.search(p[2]) and "vigilar_render" not in p[2]]
 
 
 def tramos():

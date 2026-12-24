@@ -26,6 +26,10 @@ CARA_MAX = 1150 / 3840                # la cara no pasa del ~30 % del ancho del 
 Z_SIN_CARA = ajuste("Z_SIN_CARA", 1.0)
 ZOOM_FINO = ajuste("ZOOM_FINO", False)                 # zoom animado sobre un plano (deriva, vaivén, rampa) con precisión de subpíxel: ver filtro_zoom
 V_CONTINUA = ajuste("V_CONTINUA", False)               # un V pegado al plano anterior (el aire tras una frase) lo continúa, sin corte de escala
+# G013: la CHARLA montada con V(…) (la cola, la mesa, el posado) también lleva corte de escala sobre la cara, en las pausas de la
+# transcripción de su bruto. Antes toda V iba entera a ×1,0: en un vlog, que casi todo es V, 12,8 cortes/min (casa-creadores,
+# 2026-11-25). Charla = de media, al menos estas palabras por segundo en ESE plano; por debajo es acción y manda lo que pasa. 0 = como antes.
+V_CHARLA = ajuste("V_CHARLA", 1.2)
 
 
 class Caras:
@@ -72,15 +76,19 @@ def encuadre(z, cx, cy, ax=0.5, ay=CARA_Y):
     return w, h, 2 * int(x / 2), 2 * int(y / 2)
 
 
-def planos_de_voz(P, W, caras, esp, secciones, sin_escala=()):
+def planos_de_voz(P, W, caras, esp, secciones, sin_escala=(), oidas=None):
     """P: piezas de la línea; W: palabras con o0/o1 (frames de salida).
+    oidas(clip) -> [{t, fin}]: palabras de la transcripción de un bruto, para la charla de las piezas V (V_CHARLA).
     esp: especiales [{f0, f1, tipo: 'fuerte'|'dato'|'entra'|'detalle'|'fijo', z, ax}] en frames de salida.
     Devuelve los planos de vídeo; cada plano especial lleva 'esp' = índice en la lista."""
     ini_seccion = {s["o"] for s in secciones}
-    vid = []; k = 0
+    vid = []; ks = {"T": 0, "V": 0}      # la charla de las V lleva su propia rotación: las T salen con las escalas de siempre
     for p in P:
         base = {"clip": p["clip"], "speed": p["speed"], "b": 0, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": CARA_Y}
-        if p["k"] != "T" or id(p) in sin_escala:
+        f0, f1 = p["o"], p["o"] + p["n"]; charla = []
+        if V_CHARLA and oidas and p["k"] == "V" and p["speed"] == 1.0 and p["n"] >= 2 * SEG_MIN:
+            charla = [{"o0": f0 + w["t"] * FPS - p["in"], "o1": f0 + w["fin"] * FPS - p["in"]} for w in oidas(p["clip"]) if p["in"] <= w["t"] * FPS < p["in"] + p["n"]]
+        if p["k"] != "T" and (not charla or len(charla) < V_CHARLA * p["n"] / FPS) or id(p) in sin_escala:
             # un V que CONTINÚA el plano anterior (mismo bruto, seguido en el bruto y en el montaje: el aire tras una frase) no es
             # un plano nuevo: el anterior sigue. Si no, salta a ×1,0 y reinicia la deriva = un bote de 12–15 f. Solo con V_CONTINUA
             # (lo enciende el estilo motion): en los demás estilos todo sale como siempre.
@@ -88,8 +96,7 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=()):
             if V_CONTINUA and p["k"] == "V" and u and not u["b"] and u["clip"] == p["clip"] and u["speed"] == p["speed"] == 1.0 and u["in"] + u["n"] == p["in"] and u["o"] + u["n"] == p["o"]:
                 u["n"] += p["n"]; continue
             vid.append({**base, "in": p["in"], "n": p["n"], "o": p["o"], "z0": 1.0, "z1": 1.0}); continue
-        f0, f1 = p["o"], p["o"] + p["n"]
-        ws = [w for w in W if f0 <= w["o0"] < f1 and w["clip"] == p["clip"]]
+        ws = charla or [w for w in W if f0 <= w["o0"] < f1 and w["clip"] == p["clip"]]
         cand = [int(w["o0"]) - F(0.08) for a, w in zip(ws, ws[1:]) if w["o0"] - a["o1"] >= PAUSA]     # pausa >= 0,14 s
         todas = [int(w["o0"]) - F(0.08) for w in ws[1:]]
         mios = [(i, e) for i, e in enumerate(esp) if e["f0"] < f1 - F(0.32) and e["f1"] > f0 + F(0.32)]
@@ -116,15 +123,19 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=()):
             if e and e[1]["tipo"] == "fijo": pass
             elif e and e[1]["tipo"] in ("entra", "detalle"): v.update(z0=1.0, z1=min(e[1]["z"], tope), t=e[1].get("t", F(0.32)))
             elif e: v.update(z0=min(e[1]["z"], tope), z1=min(e[1]["z"], tope), ax=e[1].get("ax", 0.5))
-            elif cara and a in ini_seccion and b - a > F(1.2): v.update(z0=min(1.4, tope), z1=1.0, t=F(0.48))   # abre la sección
+            elif cara and a in ini_seccion and b - a > F(1.2) and not charla: v.update(z0=min(1.4, tope), z1=1.0, t=F(0.48))   # abre la sección
+            elif charla and sum(a <= w["o0"] < b for w in charla) < V_CHARLA * (b - a) / FPS: pass      # aquí hacen algo: se ve entero
             else:
-                k += 1; z = min(NIVELES[k % len(NIVELES)], tope)
+                k = ks[p["k"]] + 1; z = min(NIVELES[k % len(NIVELES)], tope)
                 if vid and vid[-1]["clip"] == p["clip"] and abs(vid[-1]["z1"] - z) < 0.08: k += 1; z = min(NIVELES[k % len(NIVELES)], tope)
                 # G002: nunca dos escalas seguidas en la misma toma; tras un plano ampliado (rotación, golpe o detalle) se
                 # vuelve a ×1,0. Rollback con deshacer_cambio.py (escribe ESCALAS antiguas y ESCALAS_VUELTA = False).
                 if VUELTA and z > 1.0 and vid and vid[-1]["clip"] == p["clip"] and vid[-1]["z1"] > 1.01: z = 1.0
-                v.update(z0=z, z1=z)
+                ks[p["k"]] = k; v.update(z0=z, z1=z)
             if cara and not dado: contener(v, cara)
+            if charla and "esp" not in v and v["z1"] == 1.0:      # sin escala es la V de siempre: ni centro, ni un corte que no se ve
+                u = vid[-1] if a > f0 else None; v["cx"] = v["cy"] = None
+                if u and "esp" not in u and u["z1"] == 1.0: u["n"] += v["n"]; continue
             vid.append(v)
     if VUELTA:      # G002: un plano de la rotación justo antes de un golpe o detalle del plan (misma toma) va a ×1,0
         for x, y in zip(vid, vid[1:]):

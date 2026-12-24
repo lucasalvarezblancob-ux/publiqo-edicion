@@ -104,6 +104,7 @@ def marca():
     for k, v in (_g("MARCA") or {}).items():
         r[k] = {**(r.get(k) or {}), **v} if isinstance(v, dict) and isinstance(r.get(k), dict) else v
     r.setdefault("contorno", ajuste("CONTORNO", "trazo"))      # G007: "trazo" (contorno liso) o "sombras" (el de antes)
+    r["texto_min"] = TEXTO_MIN                                 # G014: letra mínima de los textos secundarios (letra_peq)
     # G008 (Lucas, banco 2026-11-24: «la fuente predefinida, ¿podría ser la que usa Nil Ojeda tal cual?»): Nil usa SF Pro
     # Display, que no es libre; Inter Tight es su equivalente libre (mismas proporciones, R de pata recta). Solo si el creador
     # no trae "fuentes" en su marca.json. FUENTES_BASE = None en ajustes.py vuelve a las de marca.ts (Unbounded + Lexend).
@@ -174,7 +175,8 @@ def bruto(clip):
         if RECURSOS: hits += sorted(glob.glob(os.path.join(glob.escape(RECURSOS), "**", glob.escape(clip) + ".*"), recursive=True))
         hits = [f for f in hits if f.lower().endswith((".mp4", ".mov", ".m4v", ".mxf", ".mkv"))]
         if not hits: raise SystemExit(f"No encuentro el bruto {clip} en {dirs}")
-        _brutos[clip] = hits[0].replace("\\", "/")
+        sin_giro = f"{TRABAJO}/giro/{clip}.mp4"      # DJI con un giro falso en los metadatos: su copia sin él (giro.py)
+        _brutos[clip] = sin_giro if os.path.exists(sin_giro) else hits[0].replace("\\", "/")
     return _brutos[clip]
 
 
@@ -399,6 +401,7 @@ def video():
 # gráficos propios de un creador se miden como un rótulo abajo al centro (con "lado", "x" o "y" si los lleva) o como una
 # mascota a un lado si llevan "anim"; si alguno va en otro sitio, su caja va en personal/<creador>/ajustes.py:
 #   CAJAS = {"tipo": (x0, y0, x1, y1)}  o  {"tipo": {"der": (…), "izq": (…)}}   (en partes del lienzo, 0-1)
+TEXTO_MIN = ajuste("TEXTO_MIN", 0.055)     # G014: letra mínima de los textos secundarios, en partes del alto; 0 = los tamaños de antes
 BOTON_ESC = ajuste("BOTON_ESC", 0.34)      # tamaño de serie de los botones de suscribir (ancho de su lienzo original / ancho del vídeo)
 
 
@@ -412,6 +415,12 @@ def dentro(centro, mitad):
 def fuera(cajas, tol=0.004):
     """Lo que se sale del cuadro (en partes del lienzo, la mayor de las cuatro); 0 si cabe entero."""
     return max((max(-x0, -y0, x1 - 1, y1 - 1) for x0, y0, x1, y1 in cajas), default=0) if cajas else 0
+
+
+def letra_peq(txt, antes, ancho):
+    """Letra (px) de un texto SECUNDARIO: TEXTO_MIN si cabe en `ancho` px, nunca menos que `antes` (fracción del alto).
+    = letraPeq de Graficos.tsx."""
+    return max(ALTO * antes, min(ALTO * TEXTO_MIN, ancho / (max(len(txt), 2) * 0.66)))
 
 
 def caja_texto(it, f=None):
@@ -470,7 +479,7 @@ def caja_texto(it, f=None):
         x0 = 0.07 * H; de = it.get("de") or 0
         numw = 0.23 * H * 0.62 * len(str(it.get("n", ""))) + (0.085 * H * 0.62 * (1 + len(str(de))) if de else 0)
         fs = min(0.075 * H, 0.62 * W / (max(len(s("titulo")), 2) * 0.82))
-        txt = max(len(s("titulo")) * fs * 0.75, len(s("sub")) * 0.034 * H * 0.5, de * 0.056 * H)
+        txt = max(len(s("titulo")) * fs * 0.75, len(s("sub")) * letra_peq(s("sub"), 0.034, 0.62 * W) * 0.5, de * 0.056 * H)
         y1 = H * 0.93; return [(x0 / W, (y1 - 0.23 * H * 0.9) / H, (x0 + numw + 0.03 * H + txt) / W, y1 / H)]
     if t == "golpe":
         ls = s("txt").split("|"); n = max(len(l) for l in ls)
@@ -488,18 +497,18 @@ def caja_texto(it, f=None):
         fs = (0.046 if t == "nota" else 0.05) * H; b = 0.075 if t == "nota" else 0.1; w = len(s("txt")) * fs * 0.52
         return [((W - w) / 2 / W, 1 - b - fs * 1.3 / H, (W + w) / 2 / W, 1 - b)]
     if t == "dato":
-        fs = min(0.22 * H, W * it.get("mw", 0.4) / (max(len(s("grande")), 2) * 0.82)); w = max(len(s("grande")) * fs * 0.9, len(s("peq")) * 0.04 * H * 0.6) * 1.15; h = fs + 0.06 * H
+        fs = min(0.22 * H, W * it.get("mw", 0.4) / (max(len(s("grande")), 2) * 0.82)); fp = letra_peq(s("peq"), 0.04, W * it.get("mw", 0.4)); w = max(len(s("grande")) * fs * 0.9, len(s("peq")) * fp * 0.6) * 1.15; h = fs + fp + 0.02 * H
         x, y = dentro(it.get("x", 0.5) * W, w / 2), it.get("y", 0.74) * H; return [((x - w / 2) / W, (y - h / 2) / H, (x + w / 2) / W, (y + h / 2) / H)]
     if t == "trk":
         pos = it.get("pos") or []; out = []
-        w = max(len(s("grande")) * 0.06 * H * 0.9, len(s("peq")) * 0.034 * H * 0.6) * 1.12; h = 0.06 * H * 1.1 + 0.04 * H
+        fp = letra_peq(s("peq"), 0.034, W * 0.3); w = max(len(s("grande")) * 0.06 * H * 0.9, len(s("peq")) * fp * 0.6) * 1.12; h = 0.06 * H * 1.1 + fp + 0.006 * H
         muestras = [pos[min(max(f - it["f0"], 0), len(pos) - 1)]] if (pos and f is not None) else ([pos[0], pos[len(pos) // 2], pos[-1]] if pos else [])
         for x, y in muestras:
             sitio = lambda iz: (lambda t: t - w >= W * 0.02 if iz else t + w <= W * 0.98)(min(max(x + (-1 if iz else 1) * 0.13 * H, 0.3 * H), W - 0.3 * H))
             izq = it.get("lado") == "izq"
             if not sitio(izq) and sitio(not izq): izq = not izq          # como Graficos.tsx: al otro lado si no cabe
             tx = min(max(x + (-1 if izq else 1) * 0.13 * H, 0.3 * H), W - 0.3 * H); tx = max(tx, W * 0.02 + w) if izq else min(tx, W * 0.98 - w)
-            ty = max(y - 0.13 * H, 0.12 * H)
+            ty = max(y - 0.13 * H, 0.086 * H + fp)
             out.append(((tx - w if izq else tx) / W, (ty - h) / H, (tx if izq else tx + w) / W, ty / H))
         return out
     if t == "boton":

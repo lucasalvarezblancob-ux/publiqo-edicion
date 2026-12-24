@@ -11,11 +11,14 @@ det = cv2.FaceDetectorYN.create(os.path.join(os.path.dirname(os.path.abspath(__f
 parcial = out + ".parcial"
 caras = json.load(open(parcial)) if os.path.exists(parcial) else []
 ss = ["-ss", f"{len(caras) * PASO:.3f}"] if caras else []
-p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-hwaccel", "auto", *ss, "-i", v, "-vf", f"fps={1 / PASO},scale={AW}:{AH}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
-t0 = time.time()
+hw = ["-hwaccel", "auto"]; n0 = len(caras)
+abre = lambda: subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", *hw, *ss, "-i", v, "-vf", f"fps={1 / PASO},scale={AW}:{AH}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
+p = abre(); t0 = time.time()
 while True:
     b = p.stdout.read(AW * AH * 3)
-    if len(b) < AW * AH * 3: break
+    if len(b) < AW * AH * 3:
+        if hw and len(caras) == n0: hw = []; p = abre(); continue      # la gráfica no abre (sin sesión de pantalla, «Failed to create Direct3D device»): no salía ni un fotograma y quedaba «sin caras» sin avisar
+        break
     _, f = det.detect(np.frombuffer(b, np.uint8).reshape(AH, AW, 3))
     if f is None: caras.append(None)
     else:
@@ -24,6 +27,7 @@ while True:
     if TOPE and time.time() - t0 > TOPE:
         p.kill(); json.dump(caras, open(parcial, "w"))
         print(parcial, len(caras), "muestras; sigue al relanzar"); sys.exit(3)
+if not caras: raise SystemExit(f"caras: no se ha podido leer ni un fotograma de {v}")
 json.dump({"paso": PASO, "ancho": W, "alto": H, "caras": caras}, open(out, "w"))
 if os.path.exists(parcial): os.remove(parcial)
 print(out, len(caras), "muestras,", sum(c is not None for c in caras), "con cara")

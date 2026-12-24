@@ -5,7 +5,7 @@
   boton_idioma.py fr "S'ABONNER" "ABONNÉ"
 
 Deja estudio/public/botones/b02_<idioma>.webm y .json. paso3_plan.py lo coge solo cuando proyecto.py dice IDIOMA = "<idioma>"
-(BOTONES = [(ancla, 2)]); el sonido es el mismo b02.mp3.
+(BOTONES = [(ancla, 2)]); el sonido, los mismos clics ("clics" de b02.json).
 
 Cómo lo hace, fotograma a fotograma: borra el texto original (rojo o gris oscuro) de la zona central de la barra y lo rellena
 con lo de alrededor; mide del original la opacidad, el tamaño y el sitio del texto (entra subiendo, hace un «pop» al pulsar,

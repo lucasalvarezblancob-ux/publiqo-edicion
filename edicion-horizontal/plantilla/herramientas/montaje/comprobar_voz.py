@@ -1,6 +1,8 @@
 """Comprueba el montaje de la voz: transcribe trabajo/voz.wav y lo compara palabra a palabra con lo que pedía el EDL.
 Cada diferencia sale con su minuto: mira si es un corte que se come o repite una palabra (arréglalo en edl.py) o solo
-Whisper oyendo otra cosa. Objetivo: ratio >= 0,97 y ninguna diferencia en un borde de corte.
+Whisper oyendo otra cosa. Objetivo: ratio >= 0,97 y ninguna diferencia en un borde de corte. Solo se comparan las piezas T:
+una V (acción, charla grabada) no pide ningún texto, y contar como fallo todo lo que se oye en ella dejaba el ratio en 0,69 en
+un vlog con las T bien (casa-creadores, 2026-11-25).
 Al final, HUECO (silencio de más de 1,5 s dentro de lo hablado) y VOZ SIN TEXTO (voz que Whisper no transcribe: casi
 siempre quien graba): cada uno se corta, se tapa con lo que pasa (con su sonido) o se apunta por qué se queda."""
 import difflib, json, os, subprocess
@@ -10,13 +12,16 @@ if not os.path.exists(j) or os.path.getmtime(j) < os.path.getmtime(v):
     subprocess.run([PY, f"{os.path.dirname(AQUI)}/transcribir.py", v, j, "--idioma", IDIOMA or "auto"], check=True, env={**os.environ, "PYTHONIOENCODING": "utf-8"})
 L = json.load(open(f"{TRABAJO}/linea.json", encoding="utf-8")); V = json.load(open(j, encoding="utf-8"))
 a = [(norm(p["w"]), p["o0"] / FPS) for p in L["palabras"] if norm(p["w"])]
-b = [(norm(w["p"]), w["t"]) for f in V["frases"] for w in f["palabras"] if norm(w["p"])]
+T_ = [(p["o"] / FPS, (p["o"] + p["n"]) / FPS) for p in L["piezas"] if p["k"] == "T"]
+en_t = lambda w: any(x - 0.4 <= (w["t"] + w["fin"]) / 2 < y + 0.4 for x, y in T_)      # 0,4 s: Whisper coloca la palabra del borde unas décimas fuera
+b = [(norm(w["p"]), w["t"]) for f in V["frases"] for w in f["palabras"] if norm(w["p"]) and en_t(w)]
 sm = difflib.SequenceMatcher(None, [x[0] for x in a], [x[0] for x in b], autojunk=False); bad = 0
 for op, i1, i2, j1, j2 in sm.get_opcodes():
     if op == "equal": continue
     bad += 1; t = a[min(i1, len(a) - 1)][1]
     print(f"{int(t // 60)}:{t % 60:04.1f}  quería: {' '.join(x[0] for x in a[i1:i2])!r:40}  se oye: {' '.join(x[0] for x in b[j1:j2])!r}")
-print(bad, "diferencias; ratio", round(sm.ratio(), 3))
+fuera_t = sum(1 for f in V["frases"] for w in f["palabras"] if norm(w["p"]) and not en_t(w))
+print(bad, "diferencias; ratio", round(sm.ratio(), 3), f"(piezas T; en las V se oyen {fuera_t} palabras, que no se comparan)" if fuera_t else "")
 
 # ---- huecos sin voz y voz sin texto, en lo que SUENA ----
 # Lucas, 2026-11-17 (alimentacion): «en el 1:50, tras "les pongo un poquito de agua", hay como un segundo muerto en el que
@@ -33,7 +38,9 @@ db = 10 * np.log10((y[:nf * h].reshape(nf, h) ** 2).mean(1) + 1e-10); fondo = np
 hay = db > fondo + 12
 cuerpo = L["marcas"].get("cuerpo", 0) / FPS
 habla = sorted((p["o"] / FPS, (p["o"] + p["n"]) / FPS, p) for p in L["piezas"] if p["k"] == "T" and p["o"] / FPS >= cuerpo)
-oidas = [(w["t"], w["fin"]) for f in V["frases"] for w in f["palabras"]]
+# lo que Whisper no oye pero SÍ está en la línea (voz baja o pisada, ya alineada con el audio) también es voz: sin esto salían
+# huecos y voces sin texto falsos, distintos en cada pasada. Una palabra «estirada» sobre un silencio solo tapa 0,8 s.
+oidas = sorted([(w["t"], w["fin"]) for f in V["frases"] for w in f["palabras"]] + [(p["o0"] / FPS, min(p["o1"] / FPS, p["o0"] / FPS + 0.8)) for p in L["palabras"]])
 tramos_ = []
 for a0, a1, p in habla:      # pieces T seguidas = un tramo hablado
     if tramos_ and a0 - tramos_[-1][1] < 0.05: tramos_[-1][1] = a1
@@ -51,9 +58,11 @@ def corridas(m, t0, t1):
 hueco = float(os.environ.get("HUECO", 1.5))
 for a0, a1 in tramos_:
     ws = sorted((a, b) for a, b in oidas if a0 <= a < a1)          # huecos ENTRE palabras oídas (un golpe o un chorro de agua no son voz)
-    for (x0, x1), (y0, _) in zip(ws, ws[1:]):
-        if y0 - x1 >= hueco:
+    x1 = None
+    for y0, y1 in ws:
+        if x1 is not None and y0 - x1 >= hueco:
             nh += 1; print(f"HUECO {mm(x1)}: {y0 - x1:.1f} s sin palabras dentro de lo hablado (¿se corta, o se enseña lo que pasa con su sonido?)")
+        x1 = max(x1 or y1, y1)
     for s0, s1 in corridas(db > fondo + 8, a0, a1):
         if s1 - s0 >= 0.4 and not any(min(s1, b) - max(s0, a) > 0.05 for a, b in oidas):
             nv += 1; print(f"VOZ SIN TEXTO {mm(s0)}: {s1 - s0:.1f} s de sonido de voz sin palabras transcritas (¿otra persona dando indicaciones? míralo en el bruto)")

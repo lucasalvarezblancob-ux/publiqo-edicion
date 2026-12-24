@@ -31,6 +31,7 @@ CREEP = 0.012
 # Un V que sigue al plano anterior (el aire que se deja tras una frase, mismo bruto y seguido) lo continúa: con deriva, el
 # corte a ×1,0 de ese resto se veía como un bote de 12–15 f (reset-dopamina, 2026-12-09). Base: False.
 V_CONTINUA = True
+V_CHARLA = 0                                   # sin cortes de escala dentro de las piezas V (G013 es para los vlogs): aquí la V continúa el plano
 # La deriva es un zoom muy lento: con el zoom de la base (tamaño de 2 en 2 px, recorte en px enteros) la imagen tiembla en
 # todos los planos (Lucas, 2026-12-09). Con ZOOM_FINO el zoom animado va con precisión de subpíxel. Base: False.
 ZOOM_FINO = True

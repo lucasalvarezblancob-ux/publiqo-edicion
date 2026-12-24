@@ -106,5 +106,5 @@ if big: print("desfases > 0,5 s (revisa esos bordes en comprobar_voz.py):", [(p[
 for p in pal:
     dur = (p["o1"] - p["o0"]) / FPS
     if dur > (1.5 if any(ch.isdigit() for ch in p["w"]) else 1.0):
-        print(f"AVISO ESTIRADA: {p['clip']} {p['s0']:.2f} s «{p['w']}» dura {dur:.1f} s: ahí suena algo que Whisper no transcribió. "
-              f"Mira qué es: retranscribir.py {p['clip']} {max(0, p['s0'] - 2):.1f} {p['s0'] + dur + 2:.1f}")
+        print(f"AVISO ESTIRADA: {p['clip']} {p['s0']:.2f} s «{p['w']}» dura {dur:.1f} s: ahí suena algo que Whisper no transcribió, o hay un silencio "
+              f"(partir la T no lo quita: monta ese trozo con V(…) y esos tiempos). Mira qué es: retranscribir.py {p['clip']} {max(0, p['s0'] - 2):.1f} {p['s0'] + dur + 2:.1f}")

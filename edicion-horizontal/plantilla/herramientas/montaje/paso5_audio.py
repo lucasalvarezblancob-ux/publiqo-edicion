@@ -22,9 +22,10 @@ SFX = {"titulo": ("impact-bass-1", 0.30), "seccion": ("whoosh-short", 0.22), "tr
        # Ganancias igualadas por sonoridad con los de siempre (ping a 0,22 ≈ −38 LUFS en la mezcla); sonidos de CREDITOS.md.
        "maquina": ("maquina-escribir", 0.15), "cartela_dia": ("camara-foto-1", 0.3), "contador": ("ding", 0.05),
        "destello": ("whoosh-short", 0.14), "lista": ("ding", 0.06), "vidas": ("golpe-videojuego", 0.07),
-       "eliminado": ("impact-bass-2", 0.15), "marcador": ("click", 0.25)}
+       "eliminado": ("impact-bass-2", 0.15), "marcador": ("click", 0.25),
+       "boton": ("click", 0.3)}      # un clic en cada pulsación del botón de suscribirse ("clics" de su .json); None = mudo
 SFX = {**SFX, **ajuste("SFX", {})}                 # personal/<creador>/ajustes.py: cambia o quita (None) el de un tipo
-SFX = {k: v for k, v in getattr(plan, "SFX", SFX).items() if v}   # plan.py del vídeo: sustituye el mapa entero
+SFX = {k: v for k, v in {"boton": SFX["boton"], **getattr(plan, "SFX", SFX)}.items() if v}   # plan.py del vídeo: sustituye el mapa entero, menos el clic del botón (se quita con "boton": None)
 LUFS = ajuste("LUFS", -14)
 import re
 DINERO = re.compile(r"[€$£¥]|\b(euros?|d[oó]lares?|dollars?|pesos?|d[ií]rhams?|libras?)\b", re.I)
@@ -130,9 +131,10 @@ if __name__ == "__main__":
             amp = np.abs(x).max(1); db = 20 if any(k in n for k in ("maquina", "click", "ding", "camara", "caja")) else 30
             umbral = max(10 ** (-45 / 20), amp.max() * 10 ** (-db / 20))
             on = np.where(amp > umbral)[0]
+            if amp.max(initial=0) < 0.001: mudos.add(n); print(f"AVISO: el sonido {n} está MUDO (pico por debajo de −60 dB): no se oirá nada; elige otro (estudio/public/sonidos/)")
             cache[(n, vel)] = x[max(0, on[0] - SR // 200):] if len(on) else x
         return cache[(n, vel)]
-    fx = np.zeros_like(y); n = 0
+    fx = np.zeros_like(y); n = 0; mudos = set()      # mudos: archivos sin sonido; no cuentan como efecto
 
     def momentos(it):
         """Fotogramas (desde la entrada de la pieza) en que suena: el CAMBIO de cada pieza de juego, o la entrada."""
@@ -140,17 +142,20 @@ if __name__ == "__main__":
         t = it["t"]
         if t == "lista": return sorted(int(x) for x in (it.get("marca") or {}).values())
         if t == "vidas": return [int(it["pierde_en"])] if it.get("pierde_en") is not None else []
+        if t == "boton": return [round(c / it["caja"]["fps"] / float(it.get("vel", 1)) * FPS) for c in it["caja"].get("clics", [])]
         if t == "contador": return [int(it.get("dur_f", 28))]
         if t == "marcador": return [0] if it.get("desde") is not None and it.get("desde") != it.get("hasta") else []
         return [0]
 
     for it in C["items"]:
+        if it["t"] == "titulo" and not it.get("snd") and "titulo" not in SFX and not getattr(plan, "PISTAS", []):      # casa-creadores v1: 4 s sin voz, sin música y sin efecto
+            print(f"AVISO SILENCIO: el título de {it['f0'] / FPS:.1f} s no lleva ni música (PISTAS) ni efecto (el estilo lo deja mudo): pon música o \"snd\": [\"impact-bass-1\", 0.3] en TITULO")
         for nombre, g, en, *dur in it.get("sons", []):     # estilo motion: varios sonidos por pieza [archivo, ganancia, fotograma desde su entrada (puede ser < 0), duración en f]
             s0 = snd(nombre) * g
             if dur:      # tecleo: se repite lo que dura escribir y se apaga en 20 ms
                 L_ = int(dur[0]) * SR // FPS; s0 = np.tile(s0, (L_ // max(len(s0), 1) + 1, 1))[:L_].copy(); k = min(len(s0), SR // 50); s0[-k:] *= np.linspace(1, 0, k)[:, None]
             o = max(0, (it["f0"] + int(en)) * SR // FPS)
-            if o < len(fx): s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += 1
+            if o < len(fx): s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += nombre not in mudos
         if not it.get("snd") and it["t"] not in SFX and "dinero" in SFX and DINERO.search(str(it.get("txt", "")) + " " + str(it.get("sub", ""))):
             it = {**it, "snd": SFX["dinero"]}
         if it.get("snd") or it["t"] in SFX:      # "snd_en": fotogramas desde la entrada (el CAMBIO: casilla, vida, X); "snd": [archivo, ganancia, velocidad?] en el item (botones, gráficos propios) manda sobre el mapa por tipo
@@ -162,7 +167,7 @@ if __name__ == "__main__":
             for m_ in momentos(it):
                 o = (it["f0"] + m_) * SR // FPS
                 if o >= len(fx): continue
-                s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += 1
+                s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += nombre not in mudos
     sf.write(f"{TRABAJO}/voz_fx_pre.wav", y, SR); sf.write(f"{TRABAJO}/fx.wav", fx, SR)
     # voz: paso alto 80 Hz + compresión suave; luego mezcla con efectos
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{TRABAJO}/voz_fx_pre.wav", "-i", f"{TRABAJO}/fx.wav", "-filter_complex",

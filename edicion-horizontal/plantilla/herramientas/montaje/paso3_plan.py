@@ -9,7 +9,7 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
   BOTONES   botones animados de la skill (suscríbete, me gusta, campana): [(ancla, nº, {x, y, esc, vel}?)]; SIEMPRE que se
             pide suscribirse, like o campana, y abajo en el CENTRO (de serie). Catálogo: base/recursos.md -> «Botones de
             YouTube». Llevan texto en español: si hay versión en el IDIOMA del vídeo (bNN_<idioma>.webm, la hace
-            herramientas/boton_idioma.py) se coge sola. vel: 1.25 = un 25 % más rápido, para que quepa (el sonido también).
+            herramientas/boton_idioma.py) se coge sola. vel: 1.25 = un 25 % más rápido, para que quepa (los clics van con él).
             esc: tamaño (comun.BOTON_ESC, 0,34 de serie: un tercio del ancho)
   FALLOS    [(ancla_inicio, ancla_fin)]: un fail (se cae la cámara, se va la luz, se le cae algo): el tramo en BLANCO Y NEGRO
             y la voz algo saturada (paso5_audio.py), hasta que se recupera («¡hemos vuelto!»)
@@ -45,7 +45,7 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
 Los cortes de escala los pone dinamica.py. Al final imprime el ritmo (mediana de plano, cortes/min) y los avisos."""
 import json, os, subprocess, sys
 import numpy as np, cv2
-from comun import ALTO as AH, ANCHO as AW, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, SINCRO, SLUG, TRABAJO, Linea, ajuste, bruto, buscar, caja_texto, cruce, fuera, marca, texto_dicho
+from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_texto, cruce, fuera, marca, palabras, texto_dicho
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
 from dinamica import Caras, Z_FUERTE, encuadre, planos_de_voz
 
@@ -58,6 +58,26 @@ PARTIDAS, MAQUINA, CONTADORES, CARTELAS_DIA, OSCURECER = g("PARTIDAS", []), g("M
 DESTELLOS, MARCADORES, BARRAS, LISTAS, VIDAS, ELIMINADOS = (g(k, []) for k in ("DESTELLOS", "MARCADORES", "BARRAS", "LISTAS", "VIDAS", "ELIMINADOS"))
 VAIVENES, ZOOM_REMATE = g("VAIVENES", []), g("ZOOM_REMATE", [])
 L = Linea(); P, W, M = L.piezas, L.palabras, L.marcas
+
+
+ELIMINADO_CARA = ajuste("ELIMINADO_CARA", True)      # G015: la X sigue la cara mirándola en cada fotograma; False = como antes (parte de la mediana)
+
+
+def cara_fotogramas(c, t0, t1, caja):
+    """[x, y] de la cara en cada fotograma de [t0, t1) del bruto, en px del lienzo; None si se ve en menos del 60 %. `caja`: (x, y, medio
+    ancho) de por dónde anda. seguir() arranca en esa mediana: con la cámara moviéndose, la X
+    entraba 3 puntos a la derecha y 8 por debajo de su sitio y tardaba casi 2 s en llegar (casa-creadores 7:35, 2026-12-24)."""
+    n = round((t1 - t0) * FPS); w = 640; h = 2 * round(w * AH / AW / 2); k = AW / w; x, y, ancho = caja[0] / k, caja[1] / k, caja[2] * 2 / k
+    det = cv2.FaceDetectorYN.create(f"{os.path.dirname(AQUI)}/modelos/face_detection_yunet_2023mar.onnx", "", (w, h), 0.6, 0.3, 50)
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{t0}", "-i", bruto(c), "-frames:v", str(n), "-vf", f"fps={FPS},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    fr = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3); ve = {}
+    for i, im in enumerate(fr):
+        _, cs = det.detect(im)
+        for r in sorted(cs if cs is not None else [], key=lambda r: np.hypot(r[0] + r[2] / 2 - x, r[1] + r[3] / 2 - y))[:1]:
+            if np.hypot(r[0] + r[2] / 2 - x, r[1] + r[3] / 2 - y) < (1.0 if ve else 3.0) * ancho * (1 + 0.2 * (i - max(ve, default=i))):      # más lejos es otra persona
+                x, y, ancho = float(r[0] + r[2] / 2), float(r[1] + r[3] / 2), float(r[2]); ve[i] = (x * k, y * k)
+    if len(ve) < 0.6 * max(len(fr), 1): return None
+    q = sorted(ve); return [[float(np.interp(i, q, [ve[j][e] for j in q])) for e in (0, 1)] for i in range(len(fr))]
 
 
 def src2out(c, t):
@@ -166,7 +186,7 @@ from motion_plan import fijos_motion
 _FIJOS = fijos_motion(plan, L, F, FPS, ajuste)
 esp += [{"tipo": "fijo", "z": 1.0, "f0": a, "f1": b, "motion": True} for a, b in _FIJOS]
 _CARAS = Caras(TRABAJO)
-vid = planos_de_voz(P, W, _CARAS, esp, L.secciones)
+vid = planos_de_voz(P, W, _CARAS, esp, L.secciones, oidas=lambda c: palabras(c) if os.path.exists(f"{TRANSCRIPCIONES}/{c}.w.json") else [])
 for v in vid:      # y el plano que solo pisa un trozo del bloque (el deslizamiento empieza 0,4 s antes del ancla, en la frase anterior): entero a ×1,0
     if not v["b"] and any(a < v["o"] + v["n"] and b > v["o"] for a, b in _FIJOS) and ("esp" not in v or esp[v["esp"]].get("motion")):
         v.update(z0=1.0, z1=1.0, t=0, quieto=True)
@@ -385,7 +405,7 @@ for pl in _g:
 
 # ---- gráficos ----
 if TITULO and "titulo" in M:
-    items.append({"t": "titulo", "f0": M["titulo"], "f1": M["titulo"] + F(TITULO.get("dur", 4.0)), "arriba": TITULO.get("arriba", ""), "grande": TITULO["grande"], "abajo": TITULO.get("abajo", "")})
+    items.append({"t": "titulo", "f0": M["titulo"], "f1": M["titulo"] + F(TITULO.get("dur", 4.0)), "arriba": TITULO.get("arriba", ""), "grande": TITULO["grande"], "abajo": TITULO.get("abajo", ""), **({"snd": TITULO["snd"]} if TITULO.get("snd") else {})})
 for s in L.secciones:
     items.append({"t": "seccion", "f0": s["o"] + F(0.12), "f1": s["o"] + F(3.12), "n": s["n"], "de": len(L.secciones), "titulo": s["titulo"], "sub": s["sub"],
                   **({} if ajuste("CONTADOR_CAPITULOS", False) else {"contador": False})})
@@ -402,7 +422,10 @@ for a, n, *op in BOTONES:
     if IDIOMA and IDIOMA != "es" and arch == base:
         print(f"AVISO: el vídeo es en «{IDIOMA}» y el botón {n} no tiene versión en ese idioma: si lleva texto (base/recursos.md -> Botones), saldrá en español. El 2 se traduce con herramientas/boton_idioma.py")
     caja = json.load(open(bj)); f0 = L.ancla(a); o.setdefault("esc", BOTON_ESC)
-    items.append({"t": "boton", "f0": f0, "f1": f0 + F(caja["dur"] / vel), "n": n, "arch": arch, "vel": vel, "caja": caja, "snd": [f"botones/{base}.mp3", 0.35, vel], **o})
+    # su sonido lo pone paso5 (SFX "boton"): un clic en cada pulsación, en los fotogramas "clics" de su .json; el que no pulsa nada
+    # (6, 10), un pop al salir. Los bNN.mp3 están MUDOS (−91 dB los 16; casa-creadores, 2026-11-25): no se usan. "snd" en el plan manda.
+    if "snd" not in o and not caja.get("clics"): o.update(snd=["pop", 0.25], snd_en=F(0.2 / vel))
+    items.append({"t": "boton", "f0": f0, "f1": f0 + F(caja["dur"] / vel), "n": n, "arch": arch, "vel": vel, "caja": caja, **o})
 # Cada gráfico propio recibe el idioma del vídeo y el logo de la marca en ese idioma (marca.json -> "logo", archivo de
 # estudio/public/personal/<creador>/). Si el logo de ese idioma no está, va "" y se avisa: mejor sin logo que con el de otro canal.
 _m = marca(); _logo = _m.get("logo")
@@ -511,7 +534,8 @@ for a, d, *op in ELIMINADOS:      # sin x/y en el plan, la X va sobre la persona
         c = _CARAS.en(v["clip"], fin, 5)
         if c and n > 2:
             try:
-                bru = seguir(v["clip"], fin / FPS, (fin + n * sp) / FPS, (c["cx"], c["cy"], max(c["w"] * 0.45, 30)))
+                tr = (v["clip"], fin / FPS, (fin + n * sp) / FPS, (c["cx"], c["cy"], max(c["w"] * 0.45, 30)))
+                bru = (cara_fotogramas(*tr) if ELIMINADO_CARA else None) or seguir(*tr)
                 w_, h_, cxr, cyr = encuadre(v["z1"], v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5))
                 dy = o["y"] - cara[1]
                 pp = np.array([[(px * v["z1"] - cxr) / AW, (py * v["z1"] - cyr) / AH + dy] for px, py in bru[::max(1, int(round(sp)))]][:n])
@@ -649,6 +673,18 @@ dur = np.array([v["n"] / FPS for v in vid]); zs = [v for v in vid if v["z0"] != 
 print("planos de menos de 0,5 s:", [(v["o"], v["n"]) for v in vid if v["n"] < F(0.48)])
 print(f"{len(vid)} planos, media {dur.mean():.2f} s, mediana {np.median(dur):.2f} s, {100 * (dur < 1).mean():.0f} % < 1 s, máx {dur.max():.1f} s; {len(vid) / (L.total / FPS / 60):.1f} cortes/min")
 print(f"{len(zs)} planos con escala, {sum(1 for v in vid if v.get('t'))} animados, {sum(1 for v in vid if v['z1'] >= min(1.55, Z_FUERTE))} fuertes, {nb} recursos; máx planos por tramo {max(len(t) for t in tramos)}; {len(tramos)} tramos; {len(rangos)} rangos de gráficos = {sum(b - a for a, b in rangos) / FPS:.0f} s")
+# ---- frases fuertes que se quedan SIN golpe (casa-creadores, 2026-11-25: 9 de 14, y nada lo decía) ----
+_fz = [e for e in esp if e["tipo"] == "fuerte"]; _sin = []
+for i, e in enumerate(esp):
+    if e["tipo"] != "fuerte": continue
+    pl = [v for v in vid if v["o"] < e["f1"] and v["o"] + v["n"] > e["f0"]]; mios = [v for v in pl if v.get("esp") == i and not v["b"]]
+    if any(v["z1"] >= 1 + (Z_FUERTE - 1) / 2 for v in mios): continue
+    c = _CARAS.en(mios[0]["clip"], mios[0]["in"], mios[0]["n"]) if mios else None
+    txt = " ".join(w["w"] for w in W if e["f0"] <= w["o0"] < e["f1"])[:38]
+    por = ("la tapa un recurso" if any(v["b"] for v in pl) else "cae pegada a un corte") if not mios else "no se le ve la cara" if not c else \
+          "la cara ya llena el plano" if c["w"] * Z_FUERTE > 1.5 * 1150 / 3840 * AW else f"la cara se mueve o está en un borde: solo cabe ×{mios[0]['z1']:g}"
+    _sin.append(f"  {_mm(e['f0'])} «{txt}»: {por}")
+if _fz: print(f"frases fuertes: {len(_fz) - len(_sin)} de {len(_fz)} con golpe" + (". SIN GOLPE (elige otra frase, o dale el remate con un GOLPE o un VAIVÉN):\n" + "\n".join(_sin) if _sin else ""))
 print("especiales:", [(e["tipo"], e["f0"], e["f1"]) for e in sorted(esp, key=lambda e: e["f0"]) if e["tipo"] in ("entra", "detalle", "fijo")])
 print("planos > 5 s (¿falta un recurso o un corte de escala?):", [(round(v["o"] / FPS), round(v["n"] / FPS, 1), v["clip"], v["b"]) for v in vid if v["n"] > F(5)])
 print("Antes de renderizar: timing_textos.py (cada texto frente a la voz y los cortes), hoja_recursos.py (mirar TODOS los recursos) y ver.py en los frames con texto o zoom.")

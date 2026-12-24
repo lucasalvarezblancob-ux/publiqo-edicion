@@ -1,7 +1,7 @@
 """vigilante.py: el VIGILANTE de la edición. Se lanza al empezar a editar un vídeo y se queda en segundo plano hasta la
 entrega; cada 10 minutos:
   1. busca procesos de la edición COLGADOS (Remotion, esbuild, ffmpeg, los pasos de herramientas/…: vivos pero sin gastar
-     CPU desde la pasada anterior) y los cierra con todo lo que cuelga de ellos;
+     CPU ni trabajar en la gráfica desde la pasada anterior) y los cierra con todo lo que cuelga de ellos;
   2. si había un render pedido (render_todo.py deja trabajo/render_pedido.json) y se ha muerto o se ha colgado, lo
      RELANZA (retoma donde se quedó; como mucho 3 veces);
   3. LIBERA MEMORIA: cierra los navegadores de Remotion y los servicios de esbuild que se han quedado huérfanos y, en
@@ -27,6 +27,9 @@ from vigilar_render import WIN, memoria, procesos, recortar, tramos, NO
 T = "trabajo"; LOG, EST, STOP, PED = f"{T}/vigilante.log", f"{T}/vigilante.json", f"{T}/vigilante.parar", f"{T}/render_pedido.json"
 NUESTRO = re.compile(r"herramientas[/\\]|remotion|esbuild|chrome-headless-shell|whisper|ffmpeg|ffprobe", re.I)
 RENDER = re.compile(r"render_todo|paso4_render|paso5_audio|paso6_musica")
+# Lo que solo envuelve a otra orden. Git Bash corta la cadena de padres: «timeout 600 python …» queda como un grupo suelto que
+# nunca gasta CPU. Cerrarlo por «colgado» tiraba la orden buena que llevaba dentro (casa-creadores, 2026-11-25: comprobar_voz.py, «exit 15»).
+ENVOLTORIO = {"timeout", "env", "nohup", "time", "nice", "bash", "sh", "zsh", "cmd", "conhost"}
 args = sys.argv[1:]; op = lambda k, d: float(args[args.index(k) + 1]) if k in args else d
 CADA, COLGADO = op("--cada", 600), op("--colgado", 600)
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -54,8 +57,20 @@ def cpu():
     return out
 
 
+def en_grafica():
+    """Procesos con trabajo en la gráfica NVIDIA, si ahora mismo está trabajando (5 miradas en 2,5 s). Whisper en CUDA puede
+    pasar minutos casi sin CPU: no está colgado. Sin nvidia-smi (Mac, otra gráfica), nada."""
+    smi = lambda q: subprocess.run(["nvidia-smi", q, "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=20).stdout
+    try:
+        usos = []
+        for _ in range(5): usos += [int(x) for x in re.findall(r"^\s*(\d+)\s*$", smi("--query-gpu=utilization.gpu"), re.M)]; time.sleep(0.5)
+        return {int(x) for x in re.findall(r"^\s*(\d+)", smi("--query-compute-apps=pid"), re.M)} if max(usos, default=0) >= 5 else set()
+    except (OSError, subprocess.SubprocessError): return set()
+
+
 def grupos(ps):
-    """Procesos de la edición agrupados por su raíz (el más alto de la cadena que es nuestro). {raíz: [pids]}"""
+    """Procesos de la edición agrupados por su raíz (el más alto de la cadena que es nuestro). {raíz: [pids]}. Un grupo que solo
+    tiene envoltorios no cuenta: lo que llevan dentro ya sale como su propio grupo."""
     yo = set(); x = os.getpid(); padre = {p[0]: p[3] for p in ps}
     while x and x not in yo: yo.add(x); x = padre.get(x, 0)
     nuestro = {p[0] for p in ps if NUESTRO.search(p[2]) and p[0] not in yo and "vigilante" not in p[2]}
@@ -65,8 +80,9 @@ def grupos(ps):
         out, pila = [], [r]
         while pila: q = pila.pop(); out.append(q); pila += hijos.get(q, [])
         return out
-    raices = [p for p in nuestro if padre.get(p) not in nuestro]
-    return {r: todos(r) for r in raices}
+    raices = [p for p in nuestro if padre.get(p) not in nuestro]; nom = {p[0]: p[1] for p in ps}
+    g = {r: todos(r) for r in raices}
+    return {r: v for r, v in g.items() if any(nom.get(p) not in ENVOLTORIO for p in v)}
 
 
 def cerrar(pids):
@@ -94,6 +110,11 @@ def pasada(actuar=True):
         quieto = gasto < 2
         nuevas[clave] = m if (m and quieto) else [0, ahora]                     # desde cuándo NO gasta CPU
         if m and quieto and ahora - m[1] >= COLGADO: colgados.append((r, pids, (ahora - m[1]) / 60))
+    if colgados:                                                                # sin CPU, pero ¿trabaja en la gráfica?
+        graf = en_grafica()
+        for r, pids, _ in colgados:
+            if graf & set(pids): nuevas[f"{r}|{cmd.get(r, '')[:120]}"] = [0, ahora]
+        colgados = [x for x in colgados if not graf & set(x[1])]
     est["muestras"] = nuevas; est["cpu"] = {str(p): c.get(p, 0) for pids in g.values() for p in pids}
     render_vivo = any(RENDER.search(cmd.get(p, "")) for pids in g.values() for p in pids)
     if actuar:
