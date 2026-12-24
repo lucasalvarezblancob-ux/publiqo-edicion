@@ -1,0 +1,448 @@
+[
+ {
+  "id": "partida-vacia-antes",
+  "titulo": "La pantalla partida se vacía antes de que su cara la pise",
+  "que": "En `partida` (y en `tarjeta` con `\"vuelta\": \"crece\"`), las piezas y el panel de la zona gráfica se apagan en 7 f (opacidad + desenfoque a 10 px, la salida de § 2.3) y acaban cuando el borde de la tarjeta va a entrar en la zona. Con la vuelta actual (31 f, ease-in-out cúbica) la tarjeta tarda ≈9 f en cruzar el hueco del 4 %: el apagado cabe en esos 9 f y no deja pantalla vacía. Ajuste: `MOTION_TRANS = {\"vacia\": 7}`; en `TRANS` el valor de serie es 0 (= como ahora: las tapa). Además, `partida` admite `\"vuelta\": \"corte\"`, para volver en seco.",
+  "por_que": "Es el fallo nuestro que más se repite: lo apuntan 19 de las 21 fichas. Medido en reset-dopamina v2: a 0:41,7 los tres iconos se ven enteros, a ≈0:41,95 la tarjeta empieza a pisar el tercero y a ≈0:42,3 los ha tapado todos, encendidos y a medio cortar.",
+  "refs": [
+   "Adrián Sáenz · eSKtElOffVU · 22:10.3 — el dibujo se va en ≈7 f de desenfoque, 1–5 f vacíos y aparece él; igual en 24:01.2, 24:45.3 y 25:40.1",
+   "Adrián Sáenz · _cL6dYjz5H0 · 16:57.44 — el medidor se funde 7 f antes del corte de vuelta",
+   "Adrián Sáenz · DBdC5Y5vNuo · 00:14.4 — la tarjeta se va antes de que la cámara vuelva a su sitio",
+   "Aleix Treso · 0uNJM6IGacI · 7:55.7 — el panel se desenfoca en 9–12 f mientras él crece",
+   "Adrián Sáenz · 2drvLH-3o0Q · 02:25.28 — vuelve por corte: nunca crece encima de un gráfico"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/motion_plan.py",
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "base/refs/estudio/estilos/motion.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo. Si una pieza acaba de entrar, hay que respetar su tiempo de lectura (avisar si queda < 1 s encendida). El texto de motion.md «las piezas no se funden: el presentador las tapa al volver» se sustituye (va en para_redactar). Solo motion: se activa en estilos/motion.py; en el código, el valor de serie es el de antes.",
+  "prueba": "reset-dopamina 0:41,4–0:42,6 a 1 f, antes y después: en el «después», ningún fotograma con una pieza cortada por la tarjeta y como mucho 3 f sin nada en la zona. Con `vacia: 0`, los mismos píxeles que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "lista-huecos",
+  "titulo": "Las listas enseñan sus huecos desde el corte y no se recolocan",
+  "que": "`lista` con todas las filas reservadas desde su primer fotograma: cápsula vacía (contorno y casilla en gris del tema) en su sitio definitivo; cada fila se llena en su palabra y nada se recentra. Con hueco, el adelanto baja de 0,9 s a 0,2 s (medido: 0,1–0,4 s). Sigue en cápsulas, como la aprobada. Ajuste `MOTION_LISTA_HUECOS = True` en motion.py (en el código, `False` = como ahora); por pieza, `\"huecos\": False` para una lista que se descubre paso a paso. Los logos de cada fila, dentro de su fila.",
+  "por_que": "Dice cuántas cosas vienen sin leerlo, quita el lienzo casi vacío y lo ya leído no se mueve. En reset-dopamina, «FUERA · 24 HORAS» está ≈6 s con una fila sola y se recoloca con cada una de las seis; en 2:24–2:36 pasa igual.",
+  "refs": [
+   "Matt Penny · CCUSpJkAfgU · 00:36.10 — filas ya puestas; con el hueco puesto, el texto sale 3–6 f antes de su palabra",
+   "Adrián Sáenz · eSKtElOffVU · 02:11.5 — tres filas grises con su número, que se llenan",
+   "Adrián Sáenz · R9HLtrNlRj4 · 5:16.6 — enseña las pistas vacías ≈2,5 s antes",
+   "Nate Gentile · TnTu1QWaWc0 · 19:14,60 — ocho huecos vacíos desde el primer fotograma",
+   "Nate Gentile · KFRyal9l72o · 34:43,05 — huecos que se llenan",
+   "Caffeinated Blogger · M_1IGXSQX_g · 01:48.20 — cuatro cajas ya puestas; 9 huecos en 08:38.30",
+   "Adrián Sáenz · 2drvLH-3o0Q · 05:45.4 — filas puestas desde el principio que se marcan al decirlas",
+   "camposgym · wiGnEnTsihc · 03:35.33 — cada una nace en su sitio final: no se recentra"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py",
+   "base/refs/estudio/estilos/motion.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: cambia cómo entra una pieza que gustó. Se conservan las cápsulas, el tecleado y el ✓. Solo motion: se activa en estilos/motion.py; en el código, el valor de serie es el de antes.",
+  "prueba": "reset-dopamina 1:32–1:45 y 2:31–2:36: posición de cada fila constante (0 px entre fotogramas), casillas ocupadas ≥ 10 % desde el corte, y a tamaño real se lee cuál toca. Con `False`, igual que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "capitulo-lleno",
+  "titulo": "El capítulo llena la pantalla y su título llega con el número",
+  "que": "`capitulo`: número al 22–25 % del alto (hoy ≈14), título al 13–15 % (hoy ≈8), los dos centrados y ocupando ≥ 55 % del ancho; el título entra 8–10 f después del número, no en su palabra. El número sigue pegado al corte, como se aprobó. Ajuste `MOTION_CAPITULO = \"lleno\"` en motion.py (en el código, `\"medido\"` = como ahora: 0,159 y 0,085 del alto, título en su ancla o 46 f después).",
+  "por_que": "Los cuatro capítulos de reset-dopamina son cuatro de sus seis tramos casi vacíos (caja del 3–14 % del cuadro). En 1:22,5 el título «EL PLAN» llega ≈1,7 s después del corte.",
+  "refs": [
+   "Aleix Treso · 0uNJM6IGacI · 4:00.93 — número de ≈29 % del alto; igual en 7:18.60 y 10:58.03",
+   "Aleix Treso · M578pw7lrqY · 0:54.40 — el mapa del capítulo ocupa 90–97 × 70 %",
+   "camposgym · AdSRM63p9PA · 02:40.50 — EL MAYOR ERROR, 56 × 50 %, márgenes iguales",
+   "Yeray Artajo · enk-QHmP6DY · 1:03.23 — se lee a los 14 f; igual en 2:24.33",
+   "Nate Gentile · KFRyal9l72o · 5:19,55 — cartela del 82–87 % del ancho, letra en 3–4 f",
+   "vidIQ · rStytOzzLwo · 6:11.7 — contenido 82 × 54 %"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py",
+   "base/refs/estudio/estilos/motion.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: los capítulos están en un vídeo aprobado. Lo que consta como aprobado es «capítulos con el número pegado al corte», y se conserva. Un título largo tiene que caber en dos líneas (medir con la letra real, como en `3d`). Solo motion: se activa en estilos/motion.py; en el código, el valor de serie es el de antes.",
+  "prueba": "reset-dopamina 0:57,6, 1:22,5, 1:50,8 y 2:17,4: casillas ocupadas ≥ 10 % antes de 14 f y nada fuera del 5 % de margen. Con `\"medido\"`, igual que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "diagrama-sin-rayas",
+  "titulo": "En el diagrama, la raya nunca sale antes que su caja",
+  "que": "`Diagrama` pinta desde el primer fotograma la pista gris de TODOS los conectores: sin cajas todavía, se ven dos rayas sueltas. Cada conector (pista y trazo) nace con su nodo de destino. De paso, el grupo va centrado y la letra del nodo sube a ≥ 3 % de mayúscula, con cajas de hasta 0,27 del ancho (hoy 0,22). Ajuste `MOTION_DIAGRAMA_PISTA = False` en motion.py (en el código, `True` = como ahora).",
+  "por_que": "Fallo comprobado en reset-dopamina 2:48,0: el primer fotograma útil son solo dos rayas grises; con un nodo sigue habiendo una raya suelta a su derecha, y el segundo nodo entra a ≈1,3 s.",
+  "refs": [
+   "Adrián Sáenz · DBdC5Y5vNuo · 01:07.5 — la línea nace cuando los dos iconos ya están puestos",
+   "camposgym · 4FyQ-_3jDh4 · 01:20.4 — la línea nace del primer círculo y el segundo nace en su punta",
+   "Adrián Sáenz · eSKtElOffVU · 23:26 — una caja grande; por cada paso el grupo se mueve y entra la nueva",
+   "Adrián Sáenz · _cL6dYjz5H0 · 21:38.96 — los nodos puestos desde el principio; el recorrido entero en 3 s"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "base/refs/estudio/estilos/motion.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: es un fallo de dibujo. Solo motion: se activa en estilos/motion.py; en el código, el valor de serie es el de antes.",
+  "prueba": "reset-dopamina 2:48,0–2:53,4 a 1 f: ningún fotograma con una raya sin caja a los dos lados; casillas ≥ 10 % con dos nodos.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "lista-quitar",
+  "titulo": "Lo que se quita lleva ✕, no el mismo ✓ que lo bueno",
+  "que": "En `lista`, `\"signo\": \"no\"` (para toda la lista o por fila): la casilla lleva una ✕ en el neutro del tema y la fila queda al 55–60 %; el ✓ en el acento, solo para lo que sí. En `iconos`, el mismo signo cruzando el disco. Sin poner `signo`, sale lo de antes. Sin rojo: el color de estado está por decidir.",
+  "por_que": "En reset-dopamina, «FUERA · 24 HORAS» marca con ✓ en el acento cada cosa que hay que QUITAR, y «EN SU LUGAR» usa el mismo ✓: sin leer, parecen dos listas de cosas buenas.",
+  "refs": [
+   "Aleix Treso · 0uNJM6IGacI · 7:14.63 — ✕ en la palabra clave; ✓ en 8:32.73",
+   "Aleix Treso · M578pw7lrqY · 5:43.97 — tachado lo malo; ✓ solo para lo bueno en 8:15.07",
+   "Matt Penny · CCUSpJkAfgU · 00:19.20 — X en dos trazos sobre lo que no necesitas; igual en 03:37.17",
+   "Nate Gentile · RFyozYt443U · 4:15,5 — X sobre leer y modificar",
+   "camposgym · AdSRM63p9PA · 04:49.90 — ✗ sobre los cubiertos antes de dar el dato",
+   "Nate Gentile · bXOd_ISz0qw · 38:02,60 — veredicto por caso: ✓, = o ✕"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: opción nueva por pieza, no cambia ningún plan ya hecho.",
+  "prueba": "reset-dopamina 1:32–1:45 con `signo: \"no\"`: a un cuarto de tamaño y sin leer se distingue de la lista de 1:54–2:02.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "letra-minima",
+  "titulo": "Nada que haya que leer por debajo del 3 % del alto",
+  "que": "Suelo de tamaño para los textos secundarios de las piezas: `Lista.titulo` (hoy la mitad del cuerpo de la fila, ≈1,8 %), `Titular.arriba` (0,028 del alto), `Cifra.arriba`, nodos de `Diagrama` y `Cta`. Mayúscula ≥ 3 % del alto (≈0,043 de cuerpo en grotesca). Ajuste `MOTION_LETRA_MIN = 0.03` en motion.py (en el código, 0 = como ahora). Si no cabe, avisa en vez de encoger.",
+  "por_que": "En reset-dopamina, el sobretítulo de la lista de 1:32 mide ≈1,8 % y el de 2:24 ≈2 %: en un móvil no se leen. Las refs que bajan de ahí lo hacen por fallo y sus fichas lo apuntan.",
+  "refs": [
+   "Aleix Treso · 0uNJM6IGacI · 7:14.30 — mínimo del vídeo, 3,1 %",
+   "Aleix Treso · M578pw7lrqY · 5:43.97 — mínimo del vídeo, 4,5 %",
+   "camposgym · 4FyQ-_3jDh4 · 01:20.4 — mínimo del vídeo, 5–6 %",
+   "camposgym · AdSRM63p9PA · 02:40.50 — mínimo del vídeo, 4–6 %",
+   "Caffeinated Blogger · M_1IGXSQX_g · 01:48.20 — mínimo del vídeo, 3,1 %",
+   "Nate Gentile · RFyozYt443U · 13:52,5 — título a 3,0; el ejemplo, a 2,2, sale como fallo"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py",
+   "base/refs/estudio/estilos/motion.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: un sobretítulo más grande puede saltar de línea; se mide con la letra real. Solo motion: se activa en estilos/motion.py; en el código, el valor de serie es el de antes.",
+  "prueba": "Banco de piezas y reset-dopamina 1:32, 2:24,3 y 2:31,5: alto de mayúscula medido ≥ 3 % (32 px a 1080p) y nada fuera de su zona.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "aviso-lienzo-vacio",
+  "titulo": "Aviso de lienzo casi vacío antes de renderizar",
+  "que": "`motion_plan.py` avisa, sin cambiar nada, de: un bloque que pasa > 1 s solo con un título; > 6 s sin nada nuevo dentro de un bloque; huecos de 1–15 f entre dos piezas de la misma zona. Y un medidor sobre fotogramas de prueba (casillas de 16 × 9 con detalle, diferencia de luz > 40 a 320 × 180) que marca los tramos con < 10 % de casillas durante > 1 s.",
+  "por_que": "Nadie avisa hoy de un lienzo vacío: `planos_vacios.py` solo mira los planos rodados y `motion_plan.py`, los bloques de > 8 s y los solapes. Los seis tramos flojos de reset-dopamina pasaron sin aviso.",
+  "refs": [
+   "camposgym · Xibz3kAQ_Zo · 05:42.0 — 0,5 % del tiempo con < 10 % de casillas en todo el vídeo",
+   "Adrián Sáenz · _cL6dYjz5H0 · 16:57.44 — 0,2 % en todo el vídeo",
+   "camposgym · AdSRM63p9PA · 02:40.50 — 1,3 % en todo el vídeo",
+   "Nate Gentile · RFyozYt443U · 13:52,5 — 1,7 % en sus esquemas",
+   "Nate Gentile · eqPQc0Y5HKE · 15:56,63 — fallo suyo que el aviso cazaría: 340 f casi vacíos",
+   "Adrián Sáenz · 2drvLH-3o0Q · 20:57.48 — fallo suyo: 23 f sin nada antes de «Gasto»"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/motion_plan.py",
+   "plantilla/herramientas/montaje/ver.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: no toca la imagen. Puede cansar si avisa de más: hay que contar los avisos falsos con el banco y, si pasan de 1 de cada 4, subir el umbral.",
+  "prueba": "Con el plan de reset-dopamina v2 tiene que cazar los seis tramos (0:57,6 · 1:22,5 · 1:50,8 · 2:17,4 · 2:24,3 · 2:48,2) y callar en 2:00 y en el gancho.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "cifra-llega",
+  "titulo": "La cifra acaba de contar en su palabra",
+  "que": "`cifra` arranca antes, para que el último dígito caiga ≤ 3 f después del ancla (hoy arranca en el ancla y tarda 24 f). Si la pieza entra con el corte de su bloque y no hay sitio, cuenta en lo que quede (mínimo 12 f). La unidad puede estar ya puesta. Ajuste `MOTION_CIFRA = \"llega\"` en motion.py (en el código, `\"sale\"` = como ahora).",
+  "por_que": "El número se ve cuando se oye. Hoy, dicha la palabra, aún quedan hasta 24 f contando.",
+  "refs": [
+   "camposgym · 4FyQ-_3jDh4 · 00:17.08 — 100 %: arranca 34 f antes y aterriza 3 f después de «100»",
+   "Aleix Treso · 0uNJM6IGacI · 0:01.70 — espera en 0 y acaba en la palabra; igual en 4:13.37, 7:43.03 y 10:09.30",
+   "Matt Penny · CCUSpJkAfgU · 06:23.60 — arranca 11 f antes y acaba en la palabra",
+   "Nate Gentile · KFRyal9l72o · 18:41,55 — la barra y su contador acaban en «40»",
+   "Adrián Sáenz · eSKtElOffVU · 02:28.9 — 0 a 675 en ≈70 f, frenando"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/motion_plan.py",
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "base/refs/estudio/estilos/motion.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio-bajo, y es la que menos se nota de las ocho: si falta tiempo, se deja. `enk-QHmP6DY` y `R9HLtrNlRj4` arrancan antes pero acaban después. La caja registradora de las cifras de dinero va al final de contar: hay que moverla con él. Solo motion: se activa en estilos/motion.py; en el código, el valor de serie es el de antes.",
+  "prueba": "Cifras de reset-dopamina a 1 f: último dígito a ≤ 3 f del ancla, sin empezar antes de su bloque.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "esquema-con-memoria",
+  "titulo": "Un dibujo que vuelve como se quedó y al que le pasa una cosa nueva",
+  "que": "Pieza nueva `esquema`: objetos de línea (macizo lo que actúa, línea lo demás, un acento) con estado por fase, cada fase con su ancla; entre bloques se guarda el último estado y vuelve igual. Dentro de `tarjeta` o `partida`, con su cara al lado.",
+  "por_que": "Es lo mejor de Nate Gentile y lo único de la lista que no sabemos hacer: un objeto por tema que se va llenando ahorra presentarlo otra vez y nunca deja el lienzo vacío.",
+  "refs": [
+   "Nate Gentile · KFRyal9l72o · 26:09 — cuadrícula de 6 × 6, 11 visitas hasta 30:44",
+   "Nate Gentile · RFyozYt443U · 6:11,70 — la pizza: vuelve hasta 16:07",
+   "Nate Gentile · TnTu1QWaWc0 · 9:30 — la tabla que crece hasta 17:50",
+   "Nate Gentile · eqPQc0Y5HKE · 30:36,6 — el traductor, hasta 37:00,4",
+   "Adrián Sáenz · _cL6dYjz5H0 · 16:57.44 — el medidor que baja y sube"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Alto: pieza grande sin un guion propio con el que probarla.",
+  "prueba": "Un guion de Lucas que explique un mecanismo en 3 visitas.",
+  "aplicar": false,
+  "motivo_si_no": "No hay material aquí para probarla: ningún bruto pide un esquema así. De momento va como método en motion.md § 8 (con `diagrama`, `iconos` y `PROPIOS`)."
+ },
+ {
+  "id": "estados-iconos",
+  "titulo": "Encender y apagar iconos, filas y píldoras según se nombran",
+  "que": "`iconos` y `pildoras` con todo puesto en gris y `activa` por ancla: se enciende la que se nombra (2–6 f) y la anterior vuelve a gris.",
+  "por_que": "Deja todo a la vista y dice dónde estamos. `activa` hoy es fija.",
+  "refs": [
+   "Nate Gentile · RFyozYt443U · 7:38,3 — cinco componentes en gris; se enciende solo el que se nombra",
+   "Adrián Sáenz · eSKtElOffVU · 09:55.4 — se encienden al nombrarlos",
+   "Nate Gentile · bXOd_ISz0qw · 8:45,8 — estados que cambian en su sitio",
+   "Aleix Treso · M578pw7lrqY · 5:41 — fichas que cambian de estado"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Un plan con 4–6 cosas nombradas dos veces.",
+  "aplicar": false,
+  "motivo_si_no": "reset-dopamina nombra cada cosa una sola vez: no hay antes/después que lo demuestre. Buena candidata para la próxima tanda."
+ },
+ {
+  "id": "foco-con-salida",
+  "titulo": "El foco y las marcas de una captura se quitan o viajan",
+  "que": "`marcas` con final (`hasta`) y foco que se traslada a la zona siguiente en vez de sumar velos.",
+  "por_que": "Hoy el velo de `foco` se queda hasta el final de la pieza y dos focos se suman.",
+  "refs": [
+   "Adrián Sáenz · R9HLtrNlRj4 · 8:42.52 — la tarjeta se levanta y vuelve; igual en 16:39.44",
+   "Adrián Sáenz · eSKtElOffVU · 06:47.52 — una sola caja que viaja de un dato a otro en 13–15 f",
+   "vidIQ · rStytOzzLwo · 1:55.0 — subrayado que se borra al pasar a otra cosa"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Un vídeo con capturas largas.",
+  "aplicar": false,
+  "motivo_si_no": "reset-dopamina casi no lleva capturas: no se puede probar aquí."
+ },
+ {
+  "id": "musica-calla",
+  "titulo": "La música se calla en la idea difícil",
+  "que": "Sin código: `VENTANAS` ya lo permite. Hueco de 2–20 s en la explicación difícil o la frase clave, y vuelve en el corte o la palabra que la resuelve.",
+  "por_que": "Lo hacen 12 de 21 vídeos de 4 canales.",
+  "refs": [
+   "Nate Gentile · KFRyal9l72o · 18:38 — sin música en el razonamiento más duro",
+   "camposgym · Xibz3kAQ_Zo · 5:14 — 18 s sin música en la objeción",
+   "Adrián Sáenz · 2drvLH-3o0Q · 6:19 — sin música hasta 7:46",
+   "Nate Gentile · RFyozYt443U · 6:11 — callada 8 s al entrar la pizza"
+  ],
+  "archivos": [],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Escuchar la versión con hueco y sin él.",
+  "aplicar": false,
+  "motivo_si_no": "No hace falta código, y la base ya dice que la música se quita en las explicaciones (`CONTEXTO.md`); la síntesis añade cuánto y cuándo vuelve. Quitarla también debajo de un gráfico es de gusto (Lucas aprobó «música bajo los bloques») y hay que oírlo: va en «Por decidir»."
+ },
+ {
+  "id": "cara-quieta",
+  "titulo": "La cara, quieta o con menos deriva",
+  "que": "`CREEP` de 0,012 a 0,005, o 0 en planos de menos de 4 s.",
+  "por_que": "13 de 21 vídeos no tienen deriva en la cara; donde la hay, casi siempre va de 0,1 a 0,97 %/s.",
+  "refs": [
+   "camposgym · 4FyQ-_3jDh4 · 00:17.08 — 0 de deriva en 582,8 s de cara",
+   "camposgym · wiGnEnTsihc · 03:35.33 — 0 entre zoom y zoom, en 330 s",
+   "Adrián Sáenz · _cL6dYjz5H0 · 16:57.44 — 47 acercamientos de 0,44 a 0,97 %/s",
+   "Adrián Sáenz · R9HLtrNlRj4 · 5:16.6 — +0,50 %/s"
+  ],
+  "archivos": [
+   "base/refs/estudio/estilos/motion.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: cambia todos los planos del presentador.",
+  "prueba": "Antes/después de 20 s de cara a cámara, en movimiento.",
+  "aplicar": false,
+  "motivo_si_no": "Lucas aprobó la v2 con la deriva lisa a 1,2 %/s; lo que pidió fue que no temblara, y ya no tiembla. Lo decide él."
+ },
+ {
+  "id": "zoom-por-frase",
+  "titulo": "El corte de escala lo dispara la frase, no el turno",
+  "que": "Elegir los cortes de escala por la frase que importa en vez de recorrer `ESCALAS` por turno.",
+  "por_que": "En las refs, el acercamiento marca la frase fuerte y la vuelta es un corte seco.",
+  "refs": [
+   "camposgym · 4FyQ-_3jDh4 · 00:17.08 — en el vídeo, 30 idas de ×1,20 en 38 f, con vuelta por corte",
+   "camposgym · wiGnEnTsihc · 03:35.33 — en el vídeo, ×1,25 en la frase que importa",
+   "Yeray Artajo · enk-QHmP6DY · 1:45.87 — en el vídeo, ×1,28 con el título, 9 veces"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/dinamica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio-alto: cambia el ritmo aprobado (24,4 cortes/min).",
+  "prueba": "Rehacer un montaje entero.",
+  "aplicar": false,
+  "motivo_si_no": "`FUERTES` ya permite marcarlo a mano. Cambiar el reparto automático toca el ritmo aprobado."
+ },
+ {
+  "id": "chapa-de-tema",
+  "titulo": "Etiqueta de tema fija en vez de tarjeta de capítulo",
+  "que": "Chapa pequeña que dice en qué parte estamos y se queda toda la parte.",
+  "por_que": "Orienta sin gastar pantalla.",
+  "refs": [
+   "Nate Gentile · bXOd_ISz0qw · 13:45,97 — la chapa no se mueve de su esquina en seis planos",
+   "camposgym · AdSRM63p9PA · 09:35.13 — chapa de semanas, 29 × 10 %, sobre él",
+   "Aleix Treso · M578pw7lrqY · 1:52.67 — mapa con lo hecho tachado"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio.",
+  "prueba": "Un vídeo de más de 8 min.",
+  "aplicar": false,
+  "motivo_si_no": "Choca con las preferencias de Lucas (rótulos sin pastillas ni cajas), y los capítulos están aprobados."
+ },
+ {
+  "id": "comparacion-con-imagen",
+  "titulo": "Comparar con dos imágenes o clips, cada lado con su chapa",
+  "que": "`comparacion` con `img` o `src` por lado, chapa fija en su esquina y cortinilla opcional.",
+  "por_que": "Se ve la diferencia en vez de leerla.",
+  "refs": [
+   "Nate Gentile · KFRyal9l72o · 0:47,61 — dos clips a 46/54 con lupa",
+   "Nate Gentile · bXOd_ISz0qw · 18:02,00 — OFF, ON y los dos a la vez",
+   "camposgym · AdSRM63p9PA · 10:32.07 — dos vídeos que se separan"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio.",
+  "prueba": "Un antes/después propio de Lucas.",
+  "aplicar": false,
+  "motivo_si_no": "Falta material propio con el que probarla."
+ },
+ {
+  "id": "barra-a-escala",
+  "titulo": "Barras a ritmo constante y la diferencia escrita",
+  "que": "`barras` que llegan en su palabra a velocidad constante, con un corchete «×3,3» o «+15 ms» entre las dos.",
+  "por_que": "La que tarda más tarda más en llenarse: el tiempo se siente.",
+  "refs": [
+   "Nate Gentile · KFRyal9l72o · 18:33,25 — de 1 a 40 a ritmo constante; llega 4 f antes de «40»",
+   "Nate Gentile · TnTu1QWaWc0 · 9:30 — tabla que guarda resultados",
+   "Yeray Artajo · enk-QHmP6DY · 1:45.87 — porcentaje con barra que se llena a la vez que sube"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Un plan con dos cantidades.",
+  "aplicar": false,
+  "motivo_si_no": "reset-dopamina no usa `barras`: sin prueba aquí."
+ },
+ {
+  "id": "clip-con-voz",
+  "titulo": "Clip con su audio, varios seguidos y zona en la partida",
+  "que": "`clip` con `voz: True`, lista de `src` y respetando la zona en `partida`.",
+  "por_que": "Hoy va siempre mudo, lleva un solo vídeo y se sale de la zona en la partida.",
+  "refs": [
+   "camposgym · 4FyQ-_3jDh4 · 06:43.48 — 13,6 s del cliente con su propia voz, sin música; igual en 07:31.16",
+   "vidIQ · rStytOzzLwo · 1:18.95 — el vídeo de prueba habla solo 8,5 s; siete veces en el vídeo",
+   "Nate Gentile · TnTu1QWaWc0 · 12:02,53 — clip con su sonido y la música callada"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx",
+   "plantilla/herramientas/montaje/motion_plan.py",
+   "plantilla/herramientas/montaje/paso5_audio.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: toca la mezcla.",
+  "prueba": "Un vídeo con clips de archivo.",
+  "aplicar": false,
+  "motivo_si_no": "Sin material aquí. Lo de la zona en `partida` es un fallo: que se arregle la primera vez que se use."
+ },
+ {
+  "id": "marco-movil",
+  "titulo": "El marco de móvil que motion.md promete y no existe",
+  "que": "`captura` con `marco: \"movil\"`: radio grande, filo y proporción de móvil.",
+  "por_que": "motion.md § 5 lo da por hecho y `Motion.tsx` solo dibuja el de navegador.",
+  "refs": [
+   "Adrián Sáenz · _cL6dYjz5H0 · 13:40.08 — captura en un móvil",
+   "Adrián Sáenz · eSKtElOffVU · 22:00.7 — dos tarjetas, el caso en que haría falta",
+   "camposgym · 4FyQ-_3jDh4 · 00:35.32 — el móvil que sube con la captura dentro"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Motion.tsx"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Una captura vertical en el banco de piezas.",
+  "aplicar": false,
+  "motivo_si_no": "Ningún vídeo hecho lo pide. Mientras tanto, la síntesis pide quitar «móvil» del texto."
+ },
+ {
+  "id": "persona-recortada",
+  "titulo": "La persona recortada delante del gráfico",
+  "que": "Usar `detras.py` en motion: cifra o gráfico entre la persona y la pared, tapando ≤ 30 %.",
+  "por_que": "Da profundidad en el gancho: 7 de 21 vídeos, 3 canales.",
+  "refs": [
+   "Aleix Treso · 0uNJM6IGacI · 0:01.70 — 2 cifras del gancho, tapa el 25–30 % del último dígito",
+   "Adrián Sáenz · _cL6dYjz5H0 · 00:48.80 — título detrás de él; 7 veces en el vídeo",
+   "Adrián Sáenz · DBdC5Y5vNuo · 00:14.4 — una cifra detrás, 6,7 s",
+   "vidIQ · rStytOzzLwo · 2:20.5 — persona recortada el 15 % del vídeo"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/detras.py",
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Alto: el recorte puede temblar en el pelo y las manos, y tarda ≈25 min por cada 17 s en este equipo.",
+  "prueba": "El gancho de un vídeo, a tamaño real y en movimiento.",
+  "aplicar": false,
+  "motivo_si_no": "Lento, sin probar en este estilo y de gusto. Ya estaba en motion.md § 11."
+ },
+ {
+  "id": "golpe-en-entradas",
+  "titulo": "Un golpe en casi todas las entradas de bloque",
+  "que": "Subir el golpe del ≈40 % de los bloques a casi todos.",
+  "por_que": "Solo lo hace parte de CG.",
+  "refs": [
+   "camposgym · AdSRM63p9PA · 00:57.30 — golpe grave en casi cada gráfico",
+   "camposgym · wiGnEnTsihc · 03:42.30 — al revés: suena en 4 de 22 idas",
+   "Matt Penny · CCUSpJkAfgU · 05:31.53 — sin golpe"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/motion_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio.",
+  "prueba": "—",
+  "aplicar": false,
+  "motivo_si_no": "No se sostiene: `wiGn` lo hace en el 18 % de las idas y los otros ocho canales casi no lo usan. Se queda en ≈40 %."
+ }
+]
