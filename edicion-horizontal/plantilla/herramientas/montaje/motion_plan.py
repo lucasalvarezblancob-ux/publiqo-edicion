@@ -272,7 +272,11 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             if it.get("sin_entrada") and it.get("en"): it["en"][0] = 0
         if tipo == "lista" and any(isinstance(x, dict) for x in o.get("filas", [])):      # fila con logos: {"txt": "Redes sociales", "logos": [{"img", "en"}, …]}; sin «en», con su fila
             fs = [x if isinstance(x, dict) else {"txt": x} for x in o["filas"]]; o["filas"] = [x["txt"] for x in fs]
+            if any("signo" in x for x in fs): o["signo"] = [x.get("signo", o.get("signo")) for x in fs]
             it["logos"] = [[{**lg, "en": rel(lg["en"], f0) if "en" in lg else it.get("en", [i * 30 for i in range(len(fs))])[n_]} for lg in x.get("logos", [])] for n_, x in enumerate(fs)]
+        # «signo»: "no" en la pieza, o en una fila ({"txt", "signo"}) o un icono: ✕ en el neutro y apagado, para lo que se QUITA; el ✓ del acento, solo para lo que sí (Motion.tsx → esNo)
+        for sg in [*(o["signo"] if isinstance(o.get("signo"), list) else [o.get("signo")]), *(x.get("signo") for x in o.get("iconos", []))]:
+            if sg not in (None, "no", "si"): raise SystemExit(f"MOTION {tipo} en {f0 / FPS:.1f} s: «signo» es \"no\" (✕, lo que se quita) o \"si\" (✓), no {sg!r}")
         if tipo == "iconos" and "tam" not in o and it.get("zona"):      # la fila entera cabe en su zona (paso 1,31 × diámetro); nunca más del 20,5 % del alto de la ref
             n_ = max(1, len(o.get("iconos", []))); it["tam"] = round(min(0.205, 0.94 * (it["zona"][2] - it["zona"][0]) * 16 / 9 / (n_ * 1.31)), 4)
         for kk in ("zooms", "marcas"):
