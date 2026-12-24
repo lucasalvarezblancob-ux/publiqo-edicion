@@ -403,9 +403,11 @@ export const Lista: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
 // original: el 60 % en 4 f, el 91 % en 9 f); a la vez aparece en ≈6 f (desenfoque 8 → 0, sube 18 px, sin escala); la
 // unidad («etiqueta») llega 9 f DESPUÉS de acabar la cuenta, con su blur-in de 5 f, a ≈0,32 del cuerpo por debajo. Dígitos de ≈21 % del alto.
 // prefijo, sufijo, dec, etiqueta (debajo), arriba, tam, dur_f. Idioma del vídeo para la coma decimal y los miles.
+// cuenta_en (paso3: MOTION_CIFRA = "llega"): hasta ese fotograma espera en «desde»; así el último dígito sale en su palabra (motion_plan.py → cuenta_cifra).
 export const Cifra: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
-  const { H, u } = useU(); const T = tema(it); const d = it.dur_f ?? 24, dec = it.dec ?? 0;
-  const v0 = interpolate(f, [0.8, d + 0.8], [it.desde ?? 0, it.hasta ?? 0], { ...CL, easing: E.expo_out });
+  const { H, u } = useU(); const T = tema(it); const d = it.dur_f ?? 24, dec = it.dec ?? 0, k = f - (it.cuenta_en ?? 0);
+  // la curva acaba en 1 − 2⁻¹⁰, no en 1: sin el último paso, 1.000 se quedaba para siempre en 999 y 99,9 en 99,8 (toda cifra de más de 512 pasos)
+  const v0 = k >= d + 0.8 ? it.hasta ?? 0 : interpolate(k, [0.8, d + 0.8], [it.desde ?? 0, it.hasta ?? 0], { ...CL, easing: E.expo_out });
   const v = dec ? v0 : Math.round(v0);
   const loc = it.idioma === "en" ? "en-US" : "es-ES";
   const txt = (it.prefijo ?? "") + v.toLocaleString(loc, { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: (it.hasta ?? 0) >= 10000 }) + (it.sufijo ?? "");

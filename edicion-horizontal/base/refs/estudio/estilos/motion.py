@@ -37,6 +37,12 @@ MOTION_CAPITULO = "lleno"
 # 23:32, camposgym 1:20). Por pieza, "pista": True. Antes, True: las rayas grises de todas las cajas se veían desde el principio, solas (reset-dopamina 2:48).
 MOTION_DIAGRAMA_PISTA = False
 
+# ---------- Cifras (motion_plan.py → cuenta_cifra; Motion.tsx → Cifra) ----------
+# "llega": el último dígito sale 3 f después de empezar a decir el número, y para eso la pieza entra antes o espera en el 0 (camposgym 0:17, Aleix 0:01 y 10:09, Matt
+# Penny 6:23, Adrián 2:28, Nate Gentile 18:41). El número se busca en la voz; si va con letras («mil»), "llega_en": ancla. Por pieza, "llega": False.
+# Antes, "sale": empezaba a contar en su ancla y tardaba 24 f (motion-banco 0:01,9: el «24» salía 15 f después de empezar a decirlo).
+MOTION_CIFRA = "llega"
+
 # ---------- Letra mínima (motion_plan.py → letra_minima; Motion.tsx → cuerpo, sobre) ----------
 # Nada que haya que leer con la mayúscula por debajo del 3 % del alto (32 px a 1080p): sobretítulos, píldoras, pies de icono, CTA… Es lo más pequeño
 # que usan Aleix (5:44: 3,1), vidIQ (3,0) y Nate Gentile (2,9); por debajo, sus fichas lo apuntan como fallo. Si no cabe, sale lo más grande que quepa y paso3

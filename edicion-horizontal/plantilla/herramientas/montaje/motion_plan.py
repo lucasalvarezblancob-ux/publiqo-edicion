@@ -15,7 +15,7 @@ Solo actúa si plan.py los pide; sin ellos, paso3_plan.py no cambia nada. Reglas
            Tiempos dentro de una pieza: un número = segundos desde su entrada; un ancla = esa palabra (las filas de una
            lista, 0,9 s antes, o 0,2 con huecos: «en»; los zooms y marcas de una captura, en la palabra).
 El presentador de un bloque sale del montaje LIMPIO (paso4_render.py lo saca antes de las capas: trabajo/limpio/tNNN.mp4)."""
-import os, subprocess
+import math, os, re, subprocess
 import cv2
 
 # Preajustes (motion.md § 1): la familia decide lienzo, transición y cómo se aparta el presentador.
@@ -44,6 +44,10 @@ SIN_CARA_MAX = 8                                      # s: un bloque a pantalla 
 # Lienzo casi vacío (solo avisa; medido a 1 f en reset-dopamina v2 y en 8 refs, 2026-12-24). titulo: s con un título y nada más; quieto: s sin nada nuevo; hueco: s sin nada al
 # entrar o al salir del bloque (en las refs, casi siempre ≤ 10 f); casillas y seguido: el medidor de ver.py --lienzo (menos de esa parte de la zona con detalle, durante más de esos s)
 LIENZO = {"titulo": 1.0, "quieto": 6.0, "hueco": 0.34, "casillas": 0.10, "seguido": 1.5}
+# Cifra que LLEGA (fotogramas a 30 fps; 7 cuentas de 5 canales a 1 f, 2026-12-24): el último dígito, 3 f después de empezar a decirla (refs: 0–7, y 17 y 41 en dos números largos);
+# «cuenta» en 24 y nunca en menos de «minimo»; si entra mucho antes de su número espera en el 0 como mucho «espera» y alarga la cuenta hasta «maximo» (AT; AS, CG y MP).
+# «busca»: s desde el ancla en que tiene que decirse el número; más lejos suele ser otra mención, y la cifra se quedaría parada en el 0 esperándola
+CIFRA = {"llega": 3, "cuenta": 24, "minimo": 12, "espera": 10, "maximo": 75, "busca": 3.0}
 TEMAS_REJILLA = ("claro",)                              # los temas de Motion.tsx que dibujan rejilla (en ellos se ve el paneo del lienzo)
 ACERCA_TARJETA = 1.15                                 # AT (tira 18): dentro de la tarjeta la cara ocupa el 31 % del ancho y deja 134 px de aire (a 1080p); a ×1 quedaba baja y pequeña (banco y reset-dopamina, 2026-12-09). "acerca": 1 en el bloque lo quita
 RADIO = 0.028                                         # tarjeta: ≈30 px a 1080p (AT)
@@ -71,6 +75,29 @@ def _pisa(caja, zona, m, exp):
         x0, y0, x1, y1 = (a + (b - a) * p for a, b in zip(caja, (0, 0, 1, 1)))
         if x0 < zona[2] and x1 > zona[0] and y0 < zona[3] and y1 > zona[1]: return t
     return m
+
+
+def numero_dicho(L, o, f0, f1):
+    """Fotograma en que la voz empieza a decir la cifra de la pieza («24», «1.800», «99,9 %»), la primera vez entre f0 y f1. None si no la trae escrita con cifras («mil», «la mitad»)."""
+    solo = lambda s: re.sub(r"\D", "", str(s)); h = abs(o.get("hasta", 0)); metas = {solo(f"{h:.{o.get('dec', 0)}f}"), solo(int(h) if h == int(h) else h)}
+    ws = [w for w in L.palabras if f0 - 1 <= w["o0"] < f1]
+    for i, w in enumerate(ws):
+        s = solo(w["w"]); j = i + 1
+        while s and s not in metas and j < len(ws) and re.match(r"[.,]\d", ws[j]["w"].strip()): s += solo(ws[j]["w"]); j += 1      # la transcripción parte los miles y los decimales: «1» «.800»
+        if s in metas: return int(round(w["o0"]))
+    return None
+
+
+def cuenta_cifra(o, dice, f0, suelo, FPS):
+    """Cuándo entra una cifra y cómo cuenta para que su último dígito salga «llega» f después de «dice» → (f0, cuenta_en, dur_f, fotograma del último dígito).
+    Entra antes que su ancla si hace falta, nunca antes de «suelo»; si ahí no cabe, cuenta más deprisa (hasta «minimo») y llega cuando puede."""
+    k = lambda n: max(1, round(CIFRA[n] * FPS / 30)); mano = o.get("dur_f"); d = mano or k("cuenta")
+    # la curva de Motion.tsx → Cifra (ease-out expo, redondeada) enseña el último dígito antes de acabar: el 24 sale en el fotograma 15 de 24; el 1.000, en el 25
+    t = min(1, max(0.1, math.log2(max(1, 2 * abs(o.get("hasta", 0) - o.get("desde", 0)) * 10 ** o.get("dec", 0))) / 10)); cae = lambda d: math.ceil(0.8 + d * t)
+    meta = dice + k("llega"); f0 = max(min(f0, meta - cae(d)), min(f0, suelo)); hueco = meta - f0
+    if cae(d) > hueco: d = min(d, max(k("minimo"), int((hueco - 0.8) / t)))
+    elif not mano: d = max(d, min(k("maximo"), int((hueco - k("espera") - 0.8) / t)))
+    en = max(0, hueco - cae(d)); return f0, en, d, en + cae(d)
 
 
 def letra_minima(it, m, donde):
@@ -247,6 +274,17 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
         if ad and f0 - ad >= 0 and not any(f0 - ad < x <= f0 for b_ in bloques for x in (b_["f0"], b_["f1"], b_["fin"])): f0 -= ad
         b = next((b for b in reversed(bloques) if b["f0"] <= f0 < b["f1"]), None)
         if b and f0 < b["nace"]: f0 = b["nace"]      # pantalla partida: nada nace mientras el presentador aún le pasa por encima (su entrada no se vería)
+        # MOTION_CIFRA = "llega" (estilos/motion.py), o "llega" en la pieza: el último dígito sale cuando se dice el número, y no 24 f después de su ancla. El número se busca
+        # en la voz desde el ancla; "llega_en": ancla (o segundos) lo dice a mano. Si no se encuentra, la cifra se queda como antes: adelantarla a ciegas la enseñaría sin haberla dicho
+        cae = o.get("dur_f", 24)
+        if tipo == "cifra" and o.pop("llega", "llega_en" in o or ajuste("MOTION_CIFRA", "sale") == "llega"):
+            dice = f0 + rel(o.pop("llega_en"), f0) if "llega_en" in o else numero_dicho(L, o, f0, min(f1, f0 + F(CIFRA["busca"])))
+            if dice is None: print(f"AVISO MOTION: «cifra» en {f0 / FPS:.1f} s: en los {CIFRA['busca']:.0f} s desde su ancla la voz no trae «{o.get('hasta')}» escrito con cifras: cuenta desde el ancla, como antes. Dile cuándo se dice: \"llega_en\": (clip, \"mil euros\", 0)")
+            else:      # nunca antes de su bloque, de que él acabe de volver del anterior, ni encima de la pieza a la que releva
+                suelo = max([b["nace"] if b else 0, *(b_["fin"] for b_ in bloques if b_["fin"] <= f0), *(y["f1"] for y in items if y["t"] not in ("m_lienzo", "m_base") and y["f1"] <= f0 + 2)])
+                f0, o["cuenta_en"], o["dur_f"], cae = cuenta_cifra(o, dice, f0, suelo, FPS)
+                if o.get("etiqueta"): o.setdefault("etiqueta_en", (cae + round(9 * FPS / 30)) / FPS)
+        o.pop("llega_en", None)
         it = {"t": "m_" + tipo, "f0": f0, "f1": max(f1, f0 + 1), "idioma": idioma}
         if b:
             it.update(tema=b["tema"], zona=list(b["zona"]))
@@ -388,7 +426,7 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
                 n = len(str(it.get("texto", ""))); cps = it.get("cps", 22.2)
                 sons += [["typing", 0.20, max(0, it.get("empieza", 9) - 2), max(1, round(n / cps * FPS))]]      # YA (tira 10): el teclado empieza 2 f antes de la primera letra
             elif tipo == "cifra" and any(s in f"{it.get('prefijo', '')}{it.get('sufijo', '')}" for s in ("€", "$", "£")):
-                sons += [["caja-registradora", 0.22, it.get("dur_f", 24)]]
+                sons += [["caja-registradora", 0.22, cae]]
         if sons: it["sons"] = sons
         if it.get("vacia"):      # lo que acaba de entrar se tiene que poder leer antes de apagarse
             enc = it["f1"] - it["vacia"] - f0 - max([0, *(e for e in it.get("en", [])), *(lg["en"] for x in it.get("logos", []) for lg in x), *(it.get(k_, 0) for k_ in ("texto_en", "titulo_en", "etiqueta_en")), *(w_[0] for w_ in it.get("ws", []))])
