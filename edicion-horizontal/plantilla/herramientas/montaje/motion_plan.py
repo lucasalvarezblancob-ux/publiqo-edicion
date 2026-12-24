@@ -272,8 +272,14 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
             n_ = max(1, len(o.get("iconos", []))); it["tam"] = round(min(0.205, 0.94 * (it["zona"][2] - it["zona"][0]) * 16 / 9 / (n_ * 1.31)), 4)
         for kk in ("zooms", "marcas"):
             if kk in o: it[kk] = [[rel(z[0], f0), *z[1:]] for z in o.pop(kk)]
+        # MOTION_CAPITULO = "lleno" (estilos/motion.py), o "lleno" en la pieza: número y título llenan el cuadro (Motion.tsx → CapituloLleno) y el título
+        # entra 8 f después del número, sin esperar a su palabra (un número de segundos en «titulo_en» sí manda). Sobre el presentador, como siempre: ahí no hay cuadro que llenar
+        lleno = tipo == "capitulo" and o.pop("lleno", ajuste("MOTION_CAPITULO", "medido") == "lleno") and b is not None; a_mano = isinstance(o.get("titulo_en"), (int, float))
         for kk in ("gana_en", "num_en", "empieza", "texto_en", "titulo_en", "etiqueta_en", "cierre_en", "confeti_en"):
             if kk in o: it[kk] = rel(o.pop(kk), f0)
+        if lleno:
+            it["lleno"] = True
+            if not a_mano: it["titulo_en"] = min(it.get("titulo_en", 10 ** 9), it["num_en"] + round(8 * FPS / 30))
         if tipo == "captura" and "img" in o and "iw" not in o:
             im = cv2.imread(f"{estudio}/public/{o['img']}", cv2.IMREAD_UNCHANGED)
             if im is None: raise SystemExit(f"MOTION captura: no encuentro estudio/public/{o['img']}")
@@ -332,6 +338,12 @@ def items_motion(plan, L, F, FPS, ajuste, cara_en, estudio, idioma):
                 pis.append(f"PISA MOTION: «3d» ({x['f0'] / FPS:.1f}-{x['f1'] / FPS:.1f} s) y «{y['t'][2:]}» ({y['f0'] / FPS:.1f}-{y['f1'] / FPS:.1f} s) a la vez: los títulos y cifras van dentro de la escena")
     for p_ in pis: print(p_)
     if pis: raise SystemExit("Dos piezas motion se pisan: acorta la primera, retrasa la segunda o dale a una su \"zona\" [x0, y0, x1, y1]. Nunca se renderiza con un solape.")
+    for c_ in (it for it in items if it.get("lleno")):      # un capítulo lleno deja su sitio a lo que sale a la vez arriba o abajo (la píldora de reset-dopamina 1:24)
+        for y in (y for y in items if y is not c_ and y["t"] not in ("m_lienzo", "m_base") and min(c_["f1"], y["f1"]) - max(c_["f0"], y["f0"]) > 2):
+            z, w = list(c_["zona"]), y.get("zona"); m = (z[1] + z[3]) / 2; c_["zona"] = z
+            if w and w[1] > m: z[3] = min(z[3], round(w[1] - 0.04, 4))
+            elif w and w[3] < m: z[1] = max(z[1], round(w[3] + 0.04, 4))
+            elif y["t"] in ("m_palabras", "m_rotulo", "m_sello", "m_cta", "m_titular"): print(f"AVISO MOTION: «{y['t'][2:]}» en {y['f0'] / FPS:.1f} s sale a la vez que un capítulo que llena el cuadro y puede caerle encima: dale su \"zona\", retrásalo, o ponle \"lleno\": False al capítulo")
     return items
 
 

@@ -1,8 +1,8 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useVideoConfig } from "remotion";
 import { ACENTO } from "./marca";
-import { F_ANCHA, F_TXT } from "./fuentes";
-import { Pieza3D } from "./motion3d/Pieza3D";
+import { F_ANCHA, F_TXT, useLetra } from "./fuentes";
+import { ancho, mayuscula, Pieza3D } from "./motion3d/Pieza3D";
 
 // ESTILO MOTION (estudio): persona a cámara + motion graphics hechos desde cero. Catálogo y números en
 // base/refs/estudio/estilos/motion.md (sale de 16 referencias medidas a 1 fotograma, 2026-12-08/09; notas en
@@ -569,6 +569,10 @@ export const Tecleo: React.FC<{ it: Item; f: number; dur: number; fps: number }>
 };
 
 // ---------------------------------------------------------------- 17. tarjeta de capítulo o de puesto
+// entradas medidas del número y del título (las mismas en los dos tamaños)
+const CAP_NUM_OP: [number, number][] = [[0, 0.54], [1, 0.8], [2, 0.92], [3, 0.97], [4, 1]];
+const capNumMueve = (k: number) => `skewX(${(-tabla(k, [[0, 6.6], [1, 5.6], [2, 4.3], [4, 3.1], [6, 1.9], [8, 1.2], [10, 0.7], [13, 0]])).toFixed(2)}deg) scale(${tabla(k, [[0, 1.19], [1, 1.06], [2, 1.02], [3, 1]]).toFixed(3)})`;
+const capTitulo = (kt: number, u: number): React.CSSProperties => ({ opacity: kt < 0 ? 0 : tabla(kt, [[0, 0.53], [1, 0.83], [2, 0.94], [3, 0.98], [4, 1]]), transform: `translateY(${(tabla(kt, [[0, 7], [3, 0]]) * u).toFixed(1)}px)` });
 // Medido en Aleix M09 (tira 17): no hay caja; tres textos apilados y alineados a la izquierda sobre el lienzo.
 // - corte seco al lienzo, que hace un paneo de cámara de 42 f (lo pone paso3 en el lienzo: "pan");
 // - el NÚMERO aparece 27 f después del corte ("num_en"), con la cámara aún moviéndose: opacidad 0,54 → 1 en 4 f, escala
@@ -579,12 +583,53 @@ export const Tecleo: React.FC<{ it: Item; f: number; dur: number; fps: number }>
 // - salida: corte seco (con "sal", blur-fade).
 // tamaños: número 14,3 % del alto de tinta (cuerpo 0,159), etiqueta 3,7 %, título ≈8 %; los tres, alineados a la izquierda
 // por la TINTA (la etiqueta se compensa −0,06 em: con «1» queda a ras del número y a 3 px del título; depende del glifo). de: n puntos de progreso (n de total). linea: true → filete.
+// lleno (paso3: MOTION_CAPITULO): en la tira 17 lo que llena el cuadro es el mapa de al lado; el texto solo, sobre el lienzo, se quedaba en el
+// 12–24 % del ancho (reset-dopamina). Sin mapa llena el texto, centrado: camposgym 2:40 (56 × 50 %), Nate Gentile 5:19 (87 % de ancho), Yeray 1:03
+// (65 %), Aleix 4:00 (número del 29 % del alto). El número, 23,5 % del alto; el título, del ancho de la META, entre el 13 y el 34 % del alto por línea:
+// en una línea si cabe así, y si no en dos (por el «|», o por donde queden más parejas). Se mide con la letra de verdad, y si no cabe en su
+// zona, encoge todo a la vez. Las entradas son las medidas; el título, 8 f después del número (en las refs, 3–10). Deriva: se acerca un 1 %/s sin irse del centro.
+const LLENO = { num: 0.235, min: 0.13, max: 0.34, dos: 0.15, meta: 0.62, tope: 0.86 };
+const enDos = (t: string, an: (x: string) => number) => {
+  const p = t.split(" "); const cortes = p.slice(1).map((_, i) => [p.slice(0, i + 1).join(" "), p.slice(i + 1).join(" ")]);
+  return cortes.length ? cortes.reduce((a, b) => (Math.max(...b.map(an)) < Math.max(...a.map(an)) ? b : a)) : [t];
+};
+const CapituloLleno: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
+  const { W, H, u } = useU(); useLetra(F_ANCHA); const T = tema(it); const z = zonaPx(it, W, H); const num = it.num_en ?? 4, etq = num + 3, tit = Math.max(it.titulo_en ?? num + 8, num + 4);
+  const s = it.sal ? salida(f, dur, u, it.sal) : { o: 1, blur: 0 }; const k = f - num, kt = f - tit; const M = mayuscula(F_ANCHA, 800);
+  const an = (x: string) => ancho(x, F_ANCHA, 800, 100, 0.01) / 100;      // en em
+  const crudo = String(it.titulo ?? "").trim(), una = crudo.replace(/\s*\|\s*/g, " "); const meta = Math.min(LLENO.meta * W, 0.94 * z.w), tope = Math.min(LLENO.tope * W, z.w), c = (x: number) => (x * H) / M.alto;
+  const partido = crudo.split(/\s*\|\s*/), ls = !crudo ? [] : it.tam_titulo ? partido : an(una) * c(LLENO.min) <= tope ? [una] : partido.length > 1 ? partido : enDos(una, an);
+  const largo = Math.max(0.1, ...ls.map(an)); const ideal = it.tam_titulo ? it.tam_titulo * H : Math.min(tope / largo, Math.max(c(LLENO.min), Math.min(meta / largo, c(ls.length > 1 ? LLENO.dos : LLENO.max))));
+  const tilde = (x: string) => (CON_TILDE.test(x) ? 0.2 : 0);      // la tilde sube por encima de la mayúscula
+  // alturas de tinta, de arriba abajo
+  const nAlto = it.tam ? it.tam * H * M.alto : LLENO.num * H, tAlto = ideal * M.alto, seLee = acentoSeLee(it, T), aire = 0.042 * H + (seLee ? 0 : 0.03 * H), etqAlto = it.arriba ? 0.037 * H : 0;
+  const total = nAlto + aire + (etqAlto ? etqAlto + 0.042 * H : 0) + (it.linea ? 0.047 * H : 0) + ls.reduce((a, x, i) => a + tAlto * (1 + tilde(x) + (i ? 0.2 : 0)), 0) + (it.de ? 0.054 * H : 0);
+  const e = Math.min(1, z.h / total);
+  const tinta = (cuerpo: number): React.CSSProperties => ({ fontFamily: F_ANCHA, fontWeight: 800, fontSize: cuerpo, letterSpacing: "0.01em", height: cuerpo * M.alto, lineHeight: `${cuerpo * M.alto}px`, whiteSpace: "pre" });      // caja = tinta de la mayúscula
+  const baja = (cuerpo: number): React.CSSProperties => ({ position: "relative", top: cuerpo * (M.alto / 2 - M.base) });
+  const aNum: React.CSSProperties = { opacity: k < 0 ? 0 : tabla(k, CAP_NUM_OP), transform: capNumMueve(k), transformOrigin: "50% 100%" }, aTit = capTitulo(kt, u);
+  return (
+    <Zona it={it} style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flex: "none", transform: it.deriva === false || k <= 0 ? undefined : `scale(${(1 + 0.00033 * k).toFixed(5)}) rotate(0.01deg)` }}>{/* el giro no se ve: sin él, el navegador cuadra la letra pequeña a píxeles enteros y la etiqueta va a saltitos de 0,8 px */}
+        <div style={{ ...aNum, ...tinta((nAlto * e) / M.alto), position: "relative", color: seLee ? ACENTO : T.tinta, fontStyle: it.cursiva ? "italic" : undefined }}>
+          {seLee ? null : <div style={{ position: "absolute", inset: `${-0.11 * nAlto * e}px ${-0.16 * nAlto * e}px`, background: ACENTO, borderRadius: 0.07 * nAlto * e }} />}
+          <span style={baja((nAlto * e) / M.alto)}>{it.n}{it.punto ? <span style={{ color: T.tinta }}>.</span> : null}</span>
+        </div>
+        <div style={{ height: aire * e }} />
+        {it.arriba ? <div style={{ ...estilo(entrada(f - etq, u, 6, 0, 1, 5)), fontFamily: F_TXT, fontWeight: 600, fontSize: 0.051 * H * e, height: etqAlto * e, lineHeight: `${etqAlto * e}px`, color: T.claro ? TEMAS.claro.gris : T.gris, marginBottom: 0.042 * H * e, whiteSpace: "pre" }}>{it.arriba}</div> : null}
+        {it.linea ? <div style={{ width: 0.06 * W * interpolate(f - etq, [0, 3], [0, 1], CL), height: 0.005 * H, background: seLee ? ACENTO : T.tinta, marginBottom: 0.042 * H * e }} /> : null}
+        <div style={{ ...aTit, color: T.tinta, display: "flex", flexDirection: "column", alignItems: "center" }}>
+          {ls.map((x, i) => <div key={i} style={{ ...tinta(ideal * e), marginTop: tAlto * e * (tilde(x) + (i ? 0.2 : 0)) }}><span style={baja(ideal * e)}>{x}</span></div>)}
+        </div>
+        {it.de ? <div style={{ ...aTit, display: "flex", gap: 0.012 * H, marginTop: 0.042 * H * e }}>{Array.from({ length: it.de }, (_, i) => <div key={i} style={{ width: 0.012 * H, height: 0.012 * H, borderRadius: "50%", background: i < it.n ? (seLee ? ACENTO : T.tinta) : T.gris, opacity: i < it.n ? 1 : 0.45 }} />)}</div> : null}
+      </div>
+    </Zona>
+  );
+};
 export const Capitulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { W, H, u } = useU(); const T = tema(it); const num = it.num_en ?? 27, etq = num + 3, tit = Math.max(it.titulo_en ?? num + 46, num + 4);      // el título nunca antes que su número
   const s = it.sal ? salida(f, dur, u, it.sal) : { o: 1, blur: 0 }; const k = f - num, kt = f - tit;
-  const an: React.CSSProperties = { opacity: k < 0 ? 0 : tabla(k, [[0, 0.54], [1, 0.8], [2, 0.92], [3, 0.97], [4, 1]]),
-    transform: `skewX(${(-tabla(k, [[0, 6.6], [1, 5.6], [2, 4.3], [4, 3.1], [6, 1.9], [8, 1.2], [10, 0.7], [13, 0]])).toFixed(2)}deg) scale(${tabla(k, [[0, 1.19], [1, 1.06], [2, 1.02], [3, 1]]).toFixed(3)})`, transformOrigin: "0% 100%" };
-  const at: React.CSSProperties = { opacity: kt < 0 ? 0 : tabla(kt, [[0, 0.53], [1, 0.83], [2, 0.94], [3, 0.98], [4, 1]]), transform: `translateY(${(tabla(kt, [[0, 7], [3, 0]]) * u).toFixed(1)}px)` };
+  const an: React.CSSProperties = { opacity: k < 0 ? 0 : tabla(k, CAP_NUM_OP), transform: capNumMueve(k), transformOrigin: "0% 100%" }, at = capTitulo(kt, u);
   const tam = (it.tam ?? 0.159) * H; const dv = it.deriva === false ? 0 : Math.max(0, k);
   return (
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined }}>
@@ -772,7 +817,7 @@ const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = (
     case "m_clip": return <Clip it={it} f={f} dur={dur} />;
     case "m_iconos": return <Iconos it={it} f={f} dur={dur} fps={fps} />;
     case "m_tecleo": return <Tecleo it={it} f={f} dur={dur} fps={fps} />;
-    case "m_capitulo": return <Capitulo it={it} f={f} dur={dur} />;
+    case "m_capitulo": return it.lleno ? <CapituloLleno it={it} f={f} dur={dur} /> : <Capitulo it={it} f={f} dur={dur} />;
     case "m_slam": return <Slam it={it} f={f} dur={dur} />;
     case "m_sello": return <Sello it={it} f={f} dur={dur} />;
     case "m_pildoras": return <Pildoras it={it} f={f} dur={dur} />;

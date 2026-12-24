@@ -58,13 +58,13 @@ def primera(ks, f0, f1, todas=()):
 # ---- estilo motion (Motion.tsx): cada pieza m_* se mira como uno o varios textos, cada uno desde SU fotograma ----
 # («texto_en», «titulo_en», «en» de filas, iconos, píldoras…). La palabra a palabra no se mira: va con la voz por
 # definición. Las filas de lista entran a propósito hasta 1,1 s antes de decirse: el texto se teclea y se cuenta que se «leen» 0,9 s después
-# (con huecos entran 0,2 s antes, y eso es lo que se cuenta).
+# (con huecos entran 0,2 s antes, y eso es lo que se cuenta). El título de un capítulo «lleno» entra con su número a propósito: no avisa de ANTES.
 # Lo que va dentro de un bloque (sobre el lienzo) puede cruzar cortes, y lo que se va con el corte del bloque no avisa.
 def _motion(it):
     t = it["t"]; f0, f1 = it["f0"], it["f1"]; out = []
     def pon(txt, en=0, ret=0):
         if txt and str(txt).strip(): out.append({"t": t, "f0": f0 + int(en), "f1": f1, "txt": str(txt).replace("|", " "), "_p": id(it), "_ret": ret,
-                                                  "_corte": bool(it.get("sin_salida")), "_bloque": bool(it.get("hasta_bloque")), "_cruza": it.get("sobre") != "presentador"})
+                                                  "_corte": bool(it.get("sin_salida")), "_bloque": bool(it.get("hasta_bloque")), "_cruza": it.get("sobre") != "presentador", "_antes": bool(it.get("lleno"))})
     lista = lambda k: [x if isinstance(x, str) else (x.get("txt") or x.get("titulo") or "") for x in it.get(k, [])]
     if t == "m_rotulo": pon(it.get("arriba")); pon(it.get("texto"), it.get("texto_en", 0))
     elif t == "m_capitulo": pon(it.get("titulo"), it.get("titulo_en", it.get("num_en", 0) + round(46 * FPS / 30)))
@@ -93,7 +93,7 @@ for it in textos:
         k1 = claves(l1); pal1 = [norm(p) for p in re.split(r"[\s|/·:,.!?*'\"()+-]+", l1) if norm(p)]
         if len(pal1) > 6: k1 = set([p for p in pal1 if p in k1][:2])           # texto largo (una burbuja): manda su sujeto, que va al principio
         w1 = primera(k1, fe, f1, set(pal1))
-        if w1 and s(w1["o0"] - fe) > 0.5: av.append(f"ANTES: «{w1['w']}» suena {s(w1['o0'] - fe):.1f} s después de que se lea el texto")
+        if w1 and s(w1["o0"] - fe) > 0.5 and not it.get("_antes"): av.append(f"ANTES: «{w1['w']}» suena {s(w1['o0'] - fe):.1f} s después de que se lea el texto")
         if l2 and it["t"] != "dato":                                        # la línea pequeña de una cifra es su pie, va con ella
             fe2 = fe + round(float(it.get("subEn", 0)) * FPS); w2 = primera(claves(l2) - claves(l1), fe2, f1 + FPS)
             if w2 and s(w2["o0"] - fe2) > 1.0: av.append(f"2.ª ANTES: «{w2['w']}» suena {s(w2['o0'] - fe2):.1f} s después de que se lea la 2.ª línea")

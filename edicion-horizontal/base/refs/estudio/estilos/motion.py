@@ -26,6 +26,12 @@ MOTION_TRANS = {"vacia": 7}
 # descubre paso a paso. Antes, False: subían de una en una, 0,9 s antes, y el bloque se recentraba con cada una (reset-dopamina 1:32: 6 s con una sola fila).
 MOTION_LISTA_HUECOS = True
 
+# ---------- Capítulos (motion_plan.py → "lleno"; Motion.tsx → CapituloLleno) ----------
+# "lleno": número y título centrados y llenando el cuadro (el título, al 62 % del ancho), y el título 8 f después del número, sin esperar a su
+# palabra (camposgym 2:40, Nate Gentile 5:19, Yeray 1:03, Aleix 4:00). El número sigue pegado al corte, como se aprobó. Por pieza, "lleno": False.
+# Antes, "medido": número al 14 % del alto y título al 8 %, que llegaba en su palabra (reset-dopamina 1:22: 1,4 s después del corte, en el 14 % del ancho).
+MOTION_CAPITULO = "lleno"
+
 # ---------- El presentador (dinamica.py / paso3_plan.py) ----------
 # Cortes de escala ×1,20–1,30 con vuelta a ×1 (CG ×4, VQ; CG-4anos 7,22/min). 2026-12-24: CG ×1,18–1,25; Nate Gentile, medianas ×1,19 y ×1,26. Base: [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, …].
 # En «explicador» las refs van a ×1,04–1,07 (AT, ARN): ESCALAS = [1.0, 1.06, 1.0, 1.05] en plan.py (manda sobre esto).
