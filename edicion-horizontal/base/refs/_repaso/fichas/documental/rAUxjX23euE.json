@@ -1,0 +1,2212 @@
+{
+ "video": {
+  "id": "rAUxjX23euE",
+  "titulo": "The Ridiculously Extreme Lives Of Swordfish",
+  "canal": "Moth Light Media",
+  "grupo": "documental",
+  "fecha": "2025-10-04",
+  "fps": 25,
+  "duracion": "14:48 (888,32 s)",
+  "hojas_vistas": "67 de 67 entre las dos partes, más 53 tiras propias y las 4 hojas de sonido.",
+  "partes": [
+   "parte_01.json: 0:00–7:41.44, 65 planos",
+   "parte_02.json: 7:41.44–14:48.32, 55 planos"
+  ],
+  "lista_plano_a_plano": "refs/repaso/_analisis/2025-10-04_the-ridiculously-extreme-lives-of-swordfish/repaso/parte_01.json y parte_02.json (planos.lista, n 1 a 120)",
+  "como_se_ha_medido": "Cortes y repeticiones: diferencia y correlación entre todos los fotogramas, y repaso a ojo. Acercamientos: primer fotograma contra el último. Adelanto: 70 medidas con la transcripción. «≈» es leído de una tira. Claude no oye: sonido por niveles y espectrograma."
+ },
+ "contexto": {
+  "de_que_va": "Cómo vive un pez que baja cada día a lo oscuro, calienta solo parte del cuerpo, tiene huesos sin las células que los cuidan y quizá no corre tanto como se dice.",
+  "que_promete": "0:11.36 y 0:26.90: lo conoces por la espada, pero lo raro es cómo vive, «operating at the extreme of what is possible for their bodies».",
+  "a_quien": "A quien ya sabe qué es un pez espada. Lo fácil no lo explica; lo difícil lo dibuja o lo enseña con una prueba.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:34.28",
+    "sirve": "Lo famoso (espada y tamaño) y lo desconocido (frío y fondo) en 4 planos."
+   },
+   {
+    "t": "0:34.28–0:40.28",
+    "sirve": "Cabecera del canal. Es el único momento sin voz."
+   },
+   {
+    "t": "0:40.28–1:34.24",
+    "sirve": "Quién es: familia aparte y llega a aguas más frías. Prepara la pregunta del frío."
+   },
+   {
+    "t": "1:34.24–3:04.32",
+    "sirve": "Qué hace: baja cada día detrás de la capa de animales. Es la historia mejor montada del tramo."
+   },
+   {
+    "t": "3:04.32–5:01.60",
+    "sirve": "Cómo lo aguanta: músculos, ojos, cerebro y branquias."
+   },
+   {
+    "t": "5:01.60–5:56.36",
+    "sirve": "Quién más lo hace: atunes y tiburones, sin ser parientes."
+   },
+   {
+    "t": "5:56.36–7:06.12",
+    "sirve": "Hasta dónde llega: controla el calor y baja a 1.664 m."
+   },
+   {
+    "t": "7:06.12–8:27.28",
+    "sirve": "La espada del principio: para qué y por qué no se parte."
+   },
+   {
+    "t": "8:27.28–9:42.92",
+    "sirve": "Rareza 1: huesos sin las células que los cuidan."
+   },
+   {
+    "t": "9:42.92–10:32.96",
+    "sirve": "Giro: aun así se curan, y casi todos los peces son así."
+   },
+   {
+    "t": "10:32.96–12:07.84",
+    "sirve": "Historia: antes tenían dos picos y uno era como un tiburón blanco."
+   },
+   {
+    "t": "12:07.84–12:46.60",
+    "sirve": "Rareza 2: aceite en el morro para correr más. Hace de puente a la velocidad."
+   },
+   {
+    "t": "12:46.60–14:14.60",
+    "sirve": "Mito: de 100 km/h a unos 55."
+   },
+   {
+    "t": "14:14.60–14:48.32",
+    "sirve": "Vuelve a la primera imagen y a la primera idea. Gracias y mecenas."
+   }
+  ]
+ },
+ "planos": {
+  "total": 120,
+  "segundos": 888.32,
+  "mediana_s": 7.66,
+  "media_s": 7.4,
+  "planos_min": 8.1,
+  "contenido": {
+   "nota": "Sin la cabecera (3 planos, 6,0 s) ni el plano final con los créditos (25,84 s).",
+   "planos": 116,
+   "segundos": 856.48,
+   "mediana_s": 7.72,
+   "planos_min": 8.1
+  },
+  "por_mitades": {
+   "parte 1 sin cabecera": "62 planos, 455,44 s, mediana 7,72 s, 8,2 por minuto",
+   "parte 2 sin créditos": "54 planos, 401,04 s, mediana 7,66 s, 8,1 por minuto"
+  },
+  "mas_corto": "2:59.00, un resto de 0,68 s (fallo). Sin él ni la cabecera: 4:21.56 (2,44 s).",
+  "mas_largo": "14:22.48, NOAA con los créditos (25,84 s). En el contenido, 6:41.76, el gráfico del récord (15,76 s).",
+  "mas_de_10s": [
+   {
+    "t": "0:48.68",
+    "dur_s": 11.28,
+    "que": "gráfico: árbol BILLFISH con dos ramas"
+   },
+   {
+    "t": "1:21.44",
+    "dur_s": 12.8,
+    "que": "mapa del mundo con dos franjas: pez vela y pez espada"
+   },
+   {
+    "t": "2:11.76",
+    "dur_s": 10.4,
+    "que": "gráfico: la capa se abre, salen los animales y sube todo junto"
+   },
+   {
+    "t": "2:34.44",
+    "dur_s": 11.64,
+    "que": "tiburón de arrecife a contraluz"
+   },
+   {
+    "t": "3:04.32",
+    "dur_s": 12.12,
+    "que": "pez espada desde arriba, muy cerca (seataceans)"
+   },
+   {
+    "t": "4:24.00",
+    "dur_s": 11.76,
+    "que": "gráfico: contracorriente, COLD BLOOD y METABOLIC HEAT"
+   },
+   {
+    "t": "5:20.92",
+    "dur_s": 11.52,
+    "que": "banco de peces en azul oscuro"
+   },
+   {
+    "t": "5:44.88",
+    "dur_s": 11.48,
+    "que": "un atún salta del agua (Henry Kirkwood)"
+   },
+   {
+    "t": "6:41.76",
+    "dur_s": 15.76,
+    "que": "gráfico: 900 m, baja la cámara, 1.664 m y BATHYPELAGIC ZONE"
+   },
+   {
+    "t": "7:53.36",
+    "dur_s": 10.56,
+    "que": "cráneo de pez espada con su espada, foto enmarcada en el lienzo gris"
+   },
+   {
+    "t": "8:11.04",
+    "dur_s": 11.8,
+    "que": "pez espada de tres cuartos con dos etiquetas: Highly Mineralized y Porous (repite la imagen de 0:59.96)"
+   },
+   {
+    "t": "9:11.96",
+    "dur_s": 10.56,
+    "que": "pez pequeño bajo un muelle, entre los pilares"
+   },
+   {
+    "t": "9:22.52",
+    "dur_s": 10.2,
+    "que": "fondo bajo el muelle, a ras"
+   },
+   {
+    "t": "9:32.72",
+    "dur_s": 10.2,
+    "que": "banco de jureles que llena el cuadro"
+   },
+   {
+    "t": "10:38.56",
+    "dur_s": 10.12,
+    "que": "gráfico: línea de tiempo que corre del presente al Paleoceno"
+   },
+   {
+    "t": "10:55.16",
+    "dur_s": 12.0,
+    "que": "ilustración HEMINGWAYA, de Ceri Thomas"
+   },
+   {
+    "t": "11:07.16",
+    "dur_s": 13.16,
+    "que": "pez trompeta casi quieto sobre el coral"
+   },
+   {
+    "t": "12:07.84",
+    "dur_s": 10.32,
+    "que": "lomo de un pez pegado a la cámara, casi irreconocible"
+   },
+   {
+    "t": "12:34.56",
+    "dur_s": 12.04,
+    "que": "peces vela, azul vacío y otros que suben con la bola (acaba con 9:04.16)"
+   },
+   {
+    "t": "13:18.40",
+    "dur_s": 12.6,
+    "que": "marlín entre la espuma, a ratos sin pez (Fishing Business)"
+   },
+   {
+    "t": "14:22.48",
+    "dur_s": 25.84,
+    "que": "NOAA, pez en el fondo oscuro; a 14:27.7 entra el panel de mecenas"
+   }
+  ],
+  "mas_de_10s_lectura": "21 planos. Aguantan los gráficos con algo en marcha (2:11, 4:24, 6:41), el animal que llena el cuadro (3:04) y la acción (5:44). Se hacen largos el muelle (9:11 y 9:22), el pez trompeta (11:07), el lomo (12:07) y la espuma (13:18).",
+  "reparto": [
+   {
+    "funcion": "detalle_nombrado",
+    "n": 56,
+    "segundos": 406.4,
+    "pct": 45.7,
+    "mediana_s": 7.04,
+    "que_es": "Enseña lo que se nombra: animal, órgano, célula, fósil, barco."
+   },
+   {
+    "funcion": "respiro",
+    "n": 34,
+    "segundos": 218.32,
+    "pct": 24.6,
+    "mediana_s": 6.2,
+    "que_es": "Pez cualquiera mientras explica algo que no se ve."
+   },
+   {
+    "funcion": "dato",
+    "n": 20,
+    "segundos": 187.28,
+    "pct": 21.1,
+    "mediana_s": 9.46,
+    "que_es": "Gráfico propio (19) o documento (1)."
+   },
+   {
+    "funcion": "accion",
+    "n": 4,
+    "segundos": 36.48,
+    "pct": 4.1,
+    "mediana_s": 8.64,
+    "que_es": "El ataque al cebo (dos veces), el salto del atún y el pez que golpea la cámara."
+   },
+   {
+    "funcion": "creditos",
+    "n": 1,
+    "segundos": 25.84,
+    "pct": 2.9,
+    "mediana_s": 25.84,
+    "que_es": "Última frase, despedida y mecenas."
+   },
+   {
+    "funcion": "sitio",
+    "n": 2,
+    "segundos": 8.0,
+    "pct": 0.9,
+    "mediana_s": 4.0,
+    "que_es": "El fondo con el robot."
+   },
+   {
+    "funcion": "transicion",
+    "n": 3,
+    "segundos": 6.0,
+    "pct": 0.7,
+    "mediana_s": 1.48,
+    "que_es": "Los tres fondos de la cabecera."
+   }
+  ],
+  "reparto_aviso": "habla, reaccion y gracia: 0. Los % son del vídeo entero. «Respiro» o «detalle» es criterio mío: pueden bailar 8 o 10 planos.",
+  "encaje": [
+   {
+    "encaje": "literal",
+    "n": 77,
+    "segundos": 604.92,
+    "pct_del_contenido": 70.6,
+    "mediana_s": 8.12,
+    "que_es": "Se ve lo que se nombra."
+   },
+   {
+    "encaje": "mismo tema",
+    "n": 36,
+    "segundos": 229.08,
+    "pct_del_contenido": 26.7,
+    "mediana_s": 6.2,
+    "que_es": "Otro pez, u otro momento del mismo."
+   },
+   {
+    "encaje": "contradice",
+    "n": 3,
+    "segundos": 22.48,
+    "pct_del_contenido": 2.6,
+    "mediana_s": 5.0,
+    "que_es": "7:21.84 y 7:33.16 (pez vela para la espada del pez espada) y 11:07.16 (pez trompeta para el pez aguja)."
+   }
+  ],
+  "encaje_lectura": "77 de 116 planos (66 %) son literales: 71 % en la parte 1 y 61 % en la 2. Baja porque se queda sin material.",
+  "ritmo_por_bloque": [
+   {
+    "t": "0:00.00–0:34.28",
+    "que": "gancho",
+    "funcion": "lo famoso y lo desconocido",
+    "planos": 4,
+    "segundos": 34.28,
+    "planos_min": 7.0,
+    "mediana_s": 8.58
+   },
+   {
+    "t": "0:34.28–0:40.28",
+    "que": "cabecera",
+    "funcion": "firma del canal",
+    "planos": 3,
+    "segundos": 6.0,
+    "planos_min": 30.0,
+    "mediana_s": 1.48
+   },
+   {
+    "t": "0:40.28–1:34.24",
+    "que": "quién es",
+    "funcion": "familia aparte y aguas frías",
+    "planos": 6,
+    "segundos": 53.96,
+    "planos_min": 6.7,
+    "mediana_s": 8.28
+   },
+   {
+    "t": "1:34.24–3:04.32",
+    "que": "la bajada diaria y la capa",
+    "funcion": "misterio y respuesta",
+    "planos": 15,
+    "segundos": 90.08,
+    "planos_min": 10.0,
+    "mediana_s": 5.92
+   },
+   {
+    "t": "3:04.32–5:01.60",
+    "que": "cómo guarda el calor",
+    "funcion": "mecanismo",
+    "planos": 15,
+    "segundos": 117.28,
+    "planos_min": 7.7,
+    "mediana_s": 8.12
+   },
+   {
+    "t": "5:01.60–5:56.36",
+    "que": "quién más lo hace",
+    "funcion": "sorpresa: no son parientes",
+    "planos": 7,
+    "segundos": 54.76,
+    "planos_min": 7.7,
+    "mediana_s": 8.08
+   },
+   {
+    "t": "5:56.36–6:28.24",
+    "que": "cómo lo controla",
+    "funcion": "prueba",
+    "planos": 4,
+    "segundos": 31.88,
+    "planos_min": 7.5,
+    "mediana_s": 8.82
+   },
+   {
+    "t": "6:28.24–7:06.12",
+    "que": "el récord",
+    "funcion": "punto más hondo",
+    "planos": 4,
+    "segundos": 37.88,
+    "planos_min": 6.3,
+    "mediana_s": 8.28
+   },
+   {
+    "t": "7:06.12–8:27.28",
+    "que": "la espada",
+    "funcion": "vuelve a lo del principio",
+    "planos": 13,
+    "segundos": 81.16,
+    "planos_min": 9.6,
+    "mediana_s": 5.0
+   },
+   {
+    "t": "8:27.28–9:42.92",
+    "que": "huesos sin células",
+    "funcion": "rareza y problema: ¿cómo se curan?",
+    "planos": 11,
+    "segundos": 75.64,
+    "planos_min": 8.7,
+    "mediana_s": 5.92
+   },
+   {
+    "t": "9:42.92–10:32.96",
+    "que": "se curan igual",
+    "funcion": "giro y respuesta",
+    "planos": 8,
+    "segundos": 50.04,
+    "planos_min": 9.6,
+    "mediana_s": 6.4
+   },
+   {
+    "t": "10:32.96–12:07.84",
+    "que": "fósiles con dos picos",
+    "funcion": "origen",
+    "planos": 11,
+    "segundos": 94.88,
+    "planos_min": 7.0,
+    "mediana_s": 9.32
+   },
+   {
+    "t": "12:07.84–12:46.60",
+    "que": "la glándula de aceite",
+    "funcion": "puente a la velocidad",
+    "planos": 4,
+    "segundos": 38.76,
+    "planos_min": 6.2,
+    "mediana_s": 10.16
+   },
+   {
+    "t": "12:46.60–14:14.60",
+    "que": "cuánto corren",
+    "funcion": "desmonta un mito",
+    "planos": 13,
+    "segundos": 88.0,
+    "planos_min": 8.9,
+    "mediana_s": 8.12
+   },
+   {
+    "t": "14:14.60–14:48.32",
+    "que": "cierre y mecenas",
+    "funcion": "círculo",
+    "planos": 2,
+    "segundos": 33.72,
+    "planos_min": 3.6,
+    "mediana_s": 16.86
+   }
+  ],
+  "ritmo_lectura": "Casi plano: de 6,2 a 10,0 planos por minuto, sin contar la cabecera ni el cierre. Lo más rápido es la capa del sonar (10,0), la espada (9,6) y los huesos que se curan (9,6). El gancho no va más rápido que el resto (7,0).",
+  "que_dispara_el_recurso": {
+   "palabra": "El nombre de la cosa. La imagen llega antes que él.",
+   "medidas": 70,
+   "mediana_por_partes_s": "−1,6 (38 medidas) y −2,2 (32)",
+   "antes": 62,
+   "a_la_vez": 2,
+   "poco_despues_(<0,3 s)": 2,
+   "tarde": 4,
+   "ejemplos": [
+    "2:22.16 pez linterna, −0,42 s",
+    "3:31.72 ojo, −1,54 s",
+    "5:11.76 tiburón blanco, −2,10 s",
+    "7:53.36 cráneo para «sword», −1,61 s",
+    "8:58.28 osteoblastos, −0,67 s",
+    "13:55.36 hélice para «cavitation», −2,26 s"
+   ],
+   "tardes": [
+    "0:09.28 la regla, +3,84 s",
+    "5:48.6 el atún asoma, ≈+2 s",
+    "2:07.36 segundo resalte, +0,36 s",
+    "13:10.00 tiburón martillo, +0,94 s"
+   ],
+   "demasiado_pronto": [
+    "11:07.16 pez trompeta, 9,8 s antes",
+    "13:34.00 peces vela, 6,7 s antes"
+   ]
+  },
+  "corte_y_frase": "83 de 116 cortes con voz (72 %) caen a ±0,3 s del inicio de una frase o de una parte de ella; 88 (76 %) si se colocan a mano los puntos que le faltan a la transcripción entre 6:46 y 7:41. Los demás cortan a mitad de frase.",
+  "eleccion_entre_tomas": "Con una toma larga, la trocea y la reparte: el vídeo de NOAA sale en 11 planos, desordenado, y solo se ve seguido en los créditos (14:22.48 = 0:17.16, 14:31.20 = 6:59.08 y 14:36.00 = 3:19.92). Cuando tiene dos tamaños, primero lejos y luego cerca (1:50.08 → 1:52.92). Elige el trozo por lo que dura la frase, no por lo que pasa: 13:18.40 empieza con 4,5 s de espuma.",
+  "repeticiones": {
+   "planos_de_video": 25,
+   "segundos_repetidos": 134,
+   "pct_del_tiempo_de_video": 25,
+   "ademas": "También vuelven 4 fotos (8:11.04, 10:32.96, 11:20.32 y 11:52.64) y 4 gráficos (5:01.60, 6:18.52, 11:43.68 y 11:58.52).",
+   "las_que_mas": [
+    "key West: el plano que abre sale a 0:00.16, 7:41.44 y 14:14.60",
+    "NOAA: 11 planos, casi todos del mismo vídeo",
+    "pez vela y sardinas: 0:42.68, 9:42.92, 13:43.12 y 14:04.72",
+    "Bad Company: 6:00.88 entero otra vez a 12:46.60",
+    "ataque al cebo: 0:26.56 entero otra vez a 7:45.64",
+    "seataceans: 3:04.32 y 13:46.44"
+   ],
+   "donde_se_nota": "De 13:31.00 al final, nueve de diez planos son repetidos en todo o en parte.",
+   "por_que": "Falta de material, no estilo. Dos excepciones con sentido: los gráficos que vuelven ya montados y la primera imagen en el cierre. Para nosotros manda Lucas: cada clip, una vez."
+  }
+ },
+ "planos_vacios": {
+  "resumen": "Ningún plano de suelo, pared, techo, pasillo ni espaldas en todo el vídeo. 26 tramos con el sujeto ausente, diminuto o irreconocible: ≈79,8 s, 9 % del vídeo. Seis son planos enteros.",
+  "n": 26,
+  "segundos": 79.8,
+  "censo": [
+   {
+    "t": "1:50.08",
+    "dur_s": 2.84,
+    "que": "calamar diminuto en negro",
+    "encima": "«detecting the faintest glimmer of light»",
+    "veredicto": "bien: habla de ver casi nada, y a los 2,84 s corta al calamar de cerca"
+   },
+   {
+    "t": "2:34.44",
+    "dur_s": 1.6,
+    "que": "arrecife a contraluz; el tiburón se confunde con la roca hasta ≈2:36",
+    "encima": "«they live like this by feeding at the surface»",
+    "veredicto": "pasa: hay peces y la cámara avanza; el tiburón está claro antes de «large predators» (2:38.56)"
+   },
+   {
+    "t": "2:59.68",
+    "dur_s": 4.64,
+    "que": "un pez pequeño, lejano y sin contraste",
+    "encima": "«And tuna are also known to feed…»",
+    "veredicto": "fallo: no se reconoce un atún, y a 5:06 tiene uno mucho mejor"
+   },
+   {
+    "t": "5:32.44",
+    "dur_s": 8.08,
+    "que": "arena con un pez plano camuflado",
+    "encima": "«genetic study has suggested… closely related to flatfish»",
+    "veredicto": "flojo: cuesta verlo y nadie lo señala; el nombre llega 6 s después"
+   },
+   {
+    "t": "5:44.88",
+    "dur_s": 3.7,
+    "que": "mar gris vacío antes del salto",
+    "encima": "«Some of these predatory fish like tuna»",
+    "veredicto": "pasa como espera del salto, pero sobran 2 s: el atún asoma a 5:48.6, con «tuna» ya dicho"
+   },
+   {
+    "t": "5:53.3",
+    "dur_s": 3.0,
+    "que": "mar con espuma después del salto",
+    "encima": "«swordfish dive deeper and for longer»",
+    "veredicto": "fallo: el salto ha acabado y ya habla del pez espada"
+   },
+   {
+    "t": "6:04.1",
+    "dur_s": 4.9,
+    "que": "agua y espuma desde el aire; el pez deja de verse a ≈6:04",
+    "encima": "«the data seems to show…»",
+    "veredicto": "flojo: el pez ya era diminuto y se aguanta hasta el gráfico"
+   },
+   {
+    "t": "6:28.24",
+    "dur_s": 5.56,
+    "que": "robot de NOAA alumbrando el fondo, sin animal",
+    "encima": "«swordfish are the deepest divers…»",
+    "veredicto": "bien: enseña a qué hondura estamos, y de su luz sale el pez por fundido"
+   },
+   {
+    "t": "7:25.7",
+    "dur_s": 1.1,
+    "que": "bola de sardinas; el pez vela ya se ha ido",
+    "encima": "«instead slashing»",
+    "veredicto": "pasa: es la presa, aunque el verbo pide el golpe"
+   },
+   {
+    "t": "7:41.44",
+    "dur_s": 1.1,
+    "que": "azul oscuro; el pez asoma a ≈7:42.2 y se ve entero después",
+    "encima": "«and so can be used to cut up their prey»",
+    "veredicto": "pasa: es la misma toma que abre el vídeo, y el pez entra enseguida"
+   },
+   {
+    "t": "8:39.40",
+    "dur_s": 1.16,
+    "que": "arena; los peces ya se han ido",
+    "encima": "«four main types of bone cells»",
+    "veredicto": "flojo: sobra 1 s, el gráfico podía entrar antes"
+   },
+   {
+    "t": "9:52.00",
+    "dur_s": 1.36,
+    "que": "la bola de sardinas sola",
+    "encima": "«fractured and injured»",
+    "veredicto": "flojo: dice que los picos se rompen y no hay ni pez"
+   },
+   {
+    "t": "9:58.60",
+    "dur_s": 2.36,
+    "que": "el lomo del marlín con la cámara atada",
+    "encima": "«the rest of their skeleton»",
+    "veredicto": "bien: es el aparato con el que se le estudia"
+   },
+   {
+    "t": "12:07.84",
+    "dur_s": 10.32,
+    "que": "el plano entero: un lomo gris pegado a la cámara y agua",
+    "encima": "«use their sword as a tool… very hydrodynamic»",
+    "veredicto": "fallo: 10 s hablando de la forma de la espada sin que se vea, y cuesta saber qué es"
+   },
+   {
+    "t": "12:28.16",
+    "dur_s": 2.8,
+    "que": "peces vela diminutos y lejanos",
+    "encima": "«what it did wasn’t really understood»",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "12:39.20",
+    "dur_s": 3.4,
+    "que": "azul; el pez se pierde (nada de nada entre 12:39.76 y 12:40.96) y los siguientes son puntos",
+    "encima": "«it is likely this oil…»",
+    "veredicto": "fallo: a mitad de la explicación se queda sin imagen"
+   },
+   {
+    "t": "12:46.60",
+    "dur_s": 8.12,
+    "que": "el plano entero: mar desde el aire, pez diminuto y espuma",
+    "encima": "«among the fastest fish in the ocean»",
+    "veredicto": "flojo: ya cansaba a 6:00.88 y aquí sale entero otra vez"
+   },
+   {
+    "t": "12:54.72",
+    "dur_s": 0.5,
+    "que": "agua antes de que aparezca el pez",
+    "encima": "«is around 100…»",
+    "veredicto": "pasa"
+   },
+   {
+    "t": "13:18.40",
+    "dur_s": 4.5,
+    "que": "espuma y azul; el pez es un punto hasta ≈13:22.9",
+    "encima": "«only travelling at top speed for a few seconds»",
+    "veredicto": "fallo: el marlín entra justo cuando la frase de la velocidad ya ha acabado; bastaba con empezar el clip 4,5 s más tarde"
+   },
+   {
+    "t": "13:27.20",
+    "dur_s": 0.5,
+    "que": "espuma entre dos pasadas del pez",
+    "encima": "«fare very poorly in captivity»",
+    "veredicto": "pasa"
+   },
+   {
+    "t": "13:30.10",
+    "dur_s": 0.9,
+    "que": "espuma al final del plano",
+    "encima": "«in a controlled environment»",
+    "veredicto": "pasa"
+   },
+   {
+    "t": "14:06.60",
+    "dur_s": 1.16,
+    "que": "azul con un pez borroso",
+    "encima": "«faster than this, so swordfish»",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "14:10.20",
+    "dur_s": 0.72,
+    "que": "la bola sola",
+    "encima": "«fastest fish in the ocean»",
+    "veredicto": "pasa"
+   },
+   {
+    "t": "14:14.60",
+    "dur_s": 1.1,
+    "que": "casi negro, como al abrir el vídeo",
+    "encima": "«So swordfish may be striking»",
+    "veredicto": "pasa: el pez entra con «swordfish may»"
+   },
+   {
+    "t": "14:23.50",
+    "dur_s": 1.7,
+    "que": "NOAA; el pez casi no se distingue",
+    "encima": "«constantly operate at the extreme»",
+    "veredicto": "pasa: es el fondo oscuro del que habla"
+   },
+   {
+    "t": "14:41.00",
+    "dur_s": 2.7,
+    "que": "créditos: azul oscuro sin pez",
+    "encima": "sin voz",
+    "veredicto": "pasa: se leen los nombres"
+   }
+  ],
+  "cuando_se_admite": "Si el vacío es lo que se cuenta (1:50.08, casi no hay luz), si dice dónde estamos (6:28.24, el fondo) o si el animal entra en menos de ≈1,5 s (7:41.44, 12:54.72).",
+  "cuando_falla": "Cuando la frase habla del animal y no está: 12:07.84, 12:39.20 y 13:18.40. Casi 30 de los segundos vacíos caen entre 12:07 y 13:23.",
+  "lienzos_vacios": "20 gráficos y fotos enmarcadas empiezan con el lienzo gris vacío: de 5 a 14 fotogramas al entrar por corte y solo 1 o 2 entre dos fotos seguidas.",
+  "leccion": "Aquí el plano vacío no es de paisaje, sino de recorte: clips que empiezan antes de que llegue el animal o siguen cuando se ha ido."
+ },
+ "humor_resumen": "Ninguno: ni chistes, ni planos de broma, ni textos con gracia. Solo una frase irónica al empezar («half-tonned fish wielding swords on their noses»), sin subrayar.",
+ "humor": [],
+ "letras": {
+  "por_minuto": "33 rótulos sin contar créditos ni ejes: 2,2 por minuto (1,8 en la parte 1 y 2,7 en la 2). Todos van sobre gráfico, foto o ilustración; ninguno sobre vídeo.",
+  "creditos": "Nombre de la fuente en 31 planos de vídeo y del dibujante en 3 ilustraciones, siempre abajo a la izquierda.",
+  "fuente": "Arial o Helvetica normal, a ojo (libres parecidas: Arimo o Liberation Sans). Se escapan dos: Highly Mineralized y Porous con remates tipo Times, y las épocas y los mecenas en una tipo DejaVu o Verdana.",
+  "tipos": [
+   {
+    "tipo": "crédito de la fuente",
+    "para_que": "decir de quién es el vídeo",
+    "ejemplos": [
+     "0:00.08 key West Waterman",
+     "0:17.16 NOAA",
+     "1:50.08 Schmidt Ocean Institute",
+     "5:44.88 Henry Kirkwood Filmmaking"
+    ],
+    "alto_pct": "mayúscula ≈2,3; caja medida 4,4–6,1",
+    "color": "blanco sin caja ni sombra",
+    "sitio": "abajo a la izquierda, casi pegado al borde",
+    "entra_sale": "con el corte, sin animación",
+    "dura": "todo el plano"
+   },
+   {
+    "tipo": "etiqueta crema",
+    "ejemplos": [
+     "0:10.8 max. / avg. SWORDFISH",
+     "2:28.96 DEEP SCATTERING LAYER",
+     "4:24.4 COLD BLOOD y METABOLIC HEAT"
+    ],
+    "alto_pct": "4,3–5,6 (caja)",
+    "color": "gris oscuro sobre crema #F4EBDC",
+    "entra": "se abre desde el centro (9–10 f) o la descubre un barrido (9 f)",
+    "adelanto": "DEEP SCATTERING LAYER, 1,74 s antes de «deep»"
+   },
+   {
+    "tipo": "etiqueta teal",
+    "ejemplos": [
+     "0:48.68 BILLFISH",
+     "0:50 ISIOPHORIDAE y XIPHIIDAE"
+    ],
+    "alto_pct": "5,4 el título; ≈3 el subtítulo, casi ilegible",
+    "color": "blanco sobre #035C6E",
+    "entra": "baja de detrás de su rama en ≈9 f"
+   },
+   {
+    "tipo": "zona del mar",
+    "ejemplos": [
+     "1:42.2 MESOPELAGIC ZONE",
+     "6:54.1 BATHYPELAGIC ZONE"
+    ],
+    "entra": "fundido de ≈14 f junto con su banda",
+    "adelanto": "MESOPELAGIC, 3,9 s antes de decirse; BATHYPELAGIC no se dice nunca"
+   },
+   {
+    "tipo": "leyenda de mapa",
+    "ejemplos": [
+     "1:22.8 SAILFISH",
+     "1:25.8 SWORDFISH"
+    ],
+    "entra": "desliza desde la izquierda en ≈11 f mientras crece su franja"
+   },
+   {
+    "tipo": "ejes",
+    "ejemplos": [
+     "0m / 5m",
+     "500m, 1000m, 1500m, 2000m"
+    ],
+    "alto_pct": "4,4–5,0 (caja)",
+    "entra": "con el gráfico"
+   },
+   {
+    "tipo": "nombre del canal",
+    "ejemplos": [
+     "0:38.32 MOTH LIGHT MEDIA"
+    ],
+    "alto_pct": "10,6 (caja)",
+    "color": "blanco",
+    "entra": "de golpe, en 1 fotograma",
+    "sitio": "centrado abajo, por delante del animal"
+   },
+   {
+    "tipo": "etiqueta sobre foto",
+    "para_que": "nombrar lo que se ve al microscopio o en la prueba",
+    "ejemplos": [
+     "8:41.72 OSTEOCYTE",
+     "8:53.48 OSTEOCLASTS",
+     "8:59.56 OSTEOBLASTS",
+     "12:19.28 BLUE MARLIN y SWORDFISH",
+     "13:56.56 CAVITATION"
+    ],
+    "alto_pct": "5,0–6,1 (caja); 4,3 en el TAC",
+    "color": "blanco sobre turquesa claro ≈#5B9F9B",
+    "sitio": "esquina de abajo a la izquierda, sobre el borde de la foto",
+    "entra_sale": "sube desde el borde de abajo en ≈7 f, 25–31 f después del corte; se va bajando con la foto o con el corte",
+    "adelanto": "OSTEOCYTE 3,4 s antes; CAVITATION 1,0 s antes"
+   },
+   {
+    "tipo": "etiqueta con línea",
+    "ejemplos": [
+     "8:13.04 Highly Mineralized",
+     "8:15.36 Porous"
+    ],
+    "color": "blanco sin caja",
+    "entra_sale": "la línea crece hacia abajo hasta la espada y el texto sale de detrás de ella en 9–10 f"
+   },
+   {
+    "tipo": "nombre y dibujante",
+    "ejemplos": [
+     "10:55.16 HEMINGWAYA / Ceri Thomas",
+     "11:24.72 XIPHIORHYNCHUS / Hodari Nundu"
+    ],
+    "alto_pct": "6,7–7,2 el nombre",
+    "color": "blanco sin caja",
+    "sitio": "abajo a la izquierda",
+    "entra_sale": "con el corte"
+   },
+   {
+    "tipo": "épocas y años",
+    "ejemplos": [
+     "10:38.88 MIOCENE … PALEOCENE",
+     "40, 50, 60"
+    ],
+    "alto_pct": "4,3",
+    "entra_sale": "corren con la línea de tiempo"
+   },
+   {
+    "tipo": "mecenas",
+    "ejemplos": [
+     "14:29.4 en adelante, al menos 27 nombres"
+    ],
+    "color": "blanco sobre gris oscuro",
+    "sitio": "panel del 29 % izquierdo",
+    "entra_sale": "los nombres entran por arriba y bajan; se paran en los últimos ≈3 f"
+   }
+  ],
+  "detras_de_la_persona": "Ninguna: no hay persona. El nombre del canal va por delante del animal.",
+  "sin_texto": "Ninguna cifra dicha se escribe: ni 1.664 m, ni 100 y 55 km/h, ni 55 millones de años. Se leen en una escala, o no se ven. Tampoco hay subtítulos, capítulos ni citas. Al revés, BLOCHIUS y BATHYPELAGIC ZONE se escriben y no se dicen."
+ },
+ "zooms": [
+  {
+   "tipo": "acercamiento lento a foto o ilustración a pantalla completa",
+   "n": 11,
+   "donde": [
+    "0:59.96 (+0,72 %/s)",
+    "2:22.16 (+0,65 %/s)",
+    "3:36.80 (+0,38 %/s)",
+    "3:54.92 (+0,35 %/s)",
+    "7:26.84 (+0,45 %/s)",
+    "8:11.04 (+0,77 %/s, ×1,090)",
+    "8:27.28 (+0,76 %/s, ×1,037)",
+    "10:32.96 (+0,34 %/s, ×1,019)",
+    "10:55.16 (+0,66 %/s, ×1,078)",
+    "11:24.72 (+0,41 %/s, ×1,039)",
+    "11:52.64 (+0,40 %/s, ×1,023)"
+   ],
+   "escala": "×1,02–1,09 en todo el plano",
+   "curva": "constante",
+   "centro": "el del cuadro",
+   "lo_dispara": "toda imagen quieta a pantalla completa",
+   "sonido": "no"
+  },
+  {
+   "tipo": "cámara virtual dentro de un gráfico",
+   "n": 2,
+   "donde": [
+    "6:48.68, baja 19 f hasta 1.664 m",
+    "10:38.80, corre 22 f hasta el Paleoceno"
+   ],
+   "curva": "velocidad constante y frenada de 5–6 f",
+   "lo_dispara": "un dato que queda lejos en la escala",
+   "sonido": "no"
+  },
+  {
+   "tipo": "pulso del logo",
+   "n": 1,
+   "donde": [
+    "0:38.16–0:38.32"
+   ],
+   "escala": "×1,03 y vuelta",
+   "sonido": "dos chasquidos después"
+  }
+ ],
+ "zooms_lectura": "Ninguno sobre vídeo. Las diez fotos enmarcadas suben, se clavan y se van sin acercarse.",
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 111,
+   "pct": 93.3,
+   "nota": "de 119 cambios"
+  },
+  {
+   "tipo": "cambio dentro del mismo lienzo",
+   "n": 4,
+   "pct": 3.4,
+   "nota": "7:14.3, 8:46.60, 8:52.48 y 8:58.28: una foto baja y en su sitio sube otra o nace un gráfico"
+  },
+  {
+   "tipo": "empuje",
+   "n": 2,
+   "pct": 1.7,
+   "nota": "solo en la cabecera, 10 f lineales"
+  },
+  {
+   "tipo": "fundido encadenado",
+   "n": 2,
+   "pct": 1.7,
+   "nota": "4:21 y 6:33, entre tomas de NOAA; pueden venir en el original"
+  }
+ ],
+ "transiciones_lectura": "Ninguna con ruido. Ni negro entre bloques, ni fundido al empezar o al acabar: el arranque oscuro está en la propia toma (sale igual a 7:41.44 y 14:14.60).",
+ "musica": {
+  "aviso": "Claude no oye: niveles y espectrograma.",
+  "tramos": [
+   {
+    "t": "0:00–14:48.32",
+    "que": "ninguna música",
+    "nivel_db": "suelo de −52 a −62"
+   },
+   {
+    "t": "0:34.3–0:39.3",
+    "que": "cabecera: parece ambiente, no música",
+    "nivel_db": "−46 a −23"
+   }
+  ],
+  "segundos_con_musica": 0,
+  "cuando_calla": "Siempre. Sin voz solo hay dos huecos largos: la cabecera (8,1 s) y los últimos ≈11 s.",
+  "mezcla": "−21,7 LUFS, LRA 3,6",
+  "que_consigue": "Tono de clase tranquila. El precio: nada marca el cambio de bloque ni el momento fuerte.",
+  "voz": "≈195 palabras por minuto, casi sin pausas: 17 de más de 0,6 s en todo el vídeo."
+ },
+ "sonido": {
+  "resumen": "Voz sola. Nada en el ataque al cebo, ni en el salto del atún (5:49), ni en el golpe a la cámara (12:58).",
+  "cabecera": [
+   {
+    "t": "0:34.32–0:35.48",
+    "parece": "viento",
+    "medido": "ruido ancho y suave, −41 a −46 dB"
+   },
+   {
+    "t": "0:35.6–0:36.8",
+    "parece": "trino de pájaro",
+    "medido": "notas que saltan entre 3 y 5 kHz, −30 a −40 dB"
+   },
+   {
+    "t": "0:36.9–0:39.3",
+    "parece": "agua",
+    "medido": "ruido ancho con mucho grave, −23 a −35 dB; se apaga desde 0:38.6"
+   },
+   {
+    "t": "0:38.50 y 0:38.56",
+    "parece": "dos chasquidos",
+    "medido": "golpes de todo el espectro, −25 dB, 4–6 fotogramas después de salir el nombre"
+   }
+  ],
+  "efectos_en_graficos": "Ninguno confirmado: los candidatos de sfx.json, fuera de la cabecera, caen sobre la voz.",
+  "silencios": "0:33.3–0:41.4 (con la cabecera en medio) y 14:37.3–14:48.3 (solo nombres)."
+ },
+ "presencia": {
+  "apariciones": 0,
+  "segundos": 0,
+  "pct_del_video": 0,
+  "como_se_nota": "Solo por la voz, en tercera persona. «My» sale una vez, en la despedida (14:30.44); «we», dos.",
+  "equivalente": "El gráfico y la foto enmarcada hacen de ancla: vuelven cada 20–30 s hasta 12:28. Después solo hay uno en 2 minutos y 20 segundos, y se nota."
+ },
+ "origen_del_recurso": {
+  "reparto": [
+   {
+    "origen": "video_sin_credito",
+    "n": 45,
+    "segundos": 305.44,
+    "pct": 34.4,
+    "mediana_s": 6.44,
+    "que_es": "Seguramente stock: peces vela, arrecife, acuario, guepardos, mangostas. Más el ataque al cebo."
+   },
+   {
+    "origen": "video_con_credito",
+    "n": 31,
+    "segundos": 238.32,
+    "pct": 26.8,
+    "mediana_s": 7.92,
+    "que_es": "NOAA 11, key West Waterman 8, Bad Company Fishing 4, Schmidt Ocean Institute 2, seataceans 2, y uno de Al McGlashan, Henry Kirkwood, DownEastGuideService y Fishing Business."
+   },
+   {
+    "origen": "grafico_propio",
+    "n": 19,
+    "segundos": 178.08,
+    "pct": 20.0,
+    "mediana_s": 9.52,
+    "que_es": "19 gráficos; 4 son repeticiones."
+   },
+   {
+    "origen": "foto_o_ilustracion",
+    "n": 21,
+    "segundos": 151.28,
+    "pct": 17.0,
+    "mediana_s": 6.28,
+    "que_es": "10 enmarcadas (larva, cráneo, 4 de microscopio, fósil dos veces, TAC y hélice) y 11 a pantalla completa."
+   },
+   {
+    "origen": "documento",
+    "n": 1,
+    "segundos": 9.2,
+    "pct": 1.0,
+    "mediana_s": 9.2,
+    "que_es": "Ecograma de 1948."
+   },
+   {
+    "origen": "cabecera",
+    "n": 3,
+    "segundos": 6.0,
+    "pct": 0.7,
+    "mediana_s": 1.48,
+    "que_es": "Dibujos de Nobu Tamura."
+   }
+  ],
+  "video_total": {
+   "n": 76,
+   "segundos": 543.76,
+   "pct": 61.2
+  },
+  "propio": "Solo los gráficos: el 20 % del tiempo. Ni un vídeo suyo.",
+  "como_parecen_del_mismo_video": "No iguala el color. Une por el azul del mar, el crédito siempre en el mismo sitio, un solo lienzo gris con textura para gráficos y fotos, y una voz que no para. Las tomas verdes, el 4:3 y los animales de tierra se notan."
+ },
+ "movimiento_en_lo_quieto": {
+  "nota": "Fotogramas a 25 fps. Curva de casi todo: velocidad constante y cola lenta de 5–6 f, sin rebote.",
+  "foto_completa": "Acercamiento constante de +0,34 a +0,77 %/s, centro fijo.",
+  "foto_enmarcada": "5–8 f de lienzo; sube en ≈15 f con frenada; clavada; la etiqueta sube en ≈7 f, 25–31 f después del corte; baja en 7–9 f sin frenar.",
+  "fosil": "La banda sube dentro de su propia ventana (no desde el borde del cuadro), f16225–≈16240.",
+  "regla": "0:09.04: 6 f vacíos; la barra crece del centro (f232–241, 10 f, lineal) mientras aparecen los puntos; remates f242–247; 0m y 5m bajan de detrás de la barra (f248–251); pez máximo barrido desde el pico (f257–265); pez medio, etiquetas y buceador. Listo a los 2,2 s.",
+  "talla": "6 f vacíos; barra desde el centro con los puntos en fundido (f17363–17372); remates f17373–17375; 0m y 7.5m bajan de detrás de la barra (f17379–17383); siluetas barridas desde el morro (f17388–≈17398), el buceador al final; etiquetas barridas (f17403–17412). Lista a los 2,2 s.",
+  "arbol": "7 f vacíos; tronco f17599–17605, horquilla f17606–17610, ramas f17611–17621; título sube f17608–17616; etiquetas bajan de detrás de la rama f17622–17630; siluetas barridas desde el pico f17632–17642.",
+  "mapa": "1:21.44: mapa solo 11 f; ecuador de izquierda a derecha (f2047–2060); franja del pez vela desde el ecuador hacia los dos lados (f2063–2080, ≈17 f) con su leyenda (f2069–2080); 2,3 s quieto; franja del pez espada igual (f2138–2155), transparente para que se vea la de debajo.",
+  "linea_de_tiempo": "6 f vacíos; entra por la izquierda con el presente y corre (f15970–≈15991); 4 f quieta; raya que crece desde el centro (f15995–16004).",
+  "mar": "1:40.48: 9 f vacíos; el mar sube con el barco encima (f2521–2537, 17 f); la zona entra por fundido (f2555–2569).",
+  "capa": "2:11.76: la banda se abre desde el centro (f3307–3320, 14 f); tres animales se abren desde su línea media (f3395–3408); todo sube junto (f3455–3474, 20 f).",
+  "buceo": "6:09.00: el mar sube; el pez baja 2,2 s girando con la curva, no se para y sube 2,4 s. Azul claro arriba, ámbar abajo.",
+  "record": "6:41.76: pez a ≈800 m barrido desde el pico (6:44.04–6:44.40); se borra igual (f10207–10215); la cámara baja 19 f; el pez entra a ≈1.600 m (f10239–10248); zona por fundido (6:54.1).",
+  "ecograma": "2:02.56: 4 s quieto; resalte B (f3163–3181, lineal) y, 2 f después, resalte C (f3183–3201).",
+  "silueta": "4:35.76: 14 f vacíos; barrido de cola a pico (≈f6907–6914); el rojo entra por fundido (f6951–6965).",
+  "contracorriente": "4:24.00: 12 f vacíos; un barrido de derecha a izquierda descubre todo (f6611–6636, lineal); flechas desde 4:27.4, cada una con ≈12 f de fundido y otra ≈25 f después.",
+  "circulos": "6 f vacíos; las tres fotos suben a la vez (f15268–≈15284) recortadas por una línea invisible y las etiquetas, 10 f detrás.",
+  "etiqueta_con_linea": "La línea crece hacia abajo y el texto sale de detrás de ella hacia la derecha: f12326–12335.",
+  "creditos": "Panel gris oscuro que entra por la izquierda, ≈f21692–21708; los nombres bajan despacio, a velocidad constante.",
+  "cuanto_se_queda_quieto": {
+   "segundos_de_grafico_y_documento": 187.28,
+   "segundos_clavado": 140.2,
+   "pct": 75,
+   "lectura": "71 % en la parte 1 y 85 % en la 2. Los que siguen vivos: las flechas (4:27), el buceo (6:10) y la capa que sube (2:18)."
+  }
+ },
+ "historia": {
+  "forma": "Una idea (vive al límite de su cuerpo) y siete rarezas, cada una con su problema y su respuesta. La espada abre, se aplaza siete minutos y vuelve a mitad.",
+  "pregunta_que_abre": "No hay pregunta con interrogación: lo conoces por la espada, pero lo extremo es cómo vive (0:11.36).",
+  "promesa": "0:26.90–0:33.26: «operating at the extreme of what is possible for their bodies».",
+  "bloques": "En planos.ritmo_por_bloque, con lo que hace cada uno.",
+  "giros": [
+   {
+    "t": "0:11.36",
+    "frase": "«However, their memorable appearance is only part…»",
+    "montaje": "sigue el gráfico; a 0:17.16 corta al fondo oscuro"
+   },
+   {
+    "t": "2:12.60",
+    "frase": "«millions of small creatures»",
+    "montaje": "el falso fondo del sonar se abre como banda y a 2:15.8 salen los animales. Es el mejor giro: misterio, documento y respuesta en 26 s"
+   },
+   {
+    "t": "5:33.02",
+    "frase": "«rather surprisingly…»",
+    "montaje": "pez camuflado en la arena; la respuesta («flatfish») llega a 5:38.4"
+   },
+   {
+    "t": "6:48.40",
+    "frase": "«However, one swordfish was recorded…»",
+    "montaje": "el pez se borra y la cámara cae 19 fotogramas: el dato se sale de la escala"
+   },
+   {
+    "t": "9:53.36",
+    "frase": "«despite not having osteocytes… very much capable of repairing»",
+    "montaje": "corta al marlín con la cámara atada: el mejor vídeo del tramo, justo en la respuesta"
+   },
+   {
+    "t": "10:48.86",
+    "frase": "«However… both their upper and lower jaws were elongated»",
+    "montaje": "cambia de lienzo y sube el fósil"
+   },
+   {
+    "t": "11:31.54",
+    "frase": "«but was much larger»",
+    "montaje": "a los 2,7 s sale la regla con el tiburón blanco"
+   },
+   {
+    "t": "12:57.76",
+    "frase": "«but a lot of these top speed claims…»",
+    "montaje": "cae 0,2 s antes de que el pez golpee la cámara (12:58). Parece casualidad: el golpe no lleva ni sonido ni corte"
+   },
+   {
+    "t": "13:40.70",
+    "frase": "«the muscles of a sailfish wouldn’t allow…»",
+    "montaje": "nada: peces vela que ya estaban desde 13:34 y la cifra sobre un clip repetido"
+   }
+  ],
+  "deudas": [
+   "La espada: se enseña a 0:00 y se explica desde 7:06.",
+   "El calor: se anuncia a 0:29 y se responde a 3:04.",
+   "Un hueso sin osteocitos, ¿cómo se cura?: se abre a 9:04 y se paga a 9:53.",
+   "La fama de rápido: se usa a 0:09, se discute a 12:46 y se rebaja a 13:43."
+  ],
+  "tension": "Sube en el sonar (1:56–2:22), el récord (6:41–6:57), los huesos que se curan (9:42–10:10) y el gigante (11:24–11:43). Baja en el calor (3:04–5:01) y en la recta final (12:07–14:14): el guion trae lo mejor y la imagen, lo más pobre.",
+  "como_se_encadena": "«However» 13 veces, casi una por minuto. No hay tarjetas de capítulo.",
+  "que_deja_pendiente": "Nada.",
+  "como_cierra": "En círculo: el primer plano del vídeo, la toma de NOAA de 0:17 y la frase de 0:29.9. Luego gracias y mecenas sobre ese mismo plano.",
+  "que_hace_el_montaje_en_los_giros": "Cambia de imagen, sin silencio, música ni ruido. Funcionan los que tienen gráfico o prueba: 2:12, 6:48, 10:48 y 11:34. Los otros se dicen y no se ven."
+ },
+ "secuencias": [
+  {
+   "t": "0:00.00–0:34.28",
+   "titulo": "Lo que sabes y lo que no",
+   "que_se_dice": "de «Swordfish are so famous» a «what is possible for their bodies»",
+   "segundos": 34.28,
+   "planos": [
+    {
+     "n": 1,
+     "t": "0:00.00",
+     "que_se_ve": "pez espada que gira de perfil a cola (key West Waterman)",
+     "tamano": "medio",
+     "movimiento": "cámara en mano; el pez da la vuelta",
+     "dur_s": 9.04
+    },
+    {
+     "n": 2,
+     "t": "0:09.04",
+     "que_se_ve": "gráfico: regla de 0 a 5 m con pez espada máximo, medio y buceador",
+     "tamano": "gráfico",
+     "movimiento": "se monta en 2,2 s y se queda quieto",
+     "dur_s": 8.12
+    },
+    {
+     "n": 3,
+     "t": "0:17.16",
+     "que_se_ve": "pez espada en el fondo oscuro, viene hacia la cámara (NOAA)",
+     "tamano": "general a medio",
+     "movimiento": "cámara fija; el pez se acerca",
+     "dur_s": 9.4
+    },
+    {
+     "n": 4,
+     "t": "0:26.56",
+     "que_se_ve": "pez espada ataca un calamar de cebo; vídeo 4:3 sobre gris",
+     "tamano": "general a detalle",
+     "movimiento": "el pez viene de lejos hasta llenar el cuadro",
+     "dur_s": 7.72
+    }
+   ],
+   "por_que_este_orden": "Presenta al animal, lo mide, lo lleva a lo oscuro y lo enseña atacando.",
+   "como_se_unen": "Siempre el mismo animal; el azul se va oscureciendo hasta el fondo de NOAA."
+  },
+  {
+   "t": "1:34.24–1:56.16",
+   "titulo": "Bajar a lo oscuro",
+   "que_se_dice": "«diving into the depths during the day»",
+   "segundos": 21.92,
+   "planos": [
+    {
+     "n": 14,
+     "t": "1:34.24",
+     "que_se_ve": "NOAA, pez lejos (repite 0:17)",
+     "tamano": "general",
+     "movimiento": "cámara fija",
+     "dur_s": 6.24
+    },
+    {
+     "n": 15,
+     "t": "1:40.48",
+     "que_se_ve": "gráfico: corte del mar con barco, 0–1.500 m y MESOPELAGIC ZONE",
+     "tamano": "gráfico",
+     "movimiento": "el mar sube desde abajo",
+     "dur_s": 9.6
+    },
+    {
+     "n": 16,
+     "t": "1:50.08",
+     "que_se_ve": "calamar diminuto en negro (Schmidt)",
+     "tamano": "general",
+     "movimiento": "el calamar nada",
+     "dur_s": 2.84
+    },
+    {
+     "n": 17,
+     "t": "1:52.92",
+     "que_se_ve": "el calamar, de cerca (Schmidt)",
+     "tamano": "medio",
+     "movimiento": "casi quieto",
+     "dur_s": 3.24
+    }
+   ],
+   "por_que_este_orden": "Pez lejos, cuánto baja, qué busca: lejos y cerca.",
+   "como_se_unen": "Cada plano es más oscuro que el anterior hasta el negro de Schmidt."
+  },
+  {
+   "t": "1:56.16–2:34.44",
+   "titulo": "El falso fondo del mar",
+   "que_se_dice": "«sonar… mistaken for the seabed… small creatures»",
+   "segundos": 38.28,
+   "planos": [
+    {
+     "n": 18,
+     "t": "1:56.16",
+     "que_se_ve": "buque de guerra F234, vídeo casi quieto",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 6.4
+    },
+    {
+     "n": 19,
+     "t": "2:02.56",
+     "que_se_ve": "documento: ecograma de 1948 escaneado",
+     "tamano": "gráfico",
+     "movimiento": "quieto; dos resaltes que barren",
+     "dur_s": 9.2
+    },
+    {
+     "n": 20,
+     "t": "2:11.76",
+     "que_se_ve": "gráfico: la capa se abre, salen los animales y sube todo junto",
+     "tamano": "gráfico",
+     "movimiento": "tres pasos con la frase",
+     "dur_s": 10.4
+    },
+    {
+     "n": 21,
+     "t": "2:22.16",
+     "que_se_ve": "pez linterna iluminado, imagen quieta",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,65 %/s",
+     "dur_s": 6.36
+    },
+    {
+     "n": 22,
+     "t": "2:28.52",
+     "que_se_ve": "gráfico: la capa con su nombre, DEEP SCATTERING LAYER",
+     "tamano": "gráfico",
+     "movimiento": "la etiqueta se abre desde el centro",
+     "dur_s": 5.92
+    }
+   ],
+   "por_que_este_orden": "Quién lo descubrió, la prueba, la respuesta dibujada, un animal de verdad y el nombre. El nombre va al final, cuando ya se entiende.",
+   "como_se_unen": "El barco enlaza todo: el buque real, su sonar y el barquito del gráfico. La banda del ecograma pasa a ser la del dibujo."
+  },
+  {
+   "t": "4:11.72–5:06.24",
+   "titulo": "Guardar el calor",
+   "que_se_dice": "«counter current exchange… lost through their gills»",
+   "segundos": 54.52,
+   "planos": [
+    {
+     "n": 38,
+     "t": "4:11.72",
+     "que_se_ve": "NOAA, pez que cruza y se mete bajo el robot (repite en parte)",
+     "tamano": "medio a detalle",
+     "movimiento": "cámara fija",
+     "dur_s": 9.84
+    },
+    {
+     "n": 39,
+     "t": "4:21.56",
+     "que_se_ve": "NOAA, los brazos del robot y el pez al fondo",
+     "tamano": "general",
+     "movimiento": "cámara fija",
+     "dur_s": 2.44
+    },
+    {
+     "n": 40,
+     "t": "4:24.00",
+     "que_se_ve": "gráfico: contracorriente, COLD BLOOD y METABOLIC HEAT",
+     "tamano": "gráfico",
+     "movimiento": "barrido de 25 f y flechas en bucle",
+     "dur_s": 11.76
+    },
+    {
+     "n": 41,
+     "t": "4:35.76",
+     "que_se_ve": "gráfico: silueta con los músculos y el ojo en rojo",
+     "tamano": "gráfico",
+     "movimiento": "barrido y fundido del rojo",
+     "dur_s": 9.88
+    },
+    {
+     "n": 42,
+     "t": "4:45.64",
+     "que_se_ve": "pez de fondo de acuario, de cara",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 7.72
+    },
+    {
+     "n": 43,
+     "t": "4:53.36",
+     "que_se_ve": "cabeza y branquias de otro pez",
+     "tamano": "detalle",
+     "movimiento": "cámara fija",
+     "dur_s": 8.24
+    },
+    {
+     "n": 44,
+     "t": "5:01.60",
+     "que_se_ve": "gráfico: la misma silueta, ya montada",
+     "tamano": "gráfico",
+     "movimiento": "quieto",
+     "dur_s": 4.64
+    }
+   ],
+   "por_que_este_orden": "Animal, dibujo del mecanismo, dónde lo tiene, por dónde se escaparía y resumen con la misma silueta.",
+   "como_se_unen": "El rojo de la silueta es el calor de las barras. Las branquias van de un pez entero a una cabeza."
+  },
+  {
+   "t": "6:28.24–7:06.12",
+   "titulo": "El récord",
+   "que_se_dice": "«as deep as 1664 meters»",
+   "segundos": 37.88,
+   "planos": [
+    {
+     "n": 55,
+     "t": "6:28.24",
+     "que_se_ve": "robot de NOAA en el fondo, visto desde arriba",
+     "tamano": "general",
+     "movimiento": "cámara fija",
+     "dur_s": 5.56
+    },
+    {
+     "n": 56,
+     "t": "6:33.80",
+     "que_se_ve": "NOAA, pez lejos (repite 0:17)",
+     "tamano": "general",
+     "movimiento": "cámara fija",
+     "dur_s": 7.96
+    },
+    {
+     "n": 57,
+     "t": "6:41.76",
+     "que_se_ve": "gráfico: 900 m, baja la cámara, 1.664 m y BATHYPELAGIC ZONE",
+     "tamano": "gráfico",
+     "movimiento": "cámara virtual de 19 f",
+     "dur_s": 15.76
+    },
+    {
+     "n": 58,
+     "t": "6:57.52",
+     "que_se_ve": "NOAA, pez en lo oscuro (repite)",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 8.6
+    }
+   ],
+   "por_que_este_orden": "El fondo con el robot, el pez en ese fondo, cuánto es eso y otra vez el pez en lo oscuro.",
+   "como_se_unen": "La luz del robot se funde con el pez. Tras el gráfico vuelve NOAA: así es allí abajo."
+  },
+  {
+   "t": "7:06.12–7:41.44",
+   "titulo": "La espada",
+   "que_se_dice": "«from their larval stage… slashing»",
+   "segundos": 35.32,
+   "planos": [
+    {
+     "n": 59,
+     "t": "7:06.12",
+     "que_se_ve": "key West desde arriba (repite 1:05)",
+     "tamano": "medio",
+     "movimiento": "igual que la primera vez",
+     "dur_s": 4.48
+    },
+    {
+     "n": 60,
+     "t": "7:10.60",
+     "que_se_ve": "foto de una larva sobre un dedo, en el lienzo gris",
+     "tamano": "detalle",
+     "movimiento": "sube 15 f, quieta 2,9 s y baja 9 f",
+     "dur_s": 4.08
+    },
+    {
+     "n": 61,
+     "t": "7:14.68",
+     "que_se_ve": "gráfico: regla de 0 a 5 m con el adulto y el buceador",
+     "tamano": "gráfico",
+     "movimiento": "se monta sin cortar desde la foto",
+     "dur_s": 7.16
+    },
+    {
+     "n": 62,
+     "t": "7:21.84",
+     "que_se_ve": "pez vela y sardinas",
+     "tamano": "medio a general",
+     "movimiento": "cámara en mano",
+     "dur_s": 5.0
+    },
+    {
+     "n": 63,
+     "t": "7:26.84",
+     "que_se_ve": "ilustración: pez espada con la espada sobre un banco de peces",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,45 %/s",
+     "dur_s": 6.32
+    },
+    {
+     "n": 64,
+     "t": "7:33.16",
+     "que_se_ve": "pez vela y bola de sardinas",
+     "tamano": "general",
+     "movimiento": "cámara en mano",
+     "dur_s": 4.32
+    },
+    {
+     "n": 65,
+     "t": "7:37.48",
+     "que_se_ve": "pez espada desde arriba (repite 1:10)",
+     "tamano": "medio",
+     "movimiento": "igual que la primera vez",
+     "dur_s": 3.96
+    }
+   ],
+   "por_que_este_orden": "La espada desde arriba, de bebé, de adulto, cómo caza y su forma plana.",
+   "como_se_unen": "La larva y el adulto comparten lienzo. Después corta más deprisa (4–6 s) porque hay acción, con peces vela que no son."
+  },
+  {
+   "t": "7:41.44–8:27.28",
+   "titulo": "La espada por dentro",
+   "que_se_dice": "«an extension of their upper jaw… strong and rigid… slightly flexible»",
+   "segundos": 45.84,
+   "planos": [
+    {
+     "n": 66,
+     "t": "7:41.44",
+     "que_se_ve": "pez espada que entra por arriba y pasa de perfil (key West Waterman; repite 0:00.16)",
+     "tamano": "medio",
+     "movimiento": "cámara en mano; empieza en azul oscuro casi vacío",
+     "dur_s": 4.2
+    },
+    {
+     "n": 67,
+     "t": "7:45.64",
+     "que_se_ve": "pez espada ataca un calamar de cebo, 4:3 sobre gris (repite 0:26.56 entero)",
+     "tamano": "general a detalle",
+     "movimiento": "el pez viene de lejos hasta llenar el cuadro",
+     "dur_s": 7.72
+    },
+    {
+     "n": 68,
+     "t": "7:53.36",
+     "que_se_ve": "cráneo de pez espada con su espada, foto enmarcada en el lienzo gris",
+     "tamano": "detalle",
+     "movimiento": "sube desde abajo en ≈16 f y se queda clavada 9,6 s",
+     "dur_s": 10.56
+    },
+    {
+     "n": 69,
+     "t": "8:03.92",
+     "que_se_ve": "pez amarillo de arrecife",
+     "tamano": "medio",
+     "movimiento": "cámara en mano",
+     "dur_s": 7.12
+    },
+    {
+     "n": 70,
+     "t": "8:11.04",
+     "que_se_ve": "pez espada de tres cuartos con dos etiquetas: Highly Mineralized y Porous (repite la imagen de 0:59.96)",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,77 %/s; cada etiqueta sale en 9–10 f",
+     "dur_s": 11.8
+    },
+    {
+     "n": 71,
+     "t": "8:22.84",
+     "que_se_ve": "pez espada que gira (key West; repite 0:04.40)",
+     "tamano": "medio",
+     "movimiento": "cámara en mano",
+     "dur_s": 4.44
+    }
+   ],
+   "por_que_este_orden": "La espada usada (dos planos), el hueso solo, un respiro mientras define qué es el hueso, el animal con sus dos zonas señaladas y otra vez el pez vivo.",
+   "como_se_unen": "Por la forma: la espada va del pez al cráneo y del cráneo al pez con etiquetas. El pez amarillo es el único que no aporta nada."
+  },
+  {
+   "t": "8:27.28–9:04.20",
+   "titulo": "Cuatro células en fila",
+   "que_se_dice": "«four main types of bone cells… osteocytes… osteoclasts… osteoblasts»",
+   "segundos": 36.92,
+   "planos": [
+    {
+     "n": 72,
+     "t": "8:27.28",
+     "que_se_ve": "pez espada pegado a la superficie, muy cerca (foto)",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,76 %/s",
+     "dur_s": 5.0
+    },
+    {
+     "n": 73,
+     "t": "8:32.28",
+     "que_se_ve": "peces sobre arena vistos desde arriba; al final se van",
+     "tamano": "general",
+     "movimiento": "cámara fija",
+     "dur_s": 8.28
+    },
+    {
+     "n": 74,
+     "t": "8:40.56",
+     "que_se_ve": "osteocito al microscopio, foto enmarcada, etiqueta OSTEOCYTE",
+     "tamano": "detalle",
+     "movimiento": "sube en ≈15 f; la etiqueta entra 29 f después del corte",
+     "dur_s": 6.04
+    },
+    {
+     "n": 75,
+     "t": "8:46.60",
+     "que_se_ve": "segundo osteocito: cambia la foto y la etiqueta no se mueve",
+     "tamano": "detalle",
+     "movimiento": "la vieja baja en 7–8 f, 1 f de gris y sube la nueva",
+     "dur_s": 5.88
+    },
+    {
+     "n": 76,
+     "t": "8:52.48",
+     "que_se_ve": "osteoclastos al microscopio, etiqueta OSTEOCLASTS",
+     "tamano": "detalle",
+     "movimiento": "baja la vieja con su etiqueta, 2 f de gris y sube la nueva",
+     "dur_s": 5.8
+    },
+    {
+     "n": 77,
+     "t": "8:58.28",
+     "que_se_ve": "osteoblastos al microscopio, etiqueta OSTEOBLASTS",
+     "tamano": "detalle",
+     "movimiento": "igual que la anterior",
+     "dur_s": 5.92
+    }
+   ],
+   "por_que_este_orden": "Pregunta con el animal, respiro para la definición y después una foto por célula, todas con el mismo formato: 6,04 · 5,88 · 5,80 · 5,92 s.",
+   "como_se_unen": "Las cuatro fotos comparten lienzo, sitio de etiqueta y movimiento: una baja y la siguiente sube, con 1 o 2 fotogramas de gris. Mientras sigue hablando del osteocito, la etiqueta se queda quieta y solo cambia la foto."
+  },
+  {
+   "t": "10:32.96–11:24.72",
+   "titulo": "Antes tenían dos picos",
+   "que_se_dice": "«both their upper and lower jaws were elongated»",
+   "segundos": 51.76,
+   "planos": [
+    {
+     "n": 91,
+     "t": "10:32.96",
+     "que_se_ve": "pez espada entero de perfil sobre azul (repite la foto de 3:54.92)",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,34 %/s",
+     "dur_s": 5.6
+    },
+    {
+     "n": 92,
+     "t": "10:38.56",
+     "que_se_ve": "gráfico: línea de tiempo que corre del presente al Paleoceno",
+     "tamano": "gráfico",
+     "movimiento": "corre ≈22 f, para, sale la raya en 10 f y 8,5 s clavado",
+     "dur_s": 10.12
+    },
+    {
+     "n": 93,
+     "t": "10:48.68",
+     "que_se_ve": "fósil en una banda de lado a lado, etiqueta BLOCHIUS",
+     "tamano": "detalle",
+     "movimiento": "la banda sube dentro de su ventana en ≈15 f",
+     "dur_s": 6.48
+    },
+    {
+     "n": 94,
+     "t": "10:55.16",
+     "que_se_ve": "ilustración HEMINGWAYA, de Ceri Thomas",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,66 %/s",
+     "dur_s": 12.0
+    },
+    {
+     "n": 95,
+     "t": "11:07.16",
+     "que_se_ve": "pez trompeta casi quieto sobre el coral",
+     "tamano": "medio",
+     "movimiento": "casi quieto",
+     "dur_s": 13.16
+    },
+    {
+     "n": 96,
+     "t": "11:20.32",
+     "que_se_ve": "el fósil Blochius otra vez, ya montado",
+     "tamano": "detalle",
+     "movimiento": "clavado",
+     "dur_s": 4.4
+    }
+   ],
+   "por_que_este_orden": "El pez de hoy, cuándo empezó, la prueba (fósil), cómo sería vivo (ilustración), a quién se parece y vuelta al fósil para el «However».",
+   "como_se_unen": "La silueta larga y fina pasa del fósil a la ilustración y de ahí al pez trompeta. El fósil vuelve ya montado: recuerda, no explica."
+  },
+  {
+   "t": "11:24.72–12:07.84",
+   "titulo": "El gigante y las dos familias",
+   "que_se_dice": "«around the size of a great white shark… must have evolved the one bill on their own»",
+   "segundos": 43.12,
+   "planos": [
+    {
+     "n": 97,
+     "t": "11:24.72",
+     "que_se_ve": "ilustración XIPHIORHYNCHUS, de Hodari Nundu",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,41 %/s",
+     "dur_s": 9.56
+    },
+    {
+     "n": 98,
+     "t": "11:34.28",
+     "que_se_ve": "gráfico: tiburón blanco, Xiphiorhynchus y buceador sobre una regla de 7,5 m",
+     "tamano": "gráfico",
+     "movimiento": "se monta en 2,2 s y 7,2 s clavado",
+     "dur_s": 9.4
+    },
+    {
+     "n": 99,
+     "t": "11:43.68",
+     "que_se_ve": "gráfico: árbol BILLFISH, dibujado otra vez desde cero",
+     "tamano": "gráfico",
+     "movimiento": "se dibuja en 2 s y 6,8 s clavado",
+     "dur_s": 8.96
+    },
+    {
+     "n": 100,
+     "t": "11:52.64",
+     "que_se_ve": "Xiphiorhynchus otra vez, sin su nombre",
+     "tamano": "medio",
+     "movimiento": "se acerca +0,40 %/s, casi desde donde lo dejó",
+     "dur_s": 5.88
+    },
+    {
+     "n": 101,
+     "t": "11:58.52",
+     "que_se_ve": "gráfico: el árbol, ya montado",
+     "tamano": "gráfico",
+     "movimiento": "clavado 9,3 s",
+     "dur_s": 9.32
+    }
+   ],
+   "por_que_este_orden": "Quién era, cómo de grande, de qué rama sale, otra vez él para «related to swordfish» y otra vez el árbol para la otra familia.",
+   "como_se_unen": "Ilustración y gráfico se alternan. La segunda vez, los dos vuelven como estaban: la ilustración sigue el acercamiento casi donde lo dejó (≈11:30.6) y el árbol sale montado."
+  },
+  {
+   "t": "13:31.00–14:14.60",
+   "titulo": "Más lento de lo que dicen",
+   "que_se_dice": "«55 kilometers an hour… unlikely to be true… cavitation»",
+   "segundos": 43.6,
+   "planos": [
+    {
+     "n": 111,
+     "t": "13:31.00",
+     "que_se_ve": "pez vela que se acerca (repite 9:06.48)",
+     "tamano": "general a medio",
+     "movimiento": "el pez viene",
+     "dur_s": 3.0
+    },
+    {
+     "n": 112,
+     "t": "13:34.00",
+     "que_se_ve": "grupo de peces vela y bola (empieza repitiendo 9:09.48 y sigue)",
+     "tamano": "general",
+     "movimiento": "cámara en mano",
+     "dur_s": 9.12
+    },
+    {
+     "n": 113,
+     "t": "13:43.12",
+     "que_se_ve": "pez vela y sardinas (tercera vez: 0:42.68 y 9:42.92)",
+     "tamano": "general",
+     "movimiento": "cámara en mano",
+     "dur_s": 3.32
+    },
+    {
+     "n": 114,
+     "t": "13:46.44",
+     "que_se_ve": "pez espada despacio, desde arriba (seataceans; repite 3:04.32)",
+     "tamano": "medio",
+     "movimiento": "la cámara lo sigue",
+     "dur_s": 8.92
+    },
+    {
+     "n": 115,
+     "t": "13:55.36",
+     "que_se_ve": "hélice comida por la cavitación, foto enmarcada, etiqueta CAVITATION",
+     "tamano": "detalle",
+     "movimiento": "sube en ≈15 f; etiqueta a 29 f; 7,9 s clavado",
+     "dur_s": 9.36
+    },
+    {
+     "n": 116,
+     "t": "14:04.72",
+     "que_se_ve": "pez vela que se aleja (repite 9:46.28)",
+     "tamano": "general",
+     "movimiento": "cámara en mano",
+     "dur_s": 3.04
+    },
+    {
+     "n": 117,
+     "t": "14:07.76",
+     "que_se_ve": "bola y pez vela (repite 9:49.28)",
+     "tamano": "general",
+     "movimiento": "cámara casi quieta",
+     "dur_s": 3.16
+    },
+    {
+     "n": 118,
+     "t": "14:10.92",
+     "que_se_ve": "atunes (repite trozos de 5:10.48 y 5:20.96)",
+     "tamano": "general",
+     "movimiento": "los peces cruzan",
+     "dur_s": 3.68
+    }
+   ],
+   "por_que_este_orden": "Peces vela para el músculo del pez vela, el pez espada nadando despacio para «a lot slower», la hélice comida como prueba y peces para el resumen.",
+   "como_se_unen": "La hélice es la única imagen nueva entera. Lo demás repite tomas de 9:04–9:53, 3:04 y 5:06, casi todas de 3 s: el ritmo sube porque los trozos son cortos, no porque pase algo."
+  },
+  {
+   "t": "14:14.60–14:48.32",
+   "titulo": "Vuelve al principio",
+   "que_se_dice": "«striking due to their large sword… the extreme of what is possible for their bodies»",
+   "segundos": 33.72,
+   "planos": [
+    {
+     "n": 119,
+     "t": "14:14.60",
+     "que_se_ve": "pez espada de perfil (key West; el mismo plano que abre el vídeo)",
+     "tamano": "medio",
+     "movimiento": "cámara en mano; empieza casi negro",
+     "dur_s": 7.88
+    },
+    {
+     "n": 120,
+     "t": "14:22.48",
+     "que_se_ve": "NOAA, pez en el fondo oscuro; a 14:27.7 entra el panel de mecenas",
+     "tamano": "general a medio",
+     "movimiento": "cámara fija; el panel entra por la izquierda en ≈16 f",
+     "dur_s": 25.84
+    }
+   ],
+   "por_que_este_orden": "La imagen que abre el vídeo y después la de NOAA de 0:17, con la misma frase del gancho (0:29.9 → 14:24). Los créditos entran encima, sin cortar el plano.",
+   "como_se_unen": "Círculo cerrado: mismo plano, misma idea. El panel gris de los mecenas tapa el 29 % izquierdo y el pez sigue nadando al lado."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Doce de 22. Las otras diez, plano a plano, están en las dos partes.",
+  "parte_01": [
+   "0:40.28–1:05.36 No es de la familia que crees",
+   "1:05.36–1:34.24 Espada plana y aguas frías",
+   "2:34.44–3:04.32 Quién come en la capa",
+   "3:31.72–4:01.20 El ojo que calienta",
+   "5:06.24–5:56.36 Otros que también pueden",
+   "5:56.36–6:28.24 Lo controla a voluntad"
+  ],
+  "parte_02": [
+   "9:04.20–9:42.92 Huesos sin células",
+   "9:42.92–10:32.96 Se rompen y se curan solos",
+   "12:07.84–12:46.60 La glándula de aceite",
+   "12:46.60–13:31.00 ¿Cuánto corren de verdad?"
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  {
+   "por": "un elemento que se repite",
+   "donde": "1:56.16–2:34.44: buque real, su sonar, barquito del dibujo; la banda gris del ecograma pasa a ser la capa",
+   "que": "es la mejor unión del vídeo"
+  },
+  {
+   "por": "el mismo molde",
+   "donde": "8:40.56–9:04.20, cuatro células; 7:53.36, 12:18.16 y 13:55.36",
+   "que": "parece una sola pieza"
+  },
+  {
+   "por": "el mismo lienzo",
+   "donde": "7:10.60–7:21.84: baja la larva y nace la regla del adulto",
+   "que": "cuenta el crecimiento sin cortar"
+  },
+  {
+   "por": "la silueta",
+   "donde": "10:48.68 fósil → 10:55.16 ilustración → 11:07.16 pez trompeta",
+   "que": "la forma larga y fina enlaza los tres"
+  },
+  {
+   "por": "de lejos a cerca",
+   "donde": "1:50.08 → 1:52.92 y 3:31.72 → 3:36.80",
+   "que": "sitúa y luego enseña"
+  },
+  {
+   "por": "cada vez más oscuro",
+   "donde": "1:34.24–1:56.16",
+   "que": "se nota la bajada"
+  },
+  {
+   "por": "real y dibujado",
+   "donde": "6:00.88 → 6:09.00 el mismo buceo; 2:46.08 → 2:51.44 el pez en la capa y en el mar",
+   "que": "el dato se pega a algo visto"
+  },
+  {
+   "por": "solo el azul",
+   "donde": "12:28.16–13:55.36",
+   "que": "aquí no une: once peces seguidos sin orden"
+  }
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos valor para nuestro estilo documental.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Un decorado propio con escala que vuelve y se va llenando: el corte del mar con el barco arriba",
+   "donde": "6 veces, 56,56 s (12 % del tramo): 1:40.48, 2:11.76, 2:28.52, 2:46.08, 6:09.00 y 6:41.76",
+   "por_que_funciona": "Lo aprendes una vez. Luego cada vuelta añade una sola cosa: zona, capa, animales, nombre, pez espada, temperatura y récord. No hay que volver a explicar dónde estamos.",
+   "la_skill_hoy": "No existe. Las piezas de Motion.tsx son sueltas y texto o tarjetas; no hay un escenario con escala que guarde lo ya puesto.",
+   "esfuerzo": "medio: un componente «escenario» con eje, bandas y siluetas que entran en su fotograma"
+  },
+  {
+   "que": "Serie de fotos con el mismo molde: una baja, la siguiente sube, y la etiqueta solo cambia cuando cambia el nombre",
+   "donde": "8:40.56–9:04.20, cuatro fotos en 23,6 s; a 8:46.60 cambia la foto y OSTEOCYTE no se mueve",
+   "por_que_funciona": "Lo que cambia es justo lo que hay que mirar. La etiqueta quieta dice «sigo hablando de lo mismo» sin gastar una palabra.",
+   "la_skill_hoy": "`documental.md` § 4 nombra la foto enmarcada que sube desde abajo, pero no hay pieza que la haga. `m_captura` entra con fundido y no encadena fotos.",
+   "esfuerzo": "bajo: una pieza «foto» con lista de imágenes, sitio, etiqueta y fotograma de cada cambio"
+  },
+  {
+   "que": "Un documento real a pantalla completa con el trozo que se nombra pintado encima",
+   "donde": "2:02.56–2:11.76; resaltes a 2:06.56 («rise») y 2:07.36 («fall»), ≈19 fotogramas cada uno, lineales",
+   "por_que_funciona": "Es la prueba de verdad, no un dibujo. El resalte dice dónde mirar en una lámina que nadie entendería.",
+   "la_skill_hoy": "Parecido: `m_captura` pone una imagen en panel con zoom y marcas, pero es del estilo motion. `documental.md` no lo menciona, ni un resalte que siga una línea inclinada.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Comparar tamaños con siluetas sobre una regla, con una persona al lado",
+   "donde": "0:09.04 y 7:14.68",
+   "por_que_funciona": "Se entiende sin leer ni una cifra: el pez dobla al buceador.",
+   "la_skill_hoy": "`m_comparacion` son dos tarjetas con un número y `m_barras`, barras. No hay siluetas a escala.",
+   "esfuerzo": "medio: PNG recortados, metros reales y un barrido"
+  },
+  {
+   "que": "Línea de tiempo que empieza en hoy y corre hacia atrás hasta la fecha",
+   "donde": "10:38.56–10:48.68: 22 f de carrera por MIOCENE, OLIGOCENE, EOCENE y PALEOCENE, 4 f de pausa y raya que crece en 10 f, 0,4 s antes de «55 to 60 million»",
+   "por_que_funciona": "El viaje enseña cuánto es 55 millones de años. Una cifra sola no se siente.",
+   "la_skill_hoy": "No existe: ni en Motion.tsx ni en Graficos.tsx hay un eje de años.",
+   "esfuerzo": "medio; es el mismo «escenario con escala» que el corte del mar, puesto en horizontal"
+  },
+  {
+   "que": "El color de la figura es el dato",
+   "donde": "6:10.4–6:15.0: el pez pasa de azul claro a ámbar al bajar y vuelve al subir; 4:38.0–4:38.6: los músculos calientes se ponen rojos",
+   "por_que_funciona": "Se ve movimiento, hondura y otra cosa más sin una etiqueta.",
+   "la_skill_hoy": "No he encontrado ninguna pieza que cambie el color de una figura a lo largo de un recorrido.",
+   "esfuerzo": "bajo, si ya existe el escenario"
+  },
+  {
+   "que": "Un gráfico que sigue moviéndose mientras se explica",
+   "donde": "4:27.4–4:35.7 y 6:19.6–6:28.2: sale una flecha por segundo en cada tubo, en sentidos contrarios",
+   "por_que_funciona": "Explica un flujo, y 11 s de dibujo no se quedan muertos.",
+   "la_skill_hoy": "`m_diagrama` traza cajas y rayas y se queda quieto.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Crédito de la fuente automático en cada clip ajeno",
+   "donde": "31 de 76 planos de vídeo y 3 ilustraciones con el nombre de quien dibujó; siempre abajo a la izquierda",
+   "por_que_funciona": "Es honrado y no molesta.",
+   "la_skill_hoy": "`documental.md` § 5 lo pide arriba a la derecha, pero no he visto un campo que lo ponga solo: habría que escribir una nota por plano.",
+   "esfuerzo": "bajo: `credito` en el recurso, sacado del INDICE.md, para vídeo y para ilustración"
+  },
+  {
+   "que": "Dos pruebas reales, una sobre otra, cada una con su nombre",
+   "donde": "12:18.16–12:28.16: TAC de marlín azul y de pez espada",
+   "por_que_funciona": "Se comparan solas: el hueco del pez espada se busca mirando arriba y abajo.",
+   "la_skill_hoy": "`m_comparacion` son dos tarjetas con texto y número, sin imágenes.",
+   "esfuerzo": "bajo: dejar que cada tarjeta lleve `img`"
+  },
+  {
+   "que": "Mapa de zonas que crecen desde el ecuador, una encima de otra, con su leyenda",
+   "donde": "1:21.44–1:34.24",
+   "por_que_funciona": "Se ve cuánto más lejos llega uno que otro. La segunda franja sale 0,6 s antes de «colder».",
+   "la_skill_hoy": "`MapaSatelite.tsx` dibuja el borde de un país o región y lo rellena. No compara dos áreas ni tiene leyenda.",
+   "esfuerzo": "medio; con nuestro satélite de fondo, que es el que le gusta a Lucas"
+  },
+  {
+   "que": "Señalar una parte de una foto con una línea fina y el nombre, que sale de detrás de la línea",
+   "donde": "8:13.04 Highly Mineralized (≈0,5 s antes) y 8:15.36 Porous (0,28 s después), 9–10 f cada una",
+   "por_que_funciona": "Punta y base se entienden mirando el sitio, no la palabra.",
+   "la_skill_hoy": "Hay parte: `Seguido` pone un nombre con flecha a algo que se mueve y `m_captura` dibuja recuadros y flechas. No hay la línea con nombre sobre una foto que se acerca.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Árbol de parentesco con siluetas",
+   "donde": "0:48.68, 11:43.68 y 11:58.52",
+   "por_que_funciona": "Enseña de un vistazo que va por su cuenta.",
+   "la_skill_hoy": "`m_diagrama` es una cadena recta de cajas; no se bifurca.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "La foto y el gráfico comparten lienzo y se pasan el turno sin corte",
+   "donde": "7:10.60–7:21.84: la larva sobre el dedo baja y en su sitio nace la regla del adulto",
+   "por_que_funciona": "Cuenta el crecimiento: de la yema de un dedo a cinco metros.",
+   "la_skill_hoy": "En motion hay bloques con varias piezas. En documental no está descrito para una foto y un gráfico.",
+   "esfuerzo": "bajo o medio"
+  },
+  {
+   "que": "Un gráfico que vuelve sale ya montado, y una ilustración que vuelve sigue el acercamiento donde lo dejó",
+   "donde": "11:20.32 fósil, 11:52.64 ilustración, 11:58.52 árbol",
+   "por_que_funciona": "No hace perder dos segundos volviendo a dibujar lo que ya se vio.",
+   "la_skill_hoy": "Las listas tienen `sin_entrada`; en las demás piezas no lo he visto.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Vídeo 4:3 o vertical entero, sobre el gris de los gráficos",
+   "donde": "0:26.56 (4:3) y 3:31.72 (vertical)",
+   "por_que_funciona": "No corta al animal y el fondo parece del propio vídeo.",
+   "la_skill_hoy": "`dinamica.RECORTE_169` lo recorta al centro. `documental.md` § 4 pide laterales desenfocados.",
+   "esfuerzo": "bajo: una opción más de encaje"
+  },
+  {
+   "que": "Los mecenas en un panel lateral, con la última imagen todavía en marcha",
+   "donde": "14:27.7–14:48.32: panel gris de 29 % del ancho que entra por la izquierda en ≈16 f; los nombres bajan por él",
+   "por_que_funciona": "No corta el final: el animal sigue nadando mientras da las gracias.",
+   "la_skill_hoy": "No hay pieza de créditos; `m_cta` es una llamada a la acción.",
+   "esfuerzo": "bajo, y solo si el creador tiene mecenas"
+  },
+  {
+   "que": "Un ambiente distinto por cada mundo de la cabecera",
+   "donde": "0:34.28–0:39.3: el sonido cambia 3–5 fotogramas después de empezar cada empuje",
+   "por_que_funciona": "Tres sitios en 4 segundos, sin música.",
+   "la_skill_hoy": "Hay efectos sueltos (`SFX`); no hay ambientes atados al fondo.",
+   "esfuerzo": "bajo"
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "La fila de fotos en círculo con su nombre (10:10.48): `m_iconos` con `ocupa: 1`, que además las saca una a una en su palabra, mejor que aquí.",
+  "El nombre con flecha pegado a algo que se mueve: `Seguido`. Aquí ayudaría en 12:34.56 y 13:34.00, donde los peces son diminutos."
+ ],
+ "confirma": [
+  "§ 2, familia lenta: 7,72 s de mediana y 8,1 planos por minuto en el contenido.",
+  "§ 3: 62 de 70 imágenes llegan antes que la palabra; 72–76 % de los cortes al inicio de frase; 66 % literal.",
+  "§ 4: acercamiento de +0,34 a +0,77 %/s en las 11 fotos a pantalla completa; las enmarcadas suben desde abajo en ≈0,6 s.",
+  "§ 6: 93 % en seco, sin ruido.",
+  "§ 8: ningún efecto fuera de la cabecera.",
+  "§ 9: ninguna cifra dicha se rotula y no hay subtítulos.",
+  "§ 10: cierre en círculo, con el mismo plano y la misma frase.",
+  "Ficha vieja: ni música, ni efectos, ni presentador."
+ ],
+ "corrige": [
+  {
+   "antes": "Ficha vieja y musica.json: la cabecera lleva una sintonía («pop alegre», 117 BPM), con frase melódica y golpe final",
+   "ahora": "Parece ambiente de cada mundo: ruido suave tipo viento (0:34.3), trinos agudos de 3–5 kHz (0:35.6) y ruido ancho con graves, tipo agua (0:36.9), más dos chasquidos al salir el nombre. No se ve ningún acorde ni pulso",
+   "donde": "detalle/p1_sonido_cabecera.png; cambia a 0:35.48 y 0:36.9"
+  },
+  {
+   "antes": "Ficha vieja: el nombre del canal «sube» y el animal va por encima del texto",
+   "ahora": "Aparece de golpe en 1 fotograma y va por delante del animal",
+   "donde": "0:38.32; detalle/p1_logo.jpg"
+  },
+  {
+   "antes": "Ficha vieja: empujes de ~8 y ~5 fotogramas",
+   "ahora": "10 y 10, lineales",
+   "donde": "f882–891 y f919–928"
+  },
+  {
+   "antes": "Ficha vieja: el pez linterna es un 3D (CGI)",
+   "ahora": "Es una imagen quieta con acercamiento de +0,65 %/s: el primer fotograma ampliado calca al último (0,999)",
+   "donde": "2:22.16"
+  },
+  {
+   "antes": "documental.md § 5: crédito arriba a la derecha",
+   "ahora": "Aquí, abajo a la izquierda en todos los clips",
+   "donde": "31 planos de vídeo y 3 ilustraciones"
+  },
+  {
+   "antes": "documental.md § 2: más de 10 s solo si es gráfico o desenlace",
+   "ahora": "11 vídeos del contenido pasan de 10 s (10,2–13,2 s). Aguantan los que llenan el cuadro o donde pasa algo; los demás se hacen largos",
+   "donde": "bien 3:04.32, 5:44.88 y 9:32.72; largos 2:34.44, 5:20.92, 9:11.96, 9:22.52, 11:07.16, 12:07.84, 12:34.56 y 13:18.40"
+  },
+  {
+   "antes": "documental.md § 10: el arranque va más rápido que el cuerpo",
+   "ahora": "Aquí no: 7,0 planos por minuto en el gancho y 8,1 en el contenido. Lo más rápido es la capa (10,0)",
+   "donde": "0:00–0:34 frente a 1:34–3:04"
+  },
+  {
+   "antes": "Ficha vieja: créditos en silencio y sin pedir nada",
+   "ahora": "La voz sigue de 14:28.06 a 14:37.34: da las gracias a los mecenas e invita a serlo. Mudos solo los últimos ≈11 s",
+   "donde": "transcripción y nivel de la voz"
+  },
+  {
+   "antes": "Ficha vieja: la lista de mecenas sube",
+   "ahora": "Baja: el primer nombre asoma por arriba a 14:29.4 y desciende",
+   "donde": "detalle/p2_creditos.jpg"
+  },
+  {
+   "antes": "Ficha vieja: las etiquetas CAVITATION y OSTEOCYTE se barren desde la izquierda",
+   "ahora": "Suben desde el borde de abajo en ≈7 f",
+   "donde": "detalle/p2_osteocito.jpg y p2_helice.jpg"
+  },
+  {
+   "antes": "Ficha vieja: 117 planos",
+   "ahora": "120 (65 + 55)",
+   "donde": "las dos planos.lista"
+  },
+  {
+   "antes": "Ficha vieja: el vídeo abre con un fundido desde negro de 0,3 s",
+   "ahora": "No es un fundido: la toma de key West ya empieza así y sale igual de oscura a 7:41.44 y 14:14.60",
+   "donde": "detalle/p2_clips_a.jpg y p2_clips_b.jpg"
+  },
+  {
+   "antes": "Parte 1 de este repaso: atunes de 5:06.24 y banco de 5:20.92 como dos clips",
+   "ahora": "Son la misma toma seguida",
+   "donde": "14:10.92 enlaza los dos"
+  }
+ ],
+ "nuevo": [
+  "El mismo corte del mar sale 6 veces y cada vez añade una cosa. Es el hilo de la primera mitad; no vuelve después de 6:41.76.",
+  "A 10:10.48 las fotos de TARPONS y SALMON están cambiadas de sitio: la del centro son salmones o truchas con lunares en un río y la de la derecha, dos sábalos de escama grande.",
+  "Entre 12:28.16 y 13:55.36 hay 87 s y 11 planos seguidos de vídeo de peces, sin foto ni gráfico, justo cuando compara 100 con 55 km/h: es el dato más fácil de dibujar de todo el vídeo.",
+  "De 13:31.00 al final, nueve de diez planos repiten.",
+  "Los créditos enseñan el vídeo de NOAA seguido y a su velocidad: 14:22.48 = 0:17.16, 14:28.80 = 0:23.48, 14:31.20 = 6:59.08 y 14:36.00 = 3:19.92. Es decir, trozos que el montaje había usado sueltos y en otro orden.",
+  "Todos los gráficos usan la misma curva: velocidad constante y una cola lenta de 5–6 fotogramas, sin rebote.",
+  "Los gráficos pasan el 75 % del tiempo clavados: se montan en 0,3–2,2 s y ahí se quedan.",
+  "Las fotos enmarcadas son siempre la misma pieza: diez veces, mismo movimiento y mismo sitio de etiqueta.",
+  "Tres planos contradicen lo dicho (7:21.84, 7:33.16 y 11:07.16).",
+  "A 14:28.28 esa toma se ve de golpe borrosa, con el mismo encuadre y sin salto: ahí empieza una copia de peor calidad."
+ ],
+ "fallos_suyos": [
+  "2:59.00: 17 fotogramas de otra toma, un resto sin recortar.",
+  "7:10.24–7:10.60: 9 fotogramas de chapoteo rosa al final del plano, otro recorte tarde.",
+  "7:21.84 y 7:33.16: pez vela cuando habla del pez espada.",
+  "2:59.68: el atún no se reconoce.",
+  "0:50: pone ISIOPHORIDAE; es Istiophoridae. Los subtítulos del árbol no se leen.",
+  "0:09.04: el pez espada medio va en azul muy oscuro sobre gris oscuro y casi no se ve.",
+  "0:09.04: la regla llega 3,8 s después de «half-tonned» y tapa «slicing through the water».",
+  "6:51–6:57: dice 1.664 m y el pez está quieto por debajo de la marca de 1.500; nada marca que es el récord.",
+  "10:10.48: TARPONS y SALMON cambiados.",
+  "11:07.16: 13,2 s de pez trompeta cuando nombra al pez aguja (needlefish).",
+  "12:07.84: 10,3 s de lomo que no se reconoce.",
+  "9:22.52: habla de mirar el hueso al microscopio y enseña un muelle.",
+  "9:49.28: habla de picos rotos y no sale ninguno.",
+  "12:39.2 y 13:18.4: 3,4 s de azul y 4,5 s de espuma sin pez.",
+  "12:50–13:46: 100 y 55 km/h sin gráfico.",
+  "10:40.2–10:48.7: la línea de tiempo se queda clavada 8,5 s mientras describe cómo eran los primeros («small, slender»).",
+  "11:43.68: otra vez ISIOPHORIDAE (es Istiophoridae) y subtítulos ilegibles.",
+  "Repite ≈134 s de vídeo, uno de cada cuatro segundos."
+ ],
+ "reglas": [
+  {
+   "regla": "Si el tema tiene un sitio con escala (hondura, altura, distancia, años), dibújalo una vez y vuelve a él. En cada vuelta añade una sola cosa.",
+   "ejemplos": [
+    "1:40.48 zona",
+    "2:11.76 capa y animales",
+    "2:46.08 el pez espada dentro",
+    "6:41.76 el récord",
+    "10:38.80, la misma idea con años"
+   ],
+   "por_que": "El espectador ya conoce el dibujo y solo mira lo nuevo."
+  },
+  {
+   "regla": "Si nombras varias cosas pequeñas o raras seguidas, una foto por cosa con el mismo molde: mismo sitio, misma etiqueta, 5–6 s. Si cambias la foto y no el tema, deja la etiqueta quieta.",
+   "ejemplos": [
+    "8:40.56–9:04.20, cuatro células",
+    "8:46.60, segundo osteocito con la etiqueta quieta",
+    "12:18.16, dos TAC con la misma etiqueta"
+   ],
+   "por_que": "El ojo ya sabe dónde mirar y solo atiende a la diferencia."
+  },
+  {
+   "regla": "Un tamaño se enseña con siluetas a escala junto a algo conocido, montado en ≈2 s y antes de decirlo. La cifra no hace falta.",
+   "ejemplos": [
+    "7:16.6, el adulto y el buceador",
+    "11:34.28, tiburón blanco y buceador (−2,0 s)",
+    "mal: 0:09.04, +3,8 s"
+   ],
+   "por_que": "La comparación se entiende sin leer."
+  },
+  {
+   "regla": "Si el guion enfrenta dos cifras, dibújalas juntas. El mito que se desmonta es lo que más gráfico pide.",
+   "ejemplos": [
+    "mal: 12:55.5 «100 kilometers an hour» y 13:43.4 «55», a 48 s y sin gráfico",
+    "bien: 1:21.44, hasta dónde llega cada pez en el mismo mapa"
+   ],
+   "por_que": "La corrección es el final del vídeo y aquí se queda sin imagen."
+  },
+  {
+   "regla": "Monta cada gráfico por pasos y cada paso con su palabra: el fondo antes, la pieza 0,1–2 s antes de nombrarla.",
+   "ejemplos": [
+    "2:12.28 banda (−0,1 s), 2:15.8 animales (−0,2 s), 2:18.2 suben",
+    "1:22.5 y 1:25.5 franjas del mapa (−0,6 s)",
+    "10:39.80 la raya, 0,4 s antes de «55 to 60 million»"
+   ],
+   "por_que": "El dibujo va explicando con la voz."
+  },
+  {
+   "regla": "Movimiento de gráficos y fotos: velocidad constante y cola lenta de 5–6 fotogramas, sin rebote. Entradas de 8–20 f a 25 fps; foto enmarcada, ≈15 f para subir y 8 para bajar; etiqueta 1 s después, en 7 f.",
+   "ejemplos": [
+    "2:12.28 banda, 14 f",
+    "6:48.68 cámara, 19 f",
+    "7:53.36 cráneo",
+    "13:55.36 hélice"
+   ],
+   "por_que": "Todo parece dibujado por la misma mano."
+  },
+  {
+   "regla": "Si el gráfico va a durar más de 5 s montado, que algo siga en marcha y que tenga sentido.",
+   "ejemplos": [
+    "bien: 4:27.4 flechas, una por segundo",
+    "bien: 6:10.4 el pez baja y sube",
+    "mal: 0:50.64–0:59.96, 9,3 s clavado",
+    "mal: 11:58.52, 9,3 s de árbol clavado"
+   ],
+   "por_que": "Un dibujo parado tanto rato parece una diapositiva."
+  },
+  {
+   "regla": "Si lo que cuentas no se puede filmar, alterna explicación y animal: como mucho dos gráficos seguidos, o una serie de fotos con el mismo molde.",
+   "ejemplos": [
+    "4:24.00–4:45.64 dos gráficos y luego 4:45.64 y 4:53.36 branquias",
+    "6:09.00–6:28.24 dos gráficos y luego 6:28.24 y 6:33.8 el fondo",
+    "8:40–9:04 cuatro fotos y vuelta a los peces vela"
+   ],
+   "por_que": "Dos gráficos seguidos es el máximo que hace aquí."
+  },
+  {
+   "regla": "Empieza el clip cuando el animal está o está entrando y córtalo cuando se va. Repasa los planos de menos de 1 s y los últimos 10 fotogramas de cada uno.",
+   "ejemplos": [
+    "mal: 13:18.40, 4,5 s de espuma",
+    "mal: 12:39.20, 3,4 s de azul",
+    "mal: 2:59.00, resto de 17 f"
+   ],
+   "por_que": "Con voz seguida, un plano sin sujeto parece un error."
+  },
+  {
+   "regla": "Antes de renderizar, mira cada rótulo y cada animal con la frase al lado: que el nombre sea el de esa foto y que la especie no sea justo la que se está distinguiendo.",
+   "ejemplos": [
+    "10:10.48 TARPONS y SALMON cambiados",
+    "11:07.16 pez trompeta para «needlefish»",
+    "7:21.84 pez vela para la espada del pez espada"
+   ],
+   "por_que": "Quien sabe del tema lo ve al instante y deja de fiarse."
+  },
+  {
+   "regla": "Reparte el recurso antes de montar y guarda para el último tercio al menos un tercio de los clips buenos.",
+   "ejemplos": [
+    "13:31.00–14:48.32, nueve de diez planos repetidos",
+    "12:46.60 repite entero 6:00.88"
+   ],
+   "por_que": "El final es lo más pobre del vídeo, y es donde se decide si alguien ve otro."
+  },
+  {
+   "regla": "Cierra con la primera imagen y la primera idea. Es la única repetición que suma.",
+   "ejemplos": [
+    "14:14.60 = 0:00.40",
+    "14:24.2 «the extreme of what is possible» = 0:29.9"
+   ],
+   "por_que": "La misma imagen ya significa otra cosa."
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "no aplica",
+   "que": "Cero apariciones en 14:48.",
+   "falta": "El caso «solo voz»: un gráfico o una prueba cada ≈30 s hace de ancla. Cuando faltan (12:28–14:48) el vídeo se cae."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y corrige",
+   "que": "Familia lenta (7,72 s; 8,1 por minuto). El arranque no va más rápido. 11 vídeos de más de 10 s en el contenido, no solo gráficos.",
+   "falta": "Cuándo aguanta un vídeo largo (animal que llena el cuadro o acción) y un tope de 6–7 s para el relleno."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma",
+   "que": "62 de 70 antes de la palabra, 1,6–2,2 s de mediana; 72–76 % al inicio de frase; 66 % literal.",
+   "falta": "Un tope de adelanto (a 7–10 s ya no se entiende) y los gráficos por pasos, cada paso con su palabra."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "corrige con matiz",
+   "que": "61 % vídeo, 21 % gráfico y documento, 17 % foto. Casi dos tercios del tiempo de foto son pruebas que no se pueden filmar: célula, fósil, TAC, animal extinto. El 4:3 y el vertical van sobre gris, no desenfocados.",
+   "falta": "Contar aparte el gráfico y la foto de prueba; el tope del 10 % solo para la foto que sustituye a un vídeo."
+  },
+  {
+   "apartado": "§ 5 de dónde sale",
+   "veredicto": "corrige",
+   "que": "27 % del tiempo es archivo con crédito y 34 %, vídeo sin crédito. El crédito, abajo a la izquierda; el del dibujante, bajo el nombre del animal.",
+   "falta": "Crédito automático y un orden de fuentes para ciencia: artículo, microscopio, TAC, fósil y paleoarte, siempre con permiso."
+  },
+  {
+   "apartado": "§ 5 bis cada clip una vez",
+   "veredicto": "no lo cumple; se mantiene la regla de Lucas",
+   "que": "25 planos y ≈134 s repetidos, uno de cada cuatro segundos de vídeo.",
+   "falta": "Contar el recurso antes de montar y un plan para cuando no hay más: gráfico, foto de prueba o detalle."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "confirma",
+   "que": "93 % en seco, sin ruido ni negros.",
+   "falta": "El relevo dentro del mismo lienzo (7:14 y 8:46–8:58)."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "no se sostiene aquí",
+   "que": "Cero segundos bajo la voz. El 50–80 % es de otros canales.",
+   "falta": "Que sin música también vale, sabiendo lo que cuesta: nada marca los cambios de bloque."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "confirma",
+   "que": "Ninguno; solo ambientes en la cabecera.",
+   "falta": "Nada."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma y matiza",
+   "que": "2,2 por minuto, solo nombres y nunca sobre vídeo. La etiqueta sale con su imagen (1 s después de la foto), no a −0,1 s de la palabra.",
+   "falta": "Escribir quién hizo la ilustración; la cifra se puede leer en una escala."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "confirma y corrige",
+   "que": "Gancho de 34 s, cabecera de 6 s y cierre en círculo, sí. Tarjetas de capítulo, no. «Lo más fuerte al final», tampoco: el guion sí, la imagen no.",
+   "falta": "El decorado que vuelve como hilo, y cuánto recurso nuevo guardar para el final."
+  },
+  {
+   "apartado": "qué falta para montar uno sin preguntar",
+   "veredicto": "faltan piezas",
+   "que": "La estructura y el ritmo ya están escritos. Lo que no se puede hacer hoy es la parte dibujada: el 38 % del tiempo es gráfico, documento o foto.",
+   "falta": "Por orden: escenario con escala (mar o años), foto enmarcada con etiqueta y relevo, siluetas a tamaño real, documento con resalte, comparación con imágenes, mapa de zonas, árbol y crédito automático. Y saber cuánto vídeo hay antes de escribir el plan."
+  }
+ ],
+ "dudas": [
+  "Cabecera: viento, pájaro y agua es lo que parece en el espectrograma; nadie lo ha oído.",
+  "TARPONS y SALMON: el cambio se ve claro a tamaño grande (detalle/p2_circulos_g.jpg), sin confirmar con alguien que sepa de peces.",
+  "EELS (10:10.48) parece una anguila eléctrica, que no es una anguila de verdad: solo por la forma de la cabeza.",
+  "Especies a ojo: pez trompeta (11:07.16), mangostas (10:00.96), el atún de 2:59.68 y el animal de 4:53.36.",
+  "0:59.96 (= 8:11.04), 7:26.84 y 8:27.28: no sé si son foto, montaje o ilustración. Son imágenes quietas seguro.",
+  "12:07.84: por el ángulo parece una cámara atada al animal; no se distingue más.",
+  "Fundidos de 4:21 y 6:33: no sé si los hizo el canal o venían en el vídeo de NOAA.",
+  "De dónde sale el vídeo sin crédito: no se sabe; «stock» es una suposición.",
+  "La mediana del adelanto va por partes: la parte 1 no guardó sus 38 medidas y no se pueden juntar.",
+  "El censo de vacíos es a ojo sobre tiras (±0,3 s), salvo los lienzos y 12:39.",
+  "Fuentes: a ojo, sin identificador.",
+  "«No existe» en la_skill_hoy: buscado por palabra en base/ y plantilla/, sin leer todo el código."
+ ]
+}
