@@ -16,7 +16,9 @@ MOTION_PREAJUSTE = "camara"
 # Lo medido ya está de serie en motion_plan.py; aquí solo lo que un creador quiera cambiar, p. ej. {"sale": 4}.
 # 2026-12-24: confirmados el corte con desenfoque (salida 4–6 f, entrada 8–12; CG ×4), el asentamiento (42–82 f, ×1,18–1,25) y el
 # encogido (13 f, AT).
-MOTION_TRANS = {}
+# «vacia»: cuando él vuelve deslizándose (partida) o creciendo (tarjeta con "vuelta": "crece"), la zona gráfica se apaga en 7 f
+# antes de que su tarjeta la pise (Matt Penny, Aleix, Adrián; motion_plan.py). Antes, 0: la tapaba encendida (reset-dopamina 0:42).
+MOTION_TRANS = {"vacia": 7}
 
 # ---------- El presentador (dinamica.py / paso3_plan.py) ----------
 # Cortes de escala ×1,20–1,30 con vuelta a ×1 (CG ×4, VQ; CG-4anos 7,22/min). 2026-12-24: CG ×1,18–1,25; Nate Gentile, medianas ×1,19 y ×1,26. Base: [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, …].

@@ -115,6 +115,7 @@ export const Lienzo: React.FC<{ it: Item; f: number; desenfoque?: number }> = ({
     : T.rejilla === "puntos" ? `radial-gradient(${T.claro ? "#d6d5db" : "rgba(255,255,255,.08)"} ${1.4 * u}px, transparent ${1.6 * u}px)` : "none";
   const pan: number[] | undefined = it.pan; let dx = 0, mov = 0;
   if (pan) { const t = Math.min(1, Math.max(0, (f - pan[0]) / pan[1])); dx = -pan[2] * u * E.in_out(t); mov = 6.5 * (t < 0.5 ? 4 * t * t : 4 * (1 - t) * (1 - t)) * (t > 0 && t < 1 ? 1 : 0); }
+  const va = it.vacia ? salida(f, it.vacia[0], u, it.vacia[1]) : { o: 1, blur: 0 }, bp = desenfoque * u + va.blur;      // el panel se apaga antes de que el presentador lo pise (paso3: «vacia»)
   const b = desenfoque + mov; const m = 0.05 * H;     // el lienzo sobra 5 % por cada lado: al desenfocarlo no enseña el borde
   return (
     <AbsoluteFill style={{ background: T.fondo }}>
@@ -123,7 +124,7 @@ export const Lienzo: React.FC<{ it: Item; f: number; desenfoque?: number }> = ({
         <AbsoluteFill style={{ background: brillo, transform: pan ? `translateX(${(pan[2] * u + dx).toFixed(1)}px)` : undefined }} />
       </div>
       {it.panel ? <div style={{ position: "absolute", left: it.panel[0] * W, top: it.panel[1] * H, width: (it.panel[2] - it.panel[0]) * W, height: (it.panel[3] - it.panel[1]) * H, borderRadius: (it.panel_r ?? 0.0167) * H,
-        background: T.panel, boxShadow: T.claro ? T.sombra : `inset 0 0 0 ${Math.max(1, u)}px rgba(255,255,255,.55)`, filter: desenfoque > 0.05 ? `blur(${(desenfoque * u).toFixed(2)}px)` : undefined }} /> : null}
+        background: T.panel, boxShadow: T.claro ? T.sombra : `inset 0 0 0 ${Math.max(1, u)}px rgba(255,255,255,.55)`, opacity: va.o < 1 ? va.o : undefined, filter: bp > 0.05 * u ? `blur(${bp.toFixed(2)}px)` : undefined }} /> : null}
       {T.grano ? <Grano f={f} nivel={T.grano} /> : null}
     </AbsoluteFill>
   );
@@ -741,6 +742,9 @@ export const PiezaMotion: React.FC<{ it: Item; f: number; dur: number }> = ({ it
   const { fps, height } = useVideoConfig(); const fb = desenfoqueCorte(it, f);
   if (it.t === "m_lienzo") return <Lienzo it={it} f={f} desenfoque={fb} />;
   const p = <PiezaSola it={it} f={f} dur={dur} fps={fps} />;
+  // «vacia» (paso3): el presentador vuelve deslizándose o creciendo y la pieza, sea la que sea, se apaga entera antes de que la pise
+  // (la salida de § 2.3: opacidad lineal y desenfoque 0 → 10 px)
+  if (it.vacia) { const s = salida(f, dur, height / 1080, it.vacia); if (s.o < 1) return <AbsoluteFill style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur.toFixed(2)}px)` : undefined }}>{p}</AbsoluteFill>; }
   return fb > 0.3 ? <AbsoluteFill style={{ filter: `blur(${(fb * height / 1080).toFixed(2)}px)` }}>{p}</AbsoluteFill> : p;
 };
 const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur, fps }) => {
