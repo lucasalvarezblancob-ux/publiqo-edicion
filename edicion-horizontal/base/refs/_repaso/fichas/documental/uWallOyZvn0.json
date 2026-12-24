@@ -1,0 +1,2875 @@
+{
+ "video": {
+  "id": "uWallOyZvn0",
+  "titulo": "Will Frogs Win The Fight Against Fungus?",
+  "canal": "Bizarre Beasts (serie «Endlings»)",
+  "grupo": "documental",
+  "fecha": "2026-07-15",
+  "fps": 24,
+  "duracion": "14:42 (881,96 s, 21.167 fotogramas); contenido sin entrada, patrocinio ni cierre: 699,2 s",
+  "hojas_vistas": "Todas: 32 en la parte 1 y 33 en la 2, más 20 hojas propias a 1–16 fotogramas.",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–6:57.50",
+    "segundos": 417.5,
+    "planos": 59
+   },
+   {
+    "n": 2,
+    "tramo": "6:57.50–14:41.96",
+    "segundos": 464.46,
+    "planos": 63
+   }
+  ],
+  "lista_plano_a_plano": "Los 122 planos, con tiempo, función, origen, movimiento, frase y entrada, en `planos.lista` de parte_01 y parte_02.json (carpeta de análisis, fuera del repo).",
+  "como_se_ha_medido": "Cortes: diferencia entre todos los fotogramas y repaso a ojo (el detector vio 72 de 122). Foto o vídeo y zoom: alineando fotogramas. Sonido: pista sin voz, niveles y espectrograma. Claude no oye: música y efectos son medidas."
+ },
+ "contexto": {
+  "de_que_va": "Un hongo mata ranas en medio mundo. Empieza con Toughie, el último de su especie, busca de dónde salió el hongo, descubre que lo movimos nosotros y acaba en que ahora movemos ranas para salvarlas.",
+  "que_promete": "Dos cosas: «the version you might know is probably wrong» (1:12.9), que se paga a 6:08.83 y 8:08.12; y el título, ¿ganarán las ranas?, que no se contesta: «there are signs of hope» (12:16).",
+  "a_quien": "A quien ya sabe que las ranas desaparecen. No le cuenta que mueren: le discute el culpable.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:29.08",
+    "parte": "poema y título",
+    "sirve_para": "que duela antes de explicar nada"
+   },
+   {
+    "t": "0:29.08–1:01.00",
+    "parte": "Toughie",
+    "sirve_para": "una vida concreta: el último"
+   },
+   {
+    "t": "1:01.00–2:16.58",
+    "parte": "el misterio",
+    "sirve_para": "de uno a miles, en sitios intactos y sin causa"
+   },
+   {
+    "t": "2:16.58–3:27.33",
+    "parte": "el culpable y la pregunta",
+    "sirve_para": "nombre del hongo, cómo mata y cómo cruzó el mar"
+   },
+   {
+    "t": "3:27.33–4:55.12",
+    "parte": "patrocinio",
+    "sirve_para": "87,8 s con otra persona; la pregunta se queda abierta"
+   },
+   {
+    "t": "4:55.12–6:57.50",
+    "parte": "pista falsa y origen",
+    "sirve_para": "pruebas de embarazo, desmentido y Corea"
+   },
+   {
+    "t": "6:57.50–8:50.88",
+    "parte": "lo movimos nosotros",
+    "sirve_para": "la respuesta y lo que costó"
+   },
+   {
+    "t": "8:50.88–11:14.50",
+    "parte": "Toughie otra vez",
+    "sirve_para": "rescate, 85 %, cría imposible, muerte y «what then?»"
+   },
+   {
+    "t": "11:14.50–12:08.75",
+    "parte": "la rana dorada",
+    "sirve_para": "la misma pregunta con una especie viva"
+   },
+   {
+    "t": "12:08.75–13:36.12",
+    "parte": "esperanza e ironía",
+    "sirve_para": "soluciones pequeñas y la causa dada la vuelta"
+   },
+   {
+    "t": "13:36.12–14:41.96",
+    "parte": "gracias, tienda y créditos",
+    "sirve_para": "65,8 s fuera de la historia"
+   }
+  ]
+ },
+ "planos": {
+  "total": 122,
+  "segundos": 881.96,
+  "mediana_s": 6.83,
+  "media_s": 7.23,
+  "planos_min": 8.3,
+  "contenido": {
+   "planos": 94,
+   "segundos": 699.25,
+   "mediana_s": 7.02,
+   "planos_min": 8.1
+  },
+  "mas_corto": "13:10.33, rana en un guante (0,79 s)",
+  "mas_largo": "10:55.25, dibujo del terrario con cuatro ranas (15,00 s)",
+  "mas_de_10s_en_contenido": {
+   "n": 25,
+   "segundos": 302.6,
+   "lista": [
+    {
+     "t": "1:25.12",
+     "dur_s": 10.54,
+     "origen": "ilustracion",
+     "que": "charca dibujada; los sapos dorados desaparecen de uno en uno"
+    },
+    {
+     "t": "3:15.79",
+     "dur_s": 11.54,
+     "origen": "presentador",
+     "que": "Hank en el set"
+    },
+    {
+     "t": "5:04.67",
+     "dur_s": 13.71,
+     "origen": "foto",
+     "que": "rana de uñas africana"
+    },
+    {
+     "t": "5:18.38",
+     "dur_s": 11.62,
+     "origen": "video",
+     "que": "rana de uñas en un tanque azul"
+    },
+    {
+     "t": "5:30.00",
+     "dur_s": 13.96,
+     "origen": "video",
+     "que": "dos ranas de uñas en un tubo de cristal"
+    },
+    {
+     "t": "5:43.96",
+     "dur_s": 12.17,
+     "origen": "video",
+     "que": "tanque muy oscuro con muchas ranas"
+    },
+    {
+     "t": "6:25.42",
+     "dur_s": 10.04,
+     "origen": "grafico",
+     "que": "mapa África → Corea con un animal en cada sitio"
+    },
+    {
+     "t": "6:35.46",
+     "dur_s": 11.0,
+     "origen": "foto",
+     "que": "sapo camuflado en la hojarasca"
+    },
+    {
+     "t": "6:46.46",
+     "dur_s": 11.04,
+     "origen": "video",
+     "que": "ranita verde en un tronco"
+    },
+    {
+     "t": "7:03.96",
+     "dur_s": 10.29,
+     "origen": "presentador",
+     "que": "Hank en el set"
+    },
+    {
+     "t": "8:13.62",
+     "dur_s": 14.88,
+     "origen": "ilustracion",
+     "que": "la rana del poema, ahora con fondo de terrario"
+    },
+    {
+     "t": "8:28.50",
+     "dur_s": 11.12,
+     "origen": "grafico",
+     "que": "cinco medallones ovalados con vídeos de ranas sobre el papel pintado"
+    },
+    {
+     "t": "8:39.62",
+     "dur_s": 11.25,
+     "origen": "video",
+     "que": "rana toro verde"
+    },
+    {
+     "t": "8:50.88",
+     "dur_s": 11.08,
+     "origen": "video",
+     "que": "montaña con nubes"
+    },
+    {
+     "t": "9:13.21",
+     "dur_s": 12.25,
+     "origen": "ilustracion",
+     "que": "dibujo: ramas con ranas que saltan; una cruza el cuadro"
+    },
+    {
+     "t": "9:25.46",
+     "dur_s": 12.79,
+     "origen": "grafico",
+     "que": "perfil de montes con una franja rosa entre 900M y 1150M"
+    },
+    {
+     "t": "9:38.25",
+     "dur_s": 11.54,
+     "origen": "presentador",
+     "que": "Hank en el set"
+    },
+    {
+     "t": "9:49.79",
+     "dur_s": 12.67,
+     "origen": "ilustracion",
+     "que": "dibujo: las mismas ramas, SIN una sola rana"
+    },
+    {
+     "t": "10:15.58",
+     "dur_s": 13.29,
+     "origen": "ilustracion",
+     "que": "dibujo: hueco de un árbol con el macho asomado"
+    },
+    {
+     "t": "10:36.50",
+     "dur_s": 11.79,
+     "origen": "foto",
+     "que": "Toughie en una mano, 2011: la foto de 0:52.38 con un marco más recargado"
+    },
+    {
+     "t": "10:55.25",
+     "dur_s": 15.0,
+     "origen": "ilustracion",
+     "que": "dibujo: el terrario, ahora con cuatro ranas"
+    },
+    {
+     "t": "11:23.04",
+     "dur_s": 11.21,
+     "origen": "foto",
+     "que": "rana dorada en un marco recargado"
+    },
+    {
+     "t": "11:34.25",
+     "dur_s": 12.75,
+     "origen": "ilustracion",
+     "que": "dibujo: selva con cascada; de ocho ranitas doradas quedan dos"
+    },
+    {
+     "t": "12:17.88",
+     "dur_s": 12.62,
+     "origen": "foto",
+     "que": "dos especies que se recuperan, una a cada lado de una barra granate"
+    },
+    {
+     "t": "13:23.67",
+     "dur_s": 12.46,
+     "origen": "foto",
+     "que": "rana verde agarrada a una rama"
+    }
+   ]
+  },
+  "reparto": [
+   {
+    "funcion": "detalle_nombrado",
+    "n": 54,
+    "segundos": 397.62,
+    "pct": 45.1,
+    "mediana_s": 6.81,
+    "que_es": "El animal, la muestra o la cosa de la que se habla."
+   },
+   {
+    "funcion": "habla",
+    "n": 28,
+    "segundos": 199.67,
+    "pct": 22.6,
+    "mediana_s": 6.52,
+    "que_es": "Hank, 15 planos y 101,30 s; la segunda persona (patrocinio y cierre), 13 y 98,37 s."
+   },
+   {
+    "funcion": "accion",
+    "n": 17,
+    "segundos": 96.88,
+    "pct": 11.0,
+    "mediana_s": 4.71,
+    "que_es": "El animal o alguien hace algo: nada, canta, salta, cría, monta una tienda."
+   },
+   {
+    "funcion": "dato",
+    "n": 10,
+    "segundos": 92.54,
+    "pct": 10.5,
+    "mediana_s": 10.29,
+    "que_es": "Charca, esquemas, mapa, medallones, altitud, ramas y selva que se vacían, y tarjetas del patrocinio."
+   },
+   {
+    "funcion": "sitio",
+    "n": 8,
+    "segundos": 67.17,
+    "pct": 7.6,
+    "mediana_s": 8.88,
+    "que_es": "Valle, selvas, cascadas y montaña."
+   },
+   {
+    "funcion": "transicion",
+    "n": 4,
+    "segundos": 25.17,
+    "pct": 2.9,
+    "mediana_s": 5.9,
+    "que_es": "Título, cierre del patrocinio, créditos y logo."
+   },
+   {
+    "funcion": "respiro",
+    "n": 1,
+    "segundos": 2.92,
+    "pct": 0.3,
+    "mediana_s": 2.92,
+    "que_es": "El cuadro del título, sin voz."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Ninguna."
+   },
+   {
+    "funcion": "gracia",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Ningún plano: el humor va en la voz."
+   }
+  ],
+  "reparto_aviso": "Una función por plano, la que manda; es un juicio. Los segundos se suman de las dos partes y los % son sobre 881,96 s.",
+  "ritmo_por_bloque": [
+   {
+    "bloque": "poema",
+    "desde": "0:00.00",
+    "hasta": "0:20.42",
+    "planos": 3,
+    "segundos": 20.42,
+    "planos_min": 8.8,
+    "mediana_s": 6.79,
+    "max_s": 9.29,
+    "presentador_s": 0
+   },
+   {
+    "bloque": "título y cuadro",
+    "desde": "0:20.42",
+    "hasta": "0:29.08",
+    "planos": 2,
+    "segundos": 8.67,
+    "planos_min": 13.8,
+    "mediana_s": 4.33,
+    "max_s": 5.75,
+    "presentador_s": 0
+   },
+   {
+    "bloque": "Toughie",
+    "desde": "0:29.08",
+    "hasta": "1:01.00",
+    "planos": 4,
+    "segundos": 31.92,
+    "planos_min": 7.5,
+    "mediana_s": 8.6,
+    "max_s": 9.29,
+    "presentador_s": 0
+   },
+   {
+    "bloque": "misterio",
+    "desde": "1:01.00",
+    "hasta": "2:16.58",
+    "planos": 12,
+    "segundos": 75.58,
+    "planos_min": 9.5,
+    "mediana_s": 6.35,
+    "max_s": 10.54,
+    "presentador_s": 11.17
+   },
+   {
+    "bloque": "culpable",
+    "desde": "2:16.58",
+    "hasta": "3:11.79",
+    "planos": 9,
+    "segundos": 55.21,
+    "planos_min": 9.8,
+    "mediana_s": 6.04,
+    "max_s": 8.04,
+    "presentador_s": 0
+   },
+   {
+    "bloque": "pregunta",
+    "desde": "3:11.79",
+    "hasta": "3:27.33",
+    "planos": 2,
+    "segundos": 15.54,
+    "planos_min": 7.7,
+    "mediana_s": 7.77,
+    "max_s": 11.54,
+    "presentador_s": 11.54
+   },
+   {
+    "bloque": "patrocinio",
+    "desde": "3:27.33",
+    "hasta": "4:55.12",
+    "planos": 14,
+    "segundos": 87.79,
+    "planos_min": 9.6,
+    "mediana_s": 5.9,
+    "max_s": 13.83,
+    "presentador_s": 0
+   },
+   {
+    "bloque": "hipótesis africana",
+    "desde": "4:55.12",
+    "hasta": "6:00.42",
+    "planos": 6,
+    "segundos": 65.29,
+    "planos_min": 5.5,
+    "mediana_s": 11.9,
+    "max_s": 13.96,
+    "presentador_s": 0
+   },
+   {
+    "bloque": "desmentido y Corea",
+    "desde": "6:00.42",
+    "hasta": "6:57.50",
+    "planos": 7,
+    "segundos": 57.08,
+    "planos_min": 7.4,
+    "mediana_s": 8.42,
+    "max_s": 11.04,
+    "presentador_s": 11.71
+   },
+   {
+    "bloque": "lo movimos nosotros",
+    "desde": "6:57.50",
+    "hasta": "8:13.62",
+    "planos": 10,
+    "segundos": 76.12,
+    "planos_min": 7.9,
+    "mediana_s": 7.17,
+    "max_s": 10.29,
+    "presentador_s": 22.62
+   },
+   {
+    "bloque": "balance mundial",
+    "desde": "8:13.62",
+    "hasta": "8:50.88",
+    "planos": 3,
+    "segundos": 37.25,
+    "planos_min": 4.8,
+    "mediana_s": 11.25,
+    "max_s": 14.88,
+    "presentador_s": 0.0
+   },
+   {
+    "bloque": "Panamá y el rescate",
+    "desde": "8:50.88",
+    "hasta": "10:06.29",
+    "planos": 8,
+    "segundos": 75.42,
+    "planos_min": 6.4,
+    "mediana_s": 11.31,
+    "max_s": 12.79,
+    "presentador_s": 11.54
+   },
+   {
+    "bloque": "cría y muerte de Toughie",
+    "desde": "10:06.29",
+    "hasta": "10:55.25",
+    "planos": 5,
+    "segundos": 48.96,
+    "planos_min": 6.1,
+    "mediana_s": 9.29,
+    "max_s": 13.29,
+    "presentador_s": 9.29
+   },
+   {
+    "bloque": "la pregunta",
+    "desde": "10:55.25",
+    "hasta": "11:14.50",
+    "planos": 2,
+    "segundos": 19.25,
+    "planos_min": 6.2,
+    "mediana_s": 9.62,
+    "max_s": 15.0,
+    "presentador_s": 4.25
+   },
+   {
+    "bloque": "la rana dorada",
+    "desde": "11:14.50",
+    "hasta": "12:08.75",
+    "planos": 8,
+    "segundos": 54.25,
+    "planos_min": 8.8,
+    "mediana_s": 5.38,
+    "max_s": 12.75,
+    "presentador_s": 0.0
+   },
+   {
+    "bloque": "esperanza a trozos",
+    "desde": "12:08.75",
+    "hasta": "13:17.83",
+    "planos": 16,
+    "segundos": 69.08,
+    "planos_min": 13.9,
+    "mediana_s": 2.67,
+    "max_s": 12.62,
+    "presentador_s": 13.33
+   },
+   {
+    "bloque": "cierre irónico",
+    "desde": "13:17.83",
+    "hasta": "13:36.12",
+    "planos": 2,
+    "segundos": 18.29,
+    "planos_min": 6.6,
+    "mediana_s": 9.15,
+    "max_s": 12.46,
+    "presentador_s": 5.83
+   },
+   {
+    "bloque": "agradecimiento",
+    "desde": "13:36.12",
+    "hasta": "13:51.54",
+    "planos": 2,
+    "segundos": 15.42,
+    "planos_min": 7.8,
+    "mediana_s": 7.71,
+    "max_s": 8.0,
+    "presentador_s": 0.0
+   },
+   {
+    "bloque": "tienda",
+    "desde": "13:51.54",
+    "hasta": "14:25.29",
+    "planos": 5,
+    "segundos": 33.75,
+    "planos_min": 8.9,
+    "mediana_s": 5.92,
+    "max_s": 10.33,
+    "presentador_s": 0.0
+   },
+   {
+    "bloque": "créditos y logo",
+    "desde": "14:25.29",
+    "hasta": "14:41.96",
+    "planos": 2,
+    "segundos": 16.67,
+    "planos_min": 7.2,
+    "mediana_s": 8.33,
+    "max_s": 10.62,
+    "presentador_s": 0.0
+   }
+  ],
+  "ritmo_lectura": "No hay un ritmo del vídeo, hay uno por ánimo: 4,8–6,4 planos por minuto en lo raro, lo mundial y la muerte; 8–10 al explicar; 13,9 en la esperanza. Tras la parte más rápida viene el plano más quieto (13:23.67, 12,46 s).",
+  "que_dispara_el_recurso": {
+   "la_frase": "El principio de la frase. De 74 cortes secos, unos 43 caen a ±0,15 s de la primera sílaba y otros 6 cerca o en una cláusula. A media frase, seis en la primera parte y, en la segunda, la rana dorada (12:01.75 y 12:05.96) y las ráfagas de proceso.",
+   "la_cortinilla": "El centro del papel cae entre 0,9 s antes y 0,9 s después de empezar la frase; lo normal, con las primeras palabras.",
+   "adelanto_a_la_palabra": [
+    {
+     "palabra": "spores (2:39.91)",
+     "adelanto_f": 6
+    },
+    {
+     "palabra": "female (10:25.35), entra el animal en el dibujo",
+     "adelanto_f": 8
+    },
+    {
+     "palabra": "900 (9:27.97), etiqueta",
+     "adelanto_f": 10
+    },
+    {
+     "palabra": "1,150 (9:29.35), etiqueta",
+     "adelanto_f": 11
+    },
+    {
+     "palabra": "Costa Rica (1:25.73)",
+     "adelanto_f": 15
+    },
+    {
+     "palabra": "bullfrogs (7:31.9)",
+     "adelanto_f": 24
+    },
+    {
+     "palabra": "carrier (5:19.53)",
+     "adelanto_f": 28
+    },
+    {
+     "palabra": "pigs (2:07.93), medallón",
+     "adelanto_f": 30
+    },
+    {
+     "palabra": "Panama (0:36.64)",
+     "adelanto_f": 51
+    },
+    {
+     "palabra": "African clawed frog (5:12.31)",
+     "adelanto_f": 183
+    },
+    {
+     "palabra": "tents (12:45.55)",
+     "adelanto_f": -76
+    }
+   ],
+   "adelanto_lectura": "El plano se adelanta lo que tarde la frase en llegar a su palabra. Lo que nace encima (etiqueta, ficha, animal) sí va medido: 8–11 fotogramas antes. Solo llega tarde la tienda."
+  },
+  "como_elige_entre_tomas": [
+   "Primero la imagen más clara del animal; después, las raras u oscuras (rana de uñas: 5:04.67 foto nítida → 5:43.96 tanque negro).",
+   "Por estado, no por belleza: la rana dorada quieta, a medias en el agua («limbo») y la que se va y deja la rama vacía.",
+   "Recorta la toma para que algo pase en la palabra: la rana abre la boca tras «dead in just weeks» (2:59.04)."
+  ],
+  "repeticiones": [
+   {
+    "que": "foto de Toughie sobre blanco",
+    "donde": [
+     "0:29.08",
+     "10:02.46",
+     "10:48.29"
+    ],
+    "por_que": "estribillo: vive, lo recogen, muere"
+   },
+   {
+    "que": "foto de Toughie en la mano",
+    "donde": [
+     "0:52.38",
+     "10:36.50"
+    ],
+    "por_que": "vuelve con otro marco"
+   },
+   {
+    "que": "ramas dibujadas",
+    "donde": [
+     "9:13.21 con ranas",
+     "9:49.79 vacías"
+    ],
+    "por_que": "la segunda vez es el dato"
+   },
+   {
+    "que": "la rana del poema",
+    "donde": [
+     "0:00",
+     "8:13.62",
+     "10:55.25",
+     "14:25.29"
+    ],
+    "por_que": "cara de la serie"
+   },
+   {
+    "que": "zoosporas (vídeo)",
+    "donde": [
+     "2:39.67",
+     "6:12.12"
+    ],
+    "por_que": "no hay otra imagen; se nota"
+   },
+   {
+    "que": "tanque negro (vídeo)",
+    "donde": [
+     "5:43.96",
+     "7:23.67"
+    ],
+    "por_que": "relleno; se nota"
+   }
+  ],
+  "repeticiones_lectura": "De 47 planos de vídeo repite dos clips, y los dos sobran. Fotos y dibujos los repite a propósito y funcionan."
+ },
+ "planos_vacios": {
+  "resumen": "11 planos sin animal ni persona: 83,7 s, el 12 % del contenido. Ni un suelo, pared, techo, pasillo, cielo solo o espaldas.",
+  "n": 11,
+  "segundos": 83.72,
+  "por_que_se_admite": "Por tres motivos: la frase nombra ese sitio (0:34.50, 1:48.33, 8:50.88), la noticia es que no queda nadie (1:35.67, 1:56.79, 9:49.79) o es un gráfico o un paso de un proceso (9:25.46, 12:42.79, 12:52.21). Solo 1:43.04 no cumple ninguno.",
+  "suelo_pared_techo_pasillo": 0,
+  "censo": [
+   {
+    "t": "0:34.50",
+    "dur_s": 9.29,
+    "que": "valle con niebla, dron",
+    "encima": "«The year he was collected from the cloud forests of Panama»",
+    "veredicto": "bien: es el sitio que se nombra, va rotulado y la cámara avanza"
+   },
+   {
+    "t": "1:35.67",
+    "dur_s": 7.38,
+    "que": "bosque de Monteverde",
+    "encima": "«nothing obvious had changed… seemed completely intact»",
+    "veredicto": "bien, y es el mejor: el bosque sano y sin sapos ES lo que dice la frase"
+   },
+   {
+    "t": "1:43.04",
+    "dur_s": 5.29,
+    "que": "hojas del sotobosque",
+    "encima": "«look for answers in other places, like regional weather patterns»",
+    "veredicto": "flojo: habla del clima y se ven hojas; solo mantiene el bosque"
+   },
+   {
+    "t": "1:48.33",
+    "dur_s": 8.46,
+    "que": "selva de Queensland",
+    "encima": "«in the rainforests of northern Queensland, Australia»",
+    "veredicto": "bien: sitio nombrado y rotulado"
+   },
+   {
+    "t": "1:56.79",
+    "dur_s": 6.71,
+    "que": "cascada desde un dron",
+    "encima": "«wasn't seen in surveys in 1991 or 1992»",
+    "veredicto": "bien: no se ve la rana porque no la encontraban"
+   },
+   {
+    "t": "2:03.50",
+    "dur_s": 3.17,
+    "que": "cascada fija, hasta que sale el medallón de cerdos (2:06.67)",
+    "encima": "«Scientists looked at everything from the water chemistry…»",
+    "veredicto": "bien: agua para «agua», y 3,2 s después ya hay animal"
+   },
+   {
+    "t": "8:50.88",
+    "dur_s": 11.08,
+    "que": "montaña con nubes",
+    "encima": "«The mountains where Toughie's species lived…»",
+    "se_mueve": "nubes que se mueven y dron lento",
+    "veredicto": "bien, pero larga: sitio nombrado, 11 s, sin rótulo"
+   },
+   {
+    "t": "9:49.79",
+    "dur_s": 12.67,
+    "que": "dibujo: las mismas ramas, SIN una sola rana",
+    "encima": "«Toughie's region was one of the worst off… up to 85% of all the amphibians in that area had been wiped out»",
+    "se_mueve": "paneo por capas",
+    "veredicto": "bien, y es el mejor: las ramas sin ranas SON el 85 %"
+   },
+   {
+    "t": "9:25.46",
+    "dur_s": 12.79,
+    "que": "perfil de montes con una franja rosa entre 900M y 1150M",
+    "encima": "«But Toughie's species lived in a very small range, between 900 and 1,150 meters…»",
+    "se_mueve": "crece la franja y salen dos etiquetas",
+    "veredicto": "bien: es un gráfico; los 8,5 s finales quietos se hacen largos"
+   },
+   {
+    "t": "12:42.79",
+    "dur_s": 5.92,
+    "que": "ladrillos con agujeros; al principio, una mano",
+    "encima": "«In some places, researchers are setting up small tents over clay bricks…»",
+    "se_mueve": "cámara en mano; una mano al principio",
+    "veredicto": "bien: el objeto nombrado, aunque se dice «tents»"
+   },
+   {
+    "t": "12:52.21",
+    "dur_s": 0.96,
+    "que": "la tienda terminada, sin nadie",
+    "encima": "«…can kill the fungus»",
+    "se_mueve": "nada",
+    "veredicto": "bien: 0,96 s, final del proceso"
+   }
+  ],
+  "racha": "1:35.67–2:06.67: 31 s y cinco planos sin animal. Aguanta porque se habla justo de sitios vacíos.",
+  "vacio_dentro_de_un_plano": {
+   "t": "12:08.1–12:08.75",
+   "que": "la rana dorada salta fuera y queda la rama sola ≈0,5 s",
+   "encima": "«…haven't yet figured out how to fix»",
+   "veredicto": "bien: el corte espera a que se vaya; es el remate"
+  },
+  "casi_vacios": [
+   {
+    "t": "1:17.96",
+    "dur_s": 5.62,
+    "que": "rana casi a oscuras",
+    "veredicto": "floja"
+   },
+   {
+    "t": "5:43.96 y 7:23.67",
+    "dur_s": 19.42,
+    "que": "el mismo tanque negro, dos veces",
+    "veredicto": "lo más débil del vídeo"
+   }
+  ],
+  "leccion": "El sitio vacío se usa como prueba, nunca de relleno. Dura de 3 a 13 s, siempre con algo que se mueve, salvo la tienda terminada (0,96 s)."
+ },
+ "humor_resumen": "Ocho momentos en 14 minutos, todos dichos y casi todos irónicos. Se subrayan quitando cosas (música, movimiento) o acercando a Hank. Sin memes, ruidos ni texto gracioso.",
+ "humor": [
+  {
+   "t": "3:15.79–3:21.53",
+   "que_pasa": "«Frogs aren't generally known for having huge habitat ranges, after all, and they certainly can't swim across oceans».",
+   "antes": "pregunta seria con tres ranas cantando",
+   "remate": "a cámara, sin zoom, sin texto y sin sonido; 0,24 s después sigue con la pregunta",
+   "subraya": "solo su cara"
+  },
+  {
+   "t": "3:25.27–3:27.33",
+   "que_pasa": "«Well, it had some help», y de ahí al anuncio: «When little frogs get sick at a zoo…».",
+   "antes": "0,6 s de silencio antes de «Well»",
+   "remate": "la cortinilla de reloj de arena se come el final",
+   "subraya": "pausa y whoosh"
+  },
+  {
+   "t": "6:08.83–6:12.12",
+   "que_pasa": "«But it turns out that wasn't quite right», con punch-in ×1,25, dedos en alto y una sonrisa aguantada.",
+   "antes": "8,4 s de Hank en plano medio con la hipótesis",
+   "remate": "la última palabra acaba a 6:11.89 y la sonrisa se queda 0,23 s",
+   "subraya": "el único punch-in del tramo, sin sonido"
+  },
+  {
+   "t": "3:27.33–3:36",
+   "que_pasa": "El anuncio habla de ranitas con veterinario de guardia, «happily singing and hopping», y a 4:04 repite «singing and hopping» para la persona.",
+   "antes": "—",
+   "remate": "en la voz",
+   "subraya": "nada"
+  },
+  {
+   "t": "7:08.5–7:13.95",
+   "que_pasa": "«…it did get one thing right, the general mechanism by which the fungus spread»: el desmentido de antes se redime a medias.",
+   "antes": "Hank plano medio desde 7:03.96",
+   "remate": "sin pausa",
+   "subraya": "nada"
+  },
+  {
+   "t": "8:07.89–8:13.62",
+   "que_pasa": "«So the problem has essentially been humans, and our tendency to move things around».",
+   "antes": "6,8 s de Hank con la hipótesis de la guerra de Corea",
+   "remate": "el corte a la rana dibujada; la música se queda fuera hasta 8:14.5",
+   "subraya": "punch-in ×1,25 a 0,24 s de empezar «So»"
+  },
+  {
+   "t": "13:23.67–13:35.73",
+   "que_pasa": "«…something pretty ironic. After once unknowingly moving Bd from place to place, we're now moving frogs around to try and save them from it».",
+   "antes": "0,62 s de pausa tras «ironic»",
+   "remate": "acaba la frase y entra el reloj de arena casi encima",
+   "subraya": "foto quieta y sin música desde 13:30"
+  },
+  {
+   "t": "14:23.09–14:24.59",
+   "que_pasa": "«Time is of the essence», vendiendo un pin con un reloj de arena.",
+   "antes": "música fuera desde 14:22",
+   "remate": "reloj de arena a pantalla completa",
+   "subraya": "silencio y cortinilla que repite el objeto"
+  }
+ ],
+ "letras": {
+  "por_minuto": "33 piezas en 699,2 s de contenido: 2,8 por minuto. Son nombres, sitios y créditos.",
+  "fuente_y_color": "Crema (≈ #FFF8E8) sin caja; sans ancha tipo Archivo 800 para especies y sitios; serif de adorno para términos, título y etiquetas; papel claro con letra verde oscura en tiras y fichas. A ojo, sin identificador.",
+  "tipos": [
+   {
+    "tipo": "especie",
+    "alto_pct": "6,9–7,4 el nombre, 4,6–4,8 el científico en cursiva, 3,9 el crédito",
+    "donde": [
+     "0:44.71",
+     "5:04.79",
+     "12:18.3 (dos fichas)"
+    ],
+    "entra": "fundido de 6–8 f, línea a línea; en la partida, desde su lado",
+    "sale": "con el corte"
+   },
+   {
+    "tipo": "sitio",
+    "alto_pct": "≈5–5,4",
+    "donde": [
+     "0:34.50",
+     "1:35.75",
+     "1:48.67"
+    ],
+    "entra": "con el corte, o tira de papel desde la izquierda en 7–10 f",
+    "sitio": "abajo a la izquierda, margen ≈4 %"
+   },
+   {
+    "tipo": "término enorme",
+    "alto_pct": 12,
+    "ancho_pct": 78,
+    "donde": [
+     "2:20.67 CHYTRIDIOMYCOSIS (18 f antes de su palabra)",
+     "2:24.83 BATRACHOCHYTRIUM DENDROBATIDIS",
+     "2:26.92 BD",
+     "2:27.5 CHYTRID"
+    ],
+    "entra": "fundido de 12–14 f; las letras se separan un poco"
+   },
+   {
+    "tipo": "etiqueta sobre el dibujo",
+    "alto_pct": "6,7–7,2",
+    "donde": [
+     "9:27.54 «900M»",
+     "9:28.90 «1150M»"
+    ],
+    "entra": "cifra a cifra, 14–17 f, 10 f antes de su palabra",
+    "nota": "las únicas cifras en pantalla: marcan un sitio"
+   },
+   {
+    "tipo": "título de bloque",
+    "alto_pct": 7.6,
+    "ancho_pct": 83,
+    "donde": [
+     "12:18.6 «RECOVERING FROG POPULATIONS»"
+    ],
+    "entra": "palabra a palabra, 17 f"
+   },
+   {
+    "tipo": "placa del marco",
+    "alto_pct": "3–4,6",
+    "donde": [
+     "0:26",
+     "0:52.54",
+     "2:44.71",
+     "4:55.12",
+     "10:36.50",
+     "12:30.50"
+    ],
+    "entra": "ya puesta"
+   },
+   {
+    "tipo": "pie o crédito que cruza cortes",
+    "alto_pct": "4,3–5,6",
+    "donde": [
+     "2:35.12–2:44.71 «Bd zoospores»",
+     "11:56.75–12:08.75 San Diego Zoo",
+     "12:42.79–12:53.17 Sydney Olympic Park",
+     "13:06.33–13:11.12",
+     "13:11.12–13:17.83 (cambia de verde a crema a 13:15.92)"
+    ]
+   },
+   {
+    "tipo": "logo de la fuente",
+    "alto_pct": "5,7–6,7",
+    "donde": [
+     "0:29.08",
+     "9:01.96",
+     "9:06.17",
+     "10:02.46",
+     "10:48.29"
+    ]
+   },
+   {
+    "tipo": "patrocinio y tienda",
+    "donde": [
+     "4:32.88–4:52.38, banda con dirección y QR",
+     "14:20.1–14:25.0, banda granate"
+    ],
+    "entra": "suben desde abajo en 6–10 f"
+   }
+  ],
+  "detras_de_la_persona": "Ninguna en todo el vídeo. Sobre Hank no sale ni una letra.",
+  "sin_texto": [
+   "todas las fechas",
+   "1.500 sapos, 500 especies, 90 extinguidas, 85 %, 70 % de 100, 9 metros",
+   "Asia y Corea en el mapa",
+   "la montaña de Panamá (8:50.88)",
+   "las cinco especies de los medallones, la corroboree y la azul",
+   "preguntas, ironías, desmentido y frase final"
+  ],
+  "lectura": "Se escribe lo que no sabrías deletrear y quién hizo la imagen. Las cifras se ven en el dibujo o solo se oyen."
+ },
+ "zooms": [
+  {
+   "tipo": "punch-in de Hank",
+   "n": 2,
+   "donde": [
+    "6:08.83 «it turns out that wasn't quite right»",
+    "8:08.12 «the problem has essentially been humans»"
+   ],
+   "escala": 1.25,
+   "como": "corte seco 0,1–0,24 s después de empezar la frase; no vuelve al plano medio",
+   "sonido": "no"
+  },
+  {
+   "tipo": "Hank entra ya de cerca",
+   "n": 1,
+   "donde": [
+    "13:17.83"
+   ],
+   "escala": 1.25
+  },
+  {
+   "tipo": "cambio de escala de la segunda persona",
+   "n": 8,
+   "donde": [
+    "patrocinio, 5 (×1,40)",
+    "cierre, 3 (×1,217)"
+   ],
+   "cada": "5–14 s"
+  },
+  {
+   "tipo": "marco que se acerca",
+   "n": 7,
+   "donde": [
+    "0:52.38",
+    "2:44.71",
+    "4:55.12",
+    "10:36.50",
+    "11:47.00",
+    "12:30.50",
+    "14:02.17"
+   ],
+   "pct_s": "0,4–1,1, lineal",
+   "cuando": "un individuo o un objeto"
+  },
+  {
+   "tipo": "marco que se aleja",
+   "n": 5,
+   "donde": [
+    "2:51.71",
+    "5:56.12",
+    "8:13.62",
+    "10:55.25",
+    "11:23.04"
+   ],
+   "pct_s": "0,2–1,0",
+   "cuando": "muchos, comparación o pérdida"
+  },
+  {
+   "tipo": "foto quieta del todo",
+   "n": 9,
+   "donde": [
+    "0:29.08",
+    "2:16.58",
+    "6:35.46",
+    "9:01.96",
+    "9:06.17",
+    "10:02.46",
+    "10:48.29",
+    "12:17.88",
+    "13:23.67"
+   ],
+   "dura": "3,8–12,6 s"
+  },
+  {
+   "tipo": "foto que se mueve a pantalla completa",
+   "n": 3,
+   "donde": [
+    "2:23.42 (+1,7–1,9 %/s)",
+    "2:29.08 (+0,8)",
+    "5:04.67 (−0,55)"
+   ]
+  },
+  {
+   "tipo": "entrar en el dibujo",
+   "n": 1,
+   "donde": [
+    "10:27.9–10:29.6, 43 f por el hueco del árbol"
+   ]
+  },
+  {
+   "tipo": "vídeo",
+   "n": 47,
+   "nota": "ningún zoom añadido"
+  }
+ ],
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 74,
+   "pct": 61.2,
+   "nota": "121 cambios"
+  },
+  {
+   "tipo": "papel rasgado",
+   "n": 30,
+   "fotogramas": "12–18, casi siempre 14–17",
+   "regla": "29 de 30, al abrir o cerrar una pieza con marco; la otra abre la pantalla partida (12:17.88). Nunca entre dos vídeos.",
+   "sonido": "roce muy bajo en 29 de 30",
+   "al_reves": "dos salidas de marco van en seco: 8:39.62 y 9:25.46"
+  },
+  {
+   "tipo": "deslizamiento de marco a marco",
+   "n": 7,
+   "fotogramas": "16–22, frena al final",
+   "donde": [
+    "2:51.71",
+    "8:28.50",
+    "9:06.17",
+    "9:13.21",
+    "10:36.50",
+    "11:34.25",
+    "11:47.00"
+   ],
+   "regla": "dos piezas con marco seguidas: se pasea por la pared del museo",
+   "sonido": "no"
+  },
+  {
+   "tipo": "reloj de arena (logo)",
+   "n": 5,
+   "fotogramas": "17–23, con 4–6 lisos en granate",
+   "donde": [
+    "3:27.33",
+    "4:55.12",
+    "13:36.12",
+    "13:51.54",
+    "14:25.29"
+   ],
+   "regla": "cambia de apartado: patrocinio, cierre, tienda y créditos. A 13:51.54 además tapa que son dos grabaciones",
+   "sonido": "whoosh"
+  },
+  {
+   "tipo": "una sola vez cada una",
+   "n": 5,
+   "donde": [
+    "paloma que trae el título (0:20.42)",
+    "el título se aleja y es un cuadro (0:26.17)",
+    "dos deslizamientos de página web (patrocinio)",
+    "la cámara entra por el hueco del árbol (10:28.88)"
+   ]
+  }
+ ],
+ "musica": {
+  "aviso": "Claude no oye. Nivel medio (dB RMS) de la pista sin voz; la voz ronda −17 a −24. Mezcla a −16,0 LUFS. Según los créditos, tema de encargo y pistas de Epidemic Sound.",
+  "tramos": [
+   {
+    "t": "0:00–0:16",
+    "nivel_db": "−47 a −54",
+    "que": "cama casi inaudible bajo el poema",
+    "consigue": "manda la voz"
+   },
+   {
+    "t": "0:16–0:19.4",
+    "nivel_db": "−59 a −63",
+    "que": "nada",
+    "consigue": "silencio tras «the ending of a sound»: se calla justo al decir eso"
+   },
+   {
+    "t": "0:19.5–0:28.8",
+    "nivel_db": "−19 a −24",
+    "que": "tema del título, sin voz",
+    "consigue": "lo más alto del tramo; 10,2 s sin hablar"
+   },
+   {
+    "t": "0:30–0:44",
+    "nivel_db": "−38 a −45",
+    "que": "cama",
+    "consigue": "arranca Toughie"
+   },
+   {
+    "t": "0:44–1:13.5",
+    "nivel_db": "−30 a −36",
+    "que": "la cama más presente",
+    "consigue": "≈12 dB bajo la voz: la parte triste"
+   },
+   {
+    "t": "1:14–1:19.5",
+    "nivel_db": "−49 a −62",
+    "que": "casi nada",
+    "consigue": "se quita bajo «is probably wrong» y aguanta 1,21 s sin voz (1:16.24)"
+   },
+   {
+    "t": "1:20–2:05",
+    "nivel_db": "−35 a −50",
+    "que": "cama",
+    "consigue": "misterio"
+   },
+   {
+    "t": "2:05.5–2:11",
+    "nivel_db": "−60 a −68",
+    "que": "nada",
+    "consigue": "«But nothing explained such a sudden and dramatic disappearance»"
+   },
+   {
+    "t": "2:13.5–2:16",
+    "nivel_db": "−55 a −62",
+    "que": "nada",
+    "consigue": "Hank: «But what was it?»"
+   },
+   {
+    "t": "2:16–3:20",
+    "nivel_db": "−35 a −49",
+    "que": "cama",
+    "consigue": "la explicación del hongo; vuelve con «Researchers soon realized»"
+   },
+   {
+    "t": "3:20–3:26.5",
+    "nivel_db": "baja a −57",
+    "que": "se va",
+    "consigue": "«how does a frog disease leap across continents?»"
+   },
+   {
+    "t": "3:27–4:52",
+    "nivel_db": "−34 a −60",
+    "que": "pista del patrocinio",
+    "consigue": "18–22 dB bajo la voz"
+   },
+   {
+    "t": "4:52.4–4:54.9",
+    "nivel_db": "pico −12,7",
+    "que": "logo sonoro de Zocdoc",
+    "consigue": "lo más fuerte del tramo"
+   },
+   {
+    "t": "4:56–5:10",
+    "nivel_db": "−50 a −64",
+    "que": "casi nada",
+    "consigue": "a voz seca"
+   },
+   {
+    "t": "5:10–6:17",
+    "nivel_db": "−43 a −57",
+    "que": "muy débil",
+    "consigue": "pruebas de embarazo y desmentido"
+   },
+   {
+    "t": "6:17–6:32",
+    "nivel_db": "−55 a −67",
+    "que": "nada",
+    "consigue": "el mapa hacia Asia"
+   },
+   {
+    "t": "6:36–7:16",
+    "nivel_db": "−42 a −58",
+    "que": "muy débil",
+    "consigue": "vuelve con Corea y sigue hasta el culpable"
+   },
+   {
+    "t": "7:18–7:38",
+    "nivel_db": "−52 a −61",
+    "que": "nada",
+    "consigue": "granjas a voz seca"
+   },
+   {
+    "t": "7:40–8:11",
+    "nivel_db": "−42 a −53",
+    "que": "muy débil",
+    "consigue": "las que escaparon"
+   },
+   {
+    "t": "8:11.5–8:14.5",
+    "nivel_db": "−57 a −63",
+    "que": "nada",
+    "consigue": "hueco bajo «our tendency to move things around»; vuelve con «By 2019»"
+   },
+   {
+    "t": "8:14.5–9:16",
+    "nivel_db": "−36 a −47",
+    "que": "cama",
+    "consigue": "balance y rescate"
+   },
+   {
+    "t": "9:18–9:33",
+    "nivel_db": "−46 a −53",
+    "que": "débil",
+    "consigue": "salto y altitud"
+   },
+   {
+    "t": "9:34–10:45",
+    "nivel_db": "−36 a −47",
+    "que": "cama",
+    "consigue": "mortandad y cría"
+   },
+   {
+    "t": "10:45–11:01",
+    "nivel_db": "−51 a −70",
+    "que": "se va",
+    "consigue": "envejecen, muere Toughie y «what then?»: 16 s"
+   },
+   {
+    "t": "11:02–12:30",
+    "nivel_db": "−36 a −51",
+    "que": "cama",
+    "consigue": "vuelve al seguir la pregunta; rana dorada y esperanza"
+   },
+   {
+    "t": "12:31.5–12:34.5",
+    "nivel_db": "−56 a −62",
+    "que": "nada",
+    "consigue": "«targeted, local, and experimental»"
+   },
+   {
+    "t": "12:36–13:00",
+    "nivel_db": "−39 a −53",
+    "que": "cama",
+    "consigue": "tiendas"
+   },
+   {
+    "t": "13:00–13:03.5",
+    "nivel_db": "−55 a −63",
+    "que": "nada",
+    "consigue": "«Researchers are trying to figure out why»"
+   },
+   {
+    "t": "13:04–13:30",
+    "nivel_db": "−35 a −51",
+    "que": "sube poco a poco",
+    "consigue": "empuja la ráfaga y se corta"
+   },
+   {
+    "t": "13:30–13:39.5",
+    "nivel_db": "−52 a −70",
+    "que": "nada",
+    "consigue": "la última frase, a voz seca"
+   },
+   {
+    "t": "13:40–14:21",
+    "nivel_db": "−28 a −46",
+    "que": "pista de la tienda",
+    "consigue": "lo más presente con voz: ≈8–10 dB bajo ella a 13:52–14:06"
+   },
+   {
+    "t": "14:22–14:24.8",
+    "nivel_db": "−60 a −68",
+    "que": "nada",
+    "consigue": "«Time is of the essence»"
+   },
+   {
+    "t": "14:25–14:36",
+    "nivel_db": "−19 a −23",
+    "que": "tema de la serie, sin voz",
+    "consigue": "créditos"
+   },
+   {
+    "t": "14:36–14:41",
+    "nivel_db": "≈−27",
+    "que": "sonido del logo",
+    "consigue": "fin"
+   }
+  ],
+  "donde_calla_a_proposito": [
+   "0:16–0:19.4, tras «the ending of a sound»",
+   "1:14–1:19.5, «is probably wrong»",
+   "2:05.5–2:11, «nothing explained»",
+   "2:13.5–2:16, «But what was it?»",
+   "3:20–3:26.5, «how does a frog disease leap across continents?»",
+   "8:11.5–8:14.5, tras «humans»",
+   "10:45–11:01, muerte de Toughie y «what then?»",
+   "12:31.5–12:34.5, «targeted, local, and experimental»",
+   "13:00–13:03.5, «trying to figure out why»",
+   "13:30–13:39.5, la frase final",
+   "14:22–14:24.8, «Time is of the essence»"
+  ],
+  "lo_importante": "Se quita antes de la pregunta, el desmentido o la muerte, y vuelve con la respuesta o la frase siguiente. Solo sube cuando nadie habla: título (0:19.5) y créditos (14:25).",
+  "nivel_frente_a_la_voz": "12–30 dB por debajo; a 12 solo en 0:44–1:13.5 y en ratos de 8:14–12:30.",
+  "voz": {
+   "palabras_por_minuto_contenido": 168,
+   "pausas_que_cuentan": [
+    "1:16.24 (1,21 s, tras «probably wrong»)",
+    "2:12.65 (0,64, antes de la pregunta)",
+    "2:20.69 (0,74, antes de «chytridiomycosis»)",
+    "3:24.67 (0,60, antes de «Well, it had some help»)",
+    "10:48.53 (0,54, tras «By 2012,»)",
+    "10:55.05 (0,52, tras la fecha de la muerte)",
+    "13:27.89 (0,62, tras «ironic»)"
+   ]
+  }
+ },
+ "sonido": {
+  "resumen": "36 sonidos confirmados, y todos son de transición o de logo. De los planos no se oye nada: ni ranas cantando (3:11.79, 7:42.50) ni agua.",
+  "efectos_confirmados": [
+   {
+    "que": "roce del papel rasgado",
+    "n": 29,
+    "como": "golpe por encima de 3 kHz, de +7 a +24 dB sobre su alrededor, 27–38 dB bajo los picos de la voz: apenas se percibe"
+   },
+   {
+    "que": "whoosh del reloj de arena",
+    "n": 5,
+    "como": "0,3–0,5 s"
+   },
+   {
+    "que": "logo sonoro del patrocinio",
+    "n": 1,
+    "como": "4:52.41, pico −12,7 dB"
+   },
+   {
+    "que": "sonido del logo final",
+    "n": 1,
+    "como": "14:36, ≈−27 dB"
+   }
+  ],
+  "sin_efecto": [
+   "punch-ins",
+   "títulos, rótulos y etiquetas",
+   "deslizamientos entre marcos",
+   "medallones",
+   "la entrada por el hueco del árbol",
+   "cortes, también los de la ráfaga"
+  ],
+  "sin_resolver": [
+   "0:19.2: ¿efecto de la paloma o arranque del tema?"
+  ]
+ },
+ "presencia": {
+  "apariciones": 13,
+  "planos": 15,
+  "segundos": 101.29,
+  "pct_del_contenido": 14.5,
+  "pct_del_video": 11.5,
+  "mediana_aparicion_s": 9.12,
+  "mas_corta": "1:23.58 (1,54 s)",
+  "mas_larga": "8:01.29 (12,33 s, con punch-in)",
+  "cada_cuanto_s": {
+   "de_inicio_a_inicio": [
+    22.6,
+    49.6,
+    62.6,
+    164.6,
+    63.5,
+    57.3,
+    97.0,
+    28.0,
+    64.0,
+    58.5,
+    29.8,
+    39.2
+   ],
+   "mediana": 57.9
+  },
+  "lista": [
+   {
+    "t": "1:01.00",
+    "hasta": "1:07.21",
+    "dur_s": 6.21,
+    "entra": "papel rasgado (viene de un marco)",
+    "sale": "corte seco",
+    "para": "la tesis: «His species is far from alone»"
+   },
+   {
+    "t": "1:23.58",
+    "hasta": "1:25.12",
+    "dur_s": 1.54,
+    "entra": "corte seco",
+    "sale": "papel (va a un marco)",
+    "para": "el misterio: «it wasn't immediately obvious why»"
+   },
+   {
+    "t": "2:13.17",
+    "hasta": "2:16.58",
+    "dur_s": 3.42,
+    "entra": "corte seco, tras el silencio",
+    "sale": "corte seco a la respuesta",
+    "para": "la pregunta: «But what was it?»"
+   },
+   {
+    "t": "3:15.79",
+    "hasta": "3:27.33",
+    "dur_s": 11.54,
+    "entra": "corte seco",
+    "sale": "reloj de arena",
+    "para": "chiste, pregunta y puente al anuncio"
+   },
+   {
+    "t": "6:00.42",
+    "hasta": "6:12.12",
+    "dur_s": 11.71,
+    "entra": "papel (viene de un marco)",
+    "sale": "corte seco",
+    "para": "la hipótesis y su desmentido, con punch-in a 6:08.83"
+   },
+   {
+    "t": "7:03.96",
+    "hasta": "7:14.25",
+    "dur_s": 10.29,
+    "entra": "corte seco",
+    "sale": "corte seco",
+    "para": "matiz: la hipótesis falsa «did get one thing right»"
+   },
+   {
+    "t": "8:01.29",
+    "hasta": "8:13.62",
+    "dur_s": 12.33,
+    "entra": "corte seco",
+    "sale": "papel (va a un marco)",
+    "para": "hipótesis de Corea y conclusión: «humans», con punch-in a 8:08.12"
+   },
+   {
+    "t": "9:38.25",
+    "hasta": "9:49.79",
+    "dur_s": 11.54,
+    "entra": "papel (viene de un marco)",
+    "sale": "papel (va a un marco)",
+    "para": "por qué allí: el hongo es delicado y quiere frío y humedad"
+   },
+   {
+    "t": "10:06.29",
+    "hasta": "10:15.58",
+    "dur_s": 9.29,
+    "entra": "corte seco",
+    "sale": "papel (va a un marco)",
+    "para": "«But getting them out in time wasn't enough»"
+   },
+   {
+    "t": "11:10.25",
+    "hasta": "11:14.50",
+    "dur_s": 4.25,
+    "entra": "papel (viene de un marco)",
+    "sale": "corte seco",
+    "para": "la pregunta: «what does it mean to save something…?»"
+   },
+   {
+    "t": "12:08.75",
+    "hasta": "12:17.88",
+    "dur_s": 9.12,
+    "entra": "corte seco",
+    "sale": "papel (va a la partida)",
+    "para": "giro a la esperanza"
+   },
+   {
+    "t": "12:38.58",
+    "hasta": "12:42.79",
+    "dur_s": 4.21,
+    "entra": "papel (viene de un marco)",
+    "sale": "corte seco",
+    "para": "puente: «or relocating populations…», sin imagen que poner"
+   },
+   {
+    "t": "13:17.83",
+    "hasta": "13:23.67",
+    "dur_s": 5.83,
+    "entra": "corte seco, ya de cerca",
+    "sale": "corte seco",
+    "para": "enfría la esperanza: «doesn't always transfer»"
+   }
+  ],
+  "para_que_sale": "pregunta o misterio (4), desmentido o matiz (3), giro (3), tesis (1), causa (1) y puente cuando no hay imagen (1)",
+  "como_sale": "Plano medio centrado, cámara fija y el papel pintado de los marcos detrás. Sin texto encima.",
+  "sin_el": "Dos huecos largos: 8:13.62–9:38.25 (84,6 s) y 4:55.12–6:00.42 (65,3 s). En los dos manda el relato y la voz basta.",
+  "segunda_persona": {
+   "planos": 13,
+   "segundos": 98.38,
+   "nota": "Lleva el patrocinio, el agradecimiento y la tienda: lo que no es historia no lo dice Hank."
+  }
+ },
+ "origen_del_recurso": {
+  "reparto": [
+   {
+    "origen": "video",
+    "n": 47,
+    "segundos": 291.67,
+    "pct": 33.1,
+    "mediana_s": 6.08,
+    "que_es": "Vídeo ajeno: bancos (Getty), zoos, universidades y microscopio."
+   },
+   {
+    "origen": "foto",
+    "n": 19,
+    "segundos": 159.0,
+    "pct": 18.0,
+    "mediana_s": 8.08,
+    "que_es": "9 en marco y 10 a pantalla completa o partida."
+   },
+   {
+    "origen": "ilustracion",
+    "n": 12,
+    "segundos": 122.33,
+    "pct": 13.9,
+    "mediana_s": 11.4,
+    "que_es": "Dibujo propio animado, de un solo dibujante."
+   },
+   {
+    "origen": "grafico",
+    "n": 5,
+    "segundos": 48.29,
+    "pct": 5.5,
+    "mediana_s": 10.04,
+    "que_es": "Dos esquemas de artículos, mapa, altitud y medallones."
+   },
+   {
+    "origen": "presentador",
+    "n": 15,
+    "segundos": 101.29,
+    "pct": 11.5,
+    "mediana_s": 6.21,
+    "que_es": "Hank."
+   },
+   {
+    "origen": "segunda_persona",
+    "n": 13,
+    "segundos": 98.38,
+    "pct": 11.2,
+    "mediana_s": 6.88,
+    "que_es": "Patrocinio y cierre."
+   },
+   {
+    "origen": "patrocinio_grafica",
+    "n": 7,
+    "segundos": 28.25,
+    "pct": 3.2,
+    "mediana_s": 3.46,
+    "que_es": "Material del patrocinador, también en el marco."
+   },
+   {
+    "origen": "producto",
+    "n": 1,
+    "segundos": 10.33,
+    "pct": 1.2,
+    "mediana_s": 10.33,
+    "que_es": "El pin."
+   },
+   {
+    "origen": "titulo",
+    "n": 1,
+    "segundos": 5.75,
+    "pct": 0.7,
+    "mediana_s": 5.75,
+    "que_es": "ENDLINGS."
+   },
+   {
+    "origen": "creditos",
+    "n": 1,
+    "segundos": 10.62,
+    "pct": 1.2,
+    "mediana_s": 10.62,
+    "que_es": "Créditos."
+   },
+   {
+    "origen": "logo",
+    "n": 1,
+    "segundos": 6.04,
+    "pct": 0.7,
+    "mediana_s": 6.04,
+    "que_es": "Productora."
+   }
+  ],
+  "solo_recurso_del_contenido": "598,0 s: vídeo 291,7 s (49 %), foto 159,0 s (27 %), dibujo 99,0 s (17 %), gráfico 48,3 s (8 %).",
+  "de_donde": "Según los créditos (14:26–14:35): Getty Images y varios de sus fondos, San Diego Zoo Wildlife Alliance, Photo Ark, Smithsonian, Sydney Olympic Park Authority, Understanding Animal Research, BioBus y Macquarie University, entre otros. Música de Epidemic Sound; el tema es de encargo.",
+  "como_parecen_del_mismo_video": [
+   "Marco dorado y papel pintado del set para todo lo que no es vídeo: 30 planos y 260,5 s, contando patrocinio y pin.",
+   "Un solo dibujante y una sola manera de rotular.",
+   "Crédito siempre abajo a la izquierda o en la placa.",
+   "Clips lentos, de cámara casi quieta.",
+   "El color no se iguala, y no molesta: cada cambio llega con una frase nueva."
+  ]
+ },
+ "movimiento_en_lo_quieto": {
+  "marcos": "Zoom lineal de 0,4–1,1 % por segundo, marco e imagen a la vez.",
+  "dibujos": "Capas que se mueven a distinta velocidad y animales que parpadean: 0:00, 0:06.79, 1:25.12, 9:13.21, 10:55.25.",
+  "escenas_que_se_vacian": [
+   "1:25.12 charca: llena ≈3 s; ≈11 sapos a 1:29, 6 a 1:32.5 y 1 a 1:34.5",
+   "9:49.79 ramas: el paneo de 9:13.21 sin ranas",
+   "11:34.25 selva: 8 a 11:35.4, 4 a 11:41.3 y 2 a 11:45.4; se funden, no saltan"
+  ],
+  "mapa": [
+   "6:25.42 entra África con la rana ya puesta",
+   "6:26.5–6:28 crece la flecha roja",
+   "6:29.2–6:31.5 la cámara vuela a Asia: arranca rápido y frena",
+   "6:32.2–6:33.0 sube la rana coreana desde abajo",
+   "6:32.7–6:33.6 crece su flecha; «Korean» se dice a 6:32.97",
+   "quieto hasta 6:35.17"
+  ],
+  "altitud": [
+   "9:25.46 montes solos",
+   "9:27.17–9:27.8 crece la franja rosa (16 f), justo tras «range»",
+   "9:27.54–9:28.25 «900M», cifra a cifra",
+   "9:28.90–9:29.5 «1150M»",
+   "el resto, capas que se mueven a distinta velocidad (×1,024)"
+  ],
+  "medallones": "Sobre un plano: fundido de 18–20 f mientras crecen de ≈×0,85 a ×1 (0:44.25 y 2:06.6). En la pared: cinco de 24 f, escalonados 3–8 f, con vídeo dentro (8:28.50). Junto a quien habla: ≈24 f (13:57.5).",
+  "arbol": "El macho parpadea; la hembra salta dentro en 12 f (10:25.0–10:25.5); la cámara entra por el hueco en 43 f.",
+  "fotos": "Nueve planos de foto totalmente quieta, de 3,8 a 12,6 s. Aguantan si son retrato, si hay que buscar al animal (6:35.46) o si la voz pesa.",
+  "titulos": "Términos: fundido de 12–14 f con las letras separándose un poco. Fichas de la partida: 6–8 f desde su lado."
+ },
+ "historia": {
+  "pregunta_que_abre": "Abre con un duelo («You are the endling, the ending of a sound», 0:15.6), no con una pregunta. La primera llega a 2:15: «But what was it?».",
+  "promesa": "1:12.9–1:16.2: la versión que conoces «is probably wrong». Se cobra a 6:08.83 («that wasn't quite right»), casi 5 minutos después.",
+  "bloques": [
+   {
+    "t": "0:00.00–0:20.42",
+    "que": "poema",
+    "planos": 3,
+    "planos_min": 8.8,
+    "mediana_s": 6.79
+   },
+   {
+    "t": "0:20.42–0:29.08",
+    "que": "título y cuadro",
+    "planos": 2,
+    "planos_min": 13.8,
+    "mediana_s": 4.33
+   },
+   {
+    "t": "0:29.08–1:01.00",
+    "que": "Toughie",
+    "planos": 4,
+    "planos_min": 7.5,
+    "mediana_s": 8.6
+   },
+   {
+    "t": "1:01.00–2:16.58",
+    "que": "misterio",
+    "planos": 12,
+    "planos_min": 9.5,
+    "mediana_s": 6.35
+   },
+   {
+    "t": "2:16.58–3:11.79",
+    "que": "culpable",
+    "planos": 9,
+    "planos_min": 9.8,
+    "mediana_s": 6.04
+   },
+   {
+    "t": "3:11.79–3:27.33",
+    "que": "pregunta",
+    "planos": 2,
+    "planos_min": 7.7,
+    "mediana_s": 7.77
+   },
+   {
+    "t": "3:27.33–4:55.12",
+    "que": "patrocinio",
+    "planos": 14,
+    "planos_min": 9.6,
+    "mediana_s": 5.9
+   },
+   {
+    "t": "4:55.12–6:00.42",
+    "que": "hipótesis africana",
+    "planos": 6,
+    "planos_min": 5.5,
+    "mediana_s": 11.9
+   },
+   {
+    "t": "6:00.42–6:57.50",
+    "que": "desmentido y Corea",
+    "planos": 7,
+    "planos_min": 7.4,
+    "mediana_s": 8.42
+   },
+   {
+    "t": "6:57.50–8:13.62",
+    "que": "lo movimos nosotros",
+    "planos": 10,
+    "planos_min": 7.9,
+    "mediana_s": 7.17
+   },
+   {
+    "t": "8:13.62–8:50.88",
+    "que": "balance mundial",
+    "planos": 3,
+    "planos_min": 4.8,
+    "mediana_s": 11.25
+   },
+   {
+    "t": "8:50.88–10:06.29",
+    "que": "Panamá y el rescate",
+    "planos": 8,
+    "planos_min": 6.4,
+    "mediana_s": 11.31
+   },
+   {
+    "t": "10:06.29–10:55.25",
+    "que": "cría y muerte de Toughie",
+    "planos": 5,
+    "planos_min": 6.1,
+    "mediana_s": 9.29
+   },
+   {
+    "t": "10:55.25–11:14.50",
+    "que": "la pregunta",
+    "planos": 2,
+    "planos_min": 6.2,
+    "mediana_s": 9.62
+   },
+   {
+    "t": "11:14.50–12:08.75",
+    "que": "la rana dorada",
+    "planos": 8,
+    "planos_min": 8.8,
+    "mediana_s": 5.38
+   },
+   {
+    "t": "12:08.75–13:17.83",
+    "que": "esperanza a trozos",
+    "planos": 16,
+    "planos_min": 13.9,
+    "mediana_s": 2.67
+   },
+   {
+    "t": "13:17.83–13:36.12",
+    "que": "cierre irónico",
+    "planos": 2,
+    "planos_min": 6.6,
+    "mediana_s": 9.15
+   },
+   {
+    "t": "13:36.12–13:51.54",
+    "que": "agradecimiento",
+    "planos": 2,
+    "planos_min": 7.8,
+    "mediana_s": 7.71
+   },
+   {
+    "t": "13:51.54–14:25.29",
+    "que": "tienda",
+    "planos": 5,
+    "planos_min": 8.9,
+    "mediana_s": 5.92
+   },
+   {
+    "t": "14:25.29–14:41.96",
+    "que": "créditos y logo",
+    "planos": 2,
+    "planos_min": 7.2,
+    "mediana_s": 8.33
+   }
+  ],
+  "giros": [
+   {
+    "t": "0:26.17–0:29.08",
+    "que": "del dibujo al animal real",
+    "hace_el_montaje": "el título se aleja, es un cuadro con placa, papel rasgado y foto de Toughie sobre blanco"
+   },
+   {
+    "t": "1:12.9–1:17.96",
+    "que": "la promesa",
+    "hace_el_montaje": "música fuera, rana bajo el agua que casi no se mueve y 1,21 s sin voz"
+   },
+   {
+    "t": "2:09–2:16.58",
+    "que": "nada lo explica",
+    "hace_el_montaje": "5,5 s sin música, cascada fija, 0,64 s de pausa y Hank con la pregunta; corte a la rana amarilla con la respuesta"
+   },
+   {
+    "t": "3:11.79–3:27.33",
+    "que": "cómo cruzó el mar",
+    "hace_el_montaje": "ranas cantando, Hank 11,5 s, la música se va y entra el patrocinio con la respuesta a medias"
+   },
+   {
+    "t": "6:00.42–6:12.12",
+    "que": "hipótesis y desmentido",
+    "hace_el_montaje": "Hank 8,4 s en medio, punch-in ×1,25, sonrisa, sin música apenas"
+   },
+   {
+    "t": "6:25.42–6:35.46",
+    "que": "no África: Corea",
+    "hace_el_montaje": "un solo vuelo de cámara por el mapa, sin música"
+   },
+   {
+    "t": "8:07.89–8:13.62",
+    "que": "el culpable somos nosotros",
+    "hace_el_montaje": "Hank, punch-in ×1,25, música fuera y papel a la rana del poema"
+   },
+   {
+    "t": "9:49.79",
+    "que": "el 85 % ha muerto",
+    "hace_el_montaje": "vuelve la escena de las ramas, vacía"
+   },
+   {
+    "t": "10:06.29",
+    "que": "rescatarlos no bastó",
+    "hace_el_montaje": "corte seco de la foto de Toughie a Hank con «But»"
+   },
+   {
+    "t": "10:47.85–10:55.05",
+    "que": "muere Toughie",
+    "hace_el_montaje": "sin música, su foto por tercera vez, quieta, y dos pausas"
+   },
+   {
+    "t": "10:55.25–11:14.50",
+    "que": "de un caso a una pregunta",
+    "hace_el_montaje": "15 s de dibujo con cuatro ranas (lo que pudo ser) y Hank 4,25 s con la pregunta"
+   },
+   {
+    "t": "12:08.75",
+    "que": "hay esperanza",
+    "hace_el_montaje": "la rama vacía, Hank y se dobla el ritmo"
+   },
+   {
+    "t": "13:17.83–13:35.73",
+    "que": "no hay arreglo general",
+    "hace_el_montaje": "Hank de cerca, foto quieta, silencio"
+   }
+  ],
+  "cadena_de_preguntas": [
+   "2:15 ¿qué era? → 2:20 un hongo",
+   "3:11 ¿de dónde vino? → 3:25 «it had some help», y corta al anuncio",
+   "5:27 la pista africana → 6:08 falsa",
+   "6:31 Corea → 8:08 lo movimos nosotros",
+   "10:59 «what then?» → 11:14 la rana dorada",
+   "título: ¿ganarán? → sin respuesta"
+  ],
+  "tension": "Sube en 1:12–2:16, afloja al nombrar el hongo, vuelve con los océanos, se hace rara y lenta en las pruebas de embarazo, golpea a 6:08 y 8:08, toca fondo a 10:48–11:01, respira de 12:08 a 13:17 y baja la voz al final.",
+  "que_deja_pendiente": [
+   "durante el anuncio, quién ayudó al hongo (3:25; se paga a 8:08, 4:43 después)",
+   "para siempre, si las ranas ganan"
+  ],
+  "como_cierra": "Con la idea de 8:08 del revés: movimos el hongo, ahora movemos ranas. En los créditos vuelve la rana del poema, y el reloj de arena hace de «se acaba el tiempo»."
+ },
+ "secuencias": [
+  {
+   "t": "0:00.00–0:29.08",
+   "titulo": "Del poema al cuadro",
+   "que_se_dice": "«You are the endling, the ending of a sound»",
+   "planos": [
+    {
+     "t": "0:00.00",
+     "que_se_ve": "dibujo: rana de frente que parpadea dos veces",
+     "tamano": "medio",
+     "movimiento": "se acerca +1,7 %/s (×1,109)",
+     "dur_s": 6.79,
+     "entra_por": "principio"
+    },
+    {
+     "t": "0:06.79",
+     "que_se_ve": "dibujo: rana en una rama con musgo; al fondo saltan siluetas de ranas",
+     "tamano": "medio",
+     "movimiento": "la cámara sube un 32 % del alto, con capas a distinta velocidad",
+     "dur_s": 4.33,
+     "entra_por": "seco"
+    },
+    {
+     "t": "0:11.12",
+     "que_se_ve": "dibujo: la rana, pequeña, sola en un arbusto",
+     "tamano": "general",
+     "movimiento": "se aleja −1,6 %/s (×0,879)",
+     "dur_s": 9.29,
+     "entra_por": "seco"
+    },
+    {
+     "t": "0:20.42",
+     "que_se_ve": "título ENDLINGS",
+     "tamano": "letras",
+     "movimiento": "la paloma cruza y se posa en la I",
+     "dur_s": 5.75,
+     "entra_por": "paloma"
+    },
+    {
+     "t": "0:26.17",
+     "que_se_ve": "marco dorado con el dibujo y placa «Rabbs' fringe-limbed tree frog»",
+     "tamano": "general, en marco",
+     "movimiento": "el título se aleja y resulta ser un cuadro",
+     "dur_s": 2.92,
+     "entra_por": "alejamiento"
+    }
+   ],
+   "por_que_este_orden": "Rana cerca, rana entre otras y rana sola y lejos: se queda sin compañía en tres planos. La paloma lleva al título y el título resulta ser un cuadro: el dibujo se convierte en pieza de museo con nombre."
+  },
+  {
+   "t": "0:29.08–1:01.00",
+   "titulo": "Toughie, el último",
+   "que_se_dice": "«The first time anyone heard Toughie's voice… already the last of his kind»",
+   "planos": [
+    {
+     "t": "0:29.08",
+     "que_se_ve": "Toughie de verdad, sobre blanco (Photo Ark)",
+     "tamano": "entero",
+     "movimiento": "quieta (×0,996)",
+     "dur_s": 5.42,
+     "entra_por": "papel"
+    },
+    {
+     "t": "0:34.50",
+     "que_se_ve": "El Valle de Antón entre la niebla",
+     "tamano": "general",
+     "movimiento": "dron que avanza +3,35 %/s",
+     "dur_s": 9.29,
+     "entra_por": "seco"
+    },
+    {
+     "t": "0:43.79",
+     "que_se_ve": "árbol en la niebla y, encima, medallón con la foto de la especie",
+     "tamano": "general",
+     "movimiento": "cámara fija; la niebla se abre desde 0:49.7",
+     "dur_s": 8.58,
+     "entra_por": "seco"
+    },
+    {
+     "t": "0:52.38",
+     "que_se_ve": "Toughie en una mano, 2011",
+     "tamano": "entero, en marco",
+     "movimiento": "se acerca +0,86 %/s (×1,065)",
+     "dur_s": 8.62,
+     "entra_por": "papel"
+    }
+   ],
+   "por_que_este_orden": "Su cara, su valle, su especie en el valle y él en una mano. Sale de la cara al sitio y vuelve a la cara. El tercero junta sitio y animal con un medallón."
+  },
+  {
+   "t": "1:25.12–1:48.33",
+   "titulo": "Costa Rica",
+   "que_se_dice": "«1,500 golden toads… less than a dozen… nothing obvious had changed»",
+   "planos": [
+    {
+     "t": "1:25.12",
+     "que_se_ve": "charca dibujada; los sapos dorados desaparecen de uno en uno",
+     "tamano": "general, marco a todo el lienzo",
+     "movimiento": "la cámara avanza entre lianas, por capas",
+     "dur_s": 10.54,
+     "entra_por": "papel"
+    },
+    {
+     "t": "1:35.67",
+     "que_se_ve": "bosque nuboso de Monteverde",
+     "tamano": "general",
+     "movimiento": "la cámara se desplaza",
+     "dur_s": 7.38,
+     "entra_por": "papel"
+    },
+    {
+     "t": "1:43.04",
+     "que_se_ve": "hojas del sotobosque",
+     "tamano": "detalle",
+     "movimiento": "la cámara baja",
+     "dur_s": 5.29,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Primero la charca se vacía en dibujo. Luego el bosque real, sano y sin nadie: la contradicción se ve. Las hojas solo alargan."
+  },
+  {
+   "t": "1:48.33–2:16.58",
+   "titulo": "Queensland y nada lo explica",
+   "que_se_dice": "«But then similar declines… But what was it?»",
+   "planos": [
+    {
+     "t": "1:48.33",
+     "que_se_ve": "selva de Queensland",
+     "tamano": "general",
+     "movimiento": "la cámara se desplaza",
+     "dur_s": 8.46,
+     "entra_por": "seco"
+    },
+    {
+     "t": "1:56.79",
+     "que_se_ve": "cascada desde el aire",
+     "tamano": "general",
+     "movimiento": "dron que avanza +5,9 %/s",
+     "dur_s": 6.71,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:03.50",
+     "que_se_ve": "cascada doble y, encima, medallón con cerdos",
+     "tamano": "general",
+     "movimiento": "cámara fija, se mueve el agua",
+     "dur_s": 9.67,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:13.17",
+     "que_se_ve": "Hank en el set",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 3.42,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Selva, cascada desde el aire y cascada de cerca: se acerca en tres pasos buscando la causa. Encima aparecen los cerdos, un sospechoso que se descarta. Se calla la música y Hank pregunta."
+  },
+  {
+   "t": "2:16.58–2:44.71",
+   "titulo": "El culpable, de la rana a la célula",
+   "que_se_dice": "«…a disease they named chytridiomycosis… swimming spores that burrow into the skin»",
+   "planos": [
+    {
+     "t": "2:16.58",
+     "que_se_ve": "rana amarilla y negra + CHYTRIDIOMYCOSIS",
+     "tamano": "entero",
+     "movimiento": "quieta (×1,000)",
+     "dur_s": 6.83,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:23.42",
+     "que_se_ve": "el hongo al microscopio electrónico + tres nombres",
+     "tamano": "detalle",
+     "movimiento": "se acerca +1,7–1,9 %/s (×1,10)",
+     "dur_s": 5.67,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:29.08",
+     "que_se_ve": "corte de piel infectada, rosa",
+     "tamano": "detalle",
+     "movimiento": "se acerca +0,8 %/s (×1,046)",
+     "dur_s": 6.04,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:35.12",
+     "que_se_ve": "zoosporas nadando (1)",
+     "tamano": "detalle",
+     "movimiento": "cámara fija",
+     "dur_s": 4.54,
+     "entra_por": "seco"
+    },
+    {
+     "t": "2:39.67",
+     "que_se_ve": "zoosporas nadando (2, BioBus)",
+     "tamano": "detalle",
+     "movimiento": "cámara fija",
+     "dur_s": 5.04,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "General a detalle de verdad: rana, hongo, piel por dentro y esporas vivas. Tres fotos y luego dos vídeos: lo quieto da el nombre y lo que se mueve da miedo."
+  },
+  {
+   "t": "6:00.42–6:35.46",
+   "titulo": "Desmentido y mapa",
+   "que_se_dice": "«…that wasn't quite right… Asia, and probably the Korean peninsula»",
+   "planos": [
+    {
+     "t": "6:00.42",
+     "que_se_ve": "Hank en el set",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 8.42,
+     "entra_por": "papel"
+    },
+    {
+     "t": "6:08.83",
+     "que_se_ve": "Hank más cerca, sonrisa aguantada al final",
+     "tamano": "corto (×1,25)",
+     "movimiento": "cámara fija",
+     "dur_s": 3.29,
+     "entra_por": "seco"
+    },
+    {
+     "t": "6:12.12",
+     "que_se_ve": "zoosporas nadando: REPITE el clip de 2:39.67",
+     "tamano": "detalle",
+     "movimiento": "cámara fija",
+     "dur_s": 6.08,
+     "entra_por": "seco"
+    },
+    {
+     "t": "6:18.21",
+     "que_se_ve": "rana de uñas albina en el fondo",
+     "tamano": "entero",
+     "movimiento": "casi fija",
+     "dur_s": 7.21,
+     "entra_por": "seco"
+    },
+    {
+     "t": "6:25.42",
+     "que_se_ve": "mapa África → Corea con un animal en cada sitio",
+     "tamano": "general, marco a todo el lienzo",
+     "movimiento": "la cámara vuela por el mapa",
+     "dur_s": 10.04,
+     "entra_por": "papel"
+    }
+   ],
+   "por_que_este_orden": "Hank plantea y tumba; esporas y rana albina para el trabajo de laboratorio; y el mapa deja atrás la rana africana para llegar a la coreana."
+  },
+  {
+   "t": "8:50.88–9:38.25",
+   "titulo": "El rescate",
+   "que_se_dice": "«…they had to act fast… leaping from 9 meters high… between 900 and 1,150 meters»",
+   "planos": [
+    {
+     "t": "8:50.88",
+     "que_se_ve": "montaña con nubes",
+     "tamano": "general",
+     "movimiento": "dron muy lento (×0,965); se mueven las nubes",
+     "dur_s": 11.08,
+     "entra_por": "seco"
+    },
+    {
+     "t": "9:01.96",
+     "que_se_ve": "la especie de Toughie sobre negro (Photo Ark)",
+     "tamano": "entero, en marco",
+     "movimiento": "quieta",
+     "dur_s": 4.21,
+     "entra_por": "papel"
+    },
+    {
+     "t": "9:06.17",
+     "que_se_ve": "otra foto de la especie sobre negro (Photo Ark)",
+     "tamano": "entero, en marco",
+     "movimiento": "quieta",
+     "dur_s": 7.04,
+     "entra_por": "deslizamiento"
+    },
+    {
+     "t": "9:13.21",
+     "que_se_ve": "dibujo: ramas con ranas que saltan; una cruza el cuadro",
+     "tamano": "general, marco a todo el lienzo",
+     "movimiento": "paneo por capas; las ranas saltan y planean",
+     "dur_s": 12.25,
+     "entra_por": "deslizamiento"
+    },
+    {
+     "t": "9:25.46",
+     "que_se_ve": "perfil de montes con una franja rosa entre 900M y 1150M",
+     "tamano": "general, marco a todo el lienzo",
+     "movimiento": "crece la banda, salen dos etiquetas y el fondo se mueve por capas (×1,024)",
+     "dur_s": 12.79,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Montaña, dos retratos, cómo vive y dónde cabe: sitio, animal, conducta y límite. De marco a marco se desliza dos veces de tres: es un paseo por la pared."
+  },
+  {
+   "t": "9:38.25–10:06.29",
+   "titulo": "El 85 %",
+   "que_se_dice": "«…up to 85% of all the amphibians in that area had been wiped out»",
+   "planos": [
+    {
+     "t": "9:38.25",
+     "que_se_ve": "Hank en el set",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 11.54,
+     "entra_por": "papel"
+    },
+    {
+     "t": "9:49.79",
+     "que_se_ve": "dibujo: las mismas ramas, SIN una sola rana",
+     "tamano": "general, marco a todo el lienzo",
+     "movimiento": "el mismo paneo por capas de 9:13.21",
+     "dur_s": 12.67,
+     "entra_por": "papel"
+    },
+    {
+     "t": "10:02.46",
+     "que_se_ve": "Toughie sobre blanco (Photo Ark): la foto de 0:29.08",
+     "tamano": "entero",
+     "movimiento": "quieta",
+     "dur_s": 3.83,
+     "entra_por": "papel"
+    }
+   ],
+   "por_que_este_orden": "Hank da la causa, vuelven las ramas sin nadie y aparece Toughie sobre blanco: uno de los que quedaron."
+  },
+  {
+   "t": "10:48.29–11:14.50",
+   "titulo": "Muere y queda la pregunta",
+   "que_se_dice": "«By 2012, only Toughie was left… Even if the breeding programs worked, what then?»",
+   "planos": [
+    {
+     "t": "10:48.29",
+     "que_se_ve": "Toughie sobre blanco, tercera vez",
+     "tamano": "entero",
+     "movimiento": "quieta",
+     "dur_s": 6.96,
+     "entra_por": "papel"
+    },
+    {
+     "t": "10:55.25",
+     "que_se_ve": "dibujo: el terrario, ahora con cuatro ranas",
+     "tamano": "general, marco a todo el lienzo",
+     "movimiento": "se aleja (×0,976)",
+     "dur_s": 15.0,
+     "entra_por": "papel"
+    },
+    {
+     "t": "11:10.25",
+     "que_se_ve": "Hank en el set",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 4.25,
+     "entra_por": "papel"
+    }
+   ],
+   "por_que_este_orden": "La foto que abrió el vídeo, el dibujo de lo que pudo ser y Hank con la pregunta. Un plano por idea, 26 s, casi sin música."
+  },
+  {
+   "t": "11:14.50–11:47.00",
+   "titulo": "La rana dorada",
+   "que_se_dice": "«Take the Panamanian golden frog… close to 70%… died of Bd»",
+   "planos": [
+    {
+     "t": "11:14.50",
+     "que_se_ve": "rana dorada entre hojas",
+     "tamano": "entero",
+     "movimiento": "casi fija",
+     "dur_s": 2.88,
+     "entra_por": "seco"
+    },
+    {
+     "t": "11:17.38",
+     "que_se_ve": "dos ranas doradas",
+     "tamano": "entero",
+     "movimiento": "cámara fija; asoma la segunda rana",
+     "dur_s": 5.67,
+     "entra_por": "seco"
+    },
+    {
+     "t": "11:23.04",
+     "que_se_ve": "rana dorada en un marco recargado",
+     "tamano": "entero, en marco",
+     "movimiento": "se aleja −0,78 %/s (×0,927)",
+     "dur_s": 11.21,
+     "entra_por": "papel"
+    },
+    {
+     "t": "11:34.25",
+     "que_se_ve": "dibujo: selva con cascada; de ocho ranitas doradas quedan dos",
+     "tamano": "general, marco a todo el lienzo",
+     "movimiento": "paneo lateral; se funden las ranas de una en una",
+     "dur_s": 12.75,
+     "entra_por": "deslizamiento"
+    }
+   ],
+   "por_que_este_orden": "Viva en vídeo, su retrato que se aleja en «extinct in the wild» y el dibujo donde se van borrando."
+  },
+  {
+   "t": "11:47.00–12:17.88",
+   "titulo": "El limbo",
+   "que_se_dice": "«…alive and breeding, but with no safe route back to the wild»",
+   "planos": [
+    {
+     "t": "11:47.00",
+     "que_se_ve": "otra rana dorada, sobre una roca",
+     "tamano": "entero, en marco",
+     "movimiento": "se acerca +0,68 %/s (×1,058)",
+     "dur_s": 9.67,
+     "entra_por": "deslizamiento"
+    },
+    {
+     "t": "11:56.67",
+     "que_se_ve": "rana dorada con medio cuerpo en el agua",
+     "tamano": "entero",
+     "movimiento": "la cámara se desplaza",
+     "dur_s": 5.08,
+     "entra_por": "papel"
+    },
+    {
+     "t": "12:01.75",
+     "que_se_ve": "rana dorada en una hoja",
+     "tamano": "entero",
+     "movimiento": "casi fija",
+     "dur_s": 4.21,
+     "entra_por": "seco"
+    },
+    {
+     "t": "12:05.96",
+     "que_se_ve": "la rana dorada salta y deja la rama vacía",
+     "tamano": "entero",
+     "movimiento": "cámara fija",
+     "dur_s": 2.79,
+     "entra_por": "seco"
+    },
+    {
+     "t": "12:08.75",
+     "que_se_ve": "Hank en el set",
+     "tamano": "medio",
+     "movimiento": "cámara fija",
+     "dur_s": 9.12,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Retrato, medio cuerpo en el agua, en una hoja y se marcha: cada plano la deja un poco menos. Hank recoge la rama vacía con «Scientists are buying time»."
+  },
+  {
+   "t": "13:06.33–13:36.12",
+   "titulo": "La ráfaga y la ironía",
+   "que_se_dice": "«Some of these efforts are working in small, local, and hard-won ways…» «…we're now moving frogs around to try and save them from it»",
+   "planos": [
+    {
+     "t": "13:06.33",
+     "que_se_ve": "unas manos con guantes llenan cajas de agua",
+     "tamano": "detalle",
+     "movimiento": "cámara fija, con tres saltos dentro de la toma",
+     "dur_s": 2.54,
+     "entra_por": "seco"
+    },
+    {
+     "t": "13:08.88",
+     "que_se_ve": "ranas dentro de las cajas",
+     "tamano": "detalle",
+     "movimiento": "cámara en mano",
+     "dur_s": 1.46,
+     "entra_por": "seco"
+    },
+    {
+     "t": "13:10.33",
+     "que_se_ve": "una rana en un guante azul",
+     "tamano": "detalle",
+     "movimiento": "casi fija",
+     "dur_s": 0.79,
+     "entra_por": "seco"
+    },
+    {
+     "t": "13:11.12",
+     "que_se_ve": "ranas de patas amarillas en su tanque",
+     "tamano": "entero",
+     "movimiento": "casi fija",
+     "dur_s": 2.79,
+     "entra_por": "seco"
+    },
+    {
+     "t": "13:13.92",
+     "que_se_ve": "el tanque desde arriba",
+     "tamano": "general",
+     "movimiento": "casi fija",
+     "dur_s": 2.0,
+     "entra_por": "seco"
+    },
+    {
+     "t": "13:15.92",
+     "que_se_ve": "una rana de patas amarillas, muy cerca y oscura",
+     "tamano": "detalle",
+     "movimiento": "casi fija",
+     "dur_s": 1.92,
+     "entra_por": "seco"
+    },
+    {
+     "t": "13:17.83",
+     "que_se_ve": "Hank más cerca toda la aparición",
+     "tamano": "corto (×1,25)",
+     "movimiento": "cámara fija",
+     "dur_s": 5.83,
+     "entra_por": "seco"
+    },
+    {
+     "t": "13:23.67",
+     "que_se_ve": "rana verde agarrada a una rama",
+     "tamano": "entero",
+     "movimiento": "quieta del todo",
+     "dur_s": 12.46,
+     "entra_por": "seco"
+    }
+   ],
+   "por_que_este_orden": "Llenar, meter las ranas, una en la mano; luego otra especie: juntas, desde arriba y una de cerca. Dos procesos en 11,5 s, y acaba en una cara. Hank de cerca corta la euforia y una rana agarrada a su rama escucha la conclusión. Ni un corte más."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Plano a plano en los JSON de cada parte.",
+  "parte_01": [
+   "1:01.00–1:25.12 De uno a miles",
+   "2:44.71–3:11.79 Cómo mata",
+   "3:11.79–3:27.33 La pregunta que da paso al anuncio",
+   "4:55.12–5:30.00 La pista africana",
+   "5:30.00–6:00.42 Las pruebas de embarazo",
+   "6:35.46–6:57.50 Los que aguantan"
+  ],
+  "parte_02": [
+   "7:14.25–8:01.29 De la granja a la charca",
+   "8:01.29–8:28.50 El culpable",
+   "8:28.50–8:50.88 Tantas especies",
+   "10:06.29–10:48.29 Cómo crían",
+   "12:42.79–12:53.17 La tienda de ladrillos"
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  {
+   "como": "Por la frase: plano nuevo, frase nueva",
+   "donde": "≈49 de 74 cortes secos",
+   "efecto": "no hace falta transición"
+  },
+  {
+   "como": "De general a detalle, en pasos",
+   "donde": "1:48.33 → 2:03.50 (selva, aérea, cascada); 2:16.58 → 2:39.67 (rana, hongo, piel, espora); 7:30.92 → 7:38.00 (granja, caras)",
+   "efecto": "se acerca a la causa"
+  },
+  {
+   "como": "De fuera a dentro sin cortar",
+   "donde": "10:15.58 → 10:28.88 (árbol, hueco, charca)",
+   "efecto": "no se pierde el sitio"
+  },
+  {
+   "como": "La misma escena, cambiada",
+   "donde": "9:13.21 → 9:49.79",
+   "efecto": "la diferencia es la noticia"
+  },
+  {
+   "como": "Por la pared del museo",
+   "donde": "los siete deslizamientos entre marcos",
+   "efecto": "dos piezas parecen vecinas"
+  },
+  {
+   "como": "Por el mismo animal",
+   "donde": "5:04–5:56 (rana de uñas, 4 planos); 11:14–12:08 (rana dorada, 8 con el dibujo)",
+   "efecto": "no hay que presentarlo otra vez"
+  },
+  {
+   "como": "Dibujo y luego real, o al revés",
+   "donde": "0:26.17 → 0:29.08; 10:28.88 → 10:36.50; 11:23.04 → 11:34.25",
+   "efecto": "lo que nadie grabó y la prueba de que existió"
+  }
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos provecho: primero lo que sirve en casi cualquier documental o arregla lo que hoy sale mal; al final, lo vistoso de una vez.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Contar una cifra de pérdida vaciando la escena",
+   "donde": "1:25.12 (de una charca llena a un sapo), 9:13.21 → 9:49.79 (las mismas ramas, sin nadie, para «85%») y 11:34.25 (de 8 ranas a 2 para «70%»)",
+   "por_que_funciona": "Buscas a los que faltan. Se siente la pérdida y no hace falta poner número.",
+   "la_skill_hoy": "`CONTADORES`, `MARCADORES` y `VIDAS` cuentan con cifras o iconos. Nada quita elementos de una escena.",
+   "esfuerzo": "medio: un fondo fijo y recortes PNG que se funden uno a uno; la versión vacía es el fondo solo"
+  },
+  {
+   "que": "Avisar de un recurso sin sujeto y pedirle un motivo",
+   "donde": "11 planos vacíos, 10 con motivo (`planos_vacios.censo`)",
+   "por_que_funciona": "El sitio vacío se usa de prueba, nunca para tapar.",
+   "la_skill_hoy": "`planos_vacios.py` solo mira planos que NO son recurso: un paisaje de stock que no pinta nada pasa sin aviso. Es justo lo que más le preocupa a Lucas.",
+   "esfuerzo": "medio: marcar en BROLL «sitio», «ausencia» o «proceso» y avisar del que no lleve ninguno o pase de 9 s"
+  },
+  {
+   "que": "Un marco de la casa para lo que no es vídeo",
+   "donde": "30 planos y 260,5 s: fotos, esquemas, mapa, dibujos, patrocinio y pin",
+   "por_que_funciona": "Una foto pequeña, un PDF y una web parecen elegidos para el mismo museo, con el crédito en su placa.",
+   "la_skill_hoy": "`documental.md` § 4 lo cita, pero no hay pieza. `m_captura` es de motion. Y una foto no entra como recurso: `comun.py:176` solo admite mp4, mov, m4v, mxf y mkv.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Transiciones con regla: papel al abrir o cerrar marco, deslizar entre marcos, logo al cambiar de apartado",
+   "donde": "30 (29 al borde de un marco), 7 y 5",
+   "por_que_funciona": "Hay 42 en 14 minutos y no cansan, porque cada una significa siempre lo mismo.",
+   "la_skill_hoy": "§ 6 dice que el papel va «entre bloques largos», y no es así. En el motor hay corte y `DESTELLOS`; ninguna cortinilla ni deslizamiento.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Cambiar de ritmo según el ánimo del bloque",
+   "donde": "4,8–6,4 planos por minuto en la pérdida, 8–10 al explicar y 13,9 en la esperanza (12:08.75–13:17.83)",
+   "por_que_funciona": "El ritmo cuenta si la cosa va mal o bien antes que las palabras.",
+   "la_skill_hoy": "§ 2 elige una familia para todo el vídeo y solo acelera la entrada.",
+   "esfuerzo": "bajo: una tabla por bloque en la ficha del vídeo"
+  },
+  {
+   "que": "Quitar la música antes de la frase que pregunta, desmiente o duele",
+   "donde": "11 veces: 1:14, 2:05.5, 2:13.5, 8:11.5, 10:45 (16 s), 13:30…",
+   "por_que_funciona": "Notas el giro antes de entenderlo.",
+   "la_skill_hoy": "`HUECOS_MUSICA` ya lo hace. § 7 lo pide en chistes, tristeza y bloques enteros: faltan preguntas, desmentidos y la frase final.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Ráfaga de proceso, con saltos dentro de la toma",
+   "donde": "12:48.71–12:53.17 (montar la tienda, 3 planos) y 13:06.33–13:17.83 (6 planos y tres saltos a 13:07.00, 13:07.88 y 13:08.33)",
+   "por_que_funciona": "Minutos de trabajo en segundos, en orden, y sube el ánimo.",
+   "la_skill_hoy": "Se puede: `UN_CLIP_UNA_VEZ` cuenta como uno los V seguidos del mismo clip. Falta la regla; § 1 solo prohíbe los saltos mientras habla.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Repetir a propósito una foto o una escena",
+   "donde": "Toughie a 0:29.08, 10:02.46 y 10:48.29; las ramas a 9:13.21 y 9:49.79",
+   "por_que_funciona": "La tercera vez ya es alguien.",
+   "la_skill_hoy": "`REPETIR_CLIP_OK` lo permite solo «porque no hay más». Lucas pidió no repetir stock y se respeta: esto sería solo para el protagonista y para el antes y después.",
+   "esfuerzo": "bajo; que lo decida Lucas"
+  },
+  {
+   "que": "Medallones: otro sujeto sin cortar",
+   "donde": "0:44.25 y 2:06.6 sobre un paisaje; 8:28.50 cinco con vídeo dentro; 13:57.5 junto a quien habla",
+   "por_que_funciona": "Sitio y animal a la vez, y llena el hueco de una toma sosa.",
+   "la_skill_hoy": "Lo más parecido es `m_clip` con `pip`, rectangular y solo en motion. `DATOS` pone cifras junto a la cara, no imágenes.",
+   "esfuerzo": "bajo uno; medio la rejilla con vídeo"
+  },
+  {
+   "que": "Señalar sobre un mapa o un dibujo con animal, flecha, franja y etiqueta",
+   "donde": "6:25.42 (África → Corea, un animal en cada sitio) y 9:25.46 (franja entre 900M y 1150M)",
+   "por_que_funciona": "«No era esta, era esta otra» y «poco sitio donde vivir» se ven en un gesto.",
+   "la_skill_hoy": "`MapaSatelite.tsx` vuela, dibuja el borde y pone nombre; ni foto, ni flecha, ni alturas. A Lucas le gusta el satélite: añadírselo a ese.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Rótulo común que cruza los cortes y cambia de color si el fondo cambia",
+   "donde": "2:35.12–2:44.71, 12:42.79–12:53.17 y 13:11.12–13:17.83 (de verde a crema)",
+   "por_que_funciona": "Se lee una vez y dice «seguimos con lo mismo».",
+   "la_skill_hoy": "No hay regla; paso3 empuja los textos a acabar en el corte si les falta poco, y nada mide el fondo en cada corte.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Cerrar con el plano más quieto",
+   "donde": "13:23.67–13:36.12: foto quieta 12,46 s, sin música desde 13:30, tras el bloque más rápido",
+   "por_que_funciona": "El contraste dice «esto es la conclusión».",
+   "la_skill_hoy": "§ 10 pide cerrar en círculo, pero no dice sobre qué plano ni con qué sonido.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Entrar en el patrocinio con la última frase de la historia y dejar la respuesta para después",
+   "donde": "3:25.27 «Well, it had some help» → «When little frogs get sick…»; la respuesta, a 8:08",
+   "por_que_funciona": "No parece un corte y hay motivo para volver.",
+   "la_skill_hoy": "§ 10 dice cuánto dura y dónde va, no cómo se entra.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Dos recursos a la vez en pantalla, para comparar o sumar",
+   "donde": "2:51.71 (piel sana y enferma) y 12:17.88 (dos especies con ficha)",
+   "por_que_funciona": "La diferencia, o que son varias, se ve sin decirlo.",
+   "la_skill_hoy": "`m_comparacion` y la pantalla partida son de motion, y la partida es presentador + gráfico.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "El término clave, enorme y acortándose con la voz",
+   "donde": "2:20.67–2:29.08: CHYTRIDIOMYCOSIS, luego BATRACHOCHYTRIUM → BD → CHYTRID",
+   "por_que_funciona": "Aprendes la sigla que oirás todo el vídeo.",
+   "la_skill_hoy": "§ 9 pide nombres pequeños sin excepción.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Apurar la toma hasta que el animal se va",
+   "donde": "12:08.1–12:08.75: la rana salta y queda la rama",
+   "por_que_funciona": "La ausencia la hace el propio animal.",
+   "la_skill_hoy": "El registro visual no apunta cuándo un animal sale de cuadro.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Abrir con una pieza de autor lenta",
+   "donde": "0:00–0:20.42, poema leído con tres dibujos; vuelve en 0:26, 8:13, 10:55 y créditos",
+   "por_que_funciona": "Pone la emoción antes que el tema y deja una imagen a la que volver.",
+   "la_skill_hoy": "§ 10 solo conoce la entrada rápida.",
+   "esfuerzo": "alto con dibujo; bajo con planos propios"
+  },
+  {
+   "que": "Meter la cámara dentro del dibujo",
+   "donde": "10:27.9–10:29.6",
+   "por_que_funciona": "Pasa de fuera a dentro como el animal.",
+   "la_skill_hoy": "No existe.",
+   "esfuerzo": "alto"
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "Huecos de música en preguntas, desmentidos y final: `HUECOS_MUSICA`.",
+  "Saltos dentro de una toma de proceso: varios V seguidos del mismo clip.",
+  "Punch-in ×1,25 solo en los giros: `Z_FUERTE = 1.25` ya está en `documental.py`.",
+  "Ritmo por bloque, última frase sobre plano quieto y entrada al patrocinio: solo hace falta escribir la regla."
+ ],
+ "confirma": [
+  "§ 1, modelo A: 13 apariciones, 101,30 s, 14,5 % del contenido, mediana 9,1 s. Justo lo escrito.",
+  "§ 1: sale para tesis, giro, pregunta o puente; nunca presenta especies ni sitios.",
+  "§ 2, familia lenta: mediana 7,0 s y 8,1 planos por minuto.",
+  "§ 3: el recurso entra al principio de la frase y casi nunca tarde (una vez).",
+  "§ 8: ningún efecto en títulos, zooms ni cortes.",
+  "§ 9: ninguna cifra contada en pantalla y sin subtítulos.",
+  "§ 10: título de 5,75 s, patrocinio de 88 s hacia el 24 % y cierre en círculo."
+ ],
+ "corrige": [
+  {
+   "antes": "Ficha vieja: 128 planos",
+   "ahora": "122",
+   "donde": "lista plano a plano de las dos partes"
+  },
+  {
+   "antes": "Ficha vieja y § 8: cortinillas de papel sin sonido, ≈19",
+   "ahora": "30, y suenan 29, muy bajo",
+   "donde": "las más limpias: 5:04.67, 6:25.42 y 6:35.46"
+  },
+  {
+   "antes": "§ 6: el papel rasgado va «entre bloques largos»",
+   "ahora": "Al abrir o cerrar una pieza con marco: 29 de 30",
+   "donde": "todo el vídeo"
+  },
+  {
+   "antes": "§ 6: corte seco 96–99 %",
+   "ahora": "61 % (74 de 121)",
+   "donde": "todo el vídeo"
+  },
+  {
+   "antes": "Ficha vieja: a 11:34, «paneo lateral de la selva»",
+   "ahora": "De ocho ranas quedan dos: es el 70 %",
+   "donde": "11:35.4–11:45.4"
+  },
+  {
+   "antes": "Ficha vieja: punch-in ×1,2 a 13:17.8 y segunda persona ×1,21–1,30",
+   "ahora": "×1,25, y Hank entra ya de cerca; la segunda persona, ×1,40 en el patrocinio y ×1,217 en el cierre",
+   "donde": "13:17.83, 3:38.92, 13:44.12"
+  },
+  {
+   "antes": "Ficha vieja: 0:52 es un vídeo; zooms de 2:23, 2:29 y 5:04 de ×1,046, ×1,01 y ×0,975",
+   "ahora": "Es una foto en marco; los zooms son ×1,10, ×1,046 y ×0,934",
+   "donde": "0:52.38, 2:23.42, 2:29.08, 5:04.67"
+  },
+  {
+   "antes": "§ 2: más de 10 s solo en gráficos o el desenlace",
+   "ahora": "25 planos de más de 10 s: 6 de vídeo, 6 de foto, 7 de dibujo, 3 de gráfico, 3 de Hank",
+   "donde": "sobre todo 5:04–5:56, 6:35–6:57 y 8:13–9:50"
+  },
+  {
+   "antes": "§ 2: un ritmo para todo el vídeo",
+   "ahora": "De 4,8 a 13,9 planos por minuto según el bloque",
+   "donde": "8:13.62–8:50.88 frente a 12:08.75–13:17.83"
+  },
+  {
+   "antes": "§ 4: foto, como mucho ≈10 % del recurso",
+   "ahora": "27 %, y otro 25 % de dibujo y gráfico: de una especie extinguida casi no hay vídeo",
+   "donde": "no cambia lo que pidió Lucas (vídeo primero); el tope no vale para historia ni extinciones"
+  },
+  {
+   "antes": "§ 4: zoom de foto +0,3 a +0,9 %/s",
+   "ahora": "De 0 a 1,9 %/s: retratos quietos, marcos 0,4–1,1 y microscopio 1,9; hacia atrás si habla de muchos o de pérdida",
+   "donde": "ver `zooms`"
+  },
+  {
+   "antes": "§ 9: 0,5–2 textos por minuto, de 0,03–0,06 del alto",
+   "ahora": "2,8 por minuto; especies a 0,069–0,074 y el término clave a 0,12",
+   "donde": "0:44.71, 2:20.67, 12:18.3"
+  },
+  {
+   "antes": "§ 7: ≈13 dB bajo la voz, suena el 50–80 % del tiempo",
+   "ahora": "12–30 dB, y once huecos a propósito de 2,5 a 16 s",
+   "donde": "ver `musica`"
+  },
+  {
+   "antes": "§ 10: la entrada va ×1,5–2 más rápida que el cuerpo",
+   "ahora": "8,8 planos por minuto frente a 8,1: la entrada lenta también vale",
+   "donde": "0:00–0:20.42"
+  }
+ ],
+ "nuevo": [
+  "Vaciar la escena en lugar de poner la cifra (tres veces).",
+  "Las ramas de 9:13.21 vuelven vacías a 9:49.79.",
+  "Tres saltos dentro de la toma de las cajas (13:07.00–13:08.33).",
+  "Rótulo que cambia de color en el corte (13:15.92).",
+  "El reloj de 13:51.54 tapa que son dos grabaciones.",
+  "La niebla se abre en «the forests were quiet» (0:49.7–0:51.75).",
+  "De dónde salen las imágenes: lo dicen los créditos (14:26–14:35) y el agradecimiento con logos (13:36.12).",
+  "Dos vídeos repetidos: zoosporas (6:12.12) y tanque negro (7:23.67)."
+ ],
+ "fallos_suyos": [
+  "5:43.96 y 7:23.67: el mismo tanque casi negro, 19,4 s en total.",
+  "6:12.12: repite las zoosporas con su rótulo.",
+  "1:43.04: hojas para «regional weather patterns».",
+  "12:45.55: dice «tents» y se ven ladrillos; la tienda llega 3–6 s después.",
+  "6:29–6:35: el mapa no dice ni «Asia» ni «Korea».",
+  "5:04.79: rotula la especie 7,5 s antes de decirla.",
+  "2:44.71 y 12:30.50: letras del 2,4–3 % que no se leen.",
+  "8:39.62, 12:53.17 y 12:59.75: ranas vistosas sin decir cuál es.",
+  "12:18.6: título de letra fina sobre foto clara.",
+  "4:52.4: el logo sonoro del patrocinio va 4 dB por encima de los picos de la voz."
+ ],
+ "reglas": [
+  {
+   "regla": "Una cifra que baja se cuenta quitando cosas de la imagen mientras se dice, sin número. Si es un porcentaje, enseña antes la escena llena y, en menos de 30 s, la misma vacía.",
+   "ejemplos": [
+    "1:29–1:34.5, de ≈11 sapos a 1",
+    "9:13.21 → 9:49.79",
+    "11:35.4–11:45.4, de 8 ranas a 2"
+   ],
+   "por_que": "La cuenta la hace quien mira."
+  },
+  {
+   "regla": "Un plano sin animal ni persona solo entra si la frase nombra ese sitio, dice que no queda nadie o es un paso de un proceso. De 5 a 9 s y con algo que se mueva.",
+   "ejemplos": [
+    "1:35.67 «completely intact»",
+    "1:56.79 «wasn't seen in surveys»",
+    "0:34.50 «cloud forests of Panama»"
+   ],
+   "por_que": "10 de 11 cumplen; el que no (1:43.04) es el flojo, y los que pasan de 9 s se hacen largos."
+  },
+  {
+   "regla": "Foto, esquema, mapa o captura: en un marco de la casa casi a todo el alto, con zoom lineal de 0,4–1,1 % por segundo. Se acerca si habla de uno y se aleja si habla de muchos o de pérdida.",
+   "ejemplos": [
+    "cerca: 0:52.38, 4:55.12, 10:36.50",
+    "lejos: 2:51.71, 5:56.12, 11:23.04"
+   ],
+   "por_que": "La foto deja de parecer un apaño y el movimiento dice qué mirar."
+  },
+  {
+   "regla": "Cada transición, un solo trabajo: cortinilla de 12–18 fotogramas al abrir o cerrar marco, deslizar 16–22 entre dos marcos y logo al cambiar de apartado. De vídeo a vídeo, corte seco.",
+   "ejemplos": [
+    "1:25.12 y 1:35.67 (abrir y cerrar)",
+    "9:06.17 y 11:47.00 (deslizar)",
+    "3:27.33 y 13:36.12 (apartado)"
+   ],
+   "por_que": "42 transiciones y no estorban."
+  },
+  {
+   "regla": "El plano entra al principio de la frase; lo que nace encima (etiqueta, ficha, medallón), 8–30 fotogramas antes de su palabra.",
+   "ejemplos": [
+    "9:27.54 «900M» (10 f)",
+    "9:28.90 «1150M» (11 f)",
+    "2:06.67 cerdos (30 f)"
+   ],
+   "por_que": "Acaba de aparecer cuando se oye."
+  },
+  {
+   "regla": "Quita la música 1–3 s antes de la frase que pregunta, desmiente o duele y devuélvela con la siguiente idea.",
+   "ejemplos": [
+    "1:14–1:19.5",
+    "2:13.5–2:16",
+    "10:45–11:01",
+    "13:30–13:39.5"
+   ],
+   "por_que": "El silencio avisa del giro."
+  },
+  {
+   "regla": "Ritmo por bloque: 5–6 planos por minuto en pérdida o rareza, 8–10 al explicar y 13–14 en las soluciones.",
+   "ejemplos": [
+    "10:06.29–10:55.25 (6,1)",
+    "2:16.58–3:11.79 (9,8)",
+    "12:08.75–13:17.83 (13,9)"
+   ],
+   "por_que": "El ritmo cuenta el ánimo."
+  },
+  {
+   "regla": "Un proceso se enseña en orden, con planos de 0,8–2,8 s y saltos dentro de la toma, y acaba en el resultado.",
+   "ejemplos": [
+    "12:48.71–12:53.17, la tienda",
+    "13:06.33–13:11.12, los baños"
+   ],
+   "por_que": "Se entiende sin explicarlo."
+  },
+  {
+   "regla": "Quien presenta sale en la frase sin nada que enseñar: tesis, pregunta, desmentido, giro o puente. De 1,5 a 12 s; ×1,25 solo en los giros.",
+   "ejemplos": [
+    "2:13.17 «But what was it?»",
+    "6:08.83 y 8:08.12, los dos giros",
+    "12:38.58, puente sin imagen"
+   ],
+   "por_que": "13 de 13."
+  },
+  {
+   "regla": "Presenta al protagonista con su imagen más clara y quieta, y vuelve a ella cuando muere o se despide.",
+   "ejemplos": [
+    "0:29.08 → 10:48.29",
+    "5:04.67, foto nítida antes de los tanques oscuros"
+   ],
+   "por_que": "Ya sabes quién es."
+  },
+  {
+   "regla": "Si varios planos comparten nombre o crédito, el rótulo se queda fijo y cruza los cortes; cambia de color si el fondo cambia.",
+   "ejemplos": [
+    "2:39.67",
+    "12:42.79–12:53.17",
+    "13:15.92"
+   ],
+   "por_que": "Se lee una vez."
+  },
+  {
+   "regla": "La última frase, sobre el plano más quieto del vídeo, 10 s o más y sin música. Que dé la vuelta a algo dicho antes.",
+   "ejemplos": [
+    "13:23.67 (12,46 s), que da la vuelta a 8:08.12",
+    "10:55.25, mismo trato para la gran pregunta (15 s)"
+   ],
+   "por_que": "Contrasta con lo rápido y cierra la idea."
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "confirma",
+   "que": "14,5 %, 13 apariciones, mediana 9,1 s. Añadir: vale una frase suelta de 1,5 s (1:23.58), entrar ya de cerca (13:17.83) y dar a otra persona lo que no es historia."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y corrige",
+   "que": "Familia lenta: 7,0 s y 8,1 por minuto. Falta que el ritmo cambie por bloque (4,8–13,9). El tope de 10 s no se sostiene: hay 25 planos más largos."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma",
+   "que": "≈49 de 74 cortes secos al empezar frase o cláusula; una vez tarde. Añadir: lo que nace encima va 8–30 fotogramas antes de su palabra, y en una ráfaga manda la acción."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "corrige",
+   "que": "Vídeo, solo el 49 % del recurso; foto, el 27 %. El orden de Lucas sigue mandando; el tope del 10 % no vale si lo que se cuenta ya no existe."
+  },
+  {
+   "apartado": "§ 5 de dónde sale",
+   "veredicto": "confirma",
+   "que": "Banco de pago más instituciones con crédito, sin igualar color. Añadir: con marco, el crédito va en la placa; y agradecer al final a quien cede imágenes."
+  },
+  {
+   "apartado": "§ 5 bis cada clip una vez",
+   "veredicto": "confirma, con una pregunta",
+   "que": "Los dos vídeos repetidos se notan mal. Repetir a propósito al protagonista o una escena vaciada funciona: que decida Lucas."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "no se sostiene tal como está",
+   "que": "61 % de corte seco y 42 transiciones con regla fija. El papel no va entre bloques: va al borde de los marcos."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "confirma y completa",
+   "que": "Más baja aún (12–30 dB) y con once huecos. Añadir preguntas, desmentidos y última frase."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "corrige",
+   "que": "No son 0–4: son 36, todos de transición o logo y casi inaudibles. Títulos, zooms y cortes, mudos: eso sí."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma y corrige",
+   "que": "Solo nombres, sitios y créditos. Pero 2,8 por minuto, nombres al 7 % y el término clave al 12 %. Cifra en pantalla solo si marca un sitio."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "corrige y completa",
+   "que": "Vale una entrada lenta de 20 s. Sin tarjetas de capítulo: abre Hank o un marco. Faltan: cadena de preguntas, soluciones antes del final, última frase quieta y cómo entrar en el patrocinio."
+  },
+  {
+   "apartado": "Qué le falta para montar uno así sin preguntar",
+   "veredicto": "falta",
+   "que": "1) Escena que se vacía. 2) Marco con placa, y fotos como recurso. 3) Cortinilla y deslizamiento con regla. 4) Motivo escrito para cada plano vacío. 5) Tabla de ritmo por bloque. 6) Medallones. 7) Mapa con animal, flecha y franja. 8) Ráfaga de proceso. 9) Rótulo que cruza cortes. 10) Cómo se entra en el patrocinio y cómo se cierra."
+  }
+ ],
+ "dudas": [
+  "Repetir a propósito choca con «que no se repitan» de Lucas: queda como propuesta, no como regla.",
+  "El recuento de sapos (1:29–1:34.5) y de ranas (11:35–11:46) es a ojo, con la cámara en marcha.",
+  "5:56.12 y 13:23.67 los doy por foto porque nada se mueve; podrían ser vídeos muy quietos.",
+  "1:01.00: suena el golpe, pero no se parece a las otras cortinillas.",
+  "0:19.2: ¿efecto de la paloma o arranque del tema?",
+  "13:51.54: que es otra grabación lo deduzco de la ropa y el peinado.",
+  "Estilo de la música y fuentes: sin confirmar.",
+  "La función de cada plano es un juicio; las duraciones, no."
+ ]
+}
