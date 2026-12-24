@@ -1,0 +1,2463 @@
+{
+ "video": {
+  "id": "1UAPjmFD6Go",
+  "titulo": "True Facts: The Bizarre Ways Cephalopods Make Bebes",
+  "canal": "Ze Frank (True Facts)",
+  "grupo": "documental",
+  "fecha": "2026-10-21",
+  "fps": "23,976 (24000/1001)",
+  "duracion": "11:53 (713,42 s, 17.105 fotogramas); con voz de 0:01.46 a 11:18.96",
+  "hojas_vistas": "Todas: 28 de la parte 1 y 31 de la parte 2 (planos_00–04, medio_00–14 y textos_00–38). Además, tiras propias en `detalle/p1_*.jpg` y `detalle/p2_*.jpg`.",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–5:48.81",
+    "segundos": 348.81,
+    "planos": 47
+   },
+   {
+    "n": 2,
+    "tramo": "5:48.81–11:53.42",
+    "segundos": 364.61,
+    "planos": 43
+   }
+  ],
+  "lista_plano_a_plano": "Los 90 planos, con tiempo, duración, función, origen, tamaño y crédito, están en `planos.lista` de parte_01.json y parte_02.json (carpeta de análisis).",
+  "como_se_ha_medido": "Cortes rehechos con la diferencia entre fotogramas y mirados los dudosos. Marcas, marcos, fundidos y repeticiones, midiendo la imagen. Pitidos, por espectro. Las palabras salen de la transcripción (±1–2 fotogramas). Medianas recalculadas con las dos listas juntas."
+ },
+ "contexto": {
+  "de_que_va": "Cómo consiguen los cefalópodos llevar el esperma de dentro de un cuerpo a dentro del otro, desde el cortejo hasta los huevos.",
+  "que_promete": "0:14.4 «All he has to do is…» y corte a negro. Se cobra en 7:11.39, con el gesto entero a cámara lenta.",
+  "a_quien": "A adultos que quieren reírse. No hace falta saber biología: cada órgano se compara con algo de casa (saco de dormir, manga pastelera, sobre de kétchup).",
+  "tono": "Voz seria que dice barbaridades. La imagen casi nunca hace el chiste: es ciencia de verdad, con su autor en pantalla.",
+  "idea_de_montaje": "Una clase de biología contada como un chiste verde. La voz hace el payaso y la imagen no: enseña ciencia de verdad con su autor en pantalla. El contraste es la gracia.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00.00–0:16.39",
+    "parte": "cold open",
+    "sirve_para": "Imagen tierna, lectura sucia y corte justo antes de verlo."
+   },
+   {
+    "t": "0:16.39–0:41.58",
+    "parte": "planteamiento",
+    "sirve_para": "Qué animales son y por qué lo tienen difícil."
+   },
+   {
+    "t": "0:41.58–1:41.10",
+    "parte": "anatomía",
+    "sirve_para": "La única pieza que hay que entender: una bolsa que traga y escupe agua."
+   },
+   {
+    "t": "1:41.10–2:27.52",
+    "parte": "problema",
+    "sirve_para": "De dentro de aquí a dentro de allí. Tumba las dos soluciones que se te ocurren."
+   },
+   {
+    "t": "2:27.52–3:37.26",
+    "parte": "espermatóforo",
+    "sirve_para": "El hallazgo: por piezas, en esquema y estallando."
+   },
+   {
+    "t": "3:37.26–4:36.86",
+    "parte": "cortejo",
+    "sirve_para": "Baja la carga de datos: se mira y se ríe."
+   },
+   {
+    "t": "4:36.86–4:53.84",
+    "parte": "Patreon",
+    "sirve_para": "16,98 s entre la pregunta («the special arm») y su respuesta."
+   },
+   {
+    "t": "4:53.84–5:16.65",
+    "parte": "brazo especial",
+    "sirve_para": "Enseña la herramienta: brazo normal contra brazo modificado."
+   },
+   {
+    "t": "5:16.65–6:19.05",
+    "parte": "cópula y anclaje",
+    "sirve_para": "Bolsa, paquete y brazo en una escena real; el tubo se clava y un caso médico lo prueba."
+   },
+   {
+    "t": "6:19.05–7:11.39",
+    "parte": "fuera del cuerpo y ella elige",
+    "sirve_para": "Por qué va junto al ojo, y que ella puede quitárselo."
+   },
+   {
+    "t": "7:11.39–7:54.89",
+    "parte": "Marvin y la competencia",
+    "sirve_para": "Paga el gesto del principio y enseña cómo otro macho lo limpia."
+   },
+   {
+    "t": "7:54.89–8:32.64",
+    "parte": "pulpos: de cerca o de lejos",
+    "sirve_para": "Cambio de animal: juntos es peligroso, así que alarga el brazo."
+   },
+   {
+    "t": "8:32.64–9:25.52",
+    "parte": "el brazo del pulpo",
+    "sirve_para": "Dónde está el hueco, cómo es el brazo y cómo trabaja dentro."
+   },
+   {
+    "t": "9:25.52–10:09.15",
+    "parte": "el brazo que se suelta",
+    "sirve_para": "Dos experimentos: el brazo reconoce solo y hasta se va solo."
+   },
+   {
+    "t": "10:09.15–11:02.95",
+    "parte": "la puesta",
+    "sirve_para": "Para qué era todo: los huevos del título."
+   },
+   {
+    "t": "11:02.95–11:19.18",
+    "parte": "epílogo con Jerry",
+    "sirve_para": "Última broma encima de avisos, tienda y Patreon."
+   },
+   {
+    "t": "11:19.18–11:53.42",
+    "parte": "créditos",
+    "sirve_para": "Fuentes y firma, ya sin voz y con música."
+   }
+  ]
+ },
+ "planos": {
+  "total": 90,
+  "segundos": 713.42,
+  "planos_min": 7.6,
+  "solo_contenido": {
+   "que_es": "sin tarjetas, negros ni capturas",
+   "n": 74,
+   "segundos": 643.23,
+   "planos_min": 6.9,
+   "mediana_s": 6.55,
+   "media_s": 8.69,
+   "de_menos_de_2s": 3,
+   "de_mas_de_5s": 55,
+   "de_mas_de_8s": 30,
+   "de_mas_de_10s": 18,
+   "de_mas_de_15s": 11
+  },
+  "por_partes": [
+   {
+    "tramo": "0:00.00–5:48.81",
+    "planos": 41,
+    "mediana_s": 6.42
+   },
+   {
+    "tramo": "5:48.81–11:02.95",
+    "planos": 33,
+    "mediana_s": 7.13,
+    "nota": "más lenta: ya conoces las piezas y se queda mirando"
+   }
+  ],
+  "mas_largos": [
+   {
+    "t": "3:12.73",
+    "dur_s": 24.52,
+    "que": "espermatóforo real al microscopio: estalla y se vacía"
+   },
+   {
+    "t": "7:30.70",
+    "dur_s": 24.19,
+    "que": "sepias cara a cara; él la limpia a chorro"
+   },
+   {
+    "t": "1:17.24",
+    "dur_s": 23.86,
+    "que": "embudo de un pulpo que se abre y se cierra"
+   },
+   {
+    "t": "8:55.08",
+    "dur_s": 22.23,
+    "que": "el brazo dentro del manto; la cámara se aleja hasta ver a los dos"
+   },
+   {
+    "t": "10:09.15",
+    "dur_s": 20.98,
+    "que": "calamar pigmeo poniendo un huevo; triángulo rojo"
+   },
+   {
+    "t": "9:48.63",
+    "dur_s": 20.52,
+    "que": "brazo suelto de argonauta que busca por dónde entrar"
+   },
+   {
+    "t": "5:16.65",
+    "dur_s": 19.81,
+    "que": "cópula de calamar pigmeo, con círculo y flecha"
+   },
+   {
+    "t": "7:54.89",
+    "dur_s": 17.6,
+    "que": "dos pulpos enredados en la arena"
+   },
+   {
+    "t": "6:56.21",
+    "dur_s": 15.18,
+    "que": "hembra pegada al cristal: arranca paquetes y los sopla fuera"
+   },
+   {
+    "t": "1:50.36",
+    "dur_s": 15.06,
+    "que": "dos calamares claros sobre un fondo negro, de noche"
+   },
+   {
+    "t": "8:17.58",
+    "dur_s": 15.06,
+    "que": "un pulpo alarga el brazo por detrás del coral; ella se aclara"
+   },
+   {
+    "t": "2:44.29",
+    "dur_s": 14.6,
+    "que": "espermatóforo tumbado, con una flecha que recorre 5 puntos"
+   }
+  ],
+  "por_que_aguantan": "En casi todos los planos de más de 10 s pasa algo nuevo sin cortar: el tubo estalla (24,52 s), él la limpia a chorro (24,19), el embudo se abre y se cierra (23,86), la cámara sale del detalle (22,23), el brazo suelto busca hasta que entra (20,52). La excepción es 1:50.36: 15,06 s casi quietos bajo un aparte de la voz.",
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Nadie a cámara: voz en off pura."
+   },
+   {
+    "funcion": "sitio",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Ninguno. El mar sale siempre con un animal dentro."
+   },
+   {
+    "funcion": "accion",
+    "n": 34,
+    "segundos": 377.42,
+    "pct": 52.9,
+    "mediana_s": 8.88,
+    "que_es": "El animal, el brazo o el tubo hacen lo que cuenta la frase: perseguir, copular, estallar, soplar, poner."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Ninguno. La reacción la pone la voz sobre el mismo plano (0:37.90, 3:35.48, 8:30.80)."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 23,
+    "segundos": 160.33,
+    "pct": 22.5,
+    "mediana_s": 5.8,
+    "que_es": "La especie, el órgano o el objeto que la frase nombra, muchas veces con flecha."
+   },
+   {
+    "funcion": "dato",
+    "n": 8,
+    "segundos": 49.38,
+    "pct": 6.9,
+    "mediana_s": 5.4,
+    "que_es": "Esquema, comparación o experimento que explica una medida o un mecanismo."
+   },
+   {
+    "funcion": "gracia",
+    "n": 6,
+    "segundos": 34.28,
+    "pct": 4.8,
+    "mediana_s": 5.36,
+    "que_es": "Planos cuyo trabajo es el chiste: brazos abiertos, un negro, el artículo médico (6:13.29), los dos machos (9:20.56)."
+   },
+   {
+    "funcion": "respiro",
+    "n": 4,
+    "segundos": 23.31,
+    "pct": 3.3,
+    "mediana_s": 5.53,
+    "que_es": "Animal a lo suyo mientras la voz anuncia o generaliza: 1:08.23, 2:15.43, 9:17.31 y 9:25.52."
+   },
+   {
+    "funcion": "cta",
+    "n": 5,
+    "segundos": 21.31,
+    "pct": 3.0,
+    "mediana_s": 3.71,
+    "que_es": "Patreon, YouTube y tienda."
+   },
+   {
+    "funcion": "tarjeta",
+    "n": 8,
+    "segundos": 43.84,
+    "pct": 6.1,
+    "mediana_s": 4.94,
+    "que_es": "Aviso del principio y tarjetas del final."
+   },
+   {
+    "funcion": "transicion",
+    "n": 2,
+    "segundos": 3.55,
+    "pct": 0.5,
+    "mediana_s": 1.77,
+    "que_es": "Negro tras Patreon y negro del final."
+   }
+  ],
+  "reparto_aviso": "Una función por plano, a juicio mío. Los segundos se han sumado plano a plano; los % son sobre 713,42 s.",
+  "por_tamano": [
+   {
+    "tamano": "general",
+    "n": 17,
+    "segundos": 166.71,
+    "pct": 23.4,
+    "mediana_s": 8.59,
+    "que_es": "Animal entero con fondo."
+   },
+   {
+    "tamano": "medio",
+    "n": 23,
+    "segundos": 185.89,
+    "pct": 26.1,
+    "mediana_s": 6.21,
+    "que_es": "Animal llenando buena parte del cuadro."
+   },
+   {
+    "tamano": "detalle",
+    "n": 12,
+    "segundos": 161.16,
+    "pct": 22.6,
+    "mediana_s": 10.93,
+    "que_es": "Una parte del cuerpo o el microscopio."
+   },
+   {
+    "tamano": "figura",
+    "n": 18,
+    "segundos": 98.68,
+    "pct": 13.8,
+    "mediana_s": 4.98,
+    "que_es": "Foto fija de artículo."
+   },
+   {
+    "tamano": "esquema",
+    "n": 4,
+    "segundos": 30.78,
+    "pct": 4.3,
+    "mediana_s": 7.44,
+    "que_es": "Animación."
+   },
+   {
+    "tamano": "captura",
+    "n": 5,
+    "segundos": 21.31,
+    "pct": 3.0,
+    "mediana_s": 3.71,
+    "que_es": "Web o tienda."
+   },
+   {
+    "tamano": "negro",
+    "n": 3,
+    "segundos": 5.05,
+    "pct": 0.7,
+    "mediana_s": 1.5,
+    "que_es": "Nada."
+   },
+   {
+    "tamano": "texto",
+    "n": 8,
+    "segundos": 43.84,
+    "pct": 6.1,
+    "mediana_s": 4.94,
+    "que_es": "Tarjetas."
+   }
+  ],
+  "ritmo_por_bloque": [
+   {
+    "bloque": "cold open",
+    "t": "0:00.00",
+    "desde_s": 0.0,
+    "hasta_s": 16.39,
+    "planos": 4,
+    "segundos": 16.39,
+    "planos_min": 14.6,
+    "mediana_s": 3.5,
+    "max_s": 8.8
+   },
+   {
+    "bloque": "planteamiento",
+    "t": "0:16.39",
+    "desde_s": 16.39,
+    "hasta_s": 41.58,
+    "planos": 5,
+    "segundos": 25.19,
+    "planos_min": 11.9,
+    "mediana_s": 4.21,
+    "max_s": 9.34
+   },
+   {
+    "bloque": "anatomía",
+    "t": "0:41.58",
+    "desde_s": 41.58,
+    "hasta_s": 101.1,
+    "planos": 5,
+    "segundos": 59.52,
+    "planos_min": 5.0,
+    "mediana_s": 9.18,
+    "max_s": 23.86
+   },
+   {
+    "bloque": "problema",
+    "t": "1:41.10",
+    "desde_s": 101.1,
+    "hasta_s": 147.52,
+    "planos": 8,
+    "segundos": 46.42,
+    "planos_min": 10.3,
+    "mediana_s": 4.94,
+    "max_s": 15.06
+   },
+   {
+    "bloque": "espermatóforo",
+    "t": "2:27.52",
+    "desde_s": 147.52,
+    "hasta_s": 217.26,
+    "planos": 7,
+    "segundos": 69.74,
+    "planos_min": 6.0,
+    "mediana_s": 5.88,
+    "max_s": 24.52
+   },
+   {
+    "bloque": "cortejo",
+    "t": "3:37.26",
+    "desde_s": 217.26,
+    "hasta_s": 276.86,
+    "planos": 9,
+    "segundos": 59.6,
+    "planos_min": 9.1,
+    "mediana_s": 6.46,
+    "max_s": 9.26
+   },
+   {
+    "bloque": "Patreon",
+    "t": "4:36.86",
+    "desde_s": 276.86,
+    "hasta_s": 293.84,
+    "planos": 4,
+    "segundos": 16.98,
+    "planos_min": 14.1,
+    "mediana_s": 3.82,
+    "max_s": 8.47
+   },
+   {
+    "bloque": "brazo especial",
+    "t": "4:53.84",
+    "desde_s": 293.84,
+    "hasta_s": 316.65,
+    "planos": 3,
+    "segundos": 22.81,
+    "planos_min": 7.9,
+    "mediana_s": 6.42,
+    "max_s": 12.01
+   },
+   {
+    "bloque": "cópula y anclaje",
+    "t": "5:16.65",
+    "desde_s": 316.65,
+    "hasta_s": 379.05,
+    "planos": 6,
+    "segundos": 62.4,
+    "planos_min": 5.8,
+    "mediana_s": 8.74,
+    "max_s": 19.81
+   },
+   {
+    "bloque": "fuera del cuerpo y ella elige",
+    "t": "6:19.05",
+    "desde_s": 379.05,
+    "hasta_s": 431.39,
+    "planos": 5,
+    "segundos": 52.34,
+    "planos_min": 5.7,
+    "mediana_s": 12.22,
+    "max_s": 15.18
+   },
+   {
+    "bloque": "Marvin y la competencia",
+    "t": "7:11.39",
+    "desde_s": 431.39,
+    "hasta_s": 474.89,
+    "planos": 4,
+    "segundos": 43.5,
+    "planos_min": 5.5,
+    "mediana_s": 7.38,
+    "max_s": 24.19
+   },
+   {
+    "bloque": "pulpos: de cerca o de lejos",
+    "t": "7:54.89",
+    "desde_s": 474.89,
+    "hasta_s": 512.64,
+    "planos": 3,
+    "segundos": 37.75,
+    "planos_min": 4.8,
+    "mediana_s": 15.06,
+    "max_s": 17.6
+   },
+   {
+    "bloque": "el brazo del pulpo",
+    "t": "8:32.64",
+    "desde_s": 512.64,
+    "hasta_s": 565.52,
+    "planos": 8,
+    "segundos": 52.89,
+    "planos_min": 9.1,
+    "mediana_s": 4.46,
+    "max_s": 22.23
+   },
+   {
+    "bloque": "el brazo que se suelta",
+    "t": "9:25.52",
+    "desde_s": 565.52,
+    "hasta_s": 609.15,
+    "planos": 4,
+    "segundos": 43.63,
+    "planos_min": 5.5,
+    "mediana_s": 8.53,
+    "max_s": 20.52
+   },
+   {
+    "bloque": "la puesta",
+    "t": "10:09.15",
+    "desde_s": 609.15,
+    "hasta_s": 662.95,
+    "planos": 5,
+    "segundos": 53.8,
+    "planos_min": 5.6,
+    "mediana_s": 9.3,
+    "max_s": 20.98
+   },
+   {
+    "bloque": "epílogo con Jerry",
+    "t": "11:02.95",
+    "desde_s": 662.95,
+    "hasta_s": 679.18,
+    "planos": 5,
+    "segundos": 16.22,
+    "planos_min": 18.5,
+    "mediana_s": 2.67,
+    "max_s": 6.97
+   },
+   {
+    "bloque": "créditos",
+    "t": "11:19.18",
+    "desde_s": 679.18,
+    "hasta_s": 713.42,
+    "planos": 5,
+    "segundos": 34.24,
+    "planos_min": 8.8,
+    "mediana_s": 4.96,
+    "max_s": 14.6
+   }
+  ],
+  "lectura_del_ritmo": "Rápido solo donde no se explica: cold open (14,6 planos por minuto), Patreon (14,1) y epílogo (18,5). Lento donde hay que entender: anatomía 5,0, pulpos 4,8, laboratorio 5,5. Sube a 9–10 en el problema, el cortejo y el brazo del pulpo, que van a una pieza o un gesto por plano.",
+  "cortes_mal_del_detector": {
+   "no_vio": "36 planos frente a 47 reales. Se le escapan los cortes entre dos figuras blancas y entre tomas parecidas del mismo artículo.",
+   "la_ficha_vieja_descarto_y_son_cortes": [
+    "4:06.08 (f5900): de los dos calamares juntos a otra toma, en «Then watch this next move»",
+    "4:12.21 (f6047): a un plano más abierto, en «But listen»"
+   ],
+   "no_los_cuento": [
+    "3:20.07 (f4797): salto de aumento con reenfoque dentro del vídeo de microscopio",
+    "3:26.54: recolocación de la muestra",
+    "5:38.17: barrido borroso del clip acelerado",
+    "4:43.24: cambia el vídeo que suena dentro de la página de Patreon",
+    "5:52.5–5:53 y 6:09.6: cambios de aumento del microscopio",
+    "7:32.5–7:33 y 7:51.5: zoom de la cámara original, continuo en ≈12 fotogramas",
+    "8:55–9:17: alejamiento de cámara, sin corte"
+   ]
+  },
+  "que_dispara_el_recurso": {
+   "la_frase": "De 77 cortes medidos, 61 (79 %) caen a ±0,3 s del inicio de una frase, con un desfase mediano de +0,02 a +0,03 s. No se adelanta: corta con la primera sílaba.",
+   "por_partes": "36 de 44 y 25 de 33",
+   "las_excepciones": "16. Casi todas entran en la palabra que necesita la imagen: «octopuses» (0:28.32), «the first thing» (2:27.52), «this little tip thing» (5:55.81), «where they can store» (7:26.15), «to these sperm mittens» (8:51.20).",
+   "adelanto_de_la_imagen_a_la_palabra": {
+    "medidas": 52,
+    "mediana_s": -1.35,
+    "mediana_fotogramas": -32,
+    "por_partes": "−0,88 s (27 medidas) y −1,78 s (25)",
+    "tarde": "3 de 52: «octopuses» (+0,04 s), «tip» (+0,15) y «documentation» (+4,41, para guardar el chiste)",
+    "ejemplos": [
+     "squids −3,17",
+     "holes −0,88",
+     "white stripe −0,76",
+     "hectocotylus −0,73",
+     "explode −3,26",
+     "Marvin −7,11",
+     "funnel (8:38) −1,37",
+     "two males −0,22",
+     "progesterone −2,22",
+     "jelly −5,39"
+    ]
+   },
+   "las_marcas_van_en_otro_sitio": "El plano llega con la frase; la flecha, con la palabra. De las 17 medidas que nacen dentro de un plano, 15 caen entre −0,13 y +0,19 s de su palabra."
+  },
+  "como_se_elige_entre_tomas": [
+   "La que enseña el órgano nombrado, aunque sea fea: 1:17.24 y 2:33.40 son un embudo en primer plano, no un pulpo bonito.",
+   "La que trae el gesto: en 0:32.24 la sepia abre los brazos en 0:37.3 y la voz se inventa que se ha molestado.",
+   "La que cambia dentro: en 3:55.11 parecen dos sepias y a los 4 s asoma una tercera.",
+   "Con tres tomas del mismo artículo (4:01.74–4:19.18), van en orden de la acción: tocar, soltar tinta, quedarse solo.",
+   "Prefiere el vídeo del científico al stock en cuanto existe: 8 planos y 88,34 s.",
+   "La que permite ver el gesto entero: 6:56.21 dura 15,18 s porque en 7:06.4 ella arranca el paquete y lo sopla.",
+   "La que va de dentro afuera: 8:55.08 empieza dentro del manto y acaba con los dos pulpos.",
+   "Si no hay toma, se saca otra de la que ya hay: 5:55.81 gira 180° el clip de 5:38 para que la punta mire hacia abajo.",
+   "Cuando se acaban las tomas de pulpo, se nota: el naranja sale tres veces en 45 s."
+  ],
+  "repeticiones": {
+   "resumen": "Cuatro. Tres con intención y una por falta de material.",
+   "casos": [
+    {
+     "t": "7:11.39–7:20.36",
+     "de": "0:15.81–0:16.39",
+     "como": "mismo gesto a 1/4 de la velocidad (cada fotograma del cebo son 4 aquí) y sin cortar",
+     "por_que": "Cobra la deuda del principio."
+    },
+    {
+     "t": "5:55.81–6:05.32",
+     "de": "5:38–5:44",
+     "como": "girado 180°, a ≈2/3 de velocidad y en marco",
+     "por_que": "Antes contaba el estallido; ahora, la punta y el pegamento."
+    },
+    {
+     "t": "6:19.05–6:32.98",
+     "de": "5:16.65–5:36.46",
+     "como": "parece otro trozo del mismo vídeo, con el mismo círculo",
+     "por_que": "Retoma la cópula donde la dejó."
+    },
+    {
+     "t": "9:25.52–9:28.77",
+     "de": "9:17.31–9:20.56",
+     "como": "los mismos 78 fotogramas, con 1 de diferencia, 4,96 s después; luego sigue 2,8 s más",
+     "por_que": "Relleno: no parece buscado."
+    }
+   ]
+  },
+  "color_entre_planos": "No se iguala nada. Pasa de figura blanca a agua oscura sin suavizar (2:39.28, de 97 a 232 de brillo; 7:20.36; 8:12.49). Solo cose lo oscuro con lo oscuro: esquema negro → microscopio negro (3:12.73)."
+ },
+ "planos_vacios": {
+  "resumen": "Ninguno de suelo, techo, cielo, pasillo, espaldas o fondo sin animal en 11:53. Solo tres negros, los tres a propósito y los tres con voz.",
+  "n": 3,
+  "segundos": 5.05,
+  "censo": [
+   {
+    "t": "0:16.39",
+    "dur_s": 1.5,
+    "que": "negro",
+    "encima": "«Let's back up a bit»",
+    "veredicto": "a propósito: tapa lo que iba a verse"
+   },
+   {
+    "t": "4:52.96",
+    "dur_s": 0.88,
+    "que": "negro",
+    "encima": "«Thank you»",
+    "veredicto": "a propósito: cierra Patreon antes de volver"
+   },
+   {
+    "t": "11:02.95",
+    "dur_s": 2.67,
+    "que": "negro",
+    "encima": "el final de «It's a f***ing complicated process» y «What? No, Jerry»",
+    "veredicto": "a propósito: parece que ha acabado y sigue"
+   }
+  ],
+  "los_mas_flojos": [
+   {
+    "t": "9:17.31",
+    "dur_s": 3.25,
+    "que": "pulpo naranja quieto"
+   },
+   {
+    "t": "9:25.52",
+    "dur_s": 6.05,
+    "que": "el mismo, repetido"
+   }
+  ],
+  "el_mas_dificil_de_leer": "2:33.40: un pulpo camuflado en un hueco. Vale porque se ve el embudo, que es lo que se nombra 1,94 s después.",
+  "leccion": "Si no hay imagen de lo que se dice, no pone ambiente. Hace una de tres cosas: se queda en el plano anterior (1:50.36, 15 s), dibuja (1:45.48, 3:01.72, 8:32.64) o reutiliza un clip con otra tarea (5:55.81). La única vez que tira de relleno es el pulpo naranja (9:17.31 y 9:25.52), y se nota."
+ },
+ "humor_resumen": "20 momentos, casi todos de voz sobre imagen seria. Solo dos chistes se hacen con texto o imagen añadida: la señal DO NOT ENTER (4:29.02) y SEXY ARM (8:46.03). Mecánica repetida: el animal hace algo y la voz reacciona 0,2–0,8 s después. Nunca hay zoom, golpe ni música para subrayar.",
+ "humor": [
+  {
+   "t": "0:15.81–0:17.89",
+   "que_pasa": "La sepia pequeña abre los brazos 0,58 s y corte a negro de 1,50 s.",
+   "antes": "«All he has to do is…»",
+   "remate": "«Let's back up a bit», 0,05 s después del negro.",
+   "por_que": "El negro hace de censura sin decirlo."
+  },
+  {
+   "t": "0:37.3–0:39.2",
+   "que_pasa": "La sepia clara abre los brazos ella sola.",
+   "antes": "El taco pitado de 0:36.94.",
+   "remate": "«Oh, you alright there, Tallulah?», 0,6 s después del gesto.",
+   "por_que": "Parece que el animal ha oído el taco."
+  },
+  {
+   "t": "1:50.36–2:05.42",
+   "que_pasa": "Discute con Jerry, a quien nunca se oye.",
+   "antes": "«It's a bit like if we had sex.»",
+   "remate": "«Again, Jerry, it sounds like I'm the one doing it.»",
+   "por_que": "15,06 s del mismo plano, dos calamares quietos: nada compite con la voz."
+  },
+  {
+   "t": "2:11.84–2:15.43",
+   "que_pasa": "Dos figuras de 1,79 s, la misma con el pene flácido y erecto.",
+   "antes": "«And there it is. But that's flaccid.»",
+   "remate": "La segunda figura, con «This is what it looks like erect».",
+   "por_que": "Son los dos planos de contenido más cortos después del cebo; el corte es el chiste."
+  },
+  {
+   "t": "3:16.9–3:19.2",
+   "que_pasa": "«Now wait for it, and…» y el tubo sale disparado en 3:18.4.",
+   "antes": "0,45 s de silencio.",
+   "remate": "Otros 0,35 s callado y «that's just the start of it».",
+   "por_que": "La voz se quita de en medio cuando pasa lo bueno."
+  },
+  {
+   "t": "3:34.7–3:36.8",
+   "que_pasa": "El paquete se rompe por un lado.",
+   "antes": "«…some chemistry with your partner».",
+   "remate": "«Oop, got a little leaky back there», 0,75 s después.",
+   "por_que": "La imagen va primero y la voz disimula."
+  },
+  {
+   "t": "3:42.2–3:45.6",
+   "que_pasa": "Marvin habla: «Hey, what's your favorite kind of sand?»",
+   "antes": "«Make sure there's a vibe.»",
+   "remate": "«I mean, they can't talk», ya con otro plano.",
+   "por_que": "La sepia pequeña persigue a la grande justo entonces."
+  },
+  {
+   "t": "3:55.11–4:01.74",
+   "que_pasa": "Dos sepias enzarzadas; se separan y sale otra.",
+   "antes": "«What's got eight thumbs and likes to get laid?»",
+   "remate": "«There's three of them», en 3:58.94, cuando asoma.",
+   "por_que": "El plano guarda la sorpresa 4 s."
+  },
+  {
+   "t": "4:16.4–4:19.18",
+   "que_pasa": "El calamar cambia de color tras pasarse con la tinta.",
+   "antes": "«Apparently it's a turn-off.»",
+   "remate": "«Now look at that, he's embarrassed», 0,3 s después.",
+   "por_que": "Le da una emoción a algo que ya está pasando."
+  },
+  {
+   "t": "4:28.43–4:30.40",
+   "que_pasa": "Señal DO NOT ENTER pegada al lado de la sepia, justo en «white».",
+   "antes": "«…something similar to a white stripe we use».",
+   "remate": "La raya blanca de la señal.",
+   "por_que": "El único chiste hecho solo con imagen. La flecha se va 0,59 s antes para dejar sitio."
+  },
+  {
+   "t": "5:29.8–5:30.4",
+   "que_pasa": "Un chorro blanco dentro del círculo.",
+   "antes": "«…grenades into his mantle cavity».",
+   "remate": "«Bloop», 0,2 s después del chorro.",
+   "por_que": "La onomatopeya señala algo que se te escapaba."
+  },
+  {
+   "t": "6:13.29–6:19.05",
+   "que_pasa": "La primera página de un artículo médico real, quieta 5,76 s.",
+   "antes": "El caso de alguien a quien se le clavó un paquete en la boca. La voz avisa de que está documentado 4,41 s antes de enseñarlo.",
+   "remate": "«No, for the last time, honey, I was eating squid», justo cuando entra la página.",
+   "por_que": "La página es la prueba y a la vez la excusa del paciente."
+  },
+  {
+   "t": "6:37–6:38.5",
+   "que_pasa": "El macho alarga el brazo.",
+   "antes": "«Watch for that arm…»",
+   "remate": "«Bang», con el gesto.",
+   "por_que": "Dice dónde mirar y luego solo pone el golpe."
+  },
+  {
+   "t": "7:01.4–7:10.4",
+   "que_pasa": "Ella arranca un paquete y lo sopla fuera (7:06.4–7:08).",
+   "antes": "«…wouldn't shut up about his new AI startup».",
+   "remate": "Taco pitado en 7:06.37, a la vez que el tirón, y «Oh, man» en 7:10.4.",
+   "por_que": "El motivo es inventado y el tirón es real: 15,18 s sin cortar para que coincidan."
+  },
+  {
+   "t": "7:46.98–7:54.89",
+   "que_pasa": "Él le limpia la boca a chorro.",
+   "antes": "«blowjob»",
+   "remate": "«pun intended» y «slap that grenade. That's what they call it».",
+   "por_que": "Tres chistes seguidos sobre el mismo plano de 24,19 s."
+  },
+  {
+   "t": "7:59–8:06",
+   "que_pasa": "Dos pulpos hechos un nudo.",
+   "antes": "«exactly like how I think sex should look like»",
+   "remate": "El ojo que asoma.",
+   "por_que": "Describe lo que hay, y eso ya es gracioso."
+  },
+  {
+   "t": "8:21–8:32.64",
+   "que_pasa": "El macho estira el brazo por detrás del coral; ella se aclara en 8:30.0–8:30.5.",
+   "antes": "«yawn and stretch at the movie theater»",
+   "remate": "«Whoa, you just did something, right?», en 8:30.80, 0,3 s después del cambio.",
+   "por_que": "La comparación te hace mirar el brazo y el color hace de respuesta."
+  },
+  {
+   "t": "8:46.03–8:47.78",
+   "que_pasa": "SEXY ARM con una flecha que sigue al brazo.",
+   "antes": "La voz dice «arm».",
+   "remate": "El rótulo, 0,49 s después de la palabra; se va a los 1,75 s.",
+   "por_que": "El único rótulo de broma del cuerpo del vídeo. Lo demás son nombres serios."
+  },
+  {
+   "t": "9:20.56–9:25.52",
+   "que_pasa": "Foto de dos machos, cada uno con un brazo dentro de la misma hembra.",
+   "antes": "«two males»",
+   "remate": "«Nice to meet you. Oh, s***, we dropped them. You know which one's yours?»",
+   "por_que": "Una foto quieta de laboratorio convertida en una conversación."
+  },
+  {
+   "t": "11:02.95–11:18.6",
+   "que_pasa": "Bronca con Jerry encima de los avisos, la tienda y Patreon.",
+   "antes": "«It's a f***ing complicated process» y negro de 2,67 s.",
+   "remate": "«You want to live in that world?», y 0,6 s después entra la música.",
+   "por_que": "Lo que la gente se salta lleva el último chiste."
+  }
+ ],
+ "letras": {
+  "por_que_cuento_asi": "Rótulos propios de quien edita, por un lado; los créditos, aparte. No cuento lo que ya venía escrito en la figura ni las etiquetas del 3D, que van pegadas a la animación.",
+  "total_propios": 6,
+  "por_minuto": 0.6,
+  "creditos_n": 45,
+  "creditos_segundos": 384.09,
+  "creditos_pct": 53.8,
+  "fuentes_distintas": 24,
+  "tipos": [
+   {
+    "tipo": "tarjeta de aviso",
+    "t": "0:00.00–0:01.21",
+    "para_que": "Aviso de que no es para niños, con el chiste dentro.",
+    "como": "2 líneas en blanco sobre negro, centradas; bloque del 38 % del ancho, mayúscula ≈3 % del alto. 29 fotogramas: no da tiempo a leerla entera sin parar el vídeo.",
+    "entrada_salida": "a corte"
+   },
+   {
+    "tipo": "píldora PATREON.COM/TRUEFACTS",
+    "t": "4:41.66–4:44.49",
+    "para_que": "La dirección que hay que escribir.",
+    "como": "Amarillo #f0ea91 sobre caja gris redondeada y transparente, 81 % del ancho × 15 % del alto; letra ≈10 % del alto. Es la más grande del tramo.",
+    "entrada_salida": "a corte, en la palabra «patreon» (0 fotogramas de desfase)",
+    "dura_s": 2.84
+   },
+   {
+    "tipo": "señal DO NOT ENTER",
+    "t": "4:29.02–4:30.40",
+    "para_que": "El chiste.",
+    "como": "Foto recortada de la señal, sobre el blanco que queda a la derecha de la figura.",
+    "entrada_salida": "a corte, en «white» (0 fotogramas)",
+    "dura_s": 1.38
+   },
+   {
+    "tipo": "MODIFIED (HECTOCOTYLUS) / NOT MODIFIED",
+    "t": "5:05.85–5:12.27",
+    "para_que": "Comparar dos brazos que se parecen.",
+    "como": "Negra sobre blanco, mayúscula ≈4,5 % del alto, a la izquierda de cada brazo.",
+    "entrada_salida": "a corte con la figura, 0,73 s antes de decir «hectocotylus»",
+    "dura_s": 6.42
+   },
+   {
+    "tipo": "etiquetas de los animales 3D",
+    "t": "0:59.06–1:08.23 y 8:32.64–8:38.35",
+    "para_que": "Nombrar órganos y especies.",
+    "como": "Pastillas negras con letra de ≈1,6 % del alto. No se leen en el móvil.",
+    "entrada_salida": "con el plano"
+   },
+   {
+    "tipo": "crédito de la fuente",
+    "n": 45,
+    "para_que": "Decir de quién es la imagen: «Apellido, X. et al.»",
+    "como": "Arriba a la derecha, pegado al borde (llega al 99 % del ancho), a ≈3,5 % del alto. Mayúscula ≈3,7 % del alto. Gris medio transparente, igual sobre blanco que sobre negro.",
+    "entrada_salida": "a corte, dura el plano entero",
+    "aviso": "En el móvil no se lee; está para cumplir."
+   },
+   {
+    "tipo": "FUNNEL",
+    "t": "8:38.35–8:42.06",
+    "para_que": "Nombrar el hueco en una foto antigua que no se entiende.",
+    "como": "Mayúsculas, sobre la foto en blanco y negro.",
+    "entrada_salida": "a corte con el plano, 1,37 s antes de la palabra",
+    "dura_s": 3.71
+   },
+   {
+    "tipo": "SEXY ARM ➡",
+    "t": "8:46.03–8:47.78",
+    "para_que": "El chiste.",
+    "como": "Blanco, alto ≈4,6 % del cuadro, en x ≈41 % e y ≈79 %; sigue al brazo.",
+    "entrada_salida": "a corte, 0,49 s después de «arm»",
+    "dura_s": 1.75
+   },
+   {
+    "tipo": "tarjetas finales",
+    "t": "11:05.62–11:53.42",
+    "para_que": "Rigor, agradecimientos, bancos, música, 24 referencias y firma.",
+    "como": "Texto pequeño sobre negro. Bibliografía: 5, 6, 6 y 7 referencias, 4,8–5 s por tarjeta. Patreon, con la dirección en amarillo pálido.",
+    "entrada_salida": "a corte; la firma se apaga en 11:48–11:53",
+    "aviso": "No da tiempo a leerlas. La de los bancos dura 1,38 s."
+   }
+  ],
+  "ya_venian_en_el_clip": [
+   "triángulos rojos de Iwata (10:27.1–10:29.2 y desde 10:32.6)",
+   "«Female» y «Male» (9:31.57)",
+   "DMSO, Nootkatone y Progesterone (9:38.70)",
+   "«Sperm masses» (7:26.15)",
+   "«Ligula» y «Calamus» (8:51.20)"
+  ],
+  "detras_de_la_persona": "Ninguna: no hay persona. Tampoco pasa ningún animal por delante de una letra.",
+  "fuente": "Parece Helvetica Neue Condensed Bold en todo, a ojo. Libres parecidas: Roboto Condensed Bold y Archivo Narrow Bold.",
+  "sin_texto": [
+   "«mantle» (0:45.9), el término clave: solo flecha",
+   "los nombres de los animales: se enseñan, no se rotulan",
+   "las comparaciones («frosting piping bag», «ketchup packet»): ninguna se dibuja",
+   "las piezas de una foto (2:45–2:58, 7:24): la flecha basta",
+   "todos los chistes menos dos, los subtítulos, los capítulos y el título del vídeo"
+  ]
+ },
+ "zooms": {
+  "de_quien_edita": 0,
+  "resumen": "Ninguno en 11:53. Las 18 figuras están a escala 1,000 de principio a fin. Los acercamientos que se ven son de la cámara original o del microscopio.",
+  "como_se_acerca_entonces": "Cambiando de plano, de la figura entera a la ampliada (2:44.29 → 2:58.89 y 5:05.85 → 5:12.27), o eligiendo un clip que ya se mueve (8:55.08, 10:49.27).",
+  "duda": "El acercamiento de 10:49.27 (≈×2,5) parece de cámara porque cambia la perspectiva."
+ },
+ "transiciones": {
+  "cambios": 89,
+  "corte_seco": 84,
+  "corte_seco_pct": 94.4,
+  "cuenta": "46 cambios de la parte 1, 42 de la 2 y el corte entre las dos (5:48.81).",
+  "sonido": "Ninguna lleva sonido.",
+  "fundidos": [
+   {
+    "t": "0:01.25",
+    "que": "de negro a la primera imagen",
+    "fotogramas": 13,
+    "sirve_para": "entrar suave tras el aviso"
+   },
+   {
+    "t": "0:17.89",
+    "que": "de negro a las sepias",
+    "fotogramas": 20,
+    "sirve_para": "volver a empezar después del corte a negro"
+   },
+   {
+    "t": "4:51.42",
+    "que": "la página de YouTube se va a blanco y luego a negro",
+    "fotogramas": 37,
+    "sirve_para": "cerrar Patreon, encima de «this one will be a challenge»"
+   },
+   {
+    "t": "4:53.84",
+    "que": "de negro a la figura del brazo",
+    "fotogramas": 64,
+    "sirve_para": "2,7 s sobre «Where were we? Oh right, the special arm»: la imagen se acuerda a la vez que la voz"
+   },
+   {
+    "t": "10:58.58–11:02.95",
+    "que": "de los huevos a negro",
+    "fotogramas": 105,
+    "sirve_para": "4,38 s encima de la última frase: la imagen acaba antes que la voz"
+   }
+  ],
+  "regla": "Los cinco fundidos tocan un negro. Sirven para entrar, tapar, cerrar un paréntesis, volver o despedirse; nunca unen dos planos.",
+  "dentro_del_cta": "El carrusel de YouTube pasa en 4–5 fotogramas en 4:46.0, 4:47.6, 4:49.4 y 4:52.0.",
+  "aparte": "La firma final se apaga entre 11:48 y 11:53."
+ },
+ "musica": {
+  "aviso": "Claude no oye. Nivel medido en la pista sin voz; el género lo da el clasificador.",
+  "segundos_con_musica": 50.5,
+  "pct": 7.1,
+  "segundos_bajo_la_narracion": 0,
+  "tramos": [
+   {
+    "t": "0:00–4:36.9",
+    "que": "nada (pista sin voz a ≈−50 dB)",
+    "consigue": "Todo el peso en la voz. No hay ambiente de mar ni sonido de acuario."
+   },
+   {
+    "t": "4:36.9–4:53.2",
+    "que": "música de unos 117 pulsos por minuto, funk o jazz según el clasificador",
+    "nivel_db": -31.3,
+    "bajo_la_voz_db": 12.5,
+    "entra": "con el corte de 4:36.86",
+    "sale": "ya en negro",
+    "consigue": "Avisa de que esto es un paréntesis. Al callarse, sabes que ha vuelto el vídeo."
+   },
+   {
+    "t": "4:53.2–11:19.18",
+    "que": "nada",
+    "consigue": "386 s de voz sola. El peso lo llevan el guion y la imagen."
+   },
+   {
+    "t": "11:19.18–11:53.4",
+    "que": "swing alegre, ≈99 pulsos por minuto",
+    "nivel_db": -19.5,
+    "entra": "a corte con la bibliografía, 0,6 s después de «that world?»",
+    "consigue": "Primer momento sin voz: dice que ahora sí ha acabado. La tarjeta dice que es del propio autor («Outro music by me») y la transcripción oye «Grenade, grenade» en 11:27.70 y 11:37.15."
+   }
+  ],
+  "que_se_consigue": "La música marca lo que no es el vídeo: la petición y los créditos. Al callarse en 4:53.2 sabes que vuelve el tema; al sonar en 11:19.18 sabes que se ha acabado.",
+  "voz": {
+   "palabras": 2430,
+   "palabras_por_minuto": 215,
+   "nivel_db": -19.2,
+   "silencios_de_mas_de_0_35_s": 23,
+   "el_mas_largo": "0,60 s en 10:41.6, antes de «Sometimes»",
+   "donde_importan": "3:16.9 y 3:19.2, a los dos lados del estallido"
+  },
+  "volumen_del_video": "−17,0 LUFS, con 2,2 de rango: muy plano."
+ },
+ "sonido": {
+  "resumen": "Voz sola. No se oye el agua, ni un acuario, ni un animal. Ningún sonido en cortes, flechas, rótulos ni fundidos. Los únicos efectos son cinco pitidos.",
+  "efectos_confirmados": [
+   {
+    "que": "pitido de censura",
+    "n": 5,
+    "donde": [
+     "0:36.935–0:37.047 (0,11 s)",
+     "3:00.703–3:00.858 (0,155 s)",
+     "7:06.365–7:06.520",
+     "9:23.503–9:23.658",
+     "11:02.018–11:02.173"
+    ],
+    "como": "Tono puro de 1000 Hz a ≈−17 dB, 4 dB por debajo de la voz de al lado (−13). Tapa solo la vocal: se oyen el principio y el final de la palabra, así que se entiende."
+   }
+  ],
+  "tarde_o_a_tiempo": "Dos van con un gesto: 0:36.94, 0,3 s antes de que la sepia abra los brazos, y 7:06.37, con el tirón de la hembra.",
+  "cuando_baja_todo_para_oirlo": "Nunca: no hay sonido de sitio que dejar oír."
+ },
+ "presencia": {
+  "n": 0,
+  "segundos": 0,
+  "pct_del_video": 0.0,
+  "resumen": "Quien narra no sale nunca. Solo se ve su avatar, muy pequeño, en la página de YouTube (4:44.49–≈4:52).",
+  "como_se_nota_que_hay_alguien": [
+   "Primera persona y opiniones: «that's the plural I'm using, and I don't want to hear about it» (0:29).",
+   "Jerry, un interlocutor al que no se oye: abre un aparte en 1:52.1 y protagoniza el epílogo (11:05.5).",
+   "Pone voz a los animales: 0:37.90, 3:42.2, 9:22.68.",
+   "Mira contigo: «watch for that arm» (6:37), «do you remember that little packet of glue?» (5:58.5), «there's three of them» (3:58.94)."
+  ],
+  "por_que_importa": "Sin cara en pantalla, el personaje es la voz. Por eso puede ir sin música y sin efectos."
+ },
+ "origen_del_recurso": [
+  {
+   "origen": "laboratorio",
+   "n": 24,
+   "segundos": 267.06,
+   "pct": 37.4,
+   "mediana_s": 9.28,
+   "que_es": "Vídeo que acompaña a un artículo científico, con apellido en pantalla."
+  },
+  {
+   "origen": "stock",
+   "n": 24,
+   "segundos": 222.6,
+   "pct": 31.2,
+   "mediana_s": 6.86,
+   "que_es": "Vídeo de naturaleza sin crédito en pantalla; lo llamo stock por eso."
+  },
+  {
+   "origen": "figura",
+   "n": 18,
+   "segundos": 98.68,
+   "pct": 13.8,
+   "mediana_s": 4.98,
+   "que_es": "Foto fija de un artículo."
+  },
+  {
+   "origen": "animacion",
+   "n": 4,
+   "segundos": 30.78,
+   "pct": 4.3,
+   "mediana_s": 7.44,
+   "que_es": "Animales 3D (3 planos) y un esquema de línea. Sin crédito."
+  },
+  {
+   "origen": "youtube_ajeno",
+   "n": 4,
+   "segundos": 24.11,
+   "pct": 3.4,
+   "mediana_s": 7.28,
+   "que_es": "Canal de buceo Adventure Anonymous, con su nombre: Marvin y Tallulah."
+  },
+  {
+   "origen": "captura",
+   "n": 5,
+   "segundos": 21.31,
+   "pct": 3.0,
+   "mediana_s": 3.71,
+   "que_es": "Páginas de Patreon y YouTube, y productos de la tienda."
+  },
+  {
+   "origen": "negro",
+   "n": 3,
+   "segundos": 5.05,
+   "pct": 0.7,
+   "mediana_s": 1.5,
+   "que_es": "Pantalla en negro."
+  },
+  {
+   "origen": "grafico",
+   "n": 8,
+   "segundos": 43.84,
+   "pct": 6.1,
+   "mediana_s": 4.94,
+   "que_es": "Tarjetas de texto."
+  }
+ ],
+ "origen_lectura": "Lo científico (vídeo de laboratorio y figuras) suma 365,74 s, el 51,3 % del vídeo; el stock, el 31,2 %. En la primera mitad manda el stock (40,0 %) y en la segunda, el laboratorio (49,0 %): empieza bonito y acaba enseñando pruebas.",
+ "como_parecen_del_mismo_video": "No lo intenta con la imagen: ni color, ni grano, ni viñeta. Los une la voz continua, el crédito siempre en el mismo sitio, la misma flecha y que cada clip llega para una frase concreta. A lo pequeño le pone un marco redondeado sobre negro.",
+ "movimiento_en_lo_quieto": {
+  "figuras": "18 figuras, 98,68 s (13,8 %), mediana 4,98 s. Ninguna se mueve ni se acerca. De 1,79 a 14,60 s.",
+  "que_las_mantiene_vivas": "Dos de las largas llevan flechas: una que salta a cinco sitios (14,60 s) y dos que entran a los 8 s (12,01 s). El resto dura 6,42 s o menos.",
+  "como_van_puestas": {
+   "lienzo": "Sobre blanco, que es el fondo del propio artículo; si la foto es negra, a sangre sobre negro (2:27.52 y 4:53.84).",
+   "ocupan_ancho_x_alto_pct": {
+    "2:11.84": "77×74",
+    "2:13.63": "77×66",
+    "2:39.28": "68×87",
+    "2:44.29": "95×69",
+    "2:58.89": "94×69",
+    "4:24.14": "58×70",
+    "5:05.85": "74×83",
+    "5:12.27": "90×82",
+    "7:20.36": "49×92",
+    "8:12.49": "91×81",
+    "8:38.35": "38×81"
+   },
+   "clip_4_3": "El de Sato (5:36.46) va a toda la altura con los lados en negro: no lo recorta.",
+   "clips_pequenos": "En vez de ampliarlos, los pone en un marco de esquinas redondeadas, 56,6 × 77,8 %, centrado (5:48.81–6:13.29, 7:26.15 y 7:30.70).",
+   "acuario_de_villar": "74 × 74 % y 65 × 65 %, esquinas rectas (9:31.57 y 9:38.70)"
+  },
+  "flechas_y_circulos": {
+   "como_son": "Flecha maciza, sin borde ni sombra, ≈5,5 % del ancho × 8 % del alto; blanca, y negra si el fondo es blanco (7:24.36). Círculo blanco de ≈30 % del alto. Con el círculo usa otra flecha, fina, para no confundirlas.",
+   "entrada": "A corte, sin animación ni sonido.",
+   "salida": "Se van antes de que hable de otra cosa, no con el plano. La más corta dura 0,54 s.",
+   "lista": [
+    {
+     "t": "0:41.58–0:44.63",
+     "que": "una al lomo",
+     "palabra": "con el corte; «this sort of sleeping bag thing»"
+    },
+    {
+     "t": "0:50.80–0:51.51",
+     "que": "dos a los agujeros, siguen al animal",
+     "palabra": "«holes» +0,13 s"
+    },
+    {
+     "t": "1:26.46–1:29.34",
+     "que": "al agujero; se va cuando se cierra",
+     "palabra": "«hole» 0,00 s"
+    },
+    {
+     "t": "1:31.97–1:33.09",
+     "que": "al embudo",
+     "palabra": "«funnel» +0,11 s"
+    },
+    {
+     "t": "1:46.77 y 1:49.61",
+     "que": "una al macho y otra a la hembra; la primera se queda",
+     "palabra": "«here» +0,19 y +0,01 s"
+    },
+    {
+     "t": "2:45.58, 2:48.38, 2:51.42, 2:55.09 y 2:57.01",
+     "que": "la misma flecha en cinco sitios de una foto",
+     "palabra": "«The», «inside», «Then», «Then», «then»: de −0,13 a +0,06 s"
+    },
+    {
+     "t": "4:24.14–4:28.43",
+     "que": "a la raya blanca",
+     "palabra": "con la figura, 0,76 s antes de «white stripe»"
+    },
+    {
+     "t": "5:01.93–5:05.85",
+     "que": "dos a las zonas lisas del brazo",
+     "palabra": "«And usually» −0,11 s"
+    },
+    {
+     "t": "5:18.03–5:36.46",
+     "que": "círculo que sigue la zona",
+     "palabra": "0,91 s antes de «Alright, the circle»"
+    },
+    {
+     "t": "5:23.16–≈5:29.95",
+     "que": "flecha fina al brazo",
+     "palabra": "«The arrow's pointing» −0,28 s"
+    },
+    {
+     "t": "6:19.05–6:29.68",
+     "que": "círculo que sigue la zona",
+     "palabra": "con el plano; se va 0,16 s antes de «And this gentleman»"
+    },
+    {
+     "t": "6:21.88–≈6:24.5",
+     "que": "flecha fina",
+     "palabra": "«things» +0,08 s"
+    },
+    {
+     "t": "6:53.45–6:54.00",
+     "que": "flecha a la boca",
+     "palabra": "«mouth» +0,09 s"
+    },
+    {
+     "t": "6:55.67–6:56.21",
+     "que": "flecha al sifón",
+     "palabra": "«up» −0,03 s"
+    },
+    {
+     "t": "7:24.36–7:26.15",
+     "que": "tres flechas negras a la vez",
+     "palabra": "«pockets» +0,16 s"
+    },
+    {
+     "t": "8:46.03–8:47.78",
+     "que": "flecha con SEXY ARM",
+     "palabra": "0,49 s después de «arm»"
+    }
+   ]
+  },
+  "esquemas": [
+   {
+    "t": "0:59.06",
+    "dur_s": 9.18,
+    "que": "Calamar 3D en corte: puntos de agua que corren y el manto que se hincha entre 1:00.9 y 1:01.7."
+   },
+   {
+    "t": "1:45.48",
+    "dur_s": 4.88,
+    "que": "Dos calamares 3D quietos; solo aparecen las flechas."
+   },
+   {
+    "t": "3:01.72",
+    "dur_s": 11.01,
+    "que": "Línea sobre negro: la tapa salta en 3:01.9–3:02.2 (≈0,8 s antes de «broken»), sube la presión en 3:04.7, el saco avanza en 3:05.2–3:07.7 y sale vuelto en 3:08–3:12, hasta «inside out»."
+   },
+   {
+    "t": "8:32.64",
+    "dur_s": 5.71,
+    "que": "Los tres animales giran a la vez con la misma pieza en azul: se compara sin explicar. Las etiquetas no se leen."
+   }
+  ],
+  "que_se_dibuja_primero": "Nada: los esquemas aparecen completos y lo que se mueve es la pieza de la que habla (agua, tapa, tubo, manto en azul)."
+ },
+ "historia": {
+  "forma": "Un problema y una cadena de soluciones que traen otro problema. Acaba cuando salen los huevos.",
+  "pregunta_que_abre": "0:14.4 «All he has to do is…»: ¿cómo lo consigue Marvin?",
+  "promesa": "Que vas a verlo. Se tapa con un negro en 0:16.39 y se paga en 7:11.39, casi 7 minutos después.",
+  "bloques": [
+   {
+    "t": "0:00.00",
+    "que": "cold open",
+    "montaje": "4 planos, 14,6 por minuto, mediana 3,50 s"
+   },
+   {
+    "t": "0:16.39",
+    "que": "planteamiento",
+    "montaje": "5 planos, 11,9 por minuto, mediana 4,21 s"
+   },
+   {
+    "t": "0:41.58",
+    "que": "anatomía",
+    "montaje": "5 planos, 5,0 por minuto, mediana 9,18 s"
+   },
+   {
+    "t": "1:41.10",
+    "que": "problema",
+    "montaje": "8 planos, 10,3 por minuto, mediana 4,94 s"
+   },
+   {
+    "t": "2:27.52",
+    "que": "espermatóforo",
+    "montaje": "7 planos, 6,0 por minuto, mediana 5,88 s"
+   },
+   {
+    "t": "3:37.26",
+    "que": "cortejo",
+    "montaje": "9 planos, 9,1 por minuto, mediana 6,46 s"
+   },
+   {
+    "t": "4:36.86",
+    "que": "Patreon",
+    "montaje": "4 planos, 14,1 por minuto, mediana 3,82 s"
+   },
+   {
+    "t": "4:53.84",
+    "que": "brazo especial",
+    "montaje": "3 planos, 7,9 por minuto, mediana 6,42 s"
+   },
+   {
+    "t": "5:16.65",
+    "que": "cópula y anclaje",
+    "montaje": "6 planos, 5,8 por minuto, mediana 8,74 s"
+   },
+   {
+    "t": "6:19.05",
+    "que": "fuera del cuerpo y ella elige",
+    "montaje": "5 planos, 5,7 por minuto, mediana 12,22 s"
+   },
+   {
+    "t": "7:11.39",
+    "que": "Marvin y la competencia",
+    "montaje": "4 planos, 5,5 por minuto, mediana 7,38 s"
+   },
+   {
+    "t": "7:54.89",
+    "que": "pulpos: de cerca o de lejos",
+    "montaje": "3 planos, 4,8 por minuto, mediana 15,06 s"
+   },
+   {
+    "t": "8:32.64",
+    "que": "el brazo del pulpo",
+    "montaje": "8 planos, 9,1 por minuto, mediana 4,46 s"
+   },
+   {
+    "t": "9:25.52",
+    "que": "el brazo que se suelta",
+    "montaje": "4 planos, 5,5 por minuto, mediana 8,53 s"
+   },
+   {
+    "t": "10:09.15",
+    "que": "la puesta",
+    "montaje": "5 planos, 5,6 por minuto, mediana 9,30 s"
+   },
+   {
+    "t": "11:02.95",
+    "que": "epílogo con Jerry",
+    "montaje": "5 planos, 18,5 por minuto, mediana 2,67 s"
+   },
+   {
+    "t": "11:19.18",
+    "que": "créditos",
+    "montaje": "5 planos, 8,8 por minuto, mediana 4,96 s"
+   }
+  ],
+  "tension": "Sube en el estallido (3:12.73), la cópula (5:16.65), la vuelta de Marvin (7:11.39) y el brazo suelto (9:48.63): las cuatro veces se queda en un solo plano, de 9 a 24,5 s. Baja en el cortejo (3:37) y en los pulpos (7:54.89), que son para reírse.",
+  "giros": [
+   {
+    "t": "0:16.39",
+    "que": "se corta justo antes de verlo",
+    "hace_el_montaje": "negro de 1,50 s"
+   },
+   {
+    "t": "2:13.63",
+    "que": "«But that's flaccid»",
+    "hace_el_montaje": "dos figuras iguales de 1,79 s"
+   },
+   {
+    "t": "2:58.89",
+    "que": "de «doesn't look like much» a «a grenade»",
+    "hace_el_montaje": "de la pieza entera a la punta ampliada, y de ahí al esquema"
+   },
+   {
+    "t": "3:18.4",
+    "que": "estalla de verdad",
+    "hace_el_montaje": "nada: se queda en el plano y se calla"
+   },
+   {
+    "t": "5:18.03",
+    "que": "se ven el brazo y los paquetes trabajando a la vez",
+    "hace_el_montaje": "círculo y flecha sobre un plano de 19,81 s"
+   },
+   {
+    "t": "6:13.29",
+    "que": "de la biología a una persona de verdad",
+    "hace_el_montaje": "una página de papel, quieta y sin crédito"
+   },
+   {
+    "t": "6:43.99",
+    "que": "manda ella",
+    "hace_el_montaje": "dos planos largos (12,22 y 15,18 s) de la hembra sola"
+   },
+   {
+    "t": "7:11.39",
+    "que": "vuelve Marvin",
+    "hace_el_montaje": "el gesto entero, a 1/4 de velocidad y sin cortar"
+   },
+   {
+    "t": "7:54.89",
+    "que": "de calamares y sepias a pulpos",
+    "hace_el_montaje": "mar abierto después de 35 s de fotos y laboratorio"
+   },
+   {
+    "t": "9:48.63",
+    "que": "el brazo se va solo",
+    "hace_el_montaje": "20,52 s de experimento seguido"
+   },
+   {
+    "t": "11:02.95",
+    "que": "parece el final",
+    "hace_el_montaje": "4,38 s de fundido, 2,67 s de negro y la voz sigue"
+   }
+  ],
+  "que_hace_el_montaje_en_un_giro": "O quita la imagen (negro) o la deja sola (plano largo sin cortar). No usa música, zoom ni silencio largo.",
+  "deudas": [
+   {
+    "abre": "0:14.4 «All he has to do is…»",
+    "cobra": "7:11.39–7:20.36: «You might have noticed that Marvin went in from the front»"
+   },
+   {
+    "abre": "1:08.5 «this next part will be important later»",
+    "cobra": "cinco veces: 1:17 cómo funciona, 5:29.8 el macho saca los paquetes, 6:55 ella los sopla, 7:41 otro la limpia, 10:27 la puesta"
+   },
+   {
+    "abre": "2:51 el pegamento",
+    "cobra": "5:58.5 «do you remember that little packet of glue?»"
+   },
+   {
+    "abre": "3:26 «we'll get to what this is all for in a minute»",
+    "cobra": "5:36.36, 2 min 10 s después"
+   },
+   {
+    "abre": "4:34 «we need to talk about the special arm»",
+    "cobra": "4:53.6, tras Patreon"
+   },
+   {
+    "abre": "5:21.7 «I'll explain that in a minute»",
+    "cobra": "5:36.36"
+   },
+   {
+    "abre": "5:34 los paquetes junto al ojo",
+    "cobra": "6:19.2"
+   },
+   {
+    "abre": "7:23 los bolsillos",
+    "cobra": "10:32, al poner los huevos"
+   }
+  ],
+  "como_se_encadena": "Con descartes. «You might be thinking, I know what I'd do» (2:05.4) y «if you're thinking, I know, it's simple» (2:20.4): dice la solución de quien mira y la tumba. En la segunda mitad, cada solución trae un problema: si va por fuera, ella lo quita; si ella guarda, otro lo limpia; si se acercan, ella lo mata; si alarga el brazo, puede perderlo.",
+  "que_deja_pendiente": "Nada del tema. Tallulah no se vuelve a nombrar después de 3:42.42 (Marvin sí, en 7:18.50), y la broma de si es un pene o no dura hasta el epílogo (11:05.5).",
+  "como_cierra": "Con los huevos, que son el título. No vuelve a Marvin. Después, epílogo hablado sobre las tarjetas y música suya sobre la bibliografía. No pide suscribirse."
+ },
+ "secuencias": [
+  {
+   "t": "0:01.25–0:17.89",
+   "titulo": "Una escena tierna que no lo es",
+   "que_se_dice": "«Look at that cute little baby following around its mama… that's Marvin, and he's trying to get busy with Big Tallulah. All he has to do is…»",
+   "planos": [
+    {
+     "que_se_ve": "sepia flamígera grande y otra pequeña que la sigue por un fondo de piedras",
+     "tamano": "general",
+     "movimiento": "en mano, se acerca",
+     "t": "0:01.25",
+     "dur_s": 8.8
+    },
+    {
+     "que_se_ve": "las mismas, más lejos; la pequeña espera detrás",
+     "tamano": "general",
+     "movimiento": "en mano, casi quieta",
+     "t": "0:10.05",
+     "dur_s": 5.76
+    },
+    {
+     "que_se_ve": "la pequeña abre los brazos delante de la grande",
+     "tamano": "medio",
+     "movimiento": "en mano",
+     "t": "0:15.81",
+     "dur_s": 0.58
+    },
+    {
+     "que_se_ve": "negro",
+     "tamano": "negro",
+     "movimiento": "—",
+     "t": "0:16.39",
+     "dur_s": 1.5
+    }
+   ],
+   "por_que_este_orden": "Primero el plano que parece lo que dice la voz. Luego otro más lejano, para mirar a la pequeña con otros ojos. El gesto dura 0,58 s: lo ves, pero no te da tiempo a entenderlo."
+  },
+  {
+   "t": "0:41.58–1:41.10",
+   "titulo": "De la piel hacia dentro",
+   "que_se_dice": "«That's called the mantle… They got these holes… the gills, the genitals and the anus… the water gets drawn in through this hole here… squeezed out through this funnel.»",
+   "planos": [
+    {
+     "que_se_ve": "sepia grande de lado con una flecha en el lomo",
+     "tamano": "medio",
+     "movimiento": "la sigue",
+     "t": "0:41.58",
+     "dur_s": 8.17
+    },
+    {
+     "que_se_ve": "otra sepia de lado, con el embudo a la vista y dos flechas",
+     "tamano": "medio",
+     "movimiento": "la sigue",
+     "t": "0:49.76",
+     "dur_s": 9.3
+    },
+    {
+     "que_se_ve": "calamar 3D en corte, con etiquetas; el manto se hincha",
+     "tamano": "esquema",
+     "movimiento": "anima por dentro",
+     "t": "0:59.06",
+     "dur_s": 9.18
+    },
+    {
+     "que_se_ve": "pulpo rojo posado en el coral, respirando",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "t": "1:08.23",
+     "dur_s": 9.01
+    },
+    {
+     "que_se_ve": "embudo de un pulpo que se abre y se cierra",
+     "tamano": "detalle",
+     "movimiento": "quieta",
+     "t": "1:17.24",
+     "dur_s": 23.86
+    }
+   ],
+   "por_que_este_orden": "Por fuera con una flecha, los agujeros con dos, por dentro en 3D y vuelta al animal vivo. El 3D va en medio: cuando llega el embudo real ya sabes qué hay detrás. El respiro de 9 s anuncia que lo siguiente importa."
+  },
+  {
+   "t": "2:27.52–3:01.72",
+   "titulo": "Presentar un objeto desconocido",
+   "que_se_dice": "«Cephalopod sperm doesn't just leak out… a sort of weaponized ketchup packet. Let me give you a tour…»",
+   "planos": [
+    {
+     "que_se_ve": "espermatóforo blanco sobre negro",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "2:27.52",
+     "dur_s": 5.88
+    },
+    {
+     "que_se_ve": "pulpo metido en un hueco, con el embudo a la vista",
+     "tamano": "detalle",
+     "movimiento": "quieta",
+     "t": "2:33.40",
+     "dur_s": 5.88
+    },
+    {
+     "que_se_ve": "espermatóforo entero sobre blanco",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "2:39.28",
+     "dur_s": 5.0
+    },
+    {
+     "que_se_ve": "espermatóforo tumbado, con una flecha que recorre 5 puntos",
+     "tamano": "figura",
+     "movimiento": "quieta; salta la flecha",
+     "t": "2:44.29",
+     "dur_s": 14.6
+    },
+    {
+     "que_se_ve": "el mismo objeto con dos ampliaciones de la punta",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "2:58.89",
+     "dur_s": 2.84
+    }
+   ],
+   "por_que_este_orden": "La foto, por dónde se perdería (el embudo ya conocido), el objeto limpio sobre blanco, el recorrido con una flecha que salta por cinco puntos y la punta ampliada. Cada figura quita una duda antes de que se mueva nada."
+  },
+  {
+   "t": "3:01.72–3:37.26",
+   "titulo": "Aprender a leerlo y verlo estallar",
+   "que_se_dice": "«If that cap end gets broken, water rushes in… turn it inside out. Here, we can watch the real thing… Now wait for it, and…»",
+   "planos": [
+    {
+     "que_se_ve": "esquema de línea del mecanismo: salta la tapa y el tubo se vuelve del revés",
+     "tamano": "esquema",
+     "movimiento": "anima por dentro",
+     "t": "3:01.72",
+     "dur_s": 11.01
+    },
+    {
+     "que_se_ve": "espermatóforo real al microscopio: estalla y se vacía",
+     "tamano": "detalle",
+     "movimiento": "la del microscopio",
+     "t": "3:12.73",
+     "dur_s": 24.52
+    }
+   ],
+   "por_que_este_orden": "El esquema enseña los pasos con cuatro trazos. El microscopio los repite en el mismo orden y sobre el mismo negro. Sin el esquema, el vídeo real sería un gusano blanco."
+  },
+  {
+   "t": "4:01.74–4:19.18",
+   "titulo": "Un paso por toma",
+   "que_se_dice": "«Started off with a little tappy-tappy. Then watch this next move… But listen… don't overdo it.»",
+   "planos": [
+    {
+     "que_se_ve": "calamar rojo que toca a la hembra con los brazos",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "t": "4:01.74",
+     "dur_s": 4.34
+    },
+    {
+     "que_se_ve": "el calamar suelta tinta y se vuelve blanco",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "t": "4:06.08",
+     "dur_s": 6.13
+    },
+    {
+     "que_se_ve": "lo mismo en plano abierto; la hembra se va",
+     "tamano": "general",
+     "movimiento": "quieta",
+     "t": "4:12.21",
+     "dur_s": 6.97
+    }
+   ],
+   "por_que_este_orden": "Tres tomas del mismo artículo, cortadas en «Then» y en «But listen»: toca, suelta tinta, se queda solo. La última es la más abierta porque hay que ver que ella se va."
+  },
+  {
+   "t": "4:36.86–4:53.84",
+   "titulo": "Patreon dentro de una pregunta",
+   "que_se_dice": "«Hello, this is Ze Frank… patreon.com slash truefacts… although this one will be a challenge. Thank you.»",
+   "planos": [
+    {
+     "que_se_ve": "captura de Patreon con su vídeo en marcha",
+     "tamano": "captura",
+     "movimiento": "quieta",
+     "t": "4:36.86",
+     "dur_s": 3.92
+    },
+    {
+     "que_se_ve": "segunda captura de Patreon y la dirección en una píldora",
+     "tamano": "captura",
+     "movimiento": "quieta",
+     "t": "4:40.78",
+     "dur_s": 3.71
+    },
+    {
+     "que_se_ve": "canal de YouTube; el carrusel pasa 3 veces, y otra ya en el fundido",
+     "tamano": "captura",
+     "movimiento": "carrusel",
+     "t": "4:44.49",
+     "dur_s": 8.47
+    },
+    {
+     "que_se_ve": "negro",
+     "tamano": "negro",
+     "movimiento": "—",
+     "t": "4:52.96",
+     "dur_s": 0.88
+    }
+   ],
+   "por_que_este_orden": "La página, la dirección en grande y el canal para clase. 16,98 s con música propia y un negro al salir."
+  },
+  {
+   "t": "5:48.81–6:19.05",
+   "titulo": "Clavarse, explicarlo y demostrarlo",
+   "que_se_dice": "«and the point of this… do you remember that little packet of glue?… No, for the last time, honey, I was eating squid»",
+   "planos": [
+    {
+     "que_se_ve": "el tubo del espermatóforo llega a la piel y se clava",
+     "tamano": "detalle",
+     "movimiento": "la del microscopio",
+     "t": "5:48.81",
+     "dur_s": 7.01
+    },
+    {
+     "que_se_ve": "punta y pegamento: clip de 5:38 girado 180° y a ≈2/3 de velocidad",
+     "tamano": "detalle",
+     "movimiento": "la del microscopio",
+     "t": "5:55.81",
+     "dur_s": 9.51
+    },
+    {
+     "que_se_ve": "tubos clavándose en tejido claro",
+     "tamano": "detalle",
+     "movimiento": "la del microscopio",
+     "t": "6:05.32",
+     "dur_s": 7.97
+    },
+    {
+     "que_se_ve": "primera página de un artículo médico sobre una «picadura» en la boca",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "6:13.29",
+     "dur_s": 5.76
+    }
+   ],
+   "por_que_este_orden": "Lo ves clavarse, vuelves atrás a mirar la punta y lo ves otra vez ya entendido. El artículo entra cuando dirías «venga ya»."
+  },
+  {
+   "t": "7:11.39–7:54.89",
+   "titulo": "Marvin, por fin",
+   "que_se_dice": "«You might have noticed that Marvin went in from the front… pockets where they can store…»",
+   "planos": [
+    {
+     "que_se_ve": "Marvin y Tallulah: el gesto entero, a cámara lenta",
+     "tamano": "general",
+     "movimiento": "en mano",
+     "t": "7:11.39",
+     "dur_s": 8.97
+    },
+    {
+     "que_se_ve": "boca con los receptáculos, tres flechas negras",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "7:20.36",
+     "dur_s": 5.8
+    },
+    {
+     "que_se_ve": "foto «Sperm masses» en marco redondeado",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "7:26.15",
+     "dur_s": 4.55
+    },
+    {
+     "que_se_ve": "sepias cara a cara; él la limpia a chorro",
+     "tamano": "medio",
+     "movimiento": "quieta, con un zoom de la cámara original",
+     "t": "7:30.70",
+     "dur_s": 24.19
+    }
+   ],
+   "por_que_este_orden": "El gesto, el sitio al que va (foto con flechas), lo que hay dentro (foto) y cómo otro lo vacía (vídeo)."
+  },
+  {
+   "t": "8:32.64–9:25.52",
+   "titulo": "Un brazo, de la idea al cuerpo",
+   "que_se_dice": "«mantle cavity… funnel… groove… sperm mittens»",
+   "planos": [
+    {
+     "que_se_ve": "calamar, sepia y pulpo 3D girando, con el manto en azul",
+     "tamano": "esquema",
+     "movimiento": "giran",
+     "t": "8:32.64",
+     "dur_s": 5.71
+    },
+    {
+     "que_se_ve": "foto en blanco y negro con FUNNEL añadido",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "8:38.35",
+     "dur_s": 3.71
+    },
+    {
+     "que_se_ve": "la misma foto y el brazo con su surco",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "8:42.06",
+     "dur_s": 3.96
+    },
+    {
+     "que_se_ve": "pulpo naranja con SEXY ARM",
+     "tamano": "medio",
+     "movimiento": "casi quieta",
+     "t": "8:46.03",
+     "dur_s": 5.17
+    },
+    {
+     "que_se_ve": "seis puntas de brazo de especies distintas",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "8:51.20",
+     "dur_s": 3.88
+    },
+    {
+     "que_se_ve": "el brazo dentro del manto; la cámara se aleja hasta ver a los dos",
+     "tamano": "detalle",
+     "movimiento": "se aleja",
+     "t": "8:55.08",
+     "dur_s": 22.23
+    },
+    {
+     "que_se_ve": "pulpo naranja quieto sobre azul",
+     "tamano": "medio",
+     "movimiento": "casi quieta",
+     "t": "9:17.31",
+     "dur_s": 3.25
+    },
+    {
+     "que_se_ve": "foto: dos machos con un brazo cada uno en la misma hembra",
+     "tamano": "figura",
+     "movimiento": "quieta",
+     "t": "9:20.56",
+     "dur_s": 4.96
+    }
+   ],
+   "por_que_este_orden": "Esquema, foto del hueco, foto del brazo, brazo vivo, catálogo de puntas y todo funcionando. Cuatro o cinco segundos por pieza y 22,23 s para el conjunto."
+  },
+  {
+   "t": "9:25.52–10:09.15",
+   "titulo": "Dos experimentos sin adornar",
+   "que_se_dice": "«…progesterone… detach… detachable successory»",
+   "planos": [
+    {
+     "que_se_ve": "el mismo pulpo naranja, repetido desde el mismo punto",
+     "tamano": "medio",
+     "movimiento": "casi quieta",
+     "t": "9:25.52",
+     "dur_s": 6.05
+    },
+    {
+     "que_se_ve": "acuario desde arriba: hembra y macho separados por una mampara",
+     "tamano": "general",
+     "movimiento": "quieta, cenital",
+     "t": "9:31.57",
+     "dur_s": 7.13
+    },
+    {
+     "que_se_ve": "acuario desde arriba: jeringas con tres sustancias",
+     "tamano": "general",
+     "movimiento": "quieta, cenital",
+     "t": "9:38.70",
+     "dur_s": 9.93
+    },
+    {
+     "que_se_ve": "brazo suelto de argonauta que busca por dónde entrar",
+     "tamano": "general",
+     "movimiento": "quieta",
+     "t": "9:48.63",
+     "dur_s": 20.52
+    }
+   ],
+   "por_que_este_orden": "Primero el montaje normal, luego la variante con jeringas y al final el brazo solo. Los vídeos se enseñan como los grabó el laboratorio."
+  },
+  {
+   "t": "10:09.15–11:02.95",
+   "titulo": "Para esto era todo",
+   "que_se_dice": "«eggs… pockets… jelly… or in the case of the octopus… babies will be born»",
+   "planos": [
+    {
+     "que_se_ve": "calamar pigmeo poniendo un huevo; triángulo rojo",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "t": "10:09.15",
+     "dur_s": 20.98
+    },
+    {
+     "que_se_ve": "los bolsillos, con triángulo rojo",
+     "tamano": "detalle",
+     "movimiento": "quieta",
+     "t": "10:30.13",
+     "dur_s": 4.8
+    },
+    {
+     "que_se_ve": "huevos y esperma",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "t": "10:34.93",
+     "dur_s": 5.05
+    },
+    {
+     "que_se_ve": "calamar que suelta una nube de huevos",
+     "tamano": "detalle",
+     "movimiento": "quieta",
+     "t": "10:39.97",
+     "dur_s": 9.3
+    },
+    {
+     "que_se_ve": "pulpo con sus huevos colgados; se acerca y funde a negro",
+     "tamano": "general",
+     "movimiento": "se acerca ≈×2,5",
+     "t": "10:49.27",
+     "dur_s": 13.68
+    }
+   ],
+   "por_que_este_orden": "Un huevo, los bolsillos, el encuentro, una nube de huevos y un nido entero: de uno a muchos. El fundido empieza en «babies will be born»."
+  },
+  {
+   "t": "11:02.95–11:53.42",
+   "titulo": "El vídeo que no se calla",
+   "que_se_dice": "«What? No, Jerry… so does an umbrella… You want to live in that world?»",
+   "planos": [
+    {
+     "que_se_ve": "negro",
+     "tamano": "negro",
+     "movimiento": "—",
+     "t": "11:02.95",
+     "dur_s": 2.67
+    },
+    {
+     "que_se_ve": "tarjeta: aviso de rigor y agradecimientos",
+     "tamano": "texto",
+     "movimiento": "quieta",
+     "t": "11:05.62",
+     "dur_s": 6.97
+    },
+    {
+     "que_se_ve": "póster y dos camisetas de la tienda",
+     "tamano": "captura",
+     "movimiento": "quieta",
+     "t": "11:12.59",
+     "dur_s": 2.42
+    },
+    {
+     "que_se_ve": "Patreon y su dirección",
+     "tamano": "captura",
+     "movimiento": "quieta",
+     "t": "11:15.01",
+     "dur_s": 2.79
+    },
+    {
+     "que_se_ve": "tarjeta: bancos de vídeo y música",
+     "tamano": "texto",
+     "movimiento": "quieta",
+     "t": "11:17.80",
+     "dur_s": 1.38
+    },
+    {
+     "que_se_ve": "bibliografía 1 de 4",
+     "tamano": "texto",
+     "movimiento": "quieta",
+     "t": "11:19.18",
+     "dur_s": 4.92
+    },
+    {
+     "que_se_ve": "bibliografía 2 de 4",
+     "tamano": "texto",
+     "movimiento": "quieta",
+     "t": "11:24.10",
+     "dur_s": 4.96
+    },
+    {
+     "que_se_ve": "bibliografía 3 de 4",
+     "tamano": "texto",
+     "movimiento": "quieta",
+     "t": "11:29.06",
+     "dur_s": 4.96
+    },
+    {
+     "que_se_ve": "bibliografía 4 de 4",
+     "tamano": "texto",
+     "movimiento": "quieta",
+     "t": "11:34.03",
+     "dur_s": 4.8
+    },
+    {
+     "que_se_ve": "firma: investigación y producción",
+     "tamano": "texto",
+     "movimiento": "quieta; se apaga",
+     "t": "11:38.82",
+     "dur_s": 14.6
+    }
+   ],
+   "por_que_este_orden": "Negro para que creas que ha acabado; aviso, tienda y Patreon bajo la bronca; fuentes cuando ya solo queda música."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Descritas plano a plano en el JSON de cada parte (carpeta de análisis).",
+  "parte_01": [
+   {
+    "t": "0:17.89–0:41.58",
+    "titulo": "Quiénes son"
+   },
+   {
+    "t": "1:41.10–2:11.84",
+    "titulo": "El problema"
+   },
+   {
+    "t": "2:11.84–2:27.52",
+    "titulo": "Dos soluciones que no valen"
+   },
+   {
+    "t": "3:37.26–4:01.74",
+    "titulo": "Cortejo con voces"
+   },
+   {
+    "t": "4:19.18–4:36.86",
+    "titulo": "La raya blanca"
+   },
+   {
+    "t": "4:53.84–5:48.81",
+    "titulo": "Todo junto"
+   }
+  ],
+  "parte_02": [
+   {
+    "t": "6:19.05–7:11.39",
+    "titulo": "Él pega, ella decide"
+   },
+   {
+    "t": "7:54.89–8:32.64",
+    "titulo": "De cerca y de lejos"
+   }
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  {
+   "por": "de entero a ampliado",
+   "donde": "2:44.29 → 2:58.89 · 5:05.85 → 5:12.27",
+   "que": "la misma pieza, más cerca, en vez de un zoom"
+  },
+  {
+   "por": "de dibujo a real, con el mismo fondo",
+   "donde": "3:01.72 → 3:12.73",
+   "que": "negro con negro y los mismos pasos"
+  },
+  {
+   "por": "paso a paso",
+   "donde": "4:01.74 → 4:06.08 → 4:12.21",
+   "que": "tres tomas del mismo suceso: tocar, soltar tinta, quedarse solo"
+  },
+  {
+   "por": "de sitio a contenido",
+   "donde": "7:20.36 → 7:26.15 → 7:30.70",
+   "que": "el bolsillo, lo que guarda y quien lo vacía"
+  },
+  {
+   "por": "causa y consecuencia",
+   "donde": "8:12.49 → 8:17.58",
+   "que": "el macho estrangulado y luego otro que guarda la distancia"
+  },
+  {
+   "por": "de muerto a vivo",
+   "donde": "8:38.35 → 8:42.06 → 8:46.03",
+   "que": "hueco, brazo en foto y brazo en el agua"
+  },
+  {
+   "por": "de detalle a general, sin cortar",
+   "donde": "8:55.08",
+   "que": "la cámara sale del manto hasta ver a los dos"
+  },
+  {
+   "por": "control y variante",
+   "donde": "9:31.57 → 9:38.70",
+   "que": "el mismo acuario, primero con hembra y luego con jeringas"
+  },
+  {
+   "por": "de uno a muchos",
+   "donde": "10:09.15 → 10:39.97 → 10:49.27",
+   "que": "un huevo, una nube y un nido"
+  }
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos valor para un documental nuestro. Los cinco primeros son los que cambian el resultado.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Una marca muda (flecha o círculo), a corte, en la palabra, y fuera en cuanto se entiende",
+   "donde": "0:50.80, 1:26.46, 1:31.97, 1:49.61, 6:53.45, 6:55.67; negra sobre blanco en 7:24.36",
+   "por_que_funciona": "La voz dice «este agujero» y la imagen contesta «aquí». No hay que leer. Con 0,5–3 s basta y el plano queda limpio.",
+   "la_skill_hoy": "No hay flecha maciza ni círculo sin texto. `TRK` ya sabe seguir a un sujeto: faltaría dibujar solo la flecha. Tampoco hay regla de salida.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Foto fija con una flecha que salta a cada pieza según se nombra",
+   "donde": "2:44.29–2:58.89 (5 posiciones, 2,3–3,7 s en cada una); también 4:24.14 y 5:01.93",
+   "por_que_funciona": "14,60 s de una sola foto sin zoom y no cansa: cada salto es una novedad y te dice dónde mirar.",
+   "la_skill_hoy": "`documental.md` § 4 lo nombra sin números. `TRK` siempre lleva texto y sigue a un sujeto. En `Motion.tsx` hay una captura con marcas de flecha, pero se dibuja en 10 fotogramas, es de otro estilo y no salta.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Presentar lo desconocido en orden: esquema, foto, pieza viva y escena entera",
+   "donde": "3:01.72 → 3:12.73; 8:32.64–9:17.31 (6 planos)",
+   "por_que_funciona": "Cada plano contesta a la duda del anterior. El microscopio o el plano largo, solos, no se entienden.",
+   "la_skill_hoy": "No he encontrado ninguna regla de orden entre esquema y prueba real.",
+   "esfuerzo": "bajo (la regla); alto (dibujar el esquema)"
+  },
+  {
+   "que": "Cebo, negro y pago a cámara lenta mucho después",
+   "donde": "0:15.81 (0,58 s) → 0:16.39 (negro de 1,50 s, con voz) → 7:11.39 (8,97 s, a 1/4 de velocidad)",
+   "por_que_funciona": "Ves el gesto y te lo quitan. Cuando vuelve, ya sabes qué estás mirando.",
+   "la_skill_hoy": "§ 6 tiene negro con silencio antes de una revelación, no un negro que tapa con la voz encima. En `plan.py` el negro lleva siempre texto (`CARTELAS_DIA`, `MAQUINA`). El aviso de entrada marcaría el cebo y `UN_CLIP_UNA_VEZ` se pararía con el pago: `REPETIR_CLIP_OK` lo deja pasar con su porqué. La velocidad ya existe.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Escribir la frase para que el remate caiga en el gesto del animal",
+   "donde": "0:37.90, 3:35.48, 5:30.00, 7:06.4 (tras 10 s esperando) y 8:30.80",
+   "por_que_funciona": "Convierte metraje ajeno en una escena con personajes.",
+   "la_skill_hoy": "§ 3 tiene el tiempo de reacción (0,5–0,7 s). Falta buscarlo: apuntar en el registro de cada clip los gestos raros con su segundo y proponerlos al escribir la voz.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Seguir un clip difícil con círculo y explicar la marca en voz alta",
+   "donde": "5:16.65–5:36.46 y 6:19.05–6:29.68",
+   "por_que_funciona": "«The circle is where…», «The arrow's pointing to…». Dos marcas distintas, una cada 5 s. Se entiende una maraña de brazos durante 19,81 s.",
+   "la_skill_hoy": "No existe. `hoja_seguimiento.py` valdría para comprobarlo.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Respetar el formato del clip: pequeño en marco redondeado, 4:3 con lados negros",
+   "donde": "5:48.81–6:13.29, 7:26.15 y 7:30.70 (56,6 × 77,8 %); 5:36.46 en 4:3",
+   "por_que_funciona": "No se estira ni se recorta lo que importa, y parece material de archivo.",
+   "la_skill_hoy": "El render recorta al centro a 16:9 lo que no lo es. El recuadro redondeado solo lo he visto en las piezas de motion.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Crédito de la fuente como capa y bibliografía al final",
+   "donde": "45 planos, 384,09 s; 11:19.18–11:38.82, 24 referencias",
+   "por_que_funciona": "Da seriedad a un vídeo de chistes y reconoce a quien grabó.",
+   "la_skill_hoy": "§ 5.5 pide el crédito arriba a la derecha y pequeño, pero no hay capa que lo ponga. No he encontrado tarjeta de fuentes: podría salir sola de esos créditos.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Figura de artículo sobre su propio blanco, entera y quieta",
+   "donde": "8 de las 10 figuras de la primera mitad, al 58–95 % del ancho; también 7:20.36, al 49 %",
+   "por_que_funciona": "Parece un documento, no un adorno. Dice «esto es de verdad».",
+   "la_skill_hoy": "§ 4 manda acercarse muy despacio en toda foto. No he visto que `paso3_plan.py` ni `paso4_render.py` traten fotos: habría que convertirlas antes a vídeo.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Meter la petición entre una pregunta y su respuesta, y volver recordando",
+   "donde": "4:34–4:56",
+   "por_que_funciona": "«Before that… the special arm» te retiene 16,98 s. «Where were we?» y un fundido de 2,7 s te devuelven al sitio.",
+   "la_skill_hoy": "§ 10 lo sitúa al 25–30 % del vídeo. No dice que haya que abrir una pregunta antes ni cómo volver.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Fundido largo debajo de la última frase y un epílogo cuando parecía acabado",
+   "donde": "10:58.58–11:18.6",
+   "por_que_funciona": "La imagen se despide antes que la voz, y la broma acompaña los avisos y la tienda.",
+   "la_skill_hoy": "No he encontrado nada de epílogo hablado sobre los créditos.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Guardar la prueba de papel para el remate",
+   "donde": "6:13.29, 4,41 s después de decir «documentation»",
+   "por_que_funciona": "Chiste y prueba son el mismo plano.",
+   "la_skill_hoy": "No hay regla de cuándo enseñar la fuente.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Girar y frenar un clip ya usado para explicar otra cosa",
+   "donde": "5:55.81 (180°, ≈2/3)",
+   "por_que_funciona": "La punta queda hacia abajo y el segundo pase tiene otra tarea.",
+   "la_skill_hoy": "Hay velocidad, pero no he encontrado giro de un recurso: `giro.py` solo arregla metadatos falsos.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Enseñar un experimento como lo grabó el laboratorio",
+   "donde": "9:31.57, 9:38.70 y 9:48.63 (37,58 s)",
+   "por_que_funciona": "Lo feo da credibilidad y el resultado se ve: el brazo busca hasta que entra.",
+   "la_skill_hoy": "§ 5.5 lo admite solo si lo trae quien edita.",
+   "esfuerzo": "bajo, pero hay que pedir permisos"
+  },
+  {
+   "que": "Ponerles nombre a los animales y volver a ellos",
+   "donde": "0:10.05, 0:37.90, 3:37.26",
+   "por_que_funciona": "Dos sepias de stock pasan a ser Marvin y Tallulah. En 3:37 no hace falta presentar a nadie.",
+   "la_skill_hoy": "No está. Es guion, pero cambia la búsqueda: hacen falta varias tomas de la misma pareja, o que lo parezca.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Chiste visual pegado a la prueba",
+   "donde": "4:29.02, la señal junto a la foto científica",
+   "por_que_funciona": "La raya de la sepia y la de la señal, una al lado de la otra. Entra en «white» y dura 1,38 s.",
+   "la_skill_hoy": "Se puede hacer con una imagen recortada, pero no hay regla de cuándo.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Callarse a los dos lados del momento bueno",
+   "donde": "3:16.9 (0,45 s) y 3:19.2 (0,35 s)",
+   "por_que_funciona": "En 5:49 casi no hay silencios; estos dos se notan.",
+   "la_skill_hoy": "`VACIOS` hace un vacío antes del golpe, pero es de reto y vlog y quita también la música. Aquí basta con no apretar esas dos pausas.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Música solo en lo que no es el vídeo: petición y créditos",
+   "donde": "4:36.9–4:53.2 y 11:19.18–11:53.4",
+   "por_que_funciona": "Separa lo que es el vídeo de lo que no.",
+   "la_skill_hoy": "§ 7 pide música el 50–80 % del tiempo. Esto sería una variante para voz cómica sin presentador, no un cambio.",
+   "esfuerzo": "bajo"
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "Velocidad de un recurso para el pago a cámara lenta (7:11.39).",
+  "`REPETIR_CLIP_OK` para volver a un clip con su porqué.",
+  "`TRK`, si la flecha puede llevar una palabra.",
+  "Silencio de música en casi todo el vídeo: basta con no ponerla."
+ ],
+ "confirma": [
+  "§ 2, familia lenta: mediana de 6,55 s en 74 planos de contenido.",
+  "§ 2, el cold open va más rápido: 14,6 planos por minuto frente a 7,4 del resto (×2).",
+  "§ 2, el chiste de voz va sobre un plano sostenido: 1:50.36 (15,06 s) y 7:30.70 (24,19 s).",
+  "§ 3, la imagen va antes que la palabra: mediana −1,35 s, tarde 3 de 52.",
+  "§ 3, la voz reacciona después del gesto: 0,2–0,8 s.",
+  "§ 5, el color no se iguala.",
+  "§ 5.5, crédito pequeño arriba a la derecha con «Apellido et al.».",
+  "§ 6, corte seco: 94,4 %.",
+  "§ 8, casi sin efectos: cinco pitidos.",
+  "§ 9, pocos textos (0,6 por minuto) y ningún subtítulo."
+ ],
+ "corrige": [
+  {
+   "antes": "Ficha vieja: 88 % de los cortes en el inicio de una frase",
+   "ahora": "79 % (61 de 77) a ±0,3 s",
+   "donde": "`planos.que_dispara_el_recurso`"
+  },
+  {
+   "antes": "Parte 1: ningún clip se repite",
+   "ahora": "En el vídeo entero hay cuatro repeticiones",
+   "donde": "5:55.81, 6:19.05, 7:11.39 y 9:25.52"
+  },
+  {
+   "antes": "Ficha vieja: los cambios de 4:06 y 4:12 no eran cortes",
+   "ahora": "Son cortes entre tres tomas del mismo artículo, de 4,34, 6,13 y 6,97 s",
+   "donde": "4:06.08 y 4:12.21"
+  },
+  {
+   "antes": "Ficha vieja: 3:20.07, 3:26.54 y 5:38.17 son cortes de quien edita",
+   "ahora": "Parecen cambios de aumento, de muestra y un barrido dentro del vídeo original; no los cuento",
+   "donde": "`detalle/p1_microscopio_acercamientos.jpg` y `detalle/p1_sato_zoom.jpg`"
+  },
+  {
+   "antes": "Ficha vieja: el plano de 4:19 es stock",
+   "ahora": "Lleva crédito: «Schnell, A.K. et al.»",
+   "donde": "4:19.18"
+  },
+  {
+   "antes": "Ficha vieja: la señal entra en 4:28.95, 70 ms antes de la palabra",
+   "ahora": "Entra en 4:29.02, con «white»",
+   "donde": "f6450"
+  },
+  {
+   "antes": "Ficha vieja: la dirección de Patreon entra 40 ms tarde",
+   "ahora": "Entra con «patreon»",
+   "donde": "4:41.66 (f6753)"
+  },
+  {
+   "antes": "Ficha vieja: círculo de 0,19 del alto y flecha de 0,12",
+   "ahora": "Círculo ≈0,30 y flecha ≈0,08 del alto",
+   "donde": "5:18.03 y 0:41.58"
+  },
+  {
+   "antes": "Ficha vieja: el fundido tras el negro dura 0,5 s",
+   "ahora": "0,83 s (20 fotogramas)",
+   "donde": "0:17.89"
+  },
+  {
+   "antes": "Ficha vieja: la vuelta de Patreon es un fundido de 1,2 s",
+   "ahora": "2,7 s de fundido (64 fotogramas), a juego con la frase",
+   "donde": "4:53.84"
+  },
+  {
+   "antes": "Ficha vieja: ningún efecto confirmado y 6 candidatos",
+   "ahora": "Cinco son pitidos de censura de 1000 Hz; el de 9:16.55 no es nada",
+   "donde": "0:36.94, 3:00.70, 7:06.37, 9:23.50 y 11:02.02"
+  },
+  {
+   "antes": "Ficha vieja: 9:20.56 es vídeo de Villar",
+   "ahora": "Es una foto fija de «Morse P. et al.»",
+   "donde": "9:20.56"
+  },
+  {
+   "antes": "Ficha vieja: el fundido final dura 2,4 s",
+   "ahora": "4,38 s (105 fotogramas)",
+   "donde": "10:58.58–11:02.95"
+  },
+  {
+   "antes": "Ficha vieja: SEXY ARM dura 1,9 s",
+   "ahora": "1,75 s",
+   "donde": "8:46.03"
+  },
+  {
+   "antes": "Ficha vieja: marcos del 47–50 % del ancho y Villar al 55 %",
+   "ahora": "56,6 %; Villar, 74 y 65 %",
+   "donde": "5:48.81, 9:31.57 y 9:38.70"
+  },
+  {
+   "antes": "Ficha vieja: menos flechas",
+   "ahora": "Faltaban la de la boca, la del sifón y las tres negras",
+   "donde": "6:53.45, 6:55.67 y 7:24.36"
+  }
+ ],
+ "nuevo": [
+  "Dos relojes distintos: el plano entra con la frase y la marca con la palabra.",
+  "Un plano de 15–24 s aguanta si algo cambia dentro cada 2–5 s: una flecha, un paso, un gesto.",
+  "Un clip puede volver si vuelve distinto: más lento, girado o más largo. Igual, no.",
+  "Las figuras se quedan completamente quietas y funcionan.",
+  "Empieza con imágenes bonitas y acaba con pruebas: el laboratorio pasa del 25,3 al 49,0 % del tiempo.",
+  "Una promesa puede tardar 7 minutos en pagarse si por el camino se van pagando otras más pequeñas.",
+  "El epílogo hablado da motivo para quedarse en los avisos y la tienda.",
+  "Pitar solo la vocal deja entender la palabra. Hoy `PITIDOS` tapa la palabra entera porque así lo pidió Reino Selva: lo apunto, no propongo cambiarlo."
+ ],
+ "fallos_suyos": [
+  "9:25.52: repite los mismos 78 fotogramas de 9:17.31, 5 s después. El mismo pulpo sale tres veces en 45 s.",
+  "10:47.1–10:49.27: por abajo asoma un subtítulo quemado del vídeo original.",
+  "0:00 y 11:17.80: tarjetas de 1,2–1,4 s que no da tiempo a leer.",
+  "0:59.06 y 8:32.64: las etiquetas del 3D no se leen en el móvil.",
+  "Los créditos son tan tenues que apenas se ven.",
+  "11:19.18: 24 referencias en 19,64 s, con letra diminuta.",
+  "Saltos fuertes de brillo sin cuidar: 2:39.28 (de 97 a 232) y 5:05.85 (de 41 a 191)."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando la frase señala («this», «here», «then»), pon una flecha a corte en esa palabra, a ±0,2 s, sin animación ni sonido. Blanca, o negra si el fondo es blanco.",
+   "ejemplos": [
+    "1:26.46 «hole», 0,00 s",
+    "1:49.61 «here», +0,01 s",
+    "6:53.45 «mouth», +0,09 s",
+    "7:24.36 «pockets», +0,16 s, en negro"
+   ],
+   "por_que": "15 de las 17 marcas que nacen dentro de un plano caen ahí."
+  },
+  {
+   "regla": "Cuando la marca ya se ha entendido, quítala antes de la frase siguiente: 0,5–3 s sobre un animal.",
+   "ejemplos": [
+    "6:54.00, tras 0,54 s",
+    "0:51.51, tras 0,7 s",
+    "0:44.63, tras 3,05 s"
+   ],
+   "por_que": "Si se queda, señala algo de lo que ya no hablas."
+  },
+  {
+   "regla": "Cuando expliques un objeto con partes y solo tengas una foto, déjala quieta y mueve la flecha: una posición por parte, 2,3–3,7 s en cada una y hasta 15 s en total.",
+   "ejemplos": [
+    "2:44.29, 5 posiciones en 14,60 s",
+    "4:53.84, dos flechas a los 8 s de una figura de 12,01 s"
+   ],
+   "por_que": "El cambio lo pone la flecha."
+  },
+  {
+   "regla": "Cuando algo sea difícil de reconocer, ve de esquema a foto y de foto a vivo: 4–11 s por paso, y el plano largo al final.",
+   "ejemplos": [
+    "3:01.72 (esquema, 11,01 s) → 3:12.73 (real, 24,52 s)",
+    "8:32.64–9:17.31, seis planos",
+    "0:59.06 (3D) → 1:17.24 (embudo real)"
+   ],
+   "por_que": "Quien mira ya sabe qué va a pasar y lo reconoce."
+  },
+  {
+   "regla": "Cuando el clip real tenga muchas cosas a la vez, rodea la importante y di en voz alta qué es la marca. Si hacen falta dos, que sean distintas y con 5 s entre ellas.",
+   "ejemplos": [
+    "5:18.03 círculo",
+    "5:23.16 flecha fina"
+   ],
+   "por_que": "Una marca sin explicar es otro misterio."
+  },
+  {
+   "regla": "Cuando el animal haga un gesto raro, déjalo pasar y que la voz reaccione 0,2–0,8 s después.",
+   "ejemplos": [
+    "0:37.3 → 0:37.90",
+    "3:34.7 → 3:35.48",
+    "5:29.8 → 5:30.00",
+    "8:30.5 → 8:30.80"
+   ],
+   "por_que": "Primero lo ves y luego te ríes."
+  },
+  {
+   "regla": "Cuando el gesto bueno tarde en llegar o la voz haga un aparte, no cortes: 10–15 s en el mismo plano, y que el remate caiga con el gesto o el corte con la vuelta al tema.",
+   "ejemplos": [
+    "6:56.21, 15,18 s: tirón en 7:06.4",
+    "8:17.58, 15,06 s: cambio de color en 8:30.0",
+    "1:50.36, 15,06 s de aparte con Jerry"
+   ],
+   "por_que": "Un corte le quita el sitio al chiste."
+  },
+  {
+   "regla": "Cuando dejes algo a medias, enséñalo 0,5–0,6 s, corta a negro 1,5 s con la voz encima y devuélvelo más adelante entero, más lento y sin cortar.",
+   "ejemplos": [
+    "0:15.81 → 0:16.39 → 7:11.39, a 1/4 de velocidad",
+    "variante sin negro: 5:38 → 5:55.81, a ≈2/3 y girado"
+   ],
+   "por_que": "El negro solo tapa si has visto algo, y repetir solo vale si ahora se ve más."
+  },
+  {
+   "regla": "Cuando tengas varias tomas del mismo suceso, una por paso y corte en el «then» o el «but».",
+   "ejemplos": [
+    "4:06.08 «Then watch this next move»",
+    "4:12.21 «But listen»"
+   ],
+   "por_que": "El corte cuenta que ha pasado algo, no que te aburres."
+  },
+  {
+   "regla": "Cuando metas una petición, abre antes una pregunta, no pases de 17 s y vuelve repitiendo la pregunta.",
+   "ejemplos": [
+    "4:34 «the special arm» → 4:53.6 «Where were we? Oh right, the special arm»",
+    "misma mecánica sin petición: 5:21.7 → 5:36.36"
+   ],
+   "por_que": "Quien quiere la respuesta se queda."
+  },
+  {
+   "regla": "Cuando el clip sea pequeño o de otro formato, déjalo a su tamaño en un marco de ≈57 × 78 % sobre negro; no lo amplíes.",
+   "ejemplos": [
+    "5:48.81–6:13.29",
+    "7:30.70, 24,19 s",
+    "5:36.46, en 4:3 con lados negros"
+   ],
+   "por_que": "Pequeño y nítido se ve mejor que grande y borroso."
+  },
+  {
+   "regla": "Cuando acabes, empieza el fundido 4 s antes de que llegue el negro, con la voz encima, y deja la música para cuando no quede voz.",
+   "ejemplos": [
+    "10:58.58–11:02.95",
+    "11:19.18, música 0,6 s después de la última palabra"
+   ],
+   "por_que": "Son dos finales: el del tema y el del vídeo."
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "no aplica",
+   "que": "0 s en pantalla. Falta un modelo C, voz en off sin nadie. Exige una voz con personaje y que siempre pase algo en la imagen."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y corrige",
+   "que": "Confirma la familia lenta (6,55 s de mediana) y el cold open rápido. No se sostiene «más de 10 s solo gráfico o general del desenlace»: hay 18 planos así y 15 son vídeo. Mejor: más de 10 s si algo cambia dentro o si es un aparte."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma y completa",
+   "que": "79 % en inicio de frase, no 88 %, y −1,35 s de adelanto mediano. Falta decir que las marcas van en la palabra, no en la frase."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "corrige",
+   "que": "Figuras, 13,8 % en total (17,5 y 10,3 por mitades), no ≤ 10 %, y sin acercamiento. Vale para un documento científico; no para una foto de relleno."
+  },
+  {
+   "apartado": "§ 5 de dónde sale",
+   "veredicto": "confirma y corrige",
+   "que": "Stock 31,2 % y artículos científicos 51,3 %. La nota los deja al final y solo si los trae quien edita; aquí son lo mejor. El permiso sigue siendo cosa de quien edita."
+  },
+  {
+   "apartado": "§ 5 bis un clip una vez",
+   "veredicto": "corrige con matiz",
+   "que": "Cuatro repeticiones. Tres suman, porque el clip vuelve distinto o con otra tarea. La de 9:25.52, idéntica, da la razón a la norma de Lucas. Propuesta: se mantiene la norma y `REPETIR_CLIP_OK` pide decir qué se ve ahora que antes no."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "confirma con matiz",
+   "que": "94,4 % a corte (84 de 89) y cinco fundidos, todos pegados a un negro. El negro lleva voz, no silencio."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "no se sostiene aquí",
+   "que": "7,1 % del vídeo, no 50–80 %, y 0 s bajo la narración. Es una variante para voz cómica, no un cambio. Cuando la hay bajo la voz, el nivel coincide: 12,5 dB por debajo."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "confirma",
+   "que": "Cinco pitidos y nada más."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma con matiz",
+   "que": "0,6 por minuto. No rotula especies y casi ningún término: los señala."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "corrige",
+   "que": "Cold open de 16,39 s, no 30–75, y sin título. Petición de 16,98 s al 39 % del vídeo, no 60–90 s al 25–30 %. Vuelve al principio al 60 % (7:11), no al final: cierra con los huevos y un epílogo de 16,2 s sobre avisos y tienda. No pide suscribirse."
+  },
+  {
+   "apartado": "Qué falta para montar uno así sin preguntar",
+   "veredicto": "falta",
+   "que": "Seis piezas: foto fija sobre lienzo blanco o negro; flecha y círculo sin texto, fijos, a saltos o siguiendo; crédito de fuente como capa, con su tarjeta final; negro mudo con voz; clip 4:3 o pequeño sin recortar, en marco; y giro de un recurso. Cuatro reglas: esquema antes que prueba; registro de gestos de cada clip con su segundo; cuándo se puede repetir un clip; y qué hacer con los artículos (buscar, pedir permiso, citar)."
+  }
+ ],
+ "dudas": [
+  "Las animaciones no llevan crédito. No sé si son propias, encargadas o compradas.",
+  "Llamo stock a lo que no lleva crédito en pantalla; no he comprobado cada clip con la lista del final.",
+  "No sé con qué permiso usan los vídeos y las figuras de los artículos. Antes de copiar esto hay que mirarlo caso a caso.",
+  "La letra está reconocida a ojo: `fuente_rotulo.py` no dio un resultado fiable.",
+  "El género de la música lo dice el clasificador. Nadie la ha escuchado.",
+  "Los desfases de 0 fotogramas dependen de la transcripción, que puede fallar 1–2.",
+  "Por decidir: si `PITIDOS` debería poder tapar solo la vocal. Hoy tapa la palabra entera, a petición de Reino Selva.",
+  "3:20.07, 3:26.54, 5:52.5 y 6:09.6: los doy por cambios del microscopio dentro del clip; podrían ser cortes de quien edita.",
+  "Triángulos rojos de Iwata y etiquetas de Villar: creo que ya venían en el vídeo original.",
+  "10:49.27: el acercamiento parece de cámara, no de edición.",
+  "No sé si 9:25.52 se repite adrede; no encuentro motivo.",
+  "5:55.81: la velocidad (≈2/3) está estimada con el parecido entre imágenes. La de Marvin (1/4) es exacta respecto al cebo, pero no sé cuál de las dos es la real.",
+  "6:19.05: no he encontrado fotogramas iguales a los de 5:16.65; lo doy por el mismo vídeo a ojo.",
+  "«Grenade, grenade» lo da la transcripción; nadie lo ha oído.",
+  "8:17.58: la sombra del crédito puede ser compresión y no un fallo."
+ ]
+}
