@@ -1,0 +1,3796 @@
+{
+ "video": {
+  "id": "JmPv79OiIug",
+  "titulo": "Why This Is the Scariest Predator of All Time",
+  "canal": "Casual Geographic",
+  "grupo": "documental",
+  "fecha": "2025-10-24",
+  "fps": "23,976 (24000/1001)",
+  "duracion": "17:32 (1051,9 s); con voz hasta 17:14.37",
+  "hojas_vistas": "80 de 80, entre dos partes (40 + 40): planos_00–13, medio_00–21, textos_00–41 y trans_00. Además, 35 tiras propias a 1–64 fotogramas de paso y 40 fotogramas en grande.",
+  "partes": [
+   "0:00–9:06.25 (546,25 s, 135 planos)",
+   "9:06.25–17:31.93 (505,67 s, 114 planos)"
+  ],
+  "lista_plano_a_plano": "Los 249 planos con tiempo, duración, función y origen están en `planos.lista` de parte_01.json y parte_02.json (carpeta de análisis, fuera del repo).",
+  "como_se_ha_medido": "Diferencia entre los 25 221 fotogramas para rehacer los cortes. Quien presenta, por la cinta roja y la ropa oscura, a 1 fotograma. Foto o vídeo: alineando dos fotogramas. Repetidos: cada plano comparado con todo el vídeo a 2 por segundo y visto a ojo. Sonido: voz y resto separados; el pitido, por su espectro."
+ },
+ "contexto": {
+  "de_que_va": "Por qué el cocodrilo es el peor depredador que te puede tocar: lo listo que es, cada parte de su cuerpo, las salidas que te quita una a una y los que ha matado.",
+  "que_promete": "«Humanity's greatest predator» (0:54) y una deuda a 0:47.4: «another superpower we'll get into later». La paga a 13:08.37, 12 min 21 s después.",
+  "a_quien": "A quien teme al cocodrilo por la boca. El vídeo se lo discute: lo peor es que aprende tu rutina y que nada de lo que harías para escapar sirve.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–1:04.02",
+    "parte": "cold open",
+    "sirve_para": "De tres animales mal hechos al que lo tiene todo. Una sola prueba rara (vive congelado) y la tesis."
+   },
+   {
+    "t": "1:04.02–1:16.28",
+    "parte": "aclaración",
+    "sirve_para": "Tarjeta con los cuatro grupos: quita la pega de «eso es un caimán» antes de que nadie la ponga."
+   },
+   {
+    "t": "1:16.28–4:10.63",
+    "parte": "lo listo que es",
+    "sirve_para": "De menos a más: usa cebo, caza en grupo, se turna y aprende tu horario. Acaba en ti."
+   },
+   {
+    "t": "4:10.63–4:32.19",
+    "parte": "bisagra",
+    "sirve_para": "«You'll still be a living doormat if you don't have the hardware»: cierra la cabeza, abre el cuerpo y deja 13,7 s sin voz."
+   },
+   {
+    "t": "4:32.19–9:20.94",
+    "parte": "el cuerpo, pieza a pieza",
+    "sirve_para": "Mordida, dientes, ahogo, estómago, piel, cola, ojos, defensas, edad, cáncer, sangre. Cada pieza, un dato y un chiste."
+   },
+   {
+    "t": "9:20.94–10:07.52",
+    "parte": "desvío de Halloween",
+    "sirve_para": "«Hay enfermedades peores»: avisa, da el minuto al que saltar, cuenta atrás y asusta. Deja puesta la noticia de los conejos."
+   },
+   {
+    "t": "10:07.52–11:26.39",
+    "parte": "patrocinio",
+    "sirve_para": "El anunciante se demuestra con ESA noticia. Quien saltó a 10:07 cae justo en el anuncio."
+   },
+   {
+    "t": "11:26.39–13:45.78",
+    "parte": "más poderes",
+    "sirve_para": "Cada salida que se te ocurre, tapada. Una debilidad (ve mal bajo el agua) y enseguida el superpoder que la compensa."
+   },
+   {
+    "t": "13:45.78–14:06.10",
+    "parte": "la pregunta y la tesis",
+    "sirve_para": "Oso, tigre y orca como rivales; «¿por qué este?»; tarjeta con la respuesta."
+   },
+   {
+    "t": "14:06.10–15:08.41",
+    "parte": "depredador de depredadores, y de ti",
+    "sirve_para": "Cuatro presas que son cazadores y luego las personas."
+   },
+   {
+    "t": "15:08.41–16:11.85",
+    "parte": "dos historias reales",
+    "sirve_para": "De la cifra a dos casos con nombre, sin una sola imagen del hecho."
+   },
+   {
+    "t": "16:11.85–16:45.17",
+    "parte": "Gustave",
+    "sirve_para": "El caso más grande. Acaba en que quizá sigue vivo."
+   },
+   {
+    "t": "16:45.17–17:14.37",
+    "parte": "cierre",
+    "sirve_para": "Repite el título con otras palabras y lo suaviza: no es malo, es un animal. Y una última amenaza."
+   }
+  ]
+ },
+ "planos": {
+  "total": 249,
+  "segundos": 1051.93,
+  "mediana_s": 3.8,
+  "media_s": 4.22,
+  "p10_s": 1.79,
+  "p90_s": 7.06,
+  "planos_min": 14.2,
+  "planos_min_sin_pantalla_final": 14.4,
+  "por_mitades": {
+   "0:00–9:06": {
+    "planos": 135,
+    "mediana_s": 3.8,
+    "planos_min": 14.8
+   },
+   "9:06–17:32": {
+    "planos": 114,
+    "mediana_s": 3.75,
+    "planos_min": 13.5
+   }
+  },
+  "mas_cortos_de_1s": 3,
+  "mas_de_5s": 62,
+  "mas_de_8s_n": 15,
+  "mas_de_8s": [
+   {
+    "t": "1:20.08",
+    "dur_s": 10.18,
+    "que": "cocodrilo de las marismas con palos en la cabeza"
+   },
+   {
+    "t": "2:47.13",
+    "dur_s": 11.34,
+    "que": "decenas de caimanes en Okefenokee, «credit: Marty Welch»"
+   },
+   {
+    "t": "4:10.63",
+    "dur_s": 9.55,
+    "que": "una foca caza un pulpo de noche; se va a negro"
+   },
+   {
+    "t": "4:43.95",
+    "dur_s": 8.17,
+    "que": "crías en la boca de la madre y, desde 4:47.50, un artículo encima"
+   },
+   {
+    "t": "5:09.64",
+    "dur_s": 10.72,
+    "que": "el clip de 0:59.68, más largo"
+   },
+   {
+    "t": "7:47.76",
+    "dur_s": 9.55,
+    "que": "un cocodrilo diminuto en un río marrón"
+   },
+   {
+    "t": "8:50.99",
+    "dur_s": 8.3,
+    "que": "boca de cerca"
+   },
+   {
+    "t": "10:31.71",
+    "dur_s": 21.52,
+    "que": "la noticia de los conejos en la web del anunciante, con zooms y subrayados"
+   },
+   {
+    "t": "10:53.24",
+    "dur_s": 10.22,
+    "que": "página Blindspot, con zoom a dos tarjetas"
+   },
+   {
+    "t": "11:11.50",
+    "dur_s": 14.89,
+    "que": "QR, dirección y «40% OFF»"
+   },
+   {
+    "t": "12:50.35",
+    "dur_s": 9.38,
+    "que": "caimán que salta una valla"
+   },
+   {
+    "t": "15:08.41",
+    "dur_s": 8.13,
+    "que": "cocodrilo que salta por la carne; ≈1,5 s finales de agua vacía"
+   },
+   {
+    "t": "15:36.06",
+    "dur_s": 10.01,
+    "que": "un cocodrilo se acerca nadando a la cámara"
+   },
+   {
+    "t": "16:03.38",
+    "dur_s": 8.47,
+    "que": "cocodrilo entre algas desde un dron"
+   },
+   {
+    "t": "17:14.37",
+    "dur_s": 17.56,
+    "que": "agua animada y «Thanks for watching!»"
+   }
+  ],
+  "nota_largos": "Los largos llevan una prueba (Okefenokee, 11,3 s; el salto de la valla, 9,4 s), algo encima (la web, artículo, quien presenta) o una explicación (la boca, 8,3 s). Flojos por largos: 7:47.76 y 11:42.41.",
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Quien presenta a pantalla completa: nunca. Va recortado encima del recurso (ver `presencia`)."
+   },
+   {
+    "funcion": "sitio",
+    "n": 9,
+    "segundos": 40.03,
+    "pct": 3.8,
+    "mediana_s": 3.5,
+    "que_es": "Dónde pasa, o el agua donde podría estar."
+   },
+   {
+    "funcion": "accion",
+    "n": 95,
+    "segundos": 459.43,
+    "pct": 43.7,
+    "mediana_s": 4.34,
+    "que_es": "El animal hace algo: nada, salta, caza."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 98,
+    "segundos": 331.37,
+    "pct": 31.5,
+    "mediana_s": 3.09,
+    "que_es": "La parte, el animal o la persona que se acaba de nombrar."
+   },
+   {
+    "funcion": "dato",
+    "n": 23,
+    "segundos": 133.16,
+    "pct": 12.7,
+    "mediana_s": 4.88,
+    "que_es": "Cifra, artículo, esquema, tarjeta o pantalla del anunciante. 9 de los 23 son del patrocinio (78,2 s); sin él, 55,0 s."
+   },
+   {
+    "funcion": "gracia",
+    "n": 20,
+    "segundos": 58.3,
+    "pct": 5.5,
+    "mediana_s": 2.48,
+    "que_es": "Meme, dibujo o broma visual."
+   },
+   {
+    "funcion": "respiro",
+    "n": 3,
+    "segundos": 12.01,
+    "pct": 1.1,
+    "mediana_s": 3.5,
+    "que_es": "Tres planos seguidos sin voz (4:20.18–4:32.19). No hay otro en todo el vídeo."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "No hay."
+   },
+   {
+    "funcion": "transicion",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0.0,
+    "mediana_s": null,
+    "que_es": "Ninguna tiene plano propio."
+   },
+   {
+    "funcion": "pantalla_final",
+    "n": 1,
+    "segundos": 17.56,
+    "pct": 1.7,
+    "mediana_s": 17.56,
+    "que_es": "17,6 s sin voz."
+   }
+  ],
+  "reparto_aviso": "La función es un juicio mío mirando imagen y frase. Los segundos suman las listas de las dos partes; la mediana sale de juntarlas, no de hacer medias.",
+  "ritmo_por_bloque": [
+   {
+    "bloque": "cold open",
+    "desde_s": 0,
+    "hasta_s": 64.02,
+    "planos": 21,
+    "segundos": 64.02,
+    "planos_min": 19.7,
+    "mediana_s": 2.71,
+    "max_s": 7.47,
+    "presentador_s": 12.7,
+    "presentador_pct": 19.9
+   },
+   {
+    "bloque": "aclaración",
+    "desde_s": 64.02,
+    "hasta_s": 76.28,
+    "planos": 2,
+    "segundos": 12.26,
+    "planos_min": 9.8,
+    "mediana_s": 6.13,
+    "max_s": 6.84,
+    "presentador_s": 6.8,
+    "presentador_pct": 55.8
+   },
+   {
+    "bloque": "lo listo que es",
+    "desde_s": 76.28,
+    "hasta_s": 250.63,
+    "planos": 38,
+    "segundos": 174.35,
+    "planos_min": 13.1,
+    "mediana_s": 3.98,
+    "max_s": 11.34,
+    "presentador_s": 39.9,
+    "presentador_pct": 22.9
+   },
+   {
+    "bloque": "bisagra",
+    "desde_s": 250.63,
+    "hasta_s": 272.19,
+    "planos": 4,
+    "segundos": 21.56,
+    "planos_min": 11.1,
+    "mediana_s": 4.71,
+    "max_s": 9.55,
+    "presentador_s": 4.7,
+    "presentador_pct": 21.7
+   },
+   {
+    "bloque": "el cuerpo, pieza a pieza",
+    "desde_s": 272.19,
+    "hasta_s": 560.94,
+    "planos": 73,
+    "segundos": 288.75,
+    "planos_min": 15.2,
+    "mediana_s": 3.5,
+    "max_s": 10.72,
+    "presentador_s": 62.5,
+    "presentador_pct": 21.6
+   },
+   {
+    "bloque": "desvío de Halloween",
+    "desde_s": 560.94,
+    "hasta_s": 607.52,
+    "planos": 14,
+    "segundos": 46.58,
+    "planos_min": 18.0,
+    "mediana_s": 3.23,
+    "max_s": 5.38,
+    "presentador_s": 25.6,
+    "presentador_pct": 55.0
+   },
+   {
+    "bloque": "patrocinio",
+    "desde_s": 607.52,
+    "hasta_s": 686.39,
+    "planos": 10,
+    "segundos": 78.87,
+    "planos_min": 7.6,
+    "mediana_s": 6.21,
+    "max_s": 21.52,
+    "presentador_s": 53.3,
+    "presentador_pct": 67.5
+   },
+   {
+    "bloque": "más poderes",
+    "desde_s": 686.39,
+    "hasta_s": 825.78,
+    "planos": 37,
+    "segundos": 139.39,
+    "planos_min": 15.9,
+    "mediana_s": 3.46,
+    "max_s": 9.38,
+    "presentador_s": 48.1,
+    "presentador_pct": 34.5
+   },
+   {
+    "bloque": "la pregunta y la tesis",
+    "desde_s": 825.78,
+    "hasta_s": 846.1,
+    "planos": 6,
+    "segundos": 20.32,
+    "planos_min": 17.7,
+    "mediana_s": 3.07,
+    "max_s": 6.26,
+    "presentador_s": 0.9,
+    "presentador_pct": 4.5
+   },
+   {
+    "bloque": "depredador de depredadores y de humanos",
+    "desde_s": 846.1,
+    "hasta_s": 908.41,
+    "planos": 17,
+    "segundos": 62.31,
+    "planos_min": 16.4,
+    "mediana_s": 3.75,
+    "max_s": 5.63,
+    "presentador_s": 7.3,
+    "presentador_pct": 11.7
+   },
+   {
+    "bloque": "dos historias reales",
+    "desde_s": 908.41,
+    "hasta_s": 971.85,
+    "planos": 11,
+    "segundos": 63.44,
+    "planos_min": 10.4,
+    "mediana_s": 5.8,
+    "max_s": 10.01,
+    "presentador_s": 16.0,
+    "presentador_pct": 25.2
+   },
+   {
+    "bloque": "Gustave",
+    "desde_s": 971.85,
+    "hasta_s": 1005.17,
+    "planos": 7,
+    "segundos": 33.32,
+    "planos_min": 12.6,
+    "mediana_s": 4.67,
+    "max_s": 7.92,
+    "presentador_s": 5.0,
+    "presentador_pct": 15.0
+   },
+   {
+    "bloque": "cierre",
+    "desde_s": 1005.17,
+    "hasta_s": 1034.37,
+    "planos": 8,
+    "segundos": 29.2,
+    "planos_min": 16.4,
+    "mediana_s": 3.11,
+    "max_s": 7.09,
+    "presentador_s": 7.8,
+    "presentador_pct": 26.8
+   },
+   {
+    "bloque": "pantalla final",
+    "desde_s": 1034.37,
+    "hasta_s": 1051.93,
+    "planos": 1,
+    "segundos": 17.56,
+    "planos_min": 3.4,
+    "mediana_s": 17.56,
+    "max_s": 17.56,
+    "presentador_s": 0,
+    "presentador_pct": 0.0
+   }
+  ],
+  "lectura_del_ritmo": "El ritmo lo pone lo que se cuenta. Rápido al empezar (19,7 por minuto), en el susto (18) y en las listas (16–18); lento al contar un caso (10,4) y en la aclaración (9,8). El patrocinio va a 7,6, pero dentro de cada plano algo se mueve cada 1,5–4 s.",
+  "cortes_mal_del_detector": {
+   "no_vio": [
+    "0:58.27",
+    "2:11.30 (con fallo digital)",
+    "2:34.74",
+    "4:20.18 (en negro)",
+    "5:06.68",
+    "5:20.36",
+    "6:23.76",
+    "6:28.60",
+    "6:32.56",
+    "7:02.46",
+    "7:47.76",
+    "8:00.73",
+    "8:44.73 (garganta)",
+    "10:11.6 (encadenado)",
+    "10:18.33",
+    "11:58.18 (fallo digital)",
+    "15:23.96",
+    "15:28.55",
+    "16:36.54",
+    "17:14.37 (negro)"
+   ],
+   "falsos": [
+    "1:40.48 (un fotograma negro dentro del mismo plano)",
+    "5:03.68 y 5:04.10 (la cámara reenfoca)",
+    "6:29.47",
+    "10:21.87 y 10:26.75 (animación seguida)",
+    "13:45.20 (el cocodrilo despierta)",
+    "15:05.36, 15:06.11 y 15:07.32 (la cámara cae)"
+   ],
+   "movido": "0:57.06 es en realidad 0:57.22"
+  },
+  "que_dispara_el_recurso": {
+   "la_frase": "191 de 248 cortes (77 %) caen a ±0,30 s del inicio de una frase o cláusula: 68 % en la primera mitad, donde la transcripción tiene tramos sin puntuar, y 88 % en la segunda.",
+   "adelanto": "El corte cae ENCIMA de la primera sílaba de la frase (desfase mediano 0,02 s). La palabra que se ilustra llega después porque va dentro: 0,1–1,8 s. De 24 palabras medidas, dos entran tarde: «Sharks» (4:52.13, 4 f) y «Polar» (14:37.54, 2 f).",
+   "adelanto_corte_palabra": [
+    {
+     "palabra": "Brumation",
+     "corte": "0:18.56",
+     "adelanto_s": 0.3,
+     "fotogramas": 7
+    },
+    {
+     "palabra": "mushroom",
+     "corte": "0:58.27",
+     "adelanto_s": 0.33,
+     "fotogramas": 8
+    },
+    {
+     "palabra": "Campbell",
+     "corte": "2:39.95",
+     "adelanto_s": 0.27,
+     "fotogramas": 6
+    },
+    {
+     "palabra": "Sharks",
+     "corte": "4:52.13",
+     "adelanto_s": -0.15,
+     "fotogramas": -4
+    },
+    {
+     "palabra": "stomach",
+     "corte": "5:20.36",
+     "adelanto_s": 1.8,
+     "fotogramas": 43
+    },
+    {
+     "palabra": "osteoderms",
+     "corte": "5:40.76",
+     "adelanto_s": 1.06,
+     "fotogramas": 25
+    },
+    {
+     "palabra": "muscle",
+     "corte": "6:43.15",
+     "adelanto_s": 1.05,
+     "fotogramas": 25
+    },
+    {
+     "palabra": "snake",
+     "corte": "6:44.65",
+     "adelanto_s": 0.63,
+     "fotogramas": 15
+    },
+    {
+     "palabra": "tail",
+     "corte": "6:47.87",
+     "adelanto_s": 0.23,
+     "fotogramas": 6
+    },
+    {
+     "palabra": "retract",
+     "corte": "7:12.14",
+     "adelanto_s": 0.88,
+     "fotogramas": 21
+    },
+    {
+     "palabra": "fovea",
+     "corte": "7:29.20",
+     "adelanto_s": 0.14,
+     "fotogramas": 3
+    },
+    {
+     "palabra": "Waldo",
+     "corte": "7:36.46",
+     "adelanto_s": 0.72,
+     "fotogramas": 17
+    },
+    {
+     "palabra": "Greenland",
+     "corte": "8:33.89",
+     "adelanto_s": 1.01,
+     "fotogramas": 24
+    },
+    {
+     "palabra": "gut",
+     "corte": "8:42.90",
+     "adelanto_s": 1.4,
+     "fotogramas": 34
+    },
+    {
+     "palabra": "cheetahs",
+     "corte": "14:10.31",
+     "adelanto_s": 0.32,
+     "fotogramas": 8
+    },
+    {
+     "palabra": "pits",
+     "corte": "13:08.37",
+     "adelanto_s": 0.3,
+     "fotogramas": 7
+    },
+    {
+     "palabra": "orcas",
+     "corte": "13:54.71",
+     "adelanto_s": 0.18,
+     "fotogramas": 4
+    },
+    {
+     "palabra": "Gustav",
+     "corte": "16:11.85",
+     "adelanto_s": 0.13,
+     "fotogramas": 3
+    },
+    {
+     "palabra": "cats",
+     "corte": "13:52.96",
+     "adelanto_s": 0.01,
+     "fotogramas": 0
+    },
+    {
+     "palabra": "Polar",
+     "corte": "14:37.54",
+     "adelanto_s": -0.09,
+     "fotogramas": -2
+    },
+    {
+     "palabra": "Komodo",
+     "corte": "14:37.54",
+     "adelanto_s": 0.67,
+     "fotogramas": 16
+    },
+    {
+     "palabra": "bears",
+     "corte": "13:49.87",
+     "adelanto_s": 0.78,
+     "fotogramas": 19
+    },
+    {
+     "palabra": "flood",
+     "corte": "15:20.42",
+     "adelanto_s": 1.53,
+     "fotogramas": 37
+    },
+    {
+     "palabra": "sharks",
+     "corte": "14:17.98",
+     "adelanto_s": 1.75,
+     "fotogramas": 42
+    }
+   ],
+   "enumeraciones": "Si caben, un plano por cosa: kiwi / babirusa / hiena (0:00–0:03), músculo / serpiente / dientes (6:43–6:47), frío / calor / radiación (8:04–8:08), oso / tigre / orca (13:49–13:57). «a lion, tiger, or bear» se dice en 1,0 s (14:31.87–14:32.9). No mete tres cortes: pone el león con la frase (14:31.08) y deja al tigre (14:34.37) y al oso (14:35.79) para las frases siguientes, en el mismo orden.",
+   "de_varias_tomas": "Cuando tiene detalle y abierto del mismo clip, primero lento y de cerca para ver las patas (12:10.86) y luego abierto a velocidad real para ver a quién persigue (12:12.36)."
+  },
+  "repeticiones": {
+   "resumen": "Ocho clips vuelven (uno, el de las burbujas, sin confirmar). Regla que se ve: la segunda vez trae algo nuevo (más metraje, otro encuadre, otra fuente) o es la broma. Cuatro del principio reaparecen en la segunda mitad, entre 9 min 33 s y 12 min después: ya no te acuerdas.",
+   "casos": [
+    {
+     "que": "cocodrilo a ras de agua",
+     "donde": [
+      "0:59.68 (4,34 s)",
+      "5:09.64 (10,72 s: los mismos 4,3 s y luego sigue)"
+     ],
+     "seguro": "sí: correlación 0,996–0,999"
+    },
+    {
+     "que": "caimanes de Okefenokee",
+     "donde": [
+      "2:47.13 (11,34 s, «credit: Marty Welch»)",
+      "3:13.82 (6,63 s, crédito de Facebook del refugio)"
+     ],
+     "seguro": "sí: 0,991–0,995; vuelve con «same time, same place»"
+    },
+    {
+     "que": "caimán con burbujas",
+     "donde": [
+      "1:04.02 (panel «Alligator»)",
+      "4:00.28 (6,84 s, entero)"
+     ],
+     "seguro": "a ojo"
+    },
+    {
+     "que": "cocodrilo cubano que corre",
+     "donde": [
+      "0:12.22 (1,38 s, más oscuro)",
+      "12:10.86 (1,50 s) y 12:12.36 (el resto, en abierto)"
+     ],
+     "seguro": "sí: 0,99",
+     "por_que": "El cold open enseña un trozo sin explicar; aquí se dice qué especie es y se ve entero."
+    },
+    {
+     "que": "agua verde vacía de la que emerge un cocodrilo",
+     "donde": [
+      "2:34.74 (5,21 s)",
+      "13:23.30 (5,71 s)"
+     ],
+     "seguro": "sí: 0,83–0,93 y a ojo",
+     "por_que": "La misma broma dos veces: agua vacía, entra quien presenta y sale el animal."
+    },
+    {
+     "que": "dron sobre el río con un cocodrilo",
+     "donde": [
+      "5:54.90 (2,50 s)",
+      "15:28.55 (7,51 s)"
+     ],
+     "seguro": "sí: 0,87–0,92 y a ojo",
+     "por_que": "Vuelve más largo, con quien presenta encima."
+    },
+    {
+     "que": "vertical azul oscuro con el cocodrilo",
+     "donde": [
+      "3:39.01 (4,00 s)",
+      "15:23.96 (4,59 s)"
+     ],
+     "seguro": "sí, a ojo (0,82–0,90)",
+     "por_que": "Antes casi no se le veía; aquí se le ve la cabeza."
+    },
+    {
+     "que": "conejo con «tentáculos»",
+     "donde": [
+      "9:50.72 (4,25 s)",
+      "11:10.80 (0,71 s)"
+     ],
+     "seguro": "sí, a ojo",
+     "por_que": "Reaparece dentro del anuncio como interrupción: «no, not this one»."
+    }
+   ]
+  },
+  "vestidos": [
+   {
+    "vestido": "vertical con lados desenfocados",
+    "n": 36,
+    "segundos": 183.0,
+    "ejemplos": [
+     "0:13.60",
+     "0:18.56",
+     "0:28.28",
+     "0:43.63",
+     "0:49.76",
+     "1:37.72"
+    ]
+   },
+   {
+    "vestido": "lados desenfocados",
+    "n": 25,
+    "segundos": 77.87,
+    "ejemplos": [
+     "3:35.38",
+     "6:32.56",
+     "7:00.38",
+     "7:29.20",
+     "9:12.47",
+     "9:30.53"
+    ]
+   },
+   {
+    "vestido": "fondo de ruido VHS",
+    "n": 4,
+    "segundos": 10.88,
+    "ejemplos": [
+     "0:57.22",
+     "4:07.12",
+     "8:59.29",
+     "14:10.31"
+    ]
+   },
+   {
+    "vestido": "negro con polvo de película",
+    "n": 3,
+    "segundos": 11.02,
+    "ejemplos": [
+     "8:18.54",
+     "9:34.45",
+     "14:04.01"
+    ]
+   },
+   {
+    "vestido": "marco de diapositiva",
+    "n": 2,
+    "segundos": 6.88,
+    "ejemplos": [
+     "4:32.19",
+     "4:35.15"
+    ]
+   },
+   {
+    "vestido": "fondo azul con bokeh",
+    "n": 2,
+    "segundos": 9.05,
+    "ejemplos": [
+     "9:58.47",
+     "10:03.48"
+    ]
+   },
+   {
+    "vestido": "barras negras",
+    "n": 2,
+    "segundos": 9.09,
+    "ejemplos": [
+     "16:17.23",
+     "16:22.23"
+    ]
+   },
+   {
+    "vestido": "polvo de película",
+    "n": 1,
+    "segundos": 5.42,
+    "ejemplos": [
+     "1:04.02"
+    ]
+   },
+   {
+    "vestido": "barras negras de 4:3",
+    "n": 1,
+    "segundos": 5.92,
+    "ejemplos": [
+     "1:53.32"
+    ]
+   },
+   {
+    "vestido": "papel arrugado",
+    "n": 1,
+    "segundos": 4.0,
+    "ejemplos": [
+     "1:59.24"
+    ]
+   },
+   {
+    "vestido": "motas añadidas",
+    "n": 1,
+    "segundos": 3.42,
+    "ejemplos": [
+     "2:43.71"
+    ]
+   },
+   {
+    "vestido": "barras y rayas de película",
+    "n": 1,
+    "segundos": 4.34,
+    "ejemplos": [
+     "3:31.04"
+    ]
+   },
+   {
+    "vestido": "cuadrado con lados desenfocados",
+    "n": 1,
+    "segundos": 5.21,
+    "ejemplos": [
+     "3:55.07"
+    ]
+   },
+   {
+    "vestido": "marco oscuro con motas y rayas",
+    "n": 1,
+    "segundos": 2.96,
+    "ejemplos": [
+     "4:54.63"
+    ]
+   },
+   {
+    "vestido": "barras negras a los lados",
+    "n": 1,
+    "segundos": 0.71,
+    "ejemplos": [
+     "11:10.80"
+    ]
+   },
+   {
+    "vestido": "fondo oscuro",
+    "n": 1,
+    "segundos": 1.67,
+    "ejemplos": [
+     "12:40.51"
+    ]
+   },
+   {
+    "vestido": "desenfoque arriba y abajo",
+    "n": 1,
+    "segundos": 3.04,
+    "ejemplos": [
+     "13:08.37"
+    ]
+   }
+  ],
+  "como_visten": "84 de 249 planos no llenan la pantalla o van tratados. 62 se arreglan igual: el mismo plano, ampliado y desenfocado, a los lados."
+ },
+ "planos_vacios": {
+  "resumen": "31 trozos sin animal a la vista o donde casi no se ve: trece a propósito, seis que enseñan el sitio o lo que se nombra, diez flojos, uno roto por la acción y un fallo de montaje. Los flojos casi nunca están vacíos: hay animal, pero oscuro, borroso, lejano o movido.",
+  "n": 31,
+  "segundos": 106.87,
+  "pct": 10.2,
+  "por_que_se_admite": {
+   "a_proposito": 13,
+   "flojos": 10,
+   "sitio_o_literal": 6,
+   "fallo": 1,
+   "roto_por_la_accion": 1
+  },
+  "suelo_pared_techo_pasillo": "Ninguno de relleno. Suelo y hojas solo en 14:02.2 y 15:05.4, porque la cámara huye o se cae tras un ataque que ya se ha visto.",
+  "censo": [
+   {
+    "t": "0:13.60",
+    "dur_s": 1.5,
+    "que": "agua turbia antes de que aparezca el caimán (el plano dura 4,96)",
+    "encima": "«the ability to cryosleep like Captain America»",
+    "veredicto": "a propósito: la cámara lo va a buscar y lo encuentra"
+   },
+   {
+    "t": "0:21.27",
+    "dur_s": 3.71,
+    "que": "cocodrilos amontonados casi a oscuras",
+    "encima": "«a built-in power save mode»",
+    "veredicto": "flojo: pega con «ahorro», pero cuesta ver qué es"
+   },
+   {
+    "t": "0:28.28",
+    "dur_s": 5.17,
+    "que": "estanque helado, el animal apenas se ve",
+    "encima": "«survive a winter in a frozen pond»",
+    "veredicto": "literal: el estanque es lo que se nombra"
+   },
+   {
+    "t": "0:49.76",
+    "dur_s": 7.46,
+    "que": "clip nocturno muy movido",
+    "encima": "la tesis: «humanity's greatest predator»",
+    "veredicto": "flojo: la frase más importante va sobre el plano que peor se lee; a 0:53.97 entra quien presenta y lo salva"
+   },
+   {
+    "t": "1:40.48",
+    "dur_s": 0.04,
+    "que": "un fotograma negro dentro del plano",
+    "encima": "«prep time»",
+    "veredicto": "fallo de montaje"
+   },
+   {
+    "t": "2:03.25",
+    "dur_s": 3.09,
+    "que": "foto muy borrosa",
+    "encima": "«jumped by two smaller crocs waiting»",
+    "veredicto": "flojo: no hay imagen del hecho; el dato ya lo dio el artículo de antes"
+   },
+   {
+    "t": "2:34.74",
+    "dur_s": 1.4,
+    "que": "agua verde vacía",
+    "encima": "«Now you might ask…» con quien presenta delante",
+    "veredicto": "a propósito: el cocodrilo emerge con la pregunta en marcha"
+   },
+   {
+    "t": "3:28.12",
+    "dur_s": 2.92,
+    "que": "costa roja desde el aire",
+    "encima": "«In many spots in Africa and Australia»",
+    "veredicto": "a propósito: sitio"
+   },
+   {
+    "t": "3:39.01",
+    "dur_s": 4.0,
+    "que": "agua azul oscura, cocodrilo casi invisible",
+    "encima": "«getting too predictable around a professional camper»",
+    "veredicto": "a propósito o de suerte: habla de quien acecha sin que lo veas; en un móvil parece vacío"
+   },
+   {
+    "t": "4:19.0",
+    "dur_s": 1.5,
+    "que": "se va a negro y vuelve",
+    "encima": "sin voz",
+    "veredicto": "a propósito: cambio de bloque"
+   },
+   {
+    "t": "5:01.34",
+    "dur_s": 5.34,
+    "que": "agua gris; el cocodrilo asoma un instante y se hunde",
+    "encima": "«proceeds to drown you… hold their breath for up to two hours»",
+    "veredicto": "a propósito: el agua vacía es la amenaza"
+   },
+   {
+    "t": "5:54.90",
+    "dur_s": 2.5,
+    "que": "dron muy alto",
+    "encima": "«a 20-foot problem doesn't make ripples»",
+    "veredicto": "flojo: es verdad que no hay ondas, pero el animal queda pequeño y dura poco"
+   },
+   {
+    "t": "6:01.86",
+    "dur_s": 3.09,
+    "que": "vertical con el cocodrilo pequeño junto a una barca",
+    "encima": "«cloaking technology»",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "6:23.76",
+    "dur_s": 4.84,
+    "que": "agua turquesa, vertical",
+    "encima": "«carbonate and bicarbonate ions»",
+    "veredicto": "flojo: química dicha sobre un plano que no la explica (4,8 s)"
+   },
+   {
+    "t": "7:47.76",
+    "dur_s": 9.55,
+    "que": "río marrón con un cocodrilo diminuto",
+    "encima": "«scan an entire shoreline without moving its head»",
+    "veredicto": "flojo por largo: la orilla es lo que se nombra, pero 5,2 s van solos; a 7:52.97 entra quien presenta"
+   },
+   {
+    "t": "8:07.74",
+    "dur_s": 3.5,
+    "que": "charca con basura, sin animal",
+    "encima": "«waters contaminated with heavy metals»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "8:44.73",
+    "dur_s": 6.26,
+    "que": "interior de un intestino, sin animal",
+    "encima": "«the gut microbiome»",
+    "veredicto": "literal, y se entra por la garganta del plano de antes"
+   },
+   {
+    "t": "11:42.41",
+    "dur_s": 7.97,
+    "que": "brazo de un buzo; el cocodrilo apenas se distingue",
+    "encima": "«a crocodile can go up to two years without eating»",
+    "veredicto": "flojo: largo y difícil de leer; a 11:48.46 entra quien presenta y lo salva"
+   },
+   {
+    "t": "12:00.97",
+    "dur_s": 4.5,
+    "que": "barro y una excavadora; el cocodrilo se ve a ≈12:05.5",
+    "encima": "«suspend animation by putting their life on layaway»",
+    "veredicto": "a propósito: no lo ves hasta que lo sacan, y es lo que dice la frase"
+   },
+   {
+    "t": "12:17.95",
+    "dur_s": 0.6,
+    "que": "orilla vacía antes de que entre corriendo",
+    "encima": "«That is a myth…»",
+    "veredicto": "a propósito: el animal entra en 0,6 s"
+   },
+   {
+    "t": "13:23.30",
+    "dur_s": 2.4,
+    "que": "agua verde vacía",
+    "encima": "«The croc will still know exactly where…»",
+    "veredicto": "a propósito: emerge a ≈13:25.7, a la vez que entra quien presenta con el chiste"
+   },
+   {
+    "t": "14:02.2",
+    "dur_s": 1.8,
+    "que": "hierba y hojas: la cámara huye",
+    "encima": "«the scariest predator on earth? Oh, simple.»",
+    "veredicto": "a propósito: el ataque (14:01.3) ya se ha visto; los últimos 0,9 s los tapa quien presenta"
+   },
+   {
+    "t": "15:05.4",
+    "dur_s": 3.0,
+    "que": "la barca, el suelo y borrón: la cámara se ha caído",
+    "encima": "«psychological damage that comes from being targeted by one»",
+    "veredicto": "roto por la acción: se ven la pata (15:05.7) y los dientes (15:06.1); se deja entero porque ES el ataque, y una transición tapa el final"
+   },
+   {
+    "t": "15:15.0",
+    "dur_s": 1.5,
+    "que": "agua tras el salto",
+    "encima": "«a 13-foot crocodile below and»",
+    "veredicto": "flojo: es la cola del plano"
+   },
+   {
+    "t": "15:20.42",
+    "dur_s": 3.55,
+    "que": "río marrón crecido",
+    "encima": "«thanks to a flood, the waters kept rising»",
+    "veredicto": "literal: el río es lo que se nombra"
+   },
+   {
+    "t": "15:46.07",
+    "dur_s": 2.34,
+    "que": "costa con un velero",
+    "encima": "«Two weeks with limited food and water»",
+    "veredicto": "sitio: aislamiento"
+   },
+   {
+    "t": "15:48.41",
+    "dur_s": 7.05,
+    "que": "río con niebla",
+    "encima": "«a 20-foot undertaker that would chase him every time he tried to leave»",
+    "veredicto": "sitio: no hay imágenes del hecho y la niebla pone el miedo; 7 s es el límite"
+   },
+   {
+    "t": "15:55.45",
+    "dur_s": 1.5,
+    "que": "clip de noche casi negro",
+    "encima": "«the horror of being hunted»",
+    "veredicto": "flojo: cuesta leerlo y encima lleva texto de otra cuenta"
+   },
+   {
+    "t": "16:39.2",
+    "dur_s": 2.0,
+    "que": "agua negra después de que se hunda",
+    "encima": "«once you do, you might not see them for another year»",
+    "veredicto": "a propósito, el mejor del vídeo: lo dice y desaparece"
+   },
+   {
+    "t": "17:09.03",
+    "dur_s": 2.54,
+    "que": "boca de una tubería y agua gris",
+    "encima": "«beware the landlord of croc country»",
+    "veredicto": "a propósito: amenaza sin animal; el plano siguiente es su cara"
+   },
+   {
+    "t": "17:14.37",
+    "dur_s": 0.25,
+    "que": "negro",
+    "encima": "sin voz",
+    "veredicto": "a propósito: fin"
+   }
+  ],
+  "leccion": "Agua vacía: solo si la frase habla de lo que esconde (5:01.34, 16:39.2) o si alguien sale en ≤ 2,4 s (2:34.74, 13:23.30). En una historia sin imágenes, el sitio vacío hace de escenario, ≤ 7 s (15:20–15:55). Y el plano flojo se tapa entrando con quien presenta (0:53.97, 7:52.97, 11:48.46)."
+ },
+ "humor_resumen": "24 momentos, uno cada 43 s. Lo gracioso lo dice la voz; el montaje pone la imagen justa en la palabra y no lo subraya con zoom ni risas. Los memes son pocos (7 planos, 17,8 s) y casi todos duran 1–3 s.",
+ "humor": [
+  {
+   "t": "0:57.22–0:59.68",
+   "que_pasa": "Oppenheimer: Bob Esponja 1,0 s y hongo nuclear 1,4 s.",
+   "antes": "la tesis dicha a cámara",
+   "remate": "dibujo tonto y archivo real seguidos; se corta en la palabra y no se comenta"
+  },
+  {
+   "t": "2:18.43",
+   "que_pasa": "«If you're in the water studying hunting crocodiles, chances are they're also studying you».",
+   "antes": "por qué cuesta estudiarlos",
+   "remate": "un dron con el cocodrilo detrás de alguien (2:20.77) confirma la broma"
+  },
+  {
+   "t": "3:00.89–3:02.31",
+   "que_pasa": "«…or more like wading» (esperando turno).",
+   "antes": "dos grupos contados en serio",
+   "remate": "quien presenta sale solo 1,4 s, más centrado que nunca, para una corrección de cuatro palabras"
+  },
+  {
+   "t": "3:55.07–4:07.12",
+   "que_pasa": "«Put a halo around your head»: tres trozos de texto caen de golpe con la frase y en el plano siguiente un caimán lleva un anillo de burbujas en la cabeza.",
+   "antes": "la rutina que te mata",
+   "remate": "se dice, se lee y se ve; el chiste visual llega 2,4 s después de la palabra"
+  },
+  {
+   "t": "4:07.12",
+   "que_pasa": "«The smartest thing missing a spine»: la miniatura de su vídeo sobre el pulpo; el plano siguiente es una foca que caza un pulpo.",
+   "antes": "el cocodrilo investigador",
+   "remate": "anuncia un vídeo suyo sin pararse a pedir nada"
+  },
+  {
+   "t": "5:06.56",
+   "que_pasa": "«You'll pass tense long before he does».",
+   "antes": "dos horas sin respirar",
+   "remate": "entra justo en la frase del chiste, 3 fotogramas antes del corte"
+  },
+  {
+   "t": "6:44.65–6:47.87",
+   "que_pasa": "«A snake with legs» sobre una escultura y «Kratos' knives for teeth» sobre un cráneo.",
+   "antes": "casi todo es músculo",
+   "remate": "una foto por comparación, 1,4 y 1,8 s"
+  },
+  {
+   "t": "7:32.95–7:45.30",
+   "que_pasa": "El ojo de quien mira hace de ejemplo: leer (Ratatouille), buscar (DiCaprio señala) y mirar algo (la mano del juego del círculo, «got him»).",
+   "antes": "la definición de fóvea",
+   "remate": "caes en el juego y ESO es la explicación; luego «Find Luigi», donde Luigi no está a la vista"
+  },
+  {
+   "t": "8:59.29",
+   "que_pasa": "«Now I understand why Buddy from Spider-Man crashed out»: el Lagarto dice «Exactly.»",
+   "antes": "las bacterias frenan el cáncer",
+   "remate": "el meme contesta a la voz; enlaza con la cola que vuelve a crecer (9:01.71)"
+  },
+  {
+   "t": "9:14.14–9:20.94",
+   "que_pasa": "«They get neutralized by a rubber band»: la foto es un cangrejo pinzándole el morro y sale «or apparently a crab LOL».",
+   "antes": "tres frases en serio",
+   "remate": "el texto llega 3,7 s después del corte, cuando ya has visto el cangrejo"
+  },
+  {
+   "t": "9:26.32–9:45.54",
+   "que_pasa": "Aviso, minuto al que saltar, Patricio, «last chance», ojo que se acerca, «3, 2, happy Halloween» y un ciervo deforme.",
+   "antes": "14,7 s de aviso, cada vez más cerca",
+   "remate": "el ciervo entra con «Halloween»; 0,6 s después, pitido de 0,9 s y boca pixelada: dice un taco y se ríe («I didn't even curse»)"
+  },
+  {
+   "t": "10:03.48–10:07.52",
+   "que_pasa": "Conejo con cuernos: «the worst thing you can see while a mile high, because of the altitude».",
+   "antes": "«if you live in Colorado»",
+   "remate": "la aclaración inocente es el chiste; nada lo subraya"
+  },
+  {
+   "t": "11:10.80–11:11.50",
+   "que_pasa": "«…navigate random rabbit holes, no, not this one»: vuelve el conejo 0,71 s y quien presenta sale más grande.",
+   "antes": "el QR ya puesto",
+   "remate": "entra y sale en seco con la frase; el anuncio sigue donde estaba"
+  },
+  {
+   "t": "12:12.36–12:14.28",
+   "que_pasa": "«This is the one time I wish you were AI», sobre el cocodrilo que persigue a un hombre.",
+   "antes": "el mismo animal lento y de cerca",
+   "remate": "el abierto a velocidad real en la palabra"
+  },
+  {
+   "t": "12:21.49–12:24.12",
+   "que_pasa": "«You could climb a tree,» [corte] foto de uno en un árbol: «except they can do that too».",
+   "antes": "1,2 s de quien presenta",
+   "remate": "contesta la imagen, en la coma"
+  },
+  {
+   "t": "12:42.18–12:47.27",
+   "que_pasa": "«You already know where this was taken… flagrantly Floridian».",
+   "antes": "dos fotos de vallas",
+   "remate": "cuatro fotos de 1,5–1,8 s; la última es el chiste"
+  },
+  {
+   "t": "13:23.30–13:29.02",
+   "que_pasa": "«You won't know where he is until you wake up at a Tupac concert».",
+   "antes": "agua vacía 2,4 s",
+   "remate": "emerge justo antes de acabar la frase"
+  },
+  {
+   "t": "13:42.53–13:45.78",
+   "que_pasa": "Vídeo de red social: «Fishermen accidentally found a dead crocodile»… y se levanta.",
+   "antes": "«the only demon that's slaying»",
+   "remate": "el texto que traía el clip hace de preparación; despierta a ≈13:45.2 y corta 0,6 s después"
+  },
+  {
+   "t": "13:47.08–13:49.87",
+   "que_pasa": "Habla de colas que vuelven a crecer, se ve una pata perdida: se desenfoca en 12 f y sale «yeah…not legs tho, that's gone».",
+   "antes": "1,3 s de plano limpio",
+   "remate": "tapar lo feo se convierte en chiste"
+  },
+  {
+   "t": "14:03.09–14:06.10",
+   "que_pasa": "«Oh, simple.» y la música se corta.",
+   "antes": "6 s de pregunta",
+   "remate": "tarjeta negra, clics y 0,6 s de silencio total"
+  },
+  {
+   "t": "14:48.72–14:58.77",
+   "que_pasa": "Dos apartes: «Don't worry, it's a dummy» y «good thing it was a gator».",
+   "antes": "la frase es seria: ataques a personas",
+   "remate": "el aparte quita el miedo a que sea real y deja seguir"
+  },
+  {
+   "t": "16:26.32–16:36.54",
+   "que_pasa": "«Not Gustave, at least I don't think» y «Actual footage…I think».",
+   "antes": "el caso más grande",
+   "remate": "confiesa que no está seguro de las imágenes"
+  },
+  {
+   "t": "16:31.53",
+   "que_pasa": "«To become 50 shades of prey».",
+   "antes": "«there's a small but legitimate chance he's still out there»",
+   "remate": "entra quien presenta para decirlo"
+  },
+  {
+   "t": "17:09.03–17:14.37",
+   "que_pasa": "«Beware the landlord of croc country, because you'll never know when rent's due».",
+   "antes": "tono serio, «men die young»",
+   "remate": "tubería vacía y cara del cocodrilo: 2,8 s y negro"
+  }
+ ],
+ "letras": {
+  "total_del_creador": 34,
+  "por_minuto": 2.0,
+  "por_que_cuento_asi": "Cuento cada cosa que aparece y se lee. Los créditos y los subrayados de la web del anunciante, aparte.",
+  "creditos": [
+   "2:47.13–2:58.30 «credit: Marty Welch»",
+   "3:13.82 Okefenokee National Wildlife Refuge (Facebook)",
+   "3:43.01 David Clow (YouTube)",
+   "5:42.84 madbioreptiles (Instagram)",
+   "7:12.14 ACES (YouTube)",
+   "7:24.15 savannahboan (Instagram)",
+   "13:57.75 jayprehistoricpets (TikTok)",
+   "14:14.23 Latestsightings (YouTube)",
+   "15:55.45 fishingaustralia (TikTok)"
+  ],
+  "creditos_como": "9. Logo de la red y cuenta, arriba a la derecha, 3–6,5 % del alto, todo el plano. De los 36 verticales, la mayoría no lleva ninguno.",
+  "ya_venian_en_el_clip": [
+   "«Exactly.» (8:59.29)",
+   "«© 2007 Eric Beckley» (5:32.29)",
+   "rótulos de los dos esquemas del ojo (7:29.20 y 7:31.33)",
+   "wildfilmsindia.com (13:52.96)",
+   "«Fishermen accidentally found a dead crocodile» (13:42.53), usado como parte de la broma",
+   "«Look over the side of your kayak…» (15:55.45)"
+  ],
+  "detras_de_la_persona": "Ninguna en todo el vídeo. Tampoco hay subtítulos de la voz.",
+  "tipos": [
+   {
+    "tipo": "rótulo por barrido",
+    "n": 10,
+    "donde": [
+     "0:18.73 Brumation (9 f)",
+     "2:25.10 Vladimir Dinet (≈11 f)",
+     "5:41.76 Osteoderms (8 f)",
+     "6:33.40 20 feet… 907 kilograms, 4 líneas a la vez (12 f)",
+     "7:07.10 nictating membrane (12 f)",
+     "8:13.87 anthrax",
+     "8:14.66 cholera",
+     "8:17.38 botulism (7–8 f cada una)",
+     "8:19.42 negligible senescence (≈20 f)",
+     "16:14.39–16:14.89 «20 feet (6 meters) / 2000 lbs (907kg)»"
+    ],
+    "como": "Una máscara recta de izquierda a derecha, lineal, ≈1 letra por fotograma; corta letras por la mitad, así que no es tecleado. Sale con el corte.",
+    "tamano": "≈9,5 % del alto (Brumation y senescence)",
+    "color": "blanca con contorno negro; «nictating membrane», blanca con contorno rojo",
+    "sonido": "clic doble en 7 de 10; las cifras van sin clic"
+   },
+   {
+    "tipo": "aparte que corrige, precisa o tranquiliza",
+    "n": 11,
+    "donde": [
+     "1:45.44 «*these are alligators»",
+     "2:39.95 «*actually CHIP Campbell» (la voz dice Chris)",
+     "3:20.45 «*spectacled caiman by the way»",
+     "8:27.13–8:29.13 nota sobre el crecimiento",
+     "9:17.81 «or apparently a crab LOL»",
+     "11:50.38 «or a Cuvier's dwarf caiman»",
+     "13:47.58 «yeah…not legs tho, that's gone»",
+     "14:48.72 «Don't worry, it's a dummy»",
+     "14:53.14 «good thing it was a gator»",
+     "16:26.32 «Not Gustave, at least I don't think»",
+     "16:28.61 «Actual footage…I think»"
+    ],
+    "como": "Blanco con contorno negro, de golpe, sin sonido, donde hay hueco. En la primera mitad llevan asterisco; en la segunda, no. Casi todos entran con el corte y duran el plano. La nota de 8:27.13 (15 palabras en 2,0 s) no se lee.",
+    "tamano": "5–7,2 %"
+   },
+   {
+    "tipo": "tarjeta de tesis",
+    "n": 1,
+    "donde": [
+     "14:04.01–14:06.10 «THEY'RE A PREDATOR'S PREDATOR»"
+    ],
+    "como": "Negro con motas. Barrido de 14:04.15 a ≈14:05.3 (28 f), a la velocidad de la voz; la última palabra, roja. Ancho casi de lado a lado.",
+    "sonido": "nueve clics sobre silencio"
+   },
+   {
+    "tipo": "minuto al que saltar",
+    "n": 1,
+    "donde": [
+     "9:32.6–9:34.45 «10:07»"
+    ],
+    "como": "De golpe, 3 f después del corte y a la vez que «go here». Amarillo, encima de la cabeza de quien presenta. Es el segundo exacto en que empieza el patrocinio (10:07.52).",
+    "tamano": "≈11 % del alto"
+   },
+   {
+    "tipo": "artículo a la vista",
+    "n": 4,
+    "donde": [
+     "1:59.24 (4,0 s)",
+     "4:47.50–4:52.13",
+     "8:29.13 (sin subrayado visto, se acerca ×1,08)",
+     "9:58.47 (5,0 s)"
+    ],
+    "como": "Rotulador amarillo que barre cada línea en 5 f, lineal. 2:01.70–2:01.87, 2,2 s antes de que la voz diga «jumped»; 4:48.00 clavado en «war», segunda línea a 4:48.37. El de 4:47.50 entra por la derecha en ≈5 f encima del vídeo que sigue. El de 9:58.47 cae desde arriba en 7 f y no lleva subrayado: en 5 s no sabes qué leer."
+   },
+   {
+    "tipo": "tarjeta de grupos",
+    "n": 1,
+    "donde": [
+     "1:04.02–1:09.44"
+    ],
+    "como": "Todo de golpe: título caligráfico y cuatro clips en marcha con su nombre en negro sobre caja amarilla."
+   },
+   {
+    "tipo": "cifra en caja",
+    "n": 1,
+    "donde": [
+     "4:40.86–4:43.95"
+    ],
+    "como": "Caja negra de borde amarillo, funde en 9 f. La cifra corre hasta 3700 en 14 f, lineal (4:41.58–4:42.20), mientras la voz dice «3,700»."
+   },
+   {
+    "tipo": "frase a golpes",
+    "n": 1,
+    "donde": [
+     "3:57.65 Put a",
+     "3:57.90 Halo 'round your",
+     "3:58.53 Dome"
+    ],
+    "como": "De golpe, cada trozo con su palabra; blanca con contorno rojo."
+   },
+   {
+    "tipo": "rótulo de juego",
+    "n": 1,
+    "donde": [
+     "7:40.42 Find Luigi"
+    ],
+    "como": "Caja blanca, letra negra, 10 % del alto."
+   },
+   {
+    "tipo": "patrocinio",
+    "n": 2,
+    "donde": [
+     "11:08.46 QR y dirección que se escribe",
+     "≈11:14.6 «40% OFF»"
+    ],
+    "como": "Código QR grande, dirección en una barra de búsqueda; el cursor aparece a 11:11.50."
+   },
+   {
+    "tipo": "subrayado en la web del anunciante",
+    "n": 8,
+    "donde": [
+     "10:32 titular",
+     "10:38.1 «237»",
+     "10:41.6 óvalo",
+     "10:46.4 «Stay away from Frankenrabbits» y «nightmare creatures»",
+     "10:52",
+     "10:55",
+     "10:58.6 dos recuadros"
+    ],
+    "como": "Saca el trozo agrandado, desenfoca la página y subraya cuando la voz lo dice. Aparte del total."
+   },
+   {
+    "tipo": "despedida",
+    "n": 1,
+    "donde": [
+     "17:14.95–≈17:20 «Thanks for watching!»"
+    ],
+    "como": "De golpe, a la vez que sube la música 9 dB; tipo Impact, arriba, y se va fundiendo.",
+    "tamano": "11,3 %"
+   }
+  ],
+  "se_quedan_tras_el_corte": [
+   "Osteoderms: 5:41.76–5:46.30, cruza 5:42.84",
+   "las cifras: 6:33.40–6:37.06, cruzan 6:34.56"
+  ],
+  "fuente": "A ojo: Arial Bold o Myriad en barridos y apartes, extendida gruesa en la tesis, Impact en el halo y la despedida, Montserrat en la caja, caligráfica en Dinet y Crocodilians. No la he pasado por el identificador.",
+  "sin_texto": [
+   "«over 3,000 hours» (2:26)",
+   "«up to two hours» sin respirar (5:05)",
+   "«a 20-foot problem» (5:55)",
+   "«since 1900» (8:31): lo da el artículo",
+   "la tesis (0:54) y todos los chistes menos el del halo",
+   "«2003», «22 hours», «13-foot» (15:08–15:16)",
+   "«Two weeks» y «20-foot» (15:46–15:55)",
+   "«300 people» (16:18.98): la cifra más dura del vídeo, solo en la voz",
+   "«10 feet» y «as high as 30» (12:31–12:34)",
+   "casi todos los chistes de la voz"
+  ]
+ },
+ "zooms": [
+  {
+   "tipo": "acercamiento lento en foto",
+   "n": 63,
+   "mediana_pct_s": 1.04,
+   "min_max_pct_s": [
+    0.36,
+    2.55
+   ],
+   "segun_duracion": {
+    "menos de 2,5 s": "29 fotos, mediana 1,29 %/s",
+    "2,5–3,5 s": "11 fotos, 1,38 %/s",
+    "3,5 s o más": "23 fotos, 0,73 %/s"
+   },
+   "nota": "Siempre hacia dentro, sin paneo. Lo que manda es si pasa de 3,5 s: entonces va a la mitad."
+  },
+  {
+   "tipo": "alejamiento en foto",
+   "n": 1,
+   "donde": [
+    "14:37.54 oso polar y Komodo, −2,76 %/s (×0,921 en 2,96 s)"
+   ],
+   "nota": "El único. Empieza en dos cabezas y abre: «famously less picky»."
+  },
+  {
+   "tipo": "foto quieta",
+   "n": 10,
+   "donde": [
+    "2:25.06",
+    "6:04.95",
+    "6:43.15",
+    "9:12.47",
+    "9:41.00",
+    "10:03.48",
+    "11:10.80",
+    "12:43.93",
+    "13:08.37",
+    "15:16.54"
+   ],
+   "nota": "En cuatro se mueve otra cosa encima (flechas o quien presenta). En el susto (9:41.00) la quietud ayuda."
+  },
+  {
+   "tipo": "saltos de acercamiento",
+   "n": 3,
+   "donde": [
+    "7:34.75",
+    "7:35.20",
+    "7:36.00"
+   ],
+   "nota": "Tres saltos secos sobre Ratatouille, cada vez más cerca del libro, mientras dice «a specific word on a page»."
+  },
+  {
+   "tipo": "zoom a una zona de la web",
+   "n": 4,
+   "donde": [
+    "10:36.18 «Coverage Details»",
+    "10:39.7 «Bias Distribution»",
+    "≈10:49.4 fuentes",
+    "≈10:57.5 dos tarjetas"
+   ],
+   "nota": "El trozo que toca sale agrandado encima y la página se desenfoca detrás: sabes qué leer sin flecha."
+  },
+  {
+   "tipo": "zoom sobre vídeo o sobre quien presenta",
+   "n": 0,
+   "nota": "Solo en el inserto de 11:10.80 sale ≈1,3 veces más grande, sin movimiento."
+  }
+ ],
+ "transiciones": {
+  "total": 248,
+  "resumen": "Corte seco en el 96 %. Las diez especiales son de siete clases: marcan un cambio de tema o tapan un final feo.",
+  "tipos": [
+   {
+    "tipo": "corte seco",
+    "n": 238,
+    "pct": 96.0
+   },
+   {
+    "tipo": "fallo digital",
+    "n": 2,
+    "pct": 0.8,
+    "donde": [
+     "2:10.96–2:11.51",
+     "11:57.72–11:58.47"
+    ],
+    "fotogramas": "≈8 antes y 6 después · ≥11 antes y 7 después",
+    "nota": "Cierra «sabía hacia dónde llevar al cerdo» y abre «llevan haciéndolo siempre». Con ruido propio. El caimán salta a la cámara y la imagen se rompe. La música baja 11 dB desde ahí. No he medido ruido propio."
+   },
+   {
+    "tipo": "zoom con distorsión de lente",
+    "n": 1,
+    "pct": 0.4,
+    "donde": [
+     "3:31.04"
+    ],
+    "fotogramas": "3 acercando y 4–5 abriendo",
+    "nota": "De la costa aérea al archivo de gente cogiendo agua: del mapa a la orilla."
+   },
+   {
+    "tipo": "fundido a negro",
+    "n": 2,
+    "pct": 0.8,
+    "donde": [
+     "4:19.0–4:21.9",
+     "17:14.03–17:14.9"
+    ],
+    "fotogramas": "≈28 bajando, negro ≈5, ≈40 subiendo · ≈8 bajando, negro ≈5, ≈10 subiendo",
+    "nota": "Único cambio de bloque marcado. Final."
+   },
+   {
+    "tipo": "entrar por la garganta",
+    "n": 1,
+    "pct": 0.4,
+    "donde": [
+     "8:44.57–8:44.77"
+    ],
+    "fotogramas": "3–4",
+    "nota": "La cámara se mete en la boca abierta y sale en el intestino, en «because the gut microbiome». El movimiento hace de explicación."
+   },
+   {
+    "tipo": "entra desde oscuro",
+    "n": 2,
+    "pct": 0.8,
+    "donde": [
+     "10:07.52",
+     "11:03.45"
+    ],
+    "fotogramas": "≈14",
+    "nota": "A 10:07.52 cambia el fondo y quien presenta ni parpadea: por eso no se nota el salto al anuncio."
+   },
+   {
+    "tipo": "encadenado",
+    "n": 1,
+    "pct": 0.4,
+    "donde": [
+     "10:11.36–10:12.2"
+    ],
+    "fotogramas": "≈20",
+    "nota": "Entre dos animaciones de banco, con quien presenta fijo delante."
+   },
+   {
+    "tipo": "tira de película",
+    "n": 1,
+    "pct": 0.4,
+    "donde": [
+     "15:08.07–15:09.2"
+    ],
+    "fotogramas": "≈27",
+    "nota": "Pasan fotogramas con quemado naranja y el corte (≈15:08.45) queda dentro. Lleva de «puede pasarte» a «En 2003…» y tapa la caída de la cámara."
+   }
+  ]
+ },
+ "musica": {
+  "aviso": "Claude no oye. Niveles medios de la pista sin voz, por segundo (primera mitad) o por medio segundo (segunda). La voz ronda −27/−30.",
+  "resumen": "Cama bajísima (−44, 15 dB bajo la voz) con trozos casi mudos. Se mueve en tres casos: sube cuando el peligro eres tú (3:36, 3:54, 14:24), se corta del todo antes de lo importante (14:04.05) y entra de golpe con una cifra (16:14.95).",
+  "tramos": [
+   {
+    "t": "0:00–0:06",
+    "nivel_db": -71,
+    "que": "nada",
+    "consigue": "las tres fotos y «the portrait of privilege», a voz pelada"
+   },
+   {
+    "t": "0:07–1:06",
+    "nivel_db": -48,
+    "que": "cama, 20 dB bajo la voz",
+    "consigue": "fondo"
+   },
+   {
+    "t": "1:17–1:22",
+    "nivel_db": -60,
+    "que": "casi fuera",
+    "consigue": "aire en «crocodiles are intelligent on a level that should disturb you»"
+   },
+   {
+    "t": "1:23–3:31",
+    "nivel_db": -44,
+    "que": "cama, 15 dB bajo la voz",
+    "consigue": "fondo"
+   },
+   {
+    "t": "3:32–3:35",
+    "nivel_db": -51,
+    "que": "baja 7 dB",
+    "consigue": "prepara la amenaza"
+   },
+   {
+    "t": "3:36–3:43",
+    "nivel_db": -34,
+    "que": "sube a 4 dB de la voz, con voz encima",
+    "consigue": "«memorize patterns and clock your daily routine»"
+   },
+   {
+    "t": "3:46–3:49",
+    "nivel_db": -34,
+    "que": "sube otra vez, a 7 dB de la voz",
+    "consigue": "«ambush you the next chance they get»"
+   },
+   {
+    "t": "3:52–3:53",
+    "nivel_db": -53,
+    "que": "baja de golpe",
+    "consigue": "hueco antes del halo"
+   },
+   {
+    "t": "3:54–4:08",
+    "nivel_db": -35,
+    "que": "a 7 dB de la voz",
+    "consigue": "el halo"
+   },
+   {
+    "t": "4:20–4:32",
+    "nivel_db": -32,
+    "que": "sola, sin voz",
+    "consigue": "respiro: 13,7 s sin una palabra, tres planos"
+   },
+   {
+    "t": "4:32–5:06",
+    "nivel_db": -44,
+    "que": "otra pista",
+    "consigue": "el bloque del cuerpo"
+   },
+   {
+    "t": "5:06–5:10",
+    "nivel_db": -37,
+    "que": "sube 7 dB; puede ser el audio del clip",
+    "consigue": "—"
+   },
+   {
+    "t": "5:10–6:34",
+    "nivel_db": -44,
+    "que": "cama",
+    "consigue": "fondo"
+   },
+   {
+    "t": "6:34–6:50",
+    "nivel_db": -48,
+    "que": "se apaga",
+    "consigue": "—"
+   },
+   {
+    "t": "6:50–7:00",
+    "nivel_db": -72,
+    "que": "silencio",
+    "consigue": "deja solo el golpe de la cola"
+   },
+   {
+    "t": "7:00–9:06",
+    "nivel_db": -56,
+    "que": "casi nada, 27 dB bajo la voz",
+    "consigue": "dos minutos de datos sin música que empuje"
+   },
+   {
+    "t": "9:06–10:04",
+    "nivel_db": -59,
+    "que": "casi nada",
+    "consigue": "hace falta silencio para el pitido (−17 dB)"
+   },
+   {
+    "t": "10:04–10:07.5",
+    "nivel_db": -72,
+    "que": "nada",
+    "consigue": "«mile high» a voz pelada"
+   },
+   {
+    "t": "10:07.65–10:24",
+    "nivel_db": -53,
+    "que": "entra 3 f después del corte",
+    "consigue": "empieza el anuncio"
+   },
+   {
+    "t": "10:24–11:00",
+    "nivel_db": -45,
+    "que": "sube 8 dB",
+    "consigue": "enseña el producto"
+   },
+   {
+    "t": "11:00–11:22",
+    "nivel_db": -54,
+    "que": "baja",
+    "consigue": "Nobel y petición"
+   },
+   {
+    "t": "11:23–11:58",
+    "nivel_db": -44,
+    "que": "otra cama",
+    "consigue": "vuelta al tema"
+   },
+   {
+    "t": "11:58–12:19",
+    "nivel_db": -51,
+    "que": "cae con el fallo digital",
+    "consigue": "—"
+   },
+   {
+    "t": "12:20–12:32",
+    "nivel_db": -45,
+    "que": "sube",
+    "consigue": "árboles"
+   },
+   {
+    "t": "12:33–13:00",
+    "nivel_db": -54,
+    "que": "casi fuera",
+    "consigue": "chistes de Florida"
+   },
+   {
+    "t": "13:00–13:35",
+    "nivel_db": -47,
+    "que": "cama",
+    "consigue": "sensores"
+   },
+   {
+    "t": "13:36–14:04.05",
+    "nivel_db": -43,
+    "que": "sube",
+    "consigue": "hacia la pregunta"
+   },
+   {
+    "t": "14:04.05–14:06.1",
+    "nivel_db": -65,
+    "que": "se corta en seco",
+    "consigue": "la tesis: solo clics y 0,6 s de nada"
+   },
+   {
+    "t": "14:06–14:24",
+    "nivel_db": -46,
+    "que": "vuelve con el corte",
+    "consigue": "presas"
+   },
+   {
+    "t": "14:24–14:42",
+    "nivel_db": -40,
+    "que": "sube hasta −37",
+    "consigue": "«a massive threat to» nosotros"
+   },
+   {
+    "t": "14:42–15:31",
+    "nivel_db": -43,
+    "que": "cama",
+    "consigue": "ataques e historia de 2003"
+   },
+   {
+    "t": "15:32–15:40",
+    "nivel_db": -38,
+    "que": "sube en un hueco de voz de 0,85 s (15:33.5)",
+    "consigue": "salto de una historia a otra"
+   },
+   {
+    "t": "15:40–16:11",
+    "nivel_db": -42,
+    "que": "cama",
+    "consigue": "Ryan"
+   },
+   {
+    "t": "16:11–16:14.9",
+    "nivel_db": -53,
+    "que": "baja",
+    "consigue": "presenta a Gustave"
+   },
+   {
+    "t": "16:14.95–16:21",
+    "nivel_db": -38,
+    "que": "entra de golpe, +15 dB",
+    "consigue": "justo al acabar de escribirse las cifras"
+   },
+   {
+    "t": "16:21–16:46",
+    "nivel_db": -47,
+    "que": "baja",
+    "consigue": "Gustave"
+   },
+   {
+    "t": "16:46–17:08",
+    "nivel_db": -41,
+    "que": "sube hasta −38",
+    "consigue": "cierre"
+   },
+   {
+    "t": "17:08–17:14.9",
+    "nivel_db": -50,
+    "que": "se retira",
+    "consigue": "última amenaza"
+   },
+   {
+    "t": "17:15–17:32",
+    "nivel_db": -37,
+    "que": "+9 dB con «Thanks for watching!»",
+    "consigue": "pantalla final"
+   }
+  ],
+  "segundos_casi_sin_musica": "≈222 s de 1034 (21 %) por debajo de −55 dB: ≈147 en la primera mitad (contados por tramos) y 74,5 en la segunda (por medios segundos). Casi todo entre 7:00 y 10:07.",
+  "pausas_de_voz": {
+   "mas_de_0_6_s": [
+    "4:18.14 (13,66 s)",
+    "8:32.00 (0,88 s)",
+    "9:41.55 (0,90 s, tapada por el pitido)",
+    "9:43.1 (0,60 s, tras el susto)",
+    "14:30.7 (0,60 s, antes de «Here's the thing»)",
+    "15:33.5 (0,85 s, entre dos historias)",
+    "17:13.9 (fin)"
+   ],
+   "palabras_por_minuto": "211 en la primera mitad y 224 en la segunda",
+   "nota": "Un solo respiro largo en 17 minutos, al cambiar de bloque."
+  }
+ },
+ "sonido": {
+  "resumen": "Pocos efectos y casi siempre sobre música callada. Confirmado = golpe medido que coincide con algo que se ve.",
+  "efectos_confirmados": [
+   {
+    "que": "clic doble en los rótulos por barrido",
+    "n": 7,
+    "donde": [
+     "0:18.92 y 0:19.16 Brumation",
+     "2:25.29 y 2:25.66 Dinet",
+     "7:07.24, 7:07.48 y 7:07.62 nictating membrane",
+     "8:14.05 anthrax",
+     "8:14.78 y 8:15.01 cholera",
+     "8:17.44 y 8:17.67 botulism",
+     "8:19.59 y 8:19.97 senescence"
+    ],
+    "como": "Golpes secos muy cortos por encima de 3 kHz, 25–44 dB sobre lo de alrededor, 1–5 f después de que empiece el barrido y separados ≈0,23 s casi siempre. De los 16 impulsos así que hay en los 9 minutos, 14 son estos. No lo llevan «Osteoderms» ni las cifras de 6:33."
+   },
+   {
+    "que": "tictac del contador",
+    "n": 1,
+    "donde": [
+     "4:41.6–4:42.2"
+    ],
+    "como": "ráfaga de pulsos mientras corre la cifra; antes ya hay ruido alto"
+   },
+   {
+    "que": "ruido del fallo digital",
+    "n": 1,
+    "donde": [
+     "2:11.1–2:11.4"
+    ],
+    "como": "soplo agudo de ≈0,27 s, +24 dB, justo en las rayas"
+   },
+   {
+    "que": "golpe en la embestida bajo el agua",
+    "n": 1,
+    "donde": [
+     "2:16.07"
+    ],
+    "como": "0,23 s, clavado cuando el cocodrilo cierra la boca hacia la cámara. Puede ser del clip"
+   },
+   {
+    "que": "golpe del coletazo",
+    "n": 1,
+    "donde": [
+     "6:53.69"
+    ],
+    "como": "0,54 s, lo más fuerte del tramo sobre silencio total de música; la imagen se sacude a 6:53.54–6:53.70. Puede ser del clip"
+   },
+   {
+    "que": "pitido de censura",
+    "n": 1,
+    "donde": [
+     "9:41.55–9:42.45"
+    ],
+    "como": "Tono puro de 1000 Hz, 0,90 s, −17 dB: unos 10 dB por encima de la voz. Es el único del vídeo entero. A la vez, mosaico sobre la boca (9:41.6–9:42.4)."
+   },
+   {
+    "que": "clic del rótulo",
+    "n": 1,
+    "donde": [
+     "14:04.16, .39, .53, .79, 14:05.02, .16, .23, .41 y .50: nueve golpes en la tarjeta de tesis"
+    ],
+    "como": "23–116 ms por encima de 3 kHz, 22–44 dB sobre lo de alrededor. En la primera mitad eran dos por palabra; aquí acompañan todo el barrido."
+   }
+  ],
+  "candidatos_sin_resolver": [
+   "7:39.67, soplo leve con la mano del círculo (+12 dB)",
+   "2:02.1, roce de ≈0,1 s al acabar el subrayado; puede ser una «s» de la voz",
+   "5:07.5–5:09.3, golpes con el clip del buzo",
+   "8:44.7, subida leve al entrar por la garganta (+17 dB)",
+   "10:24.10 y 10:24.22, dos golpes con las primeras noticias que saltan",
+   "10:32–11:26: muchos golpes cortos; no separo los clics de la web de la percusión",
+   "15:08.1–15:09.2: nada claro con la tira de película"
+  ],
+  "sin_efecto": "Cortes secos, zoom de lente (3:31), entradas y cambios de lado de quien presenta, flechas, halo, apartes, cifras, artículo que cae, desenfoque y pixelado, fallo digital de 11:58 y tira de película.",
+  "ambiente_de_los_planos": "No doy ninguno por confirmado: la embestida (2:16.07) y el coletazo (6:53.69) pueden ser del clip."
+ },
+ "presencia": {
+  "n": 56,
+  "segundos": 290.62,
+  "pct": 27.6,
+  "pct_sin_pantalla_final": 28.1,
+  "mediana_s": 3.92,
+  "mas_corta": "14:03.09 (0,92 s, «Oh, simple.»)",
+  "mas_larga": "11:08.29 (18,06 s, en el patrocinio); fuera de él, 9:37.08 (13,59 s)",
+  "lados": {
+   "izquierda": 41,
+   "cambian_de_sitio": 7,
+   "derecha": 4,
+   "centro_izquierda": 4
+  },
+  "cambian_de_sitio": "Con el corte: 0:33.45 y 13:29.02. Sin corte de fondo: 3:45.31, 9:29.65, 10:41.97, 12:56.15 y 14:24.91, al empezar otra frase. Es un punto y aparte que no gasta plano.",
+  "como_sale": "Medio cuerpo recortado, abajo, encima de un plano que sigue corriendo; mira hacia el centro y habla a un micro pequeño que lleva en la mano. Luz rojiza, sin sombra ni borde.",
+  "entra": "De golpe, las 56 con el inicio de una frase o cláusula. 27 con el corte y 29 con el plano ya en marcha: primero ves el animal y luego a quien habla.",
+  "sale": "De golpe y con el corte en 54 de 56.",
+  "cada_cuanto": "De inicio a inicio, mediana 16,3 s y máximo 46,0 s.",
+  "para_que": [
+   "decir la tesis o la opinión (0:53.97, 14:03.09)",
+   "rematar un chiste (2:18.43, 11:48.46, 16:31.53)",
+   "preguntar lo que tú preguntarías (2:34.74, 12:21.49)",
+   "tapar un plano flojo (0:53.97, 7:52.97, 11:48.46)",
+   "dar el patrocinio (53,3 de 78,9 s)"
+  ],
+  "lista": [
+   {
+    "t": "0:16.06",
+    "dur_s": 2.5,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "chiste: «ese bicho está vivo; compruébalo si quieres»"
+   },
+   {
+    "t": "0:28.28",
+    "dur_s": 6.96,
+    "lado": "izquierda→derecha",
+    "entra_con": "corte",
+    "para": "explicación en llano"
+   },
+   {
+    "t": "0:53.97",
+    "dur_s": 3.25,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "la tesis: el mayor depredador de la humanidad"
+   },
+   {
+    "t": "1:09.44",
+    "dur_s": 6.84,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "exageración en primera persona"
+   },
+   {
+    "t": "1:26.80",
+    "dur_s": 3.46,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "opinión: «ya sería bastante malo sin lo que implica»"
+   },
+   {
+    "t": "2:11.30",
+    "dur_s": 3.5,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "presenta a quien lo estudia"
+   },
+   {
+    "t": "2:18.43",
+    "dur_s": 6.55,
+    "lado": "derecha",
+    "entra_con": "plano empezado",
+    "para": "chiste sobre estudiarlos en el agua"
+   },
+   {
+    "t": "2:34.74",
+    "dur_s": 5.21,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "pregunta de quien mira"
+   },
+   {
+    "t": "2:51.34",
+    "dur_s": 7.13,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "cuenta lo que nadie grabó: los dos grupos"
+   },
+   {
+    "t": "3:00.89",
+    "dur_s": 1.42,
+    "lado": "centro-izquierda",
+    "entra_con": "plano empezado",
+    "para": "remate suelto: «esperando, más bien»"
+   },
+   {
+    "t": "3:25.29",
+    "dur_s": 2.83,
+    "lado": "derecha",
+    "entra_con": "plano empezado",
+    "para": "sentencia"
+   },
+   {
+    "t": "3:42.89",
+    "dur_s": 4.59,
+    "lado": "izquierda→derecha",
+    "entra_con": "corte",
+    "para": "remate de la emboscada"
+   },
+   {
+    "t": "3:55.07",
+    "dur_s": 5.21,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "chiste del halo"
+   },
+   {
+    "t": "4:13.75",
+    "dur_s": 4.67,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "abre el bloque del cuerpo"
+   },
+   {
+    "t": "4:48.66",
+    "dur_s": 3.42,
+    "lado": "derecha",
+    "entra_con": "plano empezado",
+    "para": "opinión sobre los dientes"
+   },
+   {
+    "t": "5:06.56",
+    "dur_s": 3.04,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "chiste: serás pasado antes que él"
+   },
+   {
+    "t": "5:16.07",
+    "dur_s": 4.25,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "anuncia el giro de la muerte"
+   },
+   {
+    "t": "5:25.95",
+    "dur_s": 9.89,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "enlaza tres datos sobre tres fotos"
+   },
+   {
+    "t": "6:11.95",
+    "dur_s": 6.22,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "«queda un truco más»"
+   },
+   {
+    "t": "6:28.51",
+    "dur_s": 4.01,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "chiste: los enchufados de la naturaleza"
+   },
+   {
+    "t": "6:39.32",
+    "dur_s": 3.83,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "recapitula"
+   },
+   {
+    "t": "6:47.82",
+    "dur_s": 4.93,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "lleva la cola a un ejemplo"
+   },
+   {
+    "t": "7:12.10",
+    "dur_s": 2.33,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "remate de los ojos"
+   },
+   {
+    "t": "7:26.70",
+    "dur_s": 2.46,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "anuncia lo mejor de la vista"
+   },
+   {
+    "t": "7:37.83",
+    "dur_s": 2.55,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "le habla al ojo de quien mira"
+   },
+   {
+    "t": "7:42.96",
+    "dur_s": 4.76,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "explica el problema"
+   },
+   {
+    "t": "7:52.97",
+    "dur_s": 4.34,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "te pone un ejercicio"
+   },
+   {
+    "t": "8:23.54",
+    "dur_s": 1.3,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "aclara: no es inmortal"
+   },
+   {
+    "t": "8:39.89",
+    "dur_s": 2.97,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "chiste: algún enfermo los hizo resistentes al cáncer"
+   },
+   {
+    "t": "8:57.08",
+    "dur_s": 2.21,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "remate: «un cáncer para el cáncer»"
+   },
+   {
+    "t": "9:26.32",
+    "dur_s": 8.09,
+    "lado": "izquierda→derecha",
+    "entra_con": "corte",
+    "para": "el aviso, en serio: «this time I'm so serious»; cambia de lado a 9:29.65 con «I'm not being cute»"
+   },
+   {
+    "t": "9:37.08",
+    "dur_s": 13.59,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "última oportunidad, cuenta atrás, pitido y presentación de la enfermedad"
+   },
+   {
+    "t": "10:03.56",
+    "dur_s": 14.77,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "chiste de la altura y arranque del patrocinio: sigue en pantalla aunque cambie el fondo"
+   },
+   {
+    "t": "10:24.12",
+    "dur_s": 7.55,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "qué hace el anunciante; las noticias saltan a su alrededor"
+   },
+   {
+    "t": "10:36.18",
+    "dur_s": 16.85,
+    "lado": "izquierda→derecha",
+    "entra_con": "plano empezado",
+    "para": "enseña la web; cambia de lado a 10:41.97 porque lo que toca leer pasa a la izquierda"
+   },
+   {
+    "t": "11:08.29",
+    "dur_s": 18.06,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "la petición; sale 11:10.80–11:11.50 más grande, delante del conejo"
+   },
+   {
+    "t": "11:33.23",
+    "dur_s": 2.8,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«would get them banned in any game»"
+   },
+   {
+    "t": "11:48.46",
+    "dur_s": 1.92,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«God bless the bloke that breaks his fast»"
+   },
+   {
+    "t": "12:07.10",
+    "dur_s": 7.18,
+    "lado": "derecha",
+    "entra_con": "corte",
+    "para": "«the one time I wish you were AI»: a la derecha, el cocodrilo corre hacia la izquierda"
+   },
+   {
+    "t": "12:21.49",
+    "dur_s": 1.17,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«You could climb a tree,» y el corte lo contesta"
+   },
+   {
+    "t": "12:26.87",
+    "dur_s": 3.46,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "«according to scientists, they do it regularly»"
+   },
+   {
+    "t": "12:34.38",
+    "dur_s": 6.13,
+    "lado": "centro-izquierda",
+    "entra_con": "corte",
+    "para": "«a drop gator was an unmentioned possibility»"
+   },
+   {
+    "t": "12:47.27",
+    "dur_s": 12.47,
+    "lado": "centro-izquierda→derecha",
+    "entra_con": "corte",
+    "para": "parentesco con las aves; cambia de lado a 12:56.15 con la frase"
+   },
+   {
+    "t": "13:01.70",
+    "dur_s": 2.83,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«we finally found a weakness, but»"
+   },
+   {
+    "t": "13:25.76",
+    "dur_s": 7.18,
+    "lado": "centro-izquierda→centro",
+    "entra_con": "plano empezado",
+    "para": "chiste de Tupac, justo cuando emerge el cocodrilo"
+   },
+   {
+    "t": "13:39.61",
+    "dur_s": 2.92,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "remate de los dedos"
+   },
+   {
+    "t": "14:03.09",
+    "dur_s": 0.92,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«Oh, simple.» Es la más corta: contesta a su propia pregunta y salta la tarjeta"
+   },
+   {
+    "t": "14:23.11",
+    "dur_s": 3.3,
+    "lado": "izquierda→derecha",
+    "entra_con": "corte",
+    "para": "«one with zero prejudice»; cambia a 14:24.91"
+   },
+   {
+    "t": "14:46.80",
+    "dur_s": 1.92,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«they're basically everywhere»"
+   },
+   {
+    "t": "15:00.73",
+    "dur_s": 2.05,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«that number could easily be higher»"
+   },
+   {
+    "t": "15:28.55",
+    "dur_s": 7.51,
+    "lado": "centro-izquierda",
+    "entra_con": "corte",
+    "para": "«what else can you do in that situation?»"
+   },
+   {
+    "t": "16:03.38",
+    "dur_s": 8.47,
+    "lado": "centro-izquierda",
+    "entra_con": "corte",
+    "para": "resumen de por qué es difícil cazarlo; abre a Gustave"
+   },
+   {
+    "t": "16:31.53",
+    "dur_s": 5.01,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "«50 shades of prey»"
+   },
+   {
+    "t": "16:47.84",
+    "dur_s": 2.84,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "«it's just an animal doing what comes naturally»: cambia de tono"
+   },
+   {
+    "t": "16:55.31",
+    "dur_s": 2.46,
+    "lado": "izquierda",
+    "entra_con": "plano empezado",
+    "para": "presenta a Steve Irwin"
+   },
+   {
+    "t": "17:09.03",
+    "dur_s": 2.54,
+    "lado": "izquierda",
+    "entra_con": "corte",
+    "para": "«beware the landlord of croc country»"
+   }
+  ]
+ },
+ "origen_del_recurso": {
+  "reparto": [
+   {
+    "origen": "video",
+    "n": 142,
+    "segundos": 649.25,
+    "pct": 61.7,
+    "mediana_s": 4.0,
+    "que_es": "Vídeo ajeno: banco, documental y redes. 36 son verticales de móvil."
+   },
+   {
+    "origen": "foto",
+    "n": 74,
+    "segundos": 225.17,
+    "pct": 21.4,
+    "mediana_s": 2.75,
+    "que_es": "Foto ajena; casi todas se acercan despacio."
+   },
+   {
+    "origen": "dibujo",
+    "n": 1,
+    "segundos": 1.5,
+    "pct": 0.1,
+    "mediana_s": 1.5,
+    "que_es": "Ilustración de hiena."
+   },
+   {
+    "origen": "grafico",
+    "n": 13,
+    "segundos": 78.75,
+    "pct": 7.5,
+    "mediana_s": 5.0,
+    "que_es": "Animaciones y tarjetas del anunciante, tarjetas propias, esquemas del ojo, miniatura propia y pantalla final."
+   },
+   {
+    "origen": "articulo",
+    "n": 3,
+    "segundos": 13.75,
+    "pct": 1.3,
+    "mediana_s": 4.75,
+    "que_es": "Texto de una fuente en pantalla."
+   },
+   {
+    "origen": "archivo",
+    "n": 6,
+    "segundos": 28.7,
+    "pct": 2.7,
+    "mediana_s": 4.67,
+    "que_es": "Hongo nuclear, blanco y negro, cinta vieja de Gustave."
+   },
+   {
+    "origen": "cine_dibujos",
+    "n": 7,
+    "segundos": 17.81,
+    "pct": 1.7,
+    "mediana_s": 2.42,
+    "que_es": "Bob Esponja y Patricio, Ratatouille, DiCaprio, Luigi, Spider-Man."
+   },
+   {
+    "origen": "generado_o_animado",
+    "n": 1,
+    "segundos": 5.21,
+    "pct": 0.5,
+    "mediana_s": 5.21,
+    "que_es": "3:55.07: se mueve raro; sin confirmar."
+   },
+   {
+    "origen": "captura_web",
+    "n": 2,
+    "segundos": 31.74,
+    "pct": 3.0,
+    "mediana_s": 15.87,
+    "que_es": "Web del anunciante grabada, con zooms."
+   }
+  ],
+  "propio": "Nada es rodado para el vídeo salvo quien presenta, que va encima.",
+  "como_parecen_del_mismo_video": "No igualan color ni grano: lo une la voz sin pausas, el corte seco en la frase, quien presenta cada 16 s y que todo lo que no es 16:9 lleva el mismo arreglo (lados desenfocados). A lo muy viejo o pequeño le ponen marco: ruido VHS, diapositiva, polvo o barras.",
+  "noche_fabricada": "15:16.54: foto oscurecida, con los ojos encendidos en amarillo, para «the entire night»."
+ },
+ "movimiento_en_lo_quieto": {
+  "fotos": "74 fotos, 225,2 s (21,4 % del vídeo): 63 se acercan, 1 se aleja y 10 están quietas.",
+  "flechas_de_calor": "6:05.7–6:06.7, flechas rojas de neón bajan hacia el lomo («store heat»); 6:08.7–6:10, salen del lomo y suben («release it»). ≈1 s cada una, sin texto. La foto está quieta: solo se mueven ellas.",
+  "ovalo": "7:29.70: óvalo rojo que se traza alrededor de «Fovea» en ≈4 f, 12 f después del corte.",
+  "articulos": "1:59.24: rotulador amarillo que barre cada línea en 5 f. 4:47.50: entra por la derecha en ≈5 f encima del vídeo. 9:58.47: cae desde arriba en 7 f, casi lineal.",
+  "noticias": "10:24.04: cada tarjeta crece en 10–12 f con frenado, una cada 3–6 f, alrededor de quien presenta. A 10:26.75 un móvil se las traga en ≈4 f y se aleja: de «50.000 fuentes» a «una app» sin decirlo.",
+  "tapar": {
+   "desenfoque": "13:47.08–13:47.58: la imagen se va en ≈12 f y el aparte sale al llegar al máximo.",
+   "pixelado": "14:11.35–14:11.6 se desenfoca y ≈14:11.5 aparece un mosaico que sigue a la presa."
+  },
+  "fondos": "VHS (4), polvo o motas sobre negro (3), azul con luces (2), diapositiva (2), papel arrugado (1), marco oscuro con rayas (1): lo que no llena la pantalla tiene algo vivo alrededor.",
+  "mapas": "No hay ninguno."
+ },
+ "historia": {
+  "pregunta_que_abre": "No pregunta: compara. «Some animals very clearly got the middle finger from evolution. This, though, this is the portrait of privilege» (0:00–0:05). La pregunta de verdad llega a 13:57.75, a 80 % del vídeo, y se contesta en letra.",
+  "promesa": "«Humanity's greatest predator» (0:54) y el superpoder aplazado (0:47.4), que cobra a 13:08.37 justo después de la única debilidad.",
+  "bloques": [
+   {
+    "t": "0:00.00–1:04.02",
+    "que": "cold open",
+    "montaje": "19,7 planos/min, mediana 2,71 s, quien presenta 19,9 %"
+   },
+   {
+    "t": "1:04.02–1:16.28",
+    "que": "aclaración",
+    "montaje": "9,8 planos/min, mediana 6,13 s, quien presenta 55,8 %"
+   },
+   {
+    "t": "1:16.28–4:10.63",
+    "que": "lo listo que es",
+    "montaje": "13,1 planos/min, mediana 3,98 s, quien presenta 22,9 %"
+   },
+   {
+    "t": "4:10.63–4:32.19",
+    "que": "bisagra",
+    "montaje": "11,1 planos/min, mediana 4,71 s, quien presenta 21,7 %"
+   },
+   {
+    "t": "4:32.19–9:20.94",
+    "que": "el cuerpo, pieza a pieza",
+    "montaje": "15,2 planos/min, mediana 3,5 s, quien presenta 21,6 %"
+   },
+   {
+    "t": "9:20.94–10:07.52",
+    "que": "desvío de Halloween",
+    "montaje": "18,0 planos/min, mediana 3,23 s, quien presenta 55,0 %"
+   },
+   {
+    "t": "10:07.52–11:26.39",
+    "que": "patrocinio",
+    "montaje": "7,6 planos/min, mediana 6,21 s, quien presenta 67,5 %"
+   },
+   {
+    "t": "11:26.39–13:45.78",
+    "que": "más poderes",
+    "montaje": "15,9 planos/min, mediana 3,46 s, quien presenta 34,5 %"
+   },
+   {
+    "t": "13:45.78–14:06.10",
+    "que": "la pregunta y la tesis",
+    "montaje": "17,7 planos/min, mediana 3,07 s, quien presenta 4,5 %"
+   },
+   {
+    "t": "14:06.10–15:08.41",
+    "que": "depredador de depredadores y de humanos",
+    "montaje": "16,4 planos/min, mediana 3,75 s, quien presenta 11,7 %"
+   },
+   {
+    "t": "15:08.41–16:11.85",
+    "que": "dos historias reales",
+    "montaje": "10,4 planos/min, mediana 5,8 s, quien presenta 25,2 %"
+   },
+   {
+    "t": "16:11.85–16:45.17",
+    "que": "Gustave",
+    "montaje": "12,6 planos/min, mediana 4,67 s, quien presenta 15,0 %"
+   },
+   {
+    "t": "16:45.17–17:14.37",
+    "que": "cierre",
+    "montaje": "16,4 planos/min, mediana 3,11 s, quien presenta 26,8 %"
+   },
+   {
+    "t": "17:14.37–17:31.93",
+    "que": "pantalla final",
+    "montaje": "3,4 planos/min, mediana 17,56 s, quien presenta 0,0 %"
+   }
+  ],
+  "giros": [
+   {
+    "t": "0:03.21",
+    "que": "de los animales mal hechos al privilegiado",
+    "hace_el_montaje": "tres fotos de 0,7–1,5 s y un morro quieto en el hielo 2,2 s, sin música"
+   },
+   {
+    "t": "2:34.74",
+    "que": "«¿Y cómo se reparten la presa?»",
+    "hace_el_montaje": "agua vacía, quien presenta pregunta y emerge el cocodrilo; luego, un testigo con nombre y su vídeo de 11,3 s"
+   },
+   {
+    "t": "3:35.38",
+    "que": "de cazar peces a cazarte a ti",
+    "hace_el_montaje": "la música baja 7 dB y sube 17, casi al nivel de la voz"
+   },
+   {
+    "t": "4:18.14",
+    "que": "de la cabeza al cuerpo",
+    "hace_el_montaje": "negro, 13,7 s sin voz, tres planos y otra pista"
+   },
+   {
+    "t": "7:32.95",
+    "que": "del ojo del cocodrilo al tuyo",
+    "hace_el_montaje": "cuatro bromas seguidas de 1,4–4,9 s"
+   },
+   {
+    "t": "9:20.94",
+    "que": "de sus defensas a enfermedades que no son suyas",
+    "hace_el_montaje": "aviso, minuto al que saltar y cuenta atrás; casi sin música"
+   },
+   {
+    "t": "10:07.52",
+    "que": "de la noticia al anuncio",
+    "hace_el_montaje": "cambia el fondo desde oscuro y quien presenta sigue; la música entra 3 f después"
+   },
+   {
+    "t": "13:01.70",
+    "que": "por fin una debilidad… y no",
+    "hace_el_montaje": "quien presenta la anuncia y, 6,7 s después, macro de los poros"
+   },
+   {
+    "t": "14:03.09",
+    "que": "de la lista de poderes a la tesis",
+    "hace_el_montaje": "0,9 s de cara, música cortada, tarjeta negra con clics y silencio"
+   },
+   {
+    "t": "14:26.41",
+    "que": "de otros animales a ti",
+    "hace_el_montaje": "la música sube 6–9 dB; kayak atacado 4,7 s"
+   },
+   {
+    "t": "15:08.41",
+    "que": "de la cifra a dos casos",
+    "hace_el_montaje": "tira de película; planos más largos (mediana 5,8 s)"
+   },
+   {
+    "t": "16:45.17",
+    "que": "del monstruo al animal",
+    "hace_el_montaje": "repite el título sobre una cabeza de cerca y entra quien presenta con «But of course»"
+   }
+  ],
+  "como_se_encadena": "Primera mitad: cada pieza acaba en «pero eso no es lo peor» (2:38, 6:12, 7:27). Segunda: propones una salida y el plano siguiente la tapa (correr, trepar, vallas, agua turbia).",
+  "tension": "Sube hasta 4:08 (se aprende tu rutina), respira 13,7 s, baja a datos con chistes, susto y anuncio a mitad, sube otra vez hasta la tesis (14:04) y se queda arriba con personas de verdad hasta 16:41. El cierre la afloja.",
+  "que_deja_pendiente": [
+   "0:47.4 el superpoder → 13:08.37",
+   "8:59–9:01 la cola que vuelve a crecer → 13:45.78",
+   "2:34 el agua vacía → 13:23, la misma broma"
+  ],
+  "como_cierra": "Vuelve al título (16:45.17), lo rebaja («not evil»), nombra a quien los defendía y remata con una amenaza en broma. Sin pedir suscripción: 17,6 s de pantalla final con música.",
+  "patrocinio": "10:07.52–11:26.39 (78,9 s, al 58–65 % del vídeo). Se siembra 47 s antes con la enfermedad de los conejos, entra sin quitar a quien presenta y se demuestra con esa noticia."
+ },
+ "secuencias": [
+  {
+   "t": "0:00.00–0:13.60",
+   "titulo": "De los mal hechos al privilegiado",
+   "que_se_dice": "«Some animals very clearly got the middle finger from evolution. This, though, this is the portrait of privilege… a bulletproof, sawtoothed, predatory sledgehammer»",
+   "planos": [
+    {
+     "t": "0:00.00",
+     "que_se_ve": "esqueleto de kiwi con el huevo dentro",
+     "tamano": "entero",
+     "movimiento": "se acerca 0,74 %/s",
+     "dur_s": 0.71
+    },
+    {
+     "t": "0:00.71",
+     "que_se_ve": "cráneo de babirusa",
+     "tamano": "primer plano",
+     "movimiento": "se acerca 0,59 %/s",
+     "dur_s": 1.0
+    },
+    {
+     "t": "0:01.71",
+     "que_se_ve": "ilustración de hiena",
+     "tamano": "entero",
+     "movimiento": "se acerca 1,27 %/s",
+     "dur_s": 1.5
+    },
+    {
+     "t": "0:03.21",
+     "que_se_ve": "morro de caimán asomando del hielo",
+     "tamano": "detalle",
+     "movimiento": "se acerca 1,1 %/s",
+     "dur_s": 2.21
+    },
+    {
+     "t": "0:05.42",
+     "que_se_ve": "cocodrilo que salta hacia la cámara al atardecer, lento",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 4.3
+    },
+    {
+     "t": "0:09.72",
+     "que_se_ve": "caimán enorme cruzando un campo de golf; entra alguien con el móvil",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 2.5
+    },
+    {
+     "t": "0:12.22",
+     "que_se_ve": "cocodrilo que camina en un recinto",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 1.38
+    }
+   ],
+   "por_que_este_orden": "Tres fallos rápidos y quietos, uno por trozo de frase; luego un morro casi inmóvil para «esto»; y cuando llega la lista de virtudes, por fin vídeo: salta, pesa, camina."
+  },
+  {
+   "t": "1:59.24–2:25.06",
+   "titulo": "El cerdo empujado a la emboscada",
+   "que_se_dice": "«A massive saltwater crocodile scared a pig into running into a lagoon… Crocs have been doing this… it's incredibly difficult to study»",
+   "planos": [
+    {
+     "t": "1:59.24",
+     "que_se_ve": "artículo sobre papel arrugado, con «waiting in ambush» subrayado [papel arrugado]",
+     "tamano": "texto",
+     "movimiento": "quieta",
+     "dur_s": 4.0
+    },
+    {
+     "t": "2:03.25",
+     "que_se_ve": "cocodrilos con una presa, foto muy borrosa",
+     "tamano": "general",
+     "movimiento": "se acerca 1,38 %/s",
+     "dur_s": 3.09
+    },
+    {
+     "t": "2:06.33",
+     "que_se_ve": "cabeza de cocodrilo; acaba en fallo digital",
+     "tamano": "primer plano",
+     "movimiento": "se acerca 0,69 %/s",
+     "dur_s": 4.96
+    },
+    {
+     "t": "2:11.30",
+     "que_se_ve": "cocodrilo en un río",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 3.5
+    },
+    {
+     "t": "2:14.80",
+     "que_se_ve": "cocodrilo bajo el agua que embiste a la cámara",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 5.96
+    },
+    {
+     "t": "2:20.77",
+     "que_se_ve": "dron: cocodrilo detrás de una persona en el agua",
+     "tamano": "cenital",
+     "movimiento": "el de la toma",
+     "dur_s": 4.3
+    }
+   ],
+   "por_que_este_orden": "No existe el vídeo del cerdo: se enseña el artículo con lo que importa subrayado, dos fotos y un fallo digital para saltar al experto. Luego la embestida a cámara demuestra por qué cuesta estudiarlo."
+  },
+  {
+   "t": "2:34.74–3:20.45",
+   "titulo": "Los caimanes que se turnan",
+   "que_se_dice": "«How do the crocs share their victims?… Same time, same place, same agenda»",
+   "planos": [
+    {
+     "t": "2:34.74",
+     "que_se_ve": "agua verde vacía 1,4 s y emerge un cocodrilo",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 5.21
+    },
+    {
+     "t": "2:39.95",
+     "que_se_ve": "Chip Campbell, con «*actually CHIP Campbell»",
+     "tamano": "medio",
+     "movimiento": "se acerca 0,64 %/s",
+     "dur_s": 3.75
+    },
+    {
+     "t": "2:43.71",
+     "que_se_ve": "lago de noche lleno de ojos que brillan [motas añadidas]",
+     "tamano": "general",
+     "movimiento": "se acerca 1,04 %/s",
+     "dur_s": 3.42
+    },
+    {
+     "t": "2:47.13",
+     "que_se_ve": "decenas de caimanes en Okefenokee, «credit: Marty Welch» [vertical con lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 11.34
+    },
+    {
+     "t": "2:58.47",
+     "que_se_ve": "caimán tumbado",
+     "tamano": "medio",
+     "movimiento": "se acerca 0,94 %/s",
+     "dur_s": 3.84
+    },
+    {
+     "t": "3:02.31",
+     "que_se_ve": "caimán con un pez",
+     "tamano": "primer plano",
+     "movimiento": "se acerca 1,16 %/s",
+     "dur_s": 4.75
+    },
+    {
+     "t": "3:07.06",
+     "que_se_ve": "caimán con un pez en el agua",
+     "tamano": "medio",
+     "movimiento": "se acerca 1,36 %/s",
+     "dur_s": 2.75
+    },
+    {
+     "t": "3:09.81",
+     "que_se_ve": "caimanes que estallan en el agua",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.0
+    },
+    {
+     "t": "3:13.82",
+     "que_se_ve": "el mismo clip de Okefenokee, con crédito de Facebook [vertical con lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 6.63
+    }
+   ],
+   "por_que_este_orden": "Pregunta, testigo con cara, sitio, prueba en vídeo larga (11,3 s), tres fotos para «coge un pez y se retira», estallido y el MISMO clip cuando dice que volvió a pasar igual."
+  },
+  {
+   "t": "3:28.12–4:07.12",
+   "titulo": "Se aprende tu rutina",
+   "que_se_dice": "«Never to get water from the same place more than once… studies your habits enough to put a halo around your head»",
+   "planos": [
+    {
+     "t": "3:28.12",
+     "que_se_ve": "costa de tierra roja",
+     "tamano": "aéreo",
+     "movimiento": "el de la toma",
+     "dur_s": 2.92
+    },
+    {
+     "t": "3:31.04",
+     "que_se_ve": "gente que coge agua, blanco y negro [barras y rayas de película]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.34
+    },
+    {
+     "t": "3:35.38",
+     "que_se_ve": "cocodrilo en la playa [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 3.63
+    },
+    {
+     "t": "3:39.01",
+     "que_se_ve": "agua azul oscura con el cocodrilo casi invisible [vertical con lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.0
+    },
+    {
+     "t": "3:43.01",
+     "que_se_ve": "un hombre se lava en el río, crédito «David Clow» de YouTube",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 4.46
+    },
+    {
+     "t": "3:47.48",
+     "que_se_ve": "buceadora y cocodrilo",
+     "tamano": "general",
+     "movimiento": "se acerca 2,38 %/s",
+     "dur_s": 2.38
+    },
+    {
+     "t": "3:49.85",
+     "que_se_ve": "buzo y cocodrilo",
+     "tamano": "general",
+     "movimiento": "se acerca 1,29 %/s",
+     "dur_s": 1.25
+    },
+    {
+     "t": "3:51.11",
+     "que_se_ve": "cocodrilo y fotógrafo",
+     "tamano": "general",
+     "movimiento": "se acerca 0,56 %/s",
+     "dur_s": 3.96
+    },
+    {
+     "t": "3:55.07",
+     "que_se_ve": "cocodrilo, cabeza de buzo y equipo que se revuelven en el agua, con «Put a / Halo 'round your / Dome» [cuadrado con lados desenfocados]",
+     "tamano": "cenital",
+     "movimiento": "el de la toma",
+     "dur_s": 5.21
+    },
+    {
+     "t": "4:00.28",
+     "que_se_ve": "caimán con un anillo de burbujas alrededor de la cabeza: el halo [vertical con lados desenfocados]",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 6.84
+    }
+   ],
+   "por_que_este_orden": "Del sitio (aéreo) a la gente, al animal, a quien se lava ahora mismo; después tres fotos de buzos y el chiste del halo, que se cobra en el plano siguiente."
+  },
+  {
+   "t": "4:10.63–4:43.95",
+   "titulo": "La bisagra sin voz",
+   "que_se_dice": "«You'll still be a living doormat if you don't have the hardware… a motion-activated bear trap» (13,7 s sin voz) «The crocodile is the most physically unfair predator on Earth»",
+   "planos": [
+    {
+     "t": "4:10.63",
+     "que_se_ve": "una foca caza un pulpo de noche; se va a negro",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 9.55
+    },
+    {
+     "t": "4:20.18",
+     "que_se_ve": "sale del negro un cocodrilo que cierra la boca; sin voz",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 3.5
+    },
+    {
+     "t": "4:23.68",
+     "que_se_ve": "ñus que beben y el cocodrilo que salta, lento; sin voz",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 5.92
+    },
+    {
+     "t": "4:29.60",
+     "que_se_ve": "cocodrilo que nada entre juncos; sin voz",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 2.59
+    },
+    {
+     "t": "4:32.19",
+     "que_se_ve": "cabeza en el agua [marco de diapositiva]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 2.96
+    },
+    {
+     "t": "4:35.15",
+     "que_se_ve": "un ojo que se abre a 4:36.15 [marco de diapositiva]",
+     "tamano": "detalle",
+     "movimiento": "el de la toma",
+     "dur_s": 3.92
+    },
+    {
+     "t": "4:39.07",
+     "que_se_ve": "cocodrilo que salta con la boca abierta, con la caja de los 3700 PSI",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 4.88
+    }
+   ],
+   "por_que_este_orden": "Caza de otro, negro, boca que se cierra, la caza en cámara lenta y calma entre juncos. La voz vuelve con el animal en un marco de diapositiva: empieza la clase de anatomía."
+  },
+  {
+   "t": "7:24.15–7:57.31",
+   "titulo": "La fóvea explicada con tu ojo",
+   "que_se_dice": "«The fovea is a small part of the retina… what you use when you focus on a specific word… got him. That's you putting the image on your fovea»",
+   "planos": [
+    {
+     "t": "7:24.15",
+     "que_se_ve": "de noche, los ojos brillan, @savannahboan [vertical con lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 5.05
+    },
+    {
+     "t": "7:29.20",
+     "que_se_ve": "esquema del ojo con un óvalo rojo en «Fovea» [lados desenfocados]",
+     "tamano": "esquema",
+     "movimiento": "ninguno (gráfico)",
+     "dur_s": 2.13
+    },
+    {
+     "t": "7:31.33",
+     "que_se_ve": "esquema de la fóvea",
+     "tamano": "esquema",
+     "movimiento": "ninguno (gráfico)",
+     "dur_s": 1.63
+    },
+    {
+     "t": "7:32.95",
+     "que_se_ve": "Ratatouille leyendo, con tres saltos de acercamiento",
+     "tamano": "primer plano",
+     "movimiento": "el de la toma",
+     "dur_s": 3.5
+    },
+    {
+     "t": "7:36.46",
+     "que_se_ve": "DiCaprio señala la tele",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 1.42
+    },
+    {
+     "t": "7:37.87",
+     "que_se_ve": "un ojo con gafas y, a 7:39.71, la mano del juego del círculo",
+     "tamano": "detalle",
+     "movimiento": "el de la toma",
+     "dur_s": 2.54
+    },
+    {
+     "t": "7:40.42",
+     "que_se_ve": "«Find Luigi»: un juego de buscar",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.88
+    },
+    {
+     "t": "7:45.30",
+     "que_se_ve": "cabeza de cocodrilo",
+     "tamano": "primer plano",
+     "movimiento": "se acerca 1,89 %/s",
+     "dur_s": 2.46
+    },
+    {
+     "t": "7:47.76",
+     "que_se_ve": "un cocodrilo diminuto en un río marrón",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 9.55
+    }
+   ],
+   "por_que_este_orden": "Ojos que brillan, esquema con la palabra rodeada, esquema de cerca y salida al mundo de quien mira: leer, señalar, caer en el juego. Solo entonces vuelve al cocodrilo y a la orilla entera."
+  },
+  {
+   "t": "9:26.32–9:50.72",
+   "titulo": "Última oportunidad",
+   "que_se_dice": "«Viewer discretion is advised… go here before I ruin your whole day. Your lack of action will be considered consent… Last chance… 3, 2, happy Halloween»",
+   "planos": [
+    {
+     "t": "9:26.32",
+     "que_se_ve": "un caimán a la puerta de una casa y un perro; empieza el aviso [vertical con lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.21
+    },
+    {
+     "t": "9:30.53",
+     "que_se_ve": "cocodrilo entre helechos [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "se acerca 1,22 %/s",
+     "dur_s": 2.0
+    },
+    {
+     "t": "9:32.53",
+     "que_se_ve": "caimán, con «10:07»: el minuto al que saltar [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "se acerca 1,18 %/s",
+     "dur_s": 1.92
+    },
+    {
+     "t": "9:34.45",
+     "que_se_ve": "Patricio Estrella en un cuadro [negro con polvo de película]",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "dur_s": 2.63
+    },
+    {
+     "t": "9:37.08",
+     "que_se_ve": "Patricio en versión realista [lados desenfocados]",
+     "tamano": "primer plano",
+     "movimiento": "se acerca 1,53 %/s",
+     "dur_s": 1.92
+    },
+    {
+     "t": "9:39.00",
+     "que_se_ve": "ojo de caimán, cuenta atrás",
+     "tamano": "detalle",
+     "movimiento": "se acerca 2,46 %/s",
+     "dur_s": 2.0
+    },
+    {
+     "t": "9:41.00",
+     "que_se_ve": "ciervo con bultos: el susto, con pitido y boca pixelada [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "quieta",
+     "dur_s": 4.55
+    },
+    {
+     "t": "9:45.54",
+     "que_se_ve": "ciervo cubierto de verrugas",
+     "tamano": "medio",
+     "movimiento": "se acerca 0,92 %/s",
+     "dur_s": 2.21
+    },
+    {
+     "t": "9:47.75",
+     "que_se_ve": "ciervo enfermo que anda [vertical con lados desenfocados]",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 2.96
+    }
+   ],
+   "por_que_este_orden": "Cada plano está más cerca y dura menos (4,2 → 2,0 s), y el último antes del susto es un ojo que se acerca a 2,5 %/s. El susto es una foto quieta que dura 4,5 s: ya no hace falta mover nada."
+  },
+  {
+   "t": "10:24.04–11:26.39",
+   "titulo": "Demostrar con la noticia que acabas de ver",
+   "que_se_dice": "«Over 50,000 sources… with the rabbit story, Ground News shows you over 200 sources… lower-factuality sources… no, not this one»",
+   "planos": [
+    {
+     "t": "10:24.04",
+     "que_se_ve": "noticias que saltan y se las traga un móvil",
+     "tamano": "general",
+     "movimiento": "el de la animación",
+     "dur_s": 7.67
+    },
+    {
+     "t": "10:31.71",
+     "que_se_ve": "la noticia de los conejos en la web del anunciante, con zooms y subrayados",
+     "tamano": "texto",
+     "movimiento": "el de la animación",
+     "dur_s": 21.52
+    },
+    {
+     "t": "10:53.24",
+     "que_se_ve": "página Blindspot, con zoom a dos tarjetas",
+     "tamano": "texto",
+     "movimiento": "el de la animación",
+     "dur_s": 10.22
+    },
+    {
+     "t": "11:03.45",
+     "que_se_ve": "tarjeta con la cita del Nobel Peace Center",
+     "tamano": "texto",
+     "movimiento": "el de la animación",
+     "dur_s": 5.0
+    },
+    {
+     "t": "11:08.46",
+     "que_se_ve": "QR y dirección que se escribe",
+     "tamano": "texto",
+     "movimiento": "el de la animación",
+     "dur_s": 2.34
+    },
+    {
+     "t": "11:10.80",
+     "que_se_ve": "el conejo de 9:50.72 otra vez, «no, not this one» [barras negras a los lados]",
+     "tamano": "primer plano",
+     "movimiento": "quieta",
+     "dur_s": 0.71
+    },
+    {
+     "t": "11:11.50",
+     "que_se_ve": "QR, dirección y «40% OFF»",
+     "tamano": "texto",
+     "movimiento": "el de la animación",
+     "dur_s": 14.89
+    }
+   ],
+   "por_que_este_orden": "Montón de noticias → una app → esa noticia → qué titulares exageran → quién lo avala → QR. A 16 s del final mete el conejo 0,7 s para que no te vayas."
+  },
+  {
+   "t": "12:07.10–12:27.00",
+   "titulo": "Ni corriendo ni trepando",
+   "que_se_dice": "«Capable of running fast enough… a Cuban croc will… I wish you were AI… zigzag is attempted murder… You could climb a tree, except they can do that too»",
+   "planos": [
+    {
+     "t": "12:07.10",
+     "que_se_ve": "cocodrilo al galope, lento",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 3.75
+    },
+    {
+     "t": "12:10.86",
+     "que_se_ve": "cocodrilo cubano que corre, lento y de cerca",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 1.5
+    },
+    {
+     "t": "12:12.36",
+     "que_se_ve": "el mismo clip en abierto: persigue a un hombre",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 1.92
+    },
+    {
+     "t": "12:14.28",
+     "que_se_ve": "cocodrilo que carga en el agua",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 3.67
+    },
+    {
+     "t": "12:17.95",
+     "que_se_ve": "cocodrilo que corre a la orilla y se mete en el agua",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.71
+    },
+    {
+     "t": "12:22.66",
+     "que_se_ve": "cocodrilo en un árbol",
+     "tamano": "general",
+     "movimiento": "se acerca 2,16 %/s",
+     "dur_s": 1.46
+    },
+    {
+     "t": "12:24.12",
+     "que_se_ve": "cocodrilo en un árbol [lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "se acerca 1,73 %/s",
+     "dur_s": 2.75
+    },
+    {
+     "t": "12:26.87",
+     "que_se_ve": "cocodrilo que trepa por el cebo [lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 3.46
+    }
+   ],
+   "por_que_este_orden": "Lento para creerlo, de cerca para ver las patas, abierto para ver a quién persigue. La salida que propone la voz (el árbol) la cierra la foto siguiente, en la coma."
+  },
+  {
+   "t": "12:59.74–13:32.94",
+   "titulo": "La debilidad que era el superpoder",
+   "que_se_dice": "«Their aqua vision is actually kind of mid… we finally found a weakness, but… Those pits are pressure sensors… T-pose»",
+   "planos": [
+    {
+     "t": "12:59.74",
+     "que_se_ve": "caimán bajo el agua",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 4.8
+    },
+    {
+     "t": "13:04.53",
+     "que_se_ve": "dos caimanes casi quietos [vertical con lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 3.84
+    },
+    {
+     "t": "13:08.37",
+     "que_se_ve": "morro y dientes: los poros que se nombran [desenfoque arriba y abajo]",
+     "tamano": "detalle",
+     "movimiento": "quieta",
+     "dur_s": 3.04
+    },
+    {
+     "t": "13:11.42",
+     "que_se_ve": "poros de la piel, macro",
+     "tamano": "detalle",
+     "movimiento": "se acerca 0,73 %/s",
+     "dur_s": 3.63
+    },
+    {
+     "t": "13:15.04",
+     "que_se_ve": "ojo rojo a ras de agua",
+     "tamano": "detalle",
+     "movimiento": "el de la toma",
+     "dur_s": 2.0
+    },
+    {
+     "t": "13:17.05",
+     "que_se_ve": "bajo el agua, abre la boca",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 6.26
+    },
+    {
+     "t": "13:23.30",
+     "que_se_ve": "agua verde vacía ≈2,4 s y emerge el cocodrilo",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 5.71
+    },
+    {
+     "t": "13:29.02",
+     "que_se_ve": "cocodrilo en postura de T, agua verde",
+     "tamano": "cenital",
+     "movimiento": "se acerca 0,59 %/s",
+     "dur_s": 3.92
+    }
+   ],
+   "por_que_este_orden": "Bajo el agua, calma, y del morro a los poros en dos pasos de zoom por corte. Luego el experimento contado con agua vacía y el animal que emerge."
+  },
+  {
+   "t": "13:49.87–14:06.10",
+   "titulo": "Tres rivales y una respuesta",
+   "que_se_dice": "«Bears are berserker builds… cats are four-legged fur ninjas, and orcas… What is it about this… Oh, simple. They're a predator's predator»",
+   "planos": [
+    {
+     "t": "13:49.87",
+     "que_se_ve": "oso de noche [lados desenfocados]",
+     "tamano": "entero",
+     "movimiento": "el de la toma",
+     "dur_s": 3.09
+    },
+    {
+     "t": "13:52.96",
+     "que_se_ve": "un tigre ataca a quien va en elefante",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 1.75
+    },
+    {
+     "t": "13:54.71",
+     "que_se_ve": "orcas [lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 3.04
+    },
+    {
+     "t": "13:57.75",
+     "que_se_ve": "cocodrilo camuflado que ataca; la cámara huye y solo graba hojas [vertical con lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 6.26
+    },
+    {
+     "t": "14:04.01",
+     "que_se_ve": "tarjeta de tesis: «THEY'RE A PREDATOR'S PREDATOR» [negro con polvo de película]",
+     "tamano": "texto",
+     "movimiento": "el de la animación",
+     "dur_s": 2.09
+    }
+   ],
+   "por_que_este_orden": "Un rival por cláusula (3,1, 1,8 y 3,0 s), una pregunta larga sobre un animal que no ves hasta que ataca y la respuesta en letra, sin imagen y sin música."
+  },
+  {
+   "t": "15:02.78–15:36.06",
+   "titulo": "Una historia sin imágenes",
+   "que_se_dice": "«In 2003, two Australian teenagers spent 22 hours trapped in a tree… the waters kept rising and the croc seemed to taunt the two»",
+   "planos": [
+    {
+     "t": "15:02.78",
+     "que_se_ve": "el cocodrilo salta a la barca y la cámara cae [vertical con lados desenfocados]",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 5.63
+    },
+    {
+     "t": "15:08.41",
+     "que_se_ve": "cocodrilo que salta por la carne; ≈1,5 s finales de agua vacía",
+     "tamano": "medio",
+     "movimiento": "el de la toma",
+     "dur_s": 8.13
+    },
+    {
+     "t": "15:16.54",
+     "que_se_ve": "cabeza casi a oscuras con los ojos encendidos en amarillo",
+     "tamano": "primer plano",
+     "movimiento": "quieta",
+     "dur_s": 3.88
+    },
+    {
+     "t": "15:20.42",
+     "que_se_ve": "río marrón crecido, sin animal",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 3.55
+    },
+    {
+     "t": "15:23.96",
+     "que_se_ve": "cocodrilo en agua azul oscura [vertical con lados desenfocados]",
+     "tamano": "general",
+     "movimiento": "el de la toma",
+     "dur_s": 4.59
+    },
+    {
+     "t": "15:28.55",
+     "que_se_ve": "dron sobre un río verde con un cocodrilo",
+     "tamano": "cenital",
+     "movimiento": "el de la toma",
+     "dur_s": 7.51
+    }
+   ],
+   "por_que_este_orden": "Un ataque real primero, para que lo que sigue se crea. Luego, solo cosas que la frase nombra: el animal, un ojo de noche, el río crecido, agua azul, un dron que mira desde arriba como el helicóptero."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Descritas plano a plano en los JSON de cada parte (carpeta de análisis).",
+  "parte_01": [
+   "0:18.56–0:43.63 Vivir congelado",
+   "0:49.76–1:04.02 La tesis y la bomba",
+   "5:01.34–5:25.99 Te ahoga y luego te parte",
+   "5:57.40–6:12.00 Sin ondas y con termostato",
+   "6:28.60–7:00.38 Cifras, músculo y coletazo",
+   "8:38.31–9:06.25 Por la garganta hasta el cáncer"
+  ],
+  "parte_02": [
+   "9:50.72–10:18.33 De la noticia al anuncio",
+   "12:40.51–12:59.74 Vallas de todo tipo",
+   "14:06.10–14:31.08 Los que le tienen miedo",
+   "16:11.85–16:41.21 Gustave, con dudas a la vista",
+   "16:45.17–17:14.37 Del monstruo al animal"
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  {
+   "como": "Por la frase: un plano por cláusula, corte en la primera sílaba",
+   "donde": "191 de 248 cortes",
+   "efecto": "la voz tira del montaje; no hace falta transición"
+  },
+  {
+   "como": "La voz propone y el plano contesta",
+   "donde": "12:21.49 → 12:22.66 (árbol); 13:01.70 → 13:08.37 (debilidad)",
+   "efecto": "la imagen gana la discusión"
+  },
+  {
+   "como": "Mismo clip, de cerca y luego abierto",
+   "donde": "12:10.86 → 12:12.36; 0:59.68 → 5:09.64",
+   "efecto": "primero qué hace, luego a quién"
+  },
+  {
+   "como": "Del animal a su detalle",
+   "donde": "13:08.37 → 13:11.42 (dientes → poros); 6:43.15 → 6:46.07",
+   "efecto": "acercarse sin zoom"
+  },
+  {
+   "como": "Entrando en la cosa",
+   "donde": "8:42.90 → 8:44.73 (garganta → intestino)",
+   "efecto": "el movimiento explica"
+  },
+  {
+   "como": "Cambia el fondo y quien presenta se queda",
+   "donde": "10:07.52, 10:11.6, 12:10.86–12:14.28",
+   "efecto": "no se nota el cambio de tema"
+  },
+  {
+   "como": "Vacío y luego cara",
+   "donde": "17:09.03 → 17:11.57; 13:23.30 (en la misma toma)",
+   "efecto": "amenaza y remate"
+  },
+  {
+   "como": "Rompiendo la imagen cuando el animal llega a cámara",
+   "donde": "11:57.7 (fallo digital), 15:08.07 (tira de película)",
+   "efecto": "el golpe tapa el corte"
+  },
+  {
+   "como": "Por el dato, que cruza el corte",
+   "donde": "5:41.76 y 6:33.40",
+   "efecto": "dos planos se leen como uno"
+  }
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos provecho para Lucas: primero lo que sale muchas veces o arregla algo que hoy hacemos mal; al final, lo vistoso que sale una vez.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Vertical entero sobre su propio desenfoque",
+   "donde": "36 verticales y 26 fotos o clips casi cuadrados: 2:47.13, 6:37.06, 12:50.35, 15:36.06…",
+   "por_que_funciona": "Se ve el animal entero y el clip llena la pantalla.",
+   "la_skill_hoy": "`documental.md` § 4 lo pide, pero el montaje no lo hace: `dinamica.py` (`RECORTE_169`) recorta al centro todo lo que no es 16:9. Solo hay algo parecido en motion (`m_clip`).",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Contar un hecho sin imágenes con lo que nombra la frase",
+   "donde": "15:16.54 ojo, 15:20.42 riada, 15:28.55 vista desde arriba, 15:48.41 niebla",
+   "por_que_funciona": "No finge que es el hecho: pone el sitio y el miedo.",
+   "la_skill_hoy": "`documental.md` § 4 pide vídeo de lo que se dice; no dice qué hacer si no existe.",
+   "esfuerzo": "bajo: regla"
+  },
+  {
+   "que": "Fondo que se mueve para el clip pequeño, viejo o de otro formato",
+   "donde": "VHS: 0:57.22, 4:07.12, 8:59.29, 14:10.31; diapositiva: 4:32.19, 4:35.15; polvo: 4:54.63, 8:18.54; azul con luces: 9:58.47, 10:03.48",
+   "por_que_funciona": "Un clip malo a pantalla completa parece un error; en un marco parece elegido.",
+   "la_skill_hoy": "No está en `base/` ni en `estudio/src`.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Tapar lo crudo y comentarlo",
+   "donde": "13:47.08 desenfoque + «not legs tho»; 14:11.35 mosaico que sigue a la presa",
+   "por_que_funciona": "Se queda el plano sin lo desagradable; el comentario quita la incomodidad.",
+   "la_skill_hoy": "Tapa personas y matrículas; no hay regla para sangre o heridas.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Apartes que corrigen a la voz o confiesan de dónde es la imagen",
+   "donde": "1:45.44, 2:39.95, 3:20.45, 14:48.72, 16:26.32, 16:28.61",
+   "por_que_funciona": "Se corrige antes de que lo haga un comentario, sin regrabar, y con imágenes dudosas gana confianza.",
+   "la_skill_hoy": "Existe `Nota`; falta la regla de cuándo.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Clic doble y bajito cuando nace un rótulo de término",
+   "donde": "0:18.92, 2:25.29, 7:07.24, 8:14.05, 8:14.78, 8:17.44, 8:19.59; nueve clics en la tesis (14:04.16–14:05.50)",
+   "por_que_funciona": "Hace mirar la palabra sin whoosh. En la lista de enfermedades marca el paso.",
+   "la_skill_hoy": "`documental.md` § 8 dice sin sonido en textos y `documental.py` deja `SFX` a None. El motor ya sabe ponerlo: falta el sonido y decidirlo.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Cambiar de lado sin cortar",
+   "donde": "9:29.65, 12:56.15, 14:24.91",
+   "por_que_funciona": "Da un golpe de ritmo en planos de 3–12 s sin buscar más material.",
+   "la_skill_hoy": "Nada escrito.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Sacar agrandado el trozo de la captura que toca y desenfocar la página detrás",
+   "donde": "10:36.18, 10:39.7, ≈10:49.4, ≈10:57.5",
+   "por_que_funciona": "Una web entera no se lee; así solo queda una cosa.",
+   "la_skill_hoy": "`Captura` (Motion) se acerca y marca; `foco.py` deja en gris lo demás, no lo desenfoca.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Demostrar el patrocinio con lo que el vídeo acaba de contar",
+   "donde": "9:50–10:07 siembra la noticia; 10:31.71 la abre en la web del anunciante",
+   "por_que_funciona": "El anuncio sigue la historia y no hay corte de tema.",
+   "la_skill_hoy": "`documental.md` § 10 solo dice cuánto dura, dónde va y «a cámara».",
+   "esfuerzo": "bajo: es de guion; se propone al ver que hay patrocinio"
+  },
+  {
+   "que": "Dar el minuto exacto al que saltar antes de algo desagradable",
+   "donde": "9:32.6–9:34.45, «10:07»",
+   "por_que_funciona": "Es honrado, crea ganas de quedarse y quien salta cae en el patrocinio, no fuera del vídeo.",
+   "la_skill_hoy": "No hay nada: ni regla ni aviso de contenido en `base/`.",
+   "esfuerzo": "bajo: es un rótulo y saber a qué minuto queda el final del trozo"
+  },
+  {
+   "que": "Flechas que enseñan lo que no se ve",
+   "donde": "6:05.7 bajan (guarda calor), 6:08.7 suben (lo suelta)",
+   "por_que_funciona": "Con la misma flecha y dos sentidos se entiende el termostato sin leer nada.",
+   "la_skill_hoy": "Hay flecha que señala (`TRK`, `Captura`), no flechas que fluyen hacia o desde el sujeto.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Cobrar tarde lo prometido",
+   "donde": "0:47.4 → 13:08.37",
+   "por_que_funciona": "Quien lo oyó espera; y llega después de la única debilidad.",
+   "la_skill_hoy": "Hay reglas de promesa para los vlogs; en documental, nada.",
+   "esfuerzo": "bajo: apuntarlo al leer el guion"
+  },
+  {
+   "que": "Subir la música casi al nivel de la voz en la amenaza",
+   "donde": "3:36–3:43, 3:46–3:49 y 3:54–4:08 (a 4–7 dB de la voz)",
+   "por_que_funciona": "Se nota que ahora hablan de ti. Funciona porque antes baja 7 dB.",
+   "la_skill_hoy": "`documental.md` § 7 solo la sube cuando no hay voz.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Hacer coincidir la entrada de la música con el final de un rótulo",
+   "donde": "16:14.95 (cifras completas a 16:14.93)",
+   "por_que_funciona": "La música hace de golpe: no hace falta efecto.",
+   "la_skill_hoy": "La música entra por ventanas ancladas a la voz; se puede anclar a mano.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Mosaico en la boca junto al pitido",
+   "donde": "9:41.6–9:42.4",
+   "por_que_funciona": "El taco se convierte en chiste: se ve que se tapa.",
+   "la_skill_hoy": "El pitido de 1 kHz sí (`PITIDOS`, `paso5_audio.py`). El mosaico no: `tapar_persona.py` desenfoca con cajas a mano.",
+   "esfuerzo": "bajo: misma herramienta, otro relleno y caja en la boca"
+  },
+  {
+   "que": "Inserto de menos de 1 s que interrumpe el anuncio",
+   "donde": "11:10.80 (0,71 s)",
+   "por_que_funciona": "Rompe 18 s de QR justo donde la gente se va.",
+   "la_skill_hoy": "No está escrito.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Explicar con el cuerpo de quien mira",
+   "donde": "7:32.95–7:42 (leer, buscar y caer en el juego del círculo)",
+   "por_que_funciona": "Quien mira hace la prueba antes de oír la conclusión.",
+   "la_skill_hoy": "No hay regla. Es de guion; el montaje pone el gesto justo en «got him» (7:39.71).",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Entrar en la cosa: de la boca al intestino",
+   "donde": "8:44.57–8:44.77, 3–4 f",
+   "por_que_funciona": "El cambio de plano explica el camino.",
+   "la_skill_hoy": "No existe; § 6 prohíbe zooms de transición. Valdría como excepción única.",
+   "esfuerzo": "medio"
+  }
+ ],
+ "lo_que_se_puede_usar_ya": [
+  "Cortar la música antes del remate y volver en el corte (14:04.05–14:06.1): `HUECOS_MUSICA` en `paso6_musica.py`.",
+  "Pitido de 1 kHz sobre un taco: `PITIDOS`.",
+  "Zoom lento en foto; solo falta la velocidad según lo que dure."
+ ],
+ "confirma": [
+  "§ 1, modelo B: recorte abajo, de golpe, con la frase. 28,1 % del tiempo con voz (dentro de 27–35 %) y mediana 3,92 s.",
+  "§ 2: familia media; mediana 3,8 s y 14,4 planos por minuto.",
+  "§ 3: el corte va con la frase o la cláusula (77 %).",
+  "§ 5: crédito arriba a la derecha, pequeño y todo el plano.",
+  "§ 6: corte seco en el 96 %; cada transición rara, una vez y con motivo.",
+  "§ 7: la música sube sola en el hueco sin voz (4:20–4:32).",
+  "§ 9: sin subtítulos y sin texto detrás de la persona.",
+  "§ 10: cierre en círculo, sin pedir nada.",
+  "Los datos siguen en pantalla aunque cambie el plano: `TIPOS_CRUZAN_CORTES` ya lo hace."
+ ],
+ "corrige": [
+  {
+   "antes": "Ficha vieja: «2643 PSI»",
+   "ahora": "3700 PSI. 2643 era el contador a medio camino.",
+   "donde": "4:41.58–4:42.20"
+  },
+  {
+   "antes": "Ficha vieja: rótulos tecleados letra a letra",
+   "ahora": "Barrido recto de izquierda a derecha, ≈1 letra por fotograma; corta letras por la mitad.",
+   "donde": "0:18.73, 7:07.10, 8:13.87"
+  },
+  {
+   "antes": "Ficha vieja: «nictating membrane» roja con contorno blanco",
+   "ahora": "Blanca con contorno rojo.",
+   "donde": "7:07.10"
+  },
+  {
+   "antes": "Ficha vieja: fotos ≈8 % y casi nunca se mueven",
+   "ahora": "74 fotos, 21 % del vídeo; 63 se acercan: mediana 1,0 %/s, hasta 2,6.",
+   "donde": "lista de planos"
+  },
+  {
+   "antes": "Ficha vieja y § 8: ningún sonido en los textos",
+   "ahora": "Clic doble en 7 de los 10 rótulos por barrido y nueve clics en la tarjeta de tesis.",
+   "donde": "`sonido`"
+  },
+  {
+   "antes": "Ficha vieja: solo corte seco y algún fundido",
+   "ahora": "También fallo digital (2), zoom de lente, entrada por la garganta, encadenado y tira de película (1 cada uno).",
+   "donde": "2:11.30, 11:58.18, 3:31.04, 8:44.73, 10:11.6, 15:08.41"
+  },
+  {
+   "antes": "Ficha vieja: a 3:25 cambia de lado",
+   "ahora": "Está solo a la derecha hasta 3:28.12. El cambio sin corte es a 3:45.31.",
+   "donde": "3:25.29, 3:45.31"
+  },
+  {
+   "antes": "Ficha vieja: a 9:33 sale un reloj",
+   "ahora": "«10:07» es el minuto al que saltar, y ahí empieza el patrocinio",
+   "donde": "9:32.6, 10:07.52"
+  },
+  {
+   "antes": "Ficha vieja: golpe de susto a 9:41.4",
+   "ahora": "Pitido de censura de 1000 Hz, 0,90 s, con la boca pixelada",
+   "donde": "9:41.55–9:42.45"
+  },
+  {
+   "antes": "Ficha vieja: sin censura",
+   "ahora": "Tres formas: pitido y mosaico en la boca, desenfoque y mosaico en la presa",
+   "donde": "9:41.6, 13:47.08, 14:11.35"
+  },
+  {
+   "antes": "Ficha vieja: 15:05–15:08 es un tramo con efecto de película",
+   "ahora": "La cámara cae de verdad; la tira de película es una transición de ≈27 f",
+   "donde": "15:08.07–15:09.2"
+  },
+  {
+   "antes": "§ 3: el plano entra ANTES de la palabra",
+   "ahora": "Matiz: el corte cae encima de la primera sílaba de la FRASE (0,02 s). La palabra llega 0,1–1,8 s después porque va dentro. «Sharks» entra 0,15 s tarde.",
+   "donde": "134 cortes"
+  },
+  {
+   "antes": "§ 10: patrocinio hacia el 25–30 % del vídeo",
+   "ahora": "Al 58–65 %, 78,9 s, y sembrado 47 s antes",
+   "donde": "10:07.52–11:26.39"
+  },
+  {
+   "antes": "§ 6 y § 8: silencio y golpe",
+   "ahora": "El silencio de música va ANTES y DURANTE la tesis; vuelve con el corte",
+   "donde": "14:04.05–14:06.1"
+  }
+ ],
+ "nuevo": [
+  "El animal escondido a la vista: gallina de Guinea picoteando junto a un cocodrilo hecho barro, 2,1 s, con «time is their greatest resource» (16:01.25).",
+  "Noche fabricada: para «the entire night», cabeza casi a oscuras con los ojos encendidos en amarillo (15:16.54).",
+  "El anuncio no se corta: quien presenta sigue en pantalla y solo cambia el fondo (10:07.52).",
+  "Enumeración que no cabe (tres animales en 1 s): se reparten en las frases siguientes, en el mismo orden (14:31.08–14:37.54).",
+  "El peor plano del ataque se deja entero: la cámara que cae ES la prueba (15:05.4).",
+  "El texto que ya traía un clip de redes hace de preparación del chiste (13:42.53).",
+  "El mismo clip, partido: lento y de cerca, luego abierto y rápido (12:10.86 y 12:12.36).",
+  "Los planos se alargan al contar historias: mediana 5,8 s, frente a 3,1–3,5 s en las listas.",
+  "La prueba que falta se sustituye por su fuente: sin vídeo del cerdo, artículo con «waiting in ambush» subrayado (1:59.24).",
+  "El mismo clip vuelve cuando la frase dice que volvió a pasar: «same time, same place» (3:13.82).",
+  "Un clip del cold open vuelve luego entero: 4,3 s a 0:59.68 y 10,7 s a 5:09.64.",
+  "Quien presenta entra a tapar los planos flojos (0:53.97, 7:52.97).",
+  "Foto más corta, acercamiento más rápido: 1,5 %/s por debajo de 2,5 s; 0,7 %/s desde 3,5 s.",
+  "Seis segundos a voz pelada para abrir: la música entra cuando ya ha dicho la tesis del contraste (0:06)."
+ ],
+ "fallos_suyos": [
+  "1:40.48: un fotograma negro dentro del plano.",
+  "2:25.10: «Vladimir Dinet»; el artículo que enseña dice Dinets.",
+  "2:39.95: dice Chris y es Chip; lo arregla con un aparte.",
+  "8:27.13: nota amarilla de 15 palabras, diminuta y 2,0 s: no se lee.",
+  "4:52.13: la palabra «Sharks» empieza 0,15 s antes que el tiburón.",
+  "9:58.47: artículo 5 s sin marcar nada; no da tiempo a leerlo y no se sabe qué mirar.",
+  "16:18.98: «300 people» no sale escrito, y es la cifra más fuerte.",
+  "15:15.0: 1,5 s de agua al final del salto.",
+  "15:55.45: clip casi negro con texto de otra cuenta encima de una frase importante.",
+  "14:37.54: la foto entra 2 f después de empezar «Polar»."
+ ],
+ "reglas": [
+  {
+   "regla": "Corta en la primera sílaba de la frase o la cláusula. Dentro de la frase, solo si enumera: un plano por cosa. Si la lista se dice demasiado deprisa (tres cosas en 1 s), reparte los planos en las frases siguientes, en el mismo orden.",
+   "ejemplos": [
+    "6:43.15 músculo, 6:44.65 serpiente, 6:46.07 dientes",
+    "8:04.94 frío, 8:06.82 calor, 8:07.74 radiación",
+    "14:31.08 león, 14:34.37 tigre, 14:35.79 oso"
+   ],
+   "por_que": "77 % de los cortes van con la frase."
+  },
+  {
+   "regla": "Si no hay vídeo de lo que cuentas: la fuente con 3–10 palabras subrayadas o, en una historia, solo lo que nombra la frase (animal, noche, río, sitio), ≤ 7 s por plano. Nunca un plano parecido que parezca el hecho.",
+   "ejemplos": [
+    "1:59.24 «waiting in ambush»",
+    "4:47.50 «mutilated war blast injuries»",
+    "15:16.54–15:55.45, dos historias con noche, riada y niebla"
+   ],
+   "por_que": "La prueba pesa más que el parecido, y el sitio pone el miedo sin mentir."
+  },
+  {
+   "regla": "Agua o paisaje vacío: solo si la frase habla de lo que esconde, si el animal sale en ≤ 2,4 s o si es el sitio de una historia.",
+   "ejemplos": [
+    "16:36.54 se hunde con «you might not see them for another year»",
+    "2:34.74 y 13:23.30, emerge",
+    "5:01.34 te ahoga"
+   ],
+   "por_que": "Así el vacío es suspense y no relleno."
+  },
+  {
+   "regla": "Plano flojo que no puedes cambiar: mete a quien presenta encima en cuanto empiece la frase siguiente.",
+   "ejemplos": [
+    "0:53.97",
+    "7:52.97",
+    "11:48.46"
+   ],
+   "por_que": "La cara da algo que mirar."
+  },
+  {
+   "regla": "Clip pequeño, viejo o vertical: nunca estirado. Lados desenfocados si es de móvil; marco con fondo vivo si es de cine o baja calidad.",
+   "ejemplos": [
+    "2:47.13, 6:37.06, 12:50.35 (lados)",
+    "4:32.19, 8:59.29, 14:10.31 (marco)"
+   ],
+   "por_que": "Parece decisión, no defecto."
+  },
+  {
+   "regla": "Foto: acércate siempre; ≈1,4 %/s si dura menos de 3,5 s y ≈0,7 %/s desde ahí. Quieta solo si es un susto o si se mueve otra cosa encima.",
+   "ejemplos": [
+    "8:04.94 (1,9 %/s, 1,9 s)",
+    "1:20.08 (0,5 %/s, 10,2 s)",
+    "9:41.00 (quieta, el susto)"
+   ],
+   "por_que": "63 de 74 fotos lo hacen; a 1 s, un zoom lentísimo no se ve."
+  },
+  {
+   "regla": "Antes de la frase que resume el vídeo, corta la música en seco, ponla en letra sobre negro y deja ≥ 0,5 s sin nada.",
+   "ejemplos": [
+    "14:04.05–14:06.10: música fuera, tarjeta con clics y 0,6 s de nada",
+    "4:18.14–4:31.80: 13,7 s sin voz al cambiar de bloque",
+    "0:00–0:06: abre a voz pelada"
+   ],
+   "por_que": "El contraste la hace memorable."
+  },
+  {
+   "regla": "Cuando el peligro pasa a ser quien mira, sube la música unos segundos hasta 4–8 dB bajo la voz, viniendo de más abajo.",
+   "ejemplos": [
+    "3:36–3:43 y 3:54–4:08",
+    "14:32–14:42 (−38, tras −46)"
+   ],
+   "por_que": "El cambio avisa; el nivel fijo no."
+  },
+  {
+   "regla": "Imagen dudosa o que asusta de más: dilo en un aparte de 3–7 palabras con el corte.",
+   "ejemplos": [
+    "14:48.72 «it's a dummy»",
+    "16:26.32 «Not Gustave»",
+    "16:28.61 «Actual footage…I think»"
+   ],
+   "por_que": "Confesarlo da confianza."
+  },
+  {
+   "regla": "Plano de más de 5 s con quien presenta delante: cámbialo de lado al empezar otra frase.",
+   "ejemplos": [
+    "9:29.65",
+    "10:41.97",
+    "12:56.15"
+   ],
+   "por_que": "Parece otro plano."
+  },
+  {
+   "regla": "Mete el patrocinio con un tema que acabes de contar, sin quitar a quien presenta al cambiar.",
+   "ejemplos": [
+    "9:50.72 → 10:07.52",
+    "10:36.18 «with the rabbit story»"
+   ],
+   "por_que": "No se nota el salto."
+  },
+  {
+   "regla": "Antes de algo desagradable, avisa y escribe el minuto al que saltar. Lo crudo que salga dentro de otra cosa, tápalo (desenfoque en 12 f o mosaico) y coméntalo.",
+   "ejemplos": [
+    "9:26.32–9:41.00, aviso, «10:07» y cuenta atrás",
+    "13:47.08 y 14:11.35, desenfoque y mosaico"
+   ],
+   "por_que": "Se quedan por curiosidad, y nadie se enfada."
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "confirma",
+   "que": "Modelo B: 28,1 % y mediana 3,92 s (escrito, 27–35 % y 4–6 s), una vez cada 16 s. Falta: algo más de la mitad (29 de 56) entra con el plano ya en marcha, cambia de lado sin corte (5 veces) y sirve para tapar planos flojos."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y corrige",
+   "que": "Cuerpo a 13–18 por minuto. El arranque va a 19,7, no a 24–48: ×1,3–1,5. Falta decir que un caso contado va lento (10,4, mediana 5,8 s)."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "corrige",
+   "que": "Encima de la primera sílaba de la frase, no «antes». La palabra llega dentro, 0,1–1,8 s después."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "no se sostiene para esta ref",
+   "que": "74 fotos (21,4 %) y más rápidas (mediana 1,04 %/s; escrito, 0,3–0,9). La preferencia de Lucas por el vídeo manda. Los lados desenfocados están escritos y el montaje no los hace: recorta al centro."
+  },
+  {
+   "apartado": "§ 5 origen",
+   "veredicto": "confirma",
+   "que": "9 créditos, todos de redes o de quien grabó; hay verticales sin él."
+  },
+  {
+   "apartado": "§ 5 bis un clip una vez",
+   "veredicto": "no se cumple",
+   "que": "Repite ocho. Aceptable: la vuelta trae algo nuevo o pasan más de 9 min. Encaja en `REPETIR_CLIP_OK`; no lo copiaría como norma."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "confirma",
+   "que": "96 % corte seco."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "confirma y amplía",
+   "que": "También sube con voz (3:36, 14:32), se corta para la tesis y entra con una cifra."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "corrige",
+   "que": "Clics en los rótulos por barrido y en la tesis, tictac del contador, ruido de un fallo digital y un pitido. El golpe de susto no está."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma y corrige",
+   "que": "2,0 por minuto (escrito, 0,5–2). No van siempre abajo a la izquierda: donde no tapan. Los apartes son lo más repetido (11 de 34)."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "corrige",
+   "que": "Cold open de 64 s sin tarjeta de título; bloques sin tarjeta negra; patrocinio al 58–65 % (escrito, 25–30 %), con quien presenta delante de la web, no a cámara completa."
+  },
+  {
+   "apartado": "para montarlo sin preguntar falta",
+   "veredicto": "nuevo",
+   "que": "Qué hacer sin imágenes del hecho, cómo tapar lo crudo, fondos para clips malos, cuándo poner un aparte, silencio entre bloques, minuto al que saltar y cómo coser el patrocinio."
+  }
+ ],
+ "dudas": [
+  "3:55.07: parece una imagen generada o animada, pero no puedo asegurarlo.",
+  "El golpe de la embestida (2:16.07) y el del coletazo (6:53.69) pueden ser del clip o añadidos.",
+  "El ojo de 4:35.15 y el de 7:05.88 son casi iguales; la comparación no confirma que sea el mismo clip.",
+  "El caimán con burbujas de 1:04 y 4:00.28: mismo clip a ojo, sin confirmar por medida.",
+  "4:57.59 la doy por vídeo casi quieto; podría ser foto con grano.",
+  "No sé si «Find Luigi» es suyo o venía hecho; lo cuento como suyo.",
+  "5:06–5:10: no sé si lo que sube es música o el audio del clip del buzo.",
+  "Qué dice debajo del pitido: no se sabe; a continuación dice «I didn't even curse».",
+  "15:16.54: parece una foto oscurecida y con los ojos encendidos en amarillo; algo se mueve unos píxeles, así que puede ser foto animada o vídeo. La cuento como foto.",
+  "15:46.07 y 15:48.41: no sé si la costa y el río son los del caso de Ryan; parecen de banco.",
+  "9:06.25 y 8:11.24 pueden venir del mismo documental, pero no son la misma toma.",
+  "Los clics de la web en el patrocinio no se separan de la percusión.",
+  "Los tamaños de plano y las fuentes de letra son a ojo.",
+  "`refs/estudio/_analisis/scripts/tira.py` usa `-vsync 0`, que ya no existe en ffmpeg 9.1: habrá que cambiarlo por `-fps_mode passthrough`. No lo he tocado."
+ ]
+}
