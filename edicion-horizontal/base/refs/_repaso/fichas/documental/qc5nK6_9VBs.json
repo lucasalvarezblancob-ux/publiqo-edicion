@@ -1,0 +1,2878 @@
+{
+ "video": {
+  "id": "qc5nK6_9VBs",
+  "titulo": "How You Believed the Oldest Lie in Nature",
+  "canal": "Casual Geographic",
+  "grupo": "documental",
+  "fecha": "2026-08-14",
+  "fps": "23,976 (24000/1001)",
+  "duracion": "18:01 (1081,1 s, 25.920 fotogramas)",
+  "hojas_vistas": "79 de 79 entre las dos partes (38 + 41). Además, tiras propias de todas las transiciones, 54 fotogramas en grande (uno al menos por tipo de texto o gráfico) y las 55 entradas y salidas de quien presenta.",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00–7:03.71",
+    "segundos": 423.71,
+    "planos": 100
+   },
+   {
+    "n": 2,
+    "tramo": "7:03.71–18:01.08",
+    "segundos": 657.37,
+    "planos": 118
+   }
+  ],
+  "lista_plano_a_plano": "Los 218 planos, con tiempo, duración, función, origen y qué se ve, están en `planos.lista` de parte_01.json y parte_02.json (carpeta de análisis, fuera del repo). Las 55 apariciones, en `presencia.lista`.",
+  "como_se_ha_medido": "Cortes, con la diferencia entre fotogramas seguidos en todo el vídeo, y los dudosos mirados a ojo. Transiciones, por mezcla entre la imagen de antes y la de después. Foto o vídeo y ritmo del zoom, alineando fotogramas. Repeticiones, comparando las dos mitades. Voz, con los tiempos por palabra. Sonido, por nivel y espectro de las pistas separadas: Claude no oye."
+ },
+ "contexto": {
+  "de_que_va": "Por qué todo el mundo cree que la hiena es un perro cobarde y carroñero, y por qué es mentira. La primera mitad quita el prejuicio; la segunda da motivos para admirarla y acaba con una hiena que tiene nombre.",
+  "que_promete": "0:36, «give me 60 seconds» y no la confundirás más (cumple a 1:44, con reloj). 1:53.99, «I'm gonna make you like hyenas» (cumple a 16:43.50). 3:36, explicar el título (cumple a 4:30, «that's the trap»). Sin decirlo, el dibujo de 0:23.44 promete el tema tabú (llega a 9:29.07).",
+  "a_quien": "A quien se cree la versión del Rey León. Habla de la infancia y del cine de quien mira; la ciencia entra como prueba.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:30.20",
+    "parte": "cold open",
+    "sirve_para": "Tráiler: enseña planos que luego vuelven enteros y lanza las preguntas. Sin quien presenta."
+   },
+   {
+    "t": "0:30.20–1:44.02",
+    "parte": "el reto de 60 s",
+    "sirve_para": "Una sola idea («no son perros») con reloj, para que nadie se vaya durante la clase de taxonomía."
+   },
+   {
+    "t": "1:44.02–3:40.47",
+    "parte": "evolución y mordida",
+    "sirve_para": "De animalito trepador a rompehuesos: dos gráficos que crecen y un objeto real por frase."
+   },
+   {
+    "t": "3:40.47–4:52.92",
+    "parte": "el juego y la trampa",
+    "sirve_para": "Hace que quien mira caiga en el prejuicio antes de explicárselo."
+   },
+   {
+    "t": "4:52.92–7:03.71",
+    "parte": "la risa y los robos",
+    "sirve_para": "Desmonta dos mitos con cifras y deja en empate a leones y hienas."
+   },
+   {
+    "t": "7:03.71–8:10.82",
+    "parte": "el mejor depredador",
+    "sirve_para": "Tres datos con tres formas distintas de enseñarlos."
+   },
+   {
+    "t": "8:10.82–9:29.07",
+    "parte": "el aullido y el clan",
+    "sirve_para": "Da miedo con un plano vacío y explica quién manda."
+   },
+   {
+    "t": "9:29.07–12:18.07",
+    "parte": "el tabú",
+    "sirve_para": "Lo que todo el mundo esperaba desde 0:23. Avisa, corta la música y lo cuenta con una ilustración."
+   },
+   {
+    "t": "12:18.07–13:30.27",
+    "parte": "inteligencia social",
+    "sirve_para": "Puente: de la fuerza a la astucia. Prepara la historia."
+   },
+   {
+    "t": "13:30.27–16:50.55",
+    "parte": "Waffles",
+    "sirve_para": "Un animal con nombre, un año y una nieta. Convierte los datos en alguien."
+   },
+   {
+    "t": "16:50.55–17:52.57",
+    "parte": "las tortugas",
+    "sirve_para": "Petición de donaciones, disfrazada de broma sobre su propia foto."
+   },
+   {
+    "t": "17:52.57–18:01.08",
+    "parte": "despedida",
+    "sirve_para": "Tres deseos con tres planos literales."
+   }
+  ]
+ },
+ "planos": {
+  "total": 218,
+  "segundos": 1081.08,
+  "mediana_s": 4.21,
+  "media_s": 4.96,
+  "planos_min": 12.1,
+  "por_mitades": {
+   "parte 1": "14,2 planos/min, mediana 3,86 s",
+   "parte 2": "10,8 planos/min, mediana 4,38 s"
+  },
+  "por_zona": {
+   "cold open (0–0:30.20)": "39,7 planos/min, mediana 1,52 s",
+   "resto": "11,3 planos/min, mediana 4,48 s"
+  },
+  "mas_cortos_de_1s": 5,
+  "mas_de_5s": 83,
+  "mas_de_10s": [
+   {
+    "t": "2:03.25",
+    "dur_s": 12.18,
+    "origen": "grafico",
+    "que": "cuatro antepasados, cada uno mayor"
+   },
+   {
+    "t": "4:13.75",
+    "dur_s": 13.35,
+    "origen": "video",
+    "que": "el clip de 0:13.89, entero"
+   },
+   {
+    "t": "7:24.61",
+    "dur_s": 10.76,
+    "origen": "video",
+    "que": "hienas persiguen a un facóquero, con el contador 70 % → 95 %"
+   },
+   {
+    "t": "9:05.84",
+    "dur_s": 10.47,
+    "origen": "video",
+    "que": "hiena en la madriguera, de noche, con foco rojo"
+   },
+   {
+    "t": "10:13.65",
+    "dur_s": 15.4,
+    "origen": "grafico",
+    "que": "la misma ilustración; el útero se pone rojo"
+   },
+   {
+    "t": "11:37.74",
+    "dur_s": 11.47,
+    "origen": "video",
+    "que": "fondo borroso para quien presenta y la nota"
+   },
+   {
+    "t": "11:49.21",
+    "dur_s": 12.3,
+    "origen": "video",
+    "que": "hiena y cría en un bosque quemado"
+   },
+   {
+    "t": "12:41.80",
+    "dur_s": 10.68,
+    "origen": "video",
+    "que": "crías a la puerta de la madriguera"
+   },
+   {
+    "t": "13:02.24",
+    "dur_s": 28.03,
+    "origen": "grafico",
+    "que": "árbol del clan, que se dibuja por piezas"
+   },
+   {
+    "t": "14:02.47",
+    "dur_s": 50.71,
+    "origen": "grafico",
+    "que": "el árbol grande: tres grupos y Waffles subiendo"
+   },
+   {
+    "t": "16:04.42",
+    "dur_s": 11.93,
+    "origen": "video",
+    "que": "hiena con una cría"
+   },
+   {
+    "t": "16:57.81",
+    "dur_s": 13.64,
+    "origen": "captura",
+    "que": "post de Instagram que se desplaza"
+   }
+  ],
+  "mas_largo": {
+   "t": "14:02.47",
+   "dur_s": 50.71,
+   "que": "el árbol del clan, con cuatro estados por dentro"
+  },
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 0,
+    "segundos": 0,
+    "pct_del_tiempo": 0.0,
+    "mediana_s": null,
+    "que_es": "Quien presenta a pantalla completa. Cero en 18 minutos: siempre va recortado encima de otro plano (ver `presencia`)."
+   },
+   {
+    "funcion": "sitio",
+    "n": 8,
+    "segundos": 36.96,
+    "pct_del_tiempo": 3.4,
+    "mediana_s": 4.98,
+    "que_es": "Dónde pasa."
+   },
+   {
+    "funcion": "accion",
+    "n": 47,
+    "segundos": 187.22,
+    "pct_del_tiempo": 17.3,
+    "mediana_s": 4.21,
+    "que_es": "El animal hace algo: pelea, come, persigue."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 7,
+    "segundos": 35.12,
+    "pct_del_tiempo": 3.2,
+    "mediana_s": 5.8,
+    "que_es": "Una cara o un gesto que contesta a la frase."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 113,
+    "segundos": 492.57,
+    "pct_del_tiempo": 45.6,
+    "mediana_s": 3.63,
+    "que_es": "Se ve lo que la frase nombra."
+   },
+   {
+    "funcion": "dato",
+    "n": 23,
+    "segundos": 232.08,
+    "pct_del_tiempo": 21.5,
+    "mediana_s": 7.67,
+    "que_es": "Título, árboles, tira, ranking, barras, ilustración o página de un estudio."
+   },
+   {
+    "funcion": "gracia",
+    "n": 18,
+    "segundos": 94.51,
+    "pct_del_tiempo": 8.7,
+    "mediana_s": 5.57,
+    "que_es": "El plano está puesto por el chiste o el juego."
+   },
+   {
+    "funcion": "respiro",
+    "n": 0,
+    "segundos": 0,
+    "pct_del_tiempo": 0.0,
+    "mediana_s": null,
+    "que_es": "Cero: ninguno puesto solo para descansar."
+   },
+   {
+    "funcion": "transicion",
+    "n": 2,
+    "segundos": 2.62,
+    "pct_del_tiempo": 0.2,
+    "mediana_s": 1.31,
+    "que_es": "Los dos negros del principio y de 4:56."
+   }
+  ],
+  "reparto_aviso": "La función es un juicio mirando imagen y frase. Los segundos salen de sumar las dos listas; Simba (7:01.42–7:08.01) cuenta una vez, entero.",
+  "ritmo_por_bloque": [
+   {
+    "bloque": "cold open",
+    "t": "0:00.00–0:30.20",
+    "planos": 20,
+    "segundos": 30.2,
+    "planos_min": 39.7,
+    "mediana_s": 1.52,
+    "max_s": 3.13,
+    "presentador_pct": 0.0
+   },
+   {
+    "bloque": "no son perros (el reto de 60 s)",
+    "t": "0:30.20–1:44.02",
+    "planos": 17,
+    "segundos": 73.82,
+    "planos_min": 13.8,
+    "mediana_s": 3.67,
+    "max_s": 9.55,
+    "presentador_pct": 25.6
+   },
+   {
+    "bloque": "evolución y mordida",
+    "t": "1:44.02–3:40.47",
+    "planos": 25,
+    "segundos": 116.45,
+    "planos_min": 12.9,
+    "mediana_s": 4.43,
+    "max_s": 12.18,
+    "presentador_pct": 28.0
+   },
+   {
+    "bloque": "el juego y la trampa",
+    "t": "3:40.47–4:52.92",
+    "planos": 13,
+    "segundos": 72.45,
+    "planos_min": 10.8,
+    "mediana_s": 4.46,
+    "max_s": 13.35,
+    "presentador_pct": 25.5
+   },
+   {
+    "bloque": "la risa y los robos",
+    "t": "4:52.92–7:03.71",
+    "planos": 25,
+    "segundos": 130.79,
+    "planos_min": 11.5,
+    "mediana_s": 5.09,
+    "max_s": 9.26,
+    "presentador_pct": 24.2
+   },
+   {
+    "bloque": "el mejor depredador",
+    "t": "7:03.71–8:10.82",
+    "planos": 11,
+    "segundos": 67.11,
+    "planos_min": 9.8,
+    "mediana_s": 6.05,
+    "max_s": 10.76,
+    "presentador_pct": 20.4
+   },
+   {
+    "bloque": "el aullido y el clan",
+    "t": "8:10.82–9:29.07",
+    "planos": 17,
+    "segundos": 78.25,
+    "planos_min": 13.0,
+    "mediana_s": 3.71,
+    "max_s": 10.47,
+    "presentador_pct": 31.5
+   },
+   {
+    "bloque": "el tabú",
+    "t": "9:29.07–12:18.07",
+    "planos": 33,
+    "segundos": 169.0,
+    "planos_min": 11.7,
+    "mediana_s": 4.43,
+    "max_s": 15.4,
+    "presentador_pct": 44.3
+   },
+   {
+    "bloque": "inteligencia social",
+    "t": "12:18.07–13:30.27",
+    "planos": 9,
+    "segundos": 72.2,
+    "planos_min": 7.5,
+    "mediana_s": 4.55,
+    "max_s": 28.03,
+    "presentador_pct": 54.4
+   },
+   {
+    "bloque": "Waffles",
+    "t": "13:30.27–16:50.55",
+    "planos": 32,
+    "segundos": 200.28,
+    "planos_min": 9.6,
+    "mediana_s": 4.53,
+    "max_s": 50.71,
+    "presentador_pct": 38.6
+   },
+   {
+    "bloque": "las tortugas",
+    "t": "16:50.55–17:52.57",
+    "planos": 13,
+    "segundos": 62.02,
+    "planos_min": 12.6,
+    "mediana_s": 3.67,
+    "max_s": 13.64,
+    "presentador_pct": 61.0
+   },
+   {
+    "bloque": "despedida",
+    "t": "17:52.57–18:01.08",
+    "planos": 3,
+    "segundos": 8.51,
+    "planos_min": 21.2,
+    "mediana_s": 1.92,
+    "max_s": 5.8,
+    "presentador_pct": 41.1
+   }
+  ],
+  "lectura_del_ritmo": "Arranca a 40 planos por minuto, sigue a 10–14 y baja a 7,5 cuando explica el clan. Waffles va a 9,6 y la despedida, a 21. Quien presenta va al revés: 0 % al principio, 20–32 % hasta 9:29 y 38–61 % desde el tabú.",
+  "cortes_que_el_detector_no_vio": {
+   "n": 37,
+   "parte_01": 10,
+   "parte_02": 27,
+   "por_que_falla": "Fundidos, empujones, planos de noche y cortes dentro de un marco. Además da por corte los bucles de GIF y de estática y una cámara que se sacude (7:03.71, 7:06.13, 7:08.22, 7:08.43, 8:16.04 y 8:16.25).",
+   "dentro_de_la_pantalla_partida": [
+    "0:20.65",
+    "0:21.06"
+   ]
+  },
+  "que_dispara_el_recurso": {
+   "la_frase_no_la_palabra": "De 215 cambios medidos, 134 (62 %) caen a ±0,30 s del inicio de una frase y 171 (80 %) contando cláusulas. Al azar, 10–13 % y 26–29 %.",
+   "precision": "A ±0,15 s ya son 120 (56 %) y 151 (70 %). Desfase mediano, entre +0,01 y +0,03 s: el corte cae con la primera sílaba, no antes.",
+   "adelanto_en_fotogramas": "Frente a la frase, 0–1 fotograma. Frente a la palabra nombrada, lo que tarde en llegar dentro de la frase.",
+   "una_cosa_un_plano": "Cuando enumera, un plano por cosa: ratel, glotón y mustélido (1:22.50–1:27.92); pavo, cangrejo, babirusa y león (11:09.63–11:16.59); beber, abrazar y ganar (17:52.57–18:01)."
+  },
+  "como_se_elige_entre_tomas": "Por la acción que cae en la palabra: la hiena que abre la boca en «mature» (9:37.7), el antílope que le salta por encima mientras se dice que es la que más caza (8:06.2) y las cuatro crías para cuatro nombres (16:21.52). Si no hay toma con gesto, la que enseña lo nombrado.",
+  "repeticiones": {
+   "resumen": "18 planos de vídeo o foto repiten imagen ya vista, 9 en cada mitad. Ocho vienen del cold open (la de 7:24.61, sin confirmar): allí salen entre 0,6 y 3 s y luego, casi siempre, enteros. Aparte, los gráficos que vuelven para ganar algo.",
+   "casos": [
+    {
+     "que": "hiena y licaón cara a cara",
+     "donde": [
+      "0:06.55 (0,62 s, violeta)",
+      "1:09.61 (3,67 s, color natural)"
+     ]
+    },
+    {
+     "que": "leonas entre las orejas de dos hienas",
+     "donde": [
+      "0:13.89 (1,54 s)",
+      "4:13.75 (13,35 s, con viñeta)"
+     ]
+    },
+    {
+     "que": "hienas de noche, vertical",
+     "donde": [
+      "0:21.94 (1,50 s)",
+      "1:50.40 (3,59 s)"
+     ]
+    },
+    {
+     "que": "foco del licaón a la hiena",
+     "donde": [
+      "0:24.86 (3,13 s)",
+      "1:44.02 (6,38 s, ventana de 8 mm)"
+     ]
+    },
+    {
+     "que": "foto de hienas en la hierba",
+     "donde": [
+      "0:33.83 (enmarcada)",
+      "5:52.44 (en un periódico)"
+     ]
+    },
+    {
+     "que": "Simba y el insulto",
+     "donde": [
+      "4:08.87 (en marco pequeño)",
+      "7:01.42 (a pantalla completa)"
+     ]
+    },
+    {
+     "que": "leona y hienas comiendo",
+     "donde": [
+      "5:39.38 (con el 53 %)",
+      "6:06.16"
+     ]
+    },
+    {
+     "que": "hienas y león junto a una presa",
+     "donde": [
+      "5:19.53",
+      "5:25.20 (del revés)",
+      "5:27.08 (enmarcada)"
+     ]
+    },
+    {
+     "que": "leona en la llanura",
+     "donde": [
+      "0:18.39 (1,09 s)",
+      "7:15.44 (9,17 s, con el gráfico encima)"
+     ]
+    },
+    {
+     "que": "pasarela vacía",
+     "donde": [
+      "0:00.00 (2,13 s, tinte violeta)",
+      "8:10.82 (6,93 s, con crédito)"
+     ]
+    },
+    {
+     "que": "leona y hienas al anochecer",
+     "donde": [
+      "un panel de 0:19.48",
+      "8:17.75 (entero)"
+     ]
+    },
+    {
+     "que": "madre con crías",
+     "donde": [
+      "1:58.66",
+      "9:02.46"
+     ]
+    },
+    {
+     "que": "dibujo anatómico",
+     "donde": [
+      "0:23.44",
+      "9:29.07"
+     ]
+    },
+    {
+     "que": "hienas tumbadas",
+     "donde": [
+      "3:34.17",
+      "17:55.28 (con laterales desenfocados)"
+     ]
+    },
+    {
+     "que": "pista de tierra",
+     "donde": [
+      "7:42.13",
+      "15:02.99 (otro trozo)"
+     ]
+    },
+    {
+     "que": "foto de Waffles",
+     "donde": [
+      "13:31.94 (con su nombre)",
+      "15:12.83 (sin él)"
+     ]
+    },
+    {
+     "que": "Waffles sonriendo",
+     "donde": [
+      "13:34.77",
+      "15:18.75"
+     ]
+    },
+    {
+     "que": "ilustración",
+     "donde": [
+      "9:51.72",
+      "10:13.65 (gana la hormona)",
+      "12:07.85 (vuelve ya completa)"
+     ]
+    },
+    {
+     "que": "árbol grande",
+     "donde": [
+      "14:02.47",
+      "15:39.69 (Waffles repite la subida, más rápida)"
+     ]
+    }
+   ],
+   "arboles_de_la_primera_mitad": "Dos gráficos que vuelven y avanzan: Carnivora (0:40.25, 1:02.31, 1:16.53) y Hyaenidae (2:15.43, 2:45.58, 2:57.43).",
+   "por_que": "Del tráiler al cuerpo, para pagar lo prometido. Las fotos de Waffles, para que se la reconozca. Las hienas tumbadas (3:34.17 y 17:55.28), para cerrar en círculo."
+  },
+  "encaje_con_la_voz": "A ojo, 182 de 215 (85 %) enseñan lo que se dice o su chiste. Los otros 33 son ambiente del tema; ninguno lo contradice. Es un juicio, no una medida."
+ },
+ "planos_vacios": {
+  "resumen": "23 trozos sin animal a la vista o casi, 61,24 s (5,7 % del vídeo). Quince a propósito, uno literal, seis flojos y un fallo. Ninguno de relleno: cero suelos, techos, pasillos o espaldas porque sí.",
+  "n": 23,
+  "segundos": 61.24,
+  "censo": [
+   {
+    "t": "0:00.00",
+    "dur_s": 2.13,
+    "que": "pasarela vacía de noche",
+    "encima": "sin voz; la risa de la hiena",
+    "veredicto": "a propósito: se oye al animal y no se ve"
+   },
+   {
+    "t": "0:02.13",
+    "dur_s": 0.42,
+    "que": "negro",
+    "encima": "la primera palabra",
+    "veredicto": "a propósito: separa el susto de la tesis"
+   },
+   {
+    "t": "0:15.43",
+    "dur_s": 0.5,
+    "que": "borrón: la hiena cruza pegada a la cámara",
+    "encima": "«But how did…»",
+    "veredicto": "flojo, pero corto"
+   },
+   {
+    "t": "0:21.94",
+    "dur_s": 1.5,
+    "que": "vertical nocturno que apenas se lee",
+    "encima": "«everything you got wrong»",
+    "veredicto": "flojo; a 1:50.40 vuelve 3,6 s y sigue costando"
+   },
+   {
+    "t": "0:27.99",
+    "dur_s": 2.21,
+    "que": "negro",
+    "encima": "nada",
+    "veredicto": "a propósito: deja caer «for which no one asked» y prepara la tesis"
+   },
+   {
+    "t": "2:54.47",
+    "dur_s": 2.96,
+    "que": "noche, solo ojos",
+    "encima": "«I don't have to wait for death, I can just deliver it»",
+    "veredicto": "a propósito: habla el monstruo y no se ve"
+   },
+   {
+    "t": "2:59.22",
+    "dur_s": 2.88,
+    "que": "ventana de noche con la hiena detrás",
+    "encima": "«strong enough to murk its own prey»",
+    "veredicto": "flojo: cuesta encontrarla"
+   },
+   {
+    "t": "3:45.85",
+    "dur_s": 6.42,
+    "que": "catarata sin animales",
+    "encima": "«the good guy is water»",
+    "veredicto": "literal"
+   },
+   {
+    "t": "4:56.40",
+    "dur_s": 0.44,
+    "que": "negro, tras un fundido de 1,1 s",
+    "encima": "final de «is a misunderstanding»",
+    "veredicto": "a propósito: entrada a «The hyena laugh»"
+   },
+   {
+    "t": "6:48.41",
+    "dur_s": 1.0,
+    "que": "matorral hasta que sale el león",
+    "encima": "«a lion named…»",
+    "veredicto": "a propósito: el personaje llega"
+   },
+   {
+    "t": "6:55.37",
+    "dur_s": 1.5,
+    "que": "casi negro hasta que la linterna da con los leones",
+    "encima": "«Ultimately, this rivalry…»",
+    "veredicto": "a propósito, aunque la frase no habla de la noche"
+   },
+   {
+    "t": "7:08.01",
+    "dur_s": 0.54,
+    "que": "estática de tele con un chiste escrito",
+    "encima": "pausa de la voz",
+    "veredicto": "a propósito: Media broma en 13 fotogramas; quien quiera leerla, para el vídeo."
+   },
+   {
+    "t": "7:53.35",
+    "dur_s": 6.05,
+    "que": "sabana con la hiena como un punto",
+    "encima": "«Spotted hyenas can tail prey at nearly 40 miles per hour»",
+    "veredicto": "a propósito: La distancia es el dato: persigue durante kilómetros."
+   },
+   {
+    "t": "7:59.40",
+    "dur_s": 4.63,
+    "que": "noche; dos hienas en el haz de una linterna",
+    "encima": "«records of hyenas chasing prey into exhaustion»",
+    "veredicto": "a propósito: Se ven lo justo y corren hacia la cámara."
+   },
+   {
+    "t": "8:10.82",
+    "dur_s": 6.93,
+    "que": "pasarela vacía de noche",
+    "encima": "«If you hear a hyena whoop at night, you might not see the sun»",
+    "veredicto": "a propósito: El mejor plano vacío del vídeo: habla de un sonido y de no ver venir algo. La cámara se sacude a ≈8:15.5–8:16.4."
+   },
+   {
+    "t": "8:27.01",
+    "dur_s": 2.54,
+    "que": "valle con el búfalo diminuto",
+    "encima": "«it can genuinely go from 4 to 40»",
+    "veredicto": "a propósito: Los puntos alrededor son las 40."
+   },
+   {
+    "t": "9:07.30",
+    "dur_s": 0.9,
+    "que": "casi negro mientras el foco busca la madriguera",
+    "encima": "«once you're forced to join a new clan»",
+    "veredicto": "flojo: Pero corto: a 9:08.5 ya hay dos hienas."
+   },
+   {
+    "t": "11:28.52",
+    "dur_s": 6.05,
+    "que": "borrón entero dentro de un marco",
+    "encima": "«the very concept of hyenas mating»",
+    "veredicto": "a propósito: Se tapa todo porque el chiste es que no se puede enseñar."
+   },
+   {
+    "t": "12:20.74",
+    "dur_s": 3.04,
+    "que": "llanura con cuatro hienas diminutas",
+    "encima": "«an interesting level of social engineering»",
+    "veredicto": "flojo: Apenas se distinguen y la frase no habla de distancia."
+   },
+   {
+    "t": "13:02.24",
+    "dur_s": 0.3,
+    "que": "papel vacío",
+    "encima": "«It makes sense when you look at…»",
+    "veredicto": "a propósito: El árbol nace enseguida."
+   },
+   {
+    "t": "14:02.47",
+    "dur_s": 0.3,
+    "que": "papel vacío",
+    "encima": "«Obviously, you have the alpha female»",
+    "veredicto": "a propósito: Igual."
+   },
+   {
+    "t": "15:21.80",
+    "dur_s": 5.7,
+    "que": "noche: hierba en gris, sin animal claro hasta ≈15:27.5",
+    "encima": "«when it became time for her to confront her superiors»",
+    "veredicto": "fallo: Es el peor. Solo aguanta porque quien presenta está delante los 7,3 s."
+   },
+   {
+    "t": "15:29.09",
+    "dur_s": 2.3,
+    "que": "hiena muy lejos dentro de un marco pequeño",
+    "encima": "«Waffles wasn't the strongest»",
+    "veredicto": "flojo: Un punto en un marco al 60 % del cuadro."
+   }
+  ],
+  "cuando_se_admite": [
+   "Suena o se nombra lo que falta: la pasarela con la risa (0:00.00) y con el aullido (8:10.82).",
+   "Separa: los negros de 0:27.99 y 4:56.40.",
+   "La distancia o la oscuridad son el dato: 7:53.35, 7:59.40 y 8:27.01.",
+   "La censura es el chiste: 11:28.52.",
+   "Alguien llega en 1–1,5 s: 6:48.41 y 6:55.37."
+  ],
+  "cuando_falla": "Cuando el animal está y no se encuentra (0:21.94, 2:59.22, 12:20.74, 15:21.80 y 15:29.09). El peor, 15:21.80: 5,7 s de hierba gris justo en el enfrentamiento de la historia. Lo aguanta quien presenta, que está delante."
+ },
+ "humor_resumen": "21 momentos, uno cada 51 s. Casi ninguno se subraya con zoom, letra grande o efecto: el remate lo hace la imagen, una pausa corta (0,5–0,9 s) o la entrada de quien presenta. Después no se espera: la siguiente frase entra enseguida.",
+ "humor": [
+  {
+   "t": "0:23.44",
+   "que_pasa": "«Yes, including that» sobre un dibujo anatómico, 1,4 s.",
+   "antes": "una lista de preguntas serias",
+   "remate": "no se explica: quien sabe se ríe y quien no, se queda por ello"
+  },
+  {
+   "t": "1:13.28–1:16.53",
+   "que_pasa": "Meme «It's not the same» con su propio audio.",
+   "antes": "«like saying walruses are in the dog family»",
+   "remate": "se para todo lo demás: la música cae a −63/−78 dB y el reloj se queda en 0:28 y desaparece"
+  },
+  {
+   "t": "1:40.99",
+   "que_pasa": "«Told you.» con el reloj a punto de acabar.",
+   "antes": "0,62 s de pausa",
+   "remate": "el reto de 60 s se gana delante de quien mira"
+  },
+  {
+   "t": "3:56.57",
+   "que_pasa": "«Big Dumb Cat» aparece mientras dice «yeah», 0,8 s antes de decirlo.",
+   "antes": "la pregunta queda en el aire",
+   "remate": "quien mira lo lee y lo piensa antes: ya ha caído"
+  },
+  {
+   "t": "4:08.87–4:13.75",
+   "que_pasa": "Simba suelta un insulto con barra blanca encima y pitido; quien presenta sale con gafas y se escandaliza: «a hard P? In a Disney?».",
+   "antes": "el juego de los malos",
+   "remate": "un disfraz mínimo (unas gafas) convierte la misma toma en otro personaje"
+  },
+  {
+   "t": "4:38.03",
+   "que_pasa": "Harley Quinn con su subtítulo «Yes you are, yes you are!».",
+   "antes": "«they only existed as the opposite of lions»",
+   "remate": "la hiena como mascota del villano"
+  },
+  {
+   "t": "5:25.20",
+   "que_pasa": "La foto se da la vuelta justo en «usually reversed».",
+   "antes": "«these cackling marauders stealing from these noble lions»",
+   "remate": "la imagen hace lo que dice la frase"
+  },
+  {
+   "t": "6:36.23–6:41.03",
+   "que_pasa": "Nota amarilla escrita: «Seriously, if you use hyenas as an excuse to hate on lions, you've missed the plot».",
+   "antes": "«That's no hate to lions, by the way»",
+   "remate": "un aparte que se lee y no se dice, mientras la voz va con otra broma"
+  },
+  {
+   "t": "7:08.01",
+   "que_pasa": "Estática de tele de 13 fotogramas: «HEAR ME OUT LIONS FANS / BEFORE YOU ALL JUMP ME».",
+   "antes": "«the most dominant predator in Africa» y 0,92 s sin voz",
+   "remate": "se disculpa por escrito antes de decir nada; la voz sigue seria"
+  },
+  {
+   "t": "8:06.20",
+   "que_pasa": "Un antílope salta por encima de la hiena mientras se dice que es la que más caza.",
+   "antes": "«in an area code with lions, leopards, and wild dogs»",
+   "remate": "quien presenta entra a la derecha en «you're more likely to get hunted down by a glorified mongoose»: la imagen le lleva la contraria"
+  },
+  {
+   "t": "8:51.07",
+   "que_pasa": "«And remember what I said, take it out your pocket.»",
+   "antes": "a 1:34.55 pidió guardar el dato de los suricatas en el bolsillo",
+   "remate": "7 min después lo cobra, y entra a cámara solo para eso (1,75 s)"
+  },
+  {
+   "t": "9:30.30",
+   "que_pasa": "Dibujo anatómico, 0,68 s de silencio y «Yeah, we've gotten to that part».",
+   "antes": "«the most famous thing?»",
+   "remate": "no lo nombra: la pausa lo dice"
+  },
+  {
+   "t": "9:37.30",
+   "que_pasa": "La hiena abre la boca como si se riera justo en «We're gonna be mature about this».",
+   "antes": "«strictly for educational purposes»",
+   "remate": "el animal hace de público"
+  },
+  {
+   "t": "9:43.48",
+   "que_pasa": "«If you're watching with kids, it might just be their bedtime.»",
+   "antes": "el aviso formal, con la cara de una hiena muy cerca",
+   "remate": "0,52 s de pausa y la música se corta en seco"
+  },
+  {
+   "t": "11:19.32",
+   "que_pasa": "«Evolution will remain Ray Charles to it», con la cara de un león.",
+   "antes": "cuatro animales con desventajas",
+   "remate": "entra a cámara, a la derecha, para decirlo"
+  },
+  {
+   "t": "11:28.52",
+   "que_pasa": "El apareamiento sale entero borroso dentro de un marco, 6 s.",
+   "antes": "«they find a way to use them»",
+   "remate": "la censura es el chiste"
+  },
+  {
+   "t": "11:48.54",
+   "que_pasa": "«wave the white flag by flashing her pink one», con una nota amarilla que lo explica en serio.",
+   "antes": "11,5 s de fondo desenfocado y quien presenta en el centro",
+   "remate": "la voz hace la broma y la nota pone el dato"
+  },
+  {
+   "t": "13:55.90",
+   "que_pasa": "«triple WD, what would Waffles do?», con una hiena que se rasca.",
+   "antes": "«this is no way to live»",
+   "remate": "frase para camiseta que da paso al árbol"
+  },
+  {
+   "t": "16:21.52",
+   "que_pasa": "Cuatro crías y cuatro marcas de sirope: Aunt Jemima, Mrs. Buttersworth, Log Cabin y Hungry Jack.",
+   "antes": "«a legacy of syrup»",
+   "remate": "sigue: «syrup rebellion», la nieta «Soup» y «the syrup lineage»"
+  },
+  {
+   "t": "16:54.76",
+   "que_pasa": "Su foto sin camiseta a pantalla completa y quien presenta girado, mirándola.",
+   "antes": "«I'm just gonna apologize right now»",
+   "remate": "«it's a thirst trap for turtles»: la broma es la entrada a la petición"
+  },
+  {
+   "t": "17:49.74",
+   "que_pasa": "«please excuse the shameless engagement bait and that forehead.»",
+   "antes": "la petición de donaciones",
+   "remate": "se ríe de sí antes de que lo haga nadie"
+  }
+ ],
+ "letras": {
+  "por_que_cuento_asi": "Cuento cada cosa que aparece y se lee, no cada línea. Créditos, webs y páginas de estudio, aparte.",
+  "total_del_creador": 36,
+  "por_minuto": 2.0,
+  "sin_graficos": 25,
+  "por_minuto_sin_graficos": 1.4,
+  "por_mitades": "22 y 14: escribe más en la primera, donde está el juego.",
+  "creditos": [
+   "6:33.14–6:41.03 «Maasai Sightings | YouTube», arriba a la izquierda dentro del marco",
+   "8:10.82 «cedric_english2 | Instagram», arriba a la izquierda",
+   "15:21.80, 15:45.53 y 16:00.25 «WildEarth | YouTube», arriba a la derecha, fuera del marco (≈3 % del alto)"
+  ],
+  "ya_venian_en_el_clip": [
+   "Simba (4:08.87 y 7:01.42)",
+   "Harley Quinn (4:38.03)",
+   "la figura científica (10:55.40)"
+  ],
+  "detras_de_la_persona": "Ninguna. Al revés tampoco se cuida del todo: quien presenta tapa parte de las webs y del final del árbol. Sin subtítulos de la voz.",
+  "tipos": [
+   {
+    "tipo": "título",
+    "donde": "0:07.17–0:08.93",
+    "como": "una palabra cada 5–8 fotogramas (f 172, 177, 183, 191), de golpe; TRAP en naranja, 0,12 s antes de decirla; dos fotos entran con las palabras",
+    "tamano": "≈0,10–0,13 del alto"
+   },
+   {
+    "tipo": "tesis",
+    "donde": "0:30.20–0:33.83",
+    "como": "tecleada en 10 f; AREN'T en rojo",
+    "tamano": "≈0,09 del alto"
+   },
+   {
+    "tipo": "cuenta atrás",
+    "donde": "≈0:40–1:44.02",
+    "como": "círculo negro con borde blanco, arriba a la derecha; «1:00» en rojo 11 f y luego blanco; se para y desaparece durante el meme (0:28 antes, 0:28 después); acaba con el corte",
+    "tamano": "círculo ≈0,17 del alto"
+   },
+   {
+    "tipo": "etiqueta de foto",
+    "donde": "0:55.10 y ≈0:56.0",
+    "como": "fundido de 8–11 f; la primera, 0,27 s después de «new»"
+   },
+   {
+    "tipo": "juego de huecos",
+    "donde": "3:45.85–4:08.87",
+    "como": "respuesta a la izquierda, raya vacía a la derecha; el texto cae estirado en vertical y se asienta en 3–4 f, línea a línea de abajo arriba",
+    "tiempos": "Fire +0,04 s; Big Dumb Cat −0,8; Royal… −0,15; Lowly… −0,3",
+    "tamano": "≈0,07 del alto"
+   },
+   {
+    "tipo": "cita tachada",
+    "donde": "4:27.10–4:30.27",
+    "como": "la cita entra con el corte y una raya roja se traza sobre «Dog» entre 4:27.23 y ≈4:27.5, cuando dice «dogs» (4:27.52)"
+   },
+   {
+    "tipo": "cifra",
+    "donde": "5:39.38 y 5:43.18",
+    "como": "cifra en ámbar y mayor, resto en blanco. «53%» baja desde fuera del cuadro en 3 f, se pasa un poco y vuelve en 2 f; asienta en ≈5:39.9, 0,3 s después de decir «53»",
+    "tiempos": "«13 studies» y «>50%» entran juntos a 5:48.1, 3,9 s después de decir «13»; «≈30%» a 5:50.64, clavado"
+   },
+   {
+    "tipo": "ranking",
+    "donde": "6:11.95–6:18.67",
+    "como": "tabla que entra por la izquierda en 6–7 f; cinco filas con foto y newtons; aviso «Please keep in mind these are ESTIMATES»",
+    "pega": "cinco filas con cinco textos cada una en 6,7 s, y «Estimated Bite Strength» repetido cinco veces: no da tiempo a leerlo"
+   },
+   {
+    "tipo": "chiste en estática",
+    "donde": "7:08.01–7:08.55",
+    "como": "letra universitaria naranja, la del título; entra y sale con el corte",
+    "tamano": "dos líneas en el centro, ≈0,08 del alto cada una"
+   },
+   {
+    "tipo": "contador en dos tiempos",
+    "donde": "7:25.36–7:35.37",
+    "como": "cifra blanca y fina, algo transparente, arriba a la izquierda. Sube hasta 70 % en ≈13 f con frenada, se queda, y a 7:29.2 sigue hasta 95 % en ≈18 f sin haberse ido",
+    "tiempos": "«70» se dice a 7:25.08 (llega 0,3 s tarde); «95 %» se dice a 7:31.86 y ya estaba escrito 1,9 s antes, desde «In some places»",
+    "tamano": "≈0,14 del alto"
+   },
+   {
+    "tipo": "barras sobre el clip",
+    "donde": "7:21.77–7:24.61",
+    "como": "todo el gráfico entra a la vez en fundido de 6 f sobre la leona; luego las cifras: 27-47,000 a 7:22.3 y las otras tres a 7:22.8, en 12–14 f",
+    "tiempos": "0,1 s después de «By population»",
+    "pega": "2,8 s para cuatro barras con sus rangos"
+   },
+   {
+    "tipo": "barras con ejes, foto y rango",
+    "donde": "7:35.37–7:42.13",
+    "como": "título desplegado en ≈9 f, ejes que se trazan, barras de izquierda a derecha cada ≈4 f, fotos y cifras; completo en ≈2,3 s",
+    "pega": "el rojo y el verde de las barras no se entienden sin la leyenda, y la nota amarilla de abajo («Percentages based off… Take figures and stats with a grain of salt») mide ≈0,02 del alto"
+   },
+   {
+    "tipo": "cifra sobre ilustración",
+    "donde": "9:54.72 y 9:57.85",
+    "como": "calavera más «20% first-time mothers» y «60% firstborns», manuscrita, en 4 f; se apilan arriba a la derecha",
+    "tiempos": "−0,18 s y +0,17 s respecto a la cifra dicha",
+    "tamano": "≈0,045 del alto"
+   },
+   {
+    "tipo": "palabra difícil",
+    "donde": "10:18.70 y 12:10.77",
+    "como": "«Androstenedione» en naranja, arriba a la derecha, 5 f; la segunda vez, tecleada en 11 f",
+    "tiempos": "−0,02 s y +0,13 s: la palabra se lee mientras se oye",
+    "tamano": "≈0,05 del alto"
+   },
+   {
+    "tipo": "cifra en frase",
+    "donde": "10:48.69–10:51.78",
+    "como": "«25% of cubs never leave the den», blanca, dos líneas a la derecha, 3 f",
+    "tiempos": "+0,05 s respecto a «a quarter»",
+    "tamano": "≈0,055 del alto"
+   },
+   {
+    "tipo": "nota que no se dice",
+    "donde": "6:36.23–6:41.03, 11:15.30–11:20.55 y 11:37.74–11:49.21",
+    "como": "amarilla con borde oscuro, arriba a la derecha, dos o tres líneas. La primera, manuscrita, entra en el mismo fotograma que quien presenta; la del león, con remates; la última, gruesa y con asterisco",
+    "tiempos": "la del león cruza el corte de 11:16.59 sin moverse",
+    "tamano": "≈0,035 y ≈0,045 del alto por línea"
+   },
+   {
+    "tipo": "nombre del personaje",
+    "donde": "13:33.56–13:34.77",
+    "como": "«Waffles», blanco y pequeño, junto a la cabeza",
+    "tiempos": "0,30 s antes de decirlo",
+    "tamano": "≈0,05 del alto"
+   },
+   {
+    "tipo": "rótulos del árbol",
+    "donde": "14:11.2–14:53.18 y 15:42–15:45.53",
+    "como": "«Matrilineal Group» grande y, al alejarse, #1, #2 y #3; «Post Dispersal Males»; «WAFFLES» pegado a la ficha que sube",
+    "pega": "el de Waffles mide ≈0,03 del alto, blanco sobre rosa y papel claro: casi no se lee"
+   }
+  ],
+  "fuente": "A ojo: universitaria con remates en título, tesis y estática (parecidas libres: Graduate, Alfa Slab One); IBM Plex Sans en cifras, juego, cita y créditos; Montserrat en árbol verde y barras; manuscrita redondeada en papel e ilustración. Sin confirmar con `fuente_rotulo.py`.",
+  "color": "Blanco con sombra suave. Naranja o ámbar para lo que pesa (TRAP, 53 %, Androstenedione), rojo para negar (AREN'T, la raya), amarillo solo en las notas.",
+  "sitio": "Arriba, y casi siempre a la derecha en la segunda mitad: el lado que quien presenta deja libre. En el juego, uno a cada lado.",
+  "adelanto_o_retraso": "Lo bueno cae entre −0,30 y +0,30 s de la palabra. Adelantos a propósito: «Big Dumb Cat» (−0,8) y «95 %» (−1,9). Retraso que confunde: «13 studies» (+3,9).",
+  "sin_texto": [
+   "«pound for pound» (3:10)",
+   "«500 pound weapon» (6:36)",
+   "los animales de las tres parejas de convergencia (0:49.80–0:53.72)",
+   "el lobo de tierra en vídeo (2:27.94)",
+   "«nearly 40 miles per hour» y «15 miles» (7:55–8:03)",
+   "«from 4 to 40» (8:27)",
+   "«up to 80 members» (13:04)",
+   "«just one year» (15:40.8)",
+   "los cuatro nombres de sirope (16:25)",
+   "«$500» y «$5,000» (17:38–17:43)",
+   "las tres asociaciones, que solo se leen en la web (17:15–17:35)"
+  ],
+  "lectura": "Se escriben los porcentajes de los que cuelga el argumento y las palabras que cuesta oír. Las cantidades de pasada, no."
+ },
+ "zooms": [
+  {
+   "tipo": "zoom lento hacia dentro en foto",
+   "n": 34,
+   "ritmo_pct_s": {
+    "0:30.20": 0.9,
+    "0:33.83": 1.0,
+    "1:38.77": 1.3,
+    "2:31.99": 1.9,
+    "2:35.16": 2.2,
+    "3:05.44": 2.7,
+    "3:14.53": 1.3,
+    "5:19.53": 1.5,
+    "5:52.44": 1.0,
+    "3:20.78": 4.9,
+    "4:41.20": 2.2,
+    "4:44.50": 2.2,
+    "4:48.70": 0.85,
+    "8:52.82": 2.6,
+    "8:56.83": 0.9,
+    "9:16.31": 1.1,
+    "9:29.07": 1.0,
+    "10:01.64": 1.05,
+    "10:55.40": 1.15,
+    "11:09.63": 1.0,
+    "11:12.21": 1.4,
+    "11:13.67": 0.8,
+    "12:01.51": 1.0,
+    "12:04.43": 1.0,
+    "12:18.07": 1.05,
+    "13:31.94": 1.05,
+    "13:34.77": 0.85,
+    "15:12.83": 1.0,
+    "15:14.58": 0.85,
+    "15:18.75": 1.05,
+    "16:16.35": 1.0,
+    "16:36.08": 0.85,
+    "16:39.87": 1.0,
+    "16:43.50": 0.97
+   },
+   "curva": "lineal",
+   "que_lo_dispara": "La foto misma: empieza con el corte y no para.",
+   "nota": "En la segunda mitad, casi clavado en 1 %/s dure lo que dure. En la primera va de 0,9 a 2,7 %/s, más rápido en las cortas."
+  },
+  {
+   "tipo": "zoom hacia fuera en foto",
+   "n": 2,
+   "ritmo_pct_s": {
+    "13:30.27": -1.2,
+    "16:21.52": -0.57
+   },
+   "nota": "Las dos son de grupo y se alejan para enseñar a todas: «who your friends are» y las cuatro crías."
+  },
+  {
+   "tipo": "foto quieta o casi",
+   "n": 10,
+   "donde": [
+    "0:23.44",
+    "0:49.80",
+    "0:51.09",
+    "0:52.39",
+    "0:53.72",
+    "2:30.48",
+    "3:27.17",
+    "5:27.08",
+    "11:11.05 (≈0,2 %/s)",
+    "16:54.76, su foto: se mueven las nubes de los lados"
+   ],
+   "nota": "Prueba, chiste o marco doble."
+  },
+  {
+   "tipo": "acercamiento de cámara en un gráfico",
+   "n": 1,
+   "donde": [
+    "1:16.53–≈1:17.2, con frenada: el árbol se acerca a la rama de la que habla"
+   ]
+  },
+  {
+   "tipo": "cámara que se aleja de un collage",
+   "n": 2,
+   "donde": [
+    "8:43.36 (×0,59 en 9,5 s)",
+    "12:52.48 (×0,64 en 9,8 s)"
+   ],
+   "nota": "Empieza pegada a la página, legible, y acaba enseñando las fotos de alrededor. Frena al final."
+  },
+  {
+   "tipo": "acercamiento en web",
+   "n": 6,
+   "donde": [
+    "16:57.81 (1,0 %/s, y además el texto se desplaza)",
+    "17:11.45",
+    "17:35.64",
+    "17:39.10",
+    "17:42.19",
+    "17:45.02"
+   ],
+   "nota": "Entre 0,9 y 1,0 %/s. Ninguna web está quieta."
+  },
+  {
+   "tipo": "golpe antes de un corte",
+   "n": 1,
+   "donde": [
+    "0:08.84, 2 f de acercamiento brusco en el título"
+   ]
+  },
+  {
+   "tipo": "zoom sobre animación",
+   "n": 1,
+   "donde": [
+    "9:27.28, el Rey León, ≈1,6 %/s"
+   ]
+  },
+  {
+   "tipo": "sobre vídeo",
+   "n": 0,
+   "nota": "No he medido ninguno digital: el movimiento es el de la toma."
+  },
+  {
+   "tipo": "sobre quien presenta",
+   "n": 0
+  }
+ ],
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 183,
+   "pct": 84.3,
+   "nota": "217 cambios. La ficha vieja decía 96 %."
+  },
+  {
+   "tipo": "quemado de película",
+   "n": 10,
+   "pct": 4.6,
+   "fotogramas": "5–9",
+   "donde": [
+    "1:24.79",
+    "1:26.00",
+    "3:20.78",
+    "3:22.62",
+    "3:27.08",
+    "4:34.73",
+    "4:37.94",
+    "11:11.05",
+    "11:12.21",
+    "11:13.67"
+   ],
+   "nota": "La bisagra del carrusel de marcos: mancha que va de rojo a violeta o blanco y corta. Los marcos no se deslizan."
+  },
+  {
+   "tipo": "empujón",
+   "n": 9,
+   "pct": 4.1,
+   "fotogramas": "5–16",
+   "donde": [
+    "2:27.94",
+    "2:31.99",
+    "2:35.16",
+    "5:02.51",
+    "7:10.22–7:10.47 (7 f)",
+    "8:33.10–8:33.35 (7 f, con estela)",
+    "10:46.15–10:46.60 (12 f)",
+    "13:44.53–13:45.20 (16 f)",
+    "15:59.90–16:00.46 (14 f)"
+   ],
+   "nota": "Dos casos de la misma idea: animal, grabado y figura; hienas y lobos."
+  },
+  {
+   "tipo": "fundido",
+   "n": 9,
+   "pct": 4.1,
+   "fotogramas": "5–18",
+   "donde": [
+    "1:32.09–1:32.30",
+    "2:40.75–2:41.35",
+    "4:44.28–4:44.70",
+    "4:48.45–4:48.99",
+    "7:15.10–7:15.81 (18 f)",
+    "7:59.15–7:59.52 (10 f)",
+    "13:31.56–13:32.27 (18 f)",
+    "15:14.25–15:14.91 (17 f)",
+    "15:18.38–15:19.08 (18 f)"
+   ],
+   "nota": "Entre dos planos de lo mismo. Con Waffles, siempre 17–18 f: tono más tierno."
+  },
+  {
+   "tipo": "vuelta de página",
+   "n": 2,
+   "pct": 0.9,
+   "fotogramas": "10",
+   "donde": [
+    "17:38.93–17:39.31",
+    "17:42.02–17:42.39"
+   ]
+  },
+  {
+   "tipo": "una sola vez",
+   "n": 4,
+   "pct": 1.8,
+   "donde": [
+    "4:55.25, fundido a negro de 27 f y salida seca",
+    "5:25.20, la foto se da la vuelta en ≈6 f",
+    "7:48.30–7:48.68, zoom con desenfoque, 10 f",
+    "11:37.58–11:37.74, sacudida y corte, 4 f"
+   ]
+  },
+  {
+   "tipo": "donde va el corte seco",
+   "n": 0,
+   "nota": "En todo cambio de tema. Ninguna transición vistosa separa bloques, salvo el negro de 4:55. Ninguna lleva efecto de sonido confirmado."
+  },
+  {
+   "tipo": "de quien presenta",
+   "n": 0,
+   "nota": "Entra y sale de golpe las 55 veces."
+  }
+ ],
+ "musica": {
+  "aviso": "Claude no oye. Niveles medidos en la pista sin voz. Género, ánimo y BPM son del clasificador (`musica.json`), aproximados.",
+  "resumen": "Con música ≈577 s (53 %); casi sin ella, ≈504 s. Va 8–16 dB por debajo de la voz.",
+  "pistas": [
+   {
+    "t": "0:13–0:28",
+    "pista": "phonk, gracioso, ≈144 BPM",
+    "voz_menos_musica_db": 13.4
+   },
+   {
+    "t": "2:11–3:14",
+    "pista": "lo-fi, elegante, ≈108–144 BPM",
+    "voz_menos_musica_db": 15
+   },
+   {
+    "t": "5:02–6:11",
+    "pista": "phonk, gracioso, ≈108 BPM",
+    "voz_menos_musica_db": 16.4
+   },
+   {
+    "t": "7:08–9:44",
+    "pista": "lo-fi, alegre, ≈172 BPM (o 86)",
+    "voz_menos_musica_db": 10.6
+   },
+   {
+    "t": "13:34–16:55",
+    "pista": "lo-fi, alegre, ≈99 BPM; margen 0,47, poco seguro",
+    "voz_menos_musica_db": 12.3
+   }
+  ],
+  "tramos": [
+   {
+    "t": "0:00–0:04",
+    "nivel_db": "pico −15",
+    "que": "la risa de la hiena, más fuerte que la voz de después (≈−22)"
+   },
+   {
+    "t": "0:04–0:28",
+    "nivel_db": "−34 a −36",
+    "que": "música del cold open",
+    "consigue": "prisa"
+   },
+   {
+    "t": "0:28–0:30.2",
+    "nivel_db": "−31 a −50",
+    "que": "sigue 1,4 s en el negro y se apaga justo antes de la voz",
+    "consigue": "el negro no queda mudo de golpe: la cola lo cierra"
+   },
+   {
+    "t": "0:30–2:10",
+    "nivel_db": "−43 a −50",
+    "que": "casi inaudible; nada durante el meme"
+   },
+   {
+    "t": "2:11–3:13",
+    "nivel_db": "−38 (−46 a 2:30–2:37)",
+    "que": "cama baja para la evolución"
+   },
+   {
+    "t": "3:14–4:58",
+    "nivel_db": "−43 a −58",
+    "que": "se va retirando; el juego, casi en seco",
+    "consigue": "se oye la pregunta y el hueco"
+   },
+   {
+    "t": "5:00–6:10",
+    "nivel_db": "−36 a −43",
+    "que": "vuelve con la risa y los robos"
+   },
+   {
+    "t": "6:10–7:08",
+    "nivel_db": "−37 a −51",
+    "que": "sube y baja por frases; más presente en la petición de «like»"
+   },
+   {
+    "t": "7:08.5–9:14",
+    "nivel_db": "−33",
+    "que": "cama continua, 11 dB por debajo de la voz. Entra con «Lions are the top predator»",
+    "consigue": "empuje para el bloque de caza"
+   },
+   {
+    "t": "9:15–9:44.4",
+    "nivel_db": "−29,5",
+    "que": "sube ≈4 dB y se queda a 8 dB de la voz",
+    "consigue": "tensión: algo va a pasar"
+   },
+   {
+    "t": "9:44.5–9:56",
+    "nivel_db": "−64",
+    "que": "se corta en seco con el corte y con «Female hyenas have a pseudo-penis»",
+    "consigue": "el golpe del vídeo se da con silencio"
+   },
+   {
+    "t": "9:56–13:33",
+    "nivel_db": "−48",
+    "que": "3 min y medio casi sin música",
+    "consigue": "lo delicado y lo científico se escuchan"
+   },
+   {
+    "t": "13:34.5–16:55",
+    "nivel_db": "−36",
+    "que": "vuelve con la foto de Waffles sonriendo y no para en 3 min 20 s, a 13 dB de la voz",
+    "consigue": "es un cuento, no una clase"
+   },
+   {
+    "t": "16:55–18:01",
+    "nivel_db": "−50 a −65",
+    "que": "se corta al decir «it's a thirst trap»",
+    "consigue": "la petición suena sincera"
+   }
+  ],
+  "cuando_entra": "Con el bloque, no con el capítulo: en la evolución (2:11), en la risa (5:00), en «Lions are the top predator» (7:08.5) y con la foto de Waffles (13:34.5).",
+  "cuando_calla": "En lo que hay que escuchar: el reto (0:30), el meme, el juego, el tabú (9:44.4) y la petición (16:55).",
+  "pausas_de_voz": {
+   "mas_de_0_6_s": [
+    "0:27.85 (2,28 s)",
+    "1:40.37 (0,62 s, antes de «Told you»)",
+    "3:50.05 (0,89 s, antes de «Fire»)",
+    "7:07.52 (0,92 s, la estática)",
+    "7:51.46 (0,78 s, «lions run, / hyenas chase»)",
+    "9:30.30 (0,68 s, «Yeah, we've gotten to that part»)",
+    "14:44.16 (0,66 s, antes de «Unless you're Waffles»)"
+   ],
+   "nota": "Siete en 18 minutos, a 209 palabras por minuto. Todas van antes de un remate, una respuesta o un giro."
+  }
+ },
+ "sonido": {
+  "efectos_confirmados": [
+   {
+    "t": "≈4:10.9–4:11.2",
+    "que": "pitido de censura de 1000 Hz sobre la palabrota; no sé si lo puso el canal o venía en el clip"
+   },
+   {
+    "t": "7:08.04–7:08.62",
+    "que": "ruido blanco que dura lo que la estática, 20–25 dB por debajo de la voz"
+   }
+  ],
+  "ambiente_de_los_planos": "No se oye el sitio ni el animal debajo de la voz. Ni siquiera a 8:10.82, donde habla del aullido. Es lo más pobre del vídeo.",
+  "sonido_de_los_clips": [
+   "0:00 la risa de la hiena",
+   "1:13.28 el meme",
+   "4:08.87 Simba"
+  ],
+  "silencios": [
+   "0:27.99–0:30.20: negro, 2,28 s sin voz; la música se apaga 1,4 s después del corte",
+   "9:44.42: de −29 a −64 dB, en seco"
+  ],
+  "sin_efecto": "Los 10 quemados, los 9 empujones, las páginas, la cuenta atrás, el tachón, las barras, los contadores y las 55 entradas: nada confirmado.",
+  "candidatos_sin_resolver": [
+   "5:25.20, soplo de ≈0,25 s (+8 dB) con la vuelta de la foto",
+   "5:48.1, golpe de ≈0,3 s (+12 dB) cuando entran los dos rótulos",
+   "2:31.99, +12 dB muy bajo (−41) con el empujón",
+   "los rótulos del juego (3:45.85–4:05.2): ruido corto a −39/−47 dB en cinco de seis; puede ser resto de voz",
+   "6:12.25, el detector propone un sonido al entrar el ranking",
+   "3:20.8 y 4:34.73, +8 y +11 dB (a −36/−37) con dos de los siete quemados",
+   "7:10.64, soplo muy débil después del empujón"
+  ]
+ },
+ "presencia": {
+  "modelo": "B: recortado y siempre encima del recurso.",
+  "n": 55,
+  "segundos": 372.62,
+  "pct_del_tiempo": 34.5,
+  "mediana_s": 5.84,
+  "mas_corta": "8:51.07 (1,75 s)",
+  "mas_larga": "15:21.80 (17,89 s)",
+  "cada_cuanto_s": {
+   "mediana": 18.06,
+   "maximo": 47.75,
+   "donde": "0:46.80–1:34.55"
+  },
+  "por_mitades": "24,0 % en la primera y 41,2 % en la segunda; de cada 21,4 s a cada 16,1 s.",
+  "primera_vez": "0:33.83. El cold open va sin nadie.",
+  "lado": {
+   "izquierda": {
+    "n": 42,
+    "segundos": 247.47
+   },
+   "derecha": {
+    "n": 4,
+    "segundos": 17.97
+   },
+   "centro": {
+    "n": 2,
+    "segundos": 20.73
+   },
+   "cambian_de_sitio": {
+    "n": 7,
+    "segundos": 86.45,
+    "donde": [
+     "3:40.47",
+     "4:27.10",
+     "9:33.07",
+     "15:29.09",
+     "17:45.02 (con el corte del fondo)",
+     "12:46.43",
+     "15:50.83 (a mitad de plano, al empezar una frase)"
+    ]
+   }
+  },
+  "como_sale": "Medio cuerpo recortado, abajo, encima de un plano que sigue. Mira hacia el centro y habla a un micro pequeño que sostiene con la mano. Piel con luz rojiza sobre ropa oscura. Nunca a pantalla completa.",
+  "tamano": "El mismo siempre, a ojo (gorra a la mitad del alto). Cero zooms.",
+  "entra": "De golpe y con la frase. 28 con el corte y 27 con el plano ya empezado: primero el animal, luego quien lo comenta.",
+  "sale": "De golpe, con el corte en 50 de 55.",
+  "para_que": "Bromas y remates (4:08.87, 11:16.59, 16:21.52), promesas y frases de paso (1:50.40, 1:58.66, 3:38.51), avisos (9:29.07), datos difíciles de ilustrar (5:43.18, 12:37.55) y peticiones (6:36.23, 17:35.64).",
+  "cuando_no": "Cold open, datos que se dibujan (7:08–7:42, 40,7 s sin salir), listas de animales y el último plano emotivo (16:43.50).",
+  "donde_se_coloca": "En el lado vacío: a la derecha sobre lo negro de la madriguera (9:10.22) y frente al león (11:16.59). Si el animal pasa a su lado con el corte, cambia.",
+  "saltos_a_la_vista": "Sobre el árbol se le ve saltar de toma a 13:18.26 y 13:26.72: el fondo no cambia y no hay nada que lo tape."
+ },
+ "origen_del_recurso": {
+  "reparto": [
+   {
+    "origen": "video",
+    "planos": 135,
+    "segundos": 635.9,
+    "pct_del_tiempo": 58.8,
+    "mediana_s": 4.43,
+    "que_es": "Vídeo ajeno: banco, documental, redes o cámara trampa. Solo tres fuentes llevan crédito: «Maasai Sightings | YouTube», «cedric_english2 | Instagram» y «WildEarth | YouTube»."
+   },
+   {
+    "origen": "foto",
+    "planos": 47,
+    "segundos": 179.53,
+    "pct_del_tiempo": 16.6,
+    "mediana_s": 3.3,
+    "que_es": "Foto, grabado o dibujo ajeno."
+   },
+   {
+    "origen": "grafico",
+    "planos": 19,
+    "segundos": 203.59,
+    "pct_del_tiempo": 18.8,
+    "mediana_s": 7.67,
+    "que_es": "Hecho para el vídeo."
+   },
+   {
+    "origen": "cine",
+    "planos": 9,
+    "segundos": 27.16,
+    "pct_del_tiempo": 2.5,
+    "mediana_s": 3.17,
+    "que_es": "Rey León, Harley Quinn, una película con hienas y un meme."
+   },
+   {
+    "origen": "captura",
+    "planos": 6,
+    "segundos": 32.28,
+    "pct_del_tiempo": 3.0,
+    "mediana_s": 3.56,
+    "que_es": "Webs reales, solo en la petición final."
+   },
+   {
+    "origen": "negro",
+    "planos": 2,
+    "segundos": 2.62,
+    "pct_del_tiempo": 0.2,
+    "mediana_s": 1.31,
+    "que_es": "Dos negros."
+   }
+  ],
+  "propio": "0 s de rodaje propio de animales: todo es ajeno, más los gráficos. Propio solo es quien presenta y su foto.",
+  "como_consiguen_que_parezca_un_solo_video": {
+   "idea": "No igualan el color. Visten lo que viene de fuera y lo malo, y dejan a pantalla completa lo bueno.",
+   "vestidos": {
+    "laterales desenfocados": 22,
+    "tinte": 12,
+    "carrusel de marcos": 12,
+    "foto con borde blanco sobre negro": 9,
+    "marco con crédito": 9,
+    "ventana de 8 mm": 6,
+    "tira de película": 5,
+    "papel (ilustración y árbol)": 6
+   },
+   "lo_que_une": "El mismo aire de película vieja en todos los vestidos: polvo, rayas, quemados, papel. Y quien presenta, idéntico en los 55 sitios."
+  }
+ },
+ "movimiento_en_lo_quieto": {
+  "fotos": "47 fotos o dibujos, 179,53 s. 34 se acercan, dos se alejan, diez están quietas o casi y una se da la vuelta.",
+  "arbol_de_carnivora": "Raíz con fundido y etiquetas que suben unos píxeles, cada una 2–4 f después de la anterior; completo en ≈2 s. Los animales nacen en gris y se colorean al nombrarlos: hiena y lobo, primero; el tigre, a ≈0:45.7. Entre 0:43.0 y 0:44.0 un trazo naranja sale del lobo, rodea el árbol por la derecha y llega a la hiena: enseña lo lejos que están. La etiqueta de la que habla crece (Feliformia, 1:05.27; Herpestidae, ≈1:21).",
+  "arbol_de_papel": "Rótulo tecleado en 5–7 f, línea que se traza y animal que nace de cero en 4 f con un rebote leve. A 2:51.0 sale la hiena manchada SIN nombre; el nombre llega a 2:57.64, después del plano de los ojos.",
+  "tira_de_pelicula": "2:03.25: la tira sube un escalón a ≈2:07.4, 2:09.9 y 2:13.4, y cada animal es mayor que el anterior.",
+  "circulo_y_raya": "Círculo rojo que se dibuja en 3:14.6–3:15.1, antes de «sagittal» (3:15.31). Raya roja sobre «Dog» en ≈6 f.",
+  "color_que_se_va": "9:16.31: entre 9:19.0 y 9:22.0 (72 f) toda la foto pasa a blanco y negro menos una hiena, mientras se dice «the only chance you have of moving up the ranks is if a male above you either dies or disappears». Sin rótulo.",
+  "ilustracion": "Hiena en papel, en corte. 1.ª vez (9:51.72): las cifras. 2.ª (10:13.65): puntos blancos que flotan en el útero, el nombre de la hormona a 10:18.70 y el útero rojo a ≈10:23.5–10:24, con «roid rage» (10:24.26). 3.ª (12:07.85): vuelve ya completa y solo repite el nombre. La parte delicada va siempre pixelada.",
+  "arbol_1": "13:02.24, 28,03 s: tres matriarcas a la vez, líneas que se trazan e hijas rosas e hijos azules hasta ≈13:08. A ≈13:16 aparece abajo un macho azul, solo («non-native males start as the dirt under the social ladder»). Después, 14 s sin cambios, con quien presenta delante.",
+  "arbol_2": "14:02.47, 50,71 s, cuatro estados. (1) Un solo grupo, grande, que crece al nombrar alfa, hijas y nietas. (2) A 14:10.2 se encoge y gana nombre, y a 14:16.7 se funde a tres grupos numerados. (3) A 14:31.9 se funde a la versión pequeña: el hijo sale del suyo y cae al fondo. (4) A 14:44.5 Waffles aparece abajo y sube puesto a puesto hasta arriba a ≈14:49.4; a cada paso, quien estaba allí se vuelve transparente.",
+  "arbol_3": "15:39.69: la misma subida en ≈4,5 s, ya contada: «from a bottom feeder to the leader of the clan».",
+  "collages": "Página de estudio con chincheta sobre fondo de corcho o ladrillo, fotos alrededor y cámara que se aleja 9–10 s.",
+  "televisor": "10:03.19: el clip va dentro de una tele antigua, con flores y una taza al lado, para «We used to think…».",
+  "luces": "Manchas de luz de película que cruzan la foto de 16:43.50, el plano más tierno.",
+  "graficos_de_barras": "Primero el título, luego los ejes, después las barras una a una de izquierda a derecha y, al final, la cifra encima. Completo en ≈1,6 s (7:21.77) y ≈2,3 s (7:35.37).",
+  "fondos": "Negro con polvo y rayas detrás de las fotos enmarcadas; luces de colores que pasan detrás de los dos marcos; rejilla verde que se mueve detrás del árbol. Papel arrugado detrás de las webs y nubes oscuras que se mueven a los lados de su foto."
+ },
+ "historia": {
+  "pregunta_que_abre": "«This is not a dog, and that is not a laugh.» (0:02.3): niega lo que se ve y lo que se oye.",
+  "promesa": "«The Great Hyena Trap»: hay una trampa y tú ya has caído. Se explica a 4:30.",
+  "forma": "Dos mitades: quitar el prejuicio (0:00–7:08) y dar motivos para admirarla (7:08–16:50). Luego, petición y despedida.",
+  "bloques": [
+   {
+    "t": "0:00.00–0:30.20",
+    "que": "cold open",
+    "montaje": "39,7 planos/min, mediana 1,52 s, quien presenta 0,0 %"
+   },
+   {
+    "t": "0:30.20–1:44.02",
+    "que": "no son perros (el reto de 60 s)",
+    "montaje": "13,8 planos/min, mediana 3,67 s, quien presenta 25,6 %"
+   },
+   {
+    "t": "1:44.02–3:40.47",
+    "que": "evolución y mordida",
+    "montaje": "12,9 planos/min, mediana 4,43 s, quien presenta 28,0 %"
+   },
+   {
+    "t": "3:40.47–4:52.92",
+    "que": "el juego y la trampa",
+    "montaje": "10,8 planos/min, mediana 4,46 s, quien presenta 25,5 %"
+   },
+   {
+    "t": "4:52.92–7:03.71",
+    "que": "la risa y los robos",
+    "montaje": "11,5 planos/min, mediana 5,09 s, quien presenta 24,2 %"
+   },
+   {
+    "t": "7:03.71–8:10.82",
+    "que": "el mejor depredador",
+    "montaje": "9,8 planos/min, mediana 6,05 s, quien presenta 20,4 %"
+   },
+   {
+    "t": "8:10.82–9:29.07",
+    "que": "el aullido y el clan",
+    "montaje": "13,0 planos/min, mediana 3,71 s, quien presenta 31,5 %"
+   },
+   {
+    "t": "9:29.07–12:18.07",
+    "que": "el tabú",
+    "montaje": "11,7 planos/min, mediana 4,43 s, quien presenta 44,3 %"
+   },
+   {
+    "t": "12:18.07–13:30.27",
+    "que": "inteligencia social",
+    "montaje": "7,5 planos/min, mediana 4,55 s, quien presenta 54,4 %"
+   },
+   {
+    "t": "13:30.27–16:50.55",
+    "que": "Waffles",
+    "montaje": "9,6 planos/min, mediana 4,53 s, quien presenta 38,6 %"
+   },
+   {
+    "t": "16:50.55–17:52.57",
+    "que": "las tortugas",
+    "montaje": "12,6 planos/min, mediana 3,67 s, quien presenta 61,0 %"
+   },
+   {
+    "t": "17:52.57–18:01.08",
+    "que": "despedida",
+    "montaje": "21,2 planos/min, mediana 1,92 s, quien presenta 41,1 %"
+   }
+  ],
+  "giros": [
+   {
+    "t": "0:30.20",
+    "que": "tras el negro, la tesis en cuatro palabras",
+    "hace_el_montaje": "2,2 s de negro, foto quieta y rótulo tecleado"
+   },
+   {
+    "t": "2:54.47",
+    "que": "habla la hiena",
+    "hace_el_montaje": "corta el gráfico a medias, noche con ojos, y vuelve con el nombre"
+   },
+   {
+    "t": "4:30.27",
+    "que": "«that's the trap»",
+    "hace_el_montaje": "antes tacha «Dog» en la cita; ahora encadena tres villanos en carrusel"
+   },
+   {
+    "t": "5:25.20",
+    "que": "roba el león, no la hiena",
+    "hace_el_montaje": "le da la vuelta a la foto"
+   },
+   {
+    "t": "9:29.07",
+    "que": "llega lo que todos esperaban",
+    "hace_el_montaje": "vuelve el dibujo de 0:23.44, 0,68 s de pausa, 15 s de aviso con quien presenta delante, música arriba y corte a silencio a 9:44.4"
+   },
+   {
+    "t": "12:18.07",
+    "que": "de la violencia a la política",
+    "hace_el_montaje": "retrato del clan, y tres planos cortos (2,7–3,1 s)"
+   },
+   {
+    "t": "13:31.94",
+    "que": "aparece Waffles",
+    "hace_el_montaje": "fundido de 18 f, su nombre en pantalla antes de decirlo y vuelve la música a los 2,5 s"
+   },
+   {
+    "t": "14:44.16",
+    "que": "«Unless you're Waffles»",
+    "hace_el_montaje": "0,66 s de pausa y la ficha empieza a subir"
+   },
+   {
+    "t": "16:43.50",
+    "que": "«that's all she ever wanted»",
+    "hace_el_montaje": "foto de madre y cría dormidas, 7,05 s, con destellos de luz"
+   },
+   {
+    "t": "16:54.76",
+    "que": "de la emoción a la broma",
+    "hace_el_montaje": "su foto sin camiseta y la música fuera"
+   }
+  ],
+  "tension": "Sube en el cold open, se afloja con el reto, pica en el juego (3:45–4:09), baja con las cifras, y llega al máximo en los 20 s previos a 9:44.4. Después del silencio ya no busca susto: busca cariño, y el pico emotivo es 16:43.50.",
+  "arco_de_waffles": "Quién es (abajo del todo) → cómo es la vida ahí → qué haría → pausa de 1 min para explicar las reglas con el árbol → sube → no se olvida de las de abajo → la destronan → hereda la nieta. Las reglas se explican cuando ya te importa quién las sufre.",
+  "como_se_encadena": "Con aplazamientos: «We will get back to that» (1:37), «But first» (1:58.66 y 3:40.47), «Yeah, we've gotten to that part» (9:30.98), «what would Waffles do?» (13:55.92), «except for one thing» (16:52). Cada bloque abre el siguiente antes de cerrar. Sin tarjetas de capítulo.",
+  "lo_que_paga": [
+   "0:23.44 → 9:29.07, el dibujo",
+   "1:34.55 → 8:51.07, los suricatas del bolsillo",
+   "1:53.99 → 16:43.50, «I'm gonna make you like hyenas»",
+   "0:00.00 → 8:10.82, la pasarela: allí sonaba la risa y aquí explica que hay algo peor"
+  ],
+  "que_no_paga": [
+   "He Who Greets Fire, que ofreció a cambio de un «like» (6:44.9): queda para otro vídeo"
+  ],
+  "como_cierra": "No vuelve al prejuicio con palabras, pero sí con la imagen: hienas tumbadas a la luz de la tarde, el plano de 3:34.17 donde explicaba «how you fell for the hyena trap». Se despide con tres deseos y sin pantalla final."
+ },
+ "secuencias": [
+  {
+   "t": "0:00.00–0:08.93",
+   "titulo": "Oírla antes de verla",
+   "que_se_dice": "(risa) «This is not a dog, and that is not a laugh. If you're confused, you've fallen for the Great Hyena Trap»",
+   "planos": [
+    {
+     "t": "0:00.00",
+     "que_se_ve": "pasarela vacía de noche",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 2.13
+    },
+    {
+     "t": "0:02.13",
+     "que_se_ve": "negro",
+     "tamano": "",
+     "movimiento": "",
+     "dur_s": 0.41
+    },
+    {
+     "t": "0:02.54",
+     "que_se_ve": "hiena en una casa",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 1.34
+    },
+    {
+     "t": "0:03.88",
+     "que_se_ve": "una mano le abre la boca",
+     "tamano": "detalle",
+     "movimiento": "de la toma",
+     "dur_s": 1.54
+    },
+    {
+     "t": "0:05.42",
+     "que_se_ve": "hiena que se ríe",
+     "tamano": "primer plano",
+     "movimiento": "de la toma",
+     "dur_s": 1.13
+    },
+    {
+     "t": "0:06.55",
+     "que_se_ve": "hiena y licaón",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 0.62
+    },
+    {
+     "t": "0:07.17",
+     "que_se_ve": "título palabra a palabra",
+     "tamano": "collage",
+     "movimiento": "letras de golpe; 2 f de acercamiento al final",
+     "dur_s": 1.76
+    }
+   ],
+   "por_que_este_orden": "Dos segundos sin voz con un sonido raro valen más que cualquier frase. Luego cada negación lleva su prueba delante."
+  },
+  {
+   "t": "1:09.61–1:27.92",
+   "titulo": "El meme para el reloj",
+   "que_se_dice": "«…like saying walruses are in the dog family. It's not the same, puppy. … crash-outs… weasels of Mustelids»",
+   "planos": [
+    {
+     "t": "1:09.61",
+     "que_se_ve": "hiena y licaón",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 3.67
+    },
+    {
+     "t": "1:13.28",
+     "que_se_ve": "meme con su audio; sin reloj y sin música",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 3.25
+    },
+    {
+     "t": "1:16.53",
+     "que_se_ve": "el árbol se acerca a su rama",
+     "tamano": "gráfico",
+     "movimiento": "acercamiento con frenada",
+     "dur_s": 5.97
+    },
+    {
+     "t": "1:22.50",
+     "que_se_ve": "ratel",
+     "tamano": "marco",
+     "movimiento": "carrusel",
+     "dur_s": 2.38
+    },
+    {
+     "t": "1:24.88",
+     "que_se_ve": "glotón",
+     "tamano": "marco",
+     "movimiento": "quemado de 7 f",
+     "dur_s": 1.12
+    },
+    {
+     "t": "1:26.00",
+     "que_se_ve": "un mustélido se tira a una pierna",
+     "tamano": "marco",
+     "movimiento": "quemado de 7 f",
+     "dur_s": 1.92
+    }
+   ],
+   "por_que_este_orden": "El chiste no gasta segundos del reto. Es una regla de juego limpia: el reloj cuenta la explicación, no la broma."
+  },
+  {
+   "t": "2:45.58–3:02.10",
+   "titulo": "La hiena sin nombre",
+   "que_se_dice": "«a different version already diverged… I don't have to wait for death, I can just deliver it. That was the spotted hyena»",
+   "planos": [
+    {
+     "t": "2:45.58",
+     "que_se_ve": "árbol: rayada, parda y, a 2:51.0, una sin rótulo",
+     "tamano": "gráfico",
+     "movimiento": "nacen al nombrarlas",
+     "dur_s": 8.89
+    },
+    {
+     "t": "2:54.47",
+     "que_se_ve": "ojos en la noche",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 2.96
+    },
+    {
+     "t": "2:57.43",
+     "que_se_ve": "el árbol otra vez; «Spotted Hyena» a 2:57.64",
+     "tamano": "gráfico",
+     "movimiento": "rótulo tecleado",
+     "dur_s": 1.79
+    },
+    {
+     "t": "2:59.22",
+     "que_se_ve": "hiena tras una ventana",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 2.88
+    }
+   ],
+   "por_que_este_orden": "Suspense hecho con un gráfico: deja un hueco a la vista, se va a otra parte y vuelve a rellenarlo."
+  },
+  {
+   "t": "3:45.85–4:08.87",
+   "titulo": "Good Guy, Bad Guy",
+   "que_se_dice": "«If the good guy is water, what would the bad guy be? … Fire. … a big, dumb cat. … a lowly, cowardly, scavenging dog»",
+   "planos": [
+    {
+     "t": "3:45.85",
+     "que_se_ve": "catarata: Water / raya / Fire",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 6.42
+    },
+    {
+     "t": "3:52.27",
+     "que_se_ve": "ratón: Small Smart Mouse / Big Dumb Cat",
+     "tamano": "primer plano",
+     "movimiento": "de la toma",
+     "dur_s": 6.68
+    },
+    {
+     "t": "3:58.95",
+     "que_se_ve": "león: Royal… / Lowly…",
+     "tamano": "primer plano",
+     "movimiento": "gira la cabeza",
+     "dur_s": 9.92
+    }
+   ],
+   "por_que_este_orden": "Hace una pregunta fácil y deja 0,9 s de silencio. A la tercera, quien mira ya ha llamado cobarde a la hiena sin que nadie se lo pida. La música casi desaparece."
+  },
+  {
+   "t": "5:19.53–5:52.44",
+   "titulo": "La foto del revés y las cifras",
+   "que_se_dice": "«it was this image… when really it's usually reversed… 53% of the time… 13 studies across 10 locations»",
+   "planos": [
+    {
+     "t": "5:19.53",
+     "que_se_ve": "hienas y león junto a una presa",
+     "tamano": "foto",
+     "movimiento": "zoom de 1,5 %/s",
+     "dur_s": 5.67
+    },
+    {
+     "t": "5:25.20",
+     "que_se_ve": "la foto se da la vuelta",
+     "tamano": "foto",
+     "movimiento": "giro de 6 f",
+     "dur_s": 1.88
+    },
+    {
+     "t": "5:27.08",
+     "que_se_ve": "la misma, enmarcada, con quien presenta",
+     "tamano": "foto",
+     "movimiento": "quieta",
+     "dur_s": 5.79
+    },
+    {
+     "t": "5:32.87",
+     "que_se_ve": "hienas en la hierba",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 6.51
+    },
+    {
+     "t": "5:39.38",
+     "que_se_ve": "53% Hyenas Were Responsible",
+     "tamano": "general",
+     "movimiento": "la cifra cae en 3 f",
+     "dur_s": 3.8
+    },
+    {
+     "t": "5:43.18",
+     "que_se_ve": "13 studies, >50%, ≈30%",
+     "tamano": "general",
+     "movimiento": "rótulos en dos tandas",
+     "dur_s": 9.26
+    }
+   ],
+   "por_que_este_orden": "Una sola foto cuenta el mito, lo desmiente y se queda como prueba. Solo después llegan los números."
+  },
+  {
+   "t": "7:15.44–7:42.13",
+   "titulo": "Tres datos, tres formas",
+   "que_se_dice": "«By population, they're the most successful predator… up to 70 %… as high as 95 %… a hunting success rate that would embarrass your favorite predator»",
+   "planos": [
+    {
+     "t": "7:15.44",
+     "que_se_ve": "leona; a 7:21.77, barras encima",
+     "tamano": "general con gráfico",
+     "movimiento": "de la toma",
+     "dur_s": 9.17
+    },
+    {
+     "t": "7:24.61",
+     "que_se_ve": "persecución con el contador 70 → 95 %",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 10.76
+    },
+    {
+     "t": "7:35.37",
+     "que_se_ve": "barras con ejes y fotos",
+     "tamano": "gráfico",
+     "movimiento": "se dibuja en 2,3 s",
+     "dur_s": 6.76
+    }
+   ],
+   "por_que_este_orden": "Cantidad, barras sobre el clip; una cifra que crece, contador sobre la acción; comparación de seis, gráfico solo. Nunca dos iguales seguidas."
+  },
+  {
+   "t": "8:10.82–8:33.22",
+   "titulo": "El aullido",
+   "que_se_dice": "«the hyenas' laugh isn't the scariest sound they make. If you hear a hyena whoop at night, you might not see the sun… from 4 to 40»",
+   "planos": [
+    {
+     "t": "8:10.82",
+     "que_se_ve": "pasarela vacía",
+     "tamano": "general",
+     "movimiento": "quieta y, de pronto, sacudida",
+     "dur_s": 6.93
+    },
+    {
+     "t": "8:17.75",
+     "que_se_ve": "leona y hienas al anochecer",
+     "tamano": "general",
+     "movimiento": "casi quieta",
+     "dur_s": 3.71
+    },
+    {
+     "t": "8:21.46",
+     "que_se_ve": "infrarrojo rojo",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 2.67
+    },
+    {
+     "t": "8:24.13",
+     "que_se_ve": "hiena con carroña bajo el foco",
+     "tamano": "medio",
+     "movimiento": "la cámara se acerca",
+     "dur_s": 2.88
+    },
+    {
+     "t": "8:27.01",
+     "que_se_ve": "búfalo en el valle, rodeado",
+     "tamano": "muy general",
+     "movimiento": "quieta",
+     "dur_s": 2.54
+    },
+    {
+     "t": "8:29.55",
+     "que_se_ve": "leona y hienas, vertical",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 3.67
+    }
+   ],
+   "por_que_este_orden": "Empieza sin animal, lo va iluminando y acaba en un punto rodeado de cuarenta. Cinco planos y cinco colores de noche."
+  },
+  {
+   "t": "9:23.40–9:44.42",
+   "titulo": "Avisar del tabú",
+   "que_se_dice": "«the second most famous thing about them… the most famous thing? [0,68 s] Yeah, we've gotten to that part… viewer discretion is advised»",
+   "planos": [
+    {
+     "t": "9:23.40",
+     "que_se_ve": "grupo de hienas",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 3.88
+    },
+    {
+     "t": "9:27.28",
+     "que_se_ve": "las del Rey León",
+     "tamano": "medio",
+     "movimiento": "zoom de 1,6 %/s",
+     "dur_s": 1.79
+    },
+    {
+     "t": "9:29.07",
+     "que_se_ve": "el dibujo de 0:23.44",
+     "tamano": "dibujo",
+     "movimiento": "zoom de 1 %/s",
+     "dur_s": 4.0
+    },
+    {
+     "t": "9:33.07",
+     "que_se_ve": "madre con crías; abre la boca en «mature»",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 5.55
+    },
+    {
+     "t": "9:38.62",
+     "que_se_ve": "cara de hiena con rayas de película",
+     "tamano": "primer plano",
+     "movimiento": "se acerca",
+     "dur_s": 5.8
+    }
+   ],
+   "por_que_este_orden": "20 s de espera antes de algo de un segundo: quien presenta no se va, el plano se cierra y la música sube. Cuando por fin lo dice, silencio."
+  },
+  {
+   "t": "9:44.42–10:29.05",
+   "titulo": "Contar lo que no se puede enseñar",
+   "que_se_dice": "«Female hyenas have a pseudo-penis… 20 % of first-time mothers die… We used to think… androstenedione… roid rage»",
+   "planos": [
+    {
+     "t": "9:44.42",
+     "que_se_ve": "hiena de pie, difuminada",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 7.3
+    },
+    {
+     "t": "9:51.72",
+     "que_se_ve": "ilustración con calaveras y cifras",
+     "tamano": "gráfico",
+     "movimiento": "textos",
+     "dur_s": 9.92
+    },
+    {
+     "t": "10:01.64",
+     "que_se_ve": "foto pixelada",
+     "tamano": "foto",
+     "movimiento": "zoom de 1 %/s",
+     "dur_s": 1.55
+    },
+    {
+     "t": "10:03.19",
+     "que_se_ve": "pelea dentro de una tele vieja",
+     "tamano": "plano dentro de plano",
+     "movimiento": "de la toma",
+     "dur_s": 4.5
+    },
+    {
+     "t": "10:07.69",
+     "que_se_ve": "dos hienas",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 5.96
+    },
+    {
+     "t": "10:13.65",
+     "que_se_ve": "la ilustración; el útero se enciende",
+     "tamano": "gráfico",
+     "movimiento": "puntos y color",
+     "dur_s": 15.4
+    }
+   ],
+   "por_que_este_orden": "Animal, dibujo, animal, dibujo: el dibujo explica y el animal recuerda que es real. La tele vieja dice «esto ya no se cree» sin rótulo."
+  },
+  {
+   "t": "13:30.27–14:02.47",
+   "titulo": "Se llama Waffles",
+   "que_se_dice": "«it's all about who your friends are. And nobody proved that point better than Waffles. Oh, I love this story»",
+   "planos": [
+    {
+     "t": "13:30.27",
+     "que_se_ve": "tres hienas",
+     "tamano": "foto",
+     "movimiento": "se aleja",
+     "dur_s": 1.67
+    },
+    {
+     "t": "13:31.94",
+     "que_se_ve": "Waffles, con su nombre",
+     "tamano": "primer plano, foto",
+     "movimiento": "fundido y zoom de 1 %/s",
+     "dur_s": 2.83
+    },
+    {
+     "t": "13:34.77",
+     "que_se_ve": "Waffles «sonriendo»",
+     "tamano": "primer plano, foto",
+     "movimiento": "zoom de 0,85 %/s",
+     "dur_s": 4.72
+    },
+    {
+     "t": "13:39.49",
+     "que_se_ve": "hiena entre huesos",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 2.75
+    },
+    {
+     "t": "13:42.24",
+     "que_se_ve": "hiena en el agua",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 2.63
+    },
+    {
+     "t": "13:44.87",
+     "que_se_ve": "hiena andando sola",
+     "tamano": "medio",
+     "movimiento": "empujón de 16 f",
+     "dur_s": 5.58
+    },
+    {
+     "t": "13:50.45",
+     "que_se_ve": "hiena sentada que se rasca",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 6.84
+    },
+    {
+     "t": "13:57.29",
+     "que_se_ve": "hiena asomada en la madriguera",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 5.18
+    }
+   ],
+   "por_que_este_orden": "Nombre, cara y vida difícil, en ese orden. Las tres hienas siguientes no son Waffles, pero ya las miras como si lo fueran."
+  },
+  {
+   "t": "14:02.47–14:53.18",
+   "titulo": "Las reglas del clan, en un solo gráfico",
+   "que_se_dice": "«Obviously, you have the alpha female… Hyena nepotism means… very little chance of promotion. [0,66 s] Unless you're Waffles»",
+   "planos": [
+    {
+     "t": "14:02.47",
+     "que_se_ve": "árbol que crece, se aleja, se numera y por el que sube Waffles",
+     "tamano": "gráfico",
+     "movimiento": "cuatro estados, dos fundidos internos",
+     "dur_s": 50.71
+    }
+   ],
+   "por_que_este_orden": "50,7 s sin un corte y no cansa: cada frase mueve una pieza, quien presenta entra y sale dos veces y la última pieza es la protagonista."
+  },
+  {
+   "t": "16:50.55–18:01.08",
+   "titulo": "Pedir y despedirse",
+   "que_se_dice": "«I'm just gonna apologize right now… it's a thirst trap for turtles… Drink water, hug your mother, may you win every hyena debate from now on»",
+   "planos": [
+    {
+     "t": "16:50.55",
+     "que_se_ve": "elefante e hiena",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 4.21
+    },
+    {
+     "t": "16:54.76",
+     "que_se_ve": "su foto sin camiseta",
+     "tamano": "foto",
+     "movimiento": "quieta",
+     "dur_s": 3.05
+    },
+    {
+     "t": "16:57.81",
+     "que_se_ve": "el post, que se desplaza",
+     "tamano": "web",
+     "movimiento": "1 %/s",
+     "dur_s": 13.64
+    },
+    {
+     "t": "17:11.45",
+     "que_se_ve": "los tres enlaces",
+     "tamano": "web",
+     "movimiento": "1 %/s",
+     "dur_s": 3.67
+    },
+    {
+     "t": "17:15.12",
+     "que_se_ve": "tortuga marina",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 6.42
+    },
+    {
+     "t": "17:21.54",
+     "que_se_ve": "crías hacia el mar",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 3.13
+    },
+    {
+     "t": "17:24.67",
+     "que_se_ve": "tortuga en rehabilitación",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 6.05
+    },
+    {
+     "t": "17:30.72",
+     "que_se_ve": "tortugas terrestres",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 4.92
+    },
+    {
+     "t": "17:35.64",
+     "que_se_ve": "recaudación 1",
+     "tamano": "web",
+     "movimiento": "≈1 %/s",
+     "dur_s": 3.46
+    },
+    {
+     "t": "17:39.10",
+     "que_se_ve": "recaudación 2",
+     "tamano": "web",
+     "movimiento": "vuelta de página",
+     "dur_s": 3.09
+    },
+    {
+     "t": "17:42.19",
+     "que_se_ve": "recaudación 3",
+     "tamano": "web",
+     "movimiento": "vuelta de página",
+     "dur_s": 2.83
+    },
+    {
+     "t": "17:45.02",
+     "que_se_ve": "el post otra vez",
+     "tamano": "web",
+     "movimiento": "≈1 %/s",
+     "dur_s": 5.59
+    },
+    {
+     "t": "17:50.61",
+     "que_se_ve": "crías de tortuga",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 1.96
+    },
+    {
+     "t": "17:52.57",
+     "que_se_ve": "hiena bebiendo",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 1.92
+    },
+    {
+     "t": "17:54.49",
+     "que_se_ve": "cría encima de su madre",
+     "tamano": "medio",
+     "movimiento": "de la toma",
+     "dur_s": 0.79
+    },
+    {
+     "t": "17:55.28",
+     "que_se_ve": "hienas tumbadas que levantan la cabeza",
+     "tamano": "general",
+     "movimiento": "de la toma",
+     "dur_s": 5.8
+    }
+   ],
+   "por_que_este_orden": "Una petición de 62 s que se ve: cada asociación tiene su tortuga antes que su enlace. La despedida ilustra cada deseo, y el de la madre dura 0,79 s."
+  }
+ ],
+ "otras_secuencias": {
+  "nota": "Descritas plano a plano en los JSON de cada parte (carpeta de análisis).",
+  "parte_01": [
+   {
+    "t": "0:23.44–0:33.83",
+    "titulo": "El negro que separa el tráiler de la tesis"
+   },
+   {
+    "t": "0:40.25–1:02.31",
+    "titulo": "Un árbol que se explica solo"
+   },
+   {
+    "t": "2:03.25–2:23.10",
+    "titulo": "La evolución como tira de película"
+   },
+   {
+    "t": "3:05.44–3:34.17",
+    "titulo": "La mordida, objeto a objeto"
+   },
+   {
+    "t": "4:08.87–4:30.27",
+    "titulo": "Del insulto a la tesis"
+   },
+   {
+    "t": "4:41.20–5:06.97",
+    "titulo": "Preparar la risa"
+   }
+  ],
+  "parte_02": [
+   {
+    "t": "7:01.42–7:15.44",
+    "titulo": "Perdón, fans del león"
+   },
+   {
+    "t": "7:42.13–8:10.82",
+    "titulo": "Lions run, hyenas chase"
+   },
+   {
+    "t": "11:09.63–11:20.55",
+    "titulo": "La evolución no se entera"
+   },
+   {
+    "t": "14:53.18–15:45.53",
+    "titulo": "Ganar sin pelear"
+   },
+   {
+    "t": "16:16.35–16:50.55",
+    "titulo": "La herencia del sirope"
+   }
+  ]
+ },
+ "como_se_une_un_plano_con_otro": [
+  {
+   "por": "mismo gesto",
+   "donde": "7:48.55–8:04.03",
+   "que": "correr, en cuatro sitios, luces y distancias"
+  },
+  {
+   "por": "de menos a más luz",
+   "donde": "8:10.82–8:29.55",
+   "que": "puente vacío, anochecer, infrarrojo, foco y día: la noche se va abriendo"
+  },
+  {
+   "por": "de lejos a cerca",
+   "donde": "9:23.40–9:38.62",
+   "que": "grupo, madre y cara: el cuadro se cierra según llega el tabú"
+  },
+  {
+   "por": "lista",
+   "donde": "1:22.50 y 11:09.63",
+   "que": "marcos vecinos: se ve el anterior y el siguiente"
+  },
+  {
+   "por": "ida y vuelta",
+   "donde": "2:45.58–2:59.22 y 9:44.42–10:29.05",
+   "que": "gráfico, animal, gráfico: el dibujo explica y el animal recuerda que es real"
+  },
+  {
+   "por": "misma foto",
+   "donde": "5:19.53–5:32.87",
+   "que": "normal, del revés y enmarcada"
+  },
+  {
+   "por": "fundido entre caras",
+   "donde": "15:12.83–15:21.80",
+   "que": "Waffles, su amiga y Waffles"
+  },
+  {
+   "por": "misma persona encima",
+   "donde": "9:29.07–9:44.42 y 15:21.80–15:39.69",
+   "que": "cambia el fondo y quien presenta sigue hablando"
+  }
+ ],
+ "lo_que_no_hacemos_orden": "De más a menos valor para un documental nuestro. Los nueve primeros cambian un vídeo; de ellos, seis son de esfuerzo bajo (gesto en la palabra, música que sube y se corta, laterales desenfocados, cuenta atrás, huecos y quitar el color). Los laterales ya los pide documental.md y el motor no los hace. Del televisor en adelante, detalles.",
+ "lo_que_no_hacemos": [
+  {
+   "que": "Un solo gráfico que vive 28–50 s: nace por piezas, se aleja, cambia de estado y al final lo recorre el personaje",
+   "donde": "13:02.24, 14:02.47–14:53.18 y 15:39.69",
+   "por_que_funciona": "Explica un sistema entero sin cortar. Cada frase mueve una pieza, así que siempre hay algo que mirar.",
+   "la_skill_hoy": "NO. `Diagrama` (Motion.tsx) es una cadena de nodos de texto con su conector: sin ramas, dibujos, estados ni una ficha que se mueva.",
+   "esfuerzo": "alto"
+  },
+  {
+   "que": "Poner la acción del animal en una palabra concreta",
+   "donde": "9:37.3 (abre la boca en «mature»), 8:06.2 (el salto, justo antes de «you're more likely to get hunted down»)",
+   "por_que_funciona": "El plano deja de ilustrar y contesta.",
+   "la_skill_hoy": "A MANO. `BROLL` deja elegir el segundo del clip, pero nadie calcula el inicio a partir del gesto. documental.md § 3 prefiere que la voz reaccione 0,5–0,7 s después; esto vale para chistes.",
+   "esfuerzo": "bajo: un ancla «el segundo X del clip cae en la palabra Y»"
+  },
+  {
+   "que": "Subir la música antes de lo delicado y cortarla en seco con la palabra",
+   "donde": "9:15–9:44.42: +4 dB durante 29 s y luego silencio",
+   "por_que_funciona": "El silencio se nota porque antes había más, no menos.",
+   "la_skill_hoy": "A MEDIAS. `HUECOS_MUSICA` (paso6_musica.py) corta en seco, pero vuelve en el corte; `NIVELES` va por secciones. documental.md § 7 pide quitarla en lo delicado, sin la subida previa.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Clip vertical con los laterales del mismo clip desenfocados",
+   "donde": "0:00.00, 0:21.94, 1:50.40, 3:02.10",
+   "por_que_funciona": "Se ve el animal entero.",
+   "la_skill_hoy": "NO en el montaje. documental.md § 4 lo pide, pero `RECORTE_169` (dinamica.py) recorta todo vertical al centro. Lo más parecido es `Clip` de Motion.tsx, que es del estilo motion.",
+   "esfuerzo": "bajo: un filtro en dinamica.py"
+  },
+  {
+   "que": "Foto o clip enmarcado sobre negro con polvo; carrusel con los vecinos asomando y quemado de película",
+   "donde": "0:33.83, 1:22.50–1:27.92, 3:20.78–3:27.17, 4:30.27–4:41.20",
+   "por_que_funciona": "Lo ajeno o de poca calidad parece archivo, no relleno. El quemado une tres cosas de la misma lista.",
+   "la_skill_hoy": "NO. `Destello` (Juego.tsx) es un color liso, sin mancha ni marco.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Quien presenta cambia de lado con el corte del fondo o en una palabra",
+   "donde": "9:33.07, 12:46.43, 15:29.09, 15:50.83 y 17:45.02",
+   "por_que_funciona": "Refresca una aparición de 8–18 s y deja libre el lado donde está el animal.",
+   "la_skill_hoy": "NO. Hay herramientas para recortar (`quitar_fondo.py`, `recortar_persona.py`), pero documental.md § 1 deja la composición como cosa a probar.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Cuenta atrás en pantalla durante un reto dicho en voz",
+   "donde": "≈0:40–1:44.02",
+   "por_que_funciona": "Pone fin a la parte más densa, y pararla en el chiste la hace creíble.",
+   "la_skill_hoy": "NO. `Contador` (Intro.tsx) sube una cifra en ≈28 f y `Marcador` (Juego.tsx) es fijo. Ninguno corre en tiempo real ni se para.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Juego de huecos: pregunta, raya vacía, silencio y respuesta",
+   "donde": "3:45.85–4:08.87",
+   "por_que_funciona": "Quien mira contesta antes que el vídeo.",
+   "la_skill_hoy": "CASI. `Partida` (Intro.tsx, `PARTIDAS` en el plan) ya ancla un texto a cada lado y retrasa el segundo con `desfase`. Falta la raya vacía de la espera, un cuerpo mayor y varias líneas.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Quitar el color a todo menos a uno, despacio y sin rótulo",
+   "donde": "9:19.0–9:22.0, 3 s",
+   "por_que_funciona": "Dice «desaparece» sin tapar nada.",
+   "la_skill_hoy": "CASI. `foco.py` ya deja en color una elipse que sigue al sujeto, pero entra en 0,25 s fijos (`RAMPA`) y además oscurece de serie.",
+   "esfuerzo": "bajo: rampa como opción"
+  },
+  {
+   "que": "La página del estudio, legible, y la cámara que se aleja hasta ver las fotos de alrededor",
+   "donde": "8:43.36 (×0,59) y 12:52.48 (×0,64)",
+   "por_que_funciona": "Enseña la fuente de verdad y deja un plano de 9–10 s con recorrido.",
+   "la_skill_hoy": "PARCIAL. `Captura` (Motion.tsx) puede ir de una zona a la página entera, solo en el estilo motion y con una imagen. No hay tablero con varias.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Tapar a propósito y que se note: insulto pixelado y pitado, borrón de todo el plano, fondo desenfocado",
+   "donde": "4:08.87 y 7:01.42 (insulto), 11:28.52 (borrón entero, 6 s), 11:37.74 (fondo, 11,5 s)",
+   "por_que_funciona": "La censura es el chiste, y evita un problema con YouTube.",
+   "la_skill_hoy": "MITAD HECHO. El pitido de 1 kHz ya existe (`PITIDOS`, paso5_audio.py) y es el mismo tono. `tapar.py` y `tapar_persona.py` difuminan una zona que se sigue; falta el pixelado y el desenfoque del plano entero fuera del estilo motion.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Contador que se para, sigue y no se va",
+   "donde": "7:25.36–7:35.37: 70 % y luego 95 %",
+   "por_que_funciona": "La segunda cifra se siente como un salto, no como otro dato. Y llega antes que la voz.",
+   "la_skill_hoy": "PARCIAL. `Contador` (Intro.tsx) sube una vez. Dos seguidos harían dos entradas.",
+   "esfuerzo": "bajo: lista de paradas"
+  },
+  {
+   "que": "Dar la vuelta a una foto cuando la frase dice «al revés»",
+   "donde": "5:25.20",
+   "por_que_funciona": "La imagen argumenta.",
+   "la_skill_hoy": "NO para una foto. `rotateY` solo está en los rótulos 3D del estilo motion (Pieza3D.tsx) y `Clip` de Graficos.tsx tiene `espejo`, sin giro.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Rodear o tachar a mano algo de la imagen, trazado en ≈0,3–0,5 s",
+   "donde": "3:14.6 y 4:27.23",
+   "por_que_funciona": "Dice dónde mirar antes de la palabra rara.",
+   "la_skill_hoy": "PARCIAL. `Captura` (Motion.tsx) traza marcador, recuadro y flecha, solo sobre capturas del estilo motion. No hay círculo ni tachón sobre un plano.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Gráfico con un hueco: sale el dibujo sin nombre y el nombre llega después",
+   "donde": "2:51.0–2:57.64",
+   "por_que_funciona": "Hace esperar.",
+   "la_skill_hoy": "NO. `Diagrama` (Motion.tsx) encadena nodos de texto con su conector; no lleva dibujos, ramas ni nombre aplazado.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Aparte escrito que no se dice: dato serio mientras la voz hace la broma",
+   "donde": "11:15.30 y 11:37.74",
+   "por_que_funciona": "Dos carriles a la vez; el chiste no pierde rigor.",
+   "la_skill_hoy": "SÍ existe `Nota` (Graficos.tsx), pero blanca, abajo y centrada, y documental.md § 9 no la contempla.",
+   "esfuerzo": "bajo: permitirla y poderla poner arriba a la derecha"
+  },
+  {
+   "que": "Meter en un televisor viejo lo que «antes se creía»",
+   "donde": "10:03.19, 4,5 s",
+   "por_que_funciona": "Marca que es una idea superada sin decirlo.",
+   "la_skill_hoy": "NO. `Clip` (Motion.tsx) pone el vídeo en una tarjeta sobre su propio desenfoque. No hay marco con pantalla dentro.",
+   "esfuerzo": "bajo, con una foto de tele con licencia"
+  },
+  {
+   "que": "Un dibujo propio que vuelve y gana una pieza",
+   "donde": "9:51.72 → 10:13.65 → 12:07.85",
+   "por_que_funciona": "La segunda vez ya se entiende y todo el esfuerzo va a lo nuevo.",
+   "la_skill_hoy": "NO hay pieza de dibujo por capas. Una imagen quieta sí se puede poner.",
+   "esfuerzo": "medio: el dibujo por capas; animarlo es fácil"
+  },
+  {
+   "que": "Empujón de 7–16 f entre dos casos de la misma frase",
+   "donde": "7:10.22, 8:33.10, 10:46.15, 13:44.53 y 15:59.90",
+   "por_que_funciona": "Enlaza sin gastar un corte de tema.",
+   "la_skill_hoy": "NO. No hay transiciones entre dos vídeos en el montaje (paso4_render.py no une clips con mezcla).",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Barras verticales con ejes, rango y foto debajo",
+   "donde": "7:35.37",
+   "por_que_funciona": "Comparar seis animales de un vistazo.",
+   "la_skill_hoy": "PARCIAL. `Barras` (Motion.tsx) son horizontales, sin ejes, rango ni foto.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Medio segundo de estática con un chiste escrito, en una pausa de la voz",
+   "donde": "7:08.01, 13 f",
+   "por_que_funciona": "Broma para quien está atento, sin gastar tiempo.",
+   "la_skill_hoy": "NO. `Destello` (Juego.tsx) es un color liso.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Destellos de luz sobre una foto quieta en el plano más tierno",
+   "donde": "16:43.50–16:50.55",
+   "por_que_funciona": "Da vida y calor a una foto sin moverla más.",
+   "la_skill_hoy": "NO.",
+   "esfuerzo": "bajo, con un clip de luces con licencia"
+  },
+  {
+   "que": "Pasar página entre webs",
+   "donde": "17:38.93 y 17:42.02, 10 f",
+   "por_que_funciona": "Son tres iguales y así se nota que cambian.",
+   "la_skill_hoy": "NO.",
+   "esfuerzo": "medio; poco valor fuera de esto"
+  },
+  {
+   "que": "Disfraz mínimo de quien presenta para hacer otro personaje",
+   "donde": "4:08.87–4:13.75",
+   "por_que_funciona": "Unas gafas y otra voz separan la broma del dato.",
+   "la_skill_hoy": "No es de montaje: se propone al creador antes de grabar.",
+   "esfuerzo": "ninguno"
+  }
+ ],
+ "lo_que_ya_se_puede_usar": [
+  "Un plano por deseo en la despedida (17:52.57–17:55.28): `BROLL` normal.",
+  "Pausa de 0,6–0,9 s antes de un remate: `HUECOS_MUSICA` y aire en el montaje.",
+  "Pitido: `PITIDOS` ya usa el mismo tono de 1 kHz.",
+  "Volver a un clip del tráiler dentro del cuerpo: el tráiler no cuenta como repetición."
+ ],
+ "confirma": [
+  "Modelo B: 55 apariciones y 34,5 % del tiempo (la ficha vieja, 55 y 34,6 %), sin pantalla completa, sin zooms y con cold open sin nadie.",
+  "El corte va con el inicio de la frase: 62 % a ±0,30 s, 80 % contando cláusulas.",
+  "Música, la mitad del tiempo (53 %; la vieja, 54 %), fuera en lo delicado y en la petición.",
+  "Casi sin efectos: dos confirmados en 18 minutos.",
+  "Sin subtítulos de la voz, sin tarjetas de capítulo, sin pantalla final ni botones.",
+  "Cold open de 30 s a más del triple de ritmo que el resto."
+ ],
+ "corrige": [
+  {
+   "que": "número de cambios y ritmo",
+   "antes": "252 cortes, 14 por minuto, mediana 3,34 s",
+   "ahora": "217 cambios, 12,1 planos por minuto, mediana 4,21 s",
+   "donde": "todo el vídeo. El detector contaba bucles de GIF; no sé de dónde sale el resto de la diferencia"
+  },
+  {
+   "que": "corte seco",
+   "antes": "96 % (243 de 252)",
+   "ahora": "84,3 % (183 de 217)",
+   "donde": "faltaban empujones, fundidos, quemados, páginas, un negro, una vuelta, un zoom y una sacudida"
+  },
+  {
+   "que": "«carrusel de marcos deslizando»",
+   "antes": "los marcos se deslizan en 0,2–0,38 s",
+   "ahora": "no se desliza nada: quemado de película de 5–9 f y corte seco",
+   "donde": "1:24.79, 1:26.00, 3:20.78, 3:22.62, 3:27.08, 4:34.73, 4:37.94"
+  },
+  {
+   "que": "sonido de 4:10.4–4:11.1",
+   "antes": "audio del clip del Rey León",
+   "ahora": "pitido de censura: tono puro de 1000 Hz. No sé si lo puso el canal o venía ya en el clip",
+   "donde": "≈4:10.9–4:11.2"
+  },
+  {
+   "que": "foto de 5:25",
+   "antes": "sin ver",
+   "ahora": "se da la vuelta con «usually reversed»",
+   "donde": "5:25.20"
+  },
+  {
+   "que": "música del arranque",
+   "antes": "desde 0:16",
+   "ahora": "hay cama medible desde ≈0:04",
+   "donde": "0:04–0:28"
+  },
+  {
+   "que": "«silencio» de 0:28–0:30",
+   "antes": "negro y silencio",
+   "ahora": "la música sigue 1,4 s dentro del negro",
+   "donde": "0:27.99–0:29.3"
+  },
+  {
+   "que": "ritmo del cold open",
+   "antes": "47,7 cortes/min",
+   "ahora": "39.7 planos/min. Con los dos cambios de panel de 0:20.65 y 0:21.06 serían 43,7; el resto de la diferencia no sé de dónde sale.",
+   "donde": "0:00–0:30.20"
+  },
+  {
+   "que": "cuenta atrás",
+   "antes": "baja 1 s por segundo",
+   "ahora": "se para y se esconde durante el meme",
+   "donde": "1:13.28–1:16.53"
+  },
+  {
+   "que": "zoom en fotos",
+   "antes": "0,44–0,73 %/s",
+   "ahora": "0,8–2,7 %/s; mediana ≈1 %/s",
+   "donde": "34 fotos"
+  },
+  {
+   "que": "fotos",
+   "antes": "6,3 % del tiempo",
+   "ahora": "16,6 % (47 planos)",
+   "donde": "muchas pasaban por vídeo: el zoom las mueve"
+  },
+  {
+   "que": "efectos de sonido",
+   "antes": "la risa del clip y un glitch a 3:53.7",
+   "ahora": "dos seguros: el pitido de 4:10.9 y el ruido de la estática de 7:08. El de 3:53.7 queda sin confirmar",
+   "donde": "todo el vídeo"
+  },
+  {
+   "que": "saltos de toma de quien presenta",
+   "antes": "«invisibles»",
+   "ahora": "se ven dos sobre el árbol quieto",
+   "donde": "13:18.26 y 13:26.72"
+  },
+  {
+   "que": "lado de quien presenta",
+   "antes": "15:21.8 y 15:48.8 a la derecha; 9:29.0 en el centro; 12:37.6 a la izquierda",
+   "ahora": "las cuatro cambian de lado durante la aparición",
+   "donde": "15:29.09, 15:50.83, 9:33.07 y 12:46.43"
+  },
+  {
+   "que": "tamaño de «95%»",
+   "antes": "0,02–0,03 del alto",
+   "ahora": "≈0,14 del alto; es de las letras más grandes del vídeo, y es un contador desde 70 %",
+   "donde": "7:25.36–7:35.37"
+  },
+  {
+   "que": "planos de 8:16",
+   "antes": "cortes a 8:16.04 y 8:16.25 (`planos.json`)",
+   "ahora": "es el mismo clip: la cámara se sacude",
+   "donde": "8:15.5–8:16.4"
+  },
+  {
+   "que": "corte de la música",
+   "antes": "9:47",
+   "ahora": "9:44.4, en el mismo fotograma que el corte",
+   "donde": "9:44.42"
+  }
+ ],
+ "nuevo": [
+  "El cold open es un tráiler de verdad: ocho de sus clips vuelven después (uno, el de 7:24.61, sin confirmar); los cuatro que vuelven antes de 7:03, con otro vestido y de dos a nueve veces más largos.",
+  "Un dibujo sin nombre crea suspense (2:51.0–2:57.64).",
+  "Un trazo naranja une al lobo con la hiena para enseñar la distancia (0:43.0–0:44.0).",
+  "Los animales del árbol pasan de gris a color cuando les toca.",
+  "La nota que se lee y no se dice permite dos bromas a la vez (6:36.23).",
+  "Un gráfico de 50,7 s, el plano más largo del vídeo, funciona porque cambia de estado cuatro veces.",
+  "Quitar el color poco a poco para decir «desaparece» (9:19–9:22).",
+  "La acción del animal cae en la palabra del chiste (9:37.3).",
+  "Quien presenta cambia de lado cinco veces sin irse, dos de ellas a mitad de plano.",
+  "Se coloca en el lado vacío del plano: a 9:10.22, sobre lo negro de la madriguera; a 11:16.59, frente a la cara del león.",
+  "Las cuatro pausas largas de voz van antes de un remate o un giro.",
+  "La petición de donaciones enseña primero la tortuga y luego el enlace.",
+  "Las fotos de grupo se alejan; las de un solo animal se acercan."
+ ],
+ "fallos_suyos": [
+  {
+   "t": "0:12.10–0:12.22",
+   "que": "el marco del Rey León dura 3 f de más sobre el plano siguiente"
+  },
+  {
+   "t": "1:38.77–≈1:41.5",
+   "que": "la foto no llena el cuadro: franja blanca a la derecha"
+  },
+  {
+   "t": "5:44.18–5:48.1",
+   "que": "«13 studies» se lee 3,9 s después de oírse"
+  },
+  {
+   "t": "6:11.95",
+   "que": "ranking con letra diminuta para 6,7 s"
+  },
+  {
+   "t": "15:21.80–≈15:27.5",
+   "que": "5,7 s de noche sin animal claro en el momento del enfrentamiento"
+  },
+  {
+   "t": "12:20.74",
+   "que": "llanura con cuatro hienas diminutas: ni se ven bien ni tienen que ver con la frase"
+  },
+  {
+   "t": "14:44.5–14:53.18 y 15:42–15:45.53",
+   "que": "«WAFFLES» en blanco sobre rosa y papel claro, ≈0,03 del alto: es la pieza clave y casi no se lee"
+  },
+  {
+   "t": "7:21.77–7:24.61",
+   "que": "cuatro barras con rangos en 2,8 s"
+  },
+  {
+   "t": "7:35.37",
+   "que": "rojo y verde en las barras: la leyenda solo explica el rojo"
+  },
+  {
+   "t": "13:16–13:30.27",
+   "que": "14 s de árbol sin cambios, y encima se ven los saltos de toma"
+  },
+  {
+   "t": "8:10.82",
+   "que": "habla del aullido y no se oye ninguno"
+  }
+ ],
+ "reglas": [
+  {
+   "regla": "Si la frase dice que algo es al revés, falso o que desaparece, que la imagen lo haga: dar la vuelta, tachar, quitar el color.",
+   "ejemplos": [
+    "5:25.20, la foto se voltea en «reversed»",
+    "4:27.23, se tacha «Dog»",
+    "9:19.0–9:22.0, todas pierden el color menos una"
+   ]
+  },
+  {
+   "regla": "Un gráfico dura lo que haga falta si cada frase le cambia algo; si vuelve, empieza dibujado y gana una pieza. Con más de una frase sin cambios, corta.",
+   "ejemplos": [
+    "14:02.47, 50,7 s y cuatro estados",
+    "2:45.58 y 2:57.43, suma nombres",
+    "9:51.72 y 10:13.65, la ilustración",
+    "13:16–13:30, 14 s sin cambios: mal"
+   ]
+  },
+  {
+   "regla": "Cada dato, con la forma que pide: barras si compara, contador si crece, texto si es uno. Escrito a ±0,3 s de decirlo y quieto hasta el corte.",
+   "ejemplos": [
+    "7:35.37, seis animales",
+    "7:25.36, de 70 a 95 %",
+    "10:48.69, «25% of cubs», +0,05 s",
+    "5:48.1, «13 studies», 3,9 s tarde: mal"
+   ]
+  },
+  {
+   "regla": "Antes de lo delicado, haz esperar 15–20 s: aviso, plano cada vez más cerca, música 4 dB más alta y corte a silencio con la palabra.",
+   "ejemplos": [
+    "9:29.07–9:44.42",
+    "4:52.92–4:56.84, versión corta: el plano se funde a negro antes de «The hyena laugh»"
+   ]
+  },
+  {
+   "regla": "Deja 0,6–0,9 s sin voz antes de una respuesta, un remate o un giro. En ningún otro sitio.",
+   "ejemplos": [
+    "3:50.05 antes de «Fire»",
+    "7:51.46 «lions run, / hyenas chase»",
+    "9:30.30 antes de «Yeah, we've gotten to that part»",
+    "14:44.16 antes de «Unless you're Waffles»"
+   ]
+  },
+  {
+   "regla": "Un plano vacío vale si la frase habla de lo que falta o si alguien llega en 1,5 s. Si el animal está y no se encuentra, cámbialo.",
+   "ejemplos": [
+    "8:10.82, la pasarela y el aullido: bien",
+    "6:48.41, llega el león: bien",
+    "15:21.80, hierba gris: mal"
+   ]
+  },
+  {
+   "regla": "En un chiste, elige la toma por el gesto y pon ese gesto en la palabra.",
+   "ejemplos": [
+    "9:37.3, abre la boca en «mature»",
+    "8:06.2, el salto",
+    "16:21.52, cuatro crías para cuatro nombres"
+   ]
+  },
+  {
+   "regla": "Quien presenta entra al empezar una frase, en el lado vacío y, la mitad de las veces, con el plano ya en marcha. Si con el corte el animal pasa a su lado, cambia él de sitio.",
+   "ejemplos": [
+    "1:34.55 y 8:51.07, plano empezado",
+    "9:10.22, a la derecha sobre lo negro",
+    "15:29.09, salta de izquierda a derecha con el corte"
+   ]
+  },
+  {
+   "regla": "Foto siempre en movimiento, a ≈1 %/s, y hasta 2–2,7 %/s si dura 3 s o menos. Hacia uno, acércate; con un grupo, aléjate. Quieta solo si es prueba o remate.",
+   "ejemplos": [
+    "13:31.94, +1,05 %/s",
+    "3:05.44, 2,7 %/s en 3,25 s",
+    "16:21.52, −0,57 %/s",
+    "3:27.17, quieta"
+   ]
+  },
+  {
+   "regla": "Transición vistosa solo entre cosas de la misma lista o dos planos de lo mismo. Para cambiar de tema, corte o negro.",
+   "ejemplos": [
+    "1:24.79 y 1:26.00, tres mustélidos",
+    "11:11.05–11:13.67, cuatro animales",
+    "15:14.58 y 15:18.75, Waffles y su amiga",
+    "4:55.25, negro"
+   ]
+  },
+  {
+   "regla": "Lo que enseñas 1–3 s en el tráiler vuelve entero cuando toca, y con la misma imagen o frase.",
+   "ejemplos": [
+    "0:23.44 → 9:29.07",
+    "0:13.89 (1,54 s) → 4:13.75 (13,35 s)",
+    "0:00.00 → 8:10.82",
+    "1:34.55 → 8:51.07, «take it out your pocket»"
+   ],
+   "ojo": "Lucas pide cada clip una vez en el cuerpo. Esto vale del tráiler al cuerpo, que ya está permitido."
+  },
+  {
+   "regla": "Para un protagonista: nombre, cara y problema, en ese orden y en 20–30 s; las reglas de su mundo, después.",
+   "ejemplos": [
+    "13:31.94 nombre, 13:34.77 cara, 13:39.49 problema, 14:02.47 reglas",
+    "16:21.52 y 16:36.08, cada descendiente con nombre y cara"
+   ]
+  }
+ ],
+ "frente_a_documental_md": [
+  {
+   "apartado": "§ 1 presentador",
+   "veredicto": "confirma",
+   "por_que": "Modelo B: 34,5 % (su 27–35), mediana 5,84 s (su 4–6), cada 18,06 s (su 14–18), tamaño fijo y sin zoom. A la izquierda, 42 de 55.",
+   "que_falta": "Elegir el lado vacío, cambiar de lado sin irse (7 veces) y entrar con el plano empezado (27 de 55). Y subir la presencia a partir de la mitad: 24 % y luego 41 %."
+  },
+  {
+   "apartado": "§ 2 ritmo",
+   "veredicto": "confirma y corrige",
+   "por_que": "12,1 planos por minuto, en el borde bajo de su 12–16, y mediana 4,21 s. El cold open va a ×3,5 del cuerpo, no a ×1,5–2. «Más de 10 s solo si gráfico o desenlace» no se sostiene: 8 de 12 son vídeo o web.",
+   "que_falta": "Ritmo por tipo de bloque: explicar un sistema, 7–8 por minuto; contar una historia, 9–10; argumentar, 10–14; despedida, 21. Y un plano de vídeo de más de 10 s vale si alguien habla delante o pasa algo."
+  },
+  {
+   "apartado": "§ 3 cuándo entra",
+   "veredicto": "confirma y corrige",
+   "por_que": "62 % al inicio de frase y 80 % con cláusulas; literal, 85 %. Pero no «antes de la palabra, siempre»: entra con la primera sílaba de la frase, a 0–1 fotograma.",
+   "que_falta": "El gesto del animal en la palabra, para los chistes."
+  },
+  {
+   "apartado": "§ 4 vídeo antes que foto",
+   "veredicto": "corrige",
+   "por_que": "47 fotos, el 16,6 % del tiempo, por encima de su ≈10 %. El zoom va a ≈1 %/s, no a 0,3–0,9. Lucas quiere vídeo: el tope se queda.",
+   "que_falta": "Excepción para un individuo real con nombre. Velocidad según lo que dura la foto. Y que el motor haga los laterales desenfocados que el apartado ya pide."
+  },
+  {
+   "apartado": "§ 5 de dónde sale",
+   "veredicto": "no se puede comprobar el orden; corrige el crédito",
+   "por_que": "Vídeo ajeno, 58,8 %. Solo tres fuentes llevan crédito, arriba, dentro o fuera del marco; nunca en los bancos.",
+   "que_falta": "Vestir lo ajeno o de poca calidad (marco, ventana de 8 mm, laterales) en vez de dejarlo a pelo."
+  },
+  {
+   "apartado": "§ 5 bis cada clip una vez",
+   "veredicto": "no se sostiene en esta referencia",
+   "por_que": "18 planos repetidos. Es regla de Lucas y se respeta.",
+   "que_falta": "Separar repetir un clip (no) de volver a un gráfico que gana algo (sí), y decir que lo del tráiler vuelve más largo."
+  },
+  {
+   "apartado": "§ 6 transiciones",
+   "veredicto": "corrige",
+   "por_que": "84,3 % de corte seco, no 96–99 %. 34 transiciones con duración, de 4 a 27 f, y solo una separa bloques.",
+   "que_falta": "Cuándo sí: dentro de una lista o entre dos planos de lo mismo. El motor no sabe hacer fundido, empujón ni quemado entre dos clips."
+  },
+  {
+   "apartado": "§ 7 música",
+   "veredicto": "confirma y mejora",
+   "por_que": "53 % del tiempo (su 50–80), 8–16 dB bajo la voz (su ≈13).",
+   "que_falta": "Subir 4 dB antes de cortar. Entrar con la historia. Quitarla en la petición final."
+  },
+  {
+   "apartado": "§ 8 efectos",
+   "veredicto": "confirma",
+   "por_que": "Dos en 18 minutos (su 0–4), los dos con sentido: censura y estática.",
+   "que_falta": "Decir que el sonido del propio animal sí vale: aquí se echa de menos a 8:10.82."
+  },
+  {
+   "apartado": "§ 9 textos",
+   "veredicto": "confirma en cantidad y corrige en qué",
+   "por_que": "1,4 por minuto sin gráficos, dentro de su 0,5–2. Pero no son solo nombres y capítulos: hay porcentajes, términos difíciles, un juego y notas. Ningún capítulo.",
+   "que_falta": "Permitir la cifra de la que cuelga el argumento, la palabra difícil a la vez que se dice, el texto como juego y la nota que no se dice."
+  },
+  {
+   "apartado": "§ 10 estructura",
+   "veredicto": "confirma y amplía",
+   "por_que": "Cold open de 30 s, bloques que abren el siguiente y cierre en círculo por la imagen (3:34.17 → 17:55.28).",
+   "que_falta": "El reto con reloj como primer bloque, el tabú a mitad de vídeo (9:29, el 53 %) y la historia de un individuo como último bloque, con las reglas explicadas dentro."
+  },
+  {
+   "apartado": "Para montar uno así sin preguntar nada",
+   "veredicto": "falta",
+   "por_que": "Con lo que hay hoy se monta el corte y la voz, pero no el aire del vídeo.",
+   "que_falta": "En el motor: recorte de quien presenta sobre el recurso con lado y cambio de lado, laterales desenfocados, marcos con carrusel, fundido y empujón, y un gráfico por estados con dibujos. En las reglas: ritmo y presencia por tipo de bloque, qué se tapa y cómo, qué cifras se escriben y dónde va el tema delicado. En el material: buscar tomas por gesto, no solo por especie."
+  }
+ ],
+ "dudas": [
+  "Claude no oye. Música y silencios son niveles medidos. El pitido de 4:10.9 y el ruido de 7:08 son seguros por su espectro; los demás efectos, no.",
+  "Función de cada plano y encaje con la voz: juicio, no medida.",
+  "Foto o vídeo muy quieto: 0:49.80–1:02.31 (doy fotos), 10:46.40 (doy vídeo) y 13:30.27 (doy foto).",
+  "Las hienas de 0:02.54 y 0:05.42 parecen de película; no sé de cuál.",
+  "2:27.94: el animal rayado sale al decir «aardwolf»; no he comprobado la especie.",
+  "7:24.61 se parece a un panel de 0:19.48; no he podido confirmar que sea el mismo clip.",
+  "15:36.9–15:37.3: movimiento borroso dentro del marco; creo que es la cámara y no un corte.",
+  "No sé si las fotos con nombre son de verdad Waffles: lo dice el rótulo.",
+  "De qué banco sale cada clip: sin marcas de agua, no se sabe.",
+  "La ficha vieja contaba 252 cortes y yo 217 cambios. Mi cuenta sale de mirar cada uno, pero no he podido rehacer la suya.",
+  "Tamaños de letra, ±10 %. Fuentes, a ojo.",
+  "«La skill hoy» sale de buscar en `base/` y `plantilla/` y leer los trozos que tocan, sin ejecutarlos."
+ ]
+}
