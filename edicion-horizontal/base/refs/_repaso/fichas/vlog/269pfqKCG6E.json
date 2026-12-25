@@ -1,0 +1,2300 @@
+{
+ "video": {
+  "id": "269pfqKCG6E",
+  "titulo": "Probé el Mejor Restaurante del Mundo!",
+  "canal": "Nil Ojeda (nil-ogt)",
+  "grupo": "vlog",
+  "fecha": "2026-02-22",
+  "archivo": "2026-02-22_probe-el-mejor-restaurante-del-mundo",
+  "fps": 29.97,
+  "duracion_s": 1842.31,
+  "duracion": "30:42 (55.214 fotogramas; los 6 últimos, en negro)",
+  "hojas_vistas": "52 de 52 entre las dos partes (26 y 26), más unas 60 hojas propias en detalle/p1_* y p2_*",
+  "partes": [
+   {
+    "n": 1,
+    "t": "0:00.00–16:23.75",
+    "segundos": 983.75,
+    "planos_detector": 180,
+    "planos_reales": 273
+   },
+   {
+    "n": 2,
+    "t": "16:23.75–30:42.11",
+    "segundos": 858.36,
+    "planos_detector": 163,
+    "planos_reales": 244
+   }
+  ],
+  "detalle": "refs/repaso/_analisis/2026-02-22_probe-el-mejor-restaurante-del-mundo/repaso/parte_01.json y parte_02.json (ahí están los 172 cortes que el detector no ve y la duración de cada plano)",
+  "como_se_ha_medido": "Medianas y reparto recalculados con los 517 planos juntos, no con las medias de cada parte. Cada corte está mirado con el fotograma de antes y el de después. Música y efectos: pista separada y espectrogramas, porque Claude no oye."
+ },
+ "contexto": {
+  "de_que_va": "Nil visita El Celler de Can Roca (Girona) con Soul: la historia de la familia y sus sitios, la cocina con Joan, la bodega y, desde 14:28.93, el menú: 31 cartelas para los 32 pases que anuncia, la charla con Jordi en la mesa y la despedida en la calle con una fan.",
+  "que_promete": "0:05.57 «lo que vais a ver hoy creo que es diferente» y 0:16.75 «lo que más me emociona no son los premios». Segunda promesa en 14:48: «vamos a por 32 platos, a ver qué pasa». Ninguna adelanta una reacción.",
+  "a_quien": "A quien no va a ir nunca y no sabe de alta cocina: el menú del bar de los padres a 14 €, y platos que saben a Nocilla, a Ferrero Rocher o a chupar un lápiz.",
+  "la_idea_del_montaje": "Son dos vídeos con reglas distintas. De pie (0–14:29) manda lo que se cuenta: recurso corto por cada cosa que se nombra. Sentado (14:29–30:19) manda la cara: el recurso se queda en el plato, y lo que varía son los golpes, los silencios y una segunda persona. El montador no reparte los trucos por minutos, sino por lo que falta en cada mitad.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00.00–0:41.64",
+    "parte": "Intro explicativa",
+    "sirve": "Premisa (premios) → giro (la familia) → 5,67 s de sitio con música. 34,6 cortes/min: lo más rápido del vídeo."
+   },
+   {
+    "t": "0:41.64–2:30.62",
+    "parte": "Can Roca, el bar de los padres",
+    "sirve": "Baja el tono («voy a salirme un poco del personaje formal»), explica en la calle y tapa solo lo que nombra: 7 recursos seguidos en 0:47.81–0:57.69, uno por idea."
+   },
+   {
+    "t": "2:30.62–6:02.83",
+    "parte": "La Masia (I+D), huerto y oficinas",
+    "sirve": "Entra con 3,9 s de música y sin voz (cartel + camino). Aquí van las bromas y el mapa."
+   },
+   {
+    "t": "6:02.83–6:52.45",
+    "parte": "Entrada al Celler",
+    "sirve": "Resume por qué emociona y encadena 4 planos de cocina de medio segundo como adelanto de lo que viene."
+   },
+   {
+    "t": "6:52.45–11:49.41",
+    "parte": "Cocina con Jordi y Joan",
+    "sirve": "El ritmo se frena a 7,9 cortes/min: manda quien sabe. Píldoras de zona para no perderse."
+   },
+   {
+    "t": "11:49.41–14:28.93",
+    "parte": "Bodega, sala y mesa",
+    "sirve": "Vuelve el selfie y vuelve el ritmo (18,4 cortes/min). Reflexión antes de comer («mis padres vinieron hace 15 años»)."
+   },
+   {
+    "t": "14:28.93–16:23.75",
+    "parte": "Empieza el menú",
+    "sirve": "Se fija el molde que se repetirá hasta el final: plato en la mano con su cartela → Nil escucha → prueba y reacción."
+   },
+   {
+    "t": "16:23.75–20:05.90",
+    "parte": "Pases en cadena, la ostra y el cítrico",
+    "sirve": "Tomas largas (mediana 4,6 s) y los dos picos: la primera ostra de su vida y la cuchara de cítrico. Entra Soul."
+   },
+   {
+    "t": "20:05.90–23:09.29",
+    "parte": "Humor, pan, guisantes y pétalos",
+    "sirve": "Lo más cortado (21,3/min). El primer «no me gusta» y las bromas con la camarera."
+   },
+   {
+    "t": "23:09.29–26:21.38",
+    "parte": "Trufa, pescados y pintada",
+    "sirve": "La cocina viene a la mesa. «Trufa al fallo». Las notas altas."
+   },
+   {
+    "t": "26:21.38–29:08.55",
+    "parte": "Cochinillo, liebre, postres y gafas",
+    "sirve": "Se acelera otra vez con los postres; Soul opina más. Acaba con la imagen más rara del vídeo."
+   },
+   {
+    "t": "29:08.55–30:18.85",
+    "parte": "Noria de bombones y Jordi Roca",
+    "sirve": "Baja a 11,9 cortes/min. El cocinero explica por qué lo de las gafas no se puede enseñar: «entonces tienes que vivirlo». Es la tesis del vídeo."
+   },
+   {
+    "t": "30:18.85–30:42.11",
+    "parte": "Despedida",
+    "sirve": "Calle, fan, gracias y fuera. 4 planos en 23 s."
+   }
+  ]
+ },
+ "planos": {
+  "total": {
+   "detector": {
+    "planos": 343,
+    "cortes": 342,
+    "cortes_min": 11.1
+   },
+   "reales": {
+    "planos": 517,
+    "cambios": 516,
+    "segundos": 1842.14,
+    "cortes_min": 16.8,
+    "media_s": 3.56,
+    "mediana_s": 2.64,
+    "p10": 1.0,
+    "p90": 6.81,
+    "menos_1s": 50,
+    "de_1_a_2s": 140,
+    "de_2_a_5s": 227,
+    "mas_5s": 100,
+    "mas_10s": 27,
+    "de_ellos": {
+     "corte_seco": 513,
+     "cortinilla": 1,
+     "fuga_de_luz": 1,
+     "tarjeta_que_se_retira": 1
+    },
+    "mas_largo": "7:32.35, 38,77 s (Joan suma el menú). En la mesa, 29:11.82, 16,95 s"
+   },
+   "el_detector_ve": "342 de 516 = 66 %: faltan 172 jump cuts con el mismo encuadre y 2 transiciones"
+  },
+  "por_partes": [
+   {
+    "parte": 1,
+    "planos": 273,
+    "segundos": 983.75,
+    "cortes_min": 16.6,
+    "mediana_s": 2.34,
+    "menos_1s": 26,
+    "mas_5s": 46
+   },
+   {
+    "parte": 2,
+    "planos": 244,
+    "segundos": 858.36,
+    "cortes_min": 17.0,
+    "mediana_s": 2.77,
+    "menos_1s": 24,
+    "mas_5s": 54
+   }
+  ],
+  "cortes_por_minuto": {
+   "0:00": 33,
+   "1:00": 20,
+   "2:00": 24,
+   "3:00": 17,
+   "4:00": 17,
+   "5:00": 21,
+   "6:00": 23,
+   "7:00": 6,
+   "8:00": 5,
+   "9:00": 12,
+   "10:00": 10,
+   "11:00": 9,
+   "12:00": 17,
+   "13:00": 20,
+   "14:00": 17,
+   "15:00": 11,
+   "16:00": 21,
+   "17:00": 13,
+   "18:00": 13,
+   "19:00": 10,
+   "20:00": 21,
+   "21:00": 21,
+   "22:00": 23,
+   "23:00": 17,
+   "24:00": 16,
+   "25:00": 19,
+   "26:00": 20,
+   "27:00": 16,
+   "28:00": 21,
+   "29:00": 16,
+   "30:00": 7
+  },
+  "reparto": {
+   "habla": {
+    "planos": 320,
+    "segundos": 1296.46,
+    "pct_del_tiempo": 70.4,
+    "mediana_s": 2.95,
+    "max_s": 38.77,
+    "nota": "Alguien habla en plano, casi siempre Nil. Con Joan, Jordi o el sumiller, Nil escucha al lado."
+   },
+   "sitio": {
+    "planos": 9,
+    "segundos": 14.15,
+    "pct_del_tiempo": 0.8,
+    "mediana_s": 1.3,
+    "max_s": 2.97,
+    "nota": "9 planos, todos antes de sentarse. En los 14 min siguientes, 0."
+   },
+   "accion": {
+    "planos": 17,
+    "segundos": 36.9,
+    "pct_del_tiempo": 2.0,
+    "mediana_s": 1.77,
+    "max_s": 5.67,
+    "nota": "Fotos, cocina, toallita, y en la mesa servir el pan, la trufa y el lenguado."
+   },
+   "reaccion": {
+    "planos": 59,
+    "segundos": 222.72,
+    "pct_del_tiempo": 12.1,
+    "mediana_s": 3.27,
+    "max_s": 13.95,
+    "nota": "Escucha, prueba callado o suelta el veredicto. 57 de 59 son en la mesa."
+   },
+   "detalle_nombrado": {
+    "planos": 65,
+    "segundos": 121.89,
+    "pct_del_tiempo": 6.6,
+    "mediana_s": 1.77,
+    "max_s": 7.34,
+    "nota": "43 en la primera parte (mediana 1,1 s) y 22 en la segunda (2,3 s): el plato dura el doble que el recurso normal."
+   },
+   "dato": {
+    "planos": 1,
+    "segundos": 2.24,
+    "pct_del_tiempo": 0.1,
+    "mediana_s": 2.24,
+    "max_s": 2.24,
+    "nota": "El papel del menú (1:09.67)."
+   },
+   "gracia": {
+    "planos": 35,
+    "segundos": 131.3,
+    "pct_del_tiempo": 7.1,
+    "mediana_s": 3.5,
+    "max_s": 12.65,
+    "nota": "El dedo, la pizarra, Jordi, el cítrico, la cuchara, «trufa al fallo», las gafas…"
+   },
+   "respiro": {
+    "planos": 10,
+    "segundos": 13.95,
+    "pct_del_tiempo": 0.8,
+    "mediana_s": 1.32,
+    "max_s": 2.0,
+    "nota": "Los tres montajes con música: 0:35.97, 2:30.62 y 12:48.07."
+   },
+   "transicion": {
+    "planos": 1,
+    "segundos": 2.54,
+    "pct_del_tiempo": 0.1,
+    "mediana_s": 2.54,
+    "max_s": 2.54,
+    "nota": "La puerta de La Masia (4:52.63)."
+   }
+  },
+  "lo_que_cambia_al_sentarse": {
+   "habla": "80,5 % → 58,7 % del tiempo",
+   "reaccion": "4,3 → 21,1 %",
+   "gracia": "3,1 → 11,7 %",
+   "recurso_sitio_y_respiro": "9,8 → 6,5 %, y todo es plato",
+   "golpes_por_minuto": "0,73 → 2,03",
+   "bromas_por_minuto": "0,73 → 1,47",
+   "tiempo_con_letra": "8,7 → 23,3 %",
+   "musica": "26,3 s → 0",
+   "lectura": "Cortes por minuto casi iguales (16,6 y 17,0), pero otro vídeo. Mirar solo el ritmo engaña."
+  },
+  "ritmo_por_bloque": [
+   {
+    "bloque": "intro 0:00–0:41.64",
+    "planos": 24,
+    "segundos": 41.64,
+    "cortes_min": 34.6,
+    "mediana_s": 1.18,
+    "segundos_de_recurso_o_sitio": 15.55
+   },
+   {
+    "bloque": "historia, camino y La Masia 0:41.64–6:52.45",
+    "planos": 130,
+    "segundos": 370.8,
+    "cortes_min": 21.0,
+    "mediana_s": 2.17,
+    "segundos_de_recurso_o_sitio": 41.61
+   },
+   {
+    "bloque": "cocina con Jordi y Joan 6:52.45–11:49.41",
+    "planos": 39,
+    "segundos": 296.96,
+    "cortes_min": 7.9,
+    "mediana_s": 3.9,
+    "segundos_de_recurso_o_sitio": 6.41
+   },
+   {
+    "bloque": "bodega y sala 11:49.41–14:28.93",
+    "planos": 49,
+    "segundos": 159.53,
+    "cortes_min": 18.4,
+    "mediana_s": 2.6,
+    "segundos_de_recurso_o_sitio": 13.55
+   },
+   {
+    "bloque": "empieza el menú 14:28.93–16:23.75",
+    "planos": 31,
+    "segundos": 114.85,
+    "cortes_min": 16.2,
+    "mediana_s": 2.27,
+    "segundos_de_recurso_o_sitio": 19.45
+   },
+   {
+    "bloque": "pases en cadena, la ostra y el cítrico 16:23.75–20:05.90",
+    "planos": 47,
+    "segundos": 222.16,
+    "cortes_min": 12.4,
+    "mediana_s": 4.64,
+    "segundos_de_recurso_o_sitio": 5.14
+   },
+   {
+    "bloque": "sentido de humor, pan, guisantes y pétalos 20:05.90–23:09.29",
+    "planos": 66,
+    "segundos": 183.38,
+    "cortes_min": 21.3,
+    "mediana_s": 2.25,
+    "segundos_de_recurso_o_sitio": 21.39
+   },
+   {
+    "bloque": "trufa, pescados y pintada 23:09.29–26:21.38",
+    "planos": 56,
+    "segundos": 192.09,
+    "cortes_min": 17.2,
+    "mediana_s": 2.8,
+    "segundos_de_recurso_o_sitio": 18.62
+   },
+   {
+    "bloque": "cochinillo, liebre, postres y gafas 26:21.38–29:08.55",
+    "planos": 56,
+    "segundos": 167.17,
+    "cortes_min": 19.7,
+    "mediana_s": 2.69,
+    "segundos_de_recurso_o_sitio": 10.51
+   },
+   {
+    "bloque": "noria de bombones y Jordi en la mesa 29:08.55–30:18.85",
+    "planos": 15,
+    "segundos": 70.3,
+    "cortes_min": 11.9,
+    "mediana_s": 3.1,
+    "segundos_de_recurso_o_sitio": 0
+   },
+   {
+    "bloque": "despedida en la calle 30:18.85–30:42.11",
+    "planos": 4,
+    "segundos": 23.26,
+    "cortes_min": 7.7,
+    "mediana_s": 4.59,
+    "segundos_de_recurso_o_sitio": 0
+   }
+  ],
+  "molde_del_pase": {
+   "patron": "plato (1,3–3,8 s) con la cartela entrando → Nil escuchando, con la camarera de pie detrás, y la cartela todavía puesta → prueba en silencio → veredicto a cámara → a veces un golpe por corte → plato siguiente",
+   "cada_cuanto": "16 cartelas sueltas entre 21:28.72 y 28:36.61: una cada 28,5 s",
+   "quien_suena": "La voz de la camarera empieza sobre el plato y sigue sobre la cara de Nil: el plato no interrumpe la explicación, la abre.",
+   "como_evita_repetirse": [
+    "Tres pases en cadena y luego se prueban los tres: 17:20.67–17:38.56 (Paisaje, Poesía, Vino), 19:16.19–19:30.74 (Libertad, Atrevimiento, Perfume), 20:05.90–20:20.92 (Sentido de humor, Cromatismo, Dulce). Así 9 de los 26 pases gastan ≈ 47 s de presentación.",
+    "Del plato a la cara sin cortar: 21:24.28, 4 s del cuenco desde arriba y la cámara sube hasta Nil y la camarera; la cartela entra al llegar a la cara (21:28.72).",
+    "La cocina viene a la mesa: la trufa se abre delante (23:09.29–23:39.58, 30 s, 7 planos) y el lenguado se sirve delante (25:09.37, 2,3 s).",
+    "Sin plano de plato: Granizado (26:50.78) y Perfume trinitario (28:36.61) entran directos con la cara; en el segundo, el plato sale 9 s después, al decir «creo que este es el último postre».",
+    "Una segunda opinión: Soul prueba en 18:43–18:57, 19:09.95, 24:15.05, 27:05–27:13 y 28:18–28:29."
+   ]
+  },
+  "que_dispara_el_recurso": {
+   "regla": "El corte cae en el ARRANQUE DE LA FRASE, no en la palabra que lo justifica: 35 de 48 a ± 6 f de la primera palabra. La palabra llega después (11 f de mediana en la primera parte, 14–53 f con los platos).",
+   "ejemplos": [
+    {
+     "plano": "30a",
+     "t": "0:57.69",
+     "palabra": "padre",
+     "adelanto_f": 16
+    },
+    {
+     "plano": "36a",
+     "t": "1:24.85",
+     "palabra": "padres",
+     "adelanto_f": 44
+    },
+    {
+     "plano": "47a",
+     "t": "2:38.49",
+     "palabra": "100 personas",
+     "adelanto_f": 67
+    },
+    {
+     "plano": "56a",
+     "t": "3:08.82",
+     "palabra": "huertos",
+     "adelanto_f": 7
+    },
+    {
+     "plano": "66a",
+     "t": "4:44.18",
+     "palabra": "bodega",
+     "adelanto_f": 2
+    },
+    {
+     "plano": "90a",
+     "t": "6:33.23",
+     "palabra": "Jordi",
+     "adelanto_f": 1
+    },
+    {
+     "plano": "151a",
+     "t": "13:51.03",
+     "palabra": "árboles",
+     "adelanto_f": 4
+    },
+    {
+     "t": "20:05.90",
+     "frase": "«(La) nariz de Jordi Roca hecha helado»",
+     "adelanto_f": 3
+    },
+    {
+     "t": "22:36.25",
+     "frase": "«Chirivía, salsifí, remolacha…»",
+     "adelanto_f": 2
+    },
+    {
+     "t": "24:22.36",
+     "frase": "«Trabajamos con el calçot»",
+     "adelanto_f": -3,
+     "nombre_a_f": 21
+    },
+    {
+     "t": "26:35.13",
+     "frase": "«Vamos a tratar la liebre»",
+     "adelanto_f": 2,
+     "nombre_a_f": 21
+    },
+    {
+     "t": "27:38.02",
+     "frase": "«Diferentes elaboraciones de manzana verde»",
+     "adelanto_f": -1,
+     "nombre_a_f": 41
+    },
+    {
+     "t": "28:45.59",
+     "frase": "«Creo que este es el último postre»",
+     "adelanto_f": -2
+    }
+   ],
+   "excepciones": [
+    "En el menú la palabra puede ir antes: «canelón» suena 14 f antes del corte al plato (16:09.17) y «trufa» 6 f antes (16:21.51), porque el corte espera a que el plato esté en la mano.",
+    "La cuchara de los guisantes (22:20.51, 0,73 s): entra con «ya lo tengo, ¿eh?», el fallo que se está viendo.",
+    "Si el corte entra a mitad de frase, entonces sí va pegado a la palabra (0–6 f)."
+   ]
+  },
+  "como_elige_entre_tomas": [
+   "La toma con alguien haciendo algo: los 13 planos de cocina de recurso tienen cocineros trabajando (2:38.49–2:41.49, 2:47.47, 6:41.33, 8:32.28). Ninguno es una cocina vacía.",
+   "Cuando repite una toma, la recorta: el emplatado de 2:39.19 (plano medio) es en 6:41.33 el MISMO trozo ampliado ×2,14, y pasa a ser un detalle de las manos.",
+   "Con el operador en la mesa: el plato, en la mano de quien lo va a comer, no en la mesa (16:02.19, 16:09.17, 16:16.11, 16:21.51).",
+   "Ningún plano de sitio está quieto: los 23 medidos se mueven (zoom de 9–12 %/s, avance andando o paneo; el más lento, el comedor de 0:53.62).",
+   "El plato, recién puesto y casi quieto: 13 de los 20 planos de plato se mueven menos de 1,2 %/s; 5 llevan movimiento claro de la mano (pan +6,4 %/s, Pétalos +9,5, Lenguado +4,1, Raviolis −3,9, Coliflor ≈ +6) y ninguno lleva zoom añadido.",
+   "Cenital o a tres cuartos según lo que haya que ver: cenital para el dibujo (Lenguado 25:11.64, Guisantes 22:03.29), tres cuartos para la altura (Manzana 27:38.02, Raviolis 25:57.36).",
+   "Nil siempre con el plato, la taza o el bonsái en la mano y a la altura del pecho: el plato sigue en cuadro mientras lo juzga, y no hace falta volver a cortar a él.",
+   "Entre 9 platos y 1,3 s hay de todo: cuando el nombre es corto y la frase sigue sobre la cara, el plato dura 1,3–1,4 s (Coliflor, último postre)."
+  ],
+  "repeticiones": {
+   "casos": [
+    {
+     "que": "Emplatado con manga pastelera",
+     "donde": [
+      "0:39.07",
+      "2:39.19",
+      "6:41.33",
+      "8:32.28"
+     ],
+     "medido": "0:39, 2:39 y 6:41 son el MISMO trozo, fotograma a fotograma (desfases constantes de 3600 y 7254 f). La segunda vez lleva el tratamiento de bordes; la tercera va ampliada ×2,14. En 8:32 es la misma toma, justo el trozo de antes, y otro ×1,24 más cerrada.",
+     "por_que": "Es la imagen de «aquí se trabaja»: montaje, «100 personas», «la sincronización» y «¿cómo de estresante?». 0,5–1,1 s cada vez."
+    },
+    {
+     "que": "Cocinero con el cazo",
+     "donde": [
+      "2:38.49",
+      "6:41.83"
+     ],
+     "medido": "El mismo trozo (desfase 7293 f), ampliado ×1,73."
+    },
+    {
+     "que": "Pase con bonsáis tras el cristal",
+     "donde": [
+      "2:40.49",
+      "6:42.30"
+     ],
+     "medido": "La misma toma, otro trozo, ×1,17."
+    },
+    {
+     "que": "Cocina de producción con las ollas",
+     "donde": [
+      "2:48.50",
+      "8:33.61"
+     ],
+     "medido": "La misma toma, el trozo de antes, al mismo tamaño."
+    },
+    {
+     "que": "Platos blancos en fila",
+     "donde": [
+      "2:39.79",
+      "6:42.87"
+     ],
+     "medido": "La misma escena en otro momento."
+    },
+    {
+     "que": "La casa",
+     "donde": [
+      "0:35.97",
+      "6:05.60"
+     ],
+     "medido": "El mismo trozo y el mismo tamaño (desfase 9879 f): solo cambia que la segunda dura 0,57 s más.",
+     "por_que": "Primero como postal del montaje y luego al nombrarla («el castillito este»)."
+    },
+    {
+     "que": "Los 5 platos de la ráfaga de la intro",
+     "donde": [
+      "0:07.2 → 23:39.58 trufa",
+      "0:07.7 → 24:02.41 gnoqui",
+      "0:08.1 → 24:22.36 cococha",
+      "0:08.6 → 24:44.68 gamba",
+      "0:09.4 → 25:11.64 lenguado"
+     ],
+     "medido": "Son los mismos planos, comparados punto a punto: cinco pases seguidos y en el mismo orden. En la intro, con los bordes tratados y ampliados ×1,17–1,33 (la cococha, al mismo tamaño).",
+     "por_que": "Adelanto de lo que se come, 16 min antes. Se eligen los que mejor se entienden en medio segundo."
+    }
+   ],
+   "resumen": "En la primera parte, 6 tomas se usan 14 veces, de 0,5–1,1 s cada una, con minutos por medio. En el menú ningún plano se repite."
+  },
+  "tomas_largas": {
+   "lista": [
+    "29:11.82 · 16,95 s · las gafas, contadas",
+    "18:35.71 · 13,21 s · la sopa y paso a Soul",
+    "30:29.43 · 12,68 s · despedida",
+    "18:57.30 · 12,65 s · el cítrico",
+    "24:50.76 · 12,11 s · la gamba",
+    "27:40.13 · 11,85 s · «manzana al fallo»",
+    "21:31.62 · 11,21 s · la camarera explica",
+    "19:39.58 · 11,01 s · la hoja con tierra"
+   ],
+   "por_que": "Se deja sin cortar cuando la cara va cambiando (cítrico, ostra), cuando la cámara viaja a otra persona o cuando explica otro. Entre tomas largas, jump cuts de 0,3–2,5 s."
+  },
+  "fotos": "7 fotos o imágenes fijas, 1,07–2,64 s: 6 van QUIETAS (escala 1,000, medida con fiabilidad ≥ 0,99) y solo la de los tres hermanos crece ×1,039 en 2,07 s (1:27.09)."
+ },
+ "planos_vacios": {
+  "criterio": "Plano, o trozo de plano, sin una cara reconocible: suelo, pared, techo, pasillo, cielo, espaldas o sitio sin nadie. No entran los detalles de plato, las fotos, la web ni la cocina con cocineros. Los selfies con techo detrás (13:16.56, 14:07.01, 14:21.43) tampoco: hay cara. Tampoco el servicio con manos trabajando.",
+  "total": 32,
+  "como_se_cuentan": "21 entradas en la parte 1 (27 planos enteros y 4 trozos) y 11 trozos en la parte 2",
+  "segundos": 51.8,
+  "pct_del_video": 2.8,
+  "vacio_de_verdad": {
+   "trozos": 13,
+   "segundos": 5.8,
+   "pct_del_video": 0.3,
+   "lista": [
+    "4:04.08 (1,5 s, la espalda de Soul al entrar)",
+    "4:06.9 (0,7 s, barrido)",
+    "12:06.7 (0,65 s, barrido)",
+    "8 barridos del selfie de Nil a Soul o al revés, de 6–10 f cada uno (≈ 2,1 s en total)",
+    "23:16.9 (0,5 s, la tabla de cortar tapa casi todo el cuadro)",
+    "30:41.8 (0,3 s, la cámara sube al cielo para acabar) y 6 f de negro"
+   ]
+  },
+  "resumen": "Ni un plano de suelo, techo, pared o cielo puesto por descuido en 30 min. Lo vacío de verdad suma ≈ 5,8 s y siempre es un trozo de una toma que va a algún sitio (alguien entra, la cámara gira a quien contesta, el final). Lo demás enseña justo lo que se nombra o el sitio al que se llega. Y en los 14 min de mesa no hay ningún plano sin nadie elegido a propósito: si no hay plato que enseñar, se queda en la cara.",
+  "por_que_no_se_nota": [
+   "Duran 0,87–1,74 s sobre la voz (los 3 más largos, 2,3–3,0 s, son bodega, árboles y mesa).",
+   "Se mueven todos. Zoom liso de 9–12 %/s en las fachadas y un comedor (0:35.97, 0:49.12, 0:54.65, 6:05.60), avance andando en camino y bodega, paneo en el resto.",
+   "Cuando se puede, hay un nombre escrito que leer: cartel y pared del montaje (0:37.10, 0:40.17), fachada (0:49.12) y La Masia (2:30.62).",
+   "Sin voz, o llevan música o alguien cruza el plano.",
+   "El barrido va a quien contesta: dura 6–10 f y al otro lado hay una cara.",
+   "La mesa no tiene vacíos: detrás de Nil hay siempre cristal, árboles, copas y gente que pasa.",
+   "Lo que podría ser relleno (el patio, las copas, la sala) no se usa nunca para tapar: si no hay plato que enseñar, se queda en la cara."
+  ],
+  "los_tres_que_fallan": "0:54.65 («reventado» sobre un comedor vacío), 5:13.05 («la gente trabajando» y no se distingue a nadie) y, menos, 0:55.96.",
+  "censo": [
+   {
+    "t": "0:35.97",
+    "dur_s": 5.67,
+    "que_se_ve": "5 planos seguidos: la casa, el cartel de Can Roca, la terraza, cocineros emplatando y la pared con el nombre",
+    "que_se_dice": "(nada; música a nivel de voz). La voz vuelve 32 f antes de acabar",
+    "veredicto": "admitido: montaje",
+    "por_que": "Cierra la intro. 0,87–1,47 s por plano, cada uno con un sitio reconocible o un nombre escrito, y todos en movimiento."
+   },
+   {
+    "t": "0:47.81",
+    "dur_s": 1.3,
+    "que_se_ve": "terraza de Can Roca con las mesas puestas y nadie",
+    "que_se_dice": "«era el restaurante de los padres»",
+    "veredicto": "admitido",
+    "por_que": "Es el sitio del que habla. Paneo."
+   },
+   {
+    "t": "0:49.12",
+    "dur_s": 1.6,
+    "que_se_ve": "fachada",
+    "que_se_dice": "«¿vale? Que se llamaba Can Roca»",
+    "veredicto": "admitido",
+    "por_que": "Se nombra el sitio y se lee el rótulo. Zoom ×1,20 (11,9 %/s)."
+   },
+   {
+    "t": "0:53.62",
+    "dur_s": 4.07,
+    "que_se_ve": "tres comedores vacíos seguidos (1,03 + 1,30 + 1,74 s)",
+    "que_se_dice": "«…mañana y también está reventado. O sea, es muy grande, tiene muchísimas mesas»",
+    "veredicto": "admitido a medias: contradice la palabra",
+    "por_que": "«Reventado» (lleno) cae en el fotograma del corte a un comedor VACÍO. Vale para «muy grande» y «muchísimas mesas»; para «reventado» es un fallo. Se salva porque dura 1 s y la frase sigue."
+   },
+   {
+    "t": "2:30.62",
+    "dur_s": 3.94,
+    "que_se_ve": "cartel «La Masia (I+R)» y camino de grava entre árboles",
+    "que_se_dice": "(nada; música)",
+    "veredicto": "admitido: cambio de sitio",
+    "por_que": "Dos planos y no uno: el cartel dice dónde, el camino lleva hasta allí (avance andando, ×1,42 en 2,0 s)."
+   },
+   {
+    "t": "3:08.82",
+    "dur_s": 2.17,
+    "que_se_ve": "el huerto, detalle y general",
+    "que_se_dice": "«y estos huertos de aquí se usan también para experimentar»",
+    "veredicto": "admitido",
+    "por_que": "La palabra «huertos» llega 7 f después del corte."
+   },
+   {
+    "t": "4:04.08",
+    "dur_s": 1.5,
+    "que_se_ve": "la espalda y la capucha de Soul llenando el cuadro mientras entra; hay un jump cut dentro (f7336)",
+    "que_se_dice": "«¿Entras? Pizarrita»",
+    "veredicto": "vacío de verdad, admitido",
+    "por_que": "Es la entrada al sitio en plano secuencia. El jump cut quita el trozo en que no se ve nada y cae ya con la pizarra al lado."
+   },
+   {
+    "t": "4:06.9",
+    "dur_s": 0.7,
+    "que_se_ve": "barrido de la pizarra a la cara de Soul",
+    "que_se_dice": "«¿Qué pone?»",
+    "veredicto": "vacío de verdad, admitido",
+    "por_que": "La cámara va de la pregunta a quien contesta. Es movimiento con destino, no reencuadre."
+   },
+   {
+    "t": "4:13.2",
+    "dur_s": 1.1,
+    "que_se_ve": "sala de reuniones sin nadie, con la mesa ocupada",
+    "que_se_dice": "«A ver, está guay. Es como sala de reuniones»",
+    "veredicto": "admitido",
+    "por_que": "Es lo que se enseña; la cámara vuelve sola a Nil."
+   },
+   {
+    "t": "4:44.18",
+    "dur_s": 3.04,
+    "que_se_ve": "pasillo de la bodega con cajas y botellas",
+    "que_se_dice": "«(Luego veremos) la bodega, porque hay como 75.000 vinos aquí»",
+    "veredicto": "admitido",
+    "por_que": "Entra 2 f antes de «bodega». Avance rápido (≈ 18 %/s) y bordes desenfocados: es un adelanto, y se nota que no es «ahora»."
+   },
+   {
+    "t": "4:52.63",
+    "dur_s": 2.54,
+    "que_se_ve": "patio con pared y suelo; Nil, pequeño y de espaldas, entra por la puerta",
+    "que_se_dice": "(nada, 2,57 s de hueco; solo ambiente)",
+    "veredicto": "admitido: transición con acción",
+    "por_que": "Pared y suelo llenan ≈ 90 % del cuadro. Se sostiene porque alguien cruza una puerta y el plano siguiente está ya dentro. Es el único plano sin voz ni música que no es comida."
+   },
+   {
+    "t": "5:01.97",
+    "dur_s": 1.57,
+    "que_se_ve": "pared llena de fotos",
+    "que_se_dice": "«Todo está lleno de… Tiene mucha historia»",
+    "veredicto": "admitido",
+    "por_que": "La pared es el tema. Sin esas fotos sería una pared."
+   },
+   {
+    "t": "5:13.05",
+    "dur_s": 1.23,
+    "que_se_ve": "oficina con lámparas, sin que se distinga a nadie",
+    "que_se_dice": "«la gente trabajando por ahí»",
+    "veredicto": "admitido a medias",
+    "por_que": "Dice «la gente» y casi no se ve gente. Corto, y cierra la frase «os enseño la parte de arriba»."
+   },
+   {
+    "t": "6:05.60",
+    "dur_s": 1.7,
+    "que_se_ve": "la casa",
+    "que_se_dice": "«antes. El castillito este. Todo esto es (propiedad de la familia)»",
+    "veredicto": "admitido",
+    "por_que": "Se nombra 12 f después del corte. Zoom ×1,22."
+   },
+   {
+    "t": "9:35.17",
+    "dur_s": 1.3,
+    "que_se_ve": "Nil y Joan de espaldas andando junto a los platos",
+    "que_se_dice": "«Y esta ya es la parte (de Jordi)»",
+    "veredicto": "admitido: desplazamiento",
+    "por_que": "Van de una zona a otra: 39 f y la píldora de la zona nueva sale en el corte siguiente."
+   },
+   {
+    "t": "12:04.19",
+    "dur_s": 1.27,
+    "que_se_ve": "vestíbulo con palmeras y cristal",
+    "que_se_dice": "«(todo lo que es la) arquitectura del restaurante»",
+    "veredicto": "admitido",
+    "por_que": "Palabra a 6 f del corte."
+   },
+   {
+    "t": "12:06.7",
+    "dur_s": 0.65,
+    "que_se_ve": "barrido del jardín a la puerta al final de un selfie",
+    "que_se_dice": "«…a una sala privada. Están»",
+    "veredicto": "vacío de verdad, admitido",
+    "por_que": "El selfie se gira hacia donde entran y el corte siguiente ya enseña la bodega. Dura 20 f."
+   },
+   {
+    "t": "12:07.36",
+    "dur_s": 2.57,
+    "que_se_ve": "el sumiller, de perfil y luego de espaldas, delante de las botellas",
+    "que_se_dice": "«aquí. Vamos para (allá)»",
+    "veredicto": "admitido",
+    "por_que": "Hay una persona guiando."
+   },
+   {
+    "t": "12:48.07",
+    "dur_s": 4.33,
+    "que_se_ve": "tres pasillos y estantes de botellas (1,33 + 1,30 + 1,70 s)",
+    "que_se_dice": "(nada; música). Antes dice «un número inhumano»",
+    "veredicto": "admitido: montaje",
+    "por_que": "Enseña el número que acaba de decir. 3 encuadres distintos, los 3 en movimiento."
+   },
+   {
+    "t": "13:51.03",
+    "dur_s": 2.34,
+    "que_se_ve": "árboles del patio interior",
+    "que_se_dice": "«los árboles que hay aquí en medio son árboles típicos de aquí, de Girona»",
+    "veredicto": "admitido",
+    "por_que": "Palabra a 4 f del corte."
+   },
+   {
+    "t": "14:04.04",
+    "dur_s": 2.97,
+    "que_se_ve": "la mesa puesta, sin nadie",
+    "que_se_dice": "«(justo) aquí detrás»… y 2 s sin voz",
+    "veredicto": "admitido",
+    "por_que": "Es el destino de todo lo anterior. El más largo de los de sitio, y a propósito: baja el ritmo antes de sentarse."
+   },
+   {
+    "t": "18:43.3 · 18:45.1 · 18:52.3 · 18:54.3 · 18:55.9",
+    "dur_s": 1.3,
+    "que_se_ve": "techo, columna y cristal barridos al girar el selfie",
+    "que_se_dice": "«¿Igual que el langostino?» / «Es como mazo cabezas de gamba todo el rato»",
+    "veredicto": "vacío de verdad, admitido",
+    "por_que": "Pregunta → cámara al que contesta → vuelta. Se deja el camino entero porque el ritmo es el de la conversación."
+   },
+   {
+    "t": "23:16.9",
+    "dur_s": 0.5,
+    "que_se_ve": "la tabla de madera inclinada llena el cuadro (la camarera la retira)",
+    "que_se_dice": "«entonces hemos hecho como una pasta, una masa»",
+    "veredicto": "vacío de verdad, admitido",
+    "por_que": "Es la propia acción del servicio, en mitad de la explicación. 15 f."
+   },
+   {
+    "t": "27:07.9 · 27:09.7 · 28:28.2",
+    "dur_s": 0.8,
+    "que_se_ve": "barridos de selfie",
+    "que_se_dice": "«Sabe a madera.» / «sabe a trufa»",
+    "veredicto": "vacío de verdad, admitido",
+    "por_que": "Lo mismo: de quien pregunta a quien prueba."
+   },
+   {
+    "t": "30:18.85",
+    "dur_s": 1.3,
+    "que_se_ve": "aparcamiento, asfalto y cielo blanco; Nil, de espaldas y pequeño, va hacia Laia",
+    "que_se_dice": "(nada) y enseguida «Laia, ¿qué tal?»",
+    "veredicto": "admitido: cambio de sitio con acción",
+    "por_que": "El único plano abierto de la segunda mitad. Se sostiene porque hay un encuentro: los dos se abrazan a los 2 s (30:20.9) y la cámara llega andando hasta ellos."
+   },
+   {
+    "t": "30:41.8",
+    "dur_s": 0.3,
+    "que_se_ve": "la cámara sube, borrosa, de los dos al cielo",
+    "que_se_dice": "acaba de decir «Laia»",
+    "veredicto": "vacío de verdad, admitido: es el final",
+    "por_que": "9 f de subida y 6 f de negro. Sustituye a la pantalla final."
+   }
+  ],
+  "servicio_sin_cara": {
+   "segundos": 14.1,
+   "lista": [
+    "20:55.79 pan, 1,87 s",
+    "23:18.86 platos y manos, 5,67 s",
+    "23:24.54 y 23:27.27 abren la trufa, 5,54 s",
+    "25:09.37 lenguado, 1,03 s"
+   ],
+   "nota": "Hay manos trabajando y es lo que se explica: no cuentan como vacíos. De 23:24.75 a 23:30.2 no habla nadie (5,5 s) y no se tapa: se oye el cuchillo."
+  }
+ },
+ "humor": [
+  {
+   "t": "0:57.69–1:05.0",
+   "que_pasa": "Saludan al padre, «el capo, el jefe», y Nil enseña el anillo a cámara: «casi le beso el anillo… Vito Corleone»",
+   "antes": "3,54 s de la escena real del saludo, con su sonido",
+   "remate": "1:01.23, el dedo hacia la lente",
+   "despues": "≈ 0,5 s; jump cut en 1:04.80 y sigue con el menú del día",
+   "subrayado": "Ninguno: ni texto ni sonido. El gesto a cámara basta",
+   "se_deja_aunque_sea_feo": "El primer plano es una mano desenfocada"
+  },
+  {
+   "t": "4:04.78–4:12.35",
+   "que_pasa": "Soul entra, hay una pizarra: «¿Qué pone?» «No lo sé» … «Ah, es en catalán. Bienvenido, pues claro» … «Yo no parlo catalán»",
+   "antes": "1,4 s de espaldas",
+   "remate": "4:08.1, cara de Soul sin saber qué decir",
+   "despues": "se le deja en plano ≈ 1,5 s callado",
+   "subrayado": "Sin cortar: la gracia es la cara",
+   "se_deja_aunque_sea_feo": "Capucha y barrido incluidos"
+  },
+  {
+   "t": "4:27.90–4:31.87",
+   "que_pasa": "Cuenta a los hermanos con los dedos y se le queda levantado solo el dedo corazón",
+   "antes": "El golpe ×1,63 llega ANTES de la gracia (f8029), en «El otro es Joan, que es el…»",
+   "remate": "f8045: queda solo el dedo corazón. Lo aguanta 40 f mirando a cámara",
+   "despues": "f8085: 14 f de primerísimo plano estirado a lo ancho y con el fondo hecho un remolino, riéndose; f8099 vuelve al plano normal, aún riéndose",
+   "subrayado": "Zoom por corte + cara deformada. Ningún efecto de sonido: en el espectrograma solo está su risa",
+   "se_deja_aunque_sea_feo": "Es una toma fallida y la repite entera: «El otro es Joan, que es el…» / «El otro es Joan, que es el cocinero»"
+  },
+  {
+   "t": "4:35–4:44",
+   "que_pasa": "«No es que sea un catador de vinos. No, no…» y a los 4 s: «Los sommeliers son los catadores de vino»",
+   "antes": "8,34 s de explicación",
+   "remate": "4:40.21, se corrige",
+   "despues": "1,9 s",
+   "subrayado": "Jump cut seco en la corrección",
+   "se_deja_aunque_sea_feo": "Dudar y corregirse delante de la cámara"
+  },
+  {
+   "t": "5:47.85–5:49.72",
+   "que_pasa": "Al decir que la cocina es «un plató», sale Jordi echándose algo a la boca y mirando a cámara",
+   "antes": "0",
+   "remate": "5:48.4, la mirada",
+   "despues": "1,3 s casi quieto",
+   "subrayado": "Corte seco; el clip lleva bordes desenfocados"
+  },
+  {
+   "t": "6:33.23–6:37.93",
+   "que_pasa": "«Jordi es un tío muy creativo»: en su clip prueba el plato, pone caras, se tumba en la encimera y desaparece; acaba la cocina vacía y una bota que asoma",
+   "antes": "1,8 s de «podría ser perfectamente un drop de milkshake»",
+   "remate": "6:36.0–6:37.0, se va del cuadro",
+   "despues": "0,9 s de cocina vacía con la bota",
+   "subrayado": "La voz de Nil no lo comenta: dice lo creativo que es y la imagen lo prueba"
+  },
+  {
+   "t": "7:34.19–7:35.12",
+   "que_pasa": "El subtítulo de Joan pone «17 aperitivos» y 28 f después cambia a «16* aperitivos»",
+   "antes": "28 f",
+   "remate": "el asterisco",
+   "despues": "44 f",
+   "subrayado": "Solo el texto. Corrige el dato sin cortar a Joan ni parar la visita"
+  },
+  {
+   "t": "9:57–10:01.73",
+   "que_pasa": "Nil dice que los bonsáis «son un postre… uno de los platos de postre que luego veremos» y Joan le corrige: «De hecho es un entrante, es un aperitivo»",
+   "antes": "10,9 s de conversación en un plano",
+   "remate": "10:01.27: 14 f de la cara de Nil pensativo, ×2,0",
+   "despues": "vuelve al plano de los tres",
+   "subrayado": "Golpe a quien ESCUCHA, no a quien habla. Mudo"
+  },
+  {
+   "t": "13:11.56–13:23.24",
+   "que_pasa": "Dice «Grisling», nota que lo dice mal, pregunta al sumiller y repite la palabra dos veces: «Vale, vale. Madre mía, tengo que aprender»",
+   "antes": "5 s de explicación convencida",
+   "remate": "13:16.56, entra el sumiller en el selfie riéndose",
+   "despues": "≈ 3 s de risas",
+   "subrayado": "Nada",
+   "se_deja_aunque_sea_feo": "Selfie muy oscuro, contrapicado, con techo"
+  },
+  {
+   "t": "14:28.93–14:33.47",
+   "que_pasa": "Tres planos sin voz con la toallita caliente: Nil la coge, Soul se tapa la cara, Nil la enseña",
+   "antes": "«para poder disfrutarlo al máximo»",
+   "remate": "14:32.24",
+   "despues": "1,2 s y «vamos a empezar a comer, chaval»",
+   "subrayado": "El sonido de la sala; sin música"
+  },
+  {
+   "t": "14:48.15",
+   "que_pasa": "«Vamos a por 32 platos, a ver qué pasa», mirando fijo a cámara",
+   "antes": "—",
+   "remate": "golpe ×1,28",
+   "despues": "1,97 s",
+   "subrayado": "Corte a él más cerca"
+  },
+  {
+   "t": "15:55.09–16:02.19",
+   "que_pasa": "Nil encuentra sabor a seta; Soul bebe en silencio: «No me sabe a seta.»",
+   "antes": "1,43 s de Soul bebiendo, sin voz",
+   "remate": "15:58.56, con subtítulo",
+   "despues": "≈ 3 s: «¿No te sabe a seta? Bueno, un poco así»",
+   "subrayado": "Subtítulo (no se le entiende) y el corte a él callado antes"
+  },
+  {
+   "t": "16:34.56–16:42.07",
+   "que_pasa": "Mastica, mira a cámara y dice «Todas… mis reacciones van a ser así, no sé qué deciros»",
+   "antes": "4,57 s masticando sin hablar",
+   "remate": "16:39.13, golpe ×1,54 en «todas»",
+   "despues": "0,87 s y vuelve por corte",
+   "subrayado": "Golpe en la primera palabra. Se ríe de su propio vídeo: avisa de que va a repetir «es una locura»"
+  },
+  {
+   "t": "17:56.24–18:11.9",
+   "que_pasa": "Se come la primera ostra de su vida, «y seguramente la última»",
+   "antes": "6,4 s de anuncio en el mismo plano",
+   "remate": "18:02.6–18:06.5, 3,8 s callado con la cara cambiando",
+   "despues": "«Es una locura» con golpe ×1,44 de 0,70 s (18:06.49) y luego la explicación, ×1,0",
+   "subrayado": "Nada durante la cara; el golpe llega DESPUÉS, con la palabra",
+   "se_deja_aunque_sea_feo": "10,24 s sin cortar, con la boca llena"
+  },
+  {
+   "t": "18:30.91–18:35.71",
+   "que_pasa": "Muerde el langostino y salta: «¡Hey!» y algo que suena a «¡Quema!»",
+   "antes": "«hay que dejarlo cocinar un poco, pero bueno, voy para adelante»",
+   "remate": "18:31.7",
+   "despues": "≈ 3 s de cara",
+   "subrayado": "Nada. Se corta la espera y se deja el fallo"
+  },
+  {
+   "t": "18:43.3–18:57.3",
+   "que_pasa": "«¿Igual que el langostino?»: Soul prueba la sopa a contraluz y suelta «Es como mazo cabezas de gamba todo el rato»",
+   "antes": "2,44 s de Soul bebiendo",
+   "remate": "18:53.03, con subtítulo",
+   "despues": "la cámara vuelve a Nil, que lo repite",
+   "subrayado": "Selfie que gira sin cortar + subtítulo",
+   "se_deja_aunque_sea_feo": "Soul casi negro contra la ventana"
+  },
+  {
+   "t": "18:57.30–19:16.19",
+   "que_pasa": "La cuchara de cítrico: muecas, «qué locura es esta», «¿Qué es esta m**rda?». Soul: «No me asustes…». Corte a Soul probándola",
+   "antes": "4,8 s de muecas sin hablar (19:01.0)",
+   "remate": "19:07.58, subtítulo censurado de 0,57 s",
+   "despues": "0,7 s hasta «No me asustes…»; corte a Soul, 6,24 s: el miedo ya está puesto y falta verle a él",
+   "subrayado": "La cara muy cerca (selfie), 12,65 s sin cortar. Ni música ni efecto"
+  },
+  {
+   "t": "20:22.45–20:38.14",
+   "que_pasa": "«Es el primer plato que no me gusta… me parece alucinante, Jordi, pero qué jodienda dejar esto»",
+   "antes": "2,3 s normal",
+   "remate": "dos golpes: 20:24.72 ×1,23 en «A mí el gazpacho no…» y 20:35.17 ×1,38 en «qué jodienda»",
+   "despues": "2,97 s y corte seco a «vamos con este de mandarina»",
+   "subrayado": "El «no» lleva más golpe que los «sí»: da crédito a los elogios"
+  },
+  {
+   "t": "22:14.53–22:21.24",
+   "que_pasa": "No consigue coger los guisantes: «¿Puedes o no?» «No.» «¿Te ayudo?» «No, ya lo tengo»",
+   "antes": "4,37 s peleando con la cuchara",
+   "remate": "22:20.51: 0,73 s de detalle ×2,66 de la cuchara",
+   "despues": "vuelve al plano normal",
+   "subrayado": "El detalle enseña el fallo mientras él dice «ya lo tengo»: la imagen le lleva la contraria"
+  },
+  {
+   "t": "22:40.26–23:09.29",
+   "que_pasa": "Soul: «¿Y te gustan tubérculos, bro?» «Comérculos, sí». Un pase después: «ese es el culo más potente»",
+   "antes": "0 (llega encima de la camarera)",
+   "remate": "22:41.5, Nil se ríe con ella detrás",
+   "despues": "1,5 s de risa; vuelve en 23:03",
+   "subrayado": "Nada; vuelve 20 s más tarde"
+  },
+  {
+   "t": "23:39.58–23:54.40",
+   "que_pasa": "«Este plato le vamos a cambiar el nombre: lo voy a llamar trufa al fallo». La cartela ya pone «Trufa al fallo»",
+   "antes": "la cartela entra en 23:39.72, 2,5 s ANTES de que diga el nombre",
+   "remate": "23:42.2",
+   "despues": "12 s de trufas; cierra con «Jordi, si ves el vídeo, vamos a cambiarle el nombre»",
+   "subrayado": "El rótulo oficial del menú se pone de su parte. Sin ningún aviso"
+  },
+  {
+   "t": "24:01.6 y 27:40.13",
+   "que_pasa": "Vuelve la broma: «zanahoria al fallo v2», «manzana al fallo lo llamo yo, chavales»",
+   "antes": "22 s y 4 min después de la primera",
+   "remate": "al ver el plato",
+   "despues": "sigue sin parar",
+   "subrayado": "Solo la repetición; aquí la cartela pone el nombre bueno"
+  },
+  {
+   "t": "24:29.37–24:30.60",
+   "que_pasa": "Se ríe con la boca llena, medio fuera de cuadro",
+   "antes": "la explicación seria de la cococha",
+   "remate": "24:29.37",
+   "despues": "1,23 s y jump cut",
+   "subrayado": "Se le deja descentrado"
+  },
+  {
+   "t": "25:36.33–25:42.67",
+   "que_pasa": "«De mis crustáceos favoritos el cigala» «¿El cigala? El cigala no, la cigala». «El Cigala, de mis cantantes favoritos»",
+   "antes": "4,80 s de duda con Soul fuera de plano",
+   "remate": "25:41.14, golpe ×1,34",
+   "despues": "1,53 s y 2,8 s callado comiendo",
+   "subrayado": "Golpe por corte en el remate y silencio detrás"
+  },
+  {
+   "t": "26:18.44–26:25.15",
+   "que_pasa": "Adivina la carne: «Es paloma… va a ser paloma». Corte al plato siguiente y, mirándolo: «Ya sé por qué vino Grefg»",
+   "antes": "12,5 s de teorías",
+   "remate": "26:20.35, golpe ×1,43",
+   "despues": "1,03 s y corte al plato: el golpe es lo último del pase",
+   "subrayado": "Dos golpes separados por el plato (26:20.35 y 26:23.72, ×1,43)"
+  },
+  {
+   "t": "26:31.22–26:35.13",
+   "que_pasa": "Llega la liebre: «Heavy. La tortuga siempre acaba ganando»",
+   "antes": "1 s mirando el plato",
+   "remate": "26:33.9",
+   "despues": "corte directo al plato",
+   "subrayado": "Nada"
+  },
+  {
+   "t": "26:55.05–27:13.60",
+   "que_pasa": "El helado de lápiz: «No te sé decir a qué sabe»… «Conclusión: sabe a trufa». Soul: «Sabe a madera.» «Es verdad, como si chuparas un lápiz»",
+   "antes": "10 s de dudas en 5 planos",
+   "remate": "27:06.96, subtítulo de Soul",
+   "despues": "2,6 s y Nil lo desarrolla",
+   "subrayado": "Selfie que gira a Soul y vuelve"
+  },
+  {
+   "t": "27:13.60–27:38.02",
+   "que_pasa": "Trata un té con leche con la seriedad de un catador: «es un sólido 8 de té negro con leche»",
+   "antes": "14,8 s de preparación; se lo bebe callado (2,7 s)",
+   "remate": "27:31.78, segundo golpe seguido: ×1,21 y luego ×1,42",
+   "despues": "3,57 s de cara",
+   "subrayado": "Escalera de dos golpes. La píldora «nil» sale al citar su Instagram"
+  },
+  {
+   "t": "28:18.46–28:36.41",
+   "que_pasa": "Le toca a Soul: «¿A que sabe a trufa?». Nil: «A mí me sabe a Nocilla, tío»; se tapa la cara",
+   "antes": "8 s de Soul oliendo y probando a contraluz",
+   "remate": "28:30.5",
+   "despues": "3,5 s con la mano en la cara",
+   "subrayado": "Nada: la desproporción (plato de tres estrellas = Nocilla)"
+  },
+  {
+   "t": "28:50.90–28:57.77",
+   "que_pasa": "«Sabe a lo que no… es muy pesado, ¿sabes?» «¿A lo que huele?» Camarera: «Aire.»",
+   "antes": "1,7 s",
+   "remate": "28:55.37, subtítulo de 0,63 s",
+   "despues": "1,7 s",
+   "subrayado": "Subtítulo a la única palabra de ella"
+  },
+  {
+   "t": "28:58.57–29:08.55",
+   "que_pasa": "Corte sin explicación a Nil con unas gafas de realidad virtual tocando el aire: «sé que no veis nada, pero mola»",
+   "antes": "0: sale con las gafas puestas",
+   "remate": "29:03.07, 0,47 s en «Mola, ¿eh?»",
+   "despues": "5,0 s más; la explicación viene DESPUÉS, en 29:11.82",
+   "subrayado": "Primero la imagen absurda, luego el porqué. 5 planos en 10 s"
+  },
+  {
+   "t": "29:36.54–29:51.72",
+   "que_pasa": "Le pregunta a Jordi Roca por su bombón favorito: «Es como un Ferrero Rocher»… «Pero con más chocolate»… «De p*ta madre»",
+   "antes": "1,7 s de dedo señalando",
+   "remate": "29:39.71, subtitulado",
+   "despues": "lo repite y lo remata en 29:50.12",
+   "subrayado": "Subtítulo; el taco del cocinero se deja, censurado"
+  },
+  {
+   "t": "30:24.59–30:29.43",
+   "que_pasa": "La fan contesta tan bien que Nil dice «Laia, parece que vengas de actor pagado»",
+   "antes": "«¿Quieres despedir el vídeo?»",
+   "remate": "30:27.5",
+   "despues": "1,4 s de risa; jump cut",
+   "subrayado": "Nada"
+  }
+ ],
+ "humor_en_numeros": {
+  "momentos": 33,
+  "por_minuto": 1.07,
+  "con_zoom": 10,
+  "con_texto": 8,
+  "con_efecto_de_sonido": 0,
+  "con_deformacion": 1,
+  "tiempo_antes_del_remate": "de 0 a 15 s; lo normal, 1,5–6 s de cara o de situación",
+  "tiempo_despues": "0,5–3,6 s con la cara en plano; casi nunca se corta en el remate",
+  "lo_importante": "33 bromas y ni un efecto de sonido ni un rótulo de comentario. Las hacen cuatro cosas: una cara que se deja un segundo más, el golpe en la primera palabra del remate, otra persona que le lleva la contraria y la repetición («al fallo», tres veces)."
+ },
+ "letras": {
+  "total": {
+   "piezas": 90,
+   "segundos_con_letra": 285.1,
+   "pct_del_video": 15.5,
+   "por_minuto": 2.9,
+   "nota": "Dos de cada tres segundos con letra son de cartela de pase (183,8 s)."
+  },
+  "tipos": [
+   {
+    "tipo": "texto de premisa",
+    "n": 1,
+    "segundos": 5.0,
+    "donde": [
+     "0:11.44–0:16.45"
+    ],
+    "detalle": "«EL MEJOR RESTAURANTE DEL MUNDO», una línea al 87 % del ancho, y ≈ 88 %, sans extranegra blanca (parecidas: Figtree 800, Inter Tight 600), mayúscula 5,1 % del alto, sombra suave y sin caja. Entra palabra a palabra con la voz, 0–7 f antes, de gris translúcido a blanco en 4–5 f; sale desenfocada y fundida en 12 f. Va por DELANTE del jersey."
+   },
+   {
+    "tipo": "cartela de pase",
+    "n": 31,
+    "segundos": 183.8,
+    "donde": [
+     "15:14.5 MAGIA Y TRANSVERSALIDAD",
+     "16:02.66 Tradición",
+     "16:09.64 Memoria",
+     "16:16.44 Academicismo",
+     "16:21.98 Producto",
+     "17:20.67 Paisaje",
+     "17:27.61 Poesía",
+     "17:32.38 Vino",
+     "18:16.46 Innovación",
+     "19:16.19 Libertad",
+     "19:20.86 Atrevimiento",
+     "19:24.56 Perfume",
+     "20:05.90 Sentido de humor",
+     "20:10.41 Cromatismo",
+     "20:14.81 Dulce",
+     "21:28.72 Fresco y maduro",
+     "22:03.32 Guisantes con ortiguilla y algarroba",
+     "22:36.69 Pétalos",
+     "23:39.72 Trufa al fallo",
+     "24:02.61 Gnoqui de zanahoria",
+     "24:22.46 Cococha de merluza con calçot",
+     "24:44.88 Gamba de Palamós",
+     "25:09.57 Lenguado a la brasa",
+     "25:30.36 Cigala con parfait de pularda",
+     "25:57.66 Raviolis de pintada",
+     "26:21.58 Tatin de cochinillo",
+     "26:35.36 Torrija de liebre",
+     "26:50.78 Granizado y sorbete de lápiz",
+     "27:38.36 Manzana verde",
+     "28:02.58 Coliflor con mantequilla y avellana",
+     "28:36.61 Perfume trinitario"
+    ],
+    "detalle": "Título serif de alto contraste naranja (#C8801C) sobre caja blanca (8,5 % del alto; mayúscula 5,3 %) y descripción blanca con sombra al 2,8 %, abajo a la izquierda. La caja entra por la izquierda en 11–24 f con frenada y la descripción va detrás, línea a línea (la última se para ≈ 1,5 s después). Sale por el mismo lado acelerando, en 12–20 f. Todo pasa por debajo: manos, copas y platos.",
+    "cuando": "Sueltas, 0–14 f después del corte al plato (mediana 6 en la segunda parte). En tres casos entra antes (−1, −5 y −18 f).",
+    "duracion": "Fija de plantilla, ≈ 6,2 s (6,1–6,5). Si viene otra detrás, se acorta a 3,5–5,0 s y deja 6–23 f sin letra.",
+    "frente_al_corte": "En 16:02–16:21, con un plato por plano, acaba 2–3 f antes del corte al siguiente. En lo demás cruza el corte: 25 de 26 siguen sobre la cara de Nil, hasta 3 cortes.",
+    "cada_una": [
+     {
+      "titulo": "Paisaje",
+      "entra": "17:20.67",
+      "dura_s": 6.24,
+      "frente_al_corte_f": "+20 (sobre Nil, sin plano de plato)"
+     },
+     {
+      "titulo": "Poesía",
+      "entra": "17:27.61",
+      "dura_s": 4.57,
+      "frente_al_corte_f": "en la misma toma"
+     },
+     {
+      "titulo": "Vino",
+      "entra": "17:32.38",
+      "dura_s": 6.17,
+      "frente_al_corte_f": "en la misma toma"
+     },
+     {
+      "titulo": "Innovación",
+      "entra": "18:16.46",
+      "dura_s": 6.37,
+      "frente_al_corte_f": "−5"
+     },
+     {
+      "titulo": "Libertad",
+      "entra": "19:16.19",
+      "dura_s": 4.44,
+      "frente_al_corte_f": "0 (sobre Nil)"
+     },
+     {
+      "titulo": "Atrevimiento",
+      "entra": "19:20.86",
+      "dura_s": 3.47,
+      "frente_al_corte_f": "en la misma toma"
+     },
+     {
+      "titulo": "Perfume",
+      "entra": "19:24.56",
+      "dura_s": 6.17,
+      "frente_al_corte_f": "en la misma toma"
+     },
+     {
+      "titulo": "Sentido de humor",
+      "entra": "20:05.90",
+      "dura_s": 4.04,
+      "frente_al_corte_f": "0"
+     },
+     {
+      "titulo": "Cromatismo",
+      "entra": "20:10.41",
+      "dura_s": 3.64,
+      "frente_al_corte_f": "−1"
+     },
+     {
+      "titulo": "Dulce",
+      "entra": "20:14.81",
+      "dura_s": 6.11,
+      "frente_al_corte_f": "−18"
+     },
+     {
+      "titulo": "Fresco y maduro",
+      "entra": "21:28.72",
+      "dura_s": 6.41,
+      "frente_al_corte_f": "dentro de la toma, al subir la cámara a la cara"
+     },
+     {
+      "titulo": "Guisantes con ortiguilla y algarroba",
+      "entra": "22:03.32",
+      "dura_s": 6.77,
+      "frente_al_corte_f": "+1"
+     },
+     {
+      "titulo": "Pétalos",
+      "entra": "22:36.69",
+      "dura_s": 5.97,
+      "frente_al_corte_f": "+13"
+     },
+     {
+      "titulo": "Trufa al fallo",
+      "entra": "23:39.72",
+      "dura_s": 6.11,
+      "frente_al_corte_f": "+4"
+     },
+     {
+      "titulo": "Gnoqui de zanahoria",
+      "entra": "24:02.61",
+      "dura_s": 6.27,
+      "frente_al_corte_f": "+6"
+     },
+     {
+      "titulo": "Cococha de merluza con calçot",
+      "entra": "24:22.46",
+      "dura_s": 6.57,
+      "frente_al_corte_f": "+3"
+     },
+     {
+      "titulo": "Gamba de Palamós",
+      "entra": "24:44.88",
+      "dura_s": 6.27,
+      "frente_al_corte_f": "+6"
+     },
+     {
+      "titulo": "Lenguado a la brasa",
+      "entra": "25:09.57",
+      "dura_s": 6.27,
+      "frente_al_corte_f": "+6"
+     },
+     {
+      "titulo": "Cigala con parfait de pularda",
+      "entra": "25:30.36",
+      "dura_s": 6.47,
+      "frente_al_corte_f": "+4"
+     },
+     {
+      "titulo": "Raviolis de pintada",
+      "entra": "25:57.66",
+      "dura_s": 6.24,
+      "frente_al_corte_f": "+9"
+     },
+     {
+      "titulo": "Tatin de cochinillo",
+      "entra": "26:21.58",
+      "dura_s": 6.24,
+      "frente_al_corte_f": "+6"
+     },
+     {
+      "titulo": "Torrija de liebre",
+      "entra": "26:35.36",
+      "dura_s": 6.17,
+      "frente_al_corte_f": "+7"
+     },
+     {
+      "titulo": "Granizado y sorbete de lápiz",
+      "entra": "26:50.78",
+      "dura_s": 6.44,
+      "frente_al_corte_f": "+4 (sobre Nil)"
+     },
+     {
+      "titulo": "Manzana verde",
+      "entra": "27:38.36",
+      "dura_s": 6.17,
+      "frente_al_corte_f": "+10"
+     },
+     {
+      "titulo": "Coliflor con mantequilla y avellana",
+      "entra": "28:02.58",
+      "dura_s": 6.71,
+      "frente_al_corte_f": "+2"
+     },
+     {
+      "titulo": "Perfume trinitario",
+      "entra": "28:36.61",
+      "dura_s": 6.24,
+      "frente_al_corte_f": "+6 (sobre Nil)"
+     }
+    ]
+   },
+   {
+    "tipo": "subtítulo",
+    "n": 49,
+    "segundos": 58.5,
+    "donde": [
+     "6:55.42 «A vosotros.»",
+     "7:02.66 «Aquí recibimos a nuestros clientes»",
+     "7:04.42 «y vamos a pasar a la cocina.»",
+     "7:06.23 «¿Quieres?»",
+     "7:10.56 «Exacto, sí.»",
+     "7:25.31 «Esto es una estructura»",
+     "7:27.51 «organizada para poder»",
+     "7:29.05 «dar el servicio a unos 50 clientes»",
+     "7:31.38 «de media…»",
+     "7:32.35 «Que a cada cliente le servimos»",
+     "7:34.19 «17 aperitivos»",
+     "7:35.12 «16* aperitivos»",
+     "7:36.59 «12 platos»",
+     "7:37.86 «3 postres»",
+     "8:15.43 «Esta es la zona donde acabamos»",
+     "8:16.63 «las cocciones de los»",
+     "8:17.96 «platos principales (carnes y pescados)»",
+     "11:57.78 «Pues disfrutarlo y escuchar mucho.»",
+     "15:58.56 «No me sabe a seta.»",
+     "17:49.80 «¿Está bueno?» (Soul)",
+     "18:47.09 «¿Igual que el langostino?» (Soul)",
+     "18:53.03 «Es como mazo cabezas de gamba» (Soul)",
+     "18:55.10 «todo el rato.» (Soul)",
+     "19:07.58 «¿Qué es esta m**rda?» (Nil)",
+     "19:08.81 «No me asustes…» (Soul)",
+     "27:06.96 «Sabe a madera.» (Soul)",
+     "28:52.03 «¿A lo que huele?» (fuera de plano)",
+     "28:55.37 «Aire.» (camarera)",
+     "29:30.34 «Lo bueno es que…» (Jordi)",
+     "29:31.40 «Que es algo que no puedes» (Jordi)",
+     "29:32.90 «documentar con el móvil.» (Jordi)",
+     "29:34.14 «No puedes grabarlo.» (Jordi)",
+     "29:35.47 «Entonces tienes que vivirlo.» (Jordi)",
+     "29:38.44 «Este.» (Jordi)",
+     "29:39.71 «Es como un ferrero rocher.» (Jordi)",
+     "29:42.08 «Pero con más chocolate.» (Jordi)",
+     "29:47.99 «Gracias.» (Jordi)",
+     "29:48.52 «Es como un ferrero rocher pero…» (Jordi)",
+     "29:50.12 «De p*ta madre.» (Jordi)",
+     "29:55.89 «Coliflor.» (Jordi)",
+     "29:57.06 «Es una cosa que no pensamos en postre» (Jordi)",
+     "29:59.50 «porque no…» (Jordi)",
+     "30:00.17 «No se ha explotado.» (Jordi)",
+     "30:04.94 «Sí, de hecho…» (Jordi)",
+     "30:05.80 «La coliflor hervida» (Jordi)",
+     "30:07.94 «tostada, tiene un regusto a avellana.» (Jordi)",
+     "30:11.51 «Sí sí, es curioso…» (Jordi)",
+     "30:12.98 «¿Verdad, David?» (Jordi)",
+     "30:16.31 «A vosotros, chicos.» (Jordi)"
+    ],
+    "detalle": "Blanco para todos, sans seminegra, una línea centrada en y ≈ 89 %, frase normal de 1–8 palabras, mayúscula 3,4 % del alto, sombra suave, sin caja. De golpe al entrar y al salir, uno detrás de otro sin hueco. Jordi 27, Joan 12, Soul o alguien fuera de plano 8, la camarera 1 y Nil 1: solo para censurar «m**rda». Corrige («16*») y aclara («carnes y pescados») sin cortar a nadie."
+   },
+   {
+    "tipo": "píldora de usuario",
+    "n": 3,
+    "segundos": 7.4,
+    "donde": [
+     "3:30.91–3:33.55",
+     "5:43.08–5:45.31",
+     "27:13.97–27:16.5"
+    ],
+    "detalle": "«nil» + insignia azul de verificado sobre placa oscura translúcida, en el pecho, al decir que el otro vídeo está en Instagram. Entra creciendo de 0 a su tamaño en 9 f con frenada; sale CAYENDO y acelerando en ≈ 10 f. En 3:33.48 la caída cruza un jump cut. La mano pasa por debajo: va encima de todo, sin máscara. No sigue al cuerpo. Las tres veces que manda a Instagram."
+   },
+   {
+    "tipo": "píldora de zona",
+    "n": 3,
+    "segundos": 14.51,
+    "donde": [
+     "9:06.14 ZONA DE ACABADOS",
+     "9:36.48 ZONA DE PASTELERIA",
+     "10:14.48 ZONA DE PRODUCCION"
+    ],
+    "detalle": "Negro sobre píldora blanca, caja 7,9 % del alto y mayúscula 3,7 %, arriba a la izquierda (margen ≈ 2 %). Entra desde la izquierda en 19–20 f con frenada y sale por el mismo lado acelerando en 14–16 f. Dura 144, 144 y 147 f = 4,8–4,9 s. Ding 3 f después de empezar. Sin tildes («PASTELERIA», «PRODUCCION»). Las tres salen por encima de un corte."
+   },
+   {
+    "tipo": "mapa",
+    "n": 1,
+    "segundos": 4.1,
+    "donde": [
+     "3:34.81–3:39.2"
+    ],
+    "detalle": "Tarjeta de mapa (Google) de 38 × 71 % arriba a la derecha, radio ≈ 2 %, con la mano de Nil por DELANTE. Entra desde la derecha con frenada. «Girona» (blanco con contorno negro, ≈ 3 %) y la flecha roja nacen ≈ 0,7 s después y crecen en 12 f, con un ding. El rótulo se va en desenfoque + fundido de 14 f y la tarjeta sale acelerando."
+   },
+   {
+    "tipo": "rueda de conceptos",
+    "n": 1,
+    "segundos": 4.3,
+    "donde": [
+     "14:38.64–14:42.9"
+    ],
+    "detalle": "Rueda blanca y dorada del 76 % del alto, sacada de la carta digital, que entra deslizándose desde la izquierda en ≈ 30 f. Lleva dentro el cursor y la casilla que se ilumina: es una captura de pantalla recortada en círculo. Tapa la mano de Nil."
+   },
+   {
+    "tipo": "botón de suscripción",
+    "n": 1,
+    "segundos": 7.47,
+    "donde": [
+     "30:33.13–30:40.6"
+    ],
+    "detalle": "Plantilla en inglés, abajo al centro (≈ 31 % del ancho): la caja blanca se abre en ≈ 14 f, el pulgar se pone azul en ≈ 30:36.0, «Subscribe» pasa a «Subscribed» gris en ≈ 30:37.4, la campana suena en ≈ 30:38.5 y la caja se cierra en ≈ 14 f. Sale con «Vale, pues nada, amigos»: nadie pide la suscripción."
+   }
+  ],
+  "detras_de_la_persona": "No hay letra detrás de nadie en todo el vídeo. Lo que va por detrás son DIBUJOS: las tres estrellas Michelin (0:13.7) y las dos franjas de vídeo (0:01.2 y 0:03.8). El mapa va detrás de la mano (3:34.8).",
+  "adelanto": "Premisa: 0–7 f antes de cada palabra. Zona: al llegar, no al nombrarla. Cartela: con el plato, y antes de que se diga el nombre («Trufa al fallo», 2,5 s antes). Subtítulo: con la palabra. Píldora «nil»: con «Instagram».",
+  "que_no_lleva_texto": [
+   "Las cifras dichas por Nil en la calle y la cocina: «50 personas», «100 personas», «40 comensales», «30–40 personas», «75.000 vinos», «150.000 vinos», «25 kilos». Las enseña con un plano o no las enseña.",
+   "Los nombres de Jordi, Joan y Josep: se dicen y se les ve; ninguno lleva rótulo.",
+   "Los tres sitios (Can Roca, La Masia, el Celler): se leen en su cartel real.",
+   "Ninguna broma, ninguna reflexión y ninguna pregunta.",
+   "Las notas que pone Nil: «8,95» (25:54.85), «9,75» (26:28.52), «un sólido 8» (27:31.78). Llevan golpe, no rótulo.",
+   "El paso de las horas en la mesa: la luz cae y nadie lo dice."
+  ]
+ },
+ "zooms": {
+  "golpes": 41,
+  "por_minuto": 1.34,
+  "por_minuto_de_pie": 0.73,
+  "por_minuto_en_la_mesa": "2,03 (desde 16:24)",
+  "escala": "×1,12–2,66, mediana ×1,39",
+  "duracion": "0,47–8,71 s, mediana 1,63 s",
+  "cada_golpe": [
+   {
+    "t": "0:05.57",
+    "escala": "×1,50",
+    "dur_s": 1.4,
+    "frase": "«sabéis que nos gusta comer bien»"
+   },
+   {
+    "t": "0:16.75",
+    "escala": "×1,32",
+    "dur_s": 5.91,
+    "frase": "giro: «Pero lo que más me emociona…»"
+   },
+   {
+    "t": "0:34.63",
+    "escala": "×1,35",
+    "dur_s": 1.33,
+    "frase": "«del Celler de Can Roca»"
+   },
+   {
+    "t": "1:23.18",
+    "escala": "×1,23",
+    "dur_s": 1.67,
+    "frase": "«Y hay muchas mesas, ¿eh? Es loco»"
+   },
+   {
+    "t": "2:41.49",
+    "escala": "≈ ×1,27",
+    "dur_s": 1.47,
+    "frase": "«El restaurante tiene dos turnos»"
+   },
+   {
+    "t": "4:27.90",
+    "escala": "×1,63",
+    "dur_s": 1.87,
+    "frase": "el dedo"
+   },
+   {
+    "t": "4:29.77",
+    "escala": "deformado",
+    "dur_s": 0.47,
+    "frase": "risa"
+   },
+   {
+    "t": "6:47.91",
+    "escala": "×1,48",
+    "dur_s": 3.87,
+    "frase": "«La verdad que emociona…»"
+   },
+   {
+    "t": "10:01.27",
+    "escala": "×2,0",
+    "dur_s": 0.47,
+    "frase": "Nil escucha la corrección"
+   },
+   {
+    "t": "11:08.80",
+    "escala": "×1,23",
+    "dur_s": 3.5,
+    "frase": "«obviamente que se trabaje. La exigencia es muy alta»"
+   },
+   {
+    "t": "13:49.26",
+    "escala": "×1,12",
+    "dur_s": 1.77,
+    "frase": "«representa los tres hermanos»"
+   },
+   {
+    "t": "14:48.15",
+    "escala": "×1,28",
+    "dur_s": 1.97,
+    "frase": "«vamos a por 32 platos»"
+   },
+   {
+    "t": "16:39.13",
+    "escala": "×1,54",
+    "dur_s": 0.87,
+    "frase": "«Todas (mis reacciones van a ser así)»",
+    "motivo": "remate"
+   },
+   {
+    "t": "17:04.86",
+    "escala": "×1,22",
+    "dur_s": 1.87,
+    "frase": "come callado",
+    "motivo": "bocado"
+   },
+   {
+    "t": "17:15.97",
+    "escala": "×1,65",
+    "dur_s": 0.8,
+    "frase": "«alucinante»",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "17:41.99",
+    "escala": "×1,39",
+    "dur_s": 1.43,
+    "frase": "enseña el bonsái: «los otros dos platos ya los habéis escuchado»",
+    "motivo": "objeto"
+   },
+   {
+    "t": "18:06.49",
+    "escala": "×1,44",
+    "dur_s": 0.7,
+    "frase": "«Es una locura» (la ostra)",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "20:24.72",
+    "escala": "×1,23",
+    "dur_s": 2.57,
+    "frase": "«A mí el gazpacho no me…»",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "20:35.17",
+    "escala": "×1,38",
+    "dur_s": 2.97,
+    "frase": "«qué jodienda, dejar esto»",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "20:39.97",
+    "escala": "×1,35",
+    "dur_s": 1.97,
+    "frase": "«vamos a catar, entero»",
+    "motivo": "bocado"
+   },
+   {
+    "t": "20:47.75",
+    "escala": "×1,33",
+    "dur_s": 2.24,
+    "frase": "«este…», mastica",
+    "motivo": "bocado"
+   },
+   {
+    "t": "20:54.65",
+    "escala": "×1,65",
+    "dur_s": 1.13,
+    "frase": "cierra el pase antes del pan",
+    "motivo": "cierre"
+   },
+   {
+    "t": "21:02.29",
+    "escala": "×2,12",
+    "dur_s": 0.53,
+    "frase": "el pan de masa madre, a detalle",
+    "motivo": "objeto"
+   },
+   {
+    "t": "21:45.14",
+    "escala": "×1,45 → 1,12 → 1,16",
+    "dur_s": 8.71,
+    "frase": "el cuenco ácido: tres planos seguidos cerca",
+    "motivo": "bocado"
+   },
+   {
+    "t": "22:02.35",
+    "escala": "×1,49",
+    "dur_s": 0.93,
+    "frase": "«muy bueno» y corte al plato siguiente",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "22:20.51",
+    "escala": "×2,66",
+    "dur_s": 0.73,
+    "frase": "la cuchara que no coge guisantes",
+    "motivo": "gracia"
+   },
+   {
+    "t": "22:31.62",
+    "escala": "×1,99",
+    "dur_s": 0.77,
+    "frase": "come callado",
+    "motivo": "bocado"
+   },
+   {
+    "t": "23:12.66",
+    "escala": "×1,31",
+    "dur_s": 6.21,
+    "frase": "la CAMARERA con la trufa a la brasa",
+    "motivo": "objeto"
+   },
+   {
+    "t": "23:59.87",
+    "escala": "×1,80",
+    "dur_s": 0.5,
+    "frase": "come callado",
+    "motivo": "bocado"
+   },
+   {
+    "t": "24:36.51",
+    "escala": "×1,33",
+    "dur_s": 1.07,
+    "frase": "come callado",
+    "motivo": "bocado"
+   },
+   {
+    "t": "25:02.87",
+    "escala": "×1,34",
+    "dur_s": 1.63,
+    "frase": "«lo describiría como mega top»",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "25:27.16",
+    "escala": "×1,59",
+    "dur_s": 3.07,
+    "frase": "«vamos… muy bueno» y corte al plato siguiente",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "25:41.14",
+    "escala": "×1,34",
+    "dur_s": 1.53,
+    "frase": "«El Cigala, de mis cantantes favoritos»",
+    "motivo": "gracia"
+   },
+   {
+    "t": "25:54.85",
+    "escala": "×1,47",
+    "dur_s": 2.5,
+    "frase": "«un 8,95» y corte al plato siguiente",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "26:20.35",
+    "escala": "×1,43",
+    "dur_s": 1.03,
+    "frase": "«va a ser paloma» y corte al plato siguiente",
+    "motivo": "gracia"
+   },
+   {
+    "t": "26:23.72",
+    "escala": "×1,43",
+    "dur_s": 1.43,
+    "frase": "«Ya sé por qué vino Grefg»",
+    "motivo": "gracia"
+   },
+   {
+    "t": "26:28.52",
+    "escala": "×1,25",
+    "dur_s": 2.7,
+    "frase": "«9,75»",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "27:28.45",
+    "escala": "×1,21 → 1,42",
+    "dur_s": 6.91,
+    "frase": "el té: «muy bien» → «es un sólido 8»",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "27:59.18",
+    "escala": "×1,27",
+    "dur_s": 2.14,
+    "frase": "«muy buena, muy bien»",
+    "motivo": "veredicto"
+   },
+   {
+    "t": "28:40.19",
+    "escala": "×1,29",
+    "dur_s": 3.27,
+    "frase": "huele el perfume: «a ver… qué bien huele»",
+    "motivo": "bocado"
+   },
+   {
+    "t": "29:28.77",
+    "escala": "×1,32",
+    "dur_s": 1.57,
+    "frase": "«Más bombones»",
+    "motivo": "cierre"
+   }
+  ],
+  "que_los_dispara": "De pie: 4 el remate de una idea, 3 un giro o una emoción, 3 una gracia y 2 un dato. En la mesa: 11 el veredicto, 8 el bocado sin voz, 4 una gracia, 3 un objeto, 2 el cierre de un pase y 1 un remate. Nunca para tapar un jump cut: entre jump cuts la escala no cambia.",
+  "como_vuelven": "Siempre por corte. 27 vuelven al mismo encuadre a ×1,0, 13 saltan directamente a otra cosa (4 de ellas, al plato siguiente: el golpe es el punto final) y 1 pasa a la cara deformada.",
+  "el_unico_encadenado": "27:28.45 ×1,21 → 27:31.78 ×1,42, para dar la nota del té.",
+  "reencuadre_que_se_queda": {
+   "t": "29:46.45",
+   "escala": "×1,25",
+   "dur_s": 32.4,
+   "que": "Desde el bocado de Jordi, la charla sigue ya más cerca hasta el final: no es golpe, es cambiar de tamaño a mitad de escena."
+  },
+  "animados": [
+   {
+    "t": "0:00.00",
+    "que": "zoom hacia fuera ×1,337 → 1 en 34 f, con las franjas detrás"
+   },
+   {
+    "t": "0:11.34",
+    "que": "punch-in ×1 → ×1,33 en 10 f, justo antes del texto de premisa"
+   }
+  ],
+  "acercarse_con_la_camara": {
+   "que": "No es digital: quien lleva la cámara se acerca a mano al bocado y a veces vuelve atrás, sin cortar. El fondo apenas crece y la cara sí.",
+   "lista": [
+    "20:02.1–20:04.3 (Nil bebe agua y mira a cámara; llega a cortarle la frente)",
+    "21:49.9–21:51.4",
+    "22:54.1–22:55.5 (boca y barbilla; dentro va un jump cut)",
+    "23:56.0–23:59.8 (cara ×1,8 y vuelta en la misma toma)",
+    "27:54.0–27:55.2 (cara ×1,7)",
+    "28:49.4–28:50.9"
+   ],
+   "por_que": "Llena el silencio de masticar con movimiento: siempre coincide con que Nil no habla."
+  },
+  "en_el_recurso": "Zoom liso, sin paralaje, en 4 planos de sitio: 0:35.97 ×1,14 (11,2 %/s), 0:49.12 ×1,20 (11,9 %/s), 0:54.65 ×1,12 (9,1 %/s), 6:05.60 ×1,22 (12,0 %/s). El temblor es ≤ 0,0003: óptico o digital, no se distingue. En los platos, ninguno: 13 de 20 van casi quietos (< 1,2 %/s).",
+  "cuando_se_quedan_quietos": "A quien explica no se le hace zoom: 2 golpes en 5 min de cocina (uno, a Nil callado) y 0 a Jordi, a Soul o a la camarera, salvo cuando enseña la trufa (23:12.66). Tampoco en los selfies ni en las fotos."
+ },
+ "focos": "Ninguno. La mirada la dirigen la mano, el plato a la altura del pecho, el plano cerrado y la rueda; nunca se oscurece ni se recorta nada.",
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 513,
+   "nota": "99,4 % de los 516 cambios, también para entrar en fotos, web, documental, clips, gafas y calle."
+  },
+  {
+   "tipo": "cortinilla de empuje hacia abajo",
+   "n": 1,
+   "nota": "0:09.98–0:10.18 (f299–304, 6 f): del último plato a Nil."
+  },
+  {
+   "tipo": "fuga de luz",
+   "n": 1,
+   "nota": "1:28.92–1:29.52 (f2665–2683, ≈ 18 f): el naranja entra por la izquierda en f2665, llena en 7 f, 2 f en blanco (f2672–2673), 2 f limpios del plano nuevo y un segundo velo naranja que se va en f2683. De la foto de los hermanos a la calle. Sonido: solo un grave flojo (−34 dB), sin confirmar."
+  },
+  {
+   "tipo": "tarjeta que se retira",
+   "n": 1,
+   "nota": "6:26.69–6:27.19 (f11589–11603, 15 f): la web cae acelerando; Nil está ya detrás, oscurecido al ≈ 45 %, y se aclara hasta el 100 % en f11608."
+  },
+  {
+   "tipo": "regla común",
+   "n": 3,
+   "nota": "Las 3 transiciones construidas sirven para VOLVER a Nil desde algo a pantalla completa. Nunca para ir. Y ninguna en la cocina, la bodega o la mesa."
+  },
+  {
+   "tipo": "corte a negro",
+   "n": 1,
+   "nota": "30:42.11: 9 f de cámara al cielo y 6 f de negro. No hay pantalla final."
+  }
+ ],
+ "musica": {
+  "aviso": "Claude no oye: pista separada, niveles y espectrogramas.",
+  "segundos_con_musica_clara": 26.3,
+  "pct_del_video": 1.4,
+  "tramos": [
+   {
+    "desde": "0:22.4",
+    "hasta": "0:35.9",
+    "nivel": "−42 → −30 dB con la voz a −20",
+    "que_hace": "Entra en fundido con la primera foto antigua («Tres hermanos…») y crece por debajo. CLAP: piano emotivo 0,59, alegre 0,74, 112 BPM (margen 0,31, orientativo)"
+   },
+   {
+    "desde": "0:35.97",
+    "hasta": "0:40.8",
+    "nivel": "−21 a −24 dB, a la altura de la voz",
+    "que_hace": "Sube 8 dB en el corte al montaje y se corta cuando él vuelve"
+   },
+   {
+    "desde": "2:30.6",
+    "hasta": "2:34.5",
+    "nivel": "−23 a −31 dB, sin voz",
+    "que_hace": "Entra de golpe con el cartel de La Masia: marca sitio nuevo"
+   },
+   {
+    "desde": "12:48.0",
+    "hasta": "12:52.0",
+    "nivel": "−21 a −25 dB, sin voz",
+    "que_hace": "Las botellas, después de «un número inhumano»"
+   }
+  ],
+  "donde_calla": "0:00–0:22.4; 0:40.8–2:30.6; 2:34.5–12:48 (10 min 13 s, con toda la cocina) y desde 12:52 hasta el final: 17 min 50 s seguidos, con todo el menú y la despedida. Lo que audio.json llama música en 30:17–30:42 es ruido de calle y viento: todo por debajo de ≈ 300 Hz y 0 líneas tonales sostenidas, frente a 51 en la música de 0:30–0:41.",
+  "que_se_consigue": "La música solo sale cuando nadie habla o cuando toca emocionarse (las fotos de la familia). En la cocina se oye la cocina, y en la mesa el silencio después del bocado es la espera del veredicto; con música debajo no habría espera.",
+  "silencios_en_la_mesa": {
+   "de_2_s_o_mas": 30,
+   "segundos": 87.1,
+   "pct_del_tramo": 10.1,
+   "de_4_s_o_mas": [
+    "23:24.75, 5,5 s (abren la trufa)",
+    "16:34.5, 5,0 s (mastica)",
+    "19:01.0, 4,8 s (el cítrico)",
+    "18:02.65, 4,0 s (la ostra)"
+   ],
+   "nota": "Medidos en la pista de voz (menos de −36 dB, sin contar chasquidos de 0,2 s), no en la transcripción: Whisper da huecos donde sí hay voz (17:45, 28:08). Fuera queda 29:48.35, donde Jordi habla muy bajo."
+  },
+  "efectos_confirmados": {
+   "n": 21,
+   "lista": "13 en la intro (0:06.70, 0:14.14, 0:22.40, 0:25.85, 0:26.10, 0:26.85, 0:27.68, 0:35.85, 0:36.03, 0:37.17, 0:38.03, 0:39.13, 0:39.90), el ding del mapa (3:35.70) y los de las 3 píldoras de zona (9:06.25, 9:36.55, 10:14.65); y los 4 de la plantilla del botón: pulgar 30:36.0, «Subscribe» 30:37.4, campana 30:38.5 y cierre ≈ 30:40.",
+   "nota": "13 en 41 s de intro; en los 29 min siguientes, 4 «ding» y el botón."
+  },
+  "muy_probables": "Soplido grave (< 150 Hz) cuando una tarjeta grande entra o sale: mapa 3:35.1 (−20 dB) y 3:39.2 (−17 dB), web 6:27.1 (−16 dB). En los 984 s solo hay 18 picos así (> −24 dB) y 3 caen en estos 3 movimientos. No los doy por confirmados: también hay uno suelto en exterior (3:27.4).",
+  "mudos": "Las 31 cartelas, las 3 píldoras «nil», la rueda, los 49 subtítulos, los 41 golpes, los jump cuts, la cara deformada y las 33 bromas.",
+  "sonido_del_sitio": "29:31.5–29:36.5, con Jordi, hay un ruido ancho y fuerte (−18 a −25 dB) sin limpiar; no se tapa con música: se subtitula."
+ },
+ "color_y_vineta": {
+  "marca_de_otro_momento": "20 planos llevan los bordes en desenfoque radial, separación de color azul/naranja y el centro limpio: los platos de la intro (0:06.97–0:09.97, 5), las fotos en blanco y negro (0:22.66–0:26.06 y 0:50.72, 4), el fondo de la foto de los hermanos (1:27.09), la cocina antes de visitarla (2:38.49–2:41.49, 4, y 2:47.47–2:49.57, 2), la bodega adelantada (4:44.18), los clips de Jordi (5:47.85 y 6:33.23) y la web (6:23.65).",
+  "cuando_no_lo_llevan": "Lo grabado en el mismo sitio o la misma mañana: 0:47–0:58, huerto 3:08.82, casa, árboles, mesa. La misma cocina sale SIN el efecto en 8:32.28, cuando ya están dentro. Excepciones: 6:41.33 (4 planos de cocina todavía fuera, limpios), la foto de los padres (1:24.85) y la de Josep (12:27.01).",
+  "regla_que_sale": "Lo que une a los 20: no es de ese momento (pasado, otro vídeo, internet o más adelante en este mismo).",
+  "bodega": "Selfies muy oscuros (12:09.93–13:37.25, ≈ 87 s): la cara apenas se lee y no se ha corregido. Se acepta el sitio como es.",
+  "en_la_mesa": "El tratamiento de bordes no vuelve a salir: todo lo del menú es «ahora».",
+  "contraluz": "Soul, siempre contra la ventana y casi negro (18:49.73, 19:09.95, 24:15.05, 27:07, 28:18). No se levanta ni se descarta: se subtitula.",
+  "luz": "De blanco de día a azul de tarde entre 26 y 29 min. No se iguala: cuenta que han pasado horas. En la despedida vuelve el jersey gris del recorrido y nadie lo explica."
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "La cartela de serie: nace con la cosa, dura fijo y se queda sobre la cara de quien escucha",
+   "donde": [
+    "16:02.66–16:21.41, tres seguidas: acaban 2–3 f antes del plato siguiente",
+    "22:03.32 Guisantes, 6,8 s",
+    "25:09.57 Lenguado, 6,3 s, cruza 3 cortes",
+    "31 en total"
+   ],
+   "por_que_funciona": "El plato dura 2,3 s y la descripción necesita 5–6. En vez de alargar el plato, corta a la cara y el rótulo sigue: se lee lo mismo que él está escuchando. 31 veces igual, y por eso a la tercera ya no se lee: se reconoce.",
+   "la_skill_hoy": "Lucas ya aceptó que los rótulos de información crucen cortes (vlog.md, decisión 6), pero no hay pieza: ni en Graficos.tsx ni en Motion.tsx hay «título en caja + descripción línea a línea» que entre de lado. Lo más parecido, m_rotulo, entra con fundido. vlog.md solo da «a los 9 f» y «4–6,4 s».",
+   "esfuerzo": "medio: pieza en Graficos.tsx y una clave SERIE en plan.py (ancla del corte, título, texto; 6,2 s de serie, y se acorta sola si viene otra detrás)"
+  },
+  {
+   "que": "Golpe donde no hay frase: sobre quien escucha o sobre el bocado",
+   "donde": [
+    "10:01.27 ×2,0, 14 f: Nil cuando Joan le corrige",
+    "22:31.62 ×1,99, 0,77 s, masticando",
+    "23:59.87 ×1,80, 0,50 s",
+    "17:04.86 ×1,22",
+    "24:36.51 ×1,33"
+   ],
+   "por_que_funciona": "Medio segundo cerca de una cara callada cuenta lo que piensa y avisa de que viene la opinión. Sin él, masticar 3 s parece un hueco.",
+   "la_skill_hoy": "FUERTES y ENTRADAS (paso3_plan.py) se anclan a una frase con buscar(W, c, fr, n) y centran en quien habla: sin palabra no hay golpe. vlog.md sí recomienda «en la reacción, también sobre quien escucha», pero el motor no llega.",
+   "esfuerzo": "bajo: aceptar en FUERTES un tramo (clip, segundo, duración) y una cara elegida"
+  },
+  {
+   "que": "Marcar con un solo tratamiento lo que NO es de ahora: bordes en desenfoque radial + separación de color, centro limpio",
+   "donde": [
+    "0:06.97–0:09.97",
+    "0:22.66–0:26.06",
+    "2:38.49–2:41.49",
+    "2:47.47",
+    "4:44.18",
+    "5:47.85",
+    "6:23.65"
+   ],
+   "por_que_funciona": "El espectador distingue sin que nadie lo diga lo que está pasando de lo que es recuerdo, archivo o adelanto. Une fotos, web, clips ajenos y planos propios en una familia. Y al llegar a la cocina de verdad, la imagen es limpia.",
+   "la_skill_hoy": "vlog.md («Material fuera de su sitio, marcado») cita la aberración en bycalitos como recurso suelto. El motor no la tiene: ni en dinamica.py, ni en paso4_render.py, ni en las piezas de Remotion. Tampoco dice cuándo NO ponerla.",
+   "esfuerzo": "medio: un filtro de ffmpeg por plano (rgbashift + desenfoque con máscara radial) y una opción «recuerdo» en BROLL"
+  },
+  {
+   "que": "Una segunda persona que prueba lo mismo y lleva la contraria",
+   "donde": [
+    "18:43.3–18:57.3 la sopa",
+    "19:09.95 el cítrico, 6,24 s",
+    "24:15.05, 5,44 s",
+    "27:05.26 «sabe a trufa» / «Sabe a madera.»",
+    "28:18.46 «a trufa» / «a mí me sabe a Nocilla»"
+   ],
+   "por_que_funciona": "En 31 pases iguales, cada 2–4 min cambia la cara y hay pregunta y respuesta. El giro del selfie sin cortar deja el tiempo real de la contestación.",
+   "la_skill_hoy": "vlog.md cita el giro de selfie a POV (4 de 15) y el golpe a quien escucha, pero no la segunda opinión como recurso para una serie larga. preferencias.md no dice que un acompañante a contraluz y sin micro se salve con subtítulo.",
+   "esfuerzo": "bajo: regla de montaje; al registrar los brutos, marcar las tomas donde contesta otro"
+  },
+  {
+   "que": "Agrupar piezas de una serie: tres presentaciones seguidas y luego las tres pruebas",
+   "donde": [
+    "17:20.67–17:38.56",
+    "19:16.19–19:30.74",
+    "20:05.90–20:20.92"
+   ],
+   "por_que_funciona": "9 pases en ≈ 47 s de presentación. Cuando el patrón ya se conoce, se comprime; cuando llega un plato grande, vuelve a ir suelto.",
+   "la_skill_hoy": "vlog.md § 3 describe el molde del pase (plato → cartela → escucha → prueba → punch), no cómo variarlo. En series largas repetiríamos el mismo molde 31 veces.",
+   "esfuerzo": "bajo: regla con tres variantes del molde (cadena, suelto, hecho en la mesa)"
+  },
+  {
+   "que": "Acercar la CÁMARA al bocado y volver, en la misma toma",
+   "donde": [
+    "20:02.1–20:04.3",
+    "21:49.9–21:51.4",
+    "23:56.0–23:59.8 (cara ×1,8 y vuelta)",
+    "27:54.0–27:55.2 (×1,7)",
+    "28:49.4–28:50.9"
+   ],
+   "por_que_funciona": "Mueve el plano justo cuando Nil no puede hablar. Se nota que hay alguien enfrente, y es él quien pone la gracia (en 20:02 le corta la frente).",
+   "la_skill_hoy": "Nada en la base. Al contrario: preferencias.md manda quitar «el reencuadre» y quien edita puede tomarlo por un fallo de cámara.",
+   "esfuerzo": "bajo: regla en vlog.md (se queda si acaba en una cara y no hay voz) y consejo de grabación para quien lleva la cámara"
+  },
+  {
+   "que": "Un plano de sitio vacío nunca está quieto: zoom de 9–12 %/s o movimiento de cámara",
+   "donde": [
+    "0:35.97 ×1,14",
+    "0:49.12 ×1,20",
+    "0:54.65 ×1,12",
+    "6:05.60 ×1,22",
+    "2:32.55 avance"
+   ],
+   "por_que_funciona": "Un comedor vacío quieto es una foto; con empuje parece que alguien entra. Es la mitad de la razón por la que estos planos no molestan.",
+   "la_skill_hoy": "La base manda «sin cara, ×1,0» (Z_SIN_CARA) y el empuje solo está recomendado para fotos (+2,5–7,5 %/s). planos_vacios.py avisa de la pared, pero no mira si el recurso de sitio se mueve.",
+   "esfuerzo": "bajo: empuje automático de 10 %/s en recursos de sitio de trípode y de menos de 2 s"
+  },
+  {
+   "que": "El rótulo oficial se apunta a la broma del que habla",
+   "donde": [
+    "23:39.72 «Trufa al fallo», 2,5 s antes de que Nil lo diga"
+   ],
+   "por_que_funciona": "Llevas 15 cartelas serias y esa cuela el nombre inventado con la misma tipografía. No avisa: el que la lee, se ríe; y a Nil le da la razón.",
+   "la_skill_hoy": "NOTAS (paso3_plan.py) hace el comentario del editor, pero como pieza aparte y con otro aspecto. Nadie propone meter el chiste DENTRO de la serie de rótulos.",
+   "esfuerzo": "bajo: idea para la fase de rótulos; una por vídeo"
+  },
+  {
+   "que": "Un detalle de medio segundo que desmiente al que habla",
+   "donde": [
+    "22:20.51 ×2,66, 0,73 s: «ya lo tengo, ¿eh?» y la cuchara vacía"
+   ],
+   "por_que_funciona": "No hace falta otro plano: es el mismo, ampliado. El espectador ve el fallo que él niega.",
+   "la_skill_hoy": "DETALLE cierra sobre un sujeto con rótulo, para enseñar. Como broma no está escrito. El ×2,66 pasa del límite de ×1,5–1,7 de la base, y se admite porque dura 22 f.",
+   "esfuerzo": "bajo: ejemplo en vlog.md; permitir z > ×2 si dura menos de 1 s"
+  },
+  {
+   "que": "Enseñar primero la imagen absurda y explicarla después",
+   "donde": [
+    "28:58.57–29:08.55 gafas de realidad virtual, 5 planos",
+    "29:11.82 la explicación, 16,95 s sin cortar"
+   ],
+   "por_que_funciona": "Corte seco de «estoy muy lleno» a unas gafas tocando el aire. Son 10 s de «¿qué hace?» en el minuto 29, que es donde la gente se va.",
+   "la_skill_hoy": "intros.md trabaja la pregunta abierta para el principio. En el cuerpo la norma es presentar antes de enseñar; falta el caso contrario para el último cuarto.",
+   "esfuerzo": "bajo: regla de guion y montaje"
+  },
+  {
+   "que": "La toma fallida, entera y repetida, como broma dentro del cuerpo",
+   "donde": [
+    "4:27.90–4:31.87",
+    "13:16.56–13:23.24"
+   ],
+   "por_que_funciona": "El fallo hace gracia porque a continuación se oye la frase buena. Son 4 s y quitan solemnidad a un sitio serio.",
+   "la_skill_hoy": "preferencias.md e intros.md hablan de tomas falsas («solo si son buenas de verdad») pensando en el final del vídeo. Falta el caso «fallo gracioso + repetición, en su sitio». Las muletillas y retomas se cortan por norma.",
+   "esfuerzo": "bajo: regla de montaje y una marca en el EDL para que no lo quite la limpieza"
+  },
+  {
+   "que": "Cambio de sitio con dos planos y 3,9 s de música, sin voz",
+   "donde": [
+    "2:30.62–2:34.55 (cartel 1,94 s + camino 2,00 s)"
+   ],
+   "por_que_funciona": "Cartel real y camino hacen de capítulo sin rótulo. La música entra y sale con ellos: en 10 min es la única que suena.",
+   "la_skill_hoy": "vlog.md cuenta los montajes de llegada de otros canales (≈ 24–27 s) y menciona este de pasada. No hay receta corta, y paso6 suele dejar cama debajo.",
+   "esfuerzo": "bajo: receta en vlog.md § Llegadas"
+  },
+  {
+   "que": "Dos golpes seguidos, cada uno más cerca, para dar una nota",
+   "donde": [
+    "27:28.45 ×1,21 «muy bien» → 27:31.78 ×1,42 «es un sólido 8» → 27:35.35 ×1,0"
+   ],
+   "por_que_funciona": "El primero dice que va en serio; el segundo es la nota. La gracia es tratar un té como un examen.",
+   "la_skill_hoy": "vlog.md § Dinamismo: «Siempre se vuelve a ×1,0 entre dos golpes: 9 de 9». Este es el primer caso contrario, y solo sale una vez en 30 min. El motor pone un solo escalón (Z_FUERTE) por frase.",
+   "esfuerzo": "bajo: permitir «z» por golpe en FUERTES; en vlog.md, como excepción"
+  },
+  {
+   "que": "La captura a pantalla completa se retira como una tarjeta y él ya está hablando debajo, a oscuras",
+   "donde": [
+    "6:26.69–6:27.19"
+   ],
+   "por_que_funciona": "No hay corte: se nota que él seguía ahí. Los 5 f de luz después de caer la tarjeta devuelven la atención a la cara.",
+   "la_skill_hoy": "m_captura (Motion.tsx) entra y sale con fundido y desenfoque, y va sobre lienzo. «Oscurecer» existe, pero suelto. Nadie los junta.",
+   "esfuerzo": "bajo: salida «cae» en m_captura + Oscurecer enlazado"
+  },
+  {
+   "que": "Volver a usar el MISMO trozo de cocina ampliado ×1,7–2,1, para que parezca otro plano",
+   "donde": [
+    "0:39.07",
+    "2:39.19",
+    "6:41.33",
+    "8:32.28"
+   ],
+   "por_que_funciona": "Un plano medio de 4K da un plano de detalle gratis. Con 6 tomas cubre 14 huecos, y la cocina se va acercando según se acerca la visita.",
+   "la_skill_hoy": "La base lo prohíbe (REPETIDO en paso3_plan.py; preferencias.md: «ningún trozo de bruto sale dos veces»), porque a Lucas le molestó ver dos repeticiones. Aquí pasan desapercibidas por durar 0,5–0,7 s, ir ampliadas ≥ ×1,7 y estar a varios minutos. No propongo cambiar la norma: sí una excepción escrita con esos tres límites.",
+   "esfuerzo": "bajo: ya existe REPETIR_OK; faltan los límites. Lo decide Lucas",
+   "ademas": "Los 5 platos de la intro son también planos del menú (0:07 → 23:39–25:11), 16 min antes. Ahí hacen de adelanto."
+  },
+  {
+   "que": "Cara deformada 14 f como remate, estirada a lo ancho y con el fondo en remolino",
+   "donde": [
+    "4:29.77 (f8085–8098)"
+   ],
+   "por_que_funciona": "Es el tercer escalón: normal → ×1,63 → deformada → normal. Como sale una sola vez en 16 min, sorprende.",
+   "la_skill_hoy": "No existe: el motor solo escala y recorta con la proporción fija. En las referencias solo sale en canales sueltos.",
+   "esfuerzo": "medio: filtro de ffmpeg (lenscorrection o v360) para un tramo de 10–15 f"
+  },
+  {
+   "que": "Fuga de luz de 18 f para volver del recuerdo al presente",
+   "donde": [
+    "1:28.92–1:29.52"
+   ],
+   "por_que_funciona": "Sale de una foto antigua: el fogonazo cálido funciona como «volvemos». Una sola en todo el vídeo.",
+   "la_skill_hoy": "DESTELLOS pone un color plano a pantalla completa; no hay fuga con forma ni segundo velo. En INTROS_corta_vs_explicativa.md solo se nombra.",
+   "esfuerzo": "bajo–medio: pieza en Juego.tsx con degradado que entra por un lado"
+  },
+  {
+   "que": "Acabar con el gesto de la cámara: sube al cielo y negro",
+   "donde": [
+    "30:41.8–30:42.3 (9 f de subida + 6 f de negro)"
+   ],
+   "por_que_funciona": "La última palabra es «Laia» y a los 7 f la cámara ya se va. Ni resumen, ni pantalla final, ni música.",
+   "la_skill_hoy": "vlog.md ya recoge «sin pantalla final» y la mano a la lente; este gesto no. El motor no obliga a pantalla final, así que solo falta escribirlo.",
+   "esfuerzo": "mínimo: una línea en vlog.md § Cierre"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "1. Cartela de serie con duración fija que sigue sobre la cara. Vale para platos, animales, paradas o ejercicios; es la mitad de los rótulos de este vídeo.",
+  "2. FUERTES sin frase: un tramo y una cara. Un cambio pequeño en paso3_plan.py que permite el golpe mudo de medio segundo.",
+  "3. Bordes tratados para todo lo que no es de ahora (fotos, archivo, adelantos) y quitarlos al llegar.",
+  "4. Series largas en tres formatos (en cadena, suelto, hecho delante) y una segunda persona que opina. Solo criterio.",
+  "5. Si un sitio sale sin nadie, que se mueva (9–12 %/s) y que no pase de 1,7 s. planos_vacios.py podría avisar de los quietos.",
+  "6. En la mesa, nada de música debajo: los silencios de 2–5 s son la espera del veredicto."
+ ],
+ "confirma": [
+  "Casi sin música, y menos de lo que se creía: 26 s de 1842.",
+  "21 efectos, 13 de ellos en la intro; el «ding» vale para todo dato y los rótulos de la mesa van mudos.",
+  "Subtítulos solo para quien no se oye bien; Nil, una vez y para censurarlo.",
+  "«16*»: el dato se corrige en el subtítulo sin cortar al invitado.",
+  "Con anfitrión baja el ritmo: 7,9 cortes/min en la cocina frente a 21,0 en la calle.",
+  "Los jump cuts van a la misma escala: el ritmo sale de ahí y no del zoom.",
+  "El recurso enseña lo que se nombra, uno por idea.",
+  "La ostra y el cítrico: plano sostenido, sin música, y golpe corto después.",
+  "31 cartelas y sin pantalla final.",
+  "517 planos: la estimación vieja (510–520) era buena."
+ ],
+ "corrige": [
+  {
+   "que": "Música del cierre",
+   "antes": "«30:18.7–30:42.3 entra en el corte al exterior», 23,6 s, 5,7 dB bajo la voz",
+   "ahora": "No hay música: es ruido de calle y viento. 0 líneas tonales sostenidas (51 en la música de la intro) y toda la energía por debajo de ≈ 300 Hz. La música del vídeo baja de ≈ 52 s a 26,3 s (1,4 %)",
+   "donde": "30:18.85–30:42.11"
+  },
+  {
+   "que": "Golpes por corte",
+   "antes": "«≥ 9 vistos», ×1,5–1,8 a ojo",
+   "ahora": "41 medidos: ×1,12–2,66, mediana ×1,39; 0,73/min antes del menú y 2,03 después",
+   "donde": "lista en zooms"
+  },
+  {
+   "que": "Dónde se gastan los golpes",
+   "antes": "vlog.md: «los golpes se gastan al principio»",
+   "ahora": "Aquí al revés: 0,73/min en la primera mitad y 2,03/min en la mesa. Con la persona sentada y el mismo encuadre, el golpe pasa a ser la única variación",
+   "donde": "16:39.13–29:28.77"
+  },
+  {
+   "que": "Entre dos golpes se vuelve a ×1,0",
+   "antes": "vlog.md: 9 de 9",
+   "ahora": "Una excepción: ×1,21 y, pegado, ×1,42",
+   "donde": "27:28.45 y 27:31.78"
+  },
+  {
+   "que": "«Primerísimo plano» del cítrico y de 22:54",
+   "antes": "Punch-in por corte ×1,6–1,8 y ≈ ×3",
+   "ahora": "No son zoom digital: en el cítrico Nil lleva la cámara en la mano; en 22:54 Soul acerca la suya (el fondo se queda en ×1,02)",
+   "donde": "18:57.30 y 22:53.94"
+  },
+  {
+   "que": "Movimiento sobre el plato",
+   "antes": "«≈ 31, uno por plato», a +3–7 %/s",
+   "ahora": "13 de 20 planos de plato están casi quietos (< 1,2 %/s); solo 5 llevan movimiento claro",
+   "donde": "20:59, 22:36, 25:11, 25:57, 28:02"
+  },
+  {
+   "que": "Cartelas",
+   "antes": "Entrada 30 f, salida 24 f, 4–6,4 s, «a los 9 f» del plato, sobre 1–2 cortes",
+   "ahora": "Entrada 11–24 f, salida 12–20 f; ≈ 6,2 s fijos (3,5–5,0 si viene otra detrás); 0–14 f después del corte, mediana 6 en la mesa; hasta 3 cortes",
+   "donde": "15:14.38–28:42.85"
+  },
+  {
+   "que": "Subtítulos",
+   "antes": "≈ 24 tramos, ≈ 60 s, 4,6 % del alto",
+   "ahora": "49 subtítulos, 58,5 s; mayúscula 3,4 % del alto (37 px de 1080)",
+   "donde": "lista en letras"
+  },
+  {
+   "que": "Transiciones construidas",
+   "antes": "2 cortinillas, y la fuga de 1:28 en dudas",
+   "ahora": "3 y distintas: una cortinilla (0:09.98), una fuga de luz de 18 f (1:28.92) y una tarjeta que cae (6:26.69). En la segunda mitad, ninguna",
+   "donde": "0:09.98, 1:28.92, 6:26.69"
+  },
+  {
+   "que": "Foto de 1:24",
+   "antes": "«zoom lento»",
+   "ahora": "Quieta: escala 1,000 en 2,24 s. La que crece es la de 1:27 (×1,039)",
+   "donde": "1:24.85 y 1:27.09"
+  },
+  {
+   "que": "Píldora de zona",
+   "antes": "entrada 24–30 f, 4,74 s",
+   "ahora": "19–20 f de entrada, 14–16 de salida, 4,80–4,90 s",
+   "donde": "9:06.14, 9:36.48, 10:14.48"
+  },
+  {
+   "que": "Píldora «nil» y la mano",
+   "antes": "No se sabía si llevaba máscara",
+   "ahora": "Va por encima de la mano, sin máscara; sale cayendo y cruza un corte",
+   "donde": "5:44.4 y 3:33.48"
+  },
+  {
+   "que": "Whoosh graves de las tarjetas",
+   "antes": "«Puede ser viento»",
+   "ahora": "Muy probables: 3 de los 18 graves fuertes de la primera mitad caen en los 3 movimientos de tarjeta",
+   "donde": "3:35.1, 3:39.2, 6:27.1"
+  },
+  {
+   "que": "Origen de los platos de la intro",
+   "antes": "Solo el lenguado comprobado",
+   "ahora": "Los 5 comprobados: son los planos de 23:39.58, 24:02.41, 24:22.36, 24:44.68 y 25:11.64",
+   "donde": "0:06.97–0:09.97"
+  },
+  {
+   "que": "Toma larga del final",
+   "antes": "14,1 s (30:28.0)",
+   "ahora": "12,68 s: hay un jump cut en 30:29.43",
+   "donde": "30:28.03–30:42.11"
+  }
+ ],
+ "para_actualizar_en_vlog_md": [
+  "Tabla de números, fila nil-restaurante: 17,3 → 16,8 cortes/min; mediana 2,47 → 2,64 s; «punch ×1,5–1,6 (≥ 9)» → 41 golpes, mediana ×1,39 (0,73/min de pie y 2,03 en la mesa); música 2,8 → 1,4 %.",
+  "«Los golpes se gastan al principio»: en este vídeo es al revés. Matiz: se gastan donde el encuadre no cambia (persona sentada).",
+  "«Siempre se vuelve a ×1,0 entre dos golpes (9 de 9)»: hay una excepción, 27:28.45 → 27:31.78 (×1,21 → ×1,42), para una nota.",
+  "Molde del pase: «cartela a los 9 f» → 0–14 f, mediana 6; «punch en el remate» → solo a veces: 19 de los 29 golpes de la mesa son bocado o veredicto, y 4 son lo último antes del plato siguiente.",
+  "«La cartela de pase sobre 1–2 cortes… A decidir» → hasta 3 cortes, 25 de 26 en la mesa. Ya está decidido (punto 6): se puede quitar el «A decidir».",
+  "Decisión 3 (hasta 4 s con el sonido del sitio): aquí 30 silencios de 2 s o más en la mesa y solo 4 llegan a 4 s o los pasan (el mayor, 5,5 s, abriendo la trufa). El límite de 4 s queda bien puesto.",
+  "«El detector cuenta ambientes como música (19 % → 2,8 % real)» → 1,4 %: tampoco había música en el cierre.",
+  "Añadir en Dinamismo: la cámara que se acerca a mano al bocado y vuelve en la misma toma (6 veces) no es un reencuadre fallido; no se corta."
+ ],
+ "nuevo": [
+  "Dos montajes en uno: de pie manda el recurso y sentado manda la cara. Con los mismos cortes por minuto (16,6 y 17,0).",
+  "El recurso y el plato entran en el arranque de la frase (35 de 48 a ± 6 f), no en la palabra que los justifica.",
+  "El mismo trozo de cocina usado tres veces (0:39, 2:39 y 6:41), ampliado ×2,14 la última. Comprobado fotograma a fotograma.",
+  "El tratamiento de «otro momento» (bordes radiales + separación de color) en 20 planos, y la misma cocina limpia cuando ya están dentro.",
+  "El gag del dedo (4:27.90–4:31.87), con tres escalones de escala y la frase repetida. No estaba en la ficha.",
+  "El golpe de 14 f a Nil cuando le corrigen (10:01.27).",
+  "Nil, oscurecido detrás de la web, se aclara cuando la tarjeta cae (6:26.69).",
+  "La broma visual con la voz sin enterarse: Jordi desaparece tras la encimera mientras Nil dice que es muy creativo (6:33.23–6:37.93).",
+  "La ropa cambia entre la visita y la mesa (14:28.93) y nadie lo explica: los tres planos de la toallita, sin voz, hacen de paso de tiempo.",
+  "El golpe como punto final del pase: cuatro veces es lo último antes del plato siguiente.",
+  "Golpes de 0,5–0,8 s sobre el bocado, sin voz.",
+  "La cámara se acerca a mano justo cuando Nil mastica (6 veces).",
+  "La cartela escribe el nombre inventado por Nil antes de que lo diga (23:39.72).",
+  "La broma «al fallo» vuelve a los 22 s y a los 4 min.",
+  "Las notas (8,95 · 9,75 · 8) llevan golpe y no rótulo.",
+  "Una toma va del cuenco a la cara sin cortar y la cartela espera a la cara (21:24.28–21:28.72).",
+  "La trufa se abre en la mesa con 5,5 s sin voz y sin tapar.",
+  "La luz pasa de día a tarde y no se comenta."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando nombres o presentes algo, corta a ello en la primera palabra de la FRASE (± 6 f), no en la palabra. 1,0–1,8 s si es un recurso; 2–3 s si es el objeto que se presenta. Vuelve a la misma cara, o a la de quien escucha.",
+   "ejemplos": [
+    "0:57.69 «De hecho estaba el padre» («padre», 16 f después)",
+    "3:08.82 «y estos huertos»",
+    "22:36.25 «Chirivía…» → 22:38.49 Nil",
+    "25:30.23 «Este mar y montaña…» → 25:34.07 Nil"
+   ]
+  },
+  {
+   "regla": "Cuando pongas un sitio sin nadie, que se mueva (9–12 %/s o la cámara andando), que no pase de 1,7 s con voz y que la frase hable justo de ese sitio. Más largo (2–3 s) solo si es el destino.",
+   "ejemplos": [
+    "0:49.12 fachada, 1,60 s, ×1,20",
+    "6:05.60 la casa, 1,70 s, ×1,22",
+    "14:04.04 la mesa, 2,97 s: el destino"
+   ]
+  },
+  {
+   "regla": "Cuando la frase diga «lleno», «gente» o «trabajando», el plano tiene que tenerlo. Si no lo hay, quédate en la cara.",
+   "ejemplos": [
+    "0:54.65 «reventado» sobre un comedor vacío (mal)",
+    "5:13.05 «la gente trabajando» y no se ve (mal)",
+    "2:38.49 «trabajan 100 personas» con cocineros (bien)"
+   ]
+  },
+  {
+   "regla": "Cuando el material sea de otro día, de otro vídeo o de más adelante, márcalo siempre con el mismo tratamiento de bordes y quítalo al llegar a ese sitio.",
+   "ejemplos": [
+    "4:44.18 la bodega, 7 min antes de entrar",
+    "2:47.47 la cocina con marca y 8:32.28 la misma sin ella",
+    "0:22.66 y 0:50.72 fotos antiguas"
+   ]
+  },
+  {
+   "regla": "Cuando presentes una serie, la cartela entra 0–14 f después del corte a la cosa, dura ≈ 6,2 s y sigue sobre la cara. Si viene otra detrás, acórtala a 3,5–5 s y deja 6–23 f sin letra.",
+   "ejemplos": [
+    "16:02.66 Tradición, 6,4 s; 16:16.44 Academicismo, 5,0 s",
+    "19:20.86 Atrevimiento, 3,5 s, y 7 f después Perfume",
+    "25:09.57 Lenguado, 6,3 s, 3 cortes"
+   ]
+  },
+  {
+   "regla": "Cuando tengas una serie larga, fija un molde y gástalo de tres maneras: en cadena (3 presentaciones en 15–18 s y luego las pruebas), suelto (uno cada ≈ 28 s) y hecho delante (≈ 30 s). Nunca más de 4–5 iguales seguidos sin otra cara.",
+   "ejemplos": [
+    "17:20.67–17:38.56 tres en cadena",
+    "22:03.29 Guisantes, suelto",
+    "23:09.29 la trufa en la mesa",
+    "19:09.95 y 24:15.05 Soul"
+   ]
+  },
+  {
+   "regla": "Cuando un experto explica dentro de su sitio, baja a ≈ 8 cortes/min, sin música y sin zoom, y pon una píldora de zona de 4,8 s al cambiar de sitio. Parte lo largo con la cara de quien escucha.",
+   "ejemplos": [
+    "7:32.35 Joan, 38,8 s sin cortar",
+    "8:34.78, 30,3 s",
+    "9:06.14, 9:36.48 y 10:14.48, píldoras",
+    "10:01.27, 14 f de Nil"
+   ]
+  },
+  {
+   "regla": "Cuando alguien prueba algo por primera vez, un solo plano desde el anuncio hasta la cara; 4 s callado sin tocar nada; y entonces, con la palabra, golpe de 0,7 s y vuelta.",
+   "ejemplos": [
+    "17:56.24–18:07.19 la ostra: 10,24 s y ×1,44",
+    "18:57.30–19:09.95 el cítrico: 12,65 s"
+   ]
+  },
+  {
+   "regla": "Cuando el encuadre no cambie (alguien sentado), sube los golpes a 2 por minuto como mucho: en el veredicto o en el bocado, 0,5–2,5 s, ×1,25–1,65 y mudos. Si la frase cierra el tema, corta del golpe directamente a lo siguiente. A quien explica, ninguno.",
+   "ejemplos": [
+    "26:28.52 «9,75» ×1,25",
+    "22:31.62 bocado ×1,99, 0,77 s",
+    "25:54.85 «un 8,95» → plato siguiente",
+    "26:20.35 «va a ser paloma» → plato siguiente"
+   ]
+  },
+  {
+   "regla": "Cuando mastique o piense, deja el silencio (2–5 s) con el sonido del sitio y mueve algo: la cámara que se acerca, un golpe de medio segundo o su propia cara. Nada de música ni de recurso encima.",
+   "ejemplos": [
+    "23:56.0–23:59.8 la cámara va y vuelve",
+    "23:24.75–23:30.2 abren la trufa",
+    "19:01.0 el cítrico, 4,8 s"
+   ]
+  },
+  {
+   "regla": "Cuando conteste alguien fuera de plano o a contraluz, gira o corta a él aunque se vea mal, y subtitula solo esa frase, 0,5–2,4 s.",
+   "ejemplos": [
+    "18:53.03 «Es como mazo cabezas de gamba»",
+    "27:06.96 «Sabe a madera.»",
+    "28:55.37 «Aire.»"
+   ]
+  },
+  {
+   "regla": "Cuando algo haga gracia o salga mal, deja 1–3 s de cara y repítelo más tarde con otra cosa. Sin efecto de sonido ni rótulo de comentario; como mucho, un golpe en la primera palabra del remate.",
+   "ejemplos": [
+    "4:27.90–4:31.87 el dedo: fallo y frase buena detrás",
+    "«al fallo»: 23:41.6, 24:01.6 y 27:40.1",
+    "22:20.51 la cuchara, 0,73 s"
+   ]
+  }
+ ],
+ "dudas": [
+  "Claude no oye. Que en el cierre no haya música sale de los niveles y del espectrograma; una cama muy grave y sin melodía podría escaparse. Convendría que alguien escuche 30:19–30:42.",
+  "Los tres soplidos graves de las tarjetas (3:35.1, 3:39.2 y 6:27.1) y el posible efecto de la fuga de luz (1:29) también convendría escucharlos.",
+  "El ruido ancho de 29:31.5–29:36.5, con Jordi, no sé qué es (¿cafetera, extractor?). Lo tomo por sonido del sitio.",
+  "El cuarto sonido del botón (≈ 30:40) está flojo en el espectrograma; los otros tres son claros.",
+  "Zoom de fachadas (0:35.97, 0:49.12, 0:54.65, 6:05.60): no distingo si es óptico o digital.",
+  "La casa de 0:35.97 y 6:05.60 es el mismo trozo al mismo tamaño: es la única repetición que se podría notar.",
+  "«17» → «16*» (7:34): no sé si Joan dice las dos cifras o si el editor corrige lo que dijo.",
+  "Las escalas están medidas sobre el fondo, comparando el fotograma de antes y el de después del corte (± 0,03). En 233a y 245a (detalles) hay pocos puntos: ± 0,2.",
+  "«Acercarse a mano»: ×1,8 (23:56) y ×1,7 (27:54) salen del tamaño de la cara; en las otras 4 el detector de caras no lee y es a ojo.",
+  "El reparto por función es criterio mío. Quien habla y a la vez enseña algo cuenta como habla; quien solo dice una palabra mientras mastica, como reacción.",
+  "El tratamiento de bordes de los 20 planos de la primera parte está visto en un fotograma por plano.",
+  "Los barridos de selfie duran 6–10 f cada uno; su suma (≈ 2,1 s) es aproximada.",
+  "Los adelantos usan tiempos de Whisper (± 3 f). Con la camarera falla nombres («calzón» por «calçot», «Este marimontaña»), y en la charla de Jordi se deja frases enteras.",
+  "La duración de 5 cartelas (Guisantes, Pétalos, Cococha, Coliflor, Dulce) puede variar 3–6 f: el fondo claro del plato se confunde con la caja.",
+  "«¡Hey! ¡Quema!» (18:31) y «Grefg» (26:24): Whisper escribe «Cremas» y «Grefa»; la lectura es mía.",
+  "El pan de 21:02.29 tiene dos agujeros que parecen una cara. No sé si el detalle es por eso o solo para enseñarlo; lo he contado como objeto.",
+  "La serif de las cartelas sigue sin identificar.",
+  "tira.py de la carpeta de edición falla con el ffmpeg de este equipo («Unrecognized option vsync»). No la he tocado: usé una copia mía en la carpeta temporal."
+ ],
+ "archivos_de_apoyo": "refs/repaso/_analisis/2026-02-22_probe-el-mejor-restaurante-del-mundo/detalle/: p1_* (candidatos a corte, bordes, subtítulos, cartelas, sonido) y p2_* (t_todos, cortes en parejas, g_todo rótulos, k_golpes, h_subs, l_nil y l_bot, i_sonido e i_cierre). Las imágenes se quedan ahí, fuera del repo."
+}
