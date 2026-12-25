@@ -220,8 +220,10 @@ for a, seg, *op in ZOOM_REMATE:
 def cortar(f):   # parte el plano que contiene el frame f
     for i, v in enumerate(vid):
         if v["o"] < f < v["o"] + v["n"]:
-            k = f - v["o"]; b = dict(v); b["in"] = v["in"] + round(k * v["speed"]); b["n"] = v["n"] - k; b["o"] = f; v["n"] = k
+            k = f - v["o"]; b = dict(v); b["in"] = v["in"] + round(k * v["speed"]); b["n"] = v["n"] - k; b["o"] = f
             if b.get("t"): b["z0"] = b["z1"]; b["t"] = 0
+            elif v["z0"] != v["z1"]: b["z0"] = v["z1"] = v["z0"] + (v["z1"] - v["z0"]) * k / v["n"]      # un recurso con deriva: cada trozo, su parte del camino
+            v["n"] = k
             vid.insert(i + 1, b); return
 
 
@@ -238,13 +240,28 @@ def cortar(f):   # parte el plano que contiene el frame f
 #                   a mano, y el plano no pasa del final de esa pieza. Zoom (1,9 si no se da) con la cara a ~30 % del alto.
 #                   Por qué: vaciamos-estanque-2 (2026-11-19), «hay lag con mi voz y mis labios»: un plano de la Sony puesto
 #                   a ojo iba 0,47 s adelantado y otros dos eran de otra toma de la misma frase.
+#   …, {"deriva": "dentro" | "fuera"}) al final de un recurso, o de un plano de la lista: zoom lento y recto de principio a fin,
+#                   para lo que está QUIETO (una foto pasada a clip, un trípode). Va hacia el punto de (zoom | None, cx, cy), o al
+#                   centro, y ese plano no se parte. Nunca solo: se pide. Por qué: en 10 de 13 refs de documental lo quieto se
+#                   mueve así, con el mismo recorrido dure lo que dure (×1,04–1,08): dentro, mirar a uno; fuera, el grupo o la despedida.
 nb = 0; _caras = Caras(TRABAJO); _entradas = []   # (frame, clip) de cada BROLL, para AVISO ENTRADA
 RECURSO_PARTE = ajuste("RECURSO_PARTE", 3.2) or 1e9      # segundos; 0 = nunca
 _suena = {L.ancla(a): [None if not op or op[0] is None else -abs(op[0]), op[1] if len(op) > 1 else ""] for a, *op in SUENA}      # frame del ancla → [dB bajo la voz (None: los de serie), por qué vale]
 def pegar(f):   # nada de planos de un puñado de frames: el recurso se pega al corte más cercano
     cs = [v["o"] for v in vid] + [L.total]; c_ = min(cs, key=lambda x: abs(x - f)); return c_ if abs(c_ - f) <= F(0.48) else f
+DERIVA = ajuste("DERIVA", (1.04, 1.05, 1.06))      # recorrido de la deriva: hasta 2,5 s, hasta 3,5 s y más largo
+def extras(q):   # separa la deriva de lo demás que lleva un recurso: (lo demás, "dentro" | "fuera" | None)
+    d = [x for x in q if isinstance(x, dict)]
+    if d and d not in ([{"deriva": "dentro"}], [{"deriva": "fuera"}]): raise SystemExit(f'BROLL: {d} no vale: {{"deriva": "dentro"}} o {{"deriva": "fuera"}}, una vez y al final del recurso')
+    return [x for x in q if not isinstance(x, dict)], d[0]["deriva"] if d else None
+def derivar(v, de, zz):   # el punto (cx, cy) se queda donde está en pantalla: por eso ax, ay son su sitio con el plano a su escala
+    if not de: return v
+    z = v["z0"]; cx, cy = zz[0][1:] if zz else (AW / 2, AH / 2); _, _, x, y = encuadre(z, cx, cy, 0.5, 0.5)
+    zs = [z, round(z * DERIVA[(v["n"] > F(2.5)) + (v["n"] > F(3.5))], 4)]; z0, z1 = zs if de == "dentro" else zs[::-1]
+    return {**v, "z0": z0, "z1": z1, "cx": cx, "cy": cy, "ax": (cx * z - x) / AW, "ay": (cy * z - y) / AH}
 for b_ in BROLL:
-    a = b_[0]; f0 = L.ancla(a); sync = None; oye = _suena.pop(f0, None)
+    b_, der = extras(b_); a = b_[0]; f0 = L.ancla(a); sync = None; oye = _suena.pop(f0, None)
+    if der and (isinstance(b_[1], list) or b_[1].startswith("@sync:")): raise SystemExit(f"BROLL en {f0 / FPS:.1f} s: la deriva va dentro de cada plano de la lista, y nunca en un @sync (es quien habla)")
     if isinstance(b_[1], str) and b_[1].startswith("@sync:"):
         sync = b_[1][6:]
         if sync not in SINCRO: raise SystemExit(f"BROLL {b_[1]}: falta {sync!r} en SINCRO de proyecto.py (mídelo con sincro.py)")
@@ -276,14 +293,14 @@ for b_ in BROLL:
     if fuentes:     # montaje: cada plano su duración; el último se ajusta a lo que queda
         nuevos = []; o = f0
         for k, (c, t, d, *zz) in enumerate(fuentes):
-            m = (f1 - o) if k == len(fuentes) - 1 else F(d)
+            m = (f1 - o) if k == len(fuentes) - 1 else F(d); zz, de = extras(zz)
             z = zz[0] if zz and zz[0][0] else None
-            nuevos.append({**base, "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}); o += m
-    elif zz and zz[0][0]: nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": zz[0][0], "z1": zz[0][0], "cx": zz[0][1], "cy": zz[0][2]}]   # zoom al sujeto
-    elif n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
+            nuevos.append(derivar({**base, "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}, de, zz)); o += m
+    elif zz and zz[0][0]: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": zz[0][0], "z1": zz[0][0], "cx": zz[0][1], "cy": zz[0][2]}, der, zz)]   # zoom al sujeto
+    elif not der and n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
         h = round(n * 0.52); cx2, cy2 = (zz[0][1], zz[0][2]) if zz else (None, None)
         nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": h, "o": f0, "z0": 1.0, "z1": 1.0}, {**base, "clip": c, "in": round(t * FPS) + h, "n": n - h, "o": f0 + h, "z0": 1.25, "z1": 1.25, "cx": cx2, "cy": cy2}]
-    else: nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": 1.0, "z1": 1.0}]
+    else: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": 1.0, "z1": 1.0}, der, zz)]
     vid[i0:i1] = nuevos; nb += 1
 if _suena: raise SystemExit(f"SUENA: ningún recurso de BROLL empieza en {', '.join(f'{f / FPS:.1f} s' for f in _suena)}: pon la misma ancla que lleva en BROLL")
 assert all(vid[i]["o"] + vid[i]["n"] == vid[i + 1]["o"] for i in range(len(vid) - 1)) and vid[-1]["o"] + vid[-1]["n"] == L.total

@@ -17,6 +17,8 @@ A = "C0001"
 # hoja_recursos.py. Tiene que verse aquello de lo que se habla desde el primer fotograma: nada de paredes, barridos ni arranques.
 # Si el sujeto queda pequeño, 5.º elemento (zoom, cx, cy) para cerrar sobre él. ("@tag", s) tapa un plano V conservando su sonido.
 # (None, cx, cy): un recurso largo (> 3,2 s) hace su corte de escala x1,25 hacia ese punto (el sujeto), no al centro.
+# {"deriva": "dentro" | "fuera"} al final: una FOTO (pasada a clip: ffmpeg -loop 1) o un plano de TRÍPODE se mueve despacio y recto,
+# hacia ese punto o al centro. Dentro = mirar a uno; fuera = el grupo, la despedida. Nunca si la cámara o lo que se ve ya se mueven.
 # Varios planos seguidos sobre una misma voz (tráiler-resumen: 1,5-2,5 s cada uno, un animal o momento distinto por plano):
 #   ((A, "más de 100 animales", 0), [(B, 15.5, 2.0), (C, 768.0, 1.9, (1.6, 1900, 1200))])
 # Nunca de la MISMA toma que la frase que tapa ni un trozo que ya sale: paso3 se para con REPETIDO (REPETIR_OK si es a propósito).

@@ -150,6 +150,20 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=(), oidas=None):
 RECORTE_169 = f"crop=w='2*trunc(min(iw,ih*{AW}/{AH})/2)':h='2*trunc(min(ih,iw*{AH}/{AW})/2)',"
 
 
+def _zoom_fino(z, r, cx, cy, ax, ay):
+    """El plano, quieto a escala z, y encima el zoom animado r (expresión de «in», nunca < 1), con precisión de subpíxel."""
+    # Con scale + crop por fotograma el tamaño va de 2 en 2 px y el recorte en px enteros: en un zoom LENTO (la deriva
+    # del estilo motion, +1,2 %/s) el ancho, el alto y la posición saltan en fotogramas distintos y la imagen TIEMBLA
+    # (Lucas, reset-dopamina, 2026-12-09: «durante todo el vídeo la cámara tiembla»). Aquí el plano se deja a su escala
+    # como un plano quieto (un solo remuestreo desde el bruto) y el zoom animado lo hace perspective, con 1/256 px,
+    # alrededor del punto del sujeto (cx, cy), que no se mueve en pantalla.
+    w, h, x, y = encuadre(z, cx, cy, ax, ay)
+    px = AW / 2 if cx is None else min(max(cx * z - x, 0), AW); py = AH / 2 if cy is None else min(max(cy * z - y, 0), AH)
+    xa, ya = f"{px:.2f}*(1-1/{r})", f"{py:.2f}*(1-1/{r})"; xb, yb = f"{xa}+W/{r}", f"{ya}+H/{r}"
+    return (f"scale={w}:{h}:flags=bicubic,crop={AW}:{AH}:{x}:{y},perspective=x0='{xa}':y0='{ya}':x1='{xb}':y1='{ya}':"
+            f"x2='{xa}':y2='{yb}':x3='{xb}':y3='{yb}':interpolation=cubic:eval=frame,")
+
+
 def filtro_zoom(v, f_ini=0):
     """Filtro ffmpeg (tras fps=FPS) para la escala y el encuadre de un plano. Siempre deja la imagen en ANCHO x ALTO.
     f_ini: fotograma del plano en que empieza lo que se filtra (0 = el plano; el recorte de la persona empieza más tarde)."""
@@ -172,27 +186,16 @@ def filtro_zoom(v, f_ini=0):
             Z = f"({z1}*(1+{an['z'] - 1:.4f}*{env}))"
         else:
             Z = f"({z1}*(1+{an['vel']:.4f}*min(max({u},0),{(an['hasta'] - an['desde']) / FPS:.4f})))"
-        if fino:
-            # Con scale + crop por fotograma el tamaño va de 2 en 2 px y el recorte en px enteros: en un zoom LENTO (la deriva
-            # del estilo motion, +1,2 %/s) el ancho, el alto y la posición saltan en fotogramas distintos y la imagen TIEMBLA
-            # (Lucas, reset-dopamina, 2026-12-09: «durante todo el vídeo la cámara tiembla»). Aquí el plano se deja a su escala
-            # como un plano quieto (un solo remuestreo desde el bruto) y el zoom animado lo hace perspective, con 1/256 px,
-            # alrededor del punto del sujeto (cx, cy), que no se mueve en pantalla.
-            w, h, x, y = encuadre(z1, cx, cy, ax, ay)
-            px = AW / 2 if cx is None else min(max(cx * z1 - x, 0), AW); py = AH / 2 if cy is None else min(max(cy * z1 - y, 0), AH)
-            r = Z.replace(f"({z1}*", "(", 1); xa, ya = f"{px:.2f}*(1-1/{r})", f"{py:.2f}*(1-1/{r})"; xb, yb = f"{xa}+W/{r}", f"{ya}+H/{r}"
-            return pre + (f"scale={w}:{h}:flags=bicubic,crop={AW}:{AH}:{x}:{y},perspective=x0='{xa}':y0='{ya}':x1='{xb}':y1='{ya}':"
-                          f"x2='{xa}':y2='{yb}':x3='{xb}':y3='{yb}':interpolation=cubic:eval=frame,")
+        if fino: return pre + _zoom_fino(z1, Z.replace(f"({z1}*", "(", 1), cx, cy, ax, ay)
         xs = f"({AW}*{Z}-{AW})/2" if cx is None else f"min(max({cx:.0f}*{Z}-{ax * AW:.0f},0),max({AW}*{Z}-{AW + 2},0))"
         ys = f"({AH}*{Z}-{AH})/2" if cy is None else f"min(max({cy:.0f}*{Z}-{ay * AH:.0f},0),max({AH}*{Z}-{AH + 2},0))"
         return pre + f"scale=w='2*trunc({AW // 2}*{Z}+0.01)':h='2*trunc({AH // 2}*{Z}+0.01)':eval=frame:flags=bicubic,crop=w={AW}:h={AH}:x='{xs}':y='{ys}',"
     if t == 0 and z0 == z1:
         w, h, x, y = encuadre(z1, cx, cy, ax, ay)
         return pre + f"scale={w}:{h}:flags=bicubic,crop={AW}:{AH}:{x}:{y},"
-    if t:   # animado con frenada (ease-out cúbico) en t frames, luego se queda
-        Z = f"({z1}+({z0 - z1:.4f})*pow(max(0,1-t/{t / FPS:.3f}),3))"
-    else:   # lento, lineal en todo el plano (solo para imágenes fijas, paisajes y rótulos)
-        Z = f"({z0}+{(z1 - z0) / (n / FPS):.5f}*t)"
+    if not t:   # lento y recto en todo el plano, dentro o fuera: la «deriva» de un recurso quieto (paso3). Siempre fino: con el otro, tiembla
+        z = min(z0, z1); return pre + _zoom_fino(z, f"({z0 / z:.5f}{(z1 - z0) / z / (n / FPS):+.7f}*(in-1+{f_ini})/{FPS})", cx, cy, ax, ay)
+    Z = f"({z1}+({z0 - z1:.4f})*pow(max(0,1-t/{t / FPS:.3f}),3))"      # animado con frenada (ease-out cúbico) en t frames, luego se queda
     # OJO: en crop, iw/ih se quedan con el tamaño del PRIMER fotograma aunque scale cambie de tamaño en cada uno
     # (ramon v2: todos los zooms animados recortaban desde la esquina). Por eso el recorte se calcula con Z(t), no con iw.
     xs = f"({AW}*{Z}-{AW})/2" if cx is None else f"min(max({cx:.0f}*{Z}-{ax * AW:.0f},0),max({AW}*{Z}-{AW + 2},0))"
