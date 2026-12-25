@@ -1,0 +1,3211 @@
+{
+ "video": {
+  "id": "D_qSXDLKocE",
+  "titulo": "Fui a Cazar Avispas Asesinas",
+  "archivo": "2026-07-29_fui-a-cazar-avispas-asesinas",
+  "canal": "ruben-holgado",
+  "grupo": "vlog",
+  "fecha": "2026-07-29",
+  "fps": 29.97,
+  "duracion": "23:13.2",
+  "duracion_s": 1393.16,
+  "planos_detector": 333,
+  "planos_reales": 351,
+  "hojas_vistas": "62 de 62 (planos_00–18, textos_00–41 y trans_00), en dos partes",
+  "partes": "1: 0:00–10:35.63 · 2: 10:35.63–23:13.16",
+  "tiras_propias": "detalle/p1_* y p2_* en la carpeta de análisis (fuera del repo)",
+  "ficha_vieja": "base/refs/dinamicos/ruben-holgado/2026-07-29_cazar-avispas-asesinas.json y …-v2.json. `confirma` y `corrige` van contra la v2.",
+  "nota": "Claude no oye: música y efectos son medidas de las pistas separadas, no escucha."
+ },
+ "contexto": {
+  "de_que_va": "Rubén va a una aldea de Vietnam a trabajar con Lein, que caza avispas asesinas para venderlas. Fracasa siguiendo a una con una pluma, pierde el miedo en una granja de saltamontes, saca un nido enorme, se come las larvas y cuenta cuánto ha ganado.",
+  "que_promete": "0:20.32: «cuánto dinero podemos ganar recolectando estas peligrosas avispas». Y de paso: el nido más grande y ver si le pican.",
+  "lo_cumple": "Todo. Nido en 14:18.49, «no me picó ninguna» en 18:18.06 y «total: 2.750€» en 23:01.75, con el mismo gráfico verde del gancho. Un fallo: los cuatro precios suman 2.500.",
+  "la_idea_que_lo_une": "El peligro se anuncia cada pocos minutos y no se cumple. Lo que queda no es la picadura, sino el oficio de Lein: «otras veces tienen alas y aguijón».",
+  "como_sirve_cada_parte": [
+   {
+    "bloque": "gancho",
+    "t": "0:00.00–0:30.73",
+    "segundos": 30.73,
+    "cortes": 17,
+    "cortes_min": 33.19
+   },
+   {
+    "bloque": "cabecera",
+    "t": "0:30.73–0:37.30",
+    "segundos": 6.57,
+    "cortes": 2,
+    "cortes_min": 18.26
+   },
+   {
+    "bloque": "llegada y viaje",
+    "t": "0:37.30–1:37.96",
+    "segundos": 60.66,
+    "cortes": 22,
+    "cortes_min": 21.76
+   },
+   {
+    "bloque": "nave y avispa en el brazo",
+    "t": "1:37.96–3:21.50",
+    "segundos": 103.54,
+    "cortes": 17,
+    "cortes_min": 9.85
+   },
+   {
+    "bloque": "compra del traje",
+    "t": "3:21.50–3:37.28",
+    "segundos": 15.78,
+    "cortes": 7,
+    "cortes_min": 26.61
+   },
+   {
+    "bloque": "patrocinio",
+    "t": "3:37.28–5:09.71",
+    "segundos": 92.43,
+    "cortes": 28,
+    "cortes_min": 18.18
+   },
+   {
+    "bloque": "misión de la pluma",
+    "t": "5:09.71–8:39.49",
+    "segundos": 209.78,
+    "cortes": 56,
+    "cortes_min": 16.02
+   },
+   {
+    "bloque": "pide suscripción",
+    "t": "8:39.49–8:57.27",
+    "segundos": 17.78,
+    "cortes": 7,
+    "cortes_min": 23.62
+   },
+   {
+    "bloque": "granja de saltamontes",
+    "t": "8:57.27–10:35.63",
+    "segundos": 98.36,
+    "cortes": 20,
+    "cortes_min": 12.2
+   },
+   {
+    "bloque": "fin de los saltamontes",
+    "t": "10:35.63–11:20.58",
+    "segundos": 44.94,
+    "cortes": 7,
+    "cortes_min": 9.34
+   },
+   {
+    "bloque": "DÍA 2 y picaduras",
+    "t": "11:20.58–11:59.69",
+    "segundos": 39.11,
+    "cortes": 17,
+    "cortes_min": 26.08
+   },
+   {
+    "bloque": "ponerse el traje",
+    "t": "11:59.69–12:38.42",
+    "segundos": 38.74,
+    "cortes": 10,
+    "cortes_min": 15.49
+   },
+   {
+    "bloque": "hasta el nido, sin música",
+    "t": "12:38.42–13:24.84",
+    "segundos": 46.41,
+    "cortes": 12,
+    "cortes_min": 15.51
+   },
+   {
+    "bloque": "ataque y extracción",
+    "t": "13:24.84–15:01.37",
+    "segundos": 96.53,
+    "cortes": 16,
+    "cortes_min": 9.95
+   },
+   {
+    "bloque": "cortar el panal",
+    "t": "15:01.37–16:39.13",
+    "segundos": 97.76,
+    "cortes": 22,
+    "cortes_min": 13.5
+   },
+   {
+    "bloque": "casa: pupas, niños y Kakuna",
+    "t": "16:39.13–18:18.33",
+    "segundos": 99.2,
+    "cortes": 25,
+    "cortes_min": 15.12
+   },
+   {
+    "bloque": "freír y probar",
+    "t": "18:18.33–20:09.61",
+    "segundos": 111.28,
+    "cortes": 24,
+    "cortes_min": 12.94
+   },
+   {
+    "bloque": "comida en familia",
+    "t": "20:09.61–21:19.24",
+    "segundos": 69.64,
+    "cortes": 12,
+    "cortes_min": 10.34
+   },
+   {
+    "bloque": "venta y reflexión",
+    "t": "21:19.24–22:48.53",
+    "segundos": 89.29,
+    "cortes": 25,
+    "cortes_min": 16.8
+   },
+   {
+    "bloque": "la cifra",
+    "t": "22:48.53–23:04.05",
+    "segundos": 15.52,
+    "cortes": 3,
+    "cortes_min": 11.6
+   },
+   {
+    "bloque": "pantalla final",
+    "t": "23:04.05–23:13.16",
+    "segundos": 9.11,
+    "cortes": 1,
+    "cortes_min": 6.59
+   }
+  ],
+  "nota_ritmo": "Corta mucho cuando resume (gancho 33,2 cortes por minuto; compra del traje 26,6; DÍA 2 y picaduras 26,1) y casi nada cuando pasa algo (nave 9,9; ataque y extracción 10,0; mesa 10,3)."
+ },
+ "planos": {
+  "total_detector": 333,
+  "planos_reales": 351,
+  "como_se_cuentan": "333 del detector − 8 falsos (el foco que se enciende o se apaga, dos tarjetas que entran y un desenfoque) + 26 cortes escondidos seguros (18 y 8). Otros 20 probables no se suman.",
+  "segundos": 1393.16,
+  "cortes_por_minuto": {
+   "reales": 15.07,
+   "con_los_probables": 15.93,
+   "por_parte": "16,61 y 13,78",
+   "detector": 14.3
+  },
+  "mediana_s": {
+   "real": 3.0,
+   "por_parte": "2,57 y 3,24",
+   "detector": 3.1
+  },
+  "media_real_s": 3.97,
+  "p10_p90_real_s": "1.3–7.31",
+  "mas_cortos_de_1s_real": 17,
+  "mas_de_5s_real": 81,
+  "mas_de_8s_real": 26,
+  "mas_de_10s_real": 13,
+  "los_10_mas_largos_reales": [
+   "2:16.14 (57,52 s) la avispa en el brazo",
+   "14:18.49 (21,96 s) se destapa el nido",
+   "18:59.27 (20,42 s) come la primera larva",
+   "15:55.59 (19,79 s) nace una avispa",
+   "9:11.28 (18,39 s) no quiere entrar en la carpa, y entra",
+   "20:38.10 (16,08 s) la mesa",
+   "11:04.63 (15,95 s) caza un saltamontes",
+   "4:54.36 (15,35 s) QR del patrocinio",
+   "6:34.49 (15,15 s) la avispa invasora",
+   "10:45.44 (12,78 s) el truco del vaso"
+  ],
+  "donde_van_los_cortes_escondidos": "16 de los 18 de la parte 1 son él hablando en el mismo sitio. En la parte 2 solo hay 8: casi todo es cámara en mano.",
+  "cortes_escondidos": [
+   "1:11.47 (f2142)",
+   "2:07.19 (f3812)",
+   "3:47.39 (f6815)",
+   "3:48.06 (f6835)",
+   "4:21.89 (f7849)",
+   "4:44.38 (f8523)",
+   "4:53.33 (f8791)",
+   "6:01.39 (f10831)",
+   "6:14.71 (f11230)",
+   "6:34.49 (f11823)",
+   "6:51.08 (f12320)",
+   "8:13.79 (f14799)",
+   "8:25.34 (f15145)",
+   "8:31.98 (f15344)",
+   "8:53.87 (f16000)",
+   "8:59.34 (f16164)",
+   "9:06.78 (f16387)",
+   "10:20.19 (f18587)",
+   "12:40.46 (f22791)",
+   "17:26.55 (f31365)",
+   "18:39.69 (f33557)",
+   "18:45.42 (f33729)",
+   "18:53.17 (f33961)",
+   "19:19.69 (f34756)",
+   "20:14.61 (f36402)",
+   "22:45.66 (f40929)"
+  ],
+  "falsos_del_detector": [
+   "5:57.52 (f10715), 5:57.92 (f10727) y 5:58.69 (f10750): es el foco que se apaga, se enciende y se apaga dentro del mismo plano, no un corte.",
+   "13:42.49 (f24650): se va el foco, no hay corte",
+   "17:20.31 (f31178) y 17:58.74 (f32330): se apaga el foco redondo dentro del mismo plano",
+   "17:38.56 (f31725): entra la tarjeta de Kakuna sobre el mismo macro, oscurecido",
+   "23:01.75 (f41411): entra «total: 2.750€» y se oscurece el mismo plano"
+  ],
+  "reparto": {
+   "habla": {
+    "n": 94,
+    "segundos": 396.46,
+    "pct": 28.5,
+    "mediana_s": 3.42,
+    "max_s": 21.79,
+    "por_parte": "55 y 231.03 s; 39 y 165.43 s",
+    "para_que": "Explica y pregunta a cámara. Baja mucho en la segunda mitad (de 36 % a 22 %): cuando hay nido, habla menos y enseña más."
+   },
+   "sitio": {
+    "n": 9,
+    "segundos": 21.39,
+    "pct": 1.5,
+    "mediana_s": 2.44,
+    "max_s": 2.94,
+    "por_parte": "6 y 14.55 s; 3 y 6.84 s",
+    "para_que": "Muy poco: 9 planos. El sitio se ve detrás de la gente."
+   },
+   "accion": {
+    "n": 79,
+    "segundos": 412.91,
+    "pct": 29.6,
+    "mediana_s": 3.27,
+    "max_s": 57.52,
+    "por_parte": "31 y 175.88 s; 48 y 237.04 s",
+    "para_que": "El grueso del vídeo. Se deja larga cuando no se puede repetir."
+   },
+   "reaccion": {
+    "n": 27,
+    "segundos": 135.44,
+    "pct": 9.7,
+    "mediana_s": 3.1,
+    "max_s": 27.56,
+    "por_parte": "10 y 22.92 s; 17 y 112.51 s",
+    "para_que": "Pasa de 23 a 113 s: la comida son caras."
+   },
+   "detalle_nombrado": {
+    "n": 72,
+    "segundos": 220.22,
+    "pct": 15.8,
+    "mediana_s": 2.62,
+    "max_s": 19.79,
+    "por_parte": "30 y 82.05 s; 42 y 138.17 s",
+    "para_que": "Avispa, panal, plato o precio justo cuando se habla de ello."
+   },
+   "dato": {
+    "n": 16,
+    "segundos": 50.35,
+    "pct": 3.6,
+    "mediana_s": 2.47,
+    "max_s": 7.87,
+    "por_parte": "9 y 32.47 s; 7 y 17.88 s",
+    "para_que": "Cifras, titulares, búsqueda y total."
+   },
+   "gracia": {
+    "n": 22,
+    "segundos": 86.59,
+    "pct": 6.2,
+    "mediana_s": 2.5,
+    "max_s": 10.68,
+    "por_parte": "13 y 31.97 s; 9 y 54.62 s",
+    "para_que": "Planos cuyo único trabajo es el chiste; los chistes a cámara están en `humor`."
+   },
+   "respiro": {
+    "n": 7,
+    "segundos": 32.2,
+    "pct": 2.3,
+    "mediana_s": 4.24,
+    "max_s": 10.91,
+    "por_parte": "4 y 23.52 s; 3 y 8.68 s",
+    "para_que": "Moto, paisaje y la primera frase de la reflexión."
+   },
+   "transicion": {
+    "n": 10,
+    "segundos": 37.6,
+    "pct": 2.7,
+    "mediana_s": 3.42,
+    "max_s": 9.11,
+    "por_parte": "6 y 21.25 s; 4 y 16.35 s",
+    "para_que": "Moto, cabecera, «DÍA 2» y pantalla final."
+   }
+  },
+  "nota_reparto": "Por planos del detector; tres se parten porque llevan dentro un corte a otra imagen (336 trozos, 1.393,16 s). Medianas recalculadas con todas las duraciones de las dos partes.",
+  "disparador_y_adelanto": {
+   "medido_en": "82 recursos con palabra clara (37 y 45)",
+   "mediana_f": "19 y 21",
+   "como_se_lee": "Positivo = la imagen va ANTES de la palabra que la nombra.",
+   "regla_que_sale": "El corte cae al empezar la frase (la primera palabra llega 5 f después, mediana de 149 planos de la parte 2). La cosa se nombra medio segundo largo más tarde.",
+   "la_excepcion": "En una lista dicha en off, el clip va clavado a su palabra: «procesarlo» −4 f, «venderlo» +4 f.",
+   "los_rotulos": "Al revés: entran en el fotograma de su palabra (± 2 f).",
+   "ejemplos": [
+    {
+     "t": "0:00.77",
+     "plano": 2,
+     "palabra": "avispa",
+     "adelanto_f": 9
+    },
+    {
+     "t": "0:04.47",
+     "plano": 5,
+     "palabra": "bebé",
+     "adelanto_f": 9
+    },
+    {
+     "t": "0:07.44",
+     "plano": 7,
+     "palabra": "delicia",
+     "adelanto_f": 11
+    },
+    {
+     "t": "0:09.01",
+     "plano": 9,
+     "palabra": "miles",
+     "adelanto_f": 17
+    },
+    {
+     "t": "0:49.95",
+     "plano": 26,
+     "palabra": "acabó",
+     "adelanto_f": 6
+    },
+    {
+     "t": "1:00.86",
+     "plano": 31,
+     "palabra": "hospitales",
+     "adelanto_f": 7
+    },
+    {
+     "t": "1:05.06",
+     "plano": 33,
+     "palabra": "una (farmacia)",
+     "adelanto_f": 24
+    },
+    {
+     "t": "1:17.84",
+     "plano": 36,
+     "palabra": "vídeos",
+     "adelanto_f": 48
+    },
+    {
+     "t": "1:23.42",
+     "plano": 38,
+     "palabra": "furgoneta",
+     "adelanto_f": 32
+    },
+    {
+     "t": "1:54.88",
+     "plano": 47,
+     "palabra": "avispas",
+     "adelanto_f": 29
+    },
+    {
+     "t": "1:56.52",
+     "plano": 48,
+     "palabra": "saliendo",
+     "adelanto_f": -2
+    },
+    {
+     "t": "1:58.45",
+     "plano": 49,
+     "palabra": "pupas",
+     "adelanto_f": 19
+    },
+    {
+     "t": "3:52.47",
+     "plano": 70,
+     "palabra": "desayuno",
+     "adelanto_f": 21
+    },
+    {
+     "t": "5:09.71",
+     "plano": 88,
+     "palabra": "moto",
+     "adelanto_f": 24
+    },
+    {
+     "t": "5:14.18",
+     "plano": 89,
+     "palabra": "misión",
+     "adelanto_f": 29
+    },
+    {
+     "t": "5:23.72",
+     "plano": 91,
+     "palabra": "jungla",
+     "adelanto_f": 27
+    },
+    {
+     "t": "6:07.57",
+     "plano": 103,
+     "palabra": "pluma",
+     "adelanto_f": 20
+    },
+    {
+     "t": "8:16.36",
+     "plano": 133,
+     "palabra": "casa",
+     "adelanto_f": 4
+    },
+    {
+     "t": "9:57.76",
+     "plano": 157,
+     "palabra": "avispas (asiáticas)",
+     "adelanto_f": 5
+    },
+    {
+     "t": "15:42.81",
+     "palabra": "pupas",
+     "adelanto_f": 16
+    },
+    {
+     "t": "15:44.08",
+     "palabra": "gusanos",
+     "adelanto_f": 9
+    },
+    {
+     "t": "11:25.92",
+     "palabra": "ganar",
+     "adelanto_f": 19
+    },
+    {
+     "t": "11:50.94",
+     "palabra": "imágenes",
+     "adelanto_f": 27
+    },
+    {
+     "t": "13:06.09",
+     "palabra": "nido",
+     "adelanto_f": 16
+    },
+    {
+     "t": "13:08.82",
+     "palabra": "capas",
+     "adelanto_f": 28
+    },
+    {
+     "t": "13:12.16",
+     "palabra": "avispas",
+     "adelanto_f": 26
+    },
+    {
+     "t": "13:20.83",
+     "palabra": "traje",
+     "adelanto_f": 24
+    },
+    {
+     "t": "13:55.63",
+     "palabra": "maderas",
+     "adelanto_f": 18
+    },
+    {
+     "t": "14:08.25",
+     "palabra": "multiplican",
+     "adelanto_f": 6
+    },
+    {
+     "t": "15:08.84",
+     "palabra": "procesarlo",
+     "adelanto_f": -4
+    },
+    {
+     "t": "15:09.68",
+     "palabra": "venderlo",
+     "adelanto_f": 4
+    },
+    {
+     "t": "15:10.38",
+     "palabra": "probarlo",
+     "adelanto_f": 15
+    },
+    {
+     "t": "17:18.50",
+     "palabra": "avispa",
+     "adelanto_f": 34
+    },
+    {
+     "t": "17:36.56",
+     "palabra": "plato",
+     "adelanto_f": 26
+    },
+    {
+     "t": "17:38.56",
+     "palabra": "Kakuna",
+     "adelanto_f": 9
+    },
+    {
+     "t": "17:57.88",
+     "palabra": "vivas",
+     "adelanto_f": 11
+    },
+    {
+     "t": "18:22.80",
+     "palabra": "agua",
+     "adelanto_f": 31
+    },
+    {
+     "t": "18:24.27",
+     "palabra": "freír",
+     "adelanto_f": 21
+    },
+    {
+     "t": "18:34.68",
+     "palabra": "avispas",
+     "adelanto_f": 5
+    },
+    {
+     "t": "18:38.82",
+     "palabra": "bichos",
+     "adelanto_f": 8
+    },
+    {
+     "t": "20:04.27",
+     "palabra": "comprador",
+     "adelanto_f": 7
+    },
+    {
+     "t": "20:26.66",
+     "palabra": "guiso",
+     "adelanto_f": 3
+    },
+    {
+     "t": "21:19.24",
+     "palabra": "comprador",
+     "adelanto_f": 14
+    },
+    {
+     "t": "22:42.56",
+     "palabra": "problema",
+     "adelanto_f": 32
+    },
+    {
+     "t": "22:44.46",
+     "palabra": "alas",
+     "adelanto_f": 57
+    }
+   ]
+  },
+  "eleccion_entre_tomas": [
+   "Lo que se dice a cámara se deja en una toma larga con saltos dentro del mismo encuadre: 16 de los 18 cortes ocultos seguros son él en el mismo sitio (3:47.39 y 3:48.06 seguidos; 6:34.49; 6:51.08; 8:31.98; 8:53.87; 8:59.34; 9:06.78). Los otros dos cambian de imagen (8:13.79 y 8:25.34).",
+   "Lo que pasa de verdad no se corta: 57,52 s seguidos con la avispa en el brazo (2:16.14–3:13.66). Miré dos saltos dudosos dentro (2:19.81 y 2:51.97) y parecen movimiento de cámara.",
+   "Cuando en directo no hay buena imagen de lo que cuenta, usa una escena grabada aparte: las manos que atan la pluma, con fondo desenfocado y otra luz.",
+   "El momento que no se puede repetir se deja entero aunque tiemble: el nido (14:18.49–14:40.45), el nacimiento de una avispa (15:55.59–16:15.38) y la primera larva (18:59.27–19:26.83).",
+   "Hay dos cámaras y una graba a la otra: la avispa clavada en el micro (13:35.71–13:50.23) solo existe porque alguien filmaba la cámara de al lado.",
+   "Para explicar algo pequeño (el capullo, las pupas) alterna él con el panal y macro del panal: 17:36.56–17:56.01, seis planos."
+  ],
+  "repeticiones": [
+   {
+    "que": "Las manos del vecino atando la pluma a la avispa",
+    "donde": [
+     "5:14.18 (2,04 s)",
+     "5:36.70 (3,54 s)",
+     "6:07.57 (4,77 s)",
+     "7:34.05 (2,44 s)"
+    ],
+    "segundos": 12.79,
+    "por_que": "Es el plan de la misión y él lo explica en trozos («otra pequeña misión», «lo primero de todo», «le vamos a atar una pluma»). Cada vez enseña un momento distinto de la misma escena: hace de estribillo y da una imagen buena a un rato que no la tiene."
+   },
+   {
+    "que": "Arrozales desde la furgoneta",
+    "donde": [
+     "0:10.88 (1,53 s, gancho)",
+     "1:25.09 (2,27 s)"
+    ],
+    "segundos": 3.8,
+    "por_que": "El mismo clip hace de «aldea perdida en medio de la jungla» en el gancho y de trayecto en su sitio."
+   },
+   {
+    "que": "La moto, desde detrás del conductor",
+    "donde": [
+     "3:25.14 (3,24 s)",
+     "5:09.71 (4,47 s)"
+    ],
+    "segundos": 7.71,
+    "por_que": "Dos viajes con el mismo encuadre: uno lleva a comprar el traje y el otro a la misión de la pluma."
+   },
+   {
+    "que": "Adelantos de lo que viene",
+    "donde": [
+     "11:22.85 = 13:55.63 (levantar las maderas)",
+     "15:08.84–15:14.41: pesar, plato frito y él con palillos",
+     "20:07.14 (el comprador)"
+    ],
+    "por_que": "La voz promete y la imagen lo enseña un segundo. No desvelan el resultado."
+   },
+   {
+    "que": "Recuerdo de la compra del traje",
+    "donde": [
+     "13:20.83 (4,00 s)"
+    ],
+    "por_que": "«el traje lo habíamos comprado por 30 euros», dicho justo antes del ataque: el dato viejo sube el miedo."
+   },
+   {
+    "que": "Repaso en la reflexión final",
+    "donde": [
+     "21:48.64 = 0:10.88 y 1:25.09",
+     "21:59.32 = 15:28.86",
+     "22:13.27 ≈ 6:54.95",
+     "22:17.50 = 5:34.53",
+     "22:21.94 y 22:26.51 (el nido)",
+     "22:32.15 = 16:30.39",
+     "22:37.16 = 12:54.21",
+     "22:42.56 = 13:35.71",
+     "22:44.46 = 15:55.59"
+    ],
+    "por_que": "Diez planos ya vistos, pero cada uno cae donde la frase cambia de sentido: el aguijón en «forma de problema» y la avispa que nace en «tienen alas y aguijón»."
+   }
+  ]
+ },
+ "planos_vacios": {
+  "resumen": "60 ratos y 221 s (15,9 % del vídeo), pero solo 8 son fallos: 19,9 s, el 1,4 %. Cinco están en la misión de la pluma, donde no había nada mejor grabado.",
+  "la_prueba_que_pasan": "Un plano sin cara se queda si cumple una de cuatro: la voz nombra justo eso, alguien hace algo que se ve por detrás, un rótulo o un foco dice dónde mirar, o la música sostiene un montaje sin voz. Los ocho fallos no cumplen ninguna.",
+  "total": {
+   "todos": {
+    "n": 60,
+    "segundos": 220.95,
+    "pct": 15.9
+   },
+   "sin_nadie_ni_nada_nitido": {
+    "n": 25,
+    "segundos": 69.57,
+    "pct": 5.0
+   },
+   "paisaje_en_marcha": {
+    "n": 5,
+    "segundos": 14.41,
+    "pct": 1.0
+   },
+   "de_espaldas": {
+    "n": 30,
+    "segundos": 136.97,
+    "pct": 9.8
+   },
+   "fallos": {
+    "n": 8,
+    "segundos": 19.92,
+    "pct": 1.4
+   },
+   "dudosos": {
+    "n": 3,
+    "segundos": 7.27,
+    "pct": 0.5
+   }
+  },
+  "por_partes": "31 ratos y 107,4 s (5 fallos, 13,35 s); 29 y 113,55 s (3 fallos, 6,57 s)",
+  "donde_falla": [
+   "Habla de la avispa o del nido y solo se ven hojas, tronco o suelo: 5:30.96, 7:17.34, 8:10.86 y 8:23.47. Dos veces lo arregla con un foco (5:57 y 8:16) y ahí funciona.",
+   "Colas: el plano era bueno y se deja correr. 13:15.85 (la voz ya habla del traje) y 17:20.31 (suelo en barrido).",
+   "Espalda pegada a la cámara: 7:59.48 y 16:18.78."
+  ],
+  "por_que_aguantan_los_largos": [
+   "5:40.24 (7,8 s): el rótulo «*buscando avispas*» lo hace chiste.",
+   "14:49.39 (12 s) y 15:36.50 (6,3 s): sin voz, los lleva la música.",
+   "22:55.67 (6,1 s): se entrega la caja; justo, porque su espalda tapa el centro 5 s."
+  ],
+  "que_haria_la_skill": "`planos_vacios.py` mira el plano principal. Las colas de 1,5–2,5 s bajo una frase nueva habría que buscarlas comparando dónde cambia de tema la voz y dónde cae el corte.",
+  "como_se_ha_contado": "Entran todos los ratos sin cara ni acción clara: suelo, pared, cielo, vegetación, espaldas y paisaje en marcha, aunque el plano sea bueno. No entran los detalles nítidos (panales, manos, avispas) ni las pantallas gráficas. Los tiempos dentro de un plano son de tiras cada 11–25 fotogramas (± 0,3–0,8 s); los que coinciden con un corte son exactos.",
+  "lista": [
+   {
+    "t": "0:10.88",
+    "fin": "0:12.41",
+    "dur_s": 1.53,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "arrozales desde la furgoneta",
+    "que_se_dice": "«una aldea perdida en medio de la jungla»",
+    "veredicto": "admitido",
+    "por_que": "Es el sitio que nombra.",
+    "parte": 1
+   },
+   {
+    "t": "0:12.41",
+    "fin": "0:13.38",
+    "dur_s": 0.97,
+    "tipo": "vacio",
+    "que_se_ve": "la ventanilla sube al cielo y entra en nubes",
+    "que_se_dice": "«…en Vietnam se ha creado un nuevo trabajo»",
+    "veredicto": "admitido",
+    "por_que": "Es la transición al mapa: la cámara sube, todo queda blanco y de las nubes sale el relieve con la chincheta.",
+    "parte": 1
+   },
+   {
+    "t": "1:21.85",
+    "fin": "1:23.42",
+    "dur_s": 1.57,
+    "tipo": "de_espaldas",
+    "que_se_ve": "sube a la furgoneta",
+    "que_se_dice": "«antes de poder procesarlo todo»",
+    "veredicto": "admitido",
+    "por_que": "Acción clara y 1,6 s.",
+    "parte": 1
+   },
+   {
+    "t": "1:25.09",
+    "fin": "1:27.35",
+    "dur_s": 2.27,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "arrozales desde la furgoneta (mismo clip)",
+    "que_se_dice": "«rumbo a su casa de la jungla»",
+    "veredicto": "admitido",
+    "por_que": "Trayecto, 2,3 s.",
+    "parte": 1
+   },
+   {
+    "t": "1:37.96",
+    "fin": "1:41.97",
+    "dur_s": 4.0,
+    "tipo": "de_espaldas",
+    "que_se_ve": "entra en la nave de espaldas, con la mochila",
+    "que_se_dice": "«de darle el money money al conductor, Lin nos enseñó el panal…»",
+    "veredicto": "admitido",
+    "por_que": "La espalda tapa la mesa y, al apartarse (1:42), aparecen los panales: hace de telón.",
+    "parte": 1
+   },
+   {
+    "t": "2:02.96",
+    "fin": "2:06.29",
+    "dur_s": 3.34,
+    "tipo": "de_espaldas",
+    "que_se_ve": "un hombre de espaldas cogiendo avispas de la mesa",
+    "que_se_dice": "«…las van recogiendo y metiendo ahí dentro»",
+    "veredicto": "admitido",
+    "por_que": "Se ve lo que se dice.",
+    "parte": 1
+   },
+   {
+    "t": "3:25.14",
+    "fin": "3:28.37",
+    "dur_s": 3.24,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "camino y vegetación desde la moto, con la espalda del conductor",
+    "que_se_dice": "nada; suena la música sola",
+    "veredicto": "admitido",
+    "por_que": "Es el viaje a comprar el traje: el rótulo del plano anterior ya lo ha explicado.",
+    "parte": 1
+   },
+   {
+    "t": "5:09.71",
+    "fin": "5:14.18",
+    "dur_s": 4.47,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "camino desde la moto, con la nuca del conductor",
+    "que_se_dice": "«Lynn nos metió en una moto que iba directa a la casa de un vecino»",
+    "veredicto": "admitido",
+    "por_que": "La voz cuenta el trayecto.",
+    "parte": 1
+   },
+   {
+    "t": "5:23.72",
+    "fin": "5:28.63",
+    "dur_s": 4.9,
+    "tipo": "de_espaldas",
+    "que_se_ve": "el grupo entra andando en la jungla",
+    "que_se_dice": "«Nos vamos a meter en la jungla en busca de un nido»",
+    "veredicto": "admitido",
+    "por_que": "La espalda alejándose es la frase.",
+    "parte": 1
+   },
+   {
+    "t": "5:30.96",
+    "fin": "5:34.53",
+    "dur_s": 3.57,
+    "tipo": "vacio",
+    "que_se_ve": "hojas de un árbol, con zoom óptico ×2,44 hacia dentro",
+    "que_se_dice": "«…de que invadieran el terreno. El problema es que encontrar el nido no iba a ser tan sencillo»",
+    "veredicto": "FALLO leve",
+    "por_que": "El zoom promete enseñar algo y solo se distinguen hojas. Se salva porque la frase habla de no encontrar el nido, pero nada lo aclara.",
+    "parte": 1
+   },
+   {
+    "t": "5:34.53",
+    "fin": "5:36.70",
+    "dur_s": 2.17,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él y una niña mirando el río; al final se gira",
+    "que_se_dice": "«como parecía. De hecho la forma de encontrarlo»",
+    "veredicto": "admitido",
+    "por_que": "Al girarse se le ve la cara a los 1,3 s.",
+    "parte": 1
+   },
+   {
+    "t": "5:40.24",
+    "fin": "5:48.01",
+    "dur_s": 7.77,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él quieto de espaldas ante el arroyo",
+    "que_se_dice": "solo «es encontrar un avispo»; luego música sola",
+    "veredicto": "admitido como chiste",
+    "por_que": "Lleva el rótulo «*buscando avispas*» los 7,8 s y la música arriba. Sin el rótulo sería el peor vacío del tramo.",
+    "parte": 1
+   },
+   {
+    "t": "5:48.01",
+    "fin": "5:52.72",
+    "dur_s": 4.7,
+    "tipo": "de_espaldas",
+    "que_se_ve": "su espalda y su hombro tapan media imagen; el chico busca delante",
+    "que_se_dice": "nada 2,3 s; luego «Hay un avispo allí, chicos»",
+    "veredicto": "admitido por poco",
+    "por_que": "Espera a que alguien vea la avispa. La mitad del cuadro es camiseta.",
+    "parte": 1
+   },
+   {
+    "t": "5:52.72",
+    "fin": "5:57.12",
+    "dur_s": 4.4,
+    "tipo": "de_espaldas",
+    "que_se_ve": "el chico de espaldas y el brazo de él señalando",
+    "que_se_dice": "nada 1,8 s; «Ahí está»",
+    "veredicto": "admitido",
+    "por_que": "El brazo que señala prepara el foco del plano siguiente.",
+    "parte": 1
+   },
+   {
+    "t": "5:57.12",
+    "fin": "5:58.69",
+    "dur_s": 1.57,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él de espaldas, todo oscuro menos la avispa",
+    "que_se_dice": "«Ahí está»",
+    "veredicto": "admitido",
+    "por_que": "El foco dice dónde mirar.",
+    "parte": 1
+   },
+   {
+    "t": "5:58.69",
+    "fin": "6:01.39",
+    "dur_s": 2.7,
+    "tipo": "vacio",
+    "que_se_ve": "orilla y arroyo; él está medio fuera de cuadro y de espaldas",
+    "que_se_dice": "nada hasta 6:00.2; luego «Vale, estoy ahora un poco perdido»",
+    "veredicto": "dudoso",
+    "por_que": "La cámara busca a la avispa que acaba de señalar el foco y ya no está. Es verdad y dura poco, pero son 1,5 s sin sujeto y sin voz.",
+    "parte": 1
+   },
+   {
+    "t": "7:02.05",
+    "fin": "7:08.76",
+    "dur_s": 6.71,
+    "tipo": "de_espaldas",
+    "que_se_ve": "escupe el agua con azúcar en los árboles",
+    "que_se_dice": "nada en 6,7 s",
+    "veredicto": "admitido como chiste",
+    "por_que": "Acción rara, sonido directo y el remate a cámara justo después.",
+    "parte": 1
+   },
+   {
+    "t": "7:13.43",
+    "fin": "7:17.34",
+    "dur_s": 3.9,
+    "tipo": "vacio",
+    "que_se_ve": "tierra, arroyo y ramas: la cámara va adonde señala",
+    "que_se_dice": "«Pues mira,» (7:15.07)",
+    "veredicto": "admitido",
+    "por_que": "Se ve primero el brazo que señala (7:12.4–7:13.3) y la cámara va hacia allí.",
+    "parte": 1
+   },
+   {
+    "t": "7:17.34",
+    "fin": "7:20.97",
+    "dur_s": 3.64,
+    "tipo": "vacio",
+    "que_se_ve": "tronco y ramas; la avispa casi no se distingue",
+    "que_se_dice": "«esta que ha venido no sé si es de las que queremos o de las que no»",
+    "veredicto": "FALLO",
+    "por_que": "Habla de una avispa concreta y quien mira no la encuentra. No hay foco, flecha ni recorte, y 80 s antes sí puso foco (5:57).",
+    "parte": 1
+   },
+   {
+    "t": "7:36.49",
+    "fin": "7:41.73",
+    "dur_s": 5.24,
+    "tipo": "de_espaldas",
+    "que_se_ve": "espalda del señor a la derecha; él espera de frente a la izquierda",
+    "que_se_dice": "nada en 5,2 s",
+    "veredicto": "admitido",
+    "por_que": "Hace sentir la espera que la voz resume después: «y después de esperar un rato».",
+    "parte": 1
+   },
+   {
+    "t": "7:53.97",
+    "fin": "7:56.78",
+    "dur_s": 2.8,
+    "tipo": "vacio",
+    "que_se_ve": "matorral en barrido; la pluma blanca se pierde hacia 7:54.2",
+    "que_se_dice": "nada (la voz acaba en 7:53.60)",
+    "veredicto": "admitido",
+    "por_que": "Persigue a la avispa que acaban de soltar y la música sube de −60 a −19 dBFS en 0,6 s justo al salir volando (7:53.2–7:53.8).",
+    "parte": 1
+   },
+   {
+    "t": "7:59.48",
+    "fin": "8:00.81",
+    "dur_s": 1.33,
+    "tipo": "vacio",
+    "que_se_ve": "su espalda llena el cuadro",
+    "que_se_dice": "«…hemos venido aquí porque»",
+    "veredicto": "FALLO leve",
+    "por_que": "Quien graba se queda pegado mientras él se gira. No aporta y se arreglaba cortando 1,3 s antes.",
+    "parte": 1
+   },
+   {
+    "t": "8:08.15",
+    "fin": "8:10.86",
+    "dur_s": 2.7,
+    "tipo": "vacio",
+    "que_se_ve": "bambú y arroyo",
+    "que_se_dice": "«…intentando rastrear las avispas, a ver si volaban como»",
+    "veredicto": "admitido",
+    "por_que": "La cámara sigue su brazo en un barrido (8:07.7–8:08.3): es el sitio del que habla.",
+    "parte": 1
+   },
+   {
+    "t": "8:10.86",
+    "fin": "8:13.79",
+    "dur_s": 2.94,
+    "tipo": "vacio",
+    "que_se_ve": "árboles y la coronilla de una gorra",
+    "que_se_dice": "«por aquí. Seguirlas un poco. El tema es que una como que se ha perdido por aquí»",
+    "veredicto": "FALLO leve",
+    "por_que": "No se ve ni avispa ni a nadie haciendo nada. A continuación sí hay premio: macro de la avispa en 8:13.79.",
+    "parte": 1
+   },
+   {
+    "t": "8:16.36",
+    "fin": "8:19.70",
+    "dur_s": 3.34,
+    "tipo": "vacio",
+    "que_se_ve": "cielo con nubes y copas de árboles, oscurecido salvo un círculo",
+    "que_se_dice": "«casa de Leín. Así que seguramente sean suyas las avispas»",
+    "veredicto": "admitido",
+    "por_que": "Sin el foco sería un cielo vacío. El círculo sigue a la avispa los 3,3 s y convierte el plano en prueba de lo que dice.",
+    "parte": 1
+   },
+   {
+    "t": "8:23.47",
+    "fin": "8:25.34",
+    "dur_s": 1.87,
+    "tipo": "vacio",
+    "que_se_ve": "suelo de barro y hojas",
+    "que_se_dice": "«Han habido dos tipos y se han empezado a pelear»",
+    "veredicto": "FALLO",
+    "por_que": "Cuenta una pelea de avispas y solo se ve suelo. Si están ahí, no se distinguen.",
+    "parte": 1
+   },
+   {
+    "t": "9:11.28",
+    "fin": "9:14.55",
+    "dur_s": 3.27,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él y el dueño de espaldas ante la carpa",
+    "que_se_dice": "«me ha dicho que me meta dentro…» y «Yo aquí no me voy a meter»",
+    "veredicto": "admitido",
+    "por_que": "Se ve adónde no quiere entrar.",
+    "parte": 1
+   },
+   {
+    "t": "9:27.23",
+    "fin": "9:29.67",
+    "dur_s": 2.44,
+    "tipo": "de_espaldas",
+    "que_se_ve": "entra a gatas por el hueco de la lona",
+    "que_se_dice": "«Esto es una locura»",
+    "veredicto": "admitido como chiste",
+    "por_que": "Es la respuesta a «yo aquí no me voy a meter».",
+    "parte": 1
+   },
+   {
+    "t": "9:31.07",
+    "fin": "9:32.37",
+    "dur_s": 1.3,
+    "tipo": "vacio",
+    "que_se_ve": "pared de lona azul con un saltamontes a contraluz",
+    "que_se_dice": "nada",
+    "veredicto": "admitido",
+    "por_que": "Dura 1,3 s y el bicho está nítido en el centro: enseña que están también por las paredes.",
+    "parte": 1
+   },
+   {
+    "t": "10:06.54",
+    "fin": "10:12.24",
+    "dur_s": 5.71,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él de espaldas dentro de la carpa, con el traductor",
+    "que_se_dice": "«Es una locura el ruido que hace»",
+    "veredicto": "admitido por poco",
+    "por_que": "El fondo lleno de bichos lo sostiene.",
+    "parte": 1
+   },
+   {
+    "t": "10:12.24",
+    "fin": "10:19.29",
+    "dur_s": 7.04,
+    "tipo": "de_espaldas",
+    "que_se_ve": "de lado, mirando alrededor sin hablar",
+    "que_se_dice": "«Son muy grandes algunos» y 6 s callado",
+    "veredicto": "admitido",
+    "por_que": "La pared con cientos de saltamontes es lo que se enseña; se ve su incomodidad.",
+    "parte": 1
+   },
+   {
+    "t": "11:04.63",
+    "fin": "11:09.50",
+    "dur_s": 4.87,
+    "tipo": "de_espaldas",
+    "que_se_ve": "su cuerpo inclinado contra la lona, sin cabeza; solo se ven las manos",
+    "que_se_dice": "nada: «¡Ay!» cae justo antes y vuelve a hablar a los 4,9 s",
+    "veredicto": "admitido por poco",
+    "por_que": "Está cazando un saltamontes con las manos y la lona está llena de bichos. A partir de ahí el plano ya es bueno.",
+    "parte": 2
+   },
+   {
+    "t": "11:22.85",
+    "fin": "11:25.92",
+    "dur_s": 3.07,
+    "tipo": "vacio",
+    "que_se_ve": "tierra, plásticos y dos trajes sin cabeza; el nido no se ve",
+    "que_se_dice": "«El nido más importante de toda la temporada. Y con el que más dinero…»",
+    "veredicto": "dudoso",
+    "por_que": "Promete el nido más importante y enseña un suelo removido. Es un adelanto de 13:55.63; cualquier trozo de 14:18–14:40 habría enseñado el nido, a costa de gastar la sorpresa.",
+    "parte": 2
+   },
+   {
+    "t": "11:25.92",
+    "fin": "11:26.99",
+    "dur_s": 1.07,
+    "tipo": "vacio",
+    "que_se_ve": "una moto aparcada bajo el cobertizo",
+    "que_se_dice": "«podíamos ganar»",
+    "veredicto": "admitido",
+    "por_que": "1,07 s: es la llegada, y enlaza con la charla de las picaduras en ese mismo sitio.",
+    "parte": 2
+   },
+   {
+    "t": "12:16.10",
+    "fin": "12:22.48",
+    "dur_s": 6.37,
+    "tipo": "vacio",
+    "que_se_ve": "suelo, botas rojas y zapatillas; dos planos",
+    "que_se_dice": "nada; música",
+    "veredicto": "admitido",
+    "por_que": "Se está poniendo las botas: es un paso del montaje del traje. El segundo plano deja ver el trípode de la otra cámara.",
+    "parte": 2
+   },
+   {
+    "t": "12:34.85",
+    "fin": "12:36.69",
+    "dur_s": 1.84,
+    "tipo": "de_espaldas",
+    "que_se_ve": "dos trajes de espaldas",
+    "que_se_dice": "«Ya estábamos listos»",
+    "veredicto": "admitido",
+    "por_que": "1,84 s y se ve el traje cerrado por detrás.",
+    "parte": 2
+   },
+   {
+    "t": "12:38.42",
+    "fin": "12:40.46",
+    "dur_s": 2.04,
+    "tipo": "de_espaldas",
+    "que_se_ve": "un traje andando entre la maleza",
+    "que_se_dice": "«Porque mentalmente me seguía dando»",
+    "veredicto": "admitido",
+    "por_que": "Caminan hacia el nido; corta a la avispa del parche.",
+    "parte": 2
+   },
+   {
+    "t": "13:08.82",
+    "fin": "13:12.16",
+    "dur_s": 3.34,
+    "tipo": "vacio",
+    "que_se_ve": "tierra y piernas; una avispa negra tapa parte del objetivo",
+    "que_se_dice": "«Empezaremos a sacar capas. Y a cortarlo y a cogerlo»",
+    "veredicto": "admitido",
+    "por_que": "La azada quita la capa que nombra.",
+    "parte": 2
+   },
+   {
+    "t": "13:12.16",
+    "fin": "13:15.83",
+    "dur_s": 3.67,
+    "tipo": "vacio",
+    "que_se_ve": "tierra, botas y el agujero, con zoom hacia él",
+    "que_se_dice": "«Cada vez salían más avispas del nido y se iban poniendo más y más agresivas»",
+    "veredicto": "admitido",
+    "por_que": "El zoom va al agujero del que salen.",
+    "parte": 2
+   },
+   {
+    "t": "13:15.83",
+    "fin": "13:18.13",
+    "dur_s": 2.3,
+    "tipo": "vacio",
+    "que_se_ve": "solo tierra y el agujero",
+    "que_se_dice": "«El traje en principio nos protegía perfectamente»",
+    "veredicto": "FALLO leve",
+    "por_que": "Cambia de tema y la imagen no: habla del traje y se ve suelo. El plano siguiente (visor con avispas) ya lo enseña; bastaba cortar 2,3 s antes.",
+    "parte": 2
+   },
+   {
+    "t": "13:53.03",
+    "fin": "13:55.63",
+    "dur_s": 2.6,
+    "tipo": "vacio",
+    "que_se_ve": "avispas pegadas al objetivo tapan media cara",
+    "que_se_dice": "«Ahora vamos a sacar el plástico este de aquí»",
+    "veredicto": "admitido",
+    "por_que": "Que no se vea ES el plano: las avispas están encima de la cámara.",
+    "parte": 2
+   },
+   {
+    "t": "13:55.63",
+    "fin": "13:58.27",
+    "dur_s": 2.64,
+    "tipo": "vacio",
+    "que_se_ve": "tierra y un traje sin cabeza que levanta maderas",
+    "que_se_dice": "«sacamos las maderas y se revelará el enjambre»",
+    "veredicto": "admitido",
+    "por_que": "Se ve lo que dice.",
+    "parte": 2
+   },
+   {
+    "t": "14:40.45",
+    "fin": "14:49.39",
+    "dur_s": 8.94,
+    "tipo": "de_espaldas",
+    "que_se_ve": "espaldas alrededor del nido, que se ve blanco y nítido",
+    "que_se_dice": "nada; música",
+    "veredicto": "admitido",
+    "por_que": "El nido manda en el cuadro.",
+    "parte": 2
+   },
+   {
+    "t": "14:49.39",
+    "fin": "15:01.37",
+    "dur_s": 11.98,
+    "tipo": "de_espaldas",
+    "que_se_ve": "sacan el nido en volandas; de ≈ 14:53.5 a 14:58 la espalda lo tapa casi todo",
+    "que_se_dice": "nada; música a −17 dBFS",
+    "veredicto": "admitido por poco",
+    "por_que": "Es el esfuerzo de sacarlo y la música lo lleva, pero hay ≈ 4,5 s en que solo se ve traje.",
+    "parte": 2
+   },
+   {
+    "t": "15:01.37",
+    "fin": "15:08.84",
+    "dur_s": 7.47,
+    "tipo": "de_espaldas",
+    "que_se_ve": "dos trajes se llevan el nido por el camino",
+    "que_se_dice": "«parecía que la cosecha había salido bien, pero ahora quedaban las partes más importantes: transportarlo, procesarlo»",
+    "veredicto": "admitido",
+    "por_que": "Alejarse con el nido es la frase.",
+    "parte": 2
+   },
+   {
+    "t": "15:14.41",
+    "fin": "15:20.39",
+    "dur_s": 5.97,
+    "tipo": "de_espaldas",
+    "que_se_ve": "trajes de espaldas alrededor del nido en el suelo",
+    "que_se_dice": "«…el enjambre quizás pesaba perfectamente 80 kilos»",
+    "veredicto": "admitido",
+    "por_que": "El nido asoma entre los trajes y se entiende el tamaño.",
+    "parte": 2
+   },
+   {
+    "t": "15:33.00",
+    "fin": "15:34.30",
+    "dur_s": 1.3,
+    "tipo": "vacio",
+    "que_se_ve": "la cámara cae al panal: verde y marrón borrosos",
+    "que_se_dice": "nada; música",
+    "veredicto": "admitido",
+    "por_que": "1,3 s de barrido que acaba en el panal nítido.",
+    "parte": 2
+   },
+   {
+    "t": "15:36.50",
+    "fin": "15:42.81",
+    "dur_s": 6.31,
+    "tipo": "vacio",
+    "que_se_ve": "suelo con un trozo de panal; un traje sin cabeza va y vuelve",
+    "que_se_dice": "nada; música",
+    "veredicto": "admitido por poco",
+    "por_que": "6,3 s sin cara. Lo salva el gesto: trae un trozo y lo coloca con los otros.",
+    "parte": 2
+   },
+   {
+    "t": "16:18.78",
+    "fin": "16:21.58",
+    "dur_s": 2.8,
+    "tipo": "de_espaldas",
+    "que_se_ve": "una espalda verde llena el cuadro y tapa la moto",
+    "que_se_dice": "«y nos la llevamos a casa, donde íbamos a separar las pupas»",
+    "veredicto": "FALLO leve",
+    "por_que": "De 16:19.2 a 16:21.4 solo se ve tela. El plano siguiente (la moto que se va) ya cuenta lo mismo y mejor.",
+    "parte": 2
+   },
+   {
+    "t": "16:21.58",
+    "fin": "16:25.08",
+    "dur_s": 3.5,
+    "tipo": "de_espaldas",
+    "que_se_ve": "se van en moto, a contraluz",
+    "que_se_dice": "nada; música",
+    "veredicto": "admitido",
+    "por_que": "Cierra la escena: salen del sitio.",
+    "parte": 2
+   },
+   {
+    "t": "17:20.31",
+    "fin": "17:21.77",
+    "dur_s": 1.47,
+    "tipo": "vacio",
+    "que_se_ve": "suelo y la bici de un niño en barrido",
+    "que_se_dice": "nada",
+    "veredicto": "FALLO leve",
+    "por_que": "Es la cola del plano: la avispa que marcaba el foco ya no se ve. Sobra entera.",
+    "parte": 2
+   },
+   {
+    "t": "18:06.29",
+    "fin": "18:07.79",
+    "dur_s": 1.5,
+    "tipo": "vacio",
+    "que_se_ve": "suelo con cáscaras y una avispa caída, muy pequeña",
+    "que_se_dice": "«…jóvenes pinchan»",
+    "veredicto": "dudoso",
+    "por_que": "La cámara persigue a la avispa que se le cae, pero es un punto oscuro. Con foco sería un acierto: 6 s antes sí lo usa (17:57.88).",
+    "parte": 2
+   },
+   {
+    "t": "20:04.27",
+    "fin": "20:07.14",
+    "dur_s": 2.87,
+    "tipo": "vacio",
+    "que_se_ve": "calle vacía con la camioneta aparcada",
+    "que_se_dice": "«Pero el comprador venía después de comer. Así que tendríamos que esperar»",
+    "veredicto": "admitido",
+    "por_que": "Es la camioneta del comprador: un plano de espera para una frase de espera.",
+    "parte": 2
+   },
+   {
+    "t": "21:21.25",
+    "fin": "21:23.32",
+    "dur_s": 2.07,
+    "tipo": "de_espaldas",
+    "que_se_ve": "el comprador de espaldas llena cajas",
+    "que_se_dice": "«todo para venderlo»",
+    "veredicto": "admitido",
+    "por_que": "La caja está en primer término.",
+    "parte": 2
+   },
+   {
+    "t": "21:23.32",
+    "fin": "21:26.15",
+    "dur_s": 2.84,
+    "tipo": "de_espaldas",
+    "que_se_ve": "el comprador de espaldas; la cámara se acerca a la báscula",
+    "que_se_dice": "nada hasta 21:25.5",
+    "veredicto": "admitido",
+    "por_que": "El zoom acaba en la báscula, que es lo que toca.",
+    "parte": 2
+   },
+   {
+    "t": "21:48.64",
+    "fin": "21:51.54",
+    "dur_s": 2.9,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "arrozales desde la furgoneta",
+    "que_se_dice": "«en un lugar con pocas oportunidades, pero»",
+    "veredicto": "admitido",
+    "por_que": "Es el lugar que nombra. Tercer uso del mismo clip (0:10.88 y 1:25.09).",
+    "parte": 2
+   },
+   {
+    "t": "21:51.54",
+    "fin": "21:56.18",
+    "dur_s": 4.64,
+    "tipo": "de_espaldas",
+    "que_se_ve": "Lein de espaldas en el campo; se le ve de lado a los 3,6 s",
+    "que_se_dice": "«en vez de quedarse esperando, decidió aprender un oficio…»",
+    "veredicto": "admitido",
+    "por_que": "Habla de él y está haciendo algo.",
+    "parte": 2
+   },
+   {
+    "t": "22:02.59",
+    "fin": "22:07.33",
+    "dur_s": 4.74,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él de espaldas, mirando adentro de la nave",
+    "que_se_dice": "«¡Son nueve! ¡Nine! ¡Qué máquina!»",
+    "veredicto": "admitido como chiste",
+    "por_que": "Se gira a cámara a los 4,7 s, justo para decir que no entiende nada.",
+    "parte": 2
+   },
+   {
+    "t": "22:17.50",
+    "fin": "22:19.87",
+    "dur_s": 2.37,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él y una niña mirando el río",
+    "que_se_dice": "«Cuando normalmente hay»",
+    "veredicto": "admitido",
+    "por_que": "Se gira a los 1,4 s. Es el mismo clip de 5:34.53.",
+    "parte": 2
+   },
+   {
+    "t": "22:55.67",
+    "fin": "23:01.75",
+    "dur_s": 6.07,
+    "tipo": "de_espaldas",
+    "que_se_ve": "él de espaldas ante la camioneta cargada",
+    "que_se_dice": "nada 3,2 s; «Hay que andar de cerrar el deal, chicos. Ya está vendido al intermediario»",
+    "veredicto": "admitido por poco",
+    "por_que": "Se ve entregar la caja, pero su espalda ocupa el centro 5 s. Al girarse llega el total.",
+    "parte": 2
+   }
+  ]
+ },
+ "humor": {
+  "cuantos": 36,
+  "por_minuto": 1.55,
+  "por_partes": "19 y 17",
+  "patrones": [
+   "El remate es la cara callada, no la frase: ×2,98, ×3,00 y ×4,00 con la boca cerrada (1:49, 7:10, 8:55).",
+   "El silencio se deja entero: 8,8 s con el plato delante (18:47) y 12,7 s masticando (19:12).",
+   "Los chistes vuelven: «sabe a pollo» (17:01, 19:27 y el dibujo de 23:04), «tortilla de patatas» (18:27, 21:07, 21:16), el saltamontes en la mano (9:49, 10:40).",
+   "Dice que no y lo hace en la misma toma: «yo aquí no me voy a meter» (9:13).",
+   "La música calla justo antes del remate: 0:29, 4:19, 18:04, 18:28, 19:41.",
+   "El texto pone lo que él no dice: «*buscando avispas*», «muchas gracias :(».",
+   "Los demás también son graciosos: «dinero, dinero, dinero» (1:33), «es pizza?» (21:12), la pupa cruda y el pulgar (16:54)."
+  ],
+  "momentos": [
+   {
+    "t": "0:04.47",
+    "que_pasa": "Llama «mono» a una larva de avispa asesina",
+    "antes": "0,77 s de panal con empujón ×1,75 en 12 f",
+    "remate": "rótulo girado ≈ 45° «mira qué mono» en el primer fotograma del plano",
+    "despues": "el rótulo aguanta los 1,50 s y sale con el corte",
+    "subrayado": "foco redondo, flecha roja y letra torcida",
+    "se_deja_aunque_sea_feo": "el bicho en macro",
+    "parte": 1
+   },
+   {
+    "t": "0:07.44",
+    "que_pasa": "«pero es una delicia» con una larva frita delante",
+    "antes": "0,14 s de pausa tras «nadie»",
+    "remate": "la larva nítida en primer plano y su cara de asco desenfocada detrás",
+    "despues": "0,83 s de él serio con palillos",
+    "subrayado": "la imagen contradice a la voz; la batería calla de 0:07 a 0:10",
+    "se_deja_aunque_sea_feo": "la larva",
+    "parte": 1
+   },
+   {
+    "t": "0:27.23",
+    "que_pasa": "«A ver si con un poquito de suerte no nos pica ninguna»",
+    "antes": "la música cae de −24 a −36 dBFS al acabar la frase",
+    "remate": "0,80 s de cara sin hablar (0:29.24–0:30.04), con la pista a −51/−58",
+    "despues": "«Empieza la aventurilla» y el papel de la cabecera tapa la última sílaba",
+    "subrayado": "silencio casi total",
+    "se_deja_aunque_sea_feo": "la mirada incómoda",
+    "parte": 1
+   },
+   {
+    "t": "0:56.29",
+    "que_pasa": "«en la furgoneta vomitó todo el mundo»",
+    "antes": "corte 4 f después de empezar «vomitó»",
+    "remate": "cara a ×1,5 durante 0,97 s",
+    "despues": "vuelve al plano abierto con «Y luego»",
+    "subrayado": "solo el salto de escala; sin rótulo ni sonido",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "1:00.86",
+    "que_pasa": "Un pueblo con más hospitales que restaurantes",
+    "antes": "0,24 s entre el corte y la palabra",
+    "remate": "captura real del mapa con las cruces de los hospitales",
+    "despues": "«estaremos bien cubiertos / Esperemos que no pase» y aparece Lein de golpe (corte dentro del plano en 1:11.47)",
+    "subrayado": "el dato es verdad y se enseña",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "1:33.3",
+    "que_pasa": "Saludos torpes al bajar de la furgoneta",
+    "antes": "tres saludos subtitulados («hola!», «hola, hola, hola», «hola»)",
+    "remate": "el chico pide «dinero, dinero, dinero» en amarillo",
+    "despues": "él paga y dice «gracias, adiós!»",
+    "subrayado": "subtítulos minúsculos de cosas que no hace falta traducir",
+    "se_deja_aunque_sea_feo": "el lío de gente cruzándose, 8,5 s sin cortar",
+    "parte": 1
+   },
+   {
+    "t": "1:46.33",
+    "que_pasa": "«¿Cómo voy a coger esto con la mano? ¡Qué locura!»",
+    "antes": "1,58 s callado tras «locura» (1:47.53–1:49.11)",
+    "remate": "mirada a cámara a ×2,98 durante 0,73 s, sin decir nada",
+    "despues": "vuelve a la misma escala que antes",
+    "subrayado": "nada más: ni sonido ni rótulo",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "2:16.14",
+    "que_pasa": "Le ponen una avispa en el brazo",
+    "antes": "se la acercan 6 s en el mismo plano",
+    "remate": "«Me está dando mucha cosa» ×3 (2:28.80–2:33.34), y luego «Se me ha meado» (2:49.87) y «Se ha cagao encima» (2:51.79)",
+    "despues": "pulgar arriba del dueño (3:11.7–3:13.2) y «Qué asco» (3:14.18)",
+    "subrayado": "ninguno añadido: 57,5 s de directo con la música callada o muy baja",
+    "se_deja_aunque_sea_feo": "desenfoques, dedos delante y caras cortadas",
+    "parte": 1
+   },
+   {
+    "t": "3:20.29",
+    "que_pasa": "«Necesito un traje ya»",
+    "antes": "0,64 s de pausa tras el último «ok»",
+    "remate": "0,31 s después de «ya» corta a la moto con «pov: yendo a comprar un traje antiavispas»",
+    "despues": "6,0 s sin voz con la música arriba",
+    "subrayado": "redoble que empieza en 3:20.95, encima de la frase, y golpe de música en el corte (−12 dBFS)",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "4:19.24",
+    "que_pasa": "En medio del anuncio: «Como aquí, que hace un calor que flipas»",
+    "antes": "corte a ×2,49",
+    "remate": "la música desaparece (−65/−68 dBFS) durante 1,25 s, lo que dura el comentario",
+    "despues": "vuelve con el corte siguiente",
+    "subrayado": "silencio + escala: marca que esto no es del guion del anuncio",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "4:23.46",
+    "que_pasa": "«unos 30€ en comprarnos unos nuggets del aeropuerto»",
+    "antes": "0,5 s de pista muerta (4:22.9–4:23.4) y el brazo extendido señalando al aire 0,5 s",
+    "remate": "nuggets recortados y «-30€» en rojo, 2 f después de «30€», creciendo en ≈ 4–7 f",
+    "despues": "aguanta 2,1 s y sale con el corte",
+    "subrayado": "sonido con la entrada (−28 dBFS, +35 dB)",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "5:40.24",
+    "que_pasa": "«*buscando avispas*» sobre él quieto de espaldas",
+    "antes": "la frase se queda en «es encontrar un avispo» (5:41.4)",
+    "remate": "7,77 s de nada con el rótulo fijo",
+    "despues": "«Hay un avispo allí, chicos»",
+    "subrayado": "asteriscos de acotación y música subida a −25 dBFS",
+    "se_deja_aunque_sea_feo": "un plano sin nada que ver",
+    "parte": 1
+   },
+   {
+    "t": "6:59.82",
+    "que_pasa": "Bebe agua con azúcar para escupirla a los árboles",
+    "antes": "2,24 s bebiendo",
+    "remate": "6,71 s escupiendo de espaldas, sin una palabra",
+    "despues": "«Está bueno, sabe a zumo de caña de azúcar» y cara a ×3,0 durante 1,50 s sin hablar",
+    "subrayado": "solo el corte de escala, 0,07 s después de «azúcar»",
+    "se_deja_aunque_sea_feo": "escupir a cámara, entero",
+    "parte": 1
+   },
+   {
+    "t": "7:27.89",
+    "que_pasa": "Pregunta al vecino por el traductor «¿No os da miedo que os piquen?»",
+    "antes": "lee el móvil 1,57 s",
+    "remate": "responden riéndose y no se traduce (4,63 s)",
+    "despues": "inserto de las manos atando una avispa viva",
+    "subrayado": "la respuesta es la imagen",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "8:42.87",
+    "que_pasa": "Pide la suscripción y no deja de pedirla",
+    "antes": "1,14 s de silencio mirando a cámara y señalando",
+    "remate": "«Suscríbete» seco",
+    "despues": "tarjeta con el dato real (66,5 % no suscritos) y «más de la mitad de vosotros no estáis suscritos 😈»; ×2,0 → ×1,0 → ×4,0 señalando en silencio 1,47 s",
+    "subrayado": "la escala sube con la insistencia",
+    "se_deja_aunque_sea_feo": "cuatro formas de pedir lo mismo en 17,8 s",
+    "parte": 1
+   },
+   {
+    "t": "9:13.7",
+    "que_pasa": "«Yo aquí no me voy a meter»",
+    "antes": "3 s mirando la carpa",
+    "remate": "entra a gatas por el hueco (9:27.3–9:29.7), en el mismo plano de 18,39 s",
+    "despues": "2,7 s de bichos por todas partes, sin hablar",
+    "subrayado": "la toma sin cortar entre el «no» y el «sí»",
+    "se_deja_aunque_sea_feo": "el trasero en primer plano",
+    "parte": 1
+   },
+   {
+    "t": "9:49.80",
+    "que_pasa": "«Tengo un saltamontes en la mano. Me lo ha dado mientras hablaba»",
+    "antes": "6,1 s hablando con el traductor mientras se ve cómo se lo dan (9:45.5)",
+    "remate": "0,84 s de pausa y «Y no lo he pensado»",
+    "despues": "«Esto es un tema»",
+    "subrayado": "el espectador lo ha visto antes que él",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "10:01.4",
+    "que_pasa": "«Tenía uno encima»",
+    "antes": "está explicando qué comen las avispas",
+    "remate": "se corta a media frase y lo cuenta riéndose",
+    "despues": "retoma: «Piensa que una avispa se come un grillo de estos»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "la frase rota",
+    "parte": 1
+   },
+   {
+    "t": "10:26.68",
+    "que_pasa": "«¿Y a ese qué le pasa?»",
+    "antes": "1,8 s con el dedo señalando la pared",
+    "remate": "pregunta sin respuesta sobre un zoom óptico ×4,35",
+    "despues": "corte a otra cosa",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 1
+   },
+   {
+    "t": "10:40.87",
+    "que_pasa": "«…no porque mientras está hablando me lo ponga en la mano y no me dé cuenta»",
+    "antes": "dice que esta vez lo coge «por mi propia voluntad»",
+    "remate": "vuelve 3,07 s la imagen de cuando se lo pusieron (9:49)",
+    "despues": "«Este es un truco que hacía yo antes, eh»",
+    "subrayado": "la repetición del plano",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "10:45.44",
+    "que_pasa": "Cómo le colaba el vaso a su hermano en la mano",
+    "antes": "12,78 s seguidos, haciéndolo con una brizna",
+    "remate": "«Así funciona»",
+    "despues": "plano abierto y «Pues me da cosa, ¿eh?»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "una historia que no tiene nada que ver",
+    "parte": 2
+   },
+   {
+    "t": "11:04.34",
+    "que_pasa": "Caza un saltamontes",
+    "antes": "2,4 s callado acercando la mano; «Bien. ¡Ay!»",
+    "remate": "«He cogido uno, me da cosa, pero…» y 5,3 s más callado",
+    "despues": "«Vamos a salir de aquí, me está picando todo el cuerpo»",
+    "subrayado": "ninguno: 15,95 s de una toma",
+    "se_deja_aunque_sea_feo": "casi 5 s sin cara",
+    "parte": 2
+   },
+   {
+    "t": "11:37.93",
+    "que_pasa": "Los del pueblo se ríen de sus cicatrices",
+    "antes": "cinco planos cortos de picaduras",
+    "remate": "2,5 s de risas antes de «Qué locura»",
+    "despues": "fotos reales y «aunque se estén riendo, no es ningún juego»",
+    "subrayado": "la música casi calla",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "12:28.1",
+    "que_pasa": "Pulgares arriba con el casco puesto",
+    "antes": "5,6 s mientras le cierran el traje",
+    "remate": "«Listos» (12:29.38)",
+    "despues": "4,6 s de los demás a contraluz",
+    "subrayado": "la música sola",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "13:28.02",
+    "que_pasa": "«No lo intenta, ¿eh?»",
+    "antes": "avispas en los guantes, 3,2 s sin voz",
+    "remate": "ironía con la música por encima de la voz",
+    "despues": "la voz en off explica que atacan todo, «como la cámara»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "16:41.92",
+    "que_pasa": "Limpia el micro con un aguijón dentro",
+    "antes": "«también tenemos que limpiar el micrófono, así que si me permitís…»",
+    "remate": "3,14 s de macro sin voz",
+    "despues": "«Se están moviendo aún»",
+    "subrayado": "el macro",
+    "se_deja_aunque_sea_feo": "un trozo de avispa vivo entre los dedos",
+    "parte": 2
+   },
+   {
+    "t": "16:54.81",
+    "que_pasa": "El hombre se come una pupa cruda",
+    "antes": "«Mira»",
+    "remate": "mastica ≈ 2,3 s sin que nadie hable y levanta el pulgar",
+    "despues": "«Dice que sabe a pollo. Como todo en esta vida, ¿no?»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "masticar en primer plano",
+    "parte": 2
+   },
+   {
+    "t": "17:38.56",
+    "que_pasa": "«Son el Kakuna, son pokémons»",
+    "antes": "macro de las pupas",
+    "remate": "tarjeta con Kakuna y cuatro pupas iguales, 9 f antes de «Kakuna»",
+    "despues": "sale con el corte a 1,94 s",
+    "subrayado": "el fondo se oscurece",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "18:02.08",
+    "que_pasa": "«¿Me muerde? ¿Cómo que sí?»",
+    "antes": "pregunta qué hace con las vivas",
+    "remate": "0,94 s entre las dos preguntas",
+    "despues": "la música para en «pinchan heavy»",
+    "subrayado": "la música calla 18:04–18:08",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "18:27.02",
+    "que_pasa": "«¿No le apetece una tortilla de patatas… de avispas?»",
+    "antes": "mira cómo fríen",
+    "remate": "≈ 2,1 s de pausa antes de «de avispas», sin música",
+    "despues": "se gira a cámara",
+    "subrayado": "la música calla 18:28–18:31",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "18:47.26",
+    "que_pasa": "Le sirven el plato",
+    "antes": "«tenemos que el sabor también esté top»",
+    "remate": "8,8 s sin decir nada; a los 4,8 s, «muchas gracias :(»",
+    "despues": "«Y tenemos de todo. Vamos a probarlo»",
+    "subrayado": "solo el subtítulo con la carita",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "18:59.27",
+    "que_pasa": "No tiene escapatoria",
+    "antes": "«no están grabando, están mirando todos que lo probemos»",
+    "remate": "«pero vamos allá» y 12,7 s masticando sin voz",
+    "despues": "«sabe a pollo» → «pollo!» → «sabe a pollo» → «pollo?» en amarillo → pulgar arriba",
+    "subrayado": "cuatro subtítulos seguidos; el plano, sin tocar 20,4 s",
+    "se_deja_aunque_sea_feo": "masticar entero",
+    "parte": 2
+   },
+   {
+    "t": "19:42.04",
+    "que_pasa": "Uno con cabeza",
+    "antes": "«¿La cabeza se come o no? ¿También? ¿Para adentro?»",
+    "remate": "«La cabeza no la recomiendo» (19:59.84), 13 s después",
+    "despues": "sigue con la venta",
+    "subrayado": "la música calla en la pregunta",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "21:07.13",
+    "que_pasa": "Enseña una tortilla de patatas en el móvil",
+    "antes": "«mi comida favorita», «de españa»",
+    "remate": "«es pizza?» en amarillo (21:12.0) y él repite «tortilla de patatas» tres veces",
+    "despues": "voz en off: «después de la gravísima ofensa a la tortilla de patatas»",
+    "subrayado": "subtítulos de dos colores y la voz en off haciéndose el ofendido",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "22:02.59",
+    "que_pasa": "«¡Son nueve! ¡Nine! ¡Qué máquina!»",
+    "antes": "21 s de reflexión seria",
+    "remate": "«no entiendo qué está pasando. No sé qué está pasando»",
+    "despues": "la reflexión sigue como si nada",
+    "subrayado": "corte seco de la voz seria al directo",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   },
+   {
+    "t": "23:04.05",
+    "que_pasa": "Él dibujado y vestido de pollo en la pantalla final",
+    "antes": "la cifra final",
+    "remate": "el cartel «mira este video» le salta de las manos dos veces",
+    "despues": "«en el que casualmente también vemos alguna avispa»",
+    "subrayado": "chiste sembrado en 17:01 y 19:27",
+    "se_deja_aunque_sea_feo": "",
+    "parte": 2
+   }
+  ]
+ },
+ "letras": {
+  "recuento": {
+   "rotulos_y_tarjetas": 58,
+   "por_partes": "38 y 20",
+   "segundos_con_texto_sin_patrocinio_cabecera_ni_final": 87.3,
+   "de": 1285.0,
+   "pct": 6.8,
+   "por_partes_pct": "11,2 y 3,6"
+  },
+  "por_minuto": 2.5,
+  "familia": "Toda la rotulación propia es una grotesca negrita, blanca y en minúsculas, con sombra negra difusa y sin caja. Medida en la ficha v2: Inter 600, Manrope 800 y Archivo 600 son las parecidas libres (a ojo, Helvetica/Arial Bold → Arimo Bold o Inter 700).",
+  "fondo_oscurecido": "Bajo cada rótulo grande la imagen se oscurece de golpe en el mismo fotograma: «20 horas», «5 horas», «3 horas», «pov: yendo a…», «5€ = 5», la tarjeta de analítica y la foto de la avispa (7 de 7). En los pequeños, no. En la parte 2 pasa igual con Kakuna y con el total; con «DÍA 2» no.",
+  "tipos": [
+   {
+    "tipo": "dato grande del viaje",
+    "n": 3,
+    "textos": [
+     "«20 horas» 0:46.58",
+     "«5 horas» 0:48.55",
+     "«3 horas» 0:54.02"
+    ],
+    "para_que": "contar el viaje en tres golpes sin explicarlo",
+    "alto_pct": "26,7–30,0 (con sombra)",
+    "ancho_pct": "63–70",
+    "sitio": "centro",
+    "entrada_f": 0,
+    "salida": "con el corte",
+    "dura_s": [
+     1.27,
+     1.4,
+     2.27
+    ],
+    "desfase_con_la_palabra_f": [
+     0,
+     -2,
+     "no se dice"
+    ],
+    "nota": "El tercero lo completa el texto: la voz solo dice «una furgoneta».",
+    "parte": 1
+   },
+   {
+    "tipo": "texto en las manos",
+    "n": 1,
+    "textos": [
+     "«granjero» + «de avispas asesinas» 0:14.25"
+    ],
+    "para_que": "presentar el oficio",
+    "entrada": "letra a letra, una cada ≈ 3 f; primera palabra f427–f445, segunda parte f460–f496",
+    "sitio": "cada palabra pegada a una mano y se mueve con ella; acaba con una en cada mano",
+    "desfase_con_la_palabra_f": -10,
+    "dura_s": 2.6,
+    "parte": 1
+   },
+   {
+    "tipo": "precio pegado al objeto",
+    "n": 5,
+    "textos": [
+     "+8€ f282",
+     "+12€ f289",
+     "+16€ f296",
+     "+10€ f303",
+     "+20€ f310"
+    ],
+    "color": "#33FD09",
+    "entrada": "de golpe, uno cada 7 f",
+    "sitio": "sobre las celdas del panal, siguen al objeto",
+    "dura_s": 1.47,
+    "desfase_con_la_palabra_f": "+20 € cae 7 f después de «miles»",
+    "parte": 1
+   },
+   {
+    "tipo": "nota del editor",
+    "n": 3,
+    "textos": [
+     "«mira qué mono» 0:04.47",
+     "«*buscando avispas*» 5:40.24",
+     "«más de la mitad de vosotros no estáis suscritos 😈» 8:48.33"
+    ],
+    "para_que": "el chiste que la voz no hace",
+    "entrada_f": 0,
+    "salida": "con el corte",
+    "dura_s": [
+     1.5,
+     7.77,
+     4.17
+    ],
+    "nota": "Las tres entran en el primer fotograma del plano y duran el plano entero.",
+    "parte": 1
+   },
+   {
+    "tipo": "rótulo de situación",
+    "n": 1,
+    "textos": [
+     "«pov: yendo a comprar / un traje antiavispas» 3:21.50"
+    ],
+    "alto_pct": "11,5–12,4 por línea",
+    "sitio": "dos líneas centradas, y 45 y 58 %",
+    "entrada_f": 0,
+    "salida": "con el corte",
+    "dura_s": 3.64,
+    "nota": "Sustituye a la voz: es lo único que explica 6,0 s sin voz.",
+    "parte": 1
+   },
+   {
+    "tipo": "nombre de persona",
+    "n": 1,
+    "textos": [
+     "«Lein» 1:15.8"
+    ],
+    "fuente": "letra de píxel en cajita oscura",
+    "sitio": "sobre la cabeza y la sigue",
+    "entrada": "≈ 13 f después de decirse el nombre (1:15.35)",
+    "salida": "con el corte 1:17.84",
+    "dura_s": 2.0,
+    "parte": 1
+   },
+   {
+    "tipo": "subtítulo",
+    "n": 7,
+    "textos": [
+     "«hola!» 1:11.47 (blanco)",
+     "«rubén, un placer» ≈ 1:13.1–1:14.5 (blanco)",
+     "«hola!» ≈ 1:29 (amarillo)",
+     "«hola, hola, hola» 1:30.6–1:32.1 (amarillo)",
+     "«hola» 1:32.2–1:33.3 (blanco)",
+     "«dinero, dinero, dinero» 1:33.3–≈ 1:34.5 (amarillo)",
+     "«gracias, adiós!» 1:36.70–1:37.96 (blanco)"
+    ],
+    "para_que": "entender saludos en otro idioma o lejos del micro",
+    "color": "blanco = Rubén, amarillo = los demás",
+    "sitio": "abajo, centrado, y 91,5 %",
+    "nota": "Todos caben en 26,5 s (1:11–1:38). Después no vuelve a subtitular en este tramo: las risas del vecino (7:29–7:34) se quedan sin traducir.",
+    "parte": 1
+   },
+   {
+    "tipo": "captura de titular (Google)",
+    "n": 3,
+    "textos": [
+     "6:38.83–6:41.87 «La avispa asiática avanza en España…»",
+     "6:45.17–6:49.64 «…llegaron a España de forma accidental desde Francia en el año 2010…»",
+     "6:49.64–6:54.95 «La avispa asiática, fuera de control en España…»"
+    ],
+    "para_que": "dar la prueba de lo que dice y corregirle",
+    "sitio": "tarjeta oscura de esquinas redondas, 68 % del ancho, sobre su pecho; la segunda, a la altura de su barbilla",
+    "entrada_f": 0,
+    "salida": "la primera a mitad de plano; la segunda y la tercera, en un corte",
+    "dura_s": [
+     3.04,
+     4.47,
+     5.31
+    ],
+    "movimiento": "crece muy despacio (≈ +2 % en 3 s y +4 % en 5 s, medido sobre la tira)",
+    "nota": "La segunda lleva subrayada en azul la parte que corrige: él dice que «vinieron en un barco que iba de China hasta Francia».",
+    "parte": 1
+   },
+   {
+    "tipo": "tarjeta del canal",
+    "n": 2,
+    "textos": [
+     "perfil con 923 K suscriptores 8:39.99–8:44.76",
+     "analítica «No suscrito 66,5 % / Suscrito 33,5 %» 8:48.33–8:52.50"
+    ],
+    "sitio": "la primera va pegada encima de su cabeza y se mueve con él; la segunda, abajo en el centro",
+    "entrada_f": 0,
+    "dura_s": [
+     4.77,
+     4.17
+    ],
+    "desfase": "la primera entra en el fotograma de «estamos a punto de llegar al millón» (8:39.99)",
+    "parte": 1
+   },
+   {
+    "tipo": "foto en ventana",
+    "n": 1,
+    "textos": [
+     "avispa comiendo, grabada con el móvil, 9:57.76–9:59.97"
+    ],
+    "sitio": "centro, 61 % del ancho y 82 % del alto, con el plano oscurecido detrás y él todavía hablando",
+    "entrada_f": "≤ 3",
+    "dura_s": 2.2,
+    "desfase": "5 f antes de «avispas»",
+    "parte": 1
+   },
+   {
+    "tipo": "mapa",
+    "n": 1,
+    "textos": [
+     "«Vietnam» f414–f426"
+    ],
+    "dura_s": 0.4,
+    "nota": "Legible ≈ 0,3 s: sobra o se queda corto.",
+    "parte": 1
+   },
+   {
+    "tipo": "piezas del patrocinio",
+    "n": 10,
+    "textos": [
+     "«5€ = ⬡5» 3:53.60 (f7001)",
+     "billete → Revolut → su cara con avión 3:58.71–4:03.71",
+     "maqueta de la app ×2",
+     "nuggets «-30€» 4:23.46",
+     "«Ahorra con un 3,51 % TAE» 4:29.34",
+     "QR + «regístrate aquí» 4:39.08",
+     "«20€» ≈ 4:41.6",
+     "«10.000€» ≈ 4:43.3",
+     "premio Euromoney 4:51.89",
+     "QR 4:54.36–≈ 5:01.4"
+    ],
+    "por_minuto": 6.5,
+    "entrada": "de golpe con la cifra; «-30€» y «20€» crecen en ≈ 4–7 f",
+    "salida": "con el corte; «10.000€» es el único que se desvanece (≈ 30 f)",
+    "nota": "«5€» entra 2 f después de decirse; «3,51 %», en el fotograma de «3»; «-30€», 2 f después; «20€», ± 3 f; «10.000€» es el único que se adelanta (≈ 14 f).",
+    "parte": 1
+   },
+   {
+    "tipo": "cambio de día",
+    "n": 1,
+    "textos": [
+     "«DÍA 2» 11:20.58"
+    ],
+    "entrada_f": 0,
+    "salida": "con el corte",
+    "dura_s": 2.27,
+    "tamano": "≈ 49 % del ancho y 26 % del alto",
+    "nota": "Único texto en mayúsculas. No hubo «DÍA 1». Entra 1 f antes que «llegó».",
+    "parte": 2
+   },
+   {
+    "tipo": "búsqueda real en Google",
+    "n": 1,
+    "textos": [
+     "11:50.94 «Picadura avispa asiatica»"
+    ],
+    "entrada": "una letra cada 3–4 f",
+    "dura_s": 3.34,
+    "nota": "Entre las sugerencias salen búsquedas suyas que no vienen a cuento.",
+    "parte": 2
+   },
+   {
+    "tipo": "foto en tarjeta",
+    "n": 2,
+    "textos": [
+     "11:54.28",
+     "11:55.65"
+    ],
+    "dura_s": [
+     1.37,
+     1.33
+    ],
+    "movimiento": "crecen +2,3–2,6 %/s, lineal",
+    "sonido": "un clic en cada una",
+    "parte": 2
+   },
+   {
+    "tipo": "comparación",
+    "n": 1,
+    "textos": [
+     "Kakuna | pupas 17:38.56"
+    ],
+    "tamano": "88 % del ancho × 53 % del alto",
+    "dura_s": 1.94,
+    "entrada_f": 0,
+    "salida": "con el corte",
+    "parte": 2
+   },
+   {
+    "tipo": "titular de prensa",
+    "n": 1,
+    "textos": [
+     "«El superalimento del futuro…» 18:38.82"
+    ],
+    "sitio": "a la izquierda, 46 % del ancho; él queda a la derecha",
+    "dura_s": 2.4,
+    "nota": "Entra con un corte que lo acerca ×1,21 y lo aparta. Aguanta un corte escondido (18:39.69).",
+    "parte": 2
+   },
+   {
+    "tipo": "subtítulo",
+    "n": 8,
+    "textos": [
+     "«muchas gracias :(» 18:52.0–18:53.0 (blanco)",
+     "«pollo!» 19:29.27–19:30.14 (blanco)",
+     "«sabe a pollo» 19:30.14–≈ 19:31.1 (blanco)",
+     "«pollo?» ≈ 19:31.2–19:32.0 (amarillo)",
+     "«pollo» ≈ 19:36.2–19:37.24 (blanco)",
+     "«mi comida favorita» ≈ 21:07.4–21:08.6 (blanco)",
+     "«de españa» 21:10.54–≈ 21:11.6 (blanco)",
+     "«es pizza?» ≈ 21:12.0–21:12.8 (amarillo)"
+    ],
+    "color": "blanco = Rubén, amarillo = los demás",
+    "sitio": "abajo, centrado, y ≈ 91,5 %",
+    "nota": "Todos caen en la comida. Traduce lo que él dice en inglés, no el vietnamita.",
+    "parte": 2
+   },
+   {
+    "tipo": "precio pegado al objeto",
+    "n": 4,
+    "textos": [
+     "950€ 22:51.00",
+     "650€ 22:51.54",
+     "400€ 22:52.44",
+     "500€ 22:53.51"
+    ],
+    "entrada": "los tres primeros salen de su caja hacia arriba con estela, en ≈ 5 f; 500€ ya está en el corte",
+    "tamano": "8,3 %, 6,5 % y 3,7 % del alto: más pequeño cuanto más lejos",
+    "salida": "con el corte",
+    "nota": "950€ sale 1,4 s antes de que él diga «2.000» (22:52.40); 400€, a la vez.",
+    "parte": 2
+   },
+   {
+    "tipo": "total",
+    "n": 1,
+    "textos": [
+     "«total: 2.750€» 23:01.75"
+    ],
+    "entrada_f": 0,
+    "salida": "con el corte",
+    "dura_s": 2.3,
+    "nota": "El plano se oscurece en el mismo fotograma. Los cuatro precios suman 2.500, no 2.750.",
+    "parte": 2
+   },
+   {
+    "tipo": "pantalla final",
+    "n": 1,
+    "textos": [
+     "«mira este video» 23:04.05"
+    ],
+    "dura_s": 9.11,
+    "parte": 2
+   }
+  ],
+  "detras_de_la_persona": "Una en todo el vídeo: «400€» (22:52.44–22:53.51). La caja está al fondo y el símbolo € queda tapado por la cadera de la mujer que trabaja delante. «650€», en cambio, pasa por encima de la que está detrás.",
+  "que_no_lleva_texto": [
+   "0:16.82 «Uno de los trabajos más peligrosos del mundo»: la frase con más promesa va sin rótulo; la sostienen las avispas que cubren el traje y el visor.",
+   "0:56.16 «vomitó todo el mundo»: el golpe lo da la escala.",
+   "2:28–3:20: todo el miedo con la avispa.",
+   "7:25 «se pueden vender por mucho más dinero»: ni una cifra.",
+   "8:29.8 «nuestra prueba va a ser directamente con el nido grande»: el giro de la historia, sin texto.",
+   "14:08 «se multiplican a niveles increíbles»: ni cifra ni rótulo",
+   "15:18 «pesaba perfectamente 80 kilos»: solo voz",
+   "21:28.75 «17 euros el kilo» y 21:33 «esta caja de 20 kilos se vende a exactamente 340 euros»: la cuenta del dinero va sin una letra; se guardan los números para el final",
+   "22:44.46 «otras veces tienen alas y aguijón»: la frase más escrita del vídeo, sin rótulo"
+  ],
+  "ratos_largos_sin_texto": [
+   "1:37.96–3:21.50 (103,5 s): la nave y la avispa en el brazo",
+   "6:54.95–8:39.99 (105,0 s): casi toda la misión de la pluma",
+   "8:52.50–9:57.76 (65,3 s): llegada a la granja",
+   "11:56.98–17:38.56 (341,6 s): del traje al panal, todo el clímax",
+   "19:37.24–21:07.5 (90,3 s): la cabeza y la mesa",
+   "21:11.5–22:51.0 (≈ 98 s, menos el «es pizza?»): venta y reflexión"
+  ]
+ },
+ "zooms": {
+  "recuento": {
+   "golpes_por_corte": 11,
+   "por_minuto": 0.47,
+   "por_partes": "11 (1,04/min) y 0",
+   "escala_mediana": 2.0,
+   "escala_min_max": "×1,31–×4,00",
+   "ultimo": "8:55.80",
+   "empujones_con_curva": 2,
+   "reencuadres_pequenos": 2,
+   "opticos": 9
+  },
+  "lectura": "Todos los golpes caen en los primeros 9 minutos y sobre su cara. Desde que hay peligro de verdad no hay ninguno: quien se acerca es la cámara.",
+  "cada_golpe": [
+   {
+    "t": "0:18.82",
+    "escala": "×1,50 (el siguiente vuelve a ×0,667)",
+    "dur_s": 1.5,
+    "que": "«Y mi próximo oficio.»",
+    "voz": "habla"
+   },
+   {
+    "t": "0:56.29",
+    "escala": "×1,50",
+    "dur_s": 0.97,
+    "que": "«todo el mundo»",
+    "voz": "habla"
+   },
+   {
+    "t": "1:49.11",
+    "escala": "×2,98",
+    "dur_s": 0.73,
+    "que": "mirada a cámara",
+    "voz": "callado"
+   },
+   {
+    "t": "3:44.19",
+    "escala": "×1,31",
+    "dur_s": 6.37,
+    "que": "empieza la explicación de los puntos",
+    "voz": "habla"
+   },
+   {
+    "t": "4:14.32",
+    "escala": "×1,99",
+    "dur_s": 2.77,
+    "que": "«al menos la escala larga no se [os hará] tan larga»",
+    "voz": "habla"
+   },
+   {
+    "t": "4:19.29",
+    "escala": "×2,49",
+    "dur_s": 1.57,
+    "que": "«que hace un calor que flipas»",
+    "voz": "habla, sin música"
+   },
+   {
+    "t": "4:32.41",
+    "escala": "×2,00",
+    "dur_s": 0.7,
+    "que": "«que es un montón»",
+    "voz": "habla"
+   },
+   {
+    "t": "7:10.43",
+    "escala": "×3,00",
+    "dur_s": 1.5,
+    "que": "sonrisa tras el chiste",
+    "voz": "callado"
+   },
+   {
+    "t": "7:43.03",
+    "escala": "×1,50",
+    "dur_s": 1.27,
+    "que": "esperando",
+    "voz": "callado (voz en off encima)"
+   },
+   {
+    "t": "8:52.50",
+    "escala": "×2,00",
+    "dur_s": 1.74,
+    "que": "«mientras estoy diciendo esto»",
+    "voz": "habla"
+   },
+   {
+    "t": "8:55.80",
+    "escala": "×4,00",
+    "dur_s": 1.47,
+    "que": "señala a cámara",
+    "voz": "callado"
+   }
+  ],
+  "duracion": "mediana 1,50 s; 9 de 11 duran menos de 1,8 s",
+  "con_la_palabra": "los tres de ×3 o más caen con la boca cerrada; los de ×1,3–×2,5, en la primera palabra de la frase",
+  "vuelta": "mientras sigue en el mismo sitio, vuelve a la escala de partida en el corte siguiente (×0,333, ×0,40, ×0,486, ×0,50, ×0,665): nunca encadena dos cerrados. En 8:52–8:57 sube en dos escalones con un abierto en medio: ×2 → ×1 → ×4.",
+  "animados": [
+   {
+    "t": "0:04.04–0:04.44",
+    "tipo": "empujón antes del corte",
+    "escala": "×1,75",
+    "dur_f": 12,
+    "curva": "acelera hasta el corte",
+    "centro": "la celda del panal"
+   },
+   {
+    "t": "0:04.47, 0:09.01 y 1:58.45",
+    "tipo": "empuje lento sobre un objeto",
+    "escala": "≈ ×1,05 en 1,5–2,5 s",
+    "curva": "lineal",
+    "centro": "el objeto"
+   },
+   {
+    "t": "11:19.0–11:20.55",
+    "tipo": "empujón antes del corte",
+    "escala": "×1,89 (v2)",
+    "curva": "acelera hasta el corte",
+    "que": "acaba en «DÍA 2»"
+   },
+   {
+    "t": "11:54.28 y 11:55.65",
+    "tipo": "empuje lento sobre foto",
+    "escala": "×1,032 y ×1,034",
+    "curva": "lineal"
+   }
+  ],
+  "opticos": [
+   {
+    "t": "5:28.63",
+    "escala": "×3,15",
+    "que": "caja blanca con una avispa"
+   },
+   {
+    "t": "5:30.96",
+    "escala": "×2,44",
+    "que": "hojas"
+   },
+   {
+    "t": "10:23.16",
+    "escala": "×4,35",
+    "que": "saltamontes en la pared"
+   },
+   {
+    "t": "12:42.66",
+    "escala": "×1,71"
+   },
+   {
+    "t": "13:12.16",
+    "escala": "×2,30",
+    "que": "al agujero del nido"
+   },
+   {
+    "t": "17:36.56",
+    "escala": "×1,95",
+    "que": "a las pupas"
+   },
+   {
+    "t": "18:11.02",
+    "escala": "×4,30",
+    "que": "al plato"
+   },
+   {
+    "t": "20:21.35",
+    "escala": "×2,72",
+    "que": "a las avispas fritas"
+   },
+   {
+    "t": "21:23.32",
+    "escala": "×2,16",
+    "que": "a la báscula"
+   }
+  ],
+  "reencuadres": "Hay dos reencuadres pequeños: 18:38.82 (×1,21, para meter el titular; vuelve a ×0,74) y 18:57.54 (×1,27). En la mesa abre de golpe en 19:30.14 (×0,70) para que entre el otro.",
+  "cuando_se_queda_quieto": "Los planos a cámara miden 0,99–1,01: no hay zoom de fondo mientras habla. Tampoco lo hay en la avispa del brazo, en la explicación de España (21,79 s) ni en el QR (15,35 s). En la parte 2, en ningún plano hablado.",
+  "sonido": "Los 11 van mudos: en el corte (± 4 f) la pista de música y efectos no sube más de 8 dB sobre lo anterior, sin ataque claro.",
+  "como_se_mide": "`mismo_encuadre_escala` de planos.json (escala frente al plano anterior con el mismo encuadre), comprobada en las hojas. No distingue recorte digital de segunda cámara."
+ },
+ "transiciones": {
+  "lista": [
+   {
+    "tipo": "corte seco",
+    "n": "347 de 350",
+    "donde": "todo, también los cambios de lugar y de día"
+   },
+   {
+    "tipo": "papel arrugado",
+    "n": 2,
+    "donde": "entrada (0:30.66, 8 f) y salida (0:37.24, 6 f) de la cabecera",
+    "parte": 1
+   },
+   {
+    "tipo": "cielo → nubes → mapa",
+    "n": 1,
+    "donde": "0:12.41–0:14.21",
+    "nota": "30 f de subida al blanco y el mapa aparece alejándose con frenada (f398–f413).",
+    "parte": 1
+   },
+   {
+    "tipo": "la voz del plano siguiente entra antes",
+    "n": 2,
+    "donde": "0:30.04 («Empieza la aventurilla» antes de la cabecera) y 7:42.26 («y después de esperar un rato» sobre su cara, 2,0 s antes de la acción)",
+    "parte": 1
+   },
+   {
+    "tipo": "la música del plano siguiente entra antes",
+    "n": 1,
+    "donde": "3:20.95: el redoble empieza 0,55 s antes del corte a la moto",
+    "parte": 1
+   },
+   {
+    "tipo": "puente de moto sin voz",
+    "n": 2,
+    "donde": "3:25.14 y 5:09.71",
+    "nota": "Separan bloques: el primero tapa el salto al patrocinio y el segundo sale de él.",
+    "parte": 1
+   },
+   {
+    "tipo": "sale de cuadro",
+    "n": 1,
+    "donde": "5:09.2",
+    "nota": "Acaba el patrocinio marchándose («Vamos») y el corte es a la moto.",
+    "parte": 1
+   },
+   {
+    "tipo": "empujón y corte a rótulo",
+    "n": 1,
+    "donde": "11:19.0–11:20.58",
+    "parte": 2
+   },
+   {
+    "tipo": "la voz siguiente entra antes",
+    "n": 6,
+    "donde": "11:19.44 (1,1 s antes de «DÍA 2»), 11:59.56, 13:35.59, 18:18.06, 21:15.80 (3,4 s) y 23:03.82",
+    "nota": "La más larga: la voz en off ya cuenta la «gravísima ofensa» mientras siguen en la mesa.",
+    "parte": 2
+   },
+   {
+    "tipo": "la misma escena, abierta de golpe",
+    "n": 1,
+    "donde": "19:30.14 (×0,70)",
+    "parte": 2
+   },
+   {
+    "tipo": "a pantalla dibujada",
+    "n": 1,
+    "donde": "23:04.05",
+    "parte": 2
+   }
+  ],
+  "donde_si": "Solo al salir de la historia: cabecera, mapa y «DÍA 2».",
+  "donde_corte_seco": "Todo lo demás. Lo que une dos escenas es el sonido: la voz siguiente entra 0,1–3,4 s antes en 8 sitios."
+ },
+ "musica": {
+  "con_musica_s": 1073,
+  "pct": 77,
+  "por_partes_s": "529 y 544",
+  "como_se_cuenta": "1.056 s que el sistema detecta por batería más 17 s de una pista sin batería (15:25–15:42)",
+  "aviso": "No oigo: esto sale de las pistas separadas (voz, resto y batería). Género y ánimo son del clasificador, aproximados. Niveles en dBFS de la pista «resto», que lleva también el ambiente.",
+  "niveles": "Gancho, 10–12 dB bajo la voz; resto de la parte 1, 15–21; parte 2, de 7 a 18. Por encima de la voz solo en el ataque al nido (13:23.5–13:31 y 13:35–13:45). Cuando no habla nadie sube a −12/−25 dBFS.",
+  "tramos": [
+   {
+    "t": "0:00–0:07",
+    "dur_s": 7,
+    "genero": "étnica",
+    "animo": "gracioso-misterioso",
+    "bpm": 136,
+    "nivel": "10,6 dB bajo la voz",
+    "que_consigue": "arranca con la avispa, sin saludo",
+    "parte": 1
+   },
+   {
+    "t": "0:07–0:10",
+    "dur_s": 3,
+    "genero": "calla la batería",
+    "nivel": "—",
+    "que_consigue": "deja sola «es una delicia» y los pops de los precios",
+    "parte": 1
+   },
+   {
+    "t": "0:11–1:13",
+    "dur_s": 62,
+    "genero": "phonk / hip hop",
+    "animo": "gracioso",
+    "bpm": 123,
+    "nivel": "15,4 dB bajo la voz",
+    "que_consigue": "vuelve con «aldea» y une gancho, cabecera y viaje; se apaga en 0:29–0:30.5 para el remate",
+    "parte": 1
+   },
+   {
+    "t": "1:13–1:26",
+    "dur_s": 13,
+    "genero": "sin batería",
+    "nivel": "−41/−48",
+    "que_consigue": "aparece Lein: se oye el saludo",
+    "parte": 1
+   },
+   {
+    "t": "1:26–1:38",
+    "dur_s": 12,
+    "genero": "phonk",
+    "bpm": 92,
+    "nivel": "17,4 dB bajo la voz",
+    "que_consigue": "viaje y saludos",
+    "parte": 1
+   },
+   {
+    "t": "1:38–1:42",
+    "dur_s": 4,
+    "genero": "sin batería",
+    "nivel": "−47/−53",
+    "que_consigue": "entrada en la nave",
+    "parte": 1
+   },
+   {
+    "t": "1:43–2:17",
+    "dur_s": 34,
+    "genero": "dudoso (margen 0,19)",
+    "bpm": 117,
+    "nivel": "20,7 dB bajo la voz",
+    "que_consigue": "fondo mientras enseña los panales",
+    "parte": 1
+   },
+   {
+    "t": "2:17–2:36",
+    "dur_s": 19,
+    "genero": "sin batería",
+    "nivel": "−38/−56",
+    "que_consigue": "la avispa sube al brazo: solo se le oye a él",
+    "parte": 1
+   },
+   {
+    "t": "2:36–3:20",
+    "dur_s": 44,
+    "genero": "hip hop muy bajo",
+    "bpm": 123,
+    "nivel": "≈ −40",
+    "que_consigue": "casi no se nota bajo las risas",
+    "parte": 1
+   },
+   {
+    "t": "3:20.95–3:28",
+    "dur_s": 7,
+    "genero": "hip hop instrumental",
+    "bpm": 123,
+    "nivel": "−12 en el corte; −19/−22 después, SIN voz",
+    "que_consigue": "es el momento más alto del tramo: convierte el susto en montaje",
+    "parte": 1
+   },
+   {
+    "t": "3:28–5:08",
+    "dur_s": 100,
+    "genero": "hip hop instrumental",
+    "bpm": 123,
+    "nivel": "18,6 dB bajo la voz",
+    "que_consigue": "une la compra y el patrocinio, así que el anuncio no se siente aparte; calla 1,25 s en 4:19.5 y ≈ 0,5 s en 4:22.9",
+    "parte": 1
+   },
+   {
+    "t": "5:08.1–5:16",
+    "dur_s": 8,
+    "genero": "golpe final y cola",
+    "nivel": "de −49 a −30 de golpe y cae en 1,5 s",
+    "que_consigue": "cierra el anuncio 1,6 s antes del corte a la moto",
+    "parte": 1
+   },
+   {
+    "t": "5:17–6:43",
+    "dur_s": 86,
+    "genero": "hip hop",
+    "animo": "gracioso-alegre",
+    "bpm": 112,
+    "nivel": "18,0 dB bajo la voz; −25 sin voz en 5:40–5:49",
+    "que_consigue": "sube cuando no habla y hace de chiste en «*buscando avispas*»",
+    "parte": 1
+   },
+   {
+    "t": "6:48–7:18",
+    "dur_s": 30,
+    "genero": "hip hop",
+    "animo": "alegre",
+    "bpm": 112,
+    "nivel": "13,6 dB bajo la voz",
+    "que_consigue": "acompaña el escupitajo",
+    "parte": 1
+   },
+   {
+    "t": "7:29–7:53",
+    "dur_s": 24,
+    "genero": "étnica",
+    "animo": "gracioso",
+    "bpm": 108,
+    "nivel": "18,2 dB bajo la voz",
+    "que_consigue": "espera y captura",
+    "parte": 1
+   },
+   {
+    "t": "7:53.2–7:56.8",
+    "dur_s": 3.6,
+    "genero": "pista nueva, sin batería",
+    "nivel": "de −60 a −19 en 0,6 s, SIN voz",
+    "que_consigue": "la avispa sale volando con la pluma",
+    "parte": 1
+   },
+   {
+    "t": "7:57–8:39",
+    "dur_s": 42,
+    "genero": "muy baja o ausente",
+    "nivel": "≈ −43",
+    "que_consigue": "el fracaso de la misión se cuenta a pelo",
+    "parte": 1
+   },
+   {
+    "t": "8:39–8:46",
+    "dur_s": 7,
+    "genero": "phonk",
+    "animo": "misterioso",
+    "nivel": "16,5 dB bajo la voz",
+    "que_consigue": "abre el gag de la suscripción",
+    "parte": 1
+   },
+   {
+    "t": "8:46–9:13",
+    "dur_s": 27,
+    "genero": "calla",
+    "nivel": "≈ −44, y baja a −65 en 8:50 y a −57 en el ×4",
+    "que_consigue": "el «suscríbete» se queda incómodo y el ×4 no tiene nada debajo",
+    "parte": 1
+   },
+   {
+    "t": "9:13–10:35",
+    "dur_s": 82,
+    "genero": "sin leer",
+    "nivel": "11,3 dB bajo la voz",
+    "que_consigue": "entra al ver la carpa y sigue en la parte 2 (hasta 11:44)",
+    "parte": 1
+   },
+   {
+    "t": "10:35–11:19",
+    "dur_s": 44,
+    "genero": "étnica, inspirador",
+    "bpm": 117,
+    "nivel": "11,3 dB bajo la voz",
+    "que_consigue": "sigue desde 9:13; une la granja",
+    "parte": 2
+   },
+   {
+    "t": "11:20.6–11:28",
+    "dur_s": 8,
+    "genero": "golpe y cama",
+    "nivel": "de −43 a −19 en el rótulo",
+    "que_consigue": "arranca el día 2",
+    "parte": 2
+   },
+   {
+    "t": "11:28–11:44",
+    "dur_s": 16,
+    "genero": "la misma, casi callada",
+    "nivel": "batería a −40/−76",
+    "que_consigue": "las risas con las cicatrices",
+    "parte": 2
+   },
+   {
+    "t": "11:51–12:00",
+    "dur_s": 9,
+    "genero": "phonk, misterioso",
+    "bpm": 144,
+    "nivel": "8,9 dB bajo la voz",
+    "que_consigue": "búsqueda y fotos de picaduras",
+    "parte": 2
+   },
+   {
+    "t": "12:01–12:35",
+    "dur_s": 34,
+    "genero": "étnica, tenso",
+    "bpm": 112,
+    "nivel": "−20/−26, casi sin voz",
+    "que_consigue": "entra y sale entre frases hasta 12:09 y luego lleva sola el montaje del traje",
+    "parte": 2
+   },
+   {
+    "t": "13:23.5–13:31",
+    "dur_s": 8,
+    "genero": "étnica, tenso",
+    "bpm": 161,
+    "nivel": "−11 en el pico; 9 dB POR ENCIMA de la voz",
+    "que_consigue": "el ataque",
+    "parte": 2
+   },
+   {
+    "t": "13:35–13:45",
+    "dur_s": 10,
+    "genero": "suspense (sin fiar)",
+    "bpm": 112,
+    "nivel": "5,6 dB por encima de la voz",
+    "que_consigue": "vuelve con «Ha clavado el aguijón»",
+    "parte": 2
+   },
+   {
+    "t": "13:50–15:01",
+    "dur_s": 71,
+    "genero": "sin leer (margen 0,16)",
+    "bpm": 123,
+    "nivel": "7,1 dB bajo la voz; −17 cuando nadie habla",
+    "que_consigue": "destapar y sacar el nido",
+    "parte": 2
+   },
+   {
+    "t": "15:01–15:23",
+    "dur_s": 22,
+    "genero": "la misma, muy baja",
+    "nivel": "−37/−42 bajo la voz en off",
+    "que_consigue": "deja oír lo que falta por hacer",
+    "parte": 2
+   },
+   {
+    "t": "15:23–15:42",
+    "dur_s": 19,
+    "genero": "melódica, sin batería",
+    "bpm": 117,
+    "nivel": "−14/−20, sin voz",
+    "que_consigue": "cortar el panal; la v2 la daba como cortada",
+    "parte": 2
+   },
+   {
+    "t": "15:56–16:16",
+    "dur_s": 20,
+    "genero": "hip hop, misterioso",
+    "bpm": 129,
+    "nivel": "11,6 dB bajo la voz",
+    "que_consigue": "el nacimiento",
+    "parte": 2
+   },
+   {
+    "t": "16:21–17:03",
+    "dur_s": 42,
+    "genero": "hip hop, gracioso",
+    "bpm": 108,
+    "nivel": "10,5 dB bajo la voz",
+    "que_consigue": "vuelta a casa y micro",
+    "parte": 2
+   },
+   {
+    "t": "17:22–18:04",
+    "dur_s": 42,
+    "genero": "phonk, gracioso",
+    "nivel": "16,1 dB bajo la voz",
+    "que_consigue": "las pupas y Kakuna",
+    "parte": 2
+   },
+   {
+    "t": "18:11–18:28 y 18:32–18:58",
+    "dur_s": 43,
+    "genero": "hip hop, gracioso",
+    "nivel": "15,5 dB bajo la voz",
+    "que_consigue": "freír y titular",
+    "parte": 2
+   },
+   {
+    "t": "19:05–19:40",
+    "dur_s": 35,
+    "genero": "étnica, gracioso",
+    "nivel": "12,2 dB bajo la voz",
+    "que_consigue": "comerse la primera",
+    "parte": 2
+   },
+   {
+    "t": "19:48–19:57",
+    "dur_s": 9,
+    "genero": "étnica, gracioso",
+    "bpm": 117,
+    "nivel": "7,7 dB bajo la voz",
+    "que_consigue": "la segunda larva",
+    "parte": 2
+   },
+   {
+    "t": "20:41–20:48 y 21:08–21:16",
+    "dur_s": 15,
+    "genero": "phonk",
+    "nivel": "9,6 y 14,0 dB bajo la voz",
+    "que_consigue": "dos ratos de broma en la mesa",
+    "parte": 2
+   },
+   {
+    "t": "21:22–22:18",
+    "dur_s": 56,
+    "genero": "phonk, alegre",
+    "bpm": 112,
+    "nivel": "17,5 dB bajo la voz",
+    "que_consigue": "venta y primera mitad de la reflexión",
+    "parte": 2
+   },
+   {
+    "t": "22:47–23:13",
+    "dur_s": 26,
+    "genero": "pop alegre",
+    "bpm": 123,
+    "nivel": "13,2 dB bajo la voz",
+    "que_consigue": "la cifra y la pantalla final",
+    "parte": 2
+   }
+  ],
+  "cuando_calla": [
+   "para un remate dicho a cámara (0:29.2)",
+   "cuando entra una persona nueva (1:13)",
+   "cuando hay peligro de verdad (2:17)",
+   "para un comentario fuera de guion en el anuncio (4:19.5)",
+   "para contar que algo ha salido mal (7:57)",
+   "para dejar incómoda una petición (8:46)",
+   "12:36–13:23 (47 s): el camino al nido; todo el miedo va sin música",
+   "13:31.5–13:35: baja 20 dB en pleno ataque para que se oiga la voz en off y vuelve con el aguijón",
+   "17:03–17:22: los niños («a los niños directamente los mata»)",
+   "18:04–18:08: «pinchan heavy»",
+   "18:28–18:31: la pausa de «tortilla de patatas»",
+   "18:58–19:04: antes de probarla",
+   "19:41–19:47: «¿la cabeza se come o no?»",
+   "19:58–20:36 y 20:49–21:07: la mesa, con el sonido del sitio",
+   "22:18–22:47: la frase final de la reflexión"
+  ],
+  "efectos_confirmados": [
+   "5 pops de precios 0:09.37–0:10.38 (en la pista solo aíslo dos ataques, f290 y f310; no lo contradice)",
+   "ding del premio 4:51.93 (tono limpio de 2.640 Hz, 540 ms)",
+   "pop de la tarjeta del canal 8:39.99 (coincide con f15584, ± 1 f)",
+   "golpe grave con «DÍA 2» 11:20.6 (+32 dB)",
+   "clic en cada foto, 11:54.28 y 11:55.65, en el fotograma exacto",
+   "campana con 500€: suena en 22:53.86, 10–11 f después de verse",
+   "campana con el total: 23:02.10, 10–11 f después; es el MISMO sonido que la de 500€ (parciales en 2.080, 2.970 y 4.965 Hz)"
+  ],
+  "efectos_nuevos_por_medida": [
+   "clic en la primera tarjeta de Google 6:38.85: 40 ms, agudo (centro 5,2 kHz), en el fotograma de entrada",
+   "campanilla con el QR 4:39.2: parciales hasta 9,5 kHz, 4 f después de aparecer",
+   "campanilla doble con «10.000€» 4:43.25 y 4:43.6 (−19 y −16 dBFS)",
+   "sonido con los nuggets 4:23.42 (−28 dBFS, 420 ms, +35 dB sobre pista muerta)",
+   "Un golpe grave de aire por cada precio (22:50.8, 22:51.4 y 22:52.3): el mismo sonido las tres veces (parecido 0,90–0,97 sobre 1), empieza 5 f antes de verse el número. La v2 los daba por mudos."
+  ],
+  "efectos_n": 19,
+  "efectos_por_minuto": 0.82,
+  "por_partes_efectos": "11 y 8",
+  "sin_efecto": "los 11 golpes de escala, los subtítulos, los focos, «*buscando avispas*», «Lein», la analítica, Kakuna y el titular; «20/5/3 horas», dudoso"
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Marcar con un foco lo que se nombra y no se distingue, aunque sea un punto que vuela",
+   "donde": [
+    "5:57.12 (12 f encendido, 12 apagado, 23 encendido: parpadea para llamar la vista)",
+    "8:16.36 (3,34 s siguiendo a una avispa en el cielo)",
+    "0:04.47",
+    "17:18.50 (1,80 s, una avispa junto al pie de un niño)",
+    "17:57.88 (0,87 s, una avispa viva en el panal)"
+   ],
+   "por_que_funciona": "Convierte una espalda, un suelo o un cielo en una prueba. Se apaga de golpe a mitad de plano, cuando acaba la frase. Donde no lo pone (7:17, 8:23, 18:06), el plano es un vacío.",
+   "la_skill_hoy": "La pieza existe: FOCOS en montaje/foco.py (blanco y negro + 35 % más oscuro, con seguimiento). Lo que falta es la regla que lo una a los vacíos: preferencias.md manda tapar con BROLL lo que no se ve, y nada dice «si la cosa está ahí pero es diminuta, foco». Tampoco hay parpadeo: entra y sale con 0,25 s de fundido.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Música por encima de la voz en el ataque, y bajarla 3,5 s para la voz en off",
+   "donde": [
+    "13:23.5–13:31 (9 dB por encima)",
+    "13:31.5–13:35 (cae 20 dB)",
+    "13:35.0 (vuelve con «Ha clavado el aguijón»)"
+   ],
+   "por_que_funciona": "Se nota el caos y aun así se entiende lo importante. La vuelta de la música hace de golpe.",
+   "la_skill_hoy": "vlog.md ya admite música por encima de la voz solo en el clímax, pero paso6_musica.py pone un nivel para todo el cuerpo (BASE, SINVOZ): no hay nivel por ventana. HUECOS_MUSICA vuelve en el corte o a los 2 s, no en una frase.",
+   "esfuerzo": "medio (un nivel por ventana y un hueco con ancla de vuelta)"
+  },
+  {
+   "que": "En una lista dicha en off, un clip por palabra, sacado del futuro del vídeo",
+   "donde": [
+    "15:08.84 «procesarlo» (0,83 s)",
+    "15:09.68 «venderlo» (0,70 s)",
+    "15:10.38 «probarlo» (1,74 s)",
+    "13:20.83 «30 euros» (del pasado, 4,00 s)"
+   ],
+   "por_que_funciona": "Resume media hora en 6 s y promete lo que falta. La palabra y la imagen llegan a la vez (−4 y +4 f).",
+   "la_skill_hoy": "BROLL lo permite, pero la norma es de 1,5–4 s por recurso y paso3 se para con «REPETIDO» si el trozo sale luego: hay que apuntarlo en REPETIR_OK. No está escrito como recurso.",
+   "esfuerzo": "bajo (regla y excepción)"
+  },
+  {
+   "que": "Golpe de ×3 o ×4 sobre la cara CALLADA, justo después del chiste",
+   "donde": [
+    "1:49.11 ×2,98, 0,73 s",
+    "7:10.43 ×3,00, 1,50 s",
+    "8:55.80 ×4,00, 1,47 s"
+   ],
+   "por_que_funciona": "El remate es la reacción y no la frase. Sin voz, sin rótulo y sin efecto, el salto de escala es el único subrayado.",
+   "la_skill_hoy": "FUERTES da un punch único de ×1,65 (Z_FUERTE) y va sobre una frase dicha. vlog.md ya admite el ×3 «para el chiste» cada 5–6 min, pero el plan no deja poner la escala de un golpe suelto ni busca silencios con cara. Con bruto 4K, ×3 es una ampliación fuerte: solo si dura menos de 1,5 s.",
+   "esfuerzo": "medio (un 4.º campo en FUERTES)"
+  },
+  {
+   "que": "Precio en perspectiva: sale de su caja, más pequeño cuanto más lejos, y pasa por detrás de quien está delante",
+   "donde": [
+    "22:51.00 950€ (8,3 % del alto)",
+    "22:51.54 650€ (6,5 %)",
+    "22:52.44 400€ (3,7 %, tapado por la mujer)"
+   ],
+   "por_que_funciona": "Los números parecen puestos en la nave. Cada uno lleva su golpe de aire 5 f antes.",
+   "la_skill_hoy": "TRK sigue un punto, pero con flecha y un solo tamaño; DETRAS pone a la persona por encima de los gráficos de un tramo entero. Falta un «precio» sin flecha, con tamaño y capa propios.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Sembrar un chiste y pagarlo tarde",
+   "donde": [
+    "«sabe a pollo» 17:01 → 19:27 → pantalla final 23:04",
+    "«tortilla de patatas» 18:27 → 21:07 → voz en off 21:16",
+    "el saltamontes en la mano 9:49 → 10:40"
+   ],
+   "por_que_funciona": "Cada vuelta hace más gracia y une bloques sueltos. La última es un dibujo, sin decir nada.",
+   "la_skill_hoy": "vlog.md solo apunta los callbacks de plex-viaje. Nada pide buscar en el registro frases que se repiten ni guardar una para el cierre.",
+   "esfuerzo": "bajo (regla de registro y de EDL)"
+  },
+  {
+   "que": "Titular real en tarjeta mientras sigue hablando: da la prueba o le corrige, y el plano se reencuadra para hacerle sitio",
+   "donde": [
+    "6:45.17 (él: «un barco que iba de China hasta Francia»; la tarjeta: «desde Francia en el año 2010», subrayado)",
+    "6:38.83 y 6:49.64 (dan la prueba)",
+    "18:38.82 (×1,21 y él a la derecha; vuelve en 18:41.22)"
+   ],
+   "por_que_funciona": "Deja la frase viva y equivocada, y el dato queda bien. Además llena de información 12,8 s de una explicación a cámara de 27,1 s. En 18:38.82 no tapa la cara: el corte lo acerca ×1,21 y lo aparta.",
+   "la_skill_hoy": "Hay m_captura (Motion.tsx) con subrayado y zoom, pero solo la usa el estilo motion. En vlog.md lo más parecido es el asterisco en el subtítulo del invitado. No hay regla de «comprueba el dato que da el creador y, si falla, tarjeta». Para el hueco, DATOS ya pone la cara a un tercio (×1,3), pero solo con cifras.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Rodar el gesto para el gráfico: señalar al aire donde irá la pieza",
+   "donde": [
+    "4:22.9 (extiende el brazo ≈ 0,5 s antes de que salgan los nuggets)",
+    "4:29.3–4:32.1 (mano abierta bajo la tarjeta del 3,51 %)",
+    "4:54.4 (señala al hueco del QR)"
+   ],
+   "por_que_funciona": "El gráfico parece que está allí con él. La colocación la decide el brazo, así que nunca tapa la cara.",
+   "la_skill_hoy": "No está en base/*.md ni en SKILL.md. Se puede montar hoy con DATOS o PROPIOS si el gesto existe; falta pedirlo en el guion y buscar en el registro visual los gestos al aire.",
+   "esfuerzo": "bajo (es una regla de rodaje y de registro)"
+  },
+  {
+   "que": "Callar la música para un comentario fuera de guion dentro del anuncio",
+   "donde": [
+    "4:19.5–4:20.75 (−65/−68 dBFS durante 1,25 s, con ×2,49)",
+    "4:22.9–4:23.4 (medio segundo antes de los nuggets)"
+   ],
+   "por_que_funciona": "Se oye que se ha salido del texto del patrocinador. Rompe el tono de anuncio sin cortarlo.",
+   "la_skill_hoy": "HUECOS_MUSICA ya quita la música en seco y la devuelve en el corte (G005). La regla solo habla de remates y del clímax: falta añadir apartes y patrocinios.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Que la música del montaje siguiente entre encima de la última frase",
+   "donde": [
+    "3:20.95: redoble durante «un traje ya», golpe de −12 dBFS en el corte (3:21.50) y 6,0 s sin voz con un solo rótulo"
+   ],
+   "por_que_funciona": "La frase todavía no ha acabado y ya sabes que nos vamos. Pasa de un minuto de miedo a una comedia en medio segundo.",
+   "la_skill_hoy": "paso6_musica.py coloca ventanas por ancla y {'seco': True} las hace entrar en un corte. Ninguna regla pide adelantar 0,5 s la entrada ni buscar en la canción el redoble que cae en el corte.",
+   "esfuerzo": "medio (hay que casar el golpe de la canción con el corte)"
+  },
+  {
+   "que": "Un subtítulo que dice lo que siente y no solo lo que dice",
+   "donde": [
+    "18:52.0 «muchas gracias :(»",
+    "19:31.2 «pollo?» en amarillo"
+   ],
+   "por_que_funciona": "Convierte 8,8 s de silencio incómodo en chiste.",
+   "la_skill_hoy": "SUBS admite texto y color. La regla actual los reserva para lo que se oye mal.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Cortar una reflexión seria con una escena de risa",
+   "donde": [
+    "22:02.59–22:13.27 (10,68 s dentro de 65 s)"
+   ],
+   "por_que_funciona": "Quita el tono de sermón y da aire antes de la frase buena.",
+   "la_skill_hoy": "vlog.md describe la reflexión sobre repaso de RH, sin esta interrupción.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "En el repaso final, casar la imagen con la metáfora y no con la palabra literal",
+   "donde": [
+    "22:42.56 «forma de problema» → el aguijón en el micro",
+    "22:44.46 «alas y aguijón» → la avispa que nace"
+   ],
+   "por_que_funciona": "El plano repetido significa otra cosa.",
+   "la_skill_hoy": "La norma prohíbe repetir trozos salvo REPETIR_OK y no dice cuándo compensa.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Una sola escena buena, partida en cuatro, como estribillo de una misión",
+   "donde": [
+    "5:14.18, 5:36.70, 6:07.57 y 7:34.05 (12,79 s en total)"
+   ],
+   "por_que_funciona": "Explica el plan antes de que pase y da imagen limpia a un bloque de 210 s con directo flojo.",
+   "la_skill_hoy": "Se puede hacer, porque la regla prohíbe repetir el MISMO tramo y aquí son momentos distintos de la escena. No está escrito como recurso: hoy se buscarían cuatro planos diferentes.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Escribir la búsqueda de verdad en Google como paso a las fotos",
+   "donde": [
+    "11:50.94 (3,34 s) → 11:54.28 → 11:55.65"
+   ],
+   "por_que_funciona": "El espectador hace la búsqueda con él; las fotos llegan pedidas.",
+   "la_skill_hoy": "Hay pieza de texto tecleado en Motion.tsx (10, «chat, prompt, buscador»). No está en vlog. Con ella no se cuela el historial, que aquí sí sale.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Comparar lo que se ve con un personaje conocido, en una tarjeta de dos mitades",
+   "donde": [
+    "17:38.56 Kakuna | pupas (1,94 s)"
+   ],
+   "por_que_funciona": "Se entiende sin explicación y da una referencia a quien no sabe de insectos.",
+   "la_skill_hoy": "m_comparacion es solo de texto y cifras y del estilo motion; con imágenes no hay. Ojo: la imagen del personaje tiene dueño.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Texto pegado a las dos manos, que se mueven y lo llevan",
+   "donde": [
+    "0:14.25–0:16.82 «granjero» / «de avispas asesinas»"
+   ],
+   "por_que_funciona": "Presenta el oficio con su propio gesto y sin cartela.",
+   "la_skill_hoy": "TRK (Seguido en Graficos.tsx) sigue un punto, pero siempre con flecha y con el nombre a un lado. Falta un rótulo seguido sin flecha y con letra a letra; MAQUINA escribe, pero sobre negro o quieto.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Clip de móvil en ventana con el plano oscurecido detrás y la voz seguida",
+   "donde": [
+    "9:57.76–9:59.97 (61 % del ancho, 2,2 s)"
+   ],
+   "por_que_funciona": "Enseña lo que nombra sin salir de la carpa, y se nota que es de otra cámara.",
+   "la_skill_hoy": "m_clip existe en el estilo motion; en vlog el recurso va a pantalla completa. OSCURECER + un clip en ventana daría lo mismo.",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Pedir la suscripción como un gag con dato propio",
+   "donde": [
+    "8:39.49–8:57.27: tarjeta del perfil sobre su cabeza, analítica real (66,5 % / 33,5 %), ×2 → ×1 → ×4 señalando callado"
+   ],
+   "por_que_funciona": "Son 17,8 s y 7 cortes: la petición tiene remate y prueba, y va pegada al «una cosa» que cierra un fracaso.",
+   "la_skill_hoy": "La regla de Lucas es el botón animado solo, abajo y sin texto a la vez. Esto NO la sustituye: es una alternativa para creadores que lo actúen y den su captura de analítica. Que decida Lucas.",
+   "esfuerzo": "medio"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Foco para el bicho que se nombra y no se ve: habría salvado 3 de los 8 vacíos malos, y FOCOS ya existe. Falta la regla que lo una a los vacíos.",
+  "Un nivel de música por ventana en paso6_musica.py: el clímax pide música por encima de la voz y que baje solo mientras dura la voz en off.",
+  "La regla del clip por palabra en las listas dichas en off, con REPETIR_OK para los adelantos.",
+  "Escala libre en FUERTES para el golpe de ×3 sobre la cara callada, 0,7–1,5 s.",
+  "Marcar en el registro los chistes que se repiten y guardar uno para el cierre."
+ ],
+ "confirma": [
+  "Gancho de 30,73 s con 18 planos y 33,2 cortes/min (la v2 decía 30,7 s y 35,1).",
+  "Dato de texto y palabra: 💀 f41, «20 horas» f1396 y precios de f282 a f310, uno cada 7 f, en verde #33FD09. El mismo gráfico vuelve en 22:51.",
+  "Subtítulo blanco para Rubén y amarillo para los demás: 15 de 15.",
+  "Los planos a cámara no llevan zoom de fondo (0,99–1,01), y sin cara no hay golpe de escala: 11 de 11 golpes son sobre su cara.",
+  "La música calla en 0:07, 0:29, 1:13, 2:17, 7:57 y 8:46, y está 10–12 dB por debajo de la voz en el gancho y 15–21 en el resto.",
+  "Lo que sale mal se queda: la misión de la pluma ocupa 209,8 s y acaba en nada (8:29.8–8:37.8).",
+  "Los jump cuts de 2:07.19 y 9:06.78 que vio la v2. 2:52.84 y 2:56.94 no aparecen como corte en mi medida.",
+  "Silencio largo de música antes del clímax y entrada por encima de la voz.",
+  "Jump cut de 19:19.69 y corte de 12:40.46.",
+  "Voz en off que entra antes del corte y reflexión final sobre planos ya vistos."
+ ],
+ "corrige": [
+  {
+   "que": "Ritmo real del vídeo",
+   "antes": "≈ 430 planos y ≈ 18,5 cortes/min, a partir de cuatro minutos contados a ojo",
+   "ahora": "351 planos y 15,1 cortes/min (15,9 con los 20 probables); mediana 3,00 s",
+   "donde": "planos.cortes_por_minuto"
+  },
+  {
+   "que": "Tamaño del salto de escala por corte",
+   "antes": "≈ ×1,5–1,8 estimado por la cabeza, cada 3–4 cortes (ficha v2 y tabla de vlog.md, fila rh-avispas)",
+   "ahora": "medido en 11 golpes: ×1,31 a ×4,00, mediana ×2,00. Son 0,47/min en todo el vídeo y ninguno después de 8:55.80",
+   "donde": "0:18.82, 0:56.29, 1:49.11, 3:44.19, 4:14.32, 4:19.29, 4:32.41, 7:10.43, 7:43.03, 8:52.50, 8:55.80"
+  },
+  {
+   "que": "Punch para el chiste",
+   "antes": "la v2 dice que no hay punch-in de ×2–3 para el chiste",
+   "ahora": "hay tres de ×3 o más, los tres sobre la cara callada",
+   "donde": "1:49.11 (×2,98), 7:10.43 (×3,00), 8:55.80 (×4,00)"
+  },
+  {
+   "que": "Focos",
+   "antes": "dos: 0:04 y 8:16",
+   "ahora": "cinco: también 5:57.12 (parpadea), 17:18.50 y 17:57.88",
+   "donde": "0:04.47, 5:57.12, 8:16.36, 17:18.50, 17:57.88"
+  },
+  {
+   "que": "Montaje del traje",
+   "antes": "≈ 17 cortes en 34 s con 5–6 saltos escondidos (12:01.75, 12:04.2, 12:07.69, 12:08.56, 12:15.40)",
+   "ahora": "9 cortes y ninguno escondido: en los cinco sitios el movimiento es continuo, mirado fotograma a fotograma",
+   "donde": "12:09.16–12:38.42"
+  },
+  {
+   "que": "Salto dudoso de 19:41.25",
+   "antes": "dudoso",
+   "ahora": "no es corte: aparta la mano y la cámara reenfoca",
+   "donde": "19:41.08–19:41.45"
+  },
+  {
+   "que": "Efectos de sonido",
+   "antes": "12 sonidos (≈ 0,5/min); 950€, 650€ y 400€, sin sonido",
+   "ahora": "19 (0,82/min): se suman la primera captura, el QR, los 10.000 €, los nuggets y un golpe de aire por cada precio del final",
+   "donde": "6:38.85, 4:39.2, 4:43.25, 4:23.42, 22:50.8, 22:51.4, 22:52.3"
+  },
+  {
+   "que": "Música antes del clímax",
+   "antes": "44 s sin música (12:39–13:23)",
+   "ahora": "47 s (12:36–13:23.5)",
+   "donde": "12:36"
+  },
+  {
+   "que": "Música de 15:24–15:42",
+   "antes": "cortada",
+   "ahora": "sigue una pista melódica sin batería, a −14/−20 dBFS",
+   "donde": "15:23.0–15:42.5"
+  },
+  {
+   "que": "Subtítulos",
+   "antes": "≈ 12",
+   "ahora": "15 (7 y 8), casi todos en dos sitios: los saludos (1:11–1:38) y la comida (18:52–21:13)",
+   "donde": "letras.tipos"
+  },
+  {
+   "que": "Texto detrás de una persona",
+   "antes": "no lo menciona",
+   "ahora": "«400€» pasa por detrás de la mujer",
+   "donde": "22:52.44–22:53.51"
+  },
+  {
+   "que": "Entrada de 400€",
+   "antes": "≈ 22:52.0",
+   "ahora": "22:52.44",
+   "donde": "22:52.44"
+  }
+ ],
+ "para_actualizar_en_vlog_md": [
+  {
+   "linea": "27",
+   "hoy": "apunta a la ficha v2",
+   "poner": "añadir `_repaso/fichas/vlog/D_qSXDLKocE.json`, que manda sobre la v2"
+  },
+  {
+   "linea": "55",
+   "hoy": "rh-avispas de 14,3 a 18,5",
+   "poner": "de 14,3 a 15,1 (351 planos contados; 15,9 con los probables)"
+  },
+  {
+   "linea": "125–126",
+   "hoy": "foco o resalte en 3 de 15",
+   "poner": "añadir rh-avispas: 5 focos en 23 min, siempre sobre una avispa que no se distingue; uno parpadea (5:57.12)"
+  },
+  {
+   "linea": "180",
+   "hoy": "18,5 | 3,10* | salto ×1,5–1,8 cada 3–4 cortes | 76 | 13,6 | 0,50",
+   "poner": "15,1 | 3,00 | golpe ×1,3–4,0 (mediana ×2,0), 11 en total y todos antes de 9:00 | 77 | 13,6 | 0,82. La mediana de toda la tabla cambia: hay que rehacerla"
+  },
+  {
+   "linea": "234",
+   "hoy": "rh-avispas 44 s, 12:39–13:23",
+   "poner": "rh-avispas 47 s, 12:36–13:23"
+  },
+  {
+   "linea": "236",
+   "hoy": "la música entra por encima de la voz (−2,3 dB)",
+   "poner": "9 dB por encima en 13:23.5–13:31 y 5,6 en 13:35–13:45; baja 20 dB en medio para la voz en off"
+  },
+  {
+   "linea": "261",
+   "hoy": "rh-avispas en «salto moderado por corte»",
+   "poner": "moverlo a «golpe grande por corte, breve»: ×1,31–×4,00, mediana 1,50 s, 0,47/min"
+  },
+  {
+   "linea": "267",
+   "hoy": "×3 para el chiste (rh-hotel, plex-coche)",
+   "poner": "añadir rh-avispas, 3 veces, siempre con la boca cerrada"
+  },
+  {
+   "linea": "448",
+   "hoy": "total con ding sobre silencio",
+   "poner": "el total llega con música bajo él y la campana suena 0,35 s después. Añadir: comprobar que las partes suman (aquí 2.500 contra 2.750)"
+  },
+  {
+   "linea": "523",
+   "hoy": "los saltos ×1,5–1,8 pueden ser segunda cámara",
+   "poner": "ahora medidos (×1,31–×4,00); sigue sin saberse si son recorte o segunda cámara"
+  }
+ ],
+ "nuevo": [
+  "Los tres golpes de ×3 o más van sobre la cara callada; los de ×1,3–×2,5, sobre la frase.",
+  "La música desaparece 1,25 s dentro del anuncio para un comentario suelto (4:19.5).",
+  "La captura de titular corrige en directo lo que él dice mal (6:45.17).",
+  "El brazo se extiende antes de que exista el gráfico (4:22.9 y 4:29.3).",
+  "Los ratos más reales no llevan ni una letra: la nave (103,5 s), la misión (105,0 s) y todo el clímax (341,6 s).",
+  "El corte cae en la primera palabra de la frase y la cosa se nombra 19–21 f después (82 medidos).",
+  "Los precios suman 2.500 y el total dice 2.750: faltan 250 € sin explicar (950 + 650 + 400 + 500).",
+  "Los números salen antes que la cifra hablada: 950€ va 0,9 s por delante de «Creo que hay unos 2.000 o 3.000 euros».",
+  "El dinero se explica en 21:28–21:36 (17 €/kg, 340 € la caja de 20 kg) sin un solo rótulo; el gráfico se guarda para el final.",
+  "La campana del total llega 0,35 s después del número, no a la vez.",
+  "Sin golpes digitales, los acercamientos los hace la cámara y siempre acaban en la cosa nombrada (6 de 6).",
+  "Una cámara graba a la otra mientras la atacan: 14,5 s de prueba de que el peligro es real."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando se nombra algo que está en el plano pero ocupa muy poco (orientativo: menos del 3 % del alto), foco que lo siga desde el primer fotograma y lo que dure la frase (0,9–3,5 s). Si no se puede seguir, recorte o flecha; si no se ve, otro plano.",
+   "ejemplos": [
+    "8:16.36 (3,34 s)",
+    "17:18.50 (1,80 s)",
+    "17:57.88 (0,87 s)",
+    "7:17.34 y 8:23.47 (sin foco: no se ve nada)"
+   ]
+  },
+  {
+   "regla": "Cuando pasa algo de verdad o irrepetible, deja la toma entera, de 16 a 57 s: sin cortes, sin letras y sin golpes de escala. El ritmo se recupera en el bloque siguiente, a más de 25 cortes por minuto.",
+   "ejemplos": [
+    "2:16.14 (57,52 s)",
+    "14:18.49 (21,96 s)",
+    "15:55.59 (19,79 s)",
+    "3:21.50 (compra del traje, 26,6 por minuto)"
+   ]
+  },
+  {
+   "regla": "Cuando la voz cambia de tema, corta en esa palabra. Una espalda o un plano quieto de más de 4 s necesita un rótulo que lo haga chiste, alguien señalando, una acción que se vea desde atrás o música sin voz; si no, menos de 2 s.",
+   "ejemplos": [
+    "13:15.85 (2,3 s de tierra hablando del traje: mal)",
+    "7:59.48 y 16:18.78 (espalda sin nada: mal)",
+    "5:40.24 (7,77 s con rótulo: bien)"
+   ]
+  },
+  {
+   "regla": "Cuando un recurso tapa la voz, córtalo en la primera palabra de la frase: la imagen irá 10–30 f por delante de lo que nombra. Si es una lista en off, un clip de 0,7–1,7 s clavado a cada palabra (± 4 f).",
+   "ejemplos": [
+    "5:23.72 → «jungla» 27 f después",
+    "13:12.16 → «avispas» 26 f después",
+    "15:08.84–15:12.11 (lista)"
+   ]
+  },
+  {
+   "regla": "Cuando llegue el momento de más peligro, quita la música 40–50 s antes, métela de golpe 5–9 dB por encima de la voz y bájala solo mientras dure la voz en off.",
+   "ejemplos": [
+    "12:36–13:23 → 13:23.5",
+    "13:31.5–13:35.0"
+   ]
+  },
+  {
+   "regla": "Cuando venga un remate o un comentario fuera de guion, calla la música 0,5–4 s y devuélvela en el corte.",
+   "ejemplos": [
+    "4:19.5–4:20.75 (en el anuncio)",
+    "18:28–18:31 («tortilla de patatas… de avispas»)",
+    "0:29.2"
+   ]
+  },
+  {
+   "regla": "Cuando un chiste acaba en una mirada, corta a ×3 sobre la cara callada, sin efecto ni rótulo, 0,7–1,5 s, y vuelve a la escala de antes. Uno cada 3–4 minutos como mucho, y ninguno en el clímax.",
+   "ejemplos": [
+    "1:49.11 (×2,98)",
+    "7:10.43 (×3,00)",
+    "8:55.80 (×4,00)"
+   ]
+  },
+  {
+   "regla": "Cuando haya un silencio incómodo de más de 4 s, déjalo y pon un solo subtítulo corto con lo que siente, hacia la mitad o al final.",
+   "ejemplos": [
+    "18:47.26 («muchas gracias :(» a los 4,8 s de 8,8)",
+    "19:12.27–19:24.98 (12,7 s y «pollo!»)"
+   ]
+  },
+  {
+   "regla": "Cuando una broma funcione, guárdala: 1 o 2 vueltas más adelante, y que la última cierre un bloque o el vídeo.",
+   "ejemplos": [
+    "17:01 → 19:27 → 23:04",
+    "18:27 → 21:07 → 21:16"
+   ]
+  },
+  {
+   "regla": "Cuando el creador dé un dato de memoria, compruébalo. Si es cierto y sorprende, captura del titular 2,4–5 s; si está mal, la frase se queda y la captura lo corrige con esa parte subrayada. Que no tape la cara: reencuadra ×1,2 hacia el otro lado.",
+   "ejemplos": [
+    "6:45.17 (corrige)",
+    "6:38.83 (confirma)",
+    "18:38.82 (reencuadra)"
+   ]
+  },
+  {
+   "regla": "Cuando el vídeo prometa una cifra, enseña al final las partes pegadas a cada cosa, una cada 0,5–0,9 s y con el gráfico del gancho, y luego el total solo, 2–2,5 s. Comprueba que las partes suman.",
+   "ejemplos": [
+    "0:09.41 y 22:51.00",
+    "23:01.75 (suman 2.500; dice 2.750)"
+   ]
+  },
+  {
+   "regla": "Cuando pongas un rótulo de más del 10 % del alto sobre imagen, oscurece el plano en el mismo fotograma y quítalo con el corte.",
+   "ejemplos": [
+    "0:46.58, 0:48.55 y 0:54.02",
+    "3:21.50",
+    "23:01.75"
+   ]
+  }
+ ],
+ "reglas_que_siguen_en_las_partes": [
+  "La música del montaje siguiente entra 0,5 s antes del corte, encima de la última frase (parte 1).",
+  "Un bloque flojo de más de 2 minutos se sostiene con una sola escena buena repartida en 3–4 trozos (parte 1).",
+  "Una reflexión de más de 40 s se corta una vez con directo gracioso (parte 2).",
+  "Una pantalla se graba en ventana privada: aquí se ve su historial (parte 2)."
+ ],
+ "dudas": [
+  "Los 250 € que faltan: puede haber una caja sin rotular. En 22:53 y 22:54 miré la imagen a tamaño real y solo hay cuatro números.",
+  "No oigo el vídeo: el «golpe de aire» de los precios y la campana son descripciones de su forma.",
+  "11:52.4–11:52.6: tres chasquidos agudos al final de la búsqueda. Pueden ser teclas o eses de la voz.",
+  "18:38.86: chasquido agudo al entrar el titular; coincide con una ese. No lo cuento.",
+  "15:23–15:42: digo que es música porque los tonos son limpios y tiene pulso de 117; nadie la ha escuchado.",
+  "20:36.82: Whisper escribe «Tiene como pedo»; puede ser «pelo».",
+  "11:29.5–11:37.5: la transcripción («¡Ay, olor!», «No había aceite») son voces del pueblo mal entendidas.",
+  "Los 20 cortes probables (14 y 6) no están sumados: van en parte_01.json y parte_02.json.",
+  "La función de cada plano y qué es un fallo es criterio mío.",
+  "Las dos partes se han mirado por separado: el listón de «vacío» puede variar un poco.",
+  "9:57.76–9:59.97 (clip en ventana): la pista de fondo sube de −48 a −21 dBFS al entrar y cae a los 0,8 s, antes de que se vaya la ventana. Puede ser el sonido del clip, un efecto o resto de voz.",
+  "No oigo el vídeo. Los cuatro efectos «nuevos por medida» coinciden con su gráfico y tienen forma de efecto, pero conviene que alguien los escuche: 4:23.42, 4:39.2, 4:43.25 y 6:38.85.",
+  "«20 / 5 / 3 horas»: con los tres rótulos entra un golpe grave (+12 a +20 dB, entre 2 f antes y 2 f después). Los de «5» y «3» se parecen entre sí 0,65 sobre 1, así que puede ser el mismo efecto o el bombo de la canción.",
+  "2:50.34: golpe de 60–120 Hz a −12 dBFS, +26 dB y 0,38 s, 0,47 s después de empezar «Se me ha meado». Puede ser un golpe en el micro o un efecto de susto.",
+  "Los dos encendidos del foco (5:57.12 y 5:57.92) tienen un golpe musical 5–6 f antes. Con dos casos no sé si es a propósito.",
+  "Los golpes de ×2 a ×4 pueden ser recorte digital o segunda cámara: la medida de escala no lo distingue.",
+  "3:53.60–4:03.71 y el resto del patrocinio: no sé qué piezas venían hechas por la marca. No se deben tomar como estilo del canal.",
+  "En 8:23.47 puede haber avispas peleando que a 640 px no distingo; si están, el fallo sería solo que no se marcan.",
+  "La letra de píxel de «Lein» no la he medido; por la forma se parece a Silkscreen o Press Start 2P, sin comprobar.",
+  "El número de fuente (Inter 600, Manrope 800, Archivo 600) es de la ficha v2; no lo he repetido.",
+  "tira.py (refs/estudio/_analisis/scripts, línea 22) usa -vsync, que el ffmpeg instalado ya no admite. No lo he tocado."
+ ]
+}
