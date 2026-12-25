@@ -5,26 +5,21 @@ primer fotograma. Si se ve una pared, un barrido o el sujeto muy pequeño, cambi
 En los que llevan deriva (el zoom lento de BROLL) avisa si la cámara ya se movía o si la imagen es más pequeña que el vídeo."""
 import subprocess
 import numpy as np, cv2
-from comun import ALTO, ANCHO, FPS, TRABAJO, fuente, video
-from dinamica import RECORTE_169, encuadre
+from comun import ALTO, ANCHO, FPS, TRABAJO, fuente, medidas, video
+from dinamica import RECORTE_169, al_lienzo, encuadre
 
 # ---- proporción: un recurso que no es 16:9 (stock DCI 4096x2160, vertical) se recorta al centro (dinamica.RECORTE_169) ----
 # vaciamos-estanque-2 (2026-11-19): de 14 clips de Shutterstock, 4 en 4096x2160 y 1 vertical. En un vertical el centro casi
-# nunca es el sujeto: mejor una copia _h recortada a mano a su altura (base/recursos.md § 5 bis).
-import json as _j
-from comun import bruto as _bruto
+# nunca es el sujeto: mejor una copia _h recortada a mano a su altura (base/recursos.md § 5 bis), o entero ({"entero": True} en BROLL).
 _der = {v["clip"] for v in video() if v["b"] and v["z0"] != v["z1"]}
+_ent = {(v["clip"], bool(v.get("entero"))) for v in video() if v["b"]}      # un clip puede salir entero en un sitio y recortado en otro
 for _c in sorted({v["clip"] for v in video() if v["b"]}):
-    try:
-        _s = _j.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:stream_side_data=rotation:stream_tags=rotate",
-                                      "-of", "json", _bruto(_c)], capture_output=True, text=True).stdout)["streams"][0]
+    try: _w, _h = medidas(_c)
     except (Exception, SystemExit): continue
-    _w, _h = _s["width"], _s["height"]
-    _rot = abs(int(float(_s.get("tags", {}).get("rotate", 0) or next((d.get("rotation", 0) for d in _s.get("side_data_list", []) if "rotation" in d), 0))))
-    if _rot in (90, 270): _w, _h = _h, _w
-    if _h > _w: print(f"AVISO PROPORCIÓN: {_c} es VERTICAL ({_w}x{_h}): se recorta al centro; mejor una copia _h recortada a la altura del sujeto")
-    elif abs(_w / _h - ANCHO / ALTO) > 0.01 * ANCHO / ALTO: print(f"AVISO PROPORCIÓN: {_c} es {_w}x{_h}: se recorta al centro a 16:9")
-    if _c in _der and min(_w, _h * ANCHO / ALTO) < 0.98 * ANCHO: print(f"AVISO DERIVA: {_c} es de {_w}x{_h} y el vídeo, de {ANCHO}x{ALTO}: ya va ampliado y al acercarse se ven los píxeles; busca la foto más grande o déjala quieta")
+    _cab = max if (_c, False) not in _ent else min      # entero, cabe por su lado más justo; recortado, tiene que llenar los dos
+    if (_c, False) in _ent and _h > _w: print(f"AVISO PROPORCIÓN: {_c} es VERTICAL ({_w}x{_h}): se recorta al centro; mejor una copia _h recortada a la altura del sujeto, o {{\"entero\": True}} en su BROLL si hay que verlo todo")
+    elif (_c, False) in _ent and abs(_w / _h - ANCHO / ALTO) > 0.01 * ANCHO / ALTO: print(f"AVISO PROPORCIÓN: {_c} es {_w}x{_h}: se recorta al centro a 16:9 (con {{\"entero\": True}} en su BROLL sale completo)")
+    if _c in _der and _cab(_w / ANCHO, _h / ALTO) < 0.98: print(f"AVISO DERIVA: {_c} es de {_w}x{_h} y el vídeo, de {ANCHO}x{ALTO}: ya va ampliado y al acercarse se ven los píxeles; busca la foto más grande o déjala quieta")
 
 
 def camara(c, t, n):
@@ -57,7 +52,7 @@ for i, pl in enumerate(g):
         f = o0 + int(n * fr); v = next(v for v in pl if v["o"] <= f < v["o"] + v["n"]); t = (v["in"] + f - v["o"]) / FPS
         W2, H2, x, y = encuadre(v["z0"] + (v["z1"] - v["z0"]) * (f - v["o"]) / v["n"], v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5))
         ent, pre = fuente(v["clip"], t)
-        raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}{RECORTE_169}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+        raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}{al_lienzo(v)}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
         fila.append(np.frombuffer(raw, np.uint8).reshape(h, w, 3).copy() if len(raw) == w * h * 3 else np.zeros((h, w, 3), np.uint8))
     im = np.hstack(fila); s = o0 / FPS; v = pl[0]
     esc = "/".join("%g" % p["z1"] if p["z0"] == p["z1"] else "%.3g>%.3g" % (p["z0"], p["z1"]) for p in pl)
@@ -79,7 +74,7 @@ _m = _j.load(open(f"{TRABAJO}/linea.json", encoding="utf-8"))["marcas"]; _fin = 
 for v in video():
     if v["o"] >= _fin: break
     f = v["o"] + v["n"] // 2; W2, H2, x, y = encuadre(v["z1"], v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5)); ent, pre = fuente(v["clip"], (v["in"] + v["n"] // 2 * v["speed"]) / FPS)
-    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}{RECORTE_169}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True).stdout
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}{al_lienzo(v)}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True).stdout
     im = np.frombuffer(raw, np.uint8).reshape(h, w, 3).copy() if len(raw) == w * h * 3 else np.zeros((h, w, 3), np.uint8)
     s = v["o"] / FPS; cv2.rectangle(im, (0, 0), (w, 30), (0, 0, 0), -1)
     cv2.putText(im, f"{int(s // 60)}:{s % 60:04.1f} {v['clip']} {v['n'] / FPS:.1f}s {'REC' if v['b'] else ''}", (6, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (80, 240, 240), 2); tr.append(im)

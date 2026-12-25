@@ -48,7 +48,7 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
 Los cortes de escala los pone dinamica.py. Al final imprime el ritmo (mediana de plano, cortes/min) y los avisos."""
 import json, os, subprocess, sys
 import numpy as np, cv2
-from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_texto, cruce, fuera, marca, palabras, texto_dicho
+from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_texto, cruce, fuera, marca, medidas, palabras, texto_dicho
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
 from dinamica import Caras, Z_FUERTE, encuadre, planos_de_voz
 
@@ -244,24 +244,32 @@ def cortar(f):   # parte el plano que contiene el frame f
 #                   para lo que está QUIETO (una foto pasada a clip, un trípode). Va hacia el punto de (zoom | None, cx, cy), o al
 #                   centro, y ese plano no se parte. Nunca solo: se pide. Por qué: en 10 de 13 refs de documental lo quieto se
 #                   mueve así, con el mismo recorrido dure lo que dure (×1,04–1,08): dentro, mirar a uno; fuera, el grupo o la despedida.
+#   …, {"entero": True}) en el mismo sitio: un clip que no es 16:9 (vertical de móvil, 4:3) sale completo sobre su propio desenfoque
+#                   (dinamica.al_lienzo), sin zoom y sin partirse. Sin pedirlo se recorta al centro: de un 9:16 queda menos de un tercio.
 nb = 0; _caras = Caras(TRABAJO); _entradas = []   # (frame, clip) de cada BROLL, para AVISO ENTRADA
 RECURSO_PARTE = ajuste("RECURSO_PARTE", 3.2) or 1e9      # segundos; 0 = nunca
 _suena = {L.ancla(a): [None if not op or op[0] is None else -abs(op[0]), op[1] if len(op) > 1 else ""] for a, *op in SUENA}      # frame del ancla → [dB bajo la voz (None: los de serie), por qué vale]
 def pegar(f):   # nada de planos de un puñado de frames: el recurso se pega al corte más cercano
     cs = [v["o"] for v in vid] + [L.total]; c_ = min(cs, key=lambda x: abs(x - f)); return c_ if abs(c_ - f) <= F(0.48) else f
 DERIVA = ajuste("DERIVA", (1.04, 1.05, 1.06))      # recorrido de la deriva: hasta 2,5 s, hasta 3,5 s y más largo
-def extras(q):   # separa la deriva de lo demás que lleva un recurso: (lo demás, "dentro" | "fuera" | None)
-    d = [x for x in q if isinstance(x, dict)]
-    if d and d not in ([{"deriva": "dentro"}], [{"deriva": "fuera"}]): raise SystemExit(f'BROLL: {d} no vale: {{"deriva": "dentro"}} o {{"deriva": "fuera"}}, una vez y al final del recurso')
-    return [x for x in q if not isinstance(x, dict)], d[0]["deriva"] if d else None
+def extras(q):   # separa lo que va entre llaves de lo demás que lleva un recurso: (lo demás, "dentro" | "fuera" | None, ¿entero?)
+    d = [x for x in q if isinstance(x, dict)]; j = [par for x in d for par in x.items()]
+    if d and (not j or len(j) > len(dict(j)) or any(par not in (("deriva", "dentro"), ("deriva", "fuera"), ("entero", True)) for par in j)):
+        raise SystemExit(f'BROLL: {d} no vale: {{"deriva": "dentro"}}, {{"deriva": "fuera"}} o {{"entero": True}}, una vez y al final del recurso')
+    return [x for x in q if not isinstance(x, dict)], dict(j).get("deriva"), "entero" in dict(j)
+def entera(c, zz, f):   # lo que lleva de más un plano «entero»; nada si el clip ya tiene la forma del lienzo
+    w, h = medidas(c)
+    if abs(w / h - AW / AH) <= 0.01 * AW / AH: print(f"entero: {c} ya es {w}x{h}, sale igual sin pedirlo"); return {}
+    if zz and zz[0][0] and zz[0][0] > 1: raise SystemExit(f"BROLL en {f / FPS:.1f} s: {c} va entero y con zoom ×{zz[0][0]:g}, que lo volvería a cortar: quita uno de los dos")
+    return {"entero": True}
 def derivar(v, de, zz):   # el punto (cx, cy) se queda donde está en pantalla: por eso ax, ay son su sitio con el plano a su escala
     if not de: return v
     z = v["z0"]; cx, cy = zz[0][1:] if zz else (AW / 2, AH / 2); _, _, x, y = encuadre(z, cx, cy, 0.5, 0.5)
     zs = [z, round(z * DERIVA[(v["n"] > F(2.5)) + (v["n"] > F(3.5))], 4)]; z0, z1 = zs if de == "dentro" else zs[::-1]
     return {**v, "z0": z0, "z1": z1, "cx": cx, "cy": cy, "ax": (cx * z - x) / AW, "ay": (cy * z - y) / AH}
 for b_ in BROLL:
-    b_, der = extras(b_); a = b_[0]; f0 = L.ancla(a); sync = None; oye = _suena.pop(f0, None)
-    if der and (isinstance(b_[1], list) or b_[1].startswith("@sync:")): raise SystemExit(f"BROLL en {f0 / FPS:.1f} s: la deriva va dentro de cada plano de la lista, y nunca en un @sync (es quien habla)")
+    b_, der, ent = extras(b_); a = b_[0]; f0 = L.ancla(a); sync = None; oye = _suena.pop(f0, None)
+    if (der or ent) and (isinstance(b_[1], list) or b_[1].startswith("@sync:")): raise SystemExit(f"BROLL en {f0 / FPS:.1f} s: {'la deriva' if der else '«entero»'} va dentro de cada plano de la lista, y nunca en un @sync (es quien habla)")
     if isinstance(b_[1], str) and b_[1].startswith("@sync:"):
         sync = b_[1][6:]
         if sync not in SINCRO: raise SystemExit(f"BROLL {b_[1]}: falta {sync!r} en SINCRO de proyecto.py (mídelo con sincro.py)")
@@ -290,14 +298,15 @@ for b_ in BROLL:
     cortar(f0); cortar(f1); _entradas.append((f0, fuentes[0][0] if fuentes else c))
     i0 = next(i for i, v in enumerate(vid) if v["o"] == f0); i1 = next((i for i, v in enumerate(vid) if v["o"] == f1), len(vid))
     n = f1 - f0; base = {"speed": 1.0, "b": 1, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": 0.5, **({} if oye is None else {"suena": oye})}
+    if ent: base.update(entera(c, zz, f0))
     if fuentes:     # montaje: cada plano su duración; el último se ajusta a lo que queda
         nuevos = []; o = f0
         for k, (c, t, d, *zz) in enumerate(fuentes):
-            m = (f1 - o) if k == len(fuentes) - 1 else F(d); zz, de = extras(zz)
+            m = (f1 - o) if k == len(fuentes) - 1 else F(d); zz, de, en = extras(zz)
             z = zz[0] if zz and zz[0][0] else None
-            nuevos.append(derivar({**base, "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}, de, zz)); o += m
+            nuevos.append(derivar({**base, **(entera(c, zz, o) if en else {}), "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}, de, zz)); o += m
     elif zz and zz[0][0]: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": zz[0][0], "z1": zz[0][0], "cx": zz[0][1], "cy": zz[0][2]}, der, zz)]   # zoom al sujeto
-    elif not der and n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
+    elif not der and "entero" not in base and n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
         h = round(n * 0.52); cx2, cy2 = (zz[0][1], zz[0][2]) if zz else (None, None)
         nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": h, "o": f0, "z0": 1.0, "z1": 1.0}, {**base, "clip": c, "in": round(t * FPS) + h, "n": n - h, "o": f0 + h, "z0": 1.25, "z1": 1.25, "cx": cx2, "cy": cy2}]
     else: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": 1.0, "z1": 1.0}, der, zz)]
@@ -317,7 +326,7 @@ for v in vid:
 # rótulo con seguimiento sobre un plano de recurso: (clip, t0, t1, caja, grande, pequeño, lado, ancla del frame en que suena t0)
 for c, t0, t1, caja, grande, peq, lado, a in TRK_REC:
     o0 = L.ancla(a); v = next(v for v in vid if v["o"] <= o0 < v["o"] + v["n"]); n = round((t1 - t0) * FPS)
-    if not (v["b"] and v["clip"] == c and v["z0"] == v["z1"] and o0 + n <= v["o"] + v["n"]): raise SystemExit(f"rótulo {grande}: en el frame {o0} no hay un recurso de {c} con zoom fijo que dure {n} frames (hay {v['clip']}, recurso={v['b']}, hasta {v['o'] + v['n']})")
+    if not (v["b"] and v["clip"] == c and v["z0"] == v["z1"] and "entero" not in v and o0 + n <= v["o"] + v["n"]): raise SystemExit(f"rótulo {grande}: en el frame {o0} no hay un recurso de {c} con zoom fijo y sin «entero» que dure {n} frames (hay {v['clip']}, recurso={v['b']}, hasta {v['o'] + v['n']})")
     dt = (v["in"] + o0 - v["o"]) / FPS - t0
     if abs(dt) > 0.06: raise SystemExit(f"rótulo {grande}: en el frame {o0} el recurso enseña el segundo {t0 + dt:.2f} de {c}, no el {t0}")
     z = v["z0"]; w, h, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5))

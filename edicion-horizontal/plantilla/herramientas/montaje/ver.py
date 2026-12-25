@@ -6,7 +6,7 @@ ver.py --lienzo [F F]: estilo motion, antes de renderizar. Pinta los gráficos d
 segundo, y dice qué tramos dejan el lienzo casi vacío (motion_plan.py LIENZO). No necesita el montaje limpio."""
 import glob, json, os, re, shutil, subprocess, sys
 from comun import ALTO, ANCHO, COMP, ESTUDIO, FPS, SLUG, TRABAJO, fuente, video
-from dinamica import CARA_Y, RECORTE_169, encuadre
+from dinamica import CARA_Y, al_lienzo, encuadre
 
 os.makedirs(f"{TRABAJO}/still", exist_ok=True); NPX = shutil.which("npx") or "npx"; _CJ = f"{ESTUDIO}/src/videos/{SLUG}/capas.json"
 GL = ["--gl=angle"] if os.name == "nt" or (os.path.exists(_CJ) and '"m_3d"' in open(_CJ, encoding="utf-8").read()) else []      # la escena 3D (m_3d) pide la GPU también en macOS
@@ -62,8 +62,8 @@ for arg in sys.argv[1:]:
         except subprocess.TimeoutExpired: r = None; print("AVISO: Remotion lleva 4 min sin sacar el fotograma: colgado (¿una fuente que no carga? quita los gráficos del creador para acotarlo)")
         if not os.path.exists(png): print("AVISO: Remotion no ha sacado la capa; va sin gráficos.", ((r.stderr or r.stdout)[-300:] if r else "")); capa = False
     if capa:
-        fc = f"[0:v]{pre}{RECORTE_169}scale={w}:{h},crop={ANCHO}:{ALTO}:{x}:{y},scale={ANCHO // 2}:{ALTO // 2}[b];[b][1:v]overlay"
+        fc = f"[0:v]{pre}{al_lienzo(v)}scale={w}:{h},crop={ANCHO}:{ALTO}:{x}:{y},scale={ANCHO // 2}:{ALTO // 2}[b];[b][1:v]overlay"
         subprocess.run([*base, "-i", png, "-filter_complex", fc, "-frames:v", "1", "-q:v", "3", sal], check=True)
     else:
-        subprocess.run([*base, "-vf", f"{pre}{RECORTE_169}scale={w}:{h},crop={ANCHO}:{ALTO}:{x}:{y},scale={ANCHO // 2}:{ALTO // 2}", "-frames:v", "1", "-q:v", "3", sal], check=True)
+        subprocess.run([*base, "-vf", f"{pre}{al_lienzo(v)}scale={w}:{h},crop={ANCHO}:{ALTO}:{x}:{y},scale={ANCHO // 2}:{ALTO // 2}", "-frames:v", "1", "-q:v", "3", sal], check=True)
     print(F_, v["clip"], f"{t:.2f} s del bruto", "x", round(z, 3), "recurso" if v["b"] else "", "->", sal)

@@ -186,6 +186,15 @@ def bruto(clip):
     return _brutos[clip]
 
 
+def medidas(clip):
+    """Ancho y alto de un bruto como SE VE: un vertical de móvil suele venir apaisado, con una marca de giro de 90°."""
+    import subprocess
+    s = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:stream_side_data=rotation:stream_tags=rotate",
+                                   "-of", "json", bruto(clip)], capture_output=True, text=True).stdout)["streams"][0]
+    g = abs(int(float(s.get("tags", {}).get("rotate", 0) or next((d.get("rotation", 0) for d in s.get("side_data_list", []) if "rotation" in d), 0))))
+    return (s["height"], s["width"]) if g in (90, 270) else (s["width"], s["height"])
+
+
 def clips():
     """Todos los brutos (nombre sin extensión), en orden."""
     fs = [f for d in BRUTOS for f in glob.glob(os.path.join(d, "*")) if f.lower().endswith((".mp4", ".mov", ".m4v", ".mxf", ".mkv"))]

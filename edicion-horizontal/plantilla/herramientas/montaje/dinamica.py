@@ -146,8 +146,21 @@ def planos_de_voz(P, W, caras, esp, secciones, sin_escala=(), oidas=None):
 
 
 # Fuente que no es 16:9 (stock DCI 4096x2160, vertical): se recorta al centro a la proporción del lienzo ANTES de escalar.
-# Con una fuente 16:9 no hace nada. Lo usan filtro_zoom y las hojas (ver.py, hoja_recursos.py, hoja_textos.py).
+# Con una fuente 16:9 no hace nada. Lo usan filtro_zoom y las hojas (ver.py, hoja_recursos.py, hoja_textos.py) a través de al_lienzo.
 RECORTE_169 = f"crop=w='2*trunc(min(iw,ih*{AW}/{AH})/2)':h='2*trunc(min(ih,iw*{AH}/{AW})/2)',"
+# Recurso ENTERO ({"entero": True} en BROLL): lo que no es 16:9 (vertical de móvil, 4:3) sale completo y centrado, sobre él mismo ampliado
+# hasta llenar, desenfocado y algo más oscuro. Medido en Casual Geographic (4 vídeos): desenfoque del 1,5 al 7 % del alto, luz de ×0,5 a ×1.
+ENTERO_LADOS = ajuste("ENTERO_LADOS", (0.03, 0.8))      # desenfoque de los lados (parte del alto) y su luz (1 = la del clip)
+
+
+def al_lienzo(v):
+    """Lo que lleva la fuente de un plano a la proporción del lienzo: el recorte al centro o, si va «entero», el clip sobre su desenfoque."""
+    if not v.get("entero"): return RECORTE_169
+    s, l = ENTERO_LADOS; w, h = 2 * round(AW / 16), 2 * round(AH / 16); e = f"e{v['o']}"
+    # el fondo se desenfoca a 1/8 (igual de liso y casi gratis) y a 10 bits: a 8, lo oscuro hacía escalones y al bajar la luz se iba a verde
+    return (f"format=yuv420p,split[{e}a][{e}b];[{e}a]{RECORTE_169}scale={w}:{h}:flags=area,format=yuv420p10,gblur=sigma={s * h:.2f},"
+            f"lutyuv=y='(val-64)*{l}+64.5':u='(val-512)*{l}+512.5':v='(val-512)*{l}+512.5',scale={AW}:{AH}:flags=bicubic,format=yuv420p[{e}f];"
+            f"[{e}b]scale={AW}:{AH}:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=bicubic[{e}c];[{e}f][{e}c]overlay=(W-w)/2:(H-h)/2,")
 
 
 def _zoom_fino(z, r, cx, cy, ax, ay):
@@ -170,8 +183,8 @@ def filtro_zoom(v, f_ini=0):
     z0, z1, t, n = v["z0"], v["z1"], v.get("t", 0), v["n"]
     # fuente que no es 16:9 (stock DCI 4096x2160, vertical): primero se recorta al centro a la proporción del lienzo; con una
     # fuente 16:9 no hace nada (min(iw, ih*16/9) = iw). Sin esto, scale a ANCHO x ALTO la deformaba (vaciamos-estanque-2,
-    # 2026-11-19). En un vertical el centro casi nunca es el sujeto: ahí, mejor una copia _h recortada a mano a su altura.
-    pre = RECORTE_169
+    # 2026-11-19). En un vertical el centro casi nunca es el sujeto: o una copia _h recortada a mano a su altura, o «entero».
+    pre = al_lienzo(v)
     if z0 == 1 and z1 == 1 and not v.get("anim"): return pre + f"scale={AW}:{AH}:flags=bicubic,"
     cx, cy, ax, ay = v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y)
     an = v.get("anim")
