@@ -454,7 +454,7 @@ def caja_texto(it, f=None):
     if t in ("titulo", "mapa", "cartela_dia") or (t == "maquina" and it.get("fondo") != "ninguno"): return [(0.0, 0.0, 1.0, 1.0)]
     if t in ("oscurecer", "destello") or t.startswith("m_"): return []      # m_*: estilo motion, cada bloque se compone entero y se revisa con ver.py (motion.md § 8)
     if t == "marcador":          # Juego.tsx Marcador (MrBeast): bloque centrado a 2 % del lateral y 3 % de arriba/abajo
-        fs = it.get("alto", 0.097); n = len(f"{it.get('prefijo', '')}{it.get('hasta', '')}{it.get('sufijo', '')}")
+        fs = it.get("alto", 0.097); n = max(len(f"{it.get('prefijo', '')}{x}{it.get('sufijo', '')}") for x in [val for _, val in it.get("valores", [])] or [it.get("hasta", "")])
         ls = s("etiqueta").split("|") if it.get("etiqueta") else []
         w = max([n * fs * 0.78 * H / W] + [len(l) * fs * 0.4 * 0.72 * H / W for l in ls]); h = fs * (1.0 + 0.04 + 0.4 * len(ls))
         e = it.get("esquina", "si"); x0 = 0.02 if e[1] == "i" else 0.98 - w; y0 = 0.03 if e[0] == "s" else 0.97 - h

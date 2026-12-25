@@ -38,6 +38,11 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
 JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualquier vídeo). Sin pedirlos, nada cambia:
   DESTELLOS  destello de paso: [(ancla, {f: 6, sube: 0, color: "white", nivel: 1})]   (vlog 2 f; misión: verde, sube 4, f 18)
   MARCADORES cifra fija en esquina: [(ancla, segundos, hasta, {desde, dur_f: 12 (0 = salto seco), etiqueta, esquina: "si"})]
+            contador que SALTA, para recortar por dentro una prueba que se cuenta: en vez de `hasta`, una lista [(ancla, valor), …]. Es UNA pieza
+            quieta en su esquina: empieza en `desde` (0) y cambia de golpe en cada ancla; a menos de 0,2 s de un corte, EN el corte. Debajo, todo
+            a ×1,0, sin cortes de escala: si cambia el tamaño, parece otro plano y no un salto. Suena un clic flojo donde se salta números, no al contar
+            de uno en uno ("snd": ["click", 0] = mudo)
+            "meta": n → al pasar de n, la cifra en amarillo ("color_meta" lo cambia; también vale con un número suelto)
   BARRAS     progreso: [(ancla, segundos, {desde: 5, hasta: 90, dur_f: 65, izq: "Iquitos", der, y: 0.1})]
   LISTAS     tarjeta de Notas del iPhone (JJW): [(ancla, segundos, ["Tenis 🎾", ...], {titulo, hechas: [0], marca: {1: 40}, tachar, esquina: "ii", escala: 1})]; estilo "panel" = la antigua
   VIDAS      corazones: [(ancla, segundos, {total: 3, quedan: 3, pierde_en: 20, etiqueta: "RULES BROKEN"})]
@@ -334,6 +339,15 @@ for i, e in enumerate(esp):
     if e["tipo"] in ("entra", "detalle") and any(v.get("esp") == i and quieto(v) for v in vid): print(f"TRANQUILO: quitado el zoom de {'ENTRADAS' if e['tipo'] == 'entra' else 'DETALLE'} de {e['f0'] / FPS:.1f} s")
 
 
+# ---- el contador que SALTA (MARCADORES con una lista): debajo, la toma no cambia de tamaño ----
+# En 4 retos de 3 canales el número pasa de 5 a 15 en el fotograma del corte, sobre la misma toma y a la misma escala: se quita lo aburrido y se ve
+# cuánto se ha quitado (_repaso/NOTAS_reto.md § 1, 2026-12-25). Aquí se van los cortes de escala automáticos; el golpe que se pide a mano se respeta.
+_cuentan = [(L.ancla(a), L.ancla(a) + F(d)) for a, d, hasta, *_ in MARCADORES if isinstance(hasta, (list, tuple))]
+bajo_contador = lambda f0, f1: any(a + F(0.2) < f1 and b - F(0.2) > f0 for a, b in _cuentan)      # por unos fotogramas no cuenta: se pegará al corte
+for v in vid:
+    if "esp" not in v and bajo_contador(v["o"], v["o"] + v["n"]): v.update(z0=1.0, z1=1.0, t=0)
+
+
 # ---- golpe a la cara que CALLA (REACCIONES): a escala fija, de corte a corte, sobre lo que se ve en ese momento ----
 # FUERTES pide una frase, y en una pieza V sin charla ni se mira. En 10–11 de las 15 refs de vlog (6 canales) el golpe va también a quien escucha
 # o se queda mudo: 0,5–1,6 s y vuelta a ×1,0 (_repaso/NOTAS_vlog.md § 6, 2026-12-25). Va antes que los vaivenes y los recursos, que mandan sobre él.
@@ -482,7 +496,7 @@ for b_ in BROLL:
             z = zz[0] if zz and zz[0][0] else None
             nuevos.append(derivar({**base, **(entera(c, zz, o) if en else {}), "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}, de, zz)); o += m
     elif zz and zz[0][0]: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": zz[0][0], "z1": zz[0][0], "cx": zz[0][1], "cy": zz[0][2]}, der, zz)]   # zoom al sujeto
-    elif not der and "entero" not in base and not en_tranq(f0) and n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
+    elif not der and "entero" not in base and not en_tranq(f0) and not bajo_contador(f0, f1) and n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
         h = round(n * 0.52); cx2, cy2 = (zz[0][1], zz[0][2]) if zz else (None, None)
         nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": h, "o": f0, "z0": 1.0, "z1": 1.0}, {**base, "clip": c, "in": round(t * FPS) + h, "n": n - h, "o": f0 + h, "z0": 1.25, "z1": 1.25, "cx": cx2, "cy": cy2}]
     else: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": 1.0, "z1": 1.0}, der, zz)]
@@ -758,8 +772,23 @@ for a_, d_ in getattr(plan, "DETRAS", []):
 # ---- juego y destello (Juego.tsx): solo si el plan.py los pide ----
 for a, *op in DESTELLOS:
     o = dict(op[0]) if op else {}; f0 = L.ancla(a); items.append({"t": "destello", "f0": f0, "f1": f0 + int(o.get("f", 6)), **o})
+_visto = {y["o"]: (x, y) for x, y in zip(vid, vid[1:]) if x["clip"] != y["clip"] or abs(x["in"] + x["n"] * x["speed"] - y["in"]) > 1 or abs(x["z1"] - y["z0"]) > 0.01}
+def al_corte(f):   # solo a un corte que se VE: donde el motor parte la misma toma sin saltar ni cambiar de tamaño, manda la palabra
+    c = min(_visto, key=lambda x: abs(x - f), default=f); return c if abs(c - f) < F(0.2) else f
 for a, d, hasta, *op in MARCADORES:
-    f0 = L.ancla(a); items.append({"t": "marcador", "f0": f0, "f1": f0 + F(d), "hasta": hasta, "idioma": IDIOMA, **(op[0] if op else {})})
+    f0 = L.ancla(a); f1 = f0 + F(d); o = dict(op[0]) if op else {}
+    if isinstance(hasta, (list, tuple)):      # el contador que salta: [fotograma desde que entra, valor] de cada cifra
+        f0, f1 = al_corte(f0), al_corte(f1); vs = [[0, o.pop("desde", 0)]]
+        for an, val in hasta:
+            k = al_corte(L.ancla(an)) - f0
+            if not vs[-1][0] <= k < f1 - f0: raise SystemExit(f"MARCADORES en {_mm(f0)}: el {val} ({_mm(f0 + k)}) cae " + ("antes que la cifra anterior: revisa su ancla" if k < f1 - f0 else "cuando el contador ya se ha ido: dale más segundos"))
+            vs = (vs[:-1] if k == vs[-1][0] else vs) + [[k, val]]      # dos en el mismo corte: manda la última (la otra sería un parpadeo)
+        for k, val in vs[1:]:
+            x, y = _visto.get(f0 + k, (None, None))
+            if x and x["clip"] == y["clip"] and abs(x["z1"] - y["z0"]) > 0.01: print(f"AVISO CONTADOR: en {_mm(f0 + k)} la cifra pasa a {val} y el plano cambia de tamaño (×{x['z1']:g} → ×{y['z0']:g}): parece otro plano. Mueve o quita el zoom que has pedido ahí")
+        o["valores"] = vs; hasta = vs[-1][1]
+        print(f"contador {_mm(f0)}–{_mm(f1)}: {vs[0][1]}" + "".join(f" → {val} ({_mm(f0 + k)}{', en el corte' if f0 + k in _visto else ''})" for k, val in vs[1:]))
+    items.append({"t": "marcador", "f0": f0, "f1": f1, "hasta": hasta, "idioma": IDIOMA, **o})
 for a, d, *op in BARRAS:
     f0 = L.ancla(a); items.append({"t": "barra", "f0": f0, "f1": f0 + F(d), **(op[0] if op else {})})
 for a, d, lis, *op in LISTAS:
@@ -899,7 +928,7 @@ json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CRE
 _creep = ajuste("CREEP", 0)
 if _creep:
     for v in vid:
-        if v.get("quieto") or v.get("reac"): continue      # en tarjeta o pantalla partida, quieto; el golpe de REACCIONES, a escala fija
+        if v.get("quieto") or v.get("reac") or bajo_contador(v["o"], v["o"] + v["n"]): continue      # en tarjeta o pantalla partida, quieto; el golpe de REACCIONES y lo que va bajo un contador que salta, a escala fija
         if any(x < v["o"] + v["n"] and y > v["o"] for x, y in _con_nombre): continue      # el nombre va clavado a la cabeza
         if not v.get("b") and not v.get("t") and not v.get("anim") and v["z0"] == v["z1"] and v["n"] > F(0.8):
             v["anim"] = {"tipo": "rampa", "desde": 0, "hasta": v["n"], "vel": _creep}

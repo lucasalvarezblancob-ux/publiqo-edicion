@@ -193,6 +193,7 @@ if __name__ == "__main__":
         if t == "vidas": return [int(it["pierde_en"])] if it.get("pierde_en") is not None else []
         if t == "boton": return [round(c / it["caja"]["fps"] / float(it.get("vel", 1)) * FPS) for c in it["caja"].get("clics", [])]
         if t == "contador": return [int(it.get("dur_f", 28))]
+        if it.get("valores"): return [k for (_, a), (k, b) in zip(it["valores"], it["valores"][1:]) if abs(b - a) > 1]      # el contador que salta: solo donde se SALTA números; de uno en uno sería un metrónomo
         if t == "marcador": return [0] if it.get("desde") is not None and it.get("desde") != it.get("hasta") else []
         return [0]
 
@@ -208,7 +209,8 @@ if __name__ == "__main__":
         if not it.get("snd") and it["t"] not in SFX and "dinero" in SFX and DINERO.search(str(it.get("txt", "")) + " " + str(it.get("sub", ""))):
             it = {**it, "snd": SFX["dinero"]}
         if it.get("snd") or it["t"] in SFX:      # "snd_en": fotogramas desde la entrada (el CAMBIO: casilla, vida, X); "snd": [archivo, ganancia, velocidad?] en el item (botones, gráficos propios) manda sobre el mapa por tipo
-            nombre, g, *v = it.get("snd") or SFX[it["t"]]; base = snd(nombre, float(v[0]) if v else 1.0) * g
+            nombre, g, *v = it.get("snd") or SFX[it["t"]]; g *= 0.5 if it.get("valores") and not it.get("snd") else 1      # el contador que salta, flojo: en las refs va mudo
+            base = snd(nombre, float(v[0]) if v else 1.0) * g
             if it["t"] == "maquina" and not it.get("snd"):      # el tecleo dura lo que se tarda en escribir el lema
                 L_ = int(np.ceil(len(str(it.get("txt", ""))) / float(it.get("cps", 1)))) * SR // FPS
                 s0 = np.tile(base, (L_ // max(len(base), 1) + 1, 1))[:L_].copy(); k = min(len(s0), SR // 50); s0[-k:] *= np.linspace(1, 0, k)[:, None]

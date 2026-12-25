@@ -33,20 +33,25 @@ export const Destello: React.FC<{ f: number; dur: number; it: Item }> = ({ f, du
 // contorno, solo sombra suave; etiqueta CENTRADA debajo, misma familia 800, mayúscula ~40 % de la de la cifra, en una o dos
 // líneas («|» parte; interlineado 1,0). Bloque centrado sobre sí mismo, a ~2 % del borde lateral y ~3 % del de arriba.
 // Si trae `desde`, la cifra va de `desde` a `hasta` en `dur_f` f (salto seco con dur_f = 0, como THE FEZZ).
+// Con `valores` ([[fotograma, cifra], …]; paso3, MARCADORES con una lista) es el contador que SALTA: cambia de golpe en cada uno. Con etiqueta,
+// el bloque mide desde el principio lo que su cifra más ancha, para que al pasar de 9 a 10 la etiqueta no se mueva. Pasada la `meta`, en amarillo (JJW).
 export const Marcador: React.FC<{ f: number; it: Item }> = ({ f, it }) => {
   const { height: H, width: W } = useVideoConfig();
   const hasta = Number(it.hasta ?? 0), desde = it.desde ?? hasta, d = it.dur_f ?? 12;
-  const v = d > 0 ? interpolate(f, [0, d], [desde, hasta], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }) : (f >= 0 ? hasta : desde);
-  const num = Math.round(v).toLocaleString(it.idioma === "en" ? "en-US" : "es-ES");
+  const vs: [number, number][] | undefined = it.valores;
+  const v = vs ? (vs.filter(([k]) => f >= k).pop() ?? vs[0])[1] : d > 0 ? interpolate(f, [0, d], [desde, hasta], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }) : (f >= 0 ? hasta : desde);
+  const cifra = (x: number) => <>{it.prefijo ?? ""}{Math.round(x).toLocaleString(it.idioma === "en" ? "en-US" : "es-ES")}{it.sufijo ?? ""}</>;
   const fs = H * (it.alto ?? 0.097), fam = fuente(it.fuente ?? "Montserrat", F_ANCHA), e = it.esquina ?? "si";
   const sombra = `0 ${H * 0.003}px ${H * 0.012}px rgba(0,0,0,.45)`;
   const pos: React.CSSProperties = { position: "absolute", display: "flex", flexDirection: "column", alignItems: "center", textShadow: sombra, color: it.color ?? "white" };
   if (e[0] === "s") pos.top = H * 0.03; else pos.bottom = H * 0.03;
   if (e[1] === "i") pos.left = W * 0.02; else pos.right = W * 0.02;
+  const letra: React.CSSProperties = { fontFamily: fam, fontWeight: 900, fontSize: fs, lineHeight: 1 };
   return (
     <AbsoluteFill>
       <div style={pos}>
-        <div style={{ fontFamily: fam, fontWeight: 900, fontSize: fs, lineHeight: 1 }}>{it.prefijo ?? ""}{num}{it.sufijo ?? ""}</div>
+        {vs && it.etiqueta ? vs.map(([k, x]) => <div key={k} style={{ ...letra, height: 0, visibility: "hidden" }}>{cifra(x)}</div>) : null}
+        <div style={{ ...letra, ...(it.meta != null && Math.round(v) > it.meta ? { color: it.color_meta ?? "#FFD60A" } : {}) }}>{cifra(v)}</div>
         {it.etiqueta ? <div style={{ fontFamily: fam, fontWeight: 800, fontSize: fs * 0.4, lineHeight: 1.0, textAlign: "center", textTransform: "uppercase", marginTop: fs * 0.04 }}>
           {String(it.etiqueta).split("|").map((l: string, k: number) => <div key={k}>{l}</div>)}</div> : null}
       </div>
