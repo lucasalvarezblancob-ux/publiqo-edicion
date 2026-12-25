@@ -1,0 +1,3103 @@
+{
+ "video": {
+  "id": "3RmOvxilbPM",
+  "titulo": "100 People Vs World’s Biggest Trap!",
+  "archivo": "2025-11-08_100-people-vs-world-s-biggest-trap",
+  "canal": "mrbeast",
+  "grupo": "reto",
+  "fecha": "2025-11-08",
+  "fps": 29.97,
+  "duracion_s": 1842,
+  "duracion": "30:42",
+  "idioma": "inglés",
+  "hojas_vistas": "97 (32 + 32 + 33): planos_00–51, textos_00–41, trans_00 en cada parte; además sfx_hoja_00–12 y unas 90 tiras y recortes en detalle/p1_*, p2_* y p3_*",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–9:45.79 (f0–f17556 a 29,97 fps), planos 1–306 del detector",
+    "segundos": 585.79,
+    "planos": 306
+   },
+   {
+    "n": 2,
+    "tramo": "9:45.79–20:11.48 (f17556–f36308 a 29,97 fps), planos 307–612 del detector",
+    "segundos": 625.56,
+    "planos": 306
+   },
+   {
+    "n": 3,
+    "tramo": "20:11.48–30:42.17 (f36308–f55211 a 29,97 fps), planos 613–925 del detector",
+    "segundos": 630.67,
+    "planos": 313
+   }
+  ],
+  "como_se_ha_medido": "Tiempos de planos.json; animaciones a 1–8 fotogramas. Lo sumable (n, segundos) se ha sumado; la mediana global y los zooms se han vuelto a calcular con los 925 planos. Claude no oye: música y efectos salen de pistas separadas y del espectrograma."
+ },
+ "contexto": {
+  "de_que_va": "Cien personas pasan por cuatro trampas y una final; quien falla cae. Techo que baja (100 → 51), paintball con luz verde (51 → 20), puente (20 → 12), máquina giratoria (12 → 4) y final con cañón y corazones de cristal (4 → 1). Gana Baylee.",
+  "que_promete": "quién será el último y se lleva 100.000 dólares; desde el segundo 9 enseña que hay más trampas",
+  "a_quien": "público general y joven. Al principio se sigue un número; desde 11:58 se sigue a personas con nombre",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:26",
+    "que": "tráiler y premio",
+    "sirve": "41 planos en el primer minuto, mediana 0,9 s: enseña la escala"
+   },
+   {
+    "t": "0:26–0:58",
+    "que": "trampa 1, 32 s",
+    "sirve": "quita a la mitad enseguida y enseña el código: rojo, X, contador"
+   },
+   {
+    "t": "1:15–4:59",
+    "que": "trampa 2, 223 s",
+    "sirve": "verde = se puede correr; ya no hace falta explicar"
+   },
+   {
+    "t": "5:12–11:51",
+    "que": "trampa 3, el puente",
+    "sirve": "primeras personas reconocibles: quien capitanea y sus decisiones"
+   },
+   {
+    "t": "11:58–19:02",
+    "que": "trampa 4, cuatro rondas",
+    "sirve": "nombres, retratos, rivalidades y recuerdos: prepara a quién se quiere en la final. Patrocinio dentro"
+   },
+   {
+    "t": "19:08–30:37",
+    "que": "final, 18 disparos",
+    "sirve": "casi sin gráficos nuevos: lo aprendido basta. Anuncio propio con un disparo pendiente"
+   }
+  ],
+  "arco": "Según queda menos gente, cada persona pesa más: la reacción sube de 11 % a 20 % y a 30 % del tiempo, y los datos bajan de 15 % a 14 % y a 3 %.",
+  "final": {
+   "disparos": [
+    {
+     "t": "21:08.90",
+     "quien": "Tomer → Kinsley",
+     "resultado": "acierta"
+    },
+    {
+     "t": "22:20.1",
+     "quien": "Baylee → Joseph",
+     "resultado": "falla"
+    },
+    {
+     "t": "22:56.34",
+     "quien": "Joseph → Baylee",
+     "resultado": "acierta"
+    },
+    {
+     "t": "≈23:32",
+     "quien": "Kinsley → Joseph",
+     "resultado": "acierta"
+    },
+    {
+     "t": "≈23:57.2",
+     "quien": "Tomer → Joseph",
+     "resultado": "acierta"
+    },
+    {
+     "t": "24:14.9",
+     "quien": "Baylee → un corazón de Joseph ya roto",
+     "resultado": "gasta el tiro"
+    },
+    {
+     "t": "≈24:33.8",
+     "quien": "Joseph → Tomer",
+     "resultado": "acierta"
+    },
+    {
+     "t": "≈24:49.6",
+     "quien": "Kinsley",
+     "resultado": "falla y rebota cerca de una cámara"
+    },
+    {
+     "t": "25:08.81",
+     "quien": "Tomer → Joseph",
+     "resultado": "acierta: 4 → 3"
+    },
+    {
+     "t": "≈26:29.5",
+     "quien": "Baylee",
+     "resultado": "falla"
+    },
+    {
+     "t": "≈26:52.8",
+     "quien": "Kinsley",
+     "resultado": "falla"
+    },
+    {
+     "t": "≈27:03.5",
+     "quien": "Tomer → Kinsley",
+     "resultado": "acierta"
+    },
+    {
+     "t": "≈27:51.3",
+     "quien": "Baylee",
+     "resultado": "falla"
+    },
+    {
+     "t": "≈28:05.9",
+     "quien": "Kinsley → Tomer",
+     "resultado": "acierta"
+    },
+    {
+     "t": "≈28:22",
+     "quien": "Tomer",
+     "resultado": "falla"
+    },
+    {
+     "t": "28:40.0",
+     "quien": "Baylee → Tomer",
+     "resultado": "acierta: 3 → 2"
+    },
+    {
+     "t": "≈29:24",
+     "quien": "Kinsley → Baylee",
+     "resultado": "acierta"
+    },
+    {
+     "t": "30:04.5",
+     "quien": "Baylee → Kinsley",
+     "resultado": "acierta: 2 → 1"
+    }
+   ],
+   "cuenta": {
+    "n": 18,
+    "aciertan": 11,
+    "fallan": 6,
+    "gastado_en_un_corazon_roto": 1
+   }
+  }
+ },
+ "planos": {
+  "total": 925,
+  "segundos": 1842.02,
+  "mediana_s": 1.57,
+  "planos_min_detector": 30.1,
+  "cortes_reales_aprox": {
+   "n_planos": "≈1.045 (±30)",
+   "por_min": "≈34",
+   "por_que": "el detector no ve cortes tapados por destello, látigo, gráfico o dos planos oscuros seguidos",
+   "por_partes": [
+    "≈345–350",
+    "≈350",
+    "≈345–350"
+   ]
+  },
+  "menos_de_1_s": 157,
+  "de_1_a_2_s": 476,
+  "de_2_a_4_s": 231,
+  "4_s_o_mas": 61,
+  "por_partes": [
+   {
+    "parte": 1,
+    "planos": 306,
+    "segundos": 585.79,
+    "mediana_s": 1.5
+   },
+   {
+    "parte": 2,
+    "planos": 306,
+    "segundos": 625.56,
+    "mediana_s": 1.53
+   },
+   {
+    "parte": 3,
+    "planos": 313,
+    "segundos": 630.67,
+    "mediana_s": 1.7
+   }
+  ],
+  "por_minuto": [
+   {
+    "min": 0,
+    "planos": 41,
+    "mediana_s": 0.9,
+    "voz_menos_musica_db": 1.7
+   },
+   {
+    "min": 1,
+    "planos": 26,
+    "mediana_s": 1.2,
+    "voz_menos_musica_db": 3.8
+   },
+   {
+    "min": 2,
+    "planos": 36,
+    "mediana_s": 1.23,
+    "voz_menos_musica_db": -1.9
+   },
+   {
+    "min": 3,
+    "planos": 35,
+    "mediana_s": 1.63,
+    "voz_menos_musica_db": -2.7
+   },
+   {
+    "min": 4,
+    "planos": 32,
+    "mediana_s": 1.87,
+    "voz_menos_musica_db": -1.8
+   },
+   {
+    "min": 5,
+    "planos": 31,
+    "mediana_s": 1.53,
+    "voz_menos_musica_db": 5.2
+   },
+   {
+    "min": 6,
+    "planos": 22,
+    "mediana_s": 1.43,
+    "voz_menos_musica_db": 3.6
+   },
+   {
+    "min": 7,
+    "planos": 30,
+    "mediana_s": 1.7,
+    "voz_menos_musica_db": 2.8
+   },
+   {
+    "min": 8,
+    "planos": 33,
+    "mediana_s": 1.74,
+    "voz_menos_musica_db": 1.7
+   },
+   {
+    "min": 9,
+    "planos": 28,
+    "mediana_s": 1.85,
+    "voz_menos_musica_db": 4.6
+   },
+   {
+    "min": 10,
+    "planos": 29,
+    "mediana_s": 1.94,
+    "voz_menos_musica_db": 4.4
+   },
+   {
+    "min": 11,
+    "planos": 25,
+    "mediana_s": 2.04,
+    "voz_menos_musica_db": 5.4
+   },
+   {
+    "min": 12,
+    "planos": 37,
+    "mediana_s": 1.3,
+    "voz_menos_musica_db": 3.4
+   },
+   {
+    "min": 13,
+    "planos": 35,
+    "mediana_s": 1.5,
+    "voz_menos_musica_db": 6.4
+   },
+   {
+    "min": 14,
+    "planos": 37,
+    "mediana_s": 1.3,
+    "voz_menos_musica_db": 0.8
+   },
+   {
+    "min": 15,
+    "planos": 30,
+    "mediana_s": 1.52,
+    "voz_menos_musica_db": -0.9
+   },
+   {
+    "min": 16,
+    "planos": 39,
+    "mediana_s": 1.53,
+    "voz_menos_musica_db": 2.0
+   },
+   {
+    "min": 17,
+    "planos": 14,
+    "mediana_s": 2.44,
+    "voz_menos_musica_db": 2.5
+   },
+   {
+    "min": 18,
+    "planos": 18,
+    "mediana_s": 1.55,
+    "voz_menos_musica_db": -1.0
+   },
+   {
+    "min": 19,
+    "planos": 30,
+    "mediana_s": 1.27,
+    "voz_menos_musica_db": 1.5
+   },
+   {
+    "min": 20,
+    "planos": 26,
+    "mediana_s": 1.77,
+    "voz_menos_musica_db": 6.1
+   },
+   {
+    "min": 21,
+    "planos": 36,
+    "mediana_s": 1.5,
+    "voz_menos_musica_db": 5.1
+   },
+   {
+    "min": 22,
+    "planos": 32,
+    "mediana_s": 1.54,
+    "voz_menos_musica_db": 4.0
+   },
+   {
+    "min": 23,
+    "planos": 24,
+    "mediana_s": 1.97,
+    "voz_menos_musica_db": 3.5
+   },
+   {
+    "min": 24,
+    "planos": 34,
+    "mediana_s": 1.6,
+    "voz_menos_musica_db": 1.4
+   },
+   {
+    "min": 25,
+    "planos": 32,
+    "mediana_s": 1.5,
+    "voz_menos_musica_db": 3.1
+   },
+   {
+    "min": 26,
+    "planos": 28,
+    "mediana_s": 1.52,
+    "voz_menos_musica_db": 3.5
+   },
+   {
+    "min": 27,
+    "planos": 31,
+    "mediana_s": 1.74,
+    "voz_menos_musica_db": 5.0
+   },
+   {
+    "min": 28,
+    "planos": 32,
+    "mediana_s": 1.75,
+    "voz_menos_musica_db": 2.1
+   },
+   {
+    "min": 29,
+    "planos": 26,
+    "mediana_s": 1.85,
+    "voz_menos_musica_db": 2.1
+   },
+   {
+    "min": 30,
+    "planos": 16,
+    "mediana_s": 2.27,
+    "voz_menos_musica_db": 4.8
+   }
+  ],
+  "por_funcion": {
+   "habla": {
+    "n": 156,
+    "segundos": 354.84,
+    "pct_tiempo": 19.3,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 55,
+      "segundos": 112.98,
+      "mediana_s": 1.77
+     },
+     {
+      "parte": 2,
+      "n": 49,
+      "segundos": 104.19,
+      "mediana_s": 1.6
+     },
+     {
+      "parte": 3,
+      "n": 52,
+      "segundos": 137.67,
+      "mediana_s": 2.12
+     }
+    ]
+   },
+   "sitio": {
+    "n": 95,
+    "segundos": 184.32,
+    "pct_tiempo": 10.0,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 28,
+      "segundos": 44.64,
+      "mediana_s": 1.42
+     },
+     {
+      "parte": 2,
+      "n": 28,
+      "segundos": 53.63,
+      "mediana_s": 1.53
+     },
+     {
+      "parte": 3,
+      "n": 39,
+      "segundos": 86.05,
+      "mediana_s": 1.97
+     }
+    ]
+   },
+   "accion": {
+    "n": 285,
+    "segundos": 559.0,
+    "pct_tiempo": 30.3,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 118,
+      "segundos": 212.11,
+      "mediana_s": 1.53
+     },
+     {
+      "parte": 2,
+      "n": 87,
+      "segundos": 192.66,
+      "mediana_s": 1.7
+     },
+     {
+      "parte": 3,
+      "n": 80,
+      "segundos": 154.23,
+      "mediana_s": 1.48
+     }
+    ]
+   },
+   "reaccion": {
+    "n": 264,
+    "segundos": 380.88,
+    "pct_tiempo": 20.7,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 49,
+      "segundos": 63.73,
+      "mediana_s": 1.23
+     },
+     {
+      "parte": 2,
+      "n": 97,
+      "segundos": 127.67,
+      "mediana_s": 1.2
+     },
+     {
+      "parte": 3,
+      "n": 118,
+      "segundos": 189.48,
+      "mediana_s": 1.48
+     }
+    ]
+   },
+   "detalle_nombrado": {
+    "n": 56,
+    "segundos": 97.92,
+    "pct_tiempo": 5.3,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 26,
+      "segundos": 28.66,
+      "mediana_s": 0.98
+     },
+     {
+      "parte": 2,
+      "n": 15,
+      "segundos": 33.1,
+      "mediana_s": 1.67
+     },
+     {
+      "parte": 3,
+      "n": 15,
+      "segundos": 36.16,
+      "mediana_s": 1.8
+     }
+    ]
+   },
+   "dato": {
+    "n": 46,
+    "segundos": 200.45,
+    "pct_tiempo": 10.9,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 20,
+      "segundos": 90.52,
+      "mediana_s": 3.19
+     },
+     {
+      "parte": 2,
+      "n": 21,
+      "segundos": 90.06,
+      "mediana_s": 3.0
+     },
+     {
+      "parte": 3,
+      "n": 5,
+      "segundos": 19.87,
+      "mediana_s": 4.0
+     }
+    ]
+   },
+   "gracia": {
+    "n": 13,
+    "segundos": 18.28,
+    "pct_tiempo": 1.0,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 6,
+      "segundos": 7.37,
+      "mediana_s": 1.02
+     },
+     {
+      "parte": 2,
+      "n": 3,
+      "segundos": 3.7,
+      "mediana_s": 1.2
+     },
+     {
+      "parte": 3,
+      "n": 4,
+      "segundos": 7.21,
+      "mediana_s": 1.7
+     }
+    ]
+   },
+   "respiro": {
+    "n": 0,
+    "segundos": 0,
+    "pct_tiempo": 0.0,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 0,
+      "segundos": 0,
+      "mediana_s": 0
+     },
+     {
+      "parte": 2,
+      "n": 0,
+      "segundos": 0,
+      "mediana_s": 0
+     },
+     {
+      "parte": 3,
+      "n": 0,
+      "segundos": 0,
+      "mediana_s": 0
+     }
+    ]
+   },
+   "transicion": {
+    "n": 10,
+    "segundos": 46.31,
+    "pct_tiempo": 2.5,
+    "por_partes": [
+     {
+      "parte": 1,
+      "n": 4,
+      "segundos": 25.76,
+      "mediana_s": 5.34
+     },
+     {
+      "parte": 2,
+      "n": 6,
+      "segundos": 20.55,
+      "mediana_s": 1.21
+     },
+     {
+      "parte": 3,
+      "n": 0,
+      "segundos": 0,
+      "mediana_s": 0
+     }
+    ]
+   }
+  },
+  "lectura_por_funcion": "Acción 30 %, reacción 21 %, habla 19 %. Respiro, 0: ningún plano solo descansa. Lo que cambia es la reacción: 64 s, 128 s y 189 s.",
+  "palabra_e_imagen": {
+   "signo": "+ = la imagen entra antes que la palabra; error ±3 f",
+   "n": 44,
+   "mediana_f": 4.0,
+   "a_la_vez_±5_f": 19,
+   "antes_mas_de_5_f": 19,
+   "despues_mas_de_5_f": 6,
+   "lectura": "Lo que se enciende o es una palabra suelta va con la palabra (±5 f). Lo que hay que mirar para entender (premio, cifra, objeto) entra ≈1 s antes.",
+   "casos": [
+    {
+     "t": "0:24.79",
+     "que": "el pincho se enciende",
+     "palabra": "aren't (real spikes)",
+     "f": 1
+    },
+    {
+     "t": "0:26.09",
+     "que": "título TRAP 1",
+     "palabra": "first (trap)",
+     "f": 23
+    },
+    {
+     "t": "1:20.60",
+     "que": "se enciende la meta",
+     "palabra": "cross (the finish line)",
+     "f": 0
+    },
+    {
+     "t": "1:45.60",
+     "que": "el cuadro se vuelve verde",
+     "palabra": "turns (on)",
+     "f": 0
+    },
+    {
+     "t": "2:36.99",
+     "que": "subtítulo I'M MOVING",
+     "palabra": "I'm",
+     "f": -5
+    },
+    {
+     "t": "2:53.34",
+     "que": "19 SPOTS LEFT",
+     "palabra": "19",
+     "f": -15
+    },
+    {
+     "t": "3:29.94",
+     "que": "baldosas libres en ola",
+     "palabra": "only (10 spots left)",
+     "f": 3
+    },
+    {
+     "t": "4:45.75",
+     "que": "cenital con equipos encendidos",
+     "palabra": "color",
+     "f": 15
+    },
+    {
+     "t": "6:13.20",
+     "que": "figura esposada en verde",
+     "palabra": "guaranteed",
+     "f": 12
+    },
+    {
+     "t": "6:17.60",
+     "que": "caen los tablones",
+     "palabra": "build (a bridge)",
+     "f": 31
+    },
+    {
+     "t": "6:20.60",
+     "que": "la figura cruza",
+     "palabra": "across",
+     "f": -1
+    },
+    {
+     "t": "6:23.50",
+     "que": "esposas en verde",
+     "palabra": "lock",
+     "f": -32
+    },
+    {
+     "t": "6:25.70",
+     "que": "brillan las llaves",
+     "palabra": "12 (keys)",
+     "f": 11
+    },
+    {
+     "t": "6:27.20",
+     "que": "la figura vuelve",
+     "palabra": "cross (back)",
+     "f": 0
+    },
+    {
+     "t": "6:29.40",
+     "que": "check al compañero",
+     "palabra": "unlock",
+     "f": -14
+    },
+    {
+     "t": "7:45.30",
+     "que": "se enciende la plaza",
+     "palabra": "handcuff",
+     "f": -4
+    },
+    {
+     "t": "9:25.70",
+     "que": "brillo rosa y primer rombo",
+     "palabra": "claimed",
+     "f": 1
+    },
+    {
+     "t": "9:58.90",
+     "que": "silueta azul de quien asegura la plaza",
+     "palabra": "secured",
+     "f": 13
+    },
+    {
+     "t": "12:13.10",
+     "que": "cerrado de la demostración, agachándose",
+     "palabra": "duck (under)",
+     "f": -2
+    },
+    {
+     "t": "12:14.10",
+     "que": "cerrado de la demostración, saltando",
+     "palabra": "jump (over)",
+     "f": -5
+    },
+    {
+     "t": "13:18.17",
+     "que": "rótulo ENDURANCE",
+     "palabra": "endurance",
+     "f": 4
+    },
+    {
+     "t": "13:19.20",
+     "que": "rótulo SKILL",
+     "palabra": "skill",
+     "f": 15
+    },
+    {
+     "t": "13:21.89",
+     "que": "rótulo STRENGTH",
+     "palabra": "strength",
+     "f": -1
+    },
+    {
+     "t": "13:30.34",
+     "que": "trofeo solo sobre negro",
+     "palabra": "($100,000) trophy",
+     "f": 43
+    },
+    {
+     "t": "13:35.65",
+     "que": "golpe de zoom a quien decide",
+     "palabra": "Strength (la respuesta)",
+     "f": 7
+    },
+    {
+     "t": "13:39.72",
+     "que": "chaleco lastrado en la mano",
+     "palabra": "(weighted) vest",
+     "f": 36
+    },
+    {
+     "t": "13:53.00",
+     "que": "cara de Steven",
+     "palabra": "Steven",
+     "f": 4
+    },
+    {
+     "t": "15:45.60",
+     "que": "bol de pelotas en primer plano (3D)",
+     "palabra": "75 (ping pong balls)",
+     "f": -6
+    },
+    {
+     "t": "15:48.30",
+     "que": "crono 02:00",
+     "palabra": "two minutes",
+     "f": 110
+    },
+    {
+     "t": "15:59.40",
+     "que": "T. Ruffin entre el grupo",
+     "palabra": "T. Ruffin",
+     "f": -29
+    },
+    {
+     "t": "16:39.10",
+     "que": "golpe de zoom a quien elige",
+     "palabra": "Austin (la respuesta)",
+     "f": 20
+    },
+    {
+     "t": "17:45.45",
+     "que": "cifra que sube hasta $100K",
+     "palabra": "$100,000",
+     "f": 30
+    },
+    {
+     "t": "17:48.35",
+     "que": "+$10K sobre diez muñecos",
+     "palabra": "$10,000 (each)",
+     "f": 29
+    },
+    {
+     "t": "19:17.30",
+     "que": "rótulo $100,000 en la moneda",
+     "palabra": "$100,000",
+     "f": 36
+    },
+    {
+     "t": "19:29.05",
+     "que": "corazones que se encienden de uno en uno",
+     "palabra": "(glass) hearts",
+     "f": 21
+    },
+    {
+     "t": "19:33.75",
+     "que": "cañón que se enciende en azul",
+     "palabra": "cannon",
+     "f": 28
+    },
+    {
+     "t": "19:45.72",
+     "que": "rótulo $100,000 sobre el general",
+     "palabra": "$100,000",
+     "f": -9
+    },
+    {
+     "t": "20:34.10",
+     "que": "el cañón se enciende en dorado, de abajo arriba",
+     "palabra": "(fire) up (the cannon)",
+     "f": 0
+    },
+    {
+     "t": "25:35.90",
+     "que": "la chocolatina 3D nace girando",
+     "palabra": "Feastables",
+     "f": 49
+    },
+    {
+     "t": "25:51.78",
+     "que": "logos de tiendas sobre el general",
+     "palabra": "walmart",
+     "f": 5
+    },
+    {
+     "t": "25:59.90",
+     "que": "el envoltorio salpica y sale «CARAMEL»",
+     "palabra": "caramel",
+     "f": 0
+    },
+    {
+     "t": "26:16.63",
+     "que": "destello y recuerdo",
+     "palabra": "I (literally pulled you out)",
+     "f": 0
+    },
+    {
+     "t": "29:08.15",
+     "que": "corte al tablero; los dos corazones de Baylee brillan",
+     "palabra": "two (hearts)",
+     "f": 4
+    },
+    {
+     "t": "29:10.40",
+     "que": "brilla el corazón de Kinsley",
+     "palabra": "(one) heart",
+     "f": 6
+    }
+   ]
+  },
+  "como_elige_la_toma": [
+   "Pasa algo pequeño: general para situar y cerrado para verlo (cenital en 2:16.80, agachados en 2:18.61).",
+   "Cuatro equipos hacen lo mismo: el MISMO encuadre para los cuatro (7:19.34–7:23.2 y el puente de frente); se compara sin explicar.",
+   "Cae alguien: la toma en que se ven a la vez quien cae y quien se salva (2:51.77).",
+   "La regla castiga: caras de quien puede perder (6:31.3–6:35.4, «everyone else is eliminated» sobre los cuatro capitanes).",
+   "Para comparar a quien juega, tres distancias que rotan: general alto fijo del foso, plano medio de la persona con su tarjeta, y detalle de pies o cabeza cuando el brazo pasa cerca (14:27.47, 14:36.7).",
+   "Cuando alguien elige, la cámara se queda en quien elige hasta que lo dice; la persona elegida sale después (13:53.00 Steven, 15:58.7 T. Ruffin).",
+   "Una respuesta que tarda no se acorta: 1,1 s de cara callada entre «endurance?» y «Strength.» (13:34.76–13:35.88).",
+   "La demostración se ve a la vez que la regla: «duck under» sobre alguien que se agacha, «jump over» sobre alguien que salta (12:13.10 y 12:14.10).",
+   "Antes de saber si acierta, la cara de quien puede perder, no la de quien dispara (639, 21:05.8).",
+   "Después del impacto, siempre el tablero entero desde el mismo trípode: se ve de quién es el corazón y cuántos quedan (17 veces).",
+   "Para la caída, la cámara que tiene a los de los lados en cuadro: cae una persona y se ven dos caras (25:25.12, 29:02.17).",
+   "El disparo que decide el vídeo va en UNA toma de 4,3 s de espaldas (30:00.80–30:05.10): se ve la bola llegar y no hay truco.",
+   "La jaula se graba con el mismo gran angular en las cuatro: comparar sin explicar."
+  ],
+  "repetidos": [
+   {
+    "parte": 1,
+    "que": "persona del antifaz con el botón",
+    "veces": 3,
+    "t": [
+     "1:44.74",
+     "2:39.46",
+     "3:35.95"
+    ],
+    "por_que": "rito que avisa de que empieza una ronda"
+   },
+   {
+    "parte": 1,
+    "que": "barca vacía en la arena",
+    "veces": 4,
+    "t": [
+     "2:08.06",
+     "3:34.15",
+     "4:27.97",
+     "4:28.20"
+    ],
+    "por_que": "misma cámara fija las cuatro veces: referencia del sitio y semáforo, ahí se ve apagarse el verde"
+   },
+   {
+    "parte": 1,
+    "que": "macro de la marcadora",
+    "veces": 3,
+    "t": [
+     "0:10.68",
+     "2:06.93",
+     "3:48.60"
+    ],
+    "por_que": "anuncia el disparo"
+   },
+   {
+    "parte": 1,
+    "que": "desde dentro de un tubo",
+    "veces": 2,
+    "t": [
+     "3:12.83",
+     "3:50.66"
+    ],
+    "por_que": "ruta de escape"
+   },
+   {
+    "parte": 1,
+    "que": "puente de frente",
+    "veces": 7,
+    "t": [
+     "8:04.08",
+     "8:05.65",
+     "8:12.93",
+     "8:35.92",
+     "8:39.49",
+     "8:55.23",
+     "9:03.21"
+    ],
+    "por_que": "comparar equipos"
+   },
+   {
+    "parte": 2,
+    "que": "general alto y fijo del foso, con el público de espaldas abajo",
+    "veces": 6,
+    "t": [
+     "14:27.47",
+     "14:54.06",
+     "14:59.03",
+     "16:11.04",
+     "17:03.26",
+     "18:55.8"
+    ],
+    "por_que": "dice de un vistazo quién sigue en pie; el mismo encuadre permite ver qué falta (son las que he comprobado; puede haber alguna más)"
+   },
+   {
+    "parte": 2,
+    "que": "fila entera de cara, con quien ha ganado de espaldas en primer término",
+    "veces": 2,
+    "t": [
+     "15:18.65",
+     "15:23.96"
+    ],
+    "por_que": "de quién puede elegir ahora"
+   },
+   {
+    "parte": 2,
+    "que": "cartela VS",
+    "veces": 4,
+    "t": [
+     "13:57.67",
+     "16:07.13",
+     "16:54.01",
+     "18:24.54"
+    ],
+    "por_que": "rito de ronda; la 1.ª entera y las otras tres a la mitad de tiempo"
+   },
+   {
+    "parte": 3,
+    "que": "general frontal fijo del tablero de corazones con las jaulas encima",
+    "veces": 17,
+    "por_que": "marcador: tras cada disparo dice quién ha perdido y si ha caído alguien",
+    "t_plano": [
+     618,
+     646,
+     680,
+     702,
+     714,
+     725,
+     736,
+     749,
+     766,
+     806,
+     818,
+     824,
+     844,
+     856,
+     875,
+     913,
+     923
+    ]
+   },
+   {
+    "parte": 3,
+    "que": "lateral de los corazones",
+    "veces": 8,
+    "t_plano": [
+     643,
+     716,
+     723,
+     764,
+     807,
+     822,
+     864,
+     885
+    ],
+    "por_que": "impacto de cerca"
+   },
+   {
+    "parte": 3,
+    "que": "la MISMA toma usada dos veces: Tomer inclinado sobre el cañón",
+    "veces": 2,
+    "t": [
+     "23:47.63 (1,13 s)",
+     "25:00.53 (2,2 s)"
+    ],
+    "medida": "los 32 fotogramas de la primera están en la segunda, 19 f más tarde (diferencia media 0,6 de 255)",
+    "por_que": "falta material del tercer turno de Tomer; entre las dos hay 73 s y no se nota"
+   },
+   {
+    "parte": 3,
+    "que": "la última caída, desde tres cámaras",
+    "veces": 3,
+    "t": [
+     "30:27.3 desde arriba",
+     "30:27.66 de lado y ralentizada",
+     "30:29.16 en el general"
+    ],
+    "por_que": "el final se alarga: las otras dos caídas se ven una vez"
+   }
+  ]
+ },
+ "planos_vacios": {
+  "resumen": "39 momentos sin persona, 49.9 s: el 2.7 % del vídeo. Aparte, 36 planos de espaldas (73.0 s).",
+  "n": 39,
+  "segundos": 49.9,
+  "pct": 2.7,
+  "por_partes": [
+   {
+    "parte": 1,
+    "n": 11,
+    "segundos": 9.8,
+    "pct": 1.7,
+    "mas_largo_s": 1.97
+   },
+   {
+    "parte": 2,
+    "n": 9,
+    "segundos": 10.77,
+    "pct": 1.7,
+    "mas_largo_s": 2.87
+   },
+   {
+    "parte": 3,
+    "n": 19,
+    "segundos": 29.3,
+    "pct": 4.6,
+    "mas_largo_s": 4.17
+   }
+  ],
+  "que_los_hace_admisibles": [
+   "enseñan un cambio (se apaga el verde, se rompe un corazón)",
+   "enseñan lo que se va a usar o a dónde hay que ir",
+   "son el marcador (los corazones de la final: 14 de 19)",
+   "son la cola de una caída, ≤0,7 s: el hueco es la noticia"
+  ],
+  "lo_que_no_hay": "ni un suelo, pared, techo o pasillo de relleno",
+  "flojos": [
+   "16:27.35 (1,5 s, cámara en el brazo)",
+   "24:49.59 (1,8 s, dron muy oscuro)",
+   "27:24.21 (2,9 s, dron; sobraría 1,5 s)"
+  ],
+  "de_espaldas": {
+   "n": 36,
+   "segundos": 73.0,
+   "lectura": "Casi siempre hay alguien de cara enfrente, o se mira el tablero, que está enfrente. La espalda señala lo que importa."
+  },
+  "censo": [
+   {
+    "parte": 1,
+    "plano": 20,
+    "t": "0:31.16",
+    "dur_s": 0.67,
+    "que_se_ve": "macro del carril de la cadena, sin manos",
+    "se_dice": "the room before",
+    "por_que": "detalle nombrado: es por donde hay que soltarse"
+   },
+   {
+    "parte": 1,
+    "plano": 60,
+    "t": "1:50.38",
+    "dur_s": 0.67,
+    "que_se_ve": "puerta que sirve de escudo y bidón «MONEY» en la arena",
+    "se_dice": "keep that in mind",
+    "por_que": "es el golpe tras 1,4 s sin música (impacto en 1:50.46) y enseña con qué se van a cubrir"
+   },
+   {
+    "parte": 1,
+    "plano": 73,
+    "t": "2:08.06",
+    "dur_s": 1.33,
+    "que_se_ve": "arena y barca, la cámara retrocede",
+    "se_dice": "crazy so",
+    "por_que": "acaba la salida y hace falta ver cuánto queda por cruzar"
+   },
+   {
+    "parte": 1,
+    "plano": 124,
+    "t": "3:34.15",
+    "dur_s": 1.8,
+    "que_se_ve": "barca y arena; termina en látigo ×1,96",
+    "se_dice": "(nadie habla)",
+    "por_que": "sitio al que tienen que ir ya; el látigo lleva a la acción"
+   },
+   {
+    "parte": 1,
+    "plano": 127,
+    "t": "3:40.7",
+    "dur_s": 0.3,
+    "que_se_ve": "cola negra tras salir la persona",
+    "se_dice": "(nadie habla)",
+    "por_que": "resto de un corte tapado; no aporta, pero no se nota",
+    "medida": "aproximada (solo la cola del plano)"
+   },
+   {
+    "parte": 1,
+    "plano": 132,
+    "t": "3:50.66",
+    "dur_s": 0.5,
+    "que_se_ve": "tubo por dentro cuando la persona ya ha pasado",
+    "se_dice": "(nadie habla)",
+    "por_que": "resto: deja acabar la salida de cuadro",
+    "medida": "aproximada (solo la cola del plano)"
+   },
+   {
+    "parte": 1,
+    "plano": 145,
+    "t": "4:13.19",
+    "dur_s": 1.97,
+    "que_se_ve": "suelo; solo asoma un casco",
+    "se_dice": "(nadie habla)",
+    "por_que": "tensión: hay alguien escondido y se ve lo poco que asoma"
+   },
+   {
+    "parte": 1,
+    "plano": 152,
+    "t": "4:27.97",
+    "dur_s": 0.23,
+    "que_se_ve": "barca, todavía en verde; gente muy pequeña al fondo",
+    "se_dice": "(nadie habla)",
+    "por_que": "enseña que el verde sigue"
+   },
+   {
+    "parte": 1,
+    "plano": 153,
+    "t": "4:28.20",
+    "dur_s": 0.57,
+    "que_se_ve": "la misma barca, ya sin verde; gente muy pequeña al fondo",
+    "se_dice": "(nadie habla)",
+    "por_que": "el cambio de color ES la noticia: se acabó el tiempo"
+   },
+   {
+    "parte": 1,
+    "plano": 254,
+    "t": "8:02.68",
+    "dur_s": 1.4,
+    "que_se_ve": "tablones naranjas; quien cruza queda tapado",
+    "se_dice": "you gotta speed it up orange everybody",
+    "por_que": "enseña el puente del equipo que se va a comparar"
+   },
+   {
+    "parte": 1,
+    "plano": 262,
+    "t": "8:16.4",
+    "dur_s": 0.36,
+    "que_se_ve": "tablón solo al salir la mano",
+    "se_dice": "(nadie habla)",
+    "por_que": "resto de plano",
+    "medida": "aproximada (solo la cola del plano)"
+   },
+   {
+    "parte": 2,
+    "plano": 350,
+    "t": "11:14.41",
+    "dur_s": 0.67,
+    "que_se_ve": "cuerda y barandilla del puente, sin nadie",
+    "se_dice": "sin voz",
+    "por_que": "cola de la caída de la persona 27: deja acabar el movimiento"
+   },
+   {
+    "parte": 2,
+    "plano": 370,
+    "t": "12:03.32",
+    "dur_s": 2.87,
+    "que_se_ve": "la máquina de brazos girando sobre el foso, plataformas vacías",
+    "se_dice": "sin voz",
+    "por_que": "presenta la trampa nueva; la máquina es el sujeto y se mueve"
+   },
+   {
+    "parte": 2,
+    "plano": 373,
+    "t": "12:08.29",
+    "dur_s": 1.84,
+    "que_se_ve": "la máquina, más cerca",
+    "se_dice": "reglas de la ronda, a punto de empezar",
+    "por_que": "mismo trabajo que el 370, más cerrado, justo antes de probarla"
+   },
+   {
+    "parte": 2,
+    "plano": 402,
+    "t": "12:49.47",
+    "dur_s": 0.4,
+    "que_se_ve": "barrido borroso del puente en B/N (solo el arranque del plano)",
+    "se_dice": "«I can't go any further»",
+    "por_que": "entrada en un recuerdo; se ordena en ≈0,4 s"
+   },
+   {
+    "parte": 2,
+    "plano": 469,
+    "t": "14:51.56",
+    "dur_s": 0.16,
+    "que_se_ve": "plataforma vacía y tarjeta de Steven con la X",
+    "se_dice": "gritos",
+    "por_que": "cola de la caída: el hueco es la noticia"
+   },
+   {
+    "parte": 2,
+    "plano": 521,
+    "t": "16:24.30",
+    "dur_s": 0.3,
+    "que_se_ve": "plataforma vacía, pelotas en el aire y tarjeta de Julian con la X",
+    "se_dice": "sin voz",
+    "por_que": "cola de la caída: el hueco es la noticia"
+   },
+   {
+    "parte": 2,
+    "plano": 525,
+    "t": "16:27.35",
+    "dur_s": 1.5,
+    "que_se_ve": "cámara montada en el brazo: punta roja, foso y cortina negra",
+    "se_dice": "sin voz",
+    "por_que": "cambio de punto de vista; es el más flojo, no enseña a nadie ni un cambio"
+   },
+   {
+    "parte": 2,
+    "plano": 551,
+    "t": "17:17.40",
+    "dur_s": 1.5,
+    "que_se_ve": "brazo rojo y foso detrás de la tarjeta de Slack (solo el arranque)",
+    "se_dice": "«…planned and organized over a Slack canvas»",
+    "por_que": "hace de fondo: lo que se mira es la tarjeta"
+   },
+   {
+    "parte": 2,
+    "plano": 592,
+    "t": "19:35.47",
+    "dur_s": 1.53,
+    "que_se_ve": "corazones de cristal",
+    "se_dice": "«…at whoever's glass heart you want»",
+    "por_que": "objeto nombrado, a la vez que se nombra"
+   },
+   {
+    "parte": 3,
+    "plano": 644,
+    "dur_s": 1.67,
+    "que_se_ve": "corazón de Kinsley que se rompe",
+    "por_que": "resultado",
+    "t": "21:10.44"
+   },
+   {
+    "parte": 3,
+    "plano": 651,
+    "dur_s": 1.27,
+    "que_se_ve": "corazones con la X gris",
+    "por_que": "marcador",
+    "t": "21:21.28"
+   },
+   {
+    "parte": 3,
+    "plano": 700,
+    "t": "22:57.3",
+    "dur_s": 1.5,
+    "que_se_ve": "tablero y X que nace",
+    "por_que": "resultado"
+   },
+   {
+    "parte": 3,
+    "plano": 724,
+    "dur_s": 1.2,
+    "que_se_ve": "impacto",
+    "por_que": "resultado",
+    "t": "23:56.64"
+   },
+   {
+    "parte": 3,
+    "plano": 726,
+    "dur_s": 1.9,
+    "que_se_ve": "corazones de cerca",
+    "por_que": "marcador",
+    "medida": "aproximada (segunda mitad del plano)",
+    "t": "23:59.20"
+   },
+   {
+    "parte": 3,
+    "plano": 741,
+    "t": "24:21.3",
+    "dur_s": 3.1,
+    "que_se_ve": "corazón roto con X al que ha ido la bola",
+    "se_dice": "«it was already out of play»",
+    "por_que": "explica el error"
+   },
+   {
+    "parte": 3,
+    "plano": 746,
+    "dur_s": 0.83,
+    "que_se_ve": "impacto",
+    "por_que": "resultado",
+    "t": "24:33.61"
+   },
+   {
+    "parte": 3,
+    "plano": 753,
+    "t": "24:43.88",
+    "dur_s": 1.53,
+    "que_se_ve": "los corazones a los que puede apuntar, cámara que se mueve entre ellos",
+    "por_que": "es lo que está mirando quien dispara"
+   },
+   {
+    "parte": 3,
+    "plano": 756,
+    "t": "24:49.59",
+    "dur_s": 1.8,
+    "que_se_ve": "dron muy oscuro del campo",
+    "por_que": "el más flojo: no se ve ni la bola ni a nadie"
+   },
+   {
+    "parte": 3,
+    "plano": 765,
+    "dur_s": 1.07,
+    "que_se_ve": "último corazón de Joseph",
+    "por_que": "resultado",
+    "t": "25:08.41"
+   },
+   {
+    "parte": 3,
+    "plano": 774,
+    "t": "25:25.7",
+    "dur_s": 0.45,
+    "que_se_ve": "jaula vacía entre dos personas",
+    "por_que": "cola de la caída",
+    "medida": "solo la cola; hay gente a los lados"
+   },
+   {
+    "parte": 3,
+    "plano": 807,
+    "dur_s": 0.9,
+    "que_se_ve": "bola que falla",
+    "por_que": "resultado",
+    "t": "26:29.89"
+   },
+   {
+    "parte": 3,
+    "plano": 832,
+    "t": "27:24.2",
+    "dur_s": 2.94,
+    "que_se_ve": "dron del campo; gente diminuta",
+    "por_que": "cambio de turno; flojo"
+   },
+   {
+    "parte": 3,
+    "plano": 855,
+    "dur_s": 1.07,
+    "que_se_ve": "corazón de Tomer que se rompe",
+    "por_que": "resultado",
+    "t": "28:05.48"
+   },
+   {
+    "parte": 3,
+    "plano": 887,
+    "t": "29:08.15",
+    "dur_s": 4.17,
+    "que_se_ve": "tablero; brillan los corazones que quedan",
+    "se_dice": "«two hearts… one heart are all that remains»",
+    "por_que": "resumen antes del duelo"
+   },
+   {
+    "parte": 3,
+    "plano": 894,
+    "dur_s": 1.63,
+    "que_se_ve": "corazón que se rompe",
+    "por_que": "resultado",
+    "t": "29:25.56"
+   },
+   {
+    "parte": 3,
+    "plano": 908,
+    "t": "29:57.23",
+    "dur_s": 1.7,
+    "que_se_ve": "el corazón por la mira de verdad, sin gráfico",
+    "por_que": "ponerse en el lugar de quien dispara"
+   },
+   {
+    "parte": 3,
+    "plano": 922,
+    "t": "30:28.8",
+    "dur_s": 0.3,
+    "que_se_ve": "jaula vacía",
+    "por_que": "cola de la caída",
+    "medida": "solo la cola"
+   },
+   {
+    "parte": 3,
+    "plano": 884,
+    "t": "29:03.2",
+    "dur_s": 0.25,
+    "que_se_ve": "jaula vacía con gente a los lados",
+    "por_que": "cola de la caída",
+    "medida": "solo la cola"
+   }
+  ]
+ },
+ "humor": {
+  "cuantos": 26,
+  "por_minuto": 0.85,
+  "patrones": [
+   "Un fallo que se deja: el tiro gastado, el rebote cerca de la cámara, «this is embarrassing» (3 de la final).",
+   "La regla y el ejemplo son el mismo chiste: quien explica la máquina cae justo tras «if you fall off, you’re eliminated» (12:16.92).",
+   "La orden amable es la trampa: «stand in the middle of your cage» (25:21).",
+   "Alguien que no juega reacciona: el guardia que se tapa los oídos (22:22.24).",
+   "Quitar la música 0,8–1,1 s antes (12:43.0 y 13:11.5)."
+  ],
+  "con_texto": 2,
+  "con_efecto_de_risa": 0,
+  "con_zoom": 0,
+  "lectura": "El editor nunca comenta. El texto que hay son 2 subtítulos de voz lejana o gritada (8:21.8 y 17:23.74); en 18:11.29 el chiste es un gráfico del patrocinador.",
+  "momentos": [
+   {
+    "parte": 1,
+    "t": "0:22.04",
+    "que": "«Nolan, don't let the trophy get squished!»: Nolan corre y en 0:23.2 asoma detrás del trofeo",
+    "como": "la orden, el corte y el resultado en 1,9 s"
+   },
+   {
+    "parte": 1,
+    "t": "1:37.1–1:41.8",
+    "que": "tres concursantes responden a la regla: «ain't got enough paintballs», «gonna run right behind him», «we don't have guns»",
+    "como": "llega justo tras la X del maniquí; hace de descanso entre reglas"
+   },
+   {
+    "parte": 1,
+    "t": "1:53.75",
+    "que": "alguien se baja la visera",
+    "como": "plano de 0,57 s, sin comentario"
+   },
+   {
+    "parte": 1,
+    "t": "2:14.7 y 3:05.35",
+    "que": "quien presenta, escondido en la arena con un escudo",
+    "como": "se deja ver, nadie lo explica"
+   },
+   {
+    "parte": 1,
+    "t": "5:23.3",
+    "que": "«What do you think you're about to do?» y pose pensativa",
+    "como": "0,5 s sin música en 5:24.4"
+   },
+   {
+    "parte": 1,
+    "t": "5:41.6",
+    "que": "«Pink Panthers for life»",
+    "como": "el holograma rosa cae encima de la frase"
+   },
+   {
+    "parte": 1,
+    "t": "8:21.8–8:24.4",
+    "que": "«I'M GOING WITH YOU NOW» / «NO»",
+    "como": "el «NO» solo, en subtítulo, es el remate"
+   },
+   {
+    "parte": 1,
+    "t": "9:19.49–9:23.9",
+    "que": "«he screwed you guys» y quien presenta se tapa la boca",
+    "como": "reacciones de 0,7–1,2 s"
+   },
+   {
+    "parte": 2,
+    "t": "10:13–10:18",
+    "que": "el puente naranja, con las tablas muy separadas: «this doesn't look like a guy who plans on coming back»",
+    "como": "cenital que lo enseña antes de la frase; sin rótulo"
+   },
+   {
+    "parte": 2,
+    "t": "12:06–12:21",
+    "que": "quien explica la máquina la prueba con traje y casco y acaba cayendo",
+    "como": "la caída llega justo después de «if you fall off, you're eliminated» (12:16.92): la regla y el ejemplo son el mismo chiste. 0,5–1 s de foso y sigue"
+   },
+   {
+    "parte": 2,
+    "t": "12:41–12:52",
+    "que": "«don't look at me, it didn't really go well for orange last time»",
+    "como": "1,1 s sin música (12:43.0), risas del grupo y el recuerdo del puente naranja como remate"
+   },
+   {
+    "parte": 2,
+    "t": "13:11–13:15",
+    "que": "«can I go there now?» → «There you go» → «What the world?»: teletransporte a la plataforma",
+    "como": "0,8 s sin música, palmada, golpe grave (13:12.40), holograma de 13 f; ahorra el traslado"
+   },
+   {
+    "parte": 2,
+    "t": "14:02.9–14:12",
+    "que": "pique cruzado: «these guys are a lot younger» / «that's what inexperience sounds like»",
+    "como": "cada frase contesta a la anterior por corte; en una, el brazo rojo tapa media boca y se deja"
+   },
+   {
+    "parte": 2,
+    "t": "17:06.7",
+    "que": "«Do either of you use Slack?» a dos personas que están esquivando los brazos",
+    "como": "el anuncio entra preguntando en plena prueba y contestan sin parar de saltar"
+   },
+   {
+    "parte": 2,
+    "t": "17:23.74",
+    "que": "«I COULD DO THIS ALL DAY!!!»",
+    "como": "plano de 1,2 s con subtítulo; interrumpe el anuncio y vuelve a él"
+   },
+   {
+    "parte": 2,
+    "t": "18:11.29",
+    "que": "reacciones de Slack con cifras que suben, girando alrededor de Joseph, que baila",
+    "como": "3 s; pasan por detrás y por delante del cuerpo; sonido tonal desde 18:11.43"
+   },
+   {
+    "parte": 3,
+    "t": "20:18–20:22",
+    "que": "«Mr. Nice Guy is going to slaughter them», dicho con cariño",
+    "como": "corte a caras de las jaulas"
+   },
+   {
+    "parte": 3,
+    "t": "20:26–20:34",
+    "que": "«I hunt. That looks kind of like a rifle» → caras → «Oh my gosh»",
+    "como": "el chiste es la reacción, no la frase"
+   },
+   {
+    "parte": 3,
+    "t": "22:11–22:29",
+    "que": "Baylee amaga y apunta mal; un guardia se tapa los oídos mirando a cámara (22:22.24); «I was aiming at the ground between us»",
+    "como": "plano suelto de alguien que no juega"
+   },
+   {
+    "parte": 3,
+    "t": "24:14.9–24:24",
+    "que": "gasta el tiro en un corazón ya roto: «wasted it again»",
+    "como": "plano de detalle de 3,1 s con la X vieja"
+   },
+   {
+    "parte": 3,
+    "t": "24:52.4",
+    "que": "«Ricochet, you almost killed our camera guy»",
+    "como": "el fallo se queda en el montaje"
+   },
+   {
+    "parte": 3,
+    "t": "25:16–25:25",
+    "que": "Joseph busca la puerta; «that’s not how you leave»; le piden que se ponga en el centro y cae",
+    "como": "la música baja en 25:17.6; la orden amable es la trampa"
+   },
+   {
+    "parte": 3,
+    "t": "26:31.5",
+    "que": "«This is embarrassing when it comes out»",
+    "como": "quien falla se ríe de sí"
+   },
+   {
+    "parte": 3,
+    "t": "27:37–27:51",
+    "que": "apuesta: se teñirá la barba de rojo si no le disparan → «my girlfriend’s going to dye my beard»",
+    "como": "la negociación entera, sin cortar el remate"
+   },
+   {
+    "parte": 3,
+    "t": "29:00–29:07",
+    "que": "«Live long and prosper» → «Drop him» → cae con el saludo puesto → «Oh, he’s still falling»",
+    "como": "corte en el gesto; 1,5 s de llamas y la frase encima"
+   },
+   {
+    "parte": 3,
+    "t": "30:33–30:41",
+    "que": "«Don’t pass out» / «I’m not, I swear. I’m good»",
+    "como": "la voz sigue sobre el negro final"
+   }
+  ]
+ },
+ "letras": {
+  "fuentes": [
+   "geométrica cuadrada, extranegra, solo mayúsculas (cercanas libres, a ojo: Russo One, Saira ExtraBold; la skill usa Montserrat 900); subtítulos en grotesca negra algo inclinada",
+   "contador, EARLIER, FINAL TRAP y palabras: geométrica cuadrada extranegra en mayúsculas (parecidas libres, a ojo: Russo One, Saira ExtraBold). Cartela VS y mini-tarjeta: condensada negra e inclinada (parecidas: Bebas Neue o Anton inclinadas). Subtítulo: rotulador de cómic inclinado, blanco con contorno negro (parecida: Komika Axis)",
+   "contador: la misma geométrica cuadrada extranegra. #feastablespartner y SUBSCRIBE: palo seco extranegro blanco"
+  ],
+  "rotulos_sin_contador": {
+   "n": 43,
+   "por_min": 1.4,
+   "por_partes": [
+    11,
+    25,
+    7
+   ],
+   "lectura": "Suben en la trampa 4 (presentar a gente y patrocinio) y casi desaparecen en la final: 7, y 6 son del anuncio."
+  },
+  "contador": {
+   "alto_pct": 7.4,
+   "etiqueta": "PLAYERS 2,2 % y LEFT 1,8 % en casi todo el vídeo; 3,2 % las dos solo al principio",
+   "margen_px_a_1920": [
+    {
+     "t": "13:56",
+     "arriba": 30,
+     "izquierda": 50
+    },
+    {
+     "t": "18:40.5",
+     "arriba": 6,
+     "izquierda": 19
+    },
+    {
+     "t": "20:30–30:15",
+     "arriba": 23,
+     "izquierda": 22
+    }
+   ],
+   "cambia": "en 1 f",
+   "se_quita": "mapas, premio, reglas 3D, cartelas VS, recuerdos con rótulo y anuncios",
+   "otras_unidades": "«SPOTS LEFT» y tira de 12 plazas cuando lo que cuenta son las plazas"
+  },
+  "por_tipo": [
+   {
+    "parte": 1,
+    "tipo": "contador «N PLAYERS LEFT»",
+    "para_que": "cuántos quedan, siempre a la vista",
+    "color": "blanco sin contorno; resplandor blanco desde 1:04.93",
+    "alto_pct": "cifra 7,4 (siempre igual); PLAYERS 3,2 → 2,2; LEFT 3,2 → 1,8",
+    "sitio": "arriba-izquierda, cifra a ≈2,8 % del borde de arriba",
+    "entrada": "dentro de un destello, 0:49.34",
+    "cambio": "salto de cifra en 1 f, el mismo del destello de la X",
+    "dura": "≈498 s de los 536 que hay desde 0:49.34 (≈93 %, contando «SPOTS LEFT»); se quita en mapas, premio y reglas 3D"
+   },
+   {
+    "parte": 1,
+    "tipo": "contador «N SPOTS LEFT»",
+    "para_que": "cambia la pregunta: ya no importa quién cae, sino cuántas plazas quedan",
+    "color": "blanco CON contorno negro",
+    "entrada": "2:53.34: nace en el centro a ≈29 × 47 % del cuadro, 2,3 s, y pasa a la esquina",
+    "retraso": "15 f después de decir «19»"
+   },
+   {
+    "parte": 1,
+    "tipo": "título de trampa",
+    "para_que": "abrir bloque",
+    "n": 3,
+    "color": "blanco con resplandor",
+    "entrada": "está en la escena y lo descubre la cámara: 0:26.09 crece al acercarse; 1:15.4–1:18.2 tras dos personas y con sombra en la arena (37 → más del 60 % de ancho); 5:12.45–5:13.9 sube desde el borde en 16–20 f (≈45 × 16 %)",
+    "salida": "destello o corte"
+   },
+   {
+    "parte": 1,
+    "tipo": "premio «$100,000»",
+    "n": 2,
+    "color": "amarillo con resplandor",
+    "t": [
+     "0:19.45",
+     "5:17.9"
+    ],
+    "ancho_pct": "≈75 al nacer",
+    "nota": "en 0:19.45 la voz dice «one-of-a-kind trophy», no la cifra: el rótulo añade lo que falta. Luego queda pegado al trofeo real, al 14 % de ancho, hasta 0:23.2"
+   },
+   {
+    "parte": 1,
+    "tipo": "etiqueta «FOAM CORE»",
+    "n": 1,
+    "t": [
+     "0:25.2"
+    ],
+    "color": "cian, con línea guía que se abre en 8 f",
+    "para_que": "la voz dice que no son pinchos de verdad; la letra, de qué son"
+   },
+   {
+    "parte": 1,
+    "tipo": "aviso «COMING UP»",
+    "n": 1,
+    "t": [
+     "0:09.31"
+    ],
+    "sitio": "arriba-izquierda, fijo durante el adelanto"
+   },
+   {
+    "parte": 1,
+    "tipo": "subtítulo de una línea",
+    "n": 3,
+    "t": [
+     "8:22.3 I'M GOING WITH YOU NOW",
+     "8:23.14 NO",
+     "8:52.16 BE CALM OKAY / KEEP YOUR HEART RATE LOW"
+    ],
+    "alto_pct": "≈5–7",
+    "sitio": "centrado, a y 94 %, sin caja",
+    "entrada": "de golpe"
+   },
+   {
+    "parte": 1,
+    "tipo": "subtítulo cinético",
+    "n": 1,
+    "t": [
+     "2:36.99–2:38.12 I'M MOVING / WHEN IT'S GREEN"
+    ],
+    "color": "blanco, contorno negro grueso, girado 6–8°",
+    "bloque_pct": "≈40 × 70",
+    "sitio": "al lado de quien habla",
+    "entrada": "cada palabra sale de la persona en 3–4 f con desenfoque de movimiento, sin rebote; las dos primeras se van en 4–5 f al llegar las siguientes",
+    "salida": "corte"
+   },
+   {
+    "parte": 2,
+    "tipo": "contador «N PLAYERS LEFT»",
+    "para_que": "cuántos quedan",
+    "alto_pct": "cifra 7,4",
+    "sitio": "arriba-izquierda; a 30 px del borde de arriba y 50 del izquierdo (13:56, a 1920×1080)",
+    "cambio": "12→11→10→9→8→7→6→5→4",
+    "se_quita": "en la tira de plazas (hasta 11:26.29), mapas, recuerdos con rótulo, cartelas VS, reglas 3D, patrocinio y moneda",
+    "fallo": "desde 15:57.0 hasta ≈19:08 se corre al borde: 6 px arriba y 19 a la izquierda en 18:40.5"
+   },
+   {
+    "parte": 2,
+    "tipo": "tira de 12 plazas",
+    "para_que": "cuántas quedan por ocupar y de qué equipo son",
+    "sitio": "arriba-izquierda, ≈26 % del ancho, en lugar del contador",
+    "entrada": "cada rombo toma el color del equipo",
+    "sonido": "un ding por persona (10:25.51 y .77; 11:23.12 y .47)",
+    "dura": "hasta 11:26.29"
+   },
+   {
+    "parte": 2,
+    "tipo": "cartela VS",
+    "n": 4,
+    "t": [
+     "13:57.67",
+     "16:07.13",
+     "16:54.01",
+     "18:24.54"
+    ],
+    "alto_pct": "nombre ≈12–14",
+    "entrada": "cortinilla de logo → blanco → siluetas negras → rayo y blanco → retratos con nombre",
+    "dura": "1.ª: 146 f entre el primer y el último blanco (5,07 s en total); las otras: 73, 69 y 72 f (≈2,4–2,5 s)",
+    "salida": "blanco"
+   },
+   {
+    "parte": 2,
+    "tipo": "mini-tarjeta de quien juega",
+    "para_que": "saber quién es bajo el casco",
+    "sitio": "pegada abajo-derecha, 230×320 px a 1920 (12 % × 30 %)",
+    "color": "el mismo de su panel en la VS (azul, magenta o gris)",
+    "cuando": "solo en planos de una persona; nunca en el general",
+    "dura": "≥89 s en 19 tramos según el OCR (se deja alguno)",
+    "salida": "con el corte; si cae, la X se dibuja también encima"
+   },
+   {
+    "parte": 2,
+    "tipo": "palabra detrás de la persona",
+    "n": 3,
+    "t": [
+     "13:18.17",
+     "13:19.20",
+     "13:21.89"
+    ],
+    "txt": [
+     "ENDURANCE",
+     "SKILL",
+     "STRENGTH"
+    ],
+    "color": "verde neón",
+    "ancho_pct": "80–90; STRENGTH, de borde a borde",
+    "entrada": "rotura digital de 4–6 f",
+    "dura": "0,95 s, 2,6 s y 0,6 s",
+    "sonido": "ráfaga en 13:21.9"
+   },
+   {
+    "parte": 2,
+    "tipo": "«EARLIER»",
+    "n": 4,
+    "t": [
+     "≈15:30",
+     "16:01.56",
+     "18:18.16",
+     "19:59.10"
+    ],
+    "alto_pct": 6.0,
+    "ancho_pct": 19,
+    "sitio": "en el hueco del contador",
+    "entrada": "con el destello",
+    "color": "blanco con resplandor suave"
+   },
+   {
+    "parte": 2,
+    "tipo": "subtítulo",
+    "n": 4,
+    "t": [
+     "12:34.9 THANK YOU",
+     "12:35.49 GOOD LUCK EVERYONE!",
+     "12:36.36 I BELIEVE IN ALL YOU GUYS",
+     "17:23.74 I COULD DO THIS ALL DAY!!!"
+    ],
+    "para_que": "voz lejana o gritada que no se entiende bien",
+    "alto_pct": 5.6,
+    "sitio": "centrado, y ≈94 %",
+    "entrada": "con el corte",
+    "dura": "0,6–1,2 s"
+   },
+   {
+    "parte": 2,
+    "tipo": "título de trampa «FINAL TRAP»",
+    "n": 1,
+    "t": "19:13.99",
+    "entrada": "nace en la escena mientras el dron avanza, en ≈6 f, y crece con él de ≈47 a 91 % del ancho",
+    "dura": "2,6 s",
+    "salida": "corte a la moneda"
+   },
+   {
+    "parte": 2,
+    "tipo": "premio «$100,000»",
+    "n": 2,
+    "t": [
+     "19:17.25",
+     "19:45.72"
+    ],
+    "color": "verde lima con resplandor",
+    "entrada": "sube desde abajo en ≈12–20 f; en el segundo sale fuego del trofeo a su paso",
+    "dura": "≈1,4 s y ≈2,5 s",
+    "ojo": "el trofeo lo tapa un momento al subir (19:46.1)"
+   },
+   {
+    "parte": 2,
+    "tipo": "crono",
+    "n": 1,
+    "t": "15:48.3",
+    "entrada": "aparece enorme (02:00), se encoge y se apaga hasta quedar de fondo mientras corre (01:52)"
+   },
+   {
+    "parte": 2,
+    "tipo": "patrocinio",
+    "n": 6,
+    "t": [
+     "17:16.1 #Slacksponsored (≈4,6 s)",
+     "17:45.5 $→$100K",
+     "17:48.35 +$10K ×10",
+     "17:51.5 letra pequeña y QR",
+     "17:55 $10K",
+     "17:57 SLACK.COM/MRBEAST, letra a letra"
+    ]
+   },
+   {
+    "parte": 3,
+    "tipo": "contador «N PLAYERS LEFT»",
+    "para_que": "cuántos quedan",
+    "alto_pct": "cifra 7,4",
+    "sitio": "arriba-izquierda: 23 px arriba y 22 a la izquierda en 7 momentos medidos (20:30–30:15, a 1920×1080)",
+    "cambio": "4→3 (f45243), 3→2 (f51577), 2→1 (f54107)",
+    "se_quita": "solo en el anuncio (se funde en 25:35.2–25:35.6 y vuelve en 26:06.06)",
+    "fallo": "ilegible sobre las barras blancas de las jaulas (al menos 8 planos; por ejemplo 20:20.0, 25:25.12 y 30:25.16); «1 PLAYERS LEFT» en plural 32 s"
+   },
+   {
+    "parte": 3,
+    "tipo": "X gris sobre cada corazón roto",
+    "n": "una por corazón",
+    "para_que": "marcador que se queda",
+    "color": "gris oscuro",
+    "entrada": "4 f, trazo a trazo, con destello gris claro",
+    "dura": "hasta el final de la prueba, seguida en todas las cámaras",
+    "cuando": "0–36 f después del impacto"
+   },
+   {
+    "parte": 3,
+    "tipo": "X roja sobre la persona",
+    "n": 3,
+    "t": [
+     "25:09.49 Joseph",
+     "28:40.5 Tomer",
+     "30:05.14 Kinsley"
+    ],
+    "entrada": "4 f; rosa al completarse; roja en ≈13–15 f",
+    "contador": "baja 3, 13 y 7 f después de empezar la X"
+   },
+   {
+    "parte": 3,
+    "tipo": "#feastablespartner",
+    "n": 1,
+    "t": "25:36.77–25:41.64",
+    "sitio": "abajo-centro, y 91,9 %, 35 % del ancho",
+    "entrada": "funde 11 f",
+    "salida": "funde 10 f; cruza 4 cortes"
+   },
+   {
+    "parte": 3,
+    "tipo": "muro de comentarios",
+    "n": 1,
+    "t": "25:44.0–25:47.4",
+    "color": "blanco sobre tarjeta oscura; «caramel» en amarillo",
+    "entrada": "se acumulan hasta tapar el cuadro en ≈1,3 s"
+   },
+   {
+    "parte": 3,
+    "tipo": "logos de tiendas",
+    "n": 3,
+    "t": "25:51.78–25:53.69",
+    "sitio": "sobre el general real, en fila",
+    "entrada": "están los tres; cada uno se enciende como un neón al nombrarlo"
+   },
+   {
+    "parte": 3,
+    "tipo": "encuesta",
+    "n": 1,
+    "t": "25:57.6–25:59.2",
+    "sitio": "fondo cian a cuadro entero; la barra «Caramel» crece y las otras no"
+   },
+   {
+    "parte": 3,
+    "tipo": "SUBSCRIBE",
+    "n": 1,
+    "t": "30:37.20–30:42.17",
+    "sitio": "centro, y 85,3 %, 30 % del ancho, 6,5 % de alto",
+    "entrada": "con el corte a negro"
+   }
+  ],
+  "detras_de_persona": {
+   "n": 3,
+   "t": "13:18.17–13:22.43",
+   "que": "las tres opciones pasan por detrás de la cabeza de quien tiene que elegir y no habla"
+  },
+  "subtitulos": {
+   "n": 8,
+   "cuando": "solo voz lejana, gritada o que no se entiende; nunca quien presenta; 0 en la final"
+  },
+  "sin_texto": [
+   "a quién apunta cada persona",
+   "el nombre de quien queda en pie",
+   "las reglas de la final: se iluminan los objetos, no se escriben",
+   "las reglas: van dibujadas, no escritas",
+   "las respuestas y las elecciones: «Strength.», «Steven.», «Austin»",
+   "lo que dice quien presenta",
+   "los colores de equipo",
+   "los nombres (se leen en la camiseta)",
+   "los nombres (solo la camiseta)",
+   "los testimonios a cámara",
+   "ningún subtítulo, ningún EARLIER, ninguna VS",
+   "quién gana: no hay rótulo de ganadora"
+  ]
+ },
+ "zooms": {
+  "golpes_sobre_personas": {
+   "n": 5,
+   "lista": [
+    {
+     "t": "6:58.55",
+     "equipo": "azul",
+     "escala": 2.55,
+     "f_de_10_a_90": 11
+    },
+    {
+     "t": "6:59.69",
+     "equipo": "naranja",
+     "escala": 1.97,
+     "f_de_10_a_90": 13
+    },
+    {
+     "t": "7:00.99",
+     "equipo": "rosa",
+     "escala": 2.4,
+     "f_de_10_a_90": 12,
+     "nota": "aguanta ≈12 f quieto antes de arrancar"
+    },
+    {
+     "t": "13:35.65",
+     "plano": 423,
+     "escala_total": 1.66,
+     "f": 8,
+     "antes": "3,3 s de empuje lento",
+     "que": "la pregunta acaba en 13:34.76; 1,1 s de silencio; el golpe arranca 7 f antes de «Strength» y acaba con la palabra; se queda hasta el corte (0,9 s)"
+    },
+    {
+     "t": "16:39.10",
+     "plano": 532,
+     "escala_total": 2.1,
+     "f": 14,
+     "antes": "1,7 s casi quieto",
+     "que": "arranca con la última palabra de la pregunta («captain?», f29942) y llega en f29956, 6 f antes de «Austin» (f29962); se queda hasta el corte (0,9 s)"
+    }
+   ],
+   "cuando": "cuenta atrás (3) y entre la pregunta y la respuesta (2)"
+  },
+  "latigos": {
+   "n": 9,
+   "t": [
+    "2:16.80",
+    "2:33.92",
+    "2:38.12",
+    "2:55.7",
+    "3:12.7",
+    "3:34.15",
+    "5:34.0",
+    "14:36.1",
+    "14:44.42"
+   ],
+   "medido": [
+    "2:18.27, 10 f",
+    "14:36.1, ≈11 f",
+    "14:44.42, ≈9 f"
+   ],
+   "que": "el general acelera hacia un punto y corta en plena carrera"
+  },
+  "balance": {
+   "criterio": "medida fiable >0,6; fijo = ×0,97–×1,03 en el plano; fuerte = ≥×1,10 o ≤×0,90. Recalculado igual para las tres partes; por eso no coincide con el reparto de la parte 2",
+   "todo": {
+    "n": 601,
+    "fijos": 341,
+    "lento_hacia_dentro": 83,
+    "lento_hacia_fuera": 25,
+    "fuerte_hacia_dentro": 100,
+    "fuerte_hacia_fuera": 52
+   },
+   "por_partes": [
+    {
+     "n": 164,
+     "fijos": 47,
+     "lento_hacia_dentro": 18,
+     "lento_hacia_fuera": 17,
+     "fuerte_hacia_dentro": 46,
+     "fuerte_hacia_fuera": 36
+    },
+    {
+     "n": 167,
+     "fijos": 78,
+     "lento_hacia_dentro": 54,
+     "lento_hacia_fuera": 2,
+     "fuerte_hacia_dentro": 23,
+     "fuerte_hacia_fuera": 10
+    },
+    {
+     "n": 270,
+     "fijos": 216,
+     "lento_hacia_dentro": 11,
+     "lento_hacia_fuera": 6,
+     "fuerte_hacia_dentro": 31,
+     "fuerte_hacia_fuera": 6
+    }
+   ]
+  },
+  "empuje_lento_trampa_4": {
+   "n": 74,
+   "de": 113,
+   "segundos": 120.6,
+   "escala_mediana": 1.04,
+   "pct_s_mediana": 2.9,
+   "como_lo_se": "planos con medida fiable (>0,6) del 367 al 577; en los generales el encuadre no se desplaza ni tiembla (pan ≤0,004, temblor 0,0002): es digital sobre trípode",
+   "en_los_otros_bloques": "trampa 3: 4 de 28; final: 0 de 26",
+   "duracion_de_esos_planos": "mediana ≈1,5 s: se nota la tensión, no el zoom",
+   "comprobado": "14:27.47 (n 456, ×1,04 en 3,2 s) y 13:08.59 (n 412, ×1,05 en 1,7 s)"
+  },
+  "cadena_antes_del_disparo": [
+   {
+    "t": "21:03.00–21:08.90",
+    "planos": "636–641",
+    "escalas": [
+     1.34,
+     1.22,
+     1.2,
+     1.36,
+     1.23
+    ],
+    "que": "seis planos de 0,9–1,3 s: quien dispara, su cara, sus manos, la cara de quien puede perder, el lateral y la boca del cañón. Los cinco que se pueden medir empujan hacia dentro; el corte cae en el disparo"
+   },
+   {
+    "t": "22:51–22:57",
+    "planos": "696–699",
+    "escalas": [
+     1.21,
+     1.21,
+     1.1,
+     2.2
+    ],
+    "que": "versión corta"
+   },
+   {
+    "t": "24:42.38–24:45.4",
+    "planos": "752–753",
+    "escalas": [
+     1.64,
+     1.42
+    ],
+    "que": "ojo guiñado muy cerca y los corazones que mira"
+   }
+  ],
+  "sigue_a_la_bola": {
+   "t": "22:55.9–22:56.4",
+   "plano": 699,
+   "escala": 2.2,
+   "f": "≈12",
+   "que": "el general se cierra sobre los corazones y llega a la vez que la bola (impacto f41249)"
+  },
+  "viajes_del_cenital": [
+   {
+    "t": "10:25.42",
+    "escala": 1.74
+   },
+   {
+    "t": "10:51.55",
+    "escala": 2.01
+   },
+   {
+    "t": "11:28.62",
+    "escala": 1.64
+   },
+   {
+    "t": "12:11.50",
+    "escala": 2.15
+   },
+   {
+    "t": "13:12.32",
+    "escala": 1.79
+   },
+   {
+    "t": "15:06.11",
+    "escala": 1.39
+   }
+  ],
+  "camara_real_o_3d": [
+   "se acerca ×2,46 en 1,47 s (2:09.40)",
+   "retrocede ×0,44 (3:10.59)",
+   "retrocede ×0,28 (7:50.27)",
+   "cenital que empuja ×1,64 (9:25.53)",
+   "dron sobre el campo de la final, ×1,86 en 3,2 s (19:13.49) y ×1,79 en 3,5 s (20:06.57)",
+   "acercamiento al cañón, ×3,18 en 3,0 s (19:32.44)",
+   "moneda 3D, ×1,79 (19:16.66)",
+   "abre de los pies al cuerpo entero en ≈15 f (14:37.2–14:37.7)",
+   "reencuadre del operador ×2,4 en ≈0,6 s (23:47.7 y la misma toma en 25:01.3)",
+   "cámara al hombro que se acerca a la jaula ×1,67 en 1,84 s (27:22.37)",
+   "zoom de la chocolatina ×2,1 (25:47.38)"
+  ],
+  "lectura": "El énfasis normal es otro plano. El zoom se guarda para viajar (látigo), esperar una respuesta y llegar a un golpe."
+ },
+ "transiciones": {
+  "corte_seco": "más de 9 de cada 10",
+  "destellos_a_blanco": {
+   "n": 46,
+   "mas_uno_parcial": "15:30.56",
+   "por_partes": [
+    13,
+    31,
+    2
+   ],
+   "cuando": "entrar o salir de gráfico, premio, mapa, cartela o recuerdo. Ninguno une dos planos normales del juego",
+   "truco": "el contador se cambia por otro rótulo en el pico (14:02.54, 15:30.70, 15:43.18)"
+  },
+  "otras": [
+   {
+    "tipo": "látigo de zoom",
+    "n": 7,
+    "cuando": "del cenital al sitio donde pasa algo"
+   },
+   {
+    "tipo": "pulso de luz del color del equipo",
+    "n": 4,
+    "t": [
+     "5:49.98 naranja → verde",
+     "7:20.2 azul → naranja",
+     "7:21.2 naranja → rosa",
+     "7:22.2 rosa → verde"
+    ],
+    "medida": "sube ≈5 f, corta en el pico y baja 5–8 f; el de 5:49.98 sube y baja en ≈15 f",
+    "cuando": "pasar de un equipo a otro con el mismo encuadre"
+   },
+   {
+    "tipo": "empalme en el mismo encuadre, real ↔ 3D",
+    "n": 4,
+    "t": [
+     "0:21.4",
+     "0:58.19",
+     "4:58.90",
+     "6:11.0"
+    ],
+    "cuando": "entrar en un gráfico, o salir de él, sin que se note el salto (en 0:21.4 lo ayuda un destello)"
+   },
+   {
+    "tipo": "encadenado por forma",
+    "n": 2,
+    "t": [
+     "11:51.31: cenital real → cenital 3D con la misma cruz",
+     "18:59.64: quien ha ganado se tira al foso → el mapa se abre en el mismo hueco"
+    ],
+    "f": "el contador se funde 8–9 f antes"
+   },
+   {
+    "tipo": "cortinilla de logo",
+    "n": 4,
+    "t": [
+     "13:57.67",
+     "16:07.13",
+     "16:54.01",
+     "18:24.54"
+    ],
+    "f": "28 f la primera, 14 f las otras"
+   },
+   {
+    "tipo": "pantalla partida con barra de luz",
+    "n": 1,
+    "t": "18:34.0–≈18:41.9",
+    "f": "la barra entra por la derecha en ≈10 f y se desliza"
+   },
+   {
+    "tipo": "holograma (teletransporte)",
+    "n": 1,
+    "t": "13:12.32",
+    "f": "13 f"
+   },
+   {
+    "tipo": "fundido",
+    "n": 1,
+    "t": "19:18.9–19:19.4: moneda → jaulas",
+    "f": "≈15 f"
+   },
+   {
+    "tipo": "viaje dentro del plano",
+    "n": 1,
+    "t": "20:34.83–20:35.1",
+    "f": "≈8",
+    "que": "del cañón encendido a las personas, borroso en el arranque"
+   },
+   {
+    "tipo": "fondo de color a cuadro entero",
+    "n": 1,
+    "t": "25:55.94–26:01.3",
+    "que": "cian del anuncio; entra y sale por corte"
+   }
+  ],
+  "mapas": [
+   "0:58.19",
+   "4:58.90",
+   "11:51.31",
+   "18:59.64"
+  ]
+ },
+ "musica": {
+  "aviso": "Claude no oye: medido sobre pistas separadas y mirado en el espectrograma.",
+  "suena": "de 0:00 a 30:41, casi sin parar; tensión, 123–129 BPM (estimado)",
+  "cambios_de_pista": [
+   "0:18",
+   "0:50",
+   "5:30",
+   "13:10",
+   "16:44",
+   "19:40",
+   "20:04",
+   "20:26",
+   "22:02",
+   "22:20",
+   "22:54",
+   "23:30",
+   "25:42",
+   "26:36",
+   "29:06"
+  ],
+  "voz_menos_musica_db": {
+   "todo": 2.7,
+   "por_partes": [
+    1.9,
+    2.3,
+    3.5
+   ],
+   "metodo": "mediana por segundo con voz por encima de −35 dB; por minuto, en planos.por_minuto. La pista sin voz lleva gritos, máquina y disparos: la distancia real es mayor"
+  },
+  "calla": {
+   "n": 11,
+   "segundos": 10.1,
+   "por_min": 0.36,
+   "lista": [
+    {
+     "t": "0:05.2",
+     "s": 0.7,
+     "para": "la calma antes del estruendo"
+    },
+    {
+     "t": "0:06.0",
+     "s": 0.8,
+     "para": "lo mismo; el golpe cae en 0:06.90"
+    },
+    {
+     "t": "1:49.1",
+     "s": 1.4,
+     "para": "deja sola la frase «if I were you…»; golpe en 1:50.46"
+    },
+    {
+     "t": "5:24.4",
+     "s": 0.5,
+     "para": "la pregunta a un concursante"
+    },
+    {
+     "t": "12:30.9",
+     "s": 1.3,
+     "para": "la retirada por lesión: «he's not medically able to do this»"
+    },
+    {
+     "t": "12:32.3",
+     "s": 0.5,
+     "para": "lo mismo, antes de los 5.000 $"
+    },
+    {
+     "t": "12:43.0",
+     "s": 1.1,
+     "para": "chiste del equipo naranja"
+    },
+    {
+     "t": "13:02.1",
+     "s": 0.5,
+     "para": "antes de votar"
+    },
+    {
+     "t": "13:11.5",
+     "s": 0.8,
+     "para": "antes del teletransporte"
+    },
+    {
+     "t": "16:47.8",
+     "s": 1.3,
+     "para": "«why did you not pick these two?»: la respuesta sincera va sin música (la bajada empieza en 16:46.5)"
+    },
+    {
+     "t": "30:41.0",
+     "s": 1.2,
+     "para": "final"
+    }
+   ],
+   "lectura": "Huecos de 0,5–1,4 s antes de una frase, un golpe o un chiste. En la final no calla: baja."
+  },
+  "sin_voz_mas_de_5_s": [
+   "11:53 (mapa)",
+   "19:02 (mapa)",
+   "29:56 (9 s, último disparo)"
+  ],
+  "efectos": {
+   "confirmados_n": 39,
+   "por_min": 1.3,
+   "por_partes": [
+    6,
+    11,
+    22
+   ],
+   "lista": [
+    {
+     "t": "0:06.90",
+     "tipo": "estruendo"
+    },
+    {
+     "t": "0:25.91",
+     "tipo": "golpe con el destello, justo antes de TRAP 1"
+    },
+    {
+     "t": "0:58.43",
+     "tipo": "golpe al entrar el mapa"
+    },
+    {
+     "t": "1:50.46",
+     "tipo": "golpe tras el silencio"
+    },
+    {
+     "t": "6:13.48",
+     "tipo": "tono con el check verde"
+    },
+    {
+     "t": "9:25.70",
+     "tipo": "tono con la plaza ganada"
+    },
+    {
+     "t": "9:58.90",
+     "tipo": "nota al ocupar la plaza azul"
+    },
+    {
+     "t": "10:25.51 y 10:25.77",
+     "tipo": "dos notas, una por silueta"
+    },
+    {
+     "t": "11:23.12 y 11:23.47",
+     "tipo": "dos notas, una por silueta verde"
+    },
+    {
+     "t": "13:12.40",
+     "tipo": "golpe ancho tras 0,8 s de silencio (teletransporte)"
+    },
+    {
+     "t": "13:21.9",
+     "tipo": "tres ráfagas con la rotura SKILL → STRENGTH"
+    },
+    {
+     "t": "13:36.39",
+     "tipo": "golpe 0,5 s después de «Strength.»"
+    },
+    {
+     "t": "14:50.69",
+     "tipo": "golpe de la caída; la X empieza ≈4 f después"
+    },
+    {
+     "t": "17:45.5–17:46.6",
+     "tipo": "notas que suben con la cifra hasta $100K"
+    },
+    {
+     "t": "17:54.8",
+     "tipo": "notas con «$10K»"
+    },
+    {
+     "t": "18:11.43",
+     "tipo": "nota y repiqueteo con las reacciones que giran"
+    },
+    {
+     "t": "19:45.6–19:45.97",
+     "tipo": "subida que acaba en golpe con «$100,000»"
+    },
+    {
+     "tipo": "subida de tono antes de disparar",
+     "n": 8,
+     "t": [
+      "21:03.5",
+      "23:26.0",
+      "26:46.8",
+      "26:56.5",
+      "27:59",
+      "28:15.1",
+      "29:52.0",
+      "25:32.9"
+     ]
+    },
+    {
+     "tipo": "disparo: la misma huella (nota aguda fija que cruza el golpe)",
+     "n": 12,
+     "t": [
+      "22:19.93",
+      "23:31.58",
+      "23:54.97",
+      "24:14.81",
+      "24:33.34",
+      "25:07.75",
+      "26:28.98",
+      "26:52.60",
+      "27:02.88",
+      "28:05.05",
+      "28:39.41",
+      "29:22.71"
+     ]
+    },
+    {
+     "tipo": "golpe ancho al abrirse la trampilla",
+     "n": 2,
+     "t": [
+      "25:25.03",
+      "29:02.69"
+     ]
+    }
+   ],
+   "lectura": "Suena lo que se enciende, sube, dispara o cae. En cortes, zooms y X no distingo sonido propio."
+  },
+  "sonoridad": "−6,7 LUFS y pico +3,2 dBTP (sonoridad.json): mucho más alto que nuestro −14; no imitar"
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Cadena hacia el golpe: 5–6 planos cortos, todos empujando hacia dentro, y corte en el instante del golpe",
+   "donde": [
+    "21:03.00–21:08.90",
+    "22:51–22:57",
+    "24:42.38–24:45.4"
+   ],
+   "por_que_funciona": "Cada plano se acerca a otra cosa (cara, manos, quien puede perder, cañón) y el ojo nota que falta poco sin que nadie lo diga.",
+   "la_skill_hoy": "No. ZOOM_REMATE hace un zoom en UN plano y vuelve en el corte; nada encadena varios. Buscado «empuje», «cadena» y «antes del golpe» en base/ y montaje/*.py.",
+   "esfuerzo": "bajo: CADENA [(ancla_del_golpe, [clips], {esc: 1.22})], reparte 0,9–1,3 s por clip hacia atrás desde el golpe"
+  },
+  {
+   "que": "Encender lo que se nombra: una silueta, las plazas libres, los corazones o el cañón, en su sitio y con su color",
+   "donde": [
+    "2:50–2:53 y 5:41.54 (personas)",
+    "2:53.34, 3:28.04 y 9:25.53 (plazas)",
+    "19:29.05 y 19:33.75 (corazones y cañón)",
+    "20:34.10 (cañón, 7 f de abajo arriba)",
+    "29:08.15 y 29:10.40 (los corazones que quedan)"
+   ],
+   "por_que_funciona": "Entre veinte personas vestidas igual o doce corazones se sabe en 4–8 f de cuál se habla, sin flecha ni letra. «Quedan 10» deja de ser un número.",
+   "la_skill_hoy": "No. Buscado «resplandor», «halo», «silueta» y «holograma» en base/*.md, estilos, montaje/*.py y comun/*.tsx: solo lo nombra reto.md al hablar de esta referencia. Lo difícil ya está: detras.py recorta a la persona con alfa; falta pintarla. foco.py resalta con una elipse, no con la silueta. Tampoco hay nada que encienda varios puntos en orden.",
+   "esfuerzo": "medio: BRILLOS [(ancla, s, [objetivos], {color, paso})]; sube 4–8 f, aguanta 10, baja 10–12. Personas, con la máscara de detras.py; objetos, con posición a mano y cámara quieta"
+  },
+  {
+   "que": "El cuadro ENTERO cambia de color mientras dura un estado (verde = se puede correr, rojo = están cayendo)",
+   "donde": [
+    "0:50.42–0:55.0 rojo",
+    "1:45.9–1:50.4",
+    "2:40.63–2:47.1",
+    "3:37.1–3:47.4",
+    "4:15.6–4:28.5"
+   ],
+   "por_que_funciona": "Se sabe si hay peligro en cualquier plano, sin leer ni oír, y el momento en que se apaga ya es la noticia (4:28.20).",
+   "la_skill_hoy": "No. DESTELLOS sube y baja, no se queda; en dinamica.py el color solo se quita (hue=s) para FALLOS y APARTES. reto.md nombra el «viraje a rojo», sin pieza.",
+   "esfuerzo": "bajo: ESTADOS [(ancla_ini, ancla_fin, color)], un filtro de color que cruza cortes"
+  },
+  {
+   "que": "Látigo de zoom: el general se lanza hacia el punto donde pasa algo y corta en plena carrera al cerrado",
+   "donde": [
+    "2:18.27",
+    "2:33.92",
+    "2:38.12",
+    "2:55.7",
+    "3:12.7",
+    "3:34.15",
+    "5:34.0"
+   ],
+   "por_que_funciona": "Dice dónde está lo que vas a ver; con un corte seco habría que buscarlo.",
+   "la_skill_hoy": "No para vídeo real: solo hay un latigazo de cámara de 9 f en el 3D del estilo motion (motion_plan.py, Mundo.tsx). ENTRADAS es un acercamiento con frenada sobre una frase: acaba quieto, justo lo contrario.",
+   "esfuerzo": "medio: 10 f acelerando hasta ≈×2 hacia (cx, cy), con desenfoque, pegado al corte"
+  },
+  {
+   "que": "Causa, marca y cuenta seguidas: golpe → X → baja el contador",
+   "donde": [
+    "2:20.27",
+    "3:54.33",
+    "14:50.9",
+    "25:08.81–25:09.61",
+    "28:40.0–28:40.95",
+    "30:04.5–30:05.4"
+   ],
+   "por_que_funciona": "Cada baja se entiende sola y el número tiene motivo. El hueco entre X y contador no es fijo: 3–13 f.",
+   "la_skill_hoy": "A medias. ELIMINADOS y MARCADORES existen, cada uno con su ancla: nada los une ni hace que la X baje la cifra.",
+   "esfuerzo": "bajo: opción «cuenta» en ELIMINADOS que baje el MARCADOR 4–6 f después de empezar la X. La forma de la X no se toca: la eligió Lucas (2026-11-24)"
+  },
+  {
+   "que": "Marca que se queda pegada a un objeto real y lo convierte en marcador",
+   "donde": [
+    "21:21.28",
+    "22:57.58",
+    "28:40.05",
+    "29:08.15 (brillan los que quedan)"
+   ],
+   "por_que_funciona": "La cuenta no está en una esquina: está en la escena, en todas las cámaras, durante 9 minutos.",
+   "la_skill_hoy": "A medias. ELIMINADOS es una X roja de unos segundos sobre una persona; VIDAS son corazones dibujados en una esquina. Nada se queda pegado a un objeto y vuelve en cada plano.",
+   "esfuerzo": "medio con cámara fija (posición a mano por encuadre); alto con cámara en movimiento"
+  },
+  {
+   "que": "El mismo signo en dos colores para dos pérdidas: X gris = pierde un corazón; X roja = fuera",
+   "donde": [
+    "22:57.58 gris",
+    "25:09.49 roja",
+    "28:40.05 gris y 28:40.5 roja, seguidas"
+   ],
+   "por_que_funciona": "Se distingue lo grave de lo que no lo es sin leer.",
+   "la_skill_hoy": "No. ELIMINADOS solo tiene la roja que eligió Lucas; faltaría la opción gris.",
+   "esfuerzo": "bajo: {color: \"gris\"}; la forma y la roja no se tocan"
+  },
+  {
+   "que": "Recuerdo con tres marcas a la vez: destello al entrar y al salir, todo en B/N y SOLO la persona de la que se habla en color y con resplandor, y «EARLIER» en el sitio del contador",
+   "donde": [
+    "12:46.93–12:52.84",
+    "12:55.47–12:57.1",
+    "15:30–15:34.1",
+    "16:01.56–16:04.63",
+    "18:18.16–18:23.27",
+    "19:59.10–20:03.24"
+   ],
+   "por_que_funciona": "En 1,6–5,9 s recuerda quién hizo qué, sin explicarlo con voz. El B/N dice «esto es de antes» y el color dice «mira a esta persona».",
+   "la_skill_hoy": "A medias. foco.py pone todo en B/N menos una elipse blanda, no a la persona recortada; DESTELLOS existe. En plantilla/ no hay ninguna pieza de recuerdo; PROPUESTAS_BASE_reto.md ya propone la etiqueta.",
+   "esfuerzo": "bajo-medio: RECUERDOS [(ancla, s, {persona})] = máscara de detras.py + B/N + dos DESTELLOS + etiqueta"
+  },
+  {
+   "que": "Golpe de zoom ENTRE la pregunta y la respuesta: arranca con la última palabra de la pregunta, o en la pausa, y llega justo antes de que conteste",
+   "donde": [
+    "13:35.65 (8 f, «Strength»)",
+    "16:39.10 (14 f, «Austin»)"
+   ],
+   "por_que_funciona": "Avisa de que viene la respuesta y la cara ya está grande cuando la dice. Son los dos únicos golpes sobre personas del tramo y los dos son esto.",
+   "la_skill_hoy": "Hay las piezas (FUERTES, ENTRADAS, VAIVENES, REACCIONES, ZOOM_REMATE), pero ninguna regla dice dónde arrancar cuando alguien pregunta y otra persona contesta. ZOOM_REMATE vuelve a ×1,0 en el corte y no encadena con un golpe.",
+   "esfuerzo": "bajo: regla nueva en preferencias; en vlogs sirve para cada pregunta a un amigo"
+  },
+  {
+   "que": "La pieza que se repite dura la mitad desde la segunda vez",
+   "donde": [
+    "VS 1, 13:57.77: 146 f",
+    "VS 2, 16:07.20: 73 f",
+    "VS 3, 16:54.08: 69 f",
+    "VS 4, 18:24.57: 72 f"
+   ],
+   "por_que_funciona": "La primera enseña el código; después basta con reconocerlo. Es la misma animación al doble de velocidad: siluetas, rayo y retratos siguen estando.",
+   "la_skill_hoy": "No. No encuentro nada que acorte una pieza por repetida; reto.md da ≈5 s a la cartela VS sin decir que es solo la primera.",
+   "esfuerzo": "bajo: regla y un factor de velocidad en las piezas de Remotion (cartela de día, prueba, capítulo)"
+  },
+  {
+   "que": "Vista de puntería: el cuadro vira a turquesa y un retículo recorre las opciones mientras se narra",
+   "donde": [
+    "20:41.84–20:45.2",
+    "22:07.6–22:10.0",
+    "22:12.70–22:14.0"
+   ],
+   "por_que_funciona": "Enseña qué está decidiendo alguien que calla. La primera vez el color tarda ≈20 f; la tercera entra ya teñida, por corte.",
+   "la_skill_hoy": "No. «Retículo» y «puntería» no salen en base/ ni en plantilla/. foco.py resalta una zona fija, no recorre varias.",
+   "esfuerzo": "medio: MIRA [(ancla, s, [(f, x, y)], {color})]; vale para «¿cuál elijo?» en cualquier vídeo"
+  },
+  {
+   "que": "Tarjeta fija de quién es, con cara y nombre, en cada plano de una persona cuando no se la reconoce, y la X encima al caer",
+   "donde": [
+    "14:27.33 Steven",
+    "14:36.71 Tomer",
+    "14:50.9 X de Steven",
+    "16:24.3 X de Julian",
+    "18:44.06 Abby",
+    "18:45.86 Kinsley",
+    "18:54.87 X de Abby"
+   ],
+   "por_que_funciona": "Con casco y el mismo uniforme no hay cara que leer. La tarjeta lleva el color del panel de la VS, así que se reconoce antes de leerla.",
+   "la_skill_hoy": "No está en plantilla/ (buscado «tarjeta», «ficha», «VS»); reto.md solo da su medida. Para carreras o deporte con casco y gafas sería muy útil.",
+   "esfuerzo": "medio: JUGADORES {nombre, foto, color} + [(ancla, s, quien, {cae_en})]"
+  },
+  {
+   "que": "El anuncio va dentro de una espera, con el resultado pendiente",
+   "donde": [
+    "17:06.7–≈18:01, Slack: tarjetas sobre la prueba en marcha; Matt cae 5 s después",
+    "25:33.5–26:06, chocolate: «before you fire», contador apagado y vuelta al mismo encuadre"
+   ],
+   "por_que_funciona": "Quien salta el anuncio se pierde quién cae. En el segundo, la subida de tono del disparo empieza y el anuncio la corta.",
+   "la_skill_hoy": "No. «Patrocinio» solo sale en base/descripciones.md y en notas de estudio; no hay regla de dónde ni cómo ponerlo en el vídeo.",
+   "esfuerzo": "bajo la regla; medio las tarjetas"
+  },
+  {
+   "que": "El plano marcador: un general fijo que vuelve tras cada jugada con el mismo encuadre",
+   "donde": [
+    "17 veces, de 20:22.75 a 30:29.16"
+   ],
+   "por_que_funciona": "Se aprende a leerlo; al repetirse, solo se ve lo que ha cambiado.",
+   "la_skill_hoy": "reto.md pide «el mismo encuadre para todos los equipos», no volver a él tras cada jugada; REPETIR_OK avisa de los tramos repetidos, no de los encuadres.",
+   "esfuerzo": "bajo: regla, y pedir al grabar una cámara fija del marcador"
+  },
+  {
+   "que": "El general se cierra siguiendo lo que vuela y llega a la vez que el impacto",
+   "donde": [
+    "22:55.9–22:56.4 (×2,2 en ≈12 f)"
+   ],
+   "por_que_funciona": "No hay que buscar la bola: la cámara la acompaña y el golpe cae en el centro.",
+   "la_skill_hoy": "No. ENTRADAS frena sobre una frase, no sobre algo que se mueve ni con un fotograma de llegada.",
+   "esfuerzo": "bajo: ENTRADAS con «llega_en»"
+  },
+  {
+   "que": "Tres cámaras para la última caída; una sola para las demás",
+   "donde": [
+    "30:27.3, 30:27.66 y 30:29.16",
+    "frente a 25:25.12 y 29:02.17"
+   ],
+   "por_que_funciona": "Dice que esta es la buena: ≈2 s en vez de 0,5, con la de en medio ralentizada.",
+   "la_skill_hoy": "A medias. reto.md ya dice «el golpe se enseña en < 1 s o repetido desde 4–5 ángulos» y sdr.py ya admite planos a cámara lenta. Falta decir que la repetición se guarda para UN momento, el último.",
+   "esfuerzo": "bajo: solo regla"
+  },
+  {
+   "que": "Las reglas se enseñan con los MISMOS signos que luego usa el juego",
+   "donde": [
+    "1:18.5–1:22.7",
+    "1:35.1–1:36.5",
+    "1:45.6–1:50.4",
+    "6:11.0–6:30.8"
+   ],
+   "por_que_funciona": "Cuando cae el primero, la línea, la X y el verde ya se conocen: no hay que explicar nada en plena acción.",
+   "la_skill_hoy": "No hay regla. reto.md pide reglas antes de jugar, no que se dibujen igual.",
+   "esfuerzo": "bajo: solo regla"
+  },
+  {
+   "que": "El mismo encuadre para todos los equipos, cosido con un pulso de luz de su color, ≈1 s cada uno",
+   "donde": [
+    "7:19.34–7:23.2",
+    "5:49.98 (dos equipos)"
+   ],
+   "por_que_funciona": "Cuatro equipos en 4 s sin perderse: solo cambia lo que hay que comparar.",
+   "la_skill_hoy": "Se acerca DESTELLOS con color, pero tapa el cuadro con color plano; el suyo hace brillar lo que ya es de ese color. Ninguna regla lo pide.",
+   "esfuerzo": "bajo: regla y ajuste {color, sube: 5, f: 12, nivel: 0.7}"
+  },
+  {
+   "que": "Mapa de progreso entre pruebas: se cierra la superada y se encienden las que faltan",
+   "donde": [
+    "0:58.19–1:04.9",
+    "4:58.9–5:05.5"
+   ],
+   "por_que_funciona": "En 6,7 s dice dónde estamos y cuánto queda, y hace de puente entre dos decorados.",
+   "la_skill_hoy": "Solo como dato en reto.md; no está entre las seis piezas de Juego.tsx. Hay base 3D en comun/motion3d.",
+   "esfuerzo": "alto en 3D; bajo en plano: una fila de etapas con la hecha tachada y la siguiente encendida"
+  },
+  {
+   "que": "Las opciones que se ofrecen salen detrás de quien CALLA y tiene que elegir, no de quien las dice",
+   "donde": [
+    "13:18.17 ENDURANCE",
+    "13:19.20 SKILL",
+    "13:21.89 STRENGTH"
+   ],
+   "por_que_funciona": "La voz pregunta, la palabra pesa detrás de la cabeza y la cara piensa: tres cosas en un plano de 5,14 s sin cortar.",
+   "la_skill_hoy": "El recurso existe (DETRAS con {\"detras\": \"centro\"}). Falta el uso: hoy se piensa para la palabra de quien habla. Tampoco hay tres palabras seguidas en el mismo sitio con cambio de 4–6 f.",
+   "esfuerzo": "bajo: ejemplo en preferencias y permitir varios golpes seguidos en un tramo de DETRAS"
+  },
+  {
+   "que": "Pantalla partida con una barra de luz que se DESLIZA: abre a una persona a cuadro entero y luego a la otra, sin cortar",
+   "donde": [
+    "18:34.0–≈18:41.9"
+   ],
+   "por_que_funciona": "En un duelo de aguante se ve que las dos siguen en pie, y la barra dirige la mirada sin perder a la otra.",
+   "la_skill_hoy": "No para dos tomas reales: PARTIDAS es una etiqueta y la pantalla partida del estilo motion es presentador y gráfico.",
+   "esfuerzo": "medio: DUELO [(ancla, s, clip_izq, clip_der, [(f, pos_barra)])] en ffmpeg"
+  },
+  {
+   "que": "El contador nace grande en el centro cuando cambia lo que cuenta, y luego se va a su esquina",
+   "donde": [
+    "2:53.34"
+   ],
+   "por_que_funciona": "Avisa de que la pregunta es otra: de quién cae a cuántas plazas quedan. En la esquina no se habría visto.",
+   "la_skill_hoy": "No. Marcador (Juego.tsx) nace ya en la esquina.",
+   "esfuerzo": "bajo: una opción «nace en el centro», ≈2,3 s, y viaje a la esquina"
+  },
+  {
+   "que": "Crono que nace enorme en la escena y se queda de fondo corriendo",
+   "donde": [
+    "15:48.3–15:56: 02:00 → 01:52"
+   ],
+   "por_que_funciona": "Se lee una vez y después solo recuerda que el tiempo corre, sin competir con lo que pasa delante.",
+   "la_skill_hoy": "No hay crono en plantilla/ (CONTADORES sube con frenada; MARCADORES es una cifra fija).",
+   "esfuerzo": "bajo: tipo «crono» en Juego.tsx, con entrada ×3 y caída al 25 % de opacidad"
+  },
+  {
+   "que": "La última frase sigue sobre el negro",
+   "donde": [
+    "30:37.20–30:41"
+   ],
+   "por_que_funciona": "El vídeo acaba en la persona y no en una cartela; la broma tapa la petición de suscribirse.",
+   "la_skill_hoy": "No encuentro regla de voz que siga sobre un negro final; base/intros.md habla del cierre como sitio de la suscripción.",
+   "esfuerzo": "bajo: alargar la voz 3–4 s sobre negro con SUBSCRIBE"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Cadena de 4–6 planos que empujan hacia un golpe: es elegir y ordenar; sirve en cualquier vídeo con un momento.",
+  "Golpe de zoom entre la pregunta y la respuesta: las piezas ya existen, falta la regla.",
+  "Pieza repetida a la mitad de tiempo desde la segunda vez: solo una regla y un factor.",
+  "BRILLOS (encender lo que se nombra): una pieza que cubre cinco usos de este vídeo."
+ ],
+ "confirma": [
+  "Contador siempre arriba a la izquierda desde 0:49.34; cambia de unidad cuando se juegan plazas",
+  "Destello blanco solo para cambiar de tiempo o de gráfico: 46 de 46",
+  "Un color por equipo en todo",
+  "Mapa de 6,6–8,8 s entre pruebas, sin voz en los dos últimos",
+  "Reglas antes de jugar y con dibujo",
+  "Quien presenta nunca lleva subtítulos",
+  "X trazo a trazo en 4 f, rosa y después roja, en las tres partes",
+  "Suena la consecuencia, no el corte",
+  "Nombre solo cuando quedan pocos (≤11)",
+  "Marcador secundario cuando el número se para: el 4 está fijo 6 min 15 s (18:54.5–25:09.6)",
+  "Desenlace: 9 s sin voz, resultado en <1 s, 32 s de cierre y 5 de negro"
+ ],
+ "corrige": [
+  {
+   "que": "X y contador",
+   "antes": "la X entra en 1 f y el contador cambia a la vez",
+   "ahora": "la X se dibuja en 4 f, destella a rosa y vuelve a rojo en ≈13–15 f; el contador baja 3, 4, 6, 7 o 13 f después de empezar la X",
+   "donde": "2:20.27, 14:50.9, 25:09.51, 28:40.52 y 30:05.14"
+  },
+  {
+   "que": "subtítulo cinético",
+   "antes": "las palabras entran de golpe y se acumulan",
+   "ahora": "cada una entra en 3–4 f con desenfoque desde la persona, y las dos primeras se van al llegar las otras",
+   "donde": "2:36.99–2:38.12"
+  },
+  {
+   "que": "látigos",
+   "antes": "2–3 f",
+   "ahora": "≈10 f acelerando y corte en plena carrera (el de 3:12.7 sí es de ≈3 f)",
+   "donde": "2:18.27–2:18.57"
+  },
+  {
+   "que": "reglas 3D de la trampa 3",
+   "antes": "25,3 s de 3D",
+   "ahora": "19,8 s (6:11.0–6:30.8); el resto es quien presenta, un cenital real y una cara del equipo naranja",
+   "donde": "6:06.70–6:31.96"
+  },
+  {
+   "que": "contador",
+   "antes": "siempre igual, blanco sin contorno",
+   "ahora": "la cifra mide siempre 7,4 % del alto, pero la etiqueta se encoge (PLAYERS de 3,2 a 2,2 %; LEFT de 3,2 a 1,8 %) y gana resplandor desde 1:04.93; «SPOTS LEFT» sí lleva contorno negro",
+   "donde": "f1610, f3000 y f5000; 2:53.34",
+   "para_la_skill": "Juego.tsx pone la etiqueta al 40 % de la cifra, como la primera versión (44 %). La que se ve casi todo el tramo es de 30 % y 24 %. Lucas lo pidió «tal cual»: conviene enseñarle las dos"
+  },
+  {
+   "que": "zoom sobre personas",
+   "antes": "reto.md: «0 punch en 220 s contados»",
+   "ahora": "5 golpes en todo el vídeo (3 en la cuenta atrás y 2 antes de una respuesta) y empuje lento de ≈2,9 %/s en 74 de 113 planos medibles de la trampa 4",
+   "donde": "6:58.55–7:01, 13:35.65, 16:39.10 y 12:20–19:00"
+  },
+  {
+   "que": "duración de la cartela VS",
+   "antes": "≈5 s",
+   "ahora": "5,07 s la primera; ≈2,4–2,5 s las otras tres",
+   "donde": "16:07.13, 16:54.01 y 18:24.54"
+  },
+  {
+   "que": "teletransporte de 13:12",
+   "antes": "la ficha vieja lo llama animación 3D de la plataforma",
+   "ahora": "es el plató real con la plataforma vacía 2–3 f y la persona teñida de magenta 13 f",
+   "donde": "13:12.32–13:13.5"
+  },
+  {
+   "que": "pantalla partida del duelo",
+   "antes": "cambia con el corte",
+   "ahora": "la barra se desliza y abre a una y a otra",
+   "donde": "18:34.0–≈18:41.9"
+  },
+  {
+   "que": "subtítulos en la trampa 4",
+   "antes": "0",
+   "ahora": "4",
+   "donde": "12:34.9, 12:35.49, 12:36.36 y 17:23.74"
+  },
+  {
+   "que": "dudas viejas sobre las caídas",
+   "antes": "no se sabía quién caía en la ronda 3 ni si Julian caía una o dos veces",
+   "ahora": "caen Austin (≈17:03.9) y Matt (18:06.3); Julian cae una vez, en ≈16:24.3, y su X se vuelve a ver después",
+   "donde": "ver `contexto.tiempos`"
+  },
+  {
+   "que": "«viraje a rojo» del plató en la final",
+   "antes": "ficha vieja y reto.md: parte luz, parte etalonaje",
+   "ahora": "son llamas de gas reales: se ven salir y dan luz naranja 1–2 s",
+   "donde": "28:41.6, 29:03.48–29:04.8, 30:27.7"
+  },
+  {
+   "que": "hora de la final",
+   "antes": "ficha vieja: atardecer",
+   "ahora": "amanecer: empieza de noche y acaba con cielo azul",
+   "donde": "20:35.63 → 30:27.7"
+  },
+  {
+   "que": "corazón blanco por la mira",
+   "antes": "ficha vieja: el corazón objetivo",
+   "ahora": "está en la columna de Joseph, ya fuera; parece un reflejo. El objetivo es el rojo de abajo",
+   "donde": "29:58.5"
+  },
+  {
+   "que": "tinte de la vista de puntería",
+   "antes": "cambio en 1–2 f",
+   "ahora": "≈20 f la primera vez y ≈15 la segunda; la tercera entra por corte",
+   "donde": "f37222–37242, 22:08.16–22:08.6, 22:12.70"
+  },
+  {
+   "que": "efectos «subida antes de cada cañonazo»",
+   "antes": "reto.md: 11 de 11 cañonazos",
+   "ahora": "los disparos son 18; veo subida clara antes de 7 (hay una octava, en 25:32.9, que corta el anuncio) y la misma huella de disparo en 12. Los demás no los distingo",
+   "donde": "ver `musica.efectos`"
+  },
+  {
+   "que": "nombre de la primera VS (parte 2)",
+   "antes": "«se lee BYAN; es Ryan»",
+   "ahora": "es Byan: también lo pone la camiseta y la mini-tarjeta. No es un fallo",
+   "donde": "14:00.4 a 1920 px"
+  },
+  {
+   "que": "recuerdo de 15:30 (parte 2)",
+   "antes": "destello de entrada no visto claro",
+   "ahora": "existe y es parcial: sube 4 f hasta ≈60 % de gris (f27889–27892), «EARLIER» sustituye al contador en f27893 y baja en 4 f",
+   "donde": "15:30.56"
+  },
+  {
+   "que": "cortes por minuto",
+   "antes": "30,1 del detector",
+   "ahora": "≈34 reales",
+   "donde": "todo el vídeo"
+  }
+ ],
+ "para_actualizar_en_reto_md": [
+  {
+   "donde": "«mrbeast-trap: 43 destellos, 0 en juego»",
+   "ahora": "46 más uno parcial (13 + 31 + 2); sigue siendo 0 entre dos planos del juego"
+  },
+  {
+   "donde": "«mrbeast-trap: 0 punch en 220 s contados»",
+   "ahora": "5 golpes sobre personas y 9 látigos en 30:42; 341 de los 601 planos medibles van quietos"
+  },
+  {
+   "donde": "«Subida (riser): mrbeast-trap 11 de 11 cañonazos»",
+   "ahora": "hay 18 disparos; subida clara en 7, y una octava que corta el anuncio (25:32.9)"
+  },
+  {
+   "donde": "«Virajes a rojo: parte luz, parte etalonaje»",
+   "ahora": "en la final son llamas de gas reales; el rojo de 0:50.42 sigue en duda"
+  },
+  {
+   "donde": "«cartela VS ≈ 5 s»",
+   "ahora": "5,07 s la primera y ≈2,4 s las otras tres"
+  },
+  {
+   "donde": "«X: rosa-blanca → roja en ≈ 12 f»",
+   "ahora": "añadir que se dibuja en 4 f y vuelve a rojo en ≈13–15"
+  },
+  {
+   "donde": "contador, «número 8,5–14 % del alto»",
+   "ahora": "aquí 7,4 %, con la etiqueta al 30 % y 24 % de la cifra"
+  },
+  {
+   "donde": "2.5, «golpe en < 1 s o repetido desde 4–5 ángulos (mrbeast-trap 29:56.0–30:05.6)»",
+   "ahora": "aquí el golpe se ve una vez (30:04.5). Lo que se repite, desde 3 cámaras, es la última caída (30:27.3–30:29.4); las otras dos, una"
+  },
+  {
+   "donde": "(no hay apartado)",
+   "ahora": "anuncio dentro de una espera (17:06.7 y 25:33.5) y pieza repetida a la mitad"
+  }
+ ],
+ "nuevo": [
+  "La reacción crece según queda menos gente: 11 %, 20 % y 30 % del tiempo",
+  "El código de colores y signos se enseña en la trampa 1 y no se explica más",
+  "Quien gana elige: cada ronda nace de la anterior",
+  "Un recuerdo por elección: 7 en el vídeo, siempre al dar una razón",
+  "La persona que cae abre el mapa en el mismo hueco (18:59.64)",
+  "La jugada que decide va en el plano menos vistoso: 4,3 s de espaldas, sin voz (30:00.80)",
+  "Repite una toma entera sin que se note: 23:47.63 y 25:00.53",
+  "Fallos suyos: contador blanco ilegible sobre fondo claro (2:47.83, 11:40.10, 25:25.12), pegado al borde (15:57–19:08), «1 PLAYERS LEFT», y corazones sin su X gris desde 30:21.02"
+ ],
+ "reglas": [
+  {
+   "regla": "Antes de un golpe que decide algo, encadena 4–6 planos de ≈1 s que empujen todos hacia dentro (×1,2–1,35) y corta en el fotograma del golpe.",
+   "ejemplos": [
+    "21:03.00–21:08.90, seis planos",
+    "22:51–22:57, cuatro"
+   ]
+  },
+  {
+   "regla": "Cuando alguien pregunte y otra persona conteste algo que importa, deja la pausa, arranca el zoom con la última palabra de la pregunta y llega 0–6 f antes de la respuesta (8–14 f, ×1,4–2,1).",
+   "ejemplos": [
+    "13:35.65 → «Strength»",
+    "16:39.10 → «Austin»"
+   ]
+  },
+  {
+   "regla": "Cuando alguien quede fuera, enseña en este orden la causa, la marca y la cuenta: el contador baja 3–13 f después de empezar la X.",
+   "ejemplos": [
+    "3:54.33",
+    "14:50.9",
+    "25:08.81–25:09.61"
+   ]
+  },
+  {
+   "regla": "Cuando digas cuántos quedan o cuál es, enciéndelo en su sitio con la palabra (±5 f); si son varios, en orden y en menos de 2 s.",
+   "ejemplos": [
+    "3:29.94, «only 10 spots left»",
+    "20:34.10, el cañón",
+    "29:08.15, «two hearts»"
+   ]
+  },
+  {
+   "regla": "Cuando un estado mande sobre todos (se puede correr, están cayendo), tiñe el cuadro entero mientras dure y quítalo en el fotograma en que acaba.",
+   "ejemplos": [
+    "1:45.9–1:50.4 verde",
+    "4:15.6–4:28.5 verde"
+   ]
+  },
+  {
+   "regla": "Cuando pases de un general a algo pequeño que está dentro, lanza el general hacia ese punto ≈10 f, acelerando, y corta antes de frenar.",
+   "ejemplos": [
+    "2:18.27",
+    "14:36.1",
+    "14:44.42"
+   ]
+  },
+  {
+   "regla": "Cuando varios hagan lo mismo, o haya que ver una cuenta, usa siempre el mismo encuadre: solo se verá lo que cambia.",
+   "ejemplos": [
+    "7:19.34–7:23.2, cuatro equipos",
+    "22:57.28, 25:26.15 y 30:29.16, el tablero, 17 veces"
+   ]
+  },
+  {
+   "regla": "Cuando vuelvas a algo de antes, márcalo con destello al entrar y al salir, B/N y en color la persona de la que se habla; de 1,6 a 6 s, sin explicarlo.",
+   "ejemplos": [
+    "12:46.93–12:52.84",
+    "18:18.16–18:23.27",
+    "26:16.63–26:20.90"
+   ]
+  },
+  {
+   "regla": "Cuando una cartela salga por segunda vez, ponla a la mitad de duración, con las mismas fases.",
+   "ejemplos": [
+    "VS 1, 146 f",
+    "VS 2, 3 y 4: 73, 69 y 72 f"
+   ]
+  },
+  {
+   "regla": "Mete el anuncio dentro de una espera, con el resultado justo después, y vuelve al mismo sitio.",
+   "ejemplos": [
+    "17:06.7–≈18:01; caída en 18:06.3",
+    "25:33.5–26:06"
+   ]
+  },
+  {
+   "regla": "Deja un plano sin nadie solo si enseña un cambio, el marcador, lo que se va a usar o el hueco de quien ha caído; menos de 2 s, salvo que se lea o se mueva.",
+   "ejemplos": [
+    "4:28.20, se apaga el verde, 0,57 s",
+    "12:03.32, la máquina, 2,87 s",
+    "14:51.56, plataforma vacía, 0,16 s"
+   ]
+  },
+  {
+   "regla": "La jugada que decide el vídeo va en una toma sin cortar y sin voz; la repetición desde varias cámaras se guarda para una sola vez, la última.",
+   "ejemplos": [
+    "30:00.80–30:05.10, 4,3 s",
+    "30:27.3–30:29.4, tres cámaras"
+   ]
+  }
+ ],
+ "reglas_menores": [
+  "Explica las reglas con los mismos signos que usará el juego, una acción por frase, y no más de 20 s seguidos (6:11.0–6:30.8; 1:35.1).",
+  "Enseña la caída con quien se salva en el mismo cuadro y aguanta el hueco 0,3–0,5 s (25:25.12, 29:02.17).",
+  "Lo que hay que mirar para entender (cifra, premio) entra ≈1 s antes; una palabra suelta, a la vez (17:45.45; 13:18.17).",
+  "Si no se reconoce a quien sale, tarjeta de cara y nombre en sus planos en solitario; fuera en los generales (14:36.71, 18:45.86).",
+  "El contador, a ≥30 px de los bordes y con contorno o sombra: en blanco liso se pierde (2:47.83, 25:25.12).",
+  "Que el rótulo diga lo que la voz no dice (0:19.45, 0:25.2).",
+  "Un plano de espaldas vale si enfrente está lo que se mira (13:06.12, 30:00.80)."
+ ],
+ "por_decidir": [
+  {
+   "que": "Etiqueta del contador más pequeña",
+   "antes": "Juego.tsx: etiqueta al 40 % de la cifra (como el vídeo solo al principio)",
+   "despues": "30 % y 24 %, como en casi todo el vídeo",
+   "por_que_lucas": "pidió este contador «tal cual»"
+  },
+  {
+   "que": "Empuje lento en planos cortos de acción",
+   "antes": "decisión 3 de reto.md: zoom lento solo hacia un remate",
+   "despues": "≈3 %/s también en planos de ≈1,5 s de gente compitiendo, nunca sobre quien habla a cámara",
+   "por_que_lucas": "choca con su decisión; no se aplica"
+  },
+  {
+   "que": "X gris para la pérdida leve",
+   "antes": "solo X roja",
+   "despues": "misma forma en gris cuando se pierde una vida",
+   "por_que_lucas": "eligió la X; aquí solo cambia el color de un uso nuevo"
+  }
+ ],
+ "dudas": [
+  "Reparto por función: criterio de quien mira, un papel por plano; en la final muchos de reacción son también habla.",
+  "Los ≈120 cortes que el detector no ve están contados a ojo (±30).",
+  "Música y efectos no se han oído; los nombres de efecto del detector no son de fiar.",
+  "Cuento 11 huecos de música de ≥0,5 s (0,36/min) y reto.md dice 0,68/min para este vídeo: no sé con qué umbral se contó. No propongo cambiarlo.",
+  "No sé si los tres zooms de 6:58–7:02 y el cierre de 22:56 son de cámara o digitales.",
+  "El rojo de 0:50.42 puede ser en parte luz del decorado.",
+  "No sé cuánto del brillo de los corazones de 19:29 es luz real.",
+  "El chocolate de 25:48–25:50 parece retocado (tres huecos iguales en el caramelo); sin confirmar.",
+  "Los disparos con «≈» no están a 1 f.",
+  "Las fuentes son parecidas a ojo.",
+  "La duración de las mini-tarjetas sale del OCR: es un mínimo.",
+  "`tira.py` falla con el ffmpeg de este equipo (-vsync). No se ha tocado; se usó una copia temporal."
+ ]
+}
