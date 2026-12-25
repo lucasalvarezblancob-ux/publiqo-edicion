@@ -1,0 +1,4049 @@
+{
+ "video": {
+  "id": "zViswHE1zTo",
+  "titulo": "Viví Como un Aprendiz de Sumo en Japón",
+  "archivo": "2026-08-16_vivi-como-un-aprendiz-de-sumo-en-japon",
+  "canal": "ruben-holgado",
+  "creador": "Rubén Holgado",
+  "grupo": "dinamicos",
+  "tipo": "reto de dos días / viaje",
+  "fecha": "2026-08-16",
+  "fps": 29.97,
+  "duracion_s": 1289.9,
+  "duracion": "21:30",
+  "idioma": "español, con japonés e inglés subtitulados",
+  "hojas_vistas": "64, todas (32 por parte); además las 9 hojas de efectos y tiras propias en detalle/p1_* y p2_*",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–10:14.38 (f0–f18412), planos 1–180 del detector",
+    "segundos": 614.38,
+    "planos": 191
+   },
+   {
+    "n": 2,
+    "tramo": "10:14.38–21:29.89 (f18413–f38657), planos 181–349 del detector",
+    "segundos": 675.51,
+    "planos": 175
+   }
+  ],
+  "ficha_vieja": "base/refs/dinamicos/ruben-holgado/2026-08-16_aprendiz-de-sumo-japon.json",
+  "como_se_ha_medido": "Lo sumable se ha sumado y las medianas se han vuelto a calcular con los 366 planos. Cortes y gráficos, a 1 fotograma. Música y efectos: pistas medidas; nadie las ha oído."
+ },
+ "contexto": {
+  "de_que_va": "Rubén vive dos días en un establo de sumo de Tokio como aprendiz novato: entrena, friega, come, duerme allí y acaba peleando de verdad.",
+  "arco": "Gancho y tráiler (0:00–0:43) → cabecera y hoja de ruta (–1:56) → día 1: cinturón, entreno, combates, tareas, baño y comida (–10:14) → recado, cena de despedida, gimnasio y cama (–16:42) → día 2: entreno y pelea (–19:13) → moraleja con broma (–21:04) → despedida y pantalla final.",
+  "bloques": [
+   {
+    "bloque": "Gancho a cámara en casa con archivo",
+    "t": "0:00.00–0:24.79",
+    "segundos": 24.79,
+    "cortes": 16,
+    "cortes_min": 38.7,
+    "mediana_s": 1.4,
+    "max_s": 2.7
+   },
+   {
+    "bloque": "Tráiler de la promesa",
+    "t": "0:24.79–0:42.71",
+    "segundos": 17.92,
+    "cortes": 15,
+    "cortes_min": 50.2,
+    "mediana_s": 1.0,
+    "max_s": 3.0
+   },
+   {
+    "bloque": "Vuelta a casa, puerta y cabecera",
+    "t": "0:42.71–1:00.49",
+    "segundos": 17.78,
+    "cortes": 9,
+    "cortes_min": 30.4,
+    "mediana_s": 1.5,
+    "max_s": 4.57
+   },
+   {
+    "bloque": "Entrada al establo y respiraciones",
+    "t": "1:00.49–1:18.11",
+    "segundos": 17.62,
+    "cortes": 8,
+    "cortes_min": 27.2,
+    "mediana_s": 0.47,
+    "max_s": 10.74
+   },
+   {
+    "bloque": "Reglas, contador y hoja de ruta",
+    "t": "1:18.11–1:56.48",
+    "segundos": 38.37,
+    "cortes": 19,
+    "cortes_min": 29.7,
+    "mediana_s": 1.7,
+    "max_s": 6.74
+   },
+   {
+    "bloque": "Vestuario: el cinturón",
+    "t": "1:56.48–2:29.32",
+    "segundos": 32.83,
+    "cortes": 11,
+    "cortes_min": 20.1,
+    "mediana_s": 2.54,
+    "max_s": 6.67
+   },
+   {
+    "bloque": "Entrenamiento con Suji y el entrenador",
+    "t": "2:29.32–3:47.53",
+    "segundos": 78.21,
+    "cortes": 25,
+    "cortes_min": 19.2,
+    "mediana_s": 2.5,
+    "max_s": 8.81
+   },
+   {
+    "bloque": "Combates",
+    "t": "3:47.53–5:29.96",
+    "segundos": 102.44,
+    "cortes": 18,
+    "cortes_min": 10.5,
+    "mediana_s": 4.2,
+    "max_s": 19.85
+   },
+   {
+    "bloque": "Ritual, tortilla y charla de fútbol",
+    "t": "5:29.96–6:55.18",
+    "segundos": 85.22,
+    "cortes": 24,
+    "cortes_min": 16.9,
+    "mediana_s": 3.02,
+    "max_s": 8.88
+   },
+   {
+    "bloque": "Baño",
+    "t": "6:55.18–7:22.88",
+    "segundos": 27.69,
+    "cortes": 5,
+    "cortes_min": 10.8,
+    "mediana_s": 5.17,
+    "max_s": 12.61
+   },
+   {
+    "bloque": "Cocina y comida",
+    "t": "7:22.88–9:41.85",
+    "segundos": 138.97,
+    "cortes": 36,
+    "cortes_min": 15.5,
+    "mediana_s": 3.45,
+    "max_s": 12.45
+   },
+   {
+    "bloque": "Barriga, siesta y fregar",
+    "t": "9:41.85–10:14.38",
+    "segundos": 32.53,
+    "cortes": 5,
+    "cortes_min": 9.2,
+    "mediana_s": 7.34,
+    "max_s": 12.68
+   },
+   {
+    "bloque": "Cierre de fregar, bicis y reglas de los novatos",
+    "t": "10:14.38–10:50.55",
+    "segundos": 36.17,
+    "cortes": 11,
+    "cortes_min": 18.2,
+    "mediana_s": 2.74,
+    "max_s": 7.01
+   },
+   {
+    "bloque": "Súper: huevos, aceite y entrevista",
+    "t": "10:50.55–11:35.19",
+    "segundos": 44.64,
+    "cortes": 11,
+    "cortes_min": 14.8,
+    "mediana_s": 2.54,
+    "max_s": 12.41
+   },
+   {
+    "bloque": "Arreglarse y viaje a la cena",
+    "t": "11:35.19–12:22.54",
+    "segundos": 47.35,
+    "cortes": 14,
+    "cortes_min": 17.7,
+    "mediana_s": 2.92,
+    "max_s": 5.24
+   },
+   {
+    "bloque": "A cámara hacia el restaurante",
+    "t": "12:22.54–12:50.70",
+    "segundos": 28.16,
+    "cortes": 4,
+    "cortes_min": 8.5,
+    "mediana_s": 4.04,
+    "max_s": 18.39
+   },
+   {
+    "bloque": "Cena de retirada de Yuma y pirámide",
+    "t": "12:50.70–13:58.50",
+    "segundos": 67.8,
+    "cortes": 18,
+    "cortes_min": 15.9,
+    "mediana_s": 2.57,
+    "max_s": 14.95
+   },
+   {
+    "bloque": "Estiramientos de noche",
+    "t": "13:58.50–14:32.71",
+    "segundos": 34.2,
+    "cortes": 14,
+    "cortes_min": 24.6,
+    "mediana_s": 1.52,
+    "max_s": 5.47
+   },
+   {
+    "bloque": "Pesas: de 50 a 140 kg",
+    "t": "14:32.71–15:59.29",
+    "segundos": 86.59,
+    "cortes": 22,
+    "cortes_min": 15.2,
+    "mediana_s": 3.45,
+    "max_s": 9.71
+   },
+   {
+    "bloque": "A dormir: habitación y confesión en la cama",
+    "t": "15:59.29–16:42.30",
+    "segundos": 43.01,
+    "cortes": 11,
+    "cortes_min": 15.3,
+    "mediana_s": 2.44,
+    "max_s": 11.38
+   },
+   {
+    "bloque": "Negro, DÍA 2 y despertar",
+    "t": "16:42.30–17:07.96",
+    "segundos": 25.66,
+    "cortes": 8,
+    "cortes_min": 18.7,
+    "mediana_s": 1.94,
+    "max_s": 9.28
+   },
+   {
+    "bloque": "Último entreno, vendas y preparación",
+    "t": "17:07.96–17:50.37",
+    "segundos": 42.41,
+    "cortes": 14,
+    "cortes_min": 19.8,
+    "mediana_s": 3.0,
+    "max_s": 6.37
+   },
+   {
+    "bloque": "La pelea y la revancha",
+    "t": "17:50.37–19:13.49",
+    "segundos": 83.12,
+    "cortes": 3,
+    "cortes_min": 2.2,
+    "mediana_s": 14.35,
+    "max_s": 57.89
+   },
+   {
+    "bloque": "Reflexión: resumen del vídeo",
+    "t": "19:13.49–20:13.78",
+    "segundos": 60.29,
+    "cortes": 24,
+    "cortes_min": 23.9,
+    "mediana_s": 1.87,
+    "max_s": 8.34
+   },
+   {
+    "bloque": "Reflexión: el canal como prueba",
+    "t": "20:13.78–20:45.68",
+    "segundos": 31.9,
+    "cortes": 11,
+    "cortes_min": 20.7,
+    "mediana_s": 1.74,
+    "max_s": 8.54
+   },
+   {
+    "bloque": "Remate con la tortilla",
+    "t": "20:45.68–21:04.23",
+    "segundos": 18.55,
+    "cortes": 8,
+    "cortes_min": 25.9,
+    "mediana_s": 2.22,
+    "max_s": 3.44
+   },
+   {
+    "bloque": "Despedida y pantalla final",
+    "t": "21:04.23–21:29.89",
+    "segundos": 25.66,
+    "cortes": 2,
+    "cortes_min": 4.7,
+    "mediana_s": 12.83,
+    "max_s": 15.92
+   }
+  ],
+  "promesa": "«Dos días con un acceso prácticamente imposible»: vivir, dormir, comer y entrenar como ellos (0:24.79–0:42.71) y acabar con una pelea real contra el luchador que él escoja (1:50.34–1:56.48).",
+  "promesa_cumplida": "Se cumplen las dos del principio: la pelea contra quien él elija (17:50.37–18:48.26 y revancha 18:59.14–19:13.49) y la tortilla (20:54.82–21:04.23).",
+  "hilos": [
+   {
+    "hilo": "Tortilla de patatas",
+    "se_siembra": "5:44.9, como broma",
+    "vuelve": [
+     "5:46.95",
+     "7:36.92",
+     "10:21.98",
+     "10:51.75 (huevos)",
+     "11:35.19"
+    ],
+    "se_cumple": "20:54.82–21:04.23, y es el último chiste"
+   },
+   {
+    "hilo": "Pelea real",
+    "se_siembra": "1:50.34–1:56.48",
+    "vuelve": [
+     "3:47.53 (primeros combates)",
+     "17:13.93 (elige rival)"
+    ],
+    "se_cumple": "17:50.37–18:48.26 y revancha 18:59.14–19:13.49; pierde las dos"
+   },
+   {
+    "hilo": "El peso",
+    "se_siembra": "1:33.16",
+    "vuelve": [
+     "5:08.98",
+     "7:48.84",
+     "9:31.84",
+     "9:41.85",
+     "12:28.11",
+     "16:13.54"
+    ],
+    "se_cumple": "no se cierra con un número: no hay pesada final"
+   },
+   {
+    "hilo": "Los novatos hacen lo que nadie quiere",
+    "se_siembra": "0:42.71",
+    "vuelve": [
+     "1:45.54",
+     "5:32.30",
+     "6:46.31",
+     "9:56",
+     "10:43.58"
+    ],
+    "se_cumple": "es el tono de todo el día 1"
+   }
+  ],
+  "preguntas_abiertas": [
+   "¿A quién elegirá? Se contesta en 17:18.54.",
+   "¿Hará la tortilla? 20:54.82.",
+   "¿Cuánto engordará? No se contesta.",
+   "Al final abre otra: las olimpiadas del barro (21:22.33)."
+  ],
+  "lo_que_sostiene": "La jerarquía en la primera mitad (cada escena es una orden y su remate) y el contraste en la segunda (cena llena → calle a oscuras, pesas → cama en susurros, negro → despertar). La voz en off cose las escenas.",
+  "moraleja": "≈104 s (19:13.49–20:57.3): primero con planos del vídeo (25), luego con sus vídeos antiguos y sus números, y vuelve al dojo para cerrar con dos bromas.",
+  "a_quien_le_habla": "A alguien que no sabe nada de sumo; en la moraleja, a quien está a punto de dejar algo."
+ },
+ "planos": {
+  "detector": {
+   "planos": 349,
+   "cortes_min": 16.23,
+   "mediana_s": 2.5,
+   "media_s": 3.7,
+   "menos_1s": 43,
+   "mas_5s": 72
+  },
+  "reales": {
+   "planos": 366,
+   "segundos": 1289.89,
+   "cortes_por_minuto": 17.02,
+   "mediana_s": 2.44,
+   "media_s": 3.52,
+   "p10": 0.9,
+   "p90": 6.51,
+   "menos_1s": 44,
+   "mas_5s": 70,
+   "segundos_en_planos_mas_5s": 629.53,
+   "mas_10s": [
+    {
+     "t": "1:05.30",
+     "dur_s": 10.74
+    },
+    {
+     "t": "3:59.27",
+     "dur_s": 19.85
+    },
+    {
+     "t": "4:47.12",
+     "dur_s": 16.95
+    },
+    {
+     "t": "7:10.26",
+     "dur_s": 12.61
+    },
+    {
+     "t": "7:22.88",
+     "dur_s": 10.18
+    },
+    {
+     "t": "7:36.92",
+     "dur_s": 11.91
+    },
+    {
+     "t": "8:04.15",
+     "dur_s": 12.08
+    },
+    {
+     "t": "8:18.43",
+     "dur_s": 12.45
+    },
+    {
+     "t": "9:52.36",
+     "dur_s": 12.68
+    },
+    {
+     "t": "11:22.78",
+     "dur_s": 12.41
+    },
+    {
+     "t": "12:30.62",
+     "dur_s": 18.39
+    },
+    {
+     "t": "12:57.84",
+     "dur_s": 14.95
+    },
+    {
+     "t": "13:27.21",
+     "dur_s": 11.41
+    },
+    {
+     "t": "16:21.98",
+     "dur_s": 11.38
+    },
+    {
+     "t": "17:50.37",
+     "dur_s": 57.89
+    },
+    {
+     "t": "18:48.26",
+     "dur_s": 10.88
+    },
+    {
+     "t": "18:59.14",
+     "dur_s": 14.35
+    },
+    {
+     "t": "21:04.23",
+     "dur_s": 15.92
+    }
+   ],
+   "cuenta": "349 del detector − 5 falsos + 22 ocultos = 366"
+  },
+  "por_mitades": [
+   {
+    "parte": 1,
+    "planos": 191,
+    "cortes_por_minuto": 18.65,
+    "mediana_s": 2.2
+   },
+   {
+    "parte": 2,
+    "planos": 175,
+    "cortes_por_minuto": 15.54,
+    "mediana_s": 2.67
+   }
+  ],
+  "cortes_que_faltaban": {
+   "n": 22,
+   "seguros": [
+    {
+     "t": "0:09.11",
+     "f": 273,
+     "que": "busto en casa, salto de escala"
+    },
+    {
+     "t": "0:11.71",
+     "f": 351,
+     "que": "busto en casa, vuelve a abrir"
+    },
+    {
+     "t": "0:21.45",
+     "f": 643,
+     "que": "de la búsqueda en la tele al vídeo del fax"
+    },
+    {
+     "t": "0:44.21",
+     "f": 1325,
+     "que": "de pie con mochila, +20 %"
+    },
+    {
+     "t": "5:08.98",
+     "f": 9260,
+     "que": "«yo peso 180 kilos ¿y tú?», otra toma"
+    },
+    {
+     "t": "5:20.32",
+     "f": 9600,
+     "que": "agarre → proyección"
+    },
+    {
+     "t": "5:27.93",
+     "f": 9828,
+     "que": "selfie agotado: gira a cámara"
+    },
+    {
+     "t": "5:48.05",
+     "f": 10431,
+     "que": "«delicioso» → «tortilla española»"
+    },
+    {
+     "t": "7:06.69",
+     "f": 12788,
+     "que": "baño: de lavar espalda a hablar entre el vapor"
+    },
+    {
+     "t": "7:07.59",
+     "f": 12815,
+     "que": "salto dentro del vapor («le saco dos años»)"
+    },
+    {
+     "t": "8:31.81",
+     "f": 15339,
+     "que": "nevera, un paso más cerca"
+    },
+    {
+     "t": "9:44.45",
+     "f": 17516,
+     "que": "barriga: cerrado → abre el kimono"
+    },
+    {
+     "t": "10:23.62",
+     "f": 18690,
+     "que": "salto en la misma toma, con las bicis"
+    },
+    {
+     "t": "12:10.43",
+     "f": 21891,
+     "que": "la ficha sale empujada por el gag del pelo"
+    },
+    {
+     "t": "15:44.81",
+     "f": 28316,
+     "que": "mismo encuadre: Rubén se cambia por un globo"
+    },
+    {
+     "t": "16:13.54",
+     "f": 29177,
+     "que": "cama"
+    },
+    {
+     "t": "16:19.78",
+     "f": 29364,
+     "que": "cama"
+    },
+    {
+     "t": "16:21.98",
+     "f": 29430,
+     "que": "cama"
+    },
+    {
+     "t": "16:33.36",
+     "f": 29771,
+     "que": "cama"
+    },
+    {
+     "t": "16:39.63",
+     "f": 29959,
+     "que": "cama"
+    },
+    {
+     "t": "16:58.68",
+     "f": 30530,
+     "que": "selfie de la mañana"
+    },
+    {
+     "t": "17:41.93",
+     "f": 31826,
+     "que": "vendas en los dedos"
+    }
+   ],
+   "probables_sin_contar": [
+    {
+     "t": "5:33.27",
+     "por_que": "barriendo: salto muy pequeño de la escoba, puede ser un tropiezo de cámara"
+    },
+    {
+     "t": "20:37.44",
+     "por_que": "dentro de un clip de otro vídeo suyo"
+    }
+   ],
+   "dentro_de_una_ventana": [
+    "14:01.54",
+    "20:19.25",
+    "20:21.52"
+   ],
+   "nota": "La confesión de la cama (16:11.50, 30,8 s) son 6 trozos sin cambio de escala."
+  },
+  "cortes_que_no_lo_son": [
+   {
+    "t": "0:03.30",
+    "que": "Destello blanco de 2 f sobre el MISMO plano de archivo (0:02.80–0:03.90). El detector lo daba por corte."
+   },
+   {
+    "t": "0:06.04",
+    "que": "el subrayado amarillo de la cita avanza a saltos; no hay corte"
+   },
+   {
+    "t": "1:00.59",
+    "que": "bola de papel de la salida de la cabecera, dentro de la transición"
+   },
+   {
+    "t": "10:32.87",
+    "que": "entra una tira encima; el plano de base sigue"
+   },
+   {
+    "t": "20:40.97",
+    "que": "un único desplazamiento por las miniaturas del canal"
+   },
+   {
+    "t": "20:42.34",
+    "que": "un único desplazamiento por las miniaturas del canal"
+   },
+   {
+    "t": "20:42.81",
+    "que": "un único desplazamiento por las miniaturas del canal"
+   },
+   {
+    "t": "18:33.11",
+    "que": "la pelea de 57,89 s es una toma única; solo se mueve la cámara"
+   }
+  ],
+  "por_funcion": {
+   "accion": {
+    "n": 135,
+    "segundos": 550.58,
+    "pct_tiempo": 42.7,
+    "mediana_s": 3.0,
+    "min_s": 0.57,
+    "max_s": 57.89,
+    "empiezan_en": [
+     "0:24.79",
+     "0:30.13",
+     "0:34.43",
+     "0:35.27",
+     "0:36.37",
+     "0:37.24",
+     "0:39.71",
+     "0:52.82",
+     "0:54.02",
+     "1:19.01",
+     "1:25.75",
+     "1:31.22",
+     "1:39.57",
+     "1:52.05",
+     "1:53.21",
+     "1:56.48",
+     "2:11.26",
+     "2:15.37",
+     "2:19.04",
+     "2:22.64",
+     "2:24.68",
+     "2:38.12",
+     "2:41.53",
+     "2:44.83",
+     "2:46.20",
+     "2:52.14",
+     "3:00.15",
+     "3:12.19",
+     "3:13.79",
+     "3:16.00",
+     "3:18.43",
+     "3:21.57",
+     "3:23.40",
+     "3:29.58",
+     "3:31.38",
+     "3:51.56",
+     "3:59.27",
+     "4:19.13",
+     "4:25.13",
+     "4:34.91",
+     "4:40.61",
+     "4:47.12",
+     "5:15.08",
+     "5:17.75",
+     "5:20.32",
+     "5:29.96",
+     "5:32.30",
+     "5:33.67",
+     "5:36.70",
+     "5:38.91",
+     "5:40.97",
+     "6:55.18",
+     "7:00.35",
+     "7:22.88",
+     "8:32.35",
+     "9:27.30",
+     "9:31.84",
+     "9:37.98",
+     "10:05.04",
+     "10:12.38",
+     "10:14.38",
+     "10:17.58",
+     "10:25.93",
+     "10:28.63",
+     "10:34.57",
+     "10:50.55",
+     "10:53.29",
+     "11:35.19",
+     "11:37.70",
+     "11:38.70",
+     "11:40.53",
+     "11:43.27",
+     "11:48.51",
+     "11:50.91",
+     "11:53.71",
+     "11:58.42",
+     "12:02.79",
+     "12:13.30",
+     "12:17.94",
+     "12:22.54",
+     "12:50.70",
+     "13:20.83",
+     "13:58.50",
+     "14:04.94",
+     "14:09.85",
+     "14:26.13",
+     "14:32.71",
+     "14:37.34",
+     "14:40.45",
+     "14:43.38",
+     "14:47.32",
+     "14:52.52",
+     "14:58.73",
+     "15:02.47",
+     "15:14.35",
+     "15:19.69",
+     "15:30.60",
+     "15:36.30",
+     "15:40.94",
+     "15:48.28",
+     "16:49.81",
+     "16:52.04",
+     "16:54.65",
+     "16:56.28",
+     "17:09.76",
+     "17:13.93",
+     "17:21.54",
+     "17:27.35",
+     "17:35.29",
+     "17:50.37",
+     "18:59.14",
+     "19:13.49",
+     "19:26.73",
+     "19:27.73",
+     "19:28.77",
+     "19:31.80",
+     "19:32.94",
+     "19:34.87",
+     "19:36.51",
+     "19:39.88",
+     "19:42.35",
+     "19:45.62",
+     "19:48.22",
+     "19:50.02",
+     "19:51.52",
+     "19:56.30",
+     "19:57.70",
+     "20:02.53",
+     "20:03.64",
+     "20:07.37",
+     "20:10.48",
+     "20:13.78",
+     "20:45.68",
+     "20:47.68",
+     "20:53.29"
+    ],
+    "para_que": "Lo que hacen, mientras la off lo resume o sin voz. Aquí están los momentos fuertes.",
+    "parte_1": {
+     "n": 60,
+     "segundos": 227.69
+    },
+    "parte_2": {
+     "n": 75,
+     "segundos": 322.89
+    }
+   },
+   "habla": {
+    "n": 98,
+    "segundos": 408.24,
+    "pct_tiempo": 31.6,
+    "mediana_s": 2.72,
+    "min_s": 0.53,
+    "max_s": 18.39,
+    "empiezan_en": [
+     "0:00.00",
+     "0:07.31",
+     "0:09.11",
+     "0:11.71",
+     "0:14.68",
+     "0:18.12",
+     "0:22.29",
+     "0:23.66",
+     "0:42.71",
+     "0:44.21",
+     "0:48.25",
+     "1:02.53",
+     "1:29.92",
+     "1:48.88",
+     "2:21.37",
+     "2:57.91",
+     "3:25.37",
+     "3:35.98",
+     "3:40.29",
+     "3:42.06",
+     "3:47.53",
+     "5:04.07",
+     "5:08.11",
+     "5:08.98",
+     "5:10.71",
+     "5:22.12",
+     "5:27.93",
+     "5:46.95",
+     "5:48.05",
+     "5:48.98",
+     "5:52.55",
+     "5:54.75",
+     "6:02.53",
+     "6:09.84",
+     "6:27.15",
+     "6:40.43",
+     "6:46.31",
+     "7:06.69",
+     "7:07.59",
+     "7:33.05",
+     "7:36.92",
+     "7:53.74",
+     "8:01.41",
+     "8:04.15",
+     "8:18.43",
+     "8:30.88",
+     "8:31.81",
+     "8:37.65",
+     "8:40.85",
+     "8:42.02",
+     "8:49.53",
+     "8:53.70",
+     "8:59.61",
+     "9:04.84",
+     "9:09.45",
+     "9:15.09",
+     "9:20.86",
+     "9:24.56",
+     "9:25.87",
+     "9:41.85",
+     "9:44.45",
+     "10:20.32",
+     "10:23.62",
+     "10:58.39",
+     "11:07.23",
+     "11:12.24",
+     "11:12.81",
+     "11:14.04",
+     "11:16.58",
+     "11:22.78",
+     "12:28.11",
+     "12:30.62",
+     "12:57.84",
+     "13:43.99",
+     "13:45.69",
+     "13:49.86",
+     "13:53.10",
+     "14:18.79",
+     "14:20.66",
+     "15:33.63",
+     "15:50.38",
+     "15:57.56",
+     "16:01.09",
+     "16:03.13",
+     "16:05.56",
+     "16:07.60",
+     "16:11.50",
+     "16:13.54",
+     "16:19.78",
+     "16:21.98",
+     "16:33.36",
+     "16:39.63",
+     "16:57.62",
+     "16:58.68",
+     "17:40.23",
+     "17:41.93",
+     "18:48.26",
+     "21:04.23"
+    ],
+    "para_que": "Él a cámara y las conversaciones con subtítulo; se acortan con saltos en la misma toma.",
+    "parte_1": {
+     "n": 61,
+     "segundos": 216.28
+    },
+    "parte_2": {
+     "n": 37,
+     "segundos": 191.96
+    }
+   },
+   "detalle_nombrado": {
+    "n": 63,
+    "segundos": 133.53,
+    "pct_tiempo": 10.4,
+    "mediana_s": 1.67,
+    "min_s": 0.37,
+    "max_s": 8.81,
+    "empiezan_en": [
+     "0:02.80",
+     "0:03.90",
+     "0:31.56",
+     "0:33.10",
+     "0:35.87",
+     "0:45.45",
+     "1:16.04",
+     "1:16.41",
+     "1:16.81",
+     "1:17.18",
+     "1:17.58",
+     "1:36.03",
+     "1:41.94",
+     "1:43.57",
+     "1:45.54",
+     "1:46.41",
+     "1:47.01",
+     "2:29.32",
+     "3:03.12",
+     "3:05.85",
+     "3:09.06",
+     "3:33.48",
+     "7:48.84",
+     "7:57.44",
+     "8:16.23",
+     "8:47.03",
+     "9:19.06",
+     "9:35.64",
+     "10:32.30",
+     "10:36.57",
+     "10:43.58",
+     "10:45.75",
+     "10:54.45",
+     "12:54.97",
+     "12:56.34",
+     "12:57.08",
+     "13:17.33",
+     "13:22.80",
+     "13:25.57",
+     "13:38.62",
+     "13:46.59",
+     "13:47.49",
+     "15:11.18",
+     "15:59.29",
+     "17:18.54",
+     "17:33.72",
+     "17:38.76",
+     "17:45.43",
+     "17:47.37",
+     "19:58.80",
+     "20:00.23",
+     "20:01.00",
+     "20:22.32",
+     "20:23.99",
+     "20:29.13",
+     "20:29.83",
+     "20:31.43",
+     "20:32.86",
+     "20:34.77",
+     "20:36.50",
+     "20:38.77",
+     "20:54.82",
+     "20:56.46"
+    ],
+    "para_que": "Enseña justo la palabra que se dice.",
+    "parte_1": {
+     "n": 28,
+     "segundos": 53.52
+    },
+    "parte_2": {
+     "n": 35,
+     "segundos": 80.01
+    }
+   },
+   "reaccion": {
+    "n": 23,
+    "segundos": 43.81,
+    "pct_tiempo": 3.4,
+    "mediana_s": 1.17,
+    "min_s": 0.5,
+    "max_s": 6.44,
+    "empiezan_en": [
+     "1:18.11",
+     "2:13.80",
+     "3:19.63",
+     "3:54.30",
+     "6:30.19",
+     "6:31.06",
+     "6:31.92",
+     "6:33.99",
+     "8:00.01",
+     "8:00.65",
+     "9:07.05",
+     "14:14.25",
+     "14:14.89",
+     "14:15.49",
+     "14:16.56",
+     "14:17.72",
+     "14:31.44",
+     "14:32.20",
+     "15:29.40",
+     "17:25.54",
+     "19:21.83",
+     "20:57.56",
+     "21:00.79"
+    ],
+    "para_que": "Caras que contestan sin hablar, casi siempre en serie.",
+    "parte_1": {
+     "n": 11,
+     "segundos": 23.42
+    },
+    "parte_2": {
+     "n": 12,
+     "segundos": 20.39
+    }
+   },
+   "gracia": {
+    "n": 21,
+    "segundos": 56.22,
+    "pct_tiempo": 4.4,
+    "mediana_s": 1.84,
+    "min_s": 0.57,
+    "max_s": 12.68,
+    "empiezan_en": [
+     "0:12.88",
+     "0:16.72",
+     "0:18.79",
+     "0:21.45",
+     "0:46.41",
+     "1:35.43",
+     "2:00.49",
+     "2:01.32",
+     "2:07.99",
+     "6:14.21",
+     "6:16.11",
+     "6:20.68",
+     "6:23.68",
+     "8:02.98",
+     "8:03.58",
+     "9:52.36",
+     "12:10.43",
+     "15:44.81",
+     "15:46.65",
+     "15:47.21",
+     "20:50.12"
+    ],
+    "para_que": "Planos que están solo para el chiste.",
+    "parte_1": {
+     "n": 16,
+     "segundos": 46.71
+    },
+    "parte_2": {
+     "n": 5,
+     "segundos": 9.51
+    }
+   },
+   "sitio": {
+    "n": 14,
+    "segundos": 33.07,
+    "pct_tiempo": 2.6,
+    "mediana_s": 1.7,
+    "min_s": 0.77,
+    "max_s": 10.74,
+    "empiezan_en": [
+     "0:01.40",
+     "0:25.79",
+     "0:27.49",
+     "0:29.23",
+     "0:37.80",
+     "0:38.94",
+     "1:00.49",
+     "1:05.30",
+     "1:50.34",
+     "10:51.75",
+     "12:49.00",
+     "13:12.79",
+     "16:48.44",
+     "17:07.96"
+    ],
+    "para_que": "1–2 s al llegar o al cambiar de momento.",
+    "parte_1": {
+     "n": 9,
+     "segundos": 22.12
+    },
+    "parte_2": {
+     "n": 5,
+     "segundos": 10.94
+    }
+   },
+   "dato": {
+    "n": 7,
+    "segundos": 30.76,
+    "pct_tiempo": 2.4,
+    "mediana_s": 2.97,
+    "min_s": 1.87,
+    "max_s": 11.41,
+    "empiezan_en": [
+     "0:04.60",
+     "1:33.16",
+     "1:37.70",
+     "12:07.46",
+     "13:27.21",
+     "14:00.77",
+     "20:40.31"
+    ],
+    "para_que": "Gráficos y páginas que explican o prueban.",
+    "parte_1": {
+     "n": 3,
+     "segundos": 6.84
+    },
+    "parte_2": {
+     "n": 4,
+     "segundos": 23.92
+    }
+   },
+   "transicion": {
+    "n": 4,
+    "segundos": 21.05,
+    "pct_tiempo": 1.6,
+    "mediana_s": 4.82,
+    "min_s": 1.67,
+    "max_s": 9.74,
+    "empiezan_en": [
+     "0:55.32",
+     "0:56.99",
+     "16:42.30",
+     "21:20.15"
+    ],
+    "para_que": "Cabecera, negro del día 2 y pantalla final.",
+    "parte_1": {
+     "n": 2,
+     "segundos": 5.17
+    },
+    "parte_2": {
+     "n": 2,
+     "segundos": 15.88
+    }
+   },
+   "respiro": {
+    "n": 1,
+    "segundos": 12.61,
+    "pct_tiempo": 1.0,
+    "mediana_s": 12.61,
+    "min_s": 12.61,
+    "max_s": 12.61,
+    "empiezan_en": [
+     "7:10.26"
+    ],
+    "para_que": "Un solo plano largo sin nada que contar: el baño.",
+    "parte_1": {
+     "n": 1,
+     "segundos": 12.61
+    },
+    "parte_2": {
+     "n": 0,
+     "segundos": 0
+    }
+   }
+  },
+  "criterio": "Cada plano cuenta una vez, por lo que hace en su frase. «Detalle nombrado» = enseña justo lo que se dice. «Gracia» = está solo para el chiste. «Habla» incluye las conversaciones subtituladas y sus jump cuts. Los porcentajes salen de los segundos de la lista de planos reales. Los planos de la moraleja cuentan como acción, salvo los que caen en su palabra; los clips y páginas de vídeos antiguos, como detalle nombrado o dato.",
+  "palabra_que_dispara": {
+   "regla": "En listas y nombres propios el corte cae en la palabra o hasta 13 f antes (un caso, 23). En una frase explicada entra al empezar la frase, cerca de 1 s antes de su palabra clave.",
+   "adelanto_f": {
+    "n": 72,
+    "mediana_f": 14.0,
+    "min_f": -43,
+    "max_f": 58
+   },
+   "por_clase": {
+    "nombre o lista": {
+     "n": 35,
+     "mediana_f": 6,
+     "min_f": -4,
+     "max_f": 23
+    },
+    "frase": {
+     "n": 36,
+     "mediana_f": 29.5,
+     "min_f": 14,
+     "max_f": 58
+    },
+    "tarde": {
+     "n": 1,
+     "mediana_f": -43,
+     "min_f": -43,
+     "max_f": -43
+    }
+   },
+   "medidos": [
+    {
+     "t": "0:03.90",
+     "palabra": "sacrificio",
+     "adelanto_f": 0,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:04.60",
+     "palabra": "reglas",
+     "adelanto_f": 2,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:12.88",
+     "palabra": "asociación",
+     "adelanto_f": 11,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:30.13",
+     "palabra": "casa",
+     "adelanto_f": 6,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:31.56",
+     "palabra": "dormiremos",
+     "adelanto_f": 4,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:33.10",
+     "palabra": "comeremos",
+     "adelanto_f": 2,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:34.43",
+     "palabra": "entrenaremos",
+     "adelanto_f": 6,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:35.87",
+     "palabra": "mejores",
+     "adelanto_f": 6,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:36.37",
+     "palabra": "luchadores",
+     "adelanto_f": -1,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "0:45.45",
+     "palabra": "nadie",
+     "adelanto_f": 9,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "1:36.03",
+     "palabra": "asociación",
+     "adelanto_f": 5,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "1:46.41",
+     "palabra": "novatos",
+     "adelanto_f": 6,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "1:47.01",
+     "palabra": "dormiremos",
+     "adelanto_f": 9,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "1:50.34",
+     "palabra": "último",
+     "adelanto_f": 7,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "2:29.32",
+     "palabra": "Suji",
+     "adelanto_f": 4,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "2:44.83",
+     "palabra": "estiramientos",
+     "adelanto_f": -1,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "3:18.43",
+     "palabra": "empujar",
+     "adelanto_f": 4,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "5:36.70",
+     "palabra": "Ruji",
+     "adelanto_f": 2,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "8:47.03",
+     "palabra": "setas",
+     "adelanto_f": -4,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "9:27.30",
+     "palabra": "Rush",
+     "adelanto_f": 6,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "1:33.16",
+     "palabra": "pesando",
+     "adelanto_f": 20,
+     "clase": "frase"
+    },
+    {
+     "t": "1:39.57",
+     "palabra": "aprenderemos",
+     "adelanto_f": 19,
+     "clase": "frase"
+    },
+    {
+     "t": "1:43.57",
+     "palabra": "kilillos",
+     "adelanto_f": 18,
+     "clase": "frase"
+    },
+    {
+     "t": "1:45.54",
+     "palabra": "tareas",
+     "adelanto_f": 14,
+     "clase": "frase"
+    },
+    {
+     "t": "1:53.21",
+     "palabra": "pelea",
+     "adelanto_f": 15,
+     "clase": "frase"
+    },
+    {
+     "t": "2:46.20",
+     "palabra": "shiko",
+     "adelanto_f": 34,
+     "clase": "frase"
+    },
+    {
+     "t": "2:52.14",
+     "palabra": "levantar",
+     "adelanto_f": 14,
+     "clase": "frase"
+    },
+    {
+     "t": "3:03.12",
+     "palabra": "espíritus",
+     "adelanto_f": 58,
+     "clase": "frase"
+    },
+    {
+     "t": "3:05.85",
+     "palabra": "combates",
+     "adelanto_f": 28,
+     "clase": "frase"
+    },
+    {
+     "t": "3:09.06",
+     "palabra": "respiraban",
+     "adelanto_f": 38,
+     "clase": "frase"
+    },
+    {
+     "t": "3:13.79",
+     "palabra": "empuje",
+     "adelanto_f": 53,
+     "clase": "frase"
+    },
+    {
+     "t": "3:33.48",
+     "palabra": "entrenador",
+     "adelanto_f": 14,
+     "clase": "frase"
+    },
+    {
+     "t": "3:54.30",
+     "palabra": "miráramos",
+     "adelanto_f": 37,
+     "clase": "frase"
+    },
+    {
+     "t": "5:29.96",
+     "palabra": "ritual",
+     "adelanto_f": 19,
+     "clase": "frase"
+    },
+    {
+     "t": "5:33.67",
+     "palabra": "barrer",
+     "adelanto_f": 48,
+     "clase": "frase"
+    },
+    {
+     "t": "5:38.91",
+     "palabra": "sal",
+     "adelanto_f": 42,
+     "clase": "frase"
+    },
+    {
+     "t": "8:16.23",
+     "palabra": "nevera",
+     "adelanto_f": 17,
+     "clase": "frase"
+    },
+    {
+     "t": "9:35.64",
+     "palabra": "peso",
+     "adelanto_f": 28,
+     "clase": "frase"
+    },
+    {
+     "t": "9:19.06",
+     "palabra": "cocina",
+     "adelanto_f": -43,
+     "clase": "tarde"
+    },
+    {
+     "t": "10:32.30",
+     "palabra": "viven",
+     "adelanto_f": 10,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "10:32.87",
+     "palabra": "entrenan",
+     "adelanto_f": 6,
+     "clase": "nombre o lista",
+     "nota": "la tira entra encima, sin corte"
+    },
+    {
+     "t": "10:33.40",
+     "palabra": "comen",
+     "adelanto_f": 7,
+     "clase": "nombre o lista",
+     "nota": "la tira entra encima, sin corte"
+    },
+    {
+     "t": "10:33.73",
+     "palabra": "descansan",
+     "adelanto_f": 4,
+     "clase": "nombre o lista",
+     "nota": "la tira entra encima, sin corte"
+    },
+    {
+     "t": "10:51.75",
+     "palabra": "patatas",
+     "adelanto_f": 10,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "12:10.43",
+     "palabra": "chonmage",
+     "adelanto_f": 10,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "12:54.97",
+     "palabra": "platos",
+     "adelanto_f": 23,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "12:56.34",
+     "palabra": "platos",
+     "adelanto_f": 4,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "12:57.08",
+     "palabra": "platos",
+     "adelanto_f": 4,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "13:17.33",
+     "palabra": "28",
+     "adelanto_f": 11,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "13:45.69",
+     "palabra": "cena",
+     "adelanto_f": 13,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "17:38.76",
+     "palabra": "momento",
+     "adelanto_f": 6,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "20:00.23",
+     "palabra": "comida",
+     "adelanto_f": 8,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "20:01.00",
+     "palabra": "sacrificio",
+     "adelanto_f": 4,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "20:29.83",
+     "palabra": "vídeos",
+     "adelanto_f": 2,
+     "clase": "nombre o lista"
+    },
+    {
+     "t": "11:38.70",
+     "palabra": "guapos",
+     "adelanto_f": 24,
+     "clase": "frase"
+    },
+    {
+     "t": "13:22.80",
+     "palabra": "sacrificados",
+     "adelanto_f": 47,
+     "clase": "frase"
+    },
+    {
+     "t": "13:25.57",
+     "palabra": "mejores",
+     "adelanto_f": 29,
+     "clase": "frase"
+    },
+    {
+     "t": "13:38.62",
+     "palabra": "yuma",
+     "adelanto_f": 32,
+     "clase": "frase"
+    },
+    {
+     "t": "13:58.50",
+     "palabra": "preparados",
+     "adelanto_f": 35,
+     "clase": "frase"
+    },
+    {
+     "t": "14:00.77",
+     "palabra": "flexibilidad",
+     "adelanto_f": 43,
+     "clase": "frase"
+    },
+    {
+     "t": "14:04.94",
+     "palabra": "tiesos",
+     "adelanto_f": 32,
+     "clase": "frase"
+    },
+    {
+     "t": "14:37.34",
+     "palabra": "mancuernas",
+     "adelanto_f": 23,
+     "clase": "frase"
+    },
+    {
+     "t": "17:09.76",
+     "palabra": "ayunas",
+     "adelanto_f": 44,
+     "clase": "frase"
+    },
+    {
+     "t": "17:18.54",
+     "palabra": "ruggi",
+     "adelanto_f": 29,
+     "clase": "frase"
+    },
+    {
+     "t": "17:27.35",
+     "palabra": "hora",
+     "adelanto_f": 40,
+     "clase": "frase"
+    },
+    {
+     "t": "17:33.72",
+     "palabra": "sudor",
+     "adelanto_f": 35,
+     "clase": "frase"
+    },
+    {
+     "t": "17:35.29",
+     "palabra": "vestidas",
+     "adelanto_f": 40,
+     "clase": "frase"
+    },
+    {
+     "t": "17:40.23",
+     "palabra": "vendas",
+     "adelanto_f": 17,
+     "clase": "frase"
+    },
+    {
+     "t": "19:51.52",
+     "palabra": "entrenar",
+     "adelanto_f": 34,
+     "clase": "frase"
+    },
+    {
+     "t": "19:58.80",
+     "palabra": "entrenamiento",
+     "adelanto_f": 24,
+     "clase": "frase"
+    },
+    {
+     "t": "20:22.32",
+     "palabra": "ahorros",
+     "adelanto_f": 30,
+     "clase": "frase"
+    },
+    {
+     "t": "20:54.82",
+     "palabra": "tortillas",
+     "adelanto_f": 27,
+     "clase": "frase"
+    }
+   ],
+   "nota": "Positivo = la imagen va por delante. Inicio de palabra de Whisper: ±2–3 f. La clase y la palabra clave las elegí yo: la frontera entre las dos clases es orientativa."
+  },
+  "como_elige_entre_tomas": [
+   "El momento fuerte, en la toma en que se ven el principio y el final, sin trocear: 3:59.27 (19,85 s), 4:47.12 (16,95 s), 17:50.37 (57,89 s).",
+   "Con Rubén dentro de la acción y al lado del luchador: 2:46.20–2:57.91, 3:13.79, 14:00.17.",
+   "Para una cara, un trozo a ×2–×2,5 de la misma toma: 6:30.19, 8:00.01, 9:07.05, 14:14.25, 14:31.44.",
+   "Aguanta la toma fea si la frase o la reacción es buena: 5:04.07, 5:54.75, 16:01.09, 16:07.60.",
+   "En las pesas, cada levantamiento completo desde que agarra hasta que suelta: 14:52.52, 15:02.47, 15:19.69.",
+   "En la moraleja, el plano en que se ve lo que dice: 19:39.88 «desde fuera», 20:50.12 «no es lo mío» en el suelo."
+  ],
+  "repeticiones": [
+   {
+    "que": "Tren entre dos luchadores",
+    "donde": "0:25.79, 1:45.54, 12:13.30 y 19:32.94",
+    "por_que": "tráiler, hoja de ruta, su sitio y moraleja"
+   },
+   {
+    "que": "Huevos en el súper",
+    "donde": "0:45.45 y 1:46.41",
+    "por_que": "«lo que nadie quiere hacer» y «las tareas de los novatos»: misma idea"
+   },
+   {
+    "que": "Dormitorio",
+    "donde": "0:31.56 y 1:47.01",
+    "por_que": "misma palabra: «dormiremos»"
+   },
+   {
+    "que": "General del dojo",
+    "donde": "0:27.49 y 1:50.34",
+    "por_que": "sitio de la pelea"
+   },
+   {
+    "que": "Rubén de perfil mirando",
+    "donde": "0:29.23 y 1:18.11",
+    "por_que": "en el tráiler, sin contexto; luego, en su momento real"
+   },
+   {
+    "que": "Nuca de Rubén ante el dojo",
+    "donde": "3:19.63 y 3:54.30",
+    "por_que": "misma toma partida: «hay que ser bueno en esto» y «miráramos a los veteranos»"
+   },
+   {
+    "que": "Andando entre autobuses",
+    "donde": "12:17.94 y 19:45.62",
+    "por_que": "moraleja"
+   },
+   {
+    "que": "General del dojo",
+    "donde": "17:07.96 y 19:50.02",
+    "por_que": "moraleja"
+   }
+  ],
+  "repeticiones_resumen": "8 imágenes repetidas. Cuatro juntan el tráiler con la hoja de ruta de después de la cabecera; en la moraleja solo he reconocido 3 planos ya usados de 25."
+ },
+ "planos_vacios": {
+  "criterio": "Cuento todo plano o trozo de plano ≥ 0,5 s de suelo, pared, techo, pasillo, cielo, vapor, espaldas o sin nadie. Son trozos: varios están dentro de un plano más largo. El negro también cuenta.",
+  "total": {
+   "todos": 53,
+   "segundos": 149.03,
+   "pct_del_video": 11.6,
+   "por_minuto": 2.5
+  },
+  "por_clase": {
+   "espaldas": {
+    "n": 38,
+    "segundos": 111.66
+   },
+   "pared": {
+    "n": 1,
+    "segundos": 1.0
+   },
+   "vapor": {
+    "n": 1,
+    "segundos": 7.61
+   },
+   "sin persona": {
+    "n": 9,
+    "segundos": 18.45
+   },
+   "negro": {
+    "n": 2,
+    "segundos": 4.37
+   },
+   "techo": {
+    "n": 2,
+    "segundos": 5.94
+   }
+  },
+  "por_veredicto": {
+   "admitido": {
+    "n": 45,
+    "segundos": 121.0
+   },
+   "dudoso": {
+    "n": 7,
+    "segundos": 26.23
+   },
+   "fallo": {
+    "n": 1,
+    "segundos": 1.8
+   }
+  },
+  "para_lucas": "En 21 minutos hay 53 trozos (149,03 s), pero 38 son espaldas. Sin nadie en cuadro solo hay 9 (18,45 s): el más largo dura 2,77 s. Un fallo claro (la nevera con techo de 9:19.06) y 7 dudosos. No hay ni un plano de cielo, de suelo ni de fachada sola.",
+  "lectura": [
+   "La espalda se perdona cuando detrás de la nuca hay gente de frente (3:54.30, 19:39.88, 20:47.68) o cuando se ve ir a un sitio nuevo (10:51.75, 12:49.00).",
+   "No se perdona cuando solo hay nucas y calle: 12:24, 4 s; 11:35.19, 2,5 s.",
+   "Un objeto sin nadie dice qué se ha nombrado (arroz, cartel, calendario) o que ha pasado el tiempo (mesa vacía, reloj, cuarto a oscuras).",
+   "Los trozos casi negros o de techo (16:01.09, 16:07.60) valen por el sonido y porque son un accidente gracioso."
+  ],
+  "censo": [
+   {
+    "t": "0:29.23",
+    "fin": "0:30.13",
+    "dur_s": 0.9,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén de perfil trasero, sentado, y el dojo entero delante",
+    "que_se_dice": "«viviremos dentro de…»",
+    "veredicto": "admitido",
+    "por_que": "él es el borde del cuadro; lo que se enseña es el sitio y va en la frase del sitio"
+   },
+   {
+    "t": "0:37.80",
+    "fin": "0:38.94",
+    "dur_s": 1.13,
+    "tipo": "espaldas",
+    "que_se_ve": "cuatro kimonos bajando las escaleras del metro",
+    "que_se_dice": "«para descubrir cómo es realmente»",
+    "veredicto": "admitido",
+    "por_que": "imagen rara y con gente: kimonos en el metro. Dura 1,1 s"
+   },
+   {
+    "t": "1:00.49",
+    "fin": "1:02.53",
+    "dur_s": 2.04,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén entra a oscuras en el establo",
+    "que_se_dice": "nadie habla; sin música",
+    "veredicto": "admitido",
+    "por_que": "entrada a un sitio nuevo. Se le sigue de espaldas porque la cámara descubre a la vez que él"
+   },
+   {
+    "t": "1:05.30",
+    "fin": "1:16.04",
+    "dur_s": 10.74,
+    "tipo": "espaldas",
+    "que_se_ve": "pasillo → puerta → dojo lleno → se sienta",
+    "que_se_dice": "off: «Nada más entrar el maestro nos dijo que nos sentáramos…»",
+    "veredicto": "admitido",
+    "por_que": "es un plano-descubrimiento: a los 2 s se abre la puerta y aparecen los luchadores. La off cuenta justo esa entrada"
+   },
+   {
+    "t": "1:17.58",
+    "fin": "1:18.11",
+    "dur_s": 0.53,
+    "tipo": "espaldas",
+    "que_se_ve": "luchador apoyado contra la pared",
+    "que_se_dice": "«…muchas respiraciones»",
+    "veredicto": "admitido",
+    "por_que": "último golpe de la ráfaga; lo que se enseña es el agotamiento"
+   },
+   {
+    "t": "1:18.11",
+    "fin": "1:19.01",
+    "dur_s": 0.9,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén de perfil mirando",
+    "que_se_dice": "nadie habla",
+    "veredicto": "admitido",
+    "por_que": "reacción: quién está oyendo esas respiraciones"
+   },
+   {
+    "t": "1:36.03",
+    "fin": "1:37.70",
+    "dur_s": 1.67,
+    "tipo": "espaldas",
+    "que_se_ve": "el entrenador de espaldas ante todo el dojo",
+    "que_se_dice": "«la asociación de sumo nos ha dado permiso»",
+    "veredicto": "admitido",
+    "por_que": "composición de «quien manda»: ancho, centrado y con todos de frente"
+   },
+   {
+    "t": "1:37.70",
+    "fin": "1:39.57",
+    "dur_s": 1.87,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén de espaldas con el cinturón, luchadores alrededor",
+    "que_se_dice": "«para entrenar con ellos dos días» + «2 DÍAS»",
+    "veredicto": "admitido",
+    "por_que": "el cinturón solo se ve por detrás y el rótulo tapa el centro"
+   },
+   {
+    "t": "2:24.68",
+    "fin": "2:29.32",
+    "dur_s": 4.64,
+    "tipo": "espaldas",
+    "que_se_ve": "salen al patio, Rubén de perfil",
+    "que_se_dice": "ruido del sitio; sin música",
+    "veredicto": "dudoso",
+    "por_que": "4,64 s de paso sin nada que ver más que «ya voy vestido así por la calle»; es el hueco más flojo del bloque"
+   },
+   {
+    "t": "3:19.63",
+    "fin": "3:21.57",
+    "dur_s": 1.94,
+    "tipo": "espaldas",
+    "que_se_ve": "nuca de Rubén y un combate al fondo",
+    "que_se_dice": "«tienes que ser extremadamente bueno en ello»",
+    "veredicto": "admitido",
+    "por_que": "el combate está enfocado delante de él"
+   },
+   {
+    "t": "3:54.30",
+    "fin": "3:59.27",
+    "dur_s": 4.97,
+    "tipo": "espaldas",
+    "que_se_ve": "la misma toma, más larga",
+    "que_se_dice": "«nos dijo que miráramos a los veteranos»",
+    "veredicto": "admitido",
+    "por_que": "la frase es literalmente «mirar»"
+   },
+   {
+    "t": "5:08.98",
+    "fin": "5:15.08",
+    "dur_s": 6.11,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén de medio perfil trasero, el luchador de 180 kg de frente",
+    "que_se_dice": "«yo peso 180 kilos ¿y tú?» / «77»",
+    "veredicto": "admitido",
+    "por_que": "el protagonista del chiste es el otro, que está de frente"
+   },
+   {
+    "t": "6:55.18",
+    "fin": "6:56.18",
+    "dur_s": 1.0,
+    "tipo": "pared",
+    "que_se_ve": "media pantalla de puerta blanca y un luchador en el vapor",
+    "que_se_dice": "nadie habla",
+    "veredicto": "admitido",
+    "por_que": "un segundo después Rubén se asoma y mira a cámara: la pared es la cortina del chiste"
+   },
+   {
+    "t": "7:10.26",
+    "fin": "7:15.27",
+    "dur_s": 5.0,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén entra en la bañera de espaldas",
+    "que_se_dice": "nadie habla; música a −26 dB",
+    "veredicto": "admitido",
+    "por_que": "al sentarse quedan los tres en fila. Se deja entero porque el remate es el encuadre final"
+   },
+   {
+    "t": "7:15.27",
+    "fin": "7:22.88",
+    "dur_s": 7.61,
+    "tipo": "vapor",
+    "que_se_ve": "tres cabezas entre el vapor, casi sin contraste",
+    "que_se_dice": "«vamos a ver qué vamos a comer» (off, al final)",
+    "veredicto": "admitido",
+    "por_que": "único respiro del tramo; dura 7,6 s y funciona por lo absurdo de los tres quietos"
+   },
+   {
+    "t": "7:23.88",
+    "fin": "7:30.45",
+    "dur_s": 6.57,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén cruza la cocina en kimono",
+    "que_se_dice": "sonido del sitio",
+    "veredicto": "dudoso",
+    "por_que": "6,6 s de paseo que solo se justifican por llegar a la olla; se podría cortar a la mitad"
+   },
+   {
+    "t": "7:30.88",
+    "fin": "7:33.05",
+    "dur_s": 2.17,
+    "tipo": "sin persona",
+    "que_se_ve": "la olla de chanko",
+    "que_se_dice": "«se hace con pasta de soja» / «delicioso :D»",
+    "veredicto": "admitido",
+    "por_que": "detalle nombrado con texto"
+   },
+   {
+    "t": "7:51.07",
+    "fin": "7:53.74",
+    "dur_s": 2.67,
+    "tipo": "sin persona",
+    "que_se_ve": "la arrocera abierta",
+    "que_se_dice": "«arroz blanco» (azul y luego blanco)",
+    "veredicto": "admitido",
+    "por_que": "detalle nombrado; la cámara llega sin cortar desde quien lo dice"
+   },
+   {
+    "t": "8:16.23",
+    "fin": "8:18.43",
+    "dur_s": 2.2,
+    "tipo": "sin persona",
+    "que_se_ve": "cartel de la nevera con las normas de comida",
+    "que_se_dice": "«esto que tiene en la nevera es una locura»",
+    "veredicto": "admitido",
+    "por_que": "prueba de lo que cuenta: entra 17 f antes de «nevera» y vuelve a él"
+   },
+   {
+    "t": "9:19.06",
+    "fin": "9:20.86",
+    "dur_s": 1.8,
+    "tipo": "sin persona",
+    "que_se_ve": "nevera y techo de la cocina, inclinado",
+    "que_se_dice": "«(la cocina) es igual de grande que donde entrenan»",
+    "veredicto": "fallo",
+    "por_que": "no se ve el tamaño, que es lo que se dice: se ve una puerta. Además entra 43 f tarde. Es su único plano de relleno de verdad"
+   },
+   {
+    "t": "10:03.17",
+    "fin": "10:05.04",
+    "dur_s": 1.87,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén y el otro se van hacia la cocina",
+    "que_se_dice": "«rubén, vamos»",
+    "veredicto": "admitido",
+    "por_que": "final de la broma: se lo llevan"
+   },
+   {
+    "t": "10:06.84",
+    "fin": "10:11.28",
+    "dur_s": 4.44,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén friega de espaldas",
+    "que_se_dice": "ruido del sitio y música",
+    "veredicto": "admitido",
+    "por_que": "la broma está en los otros dos, que miran y levantan el pulgar"
+   },
+   {
+    "t": "10:25.93",
+    "fin": "10:28.63",
+    "dur_s": 2.7,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén y dos luchadores se van en bici",
+    "que_se_dice": "«Y nos fuimos de misión con las bicis del Pokémon»",
+    "veredicto": "admitido",
+    "por_que": "nombra las bicis, hay movimiento y el sitio es nuevo"
+   },
+   {
+    "t": "10:28.63",
+    "fin": "10:32.30",
+    "dur_s": 3.67,
+    "tipo": "espaldas",
+    "que_se_ve": "un luchador en bici por una calle estrecha, desde atrás",
+    "que_se_dice": "«casi no salen del establo porque su vida gira alrededor del sumo»",
+    "veredicto": "dudoso",
+    "por_que": "la imagen enseña lo contrario de la frase; lo salva que las tiras que entran después sí la cuentan"
+   },
+   {
+    "t": "10:34.57",
+    "fin": "10:36.57",
+    "dur_s": 2.0,
+    "tipo": "espaldas",
+    "que_se_ve": "los tres en bici, desde atrás",
+    "que_se_dice": "«cuando quieren salir a la calle necesitan…»",
+    "veredicto": "admitido",
+    "por_que": "es justo salir a la calle, 2 s"
+   },
+   {
+    "t": "10:51.75",
+    "fin": "10:53.29",
+    "dur_s": 1.53,
+    "tipo": "espaldas",
+    "que_se_ve": "suben la escalera del súper",
+    "que_se_dice": "«Ya hay patatas en el establo, lo único…»",
+    "veredicto": "admitido",
+    "por_que": "es la única entrada al sitio y se lee el cartel, 1,5 s"
+   },
+   {
+    "t": "11:35.19",
+    "fin": "11:37.70",
+    "dur_s": 2.5,
+    "tipo": "espaldas",
+    "que_se_ve": "dos kimonos por el pasillo lateral del establo",
+    "que_se_dice": "«con los ingredientes para la tortilla de patata de mañana»",
+    "veredicto": "dudoso",
+    "por_que": "la frase habla de ingredientes y se ven dos nucas y un tendedero"
+   },
+   {
+    "t": "11:37.70",
+    "fin": "11:38.70",
+    "dur_s": 1.0,
+    "tipo": "espaldas",
+    "que_se_ve": "entran en la sala",
+    "que_se_dice": "«listos»",
+    "veredicto": "admitido",
+    "por_que": "1 s de paso"
+   },
+   {
+    "t": "11:38.70",
+    "fin": "11:40.53",
+    "dur_s": 1.84,
+    "tipo": "espaldas",
+    "que_se_ve": "un luchador se coloca el kimono de espaldas y otros dos de frente",
+    "que_se_dice": "«tocaba ponernos guapos»",
+    "veredicto": "admitido",
+    "por_que": "es la acción que se nombra y hay dos de frente"
+   },
+   {
+    "t": "11:48.51",
+    "fin": "11:50.91",
+    "dur_s": 2.4,
+    "tipo": "espaldas",
+    "que_se_ve": "dos en bici por una calle vacía",
+    "que_se_dice": "sin voz, música alta",
+    "veredicto": "admitido",
+    "por_que": "montaje musical de viaje, corta al pulso"
+   },
+   {
+    "t": "11:55.72",
+    "fin": "11:58.42",
+    "dur_s": 2.7,
+    "tipo": "espaldas",
+    "que_se_ve": "aparcan las bicis",
+    "que_se_dice": "sin voz, música alta",
+    "veredicto": "admitido",
+    "por_que": "final de un plano que empieza con su cara"
+   },
+   {
+    "t": "11:58.42",
+    "fin": "12:02.79",
+    "dur_s": 4.37,
+    "tipo": "espaldas",
+    "que_se_ve": "tres kimonos por el pasillo del metro",
+    "que_se_dice": "«creo que es raro hasta en Japón ver a muchos luchadores de sumo juntos fuera»",
+    "veredicto": "admitido",
+    "por_que": "enseña lo que dice: el contraste con la gente que cruza"
+   },
+   {
+    "t": "12:02.79",
+    "fin": "12:07.46",
+    "dur_s": 4.67,
+    "tipo": "espaldas",
+    "que_se_ve": "bajan la escalera del metro",
+    "que_se_dice": "«del establo o de torneos, pero es que este era un momento muy especial»",
+    "veredicto": "admitido",
+    "por_que": "sigue la misma frase; ocupan toda la escalera"
+   },
+   {
+    "t": "12:24.08",
+    "fin": "12:28.11",
+    "dur_s": 4.04,
+    "tipo": "espaldas",
+    "que_se_ve": "nucas de Rubén y otros dos por la calle",
+    "que_se_dice": "«la ceremonia donde se despedía de los compañeros. Así que nos fuimos hacia un restaurante»",
+    "veredicto": "dudoso",
+    "por_que": "4 s de nucas sin nada delante; vale solo porque el plano empieza con un señor que se queda mirando"
+   },
+   {
+    "t": "12:49.00",
+    "fin": "12:50.70",
+    "dur_s": 1.7,
+    "tipo": "espaldas",
+    "que_se_ve": "entran en el restaurante",
+    "que_se_dice": "sin voz",
+    "veredicto": "admitido",
+    "por_que": "puerta y sitio nuevos, 1,7 s, sin música"
+   },
+   {
+    "t": "13:22.80",
+    "fin": "13:25.57",
+    "dur_s": 2.77,
+    "tipo": "sin persona",
+    "que_se_ve": "calendario y botellas a oscuras, torcido",
+    "que_se_dice": "«…uno de los deportes más sacrificados del mundo»",
+    "veredicto": "dudoso",
+    "por_que": "no se entiende hasta el corte siguiente, que ya lo enseña de cerca"
+   },
+   {
+    "t": "13:25.57",
+    "fin": "13:27.21",
+    "dur_s": 1.63,
+    "tipo": "sin persona",
+    "que_se_ve": "el calendario con los retratos de los luchadores",
+    "que_se_dice": "«solo recompensa a los mejores»",
+    "veredicto": "admitido",
+    "por_que": "son los mejores, y da paso a la pirámide"
+   },
+   {
+    "t": "13:47.49",
+    "fin": "13:49.86",
+    "dur_s": 2.37,
+    "tipo": "sin persona",
+    "que_se_ve": "la mesa con los platos vacíos",
+    "que_se_dice": "casi sin voz",
+    "veredicto": "admitido",
+    "por_que": "cuenta que ha pasado la cena entera"
+   },
+   {
+    "t": "13:56.17",
+    "fin": "13:58.50",
+    "dur_s": 2.34,
+    "tipo": "espaldas",
+    "que_se_ve": "nuca de Rubén y el grupo delante, de noche",
+    "que_se_dice": "«Pero el día no había acabado para nosotros»",
+    "veredicto": "admitido",
+    "por_que": "la noche es el dato; antes se le ve la cara 3 s"
+   },
+   {
+    "t": "15:46.65",
+    "fin": "15:47.21",
+    "dur_s": 0.57,
+    "tipo": "negro",
+    "que_se_ve": "negro",
+    "que_se_dice": "nada; pitido de 0,57 s",
+    "veredicto": "admitido",
+    "por_que": "es el chiste"
+   },
+   {
+    "t": "16:01.09",
+    "fin": "16:03.13",
+    "dur_s": 2.04,
+    "tipo": "techo",
+    "que_se_ve": "contrapicado muy oscuro, se le adivina el cuello",
+    "que_se_dice": "«vamos a dormir en la habitación»",
+    "veredicto": "dudoso",
+    "por_que": "no se ve nada; entra por la gracia de grabar a escondidas"
+   },
+   {
+    "t": "16:07.60",
+    "fin": "16:11.50",
+    "dur_s": 3.9,
+    "tipo": "techo",
+    "que_se_ve": "la cámara tirada: techo, lámpara y un cuerpo que pasa",
+    "que_se_dice": "«Buenas noches. Buenas noches»",
+    "veredicto": "admitido",
+    "por_que": "el sonido es lo que cuenta y el accidente hace gracia"
+   },
+   {
+    "t": "16:42.30",
+    "fin": "16:46.11",
+    "dur_s": 3.8,
+    "tipo": "negro",
+    "que_se_ve": "negro vacío",
+    "que_se_dice": "nada; la música sube 12 dB",
+    "veredicto": "admitido",
+    "por_que": "es la noche; 3,80 s antes de «DÍA 2»"
+   },
+   {
+    "t": "16:48.44",
+    "fin": "16:49.81",
+    "dur_s": 1.37,
+    "tipo": "sin persona",
+    "que_se_ve": "la habitación a oscuras",
+    "que_se_dice": "sin voz",
+    "veredicto": "admitido",
+    "por_que": "primer plano del día 2; el corte siguiente es un luchador despertándose"
+   },
+   {
+    "t": "17:38.76",
+    "fin": "17:40.23",
+    "dur_s": 1.47,
+    "tipo": "sin persona",
+    "que_se_ve": "un reloj de pared, zoom lento",
+    "que_se_dice": "«Hasta que llegó el momento»",
+    "veredicto": "admitido",
+    "por_que": "es la hora; 1,47 s"
+   },
+   {
+    "t": "17:42.73",
+    "fin": "17:45.43",
+    "dur_s": 2.7,
+    "tipo": "espaldas",
+    "que_se_ve": "nuca de Rubén y un luchador al fondo cogiendo agua",
+    "que_se_dice": "«Con la arena, ya nos están reventando»",
+    "veredicto": "admitido",
+    "por_que": "Rubén es el borde; el otro prepara las vendas"
+   },
+   {
+    "t": "18:54.13",
+    "fin": "18:59.14",
+    "dur_s": 5.0,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén de espaldas se mete en el dojo",
+    "que_se_dice": "«esta vez en serio», con texto",
+    "veredicto": "admitido",
+    "por_que": "le esperan todos de frente; la frase es el gancho de la revancha"
+   },
+   {
+    "t": "19:28.77",
+    "fin": "19:31.80",
+    "dur_s": 3.04,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén de medio perfil trasero, mirando un combate",
+    "que_se_dice": "«tampoco tenía ningún sentido que pudiera hacerlo»",
+    "veredicto": "admitido",
+    "por_que": "él fuera y ellos dentro: es la frase"
+   },
+   {
+    "t": "19:31.80",
+    "fin": "19:32.94",
+    "dur_s": 1.13,
+    "tipo": "espaldas",
+    "que_se_ve": "tres kimonos en el súper",
+    "que_se_dice": "«mientras que para mí esto…»",
+    "veredicto": "admitido",
+    "por_que": "resumen, 1,1 s"
+   },
+   {
+    "t": "19:39.88",
+    "fin": "19:42.35",
+    "dur_s": 2.47,
+    "tipo": "espaldas",
+    "que_se_ve": "nuca de Rubén ante un entrenamiento",
+    "que_se_dice": "«desde fuera puede parecer incluso extrema»",
+    "veredicto": "admitido",
+    "por_que": "«desde fuera» se ve de verdad"
+   },
+   {
+    "t": "19:56.30",
+    "fin": "19:57.70",
+    "dur_s": 1.4,
+    "tipo": "espaldas",
+    "que_se_ve": "nuca del entrenador ante un combate",
+    "que_se_dice": "«quizás lo ganen, o…»",
+    "veredicto": "admitido",
+    "por_que": "él es quien juzga; combate de frente"
+   },
+   {
+    "t": "20:29.13",
+    "fin": "20:29.83",
+    "dur_s": 0.7,
+    "tipo": "espaldas",
+    "que_se_ve": "clip antiguo a oscuras",
+    "que_se_dice": "«Pero seguía haciendo…»",
+    "veredicto": "admitido",
+    "por_que": "0,7 s dentro de una ráfaga de clips"
+   },
+   {
+    "t": "20:47.68",
+    "fin": "20:50.12",
+    "dur_s": 2.44,
+    "tipo": "espaldas",
+    "que_se_ve": "Rubén de espaldas y todo el dojo de frente",
+    "que_se_dice": "«las cosas que merecen la pena normalmente cuestan mucho»",
+    "veredicto": "admitido",
+    "por_que": "final de la moraleja, con la gente de frente"
+   }
+  ]
+ },
+ "humor": [
+  {
+   "t": "0:12.88",
+   "que_pasa": "Foto de prensa con Hello Kitty y un luchador que lleva la cara de Rubén pegada",
+   "antes": "frase seria sobre el permiso",
+   "remate": "la cara, sin avisar",
+   "despues": "1,80 s y corte",
+   "subrayado": "nada: ni zoom especial, ni texto, ni pausa en la voz",
+   "se_deja_aunque_sea_feo": "el pegado se nota y es parte de la gracia"
+  },
+  {
+   "t": "0:16.72",
+   "que_pasa": "«siempre nos han rechazado»",
+   "antes": "2,04 s de busto con zoom hacia atrás",
+   "remate": "sello rojo 禁 tapándole la cara y todo se vuelve rosa",
+   "despues": "0,67 s de busto limpio y sigue",
+   "subrayado": "«“denegado”» desde el corte; sello con fundido de ≈10 f; el tinte sigue subiendo hasta el final",
+   "se_deja_aunque_sea_feo": "sí: la cara queda tapada"
+  },
+  {
+   "t": "0:18.79",
+   "que_pasa": "Enviar un fax en 2026",
+   "antes": "«algo muy japonés»",
+   "remate": "lo busca en la tele con el mando, letra a letra; corte interno en 0:21.45 al tutorial",
+   "despues": "0,84 s mirando el tutorial",
+   "subrayado": "un tono limpio en 0:21.46, el mismo fotograma del corte (confirmado)",
+   "se_deja_aunque_sea_feo": "rodado aposta en casa"
+  },
+  {
+   "t": "1:33.16",
+   "que_pasa": "Contador de kilos sobre las dos cabezas",
+   "antes": "2,27 s: los dos cuentan juntos; el suyo se frena hacia 77 y el otro sigue subiendo",
+   "remate": "corte a ×≈2 del mismo plano: «qué hago aquí???»",
+   "despues": "0,60 s",
+   "subrayado": "**la música se va 0,5 s ANTES del corte**, con el contador aún subiendo, y no queda nada durante 1,1 s (1:34.9–1:36.0, −61 dB). Vuelve de golpe con el corte siguiente",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "2:00.49",
+   "que_pasa": "«me quito todo?»",
+   "antes": "4,0 s quitándose ropa",
+   "remate": "pregunta con subtítulo, 0,83 s",
+   "despues": "6,67 s de toalla en toma única",
+   "subrayado": "solo el subtítulo",
+   "se_deja_aunque_sea_feo": "sí: plano oscuro en un garaje, con gente cruzando"
+  },
+  {
+   "t": "2:07.99",
+   "que_pasa": "Pasa un vecino por la calle mientras está medio desnudo",
+   "antes": "2,5 s mirando a cámara",
+   "remate": "él gira la cabeza y la cámara le sigue: se ve al señor",
+   "despues": "0,4 s y corte",
+   "subrayado": "ninguno: el paneo hace el chiste",
+   "se_deja_aunque_sea_feo": "sí: Rubén acaba cortado y desenfocado en la esquina"
+  },
+  {
+   "t": "2:57.91",
+   "que_pasa": "«me duelen las ingles»",
+   "antes": "30 min de shiko resumidos en 11,7 s",
+   "remate": "lo dice a cámara 13 f después del corte",
+   "despues": "sigue la explicación",
+   "subrayado": "sin música y con subtítulo",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "3:42.06",
+   "que_pasa": "El entrenador le felicita",
+   "antes": "sonríe y traduce: «lo hacemos muy bien»",
+   "remate": "«pero me estoy muriendo» con la misma sonrisa",
+   "despues": "0,8 s girando la cara",
+   "subrayado": "subtítulo; toma de 5,47 s sin cortar",
+   "se_deja_aunque_sea_feo": "sí: se le van los bordes y se mueve"
+  },
+  {
+   "t": "4:47.12",
+   "que_pasa": "Un luchador le levanta en el aire",
+   "antes": "combate largo a ×1,64 (4:40.61)",
+   "remate": "le lleva en brazos fuera del círculo",
+   "despues": "≈11 s más: risas, aplausos y barrido al entrenador",
+   "subrayado": "la off llega en 4:58.6, cuando ya han reído: «no sé por qué aplaudían»",
+   "se_deja_aunque_sea_feo": "sí: barridos borrosos en 4:56.9 y 4:59"
+  },
+  {
+   "t": "5:08.98",
+   "que_pasa": "«yo peso 180 kilos ¿y tú?»",
+   "antes": "presentación con nombres",
+   "remate": "bebe agua antes de contestar: «77»",
+   "despues": "≈2 s y off: «que era pulgarcito»",
+   "subrayado": "verde para él y blanco para Rubén; pausa sin música",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "6:14.21",
+   "que_pasa": "Futbolistas favoritos: Mark Evans",
+   "antes": "pregunta normal con subtítulo",
+   "remate": "recorte ×1,46 y foto del anime al lado",
+   "despues": "carcajada de 4,57 s: «se parten xd»",
+   "subrayado": "un golpe seco al entrar la foto (6:14.26, confirmado) y silencio debajo",
+   "se_deja_aunque_sea_feo": "sí: toma abierta y con ruido"
+  },
+  {
+   "t": "6:30.19",
+   "que_pasa": "Oliver y Benji",
+   "antes": "ya han hecho el chiste",
+   "remate": "trío de caras: 0,87 + 0,87 + 2,07 s",
+   "despues": "sigue la conversación",
+   "subrayado": "solo cortes ×2,0 y ×1,33; ni texto ni zoom",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "6:58.1",
+   "que_pasa": "Rubén asoma en el baño y mira a cámara",
+   "antes": "media pantalla de puerta",
+   "remate": "mirada callada de ≈2 s",
+   "despues": "corte a frotar la espalda",
+   "subrayado": "ninguno",
+   "se_deja_aunque_sea_feo": "sí: vapor y ángulo raro"
+  },
+  {
+   "t": "7:05.8",
+   "que_pasa": "«tiene 21 años / le saco dos años / y parece que me saque 10»",
+   "antes": "10 s frotando",
+   "remate": "tres subtítulos sobre su silueta en el vapor",
+   "despues": "corte a la bañera",
+   "subrayado": "el primer subtítulo cruza el corte (7:06.69)",
+   "se_deja_aunque_sea_feo": "sí: casi no se ve nada"
+  },
+  {
+   "t": "8:01.41",
+   "que_pasa": "«me como 20» / «20?» / «en serio?» / «nope»",
+   "antes": "bol en la mano y dos caras de 0,6–0,8 s",
+   "remate": "réplicas pegadas a cada cabeza, planos de 0,60 y 0,57 s",
+   "despues": "corte a la cocina llena",
+   "subrayado": "azul el otro, blanco él; caras a ×2,3–×2,5",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "9:07.05",
+   "que_pasa": "Prueba el riñón",
+   "antes": "«no necesitamos esto en España»",
+   "remate": "cara callada a ×2,22 durante 2,4 s",
+   "despues": "se abre a ×0,49 y lo dice: «está muy malo»",
+   "subrayado": "la música se calla de 9:07.1 a 9:09.5 (−52 dB)",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "9:47.2",
+   "que_pasa": "Se da palmadas en la barriga como si fuera un tambor",
+   "antes": "«una barriga que no había tenido en años»",
+   "remate": "primer plano de la barriga, 1,5–2 s de golpecitos cada 0,4 s",
+   "despues": "vuelve a abrir y cuenta lo de la siesta",
+   "subrayado": "ni música ni efecto: el propio sonido, limpio porque la música está callada desde 9:37.8",
+   "se_deja_aunque_sea_feo": "sí: selfie torcido y sin cara unos segundos"
+  },
+  {
+   "t": "9:52.36",
+   "que_pasa": "«No hubo mucha siesta»",
+   "antes": "enseña la barriga y dice que quiere siesta",
+   "remate": "le despiertan: «a lavar los platos», «rubén, vamos»",
+   "despues": "12,68 s sin cortar hasta que se lo llevan",
+   "subrayado": "la off lo anuncia justo antes; «chanko de camino» entra 6 f antes del corte siguiente",
+   "se_deja_aunque_sea_feo": "sí: sigue de espaldas y a contraluz"
+  },
+  {
+   "t": "10:25.36",
+   "que_pasa": "«las bicis del Pokémon»",
+   "antes": "«¡Vamos!» a cámara",
+   "remate": "la comparación, dicha de paso",
+   "despues": "sigue la frase",
+   "subrayado": "nada: ni texto ni sonido",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "10:43.58",
+   "que_pasa": "«Pero a los novatos, libertades más bien pocas»",
+   "antes": "dos estampas y una foto de familia para contar las ventajas de los veteranos",
+   "remate": "corte a un novato solo, barriendo",
+   "despues": "la frase termina sobre él",
+   "subrayado": "la música se calla 0,6 s justo en el corte",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "12:10.43",
+   "que_pasa": "Le cortan el pelo a Yuma… y sale Rubén calvo",
+   "antes": "ficha seria del luchador, con retrato",
+   "remate": "cabeza de Rubén con moño, una katana pasa, se queda calvo sonriendo",
+   "despues": "se queda quieto ≈2,2 s",
+   "subrayado": "la ficha sale empujada y el gag entra en el mismo movimiento",
+   "se_deja_aunque_sea_feo": "montaje de cartón, a propósito"
+  },
+  {
+   "t": "12:22.54",
+   "que_pasa": "Un señor se queda mirando al grupo desde el coche",
+   "antes": "«Y hoy era la ceremonia»",
+   "remate": "su cara",
+   "despues": "no se comenta",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "plano tembloroso"
+  },
+  {
+   "t": "12:28.11",
+   "que_pasa": "«Voy a engordar 5 kilos hoy, te lo juro»",
+   "antes": "voz en off",
+   "remate": "corte a él andando",
+   "despues": "otro corte y habla 18 s seguidos",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "12:54.97",
+   "que_pasa": "«platos y platos y platos»",
+   "antes": "«No paraban de sacar»",
+   "remate": "un plato nuevo por palabra",
+   "despues": "se queda en la conversación",
+   "subrayado": "tres cortes de 1,37, 0,73 y 0,77 s, los dos últimos 4 f antes de la palabra",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "13:43.99",
+   "que_pasa": "«nosotros no vamos a cenar tanto, esta es nuestra cena»",
+   "antes": "la off habla del último día de Yuma",
+   "remate": "corte ×1,24 y la parrilla llena",
+   "despues": "camarero con cervezas y mesa vacía",
+   "subrayado": "salto de escala",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "13:49.86",
+   "que_pasa": "«hemos entrado de día y hemos salido de noche»",
+   "antes": "mesa con platos vacíos",
+   "remate": "puerta del local ya de noche",
+   "despues": "calle de noche",
+   "subrayado": "texto, porque se oye mal",
+   "se_deja_aunque_sea_feo": "cara casi negra"
+  },
+  {
+   "t": "14:14.25",
+   "que_pasa": "Estira, no llega y el luchador se ríe",
+   "antes": "plano abierto de los dos",
+   "remate": "cinco caras alternas de 0,6 a 1,2 s",
+   "despues": "«tienes que esforzarte más» con texto",
+   "subrayado": "golpe de ×2,5 y vuelta",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "14:31.44",
+   "que_pasa": "Le empuja la espalda",
+   "antes": "cuenta atrás «3, 2, 1»",
+   "remate": "dos caras de 0,77 y 0,50 s",
+   "despues": "corte abierto",
+   "subrayado": "golpe de ×2,57",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "14:32.71",
+   "que_pasa": "Rubén no puede con las mancuernas del luchador",
+   "antes": "«como vio que no había mancuernas que pudiese levantar»",
+   "remate": "«imposible, imposible»",
+   "despues": "sacan la barra",
+   "subrayado": "sin música 8 s",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "15:44.81",
+   "que_pasa": "140 kg: Rubén explota",
+   "antes": "tres repeticiones buenas en verde, la música al máximo",
+   "remate": "en el mismo encuadre ya no está: hay un globo rojo que flota y la barra cae sola",
+   "despues": "negro con pitido de 988 Hz (0,57 s), cara apretando (1,07 s) y toma real en rojo",
+   "subrayado": "la música se cae al salir el globo",
+   "se_deja_aunque_sea_feo": "el globo es un truco barato y se nota"
+  },
+  {
+   "t": "16:01.09",
+   "que_pasa": "Se van a dormir a oscuras",
+   "antes": "«si hemos quedado solos»",
+   "remate": "la cámara se queda en el suelo apuntando al techo",
+   "despues": "«Buenas noches»",
+   "subrayado": "sin música",
+   "se_deja_aunque_sea_feo": "sí: 3,9 s de techo y un cuerpo que pasa"
+  },
+  {
+   "t": "16:21.98",
+   "que_pasa": "«Hay un chico delante que está comiéndose 4 bocadillos»",
+   "antes": "«voy a vomitar de la comida»",
+   "remate": "lo repite en susurros",
+   "despues": "«al lado duerme el que más ronca»",
+   "subrayado": "solo la voz baja y seis trozos",
+   "se_deja_aunque_sea_feo": "imagen de móvil a oscuras"
+  },
+  {
+   "t": "17:27.35",
+   "que_pasa": "«Os enseño solo 10 segundos para que no os aburráis»",
+   "antes": "«una hora de reloj»",
+   "remate": "le quita importancia",
+   "despues": "«cada vez con más sudor» y un primer plano del sudor",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "18:57.54",
+   "que_pasa": "«esta vez en serio»",
+   "antes": "acaba de perder 58 s de pelea",
+   "remate": "lo dice de espaldas",
+   "despues": "14 s de revancha que también pierde",
+   "subrayado": "texto blanco",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "20:50.12",
+   "que_pasa": "«Conclusión, que el sumo no es lo mío»",
+   "antes": "105 s de moraleja",
+   "remate": "un luchador le levanta y le tira al suelo mientras lo dice",
+   "despues": "plano general",
+   "subrayado": "nada; el chiste es el momento elegido",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  },
+  {
+   "t": "20:54.82",
+   "que_pasa": "«Mejor me quedo haciendo tortillas… que tampoco es lo mío»",
+   "antes": "el suelo",
+   "remate": "la tortilla que prometió en 5:44.9",
+   "despues": "el luchador la prueba; «¡Más! ¡Más!»",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "no hace falta"
+  }
+ ],
+ "letras": {
+  "total": 105,
+  "por_minuto": {
+   "todas": 4.9,
+   "subtitulos": 3.7,
+   "resto": 1.2
+  },
+  "familia": "Arimo Bold (o Arial) para lo que se dice; Montserrat Bold o ExtraBold para cifras y pensamientos; pixel para nombres; serif de periódico para la cita; manuscrita para la cabecera. Cinco voces distintas y cada una significa una cosa. «DÍA 2» usa la misma letra que los subtítulos.",
+  "tipos": [
+   {
+    "tipo": "subtítulo de lo que se dice",
+    "n": 80,
+    "para_que": "traducir (japonés, inglés) o salvar un susurro",
+    "fuente": "Arimo Bold",
+    "color": "blanco = Rubén; un color por persona: amarillo el entrenador; verde menta, rosa, azul claro y naranja los luchadores",
+    "caja_sombra": "sin caja, halo negro difuso",
+    "alto_pct": "≈4,3 de mayúscula (caja medida 5,6–6,9)",
+    "sitio": "centrado, y ≈91,5 %",
+    "entrada_salida": "0 f, sin animación",
+    "desfase": "casi siempre con el corte; a veces 6–13 f después (2:58.35) o antes (10:04.8)",
+    "dura_s": "0,5–5; casi siempre 0,6–3",
+    "frases": [
+     "justo están entrenando ahora",
+     "qué locura",
+     "me quito todo?",
+     "muchas gracias",
+     "me duelen las ingles",
+     "tienen un palo porque si no…",
+     "y no pueden bajar",
+     "lo estás haciendo muy bien",
+     "para ser un novato",
+     "muy bien",
+     "nos ha dicho que lo hacemos muy bien",
+     "parece que no canse",
+     "pero me estoy muriendo",
+     "tenéis que cambiaros",
+     "es el momento de pelear de rubén",
+     "me llamo Rubén",
+     "rubén?",
+     "encantado de conocerte",
+     "yo peso 180 kilos ¿y tú?",
+     "77",
+     "te voy a cocinar tortilla de patatas",
+     "mi comida favorita",
+     "delicioso",
+     "tortilla española",
+     "tortilla de patatas increíble",
+     "increíble",
+     "sí",
+     "cuál es tu comida favorita japonesa?",
+     "ramen",
+     "y la vuestra?",
+     "el sushi",
+     "cuál es tu jugador de futbol favorito?",
+     "pensaba que solo era conocido",
+     "captain tsubasa?",
+     "en españa se llama oliver y benji",
+     "por que creo que antes",
+     "tenemos que limpiarle",
+     "por que no llegan",
+     "tiene 21 años",
+     "le saco dos años",
+     "y parece que me saque 10",
+     "se hace con pasta de soja",
+     "arroz (blanco)",
+     "arroz (azul)",
+     "arroz blanco (azul)",
+     "arroz blanco (blanco)",
+     "me como 20",
+     "20?",
+     "tienes que comer más rápido",
+     "si no te vas a llenar",
+     "gracias por estos alimentos (azul)",
+     "gracias por estos alimentos (blanco)",
+     "a lavar los platos",
+     "rubén, vamos",
+     "chanko de camino",
+     "cuántos años llevas en el sumo?",
+     "2 años",
+     "8 años",
+     "por qué elegiste el sumo?",
+     "me reclutaron cuando estaba en el instituto",
+     "así que empecé hace muchos años",
+     "yo soy de los que entraron",
+     "por iniciativa propia",
+     "en una escuela de sumo",
+     "siempre me había gustado",
+     "así que decidí probarlo",
+     "imaginaros el rato que",
+     "hemos estado comiendo",
+     "hemos entrado de día",
+     "y hemos salido de noche",
+     "tienes que esforzarte más",
+     "hacer esto te ayudará",
+     "pero tú llevas haciendo esto muchos años",
+     "estas buscando mi límite",
+     "con el sumo siento",
+     "que libero todo mi estrés",
+     "siento muchísima satisfacción",
+     "cuando participo",
+     "quiero ser el número uno",
+     "esta vez en serio"
+    ]
+   },
+   {
+    "tipo": "comentario del editor abajo",
+    "n": 3,
+    "para_que": "reírse con ellos",
+    "fuente": "la misma que el subtítulo",
+    "color": "blanco",
+    "sitio": "el mismo del subtítulo",
+    "nota": "se distingue solo por «xd» y «:D»",
+    "frases": [
+     "se parten xd",
+     "se están riendo",
+     "delicioso :D"
+    ]
+   },
+   {
+    "tipo": "réplica o pensamiento pegado a la cabeza",
+    "n": 3,
+    "para_que": "lo que la cara está diciendo sin hablar",
+    "fuente": "Montserrat Bold (1:35.43) y Arimo Bold (8:02.98, 8:03.58)",
+    "color": "blanco, y azul claro el del otro",
+    "alto_pct": "≈5–6",
+    "sitio": "arriba, tocando el pelo, hacia el lado libre; se mueve con la cabeza",
+    "entrada_salida": "entra y sale con el corte",
+    "dura_s": "0,57–0,60",
+    "frases": [
+     "qué hago aquí???",
+     "en serio?",
+     "nope"
+    ]
+   },
+   {
+    "tipo": "etiqueta de nombre sobre la cabeza",
+    "n": 4,
+    "para_que": "presentar a un compañero justo cuando la off lo nombra",
+    "fuente": "pixel tipo videojuego, minúsculas",
+    "color": "blanco sobre caja gris translúcida",
+    "alto_pct": "≈2–2,5 de letra (caja 3,9–4,6)",
+    "sitio": "encima de la cabeza, la sigue",
+    "entrada_salida": "con el corte, 0 f",
+    "desfase": "2:29.32: 4 f antes de «Suji»; 5:36.70: 2 f antes de «Ruji»; en 10:20.32 salen dos a la vez",
+    "dura_s": "todo el plano, o casi",
+    "frases": [
+     "suji",
+     "ruji",
+     "taikou",
+     "yuuji"
+    ]
+   },
+   {
+    "tipo": "contador doble sobre dos personas",
+    "n": 1,
+    "t": "1:33.16",
+    "fuente": "Montserrat ExtraBold",
+    "color": "rojo con filo blanco, «kg» amarillo pequeño",
+    "sitio": "encima de cada cabeza",
+    "como": "los dos salen de 00 en el mismo fotograma y suben ≈2,3 kg por fotograma. A 1:34.2 el de Rubén (67) se frena y va llegando a 77; el otro sigue igual y se corta en 158, antes de llegar a su peso",
+    "dura_s": 2.27
+   },
+   {
+    "tipo": "dato grande",
+    "n": 1,
+    "t": "1:38.80",
+    "texto": "2 DÍAS",
+    "fuente": "Montserrat ExtraBold",
+    "color": "amarillo",
+    "alto_pct": "≈11 de mayúscula",
+    "sitio": "centro exacto",
+    "entrada_salida": "1 f a media opacidad y sube ≈8 % del alto en 5 f, sin rebote; sale con el corte",
+    "desfase": "5 f después de «dos»",
+    "dura_s": 0.77
+   },
+   {
+    "tipo": "tarjeta de cita de prensa",
+    "n": 1,
+    "t": "0:04.60",
+    "fuente": "serif tipo Source Serif Bold",
+    "color": "negro sobre papel blanco, fluorescente amarillo",
+    "como": "la tira blanca se abre desde el centro en ≈12 f; línea 1, línea 2 en 0:05.3; subrayado de izquierda a derecha en ≈10 f desde 0:05.91. Todo a saltos de 2 f (15 imágenes/s), con aire de recorte",
+    "dura_s": 2.7
+   },
+   {
+    "tipo": "palabra entre comillas + sello",
+    "n": 1,
+    "t": "0:16.72",
+    "texto": "“denegado”",
+    "sitio": "y 83 %, sobre las manos",
+    "como": "la palabra entra con el corte; el sello, ≈10 f después",
+    "dura_s": 1.4
+   },
+   {
+    "tipo": "cabecera dibujada",
+    "n": 1,
+    "t": "0:55.32–1:00.49",
+    "como": "dos láminas: «las aventurillas de rubén» (1,67 s) y «edición agujetas» (3,50 s, fundido de 5 f)",
+    "dura_s": 5.17
+   },
+   {
+    "tipo": "flecha con palabra manuscrita",
+    "n": 1,
+    "t": "10:36.57",
+    "texto": "maestro",
+    "color": "amarillo",
+    "como": "empujón de ×1 a ×1,5 en ≈15 f; la flecha se dibuja en 6 f y la palabra se escribe letra a letra en ≈15 f",
+    "desfase": "acaba de escribirse 2 f antes de «maestro»"
+   },
+   {
+    "tipo": "ficha de luchador",
+    "n": 1,
+    "t": "12:07.46",
+    "como": "medio segundo de archivo nítido; la tarjeta crece y aparece en ≈12 f (54 % del ancho) con el fondo desenfocado; sale empujada a la izquierda en ≈8 f",
+    "desfase": "empieza a entrar ≈15 f antes de «se llama Yuma»",
+    "dura_s": 2.97
+   },
+   {
+    "tipo": "pirámide de divisiones",
+    "n": 1,
+    "t": "13:27.21",
+    "texto": "DIVISIONES INFERIORES / DIVISIONES SUPERIORES / 70 / VIVEN DEL SUMO",
+    "como": "filas de abajo arriba, línea de puntos, cima; la cámara sube ≈26 f y las dos etiquetas de color aparecen con ella; el trofeo trae el «70» por detrás",
+    "desfase": "«SUPERIORES» sale 13 f antes de decirse; el «70», 1 f después de su palabra",
+    "dura_s": 11.41
+   },
+   {
+    "tipo": "contador de kilos en la esquina",
+    "n": 1,
+    "t": "14:47.32–15:50.38",
+    "texto": "50 → 100 → 120 → 140 kg",
+    "sitio": "abajo a la izquierda, con una mancuerna",
+    "como": "rueda vertical de 4–6 f. Cambia cuando ponen el disco (15:12.3 y 15:34.8, a mitad de plano) o justo tras un corte (14:58.9)"
+   },
+   {
+    "tipo": "rótulo de día",
+    "n": 1,
+    "t": "16:46.11",
+    "texto": "DÍA 2",
+    "fuente": "Arimo Bold",
+    "color": "blanco sobre negro",
+    "sitio": "centro",
+    "entrada_salida": "0 f",
+    "dura_s": 2.34
+   },
+   {
+    "tipo": "páginas y miniaturas de YouTube",
+    "n": 4,
+    "t": [
+     "14:00.77",
+     "20:17.42",
+     "20:23.99",
+     "20:40.31"
+    ],
+    "como": "no son rótulos: el número pequeño (307 suscriptores, 556 y 783 visualizaciones, 944 K) es la prueba"
+   },
+   {
+    "tipo": "pantalla final dibujada",
+    "n": 1,
+    "t": "21:20.15",
+    "texto": "mira este video",
+    "como": "una gallina con la flecha, que la lanza y la recoge dos veces",
+    "dura_s": 9.74
+   }
+  ],
+  "detras_de_la_persona": "Ninguna en todo el vídeo. «2 DÍAS» (1:38.80) cae encima de su espalda; solo el «70» de la pirámide sale de detrás de un trofeo dibujado (13:33.6).",
+  "traduccion": "Traduce la idea, no la frase. Si alguien repite lo que ha dicho otro, el MISMO texto se queda en su sitio y solo cambia de color: «arroz» blanco → azul (7:48.84), «arroz blanco» azul → blanco (7:51–7:52) y «gracias por estos alimentos» azul → blanco (9:37.98–9:41.4).",
+  "frases_sin_texto": "La voz en off nunca lleva texto, ni las explicaciones a cámara en español, aunque sean largas: 6:02.53, 8:04.15–8:32.35, 9:41.85, 12:30.62 (18,39 s), 16:11.50 (30,8 s en susurros). En la moraleja no hay ni una palabra escrita encima. Lo que se oye mal sí: 13:51.36, 18:57.54.",
+  "focos": "ninguno",
+  "graficos_sin_letra": [
+   "sello 禁 + tinte rosa (0:17.1)",
+   "foto de Mark Evans (6:14.21, 1,90 s) y de Captain Tsubasa (6:20.68, 6,47 s, sobrevive a un corte) en un recuadro de ≈22–25 % del ancho, a la derecha, sobre una zona sin caras",
+   "tres tiras de vídeo (1:40.4)",
+   "tres tiras a golpe (10:32.9–10:34.5)",
+   "dos estampas y una foto en tarjeta (10:38.2–10:43.5) y otra estampa (10:48.9)",
+   "calvo con katana (12:10.43)",
+   "verde o rojo desde los bordes al acabar cada repetición (14:58.10, 15:10.44, 15:31.70, 15:48.35)",
+   "icono de pausa (20:17.42)"
+  ],
+  "erratas_suyas": [
+   "«por que» separado (6:40, 6:44)",
+   "«futbol» sin tilde (6:09.84)",
+   "marca de agua de otra web en el archivo de 3:03.12–3:05.85",
+   "«estas buscando mi límite» sin tilde (15:33.63)",
+   "«imaginaros» por «imaginaos» (13:51.36)",
+   "«mira este video» sin tilde (21:20.15)"
+  ],
+  "nota_medidas": "Alto de textos.json = caja del lector, con halo. La mayúscula real es ≈0,65 de esa caja. Conté las frases en las 21 hojas; puede faltar alguna muy corta."
+ },
+ "zooms": {
+  "golpes": 24,
+  "golpes_min": 1.1,
+  "como_se_mide": "escala frente al plano anterior (mismo_encuadre_escala de planos.json) y, con «≈», a ojo sobre las hojas",
+  "cada_golpe": [
+   {
+    "t": "0:09.11",
+    "escala": "≈×1,1",
+    "disparador": "frase nueva",
+    "nota": "busto en casa"
+   },
+   {
+    "t": "0:18.12",
+    "escala": "×1,46",
+    "disparador": "«Pero esta vez»",
+    "nota": "sale del sello"
+   },
+   {
+    "t": "0:23.66",
+    "escala": "×1,37",
+    "disparador": "«nos han dado permiso»",
+    "nota": "la música se calla 0,4 s antes"
+   },
+   {
+    "t": "0:44.21",
+    "escala": "≈×1,2",
+    "disparador": "frase nueva",
+    "nota": "de pie con mochila"
+   },
+   {
+    "t": "1:35.43",
+    "escala": "≈×2",
+    "disparador": "cara callada",
+    "nota": "sin música, 0,60 s"
+   },
+   {
+    "t": "6:14.21",
+    "escala": "×1,46",
+    "disparador": "respuesta graciosa",
+    "nota": "con foto al lado"
+   },
+   {
+    "t": "6:20.68",
+    "escala": "×1,76",
+    "disparador": "respuesta graciosa",
+    "nota": "con foto al lado"
+   },
+   {
+    "t": "6:30.19",
+    "escala": "×2,0",
+    "disparador": "risa",
+    "nota": "trío de caras"
+   },
+   {
+    "t": "6:31.06",
+    "escala": "×1,33",
+    "disparador": "risa",
+    "nota": "trío de caras"
+   },
+   {
+    "t": "8:00.01",
+    "escala": "×2,27",
+    "disparador": "cara callada",
+    "nota": "0,63 s"
+   },
+   {
+    "t": "8:02.98",
+    "escala": "×2,48",
+    "disparador": "cara callada",
+    "nota": "«en serio?», 0,60 s"
+   },
+   {
+    "t": "8:03.58",
+    "escala": "≈×2,5",
+    "disparador": "cara callada",
+    "nota": "«nope», 0,57 s"
+   },
+   {
+    "t": "9:07.05",
+    "escala": "×2,22",
+    "disparador": "cara callada",
+    "nota": "prueba el riñón, 2,40 s, sin música"
+   },
+   {
+    "t": "4:40.61",
+    "escala": "×1,64",
+    "disparador": "agarre del combate",
+    "nota": "6,51 s; el corte de escala une dos trozos de pelea"
+   },
+   {
+    "t": "11:40.53",
+    "escala": "×1,74",
+    "disparador": "se arreglan para la cena"
+   },
+   {
+    "t": "13:45.69",
+    "escala": "×1,24",
+    "disparador": "«esta es nuestra cena»"
+   },
+   {
+    "t": "14:14.25",
+    "escala": "×2,50",
+    "disparador": "cara al estirar"
+   },
+   {
+    "t": "14:31.44",
+    "escala": "×2,57",
+    "disparador": "cara cuando le empujan"
+   },
+   {
+    "t": "14:32.71",
+    "escala": "×0,40",
+    "disparador": "vuelve al abierto"
+   },
+   {
+    "t": "14:47.32",
+    "escala": "×0,78",
+    "disparador": "abre para la barra"
+   },
+   {
+    "t": "14:52.52",
+    "escala": "×0,73",
+    "disparador": "abre para la primera repetición"
+   },
+   {
+    "t": "15:30.60",
+    "escala": "×0,32",
+    "disparador": "abre para el tercer intento"
+   },
+   {
+    "t": "15:48.28",
+    "escala": "×0,58",
+    "disparador": "abre para enseñar el fallo"
+   },
+   {
+    "t": "19:13.49",
+    "escala": "×0,83",
+    "disparador": "abre al empezar la moraleja"
+   }
+  ],
+  "duracion": "0,5–1,2 s los de cara callada (2,4 s el del riñón); los demás, lo que dure la frase o la acción",
+  "reparto": "14 en la primera mitad, 8 de ellos en bromas; 10 en la segunda, 6 de ellos para abrir. En las pesas, los cuatro abren.",
+  "grados": "×1,1–×1,5 = cambia la frase. ×2–×2,5 = una cara que contesta. Por debajo de ×1 = hay que ver la acción entera.",
+  "vuelta": "siempre por corte y casi siempre al mismo abierto: ×0,43 en 8:01.41, ×0,49 en 9:09.45",
+  "animados": [
+   {
+    "t": "0:00.00",
+    "que": "zoom hacia fuera ×1 → ×0,83 en ≈0,4 s, con la primera palabra"
+   },
+   {
+    "t": "0:02.80",
+    "que": "archivo, +20–24 %/s durante 1,1 s, con el destello de 2 f en medio"
+   },
+   {
+    "t": "0:04.60",
+    "que": "tarjeta y fondo crecen juntos, +10 %/s"
+   },
+   {
+    "t": "0:12.88",
+    "que": "foto fija, +4 %/s"
+   },
+   {
+    "t": "0:14.68",
+    "que": "hacia fuera, −9,5 %/s"
+   },
+   {
+    "t": "0:18.79",
+    "que": "tele, +3,4 %/s"
+   },
+   {
+    "t": "1:33.16",
+    "que": "contador, +7–8 %/s, recto"
+   },
+   {
+    "t": "10:36.57",
+    "que": "empujón ×1 → ×1,5 en 15 f para señalar al maestro"
+   },
+   {
+    "t": "14:00.77",
+    "que": "página de YouTube, +2,7 %/s"
+   },
+   {
+    "t": "17:38.76",
+    "que": "reloj, +8 %/s"
+   },
+   {
+    "t": "20:07.37",
+    "que": "tren, +3 %/s"
+   },
+   {
+    "t": "20:18.02",
+    "que": "ventana de YouTube que crece desde el centro en ≈20 f y sigue despacio"
+   },
+   {
+    "t": "20:25.39",
+    "que": "clip de playa que se aleja a ×0,55 en ≈13 f y resulta estar dentro de su página"
+   }
+  ],
+  "quietos": "Combates, pelea final, pesas y confesión van sin zoom añadido.",
+  "sonido": "los golpes no llevan golpe de sonido; el recurso es el contrario: quitar la música"
+ },
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": 360,
+   "donde": "todo lo demás; también entre día, sitio y escena"
+  },
+  {
+   "tipo": "papel arrugado",
+   "n": 2,
+   "t": [
+    "0:55.2",
+    "1:00.5"
+   ],
+   "fotogramas": "≈10 f al entrar y ≈8 f al salir",
+   "como": "dibujada a saltos de 2 f: bola → hoja → agujero rasgado → limpio. La salida es la misma al revés: el dibujo se arruga hasta ser una bola y desaparece sobre el plano nuevo",
+   "sonido": "papel, confirmado por la forma del sonido en las dos"
+  },
+  {
+   "tipo": "destello blanco",
+   "n": 1,
+   "t": "0:03.30",
+   "fotogramas": 2,
+   "como": "dentro del mismo plano de archivo: un plano parece dos"
+  },
+  {
+   "tipo": "tiras que entran",
+   "n": 1,
+   "t": "1:40.4",
+   "fotogramas": "izquierda ≈18 f (sube), derecha ≈16 f (baja), con 9 f entre una y otra",
+   "como": "el plano base no se corta: queda como tira central",
+   "sonido": "sin confirmar"
+  },
+  {
+   "tipo": "empujón a la izquierda",
+   "n": 1,
+   "t": "12:10.43",
+   "fotogramas": "≈8 f",
+   "como": "la ficha sale y el gag entra pegado"
+  },
+  {
+   "tipo": "negro",
+   "n": 2,
+   "t": [
+    "15:46.65",
+    "16:42.30"
+   ],
+   "como": "0,57 s con pitido en el chiste; 6,14 s para pasar la noche (3,80 vacío + 2,34 con «DÍA 2»)"
+  },
+  {
+   "tipo": "congelado y ventana",
+   "n": 1,
+   "t": "20:17.42",
+   "como": "el plano se para con un icono de pausa y dos clics, se desenfoca y de su centro sale la ventana de YouTube"
+  },
+  {
+   "tipo": "voz que cose",
+   "ejemplos": [
+    "6:46.31: la off empieza 16 f antes del corte",
+    "3:29.58: 19 f antes",
+    "5:44.9: la frase de la tortilla se oye sobre la sal, 2 s antes de verle decirla",
+    "10:43.0 «casa» acaba sobre la foto y «Pero a los novatos» empieza 2 f después del corte",
+    "12:27.5: la off dice «restaurante» y corta a él ya andando"
+   ],
+   "como": "es su transición de verdad entre escenas"
+  },
+  {
+   "tipo": "texto que cruza el corte",
+   "ejemplos": [
+    "7:06.69 «tiene 21 años»",
+    "10:05.04 «chanko de camino», que entra 6 f antes",
+    "13:53.10 «hemos entrado de día» empieza en la puerta y sigue en la calle",
+    "15:50.38–15:59.29: cinco frases del luchador sobre dos planos en los que ya recogen"
+   ]
+  }
+ ],
+ "musica": {
+  "aviso": "No he oído el vídeo. Géneros y ánimo son del lector automático; niveles y silencios están medidos en las pistas separadas.",
+  "tramos": [
+   {
+    "t": "0:00–0:23.3",
+    "pista": "étnica graciosa, ≈152 bpm",
+    "voz_menos_musica_db": 11.6,
+    "nota": "entra en el fotograma 0"
+   },
+   {
+    "t": "0:25.8–0:54.6",
+    "pista": "étnica graciosa",
+    "voz_menos_musica_db": "≈18–23",
+    "nota": "8 dB más baja que el gancho: el tráiler lo lleva la voz"
+   },
+   {
+    "t": "0:55.2–0:59.5",
+    "pista": "cabecera",
+    "nota": "sola, la más alta de la intro (−21 a −29 dB)"
+   },
+   {
+    "t": "1:05.6–1:18",
+    "pista": "pulso seco cada 0,38 s",
+    "voz_menos_musica_db": 20.8,
+    "nota": "nace con la off (1:05.38 → 1:05.62). Los planos de la ráfaga duran 0,37–0,40 s, como el pulso; los dos cortes que tienen un golpe medido al lado caen 3 y 2 f antes (1:16.04 y 1:16.81)"
+   },
+   {
+    "t": "1:18.3–2:25",
+    "pista": "étnica, ≈108 bpm",
+    "voz_menos_musica_db": "≈7",
+    "nota": "sube a −20 dB en el combate sin voz (1:19–1:23.5)"
+   },
+   {
+    "t": "2:43–2:47 y 3:25–3:35",
+    "pista": "dos trozos cortos",
+    "voz_menos_musica_db": "≈14"
+   },
+   {
+    "t": "3:39.6–3:46",
+    "pista": "ambiental de misterio",
+    "voz_menos_musica_db": "≈10"
+   },
+   {
+    "t": "3:57–5:22",
+    "pista": "étnica tensa",
+    "nota": "combates: −21,7 dB, el nivel de la voz (−21,9 de mediana en casa)"
+   },
+   {
+    "t": "5:30–5:39",
+    "pista": "étnica",
+    "voz_menos_musica_db": "≈11"
+   },
+   {
+    "t": "5:45–7:46",
+    "pista": "hip hop instrumental gracioso, ≈117 bpm",
+    "voz_menos_musica_db": "≈8–11",
+    "nota": "sin voz en la bañera sube a −26; a cámara en la cocina (7:33) baja a 17 dB de la voz"
+   },
+   {
+    "t": "8:00–9:07",
+    "pista": "varias pistas graciosas",
+    "voz_menos_musica_db": "≈6–14"
+   },
+   {
+    "t": "9:52.0–10:06",
+    "pista": "floja, con notas largas",
+    "voz_menos_musica_db": "≈11",
+    "nota": "entra con «a lavar los platos». El lector automático ponía aquí cerca (9:45–9:51) una pista de 8 bits que no existe: son sus palmadas en la barriga"
+   },
+   {
+    "t": "10:06 en adelante",
+    "pista": "étnica, ≈136 bpm",
+    "voz_menos_musica_db": "≈6"
+   },
+   {
+    "t": "10:14.4–10:20.5",
+    "pista": "étnica",
+    "nivel_db": -23,
+    "nota": "sola, mientras friega"
+   },
+   {
+    "t": "10:27.0–10:59",
+    "pista": "étnica, ≈136 bpm",
+    "voz_menos_musica_db": 11
+   },
+   {
+    "t": "11:07.5–11:35",
+    "pista": "hip hop instrumental",
+    "voz_menos_musica_db": 11.2,
+    "nota": "entra con la entrevista"
+   },
+   {
+    "t": "11:43.3–11:58.8",
+    "pista": "hip hop instrumental, ≈136 bpm",
+    "nivel_db": -22,
+    "nota": "montaje de viaje sin voz: sube 13 dB"
+   },
+   {
+    "t": "11:59–12:12.5",
+    "pista": "la misma",
+    "voz_menos_musica_db": 11.8,
+    "nota": "baja en cuanto vuelve la off"
+   },
+   {
+    "t": "12:13.3–12:23",
+    "pista": "la misma",
+    "nivel_db": -24,
+    "nota": "tren y autobuses, sin voz"
+   },
+   {
+    "t": "12:23–12:49.5",
+    "pista": "la misma",
+    "voz_menos_musica_db": 12.4
+   },
+   {
+    "t": "12:52.5–13:53",
+    "pista": "étnica",
+    "voz_menos_musica_db": 11.5
+   },
+   {
+    "t": "14:05–14:37.4",
+    "pista": "phonk",
+    "voz_menos_musica_db": 6.6
+   },
+   {
+    "t": "14:46–15:44.8",
+    "pista": "étnica, ≈108 bpm",
+    "voz_menos_musica_db": "≈1–6",
+    "nota": "de −31 a −16 dB en el intento de 140 kg"
+   },
+   {
+    "t": "15:50.7–16:00",
+    "pista": "notas largas",
+    "voz_menos_musica_db": 5.8,
+    "nota": "«con el sumo siento que libero todo mi estrés»"
+   },
+   {
+    "t": "16:11.5–16:42.2",
+    "pista": "lo-fi misterioso",
+    "voz_menos_musica_db": 10.9,
+    "nota": "plana, −37 dB, bajo los susurros"
+   },
+   {
+    "t": "16:42.3–16:53.5",
+    "pista": "sin identificar",
+    "nivel_db": -24,
+    "nota": "sube 12 dB en el corte a negro y da un golpe de −12 dB con «DÍA 2»"
+   },
+   {
+    "t": "17:06.5–17:49",
+    "pista": "étnica",
+    "voz_menos_musica_db": 13.9
+   },
+   {
+    "t": "17:50.4–18:42",
+    "pista": "étnica / hip hop",
+    "nivel_db": -23,
+    "nota": "la pelea: 5 dB por encima de los gritos; pico de −11 a las 18:41"
+   },
+   {
+    "t": "18:59.2–19:10.4",
+    "pista": "la misma",
+    "nivel_db": -25,
+    "nota": "revancha"
+   },
+   {
+    "t": "19:11.6–21:18.4",
+    "pista": "étnica / hip hop",
+    "voz_menos_musica_db": 8.5,
+    "nota": "toda la moraleja y la despedida, sin parar"
+   },
+   {
+    "t": "21:20.5–21:29",
+    "pista": "hip hop",
+    "voz_menos_musica_db": 19.6,
+    "nota": "pantalla final"
+   }
+  ],
+  "voz_y_musica": "10–11 dB por debajo de la voz cuando hay off; 18–23 en el tráiler. Sin voz sube a −20/−25 dB. En los combates y la pelea manda la música.",
+  "cuando_calla": [
+   {
+    "t": "0:23.3–0:24.7",
+    "db": -54,
+    "para": "«nos han dado permiso»: se va apagando en la frase de antes y la noticia va sola"
+   },
+   {
+    "t": "0:59.5–1:05.4",
+    "db": -61,
+    "para": "de la cabecera al establo a oscuras"
+   },
+   {
+    "t": "1:34.9–1:36.0",
+    "db": -61,
+    "para": "«qué hago aquí???»"
+   },
+   {
+    "t": "2:25–2:43 y 2:47–3:25",
+    "db": -47,
+    "para": "explicación del entrenamiento con el sonido del dojo: 56 s"
+   },
+   {
+    "t": "3:35.9–3:39.6",
+    "db": -52,
+    "para": "habla el entrenador"
+   },
+   {
+    "t": "3:46.8–3:56.8",
+    "db": -60,
+    "para": "«mirad a los veteranos y luego os toca»: vacío antes de los combates"
+   },
+   {
+    "t": "5:22.6–5:30.1",
+    "db": -56,
+    "para": "selfie sin aire: «me triplican el peso»"
+   },
+   {
+    "t": "7:46.3–7:57.3",
+    "db": -50,
+    "para": "arroz y charla a cámara"
+   },
+   {
+    "t": "9:07.1–9:09.5",
+    "db": -52,
+    "para": "cara al probar el riñón"
+   },
+   {
+    "t": "9:37.8–9:51.8",
+    "db": -57,
+    "para": "gracias por la comida y confesión con la barriga"
+   },
+   {
+    "t": "10:20.6–10:27.0",
+    "db": -40,
+    "para": "le mandan a comprar; vuelve cuando ya van en bici"
+   },
+   {
+    "t": "10:43.4–10:44.0",
+    "db": -56,
+    "para": "remate de «libertades más bien pocas»"
+   },
+   {
+    "t": "10:59.5–11:07.2",
+    "db": -48,
+    "para": "enseña el aceite español a cámara"
+   },
+   {
+    "t": "12:49.6–12:52.4",
+    "db": -50,
+    "para": "entran en el restaurante: se oye la sala antes de «Y empezó el festín»"
+   },
+   {
+    "t": "13:26.4–13:27.2",
+    "db": -60,
+    "para": "hueco antes de la pirámide"
+   },
+   {
+    "t": "13:53–14:04.9",
+    "db": -65,
+    "para": "noche y vuelta al gimnasio"
+   },
+   {
+    "t": "14:37.5–14:45.8",
+    "db": -64,
+    "para": "mancuernas imposibles; vuelve cuando preparan la barra"
+   },
+   {
+    "t": "15:29.9–15:30.5",
+    "db": -52,
+    "para": "respiración antes de tirar con 120 kg; vuelve en el corte"
+   },
+   {
+    "t": "15:44.9–15:47.4",
+    "db": -40,
+    "para": "explota el globo: música fuera, pitido y cara"
+   },
+   {
+    "t": "16:00.4–16:11",
+    "db": -50,
+    "para": "a oscuras hacia la cama"
+   },
+   {
+    "t": "16:54–17:06.4",
+    "db": -44,
+    "para": "recién despierto"
+   },
+   {
+    "t": "18:42.5–18:59",
+    "db": -55,
+    "para": "ha perdido: se apaga en ≈2,5 s y quedan los jadeos"
+   },
+   {
+    "t": "19:10.6–19:11.5",
+    "db": -60,
+    "para": "0,9 s de vacío antes de la moraleja"
+   }
+  ],
+  "para_que_calla": {
+   "dar peso a lo que viene": [
+    "0:23.3",
+    "3:46.8",
+    "13:26.4",
+    "15:29.9",
+    "19:10.6"
+   ],
+   "rematar un chiste": [
+    "1:34.9",
+    "9:07.1",
+    "10:43.4",
+    "15:44.9"
+   ],
+   "dejar oír el sitio o una confesión": [
+    "2:25",
+    "5:22.6",
+    "9:37.8",
+    "12:49.6",
+    "16:00.4",
+    "16:54"
+   ],
+   "después del esfuerzo": [
+    "18:42.5"
+   ]
+  },
+  "vuelve": "En un corte o llegando a él: 0:24.7 con la mochila; 1:36.0 de golpe; en los combates sube 43 dB en 2,4 s (3:56.6–3:59.0) y llega arriba justo antes del corte de 3:59.27; 9:52.0, 0,3 s antes de que le despierten. En la segunda mitad, igual: 15:30.5 y 13:27.2 en el corte; 19:11.6 con la primera palabra.",
+  "corrige_al_lector": "20:17–20:26 y 20:50–21:08 no son silencios: la música sigue a −31/−34 dB. La pausa de 20:17 no la para.",
+  "efectos": {
+   "confirmados": [
+    {
+     "t": "0:21.46",
+     "que": "tono limpio en el corte al tutorial del fax"
+    },
+    {
+     "t": "0:55.2",
+     "que": "papel arrugado"
+    },
+    {
+     "t": "1:00.6",
+     "que": "papel arrugado"
+    },
+    {
+     "t": "1:33.19",
+     "que": "golpecitos seguidos con el contador"
+    },
+    {
+     "t": "6:14.26",
+     "que": "golpe seco al entrar la foto de Mark Evans"
+    },
+    {
+     "t": "12:08.3",
+     "que": "timbre corto al asentarse la ficha de Yuma"
+    },
+    {
+     "t": "14:47.6",
+     "que": "golpe metálico al aparecer «50 kg»"
+    },
+    {
+     "t": "14:58.1",
+     "que": "tres notas que suben, con el verde"
+    },
+    {
+     "t": "14:58.9",
+     "que": "el mismo golpe metálico, 100 kg"
+    },
+    {
+     "t": "15:10.5",
+     "que": "tres notas, verde"
+    },
+    {
+     "t": "15:12.3",
+     "que": "golpe metálico, 120 kg"
+    },
+    {
+     "t": "15:31.7",
+     "que": "tres notas, verde"
+    },
+    {
+     "t": "15:34.7",
+     "que": "golpe metálico, 140 kg"
+    },
+    {
+     "t": "15:46.67",
+     "que": "pitido limpio de 988 Hz justo lo que dura el negro"
+    },
+    {
+     "t": "16:46.2",
+     "que": "golpe grave con «DÍA 2»"
+    },
+    {
+     "t": "20:17.6",
+     "que": "dos clics con el icono de pausa"
+    }
+   ],
+   "probables": [
+    {
+     "t": "0:16.7",
+     "que": "golpe de 0,1 s y +10 dB a los 2 f del corte, con «“denegado”»; no sale en las hojas de efectos y no lo he podido ver en otra forma"
+    },
+    {
+     "t": "1:36.05",
+     "que": "golpe de vuelta de la música, puede ser de la propia pista"
+    },
+    {
+     "t": "14:00.7",
+     "que": "paso de aire al entrar la página de YouTube"
+    },
+    {
+     "t": "15:48.4",
+     "que": "ruido fuerte con el rojo; puede ser su grito"
+    }
+   ],
+   "por_minuto": 0.7,
+   "mudos": "golpes de zoom, etiquetas de nombre, tiras, estampas, flecha, pirámide y ventanas no tienen un efecto que pueda confirmar",
+   "regla": "Suena un objeto que aparece o un marcador que cambia, siempre con el mismo sonido (metal = más peso; tres notas = conseguido). Para una cara, el efecto es el silencio."
+  }
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Color y sonido que dicen el resultado: rosa con sello cuando le niegan el permiso; verde desde los bordes con tres notas si levanta el peso y rojo si falla",
+   "donde": "0:16.72; 14:58.10, 15:10.44 y 15:31.70 en verde; 15:48.35 en rojo (13–14 f)",
+   "por_que_funciona": "Se sabe el resultado sin una palabra. Tres verdes iguales enseñan el código y el rojo se entiende solo",
+   "la_skill_hoy": "A medias. reto.md ya dice verde = acierto y rojo = fuera, y DESTELLOS hace el verde de misión, pero tapa el cuadro entero. Falta el que nace en los bordes, el rojo de fallo y su sonido unido a MARCADORES",
+   "esfuerzo": "bajo: un tipo de destello con el centro transparente y su sonido"
+  },
+  {
+   "que": "Réplicas mudas pegadas a cada cabeza, en ping-pong: cara, texto, corte, cara, texto",
+   "donde": "8:02.98 «en serio?» y 8:03.58 «nope»; parecido en 1:35.43",
+   "por_que_funciona": "Dos caras calladas se convierten en diálogo. Es un chiste hecho en montaje con material que no tenía frase",
+   "la_skill_hoy": "A medias. REACCIONES hace el golpe a la cara (tope ×1,8; aquí ×2,3–×2,5) y TRK con {\"cabeza\": True} sigue la cabeza, pero solo admite nombres. NOTAS pone el comentario en un sitio fijo",
+   "esfuerzo": "bajo: dejar que ese seguimiento lleve un texto corto con color por persona"
+  },
+  {
+   "que": "La persona desaparece en el mismo encuadre y en su sitio hay un objeto",
+   "donde": "15:44.81–15:49: globo (1,84 s) → negro con pitido (0,57 s) → cara (1,07 s) → fallo real en rojo",
+   "por_que_funciona": "Exagera el esfuerzo mejor que cualquier texto, y la toma de verdad llega después como segundo remate",
+   "la_skill_hoy": "No. La cámara tiene que estar fija y hay que rodar el hueco vacío; ni la skill lo propone ni el plan lo recoge",
+   "esfuerzo": "medio: una idea para la lista de rodaje; en montaje son dos cortes y un pitido"
+  },
+  {
+   "que": "Tus propios números de antes como prueba, sacados de dentro del vídeo: se congela con un icono de pausa, se desenfoca y sale la página",
+   "donde": "20:17.42–20:45.68: 307 suscriptores, 556 y 783 visualizaciones, 8 clips antiguos y un único recorrido por las miniaturas hasta 944 K. En 20:23.99 un clip se aleja a ×0,55 y está dentro de su página",
+   "por_que_funciona": "La moraleja deja de ser una frase bonita: se ve el antes, el trabajo y el después",
+   "la_skill_hoy": "No. No hay congelado en plan.py ni petición de ese material. «captura» (con marco de navegador) y «clip» existen en motion, por separado",
+   "esfuerzo": "bajo si se hace con cortes y capturas; medio con el congelado y el clip que se aleja"
+  },
+  {
+   "que": "Moraleja en off sobre planos nuevos de escenas ya vistas, con la broma física al decir la conclusión",
+   "donde": "19:13.49–20:57.3; 20:50.12 le tiran al decir «no es lo mío»",
+   "por_que_funciona": "El resumen no parece repetido y el último golpe evita que suene a sermón",
+   "la_skill_hoy": "A medias: vlog.md recoge el resumen final de Rubén, sin decir de dónde salen los planos ni que haya que cerrar con un chiste",
+   "esfuerzo": "ninguno en código; una regla y guardar sobrantes en el registro"
+  },
+  {
+   "que": "Prometer algo con una broma y volver a ello",
+   "donde": "5:44.9 (broma), 5:46.95, 7:36.92, 10:51.75 (compra) y 20:54.82–21:04.23 (la comen)",
+   "por_que_funciona": "Nadie la nota como gancho. A los 2 minutos ya es un problema de verdad y 15 minutos después es el último chiste",
+   "la_skill_hoy": "A medias: preferencias.md pide seguir entero el «hilo cómico» y vlog.md habla de hilos, pero en ningún sitio se apunta dónde se promete y dónde se cumple, y al recortar se puede perder una punta",
+   "esfuerzo": "bajo: dos columnas en el registro, «promete» y «cumple»"
+  },
+  {
+   "que": "Hoja de ruta justo después de la cabecera",
+   "donde": "1:36.03–1:56.48: 12 planos en 20,5 s, 4 ya vistos en el tráiler",
+   "por_que_funciona": "El tráiler vende; esto ordena: primer día, tareas, dormir, último día, pelea. Desde ahí sabes qué esperas",
+   "la_skill_hoy": "El tráiler sí. Un segundo mapa en off tras el título no está pedido en ningún estilo, y REPETIR_OK obliga a justificar cada plano",
+   "esfuerzo": "ninguno en código; una regla y anotar REPETIR_OK"
+  },
+  {
+   "que": "Contador doble: dos cifras que salen juntas de cero y una se para",
+   "donde": "1:33.16–1:35.43",
+   "por_que_funciona": "La diferencia se ve pasar en vez de leerse. Y se corta antes de que el otro acabe de subir: parece que no tiene fin",
+   "la_skill_hoy": "No. CONTADORES da una cifra suelta y MARCADORES una en la esquina; ninguna sigue a una persona ni compara dos a la vez",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Tiras de vídeo sobre el plano sin cortarlo, una por verbo",
+   "donde": "1:40.4–1:41.9 (entran deslizando 16–18 f) y 10:32.87–10:34.57 (caen de golpe, 4–7 f antes de cada verbo)",
+   "por_que_funciona": "Al acabar la frase están todas las cosas a la vez en pantalla y el plano de base sigue vivo",
+   "la_skill_hoy": "No en este estilo. La pantalla partida existe solo en motion, con presentador y gráfico. Ya salía en otro vídeo de Rubén (ficha 8cKZWMFUVaM)",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Imagen de lo que se nombra, en un recuadro o tarjeta sobre el plano",
+   "donde": "6:14.21 Mark Evans; 6:20.68 Captain Tsubasa; 10:38.2, 10:39.3 y 10:41.1 estampas y foto; 10:48.9; 12:07.46 ficha de Yuma",
+   "por_que_funciona": "Quien no conoce al personaje entiende el chiste sin dejar de ver las caras que se ríen",
+   "la_skill_hoy": "A medias. Graficos.tsx, Intro.tsx y Juego.tsx no pintan imágenes. Las piezas de motion sí (captura, y clip con «pip»), y el código no mira el estilo para dejarlas usar, pero no hay regla ni prueba sobre un vlog",
+   "esfuerzo": "bajo: probarlo y escribir cuándo; las imágenes las da el creador y con derechos"
+  },
+  {
+   "que": "Un gráfico explicativo que se construye al paso de la voz y acaba en una sola cifra",
+   "donde": "13:27.21–13:38.62, pirámide",
+   "por_que_funciona": "La frase larga se entiende porque cada trozo aparece cuando se dice. Empieza vacío 0,6 s y tras un hueco de música",
+   "la_skill_hoy": "A medias: motion tiene «diagrama» y sabe anclar a palabras, pero no hay una pirámide ni una regla para sacarlo en vlog",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Tarjeta de cita con subrayado que avanza",
+   "donde": "0:04.60–0:07.31",
+   "por_que_funciona": "Una prueba de fuera en 2,7 s: no lo dice él, lo dice un periódico",
+   "la_skill_hoy": "Hay piezas de motion parecidas (captura, titular), sin este aire de recorte de periódico y sin regla para vlog o reto",
+   "esfuerzo": "bajo: probar «captura» sobre archivo oscurecido"
+  },
+  {
+   "que": "Noche contada con negro vacío y la música subiendo",
+   "donde": "16:42.30: 3,80 s sin nada, después «DÍA 2» con un golpe",
+   "por_que_funciona": "Tras 31 s de susurros, el vacío hace de noche de verdad",
+   "la_skill_hoy": "A medias: CARTELAS_DIA hace destello → negro con texto → destello y VACIOS quita la música; aquí no hay destello y la música es lo que crece",
+   "esfuerzo": "bajo: una opción «seco» y un tiempo de negro antes del texto"
+  },
+  {
+   "que": "Mismo subtítulo que cambia de color cuando lo repite otra persona",
+   "donde": "7:48.84 «arroz», 7:51 «arroz blanco», 9:37.98 «gracias por estos alimentos»",
+   "por_que_funciona": "Se ve que están aprendiendo a hablarse: el texto no se mueve, cambia el dueño",
+   "la_skill_hoy": "SUBS ya admite color, pero nadie ha escrito esta manera de usarlo. Hoy saldrían dos subtítulos iguales sin intención",
+   "esfuerzo": "ninguno en código; es una regla"
+  },
+  {
+   "que": "Ráfaga de planos muy cortos al pulso de la música para UNA palabra",
+   "donde": "1:16.04–1:18.11: 5 planos de 0,37–0,53 s para «muchas respiraciones»",
+   "por_que_funciona": "La voz se calla y la imagen repite la palabra cinco veces. Cierra en la cara de quien lo escucha",
+   "la_skill_hoy": "No hay ayuda: el corte de los recursos no mira el pulso. Se puede escribir a mano con BROLL",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "El chiste se rueda después en casa",
+   "donde": "0:18.79 buscando en la tele cómo mandar un fax; 0:24.79 metiendo cosas en la mochila",
+   "por_que_funciona": "Una frase de trámite pasa a ser una escena",
+   "la_skill_hoy": "La skill avisa de lo que falta y pide material, pero no propone «graba esto en 5 minutos en casa»",
+   "esfuerzo": "bajo: una línea en la lista de lo que falta"
+  },
+  {
+   "que": "Su cara pegada en una imagen ajena: en una foto de archivo y calvo tras el corte de pelo del luchador",
+   "donde": "0:12.88 y 12:10.43",
+   "por_que_funciona": "El primero no se comenta y premia al que mira; el segundo rompe una explicación seria justo al acabar",
+   "la_skill_hoy": "No está. Lo tendría que dar hecho el creador; el nuestro no pega caras",
+   "esfuerzo": "no tocar: gusto propio, y con fotos de otros hay problema de derechos"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Verde o rojo desde los bordes con su sonido, para cualquier vídeo de intentos: es un destello con el centro transparente.",
+  "Dejar que el texto que sigue la cabeza lleve una réplica corta, no solo un nombre. El seguimiento ya está hecho.",
+  "Apuntar en el registro qué se promete y dónde se cumple, y guardar las tomas que sobran para la moraleja.",
+  "Una regla de «hoja de ruta» tras la cabecera en vídeos de varios días.",
+  "El mismo subtítulo en dos colores: no cuesta nada."
+ ],
+ "confirma": [
+  "Tráiler con un plano por verbo, en la palabra (0:30.13–0:37.80).",
+  "Nombre pegado a la cabeza la primera vez (2:29.32, 5:36.70, 10:20.32): es TRK con {\"cabeza\": True}.",
+  "Golpe a cara callada, corto y casi siempre sin música (1:35.43, 8:00.01, 9:07.05, 14:14.25).",
+  "Combates y pelea en toma larga, sin voz y con la música arriba (3:59.27, 17:50.37).",
+  "Contador de esquina que salta: ya está en MARCADORES (14:47.32–15:50.38).",
+  "Vacío de música antes del golpe (3:46.8, 13:26.4, 15:29.9).",
+  "Efectos contados: 16 seguros en 21 minutos, 8 de ellos en las pesas.",
+  "Música a 10–11 dB de la voz.",
+  "La off sin texto; subtítulo solo para otro idioma o lo que se oye mal, con un color por persona.",
+  "Un sonido fijo por tipo de cosa (reto.md): metal = más peso, tres notas = conseguido.",
+  "Salto a la misma escala en la charla íntima (vlog.md): 16:11.50, seis trozos."
+ ],
+ "corrige": [
+  {
+   "que": "Planos y ritmo",
+   "antes": "349 planos, 16,2/min, mediana 2,5 s",
+   "ahora": "366 planos, 17,02/min, mediana 2,44 s",
+   "donde": "22 cortes ocultos y 5 falsos"
+  },
+  {
+   "que": "Jump cuts",
+   "antes": "«Pocos y casi solo en el busto de la intro»",
+   "ahora": "22 cortes ocultos: solo 4 en los primeros 45 s y 18 en el desarrollo",
+   "donde": "planos.cortes_que_faltaban"
+  },
+  {
+   "que": "Nombres en pantalla",
+   "antes": "no aparecían en ninguna parte de la ficha",
+   "ahora": "hay etiqueta pixel pegada a la cabeza en cada presentación",
+   "donde": "2:29.32 «suji», 5:36.70 «ruji», 10:20.32 «taikou» y «yuuji» a la vez"
+  },
+  {
+   "que": "Hoja de ruta",
+   "antes": "5 planos adelantados",
+   "ahora": "12 planos (14 vídeos si se cuentan las tiras), 4 repetidos del tráiler",
+   "donde": "1:36.03–1:56.48"
+  },
+  {
+   "que": "Pantalla partida",
+   "antes": "no recogida",
+   "ahora": "tres tiras que entran sobre el plano base",
+   "donde": "1:40.4–1:41.9"
+  },
+  {
+   "que": "Réplicas flotantes",
+   "antes": "solo «en serio?», a las 8:02",
+   "ahora": "son dos seguidas: «en serio?» (0,60 s) y «nope» (0,57 s)",
+   "donde": "8:02.98 y 8:03.58"
+  },
+  {
+   "que": "0:03.30",
+   "antes": "corte",
+   "ahora": "destello blanco de 2 f en el mismo plano",
+   "donde": "f99"
+  },
+  {
+   "que": "Transición de papel",
+   "antes": "un agujero que se abre, 0,2–0,3 s, igual las dos veces",
+   "ahora": "entrada ≈10 f y salida ≈8 f, la segunda es la primera al revés y acaba en una bola",
+   "donde": "0:55.2 y 1:00.5"
+  },
+  {
+   "que": "Contador de kilos",
+   "antes": "≈7 kg cada 0,1 s",
+   "ahora": "≈2,3 kg por fotograma, y el del luchador se corta en 158 sin llegar a parar",
+   "donde": "1:33.16–1:35.40"
+  },
+  {
+   "que": "Silencios de música",
+   "antes": "no estaban los cortos",
+   "ahora": "23 huecos medidos; los que rematan duran entre 0,6 y 1,4 s, salvo el del riñón y el del globo (≈2,4 s)",
+   "donde": "musica.cuando_calla"
+  },
+  {
+   "que": "Confesión en la cama",
+   "antes": "30,8 s en un solo plano",
+   "ahora": "6 trozos sin cambio de escala",
+   "donde": "16:11.50–16:42.30"
+  },
+  {
+   "que": "Contador de pesas",
+   "antes": "cambia siempre en un corte",
+   "ahora": "dos de los tres cambios van a mitad de plano, cuando ponen el disco",
+   "donde": "15:12.3 y 15:34.8"
+  },
+  {
+   "que": "Tinte de resultado",
+   "antes": "solo el rojo del fallo",
+   "ahora": "tres verdes antes, con tres notas que suben",
+   "donde": "14:58.10, 15:10.44, 15:31.70"
+  },
+  {
+   "que": "Página del vídeo de kung fu",
+   "antes": "≈2,8 s",
+   "ahora": "4,17 s",
+   "donde": "14:00.77"
+  },
+  {
+   "que": "Pirámide",
+   "antes": "faltaba el último rótulo",
+   "ahora": "«VIVEN DEL SUMO» sale solo ≈0,4 s antes del corte",
+   "donde": "13:38.2"
+  },
+  {
+   "que": "Clip de la playa",
+   "antes": "corte a la página",
+   "ahora": "el propio clip se aleja hasta quedar dentro de ella",
+   "donde": "20:25.39"
+  },
+  {
+   "que": "Negro del globo",
+   "antes": "corte a negro",
+   "ahora": "lleva un pitido de 988 Hz de la misma duración",
+   "donde": "15:46.65"
+  },
+  {
+   "que": "Contador mudo (reto.md, 5 de 7)",
+   "antes": "contadores y marcadores entran mudos",
+   "ahora": "aquí suena cada cambio, porque es un disco de verdad",
+   "donde": "14:47.6, 14:58.9, 15:12.3 y 15:34.7"
+  }
+ ],
+ "nuevo": [
+  "El silencio como remate de un gráfico: el contador empieza con golpecitos y la música se apaga medio segundo antes del corte a su cara (1:34.9). Cuando llega «qué hago aquí???» ya no suena nada.",
+  "La ráfaga de respiraciones va al paso (0,37–0,40 s por plano) de un pulso de 0,38 s que nace con la off, 10 s antes.",
+  "El mismo texto pasa de un color a otro cuando lo dice otra persona.",
+  "La off llega tarde a propósito en el mejor momento: 11 s de risas reales antes de comentar (4:47.12 → 4:58.6).",
+  "Los gráficos hechos a mano (cita y papel) se mueven a 15 imágenes por segundo; los de dato, a 30.",
+  "Enseña un código antes de romperlo: tres verdes iguales hacen que el rojo se entienda sin explicación.",
+  "El chiste de los 140 kg tiene cuatro golpes seguidos en 3,5 s: globo, negro con pitido, cara y fallo real.",
+  "La moraleja se cubre casi entera con tomas sobrantes de escenas conocidas: solo he reconocido 3 planos ya usados de 25.",
+  "El último plano de la moraleja contesta a la frase: dice «no es lo mío» y está en el suelo.",
+  "En las pesas, los cuatro cambios de escala medidos abren el plano: lo que importa es ver la barra entera.",
+  "Una frase sentida del luchador se pone sobre planos de recoger discos: se oye mejor porque no hay nada que mirar."
+ ],
+ "reglas": [
+  {
+   "regla": "En una lista, un plano o una tira por palabra, en la palabra o hasta 10 f antes.",
+   "ejemplos": [
+    "0:31.56 «dormiremos» (4 f)",
+    "0:33.10 «comeremos» (2 f)",
+    "10:32.30 «viven, entrenan, comen, descansan» (10, 6, 7 y 4 f)",
+    "12:56.34 «platos y platos» (4 f)"
+   ]
+  },
+  {
+   "regla": "Una cara que contesta sin hablar pide corte a ×2 o más y cerca de 1 s o menos; la música, fuera o baja.",
+   "ejemplos": [
+    "1:35.43 (0,60 s)",
+    "8:02.98 y 8:03.58 (0,60 y 0,57 s)",
+    "14:31.44 (0,77 s, ×2,57)"
+   ]
+  },
+  {
+   "regla": "La espalda se admite si delante hay gente de frente haciendo lo que se cuenta.",
+   "ejemplos": [
+    "3:54.30 «miráramos a los veteranos»",
+    "5:08.98 el de 180 kilos",
+    "19:39.88 «desde fuera»"
+   ]
+  },
+  {
+   "regla": "Un plano sin nadie entra si enseña lo que se nombra o que ha pasado el tiempo, y dura menos de 3 s.",
+   "ejemplos": [
+    "7:51.07 arroz",
+    "8:16.23 cartel de la nevera",
+    "13:47.49 mesa vacía",
+    "17:38.76 reloj",
+    "al revés, 9:19.06 falla"
+   ]
+  },
+  {
+   "regla": "El momento prometido va en toma única con la música arriba, y al acabar se queda sin ella.",
+   "ejemplos": [
+    "17:50.37 (57,89 s) → 18:42.5",
+    "18:59.14 (14,35 s) → 19:10.6",
+    "3:59.27 (19,85 s)"
+   ]
+  },
+  {
+   "regla": "Para que algo pese, quita la música antes y devuélvela en un corte o con la primera palabra.",
+   "ejemplos": [
+    "0:23.3 «nos han dado permiso»",
+    "3:46.8 antes de los combates",
+    "13:26.4 pirámide",
+    "15:29.9 tercer intento"
+   ]
+  },
+  {
+   "regla": "En una prueba con intentos, cada resultado lleva el mismo color y el mismo sonido, y el número cambia cuando cambia la cosa de verdad.",
+   "ejemplos": [
+    "14:58.10, 15:10.44 y 15:31.70 verde con tres notas",
+    "15:48.35 rojo",
+    "15:12.3 y 15:34.8 al poner el disco"
+   ]
+  },
+  {
+   "regla": "Presenta a cada persona con su nombre pegado a la cabeza la primera vez y no lo repitas; en los subtítulos, un color por persona.",
+   "ejemplos": [
+    "2:29.32 «suji»",
+    "5:36.70 «ruji»",
+    "10:20.32 «taikou» y «yuuji»",
+    "11:12.24 verde y naranja"
+   ]
+  },
+  {
+   "regla": "Un hilo se siembra como broma, vuelve como problema y se cumple al final.",
+   "ejemplos": [
+    "5:44.9 → 7:36.92 → 10:51.75 → 20:54.82 la tortilla",
+    "1:53.21 → 17:18.54 → 17:50.37 la pelea"
+   ]
+  },
+  {
+   "regla": "Si hay moraleja, que se vea con pruebas y que acabe en broma.",
+   "ejemplos": [
+    "20:17.42 sus 556 visualizaciones",
+    "20:50.12 en el suelo al decir «no es lo mío»",
+    "20:54.82 la tortilla"
+   ]
+  },
+  {
+   "regla": "Un gráfico se construye al paso de la frase y desaparece con ella.",
+   "ejemplos": [
+    "0:04.60 cita",
+    "10:36.57 flecha «maestro»",
+    "12:07.46 ficha",
+    "13:27.21 pirámide"
+   ]
+  },
+  {
+   "regla": "El comentario llega cuando ya han reaccionado, no encima.",
+   "ejemplos": [
+    "4:47.12 (off a los 11,5 s)",
+    "18:48.26 habla tras acabar la pelea"
+   ]
+  }
+ ],
+ "reglas_menores": [
+  {
+   "regla": "Lo íntimo se corta sin cambiar la escala.",
+   "ejemplos": [
+    "16:11.50–16:42.30, seis trozos",
+    "16:58.68"
+   ]
+  },
+  {
+   "regla": "Lo repetitivo se explica con un ejercicio nuevo cada 2–6 s, sin música y con el sonido del sitio.",
+   "ejemplos": [
+    "2:46.20–2:57.91",
+    "3:12.19–3:25.37"
+   ]
+  }
+ ],
+ "fallos_suyos": [
+  {
+   "t": "9:19.06",
+   "que": "nevera y techo para hablar de lo grande que es la cocina"
+  },
+  {
+   "t": "3:03.12–3:05.85",
+   "que": "archivo con la marca de agua de otra web a la vista"
+  },
+  {
+   "t": "6:46.31–6:55.18",
+   "que": "voz en off encima de Rubén hablando a cámara: se le mueven los labios y dice otra cosa. Son 8,88 s"
+  },
+  {
+   "t": "1:33.16",
+   "que": "dice «pesando diez veces menos»; con 77 kg y rivales de 150–180, es la mitad"
+  },
+  {
+   "t": "2:24.68 y 7:23.9",
+   "que": "dos paseos de 4,6 y 6,6 s sin nada que contar"
+  },
+  {
+   "t": "10:28.63",
+   "que": "dice que casi no salen del establo sobre un luchador que va en bici por la calle"
+  },
+  {
+   "t": "12:24",
+   "que": "4 s de nucas por la calle sin nada delante"
+  },
+  {
+   "t": "13:22.80",
+   "que": "botellas y calendario a oscuras: no se entiende hasta el plano siguiente"
+  },
+  {
+   "t": "13:38.2",
+   "que": "«VIVEN DEL SUMO» no da tiempo a leerlo (≈0,4 s)"
+  },
+  {
+   "t": "15:33.63",
+   "que": "errata en el subtítulo"
+  }
+ ],
+ "dudas": [
+  "No he oído nada: los efectos «confirmados» lo están por la forma del sonido y porque caen en su fotograma, no de oído.",
+  "Quién lleva la cara de Rubén en la foto de 0:12.88 lo deduzco de verla a 640 px: el parecido y el borde del pegado son claros.",
+  "Los nombres van como los escribe la pantalla. La off llama Ruji, Rui o «Rush» al rival según la transcripción; no sé con seguridad quién es quién.",
+  "«177» en la transcripción a las 5:11 es un error: en pantalla pone 77.",
+  "1:19.01–1:23.5: el sonido sube a −20 dB sin voz. No sé cuánto es música y cuánto es el golpe de los cuerpos.",
+  "Los zooms lentos en planos con cámara en mano (desde 1:57) no los doy por zoom de edición.",
+  "5:33.27 puede ser un jump cut; no lo he contado.",
+  "Las palmadas de 9:47.2 las doy por sonido real porque se ven las manos; no puedo descartar que estén reforzadas.",
+  "De 8:21 a 10:14 la lista automática da 48 avisos; vistas sus hojas, ninguno coincide con un gráfico y no doy ninguno por efecto. Los golpes de 10:07.2 pueden ser percusión de la música o cacharros.",
+  "El reparto por función es criterio mío; los planos de la moraleja podrían contarse como detalle nombrado y cambiaría el reparto (≈52 s).",
+  "20:53.29: la transcripción pone «Tortillas de patata de una fervor»; no sé qué dice.",
+  "No sé si el globo se rodó allí o se añadió después: el encuadre no cambia y la barra cae.",
+  "El ruido de 15:48.4 puede ser efecto o grito.",
+  "Los niveles de la música salen de pistas separadas por ordenador; con gritos encima (pelea, 140 kg) parte puede ser voz."
+ ],
+ "archivos_de_apoyo": {
+  "carpeta": "refs/repaso/_analisis/2026-08-16_vivi-como-un-aprendiz-de-sumo-en-japon/detalle/",
+  "tiras": [
+   "p1_anim_a.jpg",
+   "p1_anim_b.jpg",
+   "p1_dudosos.jpg",
+   "p1_graficos_a.jpg",
+   "p1_graficos_b.jpg",
+   "p1_largos_a.jpg",
+   "p1_largos_b.jpg",
+   "p1_largos_c.jpg",
+   "p1_pares_a.jpg",
+   "p1_reaccion.jpg",
+   "p1_replicas.jpg",
+   "p1_resto.jpg",
+   "p1_vacios.jpg",
+   "p2_pares_a.jpg",
+   "p2_pares_b.jpg",
+   "p2_pares_c.jpg",
+   "p2_pares_d.jpg",
+   "p2_pares_e.jpg",
+   "p2_g1.jpg",
+   "p2_g2.jpg",
+   "p2_g3.jpg",
+   "p2_g4.jpg",
+   "p2_g5.jpg",
+   "p2_g6.jpg",
+   "p2_g7.jpg",
+   "p2_g8.jpg",
+   "p2_subs1.jpg",
+   "p2_chk1.jpg",
+   "p2_vac1.jpg",
+   "p2_vac2.jpg",
+   "p2_vac3.jpg",
+   "p2_esp1.jpg"
+  ],
+  "partes": [
+   "../repaso/parte_01.json",
+   "../repaso/parte_02.json"
+  ]
+ }
+}
