@@ -1,0 +1,3699 @@
+{
+ "video": {
+  "id": "9yIo_gw2kV8",
+  "titulo": "I got Home to THIS at the farm…",
+  "archivo": "refs/repaso/paul-cuffaro/2026-10-16_i-got-home-to-this-at-the-farm.mp4",
+  "canal": "paul-cuffaro",
+  "creador": "Paul Cuffaro",
+  "grupo": "dinamicos",
+  "tipo": "vlog de granja, un día en casa",
+  "fecha": "2026-10-16",
+  "fps": "30000/1001",
+  "resolucion": "1920x1080",
+  "duracion_s": 1923.0,
+  "duracion": "32:03",
+  "idioma": "inglés",
+  "hojas_vistas": "35 de 35 (13 de planos, 21 de textos, 1 de transiciones)",
+  "partes": "1 de 1",
+  "ficha_vieja": "base/refs/dinamicos/paul-cuffaro/2026-10-16_got-home-to-this-farm.json",
+  "como_se_ha_medido": [
+   "Las 35 hojas, y el vídeo entero a 1 fotograma por segundo (1923) para el censo; los tramos sin cara, a 4 por segundo (2771 fotogramas): ± 0,13 s.",
+   "Cortes ocultos: movimiento del fondo alrededor de los 352 fotogramas con más cambio, y las parejas miradas una a una.",
+   "Golpes de escala: puntos del fondo comparados entre fotogramas y nitidez a tamaño completo.",
+   "Palabras de Whisper, corregidas 5 f (van adelantadas).",
+   "Sonido: voz y resto separados por ordenador y medidos a 1 fotograma. Nadie lo ha oído."
+  ]
+ },
+ "contexto": {
+  "de_que_va": "Paul vuelve a casa tras más de dos semanas fuera, en las que se ha prometido. Repasa la nave de peces, cuenta que murió el avestruz, visita a sus animales, pone césped en el gallinero y acaba una valla para soltar a las cabras y a la vaca en terreno nuevo.",
+  "que_promete": [
+   "El título: «llegué a casa y me encontré ESTO». El «esto» no se enseña en el tráiler.",
+   "3:49.7: «vamos a construir vallas, ampliar recintos, mover animales» y el gallinero.",
+   "18:34.1: «I'm a doer, not a talker»: césped para el gallinero.",
+   "24:01: valla y luego soltar a los animales."
+  ],
+  "como_paga": [
+   "El «esto» (el recinto sin avestruz) llega a 7:08.3, cuando ya lleva 7 minutos de vídeo.",
+   "El césped: prometido a 18:34, comprado a 18:41.72 y acabado a 22:32.",
+   "La valla y los animales dentro, de 27:17 a 29:34.",
+   "31:16: el barro que prometió tapar, ya tapado, grabado días después."
+  ],
+  "a_quien": "a quien ya sigue el canal: conoce a los animales por su nombre y se le habla de «vosotros» («you guys»)",
+  "como_sirve_cada_recurso": {
+   "tráiler": "10 trozos literales del cuerpo con su sonido: animal, esfuerzo y risa, sin explicar nada",
+   "cámara que gira": "va de la cara a la cosa sin cortar; por eso hay pocos insertos",
+   "golpe a la cara": "solo en la noticia del compromiso: 2 golpes en 5 s",
+   "rótulo amarillo": "o es un chiste, o traduce a alguien que está lejos",
+   "quitar la música": "en lo triste y antes del chiste que falla",
+   "cortar dentro de la toma": "26 saltos que quitan paja sin que se note",
+   "time-lapse": "10 s en lugar de horas, y avisando"
+  },
+  "hilo_que_vuelve": [
+   "Estar fuera, y cada vez con otra cuenta: «two plus weeks» (0:41), «over two weeks» (4:01), «15 days» (13:11), «14 days» (13:48), «almost three weeks» (31:35).",
+   "El barro y la tierra: 5:15, 24:34, 31:02; se cierra en la posdata.",
+   "Los postes: tráiler 0:10, 25:59, 26:19, 26:53 y 27:09.",
+   "FAHAK'N BIG: 5 rótulos entre 1:37 y 2:20.",
+   "La camioneta hundida: tráiler 0:06.71, 19:20, 19:34, 19:43."
+  ],
+  "preguntas_abiertas": [
+   "¿Qué se ha encontrado? (0:00 a 7:08)",
+   "¿Sale el poste? (0:10 a 26:08: ese sí; el tercero, no, a 27:13)",
+   "¿Aguanta la camioneta? (0:06 a 19:47)",
+   "¿Cabrá la vaca y le gustará? (24:01 a 28:23)"
+  ],
+  "bloques": [
+   {
+    "t": "0:00–0:22.39",
+    "que": "tráiler en directo"
+   },
+   {
+    "t": "0:22.39–0:25.39",
+    "que": "fecha y silencio"
+   },
+   {
+    "t": "0:25.39–4:09.05",
+    "que": "nave de peces y compromiso"
+   },
+   {
+    "t": "4:09.05–7:07.76",
+    "que": "vaca, patio, ampliación"
+   },
+   {
+    "t": "7:07.76–8:53.27",
+    "que": "el avestruz ha muerto"
+   },
+   {
+    "t": "8:53.27–12:48.10",
+    "que": "recorrido por los terrenos"
+   },
+   {
+    "t": "12:48.10–16:24.98",
+    "que": "nutrias, tortuga, zorros, Duncan, Waffles"
+   },
+   {
+    "t": "16:24.98–18:41.72",
+    "que": "cerdos y gallinero"
+   },
+   {
+    "t": "18:41.72–23:36.28",
+    "que": "césped: comprar, poner y enseñar"
+   },
+   {
+    "t": "23:36.28–27:17.17",
+    "que": "valla y postes"
+   },
+   {
+    "t": "27:17.17–29:34.61",
+    "que": "suelta de los animales"
+   },
+   {
+    "t": "29:34.61–30:58.82",
+    "que": "motosierra y cierre del trabajo"
+   },
+   {
+    "t": "30:58.82–31:45.37",
+    "que": "posdata y despedida"
+   },
+   {
+    "t": "31:45.37–32:03",
+    "que": "cartones y grito"
+   }
+  ]
+ },
+ "planos": {
+  "detector": {
+   "planos": 221,
+   "segundos": 1922.95,
+   "media_s": 8.7,
+   "mediana_s": 5.47,
+   "p10": 1.57,
+   "p90": 19.09,
+   "menos_1s": 13,
+   "mas_5s": 116,
+   "mas_10s": 71,
+   "max_s": 74.21,
+   "cortes_min": 6.86
+  },
+  "reales": {
+   "planos": 249,
+   "segundos": 1923.0,
+   "media_s": 7.72,
+   "mediana_s": 5.04,
+   "p10": 1.47,
+   "p90": 17.52,
+   "menos_1s": 17,
+   "mas_5s": 128,
+   "mas_10s": 70,
+   "mas_20s": 17,
+   "max_s": 42.08,
+   "donde_max": "7:44.13",
+   "cortes_min": 7.74,
+   "cortes_por_minuto": [
+    13,
+    7,
+    3,
+    10,
+    3,
+    6,
+    7,
+    11,
+    5,
+    4,
+    8,
+    10,
+    9,
+    3,
+    6,
+    8,
+    6,
+    11,
+    9,
+    3,
+    7,
+    8,
+    9,
+    13,
+    11,
+    11,
+    6,
+    12,
+    10,
+    4,
+    8,
+    5,
+    2
+   ],
+   "cuenta": "221 del detector − 3 falsos + 31 ocultos"
+  },
+  "cortes_que_faltaban": {
+   "n": 31,
+   "lista": [
+    "0:50.38",
+    "1:15.04",
+    "2:34.72",
+    "3:24.57",
+    "6:39.83",
+    "6:44.50",
+    "6:50.61",
+    "6:58.35",
+    "7:23.14",
+    "7:26.15",
+    "7:44.13",
+    "8:26.21",
+    "8:33.41",
+    "8:35.62",
+    "8:48.96",
+    "10:05.40",
+    "10:16.45",
+    "12:36.19",
+    "13:58.07",
+    "16:48.04",
+    "20:55.79",
+    "22:49.97",
+    "22:55.54",
+    "23:43.42",
+    "23:53.83",
+    "24:10.28",
+    "26:36.33",
+    "26:50.84",
+    "27:22.54",
+    "28:00.45",
+    "30:44.51"
+   ],
+   "nota": "26 son saltos dentro de la misma toma (jump cuts): se quita un trozo de charla y el fondo casi no cambia. Medidos comparando el movimiento del fondo 4 fotogramas antes y después, y vistos en parejas. Los otros cinco cambian de encuadre (20:55.79, 26:36.33, 26:50.84, 28:00.45) o cierran un fotograma suelto (22:49.97)."
+  },
+  "cortes_que_no_lo_son": {
+   "n": 3,
+   "lista": [
+    {
+     "t": "7:04.12",
+     "que_es": "el mismo plano: lo que cambia son las tarjetas de comentarios"
+    },
+    {
+     "t": "31:47.74",
+     "que_es": "el estirado del cartón verde"
+    },
+    {
+     "t": "31:47.94",
+     "que_es": "el final del mismo estirado"
+    }
+   ]
+  },
+  "reparto": {
+   "habla": {
+    "n": 78,
+    "pct": 31.3,
+    "segundos": 758.7,
+    "pct_tiempo": 39.5,
+    "mediana_s": 7.17,
+    "para_que": "Paul (o Nick) cuenta; es el esqueleto del vídeo"
+   },
+   "accion": {
+    "n": 99,
+    "pct": 39.8,
+    "segundos": 677.6,
+    "pct_tiempo": 35.2,
+    "mediana_s": 3.94,
+    "para_que": "manos, animales y obra: lo que ha venido a hacer"
+   },
+   "detalle_nombrado": {
+    "n": 24,
+    "pct": 9.6,
+    "segundos": 186.6,
+    "pct_tiempo": 9.7,
+    "mediana_s": 8.64,
+    "para_que": "la cosa o el animal del que se está hablando"
+   },
+   "sitio": {
+    "n": 16,
+    "pct": 6.4,
+    "segundos": 169.2,
+    "pct_tiempo": 8.8,
+    "mediana_s": 7.89,
+    "para_que": "enseñar el terreno, casi siempre girando la cámara"
+   },
+   "reaccion": {
+    "n": 5,
+    "pct": 2.0,
+    "segundos": 9.5,
+    "pct_tiempo": 0.5,
+    "mediana_s": 1.07,
+    "para_que": "la cara, más grande o tras un susto"
+   },
+   "gracia": {
+    "n": 9,
+    "pct": 3.6,
+    "segundos": 55.1,
+    "pct_tiempo": 2.9,
+    "mediana_s": 1.8,
+    "para_que": "el plano existe por el chiste"
+   },
+   "transicion": {
+    "n": 12,
+    "pct": 4.8,
+    "segundos": 39.1,
+    "pct_tiempo": 2.0,
+    "mediana_s": 1.94,
+    "para_que": "ir de un sitio a otro, de espaldas o con barrido, y el time-lapse"
+   },
+   "respiro": {
+    "n": 3,
+    "pct": 1.2,
+    "segundos": 8.6,
+    "pct_tiempo": 0.4,
+    "mediana_s": 3.17,
+    "para_que": "gallinas en su césped nuevo, cámara quieta"
+   },
+   "dato": {
+    "n": 3,
+    "pct": 1.2,
+    "segundos": 18.6,
+    "pct_tiempo": 1.0,
+    "mediana_s": 7.44,
+    "para_que": "fecha y cartones del final"
+   }
+  },
+  "criterio": "Una función por plano, la que justifica que esté. Muchos planos largos hacen dos cosas (habla y gira la cámara al animal sin cortar): cuentan por la primera.",
+  "que_dispara_el_recurso": {
+   "como": "adelanto_f = fotogramas que la imagen entra ANTES de la palabra (negativo: entra después). Las palabras de Whisper van 5 f adelantadas; ya está corregido. ± 4 f.",
+   "insertos_medidos": 31,
+   "mediana_f_de_adelanto": 19,
+   "entran_tarde": 2,
+   "lista": [
+    {
+     "t": "3:01.75",
+     "plano": 23,
+     "palabra": "check",
+     "adelanto_f": 6
+    },
+    {
+     "t": "5:15.48",
+     "plano": 35,
+     "palabra": "dirt",
+     "adelanto_f": 21
+    },
+    {
+     "t": "5:47.31",
+     "plano": 38,
+     "palabra": "babe",
+     "adelanto_f": 14
+    },
+    {
+     "t": "7:07.76",
+     "plano": 45,
+     "palabra": "ostrich",
+     "adelanto_f": 65
+    },
+    {
+     "t": "7:25.34",
+     "plano": 46,
+     "palabra": "day",
+     "adelanto_f": 13
+    },
+    {
+     "t": "9:49.06",
+     "plano": 56,
+     "palabra": "room",
+     "adelanto_f": 27
+    },
+    {
+     "t": "10:06.87",
+     "plano": 59,
+     "palabra": "room",
+     "adelanto_f": 25
+    },
+    {
+     "t": "10:24.99",
+     "plano": 60,
+     "palabra": "look",
+     "adelanto_f": 13
+    },
+    {
+     "t": "10:43.64",
+     "plano": 61,
+     "palabra": "cichlids",
+     "adelanto_f": 51
+    },
+    {
+     "t": "11:12.27",
+     "plano": 64,
+     "palabra": "online",
+     "adelanto_f": -54
+    },
+    {
+     "t": "12:06.63",
+     "plano": 73,
+     "palabra": "tadpoles",
+     "adelanto_f": 11
+    },
+    {
+     "t": "12:37.12",
+     "plano": 76,
+     "palabra": "aviary",
+     "adelanto_f": 38
+    },
+    {
+     "t": "14:31.50",
+     "plano": 86,
+     "palabra": "painting",
+     "adelanto_f": 31
+    },
+    {
+     "t": "15:02.07",
+     "plano": 89,
+     "palabra": "nose",
+     "adelanto_f": 15
+    },
+    {
+     "t": "15:07.77",
+     "plano": 90,
+     "palabra": "cheech",
+     "adelanto_f": 17
+    },
+    {
+     "t": "15:24.42",
+     "plano": 91,
+     "palabra": "zoom",
+     "adelanto_f": 37
+    },
+    {
+     "t": "15:45.21",
+     "plano": 95,
+     "palabra": "waffles",
+     "adelanto_f": 14
+    },
+    {
+     "t": "16:12.10",
+     "plano": 97,
+     "palabra": "waffles",
+     "adelanto_f": 15
+    },
+    {
+     "t": "16:49.91",
+     "plano": 101,
+     "palabra": "hay",
+     "adelanto_f": 34
+    },
+    {
+     "t": "17:00.45",
+     "plano": 102,
+     "palabra": "coop",
+     "adelanto_f": 59
+    },
+    {
+     "t": "17:52.14",
+     "plano": 108,
+     "palabra": "water",
+     "adelanto_f": -10
+    },
+    {
+     "t": "18:20.47",
+     "plano": 117,
+     "palabra": "egg",
+     "adelanto_f": 18
+    },
+    {
+     "t": "19:11.02",
+     "plano": 122,
+     "palabra": "truck",
+     "adelanto_f": 63
+    },
+    {
+     "t": "22:57.98",
+     "plano": 145,
+     "palabra": "guys",
+     "adelanto_f": 17
+    },
+    {
+     "t": "23:09.19",
+     "plano": 150,
+     "palabra": "side",
+     "adelanto_f": 19
+    },
+    {
+     "t": "26:53.01",
+     "plano": 179,
+     "palabra": "never",
+     "adelanto_f": 5
+    },
+    {
+     "t": "27:09.03",
+     "plano": 183,
+     "palabra": "never",
+     "adelanto_f": 4
+    },
+    {
+     "t": "27:18.84",
+     "plano": 187,
+     "palabra": "resident",
+     "adelanto_f": 21
+    },
+    {
+     "t": "27:57.18",
+     "plano": 192,
+     "palabra": "billy",
+     "adelanto_f": 21
+    },
+    {
+     "t": "29:49.09",
+     "plano": 205,
+     "palabra": "toy",
+     "adelanto_f": 20
+    },
+    {
+     "t": "31:16.34",
+     "plano": 213,
+     "palabra": "look",
+     "adelanto_f": 21
+    }
+   ],
+   "nota": "La regla es: la imagen entra al empezar la frase y la palabra llega después. Solo dos llegan tarde a propósito: 11:12.27 (ya ha dicho «lo pedimos por internet» y entonces se ve) y 17:52.14 («vamos a llenar agua» y corte al agua). El zoom de 15:24.42 entra 37 f antes de que diga «puedes hacer zoom»."
+  },
+  "como_elige_entre_tomas": [
+   "Se queda la toma larga con cara, sitio y movimiento, y le quita trozos por dentro: 26 saltos. El fondo casi no se mueve (escala entre ×0,93 y ×1,08 en la mayoría), así que el corte pasa por un gesto.",
+   "Prefiere enseñar girando la cámara a cortar a un inserto: 0:54.19 (mero), 4:09 (vaca), 5:47 (cerda), 10:25 (varano), 12:48 (nutrias).",
+   "Cuando hay que cortar, cambia de función: cara → manos (24:05.88), cara → animal (28:02.8).",
+   "La muerte del avestruz va en una toma de 74 s con 5 saltos (7:44.13, 8:26.21, 8:33.41, 8:35.62, 8:48.96): se conserva lo dicho con calma y se quitan vueltas.",
+   "De los postes se quedan los tres intentos: el primero sale (26:08), el segundo cede (26:32) y el tercero no (26:36–27:13)."
+  ],
+  "repetidos": [
+   {
+    "t": "27:09.03–27:10.73",
+    "de": "26:53.01–26:54.71",
+    "que": "los MISMOS 51 fotogramas, con su sonido, ampliados ×1,576: cuando dice «¿qué acabo de decir?» se vuelve a poner la frase"
+   },
+   {
+    "t": "0:00–0:02.80",
+    "de": "12:57.1",
+    "que": "nutria"
+   },
+   {
+    "t": "0:02.80–0:05.24",
+    "de": "27:57.2",
+    "que": "cabra"
+   },
+   {
+    "t": "0:05.24–0:06.71",
+    "de": "3:17.9",
+    "que": "mantis"
+   },
+   {
+    "t": "0:06.71–0:09.04",
+    "de": "19:20.7",
+    "que": "camioneta"
+   },
+   {
+    "t": "0:09.04–0:10.11",
+    "de": "19:34.5",
+    "que": "espaldas"
+   },
+   {
+    "t": "0:10.11–0:13.41",
+    "de": "26:03.0",
+    "que": "poste"
+   },
+   {
+    "t": "0:13.41–0:14.01",
+    "de": "25:53.8",
+    "que": "taladro y nivel"
+   },
+   {
+    "t": "0:14.01–0:14.51",
+    "de": "25:55.7",
+    "que": "taladro"
+   },
+   {
+    "t": "0:14.51–0:16.12",
+    "de": "28:02.6",
+    "que": "vaca entre palmitos"
+   },
+   {
+    "t": "0:16.12–0:22.39",
+    "de": "30:01.9",
+    "que": "motosierra"
+   }
+  ],
+  "trailer": {
+   "planos": 10,
+   "segundos": 22.39,
+   "media_s": 2.24,
+   "orden": "no sigue el del vídeo: 12:57, 27:57, 3:18, 19:21, 19:34, 26:03, 25:54, 25:56, 28:03, 30:02",
+   "lectura": "Abre y cierra con una frase entera. El último plano es el más largo (6,27 s): 4,6 s de cara y ruido y la frase «I love chainsaws» al final; corte a negro en la última sílaba.",
+   "ley": "vale lo que se entiende solo en 1–3 s: animal, esfuerzo o risa"
+  },
+  "lectura": "Dos vídeos en uno. Hablando, planos largos (mediana 7,2 s) con saltos por dentro. Trabajando, planos de 1–4 s: taladro y martillo 24:45–24:59 (5 planos en 14,5 s) y 25:53–25:59 (3 en 5,6 s). El minuto con más cortes es el 0 (13) y el 23 (13); los que menos, el 2, el 4, el 13 y el 19 (3)."
+ },
+ "planos_vacios": {
+  "criterio": "Todo trozo sin cara y sin un animal o unas manos que se vean bien: espaldas, suelo, sitios vacíos, agua, negro, barridos y cartones, desde 0,3 s. Los de espaldas cuentan aunque hable. Son trozos: varios están dentro de una toma larga. ± 0,13 s.",
+  "total": {
+   "n": 161,
+   "segundos": 422.1,
+   "pct": 22.0
+  },
+  "por_clase": {
+   "sitio sin nadie": {
+    "n": 44,
+    "segundos": 113.21,
+    "pct": 5.9
+   },
+   "espaldas": {
+    "n": 40,
+    "segundos": 90.22,
+    "pct": 4.7
+   },
+   "pies y piernas": {
+    "n": 17,
+    "segundos": 55.0,
+    "pct": 2.9
+   },
+   "suelo": {
+    "n": 22,
+    "segundos": 44.82,
+    "pct": 2.3
+   },
+   "material": {
+    "n": 6,
+    "segundos": 33.25,
+    "pct": 1.7
+   },
+   "agua": {
+    "n": 6,
+    "segundos": 19.86,
+    "pct": 1.0
+   },
+   "cartón": {
+    "n": 3,
+    "segundos": 15.78,
+    "pct": 0.8
+   },
+   "persona lejísimos": {
+    "n": 1,
+    "segundos": 12.12,
+    "pct": 0.6
+   },
+   "oscuro": {
+    "n": 7,
+    "segundos": 11.34,
+    "pct": 0.6
+   },
+   "time-lapse": {
+    "n": 1,
+    "segundos": 10.01,
+    "pct": 0.5
+   },
+   "objeto": {
+    "n": 3,
+    "segundos": 6.82,
+    "pct": 0.4
+   },
+   "techo": {
+    "n": 2,
+    "segundos": 2.65,
+    "pct": 0.1
+   },
+   "pared": {
+    "n": 2,
+    "segundos": 2.6,
+    "pct": 0.1
+   },
+   "barrido": {
+    "n": 5,
+    "segundos": 2.54,
+    "pct": 0.1
+   },
+   "negro": {
+    "n": 2,
+    "segundos": 1.85,
+    "pct": 0.1
+   }
+  },
+  "por_veredicto": {
+   "admitido": {
+    "n": 133,
+    "segundos": 326.93,
+    "pct": 17.0
+   },
+   "dudoso": {
+    "n": 25,
+    "segundos": 80.36,
+    "pct": 4.2
+   },
+   "fallo": {
+    "n": 3,
+    "segundos": 14.78,
+    "pct": 0.8
+   }
+  },
+  "para_lucas": [
+   "En 32 minutos hay 161 ratos sin cara: 422,1 s, el 22,0 %. Se admiten 133, flojean 25 (80,36 s) y fallan 3 (14,78 s).",
+   "El peor: 15:45.21, 11,5 s de jaula vacía llamando a Waffles, que está metida en su caja y no se ve.",
+   "Los otros dos fallos: 6:36.46 (valla casi negra) y 12:10.25 («son renacuajos» y se ve tierra).",
+   "Lo que más hay son sitios sin nadie (44, 113 s) y espaldas (40, 90 s); suelo hay 45 s y pared o techo, 5. La espalda se perdona cuando va a algo y llega antes de 3 s; las de 5–6 s (6:06.60, 9:40.25, 10:03.60, 10:16.50) cansan.",
+   "No es un modelo a copiar aquí: el canal lo compensa con voz sin parar (96 % del tiempo). Si calla, un plano así no se sostiene."
+  ],
+  "lectura": [
+   "La mano salva el plano sin cara: 24:59.90, 22 s de valla y hojas, y se sigue porque el dedo va tabla por tabla.",
+   "El suelo vale cuando el suelo es el tema: tierra (5:16), barro (5:41), gallinero sin hierba (18:36.95) y con hierba (22:32.40).",
+   "El vacío vale cuando es la noticia: el recinto sin avestruz (7:17.10).",
+   "Los pies valen si empujan algo: 8 ratos de piernas y poste suman 35,6 s y son la escena más divertida de la obra.",
+   "Cuando nombra un animal y el animal no sale, flojea o falla: Waffles (15:45.21), los renacuajos (12:10.25) y el zorro (15:24.42)."
+  ],
+  "censo": [
+   {
+    "t": "0:09.04",
+    "fin": "0:10.11",
+    "dur_s": 1.07,
+    "tipo": "espaldas",
+    "que_se_ve": "Paul de perfil y luego de espaldas junto a la camioneta",
+    "que_se_dice": "«squatted truck.»",
+    "veredicto": "admitido",
+    "por_que": "tráiler: es la cola de la frase de la camioneta; 1 s"
+   },
+   {
+    "t": "0:10.11",
+    "fin": "0:13.41",
+    "dur_s": 3.3,
+    "tipo": "pies y piernas",
+    "que_se_ve": "pies descalzos empujando un poste clavado",
+    "que_se_dice": "«Ball, ball, yes, yes,»",
+    "veredicto": "admitido",
+    "por_que": "tráiler: el esfuerzo y el «yes, yes» plantean la pregunta (¿sale?)"
+   },
+   {
+    "t": "0:23.66",
+    "fin": "0:25.39",
+    "dur_s": 1.73,
+    "tipo": "negro",
+    "que_se_ve": "negro limpio tras la fecha, con el sonido a cero desde 0:24.1",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "separa el tráiler del saludo; 1,7 s"
+   },
+   {
+    "t": "0:52.85",
+    "fin": "0:54.19",
+    "dur_s": 1.34,
+    "tipo": "espaldas",
+    "que_se_ve": "entra en la nave hacia el acuario",
+    "que_se_dice": "«got a lot to do today can»",
+    "veredicto": "admitido",
+    "por_que": "lleva al pez que va a enseñar, sin cortar"
+   },
+   {
+    "t": "1:29.72",
+    "fin": "1:30.60",
+    "dur_s": 0.88,
+    "tipo": "espaldas",
+    "que_se_ve": "Paul se adelanta hacia el mueble del pez",
+    "que_se_dice": "«BAM!»",
+    "veredicto": "admitido",
+    "por_que": "es el camino a la sorpresa"
+   },
+   {
+    "t": "1:30.60",
+    "fin": "1:31.95",
+    "dur_s": 1.35,
+    "tipo": "oscuro",
+    "que_se_ve": "el acuario casi negro mientras la cámara ajusta la luz",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "dudoso",
+    "por_que": "grita «BAM!» y no se ve nada durante 1,3 s; el pez aparece a 1:32.1"
+   },
+   {
+    "t": "2:03.55",
+    "fin": "2:04.00",
+    "dur_s": 0.45,
+    "tipo": "barrido",
+    "que_se_ve": "giro rápido hacia Ty",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "va de una cara a otra dentro del chiste"
+   },
+   {
+    "t": "2:27.00",
+    "fin": "2:29.45",
+    "dur_s": 2.45,
+    "tipo": "oscuro",
+    "que_se_ve": "cristal oscuro del mismo pez",
+    "que_se_dice": "«didn't trade him out Speaking of trade»",
+    "veredicto": "dudoso",
+    "por_que": "se intuye el fondo, no el pez"
+   },
+   {
+    "t": "4:10.88",
+    "fin": "4:13.30",
+    "dur_s": 2.42,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "el corral vacío antes de llegar a la vaca",
+    "que_se_dice": "«a bath.»",
+    "veredicto": "admitido",
+    "por_que": "travesía de 2,4 s hasta lo que nombra"
+   },
+   {
+    "t": "4:21.86",
+    "fin": "4:22.20",
+    "dur_s": 0.34,
+    "tipo": "barrido",
+    "que_se_ve": "giro de la vaca a Paul",
+    "que_se_dice": "«needs a pool.»",
+    "veredicto": "admitido",
+    "por_que": "0,3 s"
+   },
+   {
+    "t": "4:33.21",
+    "fin": "4:35.88",
+    "dur_s": 2.67,
+    "tipo": "material",
+    "que_se_ve": "sacas de arena y tablones",
+    "que_se_dice": "«a mess. This is a nice yard. What do you mean? We got to»",
+    "veredicto": "admitido",
+    "por_que": "es lo que enseña: «look at this»"
+   },
+   {
+    "t": "4:48.32",
+    "fin": "4:49.00",
+    "dur_s": 0.68,
+    "tipo": "material",
+    "que_se_ve": "sacas y palés",
+    "que_se_dice": "«there. Oh,»",
+    "veredicto": "admitido",
+    "por_que": "señalado con la mano justo antes"
+   },
+   {
+    "t": "4:52.66",
+    "fin": "4:54.20",
+    "dur_s": 1.54,
+    "tipo": "material",
+    "que_se_ve": "sacas y palés",
+    "que_se_dice": "«garbage at this point. And then underneath»",
+    "veredicto": "admitido",
+    "por_que": "nombra lo que hay debajo"
+   },
+   {
+    "t": "4:59.20",
+    "fin": "5:03.50",
+    "dur_s": 4.3,
+    "tipo": "material",
+    "que_se_ve": "sacos de grava en la hierba",
+    "que_se_dice": "«yeah, look, there's a ton. It's like 80 bucks a bag. Yeah, that's what they do at the store.»",
+    "veredicto": "admitido",
+    "por_que": "nombra la grava y dice lo que cuesta"
+   },
+   {
+    "t": "5:05.94",
+    "fin": "5:08.00",
+    "dur_s": 2.06,
+    "tipo": "material",
+    "que_se_ve": "patio lleno de trastos",
+    "que_se_dice": "«We've got to get a lot of this moved, honestly, over»",
+    "veredicto": "admitido",
+    "por_que": "es el desorden del que habla"
+   },
+   {
+    "t": "5:16.35",
+    "fin": "5:19.30",
+    "dur_s": 2.95,
+    "tipo": "suelo",
+    "que_se_ve": "montón de tierra, con la excavadora detrás",
+    "que_se_dice": "«this is insane four more loads on»",
+    "veredicto": "admitido",
+    "por_que": "es el dato: cuatro camiones más; ocupa medio cuadro"
+   },
+   {
+    "t": "5:24.46",
+    "fin": "5:25.95",
+    "dur_s": 1.49,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "corral con una pelota morada",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "giro para llegar al agua del chiste de Nick"
+   },
+   {
+    "t": "5:28.19",
+    "fin": "5:31.20",
+    "dur_s": 3.01,
+    "tipo": "suelo",
+    "que_se_ve": "tierra y verdín a través de los tablones, movido",
+    "que_se_dice": "«wet because of uncle nick yeah it hasn't rained in two»",
+    "veredicto": "dudoso",
+    "por_que": "dice «mira qué seco» y lo que se ve es un borrón verde"
+   },
+   {
+    "t": "5:41.47",
+    "fin": "5:44.95",
+    "dur_s": 3.48,
+    "tipo": "suelo",
+    "que_se_ve": "charco de barro y sus piernas",
+    "que_se_dice": "«See how this is still kinda mucky though, like lower? That's because we»",
+    "veredicto": "admitido",
+    "por_que": "es la prueba de «aquí sigue embarrado»"
+   },
+   {
+    "t": "5:47.35",
+    "fin": "5:48.50",
+    "dur_s": 1.15,
+    "tipo": "espaldas",
+    "que_se_ve": "va a buscar a la cerda",
+    "que_se_dice": "«Hi, babe. Oh,»",
+    "veredicto": "admitido",
+    "por_que": "1,2 s y llega a ella"
+   },
+   {
+    "t": "5:48.68",
+    "fin": "5:50.40",
+    "dur_s": 1.72,
+    "tipo": "suelo",
+    "que_se_ve": "valla y barro antes de encontrar a la cerda",
+    "que_se_dice": "«she's way over here. Look at babe, yeah, she's»",
+    "veredicto": "admitido",
+    "por_que": "la busca de verdad: «she's way over here»"
+   },
+   {
+    "t": "5:56.19",
+    "fin": "6:00.19",
+    "dur_s": 4.0,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "valla nueva y terreno vacío",
+    "que_se_dice": "«We built off of the corner of where the ostrich was, all the way down,»",
+    "veredicto": "admitido",
+    "por_que": "enseña la ampliación de punta a punta; algo movido"
+   },
+   {
+    "t": "6:00.19",
+    "fin": "6:05.00",
+    "dur_s": 4.81,
+    "tipo": "espaldas",
+    "que_se_ve": "corre valla abajo de espaldas",
+    "que_se_dice": "«all the way down. Dude, look how much bigger this is. Boom, this way, and then shoots all»",
+    "veredicto": "admitido",
+    "por_que": "su carrera mide lo larga que es la valla"
+   },
+   {
+    "t": "6:06.60",
+    "fin": "6:12.75",
+    "dur_s": 6.15,
+    "tipo": "espaldas",
+    "que_se_ve": "sigue andando de espaldas hasta la puerta",
+    "que_se_dice": "«there's a gate. Oh, there's a little entrance. Yep. Look at that. Boom. Little entrance here.»",
+    "veredicto": "dudoso",
+    "por_que": "6 s de nuca; se sostiene porque la cámara avanza y él habla"
+   },
+   {
+    "t": "6:14.00",
+    "fin": "6:14.45",
+    "dur_s": 0.45,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "la puerta pequeña",
+    "que_se_dice": "«point»",
+    "veredicto": "admitido",
+    "por_que": "la acaba de nombrar"
+   },
+   {
+    "t": "6:17.81",
+    "fin": "6:19.90",
+    "dur_s": 2.09,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "palmitos",
+    "que_se_dice": "«this is going to be eaten by the goats.»",
+    "veredicto": "admitido",
+    "por_que": "es lo que se comerán las cabras"
+   },
+   {
+    "t": "6:27.20",
+    "fin": "6:28.50",
+    "dur_s": 1.3,
+    "tipo": "espaldas",
+    "que_se_ve": "se mete en la maleza",
+    "que_se_dice": "«tunnels, bro. Like,»",
+    "veredicto": "admitido",
+    "por_que": "1,3 s y vuelve la cara"
+   },
+   {
+    "t": "6:30.00",
+    "fin": "6:32.45",
+    "dur_s": 2.45,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "maleza con su mano señalando los túneles",
+    "que_se_dice": "«to make tunnels. And the pig's going to love it in here.»",
+    "veredicto": "admitido",
+    "por_que": "la mano dice qué hay que mirar"
+   },
+   {
+    "t": "6:36.46",
+    "fin": "6:37.80",
+    "dur_s": 1.34,
+    "tipo": "oscuro",
+    "que_se_ve": "follaje casi negro al pasar a la sombra",
+    "que_se_dice": "«fence here. We're»",
+    "veredicto": "fallo",
+    "por_que": "señala dónde falta la valla y no se distingue nada"
+   },
+   {
+    "t": "6:38.06",
+    "fin": "6:40.80",
+    "dur_s": 2.74,
+    "tipo": "espaldas",
+    "que_se_ve": "sale del follaje, de espaldas",
+    "que_se_dice": "«getting the fence and everything for that today.»",
+    "veredicto": "dudoso",
+    "por_que": "2,7 s sin cara; hay un corte dentro (6:39.83)"
+   },
+   {
+    "t": "7:05.69",
+    "fin": "7:07.76",
+    "dur_s": 2.07,
+    "tipo": "espaldas",
+    "que_se_ve": "salta la valla",
+    "que_se_dice": "«let me hop across oh notice»",
+    "veredicto": "admitido",
+    "por_que": "hace lo que dice: «let me hop across»"
+   },
+   {
+    "t": "7:09.60",
+    "fin": "7:10.25",
+    "dur_s": 0.65,
+    "tipo": "suelo",
+    "que_se_ve": "suelo del recinto y un cartel",
+    "que_se_dice": "«no ostrich»",
+    "veredicto": "admitido",
+    "por_que": "0,6 s mientras gira"
+   },
+   {
+    "t": "7:17.10",
+    "fin": "7:19.40",
+    "dur_s": 2.3,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "recinto grande y vacío",
+    "que_se_dice": "«my emus and have so much room for them and»",
+    "veredicto": "admitido",
+    "por_que": "el vacío ES la noticia: falta el avestruz"
+   },
+   {
+    "t": "7:25.34",
+    "fin": "7:37.46",
+    "dur_s": 12.12,
+    "tipo": "persona lejísimos",
+    "que_se_ve": "plano general quieto con Nick muy pequeño y subtítulos",
+    "que_se_dice": "«the day before she really wasn't feeling good 6 p .m. she started parking up she ate a little bit maybe just feeling a little…»",
+    "veredicto": "admitido",
+    "por_que": "está lejos de verdad; el subtítulo lo salva. Contar una muerte de lejos es más respetuoso"
+   },
+   {
+    "t": "8:22.50",
+    "fin": "8:25.00",
+    "dur_s": 2.5,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "el recinto, con giro borroso",
+    "que_se_dice": "«we were breaking this fence down today this»",
+    "veredicto": "dudoso",
+    "por_que": "la mitad es barrido"
+   },
+   {
+    "t": "8:28.61",
+    "fin": "8:31.45",
+    "dur_s": 2.84,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "recinto de los emús, quemado de luz, con una cabra al fondo",
+    "que_se_dice": "«as you can see, Uncle Nick's watching the emu. But they were»",
+    "veredicto": "dudoso",
+    "por_que": "habla de los emús y casi no se ven"
+   },
+   {
+    "t": "8:59.70",
+    "fin": "9:01.20",
+    "dur_s": 1.5,
+    "tipo": "espaldas",
+    "que_se_ve": "se aleja mirando el recinto",
+    "que_se_dice": "«enclosure is now big enough to where»",
+    "veredicto": "admitido",
+    "por_que": "abre los brazos para medirlo"
+   },
+   {
+    "t": "9:01.45",
+    "fin": "9:02.40",
+    "dur_s": 0.95,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "valla y tierra al girar",
+    "que_se_dice": "«the cows got»",
+    "veredicto": "admitido",
+    "por_que": "0,9 s"
+   },
+   {
+    "t": "9:08.90",
+    "fin": "9:10.10",
+    "dur_s": 1.2,
+    "tipo": "espaldas",
+    "que_se_ve": "va hacia el solar",
+    "que_se_dice": "«still got all of»",
+    "veredicto": "admitido",
+    "por_que": "camino a lo que va a enseñar"
+   },
+   {
+    "t": "9:10.28",
+    "fin": "9:11.50",
+    "dur_s": 1.22,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "excavadora y tierra, movido",
+    "que_se_dice": "«front yard right here. This»",
+    "veredicto": "admitido",
+    "por_que": "«todo este patio»"
+   },
+   {
+    "t": "9:28.55",
+    "fin": "9:30.05",
+    "dur_s": 1.5,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "solar con tierra",
+    "que_se_dice": "«with a 20»",
+    "veredicto": "admitido",
+    "por_que": "dice lo que no le dejan construir ahí"
+   },
+   {
+    "t": "9:40.25",
+    "fin": "9:46.00",
+    "dur_s": 5.75,
+    "tipo": "espaldas",
+    "que_se_ve": "sendero entre plantas, 5,7 s de nuca",
+    "que_se_dice": "«I'll take you guys on to the other parts of the property that we still have so much space to build so I can debunk»",
+    "veredicto": "dudoso",
+    "por_que": "la frase es de enlace; con 2–3 s bastaba"
+   },
+   {
+    "t": "9:49.70",
+    "fin": "9:52.45",
+    "dur_s": 2.75,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "césped y acceso, con giro movido",
+    "que_se_dice": "«this room here, but this is a lot of like, we're going to use that for storage and»",
+    "veredicto": "admitido",
+    "por_que": "es «esta sala» de la que habla"
+   },
+   {
+    "t": "9:53.60",
+    "fin": "9:54.60",
+    "dur_s": 1.0,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "el mismo césped",
+    "que_se_dice": "«I'll do here. That,»",
+    "veredicto": "admitido",
+    "por_que": "brazo que entra señalando"
+   },
+   {
+    "t": "9:54.95",
+    "fin": "9:56.45",
+    "dur_s": 1.5,
+    "tipo": "espaldas",
+    "que_se_ve": "señala el solar",
+    "que_se_dice": "«have no idea. This»",
+    "veredicto": "admitido",
+    "por_que": "apunta con el brazo"
+   },
+   {
+    "t": "9:56.75",
+    "fin": "9:59.70",
+    "dur_s": 2.95,
+    "tipo": "suelo",
+    "que_se_ve": "montón de tierra y rodadas",
+    "que_se_dice": "«empty space boom all the dirt to me flat We're gonna resod»",
+    "veredicto": "admitido",
+    "por_que": "es la tierra que va a repartir"
+   },
+   {
+    "t": "10:03.60",
+    "fin": "10:10.20",
+    "dur_s": 6.6,
+    "tipo": "espaldas",
+    "que_se_ve": "cruza el patio de espaldas; 3 cortes por medio",
+    "que_se_dice": "«the heck we want to build take you this way We got all this room, too. Look at this. That's gonna be»",
+    "veredicto": "dudoso",
+    "por_que": "6,6 s; los cortes (10:04.37, 10:05.17, 10:05.40, 10:06.87) quitan camino y lo hacen llevadero"
+   },
+   {
+    "t": "10:13.00",
+    "fin": "10:13.50",
+    "dur_s": 0.5,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "césped",
+    "que_se_dice": "«enclosure built»",
+    "veredicto": "admitido",
+    "por_que": "0,5 s de giro"
+   },
+   {
+    "t": "10:16.50",
+    "fin": "10:22.10",
+    "dur_s": 5.6,
+    "tipo": "espaldas",
+    "que_se_ve": "de espaldas señalando la casa vieja de las cabras",
+    "que_se_dice": "«and this is gonna be something really really really epic and Obviously»",
+    "veredicto": "dudoso",
+    "por_que": "5,6 s; el brazo guía, la cara no aparece"
+   },
+   {
+    "t": "10:24.55",
+    "fin": "10:25.00",
+    "dur_s": 0.45,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "césped",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "cola del giro"
+   },
+   {
+    "t": "10:26.35",
+    "fin": "10:28.30",
+    "dur_s": 1.95,
+    "tipo": "oscuro",
+    "que_se_ve": "jaula casi negra hasta que la cámara ajusta",
+    "que_se_dice": "«Hey, bud. Look who's out.»",
+    "veredicto": "dudoso",
+    "por_que": "dice «mira quién ha salido» y el varano tarda 3,3 s en verse"
+   },
+   {
+    "t": "10:43.64",
+    "fin": "10:46.20",
+    "dur_s": 2.56,
+    "tipo": "agua",
+    "que_se_ve": "estanque con reflejos y peces naranjas",
+    "que_se_dice": "«There's so many. So many cichlids, bro.»",
+    "veredicto": "admitido",
+    "por_que": "los peces se ven; hay que buscarlos entre el reflejo"
+   },
+   {
+    "t": "10:49.10",
+    "fin": "10:56.75",
+    "dur_s": 7.65,
+    "tipo": "agua",
+    "que_se_ve": "el mismo estanque, 7,6 s",
+    "que_se_dice": "«in here? I put 200 in here. Oh, well. But that's way more than 200. There's still goldfish. Look at the goldfish. Yeah. He's…»",
+    "veredicto": "dudoso",
+    "por_que": "los peces están, pero mandan la malla y su sombra"
+   },
+   {
+    "t": "10:57.90",
+    "fin": "10:59.95",
+    "dur_s": 2.05,
+    "tipo": "oscuro",
+    "que_se_ve": "estanque negro, plantas y suelo borrosos",
+    "que_se_dice": "«out, Ty. What? Oh, damn.»",
+    "veredicto": "dudoso",
+    "por_que": "buscan al varano y no sale"
+   },
+   {
+    "t": "11:01.40",
+    "fin": "11:04.50",
+    "dur_s": 3.1,
+    "tipo": "agua",
+    "que_se_ve": "otra vez el estanque",
+    "que_se_dice": "«I like the blue ones. I know. It'll never be clear because the monitor lives»",
+    "veredicto": "dudoso",
+    "por_que": "tercer rato de agua en 21 s"
+   },
+   {
+    "t": "11:21.85",
+    "fin": "11:23.25",
+    "dur_s": 1.4,
+    "tipo": "espaldas",
+    "que_se_ve": "sale al césped",
+    "que_se_dice": "«Now check out this.»",
+    "veredicto": "admitido",
+    "por_que": "1,4 s"
+   },
+   {
+    "t": "11:23.70",
+    "fin": "11:25.15",
+    "dur_s": 1.45,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "césped y casa",
+    "que_se_dice": "«A whole other section.»",
+    "veredicto": "admitido",
+    "por_que": "«otra sección»: es el sitio"
+   },
+   {
+    "t": "11:26.95",
+    "fin": "11:28.60",
+    "dur_s": 1.65,
+    "tipo": "espaldas",
+    "que_se_ve": "señala recintos",
+    "que_se_dice": "«Another enclosure there another»",
+    "veredicto": "admitido",
+    "por_que": "cuenta «otro ahí, otro ahí»"
+   },
+   {
+    "t": "11:29.55",
+    "fin": "11:30.25",
+    "dur_s": 0.7,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "césped",
+    "que_se_dice": "«there the»",
+    "veredicto": "admitido",
+    "por_que": "0,7 s"
+   },
+   {
+    "t": "11:34.55",
+    "fin": "11:35.70",
+    "dur_s": 1.15,
+    "tipo": "espaldas",
+    "que_se_ve": "mira al aviario",
+    "que_se_dice": "«actually have it»",
+    "veredicto": "admitido",
+    "por_que": "1,1 s"
+   },
+   {
+    "t": "11:54.80",
+    "fin": "11:56.20",
+    "dur_s": 1.4,
+    "tipo": "espaldas",
+    "que_se_ve": "llega al estanque a medio hacer",
+    "que_se_dice": "«I didn't this We've»",
+    "veredicto": "admitido",
+    "por_que": "entrada al sitio"
+   },
+   {
+    "t": "11:57.20",
+    "fin": "11:58.15",
+    "dur_s": 0.95,
+    "tipo": "pies y piernas",
+    "que_se_ve": "pisa la piedra y salta",
+    "que_se_dice": "«like every single day with»",
+    "veredicto": "admitido",
+    "por_que": "es cómo entra"
+   },
+   {
+    "t": "11:58.50",
+    "fin": "12:01.45",
+    "dur_s": 2.95,
+    "tipo": "espaldas",
+    "que_se_ve": "anda por el estanque",
+    "que_se_dice": "«but our plan Next week»",
+    "veredicto": "admitido",
+    "por_que": "señala dónde irá la escalera"
+   },
+   {
+    "t": "12:02.50",
+    "fin": "12:03.80",
+    "dur_s": 1.3,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "estanque vacío",
+    "que_se_dice": "«deck. Oh, yeah stairs»",
+    "veredicto": "admitido",
+    "por_que": "es la obra que explica"
+   },
+   {
+    "t": "12:05.45",
+    "fin": "12:08.20",
+    "dur_s": 2.75,
+    "tipo": "espaldas",
+    "que_se_ve": "se queda mirando el agua",
+    "que_se_dice": "«this in with the tadpoles or minnows. What»",
+    "veredicto": "admitido",
+    "por_que": "algo le llama la atención"
+   },
+   {
+    "t": "12:08.40",
+    "fin": "12:10.10",
+    "dur_s": 1.7,
+    "tipo": "espaldas",
+    "que_se_ve": "hombro que tapa medio cuadro",
+    "que_se_dice": "«that? There's life over there. There's life over»",
+    "veredicto": "dudoso",
+    "por_que": "1,7 s de camiseta"
+   },
+   {
+    "t": "12:10.25",
+    "fin": "12:12.20",
+    "dur_s": 1.95,
+    "tipo": "suelo",
+    "que_se_ve": "tierra a oscuras y una roca",
+    "que_se_dice": "«there. It's tadpoles Sorry, my»",
+    "veredicto": "fallo",
+    "por_que": "dice «hay vida ahí, son renacuajos» y se ve tierra: el agua buena sale 12 s después (12:24)"
+   },
+   {
+    "t": "12:23.90",
+    "fin": "12:25.40",
+    "dur_s": 1.5,
+    "tipo": "agua",
+    "que_se_ve": "pila de piedra con agua",
+    "que_se_dice": "«this pond to make it waterproof and»",
+    "veredicto": "admitido",
+    "por_que": "ahora sí, el agua de los renacuajos"
+   },
+   {
+    "t": "12:37.12",
+    "fin": "12:42.50",
+    "dur_s": 5.38,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "panorámica del aviario vacío, 5,4 s",
+    "que_se_dice": "«be looking forward to an aviary episode within the next two -ish weeks hopefully ideally and then»",
+    "veredicto": "admitido",
+    "por_que": "nombra el aviario y pide paciencia: se ve cuánto falta"
+   },
+   {
+    "t": "12:48.10",
+    "fin": "12:49.94",
+    "dur_s": 1.84,
+    "tipo": "pies y piernas",
+    "que_se_ve": "puerta que se abre, piernas y una nutria que sale",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "es la llegada; sin voz, 219 f de sonido real"
+   },
+   {
+    "t": "14:30.25",
+    "fin": "14:31.50",
+    "dur_s": 1.25,
+    "tipo": "agua",
+    "que_se_ve": "agua oscura tras irse la nutria",
+    "que_se_dice": "«I'm»",
+    "veredicto": "admitido",
+    "por_que": "cola de 1,2 s"
+   },
+   {
+    "t": "14:41.20",
+    "fin": "14:42.00",
+    "dur_s": 0.8,
+    "tipo": "pies y piernas",
+    "que_se_ve": "piernas en el césped artificial",
+    "que_se_dice": "«to be painted brown even»",
+    "veredicto": "admitido",
+    "por_que": "0,8 s de paso"
+   },
+   {
+    "t": "14:43.35",
+    "fin": "14:44.90",
+    "dur_s": 1.55,
+    "tipo": "pared",
+    "que_se_ve": "listones de madera",
+    "que_se_dice": "«it's not fully done yet but all»",
+    "veredicto": "admitido",
+    "por_que": "es lo que está pintado y lo que no"
+   },
+   {
+    "t": "14:45.20",
+    "fin": "14:46.25",
+    "dur_s": 1.05,
+    "tipo": "pared",
+    "que_se_ve": "malla y hojas",
+    "que_se_dice": "«this is going to be»",
+    "veredicto": "admitido",
+    "por_que": "señala con la mano hasta dónde se pinta"
+   },
+   {
+    "t": "14:47.85",
+    "fin": "14:48.95",
+    "dur_s": 1.1,
+    "tipo": "techo",
+    "que_se_ve": "vigas y malla contra el cielo",
+    "que_se_dice": "«here everything»",
+    "veredicto": "admitido",
+    "por_que": "«hasta esto de arriba»: el techo es el tema"
+   },
+   {
+    "t": "14:52.39",
+    "fin": "14:53.49",
+    "dur_s": 1.1,
+    "tipo": "suelo",
+    "que_se_ve": "césped artificial con la nutria pasando, movido",
+    "que_se_dice": "«Lila»",
+    "veredicto": "admitido",
+    "por_que": "presenta a las dos nutrias"
+   },
+   {
+    "t": "15:02.10",
+    "fin": "15:05.90",
+    "dur_s": 3.8,
+    "tipo": "agua",
+    "que_se_ve": "agua oscura con una tortuga mordedora",
+    "que_se_dice": "«his nose you think you're quick enough this»",
+    "veredicto": "admitido",
+    "por_que": "la tortuga se ve de cerca y es el chiste: «tócale la nariz»"
+   },
+   {
+    "t": "15:19.25",
+    "fin": "15:20.35",
+    "dur_s": 1.1,
+    "tipo": "oscuro",
+    "que_se_ve": "jaula casi negra",
+    "que_se_dice": "«And uh,»",
+    "veredicto": "dudoso",
+    "por_que": "no se sabe qué se mira"
+   },
+   {
+    "t": "15:20.60",
+    "fin": "15:21.10",
+    "dur_s": 0.5,
+    "tipo": "suelo",
+    "que_se_ve": "borde de la jaula",
+    "que_se_dice": "«don't you get that?»",
+    "veredicto": "admitido",
+    "por_que": "0,5 s"
+   },
+   {
+    "t": "15:21.35",
+    "fin": "15:24.42",
+    "dur_s": 3.07,
+    "tipo": "espaldas",
+    "que_se_ve": "va al recinto de los zorros",
+    "que_se_dice": "«The fox enclosure. Where the foxes at? And they're dead?»",
+    "veredicto": "dudoso",
+    "por_que": "3 s de nuca"
+   },
+   {
+    "t": "15:24.42",
+    "fin": "15:27.70",
+    "dur_s": 3.28,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "madriguera ampliada ×4",
+    "que_se_dice": "«He's just relaxing. Yeah, you can zoom in on it. He's chilling.»",
+    "veredicto": "dudoso",
+    "por_que": "«puedes hacer zoom» y se hace: la gracia está; pero el zorro no se distingue"
+   },
+   {
+    "t": "15:30.50",
+    "fin": "15:33.80",
+    "dur_s": 3.3,
+    "tipo": "espaldas",
+    "que_se_ve": "camina hacia Duncan",
+    "que_se_dice": "«Hi, Duncans. Oh, yeah. Oh, my little Duncan.»",
+    "veredicto": "dudoso",
+    "por_que": "3,3 s de nuca"
+   },
+   {
+    "t": "15:45.21",
+    "fin": "15:56.70",
+    "dur_s": 11.49,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "jaula de Waffles: caseta, arenero, pelota roja y una caja negra; no se ve la mofeta",
+    "que_se_dice": "«Waffles. Hey. Waffles. Come here, buddy. Oh, there he is. He's covered in dirt. He's in his dirt box. See ya, buddy. Yeah Waffles…»",
+    "veredicto": "fallo",
+    "por_que": "11,5 s, el peor del vídeo: la llama y cuenta que está en su caja, pero la mofeta no sale hasta 16:12.10. Con 3 s y salto a la caja bastaba"
+   },
+   {
+    "t": "15:57.25",
+    "fin": "15:59.50",
+    "dur_s": 2.25,
+    "tipo": "espaldas",
+    "que_se_ve": "entra en la jaula",
+    "que_se_dice": "«Let's go see him There's nothing better than coming»",
+    "veredicto": "admitido",
+    "por_que": "va a buscarla"
+   },
+   {
+    "t": "16:20.41",
+    "fin": "16:21.70",
+    "dur_s": 1.29,
+    "tipo": "suelo",
+    "que_se_ve": "bajo de la tarima y un arenero",
+    "que_se_dice": "«feeling's not very Oh, there's»",
+    "veredicto": "admitido",
+    "por_que": "cola de la visita, 1,3 s"
+   },
+   {
+    "t": "16:22.35",
+    "fin": "16:23.20",
+    "dur_s": 0.85,
+    "tipo": "espaldas",
+    "que_se_ve": "sale agachado de la jaula",
+    "que_se_dice": "«Sorry waffles.»",
+    "veredicto": "admitido",
+    "por_que": "0,8 s"
+   },
+   {
+    "t": "16:26.60",
+    "fin": "16:30.40",
+    "dur_s": 3.8,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "patio de los cerdos desde lejos",
+    "que_se_dice": "«the yard. Look at this This is epic So»",
+    "veredicto": "dudoso",
+    "por_que": "3,8 s; oscuro y los cerdos diminutos"
+   },
+   {
+    "t": "16:33.75",
+    "fin": "16:42.20",
+    "dur_s": 8.45,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "patio y árbol pelándose",
+    "que_se_dice": "«here? Dude, it's like we're in fall or something. It looks crazy when this tree completely dies off and becomes branches All the…»",
+    "veredicto": "admitido",
+    "por_que": "habla del árbol y de las hojas; hay cerdos al fondo"
+   },
+   {
+    "t": "16:44.10",
+    "fin": "16:49.90",
+    "dur_s": 5.8,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "patio con los cerdos en fila al fondo",
+    "que_se_dice": "«Oh, we got the train coming out. Hey guys! What's up guys? So all the pigs are coming out, but look at this.»",
+    "veredicto": "admitido",
+    "por_que": "«ya viene el tren»: la fila es el chiste, aunque pequeña"
+   },
+   {
+    "t": "16:58.50",
+    "fin": "17:00.40",
+    "dur_s": 1.9,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "puerta de valla y terreno",
+    "que_se_dice": "«out onto that side. Pigs are good over here.»",
+    "veredicto": "admitido",
+    "por_que": "sale hacia el gallinero"
+   },
+   {
+    "t": "17:05.00",
+    "fin": "17:06.45",
+    "dur_s": 1.45,
+    "tipo": "espaldas",
+    "que_se_ve": "entra en el gallinero",
+    "que_se_dice": "«of this? Come on guys.»",
+    "veredicto": "admitido",
+    "por_que": "se entra con él"
+   },
+   {
+    "t": "17:09.40",
+    "fin": "17:10.85",
+    "dur_s": 1.45,
+    "tipo": "suelo",
+    "que_se_ve": "suelo de tierra con dos gallinas",
+    "que_se_dice": "«This needs to be grass.»",
+    "veredicto": "admitido",
+    "por_que": "es lo que quiere cambiar: «esto tiene que ser hierba»"
+   },
+   {
+    "t": "17:19.90",
+    "fin": "17:22.35",
+    "dur_s": 2.45,
+    "tipo": "espaldas",
+    "que_se_ve": "señala el suelo del gallinero",
+    "que_se_dice": "«so we got to put grass all in here but otherwise the»",
+    "veredicto": "admitido",
+    "por_que": "el brazo dice dónde irá el césped"
+   },
+   {
+    "t": "17:29.68",
+    "fin": "17:36.60",
+    "dur_s": 6.92,
+    "tipo": "pies y piernas",
+    "que_se_ve": "piernas, bebedero y tetinas",
+    "que_se_dice": "«put this water thing in here because i don't think they're figuring out how to how to drink out of these nipples this thing was…»",
+    "veredicto": "admitido",
+    "por_que": "las manos hacen lo que cuenta"
+   },
+   {
+    "t": "18:03.20",
+    "fin": "18:04.60",
+    "dur_s": 1.4,
+    "tipo": "pies y piernas",
+    "que_se_ve": "piernas y suelo oscuro",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "dudoso",
+    "por_que": "1,4 s de reencuadre"
+   },
+   {
+    "t": "18:36.95",
+    "fin": "18:39.20",
+    "dur_s": 2.25,
+    "tipo": "suelo",
+    "que_se_ve": "el suelo de tierra que pisa",
+    "que_se_dice": "«right here yeah what's this all about what's this all»",
+    "veredicto": "admitido",
+    "por_que": "«¿ves lo que estoy pisando?»: es la promesa del césped"
+   },
+   {
+    "t": "18:47.20",
+    "fin": "18:48.75",
+    "dur_s": 1.55,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "solar con un tractor al fondo",
+    "que_se_dice": "«stuff, that game of stuff.»",
+    "veredicto": "admitido",
+    "por_que": "viene el césped"
+   },
+   {
+    "t": "18:56.90",
+    "fin": "18:58.30",
+    "dur_s": 1.4,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "el mismo tractor, más cerca",
+    "que_se_dice": "«because that's pretty green»",
+    "veredicto": "admitido",
+    "por_que": "la espera se cuenta a trozos"
+   },
+   {
+    "t": "19:07.41",
+    "fin": "19:08.50",
+    "dur_s": 1.09,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "el tractor llegando",
+    "que_se_dice": "«Probably»",
+    "veredicto": "admitido",
+    "por_que": "tercer vistazo; 1,1 s"
+   },
+   {
+    "t": "19:32.25",
+    "fin": "19:33.40",
+    "dur_s": 1.15,
+    "tipo": "objeto",
+    "que_se_ve": "bajos de la camioneta hundida",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "es la prueba del chiste"
+   },
+   {
+    "t": "19:35.41",
+    "fin": "19:37.30",
+    "dur_s": 1.89,
+    "tipo": "espaldas",
+    "que_se_ve": "rodea la camioneta",
+    "que_se_dice": "«Dude, you look like you're straight out of Carolina.»",
+    "veredicto": "admitido",
+    "por_que": "va a verla"
+   },
+   {
+    "t": "19:37.50",
+    "fin": "19:40.00",
+    "dur_s": 2.5,
+    "tipo": "objeto",
+    "que_se_ve": "la camioneta de culo, hundida por el peso",
+    "que_se_dice": "«I am right out of North Carolina. That's fire,»",
+    "veredicto": "admitido",
+    "por_que": "«pareces de Carolina»: la imagen es el chiste"
+   },
+   {
+    "t": "20:35.65",
+    "fin": "20:36.60",
+    "dur_s": 0.95,
+    "tipo": "suelo",
+    "que_se_ve": "césped del jardín y tarima",
+    "que_se_dice": "«here dude»",
+    "veredicto": "admitido",
+    "por_que": "lo compara: «el que tenemos aquí»"
+   },
+   {
+    "t": "21:02.89",
+    "fin": "21:06.10",
+    "dur_s": 3.21,
+    "tipo": "espaldas",
+    "que_se_ve": "entra en el gallinero con el carro",
+    "que_se_dice": "«think i'm gonna start from the front look at»",
+    "veredicto": "admitido",
+    "por_que": "trabaja; 3,2 s sin hablar"
+   },
+   {
+    "t": "21:12.00",
+    "fin": "21:13.35",
+    "dur_s": 1.35,
+    "tipo": "espaldas",
+    "que_se_ve": "lleva un trozo de césped",
+    "que_se_dice": "«and out»",
+    "veredicto": "admitido",
+    "por_que": "trabaja"
+   },
+   {
+    "t": "21:35.20",
+    "fin": "21:38.10",
+    "dur_s": 2.9,
+    "tipo": "suelo",
+    "que_se_ve": "primeros trozos de césped puestos",
+    "que_se_dice": "«talked about it makes the white pop»",
+    "veredicto": "admitido",
+    "por_que": "«mira la diferencia»"
+   },
+   {
+    "t": "21:45.40",
+    "fin": "21:47.95",
+    "dur_s": 2.55,
+    "tipo": "suelo",
+    "que_se_ve": "césped colocado",
+    "que_se_dice": "«there we go right there so what we're going»",
+    "veredicto": "admitido",
+    "por_que": "el resultado"
+   },
+   {
+    "t": "21:49.40",
+    "fin": "21:50.10",
+    "dur_s": 0.7,
+    "tipo": "suelo",
+    "que_se_ve": "tierra y césped",
+    "que_se_dice": "«thing first»",
+    "veredicto": "admitido",
+    "por_que": "señala el recorrido"
+   },
+   {
+    "t": "21:58.30",
+    "fin": "22:00.15",
+    "dur_s": 1.85,
+    "tipo": "suelo",
+    "que_se_ve": "suelo borroso",
+    "que_se_dice": "«between with all this yeah»",
+    "veredicto": "dudoso",
+    "por_que": "1,9 s de barrido"
+   },
+   {
+    "t": "22:05.06",
+    "fin": "22:15.07",
+    "dur_s": 10.01,
+    "tipo": "time-lapse",
+    "que_se_ve": "el gallinero desde arriba mientras se llena de césped",
+    "que_se_dice": "«hey»",
+    "veredicto": "admitido",
+    "por_que": "sustituye horas de trabajo por 10 s, y lo ha anunciado"
+   },
+   {
+    "t": "22:15.07",
+    "fin": "22:18.00",
+    "dur_s": 2.93,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "gallinero regado, con el chorro entrando en cuadro",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "primer vistazo al resultado, 2,9 s"
+   },
+   {
+    "t": "22:32.40",
+    "fin": "22:37.10",
+    "dur_s": 4.7,
+    "tipo": "suelo",
+    "que_se_ve": "césped acabado, de lado a lado",
+    "que_se_dice": "«have full -on grass now I put the stones back they'll»",
+    "veredicto": "admitido",
+    "por_que": "es lo prometido en 18:34"
+   },
+   {
+    "t": "22:41.90",
+    "fin": "22:42.55",
+    "dur_s": 0.65,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "estructura blanca",
+    "que_se_dice": "«large this»",
+    "veredicto": "admitido",
+    "por_que": "0,6 s"
+   },
+   {
+    "t": "22:58.00",
+    "fin": "23:00.45",
+    "dur_s": 2.45,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "obra del gallinero",
+    "que_se_dice": "«and what the guys are doing is they're painting all of it white.»",
+    "veredicto": "admitido",
+    "por_que": "recuerdo de la obra: «los chicos lo están pintando»"
+   },
+   {
+    "t": "23:02.35",
+    "fin": "23:03.90",
+    "dur_s": 1.55,
+    "tipo": "techo",
+    "que_se_ve": "vigas blancas y cielo",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "dudoso",
+    "por_que": "la mano que pintaba ya se ha ido"
+   },
+   {
+    "t": "23:09.30",
+    "fin": "23:14.26",
+    "dur_s": 4.96,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "estructura casi acabada, sin nadie",
+    "que_se_dice": "«From this side you can see the face shut is on and it looks stellar.»",
+    "veredicto": "admitido",
+    "por_que": "compara el antes con el césped de ahora; 5 s, algo larga"
+   },
+   {
+    "t": "23:14.26",
+    "fin": "23:16.10",
+    "dur_s": 1.84,
+    "tipo": "espaldas",
+    "que_se_ve": "entra en el gallinero acabado",
+    "que_se_dice": "«Well now folks it's»",
+    "veredicto": "admitido",
+    "por_que": "mismo eje que el recuerdo: antes y después"
+   },
+   {
+    "t": "23:18.90",
+    "fin": "23:19.55",
+    "dur_s": 0.65,
+    "tipo": "suelo",
+    "que_se_ve": "césped",
+    "que_se_dice": "«area»",
+    "veredicto": "admitido",
+    "por_que": "0,6 s"
+   },
+   {
+    "t": "23:20.00",
+    "fin": "23:22.20",
+    "dur_s": 2.2,
+    "tipo": "espaldas",
+    "que_se_ve": "sigue hacia el fondo",
+    "que_se_dice": "«then you can walk right into here which is the sand»",
+    "veredicto": "admitido",
+    "por_que": "enseña el recorrido"
+   },
+   {
+    "t": "23:22.40",
+    "fin": "23:23.45",
+    "dur_s": 1.05,
+    "tipo": "suelo",
+    "que_se_ve": "arena, bebedero y piernas",
+    "que_se_dice": "«and this»",
+    "veredicto": "admitido",
+    "por_que": "nombra la arena"
+   },
+   {
+    "t": "23:39.40",
+    "fin": "23:41.10",
+    "dur_s": 1.7,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "valla a medio hacer",
+    "que_se_dice": "«this side We got to put the same exact»",
+    "veredicto": "admitido",
+    "por_que": "es lo que falta"
+   },
+   {
+    "t": "23:42.80",
+    "fin": "23:43.42",
+    "dur_s": 0.62,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "valla",
+    "que_se_dice": "«the pig and»",
+    "veredicto": "admitido",
+    "por_que": "0,6 s"
+   },
+   {
+    "t": "23:51.50",
+    "fin": "23:52.05",
+    "dur_s": 0.55,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "camino y puerta",
+    "que_se_dice": "«have a front gate»",
+    "veredicto": "admitido",
+    "por_que": "nombra la puerta nueva"
+   },
+   {
+    "t": "24:33.67",
+    "fin": "24:34.65",
+    "dur_s": 0.98,
+    "tipo": "suelo",
+    "que_se_ve": "tierra negra tras la valla",
+    "que_se_dice": "«way those nails»",
+    "veredicto": "admitido",
+    "por_que": "es la tierra baja de la que habla"
+   },
+   {
+    "t": "24:38.10",
+    "fin": "24:38.95",
+    "dur_s": 0.85,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "excavadora y tierra",
+    "que_se_dice": "«i think i mentioned that already»",
+    "veredicto": "admitido",
+    "por_que": "0,8 s"
+   },
+   {
+    "t": "24:40.80",
+    "fin": "24:41.35",
+    "dur_s": 0.55,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "terreno",
+    "que_se_dice": "«this lower water»",
+    "veredicto": "admitido",
+    "por_que": "0,5 s"
+   },
+   {
+    "t": "24:59.90",
+    "fin": "25:21.90",
+    "dur_s": 22.0,
+    "tipo": "material",
+    "que_se_ve": "valla y hojas, con su mano señalando tabla por tabla",
+    "que_se_dice": "«you can see that the fence we're working with instead of having this opening gap here which that's open and this is open we're…»",
+    "veredicto": "admitido",
+    "por_que": "22 s sin cara, el rato más largo del vídeo; aguanta porque la mano no para y cada palabra tiene su tabla"
+   },
+   {
+    "t": "26:01.60",
+    "fin": "26:07.80",
+    "dur_s": 6.2,
+    "tipo": "pies y piernas",
+    "que_se_ve": "pies descalzos y el poste que se mueve",
+    "que_se_dice": "«come on pull pull yes yes come on do»",
+    "veredicto": "admitido",
+    "por_que": "el poste es el protagonista; se oye el barro"
+   },
+   {
+    "t": "26:11.25",
+    "fin": "26:12.00",
+    "dur_s": 0.75,
+    "tipo": "pies y piernas",
+    "que_se_ve": "sombras y piernas",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "0,7 s"
+   },
+   {
+    "t": "26:15.55",
+    "fin": "26:16.30",
+    "dur_s": 0.75,
+    "tipo": "pies y piernas",
+    "que_se_ve": "piernas de Ty",
+    "que_se_dice": "«Dude, you just woke»",
+    "veredicto": "admitido",
+    "por_que": "0,7 s"
+   },
+   {
+    "t": "26:19.70",
+    "fin": "26:31.10",
+    "dur_s": 11.4,
+    "tipo": "pies y piernas",
+    "que_se_ve": "torso doblado, piernas y poste, 11,4 s",
+    "que_se_dice": "«that one's muddy. Easy peasy. All right, work. Yep. Let's see it. Oh, come on. Come on. The mud's not helping. Oh, you hear the…»",
+    "veredicto": "admitido",
+    "por_que": "tira de verdad hasta que el poste cede (26:32); se deja entero porque el esfuerzo es la escena"
+   },
+   {
+    "t": "26:36.33",
+    "fin": "26:37.35",
+    "dur_s": 1.02,
+    "tipo": "pies y piernas",
+    "que_se_ve": "dos pares de piernas junto a otro poste",
+    "que_se_dice": "«All right.»",
+    "veredicto": "admitido",
+    "por_que": "nuevo intento"
+   },
+   {
+    "t": "26:40.50",
+    "fin": "26:43.85",
+    "dur_s": 3.35,
+    "tipo": "pies y piernas",
+    "que_se_ve": "Ty empuja el poste",
+    "que_se_dice": "«out. What do you mean? You so got those. Look at that. Gio's»",
+    "veredicto": "admitido",
+    "por_que": "empuja"
+   },
+   {
+    "t": "26:47.60",
+    "fin": "26:49.40",
+    "dur_s": 1.8,
+    "tipo": "pies y piernas",
+    "que_se_ve": "Ty abrazado al poste",
+    "que_se_dice": "«like»",
+    "veredicto": "admitido",
+    "por_que": "empuja"
+   },
+   {
+    "t": "26:50.84",
+    "fin": "26:52.45",
+    "dur_s": 1.61,
+    "tipo": "pies y piernas",
+    "que_se_ve": "los dos y el poste, oscuro",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "lleva a «never say never»"
+   },
+   {
+    "t": "26:54.71",
+    "fin": "26:57.50",
+    "dur_s": 2.79,
+    "tipo": "pies y piernas",
+    "que_se_ve": "pies y poste con hierba",
+    "que_se_dice": "«oh I'm»",
+    "veredicto": "admitido",
+    "por_que": "el intento tras la frase"
+   },
+   {
+    "t": "26:58.40",
+    "fin": "27:05.80",
+    "dur_s": 7.4,
+    "tipo": "pies y piernas",
+    "que_se_ve": "pies, poste y hierba, 7,4 s",
+    "que_se_dice": "«a budge come on dude it's coming oh come on oh»",
+    "veredicto": "admitido",
+    "por_que": "«se mueve, se mueve»: falsa esperanza antes del chiste"
+   },
+   {
+    "t": "27:14.45",
+    "fin": "27:17.17",
+    "dur_s": 2.72,
+    "tipo": "pies y piernas",
+    "que_se_ve": "piernas y tablones tras la malla",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "dudoso",
+    "por_que": "no se entiende qué hacen; prepara la suelta"
+   },
+   {
+    "t": "27:36.02",
+    "fin": "27:37.90",
+    "dur_s": 1.88,
+    "tipo": "espaldas",
+    "que_se_ve": "va a por la cabrita",
+    "que_se_dice": "«guys. Come here. Look»",
+    "veredicto": "admitido",
+    "por_que": "1,9 s y aparece"
+   },
+   {
+    "t": "27:43.40",
+    "fin": "27:45.20",
+    "dur_s": 1.8,
+    "tipo": "espaldas",
+    "que_se_ve": "lleva la cabra en brazos",
+    "que_se_dice": "«yeah new land»",
+    "veredicto": "admitido",
+    "por_que": "trabaja"
+   },
+   {
+    "t": "27:50.75",
+    "fin": "27:51.65",
+    "dur_s": 0.9,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "terreno nuevo",
+    "que_se_dice": "«what's all we're»",
+    "veredicto": "admitido",
+    "por_que": "0,9 s"
+   },
+   {
+    "t": "27:51.90",
+    "fin": "27:53.35",
+    "dur_s": 1.45,
+    "tipo": "espaldas",
+    "que_se_ve": "mira el terreno",
+    "que_se_dice": "«what are you scratching oh»",
+    "veredicto": "admitido",
+    "por_que": "va hacia la vaca"
+   },
+   {
+    "t": "27:53.40",
+    "fin": "27:56.25",
+    "dur_s": 2.85,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "fila de postes y palmitos",
+    "que_se_dice": "«gosh oh no oh fergus is gonna»",
+    "veredicto": "dudoso",
+    "por_que": "2,9 s sin animal mientras habla de Fergus"
+   },
+   {
+    "t": "27:56.40",
+    "fin": "27:57.17",
+    "dur_s": 0.77,
+    "tipo": "espaldas",
+    "que_se_ve": "nuca",
+    "que_se_dice": "«it in there though»",
+    "veredicto": "admitido",
+    "por_que": "0,8 s"
+   },
+   {
+    "t": "28:02.00",
+    "fin": "28:02.75",
+    "dur_s": 0.75,
+    "tipo": "espaldas",
+    "que_se_ve": "se mete entre las plantas",
+    "que_se_dice": "«fergus»",
+    "veredicto": "admitido",
+    "por_que": "0,7 s"
+   },
+   {
+    "t": "28:05.60",
+    "fin": "28:07.49",
+    "dur_s": 1.89,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "palmitos moviéndose: la vaca se ha metido",
+    "que_se_dice": "«you itching you're gonna love this»",
+    "veredicto": "admitido",
+    "por_que": "el escondite es la gracia"
+   },
+   {
+    "t": "28:14.20",
+    "fin": "28:17.00",
+    "dur_s": 2.8,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "la mitad nueva del terreno",
+    "que_se_dice": "«here now. King, guys, come on. We»",
+    "veredicto": "admitido",
+    "por_que": "es el regalo del día; la vaca entra andando a 28:17"
+   },
+   {
+    "t": "28:47.95",
+    "fin": "28:48.60",
+    "dur_s": 0.65,
+    "tipo": "barrido",
+    "que_se_ve": "giro",
+    "que_se_dice": "«the goats are in now»",
+    "veredicto": "admitido",
+    "por_que": "0,6 s"
+   },
+   {
+    "t": "29:01.60",
+    "fin": "29:02.20",
+    "dur_s": 0.6,
+    "tipo": "barrido",
+    "que_se_ve": "giro quemado",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "0,6 s"
+   },
+   {
+    "t": "29:04.00",
+    "fin": "29:05.10",
+    "dur_s": 1.1,
+    "tipo": "oscuro",
+    "que_se_ve": "palmitos casi negros",
+    "que_se_dice": "«easy there»",
+    "veredicto": "admitido",
+    "por_que": "1,1 s hasta que se ve la cabra"
+   },
+   {
+    "t": "29:08.70",
+    "fin": "29:09.20",
+    "dur_s": 0.5,
+    "tipo": "barrido",
+    "que_se_ve": "giro quemado",
+    "que_se_dice": "«to the top where»",
+    "veredicto": "admitido",
+    "por_que": "0,5 s"
+   },
+   {
+    "t": "30:12.54",
+    "fin": "30:15.71",
+    "dur_s": 3.17,
+    "tipo": "objeto",
+    "que_se_ve": "poste cortado con motosierra que cae",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "solo máquina y poste: es la acción"
+   },
+   {
+    "t": "30:25.00",
+    "fin": "30:26.80",
+    "dur_s": 1.8,
+    "tipo": "espaldas",
+    "que_se_ve": "mira la valla cortada",
+    "que_se_dice": "«don't know if the owner will be happy»",
+    "veredicto": "admitido",
+    "por_que": "ve el destrozo antes de decirlo"
+   },
+   {
+    "t": "30:36.50",
+    "fin": "30:39.40",
+    "dur_s": 2.9,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "valla acabada de punta a punta",
+    "que_se_dice": "«though. Hey, it's pretty solid.»",
+    "veredicto": "admitido",
+    "por_que": "es el resultado, sobre «we did it»"
+   },
+   {
+    "t": "30:52.80",
+    "fin": "30:54.05",
+    "dur_s": 1.25,
+    "tipo": "espaldas",
+    "que_se_ve": "mira el terreno",
+    "que_se_dice": "«for the property»",
+    "veredicto": "admitido",
+    "por_que": "1,2 s"
+   },
+   {
+    "t": "31:11.15",
+    "fin": "31:16.34",
+    "dur_s": 5.19,
+    "tipo": "suelo",
+    "que_se_ve": "tierra en obras con su mano",
+    "que_se_dice": "«here right now we're actually flattening all this dirt out right now getting it finished up»",
+    "veredicto": "admitido",
+    "por_que": "posdata: prueba de que cumple"
+   },
+   {
+    "t": "31:16.34",
+    "fin": "31:26.45",
+    "dur_s": 10.11,
+    "tipo": "sitio sin nadie",
+    "que_se_ve": "excavadora aplanando, dos tomas",
+    "que_se_dice": "«oh yeah look at that all dry now all dry and the boards are all finished up everybody's»",
+    "veredicto": "admitido",
+    "por_que": "hay acción; 10 s, algo larga"
+   },
+   {
+    "t": "31:45.25",
+    "fin": "31:45.37",
+    "dur_s": 0.12,
+    "tipo": "negro",
+    "que_se_ve": "la palma tapa el objetivo",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "cierre con la mano; 4 fotogramas"
+   },
+   {
+    "t": "31:45.37",
+    "fin": "31:52.81",
+    "dur_s": 7.44,
+    "tipo": "cartón",
+    "que_se_ve": "cartones verdes de gracias, like y suscripción",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "cierre fijo del canal"
+   },
+   {
+    "t": "31:52.81",
+    "fin": "32:00.95",
+    "dur_s": 8.14,
+    "tipo": "cartón",
+    "que_se_ve": "granja dibujada con el hueco de «Watch Next»",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "hueco para el siguiente vídeo, 8,1 s"
+   },
+   {
+    "t": "32:00.95",
+    "fin": "32:01.15",
+    "dur_s": 0.2,
+    "tipo": "cartón",
+    "que_se_ve": "barras de color de televisión, 6 fotogramas",
+    "que_se_dice": "nada: se oye el sitio o la música",
+    "veredicto": "admitido",
+    "por_que": "corta la emisión antes del grito"
+   }
+  ]
+ },
+ "humor": {
+  "cuantos": 43,
+  "por_minuto": 1.3,
+  "patrones": [
+   "La réplica de quien graba o de Ty: contradice, exagera o pregunta lo obvio (1:15, 4:33, 15:24, 18:55, 22:25). Se le oye siempre.",
+   "Decir una frase grande y que la realidad la desmienta (26:53, 25:36, 30:15).",
+   "La frase dicha enlaza con el corte: promesa y ya está hecho (18:42, 22:05).",
+   "El mismo chiste vuelve más corto (FAHAK'N BIG: 0,97 → 0,57 s).",
+   "Reírse de sí mismo: el TDAH, el aviario sin acabar, el daltónico, el jefe particular."
+  ],
+  "subrayado": "De 43, llevan algo del montador 10: 2 golpes a la cara, 1 repetición, 1 zoom ×4, 1 rótulo que vuelve, 1 inserto, 1 lluvia de comentarios, 1 time-lapse, 1 corte de barras y 1 silencio en el tráiler. El resto va limpio. Ninguno lleva efecto de sonido claro.",
+  "momentos": [
+   {
+    "t": "0:08.54–0:10.14",
+    "que_pasa": "«Oh my squatted truck» en el tráiler",
+    "antes": "la camioneta se hunde 2 s",
+    "remate": "la frase, casi en el corte",
+    "despues": "corte a los pies",
+    "subrayado": "nada",
+    "se_deja_aunque_sea_feo": "el encuadre corta la rueda"
+   },
+   {
+    "t": "0:14.71–0:16.12",
+    "que_pasa": "«Fergus, how you doing, bud?» a una vaca escondida",
+    "antes": "taladro y música",
+    "remate": "la vaca asomada y la música callada 1,16 s",
+    "despues": "la música vuelve en el corte (0:16.13)",
+    "subrayado": "silencio de música",
+    "se_deja_aunque_sea_feo": "hojas delante de la cara"
+   },
+   {
+    "t": "0:16.12–0:22.39",
+    "que_pasa": "motosierra y cara de niño",
+    "antes": "4,6 s de ruido y sonrisa",
+    "remate": "«I love chainsaws»",
+    "despues": "corte a la fecha en la última sílaba",
+    "subrayado": "ninguno: solo el corte",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "1:09.84–1:12.6",
+    "que_pasa": "cuenta que se arrodilló: «Bang, just like that»",
+    "antes": "«I got engaged»",
+    "remate": "se tira al suelo y la cámara baja tras él",
+    "despues": "se levanta y sigue",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí: el gesto sale a medias y torcido"
+   },
+   {
+    "t": "1:15.0–1:17.88",
+    "que_pasa": "«She said yes?» — «She said “thank God”»",
+    "antes": "pregunta de quien graba",
+    "remate": "la réplica y golpe ×1,99 en «Dude, she said yes»",
+    "despues": "0,73 s y vuelve ×0,506",
+    "subrayado": "golpe a la cara sin efecto y sin música",
+    "se_deja_aunque_sea_feo": "sí: la cara queda borrosa"
+   },
+   {
+    "t": "1:20.5–1:21.75",
+    "que_pasa": "«When she said yes, I was like: oh!»",
+    "antes": "toma normal",
+    "remate": "golpe ×1,77, 11 fotogramas, 3 f antes del «oh!»",
+    "despues": "corte seco a otra cosa: «Of course, missed our axolotl»",
+    "subrayado": "golpe, sin efecto y sin música",
+    "se_deja_aunque_sea_feo": "sí: movido"
+   },
+   {
+    "t": "1:29.69–1:32.1",
+    "que_pasa": "«BAM!» para enseñar el pez",
+    "antes": "«¿quieres ver algo que se ha hecho grande?»",
+    "remate": "grita y no se ve nada: está oscuro",
+    "despues": "el pez aparece 1,3 s después",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí"
+   },
+   {
+    "t": "1:36.70–2:20.31",
+    "que_pasa": "FAHAK'N BIG: juego con el nombre del pez y un taco",
+    "antes": "rótulo serio *FAHAKA PUFFERFISH*",
+    "remate": "a los 0,6 s sale el mismo tipo de letra en amarillo con la versión gamberra",
+    "despues": "vuelve 4 veces más, cada vez que se dice",
+    "subrayado": "rótulo amarillo a corte: 0,97, 0,87, 0,87, 0,70 y 0,57 s",
+    "se_deja_aunque_sea_feo": "sí: tapa el centro de la camiseta"
+   },
+   {
+    "t": "1:55.42–1:59.2",
+    "que_pasa": "dice el taco casi entero y duda si se ha pasado",
+    "antes": "«vale, lo digo así»",
+    "remate": "«that thing is f***ing big» con el rótulo encima y la cámara acercándose",
+    "despues": "«that's a little too far» y se preguntan si YouTube lo traducirá",
+    "subrayado": "rótulo + acercón hecho al grabar",
+    "se_deja_aunque_sea_feo": "sí: la duda se queda entera"
+   },
+   {
+    "t": "2:39–3:00.88",
+    "que_pasa": "Ty y Paul planean cambiar tortugas en un aparcamiento",
+    "antes": "«podríamos hacer trueque»",
+    "remate": "bolsas de zip, tortugas dentro del abrigo; Ty hace de camello",
+    "despues": "«that'd be pretty good» y corte de 0,87 s",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí: 21,6 s sin un solo recurso"
+   },
+   {
+    "t": "3:46.36–3:47.3",
+    "que_pasa": "inserto-relámpago: alguien agachado en una tarima, a contraluz, con un quejido",
+    "antes": "«boom, boom, as far as…»",
+    "remate": "12 fotogramas de otra grabación con su propio sonido",
+    "despues": "vuelve a la misma toma, 0,5 s de silencio total, mano en la nuca",
+    "subrayado": "el inserto y el silencio",
+    "se_deja_aunque_sea_feo": "sí: oscuro y sin explicar"
+   },
+   {
+    "t": "4:14.8–4:18.4",
+    "que_pasa": "la vaca «casi ni parece ya de desguace»",
+    "antes": "Nick la baña",
+    "remate": "se pasa el día metida en su cubeta",
+    "despues": "«necesita una piscina»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "4:32–4:34.54",
+    "que_pasa": "«This is a nice yard. What do you mean?»",
+    "antes": "él dice que el patio es un desastre",
+    "remate": "quien graba le lleva la contraria",
+    "despues": "enseña los trastos",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "el desorden se enseña entero"
+   },
+   {
+    "t": "5:04.6–5:05.84",
+    "que_pasa": "«Anyone need some gravel? Ring me»",
+    "antes": "sacos de grava y lo que cuestan",
+    "remate": "ofrece venderla, gesto de teléfono",
+    "despues": "sigue",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "5:26.0–5:29.16",
+    "que_pasa": "está mojado «because of Uncle Nick»",
+    "antes": "dice que está seco y se ve un charco",
+    "remate": "culpa a Nick y se ríe",
+    "despues": "5:28: «no ha llovido en dos días»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí: giro borroso"
+   },
+   {
+    "t": "6:57.0–7:05.69",
+    "que_pasa": "«¡Eh! por cierto…»: comentarios de la gente",
+    "antes": "habla del compromiso en mitad de algo triste",
+    "remate": "levanta las manos y salen 11 comentarios a su alrededor",
+    "despues": "corte y desaparecen todos",
+    "subrayado": "tarjetas en 3 golpes, sin sonido",
+    "se_deja_aunque_sea_feo": "sí: tapan casi todo el fondo"
+   },
+   {
+    "t": "10:59–11:01.33",
+    "que_pasa": "«creía que venía a hacerme mimos» (el varano)",
+    "antes": "«watch out, Ty»",
+    "remate": "creía que era cariño",
+    "despues": "sigue con los peces",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí: agua y suelo borrosos"
+   },
+   {
+    "t": "11:31.9–11:38.73",
+    "que_pasa": "el aviario que nunca se acaba",
+    "antes": "«todavía sin terminar»",
+    "remate": "pide rezar para que no llueva, con las manos juntas",
+    "despues": "sigue explicando",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "12:08.0–12:12.63",
+    "que_pasa": "«hay vida ahí… perdón, es mi TDAH»",
+    "antes": "explica una escalera muy serio",
+    "remate": "se va detrás de unos renacuajos",
+    "despues": "vuelve a la escalera",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí: no se ven los renacuajos"
+   },
+   {
+    "t": "13:28–13:47",
+    "que_pasa": "le habla a la nutria como a una hija",
+    "antes": "«¿te acuerdas de papá?»",
+    "remate": "se le escapa: «ni siquiera me quieres»",
+    "despues": "sigue jugando",
+    "subrayado": "música de jazz más alta",
+    "se_deja_aunque_sea_feo": "sí: a trompicones y sin cara"
+   },
+   {
+    "t": "15:02.00–15:05.9",
+    "que_pasa": "«tócale la nariz, ¿te crees muy rápido?»",
+    "antes": "corte directo al agua",
+    "remate": "una tortuga mordedora a un palmo de los dedos",
+    "despues": "quita la mano",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "agua oscura"
+   },
+   {
+    "t": "15:21.5–15:28.6",
+    "que_pasa": "«¿dónde están los zorros? ¿están muertos?» — «está descansando»",
+    "antes": "jaula vacía",
+    "remate": "«puedes hacer zoom» y el montador ya lo ha hecho (×4)",
+    "despues": "vuelve con barrido, riéndose",
+    "subrayado": "zoom que obedece",
+    "se_deja_aunque_sea_feo": "sí: casi no se ve el zorro"
+   },
+   {
+    "t": "16:19–16:22.48",
+    "que_pasa": "«ahí está el pisotón. Perdona, Waffles»",
+    "antes": "le habla bajito para no molestar",
+    "remate": "la mofeta pisotea, que es su aviso",
+    "despues": "se va de puntillas",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí: solo asoma el lomo"
+   },
+   {
+    "t": "16:44.1–16:48",
+    "que_pasa": "«ya viene el tren»",
+    "antes": "patio quieto",
+    "remate": "los cerdos salen en fila",
+    "despues": "les saluda",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "plano muy lejano"
+   },
+   {
+    "t": "17:14.6–17:16.1",
+    "que_pasa": "«he just pecked you»",
+    "antes": "señala que falta hierba",
+    "remate": "la gallina le pica el pie",
+    "despues": "sigue hablando de hierba",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "18:20.47–18:30.74",
+    "que_pasa": "los dos huevos: «that one had to hurt»",
+    "antes": "busca huevos",
+    "remate": "los junta: uno el doble que otro",
+    "despues": "lo dice dos veces (18:28.37 y 18:30.18)",
+    "subrayado": "ninguno: lo repite él",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "18:33.61–18:46.2",
+    "que_pasa": "«I'm a doer, not a talker»",
+    "antes": "promete césped en el gallinero",
+    "remate": "corte y ya está en el almacén: «hey, time for grass»",
+    "despues": "caminan hacia el palé",
+    "subrayado": "la elipsis es el chiste",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "18:52–18:56.03",
+    "que_pasa": "«les parecía amarillo» — «seré daltónico» — «yo también»",
+    "antes": "se lo regalan porque iba a la basura",
+    "remate": "réplica de quien graba",
+    "despues": "sigue",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "19:12.45–19:47.59",
+    "que_pasa": "la camioneta se hunde con el palé",
+    "antes": "«eso la va a hundir»",
+    "remate": "13 s de carretilla sin apenas hablar y «oh my squatted truck»",
+    "despues": "«pareces de Carolina», «creo que he roto la suspensión», «¿eso ha sido la horquilla o la camioneta?»",
+    "subrayado": "música alta en el hueco",
+    "se_deja_aunque_sea_feo": "bajos y sombra del coche"
+   },
+   {
+    "t": "20:59.63–21:00.09",
+    "que_pasa": "«que no se te caiga uno en la piscina»",
+    "antes": "carro cargado junto al agua",
+    "remate": "la frase, justo antes del cambio de sitio",
+    "despues": "corte",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "22:01–22:15.07",
+    "que_pasa": "«no os quiero aburrir»",
+    "antes": "empieza a explicar cómo se pone césped",
+    "remate": "corte a 10 s de time-lapse",
+    "despues": "ya está regando",
+    "subrayado": "el salto",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "22:20.01–22:26.08",
+    "que_pasa": "«a man's lawn is like a woman's closet»",
+    "antes": "«regando tu césped»",
+    "remate": "la comparación",
+    "despues": "«es una buena comparación, sí»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "25:36–25:50.9",
+    "que_pasa": "«una cabra se come lo que sea»",
+    "antes": "avisa de que la planta es venenosa",
+    "remate": "cuando se la dan: «king's treats»",
+    "despues": "sigue la obra",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "26:01.6–26:13.2",
+    "que_pasa": "tirar de un poste a pulso",
+    "antes": "«come on, come on»",
+    "remate": "sale a la primera y apesta",
+    "despues": "«hemos despertado a los bichos»",
+    "subrayado": "ninguno: el esfuerzo se oye",
+    "se_deja_aunque_sea_feo": "pies y piernas 6 s"
+   },
+   {
+    "t": "26:35.19–26:35.86",
+    "que_pasa": "«hay una serpiente ahí dentro»",
+    "antes": "el barro hace ruido de ventosa",
+    "remate": "excusa para no meter la mano",
+    "despues": "otro intento",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí"
+   },
+   {
+    "t": "26:53.01–27:11.83",
+    "que_pasa": "«never say never» y se lo come",
+    "antes": "la música se corta 13 f antes; frase solemne mirando al horizonte",
+    "remate": "15 s de esfuerzo inútil y «what I just said a couple seconds ago»: se repite la frase, el mismo clip ×1,576",
+    "despues": "«I'm never saying that again»; la música vuelve a 27:13.4",
+    "subrayado": "repetición + ampliación + 21 s sin música",
+    "se_deja_aunque_sea_feo": "15 s de pies, hierba y jadeos"
+   },
+   {
+    "t": "28:02.81–28:10.5",
+    "que_pasa": "Fergus desaparece en los palmitos",
+    "antes": "asoma la cara",
+    "remate": "se esconde y tiembla la planta",
+    "despues": "«vendrá el repartidor y oirá algo moviéndose por ahí»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "2 s de hojas"
+   },
+   {
+    "t": "28:53.2–28:55",
+    "que_pasa": "les da las gracias a los animales",
+    "antes": "«ojalá pudierais hablar»",
+    "remate": "«pero de nada»",
+    "despues": "una cabra, callada, 6 s",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "29:33.4–29:49",
+    "que_pasa": "Trav corta y todos salpicados",
+    "antes": "sierra a toda potencia",
+    "remate": "«I was in the splash zone» — «me too»",
+    "despues": "«déjame probar»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "barrido y serrín"
+   },
+   {
+    "t": "29:49.09–30:08.14",
+    "que_pasa": "«my new toy» → «I love chainsaws»",
+    "antes": "corta el poste",
+    "remate": "cara de niño: la frase del tráiler",
+    "despues": "otro corte",
+    "subrayado": "ninguno: la música lleva 24 s fuera",
+    "se_deja_aunque_sea_feo": "no"
+   },
+   {
+    "t": "30:15.7–30:33",
+    "que_pasa": "ha rozado la valla: «el jefe me va a matar»",
+    "antes": "el poste cae y raya la tabla",
+    "remate": "«es muy particular»: el jefe es él",
+    "despues": "«queda bien, ¿no?»",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "se deja el fallo entero"
+   },
+   {
+    "t": "30:55–30:58",
+    "que_pasa": "«llevas un poco encima»",
+    "antes": "se despide serio",
+    "remate": "serrín en la ropa",
+    "despues": "corte a la posdata",
+    "subrayado": "ninguno",
+    "se_deja_aunque_sea_feo": "sí"
+   },
+   {
+    "t": "32:00.95–32:03",
+    "que_pasa": "se corta la emisión y grita una cabra",
+    "antes": "tarjeta de «Watch Next» 8 s",
+    "remate": "6 f de barras de color y 4 f sin sonido",
+    "despues": "1,8 s de cabra gritando y fin",
+    "subrayado": "barras + silencio + grito",
+    "se_deja_aunque_sea_feo": "imagen de archivo de poca calidad"
+   }
+  ]
+ },
+ "letras": {
+  "total": {
+   "rotulos_en_el_cuerpo": 14,
+   "fecha": 1,
+   "tarjetas_de_comentarios": 11,
+   "cartones_finales": 4
+  },
+  "por_minuto": 0.44,
+  "segundos_con_rotulo_en_el_cuerpo": 15.7,
+  "pct_del_tiempo": 0.8,
+  "familia": "Una sola: ultranegra, ancha, que mezcla formas de mayúscula y minúscula a la misma altura (la «e» y la «i» son de minúscula). Parecidas libres: Unbounded Black, Dela Gothic One. Los cartones del final: condensada tipo Bebas Neue; «Watch Next», tipo Anton o Impact con borde negro.",
+  "alguna_detras_de_la_persona": "No, ninguna.",
+  "tipos": [
+   {
+    "tipo": "fecha",
+    "t": "0:22.39–0:23.66",
+    "funcion": "abre el diario",
+    "color": "#F4F4F4 sobre negro",
+    "alto_pct": "5,6 de letra; late entre ≈ 4 y 6",
+    "ancho_pct": "45 de media, 67 en el golpe más grande",
+    "sitio": "centro",
+    "entrada": "0 f, en el corte",
+    "salida": "7 f",
+    "duracion_s": 1.27,
+    "nota": "crece y se desenfoca con cada golpe"
+   },
+   {
+    "tipo": "nombre del animal",
+    "t": "1:35.23–1:36.50",
+    "texto": "*FAHAKA PUFFERFISH*",
+    "funcion": "dice qué pez es, entre asteriscos, como un pie de foto",
+    "color": "blanco, borde casi nulo",
+    "ancho_pct": 37.1,
+    "sitio": "x 50, y 90,8 %",
+    "entrada": "0 f",
+    "salida": "0 f",
+    "adelanto_f": 6,
+    "duracion_s": 1.27
+   },
+   {
+    "tipo": "chiste",
+    "texto": "FAHAK'N BIG",
+    "funcion": "escribe el juego de palabras para que se pille",
+    "color": "amarillo #F7FD11, borde negro y sombra difusa",
+    "alto_pct": 6.3,
+    "ancho_pct": 30,
+    "sitio": "x 50, y 85,5 %",
+    "entrada": "0 f",
+    "salida": "0 f",
+    "veces": [
+     {
+      "t": "1:37.10",
+      "dur_s": 0.97,
+      "adelanto_f": 2
+     },
+     {
+      "t": "1:55.42",
+      "dur_s": 0.87,
+      "adelanto_f": 2
+     },
+     {
+      "t": "2:02.62",
+      "dur_s": 0.87,
+      "adelanto_f": 4
+     },
+     {
+      "t": "2:10.86",
+      "dur_s": 0.7,
+      "adelanto_f": 5
+     },
+     {
+      "t": "2:19.74",
+      "dur_s": 0.57,
+      "adelanto_f": null
+     }
+    ]
+   },
+   {
+    "tipo": "subtítulo de quien está lejos",
+    "t": "7:25.34–7:35.82",
+    "funcion": "Nick habla a decenas de metros: sin texto no se entiende",
+    "color": "el mismo amarillo",
+    "alto_pct": 6.5,
+    "ancho_pct": "8–55,8",
+    "sitio": "x 50, y 90,2 %",
+    "entrada": "0 f, el primero en el corte",
+    "salida": "0 f",
+    "textos": [
+     "THE DAY BEFORE SHE REALLY",
+     "WASN'T FEELING GOOD",
+     "6PM",
+     "SHE STARTED PERKING UP",
+     "SHE ATE A LITTLE BIT",
+     "MAYBE JUST FEELING A LITTLE",
+     "UNDER THE WEATHER",
+     "6AM THE NEXT DAY"
+    ],
+    "nota": "8 textos en 10,48 s (1,3 s de media). Las horas van solas en pantalla. No escribe el final: el resto lo cuenta la cara de Paul"
+   },
+   {
+    "tipo": "tarjetas de comentarios",
+    "t": "7:03.86–7:05.69",
+    "funcion": "prueba del cariño del que habla",
+    "n": 11,
+    "diseno": "captura de YouTube en oscuro, cada una de un tamaño (ancho 29–61 %)",
+    "sitio": "alrededor de la cara, sin taparla",
+    "entrada": "3 golpes a 8 f: 1, 5 y 5 tarjetas, sin animación",
+    "salida": "todas en el corte",
+    "duracion_s": 1.84,
+    "palabra": "«Look at it all» a 7:04.22; la primera entra 11 f antes"
+   },
+   {
+    "tipo": "cartones",
+    "t": "31:45.37–31:52.81",
+    "textos": [
+     "THANKS FOR WATCHING",
+     "DON'T FORGET TO LIKE THE VIDEO",
+     "AND PLEASE SUBSCRIBE"
+    ],
+    "color": "blanco sobre verde #0ECD42",
+    "entrada": "estirado vertical con separación de color, ≈ 16 f entre uno y otro"
+   },
+   {
+    "tipo": "pantalla final",
+    "t": "31:52.81–32:00.95",
+    "textos": [
+     "Watch Next"
+    ],
+    "nota": "granja dibujada; los personajes entran uno a uno y el hueco sale a los ≈ 3 s"
+   }
+  ],
+  "reparto_en_el_tiempo": "6 rótulos en 45 s (1:35–2:20) y 8 en 10 s (7:25–7:36). De 7:36 a 31:45, 24 minutos, ni una letra.",
+  "frases_sin_texto": [
+   "«I got engaged» (1:06.8), la noticia más grande",
+   "«there's no ostrich» (7:08.5) y toda la muerte",
+   "los nombres de los animales, menos el pez",
+   "los precios: «80 bucks a bag» (5:01), «five, six hundred bucks» (17:39)",
+   "las medidas: «24 feet» (22:52)",
+   "los cambios de sitio y de tarea"
+  ],
+  "erratas_suyas": [],
+  "nota_medidas": "Alto de letra medido a 1920×1080 en un fotograma de cada tipo. El verde y el blanco, de la copia comprimida."
+ },
+ "zooms": {
+  "resumen": "4 seguros y 1 probable hechos al montar, todos de golpe y a escala fija. Ninguno lento.",
+  "recuento": {
+   "golpes": 4,
+   "probable": 1,
+   "lentos": 0,
+   "animados": 0
+  },
+  "por_minuto": 0.12,
+  "cada_golpe": [
+   {
+    "t": "1:17.14–1:17.88",
+    "escala": "×1,99",
+    "dur_f": 22,
+    "disparador": "«she said yes», 2 f antes",
+    "vuelve": "×0,506 en el corte, misma toma"
+   },
+   {
+    "t": "1:21.38–1:21.75",
+    "escala": "×1,77",
+    "dur_f": 11,
+    "disparador": "«oh!», 3 f antes",
+    "vuelve": "no: corta a otra cosa"
+   },
+   {
+    "t": "15:24.42–15:27.69",
+    "escala": "≈ ×4",
+    "dur_f": 98,
+    "disparador": "«he's just relaxing»; «you can zoom in» llega 37 f después",
+    "vuelve": "de golpe a la toma abierta, que ya está girando hacia Paul"
+   },
+   {
+    "t": "27:09.03–27:10.73",
+    "escala": "×1,576",
+    "dur_f": 51,
+    "disparador": "«what was that?»",
+    "vuelve": "corte a la toma en directo"
+   },
+   {
+    "t": "3:30.51",
+    "escala": "×1,80",
+    "dur_f": 341,
+    "disparador": "«I think he's got into it»",
+    "vuelve": "no",
+    "nota": "probable: salto en la misma toma y más blando, pero el animal se ha movido"
+   }
+  ],
+  "hechos_al_grabar": [
+   {
+    "t": "1:55.98–1:56.6",
+    "que": "se echa encima y vuelve mientras el rótulo no se mueve"
+   },
+   {
+    "t": "22:44.96–22:45.8",
+    "que": "acercón ×1,88 y vuelta en «this coop is gigantic»; la nitidez no baja"
+   },
+   {
+    "t": "10:47.2–10:47.9",
+    "que": "abre ×0,58"
+   }
+  ],
+  "donde_no_hay": "En toda la muerte del avestruz (7:38–8:53) no hay ni un golpe.",
+  "calidad": "A tamaño completo la nitidez cae de 52 a 10 en el ×1,99 y de 333 a 34 en el ×4. Se ve blando; se perdona por lo corto o por el chiste."
+ },
+ "transiciones": {
+  "resumen": "Corte seco casi siempre.",
+  "recuento": {
+   "corte_seco": "≈ 240 de 248",
+   "barrido_de_cámara_al_empezar_o_acabar": "4 (0:02.80, 14:52.39, 15:27.69, 29:34.47)",
+   "construidas": "3, todas en los cartones finales"
+  },
+  "notables": [
+   {
+    "t": "0:22.39",
+    "que": "corte a negro en la última sílaba, fecha que late y 1,2 s de silencio total (0:24.1–0:25.3) antes del saludo"
+   },
+   {
+    "t": "31:45.25–31:45.37",
+    "que": "tapa la cámara con la palma tras el gesto de paz y corta al cartón: la mano hace de fundido"
+   },
+   {
+    "t": "31:47.5, 31:50.2 y 31:52.5",
+    "que": "estirado vertical con separación de color; el último acaba en 1–2 f de nieve de televisión"
+   },
+   {
+    "t": "32:00.95",
+    "que": "6 f de barras de color"
+   },
+   {
+    "t": "22:49.94",
+    "que": "un fotograma suelto de la obra antes del recuerdo; en un canal que corta seco parece un resto de montaje, no un efecto"
+   },
+   {
+    "t": "18:41.72",
+    "que": "elipsis: promesa → almacén"
+   },
+   {
+    "t": "28:02.81",
+    "que": "de Paul entrando en la planta a la vaca ya dentro"
+   }
+  ],
+  "recuerdos": [
+   {
+    "t": "11:12.27–11:20.58",
+    "que": "compra de los peces por internet, 4 planos, 8,3 s",
+    "marca": "la dice él («lo pedimos por internet hace poco») y la música entra en el mismo fotograma del corte (de −44 a −31 dB)"
+   },
+   {
+    "t": "22:49.94–23:14.26",
+    "que": "obra del gallinero, 8 planos, 24,3 s, con su propia voz",
+    "marca": "«si recordáis la construcción» (22:37.86), 12 s antes; y sin camiseta, con otra luz"
+   }
+  ]
+ },
+ "musica": {
+  "aviso": "Medida, no oída. El estilo sale de un programa y es aproximado.",
+  "con_musica_s": 1479,
+  "pct": 78,
+  "estilo": "Base instrumental tranquila, tipo hip hop o lo-fi; jazz con las nutrias; una más alegre en la despedida.",
+  "voz_y_musica": "Voz 17,7 dB por encima de la mediana. Cuando nadie habla, lo que no es voz sube de −37,6 a −20,1 dB, aunque ahí también entran herramientas.",
+  "entrega": {
+   "lufs": -13.9,
+   "lra": 3.6,
+   "pico_dbtp": 2.2
+  },
+  "cambios": [
+   "4:10",
+   "15:32",
+   "22:50",
+   "29:34",
+   "30:22"
+  ],
+  "corte_y_pulso": "32 % de los cortes con acento y 33 % en pulso: lo que saldría por azar. No corta a ritmo.",
+  "trailer": "0:00–0:02.6 sin música, bajo la primera frase; entra 5 f antes del primer corte; se calla de 0:14.97 a 0:16.13 bajo «Fergus, how you doing, bud?» y vuelve en el corte; se va apagando desde 0:21 para «I love chainsaws».",
+  "cuando_calla": [
+   {
+    "t": "0:24.1–0:25.3",
+    "por_que": "silencio total entre la fecha y el saludo"
+   },
+   {
+    "t": "1:16.2–1:22",
+    "por_que": "«she said yes» y «oh!»"
+   },
+   {
+    "t": "3:46.8–3:47.3",
+    "por_que": "tras el inserto: 0,5 s sin nada, ni voz"
+   },
+   {
+    "t": "6:19–6:44",
+    "por_que": "explica los túneles y enlaza con lo malo"
+   },
+   {
+    "t": "7:37.9–8:53.3",
+    "por_que": "75 s: la muerte del avestruz"
+   },
+   {
+    "t": "10:46–11:12.27",
+    "por_que": "peces y varano"
+   },
+   {
+    "t": "11:31–11:58",
+    "por_que": "el aviario sin acabar"
+   },
+   {
+    "t": "12:27–12:46",
+    "por_que": "cierre del aviario"
+   },
+   {
+    "t": "20:27–20:58",
+    "por_que": "charla descargando"
+   },
+   {
+    "t": "26:52.57–27:13.4",
+    "por_que": "21 s: «never say never» hasta que se rinde"
+   },
+   {
+    "t": "29:49–30:15",
+    "por_que": "motosierra y «I love chainsaws»"
+   },
+   {
+    "t": "31:27–31:39",
+    "por_que": "agradecimiento"
+   }
+  ],
+  "vuelve": [
+   "8:53.27, justo en el corte, cuando cambia de tema: «You know, it's funny…»",
+   "11:12.27, en el corte al recuerdo",
+   "27:13.4, 2 f después del corte, con «we got our first resident»",
+   "0:16.13, en el corte a la motosierra"
+  ],
+  "tramos": [
+   {
+    "t": "0:02–1:19",
+    "sobre": "tráiler y saludo",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -34.3,
+    "voz_menos_musica_db": 15.1
+   },
+   {
+    "t": "1:22–1:37",
+    "sobre": "ajolote",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": false,
+    "nivel_db": -36.7,
+    "voz_menos_musica_db": 18.7
+   },
+   {
+    "t": "1:42–1:57",
+    "sobre": "broma del pez",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -40.6,
+    "voz_menos_musica_db": 20.7
+   },
+   {
+    "t": "2:02–2:06",
+    "sobre": "broma del pez",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -39.9,
+    "voz_menos_musica_db": 19.2
+   },
+   {
+    "t": "2:16–2:35",
+    "sobre": "pez y trueque",
+    "estilo_aprox": "ambiental",
+    "fiable": false,
+    "nivel_db": -38.2,
+    "voz_menos_musica_db": 19.4
+   },
+   {
+    "t": "2:47–3:01",
+    "sobre": "abrigo con tortugas",
+    "estilo_aprox": "tensión / suspense",
+    "fiable": true,
+    "nivel_db": -41.7,
+    "voz_menos_musica_db": 22.6
+   },
+   {
+    "t": "3:03–3:36",
+    "sobre": "mantis comiendo",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -39.0,
+    "voz_menos_musica_db": 19.0
+   },
+   {
+    "t": "3:45–4:48",
+    "sobre": "plan del día, vaca y patio",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -37.2,
+    "voz_menos_musica_db": 17.7
+   },
+   {
+    "t": "4:49–5:24",
+    "sobre": "tierra y barro",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -39.4,
+    "voz_menos_musica_db": 20.3
+   },
+   {
+    "t": "5:30–5:57",
+    "sobre": "cerda y valla nueva",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -39.2,
+    "voz_menos_musica_db": 20.4
+   },
+   {
+    "t": "6:04–6:19",
+    "sobre": "puerta y palmitos",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -36.7,
+    "voz_menos_musica_db": 17.2
+   },
+   {
+    "t": "6:44–7:21",
+    "sobre": "lo raro que ha pasado; comentarios",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -40.8,
+    "voz_menos_musica_db": 21.8
+   },
+   {
+    "t": "7:34–7:39",
+    "sobre": "final de Nick",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -36.0,
+    "voz_menos_musica_db": 16.9
+   },
+   {
+    "t": "8:37–8:42",
+    "sobre": "el avestruz (casi inaudible)",
+    "estilo_aprox": "rock",
+    "fiable": false,
+    "nivel_db": -48.3,
+    "voz_menos_musica_db": 28.3
+   },
+   {
+    "t": "8:53–10:46",
+    "sobre": "recorrido por los terrenos",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -37.1,
+    "voz_menos_musica_db": 17.9
+   },
+   {
+    "t": "11:09–11:30",
+    "sobre": "recuerdo del portátil",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -42.9,
+    "voz_menos_musica_db": 24.9
+   },
+   {
+    "t": "11:57–12:27",
+    "sobre": "estanque del aviario",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -40.9,
+    "voz_menos_musica_db": 22.3
+   },
+   {
+    "t": "12:46–13:37",
+    "sobre": "nutrias, primer abrazo",
+    "estilo_aprox": "jazz / swing",
+    "fiable": true,
+    "nivel_db": -29.7,
+    "voz_menos_musica_db": 9.7
+   },
+   {
+    "t": "13:43–14:32",
+    "sobre": "nutrias en el agua",
+    "estilo_aprox": "phonk",
+    "fiable": false,
+    "nivel_db": -34.6,
+    "voz_menos_musica_db": 15.3
+   },
+   {
+    "t": "14:42–14:52",
+    "sobre": "pintura de las jaulas",
+    "estilo_aprox": "jazz / swing",
+    "fiable": true,
+    "nivel_db": -38.5,
+    "voz_menos_musica_db": 19.3
+   },
+   {
+    "t": "15:03–16:31",
+    "sobre": "tortuga, zorros, Duncan, Waffles",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -34.2,
+    "voz_menos_musica_db": 15.1
+   },
+   {
+    "t": "16:41–17:01",
+    "sobre": "cerdos y pavo",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -38.5,
+    "voz_menos_musica_db": 20.0
+   },
+   {
+    "t": "17:10–17:16",
+    "sobre": "gallina que pica",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -34.1,
+    "voz_menos_musica_db": 15.0
+   },
+   {
+    "t": "17:22–17:31",
+    "sobre": "comedero, sin voz",
+    "estilo_aprox": "rock",
+    "fiable": false,
+    "nivel_db": -31.7,
+    "voz_menos_musica_db": 13.8
+   },
+   {
+    "t": "17:38–18:19",
+    "sobre": "agua y pienso",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -31.7,
+    "voz_menos_musica_db": 11.8
+   },
+   {
+    "t": "18:27–18:34",
+    "sobre": "huevos y promesa",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -38.5,
+    "voz_menos_musica_db": 18.0
+   },
+   {
+    "t": "18:37–19:11",
+    "sobre": "solar y tractor",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": false,
+    "nivel_db": -25.2,
+    "voz_menos_musica_db": 5.0
+   },
+   {
+    "t": "19:15–20:12",
+    "sobre": "camioneta y descarga",
+    "estilo_aprox": "lo-fi",
+    "fiable": false,
+    "nivel_db": -25.5,
+    "voz_menos_musica_db": 4.8
+   },
+   {
+    "t": "20:20–20:26",
+    "sobre": "descarga",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -42.4,
+    "voz_menos_musica_db": 23.4
+   },
+   {
+    "t": "20:57–23:48",
+    "sobre": "poner césped, time-lapse, resultado y valla",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -30.5,
+    "voz_menos_musica_db": 11.7
+   },
+   {
+    "t": "24:05–25:33",
+    "sobre": "obra de la valla",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -28.8,
+    "voz_menos_musica_db": 11.3
+   },
+   {
+    "t": "25:46–26:47",
+    "sobre": "postes",
+    "estilo_aprox": "hip hop instrumental",
+    "fiable": true,
+    "nivel_db": -33.5,
+    "voz_menos_musica_db": 14.4
+   },
+   {
+    "t": "26:50–26:54",
+    "sobre": "último poste, hasta «never say never»",
+    "estilo_aprox": "chiptune / 8 bits",
+    "fiable": true,
+    "nivel_db": -32.6,
+    "voz_menos_musica_db": 17.9
+   },
+   {
+    "t": "27:14–29:48",
+    "sobre": "suelta de los animales",
+    "estilo_aprox": "phonk",
+    "fiable": true,
+    "nivel_db": -35.3,
+    "voz_menos_musica_db": 16.4
+   },
+   {
+    "t": "30:15–30:46",
+    "sobre": "corte de postes y cierre",
+    "estilo_aprox": "tensión / suspense",
+    "fiable": true,
+    "nivel_db": -34.7,
+    "voz_menos_musica_db": 15.1
+   },
+   {
+    "t": "30:51–31:26",
+    "sobre": "posdata",
+    "estilo_aprox": "lo-fi",
+    "fiable": true,
+    "nivel_db": -32.6,
+    "voz_menos_musica_db": 11.3
+   },
+   {
+    "t": "31:39–32:00",
+    "sobre": "despedida, cartones y tarjeta",
+    "estilo_aprox": "pop alegre",
+    "fiable": true,
+    "nivel_db": -24.7,
+    "voz_menos_musica_db": 16.9
+   }
+  ],
+  "efectos": {
+   "metodo": "320 candidatos; solo se confirman los que coinciden con algo que se ve y cuyo salto se mide",
+   "n_confirmados": 4,
+   "confirmados": [
+    {
+     "t": "0:22.42",
+     "que": "golpe grave con la fecha (de −44 a −11 dB), 1 f tras el corte"
+    },
+    {
+     "t": "0:23.06",
+     "que": "segundo golpe (−12 dB) con el latido de la letra"
+    },
+    {
+     "t": "3:46.39–3:46.70",
+     "que": "quejido propio del inserto-relámpago"
+    },
+    {
+     "t": "32:01.23",
+     "que": "grito de la cabra, tras 4–5 f sin sonido"
+    }
+   ],
+   "probables": [
+    {
+     "t": "0:02.70",
+     "que": "golpe o soplido justo antes del corte a la cabra"
+    },
+    {
+     "t": "0:23.46 y 0:23.69",
+     "que": "otros latidos de la fecha (−24 y −22 dB)"
+    },
+    {
+     "t": "31:47.5, 31:50.2 y 31:52.5",
+     "que": "soplidos de los cartones"
+    }
+   ],
+   "lectura": "En el cuerpo no hay efectos que se puedan confirmar: ni en los golpes a la cara (1:17.14 y 1:21.38, el fondo no se mueve), ni en los rótulos, ni con los 11 comentarios. El ruido es el de verdad: taladro, martillo, motosierra, gallinas y barro."
+  }
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Volver a poner la frase cuando alguien se cita a sí mismo: el mismo clip, con su sonido y más cerca",
+   "donde": "26:53.01–26:54.71 → 27:09.03–27:10.73: 51 fotogramas iguales, ×1,576, 14 s después, en respuesta a «what was that?»",
+   "por_que_funciona": "El público no tiene que acordarse: la frase solemne vuelve y queda en ridículo. Ampliado se entiende que es una cita.",
+   "la_skill_hoy": "No está. preferencias.md manda quedarse una sola vez cada idea y paso3_plan.py se para con REPETIDO; hay que poner REPETIR_OK y OK_REPITE a mano. Ninguna regla dice cuándo repetir es el chiste.",
+   "esfuerzo": "bajo: regla y ejemplo; las piezas existen"
+  },
+  {
+   "que": "Obedecer al que habla: dice «haz zoom» y el zoom ya está hecho",
+   "donde": "15:24.42, ≈ ×4 durante 3,3 s; la frase llega 37 f después",
+   "por_que_funciona": "Rompe la pared entre el vídeo y el montador, y hace gracia aunque no se vea el zorro.",
+   "la_skill_hoy": "No está. La regla de «mira X» pide enseñar X, no contestar a lo que se le pide al montaje. Habría que buscar en la transcripción «haz zoom», «pon aquí», «corta», «esto no lo pongas».",
+   "esfuerzo": "bajo: búsqueda de frases + golpe fijo"
+  },
+  {
+   "que": "Un rótulo de broma que vuelve igual cada vez que se dice, y cada vez dura menos",
+   "donde": "FAHAK'N BIG: 1:37.10, 1:55.42, 2:02.62, 2:10.86 y 2:19.74; 0,97 → 0,57 s",
+   "por_que_funciona": "A la segunda ya es un chiste compartido; no hay que volver a explicarlo.",
+   "la_skill_hoy": "A medias: NOTAS y APARTES hacen comentarios sueltos y vlog.md cita un caso de Plex que vuelve 5 veces. No hay regla de cuándo repetirlo ni de acortarlo.",
+   "esfuerzo": "bajo: regla"
+  },
+  {
+   "que": "Rótulo serio y, a los 0,6 s, su versión gamberra con la misma letra en amarillo",
+   "donde": "*FAHAKA PUFFERFISH* blanco 1:35.23–1:36.50 → FAHAK'N BIG amarillo 1:37.10",
+   "por_que_funciona": "El dato prepara el chiste: sin saber cómo se llama el pez no se pilla.",
+   "la_skill_hoy": "Los dos colores existen (blanco = dato, amarillo = broma); la pareja dato → broma no está escrita.",
+   "esfuerzo": "bajo: regla"
+  },
+  {
+   "que": "Contestar a la gente con sus comentarios alrededor de la cara",
+   "donde": "7:03.86–7:05.69: 11 capturas en 3 golpes a 8 f (1, 5 y 5), todas fuera en el corte",
+   "por_que_funciona": "Se ve que son muchos; nadie los lee enteros ni hace falta. Dura 1,8 s.",
+   "la_skill_hoy": "No hay pieza para varias capturas alrededor de alguien en vlog. En motion existe «captura», de una en una. La ficha yfE2WBzp_EA vio otra pila de imágenes.",
+   "esfuerzo": "medio: componente nuevo + pedir capturas al creador, con los nombres tapados"
+  },
+  {
+   "que": "Contar lo triste sin enseñarlo, y decirlo",
+   "donde": "7:38–8:53: «we don't film stuff like that» (8:07.7); una toma, 75 s sin música, sin golpes, rótulos ni insertos",
+   "por_que_funciona": "Da confianza y no usa la muerte de reclamo. Al acabar dice que hay que seguir y la música entra en el corte.",
+   "la_skill_hoy": "A medias: documental.md quita la música en lo delicado. En vlog no hay regla de quitar TODO (golpes, rótulos, efectos) ni de cómo salir.",
+   "esfuerzo": "bajo: regla y usar TRANQUILO + VACÍO de música"
+  },
+  {
+   "que": "Colocar la noticia alegre pegada a la triste para avisar del cambio de tono",
+   "donde": "6:45–7:08: «ha pasado algo muy loco», luego el compromiso y los comentarios, y entonces «¿notáis algo? no hay avestruz»",
+   "por_que_funciona": "Sube antes de bajar, y la pregunta deja que lo descubras tú viendo el recinto vacío.",
+   "la_skill_hoy": "No hay regla. La skill ordena por bloques y clímax, no por contraste de tono.",
+   "esfuerzo": "medio: criterio de guion"
+  },
+  {
+   "que": "Posdata grabada días después que enseña la promesa cumplida",
+   "donde": "30:58.82–31:26.45: selfie, el barro del que habló ya aplanado",
+   "por_que_funciona": "Cierra lo único que quedaba abierto y da ganas de volver.",
+   "la_skill_hoy": "No está: buscado «posdata», «días después» y «al cabo de» en base/ y plantilla/. Se puede pedir al creador un clip de 20 s antes de entregar.",
+   "esfuerzo": "bajo: añadirlo a lo que se pide al creador"
+  },
+  {
+   "que": "Promesa → corte → ya está hecho, con la misma palabra a los dos lados",
+   "donde": "18:41.72: «time for grass» / «hey, time for grass»; 22:05.06: «no os quiero aburrir» → 10 s de time-lapse",
+   "por_que_funciona": "La palabra cose el salto y el salto es el chiste. No hace falta rótulo de «horas después».",
+   "la_skill_hoy": "A medias: la elipsis por corte seco está en CONTEXTO.md; ni la palabra-puente ni el time-lapse anunciado están.",
+   "esfuerzo": "bajo: regla; el time-lapse exige toma fija o V(…, speed)"
+  },
+  {
+   "que": "Inserto-relámpago de otra grabación, con su sonido, y medio segundo de silencio después",
+   "donde": "3:46.36: 12 f; silencio 3:46.8–3:47.3",
+   "por_que_funciona": "Sobresalta y se va antes de que lo entiendas; el silencio hace de risa.",
+   "la_skill_hoy": "A medias: CONTEXTO.md recoge insertos-chiste de 0,5–1,5 s (Plex). Falta el silencio de después.",
+   "esfuerzo": "bajo: BROLL corto con sonido + hueco"
+  },
+  {
+   "que": "Quitar la música ANTES de la frase que va a salir mal, y no devolverla hasta que se rinde",
+   "donde": "26:52.57–27:13.4, 21 s; se va 13 f antes de «never say never»",
+   "por_que_funciona": "El silencio dice «atento» sin ningún golpe. Se oyen los jadeos y el barro.",
+   "la_skill_hoy": "HUECOS_MUSICA va de 0,7 a 6 s y vuelve en el corte. Para un intento entero hay que partir la música en dos ventanas a mano.",
+   "esfuerzo": "bajo: ampliar la regla a escenas de 10–25 s"
+  },
+  {
+   "que": "Golpe a la cara justo en la palabra más emotiva, 2–3 f antes y de menos de 0,8 s",
+   "donde": "1:17.14 (×1,99, 22 f) y 1:21.38 (×1,77, 11 f), sin música ni efecto",
+   "por_que_funciona": "Enseña la emoción en una toma abierta sin tener que grabarla de cerca.",
+   "la_skill_hoy": "REACCIONES hace casi esto, pero para la cara que CALLA y con tope ×1,8. Para una palabra están FUERTES y ENTRADAS. Falta el uso «dos golpes seguidos, cada vez más corto».",
+   "esfuerzo": "bajo: ajuste"
+  },
+  {
+   "que": "Dejar que el recuerdo hable solo, con su propia voz",
+   "donde": "22:49.94–23:14.26: la explicación del tamaño la da el Paul de la obra; ni un segundo de voz encima",
+   "por_que_funciona": "El de hoy pregunta «¿os acordáis?» y contesta el de entonces.",
+   "la_skill_hoy": "A medias: G006 obliga a marcar siempre el material fuera de su sitio. Aquí lo marcan la frase, la ropa y la música, sin rótulo ni filtro.",
+   "esfuerzo": "bajo: aceptar la marca hablada como suficiente"
+  },
+  {
+   "que": "Un trabajo que fracasa, enseñado entero",
+   "donde": "25:59–27:13: 74 s para tres postes; los dos primeros salen y el último no",
+   "por_que_funciona": "El fallo tiene planteamiento, esfuerzo y remate: se le dan 37 s, tanto como a los dos que sí salen.",
+   "la_skill_hoy": "La regla de dejar los fallos con gracia existe, por momentos sueltos. No dice que un fracaso puede ser la escena.",
+   "esfuerzo": "bajo: regla"
+  },
+  {
+   "que": "Tapar la cámara con la mano para acabar",
+   "donde": "31:44.0–31:45.37: gesto de paz, palma al objetivo y corte al cartón",
+   "por_que_funciona": "Un final físico, sin fundido ni animación.",
+   "la_skill_hoy": "PROPUESTAS_BASE_vlog lo recoge como elipsis, no como cierre. Se le puede pedir al creador que lo grabe.",
+   "esfuerzo": "bajo: añadirlo a la lista de tomas"
+  },
+  {
+   "que": "La marca del canal después del final: barras de color, silencio y un grito",
+   "donde": "32:00.95–32:03",
+   "por_que_funciona": "Premia a quien se queda y deja la última risa.",
+   "la_skill_hoy": "No está, y ya salió en yfE2WBzp_EA. Es de este canal: serviría la idea (un remate de 2 s tras la tarjeta), no las barras.",
+   "esfuerzo": "bajo: idea por creador"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Repetir la frase ampliada cuando alguien se cita a sí mismo (26:53 → 27:09).",
+  "Buscar en la voz lo que le piden al montador y hacerlo antes de que acabe la frase (15:24.42).",
+  "Quitar la música antes del intento que va a fallar y aguantar el silencio hasta que se rinde (21 s).",
+  "Pedir al creador una posdata de 20 s con la promesa cumplida (30:58.82).",
+  "Lo triste: una toma, sin música ni golpes, y volver con música en el corte de cambio de tema (7:38–8:53)."
+ ],
+ "confirma": [
+  "Tráiler en directo con 10 planos de 2,2 s y su sonido (0:00–0:22.39); el último, el más largo.",
+  "Cartón de fecha con latido y silencio, sin cabecera (0:22.39–0:25.39).",
+  "Un solo tipo de letra; blanco para el dato y amarillo para la broma y para quien está lejos.",
+  "Subtítulos solo donde no se entiende (7:25.34).",
+  "Cámara que gira de la cara a la cosa sin cortar; pocos insertos.",
+  "Elipsis por corte seco (18:41.72).",
+  "Música fuera en lo triste y en el remate (7:37.9, 26:52.57).",
+  "El recurso entra al empezar la frase que lo nombra: 19 f de mediana antes de la palabra en 31 casos.",
+  "No hay zoom lento.",
+  "Los fallos con gracia se dejan (30:15.7, 26:19)."
+ ],
+ "corrige": [
+  {
+   "que": "cortes de todo el vídeo",
+   "antes": "221 planos (6,9 por minuto, mediana 5,51 s)",
+   "ahora": "249 (7,74 cortes por minuto, mediana 5,04 s): sobran 3 y faltaban 31",
+   "donde": "0:00–32:03"
+  },
+  {
+   "que": "zooms de edición",
+   "antes": "«no se ha encontrado ningún punch-in»",
+   "ahora": "4 seguros (×1,99, ×1,77, ≈ ×4 y ×1,58) y 1 probable (×1,80)",
+   "donde": "1:17.14, 1:21.38, 15:24.42, 27:09.03 y 3:30.51"
+  },
+  {
+   "que": "FAHAK'N BIG",
+   "antes": "2 veces",
+   "ahora": "5, y cada vez igual o más corto",
+   "donde": "1:37.10, 1:55.42, 2:02.62, 2:10.86 y 2:19.74"
+  },
+  {
+   "que": "comentarios de YouTube",
+   "antes": "12 tarjetas escalonadas en 0,75 s",
+   "ahora": "11 tarjetas en 3 golpes separados 8 f (0,53 s), sin animación",
+   "donde": "7:03.86–7:04.39"
+  },
+  {
+   "que": "el pez del principio",
+   "antes": "inserto de 0:54 a 1:04",
+   "ahora": "una sola toma: la cámara va de Paul al pez y vuelve",
+   "donde": "0:54.19–1:03.80"
+  },
+  {
+   "que": "recuerdo del gallinero",
+   "antes": "hasta 23:09, con barrido de entrada",
+   "ahora": "hasta 23:14.26, 8 planos; la entrada es un corte con un fotograma suelto de la obra",
+   "donde": "22:49.94–23:14.26"
+  },
+  {
+   "que": "cartón de fecha",
+   "antes": "1,5 s",
+   "ahora": "la letra dura 1,27 s y el negro 1,73 más",
+   "donde": "0:22.39–0:25.39"
+  },
+  {
+   "que": "saltos dentro de la toma de Nick",
+   "antes": "no estaban",
+   "ahora": "4 saltos para quitar silencios, con el plano quieto",
+   "donde": "7:26.15, 7:28.01, 7:31.92 y 7:34.05, más el de entrada 7:25.34"
+  },
+  {
+   "que": "barras de color",
+   "antes": "no estaban",
+   "ahora": "6 fotogramas, silencio y grito",
+   "donde": "32:00.95"
+  },
+  {
+   "que": "«never say never»",
+   "antes": "dos tomas",
+   "ahora": "el mismo clip, repetido y ampliado",
+   "donde": "26:53.01 y 27:09.03"
+  },
+  {
+   "que": "material fuera de su sitio (regla G006 del CONTEXTO)",
+   "antes": "siempre marcado con look, etiqueta o tarjeta",
+   "ahora": "aquí basta con que lo diga y cambie la música: 2 de 2 sin marca visual",
+   "donde": "11:12.27 y 22:49.94"
+  }
+ ],
+ "nuevo": [
+  "Repetición del mismo clip como cita (27:09.03).",
+  "Zoom que obedece a la voz (15:24.42).",
+  "Un chiste escrito que vuelve 5 veces en 43 s (1:37–2:20).",
+  "Lluvia de comentarios alrededor de la cara en 16 f (7:03.86).",
+  "Posdata días después (30:58.82).",
+  "Silencio de 21 s que rodea un fracaso (26:52.57).",
+  "Tres vistazos al tractor que se acerca, cada vez más cerca: 18:47.2, 18:56.9 y 19:07.4. La espera se cuenta sin esperar.",
+  "Time-lapse: el canal sí lo usa (22:05.06, 10 s), contra lo que decía el CONTEXTO.",
+  "Horas sueltas como único texto en pantalla: «6PM», «6AM THE NEXT DAY» (7:28, 7:34).",
+  "Cuando nadie habla, sube lo que haya: herramienta y música juntas, 17 dB más que bajo la voz."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando alguien cite lo que acaba de decir y la cosa haya salido al revés, vuelve a poner el mismo clip con su sonido, ampliado ×1,5–1,6, de corte a corte y menos de 2 s.",
+   "ejemplos": [
+    "27:09.03: 1,70 s, ×1,576, 14 s después del original",
+    "1:17.14, prima hermana: ampliar justo la frase clave ×1,99 durante 0,73 s"
+   ]
+  },
+  {
+   "regla": "Cuando la palabra es la emoción, golpe a la cara ×1,8–2 entrando 2–3 f antes y de 0,4 a 0,75 s; sin efecto ni música.",
+   "ejemplos": [
+    "1:17.14 «she said yes» (22 f)",
+    "1:21.38 «oh!» (11 f)"
+   ]
+  },
+  {
+   "regla": "Cuando se cuente algo triste, una sola toma, sin música, golpes ni rótulos; la música vuelve en el corte en que cambia de tema.",
+   "ejemplos": [
+    "7:37.9–8:53.3, 75 s, y vuelve a 8:53.27",
+    "6:19–6:44, ya sin música al acercarse al tema"
+   ]
+  },
+  {
+   "regla": "Cuando algo vaya a fallar, quita la música 10–15 f antes de la frase confiada y no la devuelvas hasta que se rinda.",
+   "ejemplos": [
+    "26:52.57 (13 f antes) → 27:13.4",
+    "1:16.2–1:22: también fuera en «she said yes» y «oh!»"
+   ]
+  },
+  {
+   "regla": "Cuando un trabajo sea largo, que lo diga y corta: a lo hecho, o a un time-lapse de unos 10 s con cámara fija.",
+   "ejemplos": [
+    "18:41.72 «time for grass»",
+    "22:02.25 «I don't want to bore you» → 22:05.06–22:15.07"
+   ]
+  },
+  {
+   "regla": "Cuando un chiste escrito funcione, repítelo igual (misma letra, mismo sitio, sin animación) cada vez que se diga, 2–5 f antes, y que nunca dure más que la vez anterior.",
+   "ejemplos": [
+    "1:37.10 (0,97 s), 1:55.42 (0,87), 2:02.62 (0,87)",
+    "2:10.86 (0,70), 2:19.74 (0,57)"
+   ]
+  },
+  {
+   "regla": "Cuando se nombre un animal, el animal tiene que verse en menos de 1,5 s; si no sale, 3 s de sitio como mucho y a otra toma.",
+   "ejemplos": [
+    "mal: 15:45.21, 11,5 s de jaula vacía",
+    "mal: 12:10.25, «renacuajos» sobre tierra",
+    "bien: 28:02.81, corte directo a la vaca entre las hojas"
+   ]
+  },
+  {
+   "regla": "Cuando no haya cara, que haya una mano señalando o un trabajo en marcha; si no, menos de 3 s.",
+   "ejemplos": [
+    "24:59.90, 22 s de valla con el dedo guiando",
+    "26:19.70, 11,4 s de tirar del poste",
+    "mal: 9:40.25, 5,7 s de nuca por un sendero"
+   ]
+  },
+  {
+   "regla": "Cuando quien habla esté lejos, plano fijo, subtítulo con sus palabras y fuera los silencios con saltos de la misma toma.",
+   "ejemplos": [
+    "7:25.34–7:35.82: 8 textos en 10,5 s y 4 saltos",
+    "7:28 y 7:34: las horas, solas en pantalla"
+   ]
+  },
+  {
+   "regla": "Cuando enseñes un recuerdo, que lo pida la voz y que la música cambie en el corte; entonces no hace falta etiqueta.",
+   "ejemplos": [
+    "11:12.27: «lo pedimos por internet» y música en el corte",
+    "22:49.94: «si recordáis la construcción», 24,3 s"
+   ]
+  },
+  {
+   "regla": "Cuando algo quede pendiente al acabar, pide una posdata de 15–30 s grabada días después con el resultado.",
+   "ejemplos": [
+    "30:58.82–31:16.34: «hey guys, it's a couple days after»",
+    "31:16.34–31:26.45: la excavadora aplanando"
+   ]
+  }
+ ],
+ "reglas_menores": [
+  "El tráiler abre con una frase entera sin música y la música entra 5 f antes del primer corte (0:02.63).",
+  "Un dato raro se escribe antes de hacer el chiste con él (1:35.23 → 1:37.10).",
+  "En un repaso largo, un corte dentro de la toma cada 5–15 s quita paja sin que se note si el fondo cambia menos de un 8 %.",
+  "Las tarjetas se van todas a la vez con el corte, nunca una a una (7:05.69).",
+  "Un acercón hecho a mano sirve de golpe y no pierde nitidez (22:44.96)."
+ ],
+ "dudas": [
+  "Nadie ha oído el vídeo: música, efectos y silencios son medidas.",
+  "Inserto de 3:46.36: alguien con camiseta azul agachado en una tarima, a contraluz. No sé quién es ni de qué vídeo sale; el sonido puede ser un quejido o una palabra.",
+  "3:30.51 (×1,80 sobre la mantis): zoom de montaje probable, no seguro.",
+  "21:53.18 y 24:49.69: dos posibles saltos más, sin contar. Los candidatos con cambio muy pequeño (puntuación de 2 a 3) no se han medido.",
+  "22:49.94: que el fotograma suelto sea un descuido es mi lectura.",
+  "Qué suena bajo Nick (7:25–7:37.9): lo que no es voz sube a −27 dB en el corte; puede ser música o el ruido de fondo de un micro muy subido.",
+  "Las barras de color: no puedo separar su ruido de la música de la tarjeta final; solo es seguro el corte de sonido a 32:01.09.",
+  "Los zorros: en 15:24.42 se adivina algo oscuro en la madriguera; no lo distingo ni a tamaño completo.",
+  "Las palabras de la primera mitad de 1:36–2:20 las transcribe mal el programa (Fajaca, phlohacka); el rótulo manda."
+ ],
+ "archivos_de_apoyo": [
+  "Las hojas mías están fuera del repo, en refs/repaso/_analisis/2026-10-16_i-got-home-to-this-at-the-farm/detalle/ (31 imágenes): vídeo segundo a segundo, censo a 4 por segundo, golpes de escala, cortes ocultos, inserto, portátil y Nick, cartones, mano y fecha."
+ ]
+}
