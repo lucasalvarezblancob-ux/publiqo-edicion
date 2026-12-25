@@ -26,7 +26,7 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
   PARTIDAS  etiqueta partida «izq | der» (nombre, título, «lugar | hora»): [(ancla, segundos, "IZQ", "DER", {desfase, y, alto, color})]
   MAQUINA   lema a máquina, 1 letra/fotograma, sobre negro: [(ancla, "texto", {fijo: 25, cps: 1, fondo: "negro"|"ninguno"})]
   CONTADORES cifra que sube con frenada: [(ancla, segundos, hasta, {desde, sufijo, prefijo, dec, x, y, flecha, dur_f})]
-  CARTELAS_DIA cambio de día: destello → negro con texto → destello: [(ancla, "Next day", {negro: 41, flash_in: 6, flash_out: 5})]
+  CARTELAS_DIA cambio de día: destello → negro con texto → destello: [(ancla, "Next day", {negro: 41, flash_in: 6, flash_out: 5, alto: 0.04})]
   OSCURECER fondo al 50 % bajo un rótulo o icono: [(ancla, segundos, {nivel: 0.5, fundido: 4})]
   DETRAS    la PERSONA por encima de los gráficos (texto por detrás de ella): [(ancla, segundos)]; luego detras.py y
             detras.py hoja. El golpe GRANDE de ese tramo ("alto") se coloca solo AL LADO de la persona (Nil OGT: tapa ≤ 15 %);
@@ -73,6 +73,7 @@ L = Linea(); P, W, M = L.piezas, L.palabras, L.marcas
 
 
 ELIMINADO_CARA = ajuste("ELIMINADO_CARA", True)      # G015: la X sigue la cara mirándola en cada fotograma; False = como antes (parte de la mediana)
+CARTELA_DIA_ALTO = ajuste("CARTELA_DIA_ALTO", 0.04)   # G016: mayúsculas de la cartela de día (CARTELAS_DIA), en partes del alto; 0.022 = como antes (en el móvil no se leía)
 
 
 def _detectar(c, t0, t1):
@@ -626,7 +627,10 @@ for a, d, hasta, *op in CONTADORES:
     items.append({"t": "contador", "f0": f0, "f1": f0 + F(d), "hasta": hasta, "idioma": IDIOMA, **o})
 for a, txt, *op in CARTELAS_DIA:
     o = dict(op[0]) if op else {}; f0 = L.ancla(a)
-    items.append({"t": "cartela_dia", "f0": f0, "f1": f0 + int(o.get("flash_in", 6)) + int(o.get("negro", 41)) + int(o.get("flash_out", 5)), "txt": txt, **o})
+    # de 40 letras en adelante baja de tamaño para caber en una línea (0,75 = la letra más ancha, Unbounded en mayúsculas),
+    # nunca a menos que antes; el "alto" puesto en el plan manda
+    alto = min(CARTELA_DIA_ALTO, max(0.022, 0.92 * AW / (max(len(txt), 2) * 0.75 * 1.38 * AH)))
+    items.append({"t": "cartela_dia", "f0": f0, "f1": f0 + int(o.get("flash_in", 6)) + int(o.get("negro", 41)) + int(o.get("flash_out", 5)), "txt": txt, "alto": round(alto, 4), **o})
 # ---- DETRAS: el golpe grande va AL LADO de la persona, con su borde interior un poco por detrás de ella (Nil OGT: el «24 %»
 # en x 15–47 %, solo la mano por delante). Antes iba centrado y la persona lo partía por la mitad («TI··OS»; Windows, banco).
 for a_, d_ in getattr(plan, "DETRAS", []):
