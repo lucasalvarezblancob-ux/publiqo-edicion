@@ -1,0 +1,2442 @@
+{
+ "video": {
+  "id": "K50kF-qmtIQ",
+  "titulo": "Fui al hotel más aislado del mundo",
+  "archivo": "2026-05-10_fui-al-hotel-mas-aislado-del-mundo",
+  "canal": "Rubén Holgado (ruben-holgado)",
+  "grupo": "vlog",
+  "fecha": "2026-05-10",
+  "fps": 29.97,
+  "duracion_s": 1860.5,
+  "duracion": "31:00.5 (55.758 fotogramas)",
+  "hojas_vistas": "62 de 62 (31 y 31), más las hojas propias de cada parte",
+  "partes": [
+   {
+    "n": 1,
+    "t": "0:00.00–8:50.23",
+    "segundos": 530.23,
+    "planos_detector": 162,
+    "planos_reales": "187–191"
+   },
+   {
+    "n": 2,
+    "t": "8:50.23–31:00.5",
+    "segundos": 1330.24,
+    "planos_detector": 159,
+    "planos_reales": "305–316"
+   }
+  ],
+  "detalle": "refs/repaso/_analisis/2026-05-10_fui-al-hotel-mas-aislado-del-mundo/repaso/parte_01.json y parte_02.json; hojas propias en detalle/p1_*.jpg y p2_*.jpg",
+  "como_se_ha_medido": "Tiempos de planos.json. Gráficos a 1–3 fotogramas. Escalas por puntos comunes entre fotogramas. Sonido: nivel y espectro de la pista sin voz."
+ },
+ "contexto": {
+  "de_que_va": "Rubén viaja solo a una cabaña flotante en Key West y pasa dos días con cuatro misiones: pescar, encontrar un naufragio, alimentarse y bucear de noche.",
+  "que_promete": "«Este es el hotel más aislado del mundo» (0:00) y «tendremos que comer solo lo que pesquemos» (0:59): un sitio único y un problema. La carta (9:51) lo convierte en lista.",
+  "a_quien": "A quien busca un viaje raro contado con humor y quiere ver si alguien torpe pero con ganas lo consigue. No hace falta conocerle.",
+  "la_idea_que_lo_une": "Empieza con «me ha tocado algo» (0:02.34) y termina diciendo que ese miedo vivía en su cabeza (30:34–30:42).",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:20.92",
+    "parte": "prueba del aislamiento",
+    "sirve_para": "No dice «está lejos», lo suma: 10 horas, 5 horas, 1 hora, cada una con su transporte en pantalla."
+   },
+   {
+    "t": "0:20.92–0:36.8",
+    "parte": "encargo del capitán",
+    "sirve_para": "Convierte el viaje en una lista de recados: cada parada tiene motivo."
+   },
+   {
+    "t": "0:44–4:24",
+    "parte": "viaje",
+    "sirve_para": "Tres paradas y un mapa que sigue donde se quedó. Cada parada deja algo que vuelve luego: caña de juguete, pelícano, gambas."
+   },
+   {
+    "t": "4:24–5:11",
+    "parte": "lancha y llegada",
+    "sirve_para": "Único rato en que calla y sube la música: la cabaña crece en tres planos."
+   },
+   {
+    "t": "5:11–7:52",
+    "parte": "room tour",
+    "sirve_para": "Objeto nombrado, objeto en pantalla, casi sin música. Cada tres o cuatro objetos hay un chiste."
+   },
+   {
+    "t": "7:52–8:50",
+    "parte": "paddle",
+    "sirve_para": "El aviso que se dio de pasada (6:22) se cobra: recuerdo en blanco y negro y después él sin poder volver."
+   },
+   {
+    "t": "8:50–9:38",
+    "parte": "vuelta con viento",
+    "sirve_para": "El primer susto da motivo al miedo de después."
+   },
+   {
+    "t": "9:38–10:08",
+    "parte": "carta y lista",
+    "sirve_para": "Pone las reglas: cuatro cosas, visibles."
+   },
+   {
+    "t": "10:08–15:10",
+    "parte": "primer día de pesca",
+    "sirve_para": "Falla dos veces, acierta, suelta el pez y acaba sin cenar. El contador hace que cada intento cueste."
+   },
+   {
+    "t": "15:10–17:00",
+    "parte": "atardecer, tele y noche",
+    "sirve_para": "Descanso con chistes. Aquí se siembra la linterna: «me gusta posponer las cosas que me dan miedo» (15:16)."
+   },
+   {
+    "t": "17:00–21:18",
+    "parte": "barco hundido",
+    "sirve_para": "Segunda misión, a la tercera: nadando no; en tabla a los barcos grandes tampoco; a uno pequeño, sí. Es donde más sube la música antes del final."
+   },
+   {
+    "t": "21:18–25:26",
+    "parte": "segundo día de pesca",
+    "sirve_para": "Hambre y últimas gambas: la misma acción que el día 1, con más en juego."
+   },
+   {
+    "t": "25:26–28:11",
+    "parte": "cocina y comida",
+    "sirve_para": "Recompensa y bloque más rápido y gracioso. Cierra con «o eso pensaba yo»."
+   },
+   {
+    "t": "28:11–30:42",
+    "parte": "buceo de noche",
+    "sirve_para": "Clímax serio. Responde al «me ha tocado algo» del principio: el miedo estaba en su cabeza."
+   },
+   {
+    "t": "30:42–31:00",
+    "parte": "última misión y despedida",
+    "sirve_para": "Tacha, se enrolla el papel y manda al siguiente vídeo."
+   }
+  ]
+ },
+ "planos": {
+  "total": 321,
+  "segundos": 1860.47,
+  "mediana_s": 3.84,
+  "planos_min": 10.4,
+  "menos_de_1s": 23,
+  "de_1_a_2s": 60,
+  "de_2_a_5s": 109,
+  "de_5_a_10s": 82,
+  "mas_de_10s": 47,
+  "aviso": "Cifras del detector. En trípode no ve los saltos: usa recuento_real.",
+  "recuento_real": {
+   "planos": "492 seguros; hasta 507 con los probables",
+   "planos_min": "15,9–16,3",
+   "mediana_s": 2.79,
+   "menos_de_1s": 40,
+   "de_1_a_2s": 126,
+   "de_2_a_5s": 204,
+   "de_5_a_10s": 103,
+   "mas_de_10s": 19,
+   "por_partes": [
+    {
+     "parte": 1,
+     "t": "0:00–8:50",
+     "planos": "187–191",
+     "planos_min": "21,2–21,6"
+    },
+    {
+     "parte": 2,
+     "t": "8:50–31:00",
+     "planos": "305–316",
+     "planos_min": "13,8–14,3"
+    }
+   ],
+   "como": "272 parejas de fotogramas miradas (60 y 212)"
+  },
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 83,
+    "segundos": 566.39,
+    "pct": 30.4,
+    "mediana_s": 4.94,
+    "max_s": 33.0,
+    "por_partes_s": [
+     184.05,
+     382.34
+    ],
+    "que_es": "se ve a quien habla: la frase manda"
+   },
+   {
+    "funcion": "sitio",
+    "n": 25,
+    "segundos": 55.77,
+    "pct": 3.0,
+    "mediana_s": 1.87,
+    "max_s": 4.44,
+    "por_partes_s": [
+     49.09,
+     6.68
+    ],
+    "que_es": "enseña dónde está o el trayecto. Casi todo en el viaje: en la cabaña el sitio ya se conoce"
+   },
+   {
+    "funcion": "accion",
+    "n": 74,
+    "segundos": 638.48,
+    "pct": 34.3,
+    "mediana_s": 5.71,
+    "max_s": 37.84,
+    "por_partes_s": [
+     65.3,
+     573.18
+    ],
+    "que_es": "hace algo. En el viaje, 65 s; en la cabaña, 573: es de lo que va la segunda parte"
+   },
+   {
+    "funcion": "reaccion",
+    "n": 11,
+    "segundos": 64.92,
+    "pct": 3.5,
+    "mediana_s": 5.87,
+    "max_s": 16.18,
+    "por_partes_s": [
+     13.35,
+     51.57
+    ],
+    "que_es": "cara de susto, rabia o risa"
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 63,
+    "segundos": 208.15,
+    "pct": 11.2,
+    "mediana_s": 2.5,
+    "max_s": 12.75,
+    "por_partes_s": [
+     81.89,
+     126.26
+    ],
+    "que_es": "se ve justo lo que se nombra"
+   },
+   {
+    "funcion": "dato",
+    "n": 15,
+    "segundos": 59.65,
+    "pct": 3.2,
+    "mediana_s": 2.87,
+    "max_s": 13.38,
+    "por_partes_s": [
+     23.35,
+     36.3
+    ],
+    "que_es": "tiempo de viaje, mapa, lista, batería"
+   },
+   {
+    "funcion": "gracia",
+    "n": 44,
+    "segundos": 213.75,
+    "pct": 11.5,
+    "mediana_s": 2.67,
+    "max_s": 33.97,
+    "por_partes_s": [
+     103.69,
+     110.06
+    ],
+    "que_es": "el plano existe por el chiste"
+   },
+   {
+    "funcion": "respiro",
+    "n": 1,
+    "segundos": 5.51,
+    "pct": 0.3,
+    "mediana_s": 5.51,
+    "max_s": 5.51,
+    "por_partes_s": [
+     0,
+     5.51
+    ],
+    "que_es": "un solo plano: la tabla lejos, sin voz (23:55.33). La llegada (4:33–5:11) también respira, pero enseña el sitio"
+   },
+   {
+    "funcion": "transicion",
+    "n": 5,
+    "segundos": 47.85,
+    "pct": 2.6,
+    "mediana_s": 8.01,
+    "max_s": 20.35,
+    "por_partes_s": [
+     9.51,
+     38.34
+    ],
+    "que_es": "cabecera, cambio de hora y pantalla final"
+   }
+  ],
+  "ritmo_por_bloque": [
+   {
+    "t": "0:00–8:50",
+    "que": "gancho, viaje, llegada y room tour",
+    "cortes_min": "21,2–21,6"
+   },
+   {
+    "t": "8:50–10:08",
+    "que": "vuelta y carta",
+    "cortes_min": 13.1
+   },
+   {
+    "t": "10:08–15:43",
+    "que": "primer día de pesca",
+    "cortes_min": 12.2
+   },
+   {
+    "t": "15:43–17:00",
+    "que": "noche y DVD",
+    "cortes_min": 17.3
+   },
+   {
+    "t": "17:00–21:18",
+    "que": "barco hundido",
+    "cortes_min": 13.0
+   },
+   {
+    "t": "21:18–25:26",
+    "que": "segundo día de pesca",
+    "cortes_min": 12.3
+   },
+   {
+    "t": "25:26–28:11",
+    "que": "cocina y comida",
+    "cortes_min": 20.4
+   },
+   {
+    "t": "28:11–31:00",
+    "que": "buceo de noche y cierre",
+    "cortes_min": 12.0
+   }
+  ],
+  "disparador_y_adelanto": {
+   "medido_en": "56 recursos cruzados con la transcripción (34 y 22)",
+   "viaje": "mediana 9 f en 34; el recurso dura 1,5 s de mediana",
+   "cabana": "mediana 19 f en 17 sueltos; el recurso dura 4,9 s de mediana",
+   "serie": "de −6 a 7 f: el corte va en la palabra que cambia (2:18.20–2:22.28 y los carteles de 16:17–16:22)",
+   "como_se_lee": "fotogramas entre el corte y el principio de la palabra que lo justifica; positivo = la imagen va antes",
+   "motivo": "Un recurso largo puede llegar con el principio de la frase; uno corto se gastaría antes de oír el nombre.",
+   "cuando_va_tarde": "La garrafa (21:37.60) y el sobre (9:39.31) entran 23–25 f después del nombre: primero lo anuncia mirando a cámara y luego lo enseña.",
+   "viaje_ejemplos": "5–17 f antes: buzones de manatí 9 (3:45.09), pelícano 16 (3:34.71), gafas 9 (6:19.15), extintor 14 (6:55.11), generador 5 (7:26.58)",
+   "cabana_ejemplos_f": {
+    "limón": 7,
+    "batería (GoPro)": 7,
+    "roncador francés": 9,
+    "móvil al 1 %": 14,
+    "agua turbia": 14,
+    "Pelipper (foco)": 18,
+    "captura «pescado»": 19,
+    "anzuelos «diferencia»": 21,
+    "tormenta «noche»": 22,
+    "pez en la mano": 25,
+    "captura «sitio»": 28,
+    "mar lejano «irme»": 29,
+    "pinfish": 30,
+    "barco pequeño": 39,
+    "barco hundido": 43,
+    "garrafa «agua»": -23,
+    "sobre «cartas»": -25
+   },
+   "cifras": "0–5 f: «10» 1 (0:08.27), «horas» 0 (0:10.84), «una hora» 5 (0:15.28)"
+  },
+  "como_elige_la_toma": [
+   "Compra de la caña: tres etiquetas de precio con la misma composición (1:23.52–1:27.25). Lo igual hace que se note la que cambia.",
+   "Llegada: tres tamaños de la cabaña en orden: a lo lejos (4:39.38), un punto que señala con el dedo (4:43.52) y ya grande (4:46.69).",
+   "Tiburón: elige la toma en que la cámara sale de la boca, y lo dice: «Quería hacer esa toma» (2:13.4). Una sola toma de 8,34 s.",
+   "Dustin: deja la toma torcida, con él tapado por el poste, porque ahí dice su nombre (4:26.80).",
+   "Barco hundido: usa la única toma limpia dos veces en el mismo minuto (20:53.75 señalándolo y 20:59.36 sin mano) porque la GoPro se apagaba; en vez de disimularlo, lo cuenta.",
+   "Pesca: de cada intento deja tres momentos (lanza, pica, resultado) y tira la espera. En 12:00.79 dice «5 segundos después de lanzar la caña» y el corte lo cumple.",
+   "Pez: siempre dos tomas, en la mano junto a la cara (reacción) y cerca (14:06.25 y 14:10.78; 23:17.66 y 23:24.40; 25:17.28).",
+   "Barco lejano (19:44.75): deja los dos tirones de zoom del móvil. Se nota que lo está buscando, y por eso vale.",
+   "Cocina: 20,4 cortes por minuto, el bloque más rápido del tramo. Es una tarea que todo el mundo conoce y se cuenta por saltos."
+  ],
+  "repeticiones": {
+   "por_que": "La intro adelanta y luego el plano sale en su sitio. En la cabaña vuelve el encuadre, no el plano, para enseñar que ha pasado el tiempo. Relleno repetido, solo el puente (tercera vez, 3:51.40).",
+   "lista": [
+    {
+     "que": "GPS",
+     "t": [
+      "0:10.11",
+      "2:22.28"
+     ]
+    },
+    {
+     "que": "puente desde el coche",
+     "t": [
+      "0:10.84",
+      "2:33.65",
+      "3:51.40"
+     ]
+    },
+    {
+     "que": "carretera",
+     "t": [
+      "0:12.38",
+      "4:19.69"
+     ]
+    },
+    {
+     "que": "lancha bajo el puente",
+     "t": [
+      "0:14.01",
+      "4:38.08"
+     ]
+    },
+    {
+     "que": "proa hacia la cabaña",
+     "t": [
+      "0:15.28",
+      "4:39.38"
+     ]
+    },
+    {
+     "que": "«fácil, ¿no?»",
+     "t": [
+      "0:17.35",
+      "5:11.04"
+     ]
+    },
+    {
+     "que": "cañas: pixeladas y después limpias",
+     "t": [
+      "0:24.06",
+      "1:25.02"
+     ]
+    },
+    {
+     "que": "hielo",
+     "t": [
+      "0:25.09",
+      "4:13.95"
+     ]
+    },
+    {
+     "que": "cama vista desde la pared",
+     "t": [
+      "16:51.61",
+      "17:00.35"
+     ],
+     "por_que": "noche → mañana"
+    },
+    {
+     "que": "puerta abierta al mar, desde dentro",
+     "t": [
+      "17:14.80",
+      "18:22.70",
+      "18:31.34"
+     ],
+     "por_que": "se va, se aleja y vuelve"
+    },
+    {
+     "que": "hamaca por la puerta",
+     "t": [
+      "28:11.02 día",
+      "28:16.09 atardecer",
+      "28:19.53 noche",
+      "28:20.10 linterna",
+      "28:31.38",
+      "28:44.82 salta",
+      "30:34.63 vuelve"
+     ],
+     "por_que": "elipsis y marco del clímax"
+    },
+    {
+     "que": "pergamino",
+     "t": [
+      "9:53.77",
+      "13:50.53",
+      "20:32.70",
+      "27:27.31",
+      "30:42.74"
+     ],
+     "por_que": "progreso"
+    },
+    {
+     "que": "susto en el agua",
+     "t": [
+      "0:02.34",
+      "18:16.10"
+     ],
+     "por_que": "el gancho sale en su sitio"
+    },
+    {
+     "que": "captura de su canal",
+     "t": [
+      "10:32.37",
+      "28:39.95"
+     ],
+     "por_que": "nombra un vídeo suyo"
+    },
+    {
+     "que": "caña y Pelipper",
+     "t": [
+      "12:42.63",
+      "24:54.8 (solo dicho)"
+     ],
+     "por_que": "amuleto que se cobra"
+    }
+   ]
+  },
+  "tomas_largas": [
+   {
+    "t": "8:58.27–9:28.07",
+    "dur_s": 29.8,
+    "nota": "llega remando en directo; el viento es el suceso"
+   },
+   {
+    "t": "15:20.09–15:44.18",
+    "dur_s": 24.09,
+    "nota": "cero cortes: el plano bonito, la caída, el silencio y el remate"
+   },
+   {
+    "t": "22:55.31–23:17.66",
+    "dur_s": 22.36,
+    "nota": "pelea con el pez entera, 16 s sin voz"
+   },
+   {
+    "t": "29:38.48–29:59.10",
+    "dur_s": 20.62,
+    "nota": "haz de la linterna, voz en off del miedo"
+   },
+   {
+    "t": "5:32.47–5:51.58",
+    "dur_s": 19.12,
+    "nota": "un solo corte escondido (5:37.70) y 13,9 s seguidos: es la historia de las gambas, no hay nada que enseñar"
+   },
+   {
+    "t": "20:10.88–20:26.33",
+    "dur_s": 15.45
+   },
+   {
+    "t": "13:01.21–13:16.33",
+    "dur_s": 15.12
+   },
+   {
+    "t": "2:08.76–2:17.10",
+    "dur_s": 8.34,
+    "nota": "cero cortes: la toma es la gracia"
+   }
+  ],
+  "detalle": "La función de cada uno de los 321 planos está en repaso/parte_01.json y parte_02.json (planos.lista)."
+ },
+ "planos_vacios": {
+  "resumen": "47 casos, 241.8 s (13 % del vídeo). 44 tienen motivo y 3 rozan el relleno (3:44.09, 3:51.40 y 18:26.20). Un tercio de esos segundos son el buceo de noche.",
+  "la_prueba_que_pasan": "1) La voz dice lo que se ve («en el agua no se ve nada», 17:52.94), 2) nadie habla y pasa algo (17:13.00, sale de cuadro), o 3) habla otra persona en directo, con subtítulo y remate (1:35.03, el cajero). Si no cumple ninguna, es relleno: los tres casos malos son justo esos, una frase que ya va de otra cosa.",
+  "n": 47,
+  "segundos": 241.8,
+  "por_partes": [
+   {
+    "parte": 1,
+    "n": 16,
+    "segundos": 69.3
+   },
+   {
+    "parte": 2,
+    "n": 31,
+    "segundos": 172.5,
+    "de_ellos_buceo_de_noche_s": 76.5
+   }
+  ],
+  "como_se_ha_contado": "Duración del trozo sin sujeto, no del plano entero. Mirado a un fotograma cada 0,4–1,7 s. No cuento el barco hundido de cerca (20:53.75 y 20:59.36): ahí el barco es el sujeto.",
+  "lista": [
+   {
+    "t": "1:00.46",
+    "dur_s": 1.87,
+    "que_se_ve": "él de espaldas, yendo a la tienda",
+    "que_se_dice": "casi nada: «La tienda era» al final",
+    "por_que": "entra en el sitio: la acción se lee de espaldas",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "1:02.33–1:07.20",
+    "dur_s": 4.86,
+    "que_se_ve": "techo y altillos de la tienda (4 planos)",
+    "que_se_dice": "«era una locura… como el Toys R Us, pero para pescadores»",
+    "por_que": "es lo que se nombra: tiburones y barcos colgados",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "1:35.03–1:57.38",
+    "dur_s": 22.35,
+    "que_se_ve": "mostrador de madera, techo y brazos; el cajero entra a ratos",
+    "que_se_dice": "la conversación con el cajero",
+    "por_que": "cámara dejada en el mostrador. La aguanta el diálogo, con subtítulo amarillo y el mejor chiste del viaje (1:51.81)",
+    "veredicto": "se admite: es el caso más importante"
+   },
+   {
+    "t": "2:06.59",
+    "dur_s": 2.17,
+    "que_se_ve": "puerta y suelo al salir, desde sus ojos",
+    "que_se_dice": "«Bueno chicos, ya hemos salido»",
+    "por_que": "es el paso de dentro a fuera",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "3:19.20",
+    "dur_s": 2.54,
+    "que_se_ve": "suelo con cáscaras",
+    "que_se_dice": "«cáscaras de gamba» con el audio roto",
+    "por_que": "enseña lo que nombra, y el fallo de sonido se vuelve chiste: *rip audio*",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "3:44.09",
+    "dur_s": 1.0,
+    "que_se_ve": "semáforo y cielo",
+    "que_se_dice": "«eran más curiosos»",
+    "por_que": "el pueblo curioso no se ve hasta el plano siguiente",
+    "veredicto": "roza el relleno"
+   },
+   {
+    "t": "3:51.40–3:54.67",
+    "dur_s": 3.27,
+    "que_se_ve": "puente y mar, muy parecidos a planos ya vistos",
+    "que_se_dice": "«después de unas cuantas horitas más, dejamos al peli atrás»",
+    "por_que": "resume horas de coche",
+    "veredicto": "roza el relleno: es el tercer puente"
+   },
+   {
+    "t": "4:26.80",
+    "dur_s": 5.14,
+    "que_se_ve": "valla, cielo y Dustin tapado por el poste",
+    "que_se_dice": "«un placer conocerte» / «Dustin»",
+    "por_que": "cámara a la cadera. Es la presentación del personaje; la etiqueta «Dustin» señala una cara que no se ve",
+    "veredicto": "se admite: el plano malo es el chiste"
+   },
+   {
+    "t": "5:57.09",
+    "dur_s": 5.47,
+    "que_se_ve": "suelo y cubo, desde sus ojos",
+    "que_se_dice": "«como huele, lo voy a sacar fuera»",
+    "por_que": "acción completa con la mano en cuadro",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "6:02.56",
+    "dur_s": 2.9,
+    "que_se_ve": "habitación sin nadie hasta que vuelve",
+    "que_se_dice": "nada",
+    "por_que": "se cae la caña; él vuelve y lo cuenta",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "6:38.43",
+    "dur_s": 2.5,
+    "que_se_ve": "techo de paja",
+    "que_se_dice": "«está todo hecho de paja y madera»",
+    "por_que": "es lo nombrado",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "7:05 (aprox.)",
+    "dur_s": 1.9,
+    "que_se_ve": "cortina cerrada, él detrás",
+    "que_se_dice": "«tenéis los peces, no me interesan estas necesidades»",
+    "por_que": "chiste del váter: que no se le vea es la gracia",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "7:28.18",
+    "dur_s": 1.33,
+    "que_se_ve": "aparato de aire",
+    "que_se_dice": "«aire acondicionado»",
+    "por_que": "es lo nombrado",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "8:04.5–8:05.69",
+    "dur_s": 1.2,
+    "que_se_ve": "mar vacío al salir él de cuadro",
+    "que_se_dice": "nada",
+    "por_que": "elipsis: en el corte siguiente vuelve cambiado en el mismo encuadre",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "8:23.70–8:29.21",
+    "dur_s": 5.51,
+    "que_se_ve": "Dustin a trozos, en blanco y negro",
+    "que_se_dice": "el aviso, subtitulado",
+    "por_que": "es un recuerdo: importa la frase",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "8:42.42 y 8:47.99",
+    "dur_s": 5.28,
+    "que_se_ve": "contrapicado de cielo con él remando",
+    "que_se_dice": "«hay mucho viento…» / «el móvil, el móvil»",
+    "por_que": "la cámara va en la tabla: se le ve luchar",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "8:54.80",
+    "dur_s": 3.47,
+    "que_se_ve": "cielo, agua y pala con la cámara dando tumbos en la tabla",
+    "que_se_dice": "«Fua, no sé qué estoy haciendo»",
+    "por_que": "rema contra el viento y la cámara lo sufre; la frase dice justo eso",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "11:49.78",
+    "dur_s": 1.6,
+    "que_se_ve": "casi vacío: solo la espalda abajo",
+    "que_se_dice": "nada, y en seguida «Vamos a lanzar la caña»",
+    "por_que": "se levanta y entra en cuadro: acción que empieza",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "12:51.70",
+    "dur_s": 5.04,
+    "que_se_ve": "él de espaldas pescando",
+    "que_se_dice": "nada (la frase acabó en «más paciencia»)",
+    "por_que": "la espera, después de decir que hay que tener paciencia",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "15:27.00",
+    "dur_s": 1.0,
+    "que_se_ve": "tabla y espuma, él bajo el agua",
+    "que_se_dice": "nada",
+    "por_que": "es la caída: el chiste",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "16:51.61",
+    "dur_s": 7.94,
+    "que_se_ve": "cuarto quieto; baja la tele y solo asoma la cabeza",
+    "que_se_dice": "«si las gambas nos aguantarán vivas»",
+    "por_que": "se mueve la tele, y acaba saltando sobre la cama",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "17:13.00",
+    "dur_s": 1.8,
+    "que_se_ve": "cuarto sin nadie",
+    "que_se_dice": "nada",
+    "por_que": "elipsis: sale de cuadro y al corte ya está en el agua",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "17:20.81",
+    "dur_s": 6.67,
+    "que_se_ve": "mar con un barco diminuto en el horizonte",
+    "que_se_dice": "«mi idea era irme nadando a uno de los objetivos. Ahí al fondo hay…»",
+    "por_que": "enseña lo lejos que está lo que nombra",
+    "veredicto": "se admite, pero es largo"
+   },
+   {
+    "t": "17:42.06",
+    "dur_s": 8.24,
+    "que_se_ve": "tormenta de noche, movida y a oscuras (2 planos)",
+    "que_se_dice": "«ha estado toda la noche lloviendo muchísimo…»",
+    "por_que": "prueba real de lo que cuenta",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "17:52.94",
+    "dur_s": 3.0,
+    "que_se_ve": "agua turbia",
+    "que_se_dice": "«en el agua no se ve nada»",
+    "por_que": "el plano vacío es la prueba",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "18:11.02",
+    "dur_s": 4.2,
+    "que_se_ve": "agua turbia desde la GoPro hasta que saca la cabeza",
+    "que_se_dice": "«no ver nada debajo del agua» y silencio",
+    "por_que": "prepara el susto de 18:16",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "18:22.70",
+    "dur_s": 2.8,
+    "que_se_ve": "el mar por la puerta, él es un punto",
+    "que_se_dice": "nada",
+    "por_que": "escala: se lo está llevando",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "18:26.20",
+    "dur_s": 5.14,
+    "que_se_ve": "agua turbia otra vez, sin él",
+    "que_se_dice": "silencio 2,5 s y «Decidí replantear el plan e intentar ir a los barcos»",
+    "por_que": "es la tercera vez en 35 s que se ve lo mismo y la frase ya habla de otra cosa",
+    "veredicto": "roza el relleno"
+   },
+   {
+    "t": "18:31.34",
+    "dur_s": 2.7,
+    "que_se_ve": "puerta sin nadie; coge la cámara y se oscurece",
+    "que_se_dice": "«…utilizando la tabla» y silencio",
+    "por_que": "vuelve: cierra la salida que abrió en 17:14.80",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "19:15.20",
+    "dur_s": 0.99,
+    "que_se_ve": "mar solo",
+    "que_se_dice": "nada",
+    "por_que": "el viento lo acaba de sacar de cuadro: es el remate",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "20:26.33",
+    "dur_s": 1.74,
+    "que_se_ve": "tabla sola en el agua",
+    "que_se_dice": "nada",
+    "por_que": "él está de pie: cubre poco, como acaba de decir",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "20:29.70",
+    "dur_s": 2.7,
+    "que_se_ve": "agua y dedo que señala",
+    "que_se_dice": "nada",
+    "por_que": "señala el barco y luego lo nombra",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "20:35.57",
+    "dur_s": 5.14,
+    "que_se_ve": "barco con pájaros y la casa a lo lejos",
+    "que_se_dice": "«Estaba lejos, eh. O sea, mirad esto»",
+    "por_que": "enseña lo que nombra",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "20:45.88",
+    "dur_s": 2.93,
+    "que_se_ve": "negro con una pila roja que parpadea",
+    "que_se_dice": "«…la GoPro empezó a fallar y me cortaba las tomas»",
+    "por_que": "el hueco del bruto se vuelve gráfico",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "21:06.43",
+    "dur_s": 4.87,
+    "que_se_ve": "tabla y cielo torcido",
+    "que_se_dice": "«Aquí está, aquí está»",
+    "por_que": "única toma de la vuelta, con la cámara fallando",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "21:11.30",
+    "dur_s": 2.9,
+    "que_se_ve": "punta de la tabla y agua",
+    "que_se_dice": "«la GoPro volvió a funcionar mínimamente»",
+    "por_que": "lo que se dice",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "21:15.87",
+    "dur_s": 2.14,
+    "que_se_ve": "la cabaña al llegar",
+    "que_se_dice": "«Pero bueno, vamos a pescar»",
+    "por_que": "llega: cambio de sitio",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "23:48.63",
+    "dur_s": 6.71,
+    "que_se_ve": "él de espaldas en la tabla",
+    "que_se_dice": "nada",
+    "por_que": "va a desenganchar el anzuelo",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "23:55.33",
+    "dur_s": 5.51,
+    "que_se_ve": "mar, con él diminuto en la tabla",
+    "que_se_dice": "nada, con música",
+    "por_que": "lo lejos que se fue el hilo; el único respiro del tramo",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "27:04.69",
+    "dur_s": 2.74,
+    "que_se_ve": "cuarto a oscuras, él a contraluz",
+    "que_se_dice": "nada",
+    "por_que": "lleva el pescado de la cocina a la terraza",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "28:16.09",
+    "dur_s": 4.01,
+    "que_se_ve": "hamaca vacía al atardecer y de noche",
+    "que_se_dice": "«Bucear de noche y con tiburones»",
+    "por_que": "elipsis en el mismo encuadre",
+    "veredicto": "se admite: es el mejor caso"
+   },
+   {
+    "t": "28:46.40",
+    "dur_s": 10.57,
+    "que_se_ve": "casi negro; un resplandor verde se mueve bajo el agua",
+    "que_se_dice": "nada hasta el final",
+    "por_que": "tensión: solo se sabe dónde está por la luz. Entra la música",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "28:56.97",
+    "dur_s": 16.5,
+    "que_se_ve": "haz de la linterna y 3,5 s de negro",
+    "que_se_dice": "«empecé a hiperventilar…»",
+    "por_que": "no ver es el miedo que cuenta",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "29:26.00",
+    "dur_s": 33.1,
+    "que_se_ve": "negro y haz de la linterna en agua verde",
+    "que_se_dice": "«La linterna no iluminaba nada… esperando algo que nunca llegó»",
+    "por_que": "la voz convierte el vacío en amenaza",
+    "veredicto": "se admite: el más largo"
+   },
+   {
+    "t": "30:10.00",
+    "dur_s": 2.38,
+    "que_se_ve": "haz de la linterna",
+    "que_se_dice": "nada",
+    "por_que": "cose dos trozos de él hablando",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "30:17.78",
+    "dur_s": 11.61,
+    "que_se_ve": "pilotes y haz de la linterna",
+    "que_se_dice": "«temiendo algo que no podía ver»",
+    "por_que": "igual que 29:26",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "30:32.30",
+    "dur_s": 2.33,
+    "que_se_ve": "negro mientras sube",
+    "que_se_dice": "nada, hasta «Y es que creo»",
+    "por_que": "sale del agua; el corte vuelve a la puerta",
+    "veredicto": "se admite"
+   }
+  ]
+ },
+ "humor": {
+  "cuantos": 44,
+  "por_minuto": 1.4,
+  "por_partes": [
+   {
+    "parte": 1,
+    "n": 19,
+    "por_minuto": 2.2
+   },
+   {
+    "parte": 2,
+    "n": 25,
+    "por_minuto": 1.1
+   }
+  ],
+  "patrones": [
+   "Remate y mirada: corta a ×3 (una vez ×4), 0,5–2,1 s casi siempre callado. En 8 de los 15 golpes así, el sonido de fondo cae 7 dB o más en el mismo corte.",
+   "Lo que sale mal se nombra o se deja entero: audio roto (dos veces), cámara torcida, caída al agua, GoPro apagada, pez que se escapa.",
+   "Promesa y desmentido por corte: «día de suerte» → nada; «Titanic» → tiburones; «va a ser corto» el room tour.",
+   "Regla de tres con objetos: no, no, sí (1:23.52).",
+   "Chistes que vuelven: la caña de juguete (6 veces), Pelipper (4), el cortaúñas (10:47, 25:59 y 26:08).",
+   "Los chistes se apagan al llegar el clímax: desde 28:20 solo queda «al agua, patos»."
+  ],
+  "momentos": [
+   {
+    "t": "0:02.34",
+    "que_pasa": "«Ay, me ha tocado algo»",
+    "antes": "sin pausa",
+    "despues": "0,67 s con 💀 y corte de encuadre",
+    "como_se_subraya": "cuatro golpes de texto, uno por palabra"
+   },
+   {
+    "t": "0:17.35",
+    "que_pasa": "«Fácil, ¿no? … Bueno»",
+    "antes": "sin pausa",
+    "despues": "≈ 0,3 s",
+    "como_se_subraya": "una palabra cada vez sobre la cara"
+   },
+   {
+    "t": "0:29.26–0:37",
+    "que_pasa": "el capitán es «un loro con gorro de pirata»",
+    "antes": "sin pausa",
+    "despues": "≈ 1 s mirando al lado",
+    "como_se_subraya": "acercamiento ×1,41 y tarjeta de perfil con la foto (0:31.80)"
+   },
+   {
+    "t": "1:07.20",
+    "que_pasa": "se prueba un sombrero",
+    "antes": "voz en off: «después de hacer un poco el tonto»",
+    "despues": "plano de 2,6 s",
+    "como_se_subraya": "nada: la imagen basta"
+   },
+   {
+    "t": "1:15.78",
+    "que_pasa": "«esta fila, esta fila…» señalando cañas",
+    "antes": "frase seguida",
+    "despues": "sin pausa",
+    "como_se_subraya": "tres saltos (1:18.04, 1:19.11 y 1:20.45) que lo hacen infinito"
+   },
+   {
+    "t": "1:23.52",
+    "que_pasa": "«esta no, esta no, esta sí»: 179,99, 229,95 y la de Buzz Lightyear a 17,99",
+    "antes": "sin pausa",
+    "despues": "2,2 s en la caña",
+    "como_se_subraya": "ding 1 f después del corte a la buena (1:25.06)"
+   },
+   {
+    "t": "1:41.07–1:54.6",
+    "que_pasa": "el cajero: «¿eres muy sensible?… ¿a qué niño le robaste la caña?»",
+    "antes": "deja su preparación entera, ≈ 10 s",
+    "despues": "≈ 1 s",
+    "como_se_subraya": "subtítulo amarillo, 6 f antes de la frase",
+    "plano_feo_que_se_deja": "mostrador y techo, 22 s"
+   },
+   {
+    "t": "2:08.76",
+    "que_pasa": "sale de la boca de un tiburón",
+    "antes": "plano seguido",
+    "despues": "«Quería hacer esa toma»",
+    "como_se_subraya": "nada, lo dice él"
+   },
+   {
+    "t": "2:57.91",
+    "que_pasa": "la iguana y «una meada histórica»",
+    "antes": "2,5 s mirando serio (2:54.9)",
+    "despues": "cara de susto, ≈ 2 s",
+    "como_se_subraya": "el selfie ampliado ×3 y todo oscuro menos la iguana"
+   },
+   {
+    "t": "3:19.20",
+    "que_pasa": "*rip audio*",
+    "antes": "sin pausa",
+    "despues": "2,5 s",
+    "como_se_subraya": "nota del editor entre asteriscos",
+    "plano_feo_que_se_deja": "suelo"
+   },
+   {
+    "t": "3:27.34",
+    "que_pasa": "«la naturaleza nunca miente»",
+    "antes": "corta sobre «nunca»",
+    "despues": "2,1 s callado mirando a cámara",
+    "como_se_subraya": "×2,97 por corte, sin música"
+   },
+   {
+    "t": "4:05.51",
+    "que_pasa": "la cara en el agujero de un cartel de pesca: «nos falta el cebo»",
+    "antes": "sin pausa",
+    "despues": "0,9 s",
+    "como_se_subraya": "la foto turística basta"
+   },
+   {
+    "t": "4:26.80",
+    "que_pasa": "el capitán no es un loro, es Dustin",
+    "antes": "≈ 3,4 s de saludo",
+    "despues": "1,3 s con la etiqueta",
+    "como_se_subraya": "etiqueta sobre la cabeza y música que entra a la vez (4:30.67)",
+    "plano_feo_que_se_deja": "valla y cielo"
+   },
+   {
+    "t": "5:14.28",
+    "que_pasa": "«me parece que el room tour va a ser corto»",
+    "antes": "5,2 s en la habitación sin decir nada",
+    "despues": "≈ 1 s",
+    "como_se_subraya": "silencio y plano general quieto"
+   },
+   {
+    "t": "5:30.80",
+    "que_pasa": "se queda en blanco: «para atraer… pescado»",
+    "antes": "1,13 s de rueda de carga con el sonido quitado",
+    "despues": "0,53 s",
+    "como_se_subraya": "rueda sobre el pelo; la palabra que faltaba llega con ×3. Remata: «esperemos que no tiburones»"
+   },
+   {
+    "t": "6:02.56",
+    "que_pasa": "se cae la caña de juguete",
+    "antes": "≈ 2,9 s de cuarto vacío",
+    "despues": "0,8 s de mirada a ×3 (6:10.84)",
+    "como_se_subraya": "corte a ×3 en silencio",
+    "plano_feo_que_se_deja": "habitación sin nadie"
+   },
+   {
+    "t": "6:59.75",
+    "que_pasa": "la cortina del váter",
+    "antes": "frase seguida",
+    "despues": "≈ 1,9 s sin verle",
+    "como_se_subraya": "él desaparece tras la cortina",
+    "plano_feo_que_se_deja": "cortina"
+   },
+   {
+    "t": "7:24.78",
+    "que_pasa": "«más gafas», con las manos haciendo de gafas",
+    "antes": "sin pausa",
+    "despues": "0,57 s",
+    "como_se_subraya": "×2,97 en silencio"
+   },
+   {
+    "t": "7:36.99–7:46.7",
+    "que_pasa": "«una puerta que nos lleva a la siguiente habitación… es agua»",
+    "antes": "la frase entera de presentación",
+    "despues": "2,7 s antes de decir «es agua»",
+    "como_se_subraya": "pausa y puerta abierta al mar"
+   },
+   {
+    "t": "9:09.42",
+    "que_pasa": "el audio se rompe: segundo *rip audio*",
+    "antes": "sin pausa",
+    "despues": "2,1 s",
+    "como_se_subraya": "nota del editor entre asteriscos"
+   },
+   {
+    "t": "9:35.50",
+    "que_pasa": "«lo siento, clavero, he mojado tu carta» de Pokémon",
+    "antes": "cuenta que se la quitó",
+    "despues": "«y hablando de cartas» enlaza con la del capitán",
+    "como_se_subraya": "nada: el chiste es el puente al tema siguiente"
+   },
+   {
+    "t": "9:49.42",
+    "que_pasa": "«No ponía grumete, lo he dicho yo»",
+    "antes": "4 f",
+    "despues": "sigue leyendo",
+    "como_se_subraya": "×3 los 2,0 s que dura la confesión; baja la música"
+   },
+   {
+    "t": "10:06.34",
+    "que_pasa": "«Buena suerte, grumete» y mirada",
+    "antes": "sin pausa",
+    "despues": "1,87 s callado",
+    "como_se_subraya": "×4, el golpe más grande del vídeo"
+   },
+   {
+    "t": "10:27.19",
+    "que_pasa": "«Bueno, a ver qué pasa»",
+    "antes": "sin pausa",
+    "despues": "1,2 s",
+    "como_se_subraya": "×3"
+   },
+   {
+    "t": "11:16.90",
+    "que_pasa": "«cañalista, eh»",
+    "antes": "se felicita por el nudo",
+    "despues": "sin pausa",
+    "como_se_subraya": "nada"
+   },
+   {
+    "t": "13:22.03",
+    "que_pasa": "«los peces no tienen un pelo de tontos… porque tienen escamas»",
+    "antes": "0,7 s de pausa",
+    "despues": "explica que es «un chiste de pescadores»",
+    "como_se_subraya": "×2,99 en «porque» y la música se para en ese corte"
+   },
+   {
+    "t": "14:28.50",
+    "que_pasa": "«para el agua que vas… Adiós, Pepe»",
+    "antes": "suelta el pez",
+    "despues": "3,5 s",
+    "como_se_subraya": "nada"
+   },
+   {
+    "t": "14:56.10–15:02.60",
+    "que_pasa": "«hoy es nuestro día de suerte» → «efectivamente, no hemos pescado nada»",
+    "antes": "1,7 s",
+    "despues": "3,5 s hasta la frase",
+    "como_se_subraya": "corte del día al atardecer y el contador cae de 9 a 5"
+   },
+   {
+    "t": "15:19.90–15:40.30",
+    "que_pasa": "«este plano me ha quedado muy chulo» y se cae al agua",
+    "antes": "1,7 s entre la frase y la caída",
+    "despues": "8,6 s sin hablar y «¿ya no es tan chulo el plano?»",
+    "como_se_subraya": "nada: toma entera de 24,1 s, con la gota en la lente",
+    "plano_feo_que_se_deja": "1 s de espuma y él de espaldas subiendo, 4 s"
+   },
+   {
+    "t": "16:23.50–16:40.30",
+    "que_pasa": "«lo más adecuado es Django. Es broma, Titanic»",
+    "antes": "cartel de cada película al nombrarla",
+    "despues": "clip de tiburones de 2,2 s y «¿lo recordaba Titanic así?»",
+    "como_se_subraya": "la película que sale no es la que ha dicho"
+   },
+   {
+    "t": "16:51.61–17:00.35",
+    "que_pasa": "la tele baja sola y descubre su cabeza",
+    "antes": "7,9 s",
+    "despues": "0,8 s",
+    "como_se_subraya": "plano general quieto y salto sobre la cama"
+   },
+   {
+    "t": "19:09.50",
+    "que_pasa": "«avanzando más rápido que Fernando Alonso… en la dirección contraria»",
+    "antes": "1,6 s de pausa a mitad de frase",
+    "despues": "1 s de mar vacío",
+    "como_se_subraya": "plano fijo: el viento lo saca de cuadro hacia atrás"
+   },
+   {
+    "t": "20:10.00",
+    "que_pasa": "«no hombre no :(»",
+    "antes": "sin pausa",
+    "despues": "sin pausa",
+    "como_se_subraya": "el subtítulo pone la carita"
+   },
+   {
+    "t": "20:44.24",
+    "que_pasa": "la GoPro se apaga a media frase",
+    "antes": "«quizás es la última toma»",
+    "despues": "2,9 s de negro",
+    "como_se_subraya": "glitch, pila roja y voz en off",
+    "plano_feo_que_se_deja": "negro"
+   },
+   {
+    "t": "21:40.50",
+    "que_pasa": "«estamos rodeados de agua, ¿no? Bueno…»",
+    "antes": "enseña lo poco que queda",
+    "despues": "≈ 1 s",
+    "como_se_subraya": "nada"
+   },
+   {
+    "t": "22:22.80–22:41",
+    "que_pasa": "el truco del japonés: «parece que se va a pescar y todo… pues no, ha picado uno»",
+    "antes": "≈ 8 s de demostración",
+    "despues": "sin pausa",
+    "como_se_subraya": "nada: la realidad le lleva la contraria"
+   },
+   {
+    "t": "23:21.30",
+    "que_pasa": "«No es grande»",
+    "antes": "lo acababa de presumir",
+    "despues": "sin pausa",
+    "como_se_subraya": "nada"
+   },
+   {
+    "t": "24:32.20",
+    "que_pasa": "se le escapa el mejor pez",
+    "antes": "grito",
+    "despues": "0,83 s",
+    "como_se_subraya": "×2,0 a la cara y la música se para en ese corte"
+   },
+   {
+    "t": "25:33.90–25:41.20",
+    "que_pasa": "«os voy a contar un secreto… un limón»",
+    "antes": "2,1 s de pausa",
+    "despues": "1,13 s",
+    "como_se_subraya": "×2,99 a la cara, 7 f antes de «limón», y la música se para"
+   },
+   {
+    "t": "26:08.60",
+    "que_pasa": "el cortaúñas como navaja",
+    "antes": "se para a mitad de frase",
+    "despues": "1,33 s callado",
+    "como_se_subraya": "×3 en el hueco"
+   },
+   {
+    "t": "26:40.00",
+    "que_pasa": "«Rubén, ¿cómo vas a montar una mesa si solo hay sillas?»",
+    "antes": "se hace la pregunta él mismo",
+    "despues": "corte a la hamaca con los brazos abiertos",
+    "como_se_subraya": "la imagen es la respuesta"
+   },
+   {
+    "t": "26:58.52",
+    "que_pasa": "la cara a través de la puerta del microondas",
+    "antes": "sin aviso",
+    "despues": "≈ 5 s",
+    "como_se_subraya": "cámara metida dentro del microondas"
+   },
+   {
+    "t": "27:53.00",
+    "que_pasa": "bebe hasta tener los carrillos llenos",
+    "antes": "bebe 6,4 s",
+    "despues": "2,07 s",
+    "como_se_subraya": "×3 callado"
+   },
+   {
+    "t": "28:04.20",
+    "que_pasa": "«tendría que deciros que estamos muy mal, para YouTube… pero estamos bien. O eso pensaba yo»",
+    "antes": "sin pausa",
+    "despues": "corte a la puerta",
+    "como_se_subraya": "rompe la cuarta pared y a la vez abre el clímax"
+   }
+  ]
+ },
+ "letras": {
+  "recuento": {
+   "habladas_grandes": 7,
+   "etiquetas_de_nombre": 2,
+   "tarjeta": 1,
+   "cabecera": 1,
+   "mapas_con_rotulo": 4,
+   "contador": 7,
+   "pergamino": 5,
+   "logro": 1,
+   "carteles_de_pelicula": 6,
+   "capturas_de_youtube": 2,
+   "pila": 1,
+   "pantalla_final": 1,
+   "subtitulos": 39,
+   "nota_del_editor": 2,
+   "nota": "Cada unidad es una frase o una pieza. Subtítulos contados a ojo; puede faltar alguno muy corto."
+  },
+  "por_minuto": "7 palabras o cifras grandes en los primeros 21 s y ninguna más en 30 min. Subtítulos, 1,3 por minuto, juntos donde se oye mal. Ni un rótulo de lugar ni de día.",
+  "tipos": [
+   {
+    "tipo": "palabra o cifra hablada grande",
+    "para_que": "sumar las horas de viaje y rematar los dos primeros chistes",
+    "fuente": "grotesca negrita tipo Helvetica Bold; libres parecidas: Arimo Bold, Work Sans 600, Inter 800",
+    "mayusculas": "minúsculas",
+    "color": "blanco",
+    "sombra": "negra suave, sin caja",
+    "alto_pct": "13–14 las cifras, 19 «algo»",
+    "sitio": "cifras en el centro, y 50–51 %",
+    "entrada": "de golpe, 1 f; «aún hay más», fundido de 4 f (f597–600)",
+    "salida": "por corte",
+    "frente_a_la_palabra": "0–5 f antes",
+    "dura_s": "10 horas 1,8 · 5 horas 1,5 · 1 hora 2,1 · aún hay más 1,0"
+   },
+   {
+    "tipo": "subtítulo",
+    "para_que": "entender al que habla inglés o de lejos, y a él con viento o en el agua",
+    "fuente": "Arial o Helvetica Bold; libre: Arimo Bold",
+    "mayusculas": "minúsculas",
+    "color": "amarillo #F9F338 el otro, blanco Rubén",
+    "sombra": "negra, sin caja",
+    "alto_pct": "letra ≈ 4,5; bloque medido con sombra, 7–10",
+    "sitio": "x 50 %, y 91 %",
+    "entrada": "de golpe",
+    "salida": "de golpe",
+    "frente_a_la_palabra": "0–6 f antes",
+    "dura_s": "0,4–3,8",
+    "ejemplos": [
+     "1:41–2:06 cajero (amarillo)",
+     "4:26–5:01 Dustin",
+     "18:16.10 «me ha tocado algo, me ha tocado…»",
+     "19:21.63 «hay muchísimo viento, chicos»",
+     "20:08.21 «buah, el viento, el viento..»",
+     "30:08.31–30:16 cinco seguidos con la cara en el agua"
+    ]
+   },
+   {
+    "tipo": "etiqueta de nombre pegada a la cabeza",
+    "para_que": "bautizar a un personaje como en un videojuego",
+    "fuente": "de píxel, tipo Minecraft; libres: Pixelify Sans, VT323",
+    "mayusculas": "solo la inicial",
+    "color": "blanco sobre caja gris translúcida",
+    "alto_pct": "2–2,5",
+    "sitio": "encima de la cabeza, la sigue en cada fotograma",
+    "entrada": "de golpe",
+    "salida": "con el corte",
+    "frente_a_la_palabra": "«Peliper» f6456 (3:35.42): 5 f después de empezar la palabra y justo cuando el pájaro sale de detrás de la barandilla. «Dustin» f8112 (4:30.67): en el mismo fotograma en que se va el subtítulo con su nombre",
+    "dura_s": "2,2 y 1,3"
+   },
+   {
+    "tipo": "nota del editor",
+    "para_que": "reconocer un fallo",
+    "fuente": "la misma grotesca negrita",
+    "color": "blanco con sombra",
+    "alto_pct": "≈ 5",
+    "sitio": "centro",
+    "entrada": "con el corte",
+    "salida": "con el corte",
+    "dura_s": "2,54",
+    "ejemplo": "*rip audio*, 3:19.20 (2,54 s) y 9:09.42 (2,1 s)"
+   },
+   {
+    "tipo": "tarjeta de perfil",
+    "para_que": "presentar a quien no aparece",
+    "fuente": "sans de interfaz; nombre en negrita, cargo en gris",
+    "color": "negro sobre tarjeta blanca",
+    "alto_pct": "tarjeta ≈ 38; nombre ≈ 5",
+    "sitio": "izquierda, en el hueco junto a él",
+    "entrada": "crece en ≈ 8 f con frenada (f953–960)",
+    "salida": "fundido de ≈ 8 f (0:34.87–0:35.14)",
+    "dura_s": "3,3",
+    "ejemplo": "Captain Chris 0:31.80"
+   },
+   {
+    "tipo": "rótulos del mapa",
+    "para_que": "saber adónde va",
+    "fuente": "Arial Bold; libre: Arimo Bold",
+    "color": "blanco con sombra",
+    "alto_pct": "«key west» ≈ 3,5",
+    "sitio": "sobre su punto",
+    "entrada": "con el corte",
+    "salida": "con el corte"
+   },
+   {
+    "tipo": "pergamino con la lista",
+    "para_que": "saber cuánto falta",
+    "fuente": "manuscrita de rotulador; libres parecidas: Patrick Hand, Kalam",
+    "color": "negro sobre crema, raya verde de rotulador",
+    "alto_pct": "texto 7–9; papel ≈ 55 del alto (75 con el rodillo) y 33 del ancho",
+    "sitio": "izquierda",
+    "entrada": "primera vez: el rodillo aparece en ≈ 8 f y corre a la izquierda destapando el texto en ≈ 26 f (9:54.49–9:55.36). Las otras cuatro, ya abierto, con el corte",
+    "salida": "fundido de ≈ 24 f (13:52.9, 20:34.8 y 27:29.3), por corte (10:04.80) o enrollándose en ≈ 16 f con desenfoque y luego fuera (30:46.4–30:47.6)",
+    "tachado": "la raya se dibuja de izquierda a derecha en ≈ 12 f, un segundo después de aparecer (30, 31 y 44 f; la primera, antes de 24 f)",
+    "fondo": "el lado izquierdo del plano se oscurece ≈ 60 % en degradado; el derecho, donde está él, no cambia (medido)",
+    "dura_s": "11,0 la primera; 2,7–4,8 las demás"
+   },
+   {
+    "tipo": "contador de gambas",
+    "para_que": "que duela cada cebo perdido",
+    "fuente": "de píxel; libres: Pixelify Sans, VT323",
+    "color": "blanco, con dibujo de gamba de píxel",
+    "alto_pct": "cifra 4,4; dibujo ≈ 12",
+    "sitio": "x 10 %, y 93 %",
+    "entrada": "fundido de ≈ 6–8 f",
+    "salida": "por corte o fundido",
+    "dura_s": "≈ 3–12 por rato",
+    "valores": [
+     {
+      "t": "12:28.98",
+      "de": 12,
+      "a": 11
+     },
+     {
+      "t": "13:14 (ya puesto)",
+      "de": 11,
+      "a": 10
+     },
+     {
+      "t": "14:51.62",
+      "de": 10,
+      "a": 9
+     },
+     {
+      "t": "14:59.70",
+      "de": 9,
+      "a": 5
+     },
+     {
+      "t": "22:18.95",
+      "de": 5,
+      "a": 4
+     },
+     {
+      "t": "23:33.61",
+      "de": 4,
+      "a": 3
+     },
+     {
+      "t": "23:41.90",
+      "de": 3,
+      "a": 2
+     },
+     {
+      "t": "24:50.65",
+      "de": 2,
+      "a": 1
+     }
+    ],
+    "nota": "cambia en seco, 1 f. Solo sale cuando la cifra baja o importa."
+   },
+   {
+    "tipo": "logro",
+    "para_que": "premiar el primer pez",
+    "texto": "«Logro conseguido! / Primera pesca»",
+    "fuente": "de píxel, tipo Minecraft",
+    "alto_pct": "6,1 y 5,2",
+    "sitio": "x 21–24 %, y 83–88 %",
+    "entrada": "desde la izquierda con desenfoque, 6–7 f",
+    "salida": "igual, 4 f",
+    "dura_s": 5.71,
+    "nota": "cruza dos cortes"
+   },
+   {
+    "tipo": "cartel de película",
+    "para_que": "ver el título que nombra",
+    "sitio": "izquierda, tarjeta redondeada",
+    "entrada": "de golpe, de 6 f después a 7 f antes del título",
+    "salida": "de golpe",
+    "dura_s": "0,5–0,9"
+   },
+   {
+    "tipo": "captura de YouTube",
+    "para_que": "enseñar el vídeo suyo que nombra",
+    "entrada": "por corte, a pantalla completa",
+    "salida": "por corte",
+    "dura_s": "3,84 y 4,87"
+   },
+   {
+    "tipo": "pila roja",
+    "para_que": "explicar el hueco de la GoPro",
+    "sitio": "centro, sobre negro",
+    "entrada": "glitch de ≈ 26 f y negro",
+    "salida": "por corte",
+    "dura_s": 2.93
+   }
+  ],
+  "detras_de_la_persona": "Ninguna en todo el vídeo.",
+  "que_no_lleva_texto": "Precios (se lee la etiqueta real), room tour, cambio de día, nombres de los peces, «150 kilómetros», «30 y pico por hora», «20 minutos remando», la reflexión final y todas las miradas a ×3."
+ },
+ "zooms": {
+  "recuento": {
+   "punch_por_corte": 29,
+   "por_minuto": 0.94,
+   "de_x3_o_mas": 15,
+   "de_x2": 8,
+   "de_apoyo_x1_1_a_x1_4": 6,
+   "animado": 1,
+   "por_partes": [
+    {
+     "parte": 1,
+     "n": 14,
+     "por_minuto": 1.6
+    },
+    {
+     "parte": 2,
+     "n": 15,
+     "por_minuto": 0.68
+    }
+   ]
+  },
+  "tipos": [
+   {
+    "tipo": "×3–×4 a la cara",
+    "n": 14,
+    "escala": "2,97–4,0",
+    "dura_s": "0,53–4,37",
+    "curva": "por corte",
+    "centro": "la cara",
+    "dispara": "el remate, la confesión o la mirada",
+    "ejemplos": [
+     "3:27.34 (2,97 s)",
+     "5:31.93 (0,53 s, dice «pescado»)",
+     "6:10.84 (0,80 s)",
+     "7:24.78 (0,57 s)",
+     "8:01.61 (4,07 s, luego sale de cuadro)",
+     "9:49.42 (3,0)",
+     "10:06.34 (4,0)",
+     "10:27.19 (3,0)",
+     "13:22.03 (2,99)",
+     "17:33.35 (≈ 3,04, «30 y pico»)",
+     "25:40.07 (2,99)",
+     "26:08.60 (3,0)",
+     "27:12.36 (2,97, abre el tupper)",
+     "27:53.00 (3,0)"
+    ],
+    "vuelve": "por corte a ×1"
+   },
+   {
+    "tipo": "×3 a un detalle del fondo",
+    "escala": "3,02",
+    "n": 1,
+    "dura_s": "2,7",
+    "centro": "la iguana, no él",
+    "dispara": "«no sé si veis la iguana»",
+    "ejemplos": [
+     "2:57.91, con foco"
+    ]
+   },
+   {
+    "tipo": "×2 de frase o de reacción",
+    "n": 8,
+    "escala": "1,99–2,0",
+    "dura_s": "0,83–5,67",
+    "curva": "por corte",
+    "centro": "la cara",
+    "dispara": "en el viaje, la frase que cuenta; en la cabaña, la reacción",
+    "ejemplos": [
+     "0:59.46 «solo lo que pesquemos»",
+     "3:59.54 «hogar de marineros y piratas»",
+     "4:07.68 «pues nada, chicos»",
+     "8:09.26 cara llena de crema, callado",
+     "24:38.04",
+     "27:23.11 (prueba el pescado)",
+     "27:34.05",
+     "28:22.30 (2,00 medido; 1,10 s; con linterna, antes de tirarse)"
+    ]
+   },
+   {
+    "tipo": "×1,1–1,4 de apoyo",
+    "n": 6,
+    "escala": "1,12–1,41",
+    "ejemplos": [
+     "0:29.26",
+     "3:32.65 y 3:33.28 (dos escalones en «cebo de gambas»)",
+     "5:51.58 (al cubo)",
+     "23:42.39",
+     "24:22.43"
+    ]
+   },
+   {
+    "tipo": "animado",
+    "escala": "×1 a ×1,20 en ≈ 27 f",
+    "n": 1,
+    "curva": "con frenada",
+    "ejemplos": [
+     "0:30.3"
+    ]
+   },
+   {
+    "tipo": "de cámara, no de montaje",
+    "ejemplos": [
+     "3:08.45, ×3,1 hacia la carretera",
+     "19:44.75, móvil hacia el barco: ×1 a ≈ ×4 en 1 s, pausa de 0,6 s y ≈ ×8"
+    ]
+   }
+  ],
+  "cuando_se_queda_quieto": "Trípode a escala fija siempre, salvo el golpe. Recursos, pesca, remo y buceo: ninguno. El único zoom animado está en la intro (0:30.3)."
+ },
+ "transiciones": {
+  "lista": [
+   {
+    "tipo": "papel roto",
+    "t": "0:36.80",
+    "f": 8,
+    "sonido": "rasgado, confirmado"
+   },
+   {
+    "tipo": "ola dibujada",
+    "t": "0:40.40",
+    "f": 31,
+    "sonido": "agua, confirmado"
+   },
+   {
+    "tipo": "papel arrugado",
+    "t": "0:44.30",
+    "f": 8,
+    "sonido": "sin confirmar"
+   },
+   {
+    "tipo": "corte tapado por un coche",
+    "t": "3:46.63 (f6792)",
+    "f": "9 f de coche cruzando (f6783–6791)",
+    "sonido": "ninguno",
+    "nota": "un coche de policía blanco cruza el cuadro y al salir es otro sitio. Parece un barrido y es un corte seco."
+   },
+   {
+    "tipo": "elipsis en el mismo encuadre",
+    "t": "8:05.69",
+    "f": 0,
+    "nota": "sale de cuadro, 1,2 s de mar, corte y ya está cambiado"
+   },
+   {
+    "tipo": "mismo encuadre, otra hora",
+    "t": "28:16.09, 28:19.53 y 28:20.10",
+    "f": 0,
+    "nota": "día → atardecer → noche → linterna: 9 s, tres cortes secos"
+   },
+   {
+    "tipo": "mismo encuadre, noche → mañana",
+    "t": "16:59.55 → 17:00.35",
+    "f": 0,
+    "nota": "salta sobre la cama y al corte ya es de día"
+   },
+   {
+    "tipo": "sale de cuadro y ya está allí",
+    "t": "17:13.00 → 17:14.80",
+    "f": 0,
+    "nota": "1,8 s de cuarto vacío y aparece en el agua, visto por la puerta"
+   },
+   {
+    "tipo": "glitch a negro",
+    "t": "20:44.24–20:45.88",
+    "f": 49,
+    "sonido": "pitido, confirmado",
+    "nota": "solo para el fallo de la cámara"
+   }
+  ],
+  "donde_si": "Al entrar y salir de la cabecera, y en la avería de la GoPro.",
+  "donde_corte_seco": "Todo lo demás: mapas, recuerdo, los dos cambios de día y el paso a la noche. 17:42.76, 28:31.38 y 30:29.39 parecían fundidos y son un relámpago y una linterna."
+ },
+ "musica": {
+  "con_musica_s": 937,
+  "pct": 50,
+  "por_partes_s": [
+   265,
+   672
+  ],
+  "aviso": "Género y ánimo son una pista automática. Niveles y BPM, de repaso/musica.json.",
+  "tramos": [
+   {
+    "t": "0:00–0:22",
+    "genero": "lo-fi misterioso",
+    "bpm": 117,
+    "voz_menos_musica_db": 13.1,
+    "consigue": "intriga"
+   },
+   {
+    "t": "0:22–0:39",
+    "silencio": true,
+    "consigue": "la pieza a cámara suena a confidencia; se nota porque venía con música"
+   },
+   {
+    "t": "0:39–0:44",
+    "genero": "gracioso (cabecera)",
+    "bpm": 136,
+    "voz_menos_musica_db": 11.4
+   },
+   {
+    "t": "0:48–0:53",
+    "voz_menos_musica_db": 22.7,
+    "consigue": "acompaña el mapa"
+   },
+   {
+    "t": "0:59.5–1:03",
+    "voz_menos_musica_db": 17.8,
+    "consigue": "entra 1–2 f después del ×2 de «solo lo que pesquemos»: la música es el golpe"
+   },
+   {
+    "t": "1:26–1:35",
+    "voz_menos_musica_db": 14.6,
+    "consigue": "celebra la caña"
+   },
+   {
+    "t": "2:07–2:28",
+    "voz_menos_musica_db": 27.7
+   },
+   {
+    "t": "2:54–2:58",
+    "voz_menos_musica_db": 19.2,
+    "consigue": "tensión con la mirada seria"
+   },
+   {
+    "t": "3:04–3:18",
+    "voz_menos_musica_db": 30.5,
+    "consigue": "casi inaudible"
+   },
+   {
+    "t": "3:22–3:27",
+    "voz_menos_musica_db": 30.2,
+    "consigue": "calla justo para «nunca miente»"
+   },
+   {
+    "t": "3:31–3:41",
+    "voz_menos_musica_db": 16.9,
+    "consigue": "gana cuerpo (graves) en 3:35.3, cuando se ve el pelícano"
+   },
+   {
+    "t": "3:51–3:59",
+    "voz_menos_musica_db": 14.3
+   },
+   {
+    "t": "4:06–4:20",
+    "voz_menos_musica_db": 12.2
+   },
+   {
+    "t": "4:30.7–5:04",
+    "voz_menos_musica_db": 9.3,
+    "consigue": "entra con la etiqueta «Dustin» y sube en la llegada, sin voz. Es el tramo más alto: −29,9 dB"
+   },
+   {
+    "t": "5:10–5:17",
+    "voz_menos_musica_db": 19.2
+   },
+   {
+    "t": "5:17–7:02",
+    "silencio": true,
+    "consigue": "room tour con el sonido del cuarto; así las miradas calladas se oyen como silencio. Solo hay música en 6:01–6:06"
+   },
+   {
+    "t": "7:02–7:53",
+    "voz_menos_musica_db": 15.6,
+    "nota": "cambia de pista en 7:16"
+   },
+   {
+    "t": "8:00–9:09",
+    "voz_menos_musica_db": 18.6,
+    "nota": "cambia en 8:23.70 al entrar el recuerdo: se va el agudo y queda un fondo grave hasta 8:29"
+   },
+   {
+    "t": "8:50–9:09",
+    "nivel_db": -39.2,
+    "voz_menos_musica_db": 18.6
+   },
+   {
+    "t": "9:18–9:27",
+    "nivel_db": -43.5,
+    "voz_menos_musica_db": 21.4
+   },
+   {
+    "t": "10:28–10:33",
+    "nivel_db": -40.5,
+    "voz_menos_musica_db": 21.6
+   },
+   {
+    "t": "12:06–12:29",
+    "nivel_db": -40.7,
+    "voz_menos_musica_db": 20.4
+   },
+   {
+    "t": "12:35–12:52",
+    "nivel_db": -40.1,
+    "voz_menos_musica_db": 18.1
+   },
+   {
+    "t": "12:54–13:22",
+    "nivel_db": -39.7,
+    "voz_menos_musica_db": 19.4,
+    "consigue": "para justo en el remate de las escamas (13:22.03)"
+   },
+   {
+    "t": "13:57–14:05",
+    "nivel_db": -40.5,
+    "voz_menos_musica_db": 15.1
+   },
+   {
+    "t": "14:56–15:08",
+    "nivel_db": -34.4,
+    "voz_menos_musica_db": 16.1,
+    "consigue": "misterioso: «hoy es nuestro día de suerte» y nada"
+   },
+   {
+    "t": "15:24–15:32",
+    "nivel_db": -38.2,
+    "voz_menos_musica_db": 17.4
+   },
+   {
+    "t": "15:37–15:41",
+    "nivel_db": -41.5,
+    "voz_menos_musica_db": 17.2
+   },
+   {
+    "t": "15:54–16:00",
+    "nivel_db": -45.1,
+    "voz_menos_musica_db": 28.1
+   },
+   {
+    "t": "16:05–18:43",
+    "nivel_db": -31.1,
+    "voz_menos_musica_db": 12.6,
+    "consigue": "hip hop gracioso, 158 s seguidos: DVD, noche, mañana y plan. Une dos días"
+   },
+   {
+    "t": "18:53–18:57",
+    "nivel_db": -47.4,
+    "voz_menos_musica_db": 31.2
+   },
+   {
+    "t": "19:02–19:08",
+    "nivel_db": -29.7,
+    "voz_menos_musica_db": 13.4,
+    "consigue": "entra al nadar solo"
+   },
+   {
+    "t": "19:16–19:49",
+    "nivel_db": -29.4,
+    "voz_menos_musica_db": 11.4
+   },
+   {
+    "t": "19:56–20:16",
+    "nivel_db": -24.2,
+    "voz_menos_musica_db": 2.9,
+    "consigue": "remo contra el viento: sube al nivel de la voz"
+   },
+   {
+    "t": "20:21–20:32",
+    "nivel_db": -24.2,
+    "voz_menos_musica_db": 0.0,
+    "consigue": "remo final hasta el barco, igual de alta que la voz"
+   },
+   {
+    "t": "20:37–20:49",
+    "nivel_db": -30.0,
+    "voz_menos_musica_db": 9.2,
+    "consigue": "cubre la avería de la GoPro"
+   },
+   {
+    "t": "21:08–21:12",
+    "nivel_db": -26.3,
+    "voz_menos_musica_db": -3.1,
+    "consigue": "la vuelta"
+   },
+   {
+    "t": "21:32–21:50",
+    "nivel_db": -40.8,
+    "voz_menos_musica_db": 22.0
+   },
+   {
+    "t": "21:57–22:19",
+    "nivel_db": -36.3,
+    "voz_menos_musica_db": 13.2
+   },
+   {
+    "t": "22:46–23:17",
+    "nivel_db": -36.2,
+    "voz_menos_musica_db": 15.8,
+    "consigue": "pelea con el pez"
+   },
+   {
+    "t": "23:19–23:45",
+    "nivel_db": -44.1,
+    "voz_menos_musica_db": 25.6
+   },
+   {
+    "t": "23:47–24:13",
+    "nivel_db": -32.2,
+    "voz_menos_musica_db": 17.8
+   },
+   {
+    "t": "24:24–24:29",
+    "nivel_db": -43.1,
+    "voz_menos_musica_db": 26.7
+   },
+   {
+    "t": "24:56–25:00",
+    "nivel_db": -44.3,
+    "voz_menos_musica_db": 22.7
+   },
+   {
+    "t": "25:03–25:08",
+    "nivel_db": -38.0,
+    "voz_menos_musica_db": 17.7
+   },
+   {
+    "t": "26:12–27:15",
+    "nivel_db": -29.2,
+    "voz_menos_musica_db": 12.3,
+    "consigue": "cocina entera; se para al abrir el tupper (27:12.36)"
+   },
+   {
+    "t": "27:34–27:39",
+    "nivel_db": -43.9,
+    "voz_menos_musica_db": 21.3
+   },
+   {
+    "t": "27:49–27:56",
+    "nivel_db": -41.7,
+    "voz_menos_musica_db": 22.6
+   },
+   {
+    "t": "28:46–29:18",
+    "nivel_db": -16.5,
+    "voz_menos_musica_db": -11.0,
+    "consigue": "entra con el salto al agua, después de 50 s sin música: el tramo más alto del vídeo"
+   },
+   {
+    "t": "29:21–29:57",
+    "nivel_db": -20.2,
+    "voz_menos_musica_db": -4.5,
+    "consigue": "baja un poco para la reflexión"
+   },
+   {
+    "t": "30:53–30:58",
+    "nivel_db": -42.8,
+    "voz_menos_musica_db": 22.1,
+    "consigue": "pantalla final"
+   }
+  ],
+  "cuando_calla": [
+   {
+    "t": "0:22–0:39",
+    "consigue": "la pieza a cámara suena a confidencia"
+   },
+   {
+    "t": "5:17–7:02",
+    "consigue": "room tour con el sonido del cuarto: las miradas calladas se oyen como silencio"
+   },
+   {
+    "t": "15:08–15:24",
+    "consigue": "el atardecer hablado suena a verdad, y la caída sorprende"
+   },
+   {
+    "t": "25:08–26:12",
+    "consigue": "la clase de cocina a cámara, casi sin música (−45 a −55 dB)"
+   },
+   {
+    "t": "27:56–28:46",
+    "consigue": "50 s casi sin música antes del buceo. En 28:46.25 el nivel sube 28 dB en un cuarto de segundo, con el salto"
+   }
+  ],
+  "la_musica_se_para_en_el_golpe": {
+   "que": "En los golpes ×3 el sonido de fondo cae en el mismo corte",
+   "medida": "Nivel sin voz 0,7 s antes y después. En todo el vídeo cae 7 dB o más en 8 de los 15 golpes ×3 o mayores; en los cortes corrientes, en 21 de 294 (7 %).",
+   "claros_en_mi_tramo": [
+    {
+     "t": "13:22.03",
+     "cae_db": 16.3
+    },
+    {
+     "t": "24:38.04",
+     "cae_db": 16.0,
+     "nota": "este es ×2"
+    },
+    {
+     "t": "25:40.07",
+     "cae_db": 7.7
+    },
+    {
+     "t": "27:12.36",
+     "cae_db": 14.4
+    }
+   ],
+   "dudoso": [
+    {
+     "t": "9:49.42",
+     "cae_db": 10.7
+    }
+   ],
+   "vuelve": "no en el corte siguiente: espera al próximo tramo con música, entre 18 y 35 s después"
+  },
+  "entra_con_una_imagen": [
+   "0:59.5 con el ×2 de «solo lo que pesquemos»",
+   "4:30.7 con la etiqueta «Dustin»",
+   "28:46.25 con el salto al agua: sube 28 dB en un cuarto de segundo"
+  ],
+  "efectos_confirmados": [
+   {
+    "t": "0:37.20",
+    "que": "papel rasgado"
+   },
+   {
+    "t": "0:40.37",
+    "que": "agua"
+   },
+   {
+    "t": "0:51.13, 2:28.10 y 3:57.85",
+    "que": "la misma campanilla las tres veces, cuando un icono del mapa deja de estar pixelado",
+    "prueba": "busqué el sonido de 2:28.10 en todo el tramo: 0,57 y 0,52 en los otros dos, y 0,19 el siguiente. Mismo tono de 10,6 kHz y misma forma cada 10 ms"
+   },
+   {
+    "t": "1:25.06",
+    "que": "ding en la caña buena, 1 f después del corte"
+   },
+   {
+    "t": "5:30.80–5:31.93",
+    "que": "el sonido del cuarto se apaga entero y queda un tono fijo (978, 1.148 y 1.651–1.843 Hz)",
+    "nivel": "de −16,7 a −35,3 dB, y vuelta a −16,5"
+   },
+   {
+    "t": "14:04.12",
+    "que": "ding del logro, varios tonos a la vez, ≈ 8 f después de que termine de entrar"
+   },
+   {
+    "t": "20:45.57",
+    "que": "pitido de 0,2 s durante el glitch, 9 f antes del negro"
+   }
+  ],
+  "efectos_probables": [
+   {
+    "t": "10:32.31–10:32.43 y 28:39.99",
+    "que": "chasquido corto con la captura de YouTube, las dos veces, a 2 f del corte como mucho"
+   },
+   {
+    "t": "22:18.96",
+    "que": "golpecito cuando el contador baja de 5 a 4; en los otros cambios no lo he encontrado"
+   }
+  ],
+  "sin_sonido_propio": "Pergamino, tachado, carteles y casi todos los cambios del contador: el espectro no enseña nada nuevo en su fotograma."
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Golpe a la cara de medio segundo a dos segundos, con la música parándose en el mismo corte",
+   "donde": "mirada: 5:31.93, 6:10.84, 7:24.78 · con la música: 13:22.03, 24:38.04, 25:40.07 y 27:12.36",
+   "por_que_funciona": "La cara se queda sola y se entiende que ese era el chiste. Dura lo justo para reírse. Cuesta cero gráficos.",
+   "la_skill_hoy": "FUERTES va a ×1,65, dura lo que la frase y no toca la música; dinamica.py no pasa de ×1,8. HUECOS_MUSICA quita la música ANTES del remate y la devuelve en el corte siguiente. Con 0 segundos ya haría esto, pero no está escrito.",
+   "esfuerzo": "bajo: opción en FUERTES (silencio) que cree el hueco sola. La escala choca con la calidad en 4K: propongo ×2–2,2 y 16–60 f. Decide Lucas"
+  },
+  {
+   "que": "Apagar todo el sonido durante un chiste: cuarto fuera, tono suave, rueda de carga sobre la cabeza y la palabra que faltaba con ×3",
+   "donde": "5:30.80–5:32.47",
+   "por_que_funciona": "Un titubeo que se cortaría pasa a ser el chiste. Lo que se nota es que el ambiente desaparece: 18,6 dB menos de golpe.",
+   "la_skill_hoy": "No hay rueda ni forma de callar el sonido directo. PITIDOS tapa palabras y HUECOS_MUSICA solo quita la música.",
+   "esfuerzo": "bajo-medio: una pieza en Juego.tsx con el seguimiento de TRK y un tramo de silencio en paso5_audio.py"
+  },
+  {
+   "que": "Pixelar lo que todavía no toca y destaparlo al llegar",
+   "donde": "cañas 0:24.06 y 1:25.02; mapa 0:51.13, 2:28.10 y 3:57.85, siempre con el mismo sonido",
+   "por_que_funciona": "Promete sin contar: se ve que hay algo y cuántas paradas quedan.",
+   "la_skill_hoy": "tapar.py difumina matrículas y no se destapa. La base solo habla de pixelar caras.",
+   "esfuerzo": "bajo en un inserto (un filtro con final); medio en el mapa"
+  },
+  {
+   "que": "Mapa que sigue donde se quedó, con paradas con icono y la cabeza del creador que avanza",
+   "donde": "0:47.81, 2:25.91 y 3:54.67",
+   "por_que_funciona": "Es la barra de progreso del viaje. A la segunda vez ya no hay que explicarlo.",
+   "la_skill_hoy": "MapaSatelite.tsx dibuja la ruta y deja encendidas las regiones ya vistas, pero no tiene paradas con icono ni un marcador que se mueva.",
+   "esfuerzo": "medio: mantener la base de satélite, que es la que quiere Lucas, y añadir paradas y marcador"
+  },
+  {
+   "que": "Recuerdo en blanco y negro de un aviso, justo cuando llega el peligro",
+   "donde": "8:23.70–8:29.21",
+   "por_que_funciona": "Une el aviso con la consecuencia sin que nadie lo explique. Va entre su cara de susto y él remando.",
+   "la_skill_hoy": "FALLOS pone blanco y negro, pero está pensado para un fallo y satura la voz. No hay regla de recuerdo.",
+   "esfuerzo": "bajo: una opción de FALLOS sin saturar y una regla",
+   "ojo": "Solo sale una vez en todo el vídeo: idea para probar, no regla."
+  },
+  {
+   "que": "Etiqueta de nombre pequeña pegada a la cabeza, también a un animal o a alguien tapado",
+   "donde": "3:35.42 y 4:30.67",
+   "por_que_funciona": "Convierte a un figurante en personaje; cuando «Pelipper» vuelve (4:34.71) ya se le conoce.",
+   "la_skill_hoy": "TRK sigue al sujeto, pero siempre con flecha y el nombre al 6 % del alto. vlog.md ya recoge la etiqueta sobre la cabeza (rh-titanic), sin pieza que la haga.",
+   "esfuerzo": "bajo: variante de Seguido sin flecha, 2,5–4 % del alto"
+  },
+  {
+   "que": "Dejar 22 s de mostrador y techo porque la conversación es buena",
+   "donde": "1:35.03–1:57.38",
+   "por_que_funciona": "Se nota que no está preparado. Los subtítulos dan algo que mirar.",
+   "la_skill_hoy": "La regla «Paredes» de preferencias.md lo prohíbe y planos_vacios.py busca justo esos planos. No hay excepción para una conversación en directo con otra persona.",
+   "esfuerzo": "bajo: excepción escrita con tres condiciones (habla otro en directo, va subtitulado y tiene remate). Decide Lucas"
+  },
+  {
+   "que": "Serie de planos cortados en el verbo",
+   "donde": "2:17.10–2:22.28",
+   "por_que_funciona": "Cuatro tiempos en 5,2 s, y cada cambio cae en la palabra que cambia.",
+   "la_skill_hoy": "BROLL ya ancla a una frase y admite varios planos, pero con duraciones a mano. Falta el número: 0–2 f en serie frente a 5–17 f en una cosa suelta.",
+   "esfuerzo": "bajo: regla y anclas por palabra"
+  },
+  {
+   "que": "Corte escondido detrás de algo que cruza el cuadro",
+   "donde": "3:46.63",
+   "por_que_funciona": "Cambia de sitio sin que se note y parece un efecto caro.",
+   "la_skill_hoy": "No lo he encontrado en la base ni en las herramientas.",
+   "esfuerzo": "bajo como regla del registro visual (apuntar los cruces que tapan el cuadro); buscarlo de forma automática, medio"
+  },
+  {
+   "que": "Cambiar de día o de hora sin cartela, con el trípode en el mismo sitio",
+   "donde": "28:11.02–28:20.10 (día, atardecer, noche, linterna); 16:59.55 → 17:00.35; 17:13.00 → 17:14.80",
+   "por_que_funciona": "Lo único que cambia es la luz, así que se entiende al instante. Da ritmo, ahorra explicar y parece caro.",
+   "la_skill_hoy": "vlog.md nombra «la luz (día → atardecer → noche)» como dato, pero no hay regla ni forma de encontrar esos planos: el registro visual no apunta encuadres que se repiten a otra hora. Lo de serie es CARTELAS_DIA.",
+   "esfuerzo": "bajo en montaje (cortes secos); medio en que el registro visual los encuentre. Y consejo de rodaje: deja el trípode y graba 10 s a tres horas distintas"
+  },
+  {
+   "que": "Marco dentro del marco: cámara dentro, la acción fuera de la puerta",
+   "donde": "17:14.80, 18:22.70, 28:11.02, 28:44.82 y 30:34.63",
+   "por_que_funciona": "Lo negro alrededor manda la vista al centro y dice «está solo ahí fuera». Con él diminuto cuenta la distancia sin decirla.",
+   "la_skill_hoy": "No he encontrado regla de encuadre así para el vlog. planos_vacios.py podría marcar estos planos si el registro dice «pared» o «sin sujeto».",
+   "esfuerzo": "bajo: una línea en el encargo del registro visual y otra en la lista de planos que conviene grabar"
+  },
+  {
+   "que": "Contador pequeño de algo que se acaba, visible solo cuando baja",
+   "donde": "12 gambas en 12:27.41 → 1 en 24:50.65, siete ratos",
+   "por_que_funciona": "Hace que cada fallo cueste. Al llegar a 1, la última gamba ya es una escena (24:48.40).",
+   "la_skill_hoy": "MARCADORES pone cifra y etiqueta fija en una esquina, con salto seco. Con «prefijo» cabría un emoji, pero no un dibujo propio, y vlog.md no recoge ningún contador de recurso.",
+   "esfuerzo": "bajo: icono opcional en Marcador y la regla de cuándo sale"
+  },
+  {
+   "que": "Lista con el aspecto de la historia, tachada a mano",
+   "donde": "9:53.77, 13:50.53, 20:32.70, 27:27.31 y 30:42.74",
+   "por_que_funciona": "Es un objeto del cuento (la carta del capitán), no una pantalla del móvil. La raya tarda 12 f y se ve hacer: da gusto.",
+   "la_skill_hoy": "LISTAS imita las Notas del iPhone (o un panel). Con «tachar» la raya aparece entera de golpe. No oscurece el lado del plano; para eso está OSCURECER, que oscurece todo.",
+   "esfuerzo": "medio: estilo «papel» en Lista, raya dibujada en 12 f y degradado lateral. La forma tiene que aprobarla Lucas"
+  },
+  {
+   "que": "Convertir un hueco del bruto en una pieza",
+   "donde": "20:44.24–20:48.81: la GoPro se apaga, glitch, pila roja y voz en off que lo cuenta",
+   "por_que_funciona": "En vez de pedir perdón o dar un salto raro, el fallo empuja la historia.",
+   "la_skill_hoy": "FALLOS pone blanco y negro y voz saturada: sirve si hay imagen. Para un hueco sin imagen no hay nada, ni pila ni glitch.",
+   "esfuerzo": "bajo: pieza de pila sobre negro, 2–4 s, con pitido"
+  },
+  {
+   "que": "Dejar entera la toma en que el plano bonito se estropea",
+   "donde": "15:20.09–15:44.18, 24,1 s sin cortar y 8,6 s sin voz",
+   "por_que_funciona": "La gracia es que no hay corte: presume, se cae, sale del agua y remata. Cortado parecería preparado.",
+   "la_skill_hoy": "preferencias.md deja «los silencios que cuentan», y el aviso HUECO (1,5 s sin palabras) pregunta si se corta o se enseña lo que pasa. Falta el criterio para saber cuándo vale y para no meter cortes dentro.",
+   "esfuerzo": "bajo: regla. Si tras una caída o un fallo hay una frase que lo comenta en menos de 10 s, la toma va entera"
+  },
+  {
+   "que": "Enseñar otra cosa que la que se promete",
+   "donde": "16:28.35–16:40.27: «vamos a ver Titanic» y salen 2,2 s de tiburones",
+   "por_que_funciona": "El chiste lo hace el montaje, sin que quien graba tenga que actuar.",
+   "la_skill_hoy": "vlog.md tiene el inserto-meme en la palabra exacta. No recoge el inserto que contradice a la frase.",
+   "esfuerzo": "bajo como regla. Ojo: él usa una película ajena; en lo nuestro, plano propio o de licencia libre"
+  },
+  {
+   "que": "Un clímax casi sin imagen: resplandor, negro y voz",
+   "donde": "28:46.40–29:59.10",
+   "por_que_funciona": "No ver es el miedo. Con el resplandor basta para saber dónde está.",
+   "la_skill_hoy": "planos_vacios.py los daría por malos. VACIOS_OK permite dejarlos, pero la base no dice cuándo es bueno hacerlo.",
+   "esfuerzo": "bajo: excepción escrita: la voz habla de no ver, la música va por encima y no pasan más de ≈ 30 s sin una cara (aquí el tramo más largo son 33 s)"
+  },
+  {
+   "que": "Meter la cámara donde no va",
+   "donde": "26:58.52 dentro del microondas; 16:51.61 detrás de la tele que baja",
+   "por_que_funciona": "Un segundo raro en una tarea aburrida vuelve a despertar.",
+   "la_skill_hoy": "No he encontrado nada parecido en la base.",
+   "esfuerzo": "ninguno en montaje: es una idea de rodaje para la lista de planos"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Parar la música en el fotograma del golpe: cuesta una línea, y aquí está medido en cuatro remates.",
+  "La prueba de los tres motivos para un plano sin sujeto: sirve de criterio para VACIOS_OK y responde a lo que más preocupa a Lucas.",
+  "Buscar en los brutos encuadres repetidos a otra hora y usarlos en vez de cartela. Y pedir en el rodaje 10 s de trípode a tres horas distintas.",
+  "Un contador pequeño cuando algo se acaba: con MARCADORES falta poco."
+ ],
+ "confirma": [
+  "Papel roto, ola y papel arrugado en la cabecera.",
+  "Subtítulo amarillo para el otro y blanco para él.",
+  "Room tour casi sin música (5:17–7:02) y pieza a cámara sin música (0:22–0:39).",
+  "Llegada con la música alta y sin voz en off (4:33–5:11).",
+  "Un solo zoom animado de montaje, en la intro (0:30.3); trípode sin zoom lento.",
+  "Pergamino en cinco apariciones y logro con ding (14:03.71).",
+  "×3 en 13:22.03, 25:40.07, 26:08.60 y 27:53.00.",
+  "La música entra con el salto (28:46) tras ≈ 50 s casi sin ella, 11 dB por encima de la voz.",
+  "Cambio de día sin rótulo (17:00).",
+  "Total de planos: 492–507, dentro de los 490 ± 40 de antes.",
+  "Estilo vlog: en el cuerpo casi no hay texto y lo que sale mal se queda.",
+  "Al nombrar un vídeo suyo sale su captura (10:32.37 y 28:39.95).",
+  "El foco ya se puede hacer con foco.py: aquí oscurece ≈ 45–50 % (0:00.30) y ≈ 82–90 % (2:57.91 y 12:42.63), no quita el color y entra y sale por corte. Opciones «gris» y «oscuro»."
+ ],
+ "corrige": [
+  {
+   "que": "sonido del mapa",
+   "antes": "ninguno; 2:28.09 era un golpe de música",
+   "ahora": "una campanilla, la misma tres veces, al destaparse cada icono",
+   "donde": "0:51.13, 2:28.10 y 3:57.85"
+  },
+  {
+   "que": "qué acompaña el ding",
+   "antes": "la etiqueta de 229,95 $",
+   "ahora": "la caña de juguete, en «esta sí», 1 f después del corte",
+   "donde": "1:25.06; corte en 1:25.02"
+  },
+  {
+   "que": "para qué se pixela",
+   "antes": "para tapar marcas",
+   "ahora": "para guardar la sorpresa: los precios se siguen leyendo",
+   "donde": "0:24.06 y 1:25.02; iconos del mapa"
+  },
+  {
+   "que": "seguimiento",
+   "antes": "no hay textos pegados a nada",
+   "ahora": "dos etiquetas de nombre y una rueda que siguen la cabeza",
+   "donde": "3:35.42, 4:30.67 y 5:30.80"
+  },
+  {
+   "que": "tercer mapa",
+   "antes": "entra en 3:53.27",
+   "ahora": "entra en 3:54.67",
+   "donde": "plano 86"
+  },
+  {
+   "que": "altura de «10 horas»",
+   "antes": "y 24 %",
+   "ahora": "y ≈ 50 %",
+   "donde": "0:08.27"
+  },
+  {
+   "que": "entrada de «aún hay más»",
+   "antes": "de golpe",
+   "ahora": "fundido de 4 f",
+   "donde": "0:19.92 (f597–600)"
+  },
+  {
+   "que": "iconos de la lista",
+   "antes": "3–4 f, en f675, 685 y 691",
+   "ahora": "8 f con frenada, uno cada 8 f, desde f672",
+   "donde": "0:22.42–0:23.19"
+  },
+  {
+   "que": "foco de la intro",
+   "antes": "la cabaña aclarada",
+   "ahora": "además el resto baja ≈ 45–50 %",
+   "donde": "0:00.30–0:00.90"
+  },
+  {
+   "que": "golpes de zoom en todo el vídeo",
+   "antes": "0,26 por minuto (vlog.md, rh-hotel); 5 de ×3 y 1 de ×2",
+   "ahora": "29 en total, 0,94 por minuto: 15 de ×3 o más, 8 de ×2 y 6 de apoyo",
+   "donde": "14 en la parte 1 y 15 en la 2"
+  },
+  {
+   "que": "el golpe más grande",
+   "antes": "×3,13",
+   "ahora": "×4,0",
+   "donde": "10:06.34"
+  },
+  {
+   "que": "golpe en el clímax",
+   "antes": "no salía",
+   "ahora": "×2,00, 1,10 s, a oscuras",
+   "donde": "28:22.30–28:23.40"
+  },
+  {
+   "que": "pantalla de batería agotada",
+   "antes": "0,7 s",
+   "ahora": "glitch de 1,6 s y 2,93 s de negro con la pila",
+   "donde": "20:44.24–20:48.81"
+  },
+  {
+   "que": "contador de gambas",
+   "antes": "11, 10 y 5",
+   "ahora": "de 12 a 1, siete ratos y siete bajadas a la vista",
+   "donde": "12:27.41–24:53.8"
+  },
+  {
+   "que": "*rip audio*",
+   "antes": "uno",
+   "ahora": "dos",
+   "donde": "3:19.20 y 9:09.42"
+  },
+  {
+   "que": "recuperar la música tras el remate",
+   "antes": "«vuelve en el corte siguiente» (vlog.md, 8 de 15)",
+   "ahora": "en este vídeo no: se para en el golpe y vuelve entre 18 y 35 s después",
+   "donde": "13:22.03, 24:38.04, 25:40.07 y 27:12.36"
+  },
+  {
+   "que": "cortes reales por minuto",
+   "antes": "15,9 de media",
+   "ahora": "15,9–16,3 de media: la cifra vale, pero esconde dos ritmos, 21,2–21,6 en el viaje y 13,8–14,3 en la cabaña",
+   "donde": "0:00–8:50 y 8:50–31:00"
+  },
+  {
+   "que": "subtítulos",
+   "antes": "≈ 8 frases, solo el cajero",
+   "ahora": "≈ 39: cajero, Dustin, el recuerdo y él mismo con viento o en el agua",
+   "donde": "1:41–2:06, 4:26–5:01, 8:23–8:29, 18:16–20:10 y 30:08–30:16"
+  },
+  {
+   "que": "fundidos",
+   "antes": "17:42.76, 28:31.38 y 30:29.39 parecían fundidos",
+   "ahora": "cortes secos con un relámpago o una linterna",
+   "donde": "trans_00 y trans_01"
+  },
+  {
+   "que": "música",
+   "antes": "52 %",
+   "ahora": "50 % (937 s)",
+   "donde": "suma de las dos partes"
+  }
+ ],
+ "para_actualizar_en_vlog_md": [
+  {
+   "donde": "fila rh-hotel de la tabla",
+   "ahora": "punch 0,94/min (29: ×1,1–×4; 15 de ×3 o más), música 50 %, 15,9–16,3 cortes/min (21 en el viaje, 14 en la cabaña)"
+  },
+  {
+   "donde": "«de golpe al ×3 para el chiste, ≈ 1 cada 5–6 min»",
+   "ahora": "en rh-hotel, 15 en 31 min: 1 cada 2 min"
+  },
+  {
+   "donde": "«Silencio antes del remate… vuelve en el corte siguiente»",
+   "ahora": "añadir la otra forma: se para en el golpe y vuelve 18–35 s después (rh-hotel, 4 claros)"
+  },
+  {
+   "donde": "batería agotada, 0,7 s",
+   "ahora": "glitch de 1,6 s y 2,93 s de negro con pila (20:44.24–20:48.81)"
+  },
+  {
+   "donde": "«Sin cartela: la luz (plex-viaje)»",
+   "ahora": "añadir rh-hotel 28:11.02–28:20.10 y 16:59.55 → 17:00.35, con trípode fijo"
+  }
+ ],
+ "nuevo": [
+  "Rueda de carga con el sonido apagado (5:30.80).",
+  "Recuerdo en blanco y negro (8:23.70).",
+  "Corte tapado por un coche (3:46.63).",
+  "La serie del tiempo que hace, cortada en el verbo (2:18.20–2:22.28).",
+  "La música entra con una imagen concreta, no con el bloque: el ×2 (0:59.5) y la etiqueta «Dustin» (4:30.7).",
+  "Tres focos: la cabaña (0:00.30), la iguana (2:57.91) y los pelícanos (12:42.63). En los animales la elipse los sigue.",
+  "El zoom hacia el barco (19:44.75) es del móvil, en dos tirones de ×1 a ≈ ×8, no de montaje.",
+  "La música se para en el mismo corte del golpe (medido contra 294 cortes corrientes).",
+  "Tres elipsis con el trípode en el mismo sitio, una con día, atardecer y noche en 9 s.",
+  "Censo del contador con el fotograma de cada bajada.",
+  "Golpe ×4.",
+  "Chasquido con las dos capturas de YouTube (probable).",
+  "El adelanto cambia con lo que dura el recurso: 9 f en el viaje (mediana 1,5 s por plano) y 19 f en la cabaña (4,9 s).",
+  "Censo completo de planos vacíos, con lo que se dice encima de cada uno."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando el recurso dure 1–2 s, ponlo pegado al nombre (5–17 f antes). Si dura 3 s o más, mételo al empezar la frase que lo presenta (14–30 f antes).",
+   "ejemplos": [
+    "3:45.09 buzones, 9 f",
+    "6:19.15 gafas, 9 f",
+    "24:22.43 pinfish, 30 f, dura 9,3 s",
+    "18:53.20 móvil al 1 %, 14 f, dura 3,0 s"
+   ]
+  },
+  {
+   "regla": "Cuando encadenes tres o más cosas que cambian, corta en la palabra que cambia (±7 f) y deja cada una 0,5–1,6 s.",
+   "ejemplos": [
+    "2:18.20–2:22.28 lluvia y sol",
+    "1:23.52–1:25.02 «esta no, esta no, esta sí»",
+    "16:17.71–16:22.88 carteles de película"
+   ]
+  },
+  {
+   "regla": "Cuando el remate sea una mirada o una confesión, corta a la cara mucho más cerca y para la música en ese fotograma. 0,5–0,8 s si es ligero, 1–2 s si cierra. No devuelvas la música hasta que cambie el tema.",
+   "ejemplos": [
+    "6:10.84, 0,80 s",
+    "13:22.03, el fondo cae 16 dB",
+    "25:40.07, 1,13 s",
+    "24:38.04, ×2, cae 16 dB"
+   ]
+  },
+  {
+   "regla": "Cuando un plano no tenga sujeto, déjalo solo si la voz dice lo que se ve, si nadie habla y pasa algo, o si habla otra persona con subtítulo y remate. Si no, cámbialo.",
+   "ejemplos": [
+    "17:52.94 «no se ve nada», 3,0 s",
+    "17:13.00 sale de cuadro, 1,8 s",
+    "1:35.03 cajero, 22 s",
+    "en contra: 18:26.20 y 3:44.09"
+   ]
+  },
+  {
+   "regla": "Cuando algo falle, cuéntalo en 2–4 s en vez de esconderlo.",
+   "ejemplos": [
+    "3:19.20 *rip audio*, 2,5 s",
+    "9:09.42 *rip audio*, 2,1 s",
+    "20:45.88 batería, 2,9 s de negro con la voz encima"
+   ]
+  },
+  {
+   "regla": "Cuando a un plano bonito le pase algo malo, déjalo entero hasta que lo comente, aunque pasen 8 s sin voz.",
+   "ejemplos": [
+    "15:20.09–15:44.18 la caída",
+    "19:03.64–19:16.19 el viento lo saca de cuadro"
+   ]
+  },
+  {
+   "regla": "Cuando el vídeo tenga paradas o misiones, usa siempre el mismo objeto (mapa o lista), 3–5,5 s cada vez, en el cambio de plano que sigue al logro. El cambio se ve hacer: la raya tarda ≈ 12 f y sale un segundo después.",
+   "ejemplos": [
+    "mapa: 0:47.81, 2:25.91 y 3:54.67",
+    "lista: 13:50.53, 20:32.70, 27:27.31 y 30:42.74"
+   ]
+  },
+  {
+   "regla": "Cuando algo se gaste y de ello dependa el final, enseña un contador pequeño (cifra ≈ 4,5 % del alto) solo cuando baje, unos 3–5 s, y que cambie en 1 f.",
+   "ejemplos": [
+    "12:28.98, de 12 a 11",
+    "14:59.70, de 9 a 5",
+    "24:50.65, de 2 a 1"
+   ]
+  },
+  {
+   "regla": "Cuando haya que saltar de hora o de sitio, usa el mismo encuadre y corte seco: que salga de cuadro (1–2 s vacío) o que cambie la luz.",
+   "ejemplos": [
+    "8:05.69, vuelve cambiado",
+    "16:59.55 → 17:00.35, noche y mañana",
+    "17:13.00 → 17:14.80, ya en el agua",
+    "28:11.02–28:20.10, día, atardecer y noche"
+   ]
+  },
+  {
+   "regla": "Cuando aparezca un personaje, ponle el nombre pegado a la cabeza la primera vez, 1,3–2,2 s, con letra del 2–4 % del alto.",
+   "ejemplos": [
+    "3:35.42 Peliper",
+    "4:30.67 Dustin"
+   ]
+  },
+  {
+   "regla": "Cuando la música tenga que notarse, hazla entrar en el fotograma de una imagen. En el clímax, quítala ≈ 50 s antes y deja que suba por encima de la voz.",
+   "ejemplos": [
+    "0:59.5 con el ×2",
+    "4:30.7 con «Dustin»",
+    "28:46.25 con el salto: +28 dB en un cuarto de segundo"
+   ]
+  },
+  {
+   "regla": "Cuando llegues al sitio prometido, calla la voz en off 5–7 s.",
+   "ejemplos": [
+    "4:43.52–4:50.6 la cabaña crece en dos planos",
+    "5:14.28–5:19.5 habitación en silencio"
+   ]
+  }
+ ],
+ "dudas": [
+  "Claude no oye. Los efectos y los parones de música están medidos por nivel y espectro; los nombres («campanilla», «chasquido») describen lo medido. En 9:49.42 la música ya iba tan baja que no doy el parón por seguro.",
+  "La función de cada plano es criterio de quien miró cada parte: unos 14 son discutibles.",
+  "15 cortes escondidos son solo probables (4 y 11).",
+  "8:09.26: con el ×2 de la crema empieza un sonido agudo de unos 2 s. Puede ser un efecto o un cambio de la música.",
+  "0:28.5–0:29.2: ruido grave fuerte que se corta con el plano. Parece de la calle, sin confirmar.",
+  "No sé dónde está grabado el recuerdo de Dustin (8:23.70). Ese trozo no sale en otro momento del vídeo.",
+  "La transcripción oye mal varios trozos (cajero, viento). Donde hay subtítulo manda el subtítulo.",
+  "refs/estudio/_analisis/scripts/tira.py falla con el ffmpeg instalado («Unrecognized option vsync»). No lo he tocado: he usado una copia temporal con -fps_mode passthrough. Le pasará a cualquiera que lo use.",
+  "El chasquido de las capturas y el del contador en 22:18.96 son probables, no confirmados.",
+  "El contador pasa de 11 a 10 fuera de pantalla: en 13:14 ya pone 10.",
+  "El adelanto depende de qué palabra se elija: el del mar lejano (17:20.81) y el del barco (20:53.75) podrían ser mayores o menores.",
+  "No sé qué película es el clip de tiburones (16:38.06). No se debe copiar.",
+  "Buscado y no encontrado después de 8:50: otro recuerdo en blanco y negro, otra rueda de carga, etiqueta en «Pelipper» y la campanilla del mapa (no hay más mapas)."
+ ]
+}
