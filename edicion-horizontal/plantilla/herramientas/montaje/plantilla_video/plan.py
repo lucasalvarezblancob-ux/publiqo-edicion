@@ -20,6 +20,8 @@ A = "C0001"
 # {"deriva": "dentro" | "fuera"} al final: una FOTO (pasada a clip: ffmpeg -loop 1) o un plano de TRÍPODE se mueve despacio y recto,
 # hacia ese punto o al centro. Dentro = mirar a uno; fuera = el grupo, la despedida. Nunca si la cámara o lo que se ve ya se mueven.
 # {"entero": True} al final: un vertical de móvil o un 4:3 sale COMPLETO, sobre sí mismo desenfocado (si no, se recorta al centro). Sin zoom.
+# {"momento": "luego" | "antes"} al final: lo que se ve NO es de ahora («la sacaremos en un rato», «no he durado ni una ronda»). Escribe MÁS ADELANTE o ANTES en la
+# esquina mientras dura. 1–2,5 s si contesta. Mejor otro trozo de esa escena que el que sale en su sitio; un adelanto no enseña quién gana ni cómo acaba.
 # Varios planos seguidos sobre una misma voz (tráiler-resumen: 1,5-2,5 s cada uno, un animal o momento distinto por plano):
 #   ((A, "más de 100 animales", 0), [(B, 15.5, 2.0), (C, 768.0, 1.9, (1.6, 1900, 1200))])
 # Nunca de la MISMA toma que la frase que tapa ni un trozo que ya sale: paso3 se para con REPETIDO (REPETIR_OK si es a propósito).

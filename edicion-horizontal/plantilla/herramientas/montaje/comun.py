@@ -459,6 +459,9 @@ def caja_texto(it, f=None):
         w = max([n * fs * 0.78 * H / W] + [len(l) * fs * 0.4 * 0.72 * H / W for l in ls]); h = fs * (1.0 + 0.04 + 0.4 * len(ls))
         e = it.get("esquina", "si"); x0 = 0.02 if e[1] == "i" else 0.98 - w; y0 = 0.03 if e[0] == "s" else 0.97 - h
         return [(x0, y0, x0 + w, y0 + h)]
+    if t == "momento":           # Juego.tsx Momento: una línea arriba a la izquierda, con los márgenes del marcador
+        fs = 0.08 * H; w = ancho_real(s("txt"), fs, "Montserrat"); w = len(s("txt")) * fs * 0.8 if w is None else w
+        return [(0.02, 0.03, 0.02 + w / W, 0.03 + fs / H)]
     if t in ("lista", "vidas"):      # Juego.tsx: en una esquina (MARGEN 0,045 del alto)
         e = it.get("esquina", {"lista": "ii", "vidas": "ii"}[t]); m = 0.045
         if t == "lista" and it.get("estilo") != "panel":      # tarjeta de Notas (Juego.tsx Lista): 3 % izq., 4,9 % abajo

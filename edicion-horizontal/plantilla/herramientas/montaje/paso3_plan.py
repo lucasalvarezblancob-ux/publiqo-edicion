@@ -81,6 +81,7 @@ L = Linea(); P, W, M = L.piezas, L.palabras, L.marcas
 
 
 ELIMINADO_CARA = ajuste("ELIMINADO_CARA", True)      # G015: la X sigue la cara mirándola en cada fotograma; False = como antes (parte de la mediana)
+MOMENTO_BORDES = ajuste("MOMENTO_BORDES", 0)      # cuánto se oscurecen los bordes bajo MÁS ADELANTE / ANTES (0,45 = como en las refs). 0 = nada: la viñeta está en la lista de lo que no se toca sin pedirlo
 CARTELA_DIA_ALTO = ajuste("CARTELA_DIA_ALTO", 0.04)   # G016: mayúsculas de la cartela de día (CARTELAS_DIA), en partes del alto; 0.022 = como antes (en el móvil no se leía)
 
 
@@ -436,17 +437,22 @@ for a, seg, *op in ZOOM_REMATE:
 #                   mueve así, con el mismo recorrido dure lo que dure (×1,04–1,08): dentro, mirar a uno; fuera, el grupo o la despedida.
 #   …, {"entero": True}) en el mismo sitio: un clip que no es 16:9 (vertical de móvil, 4:3) sale completo sobre su propio desenfoque
 #                   (dinamica.al_lienzo), sin zoom y sin partirse. Sin pedirlo se recorta al centro: de un 9:16 queda menos de un tercio.
+#   …, {"momento": "luego" | "antes"}) al final del recurso (de una lista, detrás de la lista): lo que se ve NO es de ahora. Pone MÁS ADELANTE o ANTES
+#                   (COMING UP / EARLIER en inglés) arriba a la izquierda, de corte a corte y sin sonido; "texto": otra palabra («AYER», otro idioma).
+#                   Mejor otro trozo de esa escena; si es el mismo que sale en su sitio, REPETIR_OK. Un adelanto no enseña quién gana ni cómo acaba.
 nb = 0; _caras = Caras(TRABAJO); _entradas = []   # (frame, clip) de cada BROLL, para AVISO ENTRADA
 RECURSO_PARTE = ajuste("RECURSO_PARTE", 3.2) or 1e9      # segundos; 0 = nunca
 _suena = {L.ancla(a): [None if not op or op[0] is None else -abs(op[0]), op[1] if len(op) > 1 else ""] for a, *op in SUENA}      # frame del ancla → [dB bajo la voz (None: los de serie), por qué vale]
 def pegar(f):   # nada de planos de un puñado de frames: el recurso se pega al corte más cercano
     cs = [v["o"] for v in vid] + [L.total]; c_ = min(cs, key=lambda x: abs(x - f)); return c_ if abs(c_ - f) <= F(0.48) else f
 DERIVA = ajuste("DERIVA", (1.04, 1.05, 1.06))      # recorrido de la deriva: hasta 2,5 s, hasta 3,5 s y más largo
-def extras(q):   # separa lo que va entre llaves de lo demás que lleva un recurso: (lo demás, "dentro" | "fuera" | None, ¿entero?)
-    d = [x for x in q if isinstance(x, dict)]; j = [par for x in d for par in x.items()]
-    if d and (not j or len(j) > len(dict(j)) or any(par not in (("deriva", "dentro"), ("deriva", "fuera"), ("entero", True)) for par in j)):
-        raise SystemExit(f'BROLL: {d} no vale: {{"deriva": "dentro"}}, {{"deriva": "fuera"}} o {{"entero": True}}, una vez y al final del recurso')
-    return [x for x in q if not isinstance(x, dict)], dict(j).get("deriva"), "entero" in dict(j)
+MOMENTOS = {"luego": {"es": "MÁS ADELANTE", "en": "COMING UP"}, "antes": {"es": "ANTES", "en": "EARLIER"}}
+def extras(q):   # separa lo que va entre llaves de lo demás que lleva un recurso: (lo demás, "dentro" | "fuera" | None, ¿entero?, ("luego" | "antes", palabra) | None)
+    d = [x for x in q if isinstance(x, dict)]; j = [par for x in d for par in x.items()]; o = dict(j); m, txt = o.get("momento"), o.get("texto")
+    if d and (not j or len(j) > len(o) or any(par not in (("deriva", "dentro"), ("deriva", "fuera"), ("entero", True), ("momento", "luego"), ("momento", "antes")) for par in j if par[0] != "texto") or "texto" in o and not (m and txt)):
+        raise SystemExit(f'BROLL: {d} no vale: {{"deriva": "dentro"}}, {{"deriva": "fuera"}}, {{"entero": True}} o {{"momento": "luego" | "antes"}} (con "texto" si va otra palabra), una vez y al final del recurso')
+    if m and not (txt or MOMENTOS[m].get(IDIOMA or "es")): raise SystemExit(f'BROLL: no sé decir «{MOMENTOS[m]["es"]}» en «{IDIOMA}»: ponlo tú, {{"momento": "{m}", "texto": "…"}}')
+    return [x for x in q if not isinstance(x, dict)], o.get("deriva"), "entero" in o, (m, (txt or MOMENTOS[m][IDIOMA or "es"]).upper()) if m else None
 def entera(c, zz, f):   # lo que lleva de más un plano «entero»; nada si el clip ya tiene la forma del lienzo
     w, h = medidas(c)
     if abs(w / h - AW / AH) <= 0.01 * AW / AH: print(f"entero: {c} ya es {w}x{h}, sale igual sin pedirlo"); return {}
@@ -458,9 +464,10 @@ def derivar(v, de, zz):   # el punto (cx, cy) se queda donde está en pantalla: 
     zs = [z, round(z * DERIVA[(v["n"] > F(2.5)) + (v["n"] > F(3.5))], 4)]; z0, z1 = zs if de == "dentro" else zs[::-1]
     return {**v, "z0": z0, "z1": z1, "cx": cx, "cy": cy, "ax": (cx * z - x) / AW, "ay": (cy * z - y) / AH}
 for b_ in BROLL:
-    b_, der, ent = extras(b_); a = b_[0]; f0 = L.ancla(a); sync = None; oye = _suena.pop(f0, None)
+    b_, der, ent, mom = extras(b_); a = b_[0]; f0 = L.ancla(a); sync = None; oye = _suena.pop(f0, None)
     if (der or ent) and (isinstance(b_[1], list) or b_[1].startswith("@sync:")): raise SystemExit(f"BROLL en {f0 / FPS:.1f} s: {'la deriva' if der else '«entero»'} va dentro de cada plano de la lista, y nunca en un @sync (es quien habla)")
     if isinstance(b_[1], str) and b_[1].startswith("@sync:"):
+        if mom: raise SystemExit(f"BROLL en {f0 / FPS:.1f} s: un @sync es el mismo instante que la voz: no lleva «momento»")
         sync = b_[1][6:]
         if sync not in SINCRO: raise SystemExit(f"BROLL {b_[1]}: falta {sync!r} en SINCRO de proyecto.py (mídelo con sincro.py)")
         zsync = float(b_[3]) if len(b_) > 3 and b_[3] else 1.9
@@ -487,12 +494,13 @@ for b_ in BROLL:
         if not cara: print(f"AVISO SYNC: @sync:{sync} en {f0 / FPS:.1f} s: sin cara detectada en {sync} {t:.1f} s; encuadre arriba al centro (míralo en hoja_recursos.py)")
     cortar(f0); cortar(f1); _entradas.append((f0, fuentes[0][0] if fuentes else c))
     i0 = next(i for i, v in enumerate(vid) if v["o"] == f0); i1 = next((i for i, v in enumerate(vid) if v["o"] == f1), len(vid))
-    n = f1 - f0; base = {"speed": 1.0, "b": 1, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": 0.5, **({} if oye is None else {"suena": oye})}
+    n = f1 - f0; base = {"speed": 1.0, "b": 1, "t": 0, "cx": None, "cy": None, "ax": 0.5, "ay": 0.5, **({} if oye is None else {"suena": oye}), **({"momento": mom} if mom else {})}
     if ent: base.update(entera(c, zz, f0))
     if fuentes:     # montaje: cada plano su duración; el último se ajusta a lo que queda
         nuevos = []; o = f0
         for k, (c, t, d, *zz) in enumerate(fuentes):
-            m = (f1 - o) if k == len(fuentes) - 1 else F(d); zz, de, en = extras(zz)
+            m = (f1 - o) if k == len(fuentes) - 1 else F(d); zz, de, en, mo = extras(zz)
+            if mo: raise SystemExit(f"BROLL en {f0 / FPS:.1f} s: «momento» va detrás de la lista, para todos sus planos")
             z = zz[0] if zz and zz[0][0] else None
             nuevos.append(derivar({**base, **(entera(c, zz, o) if en else {}), "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}, de, zz)); o += m
     elif zz and zz[0][0]: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": zz[0][0], "z1": zz[0][0], "cx": zz[0][1], "cy": zz[0][2]}, der, zz)]   # zoom al sujeto
@@ -585,6 +593,24 @@ for a, seg, *op in APARTES:
     for v in vid:
         if v["o"] < f1 and v["o"] + v["n"] > f0: v.setdefault("aparte", []).append([max(f0 - v["o"], 0), min(f1 - v["o"], v["n"]), 0 if o["look"] == "bn" else 0.2])
 if len(_apartes) > 3: print(f"AVISO APARTE: hay {len(_apartes)}; más de 2–3 por vídeo cansan: quédate con los mejores")
+# ---- lo que no es de ahora (BROLL con "momento"): la palabra, mientras se ve ----
+# La regla («material fuera de su sitio, siempre marcado») estaba sin pieza. En 4 retos de 2 canales la palabra va siempre arriba a la izquierda, entra y sale
+# con el corte y sin sonido (_repaso/NOTAS_reto.md, 2026-12-25). Se mira al final, con todo pegado: si otro recurso lo tapa a medias, la palabra se va con él.
+_mom = []; en_mom = lambda f: any(x["f0"] <= f < x["f1"] for x in _mom)
+for v in vid:
+    m = v.pop("momento", None)
+    if m and _mom and _mom[-1]["f1"] == v["o"] and _mom[-1]["m"] == m: _mom[-1]["f1"] += v["n"]      # dos seguidos con la misma palabra: una sola
+    elif m: _mom.append({"f0": v["o"], "f1": v["o"] + v["n"], "m": m})
+for x in _mom:
+    f0, f1, (m, txt) = x["f0"], x["f1"], x["m"]; mm = f"{int(f0 / FPS // 60)}:{f0 / FPS % 60:04.1f}"
+    items.append({"t": "momento", "f0": f0, "f1": f1, "txt": txt, **({"bordes": MOMENTO_BORDES} if MOMENTO_BORDES else {})}); print(f"momento {mm}, {(f1 - f0) / FPS:.1f} s: {txt}")
+    dicho = max((w for w in W if (w["o0"] + w["o1"]) / 2 <= f0), key=lambda w: w["o1"], default=None)      # lo último que se ha dicho antes del plano
+    if f1 - f0 < F(0.8): print(f"AVISO MOMENTO: «{txt}» en {mm} dura {(f1 - f0) / FPS:.1f} s: menos de 0,8 s no se lee")
+    if f1 - f0 > F(2.5) and dicho and dicho["w"].rstrip().endswith("?") and f0 - dicho["o1"] < F(1): print(f"AVISO MOMENTO: el plano de {mm} contesta a una pregunta y dura {(f1 - f0) / FPS:.1f} s: como respuesta, 1–2,5 s")
+    for c in sorted({v["clip"] for v in vid if f0 <= v["o"] < f1}):
+        sale = [v["o"] for v in vid if v["clip"] == c and v["o"] >= M.get("cuerpo", 0) and not en_mom(v["o"])]      # el tráiler no cuenta: enseña de todo
+        if m == "luego" and not any(o > f0 for o in sale): print(f"AVISO MOMENTO: en {mm} se adelanta {c}, que no sale después: lo que se adelanta tiene que llegar (si llega con otra toma, vale)")
+        if m == "antes" and sale and min(sale) > f0: print(f"AVISO MOMENTO: {c} va de «antes» en {mm}, y en el montaje sale después: ¿es un «luego»?")
 # ---- ningún tramo de bruto sale dos veces (ni en el cuerpo ni dentro del tráiler) ----
 # Lucas, 2026-11-17 (alimentacion): «22:55–23:03 repites el mismo clip dos veces» y «se repite el clip de la terrapene en
 # la intro». Causa: un V(…) de acción (los grillos) y la frase de después eran el mismo trozo de bruto: el pista de T(…)
@@ -789,6 +815,8 @@ for a, d, hasta, *op in MARCADORES:
         o["valores"] = vs; hasta = vs[-1][1]
         print(f"contador {_mm(f0)}–{_mm(f1)}: {vs[0][1]}" + "".join(f" → {val} ({_mm(f0 + k)}{', en el corte' if f0 + k in _visto else ''})" for k, val in vs[1:]))
     items.append({"t": "marcador", "f0": f0, "f1": f1, "hasta": hasta, "idioma": IDIOMA, **o})
+for it in items:      # el número de ahora no va sobre lo de antes ni lo de luego: se quita con el corte y vuelve igual (JJW y MrBeast)
+    if it["t"] == "marcador" and (q := [[x["f0"] - it["f0"], x["f1"] - it["f0"]] for x in _mom if x["f0"] < it["f1"] and x["f1"] > it["f0"]]): it["oculto"] = q
 for a, d, *op in BARRAS:
     f0 = L.ancla(a); items.append({"t": "barra", "f0": f0, "f1": f0 + F(d), **(op[0] if op else {})})
 for a, d, lis, *op in LISTAS:
@@ -897,6 +925,7 @@ for i, x in enumerate(_vis):
     for y in _vis[i + 1:]:
         if not (x["f0"] < y["f1"] and y["f0"] < x["f1"]): continue
         if x["t"] in ("mapa", "titulo") and y["t"] in ("mapa", "titulo"): continue     # a pantalla completa: el segundo sustituye al primero (mapas encadenados)
+        if {x["t"], y["t"]} == {"momento", "marcador"}: continue      # el marcador se quita mientras (`oculto`)
         # los rótulos con flecha se mueven: se comparan instante a instante (5 muestras del tiempo en que coinciden)
         a0, a1 = max(x["f0"], y["f0"]), min(x["f1"], y["f1"])
         _ms = [a0 + (a1 - a0) * k // 4 for k in range(5)] if "trk" in (x["t"], y["t"]) else [None]

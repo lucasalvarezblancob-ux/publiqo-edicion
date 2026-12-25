@@ -193,7 +193,7 @@ if __name__ == "__main__":
         if t == "vidas": return [int(it["pierde_en"])] if it.get("pierde_en") is not None else []
         if t == "boton": return [round(c / it["caja"]["fps"] / float(it.get("vel", 1)) * FPS) for c in it["caja"].get("clics", [])]
         if t == "contador": return [int(it.get("dur_f", 28))]
-        if it.get("valores"): return [k for (_, a), (k, b) in zip(it["valores"], it["valores"][1:]) if abs(b - a) > 1]      # el contador que salta: solo donde se SALTA números; de uno en uno sería un metrónomo
+        if it.get("valores"): return [k for (_, a), (k, b) in zip(it["valores"], it["valores"][1:]) if abs(b - a) > 1 and not any(x <= k < y for x, y in it.get("oculto", []))]      # el contador que salta: solo donde se SALTA números; de uno en uno sería un metrónomo
         if t == "marcador": return [0] if it.get("desde") is not None and it.get("desde") != it.get("hasta") else []
         return [0]
 

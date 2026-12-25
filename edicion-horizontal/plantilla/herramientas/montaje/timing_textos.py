@@ -24,7 +24,7 @@ from comun import CAPAS_JSON, FPS, TRABAJO, ajuste, norm, texto_dicho
 import plan as _plan
 
 RET = getattr(_plan, "RETARDO_TEXTO", {})
-SIN_VOZ = {"seccion", "mapa", "titulo", "logo_intro", "boton", "trk"}       # cuelgan de marcas o de la imagen, no de una palabra
+SIN_VOZ = {"seccion", "mapa", "titulo", "logo_intro", "boton", "trk", "momento"}       # cuelgan de marcas o de la imagen, no de una palabra
 args = [a for a in sys.argv[1:] if not a.startswith("--")]; todo = "--todo" in sys.argv or bool(args)
 L = json.load(open(f"{TRABAJO}/linea.json", encoding="utf-8")); W = L["palabras"]
 C = sorted(json.load(open(CAPAS_JSON, encoding="utf-8"))["items"], key=lambda i: i["f0"])
