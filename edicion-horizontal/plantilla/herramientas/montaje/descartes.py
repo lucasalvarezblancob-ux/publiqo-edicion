@@ -76,8 +76,9 @@ for f in sorted(glob.glob(f"{ANALISIS}/visual/*.json")):
     for r in d.get("mejores_recursos", []):
         if solape(c, r["t0"], r["t1"]) < 0.3: lin.append(f"- **MEJOR RECURSO sin usar** {mmss(r['t0'])}–{mmss(r['t1'])} · {r.get('que', '')} · para: {r.get('para', '')}")
     for r in d.get("tramos", []):
-        if r.get("recurso", 0) >= 2 and solape(c, r["t0"], r["t1"]) < 0.3:
-            lin.append(f"- tramo con nota {r['recurso']} sin usar {mmss(r['t0'])}–{mmss(r['t1'])} · [{r.get('tipo', '')}] {r.get('que', '')}" + (f" · dice: {r['dice']}" if r.get("dice") else ""))
+        # con `aporta` en el registro: lo gracioso sale tenga la nota que tenga, y lo que no aporta nada no sale
+        if (r.get("recurso", 0) >= 2 or r.get("aporta") == "gracia") and r.get("aporta") != "nada" and solape(c, r["t0"], r["t1"]) < 0.3:
+            lin.append(f"- tramo con nota {r.get('recurso', 0)} sin usar {mmss(r['t0'])}–{mmss(r['t1'])} · [{r.get('aporta') or r.get('tipo', '')}] {r.get('que', '')}" + (f" · dice: {r['dice']}" if r.get("dice") else ""))
     if lin: out.append(f"\n## {os.path.basename(f)}\n"); out += lin
 
 open(f"{TRABAJO}/descartes.md", "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")

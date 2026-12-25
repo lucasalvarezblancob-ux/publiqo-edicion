@@ -40,6 +40,8 @@ DETALLE = set()      # rótulos de TRK ("GRANDE") tras los que se cierra x1,6 so
 FALLOS = []          # [(ancla de inicio, ancla de fin)], p. ej. [(((A, "Uy", -1), -0.3), (A, "Hemos vuelto", -1))]
 REPETIR_OK = []      # [(clip, segundo)]: tramos de bruto que salen dos veces A PROPÓSITO
 REPETIR_CLIP_OK = []  # [(clip, "por qué")]: estilo documental, clips de recurso que salen 2+ veces porque no hay más
+VACIOS_OK = {}       # {"m:ss": "por qué"} o {(clip, segundo): "por qué"}: planos sin nada que ver que se quedan A PROPÓSITO, siempre con motivo
+                     # {("@tour", "@tour_fin"): "enseña la casa"}: de un ancla a otra, el sitio es el tema (planos_vacios.py)
 
 # ---- Mapa de satélite a pantalla completa: (ancla, duración s, [regiones encendidas], la que se presenta). Regiones: Capas.tsx
 MAPAS = []
