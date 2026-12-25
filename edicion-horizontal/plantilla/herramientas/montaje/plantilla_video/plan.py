@@ -71,6 +71,8 @@ FOCOS = []           # [(clip, t0, t1 del bruto, [cx, cy, rx, ry] del sujeto en 
 
 # ---- Dinamismo (los cortes de escala alternos los pone solo dinamica.py; aquí va lo que se elige a mano)
 FUERTES = []         # (clip, "frase", n): punch-in de golpe x1,65 a la cara mientras dura la frase. 1-2 por minuto.
+REACCIONES = []      # (ancla, segundos[, {"cx": 0.62, "cy": 0.4}]): golpe a la cara que CALLA (escucha, se ríe, se queda muda), sin frase y también en
+#                    # una pieza V. 0,5-1,6 s. cx, cy, solo si hay varias caras (paso3 dice dónde están). No en un momento serio.
 ENTRADAS = []        # (clip, "frase", n, escala): zoom-in animado rápido con frenada («mira», el nombre del animal, el remate). Pocos.
 DATOS = []           # (ancla de frase, "CIFRA", "qué es", duración mínima s): cifra junto a la cara, en el instante en que se dice
 GOLPES = []          # (ancla, duración s, "PALABRA|SEGUNDA LÍNEA"[, {"y": 0.62}]): palabra-golpe grande abajo (o más arriba, si abajo está lo que se enseña)

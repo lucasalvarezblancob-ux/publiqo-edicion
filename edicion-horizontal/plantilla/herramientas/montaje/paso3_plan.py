@@ -38,6 +38,9 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
   ELIMINADOS X roja: [(ancla, segundos, {x: 0.5, y: 0.5, tam: 0.42})]
   VAIVENES   zoom de vaivén sobre quien remata (Plex 2025): [(ancla, {z: 1.26, ent: 8, aguanta: 35, sal: 8})], ~1/min
   ZOOM_REMATE zoom lento hacia un remate: [(ancla_del_remate, segundos_antes, {vel: 0.04})] (+4 %/s; vuelve en el corte)
+  REACCIONES golpe de zoom a la cara que CALLA (escucha, se ríe, se queda muda), sin frase y también en una pieza V: [(ancla, segundos,
+            {cx, cy, z: 1.65}?)]; 0,5–1,6 s, mudo, entra y sale por corte. cx, cy: esa cara, en px del lienzo o de 0 a 1; solo
+            hacen falta si hay varias (si faltan, paso3 dice dónde está cada una). No en un momento serio. z, como mucho 1,8
   Lo que suena es el CAMBIO (casilla, vida, X): {"snd": ["ping", 0.25], "snd_en": 40} en la pieza (snd_en = fotogramas
   desde su entrada; el mismo que su `marca` o `pierde_en`).
   VACIOS     vacío antes del golpe, sin voz ni música (≤ 4 s; estilos reto/vlog): [(ancla_del_golpe, segundos)] (paso6_musica.py)
@@ -50,7 +53,7 @@ import json, os, subprocess, sys
 import numpy as np, cv2
 from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_texto, cruce, fuera, marca, medidas, palabras, texto_dicho
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
-from dinamica import Caras, Z_FUERTE, encuadre, planos_de_voz
+from dinamica import CARA_MAX, CARA_Y, Caras, Z_FUERTE, contener, encuadre, planos_de_voz
 
 g = lambda n, d: getattr(plan, n, d)
 BROLL, TRK, DETALLE, MAPAS, SUBS = g("BROLL", []), g("TRK", []), set(g("DETALLE", ())), g("MAPAS", []), g("SUBS", [])
@@ -59,28 +62,49 @@ TITULO, SUSCRIBE, BOTONES, PROPIOS = g("TITULO", None), g("SUSCRIBE", None), g("
 FALLOS, REPETIR_OK, SUENA = g("FALLOS", []), g("REPETIR_OK", []), g("SUENA", [])
 PARTIDAS, MAQUINA, CONTADORES, CARTELAS_DIA, OSCURECER = g("PARTIDAS", []), g("MAQUINA", []), g("CONTADORES", []), g("CARTELAS_DIA", []), g("OSCURECER", [])
 DESTELLOS, MARCADORES, BARRAS, LISTAS, VIDAS, ELIMINADOS = (g(k, []) for k in ("DESTELLOS", "MARCADORES", "BARRAS", "LISTAS", "VIDAS", "ELIMINADOS"))
-VAIVENES, ZOOM_REMATE = g("VAIVENES", []), g("ZOOM_REMATE", [])
+VAIVENES, ZOOM_REMATE, REACCIONES = g("VAIVENES", []), g("ZOOM_REMATE", []), g("REACCIONES", [])
 L = Linea(); P, W, M = L.piezas, L.palabras, L.marcas
 
 
 ELIMINADO_CARA = ajuste("ELIMINADO_CARA", True)      # G015: la X sigue la cara mirándola en cada fotograma; False = como antes (parte de la mediana)
 
 
+def _detectar(c, t0, t1):
+    """(k, [caras de cada fotograma de [t0, t1) del bruto]): lo que ve el detector a 640 px de ancho; k lo pasa a px del lienzo."""
+    n = round((t1 - t0) * FPS); w = 640; h = 2 * round(w * AH / AW / 2)
+    det = cv2.FaceDetectorYN.create(f"{os.path.dirname(AQUI)}/modelos/face_detection_yunet_2023mar.onnx", "", (w, h), 0.6, 0.3, 50)
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{t0}", "-i", bruto(c), "-frames:v", str(n), "-vf", f"fps={FPS},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    return AW / w, [[] if cs is None else cs for cs in (det.detect(im)[1] for im in np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3))]
+
+
 def cara_fotogramas(c, t0, t1, caja):
     """[x, y] de la cara en cada fotograma de [t0, t1) del bruto, en px del lienzo; None si se ve en menos del 60 %. `caja`: (x, y, medio
     ancho) de por dónde anda. seguir() arranca en esa mediana: con la cámara moviéndose, la X
     entraba 3 puntos a la derecha y 8 por debajo de su sitio y tardaba casi 2 s en llegar (casa-creadores 7:35, 2026-12-24)."""
-    n = round((t1 - t0) * FPS); w = 640; h = 2 * round(w * AH / AW / 2); k = AW / w; x, y, ancho = caja[0] / k, caja[1] / k, caja[2] * 2 / k
-    det = cv2.FaceDetectorYN.create(f"{os.path.dirname(AQUI)}/modelos/face_detection_yunet_2023mar.onnx", "", (w, h), 0.6, 0.3, 50)
-    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{t0}", "-i", bruto(c), "-frames:v", str(n), "-vf", f"fps={FPS},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
-    fr = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3); ve = {}
-    for i, im in enumerate(fr):
-        _, cs = det.detect(im)
-        for r in sorted(cs if cs is not None else [], key=lambda r: np.hypot(r[0] + r[2] / 2 - x, r[1] + r[3] / 2 - y))[:1]:
+    k, fr = _detectar(c, t0, t1); x, y, ancho = caja[0] / k, caja[1] / k, caja[2] * 2 / k; ve = {}
+    for i, cs in enumerate(fr):
+        for r in sorted(cs, key=lambda r: np.hypot(r[0] + r[2] / 2 - x, r[1] + r[3] / 2 - y))[:1]:
             if np.hypot(r[0] + r[2] / 2 - x, r[1] + r[3] / 2 - y) < (1.0 if ve else 3.0) * ancho * (1 + 0.2 * (i - max(ve, default=i))):      # más lejos es otra persona
                 x, y, ancho = float(r[0] + r[2] / 2), float(r[1] + r[3] / 2), float(r[2]); ve[i] = (x * k, y * k)
     if len(ve) < 0.6 * max(len(fr), 1): return None
     q = sorted(ve); return [[float(np.interp(i, q, [ve[j][e] for j in q])) for e in (0, 1)] for i in range(len(fr))]
+
+
+def caras_tramo(c, t0, t1):
+    """Cada cara que se ve en [t0, t1) del bruto, mirándola en todos sus fotogramas: lo mismo que da Caras.en, de mayor a menor. Caras solo
+    guarda la más grande de cada muestra, que suele ser la de quien habla."""
+    k, fr = _detectar(c, t0, t1); hilos = []
+    for i, cs in enumerate(fr):
+        for r in cs:
+            x, y, w = float(r[0] + r[2] / 2) * k, float(r[1] + r[3] / 2) * k, float(r[2]) * k
+            h = min((h for h in hilos if h[-1][0] < i), key=lambda h: np.hypot(h[-1][1] - x, h[-1][2] - y), default=None)
+            if h and np.hypot(h[-1][1] - x, h[-1][2] - y) < 0.8 * w * (1 + 0.1 * (i - h[-1][0])): h.append((i, x, y, w))      # más lejos es otra persona
+            else: hilos.append([(i, x, y, w)])
+    r = []
+    for h in hilos:
+        _, x, y, w = np.array(h).T
+        r.append({"cx": float(np.median(x)), "cy": float(np.median(y)), "w": float(np.median(w)), "wmax": float(w.max()), "x0": float(x.min()), "x1": float(x.max()), "y0": float(y.min()), "y1": float(y.max()), "cob": len(h) / len(fr)})
+    return sorted((c_ for c_ in r if c_["cob"] >= 0.6), key=lambda c_: -c_["w"])
 
 
 def src2out(c, t):
@@ -193,11 +217,64 @@ vid = planos_de_voz(P, W, _CARAS, esp, L.secciones, oidas=lambda c: palabras(c) 
 for v in vid:      # y el plano que solo pisa un trozo del bloque (el deslizamiento empieza 0,4 s antes del ancla, en la frase anterior): entero a ×1,0
     if not v["b"] and any(a < v["o"] + v["n"] and b > v["o"] for a, b in _FIJOS) and ("esp" not in v or esp[v["esp"]].get("motion")):
         v.update(z0=1.0, z1=1.0, t=0, quieto=True)
-# ---- zoom de vaivén y zoom lento hacia un remate (dinamica.filtro_zoom, "anim"): solo si el plan.py los pide ----
 def _plano(fr): return next((v for v in vid if v["o"] <= fr < v["o"] + v["n"]), None)
+def cortar(f):   # parte el plano que contiene el frame f
+    for i, v in enumerate(vid):
+        if v["o"] < f < v["o"] + v["n"]:
+            k = f - v["o"]; b = dict(v); b["in"] = v["in"] + round(k * v["speed"]); b["n"] = v["n"] - k; b["o"] = f
+            if b.get("t"): b["z0"] = b["z1"]; b["t"] = 0
+            elif v["z0"] != v["z1"]: b["z0"] = v["z1"] = v["z0"] + (v["z1"] - v["z0"]) * k / v["n"]      # un recurso con deriva: cada trozo, su parte del camino
+            v["n"] = k
+            vid.insert(i + 1, b); return
+
+
+# ---- golpe a la cara que CALLA (REACCIONES): a escala fija, de corte a corte, sobre lo que se ve en ese momento ----
+# FUERTES pide una frase, y en una pieza V sin charla ni se mira. En 10–11 de las 15 refs de vlog (6 canales) el golpe va también a quien escucha
+# o se queda mudo: 0,5–1,6 s y vuelta a ×1,0 (_repaso/NOTAS_vlog.md § 6, 2026-12-25). Va antes que los vaivenes y los recursos, que mandan sobre él.
+_f_mir = f"{TRABAJO}/reacciones.json"; _miradas = json.load(open(_f_mir)) if REACCIONES and os.path.exists(_f_mir) else {}
+def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None):
+    """Pone el golpe k en f0. Devuelve por qué no se puede, o None si ha quedado puesto."""
+    v = _plano(f0); golpe = "ya hay un golpe, una cifra o un rótulo pegado al sujeto"
+    if v is None: return "ahí no hay plano"
+    if v.get("quieto"): return "el presentador va en tarjeta o en pantalla partida"
+    if "esp" in v or v.get("reac"): return golpe
+    if v.get("t") and f0 < v["o"] + v["t"]: return "el plano se está abriendo todavía (principio de capítulo): ánclala después"
+    i = j = vid.index(v); libre = lambda x: "esp" not in x and not x.get("reac") and not x.get("t")
+    while j + 1 < len(vid) and libre(vid[j + 1]) and vid[j + 1]["clip"] == v["clip"] and vid[j + 1]["speed"] == v["speed"] and abs(vid[j]["in"] + vid[j]["n"] * v["speed"] - vid[j + 1]["in"]) <= 1: j += 1      # la misma toma sigue tras un corte de escala
+    if f0 - v["o"] < F(0.32): f0 = v["o"]      # ni antes ni después queda un plano de un puñado de fotogramas
+    f1 = min(f0 + F(seg), vid[j]["o"] + vid[j]["n"]); u = _plano(f1 - 1)
+    if u["o"] + u["n"] - f1 < F(0.32): f1 = u["o"] + u["n"]
+    if f1 - f0 < F(0.5): return f"el plano se acaba {f1 - f0} fotogramas después: ánclala antes"
+    if any(it["f0"] < f1 and it["f1"] > f0 for it in items): return golpe      # aquí solo hay rótulos con seguimiento
+    for x in ([vid[i - 1]] if i and f0 == v["o"] else []) + [x for x in vid if x["o"] == f1]:
+        if x["clip"] == v["clip"] and x["z1"] > 1.01 and not libre(x): return "va pegada a otro golpe: entre dos se vuelve a ×1,0"
+    t = (v["in"] + (f0 - v["o"]) * v["speed"]) / FPS; d = (f1 - f0) * v["speed"] / FPS; q = f"{v['clip']} {t:.3f} {d:.3f}"
+    if q not in _miradas:      # leer el bruto tarda de 5 a 30 s por golpe en 4K: lo mirado se guarda para la próxima vez
+        _miradas[q] = caras_tramo(v["clip"], t, t + d); json.dump(_miradas, open(_f_mir, "w"))
+    cs = _miradas[q]
+    if cx is None:      # con varias no se adivina: el programa no sabe quién habla
+        cs = [c for c in cs if c["w"] >= 0.03 * AW]      # más pequeña, ni con el golpe se le ve el gesto
+        if len(cs) > 1: return f"hay {len(cs)} caras; di cuál: " + " · ".join(f'{{"cx": {c["cx"]:.0f}, "cy": {c["cy"]:.0f}}}' for c in cs)
+        if not cs or cs[0]["cob"] < 0.85: return f"la cara {'se ve a ratos' if cs else 'no se ve'}: pon cx, cy o elige otro momento"
+        cara = cs[0]
+    else:
+        if max(cx, cy) <= 1: cx, cy = cx * AW, cy * AH
+        cara = next((c for c in sorted(cs, key=lambda c: np.hypot(c["cx"] - cx, c["cy"] - cy)) if np.hypot(c["cx"] - cx, c["cy"] - cy) < 1.5 * c["w"] and c["cob"] >= 0.85), None)
+    m = {**v, "o": f0, "n": f1 - f0, "in": v["in"] + round((f0 - v["o"]) * v["speed"]), "t": 0, "ax": 0.5, "ay": CARA_Y, "reac": k}
+    pide = min(z, Z_FUERTE); z = min(z, 1.8, CARA_MAX * AW / cara["w"] if cara else 1.8); m.update(z0=z, z1=z, cx=cara["cx"] if cara else cx, cy=cara["cy"] if cara else cy)
+    if cara: contener(m, cara)
+    else: m["ay"] = 0.5; print(f"AVISO REACCIÓN: en {f0 / FPS:.1f} s no se le sigue la cara (de perfil, tapada): el golpe va fijo al punto dado; míralo con ver.py al principio y al final")
+    if m["z1"] < 1 + (pide - 1) / 2: return f"la cara ya es grande, se mueve o está en un borde: solo cabe ×{m['z1']:g}"
+    w, h = medidas(v["clip"]); real = min(h, w * AH / AW) / m["z1"]      # 916 líneas (2,7K a ×1,65) se ven tan limpias como 1200 (4K a ×1,8); un 1080p a ×1,65 se queda en 654
+    if real < 720: print(f"AVISO REACCIÓN: en {f0 / FPS:.1f} s el golpe ×{m['z1']:g} deja {real:.0f} líneas del bruto: se verá blando; baja z")
+    cortar(f0); cortar(f1); a = next(i for i, x in enumerate(vid) if x["o"] == f0); b = next((i for i, x in enumerate(vid) if x["o"] == f1), len(vid)); vid[a:b] = [m]
+    for x in vid[max(a - 1, 0):a] + vid[a + 1:a + 2]:      # G002: antes y después, la misma toma a ×1,0
+        if x["clip"] == m["clip"] and libre(x): x.update(z0=1.0, z1=1.0)
+_reac = [(L.ancla(a), reaccion(k, L.ancla(a), seg, **(op[0] if op else {}))) for k, (a, seg, *op) in enumerate(REACCIONES, 1)]
+# ---- zoom de vaivén y zoom lento hacia un remate (dinamica.filtro_zoom, "anim"): solo si el plan.py los pide ----
 for a, *op in VAIVENES:
     fr = L.ancla(a); v = _plano(fr); o = {"z": 1.26, "ent": 8, "aguanta": 35, "sal": 8, **(op[0] if op else {})}
-    if v is None or v.get("t"): print(f"AVISO: vaivén en {fr} sin plano o sobre un zoom animado; se salta"); continue
+    if v is None or v.get("t") or v.get("reac"): print(f"AVISO: vaivén en {fr} sin plano o sobre un zoom animado o una reacción; se salta"); continue
     # la SALIDA entra entera antes del corte (Plex sale en 8–9 f): si no cabe, se acorta lo que aguanta (Windows, banco)
     queda = v["o"] + v["n"] - fr
     if o["ent"] + o["aguanta"] + o["sal"] > queda:
@@ -207,7 +284,7 @@ for a, *op in VAIVENES:
     v["anim"] = {"tipo": "vaiven", "desde": fr - v["o"], **o}
 for a, seg, *op in ZOOM_REMATE:
     r = L.ancla(a); v = _plano(max(0, r - 1)); o = {"vel": 0.04, **(op[0] if op else {})}
-    if v is None or v.get("t"): print(f"AVISO: zoom al remate en {r} sin plano o sobre un zoom animado; se salta"); continue
+    if v is None or v.get("t") or v.get("reac"): print(f"AVISO: zoom al remate en {r} sin plano o sobre un zoom animado o una reacción; se salta"); continue
     ini = max(0, r - F(seg) - v["o"])
     if (r - v["o"] - ini) < F(3): print(f"AVISO ZOOM REMATE: en {r / FPS:.1f} s la rampa solo dura {(r - v['o'] - ini) / FPS:.1f} s (el plano empieza ahí); Plex la hace de ~7 s: empieza antes o elige otro plano")
     v["anim"] = {"tipo": "rampa", "desde": ini, "hasta": r - v["o"], **o}
@@ -215,16 +292,6 @@ for a, seg, *op in ZOOM_REMATE:
     if r < v["o"] + v["n"] - 2:
         i = vid.index(v); k = r - v["o"]; b = dict(v); b["in"] = v["in"] + round(k * v.get("speed", 1)); b["n"] = v["n"] - k; b["o"] = r; v["n"] = k
         b.pop("anim", None); b["z0"] = b["z1"] = 1.0 if v["z1"] <= 1.0 else v["z1"]; vid.insert(i + 1, b)
-
-
-def cortar(f):   # parte el plano que contiene el frame f
-    for i, v in enumerate(vid):
-        if v["o"] < f < v["o"] + v["n"]:
-            k = f - v["o"]; b = dict(v); b["in"] = v["in"] + round(k * v["speed"]); b["n"] = v["n"] - k; b["o"] = f
-            if b.get("t"): b["z0"] = b["z1"]; b["t"] = 0
-            elif v["z0"] != v["z1"]: b["z0"] = v["z1"] = v["z0"] + (v["z1"] - v["z0"]) * k / v["n"]      # un recurso con deriva: cada trozo, su parte del camino
-            v["n"] = k
-            vid.insert(i + 1, b); return
 
 
 # ---- planos de recurso sobre la voz ----
@@ -688,7 +755,7 @@ json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CRE
 _creep = ajuste("CREEP", 0)
 if _creep:
     for v in vid:
-        if v.get("quieto"): continue      # en tarjeta o pantalla partida, quieto
+        if v.get("quieto") or v.get("reac"): continue      # en tarjeta o pantalla partida, quieto; el golpe de REACCIONES, a escala fija
         if not v.get("b") and not v.get("t") and not v.get("anim") and v["z0"] == v["z1"] and v["n"] > F(0.8):
             v["anim"] = {"tipo": "rampa", "desde": 0, "hasta": v["n"], "vel": _creep}
 # ---- tramos de render: ~24 s o 12 planos, sin partir ningún gráfico ----
@@ -718,6 +785,14 @@ for i, e in enumerate(esp):
           "la cara ya llena el plano" if c["w"] * Z_FUERTE > 1.5 * 1150 / 3840 * AW else f"la cara se mueve o está en un borde: solo cabe ×{mios[0]['z1']:g}"
     _sin.append(f"  {_mm(e['f0'])} «{txt}»: {por}")
 if _fz: print(f"frases fuertes: {len(_fz) - len(_sin)} de {len(_fz)} con golpe" + (". SIN GOLPE (elige otra frase, o dale el remate con un GOLPE o un VAIVÉN):\n" + "\n".join(_sin) if _sin else ""))
+# ---- lo mismo con las REACCIONES: las puestas y las que no, con su porqué ----
+_rs = []; _no = []
+for k, (f, por) in enumerate(_reac, 1):
+    pl = [v for v in vid if v.get("reac") == k]; n = sum(v["n"] for v in pl)
+    if por is None and n < F(0.5): por = "la tapa un recurso"
+    if por: _no.append(f"  {_mm(f)}: {por}")
+    else: _rs.append(f"{_mm(pl[0]['o'])} ×{pl[0]['z1']:g} {n / FPS:.1f} s")
+if _reac: print(f"reacciones: {len(_rs)} de {len(_reac)} con golpe" + (f" ({' · '.join(_rs)})" if _rs else "") + (". SIN GOLPE:\n" + "\n".join(_no) if _no else ""))
 print("especiales:", [(e["tipo"], e["f0"], e["f1"]) for e in sorted(esp, key=lambda e: e["f0"]) if e["tipo"] in ("entra", "detalle", "fijo")])
 _ent = RECURSO_PARTE == 1e9      # con el recurso entero (documental), uno de 5–10 s es lo normal: solo se dice el que pasa de 10
 print(f"planos > 5 s{' (de recurso, > 10 s)' if _ent else ''} (¿falta un recurso o un corte de escala?):", [(round(v["o"] / FPS), round(v["n"] / FPS, 1), v["clip"], v["b"]) for v in vid if v["n"] > F(10 if _ent and v["b"] else 5)])
