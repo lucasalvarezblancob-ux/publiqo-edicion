@@ -41,6 +41,9 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
   REACCIONES golpe de zoom a la cara que CALLA (escucha, se ríe, se queda muda), sin frase y también en una pieza V: [(ancla, segundos,
             {cx, cy, z: 1.65}?)]; 0,5–1,6 s, mudo, entra y sale por corte. cx, cy: esa cara, en px del lienzo o de 0 a 1; solo
             hacen falta si hay varias (si faltan, paso3 dice dónde está cada una). No en un momento serio. z, como mucho 1,8
+  TRANQUILO  [(ancla_inicio, ancla_fin)]: lo serio (una pérdida, una despedida, un discurso) va QUIETO: dentro, quien habla a ×1,0, sin
+            cortes de escala, deriva ni golpes; lo que se pida ahí (FUERTES, REACCIONES, VAIVENES…) se quita y se dice. Fuera, nada cambia.
+            Un recurso no se parte; el que lleva su zoom escrito en BROLL lo conserva
   Lo que suena es el CAMBIO (casilla, vida, X): {"snd": ["ping", 0.25], "snd_en": 40} en la pieza (snd_en = fotogramas
   desde su entrada; el mismo que su `marca` o `pierde_en`).
   VACIOS     vacío antes del golpe, sin voz ni música (≤ 4 s; estilos reto/vlog): [(ancla_del_golpe, segundos)] (paso6_musica.py)
@@ -62,7 +65,7 @@ TITULO, SUSCRIBE, BOTONES, PROPIOS = g("TITULO", None), g("SUSCRIBE", None), g("
 FALLOS, REPETIR_OK, SUENA = g("FALLOS", []), g("REPETIR_OK", []), g("SUENA", [])
 PARTIDAS, MAQUINA, CONTADORES, CARTELAS_DIA, OSCURECER = g("PARTIDAS", []), g("MAQUINA", []), g("CONTADORES", []), g("CARTELAS_DIA", []), g("OSCURECER", [])
 DESTELLOS, MARCADORES, BARRAS, LISTAS, VIDAS, ELIMINADOS = (g(k, []) for k in ("DESTELLOS", "MARCADORES", "BARRAS", "LISTAS", "VIDAS", "ELIMINADOS"))
-VAIVENES, ZOOM_REMATE, REACCIONES = g("VAIVENES", []), g("ZOOM_REMATE", []), g("REACCIONES", [])
+VAIVENES, ZOOM_REMATE, REACCIONES, TRANQUILO = g("VAIVENES", []), g("ZOOM_REMATE", []), g("REACCIONES", []), g("TRANQUILO", [])
 L = Linea(); P, W, M = L.piezas, L.palabras, L.marcas
 
 
@@ -228,6 +231,23 @@ def cortar(f):   # parte el plano que contiene el frame f
             vid.insert(i + 1, b); return
 
 
+# ---- tramo TRANQUILO: en lo serio la cámara deja de jugar ----
+# El motor alterna escalas siempre, también cuando alguien cuenta algo que duele. En 4 refs de vlog de 4 canales, ahí no hay un golpe
+# sobre quien habla, de 50 s a 14 min seguidos (_repaso/NOTAS_vlog.md § 6, 2026-12-25). Se quita DESPUÉS de repartir las escalas, y no con un especial «fijo»:
+# el «fijo» no gasta turno en la rotación, y cambiaba los planos de fuera del tramo. Va antes que las reacciones, los vaivenes y los recursos.
+_tranq = []; en_tranq = lambda f: any(a <= f < b for a, b in _tranq); quieto = lambda v: v.get("quieto") == "tranquilo"
+for a0, a1 in TRANQUILO:
+    f0, f1 = L.ancla(a0), L.ancla(a1); cs = [v["o"] for v in vid] + [L.total]
+    # el tramo se estira hasta el corte de al lado: fuera no queda un trocito de menos de 0,8 s a otra escala, que se vería como un parpadeo
+    f0, f1 = max((x for x in cs if f0 - F(0.8) <= x <= f0 + F(0.16)), default=f0), min((x for x in cs if f1 - F(0.16) <= x <= f1 + F(0.8)), default=f1)
+    if f1 <= f0: raise SystemExit(f"TRANQUILO: el tramo que empieza en {f0 / FPS:.1f} s acaba en {f1 / FPS:.1f} s: revisa sus dos anclas")
+    cortar(f0); cortar(f1); _tranq.append((f0, f1))
+    for v in vid:
+        if f0 <= v["o"] < f1: v.update(z0=1.0, z1=1.0, t=0, quieto=v.get("quieto") or "tranquilo")
+for i, e in enumerate(esp):
+    if e["tipo"] in ("entra", "detalle") and any(v.get("esp") == i and quieto(v) for v in vid): print(f"TRANQUILO: quitado el zoom de {'ENTRADAS' if e['tipo'] == 'entra' else 'DETALLE'} de {e['f0'] / FPS:.1f} s")
+
+
 # ---- golpe a la cara que CALLA (REACCIONES): a escala fija, de corte a corte, sobre lo que se ve en ese momento ----
 # FUERTES pide una frase, y en una pieza V sin charla ni se mira. En 10–11 de las 15 refs de vlog (6 canales) el golpe va también a quien escucha
 # o se queda mudo: 0,5–1,6 s y vuelta a ×1,0 (_repaso/NOTAS_vlog.md § 6, 2026-12-25). Va antes que los vaivenes y los recursos, que mandan sobre él.
@@ -236,10 +256,11 @@ def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None):
     """Pone el golpe k en f0. Devuelve por qué no se puede, o None si ha quedado puesto."""
     v = _plano(f0); golpe = "ya hay un golpe, una cifra o un rótulo pegado al sujeto"
     if v is None: return "ahí no hay plano"
+    if quieto(v): return "va en un tramo tranquilo"
     if v.get("quieto"): return "el presentador va en tarjeta o en pantalla partida"
     if "esp" in v or v.get("reac"): return golpe
     if v.get("t") and f0 < v["o"] + v["t"]: return "el plano se está abriendo todavía (principio de capítulo): ánclala después"
-    i = j = vid.index(v); libre = lambda x: "esp" not in x and not x.get("reac") and not x.get("t")
+    i = j = vid.index(v); libre = lambda x: "esp" not in x and not x.get("reac") and not x.get("t") and not quieto(x)
     while j + 1 < len(vid) and libre(vid[j + 1]) and vid[j + 1]["clip"] == v["clip"] and vid[j + 1]["speed"] == v["speed"] and abs(vid[j]["in"] + vid[j]["n"] * v["speed"] - vid[j + 1]["in"]) <= 1: j += 1      # la misma toma sigue tras un corte de escala
     if f0 - v["o"] < F(0.32): f0 = v["o"]      # ni antes ni después queda un plano de un puñado de fotogramas
     f1 = min(f0 + F(seg), vid[j]["o"] + vid[j]["n"]); u = _plano(f1 - 1)
@@ -274,6 +295,7 @@ _reac = [(L.ancla(a), reaccion(k, L.ancla(a), seg, **(op[0] if op else {}))) for
 # ---- zoom de vaivén y zoom lento hacia un remate (dinamica.filtro_zoom, "anim"): solo si el plan.py los pide ----
 for a, *op in VAIVENES:
     fr = L.ancla(a); v = _plano(fr); o = {"z": 1.26, "ent": 8, "aguanta": 35, "sal": 8, **(op[0] if op else {})}
+    if v and quieto(v): print(f"TRANQUILO: quitado el vaivén de {fr / FPS:.1f} s"); continue
     if v is None or v.get("t") or v.get("reac"): print(f"AVISO: vaivén en {fr} sin plano o sobre un zoom animado o una reacción; se salta"); continue
     # la SALIDA entra entera antes del corte (Plex sale en 8–9 f): si no cabe, se acorta lo que aguanta (Windows, banco)
     queda = v["o"] + v["n"] - fr
@@ -284,6 +306,7 @@ for a, *op in VAIVENES:
     v["anim"] = {"tipo": "vaiven", "desde": fr - v["o"], **o}
 for a, seg, *op in ZOOM_REMATE:
     r = L.ancla(a); v = _plano(max(0, r - 1)); o = {"vel": 0.04, **(op[0] if op else {})}
+    if v and quieto(v): print(f"TRANQUILO: quitado el zoom al remate de {r / FPS:.1f} s"); continue
     if v is None or v.get("t") or v.get("reac"): print(f"AVISO: zoom al remate en {r} sin plano o sobre un zoom animado o una reacción; se salta"); continue
     ini = max(0, r - F(seg) - v["o"])
     if (r - v["o"] - ini) < F(3): print(f"AVISO ZOOM REMATE: en {r / FPS:.1f} s la rampa solo dura {(r - v['o'] - ini) / FPS:.1f} s (el plano empieza ahí); Plex la hace de ~7 s: empieza antes o elige otro plano")
@@ -373,7 +396,7 @@ for b_ in BROLL:
             z = zz[0] if zz and zz[0][0] else None
             nuevos.append(derivar({**base, **(entera(c, zz, o) if en else {}), "clip": c, "in": round(t * FPS), "n": m, "o": o, "z0": z[0] if z else 1.0, "z1": z[0] if z else 1.0, "cx": z[1] if z else None, "cy": z[2] if z else None}, de, zz)); o += m
     elif zz and zz[0][0]: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": zz[0][0], "z1": zz[0][0], "cx": zz[0][1], "cy": zz[0][2]}, der, zz)]   # zoom al sujeto
-    elif not der and "entero" not in base and n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
+    elif not der and "entero" not in base and not en_tranq(f0) and n >= F(min(RECURSO_PARTE, 3.2) if zz else RECURSO_PARTE):   # recurso largo: corte de escala a la mitad (x1,0 -> x1,25), sin zoom lento; con (None, cx, cy), hacia el sujeto
         h = round(n * 0.52); cx2, cy2 = (zz[0][1], zz[0][2]) if zz else (None, None)
         nuevos = [{**base, "clip": c, "in": round(t * FPS), "n": h, "o": f0, "z0": 1.0, "z1": 1.0}, {**base, "clip": c, "in": round(t * FPS) + h, "n": n - h, "o": f0 + h, "z0": 1.25, "z1": 1.25, "cx": cx2, "cy": cy2}]
     else: nuevos = [derivar({**base, "clip": c, "in": round(t * FPS), "n": n, "o": f0, "z0": 1.0, "z1": 1.0}, der, zz)]
@@ -542,7 +565,7 @@ for i, e in enumerate(esp):
     if v["cx"] is not None and v["z1"] > 1.2:   # cara a un lado -> la cifra, centrada en el hueco del otro
         w, h, cxr, cyr = encuadre(v["z1"], v["cx"], v["cy"], v["ax"], v["ay"]); xo = (v["cx"] * v["z1"] - cxr) / AW
         x, y = ((xo + 0.11 + 0.98) / 2 if xo < 0.5 else (xo - 0.11 + 0.02) / 2), 0.46; mw = (0.98 - xo - 0.11 if xo < 0.5 else xo - 0.11 - 0.02) * 0.92
-    else: print("AVISO: dato sin cara, va abajo al centro:", e["grande"])
+    else: print(f"AVISO: dato {'en un tramo tranquilo' if quieto(v) else 'sin cara'}, va abajo al centro:", e["grande"])
     items.append({"t": "dato", "f0": v["o"] + F(0.08), "f1": pl[-1]["o"] + pl[-1]["n"], "grande": e["grande"], "peq": e["peq"], "x": round(x, 3), "y": y, "mw": round(mw, 3)})
 for a, d, txt, *op in GOLPES:      # (ancla, segundos, "TEXTO"[, {"y": 0.62}]): y = altura de la base si abajo tapa lo que se enseña
     f0 = L.ancla(a); items.append({"t": "golpe", "f0": f0, "f1": f0 + F(d), "txt": txt, **(op[0] if op else {})})
@@ -781,7 +804,7 @@ for i, e in enumerate(esp):
     if any(v["z1"] >= 1 + (Z_FUERTE - 1) / 2 for v in mios): continue
     c = _CARAS.en(mios[0]["clip"], mios[0]["in"], mios[0]["n"]) if mios else None
     txt = " ".join(w["w"] for w in W if e["f0"] <= w["o0"] < e["f1"])[:38]
-    por = ("la tapa un recurso" if any(v["b"] for v in pl) else "cae pegada a un corte") if not mios else "no se le ve la cara" if not c else \
+    por = ("la tapa un recurso" if any(v["b"] for v in pl) else "cae pegada a un corte") if not mios else "va en un tramo tranquilo" if any(map(quieto, mios)) else "no se le ve la cara" if not c else \
           "la cara ya llena el plano" if c["w"] * Z_FUERTE > 1.5 * 1150 / 3840 * AW else f"la cara se mueve o está en un borde: solo cabe ×{mios[0]['z1']:g}"
     _sin.append(f"  {_mm(e['f0'])} «{txt}»: {por}")
 if _fz: print(f"frases fuertes: {len(_fz) - len(_sin)} de {len(_fz)} con golpe" + (". SIN GOLPE (elige otra frase, o dale el remate con un GOLPE o un VAIVÉN):\n" + "\n".join(_sin) if _sin else ""))
@@ -793,6 +816,9 @@ for k, (f, por) in enumerate(_reac, 1):
     if por: _no.append(f"  {_mm(f)}: {por}")
     else: _rs.append(f"{_mm(pl[0]['o'])} ×{pl[0]['z1']:g} {n / FPS:.1f} s")
 if _reac: print(f"reacciones: {len(_rs)} de {len(_reac)} con golpe" + (f" ({' · '.join(_rs)})" if _rs else "") + (". SIN GOLPE:\n" + "\n".join(_no) if _no else ""))
+for a, b in _tranq:      # los cortes que quedan son saltos a la misma escala, a la vista: si van muy seguidos, se mira en movimiento
+    ve = sum(a < y["o"] < b and (x["clip"] != y["clip"] or abs(x["in"] + x["n"] * x["speed"] - y["in"]) > 1) for x, y in zip(vid, vid[1:]))
+    print(f"tranquilo: {_mm(a)}–{_mm(b)}, {(b - a) / FPS:.1f} s a ×1,0; {ve} corte{'s' * (ve != 1)} a la vista" + (f", uno cada {(b - a) / FPS / ve:.1f} s" if ve else ""))
 print("especiales:", [(e["tipo"], e["f0"], e["f1"]) for e in sorted(esp, key=lambda e: e["f0"]) if e["tipo"] in ("entra", "detalle", "fijo")])
 _ent = RECURSO_PARTE == 1e9      # con el recurso entero (documental), uno de 5–10 s es lo normal: solo se dice el que pasa de 10
 print(f"planos > 5 s{' (de recurso, > 10 s)' if _ent else ''} (¿falta un recurso o un corte de escala?):", [(round(v["o"] / FPS), round(v["n"] / FPS, 1), v["clip"], v["b"]) for v in vid if v["n"] > F(10 if _ent and v["b"] else 5)])
