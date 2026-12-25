@@ -1,0 +1,3449 @@
+{
+ "video": {
+  "id": "IZlB9E1scL4",
+  "titulo": "Fui a la Ciudad Más Fría del Mundo - Yakutia, Siberia",
+  "archivo": "2025-12-16_fui-a-la-ciudad-mas-fria-del-mundo-yakutia-siberia",
+  "canal": "ruben-holgado",
+  "grupo": "dinamicos",
+  "fecha": "2025-12-16",
+  "fps": 29.97,
+  "duracion_s": 1571.9,
+  "duracion": "26:12",
+  "idioma": "español, con inglés y ruso subtitulados",
+  "hojas_vistas": "65, todas (planos_00–21, textos_00–41 y trans_00); además sfx_hoja_00–10 y 39 hojas propias en detalle/p1_* y p2_*",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–10:47.11 (f0–f19394), planos 1–198 del detector",
+    "segundos": 647.11,
+    "planos": 228
+   },
+   {
+    "n": 2,
+    "tramo": "10:47.11–26:11.84 (f19394–f47108), planos 199–381 del detector",
+    "segundos": 924.72,
+    "planos": 231
+   }
+  ],
+  "ficha_vieja": "base/refs/dinamicos/ruben-holgado/2025-12-16_ciudad-mas-fria-yakutia.json",
+  "como_se_ha_medido": "Lo sumable se ha sumado y las medianas se han vuelto a calcular con los 459 planos. Claude no oye: música y efectos salen de pistas separadas y del dibujo del sonido."
+ },
+ "contexto": {
+  "de_que_va": "Rubén va a Yakutsk a aprender a soportar el frío antes de una serie con esquimales. Roxana, una vecina, le pone cinco pruebas y un mapa de niveles de videojuego marca cada una: comprar en el mercado, una hora a la intemperie, una cueva de permafrost, bañarse en un agujero del lago y trabajar cortando hielo bajo los barcos.",
+  "bloques": [
+   {
+    "bloque": "gancho",
+    "t": "0:00.00–0:27.43",
+    "segundos": 27.43,
+    "cortes": 17,
+    "cortes_min": 37.19,
+    "mediana_s": 1.37
+   },
+   {
+    "bloque": "cabecera dibujada",
+    "t": "0:27.43–0:31.36",
+    "segundos": 3.94,
+    "cortes": 1,
+    "cortes_min": 15.24,
+    "mediana_s": 3.94
+   },
+   {
+    "bloque": "Moscú y vuelo",
+    "t": "0:31.36–0:48.78",
+    "segundos": 17.42,
+    "cortes": 10,
+    "cortes_min": 34.45,
+    "mediana_s": 1.22
+   },
+   {
+    "bloque": "llegada a −37 °C, mano roja y planteamiento (Roxana, mapa)",
+    "t": "0:48.78–1:32.13",
+    "segundos": 43.34,
+    "cortes": 18,
+    "cortes_min": 24.92,
+    "mediana_s": 1.87
+   },
+   {
+    "bloque": "ropa: 13 capas y misión secreta",
+    "t": "1:32.13–2:14.63",
+    "segundos": 42.51,
+    "cortes": 13,
+    "cortes_min": 18.35,
+    "mediana_s": 1.63
+   },
+   {
+    "bloque": "prueba 1: mercado y compra",
+    "t": "2:14.63–5:32.17",
+    "segundos": 197.53,
+    "cortes": 59,
+    "cortes_min": 17.92,
+    "mediana_s": 2.6
+   },
+   {
+    "bloque": "vivienda, permafrost, coches y escalera",
+    "t": "5:32.17–7:48.33",
+    "segundos": 136.17,
+    "cortes": 43,
+    "cortes_min": 18.95,
+    "mediana_s": 2.5
+   },
+   {
+    "bloque": "piso y cata",
+    "t": "7:48.33–9:06.55",
+    "segundos": 78.21,
+    "cortes": 24,
+    "cortes_min": 18.41,
+    "mediana_s": 2.62
+   },
+   {
+    "bloque": "prueba 2: una hora fuera, con siete experimentos",
+    "t": "9:06.55–12:48.27",
+    "segundos": 221.72,
+    "cortes": 94,
+    "cortes_min": 25.44,
+    "mediana_s": 1.95
+   },
+   {
+    "bloque": "la carrera más fría (interludio)",
+    "t": "12:48.27–15:07.57",
+    "segundos": 139.31,
+    "cortes": 43,
+    "cortes_min": 18.52,
+    "mediana_s": 2.57
+   },
+   {
+    "bloque": "prueba 3: cueva de permafrost",
+    "t": "15:07.57–16:48.14",
+    "segundos": 100.57,
+    "cortes": 25,
+    "cortes_min": 14.92,
+    "mediana_s": 2.77
+   },
+   {
+    "bloque": "prueba 4 (clímax): baño helado, con el puente que la anuncia",
+    "t": "16:48.14–21:12.47",
+    "segundos": 264.33,
+    "cortes": 44,
+    "cortes_min": 9.99,
+    "mediana_s": 2.64
+   },
+   {
+    "bloque": "prueba 5: el trabajo bajo los barcos",
+    "t": "21:12.47–24:47.82",
+    "segundos": 215.35,
+    "cortes": 58,
+    "cortes_min": 16.16,
+    "mediana_s": 2.64
+   },
+   {
+    "bloque": "nariz congelada y despedida",
+    "t": "24:47.82–26:02.53",
+    "segundos": 74.71,
+    "cortes": 8,
+    "cortes_min": 6.43,
+    "mediana_s": 8.17
+   },
+   {
+    "bloque": "pantalla final",
+    "t": "26:02.53–26:11.84",
+    "segundos": 9.31,
+    "cortes": 1,
+    "cortes_min": 6.45,
+    "mediana_s": 9.31
+   }
+  ],
+  "promesa": "0:13.08 «Pero tengo una misión en unos días para la que necesito aprender a soportar el frío extremo». La misión se tapa como «misión secreta» y se cuenta en 1:59.79–2:09.50.",
+  "como_paga": "Supera las cinco y, al acabar, se le congela la nariz: justo lo que el gancho enseñaba en 0:09.78. Se despide corriendo a un sitio caliente y enlaza con la serie.",
+  "como_se_reparte_la_intensidad": "El corte baja según sube el riesgo: 37 cortes/min en el gancho, 25 en los experimentos, 18–19 en mercado, calle y carrera, 15 en la cueva, 10 en el baño (ninguno en el minuto 18) y 6 en la despedida.",
+  "lo_que_lo_sostiene": [
+   "Cada prueba tiene otro motor: compra y manos heladas, juego con marcador, silencio y tobogán, toma única, una persona con su oficio.",
+   "La parte explicativa acaba siempre en broma (5:32–7:48).",
+   "Siempre hay algo abierto: en la prueba 2 llega a tener cinco esperas a la vez.",
+   "A los 16:48, con dos tercios vistos, recuento y segundo tráiler de 13 s."
+  ],
+  "hilo_que_vuelve": "El frío que hace daño: mano roja (1:06), bolsa rota (5:10), manzana en los labios (11:56), caras heladas (14:08), pies (18:30), nariz (24:57). No se explica: se ve.",
+  "a_quien_le_habla": "A quien ya le sigue («Las aventurillas de Rubén», la serie que viene) y a quien no sabe nada de Siberia: pregunta por él («¿qué es el permafrost, Rubén?») y compara con España («como el chorizo», «en Barcelona van por debajo»)."
+ },
+ "planos": {
+  "detector": {
+   "planos": 381,
+   "segundos": 1571.84,
+   "cortes_min": 14.51,
+   "mediana_s": 2.6,
+   "media_s": 4.13,
+   "menos_1s": 29,
+   "mas_5s": 79
+  },
+  "reales": {
+   "planos": 459,
+   "cortes": 458,
+   "segundos": 1571.84,
+   "cortes_min": 17.48,
+   "media_s": 3.42,
+   "mediana_s": 2.3,
+   "p10": 1.0,
+   "p90": 6.72,
+   "menos_1s": 43,
+   "mas_5s": 76,
+   "max_s": 118.95,
+   "cortes_por_minuto": {
+    "0:00": 35,
+    "1:00": 19,
+    "2:00": 25,
+    "3:00": 17,
+    "4:00": 17,
+    "5:00": 19,
+    "6:00": 20,
+    "7:00": 13,
+    "8:00": 18,
+    "9:00": 22,
+    "10:00": 32,
+    "11:00": 24,
+    "12:00": 24,
+    "13:00": 11,
+    "14:00": 22,
+    "15:00": 18,
+    "16:00": 17,
+    "17:00": 14,
+    "18:00": 0,
+    "19:00": 8,
+    "20:00": 13,
+    "21:00": 21,
+    "22:00": 14,
+    "23:00": 14,
+    "24:00": 15,
+    "25:00": 5,
+    "26:00": 1
+   },
+   "por_bloque": [
+    {
+     "bloque": "gancho",
+     "t": "0:00.00–0:27.43",
+     "segundos": 27.43,
+     "cortes": 17,
+     "cortes_min": 37.19,
+     "mediana_s": 1.37
+    },
+    {
+     "bloque": "cabecera dibujada",
+     "t": "0:27.43–0:31.36",
+     "segundos": 3.94,
+     "cortes": 1,
+     "cortes_min": 15.24,
+     "mediana_s": 3.94
+    },
+    {
+     "bloque": "Moscú y vuelo",
+     "t": "0:31.36–0:48.78",
+     "segundos": 17.42,
+     "cortes": 10,
+     "cortes_min": 34.45,
+     "mediana_s": 1.22
+    },
+    {
+     "bloque": "llegada a −37 °C, mano roja y planteamiento (Roxana, mapa)",
+     "t": "0:48.78–1:32.13",
+     "segundos": 43.34,
+     "cortes": 18,
+     "cortes_min": 24.92,
+     "mediana_s": 1.87
+    },
+    {
+     "bloque": "ropa: 13 capas y misión secreta",
+     "t": "1:32.13–2:14.63",
+     "segundos": 42.51,
+     "cortes": 13,
+     "cortes_min": 18.35,
+     "mediana_s": 1.63
+    },
+    {
+     "bloque": "prueba 1: mercado y compra",
+     "t": "2:14.63–5:32.17",
+     "segundos": 197.53,
+     "cortes": 59,
+     "cortes_min": 17.92,
+     "mediana_s": 2.6
+    },
+    {
+     "bloque": "vivienda, permafrost, coches y escalera",
+     "t": "5:32.17–7:48.33",
+     "segundos": 136.17,
+     "cortes": 43,
+     "cortes_min": 18.95,
+     "mediana_s": 2.5
+    },
+    {
+     "bloque": "piso y cata",
+     "t": "7:48.33–9:06.55",
+     "segundos": 78.21,
+     "cortes": 24,
+     "cortes_min": 18.41,
+     "mediana_s": 2.62
+    },
+    {
+     "bloque": "prueba 2: una hora fuera, con siete experimentos",
+     "t": "9:06.55–12:48.27",
+     "segundos": 221.72,
+     "cortes": 94,
+     "cortes_min": 25.44,
+     "mediana_s": 1.95
+    },
+    {
+     "bloque": "la carrera más fría (interludio)",
+     "t": "12:48.27–15:07.57",
+     "segundos": 139.31,
+     "cortes": 43,
+     "cortes_min": 18.52,
+     "mediana_s": 2.57
+    },
+    {
+     "bloque": "prueba 3: cueva de permafrost",
+     "t": "15:07.57–16:48.14",
+     "segundos": 100.57,
+     "cortes": 25,
+     "cortes_min": 14.92,
+     "mediana_s": 2.77
+    },
+    {
+     "bloque": "prueba 4 (clímax): baño helado, con el puente que la anuncia",
+     "t": "16:48.14–21:12.47",
+     "segundos": 264.33,
+     "cortes": 44,
+     "cortes_min": 9.99,
+     "mediana_s": 2.64
+    },
+    {
+     "bloque": "prueba 5: el trabajo bajo los barcos",
+     "t": "21:12.47–24:47.82",
+     "segundos": 215.35,
+     "cortes": 58,
+     "cortes_min": 16.16,
+     "mediana_s": 2.64
+    },
+    {
+     "bloque": "nariz congelada y despedida",
+     "t": "24:47.82–26:02.53",
+     "segundos": 74.71,
+     "cortes": 8,
+     "cortes_min": 6.43,
+     "mediana_s": 8.17
+    },
+    {
+     "bloque": "pantalla final",
+     "t": "26:02.53–26:11.84",
+     "segundos": 9.31,
+     "cortes": 1,
+     "cortes_min": 6.45,
+     "mediana_s": 9.31
+    }
+   ],
+   "cuenta": "381 planos del detector − 5 cortes que no lo eran + 2 pasos con niebla azul + 81 cortes ocultos (33 + 48) = 459 planos, 458 cortes. Medianas y percentiles recalculados con los 459 planos, no con medias de las partes."
+  },
+  "cortes_que_faltaban": {
+   "seguros": [
+    "0:08.88 (f266)",
+    "0:15.28 (f458)",
+    "0:49.75 (f1491)",
+    "0:54.22 (f1625)",
+    "0:56.56 (f1695)",
+    "1:06.33 (f1988)",
+    "2:07.39 (f3818)",
+    "2:11.30 (f3935)",
+    "2:29.18 (f4471)",
+    "2:31.25 (f4533)",
+    "5:54.79 (f10633)",
+    "5:59.03 (f10760)",
+    "6:08.07 (f11031)",
+    "6:13.84 (f11204)",
+    "6:27.25 (f11606)",
+    "6:44.64 (f12127)",
+    "6:47.14 (f12202)",
+    "6:58.82 (f12552)",
+    "7:22.64 (f13266)",
+    "7:32.42 (f13559)",
+    "8:24.67 (f15125)",
+    "8:47.56 (f15811)",
+    "8:57.57 (f16111)",
+    "9:05.81 (f16358)",
+    "9:13.22 (f16580)",
+    "9:16.09 (f16666)",
+    "9:19.99 (f16783)",
+    "9:22.76 (f16866)",
+    "9:48.05 (f17624)",
+    "10:03.17 (f18077)",
+    "10:12.04 (f18343)",
+    "10:18.88 (f18548)",
+    "10:27.19 (f18797)",
+    "10:53.15 (f19575)",
+    "10:59.49 (f19765)",
+    "11:03.66 (f19890)",
+    "11:25.72 (f20551)",
+    "11:27.29 (f20598)",
+    "11:31.09 (f20712)",
+    "11:32.06 (f20741)",
+    "11:32.79 (f20763)",
+    "11:48.84 (f21244)",
+    "11:51.54 (f21325)",
+    "11:54.41 (f21411)",
+    "12:03.76 (f21691)",
+    "12:05.52 (f21744)",
+    "12:11.96 (f21937)",
+    "12:42.23 (f22844)",
+    "12:48.77 (f23040)",
+    "12:52.84 (f23162)",
+    "12:54.47 (f23211)",
+    "14:38.74 (f26336)",
+    "15:05.94 (f27151)",
+    "15:11.71 (f27324)",
+    "15:18.78 (f27536)",
+    "15:25.82 (f27747)",
+    "15:26.89 (f27779)",
+    "15:37.54 (f28098)",
+    "16:42.43 (f30043)",
+    "17:30.38 (f31480)",
+    "17:32.89 (f31555)",
+    "19:49.12 (f35638)",
+    "19:57.00 (f35874)",
+    "20:16.32 (f36453)",
+    "20:32.53 (f36939)",
+    "20:45.08 (f37315)",
+    "21:29.69 (f38652)",
+    "21:30.92 (f38689)",
+    "21:38.20 (f38907)",
+    "22:16.20 (f40046)",
+    "23:35.48 (f42422)",
+    "24:02.71 (f43238)",
+    "24:08.28 (f43405)",
+    "24:11.95 (f43515)",
+    "24:17.39 (f43678)",
+    "24:21.53 (f43802)",
+    "24:23.93 (f43874)",
+    "24:48.79 (f44619)",
+    "24:50.42 (f44668)",
+    "25:01.00 (f44985)",
+    "25:25.49 (f45719)"
+   ],
+   "probables_sin_contar": [
+    "0:05.61 (f168) y 0:06.04 (f181): golpes del plátano",
+    "4:03.94 (f7311): se va el subtítulo y las manos saltan un poco",
+    "8:37.78 (f15518): la cabeza salta un poco",
+    "19:08.61 (f34424)",
+    "19:12.22 (f34532)",
+    "23:44.09 (f42680)",
+    "24:03.91 (f43274)",
+    "24:05.91 (f43334)",
+    "25:00.43 (f44968)"
+   ],
+   "dentro_del_timelapse": "7 saltos del timelapse de las capas (f2778, 2821, 2831, 2848, 2885, 2913, 3134): no cuentan como corte.",
+   "nota": "81 seguros, mirados por parejas. Casi todos son saltos en la misma toma y a la misma escala; el resto, blanco sobre blanco. Con los 10 probables serían 469 planos."
+  },
+  "cortes_que_no_lo_son": [
+   "0:28.23, 0:28.93 y 0:29.53: cambios de dibujo dentro de la cabecera animada",
+   "0:31.10: es la niebla azul entrando; el paso real es en 0:31.36",
+   "6:37.13 (f11902): no hay corte, es el foco que se enciende en 1 fotograma dentro del mismo plano (escala 0,996)",
+   "Al buscar ocultos puntúan como corte y no lo son: los destellos rojos y verdes (11:25–11:47), la ficha de canal (19:53.83) y el párrafo de un fotograma (23:27.44)."
+  ],
+  "por_funcion": {
+   "habla": {
+    "n": 205,
+    "segundos": 716.45,
+    "pct_tiempo": 45.6,
+    "mediana_s": 2.67,
+    "min_s": 0.7,
+    "max_s": 29.13,
+    "empiezan_en": "205 planos: todos los que no salen en las otras funciones"
+   },
+   "sitio": {
+    "n": 29,
+    "segundos": 56.46,
+    "pct_tiempo": 3.6,
+    "mediana_s": 1.63,
+    "min_s": 0.5,
+    "max_s": 5.27,
+    "empiezan_en": [
+     "0:08.88",
+     "0:13.08",
+     "0:15.28",
+     "0:19.92",
+     "2:14.63",
+     "2:16.87",
+     "2:18.77",
+     "2:21.74",
+     "5:34.10",
+     "5:38.34",
+     "5:42.44",
+     "6:33.96",
+     "8:03.08",
+     "12:45.60",
+     "12:48.27",
+     "12:48.77",
+     "15:00.17",
+     "15:01.80",
+     "15:04.10",
+     "15:05.94",
+     "15:32.00",
+     "15:47.68",
+     "21:12.47",
+     "21:14.14",
+     "21:15.17",
+     "21:16.34",
+     "21:17.91",
+     "21:19.68",
+     "21:21.51"
+    ]
+   },
+   "accion": {
+    "n": 95,
+    "segundos": 506.07,
+    "pct_tiempo": 32.2,
+    "mediana_s": 2.74,
+    "min_s": 0.47,
+    "max_s": 118.95,
+    "empiezan_en": [
+     "0:03.84",
+     "0:05.11",
+     "0:06.44",
+     "0:06.94",
+     "0:17.42",
+     "0:18.75",
+     "1:32.13",
+     "2:20.07",
+     "2:49.80",
+     "2:54.34",
+     "3:15.40",
+     "3:18.80",
+     "4:46.55",
+     "4:49.02",
+     "4:51.72",
+     "5:15.58",
+     "5:36.60",
+     "6:39.13",
+     "7:36.19",
+     "8:18.97",
+     "8:23.64",
+     "8:24.67",
+     "8:36.72",
+     "8:52.03",
+     "9:25.00",
+     "9:35.51",
+     "9:38.34",
+     "9:41.88",
+     "9:43.05",
+     "9:49.62",
+     "9:52.43",
+     "9:57.30",
+     "10:15.28",
+     "10:27.19",
+     "10:38.80",
+     "10:39.27",
+     "10:47.11",
+     "11:06.57",
+     "11:08.30",
+     "11:10.64",
+     "11:13.87",
+     "11:17.28",
+     "11:24.38",
+     "11:25.72",
+     "11:27.29",
+     "11:28.32",
+     "11:29.29",
+     "11:31.09",
+     "11:32.06",
+     "11:32.79",
+     "11:33.76",
+     "11:41.67",
+     "11:46.77",
+     "12:15.97",
+     "12:18.17",
+     "12:23.18",
+     "12:30.78",
+     "12:50.37",
+     "12:52.84",
+     "12:57.24",
+     "13:00.25",
+     "13:02.92",
+     "13:07.59",
+     "13:09.92",
+     "13:16.03",
+     "13:24.60",
+     "13:40.29",
+     "13:42.86",
+     "13:52.83",
+     "13:56.57",
+     "14:40.18",
+     "14:58.43",
+     "15:28.56",
+     "15:52.95",
+     "16:11.50",
+     "16:22.85",
+     "16:36.23",
+     "16:42.43",
+     "16:46.54",
+     "16:49.81",
+     "17:07.59",
+     "17:09.80",
+     "17:23.51",
+     "17:27.75",
+     "17:30.38",
+     "17:32.89",
+     "22:52.04",
+     "22:56.94",
+     "23:09.35",
+     "23:16.19",
+     "23:18.66",
+     "23:21.70",
+     "23:36.35",
+     "25:12.58",
+     "25:25.49"
+    ]
+   },
+   "reaccion": {
+    "n": 15,
+    "segundos": 29.23,
+    "pct_tiempo": 1.9,
+    "mediana_s": 1.97,
+    "min_s": 1.13,
+    "max_s": 2.94,
+    "empiezan_en": [
+     "0:11.01",
+     "0:21.12",
+     "0:24.36",
+     "1:28.82",
+     "1:30.99",
+     "4:25.67",
+     "8:34.15",
+     "8:57.57",
+     "8:59.87",
+     "16:08.37",
+     "16:20.75",
+     "20:59.09",
+     "21:48.07",
+     "22:38.26",
+     "24:26.36"
+    ]
+   },
+   "detalle_nombrado": {
+    "n": 66,
+    "segundos": 139.34,
+    "pct_tiempo": 8.9,
+    "mediana_s": 1.7,
+    "min_s": 0.57,
+    "max_s": 9.78,
+    "empiezan_en": [
+     "0:00.00",
+     "0:09.78",
+     "0:34.73",
+     "0:56.56",
+     "1:06.33",
+     "1:21.48",
+     "2:23.24",
+     "2:24.44",
+     "2:36.59",
+     "2:38.49",
+     "2:42.06",
+     "2:43.13",
+     "2:44.63",
+     "3:08.76",
+     "3:16.43",
+     "3:31.14",
+     "4:11.85",
+     "4:24.33",
+     "5:50.28",
+     "6:15.51",
+     "6:49.58",
+     "7:56.68",
+     "7:58.48",
+     "8:01.15",
+     "8:06.35",
+     "8:08.79",
+     "8:12.73",
+     "8:14.96",
+     "8:16.06",
+     "10:04.44",
+     "10:48.11",
+     "10:50.15",
+     "10:53.15",
+     "10:56.46",
+     "10:57.09",
+     "12:28.25",
+     "12:29.08",
+     "14:05.78",
+     "14:08.65",
+     "14:10.25",
+     "14:11.52",
+     "14:13.25",
+     "14:14.15",
+     "14:18.39",
+     "14:19.79",
+     "14:21.06",
+     "14:25.73",
+     "14:26.70",
+     "14:27.50",
+     "14:30.70",
+     "14:34.24",
+     "16:01.73",
+     "16:48.14",
+     "16:50.84",
+     "16:52.18",
+     "16:53.95",
+     "17:15.57",
+     "17:16.90",
+     "17:18.37",
+     "17:19.97",
+     "17:21.01",
+     "17:22.57",
+     "20:42.24",
+     "20:53.55",
+     "21:00.49",
+     "23:41.22"
+    ]
+   },
+   "dato": {
+    "n": 17,
+    "segundos": 40.07,
+    "pct_tiempo": 2.5,
+    "mediana_s": 2.1,
+    "min_s": 1.13,
+    "max_s": 4.64,
+    "empiezan_en": [
+     "0:01.77",
+     "0:43.04",
+     "0:45.45",
+     "0:47.58",
+     "1:24.18",
+     "2:15.50",
+     "5:32.17",
+     "5:59.86",
+     "9:06.55",
+     "12:47.07",
+     "14:22.39",
+     "15:07.57",
+     "16:44.44",
+     "17:04.22",
+     "19:31.84",
+     "21:09.64",
+     "24:44.55"
+    ]
+   },
+   "gracia": {
+    "n": 27,
+    "segundos": 67.7,
+    "pct_tiempo": 4.3,
+    "mediana_s": 1.57,
+    "min_s": 0.3,
+    "max_s": 9.94,
+    "empiezan_en": [
+     "0:22.39",
+     "1:23.42",
+     "1:23.72",
+     "3:24.90",
+     "3:46.93",
+     "5:10.38",
+     "6:21.71",
+     "7:05.09",
+     "7:39.06",
+     "8:48.96",
+     "10:08.44",
+     "10:10.38",
+     "10:10.81",
+     "10:11.48",
+     "10:12.04",
+     "10:48.78",
+     "11:56.92",
+     "11:57.35",
+     "12:44.80",
+     "16:06.80",
+     "16:10.27",
+     "16:58.12",
+     "19:52.16",
+     "19:55.29",
+     "19:57.00",
+     "21:05.20",
+     "23:38.88"
+    ]
+   },
+   "respiro": {
+    "n": 3,
+    "segundos": 3.27,
+    "pct_tiempo": 0.2,
+    "mediana_s": 1.13,
+    "min_s": 1.0,
+    "max_s": 1.13,
+    "empiezan_en": [
+     "0:41.91",
+     "0:44.31",
+     "0:46.58"
+    ]
+   },
+   "transicion": {
+    "n": 2,
+    "segundos": 13.25,
+    "pct_tiempo": 0.8,
+    "mediana_s": 6.62,
+    "min_s": 3.94,
+    "max_s": 9.31,
+    "empiezan_en": [
+     "0:27.43",
+     "26:02.53"
+    ]
+   }
+  },
+  "criterio": "Una función por plano: la que manda. Hablar mientras enseña algo cuenta como habla si se le mira a él y como detalle_nombrado si se mira la cosa. «gracia» = el plano existe para la broma. Mapas, tarjetas y vuelo van en «dato»; cabecera y pantalla final, en «transicion». La toma única del baño cuenta entera como acción.",
+  "palabra_que_dispara": {
+   "regla": "En una frase, el recurso entra antes que la palabra que lo nombra, casi siempre entre 4 y 30 fotogramas; en una lista, el corte va en la palabra (−1 a 4 f).",
+   "adelanto_f": {
+    "n": 60,
+    "mediana_f": 16.5,
+    "min_f": -4,
+    "max_f": 59
+   },
+   "medidos": [
+    {
+     "t": "0:01.77",
+     "palabra": "nevera",
+     "adelanto_f": 19
+    },
+    {
+     "t": "0:05.11",
+     "palabra": "plátano",
+     "adelanto_f": 20
+    },
+    {
+     "t": "0:06.44",
+     "palabra": "martillo",
+     "adelanto_f": -4
+    },
+    {
+     "t": "0:13.08",
+     "palabra": "misión",
+     "adelanto_f": 15
+    },
+    {
+     "t": "0:19.92",
+     "palabra": "sol",
+     "adelanto_f": 4
+    },
+    {
+     "t": "0:22.39",
+     "palabra": "aldeano",
+     "adelanto_f": 32
+    },
+    {
+     "t": "0:34.73",
+     "palabra": "grado",
+     "adelanto_f": 6
+    },
+    {
+     "t": "1:21.48",
+     "palabra": "Roxana",
+     "adelanto_f": 3
+    },
+    {
+     "t": "2:15.50",
+     "palabra": "prueba",
+     "adelanto_f": 11
+    },
+    {
+     "t": "2:20.07",
+     "palabra": "mercado",
+     "adelanto_f": 25
+    },
+    {
+     "t": "2:23.24",
+     "palabra": "compra",
+     "adelanto_f": 31
+    },
+    {
+     "t": "2:36.59",
+     "palabra": "vendedores",
+     "adelanto_f": 25
+    },
+    {
+     "t": "2:38.49",
+     "palabra": "congelador",
+     "adelanto_f": 20
+    },
+    {
+     "t": "2:42.06",
+     "palabra": "productos",
+     "adelanto_f": 13
+    },
+    {
+     "t": "2:43.13",
+     "palabra": "zapatos",
+     "adelanto_f": 5
+    },
+    {
+     "t": "2:44.63",
+     "palabra": "suelo (foco)",
+     "adelanto_f": 29
+    },
+    {
+     "t": "3:16.43",
+     "palabra": "conejos",
+     "adelanto_f": 8
+    },
+    {
+     "t": "3:31.14",
+     "palabra": "cangrejos",
+     "adelanto_f": 7
+    },
+    {
+     "t": "5:32.17",
+     "palabra": "prueba superada (mapa)",
+     "adelanto_f": 20
+    },
+    {
+     "t": "5:34.10",
+     "palabra": "en la mano",
+     "adelanto_f": 17
+    },
+    {
+     "t": "5:38.34",
+     "palabra": "casa",
+     "adelanto_f": 6
+    },
+    {
+     "t": "5:42.44",
+     "palabra": "vivienda",
+     "adelanto_f": 10
+    },
+    {
+     "t": "5:50.28",
+     "palabra": "vacía",
+     "adelanto_f": 23
+    },
+    {
+     "t": "5:59.86",
+     "palabra": "hielo (tarjeta)",
+     "adelanto_f": 17
+    },
+    {
+     "t": "6:15.51",
+     "palabra": "suelo",
+     "adelanto_f": 8
+    },
+    {
+     "t": "6:33.96",
+     "palabra": "ventana",
+     "adelanto_f": 34
+    },
+    {
+     "t": "6:39.13",
+     "palabra": "edificios",
+     "adelanto_f": 13
+    },
+    {
+     "t": "6:49.58",
+     "palabra": "cubiertos",
+     "adelanto_f": 17
+    },
+    {
+     "t": "8:03.08",
+     "palabra": "casas",
+     "adelanto_f": 20
+    },
+    {
+     "t": "8:06.35",
+     "palabra": "sopita",
+     "adelanto_f": 52
+    },
+    {
+     "t": "8:12.73",
+     "palabra": "congeladas",
+     "adelanto_f": 40
+    },
+    {
+     "t": "8:14.96",
+     "palabra": "pescado",
+     "adelanto_f": 4
+    },
+    {
+     "t": "8:16.06",
+     "palabra": "tortilla",
+     "adelanto_f": 18
+    },
+    {
+     "t": "9:06.55",
+     "palabra": "dureza (mapa)",
+     "adelanto_f": 18
+    },
+    {
+     "t": "10:04.44",
+     "palabra": "globo",
+     "adelanto_f": 14
+    },
+    {
+     "t": "10:34.63",
+     "palabra": "huevos",
+     "adelanto_f": 51
+    },
+    {
+     "t": "10:57.09",
+     "palabra": "clavos (foco)",
+     "adelanto_f": -1
+    },
+    {
+     "t": "12:47.07",
+     "palabra": "hora (mapa)",
+     "adelanto_f": 9
+    },
+    {
+     "t": "14:05.78",
+     "palabra": "corredores",
+     "adelanto_f": 50
+    },
+    {
+     "t": "14:11.52",
+     "palabra": "caras",
+     "adelanto_f": 38
+    },
+    {
+     "t": "14:13.25",
+     "palabra": "hombre",
+     "adelanto_f": 2
+    },
+    {
+     "t": "14:19.79",
+     "palabra": "congelarte",
+     "adelanto_f": 24
+    },
+    {
+     "t": "14:22.39",
+     "palabra": "frostbite (tarjeta)",
+     "adelanto_f": 10
+    },
+    {
+     "t": "14:25.73",
+     "palabra": "nariz (archivo)",
+     "adelanto_f": 18
+    },
+    {
+     "t": "14:26.70",
+     "palabra": "dedos (archivo)",
+     "adelanto_f": 10
+    },
+    {
+     "t": "14:27.50",
+     "palabra": "hombre",
+     "adelanto_f": 4
+    },
+    {
+     "t": "14:37.08",
+     "palabra": "cinta",
+     "adelanto_f": 33
+    },
+    {
+     "t": "16:48.14",
+     "palabra": "pruebas",
+     "adelanto_f": 46
+    },
+    {
+     "t": "16:52.18",
+     "palabra": "trabajo",
+     "adelanto_f": 12
+    },
+    {
+     "t": "16:53.95",
+     "palabra": "pozo",
+     "adelanto_f": 26
+    },
+    {
+     "t": "17:04.22",
+     "palabra": "baño (mapa)",
+     "adelanto_f": 16
+    },
+    {
+     "t": "17:15.57",
+     "palabra": "agujero",
+     "adelanto_f": 11
+    },
+    {
+     "t": "17:19.97",
+     "palabra": "calzoncillos",
+     "adelanto_f": 4
+    },
+    {
+     "t": "17:21.01",
+     "palabra": "guantes",
+     "adelanto_f": 3
+    },
+    {
+     "t": "17:22.57",
+     "palabra": "zapatillas",
+     "adelanto_f": -1
+    },
+    {
+     "t": "20:42.24",
+     "palabra": "pies",
+     "adelanto_f": 23
+    },
+    {
+     "t": "21:09.64",
+     "palabra": "desafío (mapa)",
+     "adelanto_f": 59
+    },
+    {
+     "t": "21:19.68",
+     "palabra": "mujer",
+     "adelanto_f": 11
+    },
+    {
+     "t": "22:52.04",
+     "palabra": "pico",
+     "adelanto_f": 57
+    },
+    {
+     "t": "23:41.22",
+     "palabra": "burbujas",
+     "adelanto_f": -3
+    }
+   ],
+   "nota": "Tiempos de palabra de Whisper (± 0,1–0,2 s). Positivo = la imagen entra antes. Los adelantos de más de 45 f son mapas y puentes en los que la frase tarda en llegar al nombre."
+  },
+  "como_elige_entre_tomas": [
+   "Se queda con la toma entera cuando lo que pasa es de verdad: baño (119 s sin cortes), manos heladas (11,9 s), doble puerta (9,3 s), despedida (29,1 s).",
+   "A cámara quita el aire con saltos a la misma escala: 6:04–6:15, 9:10–9:22, 15:10–15:27, 21:28–21:38, 24:02–24:24.",
+   "Se queda con la toma en la que algo sale mal: se resbala (7:26), se rompe la bolsa (5:10), se equivoca de precio (7:01) y de fruta (11:00), falla tres tiros (11:25–11:28).",
+   "En la voz en off, un plano por idea nombrada: 2:36.59–2:44.63, 14:08–14:22, 17:15–17:23."
+  ],
+  "repeticiones": [
+   {
+    "que": "El mamut con el edificio de chapa",
+    "donde": [
+     "0:01.77 (gancho)",
+     "9:08.92–9:27.67",
+     "9:43–10:03",
+     "10:15–10:45"
+    ],
+    "por_que": "Es el sitio de la prueba 2: el gancho lo adelanta y luego hace de fondo fijo de los experimentos."
+   },
+   {
+    "que": "El mercado en general",
+    "donde": [
+     "2:14.63",
+     "2:21.74"
+    ],
+    "por_que": "Dos ángulos distintos en 7 s de voz en off; ninguno se repite después."
+   },
+   {
+    "que": "El corredor 3647 con la cara helada",
+    "donde": [
+     "0:18.75 (gancho)",
+     "14:14.15",
+     "14:27.50"
+    ],
+    "por_que": "Es el mejor ejemplo del frostbite: lo adelanta, lo explica y lo recuerda."
+   },
+   {
+    "que": "El barco rojo",
+    "donde": [
+     "16:52.18",
+     "21:21.51"
+    ],
+    "por_que": "Primero como promesa y 4,5 min después como lugar."
+   },
+   {
+    "que": "Carrera en calzoncillos y agujero",
+    "donde": [
+     "0:06.94 y 0:17.42 (gancho)",
+     "17:27.75–19:31.84"
+    ],
+    "por_que": "El gancho enseña ir y entrar, nunca salir."
+   }
+  ]
+ },
+ "planos_vacios": {
+  "criterio": "Entran todos los ratos sin cara ni acción clara: suelo, cielo, paisaje, espaldas y barridos, aunque el plano sea bueno. No entran los productos que se nombran y se distinguen ni las pantallas hechas en edición (mapas, tarjetas). Los que son un trozo de un plano más largo están medidos a ± 0,5 s.",
+  "total": {
+   "todos": {
+    "n": 44,
+    "segundos": 127.38,
+    "pct": 8.1
+   },
+   "de_espaldas": {
+    "n": 15,
+    "segundos": 74.79,
+    "pct": 4.8
+   },
+   "admitidos": {
+    "n": 33,
+    "segundos": 97.28,
+    "pct": 6.2
+   },
+   "dudosos": {
+    "n": 7,
+    "segundos": 19.9,
+    "pct": 1.3
+   },
+   "fallos": {
+    "n": 4,
+    "segundos": 10.2,
+    "pct": 0.6
+   }
+  },
+  "para_lucas": [
+   "En 26 minutos hay 4 fallos (10,2 s) y 7 dudosos (19,9 s): menos del 2 % del vídeo.",
+   "Tres de los cuatro fallos son cámara en mano en directo (3:28.71 de espaldas; 13:27.6 y 13:58.7 al suelo). El cuarto (6:33.96) nombra una ventana y enseña el edificio entero.",
+   "En la voz en off casi nunca falla: enseña lo que nombra. La excepción es 21:19.68, donde presenta a «la única mujer que se dedica a ello» de espaldas.",
+   "Más de un tercio de los segundos sin cara son de alguien que corre de espaldas (17:28, 19:12, 25:19, 25:58): se aguantan porque enseñan un esfuerzo y van con la música sola.",
+   "Dos vacíos los arregla él mismo con un foco (6:37.13 y 12:29.08). Si el foco entrara desde la primera palabra, no habría vacío."
+  ],
+  "censo": [
+   {
+    "t": "0:08.88",
+    "fin": "0:09.78",
+    "dur_s": 0.9,
+    "tipo": "sitio",
+    "que_se_ve": "puerto con chimeneas humeando",
+    "que_se_dice": "«…la ciudad más fría del mundo en»",
+    "veredicto": "admitido",
+    "por_que": "Es la ciudad que nombra."
+   },
+   {
+    "t": "0:13.08",
+    "fin": "0:15.28",
+    "dur_s": 2.2,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "trineo en subjetiva, manos en el bastidor",
+    "que_se_dice": "«tengo una misión en unos días»",
+    "veredicto": "admitido",
+    "por_que": "Es la misión de la serie siguiente: enseña sin explicar."
+   },
+   {
+    "t": "0:15.28",
+    "fin": "0:17.42",
+    "dur_s": 2.14,
+    "tipo": "sitio",
+    "que_se_ve": "tienda y trineos en la nieve",
+    "que_se_dice": "«…para la que necesito aprender a soportar el frío extremo»",
+    "veredicto": "admitido",
+    "por_que": "Igual que el anterior."
+   },
+   {
+    "t": "2:14.63",
+    "fin": "2:15.50",
+    "dur_s": 0.87,
+    "tipo": "sitio",
+    "que_se_ve": "el mercado con gente lejos",
+    "que_se_dice": "«fuimos a por nuestra»",
+    "veredicto": "admitido",
+    "por_que": "Sitúa la prueba 1 antes del mapa."
+   },
+   {
+    "t": "2:21.74",
+    "fin": "2:23.24",
+    "dur_s": 1.5,
+    "tipo": "sitio",
+    "que_se_ve": "el mercado por fuera",
+    "que_se_dice": "«…[el mercado más frío del] mundo sin congelarme»",
+    "veredicto": "admitido",
+    "por_que": "Es lo que nombra."
+   },
+   {
+    "t": "2:23.24",
+    "fin": "2:24.44",
+    "dur_s": 1.2,
+    "tipo": "detalle_flojo",
+    "que_se_ve": "dos cajas de producto rojo en el suelo, no se sabe qué es",
+    "que_se_dice": "«ya de paso a hacer la compra»",
+    "veredicto": "dudoso",
+    "por_que": "Es compra, pero no se distingue el producto."
+   },
+   {
+    "t": "2:57.08",
+    "fin": "2:59.28",
+    "dur_s": 2.2,
+    "tipo": "suelo_y_piernas",
+    "que_se_ve": "delantal, botas y nieve",
+    "que_se_dice": "«No estoy viendo nada»",
+    "veredicto": "dudoso",
+    "por_que": "La cámara se cae mientras él mira a otro lado; la frase lo salva por casualidad."
+   },
+   {
+    "t": "3:28.71",
+    "fin": "3:30.41",
+    "dur_s": 1.7,
+    "tipo": "espaldas",
+    "que_se_ve": "él de espaldas entre puestos",
+    "que_se_dice": "«[Llevamos] nada, tres minutos. Mira»",
+    "veredicto": "fallo",
+    "por_que": "La gracia es la cara al decir que solo llevan tres minutos, y no se ve."
+   },
+   {
+    "t": "3:45.09",
+    "fin": "3:46.93",
+    "dur_s": 1.84,
+    "tipo": "barrido",
+    "que_se_ve": "barrido borroso de él al puesto de carne",
+    "que_se_dice": "«Aquí tenemos todo de carne»",
+    "veredicto": "admitido",
+    "por_que": "El barrido acaba en lo que nombra."
+   },
+   {
+    "t": "5:28.09",
+    "fin": "5:32.17",
+    "dur_s": 4.07,
+    "tipo": "espaldas",
+    "que_se_ve": "él de lado y de espaldas hacia el coche, cámara muy movida",
+    "que_se_dice": "«Al coche, calentitos, a recuperar un poco el frío. Bueno, el frío no, el calor»",
+    "veredicto": "dudoso",
+    "por_que": "Se aguanta por la frase; la cara solo se ve unos 2 s."
+   },
+   {
+    "t": "5:34.10",
+    "fin": "5:36.60",
+    "dur_s": 2.5,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "calle desde el coche, sol bajo",
+    "que_se_dice": "«en la mano, nos fuimos a calentarlo»",
+    "veredicto": "admitido",
+    "por_que": "Es el viaje que cuenta."
+   },
+   {
+    "t": "5:38.34",
+    "fin": "5:39.81",
+    "dur_s": 1.47,
+    "tipo": "sitio",
+    "que_se_ve": "esquina de un bloque con más de medio cuadro de cielo blanco",
+    "que_se_dice": "«a la casa del amigo de Roxana»",
+    "veredicto": "admitido",
+    "por_que": "Es la casa; encuadre flojo."
+   },
+   {
+    "t": "5:42.44",
+    "fin": "5:44.88",
+    "dur_s": 2.44,
+    "tipo": "sitio",
+    "que_se_ve": "patio con coches tapados y bloques",
+    "que_se_dice": "«a nivel vivienda, en la ciudad más fría del mundo»",
+    "veredicto": "admitido",
+    "por_que": "Es lo que nombra."
+   },
+   {
+    "t": "5:50.28",
+    "fin": "5:51.95",
+    "dur_s": 1.67,
+    "tipo": "sitio",
+    "que_se_ve": "bajos oscuros entre pilares",
+    "que_se_dice": "«[la primera planta está] completamente vacía»",
+    "veredicto": "admitido",
+    "por_que": "El vacío es justo el dato."
+   },
+   {
+    "t": "6:15.51",
+    "fin": "6:17.91",
+    "dur_s": 2.4,
+    "tipo": "sitio",
+    "que_se_ve": "bajos oscuros, otro ángulo",
+    "que_se_dice": "«el suelo se deshaga y la casa…»",
+    "veredicto": "admitido",
+    "por_que": "Se ve el suelo del que habla."
+   },
+   {
+    "t": "6:33.96",
+    "fin": "6:35.36",
+    "dur_s": 1.4,
+    "tipo": "sitio",
+    "que_se_ve": "patio y bloque en general",
+    "que_se_dice": "«Hay un vecino que se ha dejado la ventana abierta»",
+    "veredicto": "fallo",
+    "por_que": "Nombra una ventana y no se sabe cuál: la enseña 3,2 s después, con foco (6:37.13)."
+   },
+   {
+    "t": "7:47.53",
+    "fin": "7:48.33",
+    "dur_s": 0.8,
+    "tipo": "fijo_sin_nadie",
+    "que_se_ve": "puerta cerrada, sin nadie",
+    "que_se_dice": "sin voz",
+    "veredicto": "admitido",
+    "por_que": "Es el remate: ha entrado y la puerta se le cierra en la cara al espectador."
+   },
+   {
+    "t": "8:03.08",
+    "fin": "8:06.35",
+    "dur_s": 3.27,
+    "tipo": "espaldas",
+    "que_se_ve": "él de espaldas por el salón",
+    "que_se_dice": "«las casas por dentro son bastante parecidas a las de España»",
+    "veredicto": "admitido",
+    "por_que": "Se mira la casa, no a él."
+   },
+   {
+    "t": "10:48.78",
+    "fin": "10:50.15",
+    "dur_s": 1.37,
+    "tipo": "fijo_sin_nadie",
+    "que_se_ve": "el huevo congelado de pie en la nieve",
+    "que_se_dice": "sin voz",
+    "veredicto": "admitido",
+    "por_que": "Es el remate del experimento: dos planos antes estaba en el aire."
+   },
+   {
+    "t": "10:50.15",
+    "fin": "10:53.15",
+    "dur_s": 3.0,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "patio sucio; el globo verde, muy pequeño, al fondo",
+    "que_se_dice": "sin voz hasta «El… globo, chicos, sigue ahí»",
+    "veredicto": "admitido",
+    "por_que": "Busca el globo con la cámara; a los 3 s un salto lo pone delante."
+   },
+   {
+    "t": "12:28.25",
+    "fin": "12:29.08",
+    "dur_s": 0.83,
+    "tipo": "suelo",
+    "que_se_ve": "nieve lisa: la pompa no se ve",
+    "que_se_dice": "sin voz; acaba de decir «se arrastran por el suelo»",
+    "veredicto": "dudoso",
+    "por_que": "No se encuentra nada. Lo arregla en el corte siguiente con el foco que sigue a la pompa (12:29.08)."
+   },
+   {
+    "t": "12:45.60",
+    "fin": "12:47.07",
+    "dur_s": 1.47,
+    "tipo": "espaldas",
+    "que_se_ve": "se va de espaldas",
+    "que_se_dice": "«vivitos y coleando, superamos»",
+    "veredicto": "admitido",
+    "por_que": "Es la salida de la prueba, 1,5 s."
+   },
+   {
+    "t": "12:48.27",
+    "fin": "12:50.37",
+    "dur_s": 2.1,
+    "tipo": "espaldas",
+    "que_se_ve": "figura mínima que se aleja junto a un edificio (dos trozos)",
+    "que_se_dice": "«Pero yendo hacia la siguiente prueba, vimos mucho movimiento»",
+    "veredicto": "admitido",
+    "por_que": "Es el camino que cuenta."
+   },
+   {
+    "t": "13:27.60",
+    "fin": "13:30.80",
+    "dur_s": 3.2,
+    "tipo": "suelo_y_piernas",
+    "que_se_ve": "media pantalla de nieve y unas piernas",
+    "que_se_dice": "sin voz clara",
+    "veredicto": "fallo",
+    "por_que": "La cámara baja con la mano y se queda en el suelo; la gracia está en la persona de 66 años que salta, y vuelve a verse en 13:31."
+   },
+   {
+    "t": "13:54.70",
+    "fin": "13:56.57",
+    "dur_s": 1.87,
+    "tipo": "espaldas",
+    "que_se_ve": "corredora con el dorsal 6794 que ya ha pasado",
+    "que_se_dice": "sin voz",
+    "veredicto": "admitido",
+    "por_que": "Final natural del barrido que la sigue."
+   },
+   {
+    "t": "13:58.70",
+    "fin": "14:02.60",
+    "dur_s": 3.9,
+    "tipo": "suelo_y_piernas",
+    "que_se_ve": "nieve, piernas y botas; en 14:02 no queda nadie",
+    "que_se_dice": "«50 años tiene, la que acaba de pasar de correr 10 kilómetros»",
+    "veredicto": "fallo",
+    "por_que": "Da la edad de una corredora y se ve el suelo: había plano de ella 5 s antes."
+   },
+   {
+    "t": "15:04.10",
+    "fin": "15:05.94",
+    "dur_s": 1.84,
+    "tipo": "espaldas",
+    "que_se_ve": "camina de espaldas hacia una verja",
+    "que_se_dice": "«estábamos tan mal encaminados. Ahora a ver»",
+    "veredicto": "admitido",
+    "por_que": "Puente entre pruebas; en 15:05.94 ya viene de cara."
+   },
+   {
+    "t": "15:32.00",
+    "fin": "15:35.77",
+    "dur_s": 3.77,
+    "tipo": "espaldas",
+    "que_se_ve": "túnel azul casi negro, silueta de espaldas",
+    "que_se_dice": "sin voz hasta «Tenemos»",
+    "veredicto": "dudoso",
+    "por_que": "Enseña el sitio, pero está tan oscuro que casi no se lee."
+   },
+   {
+    "t": "15:52.95",
+    "fin": "15:54.50",
+    "dur_s": 1.55,
+    "tipo": "pared",
+    "que_se_ve": "pared de hielo vacía hasta que entra en cuadro",
+    "que_se_dice": "«[no tiene salida.] No, no»",
+    "veredicto": "admitido",
+    "por_que": "Entra en cuadro en ≈1,5 s."
+   },
+   {
+    "t": "16:36.23",
+    "fin": "16:38.70",
+    "dur_s": 2.47,
+    "tipo": "sitio_en_marcha",
+    "que_se_ve": "pared de hielo con letras talladas y bajada",
+    "que_se_dice": "sin voz, música sola",
+    "veredicto": "admitido",
+    "por_que": "Es el camino hasta la cama de hielo."
+   },
+   {
+    "t": "16:52.18",
+    "fin": "16:53.95",
+    "dur_s": 1.77,
+    "tipo": "sitio",
+    "que_se_ve": "barco rojo varado y dos figuras mínimas",
+    "que_se_dice": "«el trabajo más frío del mundo»",
+    "veredicto": "admitido",
+    "por_que": "Anuncia la prueba 5 sin explicarla."
+   },
+   {
+    "t": "17:15.57",
+    "fin": "17:16.90",
+    "dur_s": 1.33,
+    "tipo": "sitio",
+    "que_se_ve": "agujero en el lago tapado con tablas",
+    "que_se_dice": "«un agujero en un lago»",
+    "veredicto": "admitido",
+    "por_que": "Es lo que nombra."
+   },
+   {
+    "t": "17:18.37",
+    "fin": "17:19.97",
+    "dur_s": 1.6,
+    "tipo": "sitio",
+    "que_se_ve": "el agujero",
+    "que_se_dice": "«nos vamos a tirar en el agua con»",
+    "veredicto": "admitido",
+    "por_que": "Es lo que nombra."
+   },
+   {
+    "t": "17:28.50",
+    "fin": "17:32.89",
+    "dur_s": 4.39,
+    "tipo": "espaldas",
+    "que_se_ve": "corre en calzoncillos y se hace pequeño sobre blanco",
+    "que_se_dice": "sin voz, música en su máximo",
+    "veredicto": "admitido",
+    "por_que": "Lo desnudo y lo lejos que queda el agujero es justo lo que hay que ver."
+   },
+   {
+    "t": "19:12.20",
+    "fin": "19:31.84",
+    "dur_s": 19.64,
+    "tipo": "espaldas",
+    "que_se_ve": "vuelve corriendo de espaldas hasta la caseta azul",
+    "que_se_dice": "casi sin voz",
+    "veredicto": "admitido",
+    "por_que": "Son 19,6 s del mismo esfuerzo, con la caseta creciendo al fondo: se ve cuánto falta."
+   },
+   {
+    "t": "21:12.47",
+    "fin": "21:14.14",
+    "dur_s": 1.67,
+    "tipo": "sitio",
+    "que_se_ve": "puerto quemado de blanco",
+    "que_se_dice": "«No sabía en qué iba a consistir, pero»",
+    "veredicto": "admitido",
+    "por_que": "Primero de seis planos cortos de barcos con voz en off."
+   },
+   {
+    "t": "21:14.14",
+    "fin": "21:15.17",
+    "dur_s": 1.03,
+    "tipo": "sitio",
+    "que_se_ve": "barcos en el hielo",
+    "que_se_dice": "«es un trabajo que solo»",
+    "veredicto": "admitido",
+    "por_que": "Igual."
+   },
+   {
+    "t": "21:16.34",
+    "fin": "21:17.91",
+    "dur_s": 1.57,
+    "tipo": "sitio",
+    "que_se_ve": "puerto y chimeneas",
+    "que_se_dice": "«del mundo. Es considerado el»",
+    "veredicto": "admitido",
+    "por_que": "Igual."
+   },
+   {
+    "t": "21:17.91",
+    "fin": "21:19.68",
+    "dur_s": 1.77,
+    "tipo": "sitio",
+    "que_se_ve": "barco en el hielo",
+    "que_se_dice": "«más frío y nos va a enseñar a hacerlo la»",
+    "veredicto": "admitido",
+    "por_que": "Igual."
+   },
+   {
+    "t": "21:19.68",
+    "fin": "21:21.51",
+    "dur_s": 1.83,
+    "tipo": "espaldas",
+    "que_se_ve": "caminan de espaldas",
+    "que_se_dice": "«única mujer que se dedica a ello»",
+    "veredicto": "dudoso",
+    "por_que": "La nombra a ella y no se la distingue."
+   },
+   {
+    "t": "21:21.51",
+    "fin": "21:25.82",
+    "dur_s": 4.31,
+    "tipo": "espaldas",
+    "que_se_ve": "dos figuras pequeñas y el barco rojo",
+    "que_se_dice": "«por si no lo parece, vamos ahora mismo andando sobre un lago helado»",
+    "veredicto": "admitido",
+    "por_que": "El dato es el suelo que pisan; es el barco de 16:52.18."
+   },
+   {
+    "t": "25:19.20",
+    "fin": "25:33.40",
+    "dur_s": 14.2,
+    "tipo": "espaldas",
+    "que_se_ve": "sale corriendo por el hielo hasta perderse; dos trozos",
+    "que_se_dice": "sin voz, música sola",
+    "veredicto": "admitido",
+    "por_que": "Es la consecuencia de «correr hacia un sitio caliente, ahora mismo»."
+   },
+   {
+    "t": "25:35.00",
+    "fin": "25:53.00",
+    "dur_s": 6.0,
+    "tipo": "espaldas_a_ratos",
+    "que_se_ve": "se tapa la nariz corriendo; de cada tres segundos, uno de espaldas",
+    "que_se_dice": "«Los siguientes vídeos serán con esquimales…»",
+    "veredicto": "dudoso",
+    "por_que": "Solo cuentan los ≈6 s de espaldas. Dice la serie que viene y casi no se le ve la cara."
+   },
+   {
+    "t": "25:58.20",
+    "fin": "26:02.53",
+    "dur_s": 4.33,
+    "tipo": "espaldas",
+    "que_se_ve": "se aleja corriendo entre barcos",
+    "que_se_dice": "«¡Adiós!»",
+    "veredicto": "admitido",
+    "por_que": "Salida del vídeo: el plano acaba solo."
+   }
+  ]
+ },
+ "humor": [
+  {
+   "t": "0:02.40",
+   "que_pasa": "Una nevera cae del cielo y le aplasta",
+   "antes": "él de pie junto al mamut, diciendo «tu nevera está más caliente que la calle»",
+   "remate": "la nevera roja baja en 3 fotogramas (f72–74), con humo al tocar el suelo",
+   "despues": "«−50ºC / 4ºC» crecen en 3–4 fotogramas (f94–97) y aguantan 0,57 s",
+   "subrayado": "golpe de sonido: la pista de fondo sube de −27 a −16 dBFS",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "0:09.78",
+   "que_pasa": "La nariz helada",
+   "antes": "corre en calzoncillos",
+   "remate": "foco sobre la nariz (1,23 s) y Roxana: «tu nariz tiene frosbite»",
+   "despues": "la música se apaga en 0,7 s y calla hasta 0:13.0",
+   "subrayado": "foco + silencio",
+   "se_deja_aunque_sea_feo": "la errata «frosbite»"
+  },
+  {
+   "t": "0:22.39",
+   "que_pasa": "«Ha llegado un nuevo aldeano muy poco preparado»",
+   "antes": "plano medio",
+   "remate": "golpe con desenfoque ×1,75 en unos 4 fotogramas y etiqueta de videojuego «Ruben» sobre su cabeza",
+   "despues": "corta en 0:24.36",
+   "subrayado": "letra pixelada sobre caja gris",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "0:56.56",
+   "que_pasa": "Se quita el guante para enseñar que hace −37 °C",
+   "antes": "«Espérate, espérate. No puedo, fúah. ¿Ya?»",
+   "remate": "enseña la mano rojísima a cámara (1:06.33, salto a más cerrado)",
+   "despues": "sigue con el planteamiento",
+   "subrayado": "nada: sin música y sin texto",
+   "se_deja_aunque_sea_feo": "móvil casi negro, 9,8 s de lío con el guante"
+  },
+  {
+   "t": "1:23.42",
+   "que_pasa": "«Roxana sabe cómo sobrevivir al frío. Yo no.»",
+   "antes": "Roxana tumbada en la nieve; «Yo» en plano medio 0,30 s",
+   "remate": "«no» en ×2,00 con «yo no» escrito (0,47 s)",
+   "despues": "mapa de niveles con un acorde",
+   "subrayado": "la música se corta en ese fotograma (−42 → −60 dBFS) y vuelve con el mapa",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "1:28.02",
+   "que_pasa": "«Convertirme en John Nieve»",
+   "antes": "mapa quieto 3,8 s con su avatar",
+   "remate": "empujón hacia el camino en 8 fotogramas (f2638–2645); en f2646 el avatar es la foto del actor",
+   "despues": "aguanta 0,53 s y corta",
+   "subrayado": "cambio de cara de un fotograma a otro",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "1:30.99",
+   "que_pasa": "«Me estaba congelando»",
+   "antes": "plano medio",
+   "remate": "la risa en ×2,00 (1,13 s)",
+   "despues": "timelapse de las capas",
+   "subrayado": "sin música desde 1:29",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "1:32.13",
+   "que_pasa": "Se pone 13 capas",
+   "antes": "«cuantas más capas, mejor»",
+   "remate": "«CAPAS: 13» y vestido como un muñeco",
+   "despues": "«Hay dos problemas. El primero es que ahora mismo tengo ansiedad»",
+   "subrayado": "contador + un clic por capa",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "2:09.50",
+   "que_pasa": "«Nos vamos a morir»",
+   "antes": "9,7 s explicando la misión secreta",
+   "remate": "×2,27 en 1,03 s",
+   "despues": "vuelve ×0,45: «entonces vamos a quitarnos ropa»",
+   "subrayado": "solo el corte de escala",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "2:12.43",
+   "que_pasa": "Con tanta ropa no puede ni andar",
+   "antes": "«me pongo a andar así»",
+   "remate": "se levanta y tapa la lente con el cuerpo",
+   "despues": "corte al mercado",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "la lente tapada se usa de transición"
+  },
+  {
+   "t": "3:16.43",
+   "que_pasa": "Dos conejos disecados en el mercado",
+   "antes": "«es un poco curioso…»",
+   "remate": "los conejos, 2,37 s quietos",
+   "despues": "un pez enorme",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "3:31.14",
+   "que_pasa": "El cangrejo",
+   "antes": "«estos cangrejos son los típicos de… Lástima que sea alérgico»",
+   "remate": "él con cara de pena, muy cerca",
+   "despues": "«vale 35 euros»",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "3:49.20",
+   "que_pasa": "«Big jamón»",
+   "antes": "señala la carne: «¿un toro?»",
+   "remate": "«si, a big jamón :)»",
+   "despues": "el vendedor no reacciona y en 3:55.8 sale «no lo pilló :(» pegado a su gorro (≈1,1 s)",
+   "subrayado": "el editor remata la broma fallida",
+   "se_deja_aunque_sea_feo": "letra pequeña que se mueve con la cabeza"
+  },
+  {
+   "t": "4:51.72",
+   "que_pasa": "Pagar con las manos heladas",
+   "antes": "«coge un billete por favor»",
+   "remate": "nadie coge el billete: «podéis decirle que coja un billete?» → «money money 🤑» en magenta (≈0,8 s) → «cógelo por favor»",
+   "despues": "se sopla la mano; «pagar es una locura aquí»",
+   "subrayado": "subtítulos con intención",
+   "se_deja_aunque_sea_feo": "11,9 s seguidos con la cámara bailando"
+  },
+  {
+   "t": "5:10.38",
+   "que_pasa": "Se rompe la bolsa del frío",
+   "antes": "«ya tenemos la compra»",
+   "remate": "«se nos ha roto la compra»",
+   "despues": "12,5 s con la vendedora poniéndole otra bolsa",
+   "subrayado": "música étnica muy arriba (−22 a −30 dBFS)",
+   "se_deja_aunque_sea_feo": "cámara al suelo y torcida"
+  },
+  {
+   "t": "5:28.09",
+   "que_pasa": "«A recuperar un poco el frío. Bueno, el frío no, el calor»",
+   "antes": "camino del coche",
+   "remate": "se corrige él solo",
+   "despues": "mapa con el pez en verde",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "se deja el lapsus"
+  },
+  {
+   "t": "6:21.71",
+   "que_pasa": "«…se caiga un edificio de 5.000 habitaciones»",
+   "antes": "plano medio 3,8 s",
+   "remate": "×3,01 en 0,97 s, mirando a cámara",
+   "despues": "vuelve a otra cosa sin comentarlo",
+   "subrayado": "sin música",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "6:33.96",
+   "que_pasa": "La ventana abierta: «igual se le congela la cortina»",
+   "antes": "patio en general",
+   "remate": "barrido y foco sobre la ventana (1,00 s)",
+   "despues": "«pero…» y cambia de tema",
+   "subrayado": "el foco se enciende sin corte",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "7:01.59",
+   "que_pasa": "Dice que una funda vale «quizá 2.000 euros»",
+   "antes": "«en edición lo corregiremos si es que me he liado»",
+   "remate": "sale una captura con «150–300 €» (3,50 s) y luego ×2,50 con «me he liado, si xd» (0,80 s)",
+   "despues": "sigue con los coches",
+   "subrayado": "dos golpes de sonido al entrar la captura (−46 → −33 dBFS) y silencio en el ×2,50",
+   "se_deja_aunque_sea_feo": "el error se queda"
+  },
+  {
+   "t": "7:14.03",
+   "que_pasa": "Quiere enseñar las alfombras de las escaleras y justo ahí no hay",
+   "antes": "«absolutamente en todos los sitios»",
+   "remate": "resbala haciendo la demostración (≈7:26)",
+   "despues": "«así que poned alfombras si hace menos 40 en vuestra casa»",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "la toma entera, 15,4 s"
+  },
+  {
+   "t": "7:39.06",
+   "que_pasa": "La doble puerta",
+   "antes": "«no hay solo una, sino que dentro hay otra»",
+   "remate": "entra, se ve la segunda y la puerta de fuera se cierra; 0,8 s de puerta sola",
+   "despues": "ya está dentro del piso",
+   "subrayado": "plano fijo de 9,28 s sin cortes",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "8:34.15",
+   "que_pasa": "«Sabe a pescado, no sé por qué»",
+   "antes": "come un trozo de carne en silencio",
+   "remate": "la frase, subtitulada en español",
+   "despues": "«vamos a probar el pescado»",
+   "subrayado": "solo el subtítulo, 2,57 s",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "8:50.90",
+   "que_pasa": "«Me sabe a atún, o salmón»",
+   "antes": "subtítulo blanco que cruza el corte (8:47.56–8:49.93)",
+   "remate": "«salmón???» en amarillo, del amigo, 0,97 s después",
+   "despues": "corta a la tortilla",
+   "subrayado": "tres interrogaciones; él no contesta",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "8:59.87",
+   "que_pasa": "Roxana prueba la tortilla",
+   "antes": "el amigo opina 2,3 s",
+   "remate": "«le gustó :)» sobre su cabeza (1,87 s)",
+   "despues": "«un ratito de entrar en calor y seguimos»",
+   "subrayado": "la opinión la pone el editor",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "9:21.96",
+   "que_pasa": "«Una hora, ¡clic!»",
+   "antes": "11,9 s explicando la prueba",
+   "remate": "×1,69 cuando hace como que pulsa",
+   "despues": "a los 2,47 s sale el reloj 59:59 con pitido",
+   "subrayado": "gesto + escala",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "9:57.30",
+   "que_pasa": "Los noodles congelados no hay quien los coma",
+   "antes": "intenta morderlos 4,9 s",
+   "remate": "se echa hacia atrás con ellos colgando y se ríe",
+   "despues": "«el siguiente experimento va a ser»",
+   "subrayado": "sin música desde 10:00",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "10:08.44",
+   "que_pasa": "Infla el globo dentro del coche",
+   "antes": "coche en general, 1,94 s",
+   "remate": "cuatro cortes cada vez más cerca: ×1,45 (0,43 s), ×1,34 (0,67 s), ×1,25 (0,57 s) y ≈×1,15 (0,71 s)",
+   "despues": "sale con el globo hinchado",
+   "subrayado": "la música se corta en el primer salto y vuelve 0,1 s antes de salir",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "10:48.78",
+   "que_pasa": "El huevo volador",
+   "antes": "lo tira al aire y al bol",
+   "remate": "el huevo de pie en la nieve, 1,37 s quieto",
+   "despues": "corta a buscar el globo",
+   "subrayado": "nada: sin voz",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "10:50.15",
+   "que_pasa": "El globo que dejó fuera en 10:04",
+   "antes": "3 s de cámara andando por el patio",
+   "remate": "«el globo, chicos, sigue ahí», y de pie frente a cámara: «el globo ha sido un fracaso absoluto»",
+   "despues": "madera, clavos: otro experimento",
+   "subrayado": "la música sube a −24 mientras busca",
+   "se_deja_aunque_sea_feo": "el experimento fallido se queda"
+  },
+  {
+   "t": "11:00.73",
+   "que_pasa": "Nombra mal la fruta",
+   "antes": "«una naranja que también… una naranja que también»",
+   "remate": "«una manzana, perdón»",
+   "despues": "«el experimento ahora es usar fruta como martillo»",
+   "subrayado": "píldora FRUTI HERRAMIENTAS",
+   "se_deja_aunque_sea_feo": "se deja el lapsus"
+  },
+  {
+   "t": "11:17.28",
+   "que_pasa": "El martillo de fruta rompe lo que no era",
+   "antes": "10 s de golpes",
+   "remate": "la madera partida: «hemos roto el cemento»",
+   "despues": "cambia de juego: derribar la tabla a pedradas de fruta",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "11:25.25",
+   "que_pasa": "Tiro a la tabla con fruta congelada",
+   "antes": "tres tiros fallados: pantalla roja y zumbido cada vez (11:25.25, 11:26.95, 11:27.89)",
+   "remate": "«repito, repito» y al cuarto, verde con «ding» (11:29.96) y tres saltos de celebración",
+   "despues": "se come la naranja",
+   "subrayado": "destello de 2 fotogramas + sonido de videojuego",
+   "se_deja_aunque_sea_feo": "los fallos SON el chiste"
+  },
+  {
+   "t": "11:56.92",
+   "que_pasa": "La manzana se le pega a los labios",
+   "antes": "«la manzana es la fruta más resistente una vez congelada»",
+   "remate": "×3,01 de 0,43 s con el pulgar arriba y otro «ding»",
+   "despues": "se la arranca, 5,27 s sin voz; la frase se cierra 5,8 s después: «y la más pegajosa»",
+   "subrayado": "golpe + ding, y la música se va (−57)",
+   "se_deja_aunque_sea_feo": "duele de verdad"
+  },
+  {
+   "t": "12:44.80",
+   "que_pasa": "«Porque aquí, si no te mueves… ¡mueres!»",
+   "antes": "4,5 s a cámara",
+   "remate": "×1,69 de 0,80 s",
+   "despues": "él de espaldas y la voz en off: «vivitos y coleando»",
+   "subrayado": "solo el corte de escala",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "13:09.92",
+   "que_pasa": "Una persona de 78 años, dorsal 28, que baila mientras corre",
+   "antes": "«tiene 78 años»",
+   "remate": "baila al pasar",
+   "despues": "«corro yo esto y acabo en el suelo»",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "cámara muy movida"
+  },
+  {
+   "t": "13:16.03",
+   "que_pasa": "Le retan a saltar como una persona de 66 años",
+   "antes": "le enseña el juego",
+   "remate": "24 s de saltos que no le salen: «¡wow, 66 años!»",
+   "despues": "sale otra corredora",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "suelo, piernas y desenfoque"
+  },
+  {
+   "t": "14:40.18",
+   "que_pasa": "Da la mano al ganador",
+   "antes": "4,6 s de saludo solemne",
+   "remate": "voz en off: «no sé por qué les estoy dando la mano aquí como si fuera el presidente»",
+   "despues": "entrevista a los demás",
+   "subrayado": "se ríe de sí mismo en el doblaje",
+   "se_deja_aunque_sea_feo": "el gesto raro se queda"
+  },
+  {
+   "t": "14:51.39",
+   "que_pasa": "«¿Ha sido duro?»",
+   "antes": "pregunta normal",
+   "remate": "«no, ha sido fácil» — «¿fácil?» — «demasiado fácil»",
+   "despues": "corredores solos por la avenida y voz en off: «lo fácil que aguantaban el frío»",
+   "subrayado": "subtítulos blanco y cian que se contestan",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "15:47.68",
+   "que_pasa": "Túnel sin salida",
+   "antes": "«si lo completamos estamos tranquilos»",
+   "remate": "general, él pequeño contra la pared: «he venido para nada, no tiene salida»",
+   "despues": "sigue por otro lado",
+   "subrayado": "nada",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "16:06.80",
+   "que_pasa": "«¿Dónde está mi bellota?»",
+   "antes": "figuras de hielo en fila",
+   "remate": "×2,51 a su sonrisa callada, 1,90 s, con la música cortada a −74 dBFS",
+   "despues": "vuelve ×0,40 como si nada",
+   "subrayado": "silencio + cara",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "16:20.75",
+   "que_pasa": "Va a tirarse por el tobogán de hielo",
+   "antes": "9,2 s en la entrada",
+   "remate": "×2,00 mirando a cámara, 2,10 s en silencio total (−78 dBFS)",
+   "despues": "corte y música de golpe: 13,4 s de tobogán sin voz",
+   "subrayado": "silencio y entrada de música en el corte",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "16:58.12",
+   "que_pasa": "«¿Cuál de las dos es más loca? Quizás soy yo el que está loco»",
+   "antes": "enseña barco y agujero",
+   "remate": "baja sentado por la nieve, minúsculo",
+   "despues": "a cámara, serio",
+   "subrayado": "la imagen le lleva la contraria a la voz",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "19:52.16",
+   "que_pasa": "La chancla pegada al hielo",
+   "antes": "«la chancla que Roberto se ha dejado» (amarillo)",
+   "remate": "sale de golpe una ficha de canal de Roberto (1,47 s) y luego «se ha pegado al suelo»",
+   "despues": "la arranca: «¡vamos!»",
+   "subrayado": "tarjeta falsa con sonido propio, y calla la música después",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "20:53.55",
+   "que_pasa": "Los calzoncillos congelados",
+   "antes": "«son los únicos que he traído para el viaje»",
+   "remate": "×2,54 a la sonrisa callada, 1,40 s, sin música",
+   "despues": "los calzoncillos de pie en el suelo, 4,7 s, y «lánzalo como un frisby»: vuelan",
+   "subrayado": "la música entra en el corte del plano del suelo",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "21:44.30",
+   "que_pasa": "«¿Es un trabajo duro?»",
+   "antes": "Roxana: «ahora verás…»",
+   "remate": "×3,03 a Roxana con «jeje» pegado al gorro, 1,30 s",
+   "despues": "«hay solo 20 personas en todo el mundo que hacen este trabajo»",
+   "subrayado": "letra que la sigue; sin efecto",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "22:35.49",
+   "que_pasa": "«¿Fácil? ¿A −50º?»",
+   "antes": "dice que es fácil trabajar ahí a −50º",
+   "remate": "×4,00 a su cara con «?» sobre el gorro, 1,97 s; la música baja de −34 a −43",
+   "despues": "ella lo explica",
+   "subrayado": "un signo en vez de una frase",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "22:56.94",
+   "que_pasa": "«No sé si es de jugar mucho al Minecraft o qué…»",
+   "antes": "21:54 «esto es como el Minecraft»",
+   "remate": "el primer bloque le sale perfecto",
+   "despues": "«la primera vez en mi vida que hago algo bien a la primera» (23:28)",
+   "subrayado": "la voz en off recoge un chiste de un minuto antes",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "23:11.19",
+   "que_pasa": "ASMR del pico",
+   "antes": "«guau, qué ruido, ¿eh? Voy a hacer un poco de ASMR»",
+   "remate": "«ASMR✨» se escribe solo y 11,8 s de pico y hielo sin voz",
+   "despues": "en el último medio segundo, un párrafo entero en UN fotograma: «hasta aquí el asmr… deja un comentario diciendo sardina»",
+   "subrayado": "brillo agudo al escribirse",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "23:35.48",
+   "que_pasa": "«Creo que casi lo lío»",
+   "antes": "el pico se le va",
+   "remate": "×3,05 de 1,30 s",
+   "despues": "×0,33 y sigue con las burbujas",
+   "subrayado": "solo el corte de escala",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "24:18.79",
+   "que_pasa": "Pico y pala",
+   "antes": "posa: «laburando, ¿eh? ¿Quién lo diría?»",
+   "remate": "«se va a congelar la nariz» y ×3,00 a su cara con la lengua fuera, 2,84 s, sin música",
+   "despues": "«muchas gracias :)»",
+   "subrayado": "cara callada; además prepara el final",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "24:33.74",
+   "que_pasa": "«Si pierdo mi trabajo vendré a trabajar contigo»",
+   "antes": "se despide",
+   "remate": "«dice que eres un buen trabajador / y necesita un trabajador como tú»",
+   "despues": "mapa: último nodo en verde",
+   "subrayado": "subtítulos",
+   "se_deja_aunque_sea_feo": "no"
+  },
+  {
+   "t": "24:57.66",
+   "que_pasa": "Se le ha congelado la nariz",
+   "antes": "«he pasado frío pero me ha gustado»",
+   "remate": "Roxana se la toca: «tienes la nariz congelada»; la cámara va del general a la nariz en una sola toma y la música cae a −69",
+   "despues": "«¿y qué hago?» — «correr hacia un sitio caliente, ahora mismo», se dan la mano y sale corriendo",
+   "subrayado": "silencio y luego música sola 14 s",
+   "se_deja_aunque_sea_feo": "despedida de 29 s corriendo con la mano en la nariz"
+  }
+ ],
+ "humor_patrones": {
+  "cuantos": 52,
+  "por_minuto": 2.0,
+  "patrones": [
+   "Frase absurda y cara callada a ×2–×3 en silencio (1:23, 6:21, 16:08, 20:59, 24:26).",
+   "El fallo se queda y es el chiste (5:10, 7:01, 10:50, 11:00, 11:25).",
+   "La imagen contradice a la voz (16:58, 22:38).",
+   "Reírse de sí mismo en el doblaje, con la escena ya grabada (14:40, 17:32).",
+   "El chiste vuelve más tarde: Minecraft 21:54 → 22:57, «la más pegajosa» 11:47 → 12:02."
+  ]
+ },
+ "letras": {
+  "total": {
+   "segundos_con_texto": 297.3,
+   "pct": 18.9,
+   "nota": "Suma de las dos partes (± 9 s). No cuenta los mapas ni los carteles reales.",
+   "ratos_sin_ningun_texto": [
+    "14:58.4–18:13.0 (195 s): cueva, puente y camino al agua",
+    "13:07.3–14:22.4 (75 s): corredores",
+    "23:27.5–24:31.7 (64 s): pico y reflexión",
+    "4:57.3–5:59.9 (62,6 s): bolsa rota y paseo por la calle",
+    "1:47.4–2:46.1 (58,6 s): misión secreta y llegada al mercado",
+    "6:04.2–7:01.6 (57,4 s): permafrost y coches"
+   ]
+  },
+  "familia": "Cuatro voces de letra. Arial/Arimo negrita en minúsculas para lo que alguien dice y para el editor; manuscrita para lo que es del juego (CAPAS, píldoras, ASMR); pixelada para los nombres; siete segmentos para el tiempo, con caja si baja y sin caja en el baño.",
+  "tipos": [
+   {
+    "tipo": "subtítulo de traducción",
+    "n": "≈72 frases (≈32 + ≈40)",
+    "para_que": "lo que se dice en inglés o en ruso",
+    "sitio": "centro, y ≈ 91 %, una línea",
+    "entrada_f": 0,
+    "salida": "de golpe",
+    "color": "blanco Rubén, magenta Roxana, amarillo el amigo y otros, cian los corredores",
+    "nota": "Puede cruzar un corte: 3:38.85–3:45.09, 7:55.4–7:58.5, 8:47.56–8:49.93, 25:11.71–25:15.41. Dentro del agua no hay ninguno.",
+    "alto_pct": 3.6,
+    "fuente": "Arimo Bold, contorno negro fino y sombra difusa"
+   },
+   {
+    "tipo": "comentario del editor pegado a la cabeza",
+    "n": 5,
+    "textos": [
+     "«yo no» 1:23.72 (0,47 s)",
+     "«no lo pilló :(» 3:55.8 (≈1,1 s)",
+     "«le gustó :)» 8:59.87 (1,87 s)",
+     "«jeje» 21:48.07 (1,30 s), grande, sobre el gorro de Roxana",
+     "«?» 22:38.26 (1,97 s), sobre el gorro de él"
+    ],
+    "para_que": "decir lo que la persona piensa y no dice",
+    "fuente": "Arimo Bold blanco, sombra difusa, sin caja",
+    "alto_pct": "6 («yo no») y 4 («le gustó :)»)",
+    "nota": "Siguen a la cabeza, salvo «yo no». «jeje» y «?» son grandes y van dentro del golpe de escala."
+   },
+   {
+    "tipo": "nombre",
+    "n": 3,
+    "textos": [
+     "«Ruben» 0:23.02 (1,34 s)",
+     "«Roxana» 1:17.44",
+     "«Amigo de Roxana» 3:35.95 (2,90 s)"
+    ],
+    "sitio": "sobre la cabeza y la sigue",
+    "nota": "La de Rubén es broma: se presenta a sí mismo como un personaje de videojuego.",
+    "alto_pct": 2.2,
+    "fuente": "Pixelify Sans / VT323, blanco sobre caja gris al 50 %"
+   },
+   {
+    "tipo": "dato con el objeto",
+    "n": 1,
+    "textos": [
+     "«-50ºC» sobre el mamut y «4ºC» sobre la nevera, 0:03.17"
+    ],
+    "entrada_f": 3,
+    "dura_s": 0.67,
+    "alto_pct": 10.5,
+    "fuente": "Inter / Arimo Bold, cian y blanco, sombra dura"
+   },
+   {
+    "tipo": "contador de capas",
+    "n": 1,
+    "textos": [
+     "CAPAS: 1 → 13"
+    ],
+    "t": "1:32.13–1:47.44",
+    "sitio": "arriba a la izquierda",
+    "nota": "Sube cuando la prenda está puesta, no a ritmo fijo: 0,43 s entre la 4 y la 5 y 2,44 s entre la 2 y la 3. Un clic por número.",
+    "alto_pct": 5.3,
+    "fuente": "Gaegu / Patrick Hand, blanco con sombra"
+   },
+   {
+    "tipo": "píldora de experimento",
+    "n": 6,
+    "textos": [
+     "NOODLES HELADOS 9:27.67 (2,87 s)",
+     "EL GLOBO 10:04.44 (2,20 s)",
+     "EL CAFE 10:18.88 (2,21 s)",
+     "EL HUEVO VOLADOR 10:36.24 (2,20 s)",
+     "FRUTI HERRAMIENTAS 11:05.03 (1,53 s)",
+     "POMPAS MAGICAS 12:22.21 (2,20 s)"
+    ],
+    "sitio": "arriba a la izquierda",
+    "entrada": "la caja, de golpe; el texto, una letra cada 1–2 fotogramas; el emoji, al final, a los 15 f (0,5 s)",
+    "nota": "Entra después de enseñar el objeto (1,6–3,6 s). Tres cruzan un corte. En POMPAS el emoji se queda 1 fotograma de más: descuido.",
+    "alto_pct": 3.3,
+    "fuente": "Patrick Hand / Gaegu, negro sobre azul claro ≈ #BFE6F2"
+   },
+   {
+    "tipo": "reloj de la hora",
+    "n": 6,
+    "textos": [
+     "59:59 en 9:24.43 (≈3,0 s)",
+     "54:32 en 9:38.34 (≈3,4 s)",
+     "45:15 en 10:43.51 (≈3,4 s)",
+     "30:00 en 11:08.30 (3,2 s)",
+     "14:34 en 12:10.93 (3,4 s)",
+     "05:10 en 12:40.29 (3,3 s)"
+    ],
+    "sitio": "abajo a la izquierda",
+    "entrada_f": 0,
+    "salida": "fundido de unos 12–15 f",
+    "nota": "No está fijo: sale 3 s cuando ha saltado el tiempo y se va. 59:59 → 54:32 → 45:15 → 30:00 → 14:34 → 05:10. Doble pitido en las seis. Fallo suyo: en 9:38 va 54:32 → 54:33 → 54:32 → 54:31.",
+    "alto_pct": 5.5,
+    "fuente": "siete segmentos (DSEG7), gris oscuro sobre la misma píldora"
+   },
+   {
+    "tipo": "cronómetro del baño",
+    "n": 1,
+    "textos": [
+     "00:00 → 00:37"
+    ],
+    "t": "18:12.96–≈18:50.5 (37,5 s)",
+    "sitio": "centro, abajo (y ≈ 91 %), donde van los subtítulos",
+    "fuente": "siete segmentos en blanco, sin caja",
+    "nota": "Es el único gráfico de todo el baño. Doble pitido al empezar (18:12.96) y al parar (18:50.44). Empieza cuando ya está dentro del agua, no al meterse."
+   },
+   {
+    "tipo": "tarjeta de una palabra técnica",
+    "n": 2,
+    "textos": [
+     "«permafrost» 5:59.86 (4,30 s, dibujo con flecha, ×1,07)",
+     "«frosbite» 14:22.39 (3,34 s, ×1,074, clic al entrar)"
+    ],
+    "para_que": "sustituye a la cara mientras se define la palabra; son las dos únicas del vídeo"
+   },
+   {
+    "tipo": "captura",
+    "n": 1,
+    "textos": [
+     "7:01.59–7:05.09: «Fundas especializadas para −40/−50 ºC: 150–300 €»"
+    ],
+    "sitio": "≈78 % del ancho, y 82–88 %",
+    "entrada_f": 1,
+    "para_que": "corregir en edición el precio que dijo mal"
+   },
+   {
+    "tipo": "cartel manuscrito",
+    "n": 1,
+    "textos": [
+     "«ASMR✨» 23:16.19 (≈2,4 s)"
+    ],
+    "entrada": "una letra cada ≈5 fotogramas; el emoji, con la última",
+    "salida": "fundido de ≈12 f",
+    "sonido": "brillo muy agudo (8,4–9,5 kHz) en 23:16.33",
+    "nota": "Mismo dibujo que «CAPAS»."
+   },
+   {
+    "tipo": "párrafo de un fotograma",
+    "n": 1,
+    "t": "23:27.44 (f42181), 1 fotograma",
+    "textos": [
+     "«hasta aqui el asmr deja like y suscribete si quieres más asmr en el canal, en unos días empieza serie de esquimales video diario mucho frío si has leído hasta aqui perdon por hacerte perder el tiempo y deja un comentario diciendo sardina para saber que has leído esto gracias seguimos con el video»"
+    ],
+    "para_que": "premio para quien para el vídeo: pide like, anuncia la serie y saca comentarios",
+    "nota": "Seis líneas a todo el ancho; en f42180 y f42182 no está."
+   },
+   {
+    "tipo": "ficha de canal falsa",
+    "n": 1,
+    "t": "19:53.83–19:55.29 (1,47 s)",
+    "textos": [
+     "«roberto holgado · @rubenholg · 766 K suscriptores · me gusta hacer vídeos»"
+    ],
+    "entrada_f": 0,
+    "nota": "Tapa el centro mientras el subtítulo sigue abajo. Presenta a Roberto con la ficha del propio canal."
+   },
+   {
+    "tipo": "pantalla final",
+    "n": 1,
+    "t": "26:02.53–26:11.84 (9,31 s)",
+    "textos": [
+     "«primer vídeo con esquimales»",
+     "«(todo el contenido antes en instagram @rubenholg)»",
+     "«mañana a las 20:00h 🇪🇸»"
+    ],
+    "nota": "Fondo blanco. Título desde el fotograma 0, flecha a +8 f y la hora a +17 f, con música sola a −17/−22."
+   }
+  ],
+  "detras_de_la_persona": "Ninguna letra pasa por detrás de nadie.",
+  "traduccion": "Es libre y con intención, no literal: «Es un regalo» → «nos lo ha regalado»; dinero sin coger → «money money 🤑»; un silencio → «salmón???». Lleva erratas («frosbite», «no se por qué», «si» sin tilde).",
+  "frases_sin_texto": [
+   "Todo lo que dice en español a cámara y toda la voz en off.",
+   "«Menos 70 grados» (0:17–0:19), el dato más gordo del gancho: solo voz.",
+   "«Menos 37 grados» (0:55): lo enseña en el móvil, no en un rótulo.",
+   "«35 euros» el cangrejo (3:34) y «tres minutos» (3:29).",
+   "El nombre de cada prueba: no hay cartel, lo hace el mapa.",
+   "Todo el baño: gritos, «me duelen muchísimo los pies» y la cuenta de 30 segundos.",
+   "«Hay 53 personas», «78 años», «66 años», «50 años»: solo voz.",
+   "«Unos cinco mil euros por barco, cuatro meses» (23:50): solo voz.",
+   "Todas sus reflexiones a cámara (20:01, 23:55–24:26)."
+  ],
+  "focos": {
+   "n": 5,
+   "cada": [
+    {
+     "t": "0:09.78",
+     "dur_s": 1.23,
+     "que": "la nariz"
+    },
+    {
+     "t": "2:44.63",
+     "dur_s": 1.37,
+     "que": "la suela de los zapatos"
+    },
+    {
+     "t": "6:37.13",
+     "dur_s": 1.0,
+     "que": "la ventana abierta"
+    },
+    {
+     "t": "10:57.09",
+     "dur_s": 0.57,
+     "que": "los clavos"
+    },
+    {
+     "t": "12:29.08",
+     "dur_s": 1.7,
+     "que": "la pompa que se arrastra por la nieve; el círculo la sigue"
+    }
+   ],
+   "como": "Todo casi negro menos un óvalo de borde blando. Sin fundido: cuatro entran con el corte y uno se enciende en 1 fotograma dentro del plano (6:37.13). El de la pompa la sigue."
+  },
+  "destellos": {
+   "n": 5,
+   "cada": [
+    {
+     "t": "11:25.25",
+     "color": "rojo",
+     "que": "falla"
+    },
+    {
+     "t": "11:26.95",
+     "color": "rojo",
+     "que": "falla"
+    },
+    {
+     "t": "11:27.89",
+     "color": "rojo",
+     "que": "falla"
+    },
+    {
+     "t": "11:29.96",
+     "color": "verde",
+     "que": "acierta con la naranja"
+    },
+    {
+     "t": "11:47.07",
+     "color": "verde",
+     "que": "acierta con la manzana"
+    }
+   ],
+   "como": "2 fotogramas cada uno: el primero a medio color y el segundo casi lleno; desaparece de golpe. Se ve la acción por debajo."
+  },
+  "nota_medidas": "Altos y fuentes: los de la ficha vieja, que en las hojas grandes no se contradicen; no los he vuelto a medir en píxeles. Entradas, salidas y duraciones sí son nuevas, a 1 fotograma.",
+  "por_minuto": "≈ 4,1 textos por minuto (≈ 107); dos de cada tres son subtítulos de traducción.",
+  "graficos_sin_letra": {
+   "niveles": {
+    "n": 11,
+    "segundos": 26.78,
+    "apariciones": [
+     {
+      "t": "1:24.18",
+      "dur_s": 4.64,
+      "que": "presenta el mapa: cinco nodos pixelados y su cara en el cruce; acaba en John Nieve"
+     },
+     {
+      "t": "2:15.50",
+      "dur_s": 1.37,
+      "que": "la cara camina hasta el pez en ≈0,5 s y el pez pasa de pixelado a nítido (f4061–4075)"
+     },
+     {
+      "t": "5:32.17",
+      "dur_s": 1.94,
+      "que": "prueba superada: el pez se enciende en verde y se apaga a los 8–9 fotogramas, con un «ding»"
+     },
+     {
+      "t": "9:06.55",
+      "dur_s": 2.37,
+      "que": "la cara camina hasta el reloj de arena (f16381–16403, 0,75 s) y este se vuelve nítido"
+     },
+     {
+      "t": "12:47.07",
+      "dur_s": 1.2,
+      "que": "superada: reloj de arena en verde + ding"
+     },
+     {
+      "t": "15:07.57",
+      "dur_s": 2.77,
+      "que": "camina hasta el bloque de hielo, que se vuelve nítido + acorde"
+     },
+     {
+      "t": "16:44.44",
+      "dur_s": 2.1,
+      "que": "superada: hielo en verde + ding"
+     },
+     {
+      "t": "17:04.22",
+      "dur_s": 3.37,
+      "que": "camina hasta el baño + acorde"
+     },
+     {
+      "t": "19:31.84",
+      "dur_s": 2.34,
+      "que": "superada: baño en verde + ding"
+     },
+     {
+      "t": "21:09.64",
+      "dur_s": 2.84,
+      "que": "camina hasta los picos + acorde"
+     },
+     {
+      "t": "24:44.55",
+      "dur_s": 1.84,
+      "que": "superada la última: el verde sube en ≈5 f + ding"
+     }
+    ],
+    "codigo": "Pixelado = no se sabe qué es; la cara camina y el nodo se vuelve nítido con un acorde = prueba nueva; verde con «ding» = superada. Sin una palabra y sin una excepción.",
+    "cuando": "Antes de cada prueba y al superarla. Entra y sale con el corte y la voz en off sigue por encima."
+   },
+   "vuelo": {
+    "n": 3,
+    "t": [
+     "0:43.04 (1,27 s)",
+     "0:45.45 (1,13 s)",
+     "0:47.58 (1,20 s)"
+    ],
+    "que": "mapa verde con un avión recortado que avanza, alternado con la ventanilla real (0:41.91, 0:44.31, 0:46.58): seis planos de 1,0–1,3 s sin voz.",
+    "nota": "La etiqueta negra junto al avión son coordenadas («x: 88,33 cm y: 83,81 cm»): parece una grabación de pantalla del programa de diseño moviendo el avión a mano. Va con prisa y no molesta."
+   }
+  }
+ },
+ "zooms": {
+  "golpes": 23,
+  "golpes_min": 0.88,
+  "como_se_mide": "`mismo_encuadre_escala` de planos.json, comprobada en las hojas. No distingue recorte digital de segunda cámara. La escalera del globo cuenta como un golpe.",
+  "cada_golpe": [
+   {
+    "t": "0:06.44",
+    "escala": "×1,82",
+    "dur_s": 0.5,
+    "que": "el plátano clava el clavo",
+    "voz": "«martillo»"
+   },
+   {
+    "t": "0:51.79",
+    "escala": "×1,50",
+    "dur_s": 1.33,
+    "que": "«no siento la cara»",
+    "voz": "habla"
+   },
+   {
+    "t": "1:12.31",
+    "escala": "×1,50",
+    "dur_s": 2.74,
+    "que": "presenta a Roxana",
+    "voz": "habla"
+   },
+   {
+    "t": "1:23.72",
+    "escala": "×2,00",
+    "dur_s": 0.47,
+    "que": "«yo no»",
+    "voz": "habla"
+   },
+   {
+    "t": "1:30.99",
+    "escala": "×2,00",
+    "dur_s": 1.13,
+    "que": "se ríe",
+    "voz": "voz en off encima"
+   },
+   {
+    "t": "1:49.08",
+    "escala": "×2,00",
+    "dur_s": 0.8,
+    "que": "«el primero es»",
+    "voz": "habla"
+   },
+   {
+    "t": "1:54.08",
+    "escala": "×1,50",
+    "dur_s": 3.5,
+    "que": "«el segundo es…»",
+    "voz": "habla"
+   },
+   {
+    "t": "1:58.49",
+    "escala": "sin medida",
+    "dur_s": 1.3,
+    "que": "«que pasar frío» (más de ×2; el medidor no la da)",
+    "voz": "habla"
+   },
+   {
+    "t": "2:09.50",
+    "escala": "×2,27",
+    "dur_s": 1.03,
+    "que": "«nos vamos a morir»",
+    "voz": "habla"
+   },
+   {
+    "t": "5:55.72",
+    "escala": "×1,50",
+    "dur_s": 1.3,
+    "que": "«¿qué es el permafrost, Rubén?»",
+    "voz": "habla"
+   },
+   {
+    "t": "6:21.71",
+    "escala": "×3,01",
+    "dur_s": 0.97,
+    "que": "«5.000 habitaciones»",
+    "voz": "habla"
+   },
+   {
+    "t": "7:05.09",
+    "escala": "×2,50",
+    "dur_s": 0.8,
+    "que": "«me he liado»",
+    "voz": "habla"
+   },
+   {
+    "t": "9:21.96",
+    "escala": "×1,69",
+    "dur_s": 3.04,
+    "que": "«una hora, ¡clic!»",
+    "voz": "habla"
+   },
+   {
+    "t": "10:10.38",
+    "escala": "×1,45",
+    "dur_s": 1.67,
+    "que": "escalera del globo: ×1,45 → ×1,34 → ×1,25 (≈×2,4 en total) y un cuarto salto corto en 10:12.04",
+    "voz": "callado"
+   },
+   {
+    "t": "11:56.92",
+    "escala": "×3,01",
+    "dur_s": 0.43,
+    "que": "manzana pegada a los labios",
+    "voz": "callado, con «ding»"
+   },
+   {
+    "t": "12:44.80",
+    "escala": "×1,69",
+    "dur_s": 0.8,
+    "que": "«¡mueres!»",
+    "voz": "habla"
+   },
+   {
+    "t": "16:08.37",
+    "escala": "×2,51",
+    "dur_s": 1.9,
+    "que": "sonrisa tras «¿dónde está mi bellota?»",
+    "voz": "callado, sin música"
+   },
+   {
+    "t": "16:20.75",
+    "escala": "×2,00",
+    "dur_s": 2.1,
+    "que": "mirada a cámara antes del tobogán",
+    "voz": "callado, silencio total"
+   },
+   {
+    "t": "20:59.09",
+    "escala": "×2,54",
+    "dur_s": 1.4,
+    "que": "sonrisa tras «son los únicos que he traído»",
+    "voz": "callado, sin música"
+   },
+   {
+    "t": "21:48.07",
+    "escala": "×3,03",
+    "dur_s": 1.3,
+    "que": "Roxana con «jeje»",
+    "voz": "callada"
+   },
+   {
+    "t": "22:38.26",
+    "escala": "×4,00",
+    "dur_s": 1.97,
+    "que": "su cara con «?»",
+    "voz": "callado, música abajo"
+   },
+   {
+    "t": "23:38.88",
+    "escala": "×3,05",
+    "dur_s": 1.3,
+    "que": "«casi lo lío»",
+    "voz": "habla"
+   },
+   {
+    "t": "24:26.36",
+    "escala": "×3,00",
+    "dur_s": 2.84,
+    "que": "cara con la lengua fuera",
+    "voz": "callado, sin música"
+   }
+  ],
+  "duracion": "mediana 1,3 s; 15 de 23 duran menos de 1,5 s",
+  "reparto": "9 de los 23 van en los 2:10 primeros. Desde 10:47, uno cada 1,7 min. Ninguno en el mercado, la carrera ni el baño: allí la cámara ya se mueve.",
+  "grados": "×1,5 para seguir hablando (solo en la primera mitad) y ×2–×4 para el remate.",
+  "cara_callada": "7 de los 9 van a una cara que NO habla (todos menos el de la manzana, de 1,3 a 2,8 s), después de una frase que se queda en el aire. En 4 la música está cortada y en 2 hay una letra pegada al gorro que dice lo que piensa.",
+  "vuelta": "En el corte siguiente, a la escala de partida.",
+  "al_reves": "9:08.92: empieza muy cerrado («tengo cosas raras en las manos», 1,13 s) y abre a ×0,44 para que se vea el mamut.",
+  "animados": [
+   {
+    "t": "0:19.92",
+    "escala": "×1,11",
+    "dur_s": 1.2,
+    "que": "banco: acercamiento seguido, 9 %/s"
+   },
+   {
+    "t": "0:22.8",
+    "escala": "×1,75",
+    "dur_f": 4,
+    "que": "con desenfoque, aterriza en la etiqueta «Ruben»"
+   },
+   {
+    "t": "1:28.02",
+    "escala": "≈×1,9",
+    "dur_f": 8,
+    "que": "empujón dentro del mapa hacia John Nieve"
+   },
+   {
+    "t": "5:59.86",
+    "escala": "×1,07",
+    "dur_s": 4.3,
+    "que": "tarjeta permafrost, 1,6 %/s"
+   },
+   {
+    "t": "1:32.13",
+    "escala": "≈×1,09",
+    "dur_s": 15.3,
+    "que": "timelapse de las capas, 0,6 %/s"
+   },
+   {
+    "t": "14:22.39",
+    "escala": "×1,074",
+    "dur_s": 3.34,
+    "que": "tarjeta «frosbite», 2,2 %/s"
+   },
+   {
+    "t": "14:25.73",
+    "escala": "×1,031",
+    "dur_s": 0.97,
+    "que": "foto de archivo"
+   }
+  ],
+  "quietos": "A cámara en trípode mide 0,99–1,01: no hay zoom de fondo mientras habla (1:59.79, 9,7 s; 6:04.16, 11,3 s; 6:22.68, 11,3 s; 9:10.05, 11,9 s).",
+  "sonido": "22 de los 23 van mudos. Suena uno: la manzana (11:56.92, «ding»). En 9 la música se corta en el salto o ya venía callada."
+ },
+ "transiciones": [
+  {
+   "tipo": "corte seco",
+   "n": "455 de 458",
+   "donde": "todo, también los cambios de lugar, los mapas y las tarjetas"
+  },
+  {
+   "tipo": "niebla azul",
+   "n": 2,
+   "donde": [
+    "0:27.03–0:28.16 (entra a la cabecera; tapa entera desde 0:27.43)",
+    "0:30.93–0:32.07 (sale a Moscú; tapa entera desde 0:31.36)"
+   ],
+   "dur_f": "≈34 cada una, casi la mitad en azul liso"
+  },
+  {
+   "tipo": "tapar la lente con el cuerpo",
+   "n": 1,
+   "donde": "2:13–2:14.63: se levanta de la silla y tapa la cámara; corta al mercado"
+  },
+  {
+   "tipo": "golpe con desenfoque dentro del plano",
+   "n": 2,
+   "donde": [
+    "0:22.8 hacia «Ruben»",
+    "1:28.02 hacia John Nieve"
+   ]
+  },
+  {
+   "tipo": "barrido de cámara propio",
+   "n": 2,
+   "donde": [
+    "3:45.09 de los tres al puesto de carne",
+    "6:36 de su cara a la ventana"
+   ],
+   "nota": "es el movimiento real de la cámara, no un efecto"
+  },
+  {
+   "tipo": "barrido de cámara propio",
+   "n": "≈10",
+   "donde": [
+    "12:50–12:54 y 13:52.83 (corredores)",
+    "19:08.8–19:10.8 (a otro bañista y vuelta)",
+    "22:05–22:50 (de él a la señora y a Roxana)"
+   ],
+   "nota": "movimiento real, no efecto"
+  },
+  {
+   "tipo": "la cámara se acerca andando en vez de cortar",
+   "n": 1,
+   "donde": [
+    "25:01.5–25:03.5: del general a la nariz, una sola toma"
+   ]
+  }
+ ],
+ "musica": {
+  "aviso": "No oigo: esto sale de las pistas separadas (voz, resto y batería). Género y ánimo son del clasificador, aproximados. Niveles en dBFS de la pista «resto», que lleva música, efectos y ambiente.",
+  "tramos": [
+   {
+    "t": "0:00–0:12",
+    "dur_s": 12,
+    "que": "hip hop instrumental gracioso, 123 bpm",
+    "nivel": "−20 a −25, solo 3–5 dB bajo la voz"
+   },
+   {
+    "t": "0:13–0:41",
+    "dur_s": 28,
+    "que": "la misma, más baja, y sintonía de la cabecera",
+    "nivel": "−26 a −35"
+   },
+   {
+    "t": "0:42–0:48.8",
+    "dur_s": 7,
+    "que": "música sola durante el vuelo",
+    "nivel": "−25 a −28; golpe de −15 al llegar a Yakutsk"
+   },
+   {
+    "t": "1:07–1:22",
+    "dur_s": 15,
+    "que": "phonk o étnica muy baja",
+    "nivel": "−42 a −44"
+   },
+   {
+    "t": "1:24–1:29",
+    "dur_s": 5,
+    "que": "entra con el acorde del mapa",
+    "nivel": "−33 a −44"
+   },
+   {
+    "t": "1:32–1:46",
+    "dur_s": 14,
+    "que": "fondo suave con los clics de las capas",
+    "nivel": "≈ −39"
+   },
+   {
+    "t": "1:48–2:13",
+    "dur_s": 25,
+    "que": "hip hop gracioso, 117 bpm",
+    "nivel": "−33 a −40"
+   },
+   {
+    "t": "2:19–3:00",
+    "dur_s": 41,
+    "que": "la misma",
+    "nivel": "≈ −39, 19 dB bajo la voz"
+   },
+   {
+    "t": "3:13–4:22",
+    "dur_s": 69,
+    "que": "phonk o étnica",
+    "nivel": "−37 a −42"
+   },
+   {
+    "t": "4:49–4:52",
+    "dur_s": 3,
+    "que": "étnica, sube con el pez",
+    "nivel": "−21 a −24, por encima de la voz"
+   },
+   {
+    "t": "5:05–5:32",
+    "dur_s": 27,
+    "que": "étnica: pagar y bolsa rota",
+    "nivel": "−22 a −30"
+   },
+   {
+    "t": "6:33–6:38",
+    "dur_s": 5,
+    "que": "phonk corto con la ventana",
+    "nivel": "−40 a −43"
+   },
+   {
+    "t": "7:38–9:02",
+    "dur_s": 84,
+    "que": "piso y cata",
+    "nivel": "−37 a −44"
+   },
+   {
+    "t": "9:08–10:00",
+    "dur_s": 52,
+    "que": "prueba 2, 16 dB bajo la voz",
+    "nivel": "−36 a −38"
+   },
+   {
+    "t": "10:03–10:23",
+    "dur_s": 20,
+    "que": "globo y café",
+    "nivel": "≈ −40"
+   },
+   {
+    "t": "10:27–10:47",
+    "dur_s": 20,
+    "que": "botella y huevo",
+    "nivel": "≈ −36"
+   },
+   {
+    "t": "10:47–11:59",
+    "dur_s": 72,
+    "que": "hip hop instrumental gracioso, 123 bpm",
+    "nivel": "≈ −36; −24 buscando el globo"
+   },
+   {
+    "t": "12:02–13:22",
+    "dur_s": 80,
+    "que": "phonk o hip hop",
+    "nivel": "≈ −37"
+   },
+   {
+    "t": "13:25–14:18",
+    "dur_s": 53,
+    "que": "étnica o phonk",
+    "nivel": "≈ −36"
+   },
+   {
+    "t": "14:31–16:20",
+    "dur_s": 109,
+    "que": "hip hop, 86 bpm",
+    "nivel": "≈ −38"
+   },
+   {
+    "t": "16:23–16:39",
+    "dur_s": 16,
+    "que": "étnica sola: tobogán",
+    "nivel": "≈ −31"
+   },
+   {
+    "t": "17:13–19:52",
+    "dur_s": 159,
+    "que": "hip hop o lo-fi alegre, 123 bpm: todo el baño",
+    "nivel": "≈ −30, 8,2 dB bajo la voz; −15/−17 en la carrera (17:28–17:31) y −18/−20 al salir (18:50–18:53)"
+   },
+   {
+    "t": "20:05–20:28",
+    "dur_s": 23,
+    "que": "suave",
+    "nivel": "≈ −38"
+   },
+   {
+    "t": "21:01–21:30",
+    "dur_s": 29,
+    "que": "hip hop",
+    "nivel": "≈ −36"
+   },
+   {
+    "t": "21:34–21:50",
+    "dur_s": 16,
+    "que": "étnica",
+    "nivel": "≈ −41"
+   },
+   {
+    "t": "21:54–22:19",
+    "dur_s": 25,
+    "que": "hip hop, 89 bpm",
+    "nivel": "≈ −36"
+   },
+   {
+    "t": "22:21–24:03",
+    "dur_s": 102,
+    "que": "jazz o swing: el trabajo",
+    "nivel": "≈ −36, 15,1 dB bajo la voz"
+   },
+   {
+    "t": "24:57–25:01",
+    "dur_s": 4,
+    "que": "golpe misterioso con la nariz",
+    "nivel": "−27"
+   },
+   {
+    "t": "25:10–26:12",
+    "dur_s": 62,
+    "que": "étnica: huida, despedida y pantalla final",
+    "nivel": "≈ −28, 9,7 dB bajo la voz; −17/−22 en la pantalla final"
+   }
+  ],
+  "voz_y_musica": "Tres niveles: 3–5 dB bajo la voz en el gancho, 8–10 dB en el baño y en la huida, 15–20 dB en el resto. Por encima de todo solo cuando no habla nadie: vuelo, pez, carrera al agua (17:28), salida (18:50).",
+  "cuando_calla": [
+   "remate: tras «frosbite» (0:12, 1 s), «yo no» (1:23.7, 0,45 s), la risa (1:29–1:32), «5.000 habitaciones», «me he liado» (7:05) y la escalera del globo (10:10.4–10:12.65)",
+   "dolor de verdad: llegada a −37 °C (0:50–1:07), manos que duelen (3:00–3:12), pagar sin guantes (4:52–5:05), «qué frío tengo, qué locura» (10:23–10:27)",
+   "explicación: casi todo el permafrost y las tuberías (5:33–6:33) y los coches (6:38–7:36)",
+   "remate: la manzana (11:59–12:01), «mi bellota» (16:09, −74), antes del tobogán (16:20–16:22, −78), calzoncillos (20:28–21:00), «se va a congelar la nariz» (24:26)",
+   "reflexión de verdad: 20:28–20:59 y 24:02–24:57, casi un minuto entero a cámara",
+   "la nariz: 25:02–25:04 (−69), justo cuando la cámara llega a la cara",
+   "ASMR del pico: 23:16–23:27, sin voz; se oye el golpe"
+  ],
+  "vuelve": "La vuelta marca el cambio: con el mapa (1:24, 9:06), con las capas (1:32), con la botella (10:27.19) o 0,1 s antes del corte (globo, 10:12.65). En la segunda mitad, siempre en un corte y de golpe: tobogán (16:22.85), carrera (17:27.8), calzoncillos (21:00.49); y en el agua, con el pitido que para el cronómetro (18:50.5).",
+  "efectos": {
+   "confirmados": [
+    "13 clics, uno por capa: 1:32.16, 1:33.56, 1:36.00, 1:37.01, 1:37.44, 1:38.21, 1:39.55, 1:40.62, 1:41.66, 1:42.56, 1:43.70, 1:44.90, 1:45.80. El número cambia en el mismo fotograma o uno antes",
+    "acorde de campanas al entrar el mapa: 1:24.18 (−63 → −36 dBFS), 2:15.50, 9:06.55 (−66 → −37)",
+    "«ding» limpio y largo (más de 1 s) al superar la prueba: 5:32.17",
+    "doble pitido de reloj digital al salir el temporizador: 9:24.45, 9:38.37 y 10:43.54",
+    "campanilla brillante que cae en ≈0,7 s con los noodles congelados: 9:49.6 (−39 → −22 dBFS)",
+    "golpe al caer la nevera: 0:02.5",
+    "golpe al llegar a Yakutsk: 0:48.67, 3 fotogramas antes del corte",
+    "«ding» de prueba superada (el mismo tono, 2638 Hz): en el mapa 12:47.07, 16:44.44, 19:31.84 y 24:44.55, y también en la acción cuando acierta o lo logra: 11:29.96, 11:47.07 y 11:56.92",
+    "zumbido grave de error (el mismo acorde de 65, 129, 194 y 258 Hz, ≈0,4 s): 11:25.25, 11:26.95 y 11:27.89",
+    "acorde de campanas de prueba nueva: 15:07.57, 17:04.22 y 21:09.64",
+    "doble pitido de reloj: 11:08.30, 12:10.93 y 12:40.29; en el cronómetro, al empezar (18:12.96) y al parar (18:50.44)",
+    "clic con la tarjeta «frosbite»: 14:22.39",
+    "sonido de la ficha de canal: 19:53.80",
+    "brillo agudo con «ASMR✨»: 23:16.33"
+   ],
+   "probables": [
+    "dos golpes al entrar la captura del precio: 7:01.58",
+    "algo en el corte al móvil con 1º: 0:34.76",
+    "golpe de entrada de la música en 16:22.85 y 17:27.80: puede ser la propia pista"
+   ],
+   "por_minuto": "44 en 26,2 min = 1,7 por minuto (13 son los clics de las capas)",
+   "mudos": "22 de los 23 golpes de escala, los subtítulos, los nombres, las píldoras, los cinco focos y los comentarios",
+   "regla": "Solo suena lo que es del juego: capa, mapa, reloj, prueba superada, tiro acertado o fallado. El mismo hecho, siempre el mismo sonido."
+  }
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Código de acierto y fallo sobre la acción: pantalla verde con «ding» si acierta, roja con zumbido grave si falla",
+   "donde": [
+    "fallos 11:25.25, 11:26.95 y 11:27.89",
+    "aciertos 11:29.96 y 11:47.07",
+    "logro sin color, solo «ding»: 11:56.92"
+   ],
+   "por_que_funciona": "Convierte cinco tiros a una tabla en un marcador sin escribir nada. Funciona porque el «ding» es el MISMO de «prueba superada»: el espectador ya sabe lo que significa.",
+   "la_skill_hoy": "La pieza está: DESTELLOS acepta color y nivel. Falta la receta (rojo y verde de 2 f, mismo sonido que el mapa) y el sonido de error. reto.md solo dice «verde = a salvo o acierto».",
+   "esfuerzo": "bajo: receta en reto.md + un zumbido en la carpeta de efectos"
+  },
+  {
+   "que": "La parte más fuerte del vídeo, en una sola toma",
+   "donde": [
+    "17:32.89–19:31.84: 118,95 s sin un corte; en todo el minuto 18 hay cero cortes"
+   ],
+   "por_que_funciona": "Venimos de 15 cortes por minuto. Que deje de cortar es lo que dice que esto va en serio y que no hay trampa: se ve entrar, aguantar, salir y volver corriendo.",
+   "la_skill_hoy": "El motor mete cortes de escala en cualquier toma larga. TRANQUILO los quita, pero está escrito para lo triste o lo solemne, no para el pico de una prueba.",
+   "esfuerzo": "bajo: una línea en reto.md y TRANQUILO en el clímax"
+  },
+  {
+   "que": "Golpe grande a una cara callada, en silencio, después de una frase que se queda en el aire",
+   "donde": [
+    "16:08.37 ×2,51",
+    "16:20.75 ×2,00",
+    "20:59.09 ×2,54",
+    "24:26.36 ×3,00"
+   ],
+   "por_que_funciona": "El chiste no es la frase: es que la suelta y se queda mirando. 1,4–2,8 s sin música y sin letra.",
+   "la_skill_hoy": "REACCIONES hace justo esto, pero con tope de ×1,8 y máximo 1,6 s, y no corta la música: hay que acordarse de poner HUECOS_MUSICA. En mejoras_reto.json, «golpe-a-objeto» ya propone subirlo a ×2,5 para lo que no es cara: aquí hay 7 ejemplos de que también vale en caras.",
+   "esfuerzo": "bajo: subir el tope a ×2,5 y opción para callar la música en ese tramo"
+  },
+  {
+   "que": "Comentario del editor pegado a la cabeza y que se mueve con ella, para decir lo que la persona calla",
+   "donde": [
+    "1:23.72 «yo no»",
+    "3:55.8 «no lo pilló :(»",
+    "8:59.87 «le gustó :)»",
+    "21:48.07 «jeje», ×3,03",
+    "22:38.26 «?», ×4,00"
+   ],
+   "por_que_funciona": "Salva una broma que no salió (3:49) y le pone voz a quien no habla español (9:00). Pequeño y en minúsculas: parece un susurro.",
+   "la_skill_hoy": "TRK con «cabeza» ya sigue a la cabeza y entra de golpe, pero solo admite nombres dichos en el vídeo; NOTAS pone el comentario en un sitio fijo.",
+   "esfuerzo": "bajo: permitir texto de comentario en el mismo seguimiento"
+  },
+  {
+   "que": "Reloj mm:ss: el que baja sale 3 s cada vez que salta el tiempo; el que sube solo aparece en el pico",
+   "donde": [
+    "9:24.43 (59:59)",
+    "9:38.34 (54:32)",
+    "10:43.51 (45:15)",
+    "11:08.30 (30:00)",
+    "12:10.93 (14:34)",
+    "12:40.29 (05:10)",
+    "18:12.96–18:50.5: 00:00 → 00:37"
+   ],
+   "por_que_funciona": "El que baja resume una hora en 3 min 40 s sin explicarlo. El que sube es el único gráfico del baño y dice cuánto aguanta. Los dos pitan igual; el del baño, también al parar, y ahí vuelve la música.",
+   "la_skill_hoy": "No hay pieza de tiempo mm:ss: MARCADORES pinta un número suelto. Buscado en Juego.tsx, Intro.tsx y paso3_plan.py.",
+   "esfuerzo": "medio-bajo: una sola pieza que suba o baje desde la hora que se le diga, con caja o sin ella"
+  },
+  {
+   "que": "Foco de golpe, muy oscuro y muy corto; y que sigue lo que casi no se ve",
+   "donde": [
+    "0:09.78 (1,23 s)",
+    "2:44.63 (1,37 s)",
+    "6:37.13 (1,00 s, se enciende dentro del plano)",
+    "10:57.09 (0,57 s, los clavos)",
+    "12:29.08 (1,70 s, sigue a la pompa por la nieve)"
+   ],
+   "por_que_funciona": "Es un dedo que señala. Cinco en 26 min y ninguno cansa. En la pompa es la diferencia entre ver nieve y ver algo rarísimo.",
+   "la_skill_hoy": "FOCOS existe, pero con fundido de 0,25 s, blanco y negro, 35 % de oscuro y la pauta de 2–5 s y «uno o dos por vídeo».",
+   "esfuerzo": "bajo: fundido 0, más oscuro, y ampliar la pauta a 0,6–1,7 s cuando la voz ya dice qué es"
+  },
+  {
+   "que": "Corregirse en edición y dejar el error dentro",
+   "donde": [
+    "7:01.59–7:05.89: dice 2.000 euros, sale una captura con 150–300 € y ×2,50 con «me he liado, si xd»"
+   ],
+   "por_que_funciona": "El dato queda bien y encima es una broma. Quitar la frase o regrabarla habría costado más y habría hecho menos gracia.",
+   "la_skill_hoy": "La captura (m_captura) es solo de motion y no hay regla: hoy un dato mal dicho se corta o se avisa.",
+   "esfuerzo": "bajo: regla en preferencias y una imagen con PROPIOS o BROLL; no necesita pieza nueva"
+  },
+  {
+   "que": "Repasar lo hecho y enseñar lo que queda a dos tercios del vídeo",
+   "donde": [
+    "16:48.14–17:01.59: seis planos de 1,0 a 4,2 s, «habíamos superado ya casi todas las pruebas del frío, pero aún quedaban las dos más duras»"
+   ],
+   "por_que_funciona": "En el minuto 17 de 26, cuando la gente se va, promete otra vez: barco y agujero, sin contar qué pasa.",
+   "la_skill_hoy": "El tráiler va solo al principio. vlog.md habla de anuncios de lo que viene, pero no de un segundo tráiler en el puente al clímax.",
+   "esfuerzo": "bajo: regla en reto.md; se monta con BROLL"
+  },
+  {
+   "que": "Tener varias esperas abiertas a la vez",
+   "donde": [
+    "noodles 9:27.67 → 9:49.62",
+    "globo 10:04.44 → 10:50.15",
+    "café 10:15.28 → 12:02.62",
+    "huevo 10:34.63 → 10:48.78",
+    "la hora entera 9:24.43 → 12:47.07"
+   ],
+   "por_que_funciona": "Mientras uno se congela se empieza el siguiente: no hay tiempo muerto y siempre falta algo por ver.",
+   "la_skill_hoy": "No lo he encontrado escrito como orden de montaje para pruebas con espera.",
+   "esfuerzo": "bajo: regla en reto.md"
+  },
+  {
+   "que": "Una voz en off en pasado encima del momento más loco, para poder reírse de él",
+   "donde": [
+    "17:32.6–17:41.7 «No sé en qué momento tomé la decisión de acabar en calzoncillos a menos 40 grados»",
+    "14:40.18 «como si fuera el presidente»"
+   ],
+   "por_que_funciona": "En directo estaba tiritando y no contaba nada. Desde casa se ríe de sí mismo y explica, y la imagen sigue siendo la de verdad.",
+   "la_skill_hoy": "La skill trabaja con la voz grabada. No propone al creador grabar una frase después cuando un tramo fuerte se queda mudo.",
+   "esfuerzo": "bajo: aviso al entregar el montaje («aquí falta una frase en off»)"
+  },
+  {
+   "que": "Enumerar cortando en la palabra, un plano por cosa",
+   "donde": [
+    "17:19.97 calzoncillos (4 f), 17:21.01 guantes (3 f), 17:22.57 zapatillas (−1 f)"
+   ],
+   "por_que_funciona": "En una frase el plano entra medio segundo antes; en una lista, si se adelanta, enseña la cosa que no toca. Tres planos en 3,5 s.",
+   "la_skill_hoy": "BROLL se ancla donde se diga, pero no está escrito que en una lista el corte va clavado en la palabra.",
+   "esfuerzo": "bajo: una línea en preferencias"
+  },
+  {
+   "que": "Píldora con el nombre de cada experimento, que se escribe sola y acaba en un emoji",
+   "donde": [
+    "9:27.67 NOODLES HELADOS",
+    "10:04.44 EL GLOBO",
+    "10:18.88 EL CAFE",
+    "10:36.24 EL HUEVO VOLADOR",
+    "11:05.03 FRUTI HERRAMIENTAS",
+    "12:22.21 POMPAS MAGICAS"
+   ],
+   "por_que_funciona": "Separa cuatro pruebas pequeñas sin cartel ni parada: 2,2–2,9 s en una esquina mientras él sigue hablando.",
+   "la_skill_hoy": "La máquina de escribir (MAQUINA) es un lema en el centro y m_pildoras y m_tecleo son solo de motion. En reto y vlog, un capítulo es un rótulo grande de 3 s.",
+   "esfuerzo": "medio-bajo: pieza de esquina con caja, texto letra a letra y emoji"
+  },
+  {
+   "que": "El cartel que cambia el modo de ver: «ASMR✨» y a callar",
+   "donde": [
+    "23:16.19–23:27.97: 11,8 s de pico y hielo sin voz"
+   ],
+   "por_que_funciona": "Un trabajo repetitivo sin voz sería relleno; con el cartel, el ruido es el contenido.",
+   "la_skill_hoy": "SUENA deja oír un recurso. Falta la idea: avisar con una palabra de que ahora se escucha.",
+   "esfuerzo": "bajo: GOLPES + SUENA"
+  },
+  {
+   "que": "Mapa de niveles sin letras: pixelado lo que falta, nítido lo que se alcanza, verde lo superado",
+   "donde": [
+    "1:24.18",
+    "2:15.50",
+    "5:32.17",
+    "9:06.55",
+    "12:47.07",
+    "15:07.57",
+    "16:44.44",
+    "17:04.22",
+    "19:31.84",
+    "21:09.64",
+    "24:44.55"
+   ],
+   "por_que_funciona": "Once apariciones, 26,8 s en total, ordenan 26 minutos sin una palabra escrita. Hace de cartel de capítulo y de premio.",
+   "la_skill_hoy": "No hay pieza. reto.md nombra «mapa de etapas» e «índice de pruebas», y NO se ha construido. Ojo: intros.md recoge que a Lucas no le gustan los contadores «1/7» ni las casillas de progreso.",
+   "esfuerzo": "medio. POR DECIDIR con Lucas: solo en reto y nunca de serie"
+  },
+  {
+   "que": "Escalera de saltos sobre algo que crece: cada corte más cerca y más corto",
+   "donde": [
+    "10:08.44 (1,94 s) → 10:10.38 ×1,45 (0,43 s) → 10:10.81 ×1,34 (0,67 s) → 10:11.48 ×1,25 (0,57 s) → 10:12.04 ≈×1,15 (0,71 s)"
+   ],
+   "por_que_funciona": "El globo dentro del coche casi no se ve; los saltos en silencio hacen de redoble y crean la espera de que explote.",
+   "la_skill_hoy": "FUERTES da un golpe de ×1,65 a la cara y DETALLE uno de ×1,6. Se puede imitar partiendo un BROLL en trozos con zoom, pero nadie lo dice.",
+   "esfuerzo": "bajo: receta en reto.md; con HUECOS_MUSICA el silencio ya existe"
+  },
+  {
+   "que": "Dejar que el plano acabe solo: puerta cerrada, sin nadie y sin voz",
+   "donde": [
+    "7:39.06–7:48.33: entra, se ve la segunda puerta, la de fuera se cierra y se queda 0,8 s"
+   ],
+   "por_que_funciona": "Explica la doble puerta con un solo plano, y el corte al interior funciona como elipsis.",
+   "la_skill_hoy": "planos_vacios.py lo marcaría como vacío; se puede salvar con VACIOS_OK, pero no hay ejemplo de cuándo un vacío es el remate.",
+   "esfuerzo": "bajo: un ejemplo en preferencias"
+  },
+  {
+   "que": "Contador que sube cuando pasa la cosa, con un clic en cada número",
+   "donde": [
+    "1:32.13–1:47.44: 13 capas, 13 clics, separados entre 0,43 y 2,44 s"
+   ],
+   "por_que_funciona": "Convierte 15 s de vestirse en una cuenta que se quiere ver acabar. Si subiera a ritmo fijo sería un adorno.",
+   "la_skill_hoy": "YA SE PUEDE (cabecera de paso3_plan.py, leída el 2026-12-25; la parte 1 decía que no): MARCADORES admite una lista [(ancla, valor)] y un clic por salto. Queda como ejemplo de uso: separar los saltos según ocurre la cosa, no a ritmo fijo.",
+   "esfuerzo": "ninguno en código: ejemplo en reto.md"
+  },
+  {
+   "que": "Presentar a alguien con su ficha de canal, aunque sea de broma",
+   "donde": [
+    "19:53.83–19:55.29: «roberto holgado · 766 K · me gusta hacer vídeos»"
+   ],
+   "por_que_funciona": "Dice quién es Roberto en 1,5 s sin parar la escena.",
+   "la_skill_hoy": "No hay pieza. Con un invitado que tenga canal valdría en serio.",
+   "esfuerzo": "medio-bajo: tarjeta con foto, nombre, canal y suscriptores"
+  },
+  {
+   "que": "Un párrafo entero en un solo fotograma",
+   "donde": [
+    "23:27.44, f42181: 54 palabras que piden like y un comentario con la palabra «sardina»"
+   ],
+   "por_que_funciona": "Es un juego con quien le sigue: se ve un parpadeo, se vuelve atrás y se para. Consigue repeticiones y comentarios, y nadie lo sufre.",
+   "la_skill_hoy": "Nada parecido, y las comprobaciones de lectura lo rechazarían (con razón, si fuera información).",
+   "esfuerzo": "bajo con PROPIOS. POR DECIDIR con Lucas: es muy de Rubén; nunca de serie"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Código de acierto y fallo: destello de 2 f + el mismo «ding» que cierra capítulo, y un zumbido grave para el fallo. Las piezas existen (DESTELLOS, snd): falta la receta y un sonido.",
+  "No cortar en el pico: TRANQUILO en el clímax de un reto. Una línea en reto.md.",
+  "Cara callada a ×2–×3 y sin música: subir el tope de REACCIONES y que calle la música sola.",
+  "Comentario pegado a la cabeza («jeje», «?», «no lo pilló :(»): el seguimiento ya está, solo hay que dejar que lleve otro texto.",
+  "Una pieza de reloj mm:ss que suba o baje: aquí se usa 7 veces."
+ ],
+ "confirma": [
+  "El mapa de niveles entra y sale con el corte y con la voz en off por encima.",
+  "Subtítulos solo para quien no habla español, un color por persona: blanco, magenta y amarillo.",
+  "Tres escalas de golpe: ×1,5 para énfasis, ×2 para el remate, ×2,5 o más para lo absurdo.",
+  "A cámara en trípode, quieto: 0,99–1,01 en planos de hasta 11,9 s.",
+  "Zoom lento solo en tarjetas, imágenes fijas y timelapse.",
+  "La música se corta 1 s tras «frosbite» (0:12) y desaparece al llegar a −37 °C (0:50).",
+  "reto.md, «el efecto principal es quitar la música»: aquí 6 remates van sin ella. La pieza ya existe (HUECOS_MUSICA).",
+  "El baño es un bloque continuo de 124 s y es el clímax; el cronómetro va de 00:00 a 00:37.",
+  "La música sube a 8–10 dB de la voz en el baño y en el cierre.",
+  "Montaje sin voz en el tobogán, con la música sola (16:22–16:36).",
+  "Dos clips de archivo de menos de 1 s para el frostbite.",
+  "Los calzoncillos y la chancla son el alivio después del clímax.",
+  "Pantalla final blanca con la hora del vídeo siguiente.",
+  "CONTEXTO.md, «se quita la música a propósito en momentos serios y chistes»: aquí 5 remates y una reflexión de casi un minuto."
+ ],
+ "corrige": [
+  {
+   "que": "Ritmo",
+   "antes": "14,5 cortes/min, media 4,14 s y mediana 2,64 s",
+   "ahora": "17,48 cortes/min, media 3,42 s y mediana 2,3 s",
+   "donde": "81 cortes ocultos y 5 falsos; listas en planos"
+  },
+  {
+   "que": "Apariciones del mapa de niveles",
+   "antes": "8, de 1,8 a 4,6 s",
+   "ahora": "11, de 1,20 a 4,64 s (26,8 s en total)",
+   "donde": "faltaban 2:15.50, 12:47.07 y 16:44.44"
+  },
+  {
+   "que": "Focos",
+   "antes": "uno, en el gancho",
+   "ahora": "cinco",
+   "donde": "0:09.78, 2:44.63, 6:37.13, 10:57.09 y 12:29.08"
+  },
+  {
+   "que": "Saltos en la misma toma",
+   "antes": "«casi nunca pelados: se disimulan cambiando de escala»",
+   "ahora": "la mayoría va pelada y a la misma escala: más de 60, frente a 23 golpes de escala",
+   "donde": "2:07.39, 6:08.07, 9:13.22, 15:18.79, 21:29.69, 24:08.28"
+  },
+  {
+   "que": "Entrada del reloj",
+   "antes": "fundido de ≈0,2 s",
+   "ahora": "de golpe, en 1 fotograma y con doble pitido; el fundido es solo de salida (12–15 f)",
+   "donde": "9:24.43, 9:38.34, 10:43.51"
+  },
+  {
+   "que": "Zoom de la tarjeta permafrost",
+   "antes": "×1,036, 0,87 %/s",
+   "ahora": "×1,07 en 4,30 s, 1,6 %/s",
+   "donde": "5:59.86–6:04.16"
+  },
+  {
+   "que": "Ritmo del contador de capas",
+   "antes": "«sube 1 cada ≈1,2 s»",
+   "ahora": "irregular: sube al terminar cada prenda, entre 0,43 y 2,44 s, con un clic cada vez",
+   "donde": "1:32.16–1:45.80"
+  },
+  {
+   "que": "Inicio de dos píldoras",
+   "antes": "EL GLOBO 10:03.5, EL HUEVO 10:35",
+   "ahora": "10:04.44 y 10:36.24",
+   "donde": "f18115 y f19068"
+  },
+  {
+   "que": "Cortes ocultos del baño",
+   "antes": "tres: 17:32.9, 19:08.9 y 19:10.3",
+   "ahora": "dos seguros: 17:30.38 y 17:32.89. Los otros dos son la cámara barriendo a otro bañista y volviendo",
+   "donde": "detalle/p2_v3_vuelta.jpg"
+  },
+  {
+   "que": "Experimentos con píldora",
+   "antes": "5 (noodles, globo, café, huevo, pompas)",
+   "ahora": "6: falta FRUTI HERRAMIENTAS",
+   "donde": "11:05.03–11:06.57"
+  },
+  {
+   "que": "Fruta como martillo",
+   "antes": "«plátano-martillo»",
+   "ahora": "son tres frutas (plátano, naranja y manzana) y dos juegos: clavar y derribar una tabla con marcador rojo y verde",
+   "donde": "10:57–12:01"
+  },
+  {
+   "que": "Último valor del reloj de la hora",
+   "antes": "05:08",
+   "ahora": "entra en 05:10",
+   "donde": "12:40.29"
+  }
+ ],
+ "nuevo": [
+  "El código del mapa: pixelado = pendiente, nítido = alcanzado, verde = superado.",
+  "Solo suena lo que es del juego (capa, mapa, reloj, prueba superada). Los golpes de escala, los textos y los focos van mudos.",
+  "Los comentarios del editor siguen a la cabeza y dicen lo que la persona calla.",
+  "La traducción es un chiste más: «money money 🤑», «salmón???».",
+  "El error corregido en pantalla (2.000 € → 150–300 €).",
+  "La escalera de cuatro saltos del globo.",
+  "La píldora no sale al empezar la prueba: primero se ve el objeto y 1,6–3,6 s después llega el nombre.",
+  "La niebla azul se queda casi la mitad de su tiempo en azul liso (≈17 de 34 f): por eso el cambio de lugar no se nota.",
+  "El avión del mapa de vuelo parece grabado de la pantalla del programa, con coordenadas y todo: basta con que se entienda.",
+  "Los destellos rojo y verde con zumbido y «ding»: no estaban en la ficha vieja.",
+  "El «ding» de prueba superada es el mismo sonido (2638 Hz) en el mapa y en los tiros acertados.",
+  "El párrafo de un fotograma con la palabra «sardina» (23:27.44).",
+  "El cronómetro pita al empezar y al parar, y el segundo pitido coincide con la vuelta de la música.",
+  "7 de los 9 golpes de escala van a caras calladas.",
+  "La nariz: lo que abre el vídeo en 0:09.78 se resuelve en 24:57–25:33 y es la excusa para acabar corriendo. En 24:26 se avisa: «se va a congelar la nariz».",
+  "Los chistes vuelven: Minecraft (21:54 → 22:57), «pegajosa» (11:47 → 12:02), el barco rojo (16:52 → 21:21).",
+  "En una lista el corte va clavado en la palabra (−1 a 4 f); en una frase, entra antes (10–59 f)."
+ ],
+ "reglas": [
+  {
+   "regla": "En el pico de una prueba se deja de cortar: una sola toma, un único gráfico (el tiempo) y, mientras dura lo peor, ni subtítulos ni voz en off (la voz en off va antes, 17:32–17:41, y después, 18:54–19:09).",
+   "ejemplos": [
+    "17:32.89–19:31.84, 119 s",
+    "18:12.96–18:50.5 cronómetro"
+   ]
+  },
+  {
+   "regla": "El sonido de «superado» se elige una vez y se usa para todo lo que sale bien; lo que sale mal tiene el suyo, grave. Con destello de 2 fotogramas del color.",
+   "ejemplos": [
+    "11:25.25 rojo",
+    "11:29.96 verde",
+    "12:47.07 y 24:44.55 en el mapa"
+   ]
+  },
+  {
+   "regla": "Golpe de escala con dos grados: ×1,5 si sigue hablando (1,3–3,5 s) y ×2–×3 si es el remate (0,5–1,5 s). En el corte siguiente, a la escala de partida.",
+   "ejemplos": [
+    "0:51.79 ×1,50",
+    "5:55.72 ×1,50",
+    "6:21.71 ×3,01",
+    "23:38.88 ×3,05"
+   ]
+  },
+  {
+   "regla": "Después de una frase absurda, 1,4–2,8 s de su cara callada a ×2–×3, sin música. No se comenta.",
+   "ejemplos": [
+    "16:08.37",
+    "20:59.09",
+    "24:26.36"
+   ]
+  },
+  {
+   "regla": "El remate va sin música: se corta en el mismo fotograma del salto. Y antes de una acción sin voz, 2 s de silencio total; la música entra en el corte.",
+   "ejemplos": [
+    "1:23.72 «yo no»",
+    "10:10.38 el globo",
+    "16:08.37 «mi bellota»",
+    "16:20.75 → 16:22.85 tobogán"
+   ]
+  },
+  {
+   "regla": "En una frase, el recurso entra unos 15 fotogramas antes que la palabra que lo nombra; en una lista, en la palabra (−1 a 4 f).",
+   "ejemplos": [
+    "0:05.11 plátano, 20 f",
+    "6:49.58 cubiertos, 17 f",
+    "16:52.18 trabajo, 12 f",
+    "17:19.97, 17:21.01 y 17:22.57: calzoncillos, guantes, zapatillas"
+   ]
+  },
+  {
+   "regla": "Si se nombra algo que en el plano no se encuentra a la primera, foco de 0,6–1,7 s desde la primera palabra, ya puesto y sin sonido.",
+   "ejemplos": [
+    "2:44.63 la suela",
+    "12:29.08 la pompa",
+    "6:37.13 la ventana (bien, pero 3,2 s tarde)"
+   ]
+  },
+  {
+   "regla": "Un reloj de prueba no se deja fijo: sale unos 3 s cuando ha saltado el tiempo. Un contador sube cuando ocurre la cosa, no a ritmo fijo, y cada subida suena igual.",
+   "ejemplos": [
+    "9:24.43, 9:38.34, 10:43.51, 11:08.30, 12:10.93 y 12:40.29",
+    "1:32.16–1:45.80: 13 capas, de 0,43 a 2,44 s"
+   ]
+  },
+  {
+   "regla": "Con una espera larga se abre la siguiente antes de cerrar la anterior, y todas se cierran.",
+   "ejemplos": [
+    "globo 10:04.44 → 10:50.15",
+    "café 10:15.28 → 12:02.62"
+   ]
+  },
+  {
+   "regla": "Cuando se explica algo más de 20 s, cada explicación acaba en una broma o en un tropiezo, no en un resumen.",
+   "ejemplos": [
+    "6:21.71 «5.000 habitaciones»",
+    "6:37.13 la cortina que se congela",
+    "7:05.09 «me he liado»",
+    "7:26 se resbala"
+   ]
+  },
+  {
+   "regla": "Lo que se sufre de verdad se deja sin música y en toma larga (de 9 a 12 s), aunque la cámara se mueva.",
+   "ejemplos": [
+    "0:56.56 el guante, 9,8 s",
+    "4:51.72 pagar sin guantes, 11,9 s",
+    "2:57.08 «me duelen las manos», 11,7 s"
+   ]
+  },
+  {
+   "regla": "Lo que se enseña en el gancho sin resolver se cierra en la última escena.",
+   "ejemplos": [
+    "0:09.78 la nariz → 24:57.66–25:33.40",
+    "0:06.94 y 0:17.42 correr y entrar al agua → 17:28–19:31"
+   ]
+  }
+ ],
+ "reglas_menores": [
+  {
+   "regla": "El nombre de cada mini prueba sale después de enseñar el objeto (1,5–3,5 s), en una esquina y 2,2–2,9 s.",
+   "ejemplos": [
+    "10:18.88 EL CAFE, 3,6 s después de verse",
+    "10:36.24 EL HUEVO VOLADOR, 1,6 s después"
+   ]
+  },
+  {
+   "regla": "Los subtítulos de quien habla otro idioma traducen la intención, en una frase corta, y pueden cruzar un corte.",
+   "ejemplos": [
+    "4:36.01 «nos lo ha regalado»",
+    "8:47.56–8:49.93 «me sabe a atún, o salmón», cruza 8:48.96",
+    "4:55.1 «money money 🤑»"
+   ]
+  },
+  {
+   "regla": "Hacia los dos tercios, 13 s de recuento y adelanto: lo hecho en una frase y lo que falta en planos de 1 a 2 s, sin decir cómo acaba.",
+   "ejemplos": [
+    "16:48.14–17:01.59"
+   ]
+  },
+  {
+   "regla": "Tras el pico, un gag pequeño por cada resto que ha dejado (la chancla, los calzoncillos) antes de abrir la prueba siguiente.",
+   "ejemplos": [
+    "19:52.16–20:01.77",
+    "20:53.55–21:09.64"
+   ]
+  },
+  {
+   "regla": "Cuando se da la edad o el mérito de alguien, en pantalla está esa persona, no el suelo ni quien lo cuenta.",
+   "ejemplos": [
+    "bien: 14:08–14:22, una cara helada cada 1,3 s",
+    "mal: 13:58.7–14:02.6"
+   ]
+  }
+ ],
+ "por_decidir": [
+  "Mapa de niveles: solo en reto y si a Lucas le convence. intros.md recoge que no le gustan los contadores «1/7» ni las casillas de progreso.",
+  "Párrafo de un fotograma: es un juego muy de Rubén. Nunca de serie.",
+  "Voz en off grabada después: hay que pedirla al creador; la skill podría avisar de dónde hace falta."
+ ],
+ "dudas": [
+  "En la parte 1, cuatro saltos probables sin contar: 0:05.61, 0:06.04 (plátano), 4:03.94 y 8:37.78.",
+  "La escala de 1:58.49 no la da el medidor: a ojo, más de ×2. La del último peldaño del globo (10:12.04) es aproximada: ×1,1–1,2.",
+  "7:45.69: dos notas agudas seguidas mientras se cierra la puerta. Puede ser la música, el chirrido o un efecto.",
+  "6:33.96: el fondo sube mucho justo en el corte. Puede ser un barrido o el ambiente de otra toma.",
+  "«El avión se movió a mano en el programa» es una deducción por las coordenadas y el cursor.",
+  "La captura de 7:01 parece la respuesta de un asistente de IA: el precio de las fundas (150–300 €) no está contrastado.",
+  "La transcripción traduce al español lo que se dice en inglés. En 8:34 y 8:47 no sé en qué idioma habla; por eso no afirmo que subtitule el español.",
+  "John Nieve es una foto del actor: la idea sirve, la imagen no se puede copiar.",
+  "`refs/estudio/_analisis/scripts/tira.py` (línea 22) usa `-vsync`, que el ffmpeg instalado ya no acepta: falla. No lo he tocado porque está fuera de lo mío; bastaría con cambiarlo por `-fps_mode`. Las tiras las he sacado con un guion propio.",
+  "No oigo: «ding», zumbido, acorde, pitido y brillo salen del dibujo del sonido. Que el «ding» y el zumbido son siempre el mismo sí está medido (mismas frecuencias).",
+  "En la parte 2, otros seis: 19:08.62, 19:12.22, 23:44.09, 24:03.91, 24:05.91 y 25:00.43. Con los diez serían 469 planos y la toma del baño quedaría partida en 95,7 s + resto.",
+  "Los cortes ocultos se buscaron con la puntuación por fotograma ya calculada y se miraron en parejas; con el mismo filtro salen los 33 de la parte 1, pero alguno muy suave puede faltar.",
+  "Vacíos dentro de un plano largo (13:27, 13:54, 13:58, 15:52, 16:36, 17:28, 19:12, 25:19–26:02): medidos a un fotograma por segundo, ± 0,5 s.",
+  "Segundos con texto: ± 9 s en todo el vídeo.",
+  "No sé si «Roberto» es el cámara, el hermano o el propio Rubén con otro nombre: la ficha lleva su arroba y sus suscriptores.",
+  "Las edades y las 53 personas salen de la transcripción automática. Lo de «20 personas en el mundo» y «cinco mil euros por barco» lo dicen en el vídeo; no está contrastado.",
+  "Que el nombre «sardina» diera comentarios no lo he comprobado (no he mirado YouTube).",
+  "La canción de 17:28 sube tanto que tapa cualquier efecto: no puedo decir si hay un golpe añadido."
+ ],
+ "archivos_de_apoyo": {
+  "carpeta": "refs/repaso/_analisis/2025-12-16_fui-a-la-ciudad-mas-fria-del-mundo-yakutia-siberia/detalle (en el PC, fuera del repo)",
+  "parte_1": {
+   "cortes ocultos y falsos": "p1_pares_a, p1_pares_b, p1_pares_c, p1_falsos",
+   "gráficos": "p1_nevera, p1_barrido, p1_mapa1 a p1_mapa4, p1_focos, p1_pildora, p1_tiempo, p1_reloj54, p1_money",
+   "planos largos y vacíos": "p1_v1 a p1_v9, p1_vacios"
+  },
+  "parte_2": {
+   "cortes ocultos": "p2_pares_a a p2_pares_d, p2_dudosos",
+   "gráficos": "p2_acierto_fallo, p2_asmr, p2_muro_texto, p2_cronometro, p2_foco_y_nariz",
+   "vacíos y espaldas": "p2_v1_carrera, p2_v2_final, p2_v3_vuelta"
+  },
+  "partes": "…/repaso/parte_01.json y parte_02.json"
+ }
+}
