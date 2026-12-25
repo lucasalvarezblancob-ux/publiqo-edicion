@@ -81,8 +81,11 @@ def _cargar(ruta, en):
 
 _aj = {}
 for _d in (_ESTILOS if ESTILO else []): _aj.update(_cargar(f"{_d}/{ESTILO}.py", {}))
-for _k, _v in _cargar(f"{PERSONAL}/ajustes.py" if PERSONAL else "", {}).items():   # el creador manda sobre el estilo;
+_cr = _cargar(f"{PERSONAL}/ajustes.py" if PERSONAL else "", {})
+for _k, _v in _cr.items():   # el creador manda sobre el estilo;
     _aj[_k] = {**_aj[_k], **_v} if isinstance(_v, dict) and isinstance(_aj.get(_k), dict) else _v   # SFX, MUSICA_NIVELES: se suman
+# Si el creador pone su nivel de música, el objetivo del estilo ya no le vale (paso6 le diría que la subiera): el suyo o el de siempre.
+if "BASE" in _cr.get("MUSICA_NIVELES", {}) and "MUSICA_OBJETIVO" not in _cr: _aj.pop("MUSICA_OBJETIVO", None)
 
 
 def ajuste(nombre, defecto):

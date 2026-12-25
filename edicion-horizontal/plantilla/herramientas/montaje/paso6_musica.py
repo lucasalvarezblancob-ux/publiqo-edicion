@@ -10,6 +10,8 @@ En plan.py:
              (piezas T), al nivel de siempre; bajo lo que se grita en un plano V, no baja: acábala antes de lo que deba entenderse)
   HUECOS_MUSICA = [(ancla_del_remate, segundos), ...]      la música se va en seco antes del remate y vuelve en el corte (G005)
   NIVELES = {...}                                            opcional: cambia los dB de abajo
+  MUSICA_OBJETIVO = (-9, -12)                                opcional: a cuántos dB de la voz se quiere la música en este vídeo (solo
+             para el mensaje del final: avisa si se aparta más de 2 dB y dice el BASE que lo arregla; no cambia ningún nivel)
 En los APARTES (paso3) la música se calla sola en seco y vuelve en seco al acabar.
 Ningún plano sin voz se queda sin música: si un respiro entre ventanas cae donde no se habla, la ventana de antes se
 alarga sola («puente», lo imprime). Cada ventana arranca en un compás entero de su pista (se va avanzando por la canción); la que llega al final del vídeo
@@ -27,6 +29,9 @@ if not PISTAS or not VENTANAS: raise SystemExit("plan.py no define PISTAS y VENT
 # dB sobre la pista normalizada a -14 LUFS: BASE bajo la voz; TRAILER antes de la marca "cuerpo"; TITULO de la marca "rafaga"
 # (o "titulo") a "cuerpo"; SECCION durante el rótulo de capítulo; MAPA durante un mapa; SINVOZ en planos sin habla (V).
 NV = {"BASE": -24.0, "TRAILER": -16.0, "TITULO": -6.0, "SECCION": -15.0, "MAPA": -19.0, "SINVOZ": -13.0, "CIERRE": -20.0, **ajuste("MUSICA_NIVELES", {}), **getattr(plan, "NIVELES", {})}
+# Dónde pide cada estilo la música bajo la voz (MUSICA_OBJETIVO en su .py). Lucas pidió «~10 dB bajo la voz» en los retos y salían
+# 16: el mensaje del final daba por bueno «de -14 a -17» en todos los estilos y nadie lo vio (2026-12-25).
+OBJ = sorted(getattr(plan, "MUSICA_OBJETIVO", None) or ajuste("MUSICA_OBJETIVO", (-14, -17)), reverse=True)
 ENT, SAL = F(0.48), F(3.0)      # fundidos de entrada y salida de cada ventana
 L = Linea(); M, TOTAL, P = L.marcas, L.total, L.piezas
 C = json.load(open(CAPAS_JSON, encoding="utf-8"))
@@ -240,5 +245,9 @@ for p in P:
     if p["k"] == "T": voz[p["o"]:p["o"] + p["n"]] = True
 voz[:cuerpo] = False; voz &= ~alta      # el gancho, el título y las ventanas con nivel propio van más altos a propósito
 sel = np.repeat((voz & cubierto)[:TOTAL], SR // FPS)[:N]
-if sel.sum() > SR: print(f"en el cuerpo, donde suenan a la vez: voz {db(v[:N][sel]):.1f} dB RMS, música {db(mus[sel]) - db(v[:N][sel]):+.1f} dB respecto a la voz (objetivo: de -14 a -17)")
+if sel.sum() > SR:
+    queda = db(mus[sel]) - db(v[:N][sel])
+    print(f"en el cuerpo, donde suenan a la vez: voz {db(v[:N][sel]):.1f} dB RMS, música {queda:+.1f} dB respecto a la voz (objetivo: de {OBJ[0]:g} a {OBJ[1]:g})")
+    if not OBJ[1] - 2 <= queda <= OBJ[0] + 2:
+        print(f"AVISO: la música queda {'baja' if queda < OBJ[1] else 'alta'}: a {queda:+.1f} dB de la voz, y aquí va de {OBJ[0]:g} a {OBJ[1]:g}. Pon \"BASE\": {NV['BASE'] + sum(OBJ) / 2 - queda:.1f} en NIVELES de plan.py (ahora, {NV['BASE']:g}) y repite este paso")
 print("audio_final.wav listo (con música); el de sin música queda en audio_final_sin_musica.wav; entrada", m["input_i"], "LUFS")

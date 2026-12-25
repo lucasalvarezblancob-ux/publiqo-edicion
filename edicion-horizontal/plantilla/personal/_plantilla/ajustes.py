@@ -31,6 +31,8 @@
 # dB de la música en cada momento (sobre la pista normalizada). Más negativo = más baja. Solo pon los que cambies.
 # Estándar: BASE -24 (bajo la voz), TRAILER -16, TITULO -6, SECCION -15, MAPA -19, SINVOZ -13, CIERRE -20.
 # MUSICA_NIVELES = {"BASE": -26.0}
+# A cuántos dB de la voz la quiere (estándar, de -14 a -17; o lo que diga el estilo). No cambia el sonido: paso6 avisa si se aparta más de 2.
+# MUSICA_OBJETIVO = (-16, -18)
 # Segundos máximos sin voz y sin música (estándar 1,0): un respiro más largo donde no se habla se rellena solo.
 # MUSICA_HUECO_MAX = 1.0
 # Si este creador lleva música en casi todo el vídeo (no «solo donde toca»), eso no es un número: se apunta en su

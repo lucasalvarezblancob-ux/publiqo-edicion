@@ -49,3 +49,6 @@ SFX = {"dato": None, "golpe": None, "trk": None, "seccion": ("impact-bass-1", 0.
 #       porque, si alguien habla encima del rótulo, lo taparía. Base: -15.
 # Nadie lo ha oído aún: son medidas.
 MUSICA_NIVELES = {"BASE": -13.5, "TRAILER": -10.0, "SINVOZ": -4.5, "SECCION": -4.0}
+# A cuántos dB de la voz tiene que quedar (no cambia nada: paso6 avisa si se aparta más de 2). «~10 dB bajo la voz», Lucas; 9–12 en un vídeo
+# hablado (plex-30d 10–11 · jjw-rhea 11,8 · mrbeast-extremos 8,9).
+MUSICA_OBJETIVO = (-9, -12)
