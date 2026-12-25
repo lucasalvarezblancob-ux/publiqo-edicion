@@ -38,6 +38,8 @@ DETALLE = set()      # rótulos de TRK ("GRANDE") tras los que se cierra x1,6 so
 
 # ---- Fails (se cae la cámara, se va la luz): blanco y negro y voz algo saturada hasta que se recupera. Con criterio: 1-2 por vídeo.
 FALLOS = []          # [(ancla de inicio, ancla de fin)], p. ej. [(((A, "Uy", -1), -0.3), (A, "Hemos vuelto", -1))]
+# ---- Apartes: el comentario del editor tras algo gracioso. En un fotograma se va el color, cae un golpe y calla la música; la voz no se toca.
+APARTES = []         # [(ancla, segundos[, {"look": "apagado", "snd": None}])]: 0,5-2,5 s, 2-3 por vídeo; "apagado" deja un 20 % de color; None, sin golpe
 REPETIR_OK = []      # [(clip, segundo)]: tramos de bruto que salen dos veces A PROPÓSITO
 REPETIR_CLIP_OK = []  # [(clip, "por qué")]: estilo documental, clips de recurso que salen 2+ veces porque no hay más
 VACIOS_OK = {}       # {"m:ss": "por qué"} o {(clip, segundo): "por qué"}: planos sin nada que ver que se quedan A PROPÓSITO, siempre con motivo

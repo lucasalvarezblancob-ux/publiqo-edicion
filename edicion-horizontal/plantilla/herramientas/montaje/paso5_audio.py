@@ -23,9 +23,12 @@ SFX = {"titulo": ("impact-bass-1", 0.30), "seccion": ("whoosh-short", 0.22), "tr
        "maquina": ("maquina-escribir", 0.15), "cartela_dia": ("camara-foto-1", 0.3), "contador": ("ding", 0.05),
        "destello": ("whoosh-short", 0.14), "lista": ("ding", 0.06), "vidas": ("golpe-videojuego", 0.07),
        "eliminado": ("impact-bass-2", 0.15), "marcador": ("click", 0.25),
+       # Aparte (APARTES): el golpe cae en el fotograma en que se va el color. impact-bass-1 pega en el primer fotograma (el 2 tarda 10) y a 0,1 queda
+       # como en las refs, de 4 a 14 dB bajo la voz (medido en 9 golpes de 4 vlogs, 2026-12-25); a 0,25 sonaba más que ella.
+       "aparte": ("impact-bass-1", 0.1),
        "boton": ("click", 0.3)}      # un clic en cada pulsación del botón de suscribirse ("clics" de su .json); None = mudo
 SFX = {**SFX, **ajuste("SFX", {})}                 # personal/<creador>/ajustes.py: cambia o quita (None) el de un tipo
-SFX = {k: v for k, v in {"boton": SFX["boton"], **getattr(plan, "SFX", SFX)}.items() if v}   # plan.py del vídeo: sustituye el mapa entero, menos el clic del botón (se quita con "boton": None)
+SFX = {k: v for k, v in {"boton": SFX["boton"], "aparte": SFX["aparte"], **getattr(plan, "SFX", SFX)}.items() if v}   # plan.py del vídeo: sustituye el mapa entero, menos el clic del botón y el golpe del aparte (se quitan con None)
 LUFS = ajuste("LUFS", -14)
 VOZ = "highpass=f=80,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=160:makeup=2"      # la voz en la mezcla: paso alto 80 Hz + compresión suave
 SUENA_DB = ajuste("SUENA_DB", (-12, -9))      # recursos de SUENA sin dB en el plan: respecto a la voz, con ella encima y si nadie habla
@@ -214,6 +217,9 @@ if __name__ == "__main__":
                 o = (it["f0"] + m_) * SR // FPS
                 if o >= len(fx): continue
                 s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += nombre not in mudos
+    for a in json.load(open(f"{TRABAJO}/video.json")).get("apartes", []):      # el golpe del aparte (paso3) se apaga con él: los graves de la librería son un zumbido de 2 s
+        s = a.get("snd", SFX.get("aparte")); o, D = a["f0"] * SR // FPS, (a["f1"] - a["f0"]) * SR // FPS
+        if s: s0 = snd(s[0])[:D] * s[1]; fx[o:o + len(s0)] += s0 * (1 - np.arange(len(s0)) / D)[:, None] ** 2; n += s[0] not in mudos
     sf.write(f"{TRABAJO}/voz_fx_pre.wav", y, SR); lo_que_se_ve(fx, y); sf.write(f"{TRABAJO}/fx.wav", fx, SR)
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{TRABAJO}/voz_fx_pre.wav", "-i", f"{TRABAJO}/fx.wav", "-filter_complex",
                     f"[0:a]{VOZ}[v];[v][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]", f"{TRABAJO}/mezcla.wav"], check=True)

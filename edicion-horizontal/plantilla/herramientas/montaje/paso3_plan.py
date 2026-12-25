@@ -13,6 +13,9 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
             esc: tamaño (comun.BOTON_ESC, 0,34 de serie: un tercio del ancho)
   FALLOS    [(ancla_inicio, ancla_fin)]: un fail (se cae la cámara, se va la luz, se le cae algo): el tramo en BLANCO Y NEGRO
             y la voz algo saturada (paso5_audio.py), hasta que se recupera («¡hemos vuelto!»)
+  APARTES   comentario del editor tras algo gracioso: [(ancla, segundos, {look: "bn" | "apagado", snd: [archivo, ganancia] | None}?)]:
+            se va el color ("apagado": queda un 20 %), cae un golpe (SFX "aparte"; None = sin él) y se calla la música, los tres en el mismo
+            fotograma; al acabar vuelven de golpe. La voz no se toca. 0,5–2,5 s, 2–3 por vídeo, nunca en el clímax ni en un momento serio
   SUENA     [(ancla, dB, "por qué vale")]: el recurso de BROLL de ESA misma ancla se oye, con el sonido de su clip, de corte a corte
             y dB por debajo de la voz (sin dB o None: −12 con voz encima, −9 si nadie habla). Lo mezcla paso5_audio.py, que no lo
             pone si ahí habla alguien; el 3.er elemento, solo si una persona lo ha escuchado y vale igual
@@ -62,7 +65,7 @@ g = lambda n, d: getattr(plan, n, d)
 BROLL, TRK, DETALLE, MAPAS, SUBS = g("BROLL", []), g("TRK", []), set(g("DETALLE", ())), g("MAPAS", []), g("SUBS", [])
 FUERTES, ENTRADAS, DATOS, GOLPES, NOTAS = g("FUERTES", []), g("ENTRADAS", []), g("DATOS", []), g("GOLPES", []), g("NOTAS", [])
 TITULO, SUSCRIBE, BOTONES, PROPIOS = g("TITULO", None), g("SUSCRIBE", None), g("BOTONES", []), g("PROPIOS", [])
-FALLOS, REPETIR_OK, SUENA = g("FALLOS", []), g("REPETIR_OK", []), g("SUENA", [])
+FALLOS, APARTES, REPETIR_OK, SUENA = g("FALLOS", []), g("APARTES", []), g("REPETIR_OK", []), g("SUENA", [])
 PARTIDAS, MAQUINA, CONTADORES, CARTELAS_DIA, OSCURECER = g("PARTIDAS", []), g("MAQUINA", []), g("CONTADORES", []), g("CARTELAS_DIA", []), g("OSCURECER", [])
 DESTELLOS, MARCADORES, BARRAS, LISTAS, VIDAS, ELIMINADOS = (g(k, []) for k in ("DESTELLOS", "MARCADORES", "BARRAS", "LISTAS", "VIDAS", "ELIMINADOS"))
 VAIVENES, ZOOM_REMATE, REACCIONES, TRANQUILO = g("VAIVENES", []), g("ZOOM_REMATE", []), g("REACCIONES", []), g("TRANQUILO", [])
@@ -453,6 +456,22 @@ for a0, a1 in FALLOS:
         if f0 <= v["o"] < f1: v["bn"] = 1
     print(f"fail en blanco y negro {f0 / FPS:.1f}-{f1 / FPS:.1f} s")
 json.dump(fallos, open(f"{TRABAJO}/fallos.json", "w"))
+# ---- apartes: color fuera, golpe y música callada en el mismo fotograma, con la voz intacta ----
+# Es la voz del editor, no la del que habla (5 refs de vlog de 3 canales, _repaso/NOTAS_vlog.md § 7, 2026-12-25). FALLOS no vale: estropea la voz y deja
+# la música. Aquí no se parte el plano (dinamica.color): partido, repetiría un vaivén o la deriva. El golpe lo pone paso5 y la música la calla paso6.
+_apartes = []
+for a, seg, *op in APARTES:
+    o = {"look": "bn", **(op[0] if op else {})}; f0 = L.ancla(a); mm = lambda: f"{int(f0 / FPS // 60)}:{f0 / FPS % 60:04.1f}"
+    if o["look"] not in ("bn", "apagado") or set(o) - {"look", "snd"}: raise SystemExit(f'APARTES en {mm()}: {o} no vale: {{"look": "bn" | "apagado", "snd": ["impact-bass-1", 0.1] | None}}')
+    c = min((v["o"] for v in vid), key=lambda x: abs(x - f0)); f0 = c if abs(c - f0) <= F(0.32) else f0      # a unos fotogramas de un corte, un parpadeo de color
+    f1 = min(pegar(f0 + F(seg)), L.total)
+    por = "dura menos de medio segundo" if f1 - f0 < F(0.5) else "va en un tramo tranquilo" if any(x < f1 and y > f0 for x, y in _tranq) else \
+          "ahí ya hay un fail" if any(x < f1 and y > f0 for x, y in fallos) else "pisa otro aparte" if any(x["f0"] < f1 and x["f1"] > f0 for x in _apartes) else None
+    if por: print(f"AVISO APARTE: el de {mm()} no se pone: {por}"); continue
+    _apartes.append({"f0": f0, "f1": f1, **({"snd": o["snd"]} if "snd" in o else {})}); print(f"aparte {mm()}, {(f1 - f0) / FPS:.1f} s, {'sin color' if o['look'] == 'bn' else 'casi sin color'}")
+    for v in vid:
+        if v["o"] < f1 and v["o"] + v["n"] > f0: v.setdefault("aparte", []).append([max(f0 - v["o"], 0), min(f1 - v["o"], v["n"]), 0 if o["look"] == "bn" else 0.2])
+if len(_apartes) > 3: print(f"AVISO APARTE: hay {len(_apartes)}; más de 2–3 por vídeo cansan: quédate con los mejores")
 # ---- ningún tramo de bruto sale dos veces (ni en el cuerpo ni dentro del tráiler) ----
 # Lucas, 2026-11-17 (alimentacion): «22:55–23:03 repites el mismo clip dos veces» y «se repite el clip de la terrapene en
 # la intro». Causa: un V(…) de acción (los grillos) y la frase de después eran el mismo trozo de bruto: el pista de T(…)
@@ -788,7 +807,7 @@ for v in vid:
     cur.append(v); fin = v["o"] + v["n"]
     if (fin - cur[0]["o"] >= F(24) or len(cur) >= 12) and libre(fin): tramos.append(cur); cur = []
 if cur: tramos.append(cur)
-json.dump({"total": L.total, "tramos": tramos, "rangos": rangos}, open(f"{TRABAJO}/video.json", "w"))
+json.dump({"total": L.total, "tramos": tramos, "rangos": rangos, **({"apartes": _apartes} if _apartes else {})}, open(f"{TRABAJO}/video.json", "w"))
 if any(it["t"] == "m_base" for it in items):      # estilo motion: el presentador de cada bloque sale del montaje limpio de su tramo
     lienzo_vacio(items, FPS); fuentes_base(items, tramos, SLUG)
     json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CREADOR, "marca": marca(), "items": items, "rangos": rangos}, open(CAPAS_JSON, "w", encoding="utf-8"), ensure_ascii=False)

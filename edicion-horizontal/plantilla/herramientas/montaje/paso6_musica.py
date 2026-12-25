@@ -8,6 +8,7 @@ En plan.py:
              (opcional 4.º elemento {"seco": True}: entra y sale sin fundido, en un corte — G005)
   HUECOS_MUSICA = [(ancla_del_remate, segundos), ...]      la música se va en seco antes del remate y vuelve en el corte (G005)
   NIVELES = {...}                                            opcional: cambia los dB de abajo
+En los APARTES (paso3) la música se calla sola en seco y vuelve en seco al acabar.
 Ningún plano sin voz se queda sin música: si un respiro entre ventanas cae donde no se habla, la ventana de antes se
 alarga sola («puente», lo imprime). Cada ventana arranca en un compás entero de su pista (se va avanzando por la canción); la que llega al final del vídeo
 usa el final real de la canción, para que acabe con él. Sin PISTAS/VENTANAS no hace nada (vídeo sin música).
@@ -103,8 +104,9 @@ VACIOS = []
 for anc, seg_ in getattr(plan, "VACIOS", []):
     if seg_ > 4: print(f"AVISO: vacío de {seg_} s: el máximo es 4 s; se deja en 4"); seg_ = 4
     g_ = L.ancla(anc); VACIOS.append((max(0, g_ - F(seg_)), g_))
+_V = json.load(open(f"{TRABAJO}/video.json")); APARTES = [(a["f0"], a["f1"]) for a in _V.get("apartes", [])]      # en un aparte también calla
 permitido = np.zeros(TOTAL + 1, bool)
-for a_, b_ in VACIOS: permitido[a_:b_] = True
+for a_, b_ in VACIOS + APARTES: permitido[a_:b_] = True
 # Un plano V con su sonido (vol ≥ 0,5: el grupo, el animal, el lugar) tampoco es un hueco: se oye a sí mismo. Lucas,
 # estilo vlog: «huecos con el sonido del lugar». Windows, banco v4.30: tras una ventana seca avisaba en planos V con su diálogo.
 for p in P:
@@ -177,11 +179,13 @@ env[-3 * SR:] *= np.linspace(1, 0, 3 * SR) ** 2
 # La música se va EN SECO `segundos` antes del remate (0,7–6 s) y vuelve de golpe en el primer corte tras el remate
 # (como mucho 2 s después: banco de pruebas, un corte 3,8 s tarde dejaba 5,8 s de silencio).
 # Va después del suavizado, con 1 fotograma de rampa (sin chasquido). Sin HUECOS_MUSICA no cambia nada.
-_V = json.load(open(f"{TRABAJO}/video.json")); _cortes = sorted({v["o"] for tr in _V["tramos"] for v in tr} | {TOTAL})
-for a, b in VACIOS:
+_cortes = sorted({v["o"] for tr in _V["tramos"] for v in tr} | {TOTAL})
+for a, b in VACIOS + APARTES:
     sa, sb, ram = a * SR // FPS, b * SR // FPS, SR // FPS
     env[sa:sb] = 0; env[max(0, sa - ram):sa] *= np.linspace(1, 0, sa - max(0, sa - ram)); env[sb:sb + ram] *= np.linspace(0, 1, len(env[sb:sb + ram]))
-    print(f"vacío antes del golpe {mmss(a)}–{mmss(b)}")
+    print(f"{'sin música en el aparte' if (a, b) in APARTES else 'vacío antes del golpe'} {mmss(a)}–{mmss(b)}")
+    cola = next((f1 - b for _, f0, f1 in W if (a, b) in APARTES and f0 < b < f1 < TOTAL), SAL)
+    if cola < SAL: print(f"AVISO: tras el aparte de {mmss(a)} la música solo vuelve {cola / FPS:.1f} s y ya apagándose: acaba esa ventana donde empieza el aparte")
 for anc, seg_ in getattr(plan, "HUECOS_MUSICA", []):
     r = L.ancla(anc); a = max(0, r - F(seg_)); b = min(next((c for c in _cortes if c > r), TOTAL), r + F(2.0))   # vuelve en el corte, como mucho 2 s tras el remate
     sa, sb, ram = a * SR // FPS, b * SR // FPS, SR // FPS

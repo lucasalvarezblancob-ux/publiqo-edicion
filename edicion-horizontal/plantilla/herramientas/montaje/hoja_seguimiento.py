@@ -10,7 +10,7 @@ Uso (desde out/<slug>/): hoja_seguimiento.py"""
 import json, subprocess
 import numpy as np, cv2
 from comun import ALTO, ANCHO, CAPAS_JSON, FPS, TRABAJO, bruto, fuente, video
-from dinamica import CARA_Y, encuadre
+from dinamica import CARA_Y, color, encuadre
 
 vid = video(); RW, RH = 1600, 900          # recorte alrededor del punto, en px del lienzo
 trks = [it for it in json.load(open(CAPAS_JSON, encoding="utf-8"))["items"] if it["t"] == "trk"]
@@ -22,7 +22,7 @@ def fotograma(F_):      # el fotograma F_ del montaje a resolución de lienzo (c
     else: z = v["z0"] + (v["z1"] - v["z0"]) * k / max(v["n"], 1)
     W2, H2, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y if not v["b"] else 0.5))
     ent, pre = fuente(v["clip"], (v["in"] + k * v["speed"]) / FPS)
-    if v.get("bn"): pre += "hue=s=0,"          # el fail (FALLOS) va en blanco y negro, como en el render
+    pre += color(v, k)          # el fail (FALLOS) y el aparte (APARTES), sin color, como en el render
     raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True).stdout
     if len(raw) != ANCHO * ALTO * 3:          # HDR sin copia SDR en un ffmpeg sin libplacebo (Homebrew): sin convertir, se ve lavado pero vale para mirar el punto
         raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{(v['in'] + k * v['speed']) / FPS:.3f}", "-i", bruto(v["clip"]), "-frames:v", "1", "-vf", f"scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True).stdout

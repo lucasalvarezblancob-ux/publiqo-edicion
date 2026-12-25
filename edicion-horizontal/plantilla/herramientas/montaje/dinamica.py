@@ -163,6 +163,16 @@ def al_lienzo(v):
             f"[{e}b]scale={AW}:{AH}:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=bicubic[{e}c];[{e}f][{e}c]overlay=(W-w)/2:(H-h)/2,")
 
 
+def color(v, k=None, f_ini=0):
+    """Filtro ffmpeg del color que un plano pierde a propósito (paso3): entero en un fail (FALLOS) y, en un aparte (APARTES), solo en sus
+    fotogramas, sin partir el plano. k: el fotograma suelto que se saca (ver.py y las hojas). f_ini: como en filtro_zoom."""
+    f = "hue=s=0," if v.get("bn") else ""
+    for a, b, s in v.get("aparte", []):
+        if k is None: f += f"hue=s={s}:enable='between(n,{a - f_ini},{b - 1 - f_ini})',"
+        elif a <= k < b: f += f"hue=s={s},"
+    return f
+
+
 def _zoom_fino(z, r, cx, cy, ax, ay):
     """El plano, quieto a escala z, y encima el zoom animado r (expresión de «in», nunca < 1), con precisión de subpíxel."""
     # Con scale + crop por fotograma el tamaño va de 2 en 2 px y el recorte en px enteros: en un zoom LENTO (la deriva

@@ -8,12 +8,12 @@ Uso:  paso4_render.py capas [TOPE_SEG]     con TOPE_SEG no empieza otro rango pa
       paso4_render.py unir ../AAAA-MM-DD_<slug>.mp4
 Reanudable: lo que ya existe no se repite. Si cambias el plan, borra trabajo/tramos (y trabajo/capas si cambian los
 gráficos o sus rangos). El color del bruto no se toca: sin filtros de color, salida bt709 limitada (la única excepción es
-un fail pedido en FALLOS, que va en blanco y negro).
+lo que se pide: un fail, FALLOS, o un aparte, APARTES).
 Brutos HDR (iPhone): `tramos` hace antes, solo, la copia SDR de los trozos que se usan (sdr.py)."""
 import glob, json, os, shutil, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from comun import COMP, ESTUDIO, FPS, SLUG, TRABAJO, filtro_look, fuente, look_efectivo
-from dinamica import filtro_zoom
+from dinamica import color, filtro_zoom
 
 V = json.load(open(f"{TRABAJO}/video.json")); OUT = os.path.abspath(TRABAJO); LOOK = filtro_look()
 os.makedirs(f"{TRABAJO}/capas", exist_ok=True); os.makedirs(f"{TRABAJO}/tramos", exist_ok=True)
@@ -103,8 +103,7 @@ def tramo(i, enc, sin_capas=False):
             P = json.load(open(pj + ".json")); m = len(tr) + len(parches); parches.append(pj + ".mov")
             f = (f"[{m}:v]setpts=PTS-STARTPTS,scale=out_color_matrix=bt709:out_range=limited,format=yuva420p[p{j}_{q}];" + f[:-1] +
                  f"[r{j}_{q}];[r{j}_{q}][p{j}_{q}]overlay=x={P['x']}:y={P['y']}:eof_action=pass,")
-        if v.get("bn"): f += "hue=s=0,"      # fail (FALLOS en plan.py): blanco y negro solo en ese tramo
-        f += filtro_zoom(v)
+        f += color(v) + filtro_zoom(v)      # color: solo en un fail (FALLOS) o en un aparte (APARTES)
         f += f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={v['n']},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{j}]"; fc.append(f)
     for p in parches: cmd += ["-i", p]
     fc.append("".join(f"[v{j}]" for j in range(len(tr))) + f"concat=n={len(tr)}:v=1:a=0[b0]"); n = len(tr) + len(parches); k = 0
@@ -122,7 +121,7 @@ def tramo(i, enc, sin_capas=False):
     for v in ([] if sin_capas else tr):
         for pj in sorted(glob.glob(f"{TRABAJO}/detras/p{v['o']}_*.json")):
             P = json.load(open(pj)); cmd += ["-i", pj[:-5] + ".mov"]
-            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+{P['f0'] - v['o']}/{FPS}/TB,format=rgba," + filtro_zoom(v, P['f0'] - v['o']) +
+            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+{P['f0'] - v['o']}/{FPS}/TB," + color(v, f_ini=P['f0'] - v['o']) + "format=rgba," + filtro_zoom(v, P['f0'] - v['o']) +
                       f"setpts=PTS+({v['o'] - T0}-0.3)/{FPS}/TB,format=yuva420p[d{k}];[b{k}][d{k}]overlay=enable='between(n,{P['f0'] - T0},{P['f1'] - T0 - 1})':eof_action=repeat[b{k + 1}]")
             n += 1; k += 1
     fc.append(f"[b{k}]format=yuv420p[out]")
