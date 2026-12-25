@@ -1,0 +1,3633 @@
+{
+ "video": {
+  "id": "k17LT9yvbYk",
+  "titulo": "21 fitness influencers compitieron, solo uno ganó",
+  "archivo": "2026-06-21_21-fitness-influencers-compitieron-solo-uno-gano",
+  "canal": "the-fezz",
+  "grupo": "reto",
+  "fecha": "2026-06-21",
+  "fps": 23.976,
+  "duracion_s": 1079,
+  "duracion": "17:59",
+  "idioma": "español",
+  "hojas_vistas": "56 (planos_00–25, textos_00–28 y trans_00); además sfx_hoja_03–07 y unas 30 tiras en detalle/p1_* y p2_*",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–8:07.90 (f0–f11698 a 23,976 fps), planos 1–234 del detector",
+    "segundos": 487.89,
+    "planos": 234
+   },
+   {
+    "n": 2,
+    "tramo": "8:07.90–17:59 (f11698–f25868 a 23,976 fps), planos 235–462 del detector",
+    "segundos": 591.01,
+    "planos": 228
+   }
+  ],
+  "como_se_ha_medido": "Tiempos de planos.json; animaciones a 1–4 fotogramas; cortes ocultos y temblor con diferencia de imagen en todo el vídeo; sincronía de las cifras en la pista de voz separada. Lo sumable se ha sumado y las medianas se han vuelto a calcular con los 462 planos. Claude no oye: música y efectos salen de pistas separadas y del espectro.",
+  "nota_titulo": "El título lleva las tildes puestas por mí a partir del nombre de la carpeta."
+ },
+ "contexto": {
+  "de_que_va": "Veintiuna personas que crean contenido de fitness compiten por eliminación en una pista de tenis: plancha (caen seis), sorteo de equipos con cartas, flexiones por equipos a cinco rondas (cae un equipo entero), soga, fuerza de agarre, tres en raya por parejas y una carrera final con mancuerna.",
+  "promete": "«Quién es el más fitness»: enseña el premio (trofeo y 200 euros), seis pruebas y a quien gana con la cara pixelada (0:33.07).",
+  "como_paga": "Gana «Toni» (17:04.02) y en la charla se habla de repartir los 200 euros a medias (17:42).",
+  "a_quien": "a quien entrena y conoce a alguno de los participantes: cada uno sale con su foto y su usuario, así que la tarjeta también es promoción cruzada",
+  "tono": "patio de colegio: piques, tacos y ánimos; Fezz arbitra con pocas palabras",
+  "tiempos": {
+   "intro": "0:00.00–0:35.20 (35,2 s)",
+   "plancha": "0:07.05–1:03.7 (empieza dentro de la intro)",
+   "sorteo": "1:04.8–1:39.1",
+   "entrevistas": "1:39.14–2:10.6",
+   "reglas_flexiones": "2:10.63–2:19.35 (8,7 s)",
+   "flexiones_rondas_1_a_3": "2:23–7:21",
+   "flexiones_rondas_4_y_5": "7:25.5–11:43.58",
+   "equipo_eliminado": "11:49–12:13",
+   "soga": "12:23.83–14:09.8 (106 s)",
+   "agarre": "14:09.85–15:09.4 (60 s)",
+   "parejas": "15:09.4–15:33.4",
+   "tres_en_raya": "15:33.39–16:18.4 (45 s)",
+   "final": "16:18.39–17:07.2 (49 s)",
+   "cierre": "17:07.19–17:59 (52 s)"
+  },
+  "como_sirve_cada_parte": [
+   "intro: explica y ya juega; la primera prueba está en marcha a los 7 s",
+   "sorteo: convierte a 15 personas que no conoces en tres colores",
+   "flexiones (10 min): la prueba menos vistosa y la más larga; la sostienen contador, elipsis, color y humor",
+   "soga, agarre y tres en raya: 106, 60 y 45 s; menos gente, menos tiempo",
+   "final: una carrera de 9 s, sin una sola letra"
+  ],
+  "molde_de_la_serie_de_flexiones": [
+   "alguien del equipo entra (≈1 s)",
+   "«3, 2, 1» o un gesto de Fezz",
+   "lateral fijo con contador en 0",
+   "inserto del equipo gritando o de Fezz contando",
+   "lateral otra vez con el contador ya subido",
+   "últimas repeticiones enteras y sin cortar",
+   "Fezz dice el resultado con la cifra encima",
+   "entra el siguiente"
+  ],
+  "molde_del_agarre": [
+   "cifra anterior en grande",
+   "llega la siguiente persona",
+   "Fezz: «3, 2, 1»",
+   "corte a ×1,41 con temblor y golpe grave al apretar",
+   "vuelve el plano abierto y entra la cifra",
+   "comentario o bocadillo de quien pierde o espera"
+  ],
+  "por_que_importa": "Dos de sus pruebas casi no se ven (la misma flexión en quince series, una mano apretando un aparato) y aun así son claras. El vídeo enseña a editar un esfuerzo que la cámara no recoge."
+ },
+ "planos": {
+  "total": 462,
+  "segundos": 1078.91,
+  "mediana_s": 1.5,
+  "planos_min_detector": 25.7,
+  "cortes_reales_aprox": {
+   "n_planos": 542,
+   "por_min": 30.1,
+   "mediana_s_real_sin_rafaga": 1.46,
+   "por_que": "462 del detector + 19 retratos de la ráfaga (0:00.50) + 63 cortes ocultos comprobados a ojo (salto en la misma toma) − 2 falsos (gag de 6:53). Es un mínimo: 11 dudosos quedan fuera",
+   "por_partes": [
+    291,
+    251
+   ],
+   "ocultos": [
+    {
+     "parte": 1,
+     "plano": 11,
+     "t": "0:12.80",
+     "f": 307,
+     "que": "cuenta atrás «1» → «GO!»"
+    },
+    {
+     "parte": 1,
+     "plano": 51,
+     "t": "1:05.90",
+     "f": 1580,
+     "que": "tres franjas"
+    },
+    {
+     "parte": 1,
+     "plano": 54,
+     "t": "1:13.32",
+     "f": 1758,
+     "que": "revelación de color"
+    },
+    {
+     "parte": 1,
+     "plano": 59,
+     "t": "1:21.92",
+     "f": 1964,
+     "que": "revelación"
+    },
+    {
+     "parte": 1,
+     "plano": 63,
+     "t": "1:27.46",
+     "f": 2097,
+     "que": "revelación"
+    },
+    {
+     "parte": 1,
+     "plano": 65,
+     "t": "1:32.30",
+     "f": 2213,
+     "que": "revelación"
+    },
+    {
+     "parte": 1,
+     "plano": 66,
+     "t": "1:36.14",
+     "f": 2305,
+     "que": "revelación"
+    },
+    {
+     "parte": 1,
+     "plano": 66,
+     "t": "1:37.64",
+     "f": 2341,
+     "que": "revelación"
+    },
+    {
+     "parte": 1,
+     "plano": 69,
+     "t": "1:50.61",
+     "f": 2652,
+     "que": "cambia el equipo entrevistado"
+    },
+    {
+     "parte": 1,
+     "plano": 74,
+     "t": "2:08.75",
+     "f": 3087,
+     "que": "salto en la entrevista"
+    },
+    {
+     "parte": 1,
+     "plano": 81,
+     "t": "2:20.68",
+     "f": 3373,
+     "que": "salto"
+    },
+    {
+     "parte": 1,
+     "plano": 85,
+     "t": "2:28.31",
+     "f": 3556,
+     "que": "salto en la colocación"
+    },
+    {
+     "parte": 1,
+     "plano": 89,
+     "t": "2:37.07",
+     "f": 3766,
+     "que": "15 → 17"
+    },
+    {
+     "parte": 1,
+     "plano": 94,
+     "t": "2:52.42",
+     "f": 4134,
+     "que": "colocación → serie"
+    },
+    {
+     "parte": 1,
+     "plano": 94,
+     "t": "2:57.97",
+     "f": 4267,
+     "que": "5 → 15"
+    },
+    {
+     "parte": 1,
+     "plano": 94,
+     "t": "3:00.22",
+     "f": 4321,
+     "que": "17 → 19"
+    },
+    {
+     "parte": 1,
+     "plano": 94,
+     "t": "3:01.60",
+     "f": 4354,
+     "que": "20 → 24"
+    },
+    {
+     "parte": 1,
+     "plano": 94,
+     "t": "3:03.77",
+     "f": 4406,
+     "que": "25 → 27"
+    },
+    {
+     "parte": 1,
+     "plano": 104,
+     "t": "3:28.37",
+     "f": 4996,
+     "que": "4 → 8"
+    },
+    {
+     "parte": 1,
+     "plano": 104,
+     "t": "3:29.63",
+     "f": 5026,
+     "que": "9 → 15"
+    },
+    {
+     "parte": 1,
+     "plano": 104,
+     "t": "3:32.80",
+     "f": 5102,
+     "que": "17 → 21"
+    },
+    {
+     "parte": 1,
+     "plano": 112,
+     "t": "3:58.32",
+     "f": 5714,
+     "que": "3 → 5"
+    },
+    {
+     "parte": 1,
+     "plano": 112,
+     "t": "3:59.78",
+     "f": 5749,
+     "que": "6 → 14"
+    },
+    {
+     "parte": 1,
+     "plano": 112,
+     "t": "4:01.53",
+     "f": 5791,
+     "que": "16 → 29"
+    },
+    {
+     "parte": 1,
+     "plano": 112,
+     "t": "4:03.91",
+     "f": 5848,
+     "que": "32 → 39"
+    },
+    {
+     "parte": 1,
+     "plano": 113,
+     "t": "4:15.84",
+     "f": 6134,
+     "que": "salto"
+    },
+    {
+     "parte": 1,
+     "plano": 114,
+     "t": "4:17.38",
+     "f": 6171,
+     "que": "salto"
+    },
+    {
+     "parte": 1,
+     "plano": 116,
+     "t": "4:23.10",
+     "f": 6308,
+     "que": "3 → 5"
+    },
+    {
+     "parte": 1,
+     "plano": 129,
+     "t": "4:54.04",
+     "f": 7050,
+     "que": "colocación → serie"
+    },
+    {
+     "parte": 1,
+     "plano": 129,
+     "t": "4:58.55",
+     "f": 7158,
+     "que": "3 → 7"
+    },
+    {
+     "parte": 1,
+     "plano": 138,
+     "t": "5:17.28",
+     "f": 7607,
+     "que": "salto tras el «21»"
+    },
+    {
+     "parte": 1,
+     "plano": 150,
+     "t": "5:35.42",
+     "f": 8042,
+     "que": "24 → 29"
+    },
+    {
+     "parte": 1,
+     "plano": 177,
+     "t": "6:15.96",
+     "f": 9014,
+     "que": "51 → 59"
+    },
+    {
+     "parte": 1,
+     "plano": 203,
+     "t": "7:02.84",
+     "f": 10138,
+     "que": "2 → 7"
+    },
+    {
+     "parte": 1,
+     "plano": 203,
+     "t": "7:04.34",
+     "f": 10174,
+     "que": "8 → 10"
+    },
+    {
+     "parte": 1,
+     "plano": 203,
+     "t": "7:05.68",
+     "f": 10206,
+     "que": "12 → 25"
+    },
+    {
+     "parte": 1,
+     "plano": 213,
+     "t": "7:22.90",
+     "f": 10619,
+     "que": "saludo → colocación"
+    },
+    {
+     "parte": 1,
+     "plano": 218,
+     "t": "7:33.20",
+     "f": 10866,
+     "que": "29 → 34"
+    },
+    {
+     "parte": 1,
+     "plano": 228,
+     "t": "7:51.85",
+     "f": 11313,
+     "que": "salto tras el «71»"
+    },
+    {
+     "parte": 1,
+     "plano": 228,
+     "t": "7:53.56",
+     "f": 11354,
+     "que": "salto"
+    },
+    {
+     "parte": 2,
+     "plano": 247,
+     "t": "8:36.72",
+     "f": 12389,
+     "que": "salto en «brazos largos es mucho más chungo»"
+    },
+    {
+     "parte": 2,
+     "plano": 247,
+     "t": "8:37.60",
+     "f": 12410,
+     "que": "salto"
+    },
+    {
+     "parte": 2,
+     "plano": 247,
+     "t": "8:39.48",
+     "f": 12455,
+     "que": "salto antes de «3, 2, 1»"
+    },
+    {
+     "parte": 2,
+     "plano": 269,
+     "t": "9:23.81",
+     "f": 13518,
+     "que": "del barrido sobre la pista a la persona que entra"
+    },
+    {
+     "parte": 2,
+     "plano": 275,
+     "t": "9:35.28",
+     "f": 13793,
+     "que": "contador 8 → 13"
+    },
+    {
+     "parte": 2,
+     "plano": 287,
+     "t": "10:13.49",
+     "f": 14709,
+     "que": "salto en el pique mudo"
+    },
+    {
+     "parte": 2,
+     "plano": 292,
+     "t": "10:25.17",
+     "f": 14989,
+     "que": "contador 21 → 27"
+    },
+    {
+     "parte": 2,
+     "plano": 306,
+     "t": "10:54.65",
+     "f": 15696,
+     "que": "salto en «os va a sorprender»"
+    },
+    {
+     "parte": 2,
+     "plano": 306,
+     "t": "10:56.16",
+     "f": 15732,
+     "que": "salto antes de «equipo azul»"
+    },
+    {
+     "parte": 2,
+     "plano": 310,
+     "t": "11:06.00",
+     "f": 15968,
+     "que": "salto en «para empatar»"
+    },
+    {
+     "parte": 2,
+     "plano": 310,
+     "t": "11:07.88",
+     "f": 16013,
+     "que": "salto en «tiene que hacer»"
+    },
+    {
+     "parte": 2,
+     "plano": 330,
+     "t": "12:05.77",
+     "f": 17401,
+     "que": "salto, con la tira azul puesta"
+    },
+    {
+     "parte": 2,
+     "plano": 330,
+     "t": "12:09.77",
+     "f": 17497,
+     "que": "salto bajo «Resultado final»"
+    },
+    {
+     "parte": 2,
+     "plano": 361,
+     "t": "13:47.99",
+     "f": 19852,
+     "que": "soga: mismo tiro, ×≈1,26"
+    },
+    {
+     "parte": 2,
+     "plano": 399,
+     "t": "15:20.67",
+     "f": 22074,
+     "que": "salto"
+    },
+    {
+     "parte": 2,
+     "plano": 403,
+     "t": "15:26.63",
+     "f": 22217,
+     "que": "salto"
+    },
+    {
+     "parte": 2,
+     "plano": 407,
+     "t": "15:36.69",
+     "f": 22458,
+     "que": "reglas del tres en raya"
+    },
+    {
+     "parte": 2,
+     "plano": 407,
+     "t": "15:38.56",
+     "f": 22503,
+     "que": "reglas"
+    },
+    {
+     "parte": 2,
+     "plano": 407,
+     "t": "15:39.65",
+     "f": 22529,
+     "que": "reglas"
+    },
+    {
+     "parte": 2,
+     "plano": 416,
+     "t": "15:57.58",
+     "f": 22959,
+     "que": "salto en la carrera"
+    },
+    {
+     "parte": 2,
+     "plano": 459,
+     "t": "17:17.04",
+     "f": 24864,
+     "que": "charla final"
+    },
+    {
+     "parte": 2,
+     "plano": 459,
+     "t": "17:18.12",
+     "f": 24890,
+     "que": "charla final"
+    },
+    {
+     "parte": 2,
+     "plano": 459,
+     "t": "17:22.83",
+     "f": 25003,
+     "que": "charla final"
+    }
+   ],
+   "ocultos_con_salto_de_contador": 22
+  },
+  "menos_de_1_s": 118,
+  "de_1_a_2_s": 187,
+  "de_2_a_4_s": 104,
+  "4_s_o_mas": 53,
+  "por_minuto": [
+   {
+    "min": 0,
+    "planos_detector": 49,
+    "planos_reales": 69,
+    "mediana_real_s": 1.0
+   },
+   {
+    "min": 1,
+    "planos_detector": 22,
+    "planos_reales": 30,
+    "mediana_real_s": 1.5
+   },
+   {
+    "min": 2,
+    "planos_detector": 23,
+    "planos_reales": 29,
+    "mediana_real_s": 1.5
+   },
+   {
+    "min": 3,
+    "planos_detector": 18,
+    "planos_reales": 26,
+    "mediana_real_s": 1.5
+   },
+   {
+    "min": 4,
+    "planos_detector": 18,
+    "planos_reales": 25,
+    "mediana_real_s": 1.33
+   },
+   {
+    "min": 5,
+    "planos_detector": 34,
+    "planos_reales": 36,
+    "mediana_real_s": 1.21
+   },
+   {
+    "min": 6,
+    "planos_detector": 38,
+    "planos_reales": 37,
+    "mediana_real_s": 1.33
+   },
+   {
+    "min": 7,
+    "planos_detector": 28,
+    "planos_reales": 35,
+    "mediana_real_s": 1.58
+   },
+   {
+    "min": 8,
+    "planos_detector": 26,
+    "planos_reales": 29,
+    "mediana_real_s": 1.75
+   },
+   {
+    "min": 9,
+    "planos_detector": 24,
+    "planos_reales": 26,
+    "mediana_real_s": 1.54
+   },
+   {
+    "min": 10,
+    "planos_detector": 28,
+    "planos_reales": 32,
+    "mediana_real_s": 1.61
+   },
+   {
+    "min": 11,
+    "planos_detector": 21,
+    "planos_reales": 23,
+    "mediana_real_s": 1.63
+   },
+   {
+    "min": 12,
+    "planos_detector": 12,
+    "planos_reales": 14,
+    "mediana_real_s": 1.71
+   },
+   {
+    "min": 13,
+    "planos_detector": 29,
+    "planos_reales": 30,
+    "mediana_real_s": 1.25
+   },
+   {
+    "min": 14,
+    "planos_detector": 21,
+    "planos_reales": 21,
+    "mediana_real_s": 2.13
+   },
+   {
+    "min": 15,
+    "planos_detector": 26,
+    "planos_reales": 32,
+    "mediana_real_s": 1.23
+   },
+   {
+    "min": 16,
+    "planos_detector": 38,
+    "planos_reales": 38,
+    "mediana_real_s": 0.94
+   },
+   {
+    "min": 17,
+    "planos_detector": 7,
+    "planos_reales": 10,
+    "mediana_real_s": 4.5
+   }
+  ],
+  "por_funcion": {
+   "habla": {
+    "n": 113,
+    "segundos": 372.29,
+    "pct_tiempo": 34.5,
+    "mediana_s": 1.75,
+    "que_es": "Fezz dirige, pregunta o sentencia; participantes que contestan; charla final",
+    "planos": [
+     1,
+     6,
+     8,
+     29,
+     38,
+     42,
+     44,
+     46,
+     50,
+     51,
+     52,
+     53,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     81,
+     82,
+     84,
+     90,
+     91,
+     99,
+     102,
+     108,
+     110,
+     125,
+     127,
+     128,
+     139,
+     141,
+     143,
+     145,
+     147,
+     160,
+     176,
+     178,
+     189,
+     191,
+     194,
+     198,
+     200,
+     202,
+     212,
+     213,
+     247,
+     258,
+     261,
+     262,
+     263,
+     265,
+     267,
+     270,
+     272,
+     283,
+     304,
+     305,
+     306,
+     308,
+     310,
+     312,
+     313,
+     329,
+     333,
+     334,
+     337,
+     339,
+     340,
+     341,
+     342,
+     346,
+     349,
+     355,
+     358,
+     371,
+     372,
+     373,
+     374,
+     375,
+     376,
+     383,
+     386,
+     388,
+     394,
+     396,
+     398,
+     399,
+     400,
+     401,
+     405,
+     407,
+     408,
+     410,
+     412,
+     435,
+     436,
+     437,
+     438,
+     439,
+     440,
+     441,
+     443,
+     444,
+     445,
+     449,
+     458,
+     459,
+     460,
+     461,
+     462
+    ]
+   },
+   "detalle_nombrado": {
+    "n": 15,
+    "segundos": 19.48,
+    "pct_tiempo": 1.8,
+    "mediana_s": 1.25,
+    "que_es": "imagen que ilustra la palabra de la voz en off o de las reglas",
+    "planos": [
+     2,
+     3,
+     4,
+     25,
+     26,
+     27,
+     28,
+     30,
+     31,
+     76,
+     77,
+     79,
+     347,
+     348,
+     442
+    ]
+   },
+   "dato": {
+    "n": 53,
+    "segundos": 119.12,
+    "pct_tiempo": 11.0,
+    "mediana_s": 1.63,
+    "que_es": "sorteo, cuenta atrás, total, cartela, sentencia o quien gana",
+    "planos": [
+     5,
+     7,
+     9,
+     10,
+     11,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     62,
+     63,
+     64,
+     65,
+     66,
+     75,
+     78,
+     80,
+     95,
+     105,
+     113,
+     123,
+     138,
+     140,
+     142,
+     144,
+     159,
+     186,
+     193,
+     211,
+     228,
+     246,
+     259,
+     264,
+     266,
+     268,
+     281,
+     300,
+     307,
+     309,
+     311,
+     330,
+     335,
+     336,
+     338,
+     378,
+     382,
+     393,
+     406,
+     434,
+     456,
+     457
+    ]
+   },
+   "reaccion": {
+    "n": 47,
+    "segundos": 65.82,
+    "pct_tiempo": 6.1,
+    "mediana_s": 1.17,
+    "que_es": "equipo o rival que anima, grita, se abraza o mira",
+    "planos": [
+     86,
+     88,
+     96,
+     97,
+     98,
+     106,
+     107,
+     109,
+     121,
+     124,
+     134,
+     136,
+     157,
+     167,
+     169,
+     172,
+     174,
+     187,
+     188,
+     190,
+     206,
+     208,
+     217,
+     219,
+     226,
+     233,
+     251,
+     260,
+     282,
+     295,
+     296,
+     298,
+     301,
+     302,
+     303,
+     315,
+     322,
+     324,
+     326,
+     328,
+     331,
+     332,
+     370,
+     385,
+     397,
+     404,
+     454
+    ]
+   },
+   "gracia": {
+    "n": 20,
+    "segundos": 33.03,
+    "pct_tiempo": 3.1,
+    "mediana_s": 1.56,
+    "que_es": "el plano está por el chiste",
+    "planos": [
+     34,
+     47,
+     92,
+     192,
+     195,
+     196,
+     197,
+     204,
+     210,
+     229,
+     284,
+     285,
+     286,
+     287,
+     288,
+     379,
+     387,
+     391,
+     395,
+     455
+    ]
+   },
+   "transicion": {
+    "n": 1,
+    "segundos": 0.83,
+    "pct_tiempo": 0.1,
+    "mediana_s": 0.83,
+    "que_es": "barrido de cámara hacia las tres personas que faltan (1:22.92)",
+    "planos": [
+     60
+    ]
+   },
+   "respiro": {
+    "n": 1,
+    "segundos": 1.13,
+    "pct_tiempo": 0.1,
+    "mediana_s": 1.13,
+    "que_es": "alguien entra a hacer su serie sin que nadie hable (1:23.75)",
+    "planos": [
+     61
+    ]
+   },
+   "sitio": {
+    "n": 0,
+    "segundos": 0,
+    "pct_tiempo": 0.0,
+    "mediana_s": null,
+    "que_es": "ninguno: el lugar no se enseña nunca solo",
+    "planos": []
+   },
+   "accion": {
+    "n": 212,
+    "segundos": 467.22,
+    "pct_tiempo": 43.3,
+    "mediana_s": 1.25,
+    "que_es": "alguien hace la prueba, se coloca o la arbitra agachado",
+    "planos": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     45,
+     48,
+     49,
+     83,
+     85,
+     87,
+     89,
+     93,
+     94,
+     100,
+     101,
+     103,
+     104,
+     111,
+     112,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     122,
+     126,
+     129,
+     130,
+     131,
+     132,
+     133,
+     135,
+     137,
+     146,
+     148,
+     149,
+     150,
+     151,
+     152,
+     153,
+     154,
+     155,
+     156,
+     158,
+     161,
+     162,
+     163,
+     164,
+     165,
+     166,
+     168,
+     170,
+     171,
+     173,
+     175,
+     177,
+     179,
+     180,
+     181,
+     182,
+     183,
+     184,
+     185,
+     199,
+     201,
+     203,
+     205,
+     207,
+     209,
+     214,
+     215,
+     216,
+     218,
+     220,
+     221,
+     222,
+     223,
+     224,
+     225,
+     227,
+     230,
+     231,
+     232,
+     234,
+     235,
+     236,
+     237,
+     238,
+     239,
+     240,
+     241,
+     242,
+     243,
+     244,
+     245,
+     248,
+     249,
+     250,
+     252,
+     253,
+     254,
+     255,
+     256,
+     257,
+     269,
+     271,
+     273,
+     274,
+     275,
+     276,
+     277,
+     278,
+     279,
+     280,
+     289,
+     290,
+     291,
+     292,
+     293,
+     294,
+     297,
+     299,
+     314,
+     316,
+     317,
+     318,
+     319,
+     320,
+     321,
+     323,
+     325,
+     327,
+     343,
+     344,
+     345,
+     350,
+     351,
+     352,
+     353,
+     354,
+     356,
+     357,
+     359,
+     360,
+     361,
+     362,
+     363,
+     364,
+     365,
+     366,
+     367,
+     368,
+     369,
+     377,
+     380,
+     381,
+     384,
+     389,
+     390,
+     392,
+     402,
+     403,
+     409,
+     411,
+     413,
+     414,
+     415,
+     416,
+     417,
+     418,
+     419,
+     420,
+     421,
+     422,
+     423,
+     424,
+     425,
+     426,
+     427,
+     428,
+     429,
+     430,
+     431,
+     432,
+     433,
+     446,
+     447,
+     448,
+     450,
+     451,
+     452,
+     453
+    ]
+   }
+  },
+  "lectura_por_funcion": "Acción y habla suman el 78 % del tiempo; el dato pasa del 13,6 % (con sorteo) al 9 %. La acción va a 1,25 s de mediana por plano y el habla a 1,75 s: se para para escuchar, no para mirar.",
+  "nota_funcion": "La función es del plano del detector y es criterio mío. Fezz contando agachado cuenta como acción; el sorteo entero, como dato.",
+  "palabra_e_imagen": {
+   "signo": "+ = la imagen entra antes que la palabra",
+   "voz_en_off": {
+    "n": 16,
+    "mediana_f": 4.5,
+    "rango_f": "0 a +11",
+    "metodo": "transcriptor, ±3 f",
+    "casos": [
+     {
+      "t": "0:00.50",
+      "palabra": "21",
+      "imagen": "ráfaga de retratos",
+      "adelanto_f": 2
+     },
+     {
+      "t": "0:04.30",
+      "palabra": "ganar",
+      "imagen": "trofeo",
+      "adelanto_f": 3
+     },
+     {
+      "t": "0:07.05",
+      "palabra": "Empezando",
+      "imagen": "plancha",
+      "adelanto_f": 3
+     },
+     {
+      "t": "0:08.80",
+      "palabra": "Empezamos",
+      "imagen": "Fezz",
+      "adelanto_f": 2
+     },
+     {
+      "t": "0:25.73",
+      "palabra": "de las 6",
+      "imagen": "adelanto de flexiones",
+      "adelanto_f": 0
+     },
+     {
+      "t": "0:26.23",
+      "palabra": "que tengo preparadas",
+      "imagen": "otra prueba",
+      "adelanto_f": 7
+     },
+     {
+      "t": "0:27.44",
+      "palabra": "estos creadores",
+      "imagen": "el grupo",
+      "adelanto_f": 4
+     },
+     {
+      "t": "0:29.15",
+      "palabra": "Para poder",
+      "imagen": "Fezz",
+      "adelanto_f": 3
+     },
+     {
+      "t": "0:31.24",
+      "palabra": "es el más fitness",
+      "imagen": "podio pixelado",
+      "adelanto_f": 9
+     },
+     {
+      "t": "0:33.07",
+      "palabra": "respuesta",
+      "imagen": "cara pixelada",
+      "adelanto_f": 6
+     },
+     {
+      "t": "1:07.65",
+      "palabra": "escoger una carta",
+      "imagen": "Fezz con las cartas",
+      "adelanto_f": 8
+     },
+     {
+      "t": "2:12.01",
+      "palabra": "esta prueba",
+      "imagen": "adelanto",
+      "adelanto_f": 3
+     },
+     {
+      "t": "2:13.17",
+      "palabra": "flexión",
+      "imagen": "una flexión",
+      "adelanto_f": 5
+     },
+     {
+      "t": "2:14.34",
+      "palabra": "final",
+      "imagen": "totales pixelados",
+      "adelanto_f": 5
+     },
+     {
+      "t": "2:16.18",
+      "palabra": "el equipo",
+      "imagen": "serie de otro equipo",
+      "adelanto_f": 5
+     },
+     {
+      "t": "2:17.97",
+      "palabra": "eliminado",
+      "imagen": "general con la X",
+      "adelanto_f": 11
+     }
+    ]
+   },
+   "corte_a_quien_tiene_la_cifra_o_gana": {
+    "n": 8,
+    "mediana_f": 2.0,
+    "rango_f": "+1 a +3",
+    "metodo": "arranque en la pista de voz, ±1–2 f",
+    "casos": [
+     {
+      "t": "5:20.19",
+      "palabra": "63",
+      "imagen": "equipo azul",
+      "adelanto_f": 2
+     },
+     {
+      "t": "5:23.07",
+      "palabra": "49",
+      "imagen": "equipo rojo",
+      "adelanto_f": 2
+     },
+     {
+      "t": "5:25.78",
+      "palabra": "46",
+      "imagen": "equipo verde",
+      "adelanto_f": 1
+     },
+     {
+      "t": "9:14.01",
+      "palabra": "179",
+      "imagen": "equipo rojo",
+      "adelanto_f": 2
+     },
+     {
+      "t": "9:17.10",
+      "palabra": "164",
+      "imagen": "equipo verde",
+      "adelanto_f": 3
+     },
+     {
+      "t": "10:57.70",
+      "palabra": "248",
+      "imagen": "equipo azul",
+      "adelanto_f": 2
+     },
+     {
+      "t": "11:01.12",
+      "palabra": "264",
+      "imagen": "equipo rojo",
+      "adelanto_f": 3
+     },
+     {
+      "t": "17:04.02",
+      "palabra": "Toni",
+      "imagen": "corte a ×1,6",
+      "adelanto_f": 3
+     }
+    ]
+   },
+   "cifra_escrita": {
+    "n": 12,
+    "mediana_f": -3.0,
+    "rango_f": "−4 a +1",
+    "metodo": "arranque en la pista de voz, ±1–2 f",
+    "casos": [
+     {
+      "t": "3:10.06",
+      "palabra": "28",
+      "imagen": "cifra escrita",
+      "adelanto_f": -4
+     },
+     {
+      "t": "4:14.67",
+      "palabra": "43",
+      "imagen": "cifra escrita",
+      "adelanto_f": -2
+     },
+     {
+      "t": "5:54.90",
+      "palabra": "56",
+      "imagen": "cifra escrita",
+      "adelanto_f": 1
+     },
+     {
+      "t": "7:19.69",
+      "palabra": "43",
+      "imagen": "cifra escrita",
+      "adelanto_f": -4
+     },
+     {
+      "t": "8:31.22",
+      "palabra": "59",
+      "imagen": "cifra escrita",
+      "adelanto_f": -4
+     },
+     {
+      "t": "10:03.35",
+      "palabra": "59",
+      "imagen": "cifra escrita",
+      "adelanto_f": -4
+     },
+     {
+      "t": "10:45.73",
+      "palabra": "85",
+      "imagen": "cifra escrita",
+      "adelanto_f": -4
+     },
+     {
+      "t": "10:57.91",
+      "palabra": "248",
+      "imagen": "cifra escrita",
+      "adelanto_f": -3
+     },
+     {
+      "t": "11:49.75",
+      "palabra": "86",
+      "imagen": "cifra escrita",
+      "adelanto_f": -3
+     },
+     {
+      "t": "14:26.49",
+      "palabra": "32,9",
+      "imagen": "cifra escrita",
+      "adelanto_f": -3
+     },
+     {
+      "t": "14:34.46",
+      "palabra": "39,2",
+      "imagen": "cifra escrita",
+      "adelanto_f": 1
+     },
+     {
+      "t": "14:54.69",
+      "palabra": "48,3",
+      "imagen": "cifra escrita",
+      "adelanto_f": -3
+     }
+    ]
+   },
+   "lectura": "Tres tiempos distintos: con voz en off la imagen va por delante (0–11 f); el corte al equipo o a quien gana cae 1–3 f antes del nombre o el número; y la cifra escrita llega ≈3 f después de empezar a oírse. Primero lo ves, luego lo oyes y al final lo lees."
+  },
+  "como_elige_la_toma": [
+   "Durante la serie manda un lateral fijo en trípode (escala ×1,000 en las mediciones): la postura y el suelo no cambian, así que solo se mueve la persona y el contador.",
+   "Los insertos se eligen por boca abierta: equipo gritando (2:31.44, 3:10.69, 3:12.86, 5:35 en adelante) o Fezz contando agachado (5:37.84, 5:40.51).",
+   "El inserto tapa la elipsis grande (31 → 33, 36 → 43, 47 → 51 en 5:37–5:45); la elipsis pequeña va a pelo en el lateral (24 → 29 en 5:35.42).",
+   "El final no se toca: 5:08.77 (6,67 s), 5:45.97 (8,97 s) y 4:31.90 (10,26 s) son la misma toma seguida hasta que la persona se rinde.",
+   "Cuando lo gracioso ocurre fuera de la prueba, se sale del lateral aunque la serie siga (6:05.32–6:12.00).",
+   "En la serie que decide (11:17.59–11:43.58) estrena un ángulo, frontal y a ras de suelo, con todo el grupo detrás: no se ha visto en las series anteriores (11:22.22, 11:33.15).",
+   "Las últimas repeticiones son la toma más larga de la serie y van más cerca por corte: 8:27.30 ×1,35; 9:01.25 ×1,32; 9:49.92 ×1,55 durante 10,34 s.",
+   "La charla de estrategia es UNA toma de 36,1 s (12:30.29): cámara en mano que pasa de rojos a verdes girando, sin corte. Los subtítulos de color hacen de montaje.",
+   "La carrera final alterna general y medio cada 1,2–4 s; la vuelta a la pista se da con un corte por cada giro.",
+   "El tres en raya lleva un plano alto con la cuadrícula entera que solo se usa cuando alguien pone ficha."
+  ],
+  "repetidos": [
+   {
+    "que": "misma toma de Fezz explicando",
+    "veces": 2,
+    "t": [
+     "0:08.80",
+     "0:29.15"
+    ],
+    "por_que": "no hay otra de Fezz hablando a cámara en la intro"
+   },
+   {
+    "que": "general de la plancha",
+    "veces": 2,
+    "t": [
+     "0:02.04",
+     "0:09.76"
+    ],
+    "por_que": "primero ilustra «se enfrenten»; después es la cuenta atrás de verdad"
+   },
+   {
+    "que": "serie de flexiones de la ronda 1",
+    "veces": 2,
+    "t": [
+     "0:25.73",
+     "2:32"
+    ],
+    "por_que": "adelanto en «esta es solo una de las 6 pruebas»"
+   },
+   {
+    "que": "Fezz con el grupo formado",
+    "veces": 2,
+    "t": [
+     "2:12.01",
+     "2:44.58"
+    ],
+    "por_que": "imagen de «en esta prueba por equipos»; la voz en off tapa que es posterior"
+   },
+   {
+    "que": "primera flexión de una serie",
+    "veces": 2,
+    "t": [
+     "2:13.17",
+     "3:24.00"
+    ],
+    "por_que": "ilustra «cada flexión cuenta»"
+   },
+   {
+    "que": "serie de la ronda 4",
+    "veces": 2,
+    "t": [
+     "2:16.18",
+     "7:24"
+    ],
+    "por_que": "ilustra «el equipo con menos flexiones»"
+   },
+   {
+    "que": "general de los tres grupos",
+    "veces": 2,
+    "t": [
+     "1:06.4",
+     "2:17.97"
+    ],
+    "por_que": "el único plano en que caben los tres equipos: sirve para presentar los colores y para tachar a uno"
+   },
+   {
+    "que": "soga",
+    "veces": 2,
+    "t": [
+     "12:25.58",
+     "13:13 en adelante"
+    ],
+    "por_que": "fondo de su propia cartela, antes de jugarla"
+   },
+   {
+    "que": "tres en raya",
+    "veces": 2,
+    "t": [
+     "15:33.39",
+     "15:49 en adelante"
+    ],
+    "por_que": "fondo de su propia cartela"
+   }
+  ],
+  "regla_de_repetir": "Repite 9 tomas. Todas van en la intro, en las reglas o debajo de una cartela, siempre como adelanto y con texto encima; nunca durante el juego."
+ },
+ "planos_vacios": {
+  "resumen": "Ningún plano entero sin sujeto en 17:59. Solo cuatro trozos, 1,15 s en total.",
+  "n": 4,
+  "segundos": 1.15,
+  "pct": 0.11,
+  "n_planos_enteros_vacios": 0,
+  "mas_largo_s": 0.5,
+  "por_partes": [
+   {
+    "parte": 1,
+    "n": 3,
+    "segundos": 0.9
+   },
+   {
+    "parte": 2,
+    "n": 1,
+    "segundos": 0.25
+   }
+  ],
+  "como_se_cuenta": "`segundos` suma solo los trozos sin sujeto; los planos flojos con sujeto van aparte y no suman",
+  "censo": [
+   {
+    "parte": 1,
+    "plano": 97,
+    "t": "3:11.65",
+    "dur_s": 1.21,
+    "vacio_s": 0.2,
+    "que_se_ve": "lateral fijo: la persona se va andando; desde f4616 solo queda media pierna y al final, pista y red",
+    "se_dice": "«¡Locura!» (subtítulo «LOCURAAA»)",
+    "por_que": "se admite: el grito y el texto llenan el hueco y tapa la salida; aun así sobran los ≈5 f del final"
+   },
+   {
+    "parte": 1,
+    "plano": 60,
+    "t": "1:22.92",
+    "dur_s": 0.83,
+    "vacio_s": 0.2,
+    "que_se_ve": "barrido de cámara sobre seto y muro; al frenar aparece gente y también un trípode con cámara",
+    "se_dice": "«…juego»",
+    "por_que": "transición: entra con el barrido ya empezado. El trípode a la vista es descuido"
+   },
+   {
+    "parte": 1,
+    "plano": 65,
+    "t": "1:33.7",
+    "dur_s": 4.25,
+    "vacio_s": 0.5,
+    "que_se_ve": "final del plano: barrido sobre el muro hacia las tres personas que faltan",
+    "se_dice": "«te lo juro que los he mezclado»",
+    "por_que": "gracia: la cámara busca a quienes faltan; va sin música, así que el movimiento es parte del chiste"
+   },
+   {
+    "parte": 2,
+    "plano": 305,
+    "t": "10:52.61",
+    "dur_s": 1.08,
+    "vacio_s": 0.25,
+    "que_se_ve": "barrido torcido y movido sobre pista y muro hasta encontrar a Fezz",
+    "se_dice": "«os digo cómo vamos»",
+    "por_que": "arranque de cámara sin recortar; descuido, tapado por la frase"
+   }
+  ],
+  "que_los_hace_admisibles": [
+   "duran ≤ 0,5 s",
+   "son el arranque o el final de un movimiento de cámara que acaba en alguien",
+   "hay una frase o un grito encima",
+   "los gráficos (tarjetas, contador) no se mueven y hacen de ancla"
+  ],
+  "lo_que_no_hay": "Ni un plano del sitio: 18 minutos en una pista de tenis sin plano de situación, cielo, suelo, pared ni pasillo.",
+  "flojos_con_sujeto": [
+   {
+    "parte": 2,
+    "plano": 269,
+    "t": "9:21.69",
+    "dur_s": 2.12,
+    "que_se_ve": "pista y red casi vacías, Fezz al fondo (≈1/3 a 1/2 del alto) y con la cabeza fuera de cuadro los primeros ≈0,6 s",
+    "se_dice": "«falta uno del equipo azul»",
+    "por_que": "la frase señala a quien falta y la cámara lo busca; aun así es lo más pobre de los 591 s: media pantalla de suelo"
+   },
+   {
+    "parte": 2,
+    "plano": 305,
+    "t": "10:52.95",
+    "dur_s": 0.7,
+    "que_se_ve": "seto en 3/4 del cuadro y Fezz abajo",
+    "se_dice": "«os digo cómo vamos»",
+    "por_que": "la cámara aún se está colocando"
+   }
+  ],
+  "de_espaldas": {
+   "n": 22,
+   "segundos": 40.08,
+   "lectura": "Segundos de los planos enteros; de espaldas puras, bastante menos. Valen cuando se ve al fondo la cara de quien recibe la orden, y duran ≈1 s. Lo peor: 1:39.14 (2,2 s de camiseta) y 15:23.92 (0,75 s de espalda y seto).",
+   "censo": [
+    {
+     "parte": 1,
+     "plano": 14,
+     "t": "0:17.48",
+     "dur_s": 0.92,
+     "que_se_ve": "Fezz de espaldas ante la plancha",
+     "se_dice": "«15 segundos»",
+     "por_que": "informa: quien habla y a quién"
+    },
+    {
+     "parte": 1,
+     "plano": 28,
+     "t": "0:27.44",
+     "dur_s": 1.71,
+     "que_se_ve": "Fezz de espaldas y el grupo de frente",
+     "se_dice": "«para estos creadores de contenido»",
+     "por_que": "lo nombrado es el grupo, y se le ve la cara"
+    },
+    {
+     "parte": 1,
+     "plano": 37,
+     "t": "0:43.71",
+     "dur_s": 0.71,
+     "que_se_ve": "quien acaba de caer, de rodillas y de espaldas, delante del grupo que sigue en plancha",
+     "se_dice": "«ya, Lara»",
+     "por_que": "es la eliminación: una persona fuera y las demás dentro, en el mismo cuadro"
+    },
+    {
+     "parte": 1,
+     "plano": 67,
+     "t": "1:39.14",
+     "dur_s": 6.21,
+     "solo_espaldas_s": 2.2,
+     "que_se_ve": "Fezz llega de espaldas al equipo azul y se gira en ≈1:41.3",
+     "se_dice": "«chavales, ¿qué os parece vuestro equipo?»",
+     "por_que": "la cámara camina detrás; es lo más flojo del tramo: 2,2 s de camiseta gris. Se aguanta porque la pregunta ya está en marcha"
+    },
+    {
+     "parte": 1,
+     "plano": 81,
+     "t": "2:19.35",
+     "dur_s": 3.67,
+     "que_se_ve": "Fezz de lado o de espaldas y los equipos al fondo",
+     "se_dice": "«elígese el color que empieza… que venga un representante»",
+     "por_que": "reparte turno; se ve a quién le habla"
+    },
+    {
+     "parte": 1,
+     "plano": 99,
+     "t": "3:14.65",
+     "dur_s": 1.13,
+     "que_se_ve": "espaldas y el equipo al fondo",
+     "se_dice": "«¡verde!»",
+     "por_que": "llama al siguiente"
+    },
+    {
+     "parte": 1,
+     "plano": 160,
+     "t": "5:55.81",
+     "dur_s": 1.04,
+     "que_se_ve": "espaldas",
+     "se_dice": "«rojo, ¿no? Ahora 3…»",
+     "por_que": "llama al siguiente"
+    },
+    {
+     "parte": 1,
+     "plano": 212,
+     "t": "7:20.61",
+     "dur_s": 1.08,
+     "que_se_ve": "espaldas",
+     "se_dice": "«equipo azul»",
+     "por_que": "llama al siguiente"
+    },
+    {
+     "parte": 2,
+     "plano": 262,
+     "t": "9:11.34",
+     "dur_s": 1.25,
+     "que_se_ve": "Fezz de lado y luego de espaldas; los equipos al fondo",
+     "se_dice": "«os digo cómo vais»",
+     "por_que": "se ve a quién se lo dice"
+    },
+    {
+     "parte": 2,
+     "plano": 281,
+     "t": "10:00.27",
+     "dur_s": 3.75,
+     "que_se_ve": "Fezz de espaldas ≈2 s; la cifra «59» cae sobre su hombro",
+     "se_dice": "«un total de 59»",
+     "por_que": "la cámara le sigue mientras se gira hacia el equipo; la cifra da el dato"
+    },
+    {
+     "parte": 2,
+     "plano": 300,
+     "t": "10:43.10",
+     "dur_s": 3.59,
+     "que_se_ve": "Fezz de espaldas ≈1,7 s, con el equipo rojo de cara",
+     "se_dice": "«un total de 85»",
+     "por_que": "igual que el anterior"
+    },
+    {
+     "parte": 2,
+     "plano": 308,
+     "t": "10:59.45",
+     "dur_s": 1.67,
+     "que_se_ve": "Fezz de espaldas, equipo rojo al fondo",
+     "se_dice": "«equipo rojo…»",
+     "por_que": "antes de cortar al equipo"
+    },
+    {
+     "parte": 2,
+     "plano": 332,
+     "t": "12:12.57",
+     "dur_s": 1.29,
+     "que_se_ve": "Fezz de espaldas yendo hacia el equipo eliminado",
+     "se_dice": "«muy bien luchado»",
+     "por_que": "despedida"
+    },
+    {
+     "parte": 2,
+     "plano": 339,
+     "t": "12:27.20",
+     "dur_s": 2.09,
+     "que_se_ve": "el equipo rojo de espaldas, en corro",
+     "se_dice": "sin frase clara",
+     "por_que": "corro de estrategia: el sujeto es el corro y lleva su tira de fotos"
+    },
+    {
+     "parte": 2,
+     "plano": 340,
+     "t": "12:29.29",
+     "dur_s": 1.0,
+     "que_se_ve": "espalda grande en primer término",
+     "se_dice": "«es holdear»",
+     "por_que": "la cámara busca hueco en el corro"
+    },
+    {
+     "parte": 2,
+     "plano": 373,
+     "t": "14:15.06",
+     "dur_s": 0.92,
+     "que_se_ve": "Fezz de espaldas delante de la fila",
+     "se_dice": "«¿quién va primero?»",
+     "por_que": "se ve a quién pregunta"
+    },
+    {
+     "parte": 2,
+     "plano": 374,
+     "t": "14:15.98",
+     "dur_s": 0.75,
+     "que_se_ve": "Fezz de espaldas, con la frente fuera de cuadro",
+     "se_dice": "nada claro",
+     "por_que": "cola del anterior; sobra"
+    },
+    {
+     "parte": 2,
+     "plano": 387,
+     "t": "14:47.34",
+     "dur_s": 1.33,
+     "que_se_ve": "la espalda de Fezz tapa ≈40 % del cuadro",
+     "se_dice": "«39 también» (escrito)",
+     "por_que": "gracia: importa quien se queja, al fondo"
+    },
+    {
+     "parte": 2,
+     "plano": 398,
+     "t": "15:18.25",
+     "dur_s": 1.17,
+     "que_se_ve": "Fezz de lado y de espaldas",
+     "se_dice": "«si esta es la persona más fuerte…»",
+     "por_que": "formación de parejas"
+    },
+    {
+     "parte": 2,
+     "plano": 399,
+     "t": "15:19.42",
+     "dur_s": 2.88,
+     "que_se_ve": "Fezz de espaldas, parejas de cara",
+     "se_dice": "«hay que hacer las fuertes»",
+     "por_que": "formación de parejas"
+    },
+    {
+     "parte": 2,
+     "plano": 401,
+     "t": "15:23.92",
+     "dur_s": 0.75,
+     "que_se_ve": "SOLO la espalda de Fezz y el seto",
+     "se_dice": "sin frase clara",
+     "por_que": "la peor del vídeo: 0,75 s que no enseñan nada"
+    },
+    {
+     "parte": 2,
+     "plano": 402,
+     "t": "15:24.67",
+     "dur_s": 1.17,
+     "que_se_ve": "dos personas de espaldas en primer término",
+     "se_dice": "sin frase clara",
+     "por_que": "formación de parejas"
+    }
+   ]
+  },
+  "sin_cabeza": {
+   "n": 4,
+   "segundos": 4.18,
+   "censo": [
+    {
+     "parte": 1,
+     "plano": 73,
+     "t": "2:02.87",
+     "dur_s": 1.21,
+     "que_se_ve": "torso de quien contesta, cortado por la nariz o la barbilla, con la tira roja debajo",
+     "se_dice": "«…estar eliminado en la anterior»",
+     "por_que": "descuido de encuadre: quien habla no tiene ojos en cuadro (cámara o recorte, no lo sé)"
+    },
+    {
+     "parte": 1,
+     "plano": 93,
+     "t": "2:49.88",
+     "dur_s": 1.58,
+     "que_se_ve": "lateral con la persona llegando de pie, cortada por el cuello",
+     "se_dice": "«Vale, cuando quieras»",
+     "por_que": "preparación de la serie"
+    },
+    {
+     "parte": 1,
+     "plano": 126,
+     "t": "4:49.50",
+     "dur_s": 0.79,
+     "que_se_ve": "piernas en el lateral",
+     "se_dice": "«…estricto, no»",
+     "por_que": "preparación de la serie"
+    },
+    {
+     "parte": 2,
+     "plano": 246,
+     "t": "8:29.72",
+     "dur_s": 2.71,
+     "vacio_s": 0.6,
+     "que_se_ve": "arranca con un torso sin cabeza",
+     "se_dice": "«¡59!» después",
+     "por_que": "la cámara sube desde la altura de la flexión"
+    }
+   ],
+   "por_que_pasa": "el lateral está puesto a la altura de la flexión: quien está de pie sale cortado (también el principio del plano 97, 3:11.65). Por eso entra ≤1,6 s antes de que la persona baje."
+  }
+ },
+ "humor": {
+  "cuantos": 33,
+  "por_minuto": 1.84,
+  "por_partes": [
+   16,
+   17
+  ],
+  "patrones": [
+   "El chiste lo dice alguien, se subtitula y se corta: casi nunca hay remate de quien edita.",
+   "Con equipos, abajo y con el color del bando; sin equipos (desde 14:09), bocadillo blanco junto a la boca, 4 en 35 s.",
+   "La discusión se monta con el color: azul acusa, rojo contesta, azul insiste (6:05.32–6:12.00).",
+   "Silencio como remate: 1:32.56 y 15:06 («Eliminada.» … «Hola.»).",
+   "Un solo gag de efectos en todo el vídeo, y en la zona más repetitiva (6:51.45).",
+   "Contraste sin cortar: un equipo con táctica y otro que no tiene ni idea, en la misma toma (12:30.29–13:06)."
+  ],
+  "lectura": "El humor se junta donde la prueba es más pobre de ver: uno cada ≈34 s en las flexiones y uno cada ≈12 s en el agarre.",
+  "que_se_deja_aunque_sea_feo": [
+   "cámara barriendo un muro (1:33.7)",
+   "gente que se tapa entre sí (6:40.48)",
+   "persona que sale de cuadro mientras suena el grito (3:11.65)",
+   "36 s de cámara en mano buscando hueco entre hombros (12:30.29)",
+   "espalda que tapa media imagen (14:47.34)"
+  ],
+  "momentos": [
+   {
+    "t": "0:37.91",
+    "dur_s": 1.0,
+    "que": "«me coméis los huevos» de alguien en plancha",
+    "como": "plano propio de 1,0 s con subtítulo; se corta nada más acabar",
+    "despues_del_remate": "sin cola"
+   },
+   {
+    "t": "0:57.47",
+    "dur_s": 1.17,
+    "que": "«cállate / hjdpt*»: responde a los ánimos cuando ya no puede más",
+    "como": "cerrado a la cara + subtítulo con el taco a medias",
+    "despues_del_remate": "sin cola"
+   },
+   {
+    "t": "1:32.3",
+    "dur_s": 2.5,
+    "que": "salen seguidas las cartas del mismo equipo y Fezz jura «que los he mezclado»",
+    "como": "la música desaparece 2,2 s (1:32.56–1:34.8) y la cámara barre hasta las tres personas que faltan",
+    "despues_del_remate": "vuelve la música con la siguiente carta"
+   },
+   {
+    "t": "1:43.5",
+    "dur_s": 3.7,
+    "que": "«me parece un abuso de equipo / creo que los vamos a fundir»",
+    "como": "subtítulo azul, plano fijo de dos, sin música",
+    "despues_del_remate": "≈0,5 s de risa"
+   },
+   {
+    "t": "1:59.12",
+    "dur_s": 2.5,
+    "que": "«estos pringados… cagones»",
+    "como": "único punch de broma del tramo: corte a ×1,43 durante 0,79 s y vuelta (×0,70) en 1:59.91",
+    "despues_del_remate": "se queda la cara del equipo insultado"
+   },
+   {
+    "t": "2:01.6",
+    "dur_s": 7.0,
+    "que": "«voy chill»: contesta sin inmutarse",
+    "como": "plano largo, sin música; el contraste es el chiste",
+    "despues_del_remate": "la tira del equipo baja al acabar"
+   },
+   {
+    "t": "2:47.00",
+    "dur_s": 2.88,
+    "que": "«me ha dejao por los suelos», tras ver la serie rival",
+    "como": "plano a quien toca salir; subtítulo",
+    "despues_del_remate": "≈1 s de cola"
+   },
+   {
+    "t": "3:10.69",
+    "dur_s": 2.88,
+    "que": "«locura» → «locura» → «LOCURAAA»",
+    "como": "el mismo grito en 3 planos distintos y el subtítulo crece y pasa a mayúsculas",
+    "despues_del_remate": "sale en fundido de 5–6 f"
+   },
+   {
+    "t": "3:48.44",
+    "dur_s": 1.46,
+    "que": "«mental, mental, es el mental»",
+    "como": "subtítulo; el equipo se toca la cabeza",
+    "despues_del_remate": "corte"
+   },
+   {
+    "t": "4:44.99",
+    "dur_s": 3.04,
+    "que": "«toma, mi colega»",
+    "como": "abrazo del equipo",
+    "despues_del_remate": "1,2 s de cola sin texto"
+   },
+   {
+    "t": "6:05.32",
+    "dur_s": 6.7,
+    "que": "dos equipos discuten sobre la misma flexión: azul «este tío no baja, eh» → roja «mira la tripa tocando el suelo» → azul «baja, cabrón»",
+    "como": "ping-pong de 6 planos con el color del subtítulo como único rótulo de quién habla; en medio, dos planos de quien está haciendo la serie",
+    "despues_del_remate": "sigue la serie"
+   },
+   {
+    "t": "6:43.65",
+    "dur_s": 3.59,
+    "que": "«como no las saques te lo juro que te escupo desde aquí»",
+    "como": "subtítulo verde pegado a la cara, frase a frase; Fezz, delante, no se mueve",
+    "despues_del_remate": "corta a «Tony: ¿cuántas quieres?»"
+   },
+   {
+    "t": "6:51.45",
+    "dur_s": 2.42,
+    "que": "«la vida, la vida es un carrusel»: frase absurda antes de la serie",
+    "como": "gag de efectos de cómic: fogonazo, siluetas con trama, bolas azules, rayos sobre «carrusel» y segundo fogonazo",
+    "despues_del_remate": "≈0,5 s limpio y a la serie"
+   },
+   {
+    "t": "7:07.47",
+    "dur_s": 1.63,
+    "que": "«sigue, va, déjate de hostias» cuando quien hace la serie habla",
+    "como": "inserto a su equipo",
+    "despues_del_remate": "corte"
+   },
+   {
+    "t": "7:16.44",
+    "dur_s": 1.6,
+    "que": "su equipo dice «44» y Fezz da 43",
+    "como": "«44» en verde sobre el grupo; 2,6 s después, «43» en grande",
+    "despues_del_remate": "risas"
+   },
+   {
+    "t": "7:55.85",
+    "dur_s": 3.4,
+    "que": "«ha quitao… demuestra… músculos, tío»: pose de fuerza",
+    "como": "plano largo con subtítulo",
+    "despues_del_remate": "≈0,8 s de pose"
+   },
+   {
+    "t": "8:32.4",
+    "dur_s": 4.0,
+    "que": "«brazos largos es mucho más chungo»",
+    "como": "Fezz a cámara; dos saltos quitan aire",
+    "despues_del_remate": "corte al siguiente equipo"
+   },
+   {
+    "t": "8:47.74",
+    "dur_s": 1.0,
+    "que": "«no sube», del equipo rival",
+    "como": "inserto con subtítulo rojo en medio de la serie verde",
+    "despues_del_remate": "sigue la serie"
+   },
+   {
+    "t": "10:04.02",
+    "dur_s": 3.0,
+    "que": "«vamos mi niño / eres el mejor / tío»",
+    "como": "subtítulo; choque de manos",
+    "despues_del_remate": "≈0,5 s"
+   },
+   {
+    "t": "10:07.94",
+    "dur_s": 8.7,
+    "que": "pique casi mudo: «esto está grabando, chaval», miradas, «no te la resto, eh», pose de bíceps y se va corriendo",
+    "como": "5 planos con cambios de escala por corte (×0,65 / ×1,55 / ×0,65), sin letras",
+    "despues_del_remate": "corta con la persona saliendo de cuadro"
+   },
+   {
+    "t": "10:50.07",
+    "dur_s": 1.4,
+    "que": "«let’s go» gritado",
+    "como": "texto rojo a la altura de la boca",
+    "despues_del_remate": "corte"
+   },
+   {
+    "t": "11:34.24",
+    "dur_s": 2.8,
+    "que": "«te doy 20 pavos» en la serie decisiva",
+    "como": "voz sobre la toma larga",
+    "despues_del_remate": "sigue: no se corta la serie por el chiste"
+   },
+   {
+    "t": "12:30.29",
+    "dur_s": 13.0,
+    "que": "el equipo rojo explica la táctica a base de onomatopeyas («es hacer pum pum»)",
+    "como": "toma única con subtítulo rojo",
+    "despues_del_remate": "Fezz se gira hacia el otro equipo"
+   },
+   {
+    "t": "12:48.41",
+    "dur_s": 1.2,
+    "que": "«no tengo ni p*ta idea, bro», del equipo verde",
+    "como": "contraste con el anterior sin cortar; subtítulo verde",
+    "despues_del_remate": "Fezz: «¿no tienen ni idea?»"
+   },
+   {
+    "t": "12:58.9",
+    "dur_s": 2.5,
+    "que": "«las leyes de Newton»",
+    "como": "subtítulo",
+    "despues_del_remate": "sigue"
+   },
+   {
+    "t": "14:24.43",
+    "dur_s": 0.9,
+    "que": "«QUE MRDA» tras su intento",
+    "como": "bocadillo junto a la boca",
+    "despues_del_remate": "entra la cifra, 32,9"
+   },
+   {
+    "t": "14:28.78",
+    "dur_s": 0.5,
+    "que": "«YO?» cuando le toca",
+    "como": "corte a ×1,9 y bocadillo en el mismo fotograma",
+    "despues_del_remate": "corte"
+   },
+   {
+    "t": "14:47.34",
+    "dur_s": 1.33,
+    "que": "«39 TAMBIÉN», con resignación",
+    "como": "bocadillo entre dos cuerpos",
+    "despues_del_remate": "corte"
+   },
+   {
+    "t": "14:59.11",
+    "dur_s": 1.08,
+    "que": "«ME DEJAS REPETIR / O QUE?» después del 48,3",
+    "como": "corte a ×2,6 en quien pide",
+    "despues_del_remate": "empieza el quinto intento"
+   },
+   {
+    "t": "15:05.78",
+    "dur_s": 3.6,
+    "que": "«Eliminada.» … «Hola.»",
+    "como": "sin música (15:06–15:10) y ≈1,3 s de una palabra a la otra",
+    "despues_del_remate": "≈2 s de cola"
+   },
+   {
+    "t": "15:15.28",
+    "dur_s": 3.0,
+    "que": "«si esta es la persona más fuerte, va a ir conmigo»",
+    "como": "corte a ×1,7",
+    "despues_del_remate": "corte"
+   },
+   {
+    "t": "16:57.09",
+    "dur_s": 2.2,
+    "que": "una pierna temblando después de correr",
+    "como": "cerrado a la pierna",
+    "despues_del_remate": "corta a la espera del resultado"
+   },
+   {
+    "t": "17:11.38",
+    "dur_s": 40,
+    "que": "«es la primera vez que corro en todo el año», lo de la Seguridad Social, «con llevarme cash»",
+    "como": "charla final en tomas de 4–18 s, sin letras",
+    "despues_del_remate": "risas"
+   }
+  ]
+ },
+ "letras": {
+  "por_tipo": [
+   {
+    "tipo": "subtítulo de participante",
+    "para_que": "entender gritos sin micro y saber de qué equipo es quien habla",
+    "fuente": "grotesca tipo Helvetica Bold (libres cercanas: Inter, Arimo); en 0:37–0:59 y 6:40–6:54 es Montserrat Bold",
+    "caja": "minúsculas; MAYÚSCULAS solo en el grito «LOCURAAA»",
+    "color": "azul, rojo o verde del equipo; blanco o naranja si no hay equipo",
+    "sombra": "sombra dura negra, sin caja",
+    "alto_pct": "≈4–5",
+    "sitio": "centrado, y ≈91 %",
+    "entrada": "de golpe, con el corte si es una reacción",
+    "salida": "por corte; si la frase acaba antes, fundido de 5–6 f (3:13.57, 4:31.65, 4:46.79, 6:41.36)",
+    "frases_n": 26,
+    "por_min": 3.2,
+    "donde": [
+     "8:47.74",
+     "10:04.02",
+     "10:34.63 «sube»",
+     "12:31–13:06 (toda la charla de estrategia, rojo → verde)"
+    ]
+   },
+   {
+    "tipo": "subtítulo de la voz en off de Fezz",
+    "para_que": "reglas y premisa",
+    "caja": "MAYÚSCULAS, 2–3 palabras cada vez",
+    "color": "blanco",
+    "sitio": "y 91–93 %",
+    "donde": [
+     "0:00.17–0:05.6",
+     "0:24.82–0:35.2",
+     "2:12.01–2:19.35"
+    ]
+   },
+   {
+    "tipo": "subtítulo pegado a quien habla",
+    "para_que": "señalar a quien habla cuando hay varias caras",
+    "color": "el del equipo, o blanco para el dato",
+    "alto_pct": "≈4–5",
+    "sitio": "en el pecho, bajo la barbilla o junto a la boca (y 48–62 %)",
+    "movimiento": "cada frase nace donde está la cara, pero no la sigue",
+    "donde": [
+     "6:40.48 «HA HECHO / 70»",
+     "6:43.65–6:47.24",
+     "7:16.44 «44»",
+     "14:24.9 «QUE MRDA»",
+     "14:28.78 «YO?»",
+     "14:47.34 «39 TAMBIÉN»",
+     "14:59.11 «ME DEJAS REPETIR / O QUE?»",
+     "10:50.7 «let’s go» (rojo)"
+    ],
+    "dura": "0,5–1,3 s los del agarre",
+    "nota": "con equipos lleva su color; desde 14:09, blanco con borde y sombra"
+   },
+   {
+    "tipo": "etiqueta de nombre dentro del subtítulo",
+    "para_que": "voz de alguien que no mueve los labios en cuadro",
+    "ejemplo": "6:47.24 «Tony: ¿Cuantas quieres?», naranja, y 92 %",
+    "n": 1
+   },
+   {
+    "tipo": "contador de repeticiones",
+    "para_que": "es la prueba: dice cuánto lleva y cuánto se ha saltado",
+    "fuente": "Montserrat ExtraBold/Black",
+    "color": "blanco",
+    "alto_pct": "12–13 (caja)",
+    "sitio": "arriba a la derecha (x 87, y 16 %)",
+    "entrada": "el «0» cae desde arriba con desenfoque vertical en 4–5 f ANTES de la primera flexión (2:29, 2:52.42, 4:54.04); luego cambia de golpe",
+    "salida": "por corte",
+    "series": "todas las del tramo; sigue puesto sobre los insertos"
+   },
+   {
+    "tipo": "cifra de resultado",
+    "alto_pct": "22–24 (caja)",
+    "color": "blanco (persona); color del equipo en el total",
+    "sitio": "centro del cuadro, sobre el pecho de Fezz",
+    "entrada": "fundido con desenfoque de 3–5 f subiendo un poco, ≈3 f después de empezar a oírse",
+    "salida": "por corte, o fundido de 3–6 f (6:35.06, 11:50.84)",
+    "dura": "0,67–2,0 s",
+    "donde": [
+     "3:10.06 «28»",
+     "4:14.67 «43»",
+     "5:16.40 «21»",
+     "5:54.90 «56»",
+     "6:33.60 «71»",
+     "7:19.69 «43»",
+     "7:50.01 «71»",
+     "8:31.22 «59»",
+     "9:06.13 «75»",
+     "10:03.35 «59»",
+     "10:45.73 «85»",
+     "11:49.75 «86»",
+     "14:26.49 «32,9»",
+     "14:34.46 «39,2»",
+     "14:42.88 «39,3»",
+     "14:54.69 «48,3»",
+     "15:03.15 «57,6»"
+    ]
+   },
+   {
+    "tipo": "«RONDA n/5»",
+    "color": "blanco",
+    "alto_pct": "≈2,4",
+    "sitio": "arriba a la izquierda",
+    "dura": "toda la ronda; no se quita ni en el gag de efectos"
+   },
+   {
+    "tipo": "tarjeta de participante",
+    "que_lleva": "foto, fondo del color y @usuario al 1,3–2 % (no se lee)",
+    "entrada": "8–10 f con rebote elástico: 53 → 86 → 93 → 87 → 86 → 93 → 100 % (1:29.26; igual en 1:31.01, 1:36.72, 1:38.18)",
+    "sitio": "se amontonan abajo, un montón por equipo",
+    "n": "15 en el sorteo"
+   },
+   {
+    "tipo": "columna de personas eliminadas",
+    "sitio": "borde izquierdo, 6 huecos",
+    "entrada": "6 siluetas en cascada, una por fotograma (f860–f866), cada una crece en 3–4 f y cruza el corte de 0:36.04",
+    "cambio": "la silueta gris se convierte en foto con nombre al caer cada persona (la primera, ≈0:40.1)",
+    "salida": "al acabar la prueba"
+   },
+   {
+    "tipo": "tira de equipo",
+    "que_lleva": "las 5 fotos del equipo sobre su color",
+    "sitio": "abajo, centro",
+    "entrada": "sube en 3–5 f",
+    "salida": "baja en 3–4 f",
+    "donde": [
+     "1:51.6",
+     "2:02.33",
+     "5:19.99",
+     "5:22.4",
+     "5:25.0",
+     "12:04.7–12:12.5 azul",
+     "12:27.96–12:30.5 roja (cruza 2 cortes)",
+     "12:44.8–12:47.8 verde"
+    ],
+    "fallo": "en 1:51.6–1:59.9 tapa el subtítulo verde: asoman trozos de letra a su izquierda (1:53.03 y 1:56.37). En la roja lo corrigen: la tira baja en 2:09.42 y en ese fotograma entra el subtítulo"
+   },
+   {
+    "tipo": "índice de pruebas (6 iconos)",
+    "sitio": "arriba, ≈83 % del ancho",
+    "entrada": "cae desde arriba en ≈10 f, escalonada, 12 f antes del corte de la cartela (f3121–3130; corte f3133)",
+    "codigo": "pixelado = pendiente; nítido = ya nombrado o hecho. El de la prueba que toca se aclara EN PANTALLA, en un fundido de ≈12 f (15:36.95–15:37.45)",
+    "dura": "2,5–3,6 s, cruza 3 planos",
+    "donde": [
+     "0:09.3–0:12.9",
+     "2:10.2–2:14",
+     "12:23.8",
+     "14:09.7–14:13.2",
+     "15:35.4–15:39.2",
+     "16:22.9–16:26.4"
+    ]
+   },
+   {
+    "tipo": "cartela de prueba",
+    "fuente": "Montserrat Black",
+    "alto_pct": "17,8 (caja)",
+    "sitio": "centro, sobre el plano desenfocado y oscuro",
+    "entrada": "1 f después del corte (f3133), sube 8 f",
+    "movimiento": "encoge sin parar de >100 % a ≈85 % del ancho",
+    "dura": "1,1–1,63 s",
+    "donde": [
+     "2:10.68 «FLEXIONES»",
+     "12:25.58 «TIRAR DE / LA CUERDA» (1,63 s) sobre la propia soga",
+     "14:10.77 «FUERZA DE / AGARRE» (1,1 s) sobre el mismo plano de quien presenta, SIN corte: se oscurece, y se aclara al salir",
+     "15:33.39 «3 EN RALLA» (1,13 s, errata) con un tablero dibujado que cae"
+    ]
+   },
+   {
+    "tipo": "«REPS TOTALES» con tres cifras pixeladas",
+    "para_que": "explicar que ganan los totales sin dar el resultado",
+    "entrada": "escalonadas 3 f (verde f3237, azul f3240, roja f3243) mientras el fondo se oscurece y se desenfoca",
+    "dura": "≈1,2 s"
+   },
+   {
+    "tipo": "X roja y «ELIMINADO»",
+    "entrada": "la X en 1 f (f3322, 2:18.56), 12 f antes de «eliminado» se corta al general; encoge de ≈78 a 62 % en ≈16 f; la palabra entra 3 f después",
+    "fondo": "viraje a rosa que se apaga a marrón oscuro"
+   },
+   {
+    "tipo": "cuenta atrás «3-2-1-GO!»",
+    "que_es": "números de videojuego en blanco, amarillo y naranja con borde negro",
+    "alto_pct": "≈35",
+    "donde": "0:10.18–0:13.4"
+   },
+   {
+    "tipo": "cronómetro",
+    "sitio": "arriba a la derecha",
+    "fallo": "blanco sobre cielo claro: casi no se lee en 0:15.64, 0:35–0:37 y 0:57–1:02"
+   },
+   {
+    "tipo": "parcial de equipos",
+    "que": "Fezz leyendo ≈1,5 s → equipo con su cifra ≈1,5 s, tres veces en 9,1 s; ya sin tira de fotos",
+    "donde": [
+     "9:12.59–9:21.69 (179, 164, 189)",
+     "10:57.70–11:04.5 (248, 264; el plano del 264 dura 3,38 s)"
+    ]
+   },
+   {
+    "tipo": "lo que falta para ganar: «84 PARA EMPATAR»",
+    "alto_pct": 10.2,
+    "sitio": "y 88 %, 73 % de ancho",
+    "color": "blanco con borde negro",
+    "entrada": "5 f después del corte, en 3–4 f",
+    "dura": "0,92 s",
+    "donde": [
+     "11:09.59"
+    ]
+   },
+   {
+    "tipo": "«Resultado final» con los tres totales",
+    "fuente": "cursiva fina arriba y las cifras en negra",
+    "entrada": "el título cae con desenfoque vertical en ≈5 f; 250, 248 y 264 en fundido escalonado 2–3 f; el fondo se oscurece y desenfoca en ≈15 f",
+    "dura": "1,64 s",
+    "detalle": "debajo sigue la tira azul del equipo que se va",
+    "salida": "corte",
+    "donde": [
+     "12:09.8"
+    ]
+   },
+   {
+    "tipo": "«10 PARTICIPANTES»",
+    "alto_pct": 11.5,
+    "sitio": "centro, 76 % del ancho, POR DELANTE del cuerpo de Fezz",
+    "entrada": "fundido con desenfoque de ≈4 f",
+    "dura": "1,4 s; cruza el corte de 12:23.20",
+    "donde": [
+     "12:22.4"
+    ]
+   },
+   {
+    "tipo": "tarjetas de baja y revivido",
+    "entrada": "dos a la vez, con rebote (≈50 → 118 → 100 % en ≈6 f)",
+    "cambio": "entre 13:34.2 y 13:34.9 (14–16 f) la de quien se va pierde el color y encoge a ≈85 %, y la de quien vuelve lo gana y crece a ≈118 %",
+    "salida": "estirón de 3 f y colapso en 3–4 f",
+    "donde": [
+     "13:32.94–13:36.5",
+     "16:19.4–16:21.9 (finalistas, mismo rebote)"
+    ]
+   },
+   {
+    "tipo": "casillas pintadas en el suelo",
+    "que": "la casilla que se ocupa se tiñe de cian o rojo, en perspectiva",
+    "entrada": "1–2 f, cuando el disco toca el suelo",
+    "sin_recorte": "el tinte pasa por encima de pies y piernas (15:55.54, 16:09.84)",
+    "final": "al ganar, corte más cerca, se borran todas y la columna roja se llena de arriba abajo en ≈8 f (f23256–f23264)",
+    "donde": [
+     "15:55.54",
+     "15:55.79",
+     "16:04.92",
+     "16:06.51",
+     "16:10.01"
+    ],
+    "nota": "solo en el plano alto fijo; en el general siguiente no hay nada pintado"
+   },
+   {
+    "tipo": "destello rojo de punto",
+    "dura": "≈10 f",
+    "donde": [
+     "13:26.31"
+    ]
+   }
+  ],
+  "detras_de_persona": {
+   "n": 0,
+   "que": "Ninguna. «10 PARTICIPANTES» (12:22.4) va por delante del torso de Fezz, no por detrás como decía la ficha vieja."
+  },
+  "fuentes": [
+   "Montserrat Black o ExtraBold para cifras y cartelas",
+   "grotesca tipo Helvetica Bold en la mayoría de los subtítulos; Montserrat en 0:37–0:59, 6:40–6:54 y los bocadillos del agarre (a ojo)"
+  ],
+  "sin_texto": [
+   "lo que dice Fezz en directo (órdenes, preguntas), salvo cuando da una cifra",
+   "los ánimos de fondo que se entienden por el gesto",
+   "el nombre de quien compite durante la serie: solo sale en la tarjeta del sorteo y en la tira",
+   "los 92 s finales: ni contador, ni nombre, ni «gana», ni subtítulos (desde ≈16:26.5)",
+   "las reglas dichas a cámara",
+   "el nombre de quien gana: solo se oye"
+  ],
+  "erratas_suyas": [
+   "«TRAIDO», «QUEDARA», «MAS», «Cuantas» sin tilde",
+   "«3 EN RALLA»",
+   "«OSEA EL MAS PESADO ATRAS»"
+  ]
+ },
+ "zooms": {
+  "golpes_por_corte": {
+   "criterio": "cortes que entran a ×1,4 o más en el mismo encuadre (recorte o cámara: no siempre se distingue)",
+   "n": 22,
+   "por_min": 1.22,
+   "lista": [
+    {
+     "t": "1:59.12",
+     "escala": 1.43
+    },
+    {
+     "t": "8:42.36",
+     "escala": 1.706
+    },
+    {
+     "t": "9:49.92",
+     "escala": 1.55
+    },
+    {
+     "t": "10:10.44",
+     "escala": 1.55
+    },
+    {
+     "t": "10:30.21",
+     "escala": 1.549
+    },
+    {
+     "t": "12:01.01",
+     "escala": 1.553
+    },
+    {
+     "t": "14:22.11",
+     "escala": 1.409
+    },
+    {
+     "t": "14:28.78",
+     "escala": 1.898
+    },
+    {
+     "t": "14:31.41",
+     "escala": 1.411
+    },
+    {
+     "t": "14:39.04",
+     "escala": 1.411
+    },
+    {
+     "t": "14:44.26",
+     "escala": 1.491
+    },
+    {
+     "t": "14:51.02",
+     "escala": 1.42
+    },
+    {
+     "t": "14:59.11",
+     "escala": 2.605
+    },
+    {
+     "t": "15:06.95",
+     "escala": 1.551
+    },
+    {
+     "t": "15:15.58",
+     "escala": 1.705
+    },
+    {
+     "t": "15:30.10",
+     "escala": 2.228
+    },
+    {
+     "t": "16:29.57",
+     "escala": 1.892
+    },
+    {
+     "t": "16:33.70",
+     "escala": 1.449
+    },
+    {
+     "t": "16:37.20",
+     "escala": 1.757
+    },
+    {
+     "t": "16:51.76",
+     "escala": 1.764
+    },
+    {
+     "t": "17:04.02",
+     "escala": 1.608
+    },
+    {
+     "t": "15:00.19",
+     "escala": null,
+     "nota": "quinto apretón; el medidor no dio escala"
+    }
+   ],
+   "lectura": "Diez de los 22 caen en 54 s, entre 14:22.11 y 15:15.58 (agarre y formación de parejas). El vídeo guarda el recurso para la prueba que menos se ve."
+  },
+  "por_tipo": [
+   {
+    "tipo": "golpe del esfuerzo: corte ×1,41 + temblor + golpe grave",
+    "n": 5,
+    "escala": "×1,409–1,42 (4 medidos)",
+    "temblor": "digital y siempre igual: 48 f (2,0 s), de media ≈9 px en horizontal y ≈7 en vertical de un fotograma al siguiente (máx. 32) a 1920; cambia de sentido casi cada fotograma, con desenfoque; el mismo perfil en los cinco, así que es un ajuste guardado. En el quinto se para en ≈42 f",
+    "referencia": "sacudida típica en los planos vecinos, con cámara en mano: 0,4–4,6 px; aquí 15–18",
+    "sonido": "golpe grave de 20–80 Hz: empieza a subir ≈0,6 s antes del corte, llega al máximo 0,1–0,2 s después (≈20–40 dB sobre lo que había) y se apaga en ≈2 s. El 1.º, el 2.º y el 5.º son la misma muestra (el 5.º, ≈4 dB más alto); el 3.º y el 4.º, otra",
+    "lista": [
+     {
+      "t": "14:22.11",
+      "plano_s": 2.13,
+      "tiembla_f": 48
+     },
+     {
+      "t": "14:31.41",
+      "plano_s": 3.0,
+      "tiembla_f": 48
+     },
+     {
+      "t": "14:39.04",
+      "plano_s": 5.21,
+      "tiembla_f": 48
+     },
+     {
+      "t": "14:51.02",
+      "plano_s": 7.3,
+      "tiembla_f": 48
+     },
+     {
+      "t": "15:00.19",
+      "plano_s": 2.88,
+      "tiembla_f": 42
+     }
+    ],
+    "dispara": "quien aprieta, justo después del «uno»",
+    "vuelve": "por corte al abierto (×0,71–0,74) al salir la cifra"
+   },
+   {
+    "tipo": "temblor suelto",
+    "n": 1,
+    "lista": [
+     {
+      "t": "10:34.63",
+      "plano_s": 0.96,
+      "tiembla_f": 23
+     }
+    ],
+    "que": "«¡Sube!»: el plano entero tiembla más fuerte (≈13 px por fotograma) en una reacción del equipo; en el espectro no hay golpe grave"
+   },
+   {
+    "tipo": "golpe de entrada en la intro",
+    "lista": [
+     {
+      "t": "0:00.00",
+      "escala": "×1,42 → 1,0",
+      "dur_f": 10,
+      "dispara": "primera palabra"
+     },
+     {
+      "t": "0:02.16",
+      "escala": "×1 → 1,25",
+      "dispara": "«se enfrenten»"
+     },
+     {
+      "t": "0:04.43",
+      "escala": "×2,87 hacia el trofeo",
+      "dispara": "«ganar el trofeo»"
+     },
+     {
+      "t": "0:33.07",
+      "escala": "×1,53",
+      "dispara": "«la respuesta»"
+     }
+    ]
+   },
+   {
+    "tipo": "punch por corte",
+    "lista": [
+     {
+      "t": "1:59.12",
+      "escala": 1.43,
+      "dur_s": 0.79,
+      "dispara": "«cagones»",
+      "vuelve": "×0,70 por corte en 1:59.91"
+     }
+    ]
+   },
+   {
+    "tipo": "reencuadre fijo al empezar la serie",
+    "escala": "×1,25",
+    "medido": [
+     {
+      "t": "2:51.46",
+      "escala": 1.248
+     },
+     {
+      "t": "3:54.94",
+      "escala": 1.252
+     }
+    ],
+    "mismo_encuadre_en": "3:24.00",
+    "para_que": "la preparación va abierta; al empezar a contar, el cuerpo llena el cuadro"
+   },
+   {
+    "tipo": "más cerca al final",
+    "t": [
+     "6:06.37",
+     "7:44.13"
+    ],
+    "vuelve": "×0,78 por corte en 7:37.75",
+    "para_que": "últimas repeticiones o repetición discutida"
+   },
+   {
+    "tipo": "nombre de quien gana",
+    "lista": [
+     {
+      "t": "17:04.02",
+      "escala": 1.608,
+      "dur_s": 3.17,
+      "dispara": "3 f antes de «¡Toni!»"
+     }
+    ]
+   },
+   {
+    "tipo": "últimas repeticiones más cerca",
+    "lista": [
+     {
+      "t": "8:27.30",
+      "escala": 1.35
+     },
+     {
+      "t": "9:01.25",
+      "escala": 1.319
+     },
+     {
+      "t": "9:49.92",
+      "escala": 1.55,
+      "dur_s": 10.34
+     }
+    ]
+   },
+   {
+    "tipo": "punch por corte en una gracia",
+    "lista": [
+     {
+      "t": "10:09–10:12",
+      "escala": "0,646 / 1,55 / 0,645"
+     },
+     {
+      "t": "14:28.78",
+      "escala": 1.898
+     },
+     {
+      "t": "14:44.26",
+      "escala": 1.49
+     },
+     {
+      "t": "14:59.11",
+      "escala": 2.605
+     },
+     {
+      "t": "15:06.95",
+      "escala": 1.55
+     },
+     {
+      "t": "15:15.58",
+      "escala": 1.705
+     }
+    ]
+   },
+   {
+    "tipo": "empuje lineal",
+    "lista": [
+     {
+      "t": "16:48.63",
+      "escala": "×1,17–1,19 en 2,4 s",
+      "que": "carrera lejana: se acerca para que se vea quién va primero"
+     }
+    ]
+   }
+  ],
+  "temblor": {
+   "n": 6,
+   "donde": [
+    "14:22.11",
+    "14:31.41",
+    "14:39.04",
+    "14:51.02",
+    "15:00.19",
+    "10:34.63"
+   ],
+   "comprobado": "buscado en los 462 planos: fuera de estos seis no aparece ese patrón (lo de 6:51 y 6:53 son los efectos del gag)"
+  },
+  "zoom_animado_sobre_quien_habla": "cero después de la intro",
+  "quieto": "Durante la serie la escala medida es ×1,000: ningún empuje lento en series de 7 a 19 s. La tensión la ponen el contador y los gritos.",
+  "camara_en_mano": "todo lo que es andar hacia alguien (12:30, 14:01.67, 16:10.47)",
+  "fallo": "En los laterales reencuadrados el recorte no llega al borde: columna negra de 8 px a la izquierda (medida en f4500, 3:07.7, y f5780, 4:01.1) durante los planos 94, 104 y 112."
+ },
+ "transiciones": {
+  "corte_seco": "todo menos lo de la lista; desde 6:54 no hay ni una transición construida",
+  "por_tipo": [
+   {
+    "tipo": "destello a blanco",
+    "t": "0:35.20 (f844)",
+    "dur_f": "10–12",
+    "como": "≈80 % de blanco + desenfoque que se va; limpio hacia f855",
+    "cuando": "cierra la intro"
+   },
+   {
+    "tipo": "tres franjas verticales, una por equipo",
+    "t": "1:05.9",
+    "f": "f1580–f1593",
+    "como": "el plano nuevo sube desde abajo en 3 franjas con desenfoque vertical, separadas ≈2 f, asentadas en ≈12 f; luego cada franja se tiñe de su color (verde f1603, roja f1609, azul f1613) y se apaga en ≥12 f",
+    "cuando": "«se dividirán por equipos»",
+    "n": 1
+   },
+   {
+    "tipo": "tinte de color al revelar carta",
+    "n": "13–15",
+    "como": "la pantalla entera se tiñe 0–1 f después del corte y se apaga en ≈10 f; la tarjeta entra 8–9 f después del tinte",
+    "t": [
+     "1:13.32",
+     "1:16.58",
+     "1:21.9",
+     "1:27.46",
+     "1:36.14",
+     "1:37.65"
+    ]
+   },
+   {
+    "tipo": "corte a mitad de barrido de cámara",
+    "t": [
+     "1:22.92"
+    ],
+    "como": "el plano nuevo empieza ya barriendo; las tarjetas no se mueven y hacen de ancla"
+   },
+   {
+    "tipo": "fogonazo de cómic",
+    "t": [
+     "6:51.45",
+     "6:53.1"
+    ],
+    "cuando": "solo para entrar y salir del gag"
+   }
+  ],
+  "graficos_que_cruzan_el_corte": [
+   "columna de eliminados (0:36.04)",
+   "tarjetas del sorteo (todo 1:13–1:39)",
+   "índice de iconos (2:10.63 y 2:12.01)",
+   "tira de equipo (5:20.19, 5:23.07, 5:25.78)",
+   "contador (todos los insertos)",
+   "cifra «71» (6:33.6)",
+   "«10 PARTICIPANTES» (12:23.20)",
+   "índice de iconos (12:23.83, 12:25.58)",
+   "tira roja (12:29.29 y 12:30.29)",
+   "tira azul (12:11.44, 12:12.57)",
+   "contador sobre los insertos"
+  ],
+  "lectura": "El gráfico hace de costura: cruza el corte mientras la imagen cambia en seco."
+ },
+ "musica": {
+  "aviso": "Claude no oye: niveles medidos en la pista sin voz, que arrastra gritos y ambiente; género y ánimo son una pista automática.",
+  "tramos": [
+   {
+    "t": "0:00–1:17",
+    "genero": "tensión",
+    "animo": "tenso",
+    "bpm": 129,
+    "nivel_db": -26.2,
+    "voz_menos_musica_db": 5.9
+   },
+   {
+    "t": "1:22–1:40",
+    "genero": "étnica",
+    "animo": "gracioso",
+    "bpm": 99,
+    "nivel_db": -30.8,
+    "voz_menos_musica_db": 10.1
+   },
+   {
+    "t": "1:40–2:10",
+    "genero": "sin música",
+    "para": "entrevistas: los piques se oyen limpios"
+   },
+   {
+    "t": "2:10–2:28",
+    "genero": "dudoso (phonk 0,62)",
+    "animo": "misterioso",
+    "bpm": 144,
+    "nivel_db": -28.0,
+    "voz_menos_musica_db": 4.4
+   },
+   {
+    "t": "2:28–2:41",
+    "genero": "sin música",
+    "para": "primera serie: primero se oye el esfuerzo"
+   },
+   {
+    "t": "2:41–5:56",
+    "genero": "étnica",
+    "animo": "gracioso",
+    "bpm": 117,
+    "nivel_db": -27.1,
+    "voz_menos_musica_db": 2.8
+   },
+   {
+    "t": "5:59–6:53",
+    "genero": "étnica",
+    "animo": "tenso",
+    "bpm": 129,
+    "nivel_db": -27.3,
+    "voz_menos_musica_db": 0.4
+   },
+   {
+    "t": "6:53–6:56",
+    "genero": "hueco",
+    "para": "respiro tras el gag del carrusel"
+   },
+   {
+    "t": "6:56–7:52",
+    "genero": "tensión",
+    "bpm": 123,
+    "nivel_db": -26.2,
+    "voz_menos_musica_db": 2.4
+   },
+   {
+    "t": "7:52–8:21",
+    "genero": "sin música",
+    "para": "pose y arranque de la siguiente serie (sigue en la parte 2)"
+   },
+   {
+    "t": "8:21–10:01",
+    "genero": "étnica",
+    "animo": "tenso",
+    "bpm": 108,
+    "nivel_db": -25.3,
+    "voz_menos_musica_db": 3.9
+   },
+   {
+    "t": "10:05–11:36",
+    "genero": "étnica-tensión",
+    "animo": "tenso",
+    "bpm": 108,
+    "nivel_db": -24.7,
+    "voz_menos_musica_db": 2.4
+   },
+   {
+    "t": "11:40–11:48",
+    "genero": "étnica",
+    "animo": "gracioso",
+    "bpm": 123,
+    "nivel_db": -25.4,
+    "voz_menos_musica_db": 7.7
+   },
+   {
+    "t": "12:00–12:06",
+    "genero": "lo-fi",
+    "animo": null,
+    "bpm": 92,
+    "nivel_db": -27.9,
+    "voz_menos_musica_db": 8.8
+   },
+   {
+    "t": "12:10–12:14",
+    "genero": "jazz",
+    "animo": "gracioso",
+    "bpm": 112,
+    "nivel_db": -33.1,
+    "voz_menos_musica_db": 12.3
+   },
+   {
+    "t": "12:25–13:07",
+    "genero": "hip hop",
+    "animo": "gracioso",
+    "bpm": 76,
+    "nivel_db": -28.0,
+    "voz_menos_musica_db": 4.5
+   },
+   {
+    "t": "13:12–13:30",
+    "genero": "dudoso",
+    "animo": null,
+    "bpm": 96,
+    "nivel_db": -31.6,
+    "voz_menos_musica_db": 5.6
+   },
+   {
+    "t": "13:37–14:01",
+    "genero": "étnica",
+    "animo": "tenso",
+    "bpm": 129,
+    "nivel_db": -25.2,
+    "voz_menos_musica_db": -2.8
+   },
+   {
+    "t": "14:07–14:26",
+    "genero": "phonk",
+    "animo": null,
+    "bpm": 161,
+    "nivel_db": -33.3,
+    "voz_menos_musica_db": 6.2
+   },
+   {
+    "t": "14:28–14:42",
+    "genero": "tensión",
+    "animo": null,
+    "bpm": 161,
+    "nivel_db": -33.8,
+    "voz_menos_musica_db": 6.6
+   },
+   {
+    "t": "14:48–14:54",
+    "genero": "étnica",
+    "animo": null,
+    "bpm": 161,
+    "nivel_db": -26.9,
+    "voz_menos_musica_db": 0.4
+   },
+   {
+    "t": "14:59–15:07",
+    "genero": "étnica",
+    "animo": null,
+    "bpm": 123,
+    "nivel_db": -31.5,
+    "voz_menos_musica_db": 12.9
+   },
+   {
+    "t": "15:18–17:08",
+    "genero": "étnica",
+    "animo": "gracioso-alegre",
+    "bpm": 161,
+    "nivel_db": -28.8,
+    "voz_menos_musica_db": 7.0
+   },
+   {
+    "t": "17:17–17:26",
+    "genero": "muy baja",
+    "animo": null,
+    "bpm": null,
+    "nivel_db": -36.8,
+    "voz_menos_musica_db": null
+   },
+   {
+    "t": "17:31–17:35",
+    "genero": "muy baja",
+    "animo": null,
+    "bpm": null,
+    "nivel_db": -37.0,
+    "voz_menos_musica_db": null
+   },
+   {
+    "t": "17:52–17:58",
+    "genero": "muy baja",
+    "animo": null,
+    "bpm": null,
+    "nivel_db": -36.4,
+    "voz_menos_musica_db": 16.5
+   }
+  ],
+  "suena": {
+   "segundos_aprox": 887,
+   "pct_aprox": 82,
+   "por_partes": [
+    418,
+    469
+   ]
+  },
+  "cambios_de_pista_dentro_de_un_tramo": [
+   "3:18",
+   "6:32",
+   "7:18"
+  ],
+  "calla": {
+   "n": 9,
+   "lista": [
+    {
+     "t": "0:32.95–0:34.84",
+     "para": "antes de la cara pixelada"
+    },
+    {
+     "t": "1:32.56–1:34.8",
+     "para": "«te lo juro que los he mezclado»"
+    },
+    {
+     "t": "5:16.8–5:18.4",
+     "para": "tras el primer resultado de la ronda"
+    },
+    {
+     "t": "11:48–12:00",
+     "para": "el «86» y la sentencia del equipo eliminado"
+    },
+    {
+     "t": "13:29.2–13:34.3",
+     "para": "la baja por lesión; vuelve cuando la tarjeta de quien revive coge color"
+    },
+    {
+     "t": "15:06–15:10",
+     "para": "«Eliminada. Hola.»"
+    },
+    {
+     "t": "16:24.9–16:25.4",
+     "para": "«tengo a un revivido»"
+    },
+    {
+     "t": "17:00.2–17:03.8",
+     "para": "3,6 s antes de «¡Toni!»"
+    },
+    {
+     "t": "17:26–17:52",
+     "para": "charla final"
+    }
+   ],
+   "ademas": "sin música en las entrevistas (1:40–2:10), en la primera serie (2:28–2:41) y en 7:52–8:21"
+  },
+  "efectos": {
+   "confirmados_n": 31,
+   "por_min": 1.72,
+   "cuenta": "25 hasta 1:38 y el impacto de 16:18.4 (ficha vieja) + los 5 golpes graves del agarre (nuevos)",
+   "golpe_del_apreton": "golpe grave de 20–80 Hz: empieza a subir ≈0,6 s antes del corte, llega al máximo 0,1–0,2 s después (≈20–40 dB sobre lo que había) y se apaga en ≈2 s. El 1.º, el 2.º y el 5.º son la misma muestra (el 5.º, ≈4 dB más alto); el 3.º y el 4.º, otra",
+   "golpes_de_musica_con_grafico": [
+    {
+     "t": "2:10.68",
+     "db": "+9,1",
+     "grafico": "cartela «FLEXIONES»"
+    },
+    {
+     "t": "2:18.6",
+     "db": "+16,2",
+     "grafico": "X roja"
+    }
+   ],
+   "dudosos": [
+    "campanilla con tono sostenido en 13:32.07, 0,87 s antes de las tarjetas",
+    "golpe de música en la cartela de la soga (12:25.6)",
+    "subida hasta el «¡Ya!» de la soga (13:22.3–13:22.6, +12 dB): puede ser griterío",
+    "10:44.2, 10:16.66 y 16:51.72"
+   ],
+   "no_son_efectos": "palmas y choques reales: 10:04, 11:48.6, 12:00.6, 13:38.1, 14:01.4, 17:05, 17:22",
+   "lectura": "Entre 1:38 y 14:22 no hay ningún efecto confirmado: mandan los gritos. Vuelven justo en la prueba silenciosa."
+  },
+  "lectura": "La pista cambia con el estado del juego, no con la persona. Calla en las sentencias (resultado, lesión, eliminación, quien gana) y vuelve con la imagen siguiente.",
+  "sonoridad": "−15,8 LUFS, LRA 11,4, +0,7 dBTP (vídeo entero)"
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Golpe del esfuerzo: en el instante de apretar, corte ×1,41 + la imagen tiembla 2 s + golpe grave que ya venía subiendo",
+   "donde": [
+    "14:22.11",
+    "14:31.41",
+    "14:39.04",
+    "14:51.02",
+    "15:00.19"
+   ],
+   "por_que_funciona": "Apretar un aparato no se ve: la mano casi no se mueve. El temblor y el grave ponen en pantalla la fuerza que la imagen no enseña, y como siempre es igual, el público espera el siguiente",
+   "la_skill_hoy": "`FUERTES` y `REACCIONES` dan el corte de escala. No hay temblor (estabilizar.py hace lo contrario) ni un golpe grave que empiece antes del corte y vaya unido a ellos",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "El contador hace de permiso para el salto: misma toma, mismo encuadre, y en el fotograma del corte la cifra pasa de 5 a 15",
+   "donde": [
+    "2:57.97 (5 → 15)",
+    "3:59.8 (6 → 14)",
+    "4:01.53 (16 → 29)",
+    "7:05.68 (12 → 25)"
+   ],
+   "por_que_funciona": "El salto deja de ser un error y pasa a ser información: se entiende cuánto se ha recortado sin cartel ni cámara rápida, y al no cambiar la escala la vista se queda en el cuerpo",
+   "la_skill_hoy": "`MARCADORES` pone UNA cifra por pieza (hasta/desde) y dinamica.py cambia la escala en cada corte. No hay una pieza que reciba la lista (momento, valor) ni que deje quieto el encuadre mientras cuenta",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Decir lo que falta para ganar justo antes de la jugada: «84 PARA EMPATAR»",
+   "donde": [
+    "11:09.59"
+   ],
+   "por_que_funciona": "Convierte la última serie, igual que las demás, en una cuenta con meta: desde ahí el contador da tensión solo",
+   "la_skill_hoy": "`GOLPES` o `DATOS` lo pueden escribir; falta la regla de decir la meta antes del último intento",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Guardar un ángulo sin estrenar y a todo el grupo para el intento que decide",
+   "donde": [
+    "11:17.59–11:43.58",
+    "11:22.22",
+    "11:33.15"
+   ],
+   "por_que_funciona": "Es la misma flexión; cambia el punto de vista, y se nota que esta es distinta sin decirlo",
+   "la_skill_hoy": "No hay regla que mire qué ángulos no han salido y los guarde",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Usar un trozo de la propia prueba, que aún no ha pasado, como imagen de las reglas",
+   "donde": [
+    "2:12.01",
+    "2:13.17",
+    "2:16.18"
+   ],
+   "por_que_funciona": "Las reglas se ven con las mismas personas y en el mismo sitio; no hace falta rodar una demostración ni dibujarla",
+   "la_skill_hoy": "`REPETIR_OK` lo permite, pero paso3 lo trata como excepción y reto.md no lo propone",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Ver, oír y leer la cifra en ese orden: corte al equipo 1–3 f antes, voz, y la cifra escrita ≈3 f después de empezar a oírse",
+   "donde": [
+    "5:20.19",
+    "10:57.70",
+    "11:01.12",
+    "14:26.49"
+   ],
+   "por_que_funciona": "El dato entra tres veces en medio segundo y nadie se pierde de quién es",
+   "la_skill_hoy": "Las piezas `dato` y `marcador` ya cruzan cortes; falta la regla del orden y la talla (22–24 % del alto)",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Reencuadre ×1,25 al pasar de colocarse a hacerlo, y quieto toda la serie",
+   "donde": [
+    "2:51.46",
+    "3:54.94",
+    "3:24.00"
+   ],
+   "por_que_funciona": "El cambio de tamaño dice «ahora cuenta»; después no distrae",
+   "la_skill_hoy": "`TRANQUILO` deja quieto a ×1,0 y los cortes de escala alternan por tiempo. Falta «quieto a ×1,25 de aquí a aquí»",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Subtítulo del color del bando para montar una discusión",
+   "donde": [
+    "6:05.32–6:12.00",
+    "4:44.99",
+    "2:34.82"
+   ],
+   "por_que_funciona": "Con seis planos de ≈1 s y gente que no conoces, el color dice quién acusa y quién defiende",
+   "la_skill_hoy": "`SUBS` admite un color por línea, pero no hay regla de color por bando ni un sitio donde fijarlo una vez",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Frase escrita junto a la boca de quien habla, y etiqueta «Nombre:» si la voz viene de quien no se ve hablar",
+   "donde": [
+    "6:43.65",
+    "6:40.48",
+    "7:16.44",
+    "6:47.24",
+    "14:24.9",
+    "14:28.78",
+    "14:47.34",
+    "14:59.11"
+   ],
+   "por_que_funciona": "Con cuatro o cinco personas en cuadro señala la boca correcta, y el texto en la cara pasa a ser parte del chiste",
+   "la_skill_hoy": "`TRK` con `cabeza` pega un NOMBRE a la cabeza; `SUBS` va siempre abajo",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Pintar en el suelo, en perspectiva, la casilla que se acaba de ocupar",
+   "donde": [
+    "15:55.54",
+    "15:55.79",
+    "16:04.92",
+    "16:10.01"
+   ],
+   "por_que_funciona": "El tablero real y las fichas no se leen a esa distancia; con el tinte se entiende la partida sin explicarla, y la columna que se llena dice quién gana antes que Fezz",
+   "la_skill_hoy": "`FOCOS` ilumina una elipse y `TRK` pega rótulos planos. No hay un cuadrilátero de cuatro puntos sobre un plano fijo",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Tira con las fotos del equipo que entra antes del corte, lo cruza y se va",
+   "donde": [
+    "5:19.99",
+    "5:22.4",
+    "5:25.0"
+   ],
+   "por_que_funciona": "Tres totales en 6,6 s: anuncia de quién va, el corte enseña al equipo y la cifra cae encima. Nadie tiene que recordar quién es quién",
+   "la_skill_hoy": "No hay pieza de grupo ni de tarjeta de participante en Juego.tsx",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Cambio de una persona por otra con dos tarjetas: una pierde el color y encoge, la otra lo gana y crece",
+   "donde": [
+    "13:32.94–13:36.5"
+   ],
+   "por_que_funciona": "Explica una baja y un revivido, que es un lío, en 3,5 s y sin leer",
+   "la_skill_hoy": "`ELIMINADOS` pone una X; no hay tarjeta de persona",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Columna de huecos vacíos que se va llenando",
+   "donde": [
+    "0:35.8–1:03",
+    "0:40.1"
+   ],
+   "por_que_funciona": "Los seis huecos dicen cuántos van a caer antes de que caiga nadie: cada hueco es una pregunta abierta",
+   "la_skill_hoy": "`LISTAS` tacha cosas y `MARCADORES` cuenta; nada enseña cuánto falta con huecos",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Índice de pruebas: lo pendiente, pixelado; y el icono de la que toca se aclara en pantalla mientras se explica",
+   "donde": [
+    "0:09.3–0:12.9",
+    "2:10.2–2:14",
+    "15:36.95–15:37.45"
+   ],
+   "por_que_funciona": "Promete contenido sin contarlo y enseña por dónde vas. Al aclararse delante de ti, lo pendiente pasa a ser lo de ahora",
+   "la_skill_hoy": "reto.md lo describe; no está entre las piezas construidas",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Cartela sobre el mismo plano de quien presenta, sin corte: se oscurece mientras dice el nombre y se aclara para seguir hablando",
+   "donde": [
+    "14:10.77–14:11.86"
+   ],
+   "por_que_funciona": "Anuncia sin parar la frase ni gastar otro plano",
+   "la_skill_hoy": "`TITULO` va sobre su propio plano; no he visto una pieza que oscurezca y vuelva dentro de una toma",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "La misma palabra crece en tres planos: «locura», «locura», «LOCURAAA»",
+   "donde": [
+    "3:10.69–3:13.57"
+   ],
+   "por_que_funciona": "El texto sube con el grito; el remate es tipográfico y no necesita efecto",
+   "la_skill_hoy": "Se puede con tres `SUBS`, pero sin tamaño por línea ni regla que lo diga",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Quitar todas las letras en el desenlace",
+   "donde": [
+    "16:26.5–17:59"
+   ],
+   "por_que_funciona": "Tras 16 minutos de cifras, el silencio visual dice que esto va en serio; quien gana se conoce por la voz y la cara",
+   "la_skill_hoy": "reto.md ya lo cuenta de fezz-21; no he visto un aviso en paso3_plan.py si hay letras en el último minuto",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Una toma de 36 s sin cortar en el corro, montada con subtítulos de color",
+   "donde": [
+    "12:30.29–13:06.41"
+   ],
+   "por_que_funciona": "El giro de la cámara de un equipo al otro es el corte: se ve que unos tienen plan y los otros no",
+   "la_skill_hoy": "`TRANQUILO` lo dejaría quieto, pero está escrito para lo serio, no para una charla con humor",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Transición que dibuja la frase: tres franjas, una por equipo, y cada una se tiñe de su color",
+   "donde": [
+    "1:05.9–1:07.3"
+   ],
+   "por_que_funciona": "Es la única transición rara de ocho minutos y explica la regla sin leer nada",
+   "la_skill_hoy": "No existe; `DESTELLOS` tiñe el cuadro entero",
+   "esfuerzo": "medio"
+  },
+  {
+   "que": "Un solo gag de efectos muy exagerado, colocado en la zona más repetitiva",
+   "donde": [
+    "6:51.45–6:53.87"
+   ],
+   "por_que_funciona": "Van ocho series iguales; 2,4 s de cómic rompen el patrón. Funciona porque es el único",
+   "la_skill_hoy": "Nada parecido; `APARTES` hace lo contrario (quita color y música)",
+   "esfuerzo": "alto"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Golpe del esfuerzo (corte ×1,4 + 2 s de temblor + grave que sube antes): una sola pieza. Sirve en gimnasio, obstáculos, animales que tiran o cualquier momento en que la fuerza no se ve.",
+  "Contador con lista de valores (momento, cifra) y encuadre quieto: con él se recorta el medio de una serie sin que parezca un error.",
+  "Antes del intento que decide, escribir la meta y guardar un ángulo sin estrenar: es solo elegir y ordenar, no pide pieza nueva.",
+  "Tarjeta de persona (foto, color, nombre): una pieza cubre cuatro usos de este vídeo, que son tira de equipo, huecos que se llenan, baja y revivido, y finalistas.",
+  "Color por bando fijado una vez en el plan y aplicado a subtítulos, cifras y tarjetas."
+ ],
+ "confirma": [
+  "Intro explicativa de 35,2 s sin título ni saludo, con la primera prueba ya en marcha a los 7 s.",
+  "Contador siempre a la vista durante la serie, también sobre los insertos.",
+  "Patrón lateral fijo ↔ inserto de equipo o de Fezz contando.",
+  "Las últimas repeticiones van enteras (4:31.90, 10,26 s; 5:45.97, 8,97 s; 5:08.77, 6,67 s).",
+  "Marcador parcial 63/49/46 que aparece y se va (5:19.99–5:26.58).",
+  "Un color por equipo en todo: tinte, tarjeta, tira, subtítulo y cifra.",
+  "El directo de Fezz no se subtitula.",
+  "Casi todo corte seco; los adornos se concentran antes de 2:20.",
+  "La cartela encoge del 100 al 85 %: Lucas no lo quiere y sigue sin copiarse.",
+  "Sin zoom animado sobre quien habla después de la intro.",
+  "3,6 s sin música y corte a ×1,6 en el nombre de quien gana (17:04.02, medido ×1,608).",
+  "Final sin gráficos: 92 s.",
+  "Tarjeta que pasa a gris en 14–16 f (13:34).",
+  "La música calla en la baja y vuelve con el revivido.",
+  "Parciales que aparecen y se van; ninguno fijo.",
+  "Corte seco en todo el tramo.",
+  "La serie decisiva reúne a todo el grupo alrededor."
+ ],
+ "corrige": [
+  {
+   "que": "Cortes reales del vídeo entero",
+   "antes": "≈28,9/min (520 ± 25)",
+   "ahora": "542 planos, 30.1/min, y es un mínimo",
+   "donde": "planos.cortes_reales_aprox"
+  },
+  {
+   "que": "Destello que cierra la intro",
+   "antes": "2–3 f",
+   "ahora": "10–12 f, con desenfoque",
+   "donde": "0:35.20 (f844–f855)"
+  },
+  {
+   "que": "Columna de eliminados",
+   "antes": "entra de golpe",
+   "ahora": "6 huecos en cascada, uno por fotograma, y cruza el corte",
+   "donde": "f860–f866 (0:35.9)"
+  },
+  {
+   "que": "Primera tarjeta de eliminado",
+   "antes": "0:42.5",
+   "ahora": "≈0:40.1; la de 0:42.5 es la segunda",
+   "donde": "0:40.1 y f1019"
+  },
+  {
+   "que": "Entrada de la tarjeta",
+   "antes": "3 f sin rebote",
+   "ahora": "8–10 f con rebote elástico (53 → 86 → 93 → 87 → 86 → 93 → 100 %)",
+   "donde": "1:29.26, 1:31.01, 1:36.72, 1:38.18"
+  },
+  {
+   "que": "Tinte del sorteo",
+   "antes": "coincide con el corte",
+   "ahora": "0–1 f después: a veces el primer fotograma va limpio",
+   "donde": "1:16.58, 1:36.14, 1:37.65"
+  },
+  {
+   "que": "Paso a los tres equipos",
+   "antes": "barrido horizontal",
+   "ahora": "tres franjas verticales que suben, una por grupo",
+   "donde": "1:05.9 (f1580–f1593)"
+  },
+  {
+   "que": "Resultado de la serie",
+   "antes": "aparece de golpe",
+   "ahora": "fundido con desenfoque de 3–4 f",
+   "donde": "5:16.40"
+  },
+  {
+   "que": "Gag del carrusel",
+   "antes": "≈1 s",
+   "ahora": "2,42 s (f9865–f9923)",
+   "donde": "6:51.45–6:53.87"
+  },
+  {
+   "que": "Salida de subtítulos",
+   "antes": "por corte",
+   "ahora": "también fundido de 5–6 f si la frase acaba antes del plano",
+   "donde": "3:13.57, 4:31.65, 4:46.79, 6:41.36"
+  },
+  {
+   "que": "Texto pegado a la persona",
+   "antes": "solo en la prueba de agarre",
+   "ahora": "ya sale en flexiones",
+   "donde": "6:40.48, 6:43.65, 7:16.44"
+  },
+  {
+   "que": "Escala del énfasis en el agarre",
+   "antes": "×1,6–1,9 a ojo",
+   "ahora": "×1,41 en los cuatro medidos",
+   "donde": "14:22.11, 14:31.41, 14:39.04, 14:51.02"
+  },
+  {
+   "que": "Sonido de los apretones",
+   "antes": "en dudas; reto.md: «fezz-21: 0» efectos en zooms y cortes",
+   "ahora": "5 de 5 llevan un golpe grave añadido",
+   "donde": "14:22.11, 14:31.41, 14:39.04, 14:51.02, 15:00.19"
+  },
+  {
+   "que": "Temblor",
+   "antes": "no se menciona",
+   "ahora": "temblor digital de 48 f en los cinco y otro suelto en «¡Sube!»",
+   "donde": "14:22.11 … 15:00.19 y 10:34.63"
+  },
+  {
+   "que": "«10 PARTICIPANTES»",
+   "antes": "detrás de la persona",
+   "ahora": "por delante del torso",
+   "donde": "12:22.4–12:23.83"
+  },
+  {
+   "que": "Índice de pruebas",
+   "antes": "lo pendiente, pixelado",
+   "ahora": "además se aclara en pantalla, en ≈12 f",
+   "donde": "15:36.95"
+  },
+  {
+   "que": "Sincronía de la cifra",
+   "antes": "el gráfico entra 0,03–0,12 s después de la palabra, con el corte (transcriptor); la parte 1 de este repaso también daba el corte después",
+   "ahora": "medido en la pista de voz: el corte al equipo va 1–3 f ANTES (8 de 8) y la cifra escrita, ≈3 f después",
+   "donde": "planos.palabra_e_imagen"
+  }
+ ],
+ "para_actualizar_en_reto_md": [
+  {
+   "donde": "tabla «Cortes/min (estimado real)», fezz-21 28,9 (y el «28,9/min» de Participantes)",
+   "ahora": "30.1"
+  },
+  {
+   "donde": "Escalas y zooms, «fezz-21: el énfasis es un corte a ×1,6–1,9 sostenido 2–3,2 s (14:22.1, 17:04.02)»",
+   "ahora": "dos cosas: ×1,41 con temblor de 48 f y golpe grave en los cinco apretones, y ×1,6 en el nombre de quien gana"
+  },
+  {
+   "donde": "Escalas y zooms, «fezz-21: 0,28 zooms/min, 4 de 5 en la intro»",
+   "ahora": "vale para el zoom animado; por corte hay 22 golpes de ×1,4 o más, 10 de ellos en 54 s del agarre"
+  },
+  {
+   "donde": "Sonido, «Zooms, punch-in, cortes y textos de énfasis: mudos… fezz-21: 0»",
+   "ahora": "fezz-21: 5 de 5 apretones con golpe grave de 20–80 Hz que empieza ≈0,6 s antes del corte"
+  },
+  {
+   "donde": "Sonido, «fezz-21 25 de 26 en los primeros 98 s» y el máximo de 1,45 SFX/min",
+   "ahora": "25 de 31; 1.72/min"
+  },
+  {
+   "donde": "Progreso, «fezz-21 0,03–0,12 s después de la palabra, 5:20.08 → 5:20.2»",
+   "ahora": "corte al equipo 1–3 f antes de que empiece la cifra; cifra escrita ≈3 f después"
+  },
+  {
+   "donde": "Progreso, «Índice de pruebas: lo pendiente pixelado»",
+   "ahora": "añadir que se aclara en pantalla en ≈12 f (15:36.95)"
+  },
+  {
+   "donde": "«Pop 80 → 106 → 100 % → no: sin rebote en 6 de 7»",
+   "ahora": "en fezz-21 las tarjetas de persona sí rebotan (1:29.26, 13:32.94, 16:19.4); cifras y subtítulos, no"
+  },
+  {
+   "donde": "(no hay apartado)",
+   "ahora": "cómo editar un esfuerzo que no se ve, y tablero pintado en el suelo"
+  }
+ ],
+ "nuevo": [
+  "El mismo golpe (escala + temblor + grave) repetido cinco veces convierte una prueba que no se ve en la más clara del vídeo.",
+  "Tablero pintado en el suelo sin recortar a las personas: el tinte pasa por encima de las piernas y no molesta.",
+  "Las pruebas se acortan cuando queda menos gente: 10 min, 106 s, 60 s, 45 s y 49 s.",
+  "El subtítulo cambia de sitio cuando cambia el juego: abajo y de color con equipos; junto a la boca y blanco sin ellos.",
+  "Cero planos del sitio en los 18 minutos.",
+  "El contador justifica la elipsis en la misma toma y sin cambiar de escala.",
+  "Las reglas se ilustran con trozos adelantados de la propia prueba.",
+  "Reencuadre ×1,25 como señal de «empieza a contar».",
+  "Tres fallos que no hay que copiar: subtítulo tapado por la tira (1:53–1:59), línea negra de 8 px en el borde (planos 94, 104, 112) y cronómetro blanco sobre cielo."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando el esfuerzo no se vea (apretar, aguantar, empujar), corta a ×1,4 en el instante en que empieza, haz temblar la imagen 2 s y mete un grave que ya venga subiendo medio segundo antes. Igual en cada intento.",
+   "ejemplos": [
+    "14:22.11",
+    "14:31.41",
+    "14:39.04",
+    "14:51.02"
+   ]
+  },
+  {
+   "regla": "Cuando una prueba se cuente, recorta el medio dentro de la misma toma y deja que el contador salte en el fotograma del corte, sin cambiar la escala; 1–4 saltos por serie.",
+   "ejemplos": [
+    "2:57.97: 5 → 15",
+    "4:01.53: 16 → 29",
+    "9:35.28: 8 → 13"
+   ]
+  },
+  {
+   "regla": "Deja enteras las últimas repeticiones: una toma de 6–10 s hasta que la persona se rinde, sin inserto; si puedes, a ×1,3–1,55.",
+   "ejemplos": [
+    "4:31.90 (10,26 s)",
+    "5:45.97 (8,97 s)",
+    "9:49.92 (10,34 s, ×1,55)"
+   ]
+  },
+  {
+   "regla": "Cuando empiece a contar, corta a ×1,25 de la preparación y no muevas el encuadre en toda la serie.",
+   "ejemplos": [
+    "2:51.46 (×1,248)",
+    "3:54.94 (×1,252)"
+   ]
+  },
+  {
+   "regla": "Cuando expliques reglas en voz en off, corta 0–11 f antes de la palabra y usa imagen de la propia prueba, aunque aún no haya pasado; un plano cada 1,2–1,8 s.",
+   "ejemplos": [
+    "2:13.17, 5 f antes de «flexión»",
+    "2:17.97, 11 f antes de «eliminado»"
+   ]
+  },
+  {
+   "regla": "Cuando des un resultado, corta a quien lo tiene 1–3 f antes de que se oiga y escribe la cifra ≈3 f después, al 22–24 % del alto, 1–2 s.",
+   "ejemplos": [
+    "10:57.70 y 10:57.91, «248»",
+    "11:01.12, «264»",
+    "14:26.49, «32,9»"
+   ]
+  },
+  {
+   "regla": "Cuando haya equipos, da un color a cada uno y úsalo en todo lo suyo: subtítulo, cifra, tarjeta y tinte.",
+   "ejemplos": [
+    "1:13–1:39, sorteo",
+    "5:19.99–5:26.58, totales",
+    "6:05.32–6:12.00, discusión"
+   ]
+  },
+  {
+   "regla": "Cuando llegue el intento que decide, escribe antes lo que hace falta para ganar y estrena un ángulo.",
+   "ejemplos": [
+    "11:09.59, «84 PARA EMPATAR»",
+    "11:22.22 y 11:33.15, frontal a ras de suelo"
+   ]
+  },
+  {
+   "regla": "Cuando la prueba se repita, mete algo gracioso cada 30–40 s, casi siempre una frase subtitulada de 1–3 s. El efecto exagerado, una vez y donde más se repite.",
+   "ejemplos": [
+    "2:47.00",
+    "4:44.99",
+    "6:51.45, el único con efectos"
+   ]
+  },
+  {
+   "regla": "Cuando haya una sentencia (resultado, lesión, eliminación, quien gana), corta la música antes y devuélvela con la imagen siguiente.",
+   "ejemplos": [
+    "11:48–12:00",
+    "13:29.2–13:34.3",
+    "17:00.2–17:03.8"
+   ]
+  },
+  {
+   "regla": "Cuando el tablero o la meta no se lean, píntalos en el suelo en un plano fijo, en 1–2 f y con el color de quien juega; al acabar, deja solo lo que gana.",
+   "ejemplos": [
+    "15:55.54",
+    "16:10.01"
+   ]
+  },
+  {
+   "regla": "Cuando quede menos gente, haz la prueba más corta; y el último minuto, sin letras.",
+   "ejemplos": [
+    "soga 106 s, agarre 60 s, tres en raya 45 s",
+    "16:26.5–17:59 sin una letra"
+   ]
+  }
+ ],
+ "reglas_menores": [
+  {
+   "regla": "El contador entra en 0 antes de la primera repetición (4–5 f, cayendo) y no se quita en los insertos.",
+   "ejemplos": [
+    "2:52.42",
+    "4:54.04",
+    "5:37.84–5:40.51 (33, 34, 43, 44 sobre Fezz)"
+   ]
+  },
+  {
+   "regla": "Un parcial de varios equipos es relámpago: ≈2,2 s por equipo, tira de fotos que entra 4–6 f antes del corte y se va en 3 f.",
+   "ejemplos": [
+    "5:19.99",
+    "5:22.4",
+    "5:25.0"
+   ]
+  },
+  {
+   "regla": "Tras una frase absurda dicha en serio, quita la música ≈2 s en vez de añadir nada.",
+   "ejemplos": [
+    "1:32.56–1:34.8",
+    "6:53–6:56 (tras el carrusel)"
+   ]
+  },
+  {
+   "regla": "Nunca dos piezas en la misma franja de abajo: si hay subtítulo, la tira de fotos sale en ese mismo fotograma.",
+   "ejemplos": [
+    "bien: 2:09.42 (baja la tira y entra el subtítulo)",
+    "mal: 1:53.03 y 1:56.37 (el subtítulo asoma por detrás)"
+   ]
+  },
+  {
+   "regla": "Un plano de espaldas vale ≈1 s, con una orden encima y con la cara de quien la recibe al fondo. Solo espalda, fuera.",
+   "ejemplos": [
+    "bien: 3:14.65 (1,13 s)",
+    "bien: 7:20.61 (1,08 s)",
+    "mal: 15:23.92 (0,75 s)"
+   ]
+  },
+  {
+   "regla": "Si un grupo habla en corro, deja una sola toma y que el giro de la cámara y el color del subtítulo hagan de corte.",
+   "ejemplos": [
+    "12:30.29 (36,1 s)",
+    "1:43.5, plano fijo de dos"
+   ]
+  }
+ ],
+ "por_decidir": [
+  {
+   "que": "Sonido en un golpe de zoom",
+   "antes": "reto.md: zooms y punch-in, mudos",
+   "despues": "solo el golpe del esfuerzo lleva grave, y siempre junto con el temblor",
+   "por_que_lucas": "es una excepción a una regla medida en 7 referencias"
+  },
+  {
+   "que": "Temblor de imagen",
+   "antes": "la skill estabiliza; no hace temblar nada",
+   "despues": "temblor de 2 s, solo en el esfuerzo",
+   "por_que_lucas": "puede resultar molesto o parecer un fallo; conviene enseñarle un clip de prueba antes de darlo por bueno"
+  },
+  {
+   "que": "Cartela que encoge del 100 al 85 %",
+   "antes": "Lucas dijo que no: la escala del texto nunca baja",
+   "despues": "sin cambios",
+   "por_que_lucas": "se confirma que aquí lo hacen en las cuatro cartelas; no se copia"
+  }
+ ],
+ "dudas": [
+  "Cortes ocultos: el total es un mínimo. Fuera por no estar seguro: 0:28.65, 0:47.88, 1:53.82, 2:24.10, 2:29.86, 2:59.22, 3:31.00, 3:50.36, 9:25.52, 10:01.27 y 15:59.50.",
+  "La función de cada plano es criterio mío. Lo más discutible: reacción frente a gracia cuando alguien grita algo divertido, y el sorteo como dato.",
+  "El golpe grave del agarre está confirmado por el espectro (el perfil se repite casi paso a paso), pero no lo oigo: no sé qué clase de efecto es.",
+  "Temblor: medido en gris a 160×90 y pasado a 1920, así que los píxeles son aproximados. La duración (48 f) sí es firme en cuatro de los cinco.",
+  "No sé si «¡Sube!» (10:34.63) lleva algún efecto: hay griterío encima.",
+  "Efectos dudosos: campanilla en 13:32.07, golpe en 12:25.6, subida en 13:22.3 y algo en 10:44.2. En el gag del carrusel (6:52) sube el nivel, sin efecto confirmado.",
+  "No he mirado sfx_hoja_00–02: los 25 efectos hasta 1:38 son los de la ficha vieja.",
+  "Los adelantos de la voz en off salen del transcriptor (±3 f). Los de las cifras, de la pista de voz (±1–2 f); «21» (5:16.40) y los dos «71» (6:33.60 y 7:50.01) no se leen claros y no cuentan.",
+  "No siempre distingo recorte de cámara: 6:06.37, 7:44.13 y 9:49.92. El ×1,25 de la serie sí es recorte (deja 8 px negros) y el ×1,41 del agarre lo parece (misma cifra en cuatro).",
+  "La música medida incluye gritos y ambiente: la distancia real entre voz y música es mayor que la que sale.",
+  "Las fuentes son a ojo.",
+  "Herramienta: refs/estudio/_analisis/scripts/tira.py falla con el ffmpeg instalado porque usa -vsync; con -fps_mode passthrough funciona. No la he tocado."
+ ]
+}
