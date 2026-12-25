@@ -1,0 +1,1646 @@
+{
+ "video": {
+  "id": "kvPKQ0B9RRo",
+  "titulo": "Sobreviviendo 30 Días En Una Isla Desierta - Día 2",
+  "archivo": "2022-08-21_sobreviviendo-30-dias-en-una-isla-desierta-dia-2",
+  "canal": "YoSoyPlex (yosoyplex)",
+  "grupo": "reto",
+  "fecha": "2022-08-21",
+  "fps": 29.97,
+  "duracion_s": 660.1,
+  "duracion": "11:00.1 (19.782 fotogramas)",
+  "hojas_vistas": "17 de 17 (10 de planos y 7 de textos) y las 5 de efectos",
+  "partes": [
+   {
+    "n": 1,
+    "t": "0:00–11:00",
+    "planos_detector": 174,
+    "planos_reales": 233
+   }
+  ],
+  "detalle": "Tiras propias en refs/repaso/_analisis/2022-08-21_sobreviviendo-30-dias-en-una-isla-desierta-dia-2/detalle/ (otros_bueno, setenta5mil, uhh_punch, zoomout_apertura, balon, cena_noche).",
+  "como_se_ha_medido": "Tiempos de planos.json. Cortes escondidos: mirando el fotograma de antes y el de después de cada candidato. Escalas: puntos comunes entre fotogramas (SIFT) en los 45 golpes. Música: nivel de la pista sin voz, fotograma a fotograma en los cortes, y mezcla original en los tramos dudosos. Claude no oye: nada de lo que se dice del sonido se ha escuchado."
+ },
+ "contexto": {
+  "de_que_va": "Segundo día de cuatro amigos en una isla, usando solo lo que hay en ella. Comprueban si han recogido agua de lluvia, desayunan coco, fallan dos veces haciendo fuego, encuentran una cueva y acaban comiéndose un cangrejo crudo.",
+  "que_promete": "«Sobreviviendo en una isla remota durante 30 días utilizando únicamente lo que hay en ella» (0:00–0:06.5). No adelanta nada del día: la pregunta que engancha es de ayer, si habrá agua en los bambús (0:27.6), y se contesta en 0:42.",
+  "a_quien": "A quien sigue la serie, y a quien llega nuevo: la regla se vuelve a contar en 6,5 s.",
+  "la_idea_que_lo_une": "Las películas mienten: sobrevivir es fallar. Se dice en 2:04 («en las pelis hacen así con el palo»), 6:24 («no corresponden nada con la realidad») y 7:44 («en las películas funcionaba, me rindo»). Por eso dejan los fallos enteros.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00–0:06.54",
+    "parte": "saludo y regla",
+    "sirve_para": "Situar en 7 planos y 2 textos a quien no vio el día 1."
+   },
+   {
+    "t": "0:06.54–0:29.30",
+    "parte": "resumen de ayer",
+    "sirve_para": "Contarlo como causa y efecto: sin cabaña → lluvia → sin dormir → mocos. Deja una pregunta abierta."
+   },
+   {
+    "t": "0:29.30–0:59.50",
+    "parte": "agua",
+    "sirve_para": "Primera victoria antes del minuto."
+   },
+   {
+    "t": "0:59.50–1:34.86",
+    "parte": "cocos",
+    "sirve_para": "Único montaje con la música delante; presenta el chiste del croissant."
+   },
+   {
+    "t": "1:34.86–2:25.85",
+    "parte": "fuego, primer intento",
+    "sirve_para": "Objetivo escrito en pantalla y fracaso completo en 50 s."
+   },
+   {
+    "t": "2:25.85–3:19.40",
+    "parte": "tormenta y tronco",
+    "sirve_para": "El sitio decide por ellos. Explica por qué hace falta la cueva."
+   },
+   {
+    "t": "3:19.40–4:04.71",
+    "parte": "reflexión en la playa",
+    "sirve_para": "Baja el tono 45 s, sin música, y acaba en chiste («si sobrevivo, claro»)."
+   },
+   {
+    "t": "4:04.71–6:04",
+    "parte": "segundo plan: cueva",
+    "sirve_para": "Objetivo nuevo, que sí se cumple; de camino, basura, estrella de mar y cangrejo."
+   },
+   {
+    "t": "6:04–6:56.62",
+    "parte": "reflexión en la selva",
+    "sirve_para": "Dice la idea del vídeo con todas las letras."
+   },
+   {
+    "t": "6:56.62–7:51.27",
+    "parte": "fuego, segundo intento",
+    "sirve_para": "Demuestra lo que acaba de decir: en las películas funciona, aquí no."
+   },
+   {
+    "t": "7:51.27–9:11.52",
+    "parte": "ermitaños, caseta y balón",
+    "sirve_para": "Enseña cómo se rueda y mete al público en la historia: si llegan los likes, reciben un objeto."
+   },
+   {
+    "t": "9:11.52–11:00",
+    "parte": "noche",
+    "sirve_para": "Recoge los hilos: sin fuego se come crudo, vuelve el croissant y duermen fuera. Pide un consejo para mañana."
+   }
+  ]
+ },
+ "planos": {
+  "total": 174,
+  "segundos": 660.06,
+  "mediana_s": 2.62,
+  "menos_de_1s": 33,
+  "de_1_a_2s": 43,
+  "de_2_a_5s": 62,
+  "de_5_a_10s": 25,
+  "mas_de_10s": 11,
+  "planos_min": 15.8,
+  "aviso": "Cifras del detector. No ve los saltos dentro de la misma toma ni los de visión nocturna: usa recuento_real.",
+  "recuento_real": {
+   "planos": "233 seguros",
+   "cortes_min": 21.1,
+   "mediana_s": 2.1,
+   "menos_de_1s": 42,
+   "de_1_a_2s": 70,
+   "de_2_a_5s": 89,
+   "de_5_a_10s": 29,
+   "mas_de_10s": 3,
+   "escondidos": 59,
+   "lista_escondidos": [
+    "0:53.35",
+    "1:19.71",
+    "3:08.39",
+    "3:27.61",
+    "3:29.28",
+    "3:35.38",
+    "3:48.33",
+    "3:50.03",
+    "3:51.76",
+    "3:59.81",
+    "4:09.65",
+    "4:11.35",
+    "4:18.06",
+    "4:20.89",
+    "4:34.61",
+    "4:40.35",
+    "4:45.69",
+    "4:48.86",
+    "5:09.11",
+    "5:18.18",
+    "5:31.86",
+    "5:34.47",
+    "5:38.60",
+    "5:45.04",
+    "5:47.01",
+    "5:54.89",
+    "7:00.12",
+    "7:07.83",
+    "7:12.60",
+    "7:23.18",
+    "7:27.41",
+    "7:29.25",
+    "7:30.62",
+    "7:32.79",
+    "7:46.50",
+    "7:47.23",
+    "8:02.38",
+    "8:03.45",
+    "8:08.59",
+    "8:12.46",
+    "8:17.00",
+    "9:14.35",
+    "9:18.56",
+    "9:22.09",
+    "9:22.83",
+    "9:27.60",
+    "9:42.32",
+    "9:47.15",
+    "9:51.12",
+    "10:07.81",
+    "10:10.21",
+    "10:12.01",
+    "10:13.28",
+    "10:14.45",
+    "10:16.15",
+    "10:26.89",
+    "10:29.60",
+    "10:33.30",
+    "10:41.61"
+   ],
+   "nota": "Cada uno, mirado a ojo. 5:54.89, 7:23.18 y 8:08.59 son saltos muy leves. 4:50.79, 5:24.22, 9:19.69, 10:11.28 y 10:57.62 parecían cortes y son movimiento."
+  },
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 63,
+    "segundos": 324.08,
+    "pct": 49.1,
+    "mediana_s": 3.34,
+    "max_s": 23.72,
+    "que_es": "se ve a quien habla y manda la frase"
+   },
+   {
+    "funcion": "accion",
+    "n": 38,
+    "segundos": 156.63,
+    "pct": 23.7,
+    "mediana_s": 2.85,
+    "max_s": 34.07,
+    "que_es": "se ve hacer la cosa: tirar el coco, frotar el palo, cazar, comer"
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 36,
+    "segundos": 103.71,
+    "pct": 15.7,
+    "mediana_s": 2.16,
+    "max_s": 11.38,
+    "que_es": "el objeto o el sitio que se dice en esa frase"
+   },
+   {
+    "funcion": "transicion",
+    "n": 9,
+    "segundos": 24.38,
+    "pct": 3.7,
+    "mediana_s": 2.7,
+    "max_s": 7.27,
+    "que_es": "puente entre dos momentos: negro, camino, barrido"
+   },
+   {
+    "funcion": "sitio",
+    "n": 5,
+    "segundos": 18.15,
+    "pct": 2.8,
+    "mediana_s": 3.77,
+    "max_s": 5.94,
+    "que_es": "dron y presentación de la caseta"
+   },
+   {
+    "funcion": "gracia",
+    "n": 11,
+    "segundos": 12.68,
+    "pct": 1.9,
+    "mediana_s": 1.07,
+    "max_s": 1.97,
+    "que_es": "el plano existe por el chiste"
+   },
+   {
+    "funcion": "reaccion",
+    "n": 9,
+    "segundos": 11.28,
+    "pct": 1.7,
+    "mediana_s": 1.1,
+    "max_s": 2.64,
+    "que_es": "la cara de otro, o la propia, ante lo que pasa"
+   },
+   {
+    "funcion": "dato",
+    "n": 3,
+    "segundos": 9.07,
+    "pct": 1.4,
+    "mediana_s": 1.1,
+    "max_s": 7.04,
+    "que_es": "cartela de la regla, objetivo de hoy, 75.000 likes"
+   },
+   {
+    "funcion": "respiro",
+    "n": 0,
+    "segundos": 0,
+    "pct": 0,
+    "que_es": "no hay ningún plano puesto solo para descansar. Lo más parecido son los drones, y los dos largos llevan narración encima"
+   }
+  ],
+  "ritmo_por_bloque": [
+   {
+    "t": "0:00–0:32",
+    "que": "saludo, regla y resumen de ayer",
+    "cortes_min": 45.0
+   },
+   {
+    "t": "0:32–1:34.86",
+    "que": "agua y cocos",
+    "cortes_min": 18.1
+   },
+   {
+    "t": "1:34.86–2:25.85",
+    "que": "intento de fuego",
+    "cortes_min": 24.7
+   },
+   {
+    "t": "2:25.85–3:19.40",
+    "que": "tormenta y tronco",
+    "cortes_min": 20.2
+   },
+   {
+    "t": "3:19.40–4:04.71",
+    "que": "reflexión en la playa",
+    "cortes_min": 27.8
+   },
+   {
+    "t": "4:04.71–6:04",
+    "que": "vuelta a la isla, cueva y cangrejo",
+    "cortes_min": 19.6
+   },
+   {
+    "t": "6:04–6:56.6",
+    "que": "reflexión en la selva",
+    "cortes_min": 14.8
+   },
+   {
+    "t": "6:56.6–7:51.27",
+    "que": "fuego con las gafas",
+    "cortes_min": 23.1
+   },
+   {
+    "t": "7:51.27–9:11.52",
+    "que": "ermitaños, caseta y balón",
+    "cortes_min": 20.9
+   },
+   {
+    "t": "9:11.52–11:00",
+    "que": "caza, cena y dormir",
+    "cortes_min": 16.0
+   }
+  ],
+  "disparador_y_adelanto": {
+   "medido_en": "16 recursos cruzados con la transcripción (los tiempos de Whisper no son exactos al fotograma)",
+   "frase_a_camara": "El recurso entra 8–17 f antes de su palabra: «lloviendo» 9 f, «cañas» 17 f, «cocos» 12 y 16 f, «tronco» 10 f, «lluvia» 8 f, «ONG» 14 f. El más justo, la isla (0:02.24), 3 f.",
+   "narracion_en_off": "Entra 25–80 f antes, con la frase que lo presenta: «cámara» 27 f, «reflejo» 28 f, «mocos» 40 f, «basuras» ≈ 51 f, los barcos ≈ 75 f, los ermitaños 78 f.",
+   "al_reves": "El balón se ve claro en ≈ 9:01.6 y se nombra en 9:03.2: ≈ 50 f para reconocerlo antes de que lo digan.",
+   "gesto": "El dedo señala y 19 f después se dice «allí» (2:30)."
+  },
+  "como_elige_la_toma": [
+   "El grupo se rueda en trípode y muy abierto, con los cuatro dentro. De ahí salen las caras: 0:14.68–0:19.75 y 2:00.32–2:04.59 son recortes del mismo general, no otras tomas.",
+   "Si algo sale mal, la cámara se queda: el palo que no prende (2:06–2:18), la lupa (7:10–7:42) y el bocado crudo (9:29–9:42).",
+   "En los detalles, la mano está dentro del plano: coco (1:18.65), botellas (4:34.61), ermitaños (8:14.43). Se entiende quién lo hace sin verle la cara.",
+   "El cambio de sitio no se enseña: de la escalera de día a la caza de noche hay un negro de 1,43 s (9:11.52)."
+  ],
+  "repeticiones": {
+   "por_que": "Dos usos distintos. Recordar de dónde viene algo (el bambú y el coco salen cada vez que se habla de agua) y rematar un chiste (los mocos).",
+   "lista": [
+    {
+     "que": "bambú colgado",
+     "t": [
+      "0:23.22",
+      "0:32.00",
+      "2:47.40"
+     ],
+     "para": "marca del agua"
+    },
+    {
+     "que": "coco con agua",
+     "t": [
+      "0:24.62",
+      "0:34.77"
+     ],
+     "para": "marca del agua"
+    },
+    {
+     "que": "noche de lluvia",
+     "t": [
+      "0:09.58",
+      "3:01.81"
+     ],
+     "para": "prueba de lo que pasó ayer"
+    },
+    {
+     "que": "los cuatro sorbiendo mocos",
+     "t": [
+      "0:19.75",
+      "3:05.12"
+     ],
+     "para": "remate: el mismo plano a la misma escala (663 de 680 puntos iguales), tras «tendrás muchos mocos»"
+    },
+    {
+     "que": "tronco hueco",
+     "t": [
+      "2:57.01",
+      "3:07.09"
+     ],
+     "para": "mismo sitio, otro momento"
+    }
+   ]
+  },
+  "tomas_largas": [
+   {
+    "t": "5:09.11",
+    "dur_s": 9.07,
+    "nota": "los cuatro hablan dentro de la cueva, cámara en mano"
+   },
+   {
+    "t": "5:54.89",
+    "dur_s": 9.14,
+    "nota": "cangrejo: «lo he cazado yo» y «partes iguales»"
+   },
+   {
+    "t": "7:32.79",
+    "dur_s": 9.44,
+    "nota": "se rinde poco a poco con la lupa"
+   },
+   {
+    "t": "9:29.87",
+    "dur_s": 12.45,
+    "nota": "primer bocado de cangrejo crudo"
+   },
+   {
+    "t": "9:51.12",
+    "dur_s": 12.82,
+    "nota": "«no sacia» → croissant → «¿queréis un poco?»"
+   },
+   {
+    "t": "10:41.61",
+    "dur_s": 17.85,
+    "nota": "despedida tumbado; la toma sin cortes más larga"
+   }
+  ],
+  "detalle": "La función de cada plano es criterio de quien lo miró. La toma de la cena mide 34 s en el detector y lleva 3 saltos dentro."
+ },
+ "planos_vacios": {
+  "resumen": "30 casos, 113.9 s (17 % del vídeo). En 29 se ve lo que se dice, pasa algo o hay un texto que hace de imagen. Uno roza el relleno (8:35.45) y a otros dos les sobran segundos al final (7:47–7:51 y 8:26.7–8:28.7).",
+  "la_prueba_que_pasan": "1) La voz nombra lo que se ve. 2) Está pasando algo aunque no haya cara: el punto de luz, el cangrejo, los ermitaños. 3) La voz avisa de que no se ve («no se ve muy bien», 9:13). 4) Es negro, pero con texto o con la voz ya dentro.",
+  "n": 30,
+  "segundos": 113.9,
+  "negros": {
+   "n": 5,
+   "segundos": 6.76,
+   "sin_texto_ni_voz_s": 0.87,
+   "nota": "los 8 primeros fotogramas de 9:11.52 y el final"
+  },
+  "como_se_ha_contado": "Todo tramo sin una persona reconocible: objeto, suelo, paisaje, negro o lente tapada. Se cuenta lo que dura el trozo, no el plano. Los ratos vacíos dentro de un plano son estimados a ojo.",
+  "de_espaldas": {
+   "t": [
+    "0:04.54",
+    "2:33.55–2:43.56",
+    "2:52.47",
+    "3:07.09",
+    "8:28.71–8:35.45"
+   ],
+   "nota": "Todos de camino a un sitio, con el grupo como sujeto. No los cuento como vacíos."
+  },
+  "lo_que_deberiamos_mirar": "planos_vacios.py se salta los planos de BROLL; esos solo se revisan a ojo en hoja_recursos.py. Aquí el único flojo es justo un recurso, el de 8:35.45: la herramienta no lo habría avisado.",
+  "lista": [
+   {
+    "t": "0:02.24",
+    "dur_s": 1.37,
+    "que_se_ve": "isla desde el dron, sin nadie",
+    "que_se_dice": "«en una isla remota del planeta»",
+    "por_que": "se dice y se ve",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "0:03.60",
+    "dur_s": 0.93,
+    "que_se_ve": "negro con «DURANTE» y «30 DIAS»",
+    "que_se_dice": "«durante 30 días»",
+    "por_que": "la cifra es la regla del reto",
+    "veredicto": "se admite: el texto es la imagen"
+   },
+   {
+    "t": "0:29.30",
+    "dur_s": 2.7,
+    "que_se_ve": "negro con diez palabras, una a una",
+    "que_se_dice": "«como ya os dije ayer, en la isla todo vale»",
+    "por_que": "separa el resumen de ayer del día de hoy",
+    "veredicto": "se admite, con dudas: aguanta porque cambia 10 veces en 2,7 s"
+   },
+   {
+    "t": "2:20.91",
+    "dur_s": 4.94,
+    "que_se_ve": "palo y madera en el suelo, manos",
+    "que_se_dice": "«y con ello se iban todas nuestras esperanzas»",
+    "por_que": "es lo que ha fallado",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "3:00.15",
+    "dur_s": 1.67,
+    "que_se_ve": "palmera movida por el viento y la lluvia",
+    "que_se_dice": "«para cubrirnos de la lluvia estos días»",
+    "por_que": "se dice y se ve",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "3:10.50",
+    "dur_s": 3.6,
+    "que_se_ve": "corteza del tronco, borrosa y muy cerca (dos trozos, hasta 3:14.3)",
+    "que_se_dice": "«métete tú para el fondo / y yo me quedo aquí»",
+    "por_que": "no caben: el agobio es el chiste",
+    "veredicto": "se admite solo porque la discusión va subtitulada"
+   },
+   {
+    "t": "4:25.70",
+    "dur_s": 5.64,
+    "que_se_ve": "costa desde el dron",
+    "que_se_dice": "«mientras rodeábamos la isla nadando…»",
+    "por_que": "enseña el recorrido que no se grabó",
+    "veredicto": "se admite: el dron avanza y la frase va de eso"
+   },
+   {
+    "t": "4:31.34",
+    "dur_s": 7.24,
+    "que_se_ve": "rocas y basura entre ellas (tres planos)",
+    "que_se_dice": "«encontramos un montón de basuras entre las rocas»",
+    "por_que": "se dice y se ve; una mano coge cosas",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "4:41.91",
+    "dur_s": 1.23,
+    "que_se_ve": "logotipo de la ONG a pantalla completa",
+    "que_se_dice": "«para la ONG que se encarga…»",
+    "por_que": "se dice y se ve, con zoom lento de +7 %",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "4:51.12",
+    "dur_s": 4.54,
+    "que_se_ve": "estrella de mar en la mano, agua",
+    "que_se_dice": "«¿alguien sabe si las estrellas de mar se pueden comer?»",
+    "por_que": "es de lo que preguntan",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "5:16.90",
+    "dur_s": 1.9,
+    "que_se_ve": "paredes de la cueva, casi sin nadie",
+    "que_se_dice": "«aquí en las piedras podemos dormir»",
+    "por_que": "enseñan dónde van a dormir",
+    "veredicto": "se admite: la cámara hace de ojos"
+   },
+   {
+    "t": "5:27.76",
+    "dur_s": 1.5,
+    "que_se_ve": "horizonte con barcos (dos insertos: 0,57 y 0,93 s)",
+    "que_se_dice": "«allí a lo lejos hemos visto barcos de pesca»",
+    "por_que": "se dice y se ve",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "6:56.20",
+    "dur_s": 0.4,
+    "que_se_ve": "mano que tapa la lente",
+    "que_se_dice": "final de «ahora nos vemos»",
+    "por_que": "apaga la cámara",
+    "veredicto": "se admite: cierra la escena"
+   },
+   {
+    "t": "7:10.90",
+    "dur_s": 17.68,
+    "que_se_ve": "madera, fibra y el punto de luz de las gafas",
+    "que_se_dice": "«ese pequeño punto quizá puede hacer fuego… por favor»",
+    "por_que": "la espera es el contenido: ¿sale humo?",
+    "veredicto": "se admite: hay un zoom ×3 y la voz pide que salga"
+   },
+   {
+    "t": "7:42.23",
+    "dur_s": 9.04,
+    "que_se_ve": "la misma madera, sin fuego",
+    "que_se_dice": "«nada, no sale nada, me rindo»; los últimos ≈ 4 s son ya la narración siguiente",
+    "por_que": "enseña el fracaso",
+    "veredicto": "se admite hasta «me rindo»; los ≈ 4 s finales sobran"
+   },
+   {
+    "t": "7:51.27",
+    "dur_s": 1.1,
+    "que_se_ve": "negro con «otros» y «bueno...»",
+    "que_se_dice": "«otros, bueno…»",
+    "por_que": "tapa la imagen para que el chiste no se vea antes de tiempo",
+    "veredicto": "se admite: es el negro con más sentido del vídeo"
+   },
+   {
+    "t": "7:52.37",
+    "dur_s": 3.2,
+    "que_se_ve": "ermitaños en su hoyo",
+    "que_se_dice": "«se la pasaban divirtiéndose con los cangrejos»",
+    "por_que": "destapa el chiste",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "8:05.95",
+    "dur_s": 11.61,
+    "que_se_ve": "ermitaños en la arena, dedos que los tocan",
+    "que_se_dice": "«en plan guardería… mirad cómo se intentan escapar»",
+    "por_que": "son los protagonistas",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "8:22.77",
+    "dur_s": 5.94,
+    "que_se_ve": "caseta y punta de la isla desde el dron",
+    "que_se_dice": "«…nuestro cámara y editor Loris… los vídeos se suban en tiempo real»",
+    "por_que": "la caseta es de lo que habla",
+    "veredicto": "se admite; los últimos 2 s ya no enseñan nada nuevo"
+   },
+   {
+    "t": "8:28.71",
+    "dur_s": 1.0,
+    "que_se_ve": "camino de la selva, vacío al empezar",
+    "que_se_dice": "«además, él también se encargará…»",
+    "por_que": "el grupo entra andando",
+    "veredicto": "se admite: dura lo que tardan en entrar (tiempo estimado)"
+   },
+   {
+    "t": "8:35.45",
+    "dur_s": 4.44,
+    "que_se_ve": "palmeras y mar, gente borrosa que cruza",
+    "que_se_dice": "«en el vídeo anterior fueron 50.000, lo superasteis…»",
+    "por_que": "ninguno: la frase va de likes",
+    "veredicto": "el más flojo del vídeo; lo salva que la gente cruza"
+   },
+   {
+    "t": "8:39.89",
+    "dur_s": 1.0,
+    "que_se_ve": "camino, casi vacío al empezar",
+    "que_se_dice": "«en este vídeo van a ser 75.000»",
+    "por_que": "fondo limpio para la cifra",
+    "veredicto": "se admite (tiempo estimado)"
+   },
+   {
+    "t": "8:46.93",
+    "dur_s": 1.5,
+    "que_se_ve": "escalera vacía",
+    "que_se_dice": "«vosotros qué creéis que va a ser»",
+    "por_que": "van hacia ella; por ahí baja el objeto",
+    "veredicto": "se admite: crea espera (tiempo estimado)"
+   },
+   {
+    "t": "9:11.52",
+    "dur_s": 1.43,
+    "que_se_ve": "negro liso",
+    "que_se_dice": "la voz de la noche entra a los 8 f: «vale, chavales, ahí hay un cangrejo»",
+    "por_que": "salto de la tarde a la noche",
+    "veredicto": "se admite: hay voz casi desde el principio"
+   },
+   {
+    "t": "9:12.95",
+    "dur_s": 6.55,
+    "que_se_ve": "suelo de noche con el cangrejo, a ratos difícil de ver",
+    "que_se_dice": "«ahí hay un cangrejo, no se ve muy bien»",
+    "por_que": "la voz avisa de que no se ve",
+    "veredicto": "se admite: lo dice la propia voz"
+   },
+   {
+    "t": "9:19.50",
+    "dur_s": 0.6,
+    "que_se_ve": "barrido hacia los palos",
+    "que_se_dice": "«dos palos grandes»",
+    "por_que": "la cámara busca lo que piden",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "9:21.59",
+    "dur_s": 8.27,
+    "que_se_ve": "cangrejo en el suelo y palos que lo sujetan",
+    "que_se_dice": "«mirad qué cangrejazo… pilladlo»",
+    "por_que": "es la caza",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "10:10.21",
+    "dur_s": 1.8,
+    "que_se_ve": "esterilla de hojas, cara a medias",
+    "que_se_dice": "«hemos cogido unas hojas aquí»",
+    "por_que": "se dice y se ve",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "10:59.00",
+    "dur_s": 0.46,
+    "que_se_ve": "mano que tapa la lente",
+    "que_se_dice": "nada",
+    "por_que": "apaga la cámara",
+    "veredicto": "se admite"
+   },
+   {
+    "t": "10:59.46",
+    "dur_s": 0.6,
+    "que_se_ve": "negro final",
+    "que_se_dice": "nada",
+    "por_que": "fin del vídeo, tras tapar la lente con la mano",
+    "veredicto": "se admite"
+   }
+  ]
+ },
+ "humor": {
+  "cuantos": 22,
+  "por_minuto": 2.0,
+  "patrones": [
+   "Decir la frase a medias y acabarla con la imagen: «Lo malo…» → cinco caras sorbiendo mocos (0:13.81); «otros, bueno…» → ermitaños (7:51.27).",
+   "Cortar a la cara de quien no habla: el amigo que se tapa la cara (0:44.91), el del mechero mojado (1:42.24), la mirada ante el balón (9:08.92). Entre 0,57 y 1,03 s.",
+   "Una palabra que vuelve: el croissant (0:59, 9:54.5); los mocos (0:14, 3:05); las películas (2:04, 6:24, 7:44).",
+   "Ponerse serio y estropearlo en la última frase: «si sobrevivo, claro» (4:01.94), «no pasa nada» (6:38.50).",
+   "Lo que sale mal se cuenta con calma y sin efectos: «no conseguimos absolutamente nada» (2:18.24), «me rindo» (7:46.5)."
+  ],
+  "momentos": [
+   {
+    "t": "0:13.81–0:21.65",
+    "que_pasa": "«Lo malo…», cada uno se sorbe los mocos con el micro en la nariz, y «nos hemos resfriado todos»",
+    "antes": "0,87 s con la frase sin acabar",
+    "despues": "vuelve el general, sorben los cuatro",
+    "como_se_subraya": "cinco recortes del general (de ×3,4 a ≈ ×9), sin música y sin voz: 5,07 s"
+   },
+   {
+    "t": "0:44.91",
+    "que_pasa": "un amigo se tapa la cara tras el «¡tenemos agua!»",
+    "antes": "gritos, con la música arriba",
+    "despues": "0,57 s y sigue la fiesta",
+    "como_se_subraya": "recorte ×3,63; la música se corta 3 f después"
+   },
+   {
+    "t": "0:57–1:00",
+    "que_pasa": "«a por nuestro desayuno, que no, no es un croissant»",
+    "antes": "tono de anuncio",
+    "despues": "música y cocos",
+    "como_se_subraya": "nada, solo la frase"
+   },
+   {
+    "t": "1:10.40–1:12.67",
+    "que_pasa": "«espera», con el bambú encima, y «no puedo más»",
+    "antes": "la palabra en tres tamaños, cada vez mayor",
+    "despues": "0,87 s de cara",
+    "como_se_subraya": "texto que crece y golpe ×3,3"
+   },
+   {
+    "t": "1:13.4",
+    "que_pasa": "«tampoco era un par de huevos con bacon»",
+    "antes": "sin pausa",
+    "despues": "abren el coco",
+    "como_se_subraya": "sigue el chiste del croissant"
+   },
+   {
+    "t": "1:42.24",
+    "que_pasa": "«a Rubi se le mojó su mechero» → el señalado sonríe y se tapa la cara",
+    "antes": "pegado a la frase",
+    "despues": "0,57 s",
+    "como_se_subraya": "recorte ×2,7 del general, centrado en esa persona"
+   },
+   {
+    "t": "2:00.32–2:04.59",
+    "que_pasa": "coro: «eso no tiene pinta de que funcione», «no, no, no», «no tiene pinta»",
+    "antes": "Plex sigue rascando la piedra",
+    "despues": "«en las pelis hacen así con el palo»",
+    "como_se_subraya": "tres caras, 1,10, 1,47 y 1,70 s, recortes de ×3,9 a ×5,1"
+   },
+   {
+    "t": "2:18.24",
+    "que_pasa": "«no conseguimos absolutamente nada»",
+    "antes": "acercamiento lento de 7,27 s hacia el palo",
+    "despues": "2,67 s",
+    "como_se_subraya": "corte de plano justo en la frase"
+   },
+   {
+    "t": "3:05.12",
+    "que_pasa": "«tendrás muchos mocos» → vuelve el plano de los mocos",
+    "antes": "el plano entra 40 f antes de la palabra",
+    "despues": "1,97 s y al tronco",
+    "como_se_subraya": "plano repetido a propósito"
+   },
+   {
+    "t": "3:07–3:14.8",
+    "que_pasa": "discuten quién se mete al fondo del tronco",
+    "antes": "sin pausa",
+    "despues": "«esto empieza a ser una locura»",
+    "como_se_subraya": "seis subtítulos; uno, más grande al repetirse"
+   },
+   {
+    "t": "4:01.94",
+    "que_pasa": "«Si sobrevivo, claro»",
+    "antes": "23 f de pausa con el golpe ya dado",
+    "despues": "2,77 s de plano en total",
+    "como_se_subraya": "×1,68, sin música"
+   },
+   {
+    "t": "4:51–4:57",
+    "que_pasa": "«¿se pueden comer?» «noo» «pues sé libre, pequeña»",
+    "antes": "sin pausa",
+    "despues": "suelta la estrella",
+    "como_se_subraya": "subtítulo blanco y amarillo, pregunta y respuesta"
+   },
+   {
+    "t": "5:43.14",
+    "que_pasa": "se encuentra el cangrejo: «uhh.» y «¡hostia!»",
+    "antes": "general de 0,57 s",
+    "despues": "1,40 s",
+    "como_se_subraya": "×2,38 y la palabra al lado de la cabeza, ≈ 0,7 s antes de que hable"
+   },
+   {
+    "t": "5:55.9–6:03.6",
+    "que_pasa": "«por cierto, lo he cazado yo», «como más», «partes iguales o tendremos problemas»",
+    "antes": "sin pausa",
+    "despues": "cambia de escena",
+    "como_se_subraya": "subtítulos amarillos"
+   },
+   {
+    "t": "6:38.50",
+    "que_pasa": "«en la realidad no pasa nada»",
+    "antes": "escala media",
+    "despues": "vuelve por corte a los 0,73 s",
+    "como_se_subraya": "×2,97 en la palabra"
+   },
+   {
+    "t": "7:44.40–7:47.2",
+    "que_pasa": "«en las películas funcionaba, me rindo»",
+    "antes": "31 s de intento",
+    "despues": "narración",
+    "como_se_subraya": "subtítulo, sin música"
+   },
+   {
+    "t": "7:51.27–7:55.6",
+    "que_pasa": "«otros, bueno…» → guardería de ermitaños",
+    "antes": "negro con las dos palabras, 33 f",
+    "despues": "3,20 s de ermitaños",
+    "como_se_subraya": "tapar la imagen"
+   },
+   {
+    "t": "8:21.33",
+    "que_pasa": "presentan a Loris durmiendo bajo la mosquitera",
+    "antes": "dron de la caseta",
+    "despues": "1,43 s y otra vez dron",
+    "como_se_subraya": "la cámara sale hacia atrás"
+   },
+   {
+    "t": "9:01.4–9:09.9",
+    "que_pasa": "tras los likes y mucha espera, el objeto es un balón",
+    "antes": "≈ 50 f viéndolo sin que nadie lo diga",
+    "despues": "1,03 s de cara callada",
+    "como_se_subraya": "la música se corta 2–3 f después del corte de 9:05.65"
+   },
+   {
+    "t": "9:09.95–9:11.5",
+    "que_pasa": "«objeto o tarta no es»: comprueban si el balón se come",
+    "antes": "la cara callada",
+    "despues": "negro",
+    "como_se_subraya": "subtítulo blanco"
+   },
+   {
+    "t": "9:33–9:57",
+    "que_pasa": "prueba el cangrejo crudo; «me encantaría un croissant»; ofrece y nadie quiere",
+    "antes": "«¿cómo te vas a comer el cangrejo sin fuego? Pues bueno»",
+    "despues": "«creo que voy a optar por dormir»",
+    "como_se_subraya": "toma casi entera, sin música ni golpes"
+   },
+   {
+    "t": "10:21.55",
+    "que_pasa": "«ahí está Rubi, comiéndose un trozo de cangrejo crudo»",
+    "antes": "barrido en la oscuridad",
+    "despues": "«sabe como sushi»",
+    "como_se_subraya": "0,83 s de cara"
+   }
+  ]
+ },
+ "letras": {
+  "recuento": {
+   "subtitulos": 45,
+   "palabra_junto_a_la_cabeza": 1,
+   "cartelas_negras": 3,
+   "dia_n": 1,
+   "rotulo_de_objetivo": 1,
+   "cifra_de_likes": 1,
+   "nota": "Los de una frase que cambia de tamaño se cuentan como uno por texto."
+  },
+  "por_minuto": "≈ 4,1 subtítulos por minuto, casi todos en las escenas donde el micro está lejos. Textos que no son subtítulo: 7 en 11 min.",
+  "tipos": [
+   {
+    "tipo": "subtítulo de otra persona",
+    "n": 29,
+    "para_que": "entender a quien está lejos del micro",
+    "fuente": "geométrica seminegrita; libres parecidas: Montserrat 600",
+    "mayusculas": "minúsculas, sin puntos",
+    "color": "amarillo (#EBF11D)",
+    "sitio": "centro, al 92–93 % del alto, una línea",
+    "entra_y_sale": "de golpe, sin animación",
+    "ejemplos": [
+     "1:06.6 «ahí»",
+     "4:59.80 «aquí podemos pasar la noche sin que caiga agua real» (95 % del ancho)",
+     "9:24.27 «se va»"
+    ]
+   },
+   {
+    "tipo": "subtítulo de Plex",
+    "n": 16,
+    "para_que": "lo mismo, cuando habla fuera de plano o de noche",
+    "color": "blanco; todo lo demás, igual",
+    "ejemplos": [
+     "1:11.87 «no puedo más»",
+     "4:52.7 «se pueden comer?»",
+     "9:10.75 «objeto o tarta no es»"
+    ]
+   },
+   {
+    "tipo": "frase repetida que crece",
+    "n": 5,
+    "para_que": "que se note la insistencia",
+    "como": "mismo sitio y color; la repetición sale ×1,25–1,6 más grande, de golpe",
+    "ejemplos": [
+     "1:10.40 «espera» ×1 → ×1,32 → ×1,95",
+     "3:09.7 «para el fondo no» ≈ ×1,27",
+     "9:18.1 «un palo» ≈ ×1,25",
+     "9:19.3 «dos palos grandes» ×1,37",
+     "9:24.8 «se va» ×1,6"
+    ]
+   },
+   {
+    "tipo": "palabra al lado de la cabeza",
+    "n": 1,
+    "para_que": "ponerle voz a la sorpresa muda",
+    "ejemplos": [
+     "5:43.14 «uhh.», 42 f"
+    ]
+   },
+   {
+    "tipo": "cartela negra",
+    "n": 3,
+    "para_que": "la regla, el paso a hoy y tapar el chiste",
+    "fuente": "Arial normal, blanca",
+    "ejemplos": [
+     "0:03.60 «DURANTE» / «30 DIAS», 12 + 16 f",
+     "0:29.30 diez palabras, 4–14 f cada una",
+     "7:51.27 «otros» / «bueno...», 21 + 12 f"
+    ]
+   },
+   {
+    "tipo": "rótulo de objetivo",
+    "n": 1,
+    "ejemplos": [
+     "1:34.86 «el objetivo de hoy.», 33 f, con el fondo oscurecido y gris de golpe"
+    ]
+   },
+   {
+    "tipo": "día y cifra",
+    "n": 2,
+    "ejemplos": [
+     "0:00.77 «DIA 2», 24 f, sobre el pecho",
+     "8:42.53 «75.000 likes», 30 f, por delante de la gente"
+    ]
+   }
+  ],
+  "detras_de_la_persona": "Ninguna. «75.000 likes» y «DIA 2» van por delante de la gente.",
+  "que_no_lleva_texto": "La narración en off, todo lo que Plex dice con el micro puesto, las dos reflexiones, la cena y la noche. Tampoco hay nombres de los amigos, mapa, hora ni cuántos días faltan."
+ },
+ "zooms": {
+  "recuento": {
+   "golpes_por_corte": 45,
+   "por_minuto": 4.1,
+   "mediana": 2.27,
+   "menos_de_1_5": 10,
+   "de_1_5_a_2_5": 15,
+   "de_2_5_o_mas": 20,
+   "de_3_4_o_mas": 13,
+   "golpe_animado_ida_y_vuelta": 1,
+   "lentos_y_de_apertura": 9,
+   "nota": "Escala frente al plano abierto de la misma toma. ≈ en 0:15.55, 0:18.02, 0:19.09, 0:26.89 y 6:20.85."
+  },
+  "golpes": [
+   {
+    "t": "0:00.77",
+    "escala": 1.52
+   },
+   {
+    "t": "0:12.88",
+    "escala": 2.39
+   },
+   {
+    "t": "0:14.68",
+    "escala": 3.44
+   },
+   {
+    "t": "0:15.55",
+    "escala": 4.9
+   },
+   {
+    "t": "0:16.62",
+    "escala": 7.0
+   },
+   {
+    "t": "0:18.02",
+    "escala": 9.1
+   },
+   {
+    "t": "0:19.09",
+    "escala": 7.0
+   },
+   {
+    "t": "0:21.65",
+    "escala": 1.19
+   },
+   {
+    "t": "0:26.89",
+    "escala": 1.36
+   },
+   {
+    "t": "0:44.91",
+    "escala": 3.63
+   },
+   {
+    "t": "0:52.19",
+    "escala": 1.35
+   },
+   {
+    "t": "1:11.81",
+    "escala": 3.29
+   },
+   {
+    "t": "1:38.53",
+    "escala": 1.98
+   },
+   {
+    "t": "1:42.24",
+    "escala": 2.73
+   },
+   {
+    "t": "1:43.57",
+    "escala": 2.84
+   },
+   {
+    "t": "1:47.01",
+    "escala": 4.9
+   },
+   {
+    "t": "1:50.78",
+    "escala": 3.98
+   },
+   {
+    "t": "1:56.08",
+    "escala": 2.19
+   },
+   {
+    "t": "1:58.79",
+    "escala": 5.5
+   },
+   {
+    "t": "2:00.32",
+    "escala": 5.1
+   },
+   {
+    "t": "2:01.42",
+    "escala": 3.9
+   },
+   {
+    "t": "2:02.89",
+    "escala": 3.96
+   },
+   {
+    "t": "2:06.13",
+    "escala": 1.65
+   },
+   {
+    "t": "3:16.96",
+    "escala": 2.03
+   },
+   {
+    "t": "3:22.74",
+    "escala": 1.28
+   },
+   {
+    "t": "3:32.98",
+    "escala": 1.87
+   },
+   {
+    "t": "3:37.88",
+    "escala": 1.34
+   },
+   {
+    "t": "3:40.29",
+    "escala": 1.36
+   },
+   {
+    "t": "3:57.70",
+    "escala": 1.16
+   },
+   {
+    "t": "4:01.94",
+    "escala": 1.68
+   },
+   {
+    "t": "5:43.14",
+    "escala": 2.38
+   },
+   {
+    "t": "6:09.70",
+    "escala": 1.29
+   },
+   {
+    "t": "6:20.85",
+    "escala": 3.1
+   },
+   {
+    "t": "6:25.35",
+    "escala": 1.7
+   },
+   {
+    "t": "6:34.09",
+    "escala": 1.73
+   },
+   {
+    "t": "6:38.50",
+    "escala": 2.97
+   },
+   {
+    "t": "6:53.05",
+    "escala": 2.27
+   },
+   {
+    "t": "7:16.07",
+    "escala": 1.12
+   },
+   {
+    "t": "7:17.20",
+    "escala": 1.38
+   },
+   {
+    "t": "7:42.96",
+    "escala": 2.93
+   },
+   {
+    "t": "8:54.20",
+    "escala": 2.74
+   },
+   {
+    "t": "8:58.87",
+    "escala": 1.85
+   },
+   {
+    "t": "9:01.41",
+    "escala": 2.02
+   },
+   {
+    "t": "9:05.65",
+    "escala": 2.17
+   },
+   {
+    "t": "9:08.92",
+    "escala": 3.88
+   }
+  ],
+  "entran_por_corte": "Comprobado en los 45: la escala cambia en 1 fotograma y desde el siguiente es fija (1,000 ± 0,009).",
+  "tipos": [
+   {
+    "tipo": "cara o detalle por corte",
+    "n": 45,
+    "dura_s": "0,57–5",
+    "centro": "la cara de quien remata, o la de quien escucha; dos veces, las manos o el objeto",
+    "dispara": "la palabra del remate, o la pausa de antes",
+    "ejemplos": [
+     "6:38.50 ×2,97, 0,73 s, «no pasa nada»",
+     "4:01.94 ×1,68, 23 f antes de «si sobrevivo»",
+     "1:11.81 ×3,29, 0,87 s, «no puedo más»"
+    ]
+   },
+   {
+    "tipo": "recorte de cada cara desde un general quieto",
+    "n": 9,
+    "escala": "×2,7 a ≈ ×9",
+    "ejemplos": [
+     "0:14.68–0:19.75, cinco planos",
+     "1:42.24",
+     "2:00.32–2:04.59, tres"
+    ],
+    "prueba": "Al ampliar el general en ese punto salen la misma cara y las mismas hojas detrás (kv_mocos.jpg). Escala fija y sin temblor."
+   },
+   {
+    "tipo": "golpe animado con frenada, ida y vuelta",
+    "n": 1,
+    "escala": "×2,97 en 5 f (×1,49 · 2,14 · 2,52 · 2,73 · 3,00); aguanta ≈ 7,9 s; vuelve en ≈ 10 f",
+    "ejemplos": [
+     "7:18.17 → 7:26.55, sobre el punto de luz"
+    ],
+    "aviso": "No sé si es de montaje o del zoom del móvil."
+   },
+   {
+    "tipo": "lento hacia el remate",
+    "n": 4,
+    "ejemplos": [
+     "2:10.96 ×1,58 en 7,27 s (+6,5 %/s); puede ser cámara en mano",
+     "3:42.82 ×1,13 en 4,34 s",
+     "6:12.31 quieto 2,3 s y luego ×1,46 en ≈ 6 s, seguido",
+     "6:39.23 quieto ≈ 3 s y luego ×1,13"
+    ]
+   },
+   {
+    "tipo": "lento hacia fuera",
+    "n": 2,
+    "ejemplos": [
+     "0:06.54 ×0,92 en 3,04 s",
+     "3:52.73 ×0,88 en 4,97 s"
+    ]
+   },
+   {
+    "tipo": "apertura de bloque",
+    "n": 1,
+    "ejemplos": [
+     "1:35.96 de ×3,2 a ×1 en 55 f, a velocidad constante, y quieto ≈ 0,7 s"
+    ]
+   },
+   {
+    "tipo": "empuje suave de apoyo",
+    "n": 2,
+    "ejemplos": [
+     "0:21.65 ×1,03",
+     "4:41.91 logotipo ×1,08"
+    ]
+   }
+  ],
+  "cuando_se_queda_quieto": "La cueva, la caza, la cena y la noche: cámara en mano y ningún golpe. Desde 9:09 hasta el final, cero."
+ },
+ "transiciones": {
+  "lista": [
+   {
+    "t": "0:03.60",
+    "que": "cartela negra",
+    "dur_f": 28
+   },
+   {
+    "t": "0:29.30",
+    "que": "palabras sobre negro, del resumen al día de hoy",
+    "dur_f": 81
+   },
+   {
+    "t": "1:34.86",
+    "que": "rótulo sobre la imagen oscurecida y zoom hacia fuera",
+    "dur_f": "33 + 55"
+   },
+   {
+    "t": "7:51.27",
+    "que": "cartela negra «otros / bueno...», del fuego a los ermitaños",
+    "dur_f": 33
+   },
+   {
+    "t": "9:11.52",
+    "que": "negro de la tarde a la noche; la voz entra a los 8 f",
+    "dur_f": 43
+   },
+   {
+    "t": "6:56.2 y 10:59.0",
+    "que": "mano que tapa la lente"
+   },
+   {
+    "t": "10:21 y 10:27.4",
+    "que": "barrido de cámara en la oscuridad, a Rubi y de vuelta"
+   }
+  ],
+  "donde_si": "Solo cuando cambia el día, el tema o quién protagoniza.",
+  "donde_corte_seco": "Todo lo demás: ≈ 98 % de los 232 cortes. Ni fundidos, ni destellos, ni barridos añadidos."
+ },
+ "musica": {
+  "con_musica_s": 339,
+  "pct": 51,
+  "aviso": "Niveles de la pista sin voz. Género, ánimo y BPM de musica.json son pistas automáticas y no los doy por buenos. Las entradas y salidas con ≈ son fundidos.",
+  "tramos": [
+   {
+    "t": "0:00–0:06.60",
+    "nivel": "−30 dB, bajo la regla",
+    "consigue": "arranque ligero"
+   },
+   {
+    "t": "0:29.1–0:45.00",
+    "nivel": "−27, sube a −19 en 0:42.6",
+    "consigue": "la pregunta del agua; se corta 3 f después de la cara de 0:44.91"
+   },
+   {
+    "t": "0:59.5–1:22.00",
+    "nivel": "−20 sin voz hasta 1:11; −35 bajo la narración",
+    "consigue": "montaje de los cocos"
+   },
+   {
+    "t": "1:34.97–≈ 1:48",
+    "nivel": "pico en el rótulo, luego −25 y baja a −35",
+    "consigue": "abre el objetivo de hoy"
+   },
+   {
+    "t": "1:49.20–≈ 2:24.5",
+    "nivel": "−19 a −25; se apaga desde 2:21.5",
+    "consigue": "el intento; se apaga con «se iban todas nuestras esperanzas»"
+   },
+   {
+    "t": "≈ 2:31.8–≈ 3:04.5",
+    "nivel": "entra subiendo; −27",
+    "consigue": "tormenta"
+   },
+   {
+    "t": "4:04.83–≈ 5:22.4",
+    "nivel": "−26; −35 desde 4:39",
+    "consigue": "segundo plan; baja al hablar de la ONG"
+   },
+   {
+    "t": "5:53.2–6:55.8",
+    "nivel": "−30 a −35",
+    "consigue": "cangrejo y siesta, cruza el cambio de sitio"
+   },
+   {
+    "t": "7:47.93–8:17",
+    "nivel": "−29, con notas sueltas",
+    "consigue": "ermitaños"
+   },
+   {
+    "t": "8:17.83–8:42.63",
+    "nivel": "−21 a −23",
+    "consigue": "caseta y likes"
+   },
+   {
+    "t": "8:47.00–9:05.73",
+    "nivel": "−30 a −33",
+    "consigue": "espera del objeto"
+   }
+  ],
+  "cuando_calla": [
+   {
+    "t": "0:06.6–0:29.1",
+    "consigue": "el resumen a cámara suena a charla y se oyen los mocos"
+   },
+   {
+    "t": "3:05–4:04.8",
+    "consigue": "tronco y reflexión: un minuto en serio, y el chiste final cae solo"
+   },
+   {
+    "t": "5:22.4–5:53",
+    "consigue": "el hallazgo del cangrejo pasa en directo"
+   },
+   {
+    "t": "6:56–7:48",
+    "consigue": "la espera de la lupa se hace larga a propósito"
+   },
+   {
+    "t": "8:42.63–8:47",
+    "consigue": "«darle a like, por favor» queda a solas"
+   },
+   {
+    "t": "9:05.73–11:00",
+    "consigue": "la noche entera sin música: casi 2 min con el sonido del sitio"
+   }
+  ],
+  "corta_en_seco": [
+   "0:06.60",
+   "0:45.00",
+   "1:22.00",
+   "8:42.63",
+   "9:05.73"
+  ],
+  "entra_con_una_imagen": [
+   "1:34.97, 3 f después de «el objetivo de hoy.»",
+   "4:04.83, 4 f después del cambio de escena",
+   "8:17.83, 8 f después del corte a la caseta"
+  ],
+  "efectos_confirmados": [],
+  "candidatos_mirados": "110. Los de 0:14–0:19 son los mocos en directo; los de 1:00–1:20, 2:00–2:06 y 4:04–4:51, percusión de la música; los de 9:14–10:41, palos, cáscara y roces del micro.",
+  "sin_sonido_propio": "Los 45 golpes, los subtítulos, las cartelas y «75.000 likes»: el espectro no enseña nada nuevo en su fotograma.",
+  "nivel_general": "−10,8 LUFS y pico de +2,0 dBTP: demasiado fuerte para copiarlo."
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Un general quieto en 4K usado como si hubiera una cámara por persona",
+   "donde": "0:14.68–0:19.75 (cuatro caras) y 2:00.32–2:04.59 (los tres amigos, 1,10–1,70 s cada uno)",
+   "por_que_funciona": "El chiste pasa por todos sin parar la escena, con una sola cámara. El general de antes y el de después dejan claro dónde está cada uno.",
+   "la_skill_hoy": "El automático no puede: caras.py se queda con la cara más grande y dinamica.py no pasa de ×1,8. A mano sí, con BROLL del mismo instante y (zoom, cx, cy). preferencias.md lo explica para enseñar un gesto, no para una cara que escucha.",
+   "esfuerzo": "medio: guardar todas las caras y una lista REACCIONES = [(ancla, persona, segundos)]. En una salida 4K, ×4 se verá blando; empezaría en ×2–2,2. Decide Lucas"
+  },
+  {
+   "que": "Cortar a la persona a la que acaban de señalar",
+   "donde": "1:42.24, tras «a Rubi se le mojó su mechero» (0,57 s); 0:44.91, el que se tapa la cara (0,57 s); 9:08.92, mirada ante el balón (1,03 s)",
+   "por_que_funciona": "La cara contesta sin hablar y el chiste se cierra en medio segundo.",
+   "la_skill_hoy": "vlog.md admite el golpe sobre quien escucha. FUERTES busca una frase dicha: no puede ir a un plano callado. Otras fichas de vlog de este repaso proponen lo mismo.",
+   "esfuerzo": "bajo, con la lista de arriba"
+  },
+  {
+   "que": "Tapar la imagen con un negro de dos palabras para no estropear la sorpresa",
+   "donde": "7:51.27, «otros» 21 f y «bueno...» 12 f; luego, los ermitaños",
+   "por_que_funciona": "La voz avisa de que viene algo raro y no se puede ver qué. Dura 1,1 s, así que no parece un fallo.",
+   "la_skill_hoy": "MAQUINA escribe sobre negro letra a letra y CARTELAS_DIA lleva destellos. No hay palabras de golpe al ritmo de la voz.",
+   "esfuerzo": "bajo: opción por palabras en MAQUINA"
+  },
+  {
+   "que": "Hacer más grande la frase la segunda vez que se dice",
+   "donde": "3:09.7, 9:18.1, 9:19.3, 9:24.8; «espera» en 1:10.40, tres tamaños",
+   "por_que_funciona": "Se lee que insiste, o que se agobia, sin efectos.",
+   "la_skill_hoy": "SUBS admite texto, duración y color; el tamaño no.",
+   "esfuerzo": "bajo: un tamaño opcional en SUBS. Por decidir: Lucas pidió que el texto que crece lo haga seguido, nunca a escalones. Aquí son frases distintas, no una que crece; «espera» sí choca y no la copiaría"
+  },
+  {
+   "que": "Dar el golpe de zoom en la pausa, antes de la frase",
+   "donde": "4:01.94, 23 f antes de «si sobrevivo, claro»; 5:43.14, ≈ 0,7 s antes de «¡hostia!»",
+   "por_que_funciona": "La cara cerrada y callada anuncia el chiste. La frase cae cuando ya estás mirando.",
+   "la_skill_hoy": "reto.md lo cuenta, pero FUERTES empieza siempre 0,08 s antes de la frase y no se puede cambiar.",
+   "esfuerzo": "bajo: segundos de adelanto opcionales en FUERTES"
+  },
+  {
+   "que": "Repetir un plano ya visto como remate",
+   "donde": "3:05.12, los mocos de 0:19.75, tras «tendrás muchos mocos»",
+   "por_que_funciona": "El público ya conoce la imagen y se ríe al reconocerla. Dura 1,97 s y ocupa el sitio de una explicación.",
+   "la_skill_hoy": "paso3_plan.py se para con REPETIDO y REPETIR_OK lo deja pasar. La regla habla de repetir como fallo; nadie propone hacerlo por chiste.",
+   "esfuerzo": "bajo: una línea en las reglas, con el límite de una vez por chiste"
+  },
+  {
+   "que": "Cortar la música en el fotograma de la reacción y no devolverla",
+   "donde": "0:45.00 (vuelve 14,5 s después), 8:42.63 (4,4 s) y 9:05.73 (ya no vuelve)",
+   "por_que_funciona": "El silencio dice que lo de ahora es de verdad.",
+   "la_skill_hoy": "HUECOS_MUSICA quita la música antes del remate y la devuelve como mucho 2 s después. Con una ventana {\"seco\": True} sale, si se ajusta el final a mano.",
+   "esfuerzo": "bajo: explicar en reto.md los dos usos, hueco corto y corte sin vuelta"
+  },
+  {
+   "que": "Enseñar el objeto antes de nombrarlo",
+   "donde": "9:01.6 → 9:03.2, el balón, ≈ 50 f; 0:42, el agua se ve mientras gritan",
+   "por_que_funciona": "Quien mira lo descubre solo, y el «un balón…» suena a decepción compartida.",
+   "la_skill_hoy": "BROLL se ancla a la palabra. vlog.md habla de revelar moviendo la cámara o quitando la música, no de dejar ver la cosa antes de nombrarla.",
+   "esfuerzo": "ninguno: es elegir el ancla"
+  },
+  {
+   "que": "Un golpe animado que se queda en el detalle y vuelve",
+   "donde": "7:18.17–7:26.55: ×3 en 5 f, ≈ 7,9 s quieto y vuelta en ≈ 10 f",
+   "por_que_funciona": "El punto de luz mide muy poco. Al volver se ve otra vez toda la madera, sin humo.",
+   "la_skill_hoy": "VAIVENES hace justo esto, pero sale a ×1,26 y 35 f, pensado para una cara.",
+   "esfuerzo": "bajo: probar VAIVENES con {z, aguanta} sobre un objeto y con su centro"
+  },
+  {
+   "que": "Hacer que el público decida algo de la historia",
+   "donde": "8:31.8–8:47 («en caso de que superéis la meta de likes») y 9:01, el objeto; 10:39.8, el consejo más votado se hace mañana",
+   "por_que_funciona": "Pedir el like tiene consecuencia en el vídeo siguiente. No suena a trámite.",
+   "la_skill_hoy": "BOTONES pone el gráfico. No hay ninguna regla sobre qué ofrecer a cambio.",
+   "esfuerzo": "bajo, pero es de guion: hay que proponérselo al creador antes de grabar"
+  },
+  {
+   "que": "Una palabra que vuelve cuando peor va la cosa",
+   "donde": "croissant: 0:59, 9:54.5; las películas: 2:04, 6:24, 7:44",
+   "por_que_funciona": "Une el desayuno con la cena, y premia a quien ha visto todo.",
+   "la_skill_hoy": "comprobar_voz.py busca frases repetidas (REPITE), pero para quitarlas. Nada avisa de una palabra que vuelve como chiste.",
+   "esfuerzo": "medio: pedir en el paso 2 una lista de palabras raras que salen en dos escenas alejadas"
+  },
+  {
+   "que": "Preparar un gag de sonido al grabar",
+   "donde": "0:14.68–0:19.75, el micro de solapa va de nariz en nariz",
+   "por_que_funciona": "Es un sonido real y muy cercano. No hace falta efecto.",
+   "la_skill_hoy": "SUENA deja oír un recurso, solo si alguien lo ha escuchado antes.",
+   "esfuerzo": "ninguno en el motor: consejo de rodaje"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Reacciones sacadas del general: Lucas graba con una cámara, y así tendría las caras de todos. Es lo que más cambiaría un reto en grupo.",
+  "El adelanto del golpe en FUERTES: un número, y hay dos ejemplos medidos.",
+  "El negro de dos palabras: 1,1 s, sin imagen que buscar.",
+  "Que planos_vacios.py avise también de los recursos cuando la frase va de otra cosa. Hoy solo se miran a ojo en hoja_recursos.py, y aquí el único flojo es uno."
+ ],
+ "confirma": [
+  "≈ 21 cortes por minuto y mediana ≈ 2,1 s: la estimación vieja (230 ± 20 y 2,2 s) era buena.",
+  "0 efectos de sonido añadidos: revisadas otra vez las 5 hojas.",
+  "Golpes por corte, con la escala fija y sin sonido: comprobado uno a uno.",
+  "Vuelta a la escala abierta entre golpes, salvo cuando se acerca por pasos al mismo sujeto (0:14.68–0:15.55, 7:16–7:18).",
+  "Zoom hacia fuera de 1:35.96: de ×3,2 a ×1 en 55 f, a velocidad constante.",
+  "Subtítulos solo donde se oye mal; amarillo los demás, blanco Plex.",
+  "Sin tráiler, sin título y sin pantalla final.",
+  "Regla en 6,5 s y pregunta contestada antes de 0:45.",
+  "El fallo se queda entero (2:18, 7:46).",
+  "El golpe puede entrar en la pausa, antes del remate (4:01.94, 5:43.14).",
+  "Negro de 43 f entre la tarde y la noche."
+ ],
+ "corrige": [
+  {
+   "que": "golpes de zoom por corte",
+   "antes": "30 (2,7 por minuto), mediana ≈ ×1,7",
+   "ahora": "45 (4,1 por minuto), mediana ×2,27",
+   "donde": "lista completa en zooms.golpes"
+  },
+  {
+   "que": "primeros planos de los mocos",
+   "antes": "tomas en mano, aparte",
+   "ahora": "recortes del mismo general en trípode, de ×3,4 a ≈ ×9",
+   "donde": "0:14.68–0:19.75"
+  },
+  {
+   "que": "escala máxima",
+   "antes": "×3,0",
+   "ahora": "×3,3–5,5 en varias caras y ≈ ×7–9 en los mocos",
+   "donde": "0:16.62, 1:47.01, 1:58.79, 2:00.32"
+  },
+  {
+   "que": "plano de 1:42.24",
+   "antes": "golpe al palo",
+   "ahora": "corte a la cara del amigo señalado, 0,57 s",
+   "donde": "1:42.24"
+  },
+  {
+   "que": "zoom sobre el punto de luz",
+   "antes": "golpe por corte ×1,49 en 7:18.20 y vuelta por corte",
+   "ahora": "animado: ×2,97 en 5 f con frenada, y vuelta en ≈ 10 f",
+   "donde": "7:18.17 y 7:26.21"
+  },
+  {
+   "que": "zooms lentos",
+   "antes": "no estaban",
+   "ahora": "×1,127 en 4,34 s y ×0,879 en 4,97 s, en la reflexión de la playa",
+   "donde": "3:42.82 y 3:52.73"
+  },
+  {
+   "que": "cartelas negras con texto",
+   "antes": "2",
+   "ahora": "3: falta «otros / bueno...», 33 f",
+   "donde": "7:51.27"
+  },
+  {
+   "que": "subtítulos",
+   "antes": "≥ 37",
+   "ahora": "45, más «uhh.»",
+   "donde": "todo el vídeo"
+  },
+  {
+   "que": "subtítulos más grandes",
+   "antes": "énfasis o descuido, no se sabe",
+   "ahora": "énfasis: crecen al repetir la frase. El de 7:42.96 no crece con el golpe",
+   "donde": "3:09.7, 9:18.1, 9:19.3, 9:24.8"
+  },
+  {
+   "que": "música",
+   "antes": "46 % (307 s)",
+   "ahora": "51 % (339 s)",
+   "donde": "el montaje de cocos sigue hasta 1:22.00 y la cueva hasta ≈ 5:22"
+  },
+  {
+   "que": "tomas largas",
+   "antes": "cena de 34 s de una pieza",
+   "ahora": "tiene 3 saltos; el trozo más largo es de 12,8 s. La toma sin cortes más larga es la despedida: 17,85 s",
+   "donde": "9:42.32, 9:47.15, 9:51.12"
+  },
+  {
+   "que": "cortes dudosos de la cueva",
+   "antes": "5:03.90 y 5:21.19 en la lista",
+   "ahora": "no los he podido confirmar; 5:24.22 es movimiento",
+   "donde": "5:02–5:25"
+  }
+ ],
+ "para_actualizar_en_reto_md": [
+  {
+   "donde": "reto.md, tabla de números, fila «cambios de escala por minuto», plex-30d",
+   "ahora": "≈ 5 (45 golpes por corte, 1 animado y 9 lentos); decía 3,5"
+  },
+  {
+   "donde": "reto.md, «Con una cámara, punch por corte»",
+   "ahora": "plex-30d 4,1 por minuto, mediana ×2,3; añadir que un general en 4K da las caras de todo el grupo"
+  },
+  {
+   "donde": "reto.md, fila «Música %», plex-30d",
+   "ahora": "51 %; decía 46"
+  },
+  {
+   "donde": "reto.md, «Solo Plex sostiene tomas largas (9:29.87, 34 s)»",
+   "ahora": "lleva 3 saltos; el máximo real es 17,85 s"
+  },
+  {
+   "donde": "reto.md, Dudas, «Subtítulos ampliados por el punch»",
+   "ahora": "resuelta: crece la frase repetida, no por el golpe"
+  },
+  {
+   "donde": "reto.md, Dudas, «Zoom lento de plex-30d»",
+   "ahora": "sigue abierta para 2:11; los de 3:42.82, 3:52.73 y 6:12.31 son seguidos y muy regulares"
+  },
+  {
+   "donde": "reto.py",
+   "ahora": "nada que cambiar: Z_FUERTE se queda en 1,65; estas escalas son para reacciones, no para la frase fuerte"
+  }
+ ],
+ "nuevo": [
+  "Una sola cámara hace de cuatro (0:14.68, 2:00.32).",
+  "Negro cómico de dos palabras (7:51.27).",
+  "Frase repetida, letra más grande (3:09.7, 9:18.1).",
+  "Golpe animado que se queda ≈ 8 s en un detalle (7:18.17).",
+  "Corte al señalado (1:42.24).",
+  "La música se apaga con «se iban todas nuestras esperanzas» (2:21.5–2:25.5).",
+  "Un recurso puede ser marca: bambú y coco vuelven cada vez que se habla de agua."
+ ],
+ "reglas": [
+  {
+   "regla": "Graba al grupo en un general quieto en 4K con todos dentro. Al montar, recorta la cara de quien reacciona: 0,6–1,7 s, sin voz o con una frase corta.",
+   "ejemplos": [
+    "0:16.62, 1,40 s",
+    "1:42.24, 0,57 s",
+    "2:01.42, 1,47 s"
+   ]
+  },
+  {
+   "regla": "Si alguien nombra a otro en broma, el plano siguiente es la cara del nombrado, pegada a la frase y de medio segundo.",
+   "ejemplos": [
+    "1:42.24, Rubi y el mechero",
+    "10:21.55, Rubi con el cangrejo"
+   ]
+  },
+  {
+   "regla": "El golpe de una frase graciosa puede entrar en la pausa de antes, ≈ 0,7–0,8 s. No la tapes con otra cosa.",
+   "ejemplos": [
+    "4:01.94, 23 f",
+    "5:43.14, ≈ 0,7 s"
+   ]
+  },
+  {
+   "regla": "Corta la música en la reacción (hasta 3 f después) y déjala callada mientras dure lo que es de verdad.",
+   "ejemplos": [
+    "0:45.00",
+    "9:05.73",
+    "8:42.63, en la petición"
+   ]
+  },
+  {
+   "regla": "Un recurso sin gente vale si la voz lo nombra o si pasa algo dentro. Si la frase va de otra cosa, cámbialo.",
+   "ejemplos": [
+    "bien: 3:00.15, la lluvia",
+    "bien: 7:10.90, el punto de luz",
+    "mal: 8:35.45, palmeras mientras habla de likes"
+   ]
+  },
+  {
+   "regla": "En una frase a cámara, el recurso entra 8–17 f antes de su palabra; en la narración, con la frase que lo presenta (25–80 f).",
+   "ejemplos": [
+    "0:23.22 cañas, 17 f",
+    "2:57.01 tronco, 10 f",
+    "4:31.34 basuras, ≈ 51 f"
+   ]
+  },
+  {
+   "regla": "En una revelación, enseña la cosa 1–2 s antes de que la nombren.",
+   "ejemplos": [
+    "9:01.6 balón, ≈ 50 f",
+    "5:27.76 barcos, ≈ 75 f"
+   ]
+  },
+  {
+   "regla": "Negro, solo con palabras o con la voz de la escena siguiente ya dentro. Mudo, menos de 10 f.",
+   "ejemplos": [
+    "7:51.27, «otros / bueno...»",
+    "9:11.52, voz a los 8 f",
+    "0:03.60, la regla"
+   ]
+  },
+  {
+   "regla": "Un plano ya visto puede volver si es el remate de una frase: menos de 2 s y una sola vez.",
+   "ejemplos": [
+    "3:05.12, los mocos",
+    "3:01.81, la noche de lluvia (como prueba, 3,30 s)"
+   ]
+  },
+  {
+   "regla": "Subtitula solo a quien se oye mal: una línea, un color para el protagonista y otro para los demás.",
+   "ejemplos": [
+    "4:52.7 blanco → 4:53.7 amarillo",
+    "9:10.75 blanco, 9:16.6 amarillo"
+   ]
+  },
+  {
+   "regla": "Después de una reflexión larga sin música, acaba con un chiste corto antes de cambiar de tema.",
+   "ejemplos": [
+    "4:01.94, «si sobrevivo, claro»",
+    "6:38.50, «no pasa nada»"
+   ]
+  }
+ ],
+ "dudas": [
+  "Claude no oye. Los sonidos se describen por nivel y espectro; el género y el ánimo de la música no están comprobados.",
+  "Entre 1:31.9 y 1:34.8 hay un fondo grave a −34 dB: puede ser viento o la música que sube. No lo cuento como música.",
+  "Lo que suena entre 9:08 y 9:11.6 es ruido del sitio (agudo y plano), no música.",
+  "En 7:52 parece que la música baja con «bueno...», pero baja igual 0,3 s después: son huecos de la propia pieza. No lo doy por intencionado.",
+  "Las escalas ≈ ×7–9 de los mocos (0:16.62–0:19.09) tienen pocos puntos de apoyo; que son recortes del general sí se ve claro.",
+  "No sé si el zoom de 7:18.17 y el acercamiento de 2:10.96 son de montaje o de la cámara.",
+  "5:03.90, 5:17.02 y 5:21.19 pueden ser saltos; no los cuento.",
+  "Que el de 1:42.24 sea Rubi es deducción: la frase le nombra y en 10:21 vuelven a decir su nombre.",
+  "La función de cada plano es criterio propio; en torno a una docena son discutibles (por ejemplo 7:10–7:28, detalle o acción).",
+  "Por decidir (Lucas): cuánto se puede ampliar una cara en una salida 4K, y si se acepta la frase repetida más grande."
+ ]
+}
