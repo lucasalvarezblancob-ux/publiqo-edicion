@@ -225,6 +225,16 @@ export const Seguido: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur
   );
 };
 
+// Nombre de una persona sobre su cabeza (TRK con {"cabeza": True}): sin flecha y sin caja, como los de Rubén Holgado y Plex. paso3_plan.py da el
+// centro del texto en cada fotograma (it.en), ya sin salirse ni tapar una cara. Entra de golpe y se va con el corte. Medida: comun.caja_nombre.
+export const Nombre: React.FC<{ f: number; it: Item }> = ({ f, it }) => {
+  const { height: H, width: W } = useVideoConfig();
+  const [x, y] = it.en[Math.min(f, it.en.length - 1)];
+  return (
+    <div style={{ position: "absolute", left: x, top: y, transform: "translate(-50%, -50%) scale(" + pop(f) + ")", whiteSpace: "nowrap", fontFamily: F_ANCHA, fontWeight: 900, fontSize: letraPeq(String(it.grande), 0.04, W * 0.3, H), lineHeight: 1, color: ACENTO, ...contorno(H * 0.004) }}>{it.grande}</div>
+  );
+};
+
 // Composición de capas: pinta los items vivos en cada frame. `extra` pinta los tipos propios del vídeo (p. ej. "mapa").
 export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extra?: (it: Item, f: number, dur: number, k: string) => React.ReactNode }> = ({ datos, extra }) => {
   const frame = useCurrentFrame();
@@ -240,7 +250,7 @@ export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extr
         const f = frame - it.f0, dur = it.f1 - it.f0, k = `${it.t}${it.f0}-${datos.items.indexOf(it)}`;      // con su puesto en la lista: dos piezas del mismo tipo que entran a la vez compartían clave y una se quedaba pintada al irse (2026-12-24)
         if (it.t === "titulo") return <Titulo key={k} f={f} dur={dur} it={it} />;
         if (it.t === "seccion") return <Seccion key={k} f={f} dur={dur} it={it} />;
-        if (it.t === "trk") return <Seguido key={k} f={f} dur={dur} it={it} />;
+        if (it.t === "trk") return it.en ? <Nombre key={k} f={f} it={it} /> : <Seguido key={k} f={f} dur={dur} it={it} />;
         if (it.t === "sub") return <Sub key={k} it={it} />;
         if (it.t === "dato") return <Dato key={k} f={f} it={it} />;
         if (it.t === "golpe") return <Golpe key={k} f={f} dur={dur} it={it} />;

@@ -438,6 +438,12 @@ def letra_peq(txt, antes, ancho):
     return max(ALTO * antes, min(ALTO * TEXTO_MIN, ancho / (max(len(txt), 2) * 0.66)))
 
 
+def caja_nombre(txt):
+    """(ancho, alto) en px del nombre sobre la cabeza (TRK con {"cabeza": True}; Graficos.tsx Nombre): la letra mínima de G014."""
+    fs = letra_peq(txt, 0.04, ANCHO * 0.3); w = ancho_real(txt, fs)
+    return (w if w is not None else max(len(txt), 2) * fs * 0.82) + 4 * 0.004 * ALTO, fs * 0.8 + 2 * 0.004 * ALTO
+
+
 def caja_texto(it, f=None):
     """[(x0, y0, x1, y1)] en partes del lienzo (0-1) que ocupa el gráfico `it` de capas.json; [] si no ocupa sitio.
     Con `f` (frame del montaje), la de ese instante (los rótulos con flecha se mueven con su sujeto)."""
@@ -514,6 +520,9 @@ def caja_texto(it, f=None):
     if t == "dato":
         fs = min(0.22 * H, W * it.get("mw", 0.4) / (max(len(s("grande")), 2) * 0.82)); fp = letra_peq(s("peq"), 0.04, W * it.get("mw", 0.4)); w = max(len(s("grande")) * fs * 0.9, len(s("peq")) * fp * 0.6) * 1.15; h = fs + fp + 0.02 * H
         x, y = dentro(it.get("x", 0.5) * W, w / 2), it.get("y", 0.74) * H; return [((x - w / 2) / W, (y - h / 2) / H, (x + w / 2) / W, (y + h / 2) / H)]
+    if t == "trk" and it.get("en"):      # el nombre sobre la cabeza: su centro ya viene de paso3
+        en = it["en"]; w, h = caja_nombre(s("grande"))
+        return [((x - w / 2) / W, (y - h / 2) / H, (x + w / 2) / W, (y + h / 2) / H) for x, y in ([en[min(max(f - it["f0"], 0), len(en) - 1)]] if f is not None else (en[0], en[len(en) // 2], en[-1]))]
     if t == "trk":
         pos = it.get("pos") or []; out = []
         fp = letra_peq(s("peq"), 0.034, W * 0.3); w = max(len(s("grande")) * 0.06 * H * 0.9, len(s("peq")) * fp * 0.6) * 1.12; h = 0.06 * H * 1.1 + fp + 0.006 * H
