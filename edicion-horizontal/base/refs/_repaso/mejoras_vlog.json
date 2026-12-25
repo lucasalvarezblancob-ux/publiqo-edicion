@@ -1,0 +1,278 @@
+[
+ {
+  "id": "golpe-reaccion",
+  "titulo": "Golpe de zoom a la cara que calla",
+  "que": "`REACCIONES = [(ancla, segundos, {\"z\": 1.8, \"cx\": 0.62, \"cy\": 0.4})]` en `plan.py`: en el fotograma del ancla el plano salta por corte a esa cara (escala fija, sin curva), aguanta 0,5–1,6 s y vuelve por corte a ×1,0. Sin `cx`/`cy`, la cara más grande que NO sea la que habla, o la única que haya. Va por ancla sobre cualquier plano, también las piezas `V` (como `VAIVENES`, con `_plano(fr)`), así que no necesita frase. Mudo. Tope: el de los golpes (×1,8) y aviso si el recorte baja de 1080 líneas reales del bruto.",
+  "por_que": "Es lo que más hacen las refs y nosotros no podemos: `FUERTES` pide una frase y en las piezas `V` sin charla `dinamica.planos_de_voz` hace `continue` antes de mirar los golpes. En casa-creadores se pidieron 14 fuertes y solo 5 llegaron a verse. Hasta ahora se hacía a mano con un `BROLL` del mismo instante.",
+  "refs": [
+   "Plex · U55U4bwly0M · 0:59.88 — ×2,03 a quien escucha; 2:08.06, ×1,87 a los tres amigos; 45 de sus 69 golpes no van sobre Plex",
+   "Plex · wB0DI4y5iv0 · 1:39.60 — ×2,31, reacción de 1,13 s; 44 de 130 son reacciones",
+   "Rubén Holgado · D_qSXDLKocE · 1:49 — ×2,98 a la cara callada; también 7:10 y 8:55",
+   "Rubén Holgado · 4-VPvXju2qI · 7:38.29 — ×2,20 a la cara durante 0,57 s y vuelta al mismo encuadre",
+   "Nil Ojeda · 269pfqKCG6E · 10:01.27 — 14 f a la cara que no dice nada; 8 bocados sin voz",
+   "Alessio Pierucci · USAb2UK3RBQ · 1:35 — se calla y sonríe: 19 f a ×1,29",
+   "Luisito Comunica · 7qGh-XHnuwI · 19:13.58 — ×1,66 mientras le tapan la nariz"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/dinamica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: sin `REACCIONES` en el plan no cambia nada. Cuidado con dos cosas: que no caiga dentro de otro golpe (se vuelve a ×1,0 entre los dos) y que la cara siga dentro del recorte toda la reacción. No usarlo en un tramo tranquilo.",
+  "prueba": "casa-creadores: 3 reacciones calladas elegidas en el registro visual (una en pieza `V`), 5–8 s cada una, antes y después. Que la cara esté entera, que entre y salga en 1 f y que no tiemble. Con la lista vacía, los mismos planos que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "tramo-tranquilo",
+  "titulo": "En lo serio, ni golpes ni saltos de escala",
+  "que": "`TRANQUILO = [(ancla_inicio, ancla_fin)]` en `plan.py`: dentro, todos los planos de voz van a ×1,0 (se reutiliza el `esp` de tipo \"fijo\" que ya existe para motion) y no se reparten escalas. Un golpe, un vaivén o una reacción pedidos ahí dentro se quitan y se dice en la salida.",
+  "por_que": "El motor alterna escalas siempre, también cuando alguien cuenta algo que duele. Las refs paran del todo: el tramo se nota serio porque la cámara deja de jugar.",
+  "refs": [
+   "Plex · U55U4bwly0M · 14:48.52 — 5:58 seguidos sin un golpe sobre él, hasta 20:46.55",
+   "Rubén Holgado · D_qSXDLKocE · 8:55 — ninguno desde ahí hasta el final, clímax incluido",
+   "Nil Ojeda · 1nMiJwTiXcg · 8:54 — nada hasta 12:57",
+   "Luisito Comunica · 7qGh-XHnuwI · 25:31 — el taxista, hasta 26:21",
+   "Rubén Holgado · 4-VPvXju2qI · 22:12 — la pérdida del barco"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/dinamica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: sin la lista no cambia nada. Los jump cuts quedan a la vista, a la misma escala: es lo que hacen las refs, pero si el tramo tiene muchos seguidos conviene mirarlo.",
+  "prueba": "casa-creadores, un tramo serio de 20–30 s (discurso o despedida): antes, 3–6 cambios de escala; después, 0. Mirado en movimiento. Fuera del tramo, los mismos planos que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "aparte",
+  "titulo": "El aparte del editor: color, golpe y música callada, con la voz limpia",
+  "que": "`APARTES = [(ancla, segundos, {\"look\": \"bn\" | \"apagado\", \"snd\": [\"impact-bass-2\", 0.25]})]`: durante ese rato (0,5–2,5 s) el plano va en blanco y negro, o con ≈ 20 % de color; la música se calla en seco y vuelve en seco; el sonido, si se pide, cae en el primer fotograma; la voz no se toca. Reutiliza `v[\"bn\"]` del render y el corte seco de `paso6_musica.py`. `FALLOS` sigue igual: satura la voz porque es para cuando algo se rompe.",
+  "por_que": "La receta 7 de `CONTEXTO.md` ya lo pide («aparte en blanco y negro de 1–2,5 s, 2–3 por vídeo») y no hay con qué hacerlo: lo único parecido, `FALLOS`, estropea la voz y deja la música puesta.",
+  "refs": [
+   "Plex · wB0DI4y5iv0 · 4:16.80 — blanco y negro; 41 en el vídeo, mediana de 34 f",
+   "Plex · Jqn0KR3i-Ko · 13:45.77 — queda el 14–50 % del color y la música se corta en 13:45.85; 13 en el vídeo",
+   "Plex · U55U4bwly0M · 7:23.43 — 80–86 % menos color; vuelve con el tema nuevo",
+   "Luisito Comunica · 7qGh-XHnuwI · 8:48.13 — blanco y negro de 2,2 s con la voz intacta",
+   "Nil Ojeda · 1nMiJwTiXcg · 6:07.80 — blanco y negro de 4,2 s"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/paso4_render.py",
+   "plantilla/herramientas/montaje/paso5_audio.py",
+   "plantilla/herramientas/montaje/paso6_musica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: toca cuatro pasos, aunque sin `APARTES` no cambia nada. El color de los brutos de Lucas no se toca «salvo que lo pida»: esto solo va si el plan lo pide, 2–3 por vídeo como mucho y nunca en el clímax. Claude no oye: el golpe se mide, no se escucha.",
+  "prueba": "casa-creadores: un comentario al margen de 1–2 s, con 4 s antes y después. Se mide que la música cae a −60 dB en el primer fotograma y vuelve en el corte, y que la voz es idéntica muestra a muestra. Sin la lista, los mismos archivos que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "cartela-dia-legible",
+  "titulo": "La cartela de «día siguiente», al doble de tamaño",
+  "que": "El alto de serie de `CARTELAS_DIA` pasa de 0,022 a 0,04 del cuadro (mayúsculas al 4 %), con nombre propio: `CARTELA_DIA_ALTO` en `ajustes.py`. Es el mismo mínimo que `TEXTO_MIN` (G014), que no llega a `Intro.tsx`. El `alto` puesto a mano en un plan sigue mandando.",
+  "por_que": "Es la única palabra que hay en pantalla y sale poco más de un segundo: al 2,2 % no se lee en el móvil. Las dos refs de las que se copió la llevan al 3,5 y al 4,1 %; el resto, bastante más.",
+  "refs": [
+   "Alessio Pierucci · USAb2UK3RBQ · 5:45.13 — «Next day», 3,5 % del alto; igual en 15:26.83 y 21:21.90",
+   "Alessio Pierucci · -20xkn9-zms · cartela de 53 f — 4,1 %",
+   "Rubén Holgado · 4-VPvXju2qI · 3:12.9 — «DÍA N», entre el 8,1 y el 13,1 %",
+   "Plex · U55U4bwly0M · 8:16.03 — ≈ 10 %",
+   "Rubén Holgado · D_qSXDLKocE · 11:20.58 — «DÍA 2», 26 %"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Intro.tsx",
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Muy bajo: una letra más grande centrada en negro. Con textos largos hay que comprobar que no llega a los bordes. Lleva G016; con 0,022 sale lo de antes.",
+  "prueba": "Un fotograma de la cartela con «DÍA SIGUIENTE», antes y después, reducido al ancho de un móvil (≈ 400 px). Con `CARTELA_DIA_ALTO = 0.022`, los mismos píxeles que ahora.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "nombre-en-cabeza",
+  "titulo": "El nombre de cada persona, pegado a su cabeza la primera vez",
+  "que": "Variante de `TRK` sin flecha: `{\"cabeza\": True}`. El nombre va centrado encima de la cabeza y la sigue, 1,5–2,5 s, solo en su primera aparición. Entra de golpe, se va con el corte. Letra del creador, en su acento, sin caja (así lo pide Lucas) y con el tamaño mínimo de G014. Si no cabe por arriba, a un lado; nunca encima de una cara.",
+  "por_que": "En un vídeo de grupo no se sabe quién es quién. casa-creadores tiene 25 personas y ni un nombre. `TRK` siempre dibuja flecha, pensada para señalar un animal o un objeto.",
+  "refs": [
+   "Rubén Holgado · 4-VPvXju2qI · 2:28.35 — también 3:44.99, 5:58.52 y 7:31.18",
+   "Rubén Holgado · K50kF-qmtIQ · 3:35 — y 4:30",
+   "Rubén Holgado · D_qSXDLKocE · 1:15.8",
+   "Plex · wB0DI4y5iv0 · 5:40 — la etiqueta sigue la cabeza",
+   "Nil Ojeda · 1nMiJwTiXcg · 1:43.33 — en píldora, con su usuario"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/estudio/src/comun/Graficos.tsx"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: si el seguimiento se va, el nombre acaba en otra persona, que es peor que no ponerlo; por eso se mira siempre su hoja de seguimiento. El nombre se escribe solo si se dice en el vídeo o lo da el creador: no se adivina quién es nadie.",
+  "prueba": "casa-creadores: dos personas a las que se nombra al presentarlas, una quieta y otra andando, 4 s cada una. En todos los fotogramas, el nombre sobre su cabeza, sin temblar y sin tapar otra cara. Los `TRK` de siempre, idénticos.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "musica-en-su-ventana",
+  "titulo": "Subir la música en un sitio sin subirla en todo el vídeo",
+  "que": "Cada ventana admite su nivel: `(\"pista\", a0, a1, {\"db\": -3})`, en dB respecto a la voz (medidos, no supuestos). Cuando dentro hay voz, vuelve al nivel de siempre en ¼ s. `paso6_musica.py` escribe a cuánto ha quedado cada ventana con nivel propio.",
+  "por_que": "La decisión 9 («música por encima de la voz solo en el clímax») está escrita y no hay cómo hacerla: los niveles son los mismos para todo el vídeo. Y el golpe de volver se pierde si vuelve al volumen de siempre.",
+  "refs": [
+   "Rubén Holgado · K50kF-qmtIQ · 28:46.25 — sube 28 dB en ¼ s, tras 50 s callada",
+   "Rubén Holgado · D_qSXDLKocE · 13:23.5 — 9 dB sobre la voz tras 47 s callada, y 20 menos cuando entra la voz en off",
+   "Plex · U55U4bwly0M · 14:17.60 — 4,6 dB por encima",
+   "Rubén Holgado · 4-VPvXju2qI · 27:04.55 — a nivel de la voz en el montaje",
+   "Alessio Pierucci · -20xkn9-zms · 27:50.8 — crece 14,7 s hasta 28:05.50"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso6_musica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo en el código (sin `db`, igual que ahora). El riesgo es de uso: una o dos veces por vídeo. Claude no oye; se deja un clip con sonido para que lo escuche Lucas.",
+  "prueba": "casa-creadores, la ventana de más fiesta: 45 s antes callada y vuelta con `db`. Se mide la diferencia real con la voz antes, durante y después (±1 dB de lo pedido) y que ningún pico pase de −1 dBTP. Sin `db`, `musica.wav` idéntico.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "musica-calibrada",
+  "titulo": "Que los niveles de música sean dB reales bajo la voz, en todos los estilos",
+  "que": "Los comentarios de los cuatro estilos suponían la voz a −8,5 dB de la pista; medido, está a ≈ −3. O se corrige cada `BASE`, o `paso6_musica.py` mide la voz y ajusta solo.",
+  "por_que": "Con BASE −22 la música quedó 18,9 dB bajo la voz (casa-creadores v2) y 19,3 (reset-dopamina). Con la misma cuenta: motion −27 ≈ 24 dB (se creían 18,5), documental −21,5 ≈ 18,5 (se creían 13), reto −19 ≈ 16.",
+  "refs": [
+   "Nuestro · casa-creadores v2 · REVISION.md — «a −18,9 dB de la voz (objetivo −14 a −17): algo baja»",
+   "Nuestro · reset-dopamina · plan.py — se subió a −19,5 y es la versión que aprobó Lucas",
+   "Las 15 de vlog — mediana de 12,5 dB bajo la voz; 13,7 las 11 en español"
+  ],
+  "archivos": [
+   "base/refs/dinamicos/estilos/reto.py",
+   "base/refs/estudio/estilos/documental.py",
+   "base/refs/estudio/estilos/motion.py",
+   "plantilla/herramientas/montaje/paso6_musica.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Medio: cambia el volumen de la música en todos los vídeos.",
+  "prueba": "Escuchar 20 s de reset-dopamina y de un vlog con el nivel viejo y el nuevo.",
+  "aplicar": false,
+  "motivo_si_no": "En vlog ya está corregido en `vlog.py` (−22 → −17). Los otros tres estilos no son de esta unidad: que lo decida la unidad `global` o la de cada grupo, y que Lucas lo escuche."
+ },
+ {
+  "id": "recuerdo",
+  "titulo": "Marcar por plano lo que es de otro momento",
+  "que": "`{\"recuerdo\": True}` en un `BROLL`: ese plano, con ≈ 40 % de color y los bordes algo desenfocados.",
+  "por_que": "La regla ya existe (G006, «material fuera de su sitio, siempre marcado») y no hay código por plano.",
+  "refs": [
+   "Nil Ojeda · 269pfqKCG6E · 2:39 — 20 planos hasta 8:32",
+   "bycalitos · B2tHR9sf0ms · 23:24 — 32 planos hasta 25:06",
+   "Plex · Jqn0KR3i-Ko · 11:00.30 — mitad de color",
+   "Plex · wB0DI4y5iv0 · 23:03 — blanco y negro",
+   "Rubén Holgado · K50kF-qmtIQ · 8:23.70 — blanco y negro"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/paso4_render.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: solo si el plan lo pide.",
+  "prueba": "Un vídeo con material de otro viaje u otro día fuera de su sitio.",
+  "aplicar": false,
+  "motivo_si_no": "En el banco no hay material de otro momento con el que demostrarlo. Sale casi gratis cuando esté `aparte`, que trae el mismo color apagado: buena candidata para la siguiente tanda."
+ },
+ {
+  "id": "escala-quieta",
+  "titulo": "Jump cut a la misma escala, sin salto suave",
+  "que": "`ESCALAS = [1.0]` en vlog: entre golpes, el mismo encuadre siempre.",
+  "por_que": "11 vídeos de 6 canales dejan el salto a la vista; el salto de ×1,1–1,3 como sistema solo queda en nil-f1.",
+  "refs": [
+   "Rubén Holgado · 4-VPvXju2qI · 107 de 114 jump cuts a la misma escala",
+   "Alessio Pierucci · T6ECYggBsA4 · 467 de 552",
+   "Nil Ojeda · 269pfqKCG6E — «entre jump cuts la escala no cambia»",
+   "Plex · Jqn0KR3i-Ko · 80"
+  ],
+  "archivos": [
+   "base/refs/dinamicos/estilos/vlog.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: el vídeo se nota más quieto entre golpes.",
+  "prueba": "casa-creadores, un minuto de charla con `ESCALAS` de ahora y con [1.0] más dos reacciones.",
+  "aplicar": false,
+  "motivo_si_no": "Choca con la decisión 5 de Lucas («escalas suaves medidas + golpes fuertes»). Es suya: va en «Por decidir»."
+ },
+ {
+  "id": "golpe-mas-fuerte",
+  "titulo": "Golpes de ×1,75 en vez de ×1,65",
+  "que": "`Z_FUERTE = 1.75` en vlog.",
+  "por_que": "La mediana de las 11 refs con golpes es ×1,76.",
+  "refs": [
+   "Plex · Jqn0KR3i-Ko — ×1,76 de mediana en 117",
+   "Rubén Holgado · 4-VPvXju2qI — ×1,74 en 43",
+   "Rubén Holgado · D_qSXDLKocE — ×2,0 en 11"
+  ],
+  "archivos": [
+   "base/refs/dinamicos/estilos/vlog.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: con bruto 4K y salida 4K se pierde nitidez.",
+  "prueba": "El mismo golpe a ×1,65 y a ×1,75, a tamaño real.",
+  "aplicar": false,
+  "motivo_si_no": "La regla de calidad de la base no pasa de ×1,7, y ×1,58 si se quita a Plex: la diferencia es de gusto."
+ },
+ {
+  "id": "directo-largo",
+  "titulo": "Más de 4 s solo con el sonido del sitio en un concierto o espectáculo",
+  "que": "Permitir en `VACIOS` tramos de hasta 25 s si el plan dice que el directo es el contenido.",
+  "por_que": "En un festival, el concierto es lo que se ha ido a ver.",
+  "refs": [
+   "Nil Ojeda · MyTjvaQLz60 — 24 y 26 s de concierto",
+   "Alessio Pierucci · -20xkn9-zms — 6,2 s de olas",
+   "Nil Ojeda · 269pfqKCG6E — solo 4 de 30 silencios llegan a 4 s"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso6_musica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Un vlog con concierto.",
+  "aplicar": false,
+  "motivo_si_no": "Choca con la decisión 3 de Lucas (4 s como mucho) y las refs le dan la razón salvo en un vídeo. Además, un concierto grabado lleva música con derechos."
+ },
+ {
+  "id": "subtitular-bromas",
+  "titulo": "Subtitular la broma como señal de que es broma",
+  "que": "Subtítulo corto solo en el pie y el remate.",
+  "por_que": "nil-f1 lo hace en 15 de 16 bromas y se entiende el tono seco.",
+  "refs": [
+   "Nil Ojeda · gFMeKTmc4Kg · 12:20.71",
+   "Nil Ojeda · 269pfqKCG6E · 18:53.03",
+   "Nil Ojeda · 269pfqKCG6E · 27:06.96"
+  ],
+  "archivos": [
+   "base/refs/dinamicos/estilos/vlog.md"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Dos bromas de casa-creadores con y sin.",
+  "aplicar": false,
+  "motivo_si_no": "Es de un solo canal y de gusto; en vlog los subtítulos van solo a quien se oye mal."
+ },
+ {
+  "id": "sonido-en-corte",
+  "titulo": "Un efecto en un corte o una palabra, sin gráfico",
+  "que": "`EFECTOS = [(ancla, sonido, volumen)]`.",
+  "por_que": "Diez vídeos usan un sonido con un solo sentido; hoy el efecto solo va pegado a un gráfico.",
+  "refs": [
+   "Plex · Jqn0KR3i-Ko — impacto ×6, sale de silencio",
+   "Plex · wB0DI4y5iv0 · 4:38.20",
+   "Alessio Pierucci · USAb2UK3RBQ — soplo ×8 al cambiar de sitio",
+   "Rubén Holgado · 4-VPvXju2qI — ding ×5"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso5_audio.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: se presta a llenar el vídeo de golpes.",
+  "prueba": "Un cambio de sitio con y sin.",
+  "aplicar": false,
+  "motivo_si_no": "`paso5_audio.py` los limita a los gráficos a propósito, y Claude no oye si uno sobra. `aparte` ya cubre el caso que más vale."
+ }
+]
