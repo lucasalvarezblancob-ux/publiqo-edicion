@@ -96,4 +96,6 @@ VENTANAS = [
     # ("alegre", "inicio", ("@s1", 8.0)),            gancho + título + arranque
     # ("alegre", ("@s2", -0.4), ("@s2", 14.0)),      entrada de un capítulo
     # ("alegre", ("@cierre", -2.0), "fin"),          cierre: usa el final real de la canción
+    # ("alegre", ("@golpe", 0.0), ("@golpe", 12.0), {"seco": True, "db": 3}),   el clímax, 1-2 por vídeo: tras 40-50 s callada, entra de golpe
+    #     3 dB por encima de la voz; bajo lo que se cuenta vuelve al nivel de siempre, bajo los gritos del directo no
 ]

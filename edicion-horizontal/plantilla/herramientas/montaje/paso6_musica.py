@@ -6,6 +6,8 @@ En plan.py:
   PISTAS = {"alegre": ("archivo-de-su-recursos-musica.wav", BPM), ...}     de personal/<creador>/recursos/musica/
   VENTANAS = [("alegre", ancla_inicio, ancla_fin), ...]     anclas como en el resto del plan; "inicio" y "fin" valen
              (opcional 4.º elemento {"seco": True}: entra y sale sin fundido, en un corte — G005)
+             (o {"db": 3}, para el clímax: esa ventana va 3 dB por encima de la voz; -3, por debajo. Bajo lo que se cuenta
+             (piezas T), al nivel de siempre; bajo lo que se grita en un plano V, no baja: acábala antes de lo que deba entenderse)
   HUECOS_MUSICA = [(ancla_del_remate, segundos), ...]      la música se va en seco antes del remate y vuelve en el corte (G005)
   NIVELES = {...}                                            opcional: cambia los dB de abajo
 En los APARTES (paso3) la música se calla sola en seco y vuelve en seco al acabar.
@@ -71,7 +73,7 @@ def trozo(t, n, final=False):
 # sin palabras y sin música audible (la cola del fundido no cuenta), la ventana que acaba justo antes se alarga hasta que
 # vuelve la voz; si la siguiente empieza justo al acabar el hueco, es esa la que entra antes, con el plano sin voz. Lo que no tiene ventana antes, se avisa.
 HUECO_MAX = ajuste("MUSICA_HUECO_MAX", 1.0)
-W = []
+W = []; PIDE = {}  # PIDE: ventanas con {"db": n}, nivel propio respecto a la voz (más abajo, NIVEL PROPIO)
 SECAS = set()      # G005: ventanas con {"seco": True} entran y salen sin fundido (en un corte), como las referencias (12 de 15)
 for v in VENTANAS:
     k, a0, a1 = v[:3]; op = v[3] if len(v) > 3 else {}
@@ -79,12 +81,14 @@ for v in VENTANAS:
     if f1 - f0 < F(2): print(f"AVISO: ventana de {k} demasiado corta o al revés ({f0}-{f1}); se salta"); continue
     W.append([k, f0, f1])
     if op.get("seco"): SECAS.add(len(W) - 1)
+    if op.get("db") is not None: PIDE[len(W) - 1] = float(op["db"])
 voz = np.zeros(TOTAL + 1, bool)
 for w in L.palabras:
     if "o0" in w: voz[max(0, int(w["o0"]) - F(0.25)):int(w["o1"]) + F(0.25)] = True
 # Planos V con gente hablando entre sí (Windows, banco D360: 27 s de charla en el grupo contaban como «no se habla» y
 # alargaban la música): sus palabras de la transcripción del bruto también son voz.
 from comun import palabras as _pal_bruto
+cuenta, directo = voz.copy(), []      # aparte, para el NIVEL PROPIO: lo que se cuenta (T) y lo que se dice en directo (V)
 for p in P:
     if p.get("k") != "V" or not p.get("vol", 1): continue
     try: pb = _pal_bruto(p["clip"])
@@ -94,7 +98,7 @@ for p in P:
         t0, t1 = w.get("t", 0) * FPS, w.get("fin", w.get("t", 0)) * FPS
         if t1 < p["in"] or t0 > p["in"] + p["n"] * sp: continue
         a_, b_ = p["o"] + int((max(t0, p["in"]) - p["in"]) / sp), p["o"] + int((min(t1, p["in"] + p["n"] * sp) - p["in"]) / sp)
-        voz[max(0, a_ - F(0.25)):min(TOTAL, b_ + F(0.25)) + 1] = True
+        voz[max(0, a_ - F(0.25)):min(TOTAL, b_ + F(0.25)) + 1] = True; directo.append((a_, w.get("p", "").strip()))
 
 
 # VACÍOS ANTES DEL GOLPE (estilos reto y vlog, Lucas 2026-11-24): hasta 4 s sin voz ni música justo antes de un golpe,
@@ -141,7 +145,7 @@ for i, j in huecos():
     print(f"puente: {w[0]} alargada hasta {mmss(w[2])} (de {mmss(i)} a {mmss(j)} no se habla y no había música)")
 for i, j in huecos(): print(f"AVISO: sigue sin voz ni música {mmss(i)}-{mmss(j)}")
 
-N = TOTAL * SR // FPS; mus = np.zeros((N, 2), np.float32); cat = {}; cubierto = np.zeros(TOTAL + 1, bool)
+N = TOTAL * SR // FPS; mus = np.zeros((N, 2), np.float32); cat = {}; cubierto = np.zeros(TOTAL + 1, bool); propias = []
 for iw, (k, f0, f1) in enumerate(W):
     if k not in cat: cat[k] = cargar(*PISTAS[k])
     s0, s1 = f0 * SR // FPS, f1 * SR // FPS
@@ -150,7 +154,9 @@ for iw, (k, f0, f1) in enumerate(W):
     if iw in SECAS: e = s = min(SR // FPS, n // 4)          # seca: 1 fotograma de rampa, solo para que no chasque
     if f0 > 0: seg[:e] *= np.linspace(0, 1, e)[:, None] ** 2
     if f1 < TOTAL: seg[-s:] *= np.cos(np.linspace(0, np.pi / 2, s))[:, None] ** 2
-    mus[s0:s0 + n] += seg; cubierto[f0:f1] = True
+    if iw in PIDE: propias.append((iw, s0, seg))      # se suma después, ya con su nivel
+    else: mus[s0:s0 + n] += seg
+    cubierto[f0:f1] = True
     print(f"{k:10} {f0 / FPS // 60:.0f}:{f0 / FPS % 60:04.1f} - {f1 / FPS // 60:.0f}:{f1 / FPS % 60:04.1f}  ({(f1 - f0) / FPS:.0f} s)")
 print(f"música en el {100 * cubierto.mean():.0f} % del vídeo")
 
@@ -173,6 +179,32 @@ for it in C["items"]:
     if it["t"] == "mapa": g[it["f0"]:it["f1"]] = np.maximum(g[it["f0"]:it["f1"]], NV["MAPA"])
 if "cierre" in M: g[M["cierre"]:] = np.maximum(g[M["cierre"]:], NV["CIERRE"])
 k = np.hanning(21); g = np.convolve(np.pad(g, 10, mode="edge"), k / k.sum(), "valid")
+# NIVEL PROPIO de una ventana: {"db": n}. En el clímax la música entra por encima de la voz tras un rato callada (5 vlogs de 3
+# canales, medido el 2026-12-25: de +1,5 a +11 dB, y en uno sube 28 en ¼ s). Los niveles de arriba valen para todo el vídeo;
+# este, solo para su ventana. Bajo lo que se cuenta (T) vuelve al de siempre en ¼ s, y no sube en pausas de menos de 1,5 s; lo que
+# se grita en directo (V) no la baja (rh-avispas 13:28 y 13:41, no; con la voz en off de 13:31, 15 dB menos). Se miden la
+# voz de alrededor y ESE trozo de canción (cada parte de una pista suena distinto). Sin "db" no cambia nada.
+db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); muestras = lambda m: np.repeat(m, SR // FPS)
+alta = np.zeros(TOTAL + 1, bool); medir = []; dichas = [(int(w["o0"]), int(w["o1"])) for w in L.palabras if "o0" in w and int(w["o1"]) > int(w["o0"])]
+for iw, s0, seg in propias:
+    (k, f0, f1), pide = W[iw], PIDE[iw]; sube, i, r_ = np.zeros(f1 - f0, bool), f0, F(0.25)
+    while i < f1:
+        j = i
+        while j < f1 and cuenta[j] == cuenta[i]: j += 1
+        if not cuenta[i] and j - i >= F(1.5): sube[i - f0:j - f0] = True
+        i = j
+    if not sube.any(): print(f"AVISO: {k} en {mmss(f0)} pide {pide:+g} dB, pero ahí no pasan 1,5 s sin voz: va al nivel de siempre"); mus[s0:s0 + len(seg)] += seg; continue
+    rampa = np.convolve(np.pad(sube.astype(float), (r_ - 1, 0), mode="edge"), np.ones(r_) / r_, "valid")      # al abrir la ventana no hay rampa: entra ya arriba
+    llena = rampa > 0.99      # donde se mide: sin las rampas ni los fundidos de la ventana
+    if iw not in SECAS: llena[:ENT] = False
+    if iw not in SECAS or f1 == TOTAL: llena[-SAL:] = False
+    if not llena.any(): llena = sube
+    cerca = [d for d in dichas if d[1] > f0 - F(30) and d[0] < f1 + F(30)]
+    if sum(b - a for a, b in cerca) < F(5): cerca = dichas
+    ref = db(np.concatenate([sf.read(f"{TRABAJO}/mezcla.wav", start=a * SR // FPS, stop=b * SR // FPS, dtype="float32")[0] for a, b in cerca])) if cerca else -18.0
+    mas = rampa * (ref + pide - db(seg[muestras(llena)]) - g[f0:f1])      # dB que se suman a los de siempre
+    mus[s0:s0 + len(seg)] += seg * (10 ** (np.interp(np.arange(len(seg)) / SR * FPS, np.arange(f1 - f0), mas) / 20))[:, None].astype(np.float32)
+    alta[f0:f1] |= sube; medir.append((k, f0, f1, pide, ref, s0, llena, sube))
 env = 10 ** (np.interp(np.arange(N) / SR * FPS, np.arange(len(g)), g) / 20)
 env[-3 * SR:] *= np.linspace(1, 0, 3 * SR) ** 2
 # G005: SILENCIO COMO REMATE (8 de 15 vlogs, 7 de 7 retos). En plan.py: HUECOS_MUSICA = [(ancla_del_remate, segundos), ...]
@@ -192,17 +224,21 @@ for anc, seg_ in getattr(plan, "HUECOS_MUSICA", []):
     env[sa:sb] = 0; env[max(0, sa - ram):sa] *= np.linspace(1, 0, sa - max(0, sa - ram))
     env[sb:sb + ram] *= np.linspace(0, 1, len(env[sb:sb + ram]))
     print(f"hueco de música {mmss(a)}–{mmss(b)} (remate en {mmss(r)}, vuelve en el corte)")
-mus *= env[:, None].astype(np.float32); sf.write(f"{TRABAJO}/musica.wav", mus, SR)
+mus *= env[:, None].astype(np.float32); sf.write(f"{TRABAJO}/musica.wav", mus, SR, subtype="FLOAT" if medir else None)
 
-subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{TRABAJO}/mezcla.wav", "-i", f"{TRABAJO}/musica.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]", f"{TRABAJO}/mezcla_musica.wav"], check=True)
+subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{TRABAJO}/mezcla.wav", "-i", f"{TRABAJO}/musica.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]",
+                *(["-c:a", "pcm_f32le"] if medir else []), f"{TRABAJO}/mezcla_musica.wav"], check=True)      # con nivel propio, en coma flotante: los picos de la suma los frena normalizar, no se recortan aquí
 if os.path.exists(f"{TRABAJO}/audio_final.wav"): os.replace(f"{TRABAJO}/audio_final.wav", f"{TRABAJO}/audio_final_sin_musica.wav")
 m = normalizar(f"{TRABAJO}/mezcla_musica.wav", f"{TRABAJO}/audio_final.wav")
 # comprobación: nivel de la música respecto a la voz donde suenan a la vez
-v, _ = sf.read(f"{TRABAJO}/mezcla.wav", dtype="float32"); db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+for k, f0, f1, pide, ref, s0, llena, sube in medir:
+    x = mus[s0:s0 + len(llena) * SR // FPS][muestras(llena)]; x = x[x.any(1)]; tapa = " ".join(p for a, p in directo if f0 <= a < f1 and sube[a - f0])      # x, sin lo que calla un aparte o un hueco
+    print(f"{k} en {mmss(f0)}, nivel propio: pide {pide:+g} dB y queda a {db(x) - ref:+.1f} dB de la voz" + (f" en {sube.sum() / FPS:.1f} de sus {(f1 - f0) / FPS:.1f} s (en el resto se cuenta algo: nivel de siempre)" if not sube.all() else "") + (f". Debajo queda, del directo: «{tapa[:160]}»" if tapa and pide > -10 else ""))
+v, _ = sf.read(f"{TRABAJO}/mezcla.wav", dtype="float32")
 voz = np.zeros(TOTAL + 1, bool)
 for p in P:
     if p["k"] == "T": voz[p["o"]:p["o"] + p["n"]] = True
-voz[:cuerpo] = False      # el gancho y el título van más altos a propósito
+voz[:cuerpo] = False; voz &= ~alta      # el gancho, el título y las ventanas con nivel propio van más altos a propósito
 sel = np.repeat((voz & cubierto)[:TOTAL], SR // FPS)[:N]
 if sel.sum() > SR: print(f"en el cuerpo, donde suenan a la vez: voz {db(v[:N][sel]):.1f} dB RMS, música {db(mus[sel]) - db(v[:N][sel]):+.1f} dB respecto a la voz (objetivo: de -14 a -17)")
 print("audio_final.wav listo (con música); el de sin música queda en audio_final_sin_musica.wav; entrada", m["input_i"], "LUFS")
