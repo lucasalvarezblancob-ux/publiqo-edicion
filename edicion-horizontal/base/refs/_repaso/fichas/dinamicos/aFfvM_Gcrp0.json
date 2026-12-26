@@ -1,0 +1,778 @@
+{
+ "video": {
+  "id": "aFfvM_Gcrp0",
+  "titulo": "Biggest Expansions in History! | Epic Map Animation",
+  "archivo": "2026-11-11_biggest-expansions-in-history-epic-map-animation-h",
+  "nombre_en_la_carpeta_vieja": "2026-11-11_indool-geo-biggest-expansions",
+  "canal": "_mapas",
+  "creador": "Indool geo",
+  "grupo": "dinamicos",
+  "tipo": "short vertical: cuatro imperios que crecen sobre un mapa de satélite, al compás de una canción, sin persona ni voz en off",
+  "fecha": "2026-11-11",
+  "fps": 30,
+  "resolucion": "604×1080 (9:16)",
+  "fotogramas": 578,
+  "duracion_s": 19.27,
+  "duracion": "0:19.27",
+  "idioma": "rótulos en inglés; canción en inglés",
+  "hojas_vistas": "3 de 3 de `hojas/` (77 fotogramas, 1 cada 0,25 s), más 13 hojas y 2 espectros propios en `detalle/`, casi todas a 1 o 2 fotogramas",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–0:19.27",
+    "segundos": 19.27,
+    "planos": 2,
+    "escenas": 6
+   }
+  ],
+  "ficha_vieja": "no hay",
+  "como_se_ha_medido": [
+   "El mp4 está entero en el disco (refs/repaso/_mapas). No hay carpeta `repaso/`, así que todo sale de los 578 fotogramas y del audio.",
+   "Cámara: puntos del terreno emparejados entre fotogramas (escala, giro y sitio).",
+   "Rellenos y bordes: color del terreno en puntos o zonas, de 0 (mapa limpio) a 1 (como queda). En Alemania, siguiendo el terreno mientras la cámara se mueve.",
+   "Textos: caja de los píxeles de su color, fotograma a fotograma.",
+   "Audio: nivel por fotograma, golpes, bandas y espectro. Nadie lo ha oído."
+  ]
+ },
+ "contexto": {
+  "de_que_va": "Cuatro expansiones: Roma, Estados Unidos (en tres pasos), el Imperio ruso y la Alemania nazi. De cada una se ve el territorio de partida y luego el que llegó a tener.",
+  "promesa": "El título, puesto desde el primer fotograma: «BIGGEST EXPANSIONS IN HISTORY». Se cumple seis veces en 19 s con el mismo gesto: pequeño y, de golpe, grande.",
+  "a_quien_le_habla": "A quien pasa vídeos cortos y le gustan los mapas y la historia. No explica nada: ni fechas, ni causas, ni cifras.",
+  "como_sirve_cada_parte": [
+   {
+    "t": "0:00.00–0:04.27",
+    "que": "Roma, con el mapa quieto y la letra de la canción encima",
+    "para_que": "plantear el juego: se ve el origen en rojo y, vacío, el borde de hasta dónde llegará. La mancha lo llena justo antes de que entre el ritmo"
+   },
+   {
+    "t": "0:04.27–0:09.43",
+    "que": "Estados Unidos en tres pasos",
+    "para_que": "coger velocidad: un estado nuevo cada 2–2,5 s"
+   },
+   {
+    "t": "0:09.43–0:14.00",
+    "que": "Imperio ruso",
+    "para_que": "el salto de tamaño más grande: pasa a llenar el cuadro entero"
+   },
+   {
+    "t": "0:14.00–0:19.27",
+    "que": "Alemania",
+    "para_que": "cerrar con otro recurso: aquí la cámara se aleja mientras crece"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "f": "0–127",
+    "t": "0:00.00–0:04.23",
+    "que": "Roma. Cámara clavada",
+    "detalle": "f9–31 Italia en rojo · f10–38 se dibuja el borde del imperio · f97–124 se llena"
+   },
+   {
+    "f": "128–146",
+    "t": "0:04.27–0:04.87",
+    "que": "corte seco y acercamiento ×1,34 a Estados Unidos",
+    "detalle": "rótulo «USA» en f133"
+   },
+   {
+    "f": "147–189",
+    "t": "0:04.90–0:06.30",
+    "que": "quieto",
+    "detalle": "las 13 colonias y su bandera de la época"
+   },
+   {
+    "f": "190–212",
+    "t": "0:06.33–0:07.07",
+    "que": "salto 1",
+    "detalle": "cambia el mapa en f200–201"
+   },
+   {
+    "f": "213–249",
+    "t": "0:07.10–0:08.30",
+    "que": "quieto",
+    "detalle": "hasta el Pacífico"
+   },
+   {
+    "f": "250–273",
+    "t": "0:08.33–0:09.10",
+    "que": "salto 2",
+    "detalle": "cambia en f261–262"
+   },
+   {
+    "f": "274–294",
+    "t": "0:09.13–0:09.80",
+    "que": "salto 3, sin un fotograma parado en Alaska",
+    "detalle": "cambia en f282–283, con la música callada"
+   },
+   {
+    "f": "295–335",
+    "t": "0:09.83–0:11.17",
+    "que": "quieto",
+    "detalle": "Moscovia"
+   },
+   {
+    "f": "336–368",
+    "t": "0:11.20–0:12.27",
+    "que": "Rusia se llena",
+    "detalle": "cámara quieta"
+   },
+   {
+    "f": "369–408",
+    "t": "0:12.30–0:13.60",
+    "que": "quieto"
+   },
+   {
+    "f": "409–432",
+    "t": "0:13.63–0:14.40",
+    "que": "salto 4",
+    "detalle": "cambia en f420–421"
+   },
+   {
+    "f": "433–481",
+    "t": "0:14.43–0:16.03",
+    "que": "quieto",
+    "detalle": "Alemania de partida; al lado sigue pintada Rusia"
+   },
+   {
+    "f": "482–524",
+    "t": "0:16.07–0:17.47",
+    "que": "se aleja ÷2,57 mientras se llena",
+    "detalle": "relleno f486–512"
+   },
+   {
+    "f": "525–577",
+    "t": "0:17.50–0:19.27",
+    "que": "quieto hasta el final"
+   }
+  ]
+ },
+ "planos": {
+  "total": {
+   "planos": 2,
+   "segundos": 19.27,
+   "cortes": 1,
+   "nota": "Solo hay un corte seco (0:04.27). Los otros cuatro cambios son saltos con barrido, así que para quien mira hay 6 mapas."
+  },
+  "por_funcion": {
+   "sitio": {
+    "planos": 2,
+    "segundos": 19.27,
+    "pct_tiempo": 100,
+    "mediana_s": 9.63
+   },
+   "habla": {
+    "planos": 0,
+    "segundos": 0
+   },
+   "accion": {
+    "planos": 0,
+    "segundos": 0
+   },
+   "reaccion": {
+    "planos": 0,
+    "segundos": 0
+   },
+   "detalle_nombrado": {
+    "planos": 0,
+    "segundos": 0
+   },
+   "dato": {
+    "planos": 0,
+    "segundos": 0
+   },
+   "gracia": {
+    "planos": 0,
+    "segundos": 0
+   },
+   "respiro": {
+    "planos": 0,
+    "segundos": 0
+   },
+   "transicion": {
+    "planos": 0,
+    "segundos": 0
+   }
+  },
+  "escenas": [
+   {
+    "que": "Roma",
+    "t": "0:00.00–0:04.27",
+    "s": 4.27,
+    "estados": 2
+   },
+   {
+    "que": "USA, 13 colonias",
+    "t": "0:04.27–0:06.67",
+    "s": 2.4,
+    "estados": 1
+   },
+   {
+    "que": "USA, hasta el Pacífico",
+    "t": "0:06.67–0:08.72",
+    "s": 2.05,
+    "estados": 1
+   },
+   {
+    "que": "USA con Alaska",
+    "t": "0:08.72–0:09.43",
+    "s": 0.72,
+    "estados": 1
+   },
+   {
+    "que": "Rusia",
+    "t": "0:09.43–0:14.02",
+    "s": 4.58,
+    "estados": 2
+   },
+   {
+    "que": "Alemania",
+    "t": "0:14.02–0:19.27",
+    "s": 5.25,
+    "estados": 2
+   }
+  ],
+  "tiempo_por_estado_parado": "De que llega a que se va: 1,43 s (USA 1), 1,23 (USA 2), menos de 0,3 (Alaska), 1,37 (Rusia 1), 1,33 (Rusia 2), 1,6 (Alemania 1) y 1,77 (Alemania 2). Lo normal son 1,2–1,8 s.",
+  "cuanto_se_mueve": "En 8,73 s de 19,27 (45 %) no cambia nada en pantalla. La cámara se mueve 5,1 s (26 %).",
+  "que_dispara_el_recurso": "La música, no una palabra: no hay voz en off. Ver `musica.con_la_imagen`.",
+  "eleccion_entre_tomas": "No aplica: es animación.",
+  "repeticiones": "Ningún mapa vuelve. Se repite el gesto (partida → expansión), y cambia la forma de hacerlo: en Roma se llena, en USA salta, en Rusia avanza la bandera y en Alemania se aleja la cámara."
+ },
+ "planos_vacios": {
+  "n": 0,
+  "censo": [],
+  "nota": "Ninguno. Lo más parecido son los 9 primeros fotogramas (0,3 s) de Roma: mapa sin nada marcado, con el título ya puesto y la primera frase entrando. En mitad de cada salto hay 4–6 fotogramas borrosos en los que no se distingue nada; a esa velocidad se leen como movimiento."
+ },
+ "humor": {
+  "n": 0,
+  "momentos": [],
+  "nota": "No hay. El único guiño: las palabras «LIGHTS», «CAMERA» y «ACTION» de la canción caen sobre Roma, y con la última el imperio se llena."
+ },
+ "letras": {
+  "tipos": [
+   {
+    "tipo": "título",
+    "texto": "BIGGEST EXPANSIONS / IN HISTORY",
+    "para_que": "decir de qué va desde f0",
+    "fuente": "palo seco tipo Roboto (a ojo; Roboto es libre)",
+    "peso": "muy negra",
+    "mayusculas": "todas",
+    "color": "blanco",
+    "caja": "sin caja; brillo blanco suave alrededor",
+    "alto_pct": "cada línea ≈ 25 px = 2,4 % del alto; bloque de 355 px = 59 % del ancho en f0",
+    "sitio": "arriba, y ≈ 14–20 %, alineado a la izquierda",
+    "entrada": "ya está en f0",
+    "salida": "encoge hasta desaparecer: 465 px en f122, 282 en f125, 168 en f126 y nada en f127",
+    "cambia_de_tamano": "no para: 355 px de ancho (f0) → 412 (f20) → 315 (f60) → 297 (f84) → 105 (f113) → salta a 544 en f114 y se sale del cuadro de f115 a f117 → 465 (f122). Parece un efecto que sigue a la música; no se ha podido demostrar",
+    "dura_s": 4.23
+   },
+   {
+    "tipo": "letra de la canción",
+    "texto": "cinco entradas: una frase de 4 palabras, una palabra que la remata, «LIGHTS», «CAMERA» y «ACTION»",
+    "para_que": "dar movimiento a un mapa que está quieto 4 s",
+    "fuente": "la misma del título",
+    "peso": "muy negra",
+    "mayusculas": "todas",
+    "color": "amarillo claro la frase y «LIGHTS»; coral la palabra de remate y «ACTION»; verde puro «CAMERA»",
+    "caja": "sin caja; brillo del mismo color",
+    "alto_pct": "31 px (2,9 %) la frase, 38 (3,5 %) «LIGHTS», 34 (3,1 %) «CAMERA», ≈ 50 (4,5 %) las dos en coral, con su brillo",
+    "sitio": "cada una entra por un lado: derecha, derecha, arriba, izquierda y derecha",
+    "entrada": "tres a velocidad constante y parada en seco: la frase en 27 f (19 px por f), «LIGHTS» en 11 f (45 px por f) y «CAMERA» en 12 f (22 px por f). La palabra de remate y «ACTION» entran frenando",
+    "salida": "por un borde: 8 f la frase, 13 f «LIGHTS», 6 f «CAMERA», 9 f «ACTION»; la de remate desaparece de golpe en f50",
+    "frente_a_la_palabra": "empiezan a entrar 0–2 f antes de un ataque de la música las cuatro que se pueden comparar: f31 (golpe en 0:01.07), f59 (0:01.99), f85 (0:02.89) y f103 (0:03.45). Con tantos golpes seguidos, es una pista. No hay transcripción fiable para saber si es la sílaba",
+    "dura_s": "0,6–1,7 cada una"
+   },
+   {
+    "tipo": "nombre del país",
+    "texto": "USA · RUSSIAN EMPIRE · GERMAN REINCH",
+    "para_que": "decir quién es sin tapar el mapa",
+    "fuente": "palo seco tipo Roboto (a ojo) con el borde roído, como papel gastado",
+    "peso": "negrita",
+    "mayusculas": "todas",
+    "color": "blanco las dos primeras; coral (245,70,67) la última",
+    "caja": "ni caja ni sombra",
+    "alto_pct": "58 px (5,4 %) «USA»; 37 (3,4 %) y 36 (3,3 %) las otras. De ancho, 27, 70 y 67 %",
+    "sitio": "arriba y centrado; «USA» y «RUSSIAN EMPIRE», y ≈ 12–17 %; «GERMAN REINCH», pegado al borde, y ≈ 2–6 %",
+    "entrada": "de golpe, sin animación: f133, f278 y f419",
+    "salida": "de golpe, en f279 y f416",
+    "frente_al_mapa": "no va siempre igual: «USA», 5 f después del corte; «RUSSIAN EMPIRE», 5 f antes de que cambie el mapa; «GERMAN REINCH», 1–2 f antes",
+    "quieto": "no se mueve ni un píxel mientras el mapa salta por debajo; el borde roído tampoco vibra",
+    "dura_s": "4,9 · 4,6 · 5,3"
+   },
+   {
+    "tipo": "marca del canal",
+    "texto": "@Indoolgeo",
+    "color": "casi negro, muy transparente",
+    "alto_pct": "≈ 1,5 %",
+    "sitio": "abajo, centro, y ≈ 94 %",
+    "entrada": "desde f0",
+    "salida": "no sale",
+    "dura_s": 19.27
+   }
+  ],
+  "por_minuto": "9 textos en 19,27 s, sin contar la marca (6 en los primeros 4,3 s y 3 en el resto); no se extrapola",
+  "detras_de_la_persona": "No: no hay persona.",
+  "que_no_lleva_texto": "Ni fechas, ni superficies, ni el nombre de Roma: lo dice la corona dorada con «SPQR»."
+ },
+ "zooms": {
+  "acercamiento_tras_el_corte": {
+   "t": "0:04.27–0:04.87",
+   "fotogramas": 18,
+   "escala": "×1,34 (de 0,75 a 1)",
+   "curva": "solo frena: la mitad hecha en 6 f, el 82 % en 10 y el 99 % en 15",
+   "giro": 0,
+   "que_lo_dispara": "el corte; acaba con el primer golpe del compás (0:04.74)"
+  },
+  "alejamiento_con_expansion": {
+   "t": "0:16.07–0:17.47",
+   "fotogramas": 43,
+   "escala": "÷2,57",
+   "giro_grados": "8,6 en la zona de Alemania (se endereza al alejarse; parece la curvatura del globo)",
+   "curva": "arranca y frena suave; lo más rápido, f494–504",
+   "tabla_escala": {
+    "f481": 2.57,
+    "f488": 2.48,
+    "f492": 2.33,
+    "f496": 1.95,
+    "f500": 1.64,
+    "f504": 1.41,
+    "f508": 1.21,
+    "f512": 1.1,
+    "f516": 1.04,
+    "f520": 1.01,
+    "f524": 1.0
+   },
+   "que_lo_dispara": "la expansión: el relleno va de f486 a f512, dentro del alejamiento"
+  },
+  "quieto": "El resto del vídeo la cámara está clavada: escala 1,0000 en Roma (4,27 s) y en todas las paradas. Ni deriva ni giro lento.",
+  "punch_in": 0
+ },
+ "transiciones": {
+  "corte_seco": [
+   {
+    "t": "0:04.27",
+    "de_a": "Roma → USA",
+    "por_que": "cierra la parte cantada; el ritmo entra 14 f después"
+   }
+  ],
+  "salto_en_espejo": {
+   "donde": [
+    {
+     "de_a": "USA 1 → USA 2",
+     "f": "190–212",
+     "cambia_en": "f200–201"
+    },
+    {
+     "de_a": "USA 2 → USA 3",
+     "f": "250–273",
+     "cambia_en": "f261–262"
+    },
+    {
+     "de_a": "USA 3 → Rusia",
+     "f": "274–294",
+     "cambia_en": "f282–283"
+    },
+    {
+     "de_a": "Rusia → Alemania",
+     "f": "409–432",
+     "cambia_en": "f420–421"
+    }
+   ],
+   "fotogramas": "21–24 (0,70–0,80 s)",
+   "como": "El mapa entero corre en diagonal, hacia abajo y a la derecha, y sigue corriendo ya con el mapa nuevo hasta frenar en su sitio. Lo que falta por los bordes se rellena con el propio mapa en espejo, así que no se ve ni un borde negro. No hay zoom ni giro.",
+   "direccion": "1,77 px hacia abajo por cada uno a la derecha: la diagonal del cuadro (1,79)",
+   "curva": "arranca y frena igual. Desplazamiento a los 1, 2, 3, 4, 5 y 6 f de salir: 1,7 · 6,3 · 14 · 26 · 44 · 69 px. Al llegar, lo mismo al revés: 100 · 68 · 44 · 26 · 14 · 6 · 2 · 0. Como fracción del ancho, ≈ 0,27 % × n^2,1",
+   "desenfoque": "de movimiento, en la dirección del salto: se nota desde el 5.º fotograma y desaparece 4–5 antes de parar",
+   "cambio": "en el centro, cuando va más deprisa y ya no se reconoce nada",
+   "que_se_queda_quieto": "el nombre del país y la marca: son la referencia fija"
+  },
+  "relleno_como_transicion": "Rusia y Alemania pasan de pequeño a grande sin cambiar de mapa.",
+  "sonido": "Ningún soplido propio en los cuatro saltos: en el espectro solo está la canción."
+ },
+ "musica": {
+  "tramos": [
+   {
+    "t": "0:00.07–≈ 0:04.70",
+    "genero": "parte cantada, sin batería marcada; hacia 0:03.2 va subiendo un grave",
+    "animo": "sin confirmar (nadie la ha oído)",
+    "nivel": "entre −5 y −21 dB por fotograma"
+   },
+   {
+    "t": "0:04.74–0:19.27",
+    "genero": "electrónica de baile: golpe grave a cada tiempo y melodía encima",
+    "animo": "sin confirmar; energía alta y pareja",
+    "bpm": "97,9 (un golpe cada 0,613 s, 18,4 f)",
+    "nivel": "entre −3 y −12 dB por fotograma, fuera de los huecos"
+   }
+  ],
+  "nivel_total": "−9,6 LUFS, variación 1,3 LU: muy alta y sin respiro. No hay voz en off con la que compararla.",
+  "calla": [
+   {
+    "t": "0:09.43–0:09.57",
+    "fotogramas": 5,
+    "nivel": "−28/−29 dB, unos 20 dB por debajo",
+    "con_que": "el centro del salto de USA a Rusia. Vuelve en f288, con Rusia ya frenando"
+   },
+   {
+    "t": "0:06.90–0:07.13",
+    "nivel": "−15/−19 dB",
+    "con_que": "el final del salto a USA 2"
+   },
+   {
+    "t": "0:11.87–0:12.03",
+    "nivel": "−14/−20 dB",
+    "con_que": "antes de que la bandera rusa llegue a Europa"
+   },
+   {
+    "t": "0:16.67–0:16.93",
+    "nivel": "−14/−19 dB",
+    "con_que": "en mitad del alejamiento de Alemania"
+   }
+  ],
+  "que_se_consigue": "Los huecos son de la canción, uno al final de casi cada compás de cuatro golpes. El montador ha puesto los cambios en ellos: el golpe que vuelve parece la llegada del mapa.",
+  "con_la_imagen": [
+   {
+    "compas": "0:04.74 (f142)",
+    "imagen": "acaba el acercamiento a USA 1, f143",
+    "diferencia_f": 1
+   },
+   {
+    "compas": "0:07.19 (f216)",
+    "imagen": "se para USA 2, f212",
+    "diferencia_f": -4
+   },
+   {
+    "compas": "0:09.64 (f289)",
+    "imagen": "se para Rusia, f294",
+    "diferencia_f": 5
+   },
+   {
+    "compas": "0:12.09 (f363)",
+    "imagen": "Rusia llena, f367",
+    "diferencia_f": 4
+   },
+   {
+    "compas": "0:14.55 (f436)",
+    "imagen": "se para Alemania, f432",
+    "diferencia_f": -4
+   },
+   {
+    "compas": "0:17.00 (f510)",
+    "imagen": "Alemania llena, f512",
+    "diferencia_f": 2
+   }
+  ],
+  "lectura": "Un estado nuevo por compás (2,45 s): 6 de 6 a 5 fotogramas o menos del primer golpe. Alaska es la excepción: cae en un golpe suelto (0:09.03, a 2 f), a mitad de compás, y apenas se ve.",
+  "efectos": {
+   "confirmados": 0,
+   "nota": "No se distingue ningún efecto añadido a la canción."
+  }
+ },
+ "catalogo_de_mapas": [
+  {
+   "nombre": "destino marcado, luego lleno",
+   "ejemplo": "Roma",
+   "linea_de_tiempo": "f9–31 el origen se enciende en rojo · f10–38 se dibuja en blanco el borde del destino, por varios sitios a la vez (0,93 s) · 59 f de espera (2 s) · f97–124 se llena de rojo a ritmo constante (0,9 s), con un salto inicial del 3 al 25 % en 2 f · a la vez la corona pasa de ≈ 7 a 25 % del ancho",
+   "colores": "rojo (≈ 215,20,20) opaco, borde blanco de ≈ 2–3 px, corona dorada"
+  },
+  {
+   "nombre": "estados que saltan",
+   "ejemplo": "USA ×3",
+   "linea_de_tiempo": "cada estado entra ya pintado, dentro de un salto en espejo de 21–24 f, y se queda quieto 1,2–1,4 s",
+   "colores": "bandera opaca con borde blanco fino"
+  },
+  {
+   "nombre": "bandera que avanza",
+   "ejemplo": "Rusia",
+   "linea_de_tiempo": "f336 aparece en todo el destino un velo blanquecino · f340–368 la bandera crece desde el este con el frente curvo y llega a Europa en f361–367 (del 20 al 98 % en 6 f)",
+   "colores": "bandera con águila, opaca"
+  },
+  {
+   "nombre": "crece y se aleja",
+   "ejemplo": "Alemania",
+   "linea_de_tiempo": "f482 arranca la cámara · f484 asoma el borde negro · f486–512 se llena (26 f) · f494–524 se borra Rusia, que estorbaba · f524 cámara quieta",
+   "colores": "rojo opaco, borde negro con sombra hacia dentro"
+  }
+ ],
+ "cruce_de_los_tres_mapas": {
+  "videos": {
+   "A": "J23wym4IMmM (MotionAtlas)",
+   "B": "mUAAUNUxV6s (Marqo Polo)",
+   "C": "aFfvM_Gcrp0 (este)"
+  },
+  "base de satélite": "3 de 3",
+  "el borde se dibuja": "2 de 3: A en 122 f, C en 28 f. B, no",
+  "el relleno llega después del borde": "2 de 3 (A y C, en Roma). En B llega todo junto",
+  "el relleno se queda": "2 de 3 (B y C). En A se va antes de la etiqueta",
+  "bandera dentro de la silueta": "2 de 3 (A y C)",
+  "la cámara se acerca al llegar": "2 de 3, y poco: A ×1,17 en 72 f, C ×1,34 en 18 f. Ninguno viene de muy lejos",
+  "crece y la cámara se aleja a la vez": "2 de 3: B ÷4,2 en 56 f, C ÷2,57 en 43 f",
+  "gira a propósito": "2 de 3 (A y B). C, no",
+  "la etiqueta salta al final": "0 de 3: A la monta la última, sin rebote; B y C la ponen con el mapa",
+  "cámara quieta de zoom mientras se mira": "3 de 3",
+  "lo anterior sigue pintado": "1 de 1 (C, Rusia junto a Alemania); en A y B no hay varias regiones seguidas",
+  "duraciones": "vuelo 0,6–2,4 s · borde 0,93–4,07 s · relleno 0,87–1,17 s"
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "Enseñar primero hasta dónde va a llegar, vacío, y llenarlo después",
+   "donde": "0:00.33–0:04.13: el borde del imperio espera 2 s con solo Italia en rojo",
+   "por_que_funciona": "Crea una pregunta sin texto: se ve el hueco y se espera a que se llene. Vale para una especie que se extiende, una ruta de varios días o una zona perdida.",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: cada región tiene un solo contorno y su relleno empieza siempre antes de que acabe el borde (trazo f22–52, relleno f46–60), sin espera. No hay «antes» y «después».",
+   "esfuerzo": "bajo-medio: un `origen` opcional en `Region` (contorno que se enciende primero) y poder retrasar el relleno"
+  },
+  {
+   "que": "Que el relleno y el nombre lleguen en su momento, no a tiempo fijo",
+   "donde": "6 de 6 estados caen a 5 f o menos del primer golpe del compás",
+   "por_que_funciona": "El cambio importante coincide con lo que se oye. Con voz sería la palabra: «…llegó hasta aquí».",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: borde, relleno y etiqueta van a fotogramas fijos desde que entra el mapa. En plantilla/herramientas/montaje/paso3_plan.py, `MAPAS` solo lleva ancla y duración, y timing_textos.py mete el mapa en `SIN_VOZ`: nadie comprueba que el nombre caiga en su palabra.",
+   "esfuerzo": "medio: una segunda ancla opcional para el relleno y la etiqueta"
+  },
+  {
+   "que": "Crecer y alejarse a la vez",
+   "donde": "0:16.07–0:17.47: ÷2,57 en 43 f, con el relleno dentro (f486–512)",
+   "por_que_funciona": "El tamaño se siente porque la cámara tiene que retirarse para que quepa. El círculo blanco casi no cambia de tamaño y hace de referencia.",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: se puede alejar poniendo `general` más cerca que la región, pero solo en la primera y sin nada pintado al empezar.",
+   "esfuerzo": "bajo si se hace junto con `origen`. Ya lo pedía la ficha de mUAAUNUxV6s: son 2 de 3"
+  },
+  {
+   "que": "Salto en espejo para ir a un sitio lejano",
+   "donde": "0:06.33, 0:08.33, 0:09.13 y 0:13.63: 21–24 f",
+   "por_que_funciona": "De América a Rusia un vuelo de verdad cruzaría medio mundo. El salto dura 0,75 s, mida lo que mida la distancia, y nunca enseña un borde.",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: siempre vuela en línea recta del encuadre anterior al nuevo en 30 f, y si la base no cubre el camino se ve el fondo casi negro. El único latigazo de la skill está en plantilla/estudio/src/comun/motion3d (motion), no en mapas ni en Graficos.tsx.",
+   "esfuerzo": "medio: mosaico en espejo con desenfoque en una dirección. Solo entre dos mapas"
+  },
+  {
+   "que": "Girar el mapa para que quepa un país alargado",
+   "donde": "0:09.83–0:13.60: Rusia con el este arriba y el norte a la izquierda",
+   "por_que_funciona": "Es un país muy ancho en un cuadro alto. Girado, lo llena entero. En 16:9 pasa al revés: Chile, Italia o Noruega salen pequeños con el norte arriba.",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: norte siempre arriba, sin giro.",
+   "esfuerzo": "bajo con el `giro` que ya piden las otras dos fichas. Ojo: cuesta reconocer el sitio (ver `fallos_suyos`)"
+  },
+  {
+   "que": "La bandera repartida por todo el territorio",
+   "donde": "0:09.03: las estrellas caen en Alaska y las barras en el resto; 0:07.10 y 0:04.90, otra bandera para cada época",
+   "por_que_funciona": "Dice el país sin leer, y al cambiar de tamaño dice que es el mismo.",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: color liso al 42 %.",
+   "esfuerzo": "medio: imagen recortada con la silueta. Solo para países"
+  },
+  {
+   "que": "Borrar lo anterior justo cuando estorba",
+   "donde": "0:16.47–0:17.47: Rusia, que seguía pintada, se apaga en ≈ 30 f mientras Alemania le pasa por encima",
+   "por_que_funciona": "Lo de antes sirve de contexto mientras no compite. Cuando se pisa, se quita dentro del mismo movimiento y no se nota.",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: las regiones anteriores bajan al 28 % y se quedan hasta el final; si la nueva las pisa, se mezclan los colores.",
+   "esfuerzo": "bajo: se puede quitar una región de la lista `reg` del plan, pero desaparece de golpe; faltaría el fundido"
+  },
+  {
+   "que": "Rótulo fijo mientras el mapa salta",
+   "donde": "0:06.33–0:09.23: «USA» no se mueve en dos saltos seguidos",
+   "por_que_funciona": "Dice «sigue siendo lo mismo» y deja un punto quieto al que mirar.",
+   "la_skill_hoy": "plantilla/estudio/src/comun/MapaSatelite.tsx: el nombre sale de nuevo en cada mapa. La cabecera sí es fija, pero entra y sale en fundido con cada uno.",
+   "esfuerzo": "bajo"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "1. Antes y después de la misma región: origen encendido, destino vacío, se llena y, si no cabe, la cámara se aleja. Junta tres cosas de esta lista y es lo que hace que un mapa cuente algo.",
+  "2. Que el relleno y el nombre puedan colgar de una palabra. Es lo que más se notaría en un vídeo con voz.",
+  "3. `giro` opcional: lo apoyan los otros dos mapas como movimiento y este como encuadre."
+ ],
+ "confirma": [
+  "Base de satélite, nada de mapa plano (base/preferencias.md, Mapas).",
+  "El borde se dibuja y el relleno llega después (Roma, 0:00.33–0:04.13).",
+  "Las regiones anteriores siguen encendidas: Rusia sigue pintada al lado de Alemania de 0:14.00 a ≈ 0:16.5. Aquí, sin atenuar.",
+  "3–6 s por mapa (base/preferencias.md, Mapas): Roma 4,27, Rusia 4,58 y Alemania 5,25 s, con dos estados cada una.",
+  "«No se monta a ritmo de la música, salvo ráfagas y montajes sin voz» (base/preferencias.md): este es un montaje sin voz y va al compás.",
+  "Con dos fichas quedaba abierto si el mapa debía estar quieto al mirarlo: 3 de 3 no tienen zoom mientras se mira."
+ ],
+ "corrige": [
+  {
+   "donde_lo_dice": "base/refs/dinamicos/CONTEXTO.md, Mapas",
+   "antes": "la cámara vuela hacia la zona, ≈ 1,2 s",
+   "ahora": "0,6 s de acercamiento (×1,34) tras un corte, y 0,70–0,80 s cada salto. En los tres mapas, de 0,6 a 2,4 s",
+   "donde_se_ve": "0:04.27 y 0:06.33"
+  },
+  {
+   "donde_lo_dice": "base/refs/dinamicos/CONTEXTO.md, Mapas",
+   "antes": "el borde se dibuja en ≈ 1,2 s",
+   "ahora": "0,93 s (28 f). Es el que más se acerca al nuestro",
+   "donde_se_ve": "0:00.33–0:01.27"
+  },
+  {
+   "donde_lo_dice": "base/refs/dinamicos/CONTEXTO.md, Mapas",
+   "antes": "relleno en ≈ 0,5 s",
+   "ahora": "0,87–1,07 s (26–32 f). En los tres mapas, entre 1,5 y 2 veces el nuestro (14 f: 0,56 s a 25 fps)",
+   "donde_se_ve": "0:03.23, 0:11.20 y 0:16.20"
+  },
+  {
+   "donde_lo_dice": "base/refs/dinamicos/CONTEXTO.md, Mapas",
+   "antes": "al final salta la etiqueta",
+   "ahora": "ninguna de las tres referencias la hace saltar. Aquí sale de golpe con el mapa",
+   "donde_se_ve": "0:04.43, 0:09.27 y 0:13.97"
+  },
+  {
+   "donde_lo_dice": "ficha de mUAAUNUxV6s, nota final",
+   "antes": "el borde dibujado está en 1 de 2; falta este vídeo",
+   "ahora": "2 de 3. La receta de la skill (borde → relleno) queda respaldada; lo que no sale en ninguna es el rebote de la etiqueta",
+   "donde_se_ve": "0:00.33–0:01.27"
+  },
+  {
+   "nota": "No se propone cambiar los tiempos del componente: a Lucas le gustó ese mapa y con voz va mejor corto. Lo que sale de las tres fichas son opciones nuevas, apagadas de serie."
+  }
+ ],
+ "nuevo": [
+  "El salto en espejo: cambia de continente en 0,75 s con el mismo mapa haciendo de relleno.",
+  "Un estado por compás: seis cambios a 5 fotogramas o menos del primer golpe.",
+  "El destino se enseña vacío 2 s antes de llenarse.",
+  "Cuatro maneras distintas de decir «creció» en 19 s: llenar, saltar, avanzar y alejarse.",
+  "El mapa girado 90° para que un país ancho llene un cuadro alto.",
+  "Casi la mitad del tiempo (45 %) está todo quieto, y aun así se siente rápido: lo que se mueve, se mueve en menos de 1,5 s."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando un mapa cuente que algo creció, enseña los dos estados: enciende el origen, dibuja vacío el borde del destino y llénalo cuando se diga, en 26–32 f. Después, 1,2–1,8 s quieto.",
+   "ejemplos": [
+    "0:00.33–0:04.13: Roma, 2 s con el borde vacío y 27 f de relleno",
+    "0:11.20–0:12.27: Rusia, 32 f, y luego 1,33 s quieta"
+   ]
+  },
+  {
+   "regla": "Cuando el destino no quepa en el encuadre del origen, aleja la cámara a la vez que se llena: unos 43 f, y que el relleno empiece 4–5 f después de la cámara y acabe unos 12 antes.",
+   "ejemplos": [
+    "0:16.07–0:17.47: ÷2,57 en 43 f, relleno de f486 a f512",
+    "mUAAUNUxV6s 0:02.07–0:03.93: ÷4,2 en 56 f"
+   ]
+  },
+  {
+   "regla": "Cuando dos mapas seguidos estén muy lejos, no vueles: salta en unos 23 f, con el mapa en espejo por los bordes, desenfoque en la dirección del salto y el cambio justo en el centro.",
+   "ejemplos": [
+    "0:09.13–0:09.80: de América a Rusia",
+    "0:13.63–0:14.40: de Rusia a Alemania"
+   ]
+  },
+  {
+   "regla": "Cuando los mapas vayan sin voz, pon un estado nuevo por compás (2–2,5 s) y que la llegada o el relleno acaben a 5 f o menos del primer golpe. Con voz manda la palabra.",
+   "ejemplos": [
+    "0:04.77: acaba el acercamiento, a 1 f del golpe",
+    "0:17.07: Alemania llena, a 2 f del golpe"
+   ]
+  },
+  {
+   "regla": "Cuando la canción tenga un hueco, mete ahí el centro del cambio y deja que el golpe que vuelve coincida con la llegada.",
+   "ejemplos": [
+    "0:09.43–0:09.57: 5 f casi en silencio, justo al cambiar a Rusia",
+    "0:06.90–0:07.13: el hueco acompaña la frenada de USA 2"
+   ]
+  },
+  {
+   "regla": "Cuando varios mapas seguidos hablen de lo mismo, deja su nombre fijo en el mismo sitio mientras el mapa cambia por debajo.",
+   "ejemplos": [
+    "0:06.33: «USA» no se mueve en el primer salto",
+    "0:08.33: ni en el segundo"
+   ]
+  },
+  {
+   "regla": "Cuando el mapa ya haya llegado, clávalo: sin zoom ni deriva mientras se mira, si hay algo que comparar.",
+   "ejemplos": [
+    "0:07.10–0:08.30: USA 2, quieto",
+    "0:17.50–0:19.27: Alemania, quieta hasta el final"
+   ]
+  },
+  {
+   "regla": "Cuando una región nueva vaya a pisar otra ya pintada, apaga la vieja en unos 30 f dentro del mismo movimiento.",
+   "ejemplos": [
+    "0:16.47–0:17.47: Rusia se borra mientras Alemania crece",
+    "0:16.73: a medias se ven los dos colores mezclados, un morado que solo dura el movimiento"
+   ]
+  }
+ ],
+ "reglas_menores": [
+  "Dos o tres estados por país bastan; el que no pueda quedarse al menos 1,2 s, sobra (Alaska, 0:09.03).",
+  "Un símbolo conocido puede sustituir al nombre: la corona con «SPQR» en Roma.",
+  "Si el mapa está quieto varios segundos, que se mueva otra cosa encima; aquí, la letra de la canción."
+ ],
+ "fallos_suyos": [
+  {
+   "que": "«GERMAN REINCH»: falta de ortografía (es «Reich») en un rótulo de 5,3 s.",
+   "donde": "0:13.97–0:19.27"
+  },
+  {
+   "que": "El círculo blanco de la bandera nazi va vacío, seguramente para no enseñar el símbolo. Tapa media Alemania.",
+   "donde": "0:14.10–0:19.27"
+  },
+  {
+   "que": "Alaska se ve menos de 0,3 s: el mapa frena en f273 y en f274 ya está saliendo.",
+   "donde": "0:08.93–0:09.17"
+  },
+  {
+   "que": "«RUSSIAN EMPIRE» en blanco encima de la nieve, de la franja blanca y del águila: no se lee entero desde que la bandera llena el mapa.",
+   "donde": "0:11.70–0:13.83"
+  },
+  {
+   "que": "Se pisan dos rótulos: «USA» y «RUSSIAN EMPIRE», durante 1 fotograma, y «LIGHTS» con el título al bajar y al subir.",
+   "donde": "0:09.27, 0:02.07 y 0:03.53"
+  },
+  {
+   "que": "El título se sale del cuadro por los dos lados durante 3 fotogramas.",
+   "donde": "0:03.83–0:03.90"
+  },
+  {
+   "que": "Letra amarilla sobre la arena del Sáhara y letra coral sobre el rojo del imperio: poco contraste.",
+   "donde": "0:00.80–0:01.40 y 0:03.60–0:04.00"
+  },
+  {
+   "que": "El círculo de Alemania encoge de golpe un 10 % (de 180 a 162 px) antes de que se mueva nada: se nota el cambio de capa.",
+   "donde": "0:15.97–0:16.00"
+  },
+  {
+   "que": "Con el norte a la izquierda y sin ninguna pista, cuesta reconocer Rusia hasta que se llena.",
+   "donde": "0:09.80–0:11.20"
+  }
+ ],
+ "por_decidir": [
+  {
+   "que": "Origen y destino en `MapaSatelite`",
+   "antes": "un contorno por región",
+   "despues": "`origen` opcional y relleno que puede esperar a una palabra; sin activar, todo igual",
+   "por_que_no_se_aplica": "Es código nuevo y le toca a la unidad de mejoras. Lo apoyan este vídeo y, en lo de crecer y alejarse, mUAAUNUxV6s."
+  },
+  {
+   "que": "Giro en `MapaSatelite`",
+   "antes": "norte arriba, sin giro",
+   "despues": "`giro` opcional, 0 si no se pide",
+   "por_que_no_se_aplica": "Es de gusto. Con las tres fichas de mapas ya hay base para ofrecerlo como opción."
+  },
+  {
+   "que": "Salto en espejo entre mapas",
+   "antes": "vuelo recto de 30 f",
+   "despues": "opción para mapas muy separados",
+   "por_que_no_se_aplica": "Solo está en 1 de 3 y tiene mucho carácter: puede quedar bien en reto y mal en documental."
+  },
+  {
+   "que": "Etiqueta sin rebote",
+   "antes": "salta a 1,08 y vuelve",
+   "despues": "sin rebote",
+   "por_que_no_se_aplica": "0 de 3 referencias rebotan, pero Lucas aprobó el mapa de `ramon` con el rebote. Decide él."
+  }
+ ],
+ "dudas": [
+  "El encargo avisaba de que el vídeo no se pudo volver a bajar o preparar. El mp4 sí está entero en refs/repaso/_mapas (604×1080, 578 fotogramas) y lo he medido fotograma a fotograma, además de las 3 hojas. Lo que falta es la carpeta `repaso/`. No he visto un registro que diga por qué falló.",
+  "Sin `musica.json`, `audio.json` ni `sfx.json`: género y ánimo no están confirmados, y que no haya efectos es lectura del espectro. Los golpes y los huecos sí están medidos.",
+  "La transcripción solo trae tres frases repetidas, con probabilidad muy baja, que no coinciden con lo que se lee en pantalla. No la he usado.",
+  "No hay voz en off: este vídeo no dice nada de cuándo poner un mapa en un vídeo hablado ni de cuánto adelantarlo a la palabra.",
+  "Es vertical. Los sitios, los tamaños de letra y el giro de Rusia no se pueden pasar tal cual a 16:9.",
+  "Que el montador buscara los huecos de la música es una deducción: 6 de 6 estados cerca del compás no parece casual, pero no se puede probar.",
+  "El programa no se ve en ningún sitio. El salto en espejo parece un efecto de serie, porque los cuatro son iguales.",
+  "Las fuentes están identificadas a ojo. El crecimiento de la corona y la anchura del borde también son aproximados.",
+  "La comparación con la skill es leyendo el código; no se ha hecho ningún render."
+ ],
+ "archivos_de_apoyo": {
+  "carpeta": "refs/repaso/_analisis/2026-11-11_biggest-expansions-in-history-epic-map-animation-h/detalle/ (fuera del repo)",
+  "archivos": [
+   "trazo_roma_f8-38.jpg (el borde se dibuja)",
+   "esc1_inicio_f0-47.jpg, esc1_medio_f46-88.jpg y esc1_final_f88-135.jpg (Roma)",
+   "corte_f126-145.jpg",
+   "salto_usa1_f186-215.jpg, salto_usa2_rusia_f250-299.jpg y salto_alemania_f404-433.jpg (a 1 fotograma)",
+   "relleno_rusia_f330-376.jpg y relleno_alemania_f478-520.jpg",
+   "letras_grande.jpg, banderas_grande.jpg y rotulos_grande.jpg",
+   "espectro.png y espectro_saltos_5.9-10.3.png"
+  ]
+ }
+}
