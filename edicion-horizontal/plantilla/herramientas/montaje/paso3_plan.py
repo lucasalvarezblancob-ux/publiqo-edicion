@@ -797,7 +797,7 @@ def _libre(c, a, b, o):
 for r_ in _rep: print(r_)
 for c, a, b, o, z, rb in _us:
     if rb and z == "cuerpo" and any(f" {c} " in r_ and _mm(o) in r_ for r_ in _rep):
-        t = _libre(c, a, b, o); print(f"  -> el {_que(rb)} de {c} en {_mm(o)} ({a:.1f} s): tramo libre más cercano en {t} s (míralo con tira.py antes de usarlo)" if t is not None else f"  -> el recurso de {c} en {_mm(o)}: no hay tramo libre cerca: otro bruto")
+        t = _libre(c, a, b, o); print(f"  -> el {_que(rb)} de {c} en {_mm(o)} ({a:.1f} s): tramo libre más cercano en {t} s (míralo con tira.py antes de usarlo)" if t is not None else f"  -> el {_que(rb)} de {c} en {_mm(o)}: no hay tramo libre cerca: otro bruto")
 if _rep: parar("Hay trozos de bruto que salen dos veces: cambia el recurso, recorta el V(…) o la frase en edl.py, o, si es a propósito, REPETIR_OK en plan.py")
 # ---- cada clip de recurso, una sola vez (estilo documental: UN_CLIP_UNA_VEZ; Lucas, 2026-12-03) ----
 # «que no se repitan vídeos de stock o planos durante el vídeo, es mejor que haya variedad». REPETIDO solo mira el mismo
