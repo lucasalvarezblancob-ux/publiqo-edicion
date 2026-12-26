@@ -16,7 +16,7 @@ Uso (desde out/<slug>/):  hoja_textos.py [tipo ...]   (sin tipos: todos menos el
 import json, subprocess, sys
 import numpy as np, cv2
 from comun import ALTO, ANCHO, CAPAS_JSON, FPS, TRABAJO, caja_texto, fuente, video
-from dinamica import CARA_Y, al_lienzo, color, encuadre
+from dinamica import CARA_Y, al_lienzo, color, con_panel, encuadre
 
 tipos = set(sys.argv[1:]); vid = video(); w = 640; h = 2 * round(w * ALTO / ANCHO / 2)
 items = [it for it in json.load(open(CAPAS_JSON, encoding="utf-8"))["items"] if (it["t"] in tipos if tipos else it["t"] != "titulo") and caja_texto(it)]
@@ -28,7 +28,8 @@ def fotograma(F_):
     else: z = v["z0"] + (v["z1"] - v["z0"]) * k / max(v["n"], 1)
     W2, H2, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y if not v["b"] else 0.5))
     ent, pre = fuente(v["clip"], (v["in"] + k * v["speed"]) / FPS)
-    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}{color(v, k)}{al_lienzo(v)}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True).stdout
+    mas, cad = con_panel(v, k, f"[0:v]{pre}{color(v, k)}{al_lienzo(v)}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y}")
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, *mas, "-frames:v", "1", "-filter_complex", f"{cad},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(h, w, 3).copy() if len(raw) == w * h * 3 else np.zeros((h, w, 3), np.uint8), v
 
 

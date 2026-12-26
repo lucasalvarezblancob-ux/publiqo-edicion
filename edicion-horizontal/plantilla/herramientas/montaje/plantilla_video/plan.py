@@ -28,6 +28,12 @@ A = "C0001"
 BROLL = [
     # ((A, "de lo que se habla", -1), A, 230.0, 2.6),
 ]
+# ---- PANEL: la cosa Y su cara a la vez. Se escribe igual que un BROLL (una línea de arriba vale tal cual) y sale en una columna a un lado; quien habla se corre y
+# queda centrado en el resto. Solo cuando la gracia o la emoción está en cómo lo cuenta; para enseñar algo y ya, BROLL. Mudo, 2-10 s, a ×1,0.
+#   ((A, "de lo que se habla", -1), B, 230.0, 3.0, (None, 0.58, 0.5))      (zoom, cx, cy) del clip: qué parte se ve en la columna (de 0 a 1)
+#   ((A, "de lo que se habla", -1), [(B, 230.0, 2.0), (C, 12.0, 2.0)], {"lado": "der", "ancho": 0.33, "cara": (0.6, 0.4)})   varios seguidos; lo de las llaves, opcional
+# Lo ancho no cabe (un paisaje, alguien nadando de lado): míralo en hoja_recursos.py. Si la cara no cabe entera en su hueco, paso3 no lo pone y dice por qué.
+PANEL = []
 # Lo que se ve, se oye: el recurso de ESA misma ancla suena con el sonido de su clip, bajo la voz: (ancla[, dB[, "por qué vale"]]).
 # Solo los que lo merecen (agua, pasos, un golpe). paso5 avisa y no lo pone si ahí habla alguien o casi no suena; con música puesta, no lo sabe.
 SUENA = []           # [((A, "de lo que se habla", -1),)]   sin dB: −12 con voz encima, −9 si nadie habla

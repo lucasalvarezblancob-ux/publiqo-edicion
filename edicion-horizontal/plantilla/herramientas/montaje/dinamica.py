@@ -9,7 +9,7 @@ Todas las coordenadas van en píxeles del LIENZO (ANCHO x ALTO de proyecto.py)."
 import sys
 import json
 import numpy as np
-from comun import ALTO as AH, ANCHO as AW, F, FPS, ajuste, norm
+from comun import ALTO as AH, ANCHO as AW, F, FPS, ajuste, fuente, norm
 
 # Lo que lleva ajuste(...) se puede cambiar en personal/<creador>/ajustes.py (gusto del creador) sin tocar este archivo.
 NIVELES = getattr(sys.modules.get("plan"), "ESCALAS", None) or ajuste("ESCALAS", [1.0, 1.3, 1.0, 1.45, 1.0, 1.15, 1.0, 1.35, 1.0, 1.5, 1.0, 1.25])   # plan.py manda (estilo motion: el preajuste «explicador» va a ×1,04–1,07)
@@ -171,6 +171,48 @@ def color(v, k=None, f_ini=0):
         if k is None: f += f"hue=s={s}:enable='between(n,{a - f_ini},{b - 1 - f_ini})',"
         elif a <= k < b: f += f"hue=s={s},"
     return f
+
+
+# ---- PANEL (paso3): una columna a todo el alto con otro clip, y el plano principal corrido para que la cara quede centrada en el resto ----
+# v["panel"] = {"f0", "n", "lado": "izq" | "der", "px": ancho, "ent", "sal": fotogramas que tarda en entrar y en irse (0 = con el corte),
+#               "planos": [{"clip", "in", "n", "o", "zoom", "cx", "cy"}]}      v["empuje"] = px que se corre ESE plano (+ = a la derecha)
+def avance(p, k):
+    """Cuánto ha entrado el panel en su fotograma k, de 0 a 1: entra frenando y se va acelerando."""
+    if not 0 <= k < p["n"]: return 0.0
+    j = k - p["n"] + p["sal"] + 1
+    return 1 - (1 - (k + 1) / p["ent"]) ** 3 if k < p["ent"] else 1 - (j / (p["sal"] + 1)) ** 2 if j > 0 else 1.0
+
+
+def avance_ff(p, k):
+    """Lo mismo que avance(), escrito para ffmpeg. k: la expresión de su fotograma, sacada del TIEMPO: el «n» de overlay va uno por delante de lo que
+    pinta, y el último fotograma salía con una franja negra donde el panel ya no estaba (prueba del 2026-12-26)."""
+    N, e, s = p["n"], p["ent"], p["sal"]
+    return f"if(lt({k},0)+gte({k},{N}),0,if(lt({k},{e}),1-pow(1-({k}+1)/{e},3),if(lt({k},{N - s}),1,1-pow(({k}-{N - s}+1)/{s + 1},2))))"
+
+
+def empuje(v, k=None):
+    """Filtro ffmpeg que va detrás del zoom y corre el plano para hacerle sitio al panel. k: el fotograma suelto que se saca."""
+    p, s = v.get("panel"), v.get("empuje", 0)
+    if not p or not s: return ""
+    a = avance_ff(p, f"(round(t*{FPS})+{v['o'] - p['f0']})") if k is None else f"{avance(p, v['o'] + k - p['f0']):.5f}"
+    return f"pad={AW + abs(s)}:{AH}:{max(s, 0)}:0,crop={AW}:{AH}:x='{max(s, 0)}-({s})*({a})':y=0,"
+
+
+def columna(q, px):
+    """Filtro ffmpeg que deja un clip en la columna del panel: de un 16:9 queda la franja de (cx, cy); un vertical cabe casi entero."""
+    return (f"scale=w={round(px * q['zoom'])}:h={round(AH * q['zoom'])}:force_original_aspect_ratio=increase:force_divisible_by=2:flags=bicubic,"
+            f"crop={px}:{AH}:x='min(max(iw*{q['cx']}-{px / 2},0),iw-{px})':y='min(max(ih*{q['cy']}-{AH / 2},0),ih-{AH})',")
+
+
+def con_panel(v, k, cadena):
+    """Para sacar UN fotograma (ver.py y las hojas): le añade a la cadena de filtros del plano el panel que se vea en su fotograma k.
+    Devuelve (entradas de más, cadena): sin panel, nada cambia."""
+    p = v.get("panel"); f = v["o"] + k; a = avance(p, f - p["f0"]) if p else 0
+    if not a: return [], cadena
+    q = next(q for q in p["planos"] if q["o"] <= f < q["o"] + q["n"]); ent, pre = fuente(q["clip"], (q["in"] + f - q["o"]) / FPS)
+    x = round(p["px"] * (a - 1) if p["lado"] == "izq" else AW - p["px"] * a)
+    # setpts: tras buscar en el bruto, el primer fotograma no cae justo en 0; si el del panel llega unas milésimas después, sale un hueco negro
+    return ent, f"{cadena},{empuje(v, k)}setsar=1,setpts=PTS-STARTPTS[pm];[1:v]{pre}{columna(q, p['px'])}setsar=1,setpts=PTS-STARTPTS[pc];[pm][pc]overlay=x={x}:y=0"
 
 
 def _zoom_fino(z, r, cx, cy, ax, ay):

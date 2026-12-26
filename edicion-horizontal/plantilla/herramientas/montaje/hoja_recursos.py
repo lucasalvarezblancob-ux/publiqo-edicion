@@ -2,11 +2,12 @@
 (3 fotogramas de cada uno: 10 %, 50 % y 90 %) -> trabajo/recursos_N.jpg.
 OBLIGATORIO mirarlas antes de renderizar: un recurso sobre la voz tiene que enseñar aquello de lo que se habla, desde el
 primer fotograma. Si se ve una pared, un barrido o el sujeto muy pequeño, cambia el tramo (tira.py) o ponle zoom al sujeto.
+Los clips de un PANEL salen con el cuadro entero, como se verá: lo nombrado tiene que caber en la columna y la cara, en el resto.
 En los que llevan deriva (el zoom lento de BROLL) avisa si la cámara ya se movía o si la imagen es más pequeña que el vídeo."""
 import subprocess
 import numpy as np, cv2
-from comun import ALTO, ANCHO, FPS, TRABAJO, fuente, medidas, video
-from dinamica import RECORTE_169, al_lienzo, encuadre
+from comun import ALTO, ANCHO, FPS, TRABAJO, de_panel, fuente, medidas, video
+from dinamica import RECORTE_169, al_lienzo, con_panel, encuadre
 
 # ---- proporción: un recurso que no es 16:9 (stock DCI 4096x2160, vertical) se recorta al centro (dinamica.RECORTE_169) ----
 # vaciamos-estanque-2 (2026-11-19): de 14 clips de Shutterstock, 4 en 4096x2160 y 1 vertical. En un vertical el centro casi
@@ -45,25 +46,26 @@ for v in video():
     if not v["b"]: continue
     if g and g[-1][-1]["clip"] == v["clip"] and g[-1][-1]["o"] + g[-1][-1]["n"] == v["o"] and g[-1][-1]["in"] + g[-1][-1]["n"] == v["in"]: g[-1].append(v)
     else: g.append([v])
+nr = len(g); g = sorted(g + [[q] for q in de_panel(video())], key=lambda pl: pl[0]["o"])      # y los clips de los paneles, en su sitio
 w = 480; h = 2 * round(w * ALTO / ANCHO / 2); filas = []; CAMARA_QUIETA = 2.0      # % : ver AVISO DERIVA
 for i, pl in enumerate(g):
-    fila = []; o0 = pl[0]["o"]; n = sum(v["n"] for v in pl)
+    fila = []; o0 = pl[0]["o"]; n = sum(v["n"] for v in pl); de = "zoom" in pl[0]      # de: es de un panel
     for fr in (0.1, 0.5, 0.9):
-        f = o0 + int(n * fr); v = next(v for v in pl if v["o"] <= f < v["o"] + v["n"]); t = (v["in"] + f - v["o"]) / FPS
+        f = o0 + int(n * fr); v = next(v for v in (video() if de else pl) if v["o"] <= f < v["o"] + v["n"]); t = (v["in"] + (f - v["o"]) * v["speed"]) / FPS
         W2, H2, x, y = encuadre(v["z0"] + (v["z1"] - v["z0"]) * (f - v["o"]) / v["n"], v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5))
-        ent, pre = fuente(v["clip"], t)
-        raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}{al_lienzo(v)}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+        ent, pre = fuente(v["clip"], t); mas, cad = con_panel(v, f - v["o"], f"[0:v]{pre}{al_lienzo(v)}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y}")
+        raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, *mas, "-frames:v", "1", "-filter_complex", f"{cad},scale={w}:{h}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
         fila.append(np.frombuffer(raw, np.uint8).reshape(h, w, 3).copy() if len(raw) == w * h * 3 else np.zeros((h, w, 3), np.uint8))
     im = np.hstack(fila); s = o0 / FPS; v = pl[0]
-    esc = "/".join("%g" % p["z1"] if p["z0"] == p["z1"] else "%.3g>%.3g" % (p["z0"], p["z1"]) for p in pl)
+    esc = "%g PANEL" % v["zoom"] if de else "/".join("%g" % p["z1"] if p["z0"] == p["z1"] else "%.3g>%.3g" % (p["z0"], p["z1"]) for p in pl)
     for p in pl:
-        cam = camara(p["clip"], p["in"] / FPS, p["n"]) if p["z0"] != p["z1"] else None
+        cam = camara(p["clip"], p["in"] / FPS, p["n"]) if not de and p["z0"] != p["z1"] else None
         if cam and max(cam) > CAMARA_QUIETA: print(f"AVISO DERIVA: recurso {i} ({p['clip']} {p['in'] / FPS:.1f} s, sale en {int(p['o'] / FPS // 60)}:{p['o'] / FPS % 60:04.1f}): ahí la cámara ya se mueve (el centro recorre el {cam[0]:.0f} % del ancho y el tamaño cambia un {cam[1]:.0f} %): quita la deriva o busca un trozo quieto")
     txt = f"{i} {v['clip']} {v['in'] / FPS:.0f}s  dur {n / FPS:.1f}s  x{esc}  sale en {int(s // 60)}:{int(s % 60):02d}"
     cv2.rectangle(im, (0, 0), (700, 30), (0, 0, 0), -1); cv2.putText(im, txt, (6, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (80, 240, 240), 2)
     filas.append(im)
 for k in range(0, len(filas), 9): cv2.imwrite(f"{TRABAJO}/recursos_{k // 9 + 1}.jpg", np.vstack(filas[k:k + 9]), [cv2.IMWRITE_JPEG_QUALITY, 80])
-print(len(g), "recursos ->", ", ".join(f"{TRABAJO}/recursos_{k // 9 + 1}.jpg" for k in range(0, len(filas), 9)))
+print(nr, "recursos" + (f" y {len(g) - nr} clips en paneles" if len(g) > nr else ""), "->", ", ".join(f"{TRABAJO}/recursos_{k // 9 + 1}.jpg" for k in range(0, len(filas), 9)))
 
 # ---- el tráiler, plano a plano: que no salga dos veces el mismo animal o el mismo momento ----
 # Lucas, 2026-11-17 (alimentacion): «se repite el clip de la terrapene en la intro: está bien cuando la menciona, pero el de

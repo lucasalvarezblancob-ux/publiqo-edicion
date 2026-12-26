@@ -25,7 +25,7 @@ bueno todo lo que tuviera una cara y marcaba como malo enseñar la casa (~13 avi
 import glob, json, os, re, subprocess, sys
 import numpy as np, cv2
 from concurrent.futures import ThreadPoolExecutor
-from comun import ANALISIS, ALTO, ANCHO, FPS, IDIOMA, TRABAJO, TRANSCRIPCIONES, Linea, fuente, norm, palabras, video
+from comun import ANALISIS, ALTO, ANCHO, FPS, IDIOMA, TRABAJO, TRANSCRIPCIONES, Linea, de_panel, fuente, norm, palabras, video
 from dinamica import Caras
 
 sys.path.insert(0, os.getcwd()); import plan
@@ -112,8 +112,8 @@ def permitido(o, n, c, t0, t1):
 
 
 # ---- plano a plano (una toma partida en varias escalas cuenta como uno) ----
-g = []
-for v in video():
+g = []; vid = video()
+for v in vid + [{**q, "b": 1} for q in de_panel(vid)]:      # al final, los clips de los paneles (PANEL): son recursos, a un lado de la cara
     a = g[-1] if g else None
     if a and v["b"] == a["b"] and a["clip"] == v["clip"] and a["speed"] == v["speed"] and a["o"] + a["n"] == v["o"] and abs(a["in"] + a["n"] * a["speed"] - v["in"]) <= 1: a["n"] += v["n"]
     else: g.append(dict(v))

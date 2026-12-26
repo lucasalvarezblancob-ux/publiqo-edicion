@@ -22,6 +22,11 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
   SUENA     [(ancla, dB, "por qué vale")]: el recurso de BROLL de ESA misma ancla se oye, con el sonido de su clip, de corte a corte
             y dB por debajo de la voz (sin dB o None: −12 con voz encima, −9 si nadie habla). Lo mezcla paso5_audio.py, que no lo
             pone si ahí habla alguien; el 3.er elemento, solo si una persona lo ha escuchado y vale igual
+  PANEL     lo que se nombra, en una columna al lado de la cara, que sigue hablando: se escribe como un BROLL, (ancla, clip, segundo, duración[, (zoom, cx, cy)][,
+            {"lado": "izq" | "der", "ancho": 0.33, "cara": (cx, cy)}]) o con [(clip, segundo, duración[, (zoom, cx, cy)]), …] para varios clips seguidos: el panel se queda
+            y cambian por corte. El plano se corre para que la cara quede centrada en el resto, a ×1,0. Entra deslizando y se va igual o con el corte; mudo; 2–10 s.
+            Para cuando importa ver la cosa Y su cara; si no, BROLL. cx, cy del clip: lo que tiene que verse en la columna (de 0 a 1, o px del lienzo).
+            Sin "lado", el contrario a la cara. "cara" elige una si hay varias. Si la cara no cabe entera en su hueco, no se pone y dice por qué
   REPETIR_OK [(clip, segundo)]: tramos del bruto que salen dos veces A PROPÓSITO (si no, paso3 se para: «REPETIDO»)
   REPETIR_CLIP_OK [(clip, "por qué")]: con UN_CLIP_UNA_VEZ (estilo documental), clips de recurso que salen más de una vez
             porque no hay más (si no, paso3 se para: «MISMO CLIP»)
@@ -65,15 +70,15 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
 Los cortes de escala los pone dinamica.py. Al final imprime el ritmo (mediana de plano, cortes/min) y los avisos."""
 import json, os, subprocess, sys
 import numpy as np, cv2
-from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, MARGEN, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_nombre, caja_texto, cruce, fuera, marca, medidas, palabras, texto_dicho
+from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, MARGEN, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_nombre, caja_texto, cruce, de_panel, fuera, marca, medidas, palabras, texto_dicho
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
-from dinamica import CARA_MAX, CARA_Y, Caras, Z_FUERTE, contener, encuadre, planos_de_voz
+from dinamica import CARA_MAX, CARA_Y, Caras, Z_FUERTE, avance, contener, encuadre, planos_de_voz
 
 g = lambda n, d: getattr(plan, n, d)
 BROLL, TRK, DETALLE, MAPAS, SUBS = g("BROLL", []), g("TRK", []), set(g("DETALLE", ())), g("MAPAS", []), g("SUBS", [])
 FUERTES, ENTRADAS, DATOS, GOLPES, NOTAS = g("FUERTES", []), g("ENTRADAS", []), g("DATOS", []), g("GOLPES", []), g("NOTAS", [])
 TITULO, SUSCRIBE, BOTONES, PROPIOS = g("TITULO", None), g("SUSCRIBE", None), g("BOTONES", []), g("PROPIOS", [])
-FALLOS, APARTES, REPETIR_OK, SUENA = g("FALLOS", []), g("APARTES", []), g("REPETIR_OK", []), g("SUENA", [])
+FALLOS, APARTES, REPETIR_OK, SUENA, PANEL = g("FALLOS", []), g("APARTES", []), g("REPETIR_OK", []), g("SUENA", []), g("PANEL", [])
 PARTIDAS, MAQUINA, CONTADORES, CARTELAS_DIA, OSCURECER = g("PARTIDAS", []), g("MAQUINA", []), g("CONTADORES", []), g("CARTELAS_DIA", []), g("OSCURECER", [])
 DESTELLOS, MARCADORES, BARRAS, LISTAS, VIDAS, ELIMINADOS = (g(k, []) for k in ("DESTELLOS", "MARCADORES", "BARRAS", "LISTAS", "VIDAS", "ELIMINADOS"))
 VAIVENES, ZOOM_REMATE, REACCIONES, TRANQUILO = g("VAIVENES", []), g("ZOOM_REMATE", []), g("REACCIONES", []), g("TRANQUILO", [])
@@ -352,7 +357,11 @@ for v in vid:
 # ---- golpe a la cara que CALLA (REACCIONES): a escala fija, de corte a corte, sobre lo que se ve en ese momento ----
 # FUERTES pide una frase, y en una pieza V sin charla ni se mira. En 10–11 de las 15 refs de vlog (6 canales) el golpe va también a quien escucha
 # o se queda mudo: 0,5–1,6 s y vuelta a ×1,0 (_repaso/NOTAS_vlog.md § 6, 2026-12-25). Va antes que los vaivenes y los recursos, que mandan sobre él.
-_f_mir = f"{TRABAJO}/reacciones.json"; _miradas = json.load(open(_f_mir)) if REACCIONES and os.path.exists(_f_mir) else {}
+_f_mir = f"{TRABAJO}/reacciones.json"; _miradas = json.load(open(_f_mir)) if (REACCIONES or PANEL) and os.path.exists(_f_mir) else {}
+def mirar(c, t, d):      # leer el bruto tarda de 5 a 30 s por golpe en 4K: lo mirado se guarda para la próxima vez
+    q = f"{c} {t:.3f} {d:.3f}"
+    if q not in _miradas: _miradas[q] = caras_tramo(c, t, t + d); json.dump(_miradas, open(_f_mir, "w"))
+    return _miradas[q]
 def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None):
     """Pone el golpe k en f0. Devuelve por qué no se puede, o None si ha quedado puesto."""
     v = _plano(f0); golpe = "ya hay un golpe, una cifra o un rótulo pegado al sujeto"
@@ -370,10 +379,7 @@ def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None):
     if any(it["f0"] < f1 and it["f1"] > f0 for it in items): return golpe      # aquí solo hay rótulos con seguimiento
     for x in ([vid[i - 1]] if i and f0 == v["o"] else []) + [x for x in vid if x["o"] == f1]:
         if x["clip"] == v["clip"] and x["z1"] > 1.01 and not libre(x): return "va pegada a otro golpe: entre dos se vuelve a ×1,0"
-    t = (v["in"] + (f0 - v["o"]) * v["speed"]) / FPS; d = (f1 - f0) * v["speed"] / FPS; q = f"{v['clip']} {t:.3f} {d:.3f}"
-    if q not in _miradas:      # leer el bruto tarda de 5 a 30 s por golpe en 4K: lo mirado se guarda para la próxima vez
-        _miradas[q] = caras_tramo(v["clip"], t, t + d); json.dump(_miradas, open(_f_mir, "w"))
-    cs = _miradas[q]
+    cs = mirar(v["clip"], (v["in"] + (f0 - v["o"]) * v["speed"]) / FPS, (f1 - f0) * v["speed"] / FPS)
     if cx is None:      # con varias no se adivina: el programa no sabe quién habla
         cs = [c for c in cs if c["w"] >= 0.03 * AW]      # más pequeña, ni con el golpe se le ve el gesto
         if len(cs) > 1: return f"hay {len(cs)} caras; di cuál: " + " · ".join(f'{{"cx": {c["cx"]:.0f}, "cy": {c["cy"]:.0f}}}' for c in cs)
@@ -611,19 +617,83 @@ for x in _mom:
         sale = [v["o"] for v in vid if v["clip"] == c and v["o"] >= M.get("cuerpo", 0) and not en_mom(v["o"])]      # el tráiler no cuenta: enseña de todo
         if m == "luego" and not any(o > f0 for o in sale): print(f"AVISO MOMENTO: en {mm} se adelanta {c}, que no sale después: lo que se adelanta tiene que llegar (si llega con otra toma, vale)")
         if m == "antes" and sale and min(sale) > f0: print(f"AVISO MOMENTO: {c} va de «antes» en {mm}, y en el montaje sale después: ¿es un «luego»?")
+# ---- PANEL: lo que se nombra, en una columna al lado de la cara ----
+# BROLL lo tapa todo: o se ve la cosa o se ve la cara. En 7 refs de 4 canales, cuando la gracia está en cómo lo cuenta, la cosa va en un tercio del
+# cuadro y la imagen se corre para que la cara quede centrada en el resto (_repaso/NOTAS_dinamicos.md § 10, 2026-12-26). Va dentro de sus planos
+# ("panel" y "empuje"), sin gráficos de por medio: lo monta paso4. Se mira al final, con los recursos, los rótulos y los golpes ya puestos.
+PANEL_ANCHO = ajuste("PANEL_ANCHO", 0.33); PANEL_ENTRA = F(ajuste("PANEL_ENTRA", 0.3))      # partes del ancho (refs, 0,28–0,42); segundos que tarda en entrar (0,2–0,4)
+_paneles = []; seguida = lambda x, y: x["clip"] == y["clip"] and x["speed"] == y["speed"] and abs(x["in"] + x["n"] * x["speed"] - y["in"]) <= 1      # la misma toma, sin salto
+def panel(f0, f1, fuentes, lado=None, ancho=PANEL_ANCHO, cara=None):
+    """Pone el panel. Devuelve por qué no se puede, o None si ha quedado puesto."""
+    toca = lambda a, b: a < f1 and b > f0; vs = [v for v in vid if toca(v["o"], v["o"] + v["n"])]
+    if f1 - f0 < F(1): return "dura menos de 1 s: no da tiempo a mirarlo"
+    if any(v["b"] for v in vs): return "ahí hay un recurso a pantalla completa: quítalo de BROLL"
+    if any(v.get("quieto") is True for v in vs): return "el presentador va en tarjeta o en pantalla partida"
+    if any(v.get("t") and f0 < v["o"] + v["t"] for v in vs): return "el plano se está abriendo todavía (principio de capítulo): ánclalo después"
+    if any("esp" in v or v.get("reac") or v.get("anim") for v in vs): return "ahí hay un golpe de zoom, un vaivén o una cifra: uno de los dos"
+    if any(toca(it["f0"], it["f1"]) for it in items) or any(toca(L.ancla(a), L.ancla(a) + F(d)) for a, d, *_ in [*g("DETRAS", []), *ELIMINADOS]): return "ahí hay un rótulo, un nombre, una X o un texto pegado a la persona"
+    if any(toca(a, b) for a, b in fallos) or any(toca(x["f0"], x["f1"]) for x in _apartes): return "ahí se va el color (FALLOS o APARTES)"
+    if any(toca(p["f0"], p["f0"] + p["n"]) for p in _paneles): return "pisa otro panel"
+    for c, t, d, *_ in fuentes:
+        if any(c == x[0] and x[1] < t + d and x[2] > t for x in g("TAPAR", [])) or any(c == x[0] and min(x[1])[0] < t + d and max(x[1])[0] > t for x in g("TAPAR_PERSONAS", [])):
+            return f"en ese trozo de {c} hay algo difuminado (TAPAR) y en el panel se vería: otro trozo, o en BROLL"
+    # la cabeza entera (media cara y tres cuartos a cada lado del centro) de quien habla, en cada toma que se ve al lado; dos caras parecidas, las dos
+    tomas = []; ve = []
+    for v in vs: tomas[-1].append(v) if tomas and seguida(tomas[-1][-1], v) else tomas.append([v])
+    for to in tomas:
+        a, b = max(f0, to[0]["o"]), min(f1, to[-1]["o"] + to[-1]["n"]); v = to[0]; cs = [c for c in mirar(v["clip"], (v["in"] + (a - v["o"]) * v["speed"]) / FPS, (b - a) * v["speed"] / FPS) if c["w"] >= 0.03 * AW]
+        if cara: x, y = (cara[0] * AW, cara[1] * AH) if max(cara) <= 1 else cara; cs = [c for c in sorted(cs, key=lambda c: np.hypot(c["cx"] - x, c["cy"] - y))[:1] if np.hypot(c["cx"] - x, c["cy"] - y) < 1.5 * c["w"]]
+        else: cs = [c for c in cs if c["w"] >= 0.6 * cs[0]["w"]]
+        if cara and not cs: return f"en {_mm(a)} no hay ninguna cara donde dice «cara»" + (": cambia de toma; que acabe en ese corte" if len(tomas) > 1 else "")
+        if not cs or cs[0]["cob"] < 0.85: return f"en {_mm(a)} la cara {'se ve a ratos' if cs else 'no se ve'}: si no hay cara que enseñar, va mejor en BROLL"
+        ve.append((max(min(c["x0"] - 0.75 * c["wmax"] for c in cs), 0), min(max(c["x1"] + 0.75 * c["wmax"] for c in cs), AW), (min(c["cx"] for c in cs) + max(c["cx"] for c in cs)) / 2, cs))
+    px = 2 * round(ancho * AW / 2); lados = [lado] if lado else ["izq", "der"] if np.mean([m for _, _, m, _ in ve]) >= 0.47 * AW else ["der", "izq"]      # el lado contrario a la cara: hay que correrla menos
+    for l in lados:
+        h0, h1 = (px, AW) if l == "izq" else (0, AW - px); ss = []
+        for x0, x1, m, _ in ve:      # centrada en el hueco y, si se mueve, entera todo el rato; nunca más de lo que tapa el panel
+            s = min(max((h0 + h1) / 2 - m, h0 - x0), h1 - x1); s = min(max(s, 0), px - 4) if l == "izq" else max(min(s, 0), 4 - px); ss.append(2 * round(s / 2))
+        if all(x0 + s >= h0 - 2 and x1 + s <= h1 + 2 for (x0, x1, *_), s in zip(ve, ss)): break
+    else:
+        x0, x1, _, cs = max(ve, key=lambda x: x[1] - x[0])
+        if len(cs) > 1: return f"no caben las {len(cs)} caras; di cuál: " + " · ".join(f'{{"cara": ({c["cx"]:.0f}, {c["cy"]:.0f})}}' for c in cs)
+        return f"la cara no cabe entera: con lo que se mueve ocupa el {100 * (x1 - x0) / AW:.0f} % del ancho y el hueco es el {100 - 100 * ancho:.0f} %"
+    # al lado del panel, quieto a ×1,0: si el plano venía ampliado, el salto y la entrada caen en el mismo fotograma
+    lim = [to[-1]["o"] + to[-1]["n"] for to in tomas]      # antes de cortar: cortar() acorta el plano que ya estaba
+    if vs[0].get("t") or vs[0]["z1"] > 1.001 and f0 - vs[0]["o"] >= F(0.8): cortar(f0)
+    ps = []; o = f0
+    for k, (c, t, d, *zz) in enumerate(fuentes):
+        z, cx, cy = zz[0] if zz else (None, 0.5, 0.5); n = f1 - o if k == len(fuentes) - 1 else F(d)
+        ps.append({"clip": c, "in": round(t * FPS), "n": n, "o": o, "speed": 1.0, "zoom": z or 1.0, "cx": round(cx / AW if cx > 1 else cx, 4), "cy": round(cy / AH if cy > 1 else cy, 4)}); o += n
+    p = {"f0": f0, "n": f1 - f0, "lado": l, "px": px, "ent": PANEL_ENTRA, "sal": 0, "planos": ps}
+    for v in [v for v in vid if toca(v["o"], v["o"] + v["n"])]:
+        v.update(z0=1.0, z1=1.0, t=0, panel=p, empuje=next(s for b, s in zip(lim, ss) if v["o"] < b))
+    x, y = _plano(f1 - 1), _plano(f1)      # se va con el corte si ahí hay uno que se ve; si no, deslizando en la mitad de tiempo
+    if x is y or y and seguida(x, y) and abs(x["z1"] - y["z0"]) < 0.01: p["sal"] = max(2, PANEL_ENTRA // 2)
+    _paneles.append(p); caben = [m + s for (_, _, m, _), s in zip(ve, ss)]
+    print(f"panel {_mm(f0)}, {(f1 - f0) / FPS:.1f} s, {l} ({100 * px / AW:.0f} %), {len(ps)} clip{'s' * (len(ps) > 1)}: la cara, en el {', '.join(f'{100 * (x - h0) / (h1 - h0):.0f}' for x in caben)} % de su hueco; se va {'deslizando' if p['sal'] else 'con el corte'}")
+    if f1 - f0 > F(11): print(f"AVISO PANEL: el de {_mm(f0)} dura {(f1 - f0) / FPS:.1f} s; en las refs, de 2 a 10,5")
+_mm = lambda f: f"{int(f / FPS // 60)}:{f / FPS % 60:04.1f}"
+for a, *r in PANEL:
+    o = r.pop() if isinstance(r[-1], dict) else {}; f0 = L.ancla(a); lis = [tuple(x) for x in r[0]] if isinstance(r[0], list) else None
+    if set(o) - {"lado", "ancho", "cara"} or o.get("lado", "izq") not in ("izq", "der") or not 0.2 <= o.get("ancho", PANEL_ANCHO) <= 0.45 or lis and len(r) > 1 or not lis and not 3 <= len(r) <= 4:
+        raise SystemExit(f'PANEL en {_mm(f0)}: se escribe como un BROLL, y al final, si hace falta, {{"lado": "izq" | "der", "ancho": de 0.2 a 0.45, "cara": (cx, cy)}}')
+    if not lis:
+        p = next(p for p in P if p["o"] <= f0 < p["o"] + p["n"]); lis = [(r[0], r[1], (p["o"] + p["n"] - f0) / FPS if r[2] is None else r[2], *r[3:])]
+    if por := panel(pegar(f0), min(pegar(f0 + sum(F(x[2]) for x in lis)), L.total), lis, **o): print(f"AVISO PANEL: el de {_mm(f0)} no se pone: {por}")
+_con_panel = [{"t": "panel", "titulo": "el panel al lado de la cara", "f0": p["f0"], "f1": p["f0"] + p["n"], "lado": p["lado"], "ancho": p["px"] / AW} for p in _paneles]
 # ---- ningún tramo de bruto sale dos veces (ni en el cuerpo ni dentro del tráiler) ----
 # Lucas, 2026-11-17 (alimentacion): «22:55–23:03 repites el mismo clip dos veces» y «se repite el clip de la terrapene en
 # la intro». Causa: un V(…) de acción (los grillos) y la frase de después eran el mismo trozo de bruto: el pista de T(…)
 # venía de Whisper (103 s) y la frase empezaba de verdad en 95,9 s; y un recurso que repetía el plano principal de justo
 # antes. La regla («no se repite un tramo») existía, pero nada lo medía. El tráiler sí puede repetir lo del cuerpo (sale
 # de él), pero no repetirse a sí mismo. Lo que se repita a propósito va en REPETIR_OK = [(clip, segundo)].
-_cuerpo = M.get("cuerpo", 0); _z = lambda f: "tráiler" if f < _cuerpo else "cuerpo"; _mm = lambda f: f"{int(f / FPS // 60)}:{f / FPS % 60:04.1f}"
-_us = [(v["clip"], v["in"] / FPS, (v["in"] + v["n"] * v["speed"]) / FPS, v["o"], _z(v["o"]), v["b"]) for v in vid]
+_cuerpo = M.get("cuerpo", 0); _z = lambda f: "tráiler" if f < _cuerpo else "cuerpo"; _que = lambda b: ("principal", "recurso", "panel")[b]
+_us = [(v["clip"], v["in"] / FPS, (v["in"] + v["n"] * v["speed"]) / FPS, v["o"], _z(v["o"]), v.get("b", 2)) for v in vid + de_panel(vid)]      # los de un panel no llevan «b»
 _rep = []
 for i, (c, a, b, o, z, rb) in enumerate(_us):
     for c2, a2, b2, o2, z2, rb2 in _us[i + 1:]:
         if c == c2 and z == z2 and min(b, b2) - max(a, a2) > 0.3 and not any(cc == c and max(a, a2) - 1 <= tt <= min(b, b2) + 1 for cc, tt in REPETIR_OK):
-            _rep.append(f"REPETIDO ({z}): {c} {max(a, a2):.1f}-{min(b, b2):.1f} s sale en {_mm(o)} ({'recurso' if rb else 'principal'}) y otra vez en {_mm(o2)} ({'recurso' if rb2 else 'principal'})")
+            _rep.append(f"REPETIDO ({z}): {c} {max(a, a2):.1f}-{min(b, b2):.1f} s sale en {_mm(o)} ({_que(rb)}) y otra vez en {_mm(o2)} ({_que(rb2)})")
 def _libre(c, a, b, o):
     """Tramo libre más cercano del mismo bruto, de la misma duración (para cambiar un recurso que repite): segundo o None."""
     d = b - a; usados_ = [(a2, b2) for c2, a2, b2, o2, z2, _ in _us if c2 == c and z2 == "cuerpo" and o2 != o]
@@ -633,7 +703,7 @@ def _libre(c, a, b, o):
 for r_ in _rep: print(r_)
 for c, a, b, o, z, rb in _us:
     if rb and z == "cuerpo" and any(f" {c} " in r_ and _mm(o) in r_ for r_ in _rep):
-        t = _libre(c, a, b, o); print(f"  -> el recurso de {c} en {_mm(o)} ({a:.1f} s): tramo libre más cercano en {t} s (míralo con tira.py antes de usarlo)" if t is not None else f"  -> el recurso de {c} en {_mm(o)}: no hay tramo libre cerca: otro bruto")
+        t = _libre(c, a, b, o); print(f"  -> el {_que(rb)} de {c} en {_mm(o)} ({a:.1f} s): tramo libre más cercano en {t} s (míralo con tira.py antes de usarlo)" if t is not None else f"  -> el recurso de {c} en {_mm(o)}: no hay tramo libre cerca: otro bruto")
 if _rep: parar("Hay trozos de bruto que salen dos veces: cambia el recurso, recorta el V(…) o la frase en edl.py, o, si es a propósito, REPETIR_OK en plan.py")
 # ---- cada clip de recurso, una sola vez (estilo documental: UN_CLIP_UNA_VEZ; Lucas, 2026-12-03) ----
 # «que no se repitan vídeos de stock o planos durante el vídeo, es mejor que haya variedad». REPETIDO solo mira el mismo
@@ -641,7 +711,7 @@ if _rep: parar("Hay trozos de bruto que salen dos veces: cambia el recurso, reco
 # tráiler no cuenta (sale del cuerpo). Lo inevitable: REPETIR_CLIP_OK = [("clip", "por qué")] en plan.py.
 if ajuste("UN_CLIP_UNA_VEZ", False):
     _okc = {c for c, *_ in g("REPETIR_CLIP_OK", [])}; _veces = {}
-    for v in sorted((v for v in vid if v["b"] and _z(v["o"]) == "cuerpo"), key=lambda v: v["o"]):
+    for v in sorted((v for v in vid + de_panel(vid) if v.get("b", 1) and _z(v["o"]) == "cuerpo"), key=lambda v: v["o"]):
         ap = _veces.setdefault(v["clip"], [])
         if ap and v["o"] - ap[-1][1] <= F(0.5): ap[-1][1] = v["o"] + v["n"]
         else: ap.append([v["o"], v["o"] + v["n"]])
@@ -726,7 +796,8 @@ for i, e in enumerate(esp):
     else: print(f"AVISO: dato {'en un tramo tranquilo' if quieto(v) else 'sin cara'}, va abajo al centro:", e["grande"])
     items.append({"t": "dato", "f0": v["o"] + F(0.08), "f1": pl[-1]["o"] + pl[-1]["n"], "grande": e["grande"], "peq": e["peq"], "x": round(x, 3), "y": y, "mw": round(mw, 3)})
 for a, d, txt, *op in GOLPES:      # (ancla, segundos, "TEXTO"[, {"y": 0.62}]): y = altura de la base si abajo tapa lo que se enseña
-    f0 = L.ancla(a); items.append({"t": "golpe", "f0": f0, "f1": f0 + F(d), "txt": txt, **(op[0] if op else {})})
+    f0 = L.ancla(a); al = next((p for p in _con_panel if p["f0"] <= f0 < p["f1"]), None)      # con un panel, centrado en lo que queda libre
+    items.append({"t": "golpe", "f0": f0, "f1": f0 + F(d), "txt": txt, **({"x": round((1 + (al["ancho"] if al["lado"] == "izq" else -al["ancho"])) / 2, 3)} if al else {}), **(op[0] if op else {})})
 for a, ret, d, txt in NOTAS:
     f0 = L.ancla(a) + F(ret); items.append({"t": "nota", "f0": f0, "f1": f0 + F(d), "txt": txt})
 # ---- kit de intros (Intro.tsx): solo si el plan.py los pide ----
@@ -743,6 +814,7 @@ def _cara_en(fr):
     v = next((v for v in vid if v["o"] <= fr < v["o"] + v["n"] and not v.get("b")), None)
     if not v: return None
     w, h, cxr, cyr = encuadre(v["z1"], v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5))
+    if v.get("panel"): cxr -= v["empuje"] * avance(v["panel"], fr - v["panel"]["f0"])      # al lado de un panel, el plano está corrido
     if v.get("cx") is not None:
         c = _CARAS.en(v["clip"], v["in"] + int((fr - v["o"]) * v.get("speed", 1)), 5)
         return (v["cx"] * v["z1"] - cxr) / AW, (v["cy"] * v["z1"] - cyr) / AH, ((c["w"] if c else AW * 0.08) * v["z1"]) / AW
@@ -899,7 +971,7 @@ for it in items: it.pop("_min", None); it.pop("_tope", None)
 # «suscribiros» y el texto, de la frase de justo después: los dos caen abajo en el centro. Ningún texto ni gráfico comparte
 # tiempo con el botón: el texto va a la repetición de su frase o a la siguiente, después del botón (o el botón a otra
 # frase). No se renderiza con un choque.
-_choques = [(b, it) for b in items if b["t"] in ("boton", "suscribe") for it in items
+_choques = [(b, it) for b in items if b["t"] in ("boton", "suscribe") for it in items + _con_panel
             if it is not b and it["t"] not in ("boton", "suscribe") and it["f0"] < b["f1"] and it["f1"] > b["f0"]]
 for b, it in _choques:
     txt = " ".join(str(it.get(k, "")) for k in ("txt", "grande", "titulo", "sub") if it.get(k)) or it["t"]
@@ -919,7 +991,8 @@ for b in [it for it in items if it["t"] in ("boton", "suscribe")]:
 # (comun.caja_texto: dónde cae cada uno). La tarjeta de capítulo y el rótulo de la especie de su primera frase eran el
 # caso típico: el rótulo se cuelga de DESPUÉS de la tarjeta (su f1 + 0,3 s: la siguiente vez que se nombra, o con un
 # desplazamiento), o se sube con "y" / va a un lado con "lado".
-_vis = [it for it in items if it["t"] not in ("boton", "suscribe")]
+_vis = [it for it in items + _con_panel if it["t"] not in ("boton", "suscribe")]      # a la columna de un panel tampoco le cae nada encima
+_sin_caja = lambda x, y: x["t"] == "panel" and y["t"] not in ("oscurecer", "destello") and not caja_texto(y)      # las letras de motion y otros gráficos sin sitio conocido: con un panel, o uno u otro
 _pis = []
 for i, x in enumerate(_vis):
     for y in _vis[i + 1:]:
@@ -929,7 +1002,7 @@ for i, x in enumerate(_vis):
         # los rótulos con flecha se mueven: se comparan instante a instante (5 muestras del tiempo en que coinciden)
         a0, a1 = max(x["f0"], y["f0"]), min(x["f1"], y["f1"])
         _ms = [a0 + (a1 - a0) * k // 4 for k in range(5)] if "trk" in (x["t"], y["t"]) else [None]
-        if max(cruce(caja_texto(x, m), caja_texto(y, m)) for m in _ms) > 0.0015:
+        if max(cruce(caja_texto(x, m), caja_texto(y, m)) for m in _ms) > 0.0015 or _sin_caja(x, y) or _sin_caja(y, x):
             nom = lambda it: (" ".join(str(it.get(k, "")) for k in ("txt", "grande", "titulo") if it.get(k)) or it["t"])[:30]
             _pis.append(f"PISA: «{nom(x)}» ({x['t']}, {x['f0'] / FPS:.1f}-{x['f1'] / FPS:.1f} s) y «{nom(y)}» ({y['t']}, {y['f0'] / FPS:.1f}-{y['f1'] / FPS:.1f} s) a la vez y en el mismo sitio")
 for p_ in _pis: print(p_)
@@ -957,13 +1030,13 @@ json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CRE
 _creep = ajuste("CREEP", 0)
 if _creep:
     for v in vid:
-        if v.get("quieto") or v.get("reac") or bajo_contador(v["o"], v["o"] + v["n"]): continue      # en tarjeta o pantalla partida, quieto; el golpe de REACCIONES y lo que va bajo un contador que salta, a escala fija
+        if v.get("quieto") or v.get("reac") or v.get("panel") or bajo_contador(v["o"], v["o"] + v["n"]): continue      # en tarjeta, en pantalla partida o al lado de un panel, quieto; el golpe de REACCIONES y lo que va bajo un contador que salta, a escala fija
         if any(x < v["o"] + v["n"] and y > v["o"] for x, y in _con_nombre): continue      # el nombre va clavado a la cabeza
         if not v.get("b") and not v.get("t") and not v.get("anim") and v["z0"] == v["z1"] and v["n"] > F(0.8):
             v["anim"] = {"tipo": "rampa", "desde": 0, "hasta": v["n"], "vel": _creep}
 # ---- tramos de render: ~24 s o 12 planos, sin partir ningún gráfico ----
 tramos = []; cur = []
-libre = lambda fin: not any(r[0] < fin < r[1] for r in rangos)
+libre = lambda fin: not any(a < fin < b for a, b in rangos + [(x["f0"], x["f1"]) for x in _con_panel])
 for v in vid:
     cur.append(v); fin = v["o"] + v["n"]
     if (fin - cur[0]["o"] >= F(24) or len(cur) >= 12) and libre(fin): tramos.append(cur); cur = []

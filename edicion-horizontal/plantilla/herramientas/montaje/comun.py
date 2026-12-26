@@ -410,6 +410,11 @@ def video():
     return [v for t in json.load(open(f"{TRABAJO}/video.json"))["tramos"] for v in t]
 
 
+def de_panel(vid):
+    """Los clips que salen en los paneles al lado de la cara (PANEL), una vez cada uno: van dentro de los planos que tienen debajo."""
+    return [q for p in {v["panel"]["f0"]: v["panel"] for v in vid if v.get("panel")}.values() for q in p["planos"]]
+
+
 # ---- Dónde cae cada gráfico en pantalla (para que dos textos no se pisen y para la hoja de textos) ----
 # Lucas, 2026-11-17 (alimentacion): «en el punto 2/7 se solapan dos textos, esto no puede pasar nunca» y «vuelven a
 # sobreponerse textos, NO PUEDE PASAR». Causa: la tarjeta de capítulo (abajo a la izquierda, 3 s) y el rótulo de la
@@ -455,6 +460,7 @@ def caja_texto(it, f=None):
     # (un golpe GRANDE, con "alto", no usa la caja fija del creador: su tamaño es otro; banco de pruebas 2026-11-24)
     if cj and not (t == "golpe" and it.get("alto")): return [tuple(cj[it.get("lado", "der")] if isinstance(cj, dict) else cj)]
     if t in ("titulo", "mapa", "cartela_dia") or (t == "maquina" and it.get("fondo") != "ninguno"): return [(0.0, 0.0, 1.0, 1.0)]
+    if t == "panel": return [(0.0, 0.0, it["ancho"], 1.0) if it["lado"] == "izq" else (1 - it["ancho"], 0.0, 1.0, 1.0)]      # no es un gráfico (paso4): solo para que nada le caiga encima
     if t in ("oscurecer", "destello") or t.startswith("m_"): return []      # m_*: estilo motion, cada bloque se compone entero y se revisa con ver.py (motion.md § 8)
     if t == "marcador":          # Juego.tsx Marcador (MrBeast): bloque centrado a 2 % del lateral y 3 % de arriba/abajo
         fs = it.get("alto", 0.097); n = max(len(f"{it.get('prefijo', '')}{x}{it.get('sufijo', '')}") for x in [val for _, val in it.get("valores", [])] or [it.get("hasta", "")])

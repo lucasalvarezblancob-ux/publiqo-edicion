@@ -6,7 +6,7 @@ ver.py --lienzo [F F]: estilo motion, antes de renderizar. Pinta los gráficos d
 segundo, y dice qué tramos dejan el lienzo casi vacío (motion_plan.py LIENZO). No necesita el montaje limpio."""
 import glob, json, os, re, shutil, subprocess, sys
 from comun import ALTO, ANCHO, COMP, ESTUDIO, FPS, SLUG, TRABAJO, fuente, video
-from dinamica import CARA_Y, al_lienzo, color, encuadre
+from dinamica import CARA_Y, al_lienzo, color, con_panel, encuadre
 
 os.makedirs(f"{TRABAJO}/still", exist_ok=True); NPX = shutil.which("npx") or "npx"; _CJ = f"{ESTUDIO}/src/videos/{SLUG}/capas.json"
 GL = ["--gl=angle"] if os.name == "nt" or (os.path.exists(_CJ) and '"m_3d"' in open(_CJ, encoding="utf-8").read()) else []      # la escena 3D (m_3d) pide la GPU también en macOS
@@ -54,6 +54,7 @@ for arg in sys.argv[1:]:
     png = os.path.abspath(f"{TRABAJO}/still/s{F_}.png"); sal = f"{TRABAJO}/still/v{F_}.jpg"
     ent, pre = fuente(v["clip"], t); base = ["ffmpeg", "-nostdin", "-v", "error", "-y", *ent]
     pre += color(v, k)          # el fail (FALLOS) y el aparte (APARTES), sin color, como en el render
+    mas, cad = con_panel(v, k, f"[0:v]{pre}{al_lienzo(v)}scale={w}:{h},crop={ANCHO}:{ALTO}:{x}:{y}"); base += mas
     capa = any(a <= F_ < b for a, b in rangos)
     if capa:
         if os.path.exists(png): os.remove(png)
@@ -62,8 +63,8 @@ for arg in sys.argv[1:]:
         except subprocess.TimeoutExpired: r = None; print("AVISO: Remotion lleva 4 min sin sacar el fotograma: colgado (¿una fuente que no carga? quita los gráficos del creador para acotarlo)")
         if not os.path.exists(png): print("AVISO: Remotion no ha sacado la capa; va sin gráficos.", ((r.stderr or r.stdout)[-300:] if r else "")); capa = False
     if capa:
-        fc = f"[0:v]{pre}{al_lienzo(v)}scale={w}:{h},crop={ANCHO}:{ALTO}:{x}:{y},scale={ANCHO // 2}:{ALTO // 2}[b];[b][1:v]overlay"
+        fc = f"{cad},scale={ANCHO // 2}:{ALTO // 2}[b];[b][{2 if mas else 1}:v]overlay"
         subprocess.run([*base, "-i", png, "-filter_complex", fc, "-frames:v", "1", "-q:v", "3", sal], check=True)
     else:
-        subprocess.run([*base, "-vf", f"{pre}{al_lienzo(v)}scale={w}:{h},crop={ANCHO}:{ALTO}:{x}:{y},scale={ANCHO // 2}:{ALTO // 2}", "-frames:v", "1", "-q:v", "3", sal], check=True)
-    print(F_, v["clip"], f"{t:.2f} s del bruto", "x", round(z, 3), "recurso" if v["b"] else "", "->", sal)
+        subprocess.run([*base, "-filter_complex", f"{cad},scale={ANCHO // 2}:{ALTO // 2}", "-frames:v", "1", "-q:v", "3", sal], check=True)
+    print(F_, v["clip"], f"{t:.2f} s del bruto", "x", round(z, 3), "recurso" if v["b"] else "con panel" if mas else "", "->", sal)

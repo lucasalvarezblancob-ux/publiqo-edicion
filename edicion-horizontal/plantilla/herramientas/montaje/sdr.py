@@ -24,7 +24,7 @@ Uso (desde out/<slug>/, después de paso3_plan.py):
     sdr.py lista      solo dice qué falta
 Es reanudable y, si cambia el plan, solo hace los trozos nuevos. Las copias que ya no usa nadie no se borran solas."""
 import math, os, subprocess, sys, time
-from comun import FPS, LIBPLACEBO, TRABAJO, _cl, bruto, lut_efectivo, necesita_copia, receta, revelado, segmentos, video
+from comun import FPS, LIBPLACEBO, TRABAJO, _cl, bruto, de_panel, lut_efectivo, necesita_copia, receta, revelado, segmentos, video
 
 MARGEN = FPS                 # 1 s por cada lado: los retoques pequeños del plan no obligan a convertir otra vez
 TROZO = 45 * FPS             # una copia no pasa de ~45 s de bruto (salvo un plano acelerado más largo): cada ffmpeg dura poco
@@ -42,8 +42,8 @@ def frames_bruto(clip):
 
 def pendientes():
     """[(clip, a, b, lento)]: trozos por convertir. Cada plano del montaje queda ENTERO dentro de una sola copia."""
-    nec = {}
-    for v in video():
+    nec = {}; vid = video()
+    for v in vid + de_panel(vid):
         if necesita_copia(v["clip"]): nec.setdefault(v["clip"], []).append((v["in"], v["in"] + math.ceil(v["n"] * v["speed"]) + 2, v["speed"]))
     out = []
     for clip, rs in nec.items():

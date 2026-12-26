@@ -13,7 +13,7 @@ Brutos HDR (iPhone): `tramos` hace antes, solo, la copia SDR de los trozos que s
 import glob, json, os, shutil, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from comun import COMP, ESTUDIO, FPS, SLUG, TRABAJO, filtro_look, fuente, look_efectivo
-from dinamica import color, filtro_zoom
+from dinamica import avance_ff, color, columna, empuje, filtro_zoom
 
 V = json.load(open(f"{TRABAJO}/video.json")); OUT = os.path.abspath(TRABAJO); LOOK = filtro_look()
 os.makedirs(f"{TRABAJO}/capas", exist_ok=True); os.makedirs(f"{TRABAJO}/tramos", exist_ok=True)
@@ -103,10 +103,18 @@ def tramo(i, enc, sin_capas=False):
             P = json.load(open(pj + ".json")); m = len(tr) + len(parches); parches.append(pj + ".mov")
             f = (f"[{m}:v]setpts=PTS-STARTPTS,scale=out_color_matrix=bt709:out_range=limited,format=yuva420p[p{j}_{q}];" + f[:-1] +
                  f"[r{j}_{q}];[r{j}_{q}][p{j}_{q}]overlay=x={P['x']}:y={P['y']}:eof_action=pass,")
-        f += color(v) + filtro_zoom(v)      # color: solo en un fail (FALLOS) o en un aparte (APARTES)
+        f += color(v) + filtro_zoom(v) + empuje(v)      # color: solo en un fail (FALLOS) o en un aparte (APARTES); empuje: solo con un PANEL al lado
         f += f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={v['n']},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{j}]"; fc.append(f)
     for p in parches: cmd += ["-i", p]
     fc.append("".join(f"[v{j}]" for j in range(len(tr))) + f"concat=n={len(tr)}:v=1:a=0[b0]"); n = len(tr) + len(parches); k = 0
+    # panel al lado de la cara (PANEL): sus clips seguidos en una columna que entra y se va; debajo, el plano ya se ha corrido (dinamica.empuje)
+    for p in {v["panel"]["f0"]: v["panel"] for v in tr if v.get("panel")}.values():
+        for j, q in enumerate(p["planos"]):
+            ent, _ = fuente(q["clip"], q["in"] / FPS, q["n"] / FPS, exigir=True); cmd += [*ent[:-2], "-t", f"{q['n'] / FPS + 0.5:.3f}", *ent[-2:]]
+            fc.append(f"[{n + j}:v]setpts=PTS-STARTPTS,fps={FPS}," + (LOOK + "," if LOOK else "") + columna(q, p["px"]) + f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={q['n']},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[q{k}_{j}]")
+        a = p["f0"] - T0; A = avance_ff(p, f"(round(t*{FPS})-{a})"); x = f"{p['px']}*({A}-1)" if p["lado"] == "izq" else f"W-{p['px']}*{A}"
+        fc.append("".join(f"[q{k}_{j}]" for j in range(len(p["planos"]))) + f"concat=n={len(p['planos'])}:v=1:a=0,settb=AVTB,setpts=PTS+({a}-0.3)/{FPS}/TB[q{k}];"
+                  f"[b{k}][q{k}]overlay=x='{x}':y=0:enable='between(n,{a},{a + p['n'] - 1})':eof_action=repeat[b{k + 1}]"); n += len(p["planos"]); k += 1
     for a, b in ([] if sin_capas else V["rangos"]):
         if a >= T0 and b <= T1:
             cmd += ["-i", f"{TRABAJO}/capas/c{a}.mov"]
