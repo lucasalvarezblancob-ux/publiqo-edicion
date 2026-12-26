@@ -44,6 +44,8 @@ SUENA = []           # [((A, "de lo que se habla", -1),)]   sin dB: −12 con vo
 TRK = []             # coordenadas: rejilla.py CLIP t (píxeles del lienzo). Varias cosas que se nombran: un TRK por cosa, cada uno en su segundo
 #   (…, "NOMBRE", "", "der", {"cabeza": True}): el NOMBRE de una persona, sobre su cabeza y sin flecha. La caja, la de su cara. 1–3 s, la primera
 #   vez que sale y hasta el corte. Solo nombres que se dicen o que da el creador. Después, siempre, hoja_seguimiento.py
+#   (…, "en serio?", "", "der", {"cabeza": True, "dice": True}): lo que esa persona CALLA, 1–3 palabras en minúsculas, 0,5–1,5 s. Mejor con un golpe de
+#   REACCIONES a la vez. PROPUESTA: la aprueba el creador. Nunca una burla ni en un momento serio
 DETALLE = set()      # rótulos de TRK ("GRANDE") tras los que se cierra x1,6 sobre el sujeto; solo si has comprobado que el seguimiento aguanta
 
 # ---- Fails (se cae la cámara, se va la luz): blanco y negro y voz algo saturada hasta que se recupera. Con criterio: 1-2 por vídeo.

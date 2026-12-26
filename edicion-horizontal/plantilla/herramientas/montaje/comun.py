@@ -117,13 +117,13 @@ def marca():
 
 
 _MEDIDAS = {}
-def familia_titulos():
-    """La familia de los títulos/golpes/cifras que pintará Remotion: la de la marca (o G008) o, si no, la de marca.ts."""
-    f = (marca().get("fuentes") or {}).get("titulos")
+def familia_titulos(cual="titulos", const="F_ANCHA"):
+    """La familia de los títulos/golpes/cifras que pintará Remotion: la de la marca (o G008) o, si no, la de marca.ts. La de los textos: ("textos", "F_TXT")."""
+    f = (marca().get("fuentes") or {}).get(cual)
     if isinstance(f, dict): f = f.get("familia")
     if f: return f
     try:
-        m = re.search(r"F_ANCHA\s*=\s*load(\w+)\(", open(f"{ESTUDIO}/src/comun/marca.ts", encoding="utf-8").read())
+        m = re.search(const + r"\s*=\s*load(\w+)\(", open(f"{ESTUDIO}/src/comun/marca.ts", encoding="utf-8").read())
         return re.sub(r"(?<!^)([A-Z])", r" \1", m.group(1)) if m else None
     except OSError: return None
 
@@ -446,8 +446,12 @@ def letra_peq(txt, antes, ancho):
     return max(ALTO * antes, min(ALTO * TEXTO_MIN, ancho / (max(len(txt), 2) * 0.66)))
 
 
-def caja_nombre(txt):
-    """(ancho, alto) en px del nombre sobre la cabeza (TRK con {"cabeza": True}; Graficos.tsx Nombre): la letra mínima de G014."""
+def caja_nombre(txt, dice=False):
+    """(ancho, alto) en px del nombre sobre la cabeza (TRK con {"cabeza": True}; Graficos.tsx Nombre): la letra mínima de G014.
+    Con `dice`, la réplica: la letra de las notas al 8 % del alto (en 7 de Rubén Holgado, del 5,7 al 20,8 %, mediana 10,8), menos si es larga."""
+    if dice:
+        fs = max(0.055 * ALTO, min(0.08 * ALTO, 0.32 * ANCHO / (max(len(txt), 2) * 0.6))); w = ancho_real(txt, fs, familia_titulos("textos", "F_TXT"), 600)
+        return (w if w is not None else max(len(txt), 2) * fs * 0.6) + 4 * 0.004 * ALTO, fs + 2 * 0.004 * ALTO
     fs = letra_peq(txt, 0.04, ANCHO * 0.3); w = ancho_real(txt, fs)
     return (w if w is not None else max(len(txt), 2) * fs * 0.82) + 4 * 0.004 * ALTO, fs * 0.8 + 2 * 0.004 * ALTO
 
@@ -533,7 +537,7 @@ def caja_texto(it, f=None):
         fs = min(0.22 * H, W * it.get("mw", 0.4) / (max(len(s("grande")), 2) * 0.82)); fp = letra_peq(s("peq"), 0.04, W * it.get("mw", 0.4)); w = max(len(s("grande")) * fs * 0.9, len(s("peq")) * fp * 0.6) * 1.15; h = fs + fp + 0.02 * H
         x, y = dentro(it.get("x", 0.5) * W, w / 2), it.get("y", 0.74) * H; return [((x - w / 2) / W, (y - h / 2) / H, (x + w / 2) / W, (y + h / 2) / H)]
     if t == "trk" and it.get("en"):      # el nombre sobre la cabeza: su centro ya viene de paso3
-        en = it["en"]; w, h = caja_nombre(s("grande"))
+        en = it["en"]; w, h = caja_nombre(s("grande"), it.get("dice"))
         return [((x - w / 2) / W, (y - h / 2) / H, (x + w / 2) / W, (y + h / 2) / H) for x, y in ([en[min(max(f - it["f0"], 0), len(en) - 1)]] if f is not None else (en[0], en[len(en) // 2], en[-1]))]
     if t == "trk":
         pos = it.get("pos") or []; out = []

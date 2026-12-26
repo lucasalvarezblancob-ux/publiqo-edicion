@@ -5,6 +5,9 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
             con {"cabeza": True} al final, el NOMBRE de una persona sobre su cabeza, sin flecha: la sigue, entra de golpe y se va con el
             corte. 1–3 s, solo la primera vez que sale y solo si el nombre se dice en el vídeo o lo da el creador. Si encima no cabe o tapa
             otra cara, va al lado; si tampoco, no se pone y se dice. No cambia ningún corte ni zoom. Siempre, hoja_seguimiento.py
+            con {"cabeza": True, "dice": True}, lo que esa persona CALLA («en serio?», «yo no»): 1–3 palabras en minúsculas, blancas y con la letra
+            de NOTAS, 0,5–1,5 s, de corte a corte. Mejor con el golpe de REACCIONES a esa cara en el mismo sitio. Dos caras seguidas con dos
+            réplicas son un diálogo. Pone palabras en boca de alguien: PROPUESTA que valida el creador, nunca una burla ni en un momento serio
   DETALLE   rótulos tras los que se cierra al sujeto  DATOS     cifra junto a la cara
   MAPAS     mapa a pantalla completa                 GOLPES    palabra-golpe grande abajo
   SUBS      subtítulos (solo donde se oye mal)       NOTAS     comentario del editor
@@ -69,7 +72,7 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
   PROPIOS   gráficos PROPIOS del creador (su mascota, su logo…): [(ancla, segundos, "tipo", {datos})]; los pinta
             estudio/src/personal/<creador>/ y se documentan en personal/<creador>/recursos.md
 Los cortes de escala los pone dinamica.py. Al final imprime el ritmo (mediana de plano, cortes/min) y los avisos."""
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 import numpy as np, cv2
 from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, MARGEN, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_nombre, caja_texto, cruce, de_panel, fuera, marca, medidas, palabras, texto_dicho
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
@@ -240,30 +243,31 @@ def seguir_cabeza(c, t0, t1, caja):
     return {"cara": cara, "otras": otras, "vista": vista, "hueco": hueco}
 
 
-def nombre(c, t0, n, caja, txt, lado, enc, k0=0):
+def nombre(c, t0, n, caja, txt, lado, enc, k0=0, dice=False):
     """{"pos": la cara, "en": el centro del nombre} por fotograma, en px de pantalla; None si no hay sitio, y dice por qué. enc: (zoom, x, y) del
-    plano en cada fotograma, desde el k0 del tramo. Un solo sitio para todo el rato (que no salte): encima; si no, al lado pedido; si no, al otro."""
+    plano en cada fotograma, desde el k0 del tramo. Un solo sitio para todo el rato (que no salte): encima; si no, al lado pedido; si no, al otro.
+    dice: es una réplica, no un nombre (la letra es otra)."""
     k = f"{c} {t0:.3f} {n} {caja}"
     if k not in _nombres: _nombres[k] = seguir_cabeza(c, t0, t0 + n / FPS, caja); json.dump(_nombres, open(_f_nom, "w"))      # leer el bruto 4K tarda: una vez
     s = _nombres[k]; C = np.array(s["cara"])[k0:k0 + len(enc)]; n = len(C); t0 += k0 / FPS; z, x0, y0 = np.array(enc, float)[:n].T
     X, Y, A, H = C.T * z - np.array([x0, y0, 0 * z, 0 * z]); otras = [[np.array(r) * e[0] - [e[1], e[2], e[1], e[2]] for r in o] for o, e in zip(s["otras"][k0:], enc)]
-    m, a = np.array(caja_nombre(txt)) / 2; aire = 0.02 * AH      # media caja del nombre
+    m, a = np.array(caja_nombre(txt, dice)) / 2; aire = 0.02 * AH; aviso, que = ("AVISO RÉPLICA", "la réplica") if dice else ("AVISO NOMBRE", "el nombre")      # media caja del nombre
     sitios = {"encima": (np.clip(X, AW * MARGEN + m, AW * (1 - MARGEN) - m), np.maximum(Y - 0.75 * H - aire - a, 0.03 * AH + a))}      # 0,75: media cara y el pelo
     for l in ("izq", "der") if lado == "izq" else ("der", "izq"): sitios[l] = (X + (-1 if l == "izq" else 1) * (0.75 * A + aire + m), Y - 0.15 * H)
     def falla(i, cx, cy):
         aparte = lambda r: np.hypot(max(r[0] - cx - m, cx - m - r[2], 0), max(r[1] - cy - a, cy - a - r[3], 0))      # del nombre a esa cara; 0 = la pisa
         suya = aparte((X[i] - A[i] / 2, Y[i] - H[i] / 2, X[i] + A[i] / 2, Y[i] + H[i] / 2)); ajena = min(map(aparte, otras[i]), default=AW)
         if not (0 < X[i] < AW and 0 < Y[i] < AH) or cx - m < 0.02 * AW or cx + m > 0.98 * AW: return "se va del cuadro"
-        return "no cabe" if not suya else "tapa otra cara" if not ajena else "parece el nombre del de al lado" if ajena < 1.5 * suya else None
+        return "no cabe" if not suya else "tapa otra cara" if not ajena else f"parece {que} del de al lado" if ajena < 1.5 * suya else None
     no = []; sitio = None
     for l, (cx, cy) in sitios.items():
         mal = [(i, p) for i, p in enumerate(map(falla, range(n), cx, cy)) if p]
         if len(mal) < 3: sitio = l; break      # uno o dos fotogramas sueltos son un fallo del detector, no una cara
         no.append(f"{l} {mal[0][1]} ({t0 + mal[0][0] / FPS:.2f}–{t0 + mal[-1][0] / FPS:.2f} s de {c[-6:]})")
-    if not sitio: print(f"AVISO NOMBRE: «{txt}» no se pone: {' · '.join(no)}. Déjalo solo mientras hay sitio o elige otro momento"); return None
-    print(f"nombre {txt}: {sitio}" + (f" ({' · '.join(no)})" if no else "") + f"; cara vista el {s['vista'] * 100:.0f} %")
-    if s["vista"] < 0.6: print(f"AVISO NOMBRE: a «{txt}» no se le ve la cara: el nombre sigue lo que había en la caja. Mira su trk_N.jpg (hoja_seguimiento.py)")
-    elif s["hueco"] > 0.7: print(f"AVISO NOMBRE: a «{txt}» se le pierde la cara {s['hueco']:.1f} s seguidos: mira su trk_N.jpg (hoja_seguimiento.py)")
+    if not sitio: print(f"{aviso}: «{txt}» no se pone: {' · '.join(no)}. Déjalo solo mientras hay sitio o elige otro momento"); return None
+    print(f"{que[3:]} {txt}: {sitio}" + (f" ({' · '.join(no)})" if no else "") + f"; cara vista el {s['vista'] * 100:.0f} %")
+    if s["vista"] < 0.6: print(f"{aviso}: a «{txt}» no se le ve la cara: {que} sigue lo que había en la caja. Mira su trk_N.jpg (hoja_seguimiento.py)")
+    elif s["hueco"] > 0.7: print(f"{aviso}: a «{txt}» se le pierde la cara {s['hueco']:.1f} s seguidos: mira su trk_N.jpg (hoja_seguimiento.py)")
     return {"pos": np.stack([X, Y], 1).round(1).tolist(), "en": np.stack([cx, cy], 1).round(1).tolist()}
 
 
@@ -272,8 +276,9 @@ items = []; esp = []; TRK_PRINCIPAL = []   # TRK de 7 campos: se comprueban DESP
 # con {"cabeza": True} detrás de todo, el nombre sobre la cabeza: la caja es la de su cara (centro y medio ancho); «pequeño» no se usa
 _trk = [(t[:-1], t[-1]) if isinstance(t[-1], dict) else (t, {}) for t in TRK]
 for t, op in _trk:
-    if set(op) - {"cabeza"} or op.get("cabeza") and t[5]: raise SystemExit(f'TRK «{t[4]}»: la única opción es {{"cabeza": True}}, y con ella solo va el nombre (el texto pequeño, "")')
-_dos = [t[4] for t, op in _trk if op.get("cabeza")]
+    if set(op) - {"cabeza", "dice"} or op.get("dice") and not op.get("cabeza") or op.get("cabeza") and t[5]: raise SystemExit(f'TRK «{t[4]}»: las opciones son {{"cabeza": True}} (su nombre) y {{"cabeza": True, "dice": True}} (lo que calla), y con ellas solo va ese texto (el pequeño, "")')
+    if op.get("dice") and len(re.findall(r"\w+", t[4])) > 3: print(f"AVISO RÉPLICA: «{t[4]}» tiene más de 3 palabras: en un segundo no se lee")
+_dos = [t[4] for t, op in _trk if op.get("cabeza") and not op.get("dice")]
 for x in sorted({x for x in _dos if _dos.count(x) > 1}): print(f"AVISO NOMBRE: «{x}» sale {_dos.count(x)} veces: solo va la primera vez que se ve a esa persona")
 TRK_REC = [(*t, op) for t, op in _trk if len(t) == 8]; NOMBRES = []      # con ancla: van sobre un plano de RECURSO (se colocan después de BROLL)
 for c, t0, t1, caja, grande, peq, lado, op in [(*t, op) for t, op in _trk if len(t) == 7]:
@@ -281,7 +286,7 @@ for c, t0, t1, caja, grande, peq, lado, op in [(*t, op) for t, op in _trk if len
     assert p is p1, f"rótulo con seguimiento cruza un corte: {c} {t0}-{t1}"
     if op.get("cabeza"):
         n = round((t1 - t0) * FPS); fin = p["o"] + p["n"] - o0; n = fin if abs(fin - n) <= F(0.32) else n      # se va CON el corte, no unos fotogramas antes
-        NOMBRES.append((o0, n, c, t0, caja, grande, lado))
+        NOMBRES.append((o0, n, c, t0, caja, grande, lado, op.get("dice", False)))
         continue
     resto = (p["o"] + p["n"] - o1) / FPS; extra = min(2.6, resto - 0.4) if resto > 1.6 else 0     # zoom al detalle después del rótulo
     if grande not in DETALLE: extra = 0      # solo donde se ha comprobado a ojo que el seguimiento aguanta
@@ -536,7 +541,7 @@ for c, t0, t1, caja, grande, peq, lado, a, op in TRK_REC:
     dt = (v["in"] + o0 - v["o"]) / FPS - t0
     if abs(dt) > 0.06: raise SystemExit(f"rótulo {grande}: en el frame {o0} el recurso enseña el segundo {t0 + dt:.2f} de {c}, no el {t0}")
     z = v["z0"]; w, h, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5))
-    if op.get("cabeza"): NOMBRES.append((o0, n, c, t0, caja, grande, lado)); continue
+    if op.get("cabeza"): NOMBRES.append((o0, n, c, t0, caja, grande, lado, op.get("dice", False))); continue
     pos = [[round(px * z - x, 1), round(py * z - y, 1)] for px, py in seguir(c, t0, t1, caja)][:n]
     items.append({"t": "trk", "f0": o0, "f1": o0 + n, "pos": pos, "grande": grande, "peq": peq, "lado": lado})
     print("seguimiento sobre recurso", grande, round(o0 / FPS, 1), "s; en pantalla", np.array(pos)[[0, -1]].round().tolist())
@@ -561,17 +566,23 @@ for it, e, c, t0, caja in TRK_PRINCIPAL:
 
 # ---- los nombres sobre la cabeza, con el encuadre que YA tiene cada plano: poner un nombre no cambia ni un corte ni un zoom ----
 # (la flecha deja su plano a ×1,0 desde 0,4 s antes: en el nombre se veía como un salto a media frase; casa-creadores, 2:27,5)
-_con_nombre = []
-for o0, n, c, t0, caja, txt, lado in NOMBRES:
+_con_nombre = []; _dicen = []
+for o0, n, c, t0, caja, txt, lado, dice in NOMBRES:
     enc = []
+    if dice:      # una réplica vive en UN plano, casi siempre el del golpe a esa cara: el que más enseña y, a unos fotogramas de sus bordes, de corte a corte
+        v = max((v for v in vid if v["o"] < o0 + n and v["o"] + v["n"] > o0), key=lambda v: (v["clip"] == c, min(v["o"] + v["n"], o0 + n) - max(v["o"], o0))); x, y = max(v["o"], o0), min(v["o"] + v["n"], o0 + n)
+        x = v["o"] if x - v["o"] <= F(0.2) else x; y = v["o"] + v["n"] if v["o"] + v["n"] - y <= F(0.32) else y; t0 += (x - o0) / FPS if x < o0 else 0; o0 = min(x, o0); n = y - o0
+        if any(p < y and q > x for p, q in _tranq): print(f"AVISO RÉPLICA: «{txt}» no se pone: va en un tramo tranquilo"); continue
     for f in range(o0, o0 + n):
         v = _plano(f); k = f - v["o"]; z = v["z1"] + (v["z0"] - v["z1"]) * max(0, 1 - k / v["t"]) ** 3 if v.get("t") else v["z0"]
         ve = v["clip"] == c and abs((v["in"] + k * v["speed"]) / FPS - t0 - (f - o0) / FPS) < 0.06 and (v.get("t") or v["z0"] == v["z1"]) and not v.get("anim") and "entero" not in v
         enc.append((z, *encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5 if v["b"] else CARA_Y))[2:]) if ve else None)
-    a = next((i for i in range(n) if enc[i]), n); b = next((i for i in range(a, n) if not enc[i]), n)
-    if b - a < n: print(f"AVISO NOMBRE: «{txt}» ({c} {t0} s) solo se ve {(b - a) / FPS:.1f} s de {n / FPS:.1f}: lo tapa un recurso o hay un vaivén" + ("" if b - a >= F(0.8) else ". No se pone: menos de 0,8 s no se lee"))
-    s = nombre(c, t0, n, caja, txt, lado, enc[a:b], a) if b - a >= F(0.8) else None
-    if s: items.append({"t": "trk", "f0": o0 + a, "f1": o0 + b, "grande": txt, "peq": "", "lado": lado, **s}); _con_nombre.append((o0 + a, o0 + b))
+    a = next((i for i in range(x - o0 if dice else 0, n) if enc[i]), n); b = next((i for i in range(a, n) if not enc[i]), n); corta = 0.5 if dice else 0.8
+    if b - a < n: print(f"AVISO {'RÉPLICA' if dice else 'NOMBRE'}: «{txt}» ({c} {t0} s) solo se ve {(b - a) / FPS:.1f} s de {n / FPS:.1f}: lo tapa un recurso o hay un vaivén" + ("" if b - a >= F(corta) else f". No se pone: menos de {corta:g} s no se lee".replace("0.", "0,")))
+    elif n < F(corta): print(f"AVISO {'RÉPLICA' if dice else 'NOMBRE'}: «{txt}» no se pone: dura {n / FPS:.1f} s y en menos de {corta:g} no se lee")
+    s = nombre(c, t0, n, caja, txt, lado, enc[a:b], a, dice) if b - a >= F(corta) else None
+    if s: items.append({"t": "trk", "f0": o0 + a, "f1": o0 + b, "grande": txt, "peq": "", "lado": lado, **({"dice": True} if dice else {}), **s}); _con_nombre.append((o0 + a, o0 + b))
+    if s and dice: _dicen.append((o0 + a, b - a, txt))
 
 # ---- fails: el tramo en blanco y negro (y la voz saturada en paso5_audio.py) ----
 # Lucas, 2026-11-17 (alimentacion, 20:08): «se baja la cámara, puedes poner en blanco y negro y saturar un poco la voz porque
@@ -1070,6 +1081,7 @@ for k, (f, por) in enumerate(_reac, 1):
     if por: _no.append(f"  {_mm(f)}: {por}")
     else: _rs.append(f"{_mm(pl[0]['o'])} ×{pl[0]['z1']:g} {n / FPS:.1f} s{' sin música' if pl[0].get('calla') else ''}")
 if _reac: print(f"reacciones: {len(_rs)} de {len(_reac)} con golpe" + (f" ({' · '.join(_rs)})" if _rs else "") + (". SIN GOLPE:\n" + "\n".join(_no) if _no else ""))
+if _dicen: print("réplicas en la cabeza, PROPUESTAS que aprueba el creador: " + " · ".join(f"{_mm(f)} «{x}» {n / FPS:.1f} s" for f, n, x in sorted(_dicen)))
 for a, b in _tranq:      # los cortes que quedan son saltos a la misma escala, a la vista: si van muy seguidos, se mira en movimiento
     ve = sum(a < y["o"] < b and (x["clip"] != y["clip"] or abs(x["in"] + x["n"] * x["speed"] - y["in"]) > 1) for x, y in zip(vid, vid[1:]))
     print(f"tranquilo: {_mm(a)}–{_mm(b)}, {(b - a) / FPS:.1f} s a ×1,0; {ve} corte{'s' * (ve != 1)} a la vista" + (f", uno cada {(b - a) / FPS / ve:.1f} s" if ve else ""))

@@ -227,9 +227,13 @@ export const Seguido: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur
 
 // Nombre de una persona sobre su cabeza (TRK con {"cabeza": True}): sin flecha y sin caja, como los de Rubén Holgado y Plex. paso3_plan.py da el
 // centro del texto en cada fotograma (it.en), ya sin salirse ni tapar una cara. Entra de golpe y se va con el corte. Medida: comun.caja_nombre.
+// Con it.dice, lo que esa persona calla («en serio?»): la letra y el blanco de Nota, más grande, y entero desde el primer fotograma, que es el del corte.
 export const Nombre: React.FC<{ f: number; it: Item }> = ({ f, it }) => {
   const { height: H, width: W } = useVideoConfig();
   const [x, y] = it.en[Math.min(f, it.en.length - 1)];
+  if (it.dice) return (
+    <div style={{ position: "absolute", left: x, top: y, transform: "translate(-50%, -50%)", whiteSpace: "nowrap", fontFamily: F_TXT, fontWeight: 600, fontSize: Math.max(H * 0.055, Math.min(H * 0.08, (W * 0.32) / (Math.max(String(it.grande).length, 2) * 0.6))), lineHeight: 1, color: "white", ...contorno(H * 0.004) }}>{it.grande}</div>
+  );
   return (
     <div style={{ position: "absolute", left: x, top: y, transform: "translate(-50%, -50%) scale(" + pop(f) + ")", whiteSpace: "nowrap", fontFamily: F_ANCHA, fontWeight: 900, fontSize: letraPeq(String(it.grande), 0.04, W * 0.3, H), lineHeight: 1, color: ACENTO, ...contorno(H * 0.004) }}>{it.grande}</div>
   );
