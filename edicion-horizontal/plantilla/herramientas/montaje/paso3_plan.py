@@ -55,8 +55,9 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
   VAIVENES   zoom de vaivén sobre quien remata (Plex 2025): [(ancla, {z: 1.26, ent: 8, aguanta: 35, sal: 8})], ~1/min
   ZOOM_REMATE zoom lento hacia un remate: [(ancla_del_remate, segundos_antes, {vel: 0.04})] (+4 %/s; vuelve en el corte)
   REACCIONES golpe de zoom a la cara que CALLA (escucha, se ríe, se queda muda), sin frase y también en una pieza V: [(ancla, segundos,
-            {cx, cy, z: 1.65}?)]; 0,5–1,6 s, mudo, entra y sale por corte. cx, cy: esa cara, en px del lienzo o de 0 a 1; solo
-            hacen falta si hay varias (si faltan, paso3 dice dónde está cada una). No en un momento serio. z, como mucho 1,8
+            {cx, cy, z: 1.65, musica: True}?)]; 0,5–1,6 s, mudo, entra y sale por corte. cx, cy: esa cara, en px del lienzo o de 0 a 1; solo
+            hacen falta si hay varias (si faltan, paso3 dice dónde está cada una). No en un momento serio. z, como mucho 1,8.
+            "musica": False = la música se calla en seco en el fotograma en que entra y vuelve en el que sale (paso6_musica.py)
   TRANQUILO  [(ancla_inicio, ancla_fin)]: lo serio (una pérdida, una despedida, un discurso) va QUIETO: dentro, quien habla a ×1,0, sin
             cortes de escala, deriva ni golpes; lo que se pida ahí (FUERTES, REACCIONES, VAIVENES…) se quita y se dice. Fuera, nada cambia.
             Un recurso no se parte; el que lleva su zoom escrito en BROLL lo conserva
@@ -362,7 +363,7 @@ def mirar(c, t, d):      # leer el bruto tarda de 5 a 30 s por golpe en 4K: lo m
     q = f"{c} {t:.3f} {d:.3f}"
     if q not in _miradas: _miradas[q] = caras_tramo(c, t, t + d); json.dump(_miradas, open(_f_mir, "w"))
     return _miradas[q]
-def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None):
+def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None, musica=True):
     """Pone el golpe k en f0. Devuelve por qué no se puede, o None si ha quedado puesto."""
     v = _plano(f0); golpe = "ya hay un golpe, una cifra o un rótulo pegado al sujeto"
     if v is None: return "ahí no hay plano"
@@ -388,7 +389,7 @@ def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None):
     else:
         if max(cx, cy) <= 1: cx, cy = cx * AW, cy * AH
         cara = next((c for c in sorted(cs, key=lambda c: np.hypot(c["cx"] - cx, c["cy"] - cy)) if np.hypot(c["cx"] - cx, c["cy"] - cy) < 1.5 * c["w"] and c["cob"] >= 0.85), None)
-    m = {**v, "o": f0, "n": f1 - f0, "in": v["in"] + round((f0 - v["o"]) * v["speed"]), "t": 0, "ax": 0.5, "ay": CARA_Y, "reac": k}
+    m = {**v, "o": f0, "n": f1 - f0, "in": v["in"] + round((f0 - v["o"]) * v["speed"]), "t": 0, "ax": 0.5, "ay": CARA_Y, "reac": k, **({} if musica else {"calla": 1})}      # calla: paso6 quita ahí la música
     pide = min(z, Z_FUERTE); z = min(z, 1.8, CARA_MAX * AW / cara["w"] if cara else 1.8); m.update(z0=z, z1=z, cx=cara["cx"] if cara else cx, cy=cara["cy"] if cara else cy)
     if cara: contener(m, cara)
     else: m["ay"] = 0.5; print(f"AVISO REACCIÓN: en {f0 / FPS:.1f} s no se le sigue la cara (de perfil, tapada): el golpe va fijo al punto dado; míralo con ver.py al principio y al final")
@@ -1067,7 +1068,7 @@ for k, (f, por) in enumerate(_reac, 1):
     pl = [v for v in vid if v.get("reac") == k]; n = sum(v["n"] for v in pl)
     if por is None and n < F(0.5): por = "la tapa un recurso"
     if por: _no.append(f"  {_mm(f)}: {por}")
-    else: _rs.append(f"{_mm(pl[0]['o'])} ×{pl[0]['z1']:g} {n / FPS:.1f} s")
+    else: _rs.append(f"{_mm(pl[0]['o'])} ×{pl[0]['z1']:g} {n / FPS:.1f} s{' sin música' if pl[0].get('calla') else ''}")
 if _reac: print(f"reacciones: {len(_rs)} de {len(_reac)} con golpe" + (f" ({' · '.join(_rs)})" if _rs else "") + (". SIN GOLPE:\n" + "\n".join(_no) if _no else ""))
 for a, b in _tranq:      # los cortes que quedan son saltos a la misma escala, a la vista: si van muy seguidos, se mira en movimiento
     ve = sum(a < y["o"] < b and (x["clip"] != y["clip"] or abs(x["in"] + x["n"] * x["speed"] - y["in"]) > 1) for x, y in zip(vid, vid[1:]))

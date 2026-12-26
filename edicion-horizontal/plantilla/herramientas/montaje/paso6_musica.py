@@ -12,7 +12,7 @@ En plan.py:
   NIVELES = {...}                                            opcional: cambia los dB de abajo
   MUSICA_OBJETIVO = (-9, -12)                                opcional: a cuántos dB de la voz se quiere la música en este vídeo (solo
              para el mensaje del final: avisa si se aparta más de 2 dB y dice el BASE que lo arregla; no cambia ningún nivel)
-En los APARTES (paso3) la música se calla sola en seco y vuelve en seco al acabar.
+En los APARTES (paso3) la música se calla sola en seco y vuelve en seco al acabar. En una cara que calla (REACCIONES), solo si lleva {"musica": False}.
 Ningún plano sin voz se queda sin música: si un respiro entre ventanas cae donde no se habla, la ventana de antes se
 alarga sola («puente», lo imprime). Cada ventana arranca en un compás entero de su pista (se va avanzando por la canción); la que llega al final del vídeo
 usa el final real de la canción, para que acabe con él. Sin PISTAS/VENTANAS no hace nada (vídeo sin música).
@@ -114,8 +114,16 @@ for anc, seg_ in getattr(plan, "VACIOS", []):
     if seg_ > 4: print(f"AVISO: vacío de {seg_} s: el máximo es 4 s; se deja en 4"); seg_ = 4
     g_ = L.ancla(anc); VACIOS.append((max(0, g_ - F(seg_)), g_))
 _V = json.load(open(f"{TRABAJO}/video.json")); APARTES = [(a["f0"], a["f1"]) for a in _V.get("apartes", [])]      # en un aparte también calla
+# LA CARA QUE CALLA (REACCIONES con {"musica": False}; paso3 lo deja en el plano, «calla»): sin música justo de corte a corte, y varias caras seguidas son un solo
+# silencio. En 10 caras mudas de 5 vídeos dinámicos (2026-12-26) no queda música debajo: 5 veces cae en el propio corte (0–2 fotogramas) y 6 vuelve en el de salida (±3).
+# Con HUECOS_MUSICA no se clava: cuenta hacia atrás desde un remate y vuelve en el corte que haya después, como mucho a los 2 s.
+CALLADAS = []
+for v in (v for tr in _V["tramos"] for v in tr if v.get("calla")):
+    if CALLADAS and CALLADAS[-1][1] == v["o"]: CALLADAS[-1] = (CALLADAS[-1][0], v["o"] + v["n"])
+    else: CALLADAS.append((v["o"], v["o"] + v["n"]))
+CALLADAS = [(a_, b_) for a_, b_ in CALLADAS if b_ - a_ >= F(0.5)]      # menos es que la tapa un recurso: paso3 ya dice que se queda sin golpe
 permitido = np.zeros(TOTAL + 1, bool)
-for a_, b_ in VACIOS + APARTES: permitido[a_:b_] = True
+for a_, b_ in VACIOS + APARTES + CALLADAS: permitido[a_:b_] = True
 # Un plano V con su sonido (vol ≥ 0,5: el grupo, el animal, el lugar) tampoco es un hueco: se oye a sí mismo. Lucas,
 # estilo vlog: «huecos con el sonido del lugar». Windows, banco v4.30: tras una ventana seca avisaba en planos V con su diálogo.
 for p in P:
@@ -217,18 +225,35 @@ env[-3 * SR:] *= np.linspace(1, 0, 3 * SR) ** 2
 # (como mucho 2 s después: banco de pruebas, un corte 3,8 s tarde dejaba 5,8 s de silencio).
 # Va después del suavizado, con 1 fotograma de rampa (sin chasquido). Sin HUECOS_MUSICA no cambia nada.
 _cortes = sorted({v["o"] for tr in _V["tramos"] for v in tr} | {TOTAL})
-for a, b in VACIOS + APARTES:
+for a, b in VACIOS + APARTES + CALLADAS:
+    if (a, b) in CALLADAS and not cubierto[a:b].any(): print(f"cara que calla {mmss(a)}–{mmss(b)}: ahí no sonaba música, no hay nada que callar"); continue
     sa, sb, ram = a * SR // FPS, b * SR // FPS, SR // FPS
     env[sa:sb] = 0; env[max(0, sa - ram):sa] *= np.linspace(1, 0, sa - max(0, sa - ram)); env[sb:sb + ram] *= np.linspace(0, 1, len(env[sb:sb + ram]))
-    print(f"{'sin música en el aparte' if (a, b) in APARTES else 'vacío antes del golpe'} {mmss(a)}–{mmss(b)}")
-    cola = next((f1 - b for _, f0, f1 in W if (a, b) in APARTES and f0 < b < f1 < TOTAL), SAL)
-    if cola < SAL: print(f"AVISO: tras el aparte de {mmss(a)} la música solo vuelve {cola / FPS:.1f} s y ya apagándose: acaba esa ventana donde empieza el aparte")
+    print(f"{'sin música en el aparte' if (a, b) in APARTES else 'sin música en la cara que calla' if (a, b) in CALLADAS else 'vacío antes del golpe'} {mmss(a)}–{mmss(b)}")
+    cola = next((f1 - b for _, f0, f1 in W if (a, b) not in VACIOS and f0 < b < f1 < TOTAL), SAL)
+    if cola < SAL and ((a, b) in APARTES or cola >= F(1)): print(f"AVISO: tras {'el aparte' if (a, b) in APARTES else 'la cara que calla'} de {mmss(a)} la música solo vuelve {cola / FPS:.1f} s y ya apagándose: acaba esa ventana donde empieza {'el aparte' if (a, b) in APARTES else 'la cara, o alárgala'}")
 for anc, seg_ in getattr(plan, "HUECOS_MUSICA", []):
     r = L.ancla(anc); a = max(0, r - F(seg_)); b = min(next((c for c in _cortes if c > r), TOTAL), r + F(2.0))   # vuelve en el corte, como mucho 2 s tras el remate
     sa, sb, ram = a * SR // FPS, b * SR // FPS, SR // FPS
     env[sa:sb] = 0; env[max(0, sa - ram):sa] *= np.linspace(1, 0, sa - max(0, sa - ram))
     env[sb:sb + ram] *= np.linspace(0, 1, len(env[sb:sb + ram]))
     print(f"hueco de música {mmss(a)}–{mmss(b)} (remate en {mmss(r)}, vuelve en el corte)")
+if CALLADAS:      # pegada a otro silencio o al borde de su ventana no deja un resto de música de menos de 1 s, que suena a fallo: se calla también
+    suena = cubierto[:TOTAL] & (env[(2 * np.arange(TOTAL) + 1) * SR // FPS // 2] > 0); largas = set()
+    for a, b in CALLADAS:
+        if not cubierto[a:b].any(): continue
+        sa, sb = a * SR // FPS, b * SR // FPS; sitio = db(sf.read(f"{TRABAJO}/mezcla.wav", start=sa, stop=sb, dtype="float32")[0]); baja = 10 * np.log10(1 + 10 ** ((db(mus[sa:sb]) + g[a:b].mean() - sitio) / 10))      # con gente gritando, la música ya no se oía (casa-creadores 16:14: 0,2 dB)
+        print(f"{'AVISO: ' if baja < 1 else ''}cara que calla {mmss(a)}: sin la música se oye {baja:.1f} dB menos" + ("; no se nota (la tapan las voces y el sitio, o ya se apagaba): elige otra cara o quítale el \"musica\": False" if baja < 1 else ""))
+        x, y = a, b
+        while x > 0 and suena[x - 1]: x -= 1
+        while y < TOTAL and suena[y]: y += 1
+        for i, j in ((x, a), (b, y)):
+            if 0 < j - i < F(1): env[i * SR // FPS:j * SR // FPS] = 0; suena[i:j] = False; print(f"junto a la cara que calla quedaban {(j - i) / FPS:.1f} s de música sueltos, {mmss(i)}–{mmss(j)}: fuera también")
+        nada = ~voz[:TOTAL] & ~suena & cubierto[:TOTAL]; x = y = next((f for f in range(a, b) if nada[f]), a)      # lo que dura de verdad: sin voz y sin música, con lo que tenga pegado
+        while x > 0 and nada[x - 1]: x -= 1
+        while y < TOTAL and nada[y]: y += 1
+        if y - x > F(1.5): largas.add((x, y))
+    for x, y in sorted(largas): print(f"AVISO: {mmss(x)}–{mmss(y)}, {(y - x) / FPS:.1f} s sin voz ni música por la cara que calla: pasado 1,5 s parece un fallo; acórtala, salvo que el silencio sea el chiste")
 mus *= env[:, None].astype(np.float32); sf.write(f"{TRABAJO}/musica.wav", mus, SR, subtype="FLOAT" if medir else None)
 
 subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{TRABAJO}/mezcla.wav", "-i", f"{TRABAJO}/musica.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]",
