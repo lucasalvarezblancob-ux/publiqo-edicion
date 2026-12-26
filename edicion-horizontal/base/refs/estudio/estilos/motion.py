@@ -75,7 +75,10 @@ ZOOM_FINO = True
 SFX = {"dato": None, "golpe": None, "trk": None, "mapa": None}
 
 # ---------- Música (paso6_musica.py) ----------
-# Voz − música 8–26 dB, mediana ≈18,7 (16 fichas; 2026-12-24: 14–24 en la mayoría, 7–11 donde solo suena a ratos). Calibración de reto.py/vlog.py: la base −24 suena ≈15,5 dB bajo la voz
-# → −27 ≈ 18,5 dB bajo. Patrón por preajuste (motion.md § 7): «camara» = solo bajo los bloques (VENTANAS en ellos),
+# Voz − música 8–26 dB, mediana ≈18,7 (16 fichas; 2026-12-24: 14–24 en la mayoría, 7–11 donde solo suena a ratos). Con la voz de Lucas, −27 no da
+# 18,5 dB sino 23,5 (2026-12-25): por eso manda MUSICA_OBJETIVO y paso6 corrige los niveles solo (G017). Patrón por preajuste (motion.md § 7): «camara» = solo bajo los bloques (VENTANAS en ellos),
 # «pantalla» = continua baja, «explicador» = solo en el gancho. SINVOZ y SECCION como la base. Base: -24.
 MUSICA_NIVELES = {"BASE": -27.0}
+# A cuántos dB de la voz tiene que quedar: reset-dopamina v2, la que aprobó Lucas, está a 16,5; entre lo que miden las refs de «camara» (10–17)
+# y la mediana de todas (18,7). Con la cama continua de «pantalla» (17–26), MUSICA_OBJETIVO = (-17, -26) en plan.py. Base: (-14, -17).
+MUSICA_OBJETIVO = (-15, -18)

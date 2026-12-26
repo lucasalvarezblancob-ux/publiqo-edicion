@@ -28,15 +28,17 @@ Z_FUERTE = 1.25
 SFX = {"titulo": None, "seccion": None, "mapa": None, "dato": None, "golpe": None, "trk": None, "dinero": None}
 
 # ---------- Música (paso6_musica.py) ----------
-# Las fichas miden distancia voz − música; el motor usa dB sobre la pista normalizada. Calibración de reto.py/vlog.py:
-# la voz queda en ≈ −8,5 (la base −24 suena ≈ 15,5 dB bajo la voz). Comprobar en el primer render.
-# BASE: ≈ 13 dB bajo la voz → −8,5 − 13 = −21,5. Casual Geographic 11–16, BBC 11, Free Documentary 9–10, AntsCanada y
+# Las fichas miden distancia voz − música; el motor usa dB sobre la pista normalizada, y a cuánto queda depende de la voz: con la de
+# Lucas, −21,5 no daba los 13 dB que se buscan sino 17 (2026-12-25). Ahora manda MUSICA_OBJETIVO y paso6 corrige los niveles solo (G017).
+# BASE: ≈ 13 dB bajo la voz. Casual Geographic 11–16, BBC 11, Free Documentary 9–10, AntsCanada y
 #       Bizarre Beasts de 12 para abajo; Ze Frank y Moth Light, sin música bajo la voz. Fuera de la cuenta: Dr. Plants (≈ 5,
 #       con la voz grabada muy baja). El número es el centro; lo que cuenta es dónde se quita (documental.md § 9). Base: -24.
 # SINVOZ: al callar la voz sube 8–18 dB en 1–2 s, hasta quedar a su altura (AntsCanada ×2, BBC; más en Casual Geographic; Free
 #       Documentary, 4–8) → −9. Base: -13.
 # SECCION: tarjeta de capítulo sin voz, si la hay (10 de 13 cambian de bloque sin tarjeta): como SINVOZ. Base: -15.
 MUSICA_NIVELES = {"BASE": -21.5, "SINVOZ": -9.0, "SECCION": -9.0}
+# A cuántos dB de la voz tiene que quedar: los ≈ 13 de arriba, ±1. Base: (-14, -17).
+MUSICA_OBJETIVO = (-12, -14)
 
 # ---------- El recurso, entero (paso3_plan.py) ----------
 # El motor parte solo todo recurso de ≥ 3,2 s (×1,0 → ×1,25 a la mitad): aquí serían la mitad de los planos (mediana 2,9–4 s).

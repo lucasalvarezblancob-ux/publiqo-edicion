@@ -57,7 +57,8 @@ export const dentro = (centro: number, mitad: number, W: number) => Math.min(Mat
 // Título del vídeo: línea pequeña, palabra enorme en acento, línea pequeña. Sobre el plano de fondo oscurecido.
 export const Titulo: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur, it }) => {
   const { height: H, width: W } = useVideoConfig();
-  const fuera = f >= dur - 2 ? 0 : 1;
+  // G019: se queda hasta su último fotograma. Antes se iba 2 antes (it.sale = 2) y, como acaba en un corte, la imagen de debajo daba un destello sin oscurecer.
+  const fuera = f >= dur - (it.sale ?? 0) ? 0 : 1;
   const fs = ajusta(String(it.grande ?? ""), W * 0.9, H * 0.2), peq = (s: unknown) => letraPeq(String(s ?? ""), 0.036, W * 0.8, H);
   return (
     <AbsoluteFill style={{ backgroundColor: "rgba(0,0,0,.45)", justifyContent: "center", alignItems: "center", opacity: fuera }}>

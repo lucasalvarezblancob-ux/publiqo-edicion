@@ -22,6 +22,8 @@ A = "C0001"
 # {"entero": True} al final: un vertical de móvil o un 4:3 sale COMPLETO, sobre sí mismo desenfocado (si no, se recorta al centro). Sin zoom.
 # {"momento": "luego" | "antes"} al final: lo que se ve NO es de ahora («la sacaremos en un rato», «no he durado ni una ronda»). Escribe MÁS ADELANTE o ANTES en la
 # esquina mientras dura. 1–2,5 s si contesta. Mejor otro trozo de esa escena que el que sale en su sitio; un adelanto no enseña quién gana ni cómo acaba.
+# {"adelanto": 0} al final: entra justo en su palabra (el remate, la prueba, el chiste). Sin nada entra solo hasta 0,45 s antes, sin salir de su frase: el ancla es
+# siempre la palabra que lo nombra y el segundo, lo que se ve en ella; mira también el medio segundo de delante.
 # Varios planos seguidos sobre una misma voz (tráiler-resumen: 1,5-2,5 s cada uno, un animal o momento distinto por plano):
 #   ((A, "más de 100 animales", 0), [(B, 15.5, 2.0), (C, 768.0, 1.9, (1.6, 1900, 1200))])
 # Nunca de la MISMA toma que la frase que tapa ni un trozo que ya sale: paso3 se para con REPETIDO (REPETIR_OK si es a propósito).

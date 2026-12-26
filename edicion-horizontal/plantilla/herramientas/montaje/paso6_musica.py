@@ -10,8 +10,9 @@ En plan.py:
              (piezas T), al nivel de siempre; bajo lo que se grita en un plano V, no baja: acábala antes de lo que deba entenderse)
   HUECOS_MUSICA = [(ancla_del_remate, segundos), ...]      la música se va en seco antes del remate y vuelve en el corte (G005)
   NIVELES = {...}                                            opcional: cambia los dB de abajo
-  MUSICA_OBJETIVO = (-9, -12)                                opcional: a cuántos dB de la voz se quiere la música en este vídeo (solo
-             para el mensaje del final: avisa si se aparta más de 2 dB y dice el BASE que lo arregla; no cambia ningún nivel)
+  MUSICA_OBJETIVO = (-9, -12)                                opcional: a cuántos dB de la voz se quiere la música en este vídeo. Los niveles
+             se corrigen solos hasta quedar ahí (G017), salvo con un BASE puesto a mano en NIVELES: ese no se toca, y el mensaje del
+             final avisa si se aparta más de 2 dB y dice el que lo arregla
 En los APARTES (paso3) la música se calla sola en seco y vuelve en seco al acabar. En una cara que calla (REACCIONES), solo si lleva {"musica": False}.
 Ningún plano sin voz se queda sin música: si un respiro entre ventanas cae donde no se habla, la ventana de antes se
 alarga sola («puente», lo imprime). Cada ventana arranca en un compás entero de su pista (se va avanzando por la canción); la que llega al final del vídeo
@@ -19,7 +20,7 @@ usa el final real de la canción, para que acabe con él. Sin PISTAS/VENTANAS no
 Salida: trabajo/musica.wav y trabajo/audio_final.wav (voz + efectos + música a -14 LUFS). Lanza antes paso5_audio.py."""
 import json, os, subprocess
 import numpy as np, soundfile as sf
-from comun import CAPAS_JSON, F, FPS, MUSICA, TRABAJO, Linea, ajuste
+from comun import CAPAS_JSON, F, FPS, MUSICA, TRABAJO, Linea, _cr, ajuste
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
 from paso5_audio import normalizar
 
@@ -174,30 +175,58 @@ for iw, (k, f0, f1) in enumerate(W):
 print(f"música en el {100 * cubierto.mean():.0f} % del vídeo")
 
 # niveles por tramos (dB), suavizados
-g = np.full(TOTAL + 1, NV["BASE"]); cuerpo = M.get("cuerpo", 0)
-g[:cuerpo] = NV["TRAILER"]
-if cuerpo and ("rafaga" in M or "titulo" in M): g[M.get("rafaga", M.get("titulo")):cuerpo] = NV["TITULO"]
-for p in P:
-    if p["k"] == "V" and p["o"] >= cuerpo: g[p["o"]:p["o"] + p["n"]] = NV["SINVOZ"]
-i = cuerpo                 # y en cualquier rato de más de 1,5 s sin palabras (él andando, mirando), aunque sea plano suyo
-while i < TOTAL:
-    if voz[i]: i += 1; continue
-    j = i
-    while j < TOTAL and not voz[j]: j += 1
-    if j - i >= F(1.5): g[i:j] = np.maximum(g[i:j], NV["SINVOZ"])
-    i = j
-for it in C["items"]:
-    if it["t"] == "seccion":
-        a, b = max(0, it["f0"] - F(0.2)), it["f0"] + F(2.8); g[a:b] = np.maximum(g[a:b], NV["SECCION"])
-    if it["t"] == "mapa": g[it["f0"]:it["f1"]] = np.maximum(g[it["f0"]:it["f1"]], NV["MAPA"])
-if "cierre" in M: g[M["cierre"]:] = np.maximum(g[M["cierre"]:], NV["CIERRE"])
-k = np.hanning(21); g = np.convolve(np.pad(g, 10, mode="edge"), k / k.sum(), "valid")
+cuerpo = M.get("cuerpo", 0)
+
+
+def niveles():
+    g = np.full(TOTAL + 1, NV["BASE"])
+    g[:cuerpo] = NV["TRAILER"]
+    if cuerpo and ("rafaga" in M or "titulo" in M): g[M.get("rafaga", M.get("titulo")):cuerpo] = NV["TITULO"]
+    for p in P:
+        if p["k"] == "V" and p["o"] >= cuerpo: g[p["o"]:p["o"] + p["n"]] = NV["SINVOZ"]
+    i = cuerpo                 # y en cualquier rato de más de 1,5 s sin palabras (él andando, mirando), aunque sea plano suyo
+    while i < TOTAL:
+        if voz[i]: i += 1; continue
+        j = i
+        while j < TOTAL and not voz[j]: j += 1
+        if j - i >= F(1.5): g[i:j] = np.maximum(g[i:j], NV["SINVOZ"])
+        i = j
+    for it in C["items"]:
+        if it["t"] == "seccion":
+            a, b = max(0, it["f0"] - F(0.2)), it["f0"] + F(2.8); g[a:b] = np.maximum(g[a:b], NV["SECCION"])
+        if it["t"] == "mapa": g[it["f0"]:it["f1"]] = np.maximum(g[it["f0"]:it["f1"]], NV["MAPA"])
+    if "cierre" in M: g[M["cierre"]:] = np.maximum(g[M["cierre"]:], NV["CIERRE"])
+    k = np.hanning(21); return np.convolve(np.pad(g, 10, mode="edge"), k / k.sum(), "valid")
+
+
+g = niveles(); db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); muestras = lambda m: np.repeat(m, SR // FPS)
+# G017: LA MÚSICA SE AJUSTA SOLA A LA VOZ. Con un número fijo, a cuántos dB de la voz queda depende de lo alto que hable cada uno: el mismo −24 daba
+# 13 dB con la voz de un creador y 21 con la de otro (2026-12-25), y la regla de Lucas pide 14–17. Se mide en el cuerpo, bajo lo que se cuenta (T),
+# y si cae fuera del objetivo del estilo se corrige lo que falte hasta su centro. Al subir se mueve solo BASE (subirlos todos dejaba un gancho hablado
+# a 5 dB de la voz) y ninguno se queda por debajo; al bajar, todos: la voz floja lo es en todo el vídeo. Lo que se pone a mano manda: los
+# niveles de NIVELES (plan.py) no se mueven, y con BASE a mano, ahí o en el ajustes.py del creador, no se corrige nada.
+# MUSICA_AJUSTA = False vuelve a los números fijos.
+a_mano = set(getattr(plan, "NIVELES", {}))
+if ajuste("MUSICA_AJUSTA", True) and "BASE" not in a_mano | set(_cr.get("MUSICA_NIVELES", {})):
+    bajo = cubierto.copy(); bajo[:cuerpo] = False
+    for iw in PIDE: bajo[W[iw][1]:W[iw][2]] = False      # las ventanas con nivel propio, aparte
+    for a_, b_ in VACIOS + APARTES + CALLADAS: bajo[a_:b_] = False
+    cuenta_t = np.zeros(TOTAL + 1, bool)
+    for p in P:
+        if p["k"] == "T": cuenta_t[p["o"]:p["o"] + p["n"]] = True
+    sel = muestras((bajo & cuenta_t)[:TOTAL])[:N]
+    if sel.sum() > 5 * SR:      # con menos no es una medida
+        habla = db(sf.read(f"{TRABAJO}/mezcla.wav", dtype="float32")[0][:N][sel[:N]])
+        queda = db(mus[sel] * muestras((10 ** (g[:TOTAL] / 20)).astype(np.float32))[:N][sel][:, None]) - habla
+        if not OBJ[1] <= queda <= OBJ[0]:
+            mueve = round(sum(OBJ) / 2 - queda, 1); antes = NV["BASE"]
+            NV = {k_: v_ if k_ in a_mano else max(v_, antes + mueve) if mueve > 0 else v_ + mueve for k_, v_ in NV.items()}; g = niveles()
+            print(f"música ajustada a la voz: con BASE {antes:g} quedaba a {queda:+.1f} dB de ella y aquí va de {OBJ[0]:g} a {OBJ[1]:g}; {'sube' if mueve > 0 else 'baja'} {abs(mueve):.1f} dB (BASE {NV['BASE']:.1f}). Para fijarla a mano, BASE en NIVELES")
 # NIVEL PROPIO de una ventana: {"db": n}. En el clímax la música entra por encima de la voz tras un rato callada (5 vlogs de 3
 # canales, medido el 2026-12-25: de +1,5 a +11 dB, y en uno sube 28 en ¼ s). Los niveles de arriba valen para todo el vídeo;
 # este, solo para su ventana. Bajo lo que se cuenta (T) vuelve al de siempre en ¼ s, y no sube en pausas de menos de 1,5 s; lo que
 # se grita en directo (V) no la baja (rh-avispas 13:28 y 13:41, no; con la voz en off de 13:31, 15 dB menos). Se miden la
 # voz de alrededor y ESE trozo de canción (cada parte de una pista suena distinto). Sin "db" no cambia nada.
-db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); muestras = lambda m: np.repeat(m, SR // FPS)
 alta = np.zeros(TOTAL + 1, bool); medir = []; dichas = [(int(w["o0"]), int(w["o1"])) for w in L.palabras if "o0" in w and int(w["o1"]) > int(w["o0"])]
 for iw, s0, seg in propias:
     (k, f0, f1), pide = W[iw], PIDE[iw]; sube, i, r_ = np.zeros(f1 - f0, bool), f0, F(0.25)

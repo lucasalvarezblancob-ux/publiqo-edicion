@@ -21,6 +21,14 @@
 # Altura a la que queda la cara en un zoom (0 = arriba, 1 = abajo).
 # CARA_Y = 0.38
 
+# ---------- Título del vídeo (paso3_plan.py) ----------
+# El título aguanta hasta el corte. False = se va 2 fotogramas antes de acabar (lo de antes, G019).
+# TITULO_AL_CORTE = False
+
+# ---------- Planos de recurso (paso3_plan.py) ----------
+# Segundos que un recurso entra antes de la palabra que lo nombra, sin salir de su frase (0 = justo en la palabra, lo de antes, G018).
+# RECURSO_ANTES = 0.45
+
 # ---------- Efectos de sonido (paso5_audio.py) ----------
 # Sonido y volumen de cada tipo de gráfico. Solo pon los que cambies; None = ese gráfico va sin sonido.
 # Sonidos disponibles: estudio/public/sonidos/ (los tuyos, en personal/<creador>/recursos/sonidos/ y copiados ahí).
@@ -31,8 +39,11 @@
 # dB de la música en cada momento (sobre la pista normalizada). Más negativo = más baja. Solo pon los que cambies.
 # Estándar: BASE -24 (bajo la voz), TRAILER -16, TITULO -6, SECCION -15, MAPA -19, SINVOZ -13, CIERRE -20.
 # MUSICA_NIVELES = {"BASE": -26.0}
-# A cuántos dB de la voz la quiere (estándar, de -14 a -17; o lo que diga el estilo). No cambia el sonido: paso6 avisa si se aparta más de 2.
+# A cuántos dB de la voz la quiere (estándar, de -14 a -17; o lo que diga el estilo). paso6 mide y corrige los niveles solo hasta
+# quedar ahí: es lo que hay que poner para tenerla más alta o más baja. Con un BASE arriba no se corrige nada, solo avisa.
 # MUSICA_OBJETIVO = (-16, -18)
+# False = no corregir nunca: los números de arriba, tal cual (lo de antes, G017).
+# MUSICA_AJUSTA = False
 # Segundos máximos sin voz y sin música (estándar 1,0): un respiro más largo donde no se habla se rellena solo.
 # MUSICA_HUECO_MAX = 1.0
 # Si este creador lleva música en casi todo el vídeo (no «solo donde toca»), eso no es un número: se apunta en su
