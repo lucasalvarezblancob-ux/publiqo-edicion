@@ -1,0 +1,5041 @@
+{
+ "video": {
+  "id": "H60gIOBl-PM",
+  "titulo": "La Vuelta Al Mundo En 80 Días II - Día 1",
+  "archivo": "2023-11-15_la-vuelta-al-mundo-en-80-dias-ii-dia-1",
+  "canal": "yosoyplex",
+  "creador": "Plex",
+  "grupo": "dinamicos",
+  "tipo": "vlog de viaje en grupo, episodio 1",
+  "fecha": "2023-11-15",
+  "fps": "60 (montaje a 50: 1 de cada 6 fotogramas repetido)",
+  "resolucion": "1920×1080",
+  "duracion_s": 1487.3,
+  "duracion": "24:47",
+  "idioma": "español",
+  "hojas_vistas": "128, todas (42 + 42 + 44); además 53 tiras propias en detalle/r1_*, r2_* y r3_*",
+  "partes": [
+   {
+    "n": 1,
+    "tramo": "0:00.00–7:18.85",
+    "planos_detector": 180,
+    "planos_reales": 137
+   },
+   {
+    "n": 2,
+    "tramo": "7:18.85–15:39.03",
+    "planos_detector": 180,
+    "planos_reales": 159
+   },
+   {
+    "n": 3,
+    "tramo": "15:39.03–24:47.22",
+    "planos_detector": 197,
+    "planos_reales": 176
+   }
+  ],
+  "ficha_vieja": "base/refs/dinamicos/yosoyplex/2023-11-15_vuelta-al-mundo-80-dias-dia-1.json",
+  "como_se_ha_medido": "Lo sumable se ha sumado; las medianas se han vuelto a calcular con los 472 planos, los 51 golpes y los 118 subtítulos. Los tiempos son del vídeo; «f», fotogramas a 60. Música y efectos: niveles, espectro y ondas comparadas; nadie los ha oído. Palabras: transcripción automática (±0,1–0,2 s)."
+ },
+ "contexto": {
+  "de_que_va": "Plex sale a dar la vuelta al mundo por segunda vez con Jopa, Adri y Borja. Madrid, despedida, vuelo por Doha, Tanzania con lluvia, un jeep con sus caras y una tribu masái. En lo mejor de la visita Adri descubre que ha perdido la mochila: vuelven al aeropuerto, aparece, se queman y duermen cerca del Serengeti.",
+  "que_promete": "80 días y un grupo («DIA 01/80», 0:21). El destino se esconde: «ese no es nuestro destino, ya lo veréis» (7:47).",
+  "como_paga": "En tres pasos: «estamos en África» (13:28), «Tanzania» por boca del guía (15:05) y la tribu (17:17). El episodio cierra lo suyo (la mochila, 21:22) y deja abierto el safari de mañana (23:33).",
+  "a_quien": "A quien ya vio la primera vuelta y a quien ve este vídeo entero: los chistes vuelven sin explicarse.",
+  "como_sirve_cada_recurso": {
+   "clips_que_vuelven": "Son el hilo del vídeo. Dos personas prometen buena suerte al principio y su frase vuelve 8 veces, de 8:04 a 22:10, cada vez que algo sale mal.",
+   "golpe_de_zoom": "Pregunta sin respuesta, cara muda o palabra del chiste. Se gastan: 2,9 por minuto en el primer tercio, 1,9 y 1,5.",
+   "musica": "Suena el 18 % del tiempo. Marca llegadas y chistes; se quita para lo tierno, lo serio y lo que suena por sí mismo.",
+   "subtitulos": "Solo quien está lejos del micro. Plex a cámara, nunca.",
+   "videocamara_4_3": "La mirada de Adri: chiste, trayecto o juguete. Avisa sola de que cambia quien mira.",
+   "color": "Cada tinte dura 1–2 s y quiere decir «esto es de otro momento o va en broma».",
+   "grafico_95": "Coche, avión y tren con la misma sintonía: separador de chistes y marca de «nos movemos»."
+  },
+  "hilos_que_vuelven": [
+   {
+    "hilo": "Marifé: «muy buena vibra, vais a estar felices»",
+    "nace": "4:18.6 y 4:35.1",
+    "vuelve": [
+     "8:04.40",
+     "9:36.18",
+     "13:56.37",
+     "20:34.98 naranja"
+    ]
+   },
+   {
+    "hilo": "La desconocida: «vais a tener buen karma»",
+    "nace": "6:01.7",
+    "vuelve": [
+     "10:19.58",
+     "11:21.07",
+     "13:03.80 naranja",
+     "22:10.03 blanco y negro"
+    ]
+   },
+   {
+    "hilo": "Borja: «eso es»",
+    "nace": "0:36.65",
+    "vuelve": [
+     "0:49.37",
+     "1:47.18 blanco y negro",
+     "24:46.30, último plano"
+    ]
+   },
+   {
+    "hilo": "Gráfico «95» y su sintonía",
+    "nace": "2:18.93",
+    "vuelve": [
+     "2:27.85",
+     "2:40.63",
+     "2:43.70",
+     "2:47.85",
+     "6:46.67",
+     "6:59.55",
+     "7:14.63",
+     "9:22.65",
+     "9:38.70 (mapa)"
+    ]
+   },
+   {
+    "hilo": "La cámara del abuelo de Adri",
+    "nace": "0:53",
+    "vuelve": [
+     "2:53.95",
+     "7:00.45",
+     "7:39.27",
+     "11:51.40",
+     "17:01.60"
+    ]
+   },
+   {
+    "hilo": "«palmazo»",
+    "nace": "8:02.44",
+    "vuelve": [
+     "11:28.74",
+     "12:50.63",
+     "20:04.50",
+     "22:44"
+    ]
+   },
+   {
+    "hilo": "«kaka» (hermano)",
+    "nace": "15:58",
+    "vuelve": [
+     "18:28.03",
+     "23:14.68"
+    ]
+   },
+   {
+    "hilo": "El zueco rojo de Cars",
+    "nace": "6:31",
+    "vuelve": [
+     "10:16.68",
+     "13:08.70",
+     "13:35.85"
+    ]
+   },
+   {
+    "hilo": "La sorpresa del jeep, reutilizada como prueba",
+    "nace": "14:19.5",
+    "vuelve": [
+     "19:23.78",
+     "20:50.05"
+    ]
+   }
+  ],
+  "estructura": [
+   {
+    "desde": "0:00",
+    "hasta": "0:25",
+    "que": "Intro sin voz, barras de cine y cabecera",
+    "para_que": "Enseñar a los cuatro en 21 s, uno por plano, sin decir quiénes son"
+   },
+   {
+    "desde": "0:25",
+    "hasta": "1:33",
+    "que": "Presentaciones",
+    "para_que": "Un chiste por persona y vuelta; se planta la cámara del abuelo (0:53) y a Lily (1:26)"
+   },
+   {
+    "desde": "1:33",
+    "hasta": "2:00",
+    "que": "Fans y mapa de papel",
+    "para_que": "Pagar a Lily en el mapa y despedirse"
+   },
+   {
+    "desde": "2:00",
+    "hasta": "3:01",
+    "que": "Maletas y coche",
+    "para_que": "Ronda de preguntas con caras mudas y el coche «95» como separador"
+   },
+   {
+    "desde": "3:01",
+    "hasta": "4:14",
+    "que": "Marifé",
+    "para_que": "El personaje cómico de fuera del grupo: habla sola y se subtitula"
+   },
+   {
+    "desde": "4:14",
+    "hasta": "5:29",
+    "que": "Hilo rojo",
+    "para_que": "Parte tierna: planos de hasta 15 s y sin música"
+   },
+   {
+    "desde": "5:29",
+    "hasta": "6:27",
+    "que": "Ayuda a una desconocida",
+    "para_que": "«Buenas acciones, buenas recompensas»: la historia aguanta planos feos"
+   },
+   {
+    "desde": "6:27",
+    "hasta": "7:19",
+    "que": "Tienda y tren",
+    "para_que": "Vuelven los dos chistes plantados: el gráfico «95» y la cámara del abuelo"
+   },
+   {
+    "desde": "7:19",
+    "hasta": "7:53",
+    "que": "Control, tienda y panel",
+    "para_que": "Pasar de la despedida al viaje; presentar la cámara de las gafas de Jopa y abrir la incógnita del destino"
+   },
+   {
+    "desde": "7:53",
+    "hasta": "8:56",
+    "que": "Maletas",
+    "para_que": "Primer problema: nace la palabra «palmazo» y se culpa al hilo rojo de Marifé"
+   },
+   {
+    "desde": "8:56",
+    "hasta": "9:39",
+    "que": "Primer vuelo",
+    "para_que": "Resolver las maletas en dos frases y dos gamberradas: el ciclista y la almohada"
+   },
+   {
+    "desde": "9:39",
+    "hasta": "11:15",
+    "que": "Mapa y Doha",
+    "para_que": "Anécdota de la rodilla a cámara, paseo con dato útil (habitaciones y piscina) y juego con el coche"
+   },
+   {
+    "desde": "11:15",
+    "hasta": "11:50",
+    "que": "Cascos y tiendas",
+    "para_que": "El primer gasto tonto, con cifra"
+   },
+   {
+    "desde": "11:50",
+    "hasta": "12:46",
+    "que": "Segundo vuelo",
+    "para_que": "Chistes entre asientos; se cuela la marca propia"
+   },
+   {
+    "desde": "12:46",
+    "hasta": "13:05",
+    "que": "Mapa y AirPod",
+    "para_que": "Otra pérdida y otra vez «buen karma»"
+   },
+   {
+    "desde": "13:05",
+    "hasta": "14:15",
+    "que": "Lluvia y por qué África",
+    "para_que": "Contar el motivo (buscar verano) y que se caiga solo"
+   },
+   {
+    "desde": "14:15",
+    "hasta": "14:59",
+    "que": "El jeep",
+    "para_que": "La sorpresa de verdad: 3 planos de más de 10 s seguidos y música"
+   },
+   {
+    "desde": "14:59",
+    "hasta": "15:39",
+    "que": "El guía",
+    "para_que": "Dar el país exacto por boca de otro y anunciar safari y masáis"
+   },
+   {
+    "desde": "15:39",
+    "hasta": "16:12",
+    "que": "Agencia, rueda y «kaka»",
+    "para_que": "Dar las gracias a quien organiza y ganar una palabra propia: «kaka»"
+   },
+   {
+    "desde": "16:12",
+    "hasta": "17:01",
+    "que": "El guía al volante y los planes en el coche",
+    "para_que": "Explicar qué son los masáis hoy y pinchar a Borja con el peligro"
+   },
+   {
+    "desde": "17:01",
+    "hasta": "17:17",
+    "que": "Viaje sin voz: videocámara 4:3 y paisaje",
+    "para_que": "Saltarse el viaje en 15,7 s y dar aire antes de la tribu"
+   },
+   {
+    "desde": "17:17",
+    "hasta": "18:01",
+    "que": "Llegada a la tribu",
+    "para_que": "Ver la tribu desde el coche, en la cara de Adri y por fin entera; aviso de lo que viene en la serie"
+   },
+   {
+    "desde": "18:01",
+    "hasta": "18:47",
+    "que": "Baile y saludo masái",
+    "para_que": "Lo prometido, casi sin cortar: 9,1 y 7,7 s de baile y 10,1 s de saludo"
+   },
+   {
+    "desde": "18:47",
+    "hasta": "19:56",
+    "que": "Cartelas y búsqueda de la mochila",
+    "para_que": "El giro: problema, búsqueda y prueba, con música"
+   },
+   {
+    "desde": "19:56",
+    "hasta": "20:36",
+    "que": "Contárselo a Jopa y a Borja",
+    "para_que": "El mismo problema contado para reírse: silencio, tres escalones y Marifé"
+   },
+   {
+    "desde": "20:36",
+    "hasta": "21:10",
+    "que": "«minutos después…»: aparece y vuelven a por ella",
+    "para_que": "Resolver en una frase y contar el cambio de plan sobre una imagen del baile"
+   },
+   {
+    "desde": "21:10",
+    "hasta": "22:00",
+    "que": "Oficina: la mochila",
+    "para_que": "El pago: la mochila en plan póster y la explicación de Adri"
+   },
+   {
+    "desde": "22:00",
+    "hasta": "22:52",
+    "que": "Coche: quemados",
+    "para_que": "Nuevo «palmazo»: quemados"
+   },
+   {
+    "desde": "22:52",
+    "hasta": "23:22",
+    "que": "Lodge de noche: el guía",
+    "para_que": "Cerrar con el guía y la palabra «kaka»"
+   },
+   {
+    "desde": "23:22",
+    "hasta": "24:47",
+    "que": "Cabaña, literas y despedida",
+    "para_que": "Enseñar dónde duermen, dejar el safari para mañana y despedirse"
+   }
+  ],
+  "arco_de_la_mochila": "La mochila es un arco completo de 3 min 27 s: cartela (18:47.55) → búsqueda → prueba (19:23.78) → culpa repartida (20:30.90) → promesa irónica (20:34.98) → «minutos después…» (20:36.50) → mochila (21:22.65) → «¡La tenemos!» (21:53.18)."
+ },
+ "planos": {
+  "detector": {
+   "planos": 557,
+   "cortes_por_minuto": 22.5,
+   "mediana_s": 1.8,
+   "media_s": 2.67,
+   "menos_de_1s": 139,
+   "de_1_a_2s": 161,
+   "de_2_a_5s": 179,
+   "de_5_a_10s": 70,
+   "mas_de_10s": 8
+  },
+  "reales": {
+   "planos": 472,
+   "cortes": 471,
+   "cortes_por_minuto": 19.0,
+   "mediana_s": 2.41,
+   "media_s": 3.15,
+   "menos_de_1s": 67,
+   "de_1_a_2s": 127,
+   "de_2_a_5s": 190,
+   "de_5_a_10s": 79,
+   "mas_de_10s": 9
+  },
+  "cuenta": "557 del detector − 149 que no son corte (148 barridos y 1 linterna) + 64 que se le escapan = 472. Otros 17 estaban mal colocados, hasta 0,35 s.",
+  "por_parte": [
+   {
+    "parte": 1,
+    "planos": 137,
+    "planos_min": 18.7,
+    "mediana_s": 2.25
+   },
+   {
+    "parte": 2,
+    "planos": 159,
+    "planos_min": 19.1,
+    "mediana_s": 2.52
+   },
+   {
+    "parte": 3,
+    "planos": 176,
+    "planos_min": 19.3,
+    "mediana_s": 2.45
+   }
+  ],
+  "cortes_que_faltaban": [
+   "2:52.35",
+   "4:17.47",
+   "4:29.68",
+   "4:40.27",
+   "5:06.00",
+   "5:11.98",
+   "5:42.98",
+   "7:33.53",
+   "7:57.28",
+   "7:59.85",
+   "9:05.73",
+   "9:53.65",
+   "9:56.97",
+   "9:57.88",
+   "10:02.38",
+   "10:04.78",
+   "10:33.25",
+   "10:43.87",
+   "10:53.28",
+   "11:41.68",
+   "11:52.67",
+   "12:41.77",
+   "13:08.70",
+   "13:21.70",
+   "13:47.45",
+   "14:48.40",
+   "15:13.48",
+   "15:59.20",
+   "16:14.05",
+   "16:20.35",
+   "16:31.68",
+   "16:45.65",
+   "17:42.37",
+   "17:45.75",
+   "17:49.98",
+   "18:48.60",
+   "18:49.80",
+   "18:50.80",
+   "18:53.47",
+   "20:19.27",
+   "20:30.20",
+   "20:34.27",
+   "21:05.87",
+   "21:17.90",
+   "21:19.07",
+   "21:39.83",
+   "21:43.87",
+   "22:08.03",
+   "22:32.47",
+   "22:53.57",
+   "22:57.85",
+   "23:01.97",
+   "23:09.38",
+   "23:11.05",
+   "23:29.57",
+   "23:32.35",
+   "23:40.47",
+   "23:49.93",
+   "23:51.75",
+   "23:56.77",
+   "24:07.38",
+   "24:12.40",
+   "24:19.08",
+   "24:32.33"
+  ],
+  "mal_colocados": {
+   "29": "1:34.88",
+   "30": "1:37.38",
+   "39": "1:47.18",
+   "51": "2:08.67",
+   "110": "3:48.57",
+   "165": "6:40.65",
+   "196": "8:00.95",
+   "249": "10:34.88",
+   "314": "13:19.97",
+   "396": "17:19.10",
+   "405": "17:33.97",
+   "407": "17:39.27",
+   "448": "18:55.50",
+   "452": "19:01.25",
+   "488": "20:34.98",
+   "513": "21:48.97",
+   "521": "22:11.23"
+  },
+  "mas_largos": [
+   {
+    "t": "21:22.65",
+    "s": 17.18
+   },
+   {
+    "t": "4:50.95",
+    "s": 15.05
+   },
+   {
+    "t": "7:00.45",
+    "s": 14.18
+   },
+   {
+    "t": "14:35.73",
+    "s": 12.67
+   },
+   {
+    "t": "5:30.53",
+    "s": 12.45
+   },
+   {
+    "t": "19:59.48",
+    "s": 11.79
+   },
+   {
+    "t": "14:24.97",
+    "s": 10.76
+   },
+   {
+    "t": "14:14.83",
+    "s": 10.14
+   },
+   {
+    "t": "18:17.97",
+    "s": 10.06
+   }
+  ],
+  "lista": "La lista plano a plano (número, tiempo, duración y función) y los falsos cortes están en planos.lista y planos.cortes_reales de cada parte.",
+  "criterio_del_reparto": "Una función por plano del detector, la que más pesa. Las medianas de esta tabla son del detector: en acción y transición salen cortas porque parte los barridos.",
+  "reparto": [
+   {
+    "funcion": "habla",
+    "n": 245,
+    "segundos": 884.18,
+    "pct": 59.5,
+    "mediana_s": 2.52,
+    "max_s": 25.0,
+    "que_es": "Alguien habla a cámara o dentro de la escena y se le ve."
+   },
+   {
+    "funcion": "accion",
+    "n": 103,
+    "segundos": 228.07,
+    "pct": 15.3,
+    "mediana_s": 1.65,
+    "max_s": 9.45,
+    "que_es": "Pasa algo y la cámara lo sigue, girando y sin cortar: maletas, mostrador, el jeep, el baile, la búsqueda."
+   },
+   {
+    "funcion": "detalle_nombrado",
+    "n": 57,
+    "segundos": 128.02,
+    "pct": 8.6,
+    "mediana_s": 1.97,
+    "max_s": 8.83,
+    "que_es": "Justo lo que se nombra: el mapa, las maletas, los zuecos, la rueda, la prueba de la mochila, el cuello quemado."
+   },
+   {
+    "funcion": "reaccion",
+    "n": 56,
+    "segundos": 66.38,
+    "pct": 4.5,
+    "mediana_s": 1.02,
+    "max_s": 3.65,
+    "que_es": "La cara de quien calla."
+   },
+   {
+    "funcion": "gracia",
+    "n": 47,
+    "segundos": 87.68,
+    "pct": 5.9,
+    "mediana_s": 1.13,
+    "max_s": 7.0,
+    "que_es": "Está solo por el chiste: coche y tren «95», promesas que vuelven, tintes, bofetadas."
+   },
+   {
+    "funcion": "sitio",
+    "n": 15,
+    "segundos": 38.29,
+    "pct": 2.6,
+    "mediana_s": 2.02,
+    "max_s": 5.48,
+    "que_es": "El lugar, sin nadie hablando."
+   },
+   {
+    "funcion": "transicion",
+    "n": 27,
+    "segundos": 29.36,
+    "pct": 2.0,
+    "mediana_s": 0.9,
+    "max_s": 3.47,
+    "que_es": "Barridos largos y videocámara 4:3 para saltarse un trayecto."
+   },
+   {
+    "funcion": "dato",
+    "n": 5,
+    "segundos": 19.0,
+    "pct": 1.3,
+    "mediana_s": 3.78,
+    "max_s": 4.68,
+    "que_es": "Cabecera, mapas, «-380€» y cartelas."
+   },
+   {
+    "funcion": "respiro",
+    "n": 2,
+    "segundos": 6.22,
+    "pct": 0.4,
+    "mediana_s": 3.11,
+    "max_s": 3.7,
+    "que_es": "Visión nocturna en el avión. No hay ningún otro."
+   }
+  ],
+  "frente_al_grupo": "Habla 59 % (mediana del grupo 53), acción 15 (12), detalle nombrado 9 (8), reacción 4,5 (3), gracia 6 (4), sitio 2,6 (3), dato 1,3 (2,4), respiro 0,4 (1,9). Es un vídeo de gente hablando: casi no hay paisaje.",
+  "ritmo_por_bloque": [
+   {
+    "bloque": "Intro de cine + cabecera",
+    "desde": "0:00.00",
+    "planos_reales": 6,
+    "segundos": 24.97,
+    "planos_min": 14.4,
+    "mediana_s": 4.01,
+    "max_s": 6.01
+   },
+   {
+    "bloque": "Presentaciones, una a una",
+    "desde": "0:24.97",
+    "planos_reales": 21,
+    "segundos": 68.23,
+    "planos_min": 18.5,
+    "mediana_s": 2.92,
+    "max_s": 9.38
+   },
+   {
+    "bloque": "Fans y mapa de papel",
+    "desde": "1:33.20",
+    "planos_reales": 9,
+    "segundos": 27.05,
+    "planos_min": 20.0,
+    "mediana_s": 2.5,
+    "max_s": 8.27
+   },
+   {
+    "bloque": "Maletas y coche (ronda de preguntas)",
+    "desde": "2:00.25",
+    "planos_reales": 35,
+    "segundos": 61.23,
+    "planos_min": 34.3,
+    "mediana_s": 1.47,
+    "max_s": 4.54
+   },
+   {
+    "bloque": "Despedida: Marifé",
+    "desde": "3:01.48",
+    "planos_reales": 25,
+    "segundos": 72.1,
+    "planos_min": 20.8,
+    "mediana_s": 2.32,
+    "max_s": 7.28
+   },
+   {
+    "bloque": "Hilo rojo",
+    "desde": "4:13.58",
+    "planos_reales": 15,
+    "segundos": 75.99,
+    "planos_min": 11.8,
+    "mediana_s": 3.89,
+    "max_s": 15.05
+   },
+   {
+    "bloque": "Ayuda a la mujer y gafas de Jopa",
+    "desde": "5:29.57",
+    "planos_reales": 13,
+    "segundos": 57.93,
+    "planos_min": 13.5,
+    "mediana_s": 3.15,
+    "max_s": 12.45
+   },
+   {
+    "bloque": "Control, tienda y tren",
+    "desde": "6:27.50",
+    "planos_reales": 13,
+    "segundos": 51.35,
+    "planos_min": 15.2,
+    "mediana_s": 2.49,
+    "max_s": 14.18
+   },
+   {
+    "bloque": "Control: pasaporte, gafas que graban, tienda y panel de Doha",
+    "desde": "7:18.85",
+    "planos_reales": 13,
+    "segundos": 34.42,
+    "planos_min": 22.7,
+    "mediana_s": 1.82,
+    "max_s": 4.95
+   },
+   {
+    "bloque": "Mostrador y embarque: «primer palmazo»",
+    "desde": "7:53.27",
+    "planos_reales": 21,
+    "segundos": 62.83,
+    "planos_min": 20.1,
+    "mediana_s": 2.52,
+    "max_s": 8.18
+   },
+   {
+    "bloque": "Primer vuelo",
+    "desde": "8:56.10",
+    "planos_reales": 17,
+    "segundos": 42.6,
+    "planos_min": 23.9,
+    "mediana_s": 2.3,
+    "max_s": 5.32
+   },
+   {
+    "bloque": "Mapa y escala en Catar: joyas, rodilla, bosque, McLaren",
+    "desde": "9:38.70",
+    "planos_reales": 30,
+    "segundos": 96.4,
+    "planos_min": 18.7,
+    "mediana_s": 2.89,
+    "max_s": 7.1
+   },
+   {
+    "bloque": "Cascos de 380 €, tiendas y pared de agua",
+    "desde": "11:15.10",
+    "planos_reales": 12,
+    "segundos": 35.07,
+    "planos_min": 20.5,
+    "mediana_s": 2.58,
+    "max_s": 6.5
+   },
+   {
+    "bloque": "Segundo vuelo",
+    "desde": "11:50.17",
+    "planos_reales": 21,
+    "segundos": 55.91,
+    "planos_min": 22.5,
+    "mediana_s": 2.17,
+    "max_s": 6.02
+   },
+   {
+    "bloque": "Mapa y el AirPod perdido",
+    "desde": "12:46.08",
+    "planos_reales": 6,
+    "segundos": 18.47,
+    "planos_min": 19.5,
+    "mediana_s": 2.7,
+    "max_s": 7.72
+   },
+   {
+    "bloque": "Llega la lluvia y se explica por qué África",
+    "desde": "13:04.55",
+    "planos_reales": 24,
+    "segundos": 70.28,
+    "planos_min": 20.5,
+    "mediana_s": 1.82,
+    "max_s": 7.62
+   },
+   {
+    "bloque": "El jeep con sus caras",
+    "desde": "14:14.83",
+    "planos_reales": 5,
+    "segundos": 44.3,
+    "planos_min": 6.8,
+    "mediana_s": 10.13,
+    "max_s": 12.67
+   },
+   {
+    "bloque": "El guía y Tanzania",
+    "desde": "14:59.13",
+    "planos_reales": 10,
+    "segundos": 39.9,
+    "planos_min": 15.0,
+    "mediana_s": 3.62,
+    "max_s": 7.82
+   },
+   {
+    "bloque": "Agencia, rueda y «kaka»",
+    "desde": "15:39.03",
+    "planos_reales": 13,
+    "segundos": 33.25,
+    "planos_min": 23.5,
+    "mediana_s": 2.1,
+    "max_s": 5.65
+   },
+   {
+    "bloque": "El guía al volante y los planes en el coche",
+    "desde": "16:12.28",
+    "planos_reales": 17,
+    "segundos": 49.32,
+    "planos_min": 20.7,
+    "mediana_s": 1.99,
+    "max_s": 7.33
+   },
+   {
+    "bloque": "Viaje sin voz: videocámara 4:3 y paisaje",
+    "desde": "17:01.60",
+    "planos_reales": 5,
+    "segundos": 15.65,
+    "planos_min": 19.2,
+    "mediana_s": 2.57,
+    "max_s": 5.37
+   },
+   {
+    "bloque": "Llegada a la tribu",
+    "desde": "17:17.25",
+    "planos_reales": 17,
+    "segundos": 43.9,
+    "planos_min": 23.2,
+    "mediana_s": 2.5,
+    "max_s": 5.63
+   },
+   {
+    "bloque": "Baile y saludo masái",
+    "desde": "18:01.15",
+    "planos_reales": 7,
+    "segundos": 46.4,
+    "planos_min": 9.1,
+    "mediana_s": 7.28,
+    "max_s": 10.06
+   },
+   {
+    "bloque": "Cartelas y búsqueda de la mochila",
+    "desde": "18:47.55",
+    "planos_reales": 25,
+    "segundos": 69.05,
+    "planos_min": 21.7,
+    "mediana_s": 1.87,
+    "max_s": 8.07
+   },
+   {
+    "bloque": "Contárselo a Jopa y a Borja",
+    "desde": "19:56.60",
+    "planos_reales": 12,
+    "segundos": 39.9,
+    "planos_min": 18.0,
+    "mediana_s": 1.51,
+    "max_s": 11.79
+   },
+   {
+    "bloque": "«minutos después…»: aparece y vuelven a por ella",
+    "desde": "20:36.50",
+    "planos_reales": 14,
+    "segundos": 33.85,
+    "planos_min": 24.8,
+    "mediana_s": 1.65,
+    "max_s": 6.75
+   },
+   {
+    "bloque": "Oficina: la mochila",
+    "desde": "21:10.35",
+    "planos_reales": 13,
+    "segundos": 50.2,
+    "planos_min": 15.5,
+    "mediana_s": 2.27,
+    "max_s": 17.18
+   },
+   {
+    "bloque": "Coche: quemados",
+    "desde": "22:00.55",
+    "planos_reales": 15,
+    "segundos": 52.2,
+    "planos_min": 17.2,
+    "mediana_s": 3.7,
+    "max_s": 6.4
+   },
+   {
+    "bloque": "Lodge de noche: el guía",
+    "desde": "22:52.75",
+    "planos_reales": 8,
+    "segundos": 30.23,
+    "planos_min": 15.9,
+    "mediana_s": 3.88,
+    "max_s": 8.3
+   },
+   {
+    "bloque": "Cabaña, literas y despedida",
+    "desde": "23:22.98",
+    "planos_reales": 30,
+    "segundos": 84.24,
+    "planos_min": 21.4,
+    "mediana_s": 2.35,
+    "max_s": 6.63
+   }
+  ],
+  "lectura_del_ritmo": "Rápido en la ronda de preguntas (34 planos por minuto) y lento en lo que no se repite: el jeep (6,8), el baile y el saludo (9,1), el hilo rojo (11,8). Al revés de lo que decía el detector.",
+  "que_dispara_el_recurso": {
+   "lo_normal": "Se enseña con la propia cámara: 148 barridos en 25 minutos hacen de corte. Recursos puestos sobre la voz hay pocos, unos 12 distintos sin contar los clips de promesa: tres clips de archivo, dos fotos, la prueba, la jirafa…",
+   "medidos": 22,
+   "mediana_f_de_adelanto": 20.0,
+   "nota": "A 60 f por segundo; + = la imagen llega antes que la palabra. 16 de 22 se adelantan; 20 f son un tercio de segundo. Lo que llega después es chiste, foto o respuesta.",
+   "el_chiste_va_despues": "Coche y tren «95», 2–4 f después de la última palabra; los clips de promesa, de 0 a 0,8 s; la calavera, 0,6 s.",
+   "lista": [
+    {
+     "t": "1:42.25",
+     "plano": 34,
+     "palabra": "«la Lily por ahí»",
+     "adelanto_f": 13
+    },
+    {
+     "t": "0:43.55",
+     "plano": 14,
+     "palabra": "«¿ya se te ha abollado?»",
+     "adelanto_f": -13
+    },
+    {
+     "t": "0:48.75",
+     "plano": 16,
+     "palabra": "«porque no entraba»",
+     "adelanto_f": -13
+    },
+    {
+     "t": "1:27.93",
+     "plano": 26,
+     "palabra": "«no están mis planes»",
+     "adelanto_f": 9
+    },
+    {
+     "t": "2:36.30",
+     "plano": 65,
+     "palabra": "«Borja»",
+     "adelanto_f": 26
+    },
+    {
+     "t": "3:41.73",
+     "plano": 107,
+     "palabra": "«el de la Esqueletis»",
+     "adelanto_f": -109
+    },
+    {
+     "t": "10:50.73",
+     "plano": 257,
+     "palabra": "«habitaciones con camas»",
+     "adelanto_f": -9
+    },
+    {
+     "t": "10:54.83",
+     "plano": 257,
+     "palabra": "«piscinas»",
+     "adelanto_f": -5
+    },
+    {
+     "t": "10:16.68",
+     "plano": 242,
+     "palabra": "«…de Rayo McQueen» (10:18.90)",
+     "adelanto_f": 133
+    },
+    {
+     "t": "10:41.03",
+     "plano": 252,
+     "palabra": "«un bosque con camas» (10:44.10)",
+     "adelanto_f": 184
+    },
+    {
+     "t": "10:47.27",
+     "plano": 256,
+     "palabra": "«esa buena señora»",
+     "adelanto_f": 14
+    },
+    {
+     "t": "11:02.78",
+     "plano": 260,
+     "palabra": "«un McLaren teledirigido» (11:03.64)",
+     "adelanto_f": 52
+    },
+    {
+     "t": "11:29.57",
+     "plano": 271,
+     "palabra": "«trescientos y pico»",
+     "adelanto_f": 8
+    },
+    {
+     "t": "15:43.45",
+     "plano": 363,
+     "palabra": "«…en el cartel»",
+     "adelanto_f": 55
+    },
+    {
+     "t": "17:38.18",
+     "plano": 406,
+     "palabra": "«la 2»",
+     "adelanto_f": 31
+    },
+    {
+     "t": "19:23.78",
+     "plano": 463,
+     "palabra": "«no la has bajado del avión»",
+     "adelanto_f": 37
+    },
+    {
+     "t": "19:35.05",
+     "plano": 468,
+     "palabra": "«cuando sales del aeropuerto»",
+     "adelanto_f": 86
+    },
+    {
+     "t": "20:46.00",
+     "plano": 493,
+     "palabra": "«costumbres de la tribu»",
+     "adelanto_f": 5
+    },
+    {
+     "t": "20:50.05",
+     "plano": 494,
+     "palabra": "«la maleta de Adri»",
+     "adelanto_f": 55
+    },
+    {
+     "t": "21:02.78",
+     "plano": 503,
+     "palabra": "«quemado»",
+     "adelanto_f": 48
+    },
+    {
+     "t": "23:35.53",
+     "plano": 539,
+     "palabra": "«una jirafa»",
+     "adelanto_f": 97
+    },
+    {
+     "t": "21:11.40",
+     "plano": 507,
+     "palabra": "«¿está la maleta?»",
+     "adelanto_f": -32
+    }
+   ]
+  },
+  "como_elige_entre_tomas": [
+   "Una cámara en mano y gran angular. Si alguien habla solo, saltos a la misma escala cada 3–5 s; si pasa algo, no corta y gira.",
+   "Lo tierno, entero: 15,05 s en 4:50.95. La sorpresa del jeep: 10,1 + 10,8 + 12,7 s seguidos.",
+   "Prefiere la toma con la conversación a la bien encuadrada: el embarque a la cadera (8:41, 14,6 s) y la búsqueda a oscuras (18:52, 18 s), siempre subtituladas.",
+   "Al reponer un clip elige el trozo con la frase y lo acorta: 2,30 s la primera vez, 0,7–1,5 las siguientes."
+  ],
+  "repetidos": [
+   {
+    "que": "Marifé",
+    "origen": "4:18.6 y 4:35.1",
+    "sale": [
+     "8:04.40 (2,30 s)",
+     "9:36.18 (0,82)",
+     "13:56.37 (0,98)",
+     "20:34.98 (1,52, naranja)"
+    ],
+    "prueba": "imagen 0,97–1,00; voz 0,82–1,00"
+   },
+   {
+    "que": "La desconocida",
+    "origen": "6:01.7",
+    "sale": [
+     "10:19.58 (1,28 s)",
+     "11:21.07 (0,72)",
+     "13:03.80 (0,75, naranja)",
+     "22:10.03 (1,20, blanco y negro)"
+    ],
+    "prueba": "voz 0,81–0,89"
+   },
+   {
+    "que": "Borja, «eso es»",
+    "origen": "0:36.65",
+    "sale": [
+     "0:49.37",
+     "1:47.18 (0,92 s, blanco y negro)",
+     "24:46.30 (0,92)"
+    ],
+    "prueba": "imagen 0,999; voz 0,89–0,94"
+   },
+   {
+    "que": "Adri sin mochila junto al jeep",
+    "origen": "14:19.5",
+    "sale": [
+     "19:23.78 (2,10 s)",
+     "20:50.05 (1,53)"
+    ],
+    "prueba": "imagen 0,96"
+   },
+   {
+    "que": "La llegada con el cartel",
+    "origen": "13:12.9",
+    "sale": [
+     "19:35.05 (5,95 s, azulado)"
+    ],
+    "prueba": "imagen 1,00"
+   },
+   {
+    "que": "Coche, tren y avión «95»",
+    "origen": "2:18.93, 6:46.67 y 9:22.65",
+    "sale": [
+     "coche: 2:18.93, 2:27.85, 2:40.63, 2:43.70 y 2:47.85",
+     "tren: 6:46.67, 6:59.55 y 7:14.63",
+     "avión: 9:22.65"
+    ],
+    "prueba": "misma sintonía, 0,98–1,00"
+   },
+   {
+    "que": "Mapa ilustrado",
+    "origen": "9:38.70",
+    "sale": [
+     "12:46.08"
+    ],
+    "prueba": "misma plantilla"
+   }
+  ],
+  "sin_voz": [
+   {
+    "t": "0:00.00",
+    "s": 23.25,
+    "que": "intro y cabecera, con música"
+   },
+   {
+    "t": "1:43.14",
+    "s": 4.61,
+    "que": "risas con el mapa"
+   },
+   {
+    "t": "2:15.18",
+    "s": 4.85,
+    "que": "Plex saluda y coche, con música"
+   },
+   {
+    "t": "2:53.88",
+    "s": 9.78,
+    "que": "videocámara y autovía, con música"
+   },
+   {
+    "t": "3:41.16",
+    "s": 4.57,
+    "que": "clip de archivo, con su música"
+   },
+   {
+    "t": "4:54.45",
+    "s": 7.4,
+    "que": "Jopa mira a las azafatas, sin música"
+   },
+   {
+    "t": "5:07.69",
+    "s": 3.8,
+    "que": "beso y palmas, sin música"
+   },
+   {
+    "t": "7:35.25",
+    "s": 9.5,
+    "que": "tienda, videocámara y panel, con música"
+   },
+   {
+    "t": "9:13.72",
+    "s": 4.9,
+    "que": "la cámara de Jopa en el avión, con sonido del sitio"
+   },
+   {
+    "t": "9:20.22",
+    "s": 4.2,
+    "que": "azafata y avión «95»"
+   },
+   {
+    "t": "11:08.62",
+    "s": 6.2,
+    "que": "meme; hay risas y gritos"
+   },
+   {
+    "t": "11:50.10",
+    "s": 4.9,
+    "que": "simulador y videocámara, con música"
+   },
+   {
+    "t": "12:34.91",
+    "s": 13.9,
+    "que": "noche y mapa, con música"
+   },
+   {
+    "t": "13:12.71",
+    "s": 9.0,
+    "que": "buscan su cartel, con voces sueltas y sin música"
+   },
+   {
+    "t": "14:18.89",
+    "s": 5.8,
+    "que": "gritos al ver el jeep"
+   },
+   {
+    "t": "17:01.65",
+    "s": 15.6,
+    "que": "viaje, con música"
+   },
+   {
+    "t": "18:01.15",
+    "s": 16.8,
+    "que": "baile, con cantos y gritos"
+   },
+   {
+    "t": "18:47.55",
+    "s": 4.68,
+    "que": "cartelas, con música"
+   },
+   {
+    "t": "19:59.35",
+    "s": 5.1,
+    "que": "andar hacia la mesa: ni voz ni música (−60 dB)"
+   },
+   {
+    "t": "21:22.65",
+    "s": 3.5,
+    "que": "momento épico, con música"
+   },
+   {
+    "t": "22:25.26",
+    "s": 3.6,
+    "que": "bofetadas y risas"
+   },
+   {
+    "t": "23:24.85",
+    "s": 1.23,
+    "que": "grillos"
+   },
+   {
+    "t": "24:36.67",
+    "s": 3.5,
+    "que": "Plex mira a quien duerme"
+   }
+  ]
+ },
+ "planos_vacios": {
+  "criterio": "Todo rato sin una cara o un sujeto claro. «vacío de verdad» es suelo, barrido, cielo o negro sin nada que ver.",
+  "total": {
+   "n": 57,
+   "segundos": 153.91,
+   "pct": 10.3,
+   "vacios_de_verdad_s": 23.39,
+   "flojos": 11
+  },
+  "para_lucas": [
+   "En 25 minutos hay 57 ratos sin cara: 153,91 s, el 10,3 %. De verdad vacíos, 23,39 s; flojos, 11.",
+   "Los dos bloques largos son la mujer a la que ayudan (5:29–6:01, 30,7 s) y el embarque a escondidas (8:41, 14,6 s). Se sostienen por lo que se oye y porque todo va subtitulado. Como encuadre no son para copiar.",
+   "Sin voz, un plano sin nadie dura de 2 a 3,5 s y lleva la música arriba (2:56, 17:01–17:17).",
+   "El rato callado del todo es 19:59.35–20:04.50: 5,1 s andando hacia la mesa, a −60 dB, antes de dar la mala noticia. Los otros ratos sin voz llevan música o el sonido del sitio."
+  ],
+  "por_que_se_admiten": [
+   "Se nombra justo eso.",
+   "Es el chiste.",
+   "Une dos caras en menos de 0,5 s.",
+   "Hay una pregunta abierta y la conversación se entiende.",
+   "Va sin voz y con música."
+  ],
+  "los_peores": [
+   "19:01.25, 2,5 s de otro jeep mientras hablan de archivos borrados",
+   "19:07.95, 1,2 s de cielo",
+   "8:17.88, 1 s de suelo oscuro",
+   "5:46.27 y 13:10.03, 0,9 s de suelo cada uno"
+  ],
+  "leccion": "El plano feo vale mientras haya algo en juego. Los fallos de este vídeo son arranques de toma que empiezan entre 0,4 y 1 s pronto.",
+  "censo": [
+   {
+    "t": "1:25.55",
+    "dur_s": 0.4,
+    "que": "Calle vacía: Adri se ha ido andando del cuadro",
+    "encima": "Nada, y sin música",
+    "por_que_vale": "Es el remate: a quien le han dicho «ya fuimos, Adri» se va, y la cámara se queda esperando.",
+    "veredicto": "vale: es el chiste"
+   },
+   {
+    "t": "2:00.25",
+    "dur_s": 0.4,
+    "que": "Asfalto con grietas; la maleta azul entra por abajo a las 0,25–0,4 s",
+    "encima": "«Hola, buenas»",
+    "por_que_vale": "Empieza la toma un poco pronto. Enseguida llegan la maleta, los pies y el maletero.",
+    "veredicto": "flojo: le sobran unos 0,4 s"
+   },
+   {
+    "t": "2:11.93",
+    "dur_s": 0.9,
+    "que": "Barrido quemado de luz, no se distingue nada",
+    "encima": "«a fuego, a fuego, papá»",
+    "por_que_vale": "Es el final de la toma del maletero: la mano sale al sol y corta a Borja. Va dentro de un movimiento.",
+    "veredicto": "se admite por corto; es el más feo del primer tercio"
+   },
+   {
+    "t": "2:56.80",
+    "dur_s": 4.68,
+    "que": "Autovía desde el coche (2 planos: 1,70 y 2,98 s); acaba en el cartel que pone «aeropuerto»",
+    "encima": "Nada: 9,8 s sin voz, con música",
+    "por_que_vale": "Es el viaje. El cartel real dice adónde llegan, sin rótulo del editor.",
+    "veredicto": "vale: sitio, con música"
+   },
+   {
+    "t": "3:13.60",
+    "dur_s": 2.9,
+    "que": "Manos, móvil y maletas; ninguna cara",
+    "encima": "«¿tu madre?» / «mi madre»",
+    "por_que_vale": "El móvil es de lo que se habla (la madre está en la videollamada).",
+    "veredicto": "vale: se ve lo que se nombra"
+   },
+   {
+    "t": "3:28.95",
+    "dur_s": 0.5,
+    "que": "Paso de cebra vacío en mitad del barrido",
+    "encima": "Fin de «cabrones»",
+    "por_que_vale": "La cámara va de Marifé a Borja, que es quien recibe el beso.",
+    "veredicto": "vale: camino entre dos caras"
+   },
+   {
+    "t": "3:37.30",
+    "dur_s": 0.25,
+    "que": "Techo de la terminal en mitad del barrido",
+    "encima": "Nada",
+    "por_que_vale": "De la mejilla pintada de Plex a la cara de Adri.",
+    "veredicto": "vale: camino entre dos caras"
+   },
+   {
+    "t": "4:54.23",
+    "dur_s": 3.7,
+    "que": "Tripulación de azafatas de espaldas, a contraluz, por la terminal",
+    "encima": "«¿qué miras, Jopa?»; 7,4 s sin voz",
+    "por_que_vale": "La cámara enseña lo que Jopa mira y vuelve a su cara: pregunta y respuesta sin decir nada.",
+    "veredicto": "vale: es el chiste"
+   },
+   {
+    "t": "5:11.98",
+    "dur_s": 3.3,
+    "que": "Ropa negra, zapato y mochila en el suelo",
+    "encima": "«¿qué ha pasado? Madre, ya se te está cayendo la ropa»",
+    "por_que_vale": "Es justo lo que ha pasado. A los 3,3 s la cámara sube a Adri para «joer, Adrián…».",
+    "veredicto": "vale: se ve lo que se nombra"
+   },
+   {
+    "t": "5:29.57",
+    "dur_s": 16.7,
+    "que": "Mujer que pide ayuda: cuerpo y manos con el pasaporte; la cabeza fuera de cuadro casi todo el rato (asoma en 5:29.5 y 5:33.7)",
+    "encima": "Su problema, entero y subtitulado (8 subtítulos)",
+    "por_que_vale": "La cámara va a la cintura y no se apunta a una desconocida; se siguen las manos y el pasaporte. Lo sostiene el subtítulo.",
+    "veredicto": "se admite por la historia; no como encuadre a imitar"
+   },
+   {
+    "t": "5:46.27",
+    "dur_s": 0.9,
+    "que": "Suelo, bolsa de flores y zapatos",
+    "encima": "«Sí, dicen»",
+    "por_que_vale": "La cámara baja al ponerse a ayudar.",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "5:47.20",
+    "dur_s": 13.98,
+    "que": "Contrapicado oscuro contra el techo de lamas: cabezas inclinadas sobre el móvil (3 planos)",
+    "encima": "Le arreglan el trámite: «le tenías que dar a la flecha»",
+    "por_que_vale": "Hay tres caras mirando una pantalla que no se ve; la tensión es si funciona. Lleva 7 subtítulos.",
+    "veredicto": "se admite por la historia; es el plano más feo que se queda"
+   },
+   {
+    "t": "6:15.53",
+    "dur_s": 0.4,
+    "que": "Nuca y torso",
+    "encima": "«¿qué pasa aquí?»",
+    "por_que_vale": "Arranque de toma; en 0,6 s ya está Marifé con las gafas.",
+    "veredicto": "flojo pero corto"
+   },
+   {
+    "t": "6:31.43",
+    "dur_s": 2.12,
+    "que": "Escalera mecánica y pies: zueco rojo de Cars; el último 0,9 s, en blanco y negro",
+    "encima": "«amigo, es tu momento» / «hostia, que me caigo»",
+    "por_que_vale": "El zueco es el chiste y el blanco y negro marca el tropezón.",
+    "veredicto": "vale: es el chiste"
+   },
+   {
+    "t": "7:33.00",
+    "dur_s": 0.53,
+    "que": "Suelo y bandeja en la cámara de Jopa",
+    "encima": "«que con la cámara normal no se puede»",
+    "por_que_vale": "Es la cola de una toma de gafas: enseña que las lleva puestas",
+    "veredicto": "flojo: sobran 0,5 s"
+   },
+   {
+    "t": "8:17.88",
+    "dur_s": 1.0,
+    "que": "Suelo oscuro antes de que aparezcan las maletas",
+    "encima": "«Y claro, solo podemos llevar un paquete»",
+    "por_que_vale": "La cámara baja de la cara a las maletas",
+    "veredicto": "flojo: podía empezar 1 s después"
+   },
+   {
+    "t": "8:41.53",
+    "dur_s": 14.57,
+    "que": "Embarque grabado a la cadera: piernas, un pantalón, personal sin cabeza, a contraluz",
+    "encima": "14 subtítulos y música",
+    "por_que_vale": "Se graba a escondidas y la tensión está en lo que dicen: si les quitan las maletas",
+    "veredicto": "vale por la historia; al final, 0,5 s de mostrador vacío"
+   },
+   {
+    "t": "9:16.9",
+    "dur_s": 1.87,
+    "que": "Camisa de la azafata y techo",
+    "encima": "«uy perdón», «perdón»",
+    "por_que_vale": "Es el choque",
+    "veredicto": "vale: es el chiste"
+   },
+   {
+    "t": "10:41.03",
+    "dur_s": 2.84,
+    "que": "Galería y pasarela sin nadie",
+    "encima": "«tienes un bosque con camas»",
+    "por_que_vale": "Barrido que va buscando lo que se nombra: llega a la señora",
+    "veredicto": "vale: camino con destino"
+   },
+   {
+    "t": "11:07.30",
+    "dur_s": 0.9,
+    "que": "Barrido borroso por el suelo",
+    "encima": "«qué cacho donde el tío»",
+    "por_que_vale": "Busca el cochecito",
+    "veredicto": "vale: camino"
+   },
+   {
+    "t": "11:16.50",
+    "dur_s": 0.6,
+    "que": "Barrido por el datáfono",
+    "encima": "«para comprar unos cascos»",
+    "por_que_vale": "Del datáfono a la caja",
+    "veredicto": "vale: camino"
+   },
+   {
+    "t": "11:34.30",
+    "dur_s": 2.7,
+    "que": "Fachada de una tienda de lujo, movida",
+    "encima": "«¿no te renta una paradita por ahí, Jopa?»",
+    "por_que_vale": "Se nombra",
+    "veredicto": "vale: se nombra"
+   },
+   {
+    "t": "11:39.43",
+    "dur_s": 7.4,
+    "que": "Pared de agua, sin personas (dos trozos)",
+    "encima": "«Está cayendo agua», «eso es una gotera como la de nuestra casa»",
+    "por_que_vale": "Es de lo que hablan y acaba en chiste",
+    "veredicto": "vale: se nombra"
+   },
+   {
+    "t": "11:54.87",
+    "dur_s": 3.33,
+    "que": "Tela de la sudadera con una mano",
+    "encima": "«ya me he manchado de comida»",
+    "por_que_vale": "Se nombra",
+    "veredicto": "vale: se nombra"
+   },
+   {
+    "t": "12:39.00",
+    "dur_s": 0.87,
+    "que": "Visión nocturna casi negra",
+    "encima": "Caja de música",
+    "por_que_vale": "Prepara el susto de 12:39.87",
+    "veredicto": "vale: va con música y sin voz"
+   },
+   {
+    "t": "12:53.10",
+    "dur_s": 0.5,
+    "que": "Barrido entre asientos",
+    "encima": "«Ya, me la dejé en el aeropuerto»",
+    "por_que_vale": "De Adri a Borja",
+    "veredicto": "vale: camino"
+   },
+   {
+    "t": "12:57.60",
+    "dur_s": 4.0,
+    "que": "Nuca de Jopa",
+    "encima": "«pues no va porque no está, bro»",
+    "por_que_vale": "Está buscando el auricular",
+    "veredicto": "vale: es la acción"
+   },
+   {
+    "t": "13:07.70",
+    "dur_s": 2.3,
+    "que": "Suelo mojado y pies",
+    "encima": "«Madre, todo encharcado»",
+    "por_que_vale": "Se nombra, y sale el zueco de Cars en el charco",
+    "veredicto": "vale: se nombra"
+   },
+   {
+    "t": "13:10.03",
+    "dur_s": 0.9,
+    "que": "Suelo del autobús, oscuro",
+    "encima": "nada",
+    "por_que_vale": "Viene de la misma idea",
+    "veredicto": "flojo: ya se había visto"
+   },
+   {
+    "t": "13:15.90",
+    "dur_s": 1.6,
+    "que": "Mostrador de ladrillo y manos con un cartel ilegible",
+    "encima": "nada",
+    "por_que_vale": "Buscan su nombre en los carteles",
+    "veredicto": "vale: es lo que buscan"
+   },
+   {
+    "t": "13:35.85",
+    "dur_s": 1.12,
+    "que": "Pies en chanclas en el charco",
+    "encima": "«ya venía en chanclas, me estoy empapando»",
+    "por_que_vale": "Se nombra",
+    "veredicto": "vale: se nombra"
+   },
+   {
+    "t": "14:17.30",
+    "dur_s": 2.6,
+    "que": "Aparcamiento vacío y un dedo que señala",
+    "encima": "«¿qué pasa? ¿es eso?»",
+    "por_que_vale": "Deja un momento la duda de qué señalan",
+    "veredicto": "vale: antes de la sorpresa"
+   },
+   {
+    "t": "15:43.45",
+    "dur_s": 1.33,
+    "que": "Funda de la rueda, «Destins del Món»",
+    "encima": "«…que es Destins del Món, las que habéis visto en el cartel»",
+    "por_que_vale": "Es lo que se nombra: llega 55 f antes de «cartel»",
+    "veredicto": "vale"
+   },
+   {
+    "t": "17:01.60",
+    "dur_s": 2.57,
+    "que": "Ventanilla con vaho: dos ojos y una sonrisa dibujados y la cara de alguien encajada detrás (4:3)",
+    "encima": "música, sin voz",
+    "por_que_vale": "Es el chiste y abre el viaje",
+    "veredicto": "vale"
+   },
+   {
+    "t": "17:04.17",
+    "dur_s": 2.2,
+    "que": "Carretera mojada, alguien con paraguas (4:3)",
+    "encima": "música, sin voz",
+    "por_que_vale": "Un plano corto dentro de una tanda de cinco",
+    "veredicto": "vale"
+   },
+   {
+    "t": "17:06.37",
+    "dur_s": 2.02,
+    "que": "Vacas delante del coche (16:9)",
+    "encima": "música, sin voz",
+    "por_que_vale": "Pasa algo: cruzan",
+    "veredicto": "vale"
+   },
+   {
+    "t": "17:13.75",
+    "dur_s": 3.5,
+    "que": "Campo desde la ventanilla",
+    "encima": "música, sin voz",
+    "por_que_vale": "Cierra la tanda con la música arriba; 3,5 s justos",
+    "veredicto": "vale, al límite"
+   },
+   {
+    "t": "17:17.25",
+    "dur_s": 2.25,
+    "que": "La tribu a lo lejos, desenfocada, tras la ventanilla y un móvil",
+    "encima": "«pues creo que estamos» en blanco",
+    "por_que_vale": "El texto cuenta lo que el plano no enseña",
+    "veredicto": "vale por el texto"
+   },
+   {
+    "t": "18:52.23",
+    "dur_s": 3.27,
+    "que": "Suelo del jeep: maletas y barrido torcido",
+    "encima": "«mi mochila grande es» · «yo creo que habéis» · «cogido todo ahí eh»",
+    "por_que_vale": "Buscan ahí; todo subtitulado",
+    "veredicto": "vale por la historia"
+   },
+   {
+    "t": "18:55.50",
+    "dur_s": 4.48,
+    "que": "Asientos vacíos y una reja, con una cara pequeña al fondo",
+    "encima": "«no si yo la deje...» · «a donde?»",
+    "por_que_vale": "La conversación sigue y se oye la duda",
+    "veredicto": "vale por la historia"
+   },
+   {
+    "t": "18:59.98",
+    "dur_s": 1.27,
+    "que": "Volante y puerta, de un barrido",
+    "encima": "«Escucha…»",
+    "por_que_vale": "Cambio de sitio de quien busca",
+    "veredicto": "flojo: solo es camino"
+   },
+   {
+    "t": "19:01.25",
+    "dur_s": 2.5,
+    "que": "Lateral de otro jeep y campo",
+    "encima": "«…borrado los archivos de la cámara»",
+    "por_que_vale": "No enseña nada de lo que se dice",
+    "veredicto": "flojo"
+   },
+   {
+    "t": "19:04.88",
+    "dur_s": 0.75,
+    "que": "Ventanilla del jeep, movida",
+    "encima": "«dejé la puerta»",
+    "por_que_vale": "Llega a Adri en 0,7 s",
+    "veredicto": "vale"
+   },
+   {
+    "t": "19:07.95",
+    "dur_s": 1.23,
+    "que": "Cielo gris y la esquina del jeep",
+    "encima": "«la has perdido»",
+    "por_que_vale": "Adri se cruza por delante y se queda vacío",
+    "veredicto": "flojo: sobra 1 s"
+   },
+   {
+    "t": "19:09.18",
+    "dur_s": 1.45,
+    "que": "Techo del maletero",
+    "encima": "«no está en el coche, Adri»",
+    "por_que_vale": "Se dice justo eso mientras se mira dentro",
+    "veredicto": "vale"
+   },
+   {
+    "t": "19:10.95",
+    "dur_s": 1.43,
+    "que": "Una mochila beige que no es la suya",
+    "encima": "«bro que coj*nes»",
+    "por_que_vale": "Es el chiste: aparece otra",
+    "veredicto": "vale"
+   },
+   {
+    "t": "19:12.38",
+    "dur_s": 2.0,
+    "que": "Interior a oscuras",
+    "encima": "«madremia tu» · «me esta dando algo tio»",
+    "por_que_vale": "Se oye el agobio; va subtitulado",
+    "veredicto": "vale por la historia"
+   },
+   {
+    "t": "19:21.15",
+    "dur_s": 0.8,
+    "que": "Torso y mano de Adri, sin cabeza",
+    "encima": "«…la grabación de la cámara»",
+    "por_que_vale": "Gesto dentro de la charla",
+    "veredicto": "vale"
+   },
+   {
+    "t": "19:37.60",
+    "dur_s": 3.4,
+    "que": "Cartel y torsos de la llegada, en azulado",
+    "encima": "«cuando sales del aeropuerto, que te enfoco…»",
+    "por_que_vale": "Es la prueba de lo que cuenta",
+    "veredicto": "vale"
+   },
+   {
+    "t": "19:59.48",
+    "dur_s": 3.0,
+    "que": "Sillas vacías y suelo de piedra, andando hacia la mesa",
+    "encima": "sin voz ni música",
+    "por_que_vale": "Da tiempo a ver la mesa lejos antes de la noticia",
+    "veredicto": "vale: es la única espera del último tercio; el nivel baja a −60 dB"
+   },
+   {
+    "t": "20:51.58",
+    "dur_s": 1.85,
+    "que": "Adri de espaldas, sin cabeza, y el suelo",
+    "encima": "«madre mia bro» · «tengo mucho sueño»",
+    "por_que_vale": "Sale de otro sitio y otra ropa: la frase explica el salto",
+    "veredicto": "flojo, pero corto"
+   },
+   {
+    "t": "21:07.40",
+    "dur_s": 1.73,
+    "que": "Barrido de ida y vuelta por el aparcamiento",
+    "encima": "«pega muchísimo»",
+    "por_que_vale": "Enseña el sol del que se habla y vuelve a Adri",
+    "veredicto": "vale"
+   },
+   {
+    "t": "21:10.35",
+    "dur_s": 1.05,
+    "que": "Puerta de la oficina",
+    "encima": "«vamos a lo importante»",
+    "por_que_vale": "Es a donde van",
+    "veredicto": "vale"
+   },
+   {
+    "t": "21:11.40",
+    "dur_s": 2.57,
+    "que": "Mostrador con el guía de espaldas; la cámara se acerca ×2,45",
+    "encima": "«¿está la maleta?»",
+    "por_que_vale": "Es justo la pregunta",
+    "veredicto": "vale"
+   },
+   {
+    "t": "21:19.95",
+    "dur_s": 0.95,
+    "que": "Pared y pilar: Adri ha salido de cuadro",
+    "encima": "«aún no le dejan salir»",
+    "por_que_vale": "Se espera a que vuelva a salir",
+    "veredicto": "vale"
+   },
+   {
+    "t": "22:35.40",
+    "dur_s": 1.0,
+    "que": "Campo por la ventanilla, con media cara de Plex",
+    "encima": "«hace muchísimo calor»",
+    "por_que_vale": "Enseña el sol y vuelve a la cara",
+    "veredicto": "vale"
+   },
+   {
+    "t": "23:35.53",
+    "dur_s": 4.55,
+    "que": "Noche cerrada, faros y una jirafa que casi no se ve",
+    "encima": "«hemos visto una jirafa… no se ha visto bien»",
+    "por_que_vale": "Quien habla admite que no se ve",
+    "veredicto": "vale: es la prueba y el chiste"
+   }
+  ]
+ },
+ "humor": {
+  "cuantos": 66,
+  "por_minuto": 2.66,
+  "patrones": [
+   "La promesa que vuelve: alguien bendice el viaje y, tras cada desgracia, se repone su frase (8 veces).",
+   "Pregunta y cara muda: 9 golpes en 34 s en el coche (2:20–2:54).",
+   "La respuesta es una cosa: coche «95», carné de Hawái, zueco, mochila que no es.",
+   "Regla del silencio: la música se quita entre 0,6 y 2 s antes del chiste en las presentaciones, y no hay ninguna al contar la mochila.",
+   "El problema se cuenta dos veces: en serio y con música (18:52), y riéndose y en seco (20:04).",
+   "Lo épico en broma: barras, color y música para una mochila (21:22).",
+   "Las palabras de la casa: «palmazo» y «kaka». Se explican una vez.",
+   "Nada se explica: ningún rótulo cuenta el chiste. Como mucho sale el subtítulo de lo que se oye mal, el «nada» que crece (23:14), el precio (11:29) o la web (12:08)."
+  ],
+  "subrayado": "Golpe de zoom en unos 25; tinte o contraste en 7; clip repetido en 11 (8 promesas y 3 «eso es»); casi todos sin efecto de sonido.",
+  "donde_no_hay": [
+   "4:50–6:27: beso, despedida y ayuda a la mujer",
+   "13:37–14:14: por qué África",
+   "14:14–14:48: el jeep: manda la alegría"
+  ],
+  "momentos": [
+   {
+    "t": "0:28.44",
+    "que_pasa": "Jopa: «¿no te gusta?» «Me he cansado de ser malo»",
+    "antes": "3,5 s de charla normal con barrido al cuerpo",
+    "remate": "0:29.05, tinte rojo y ×1,8",
+    "despues": "1,05 s y corte a Adri",
+    "como_se_subraya": "La música calla 0,6 s antes, cambia el color y se acerca, todo a la vez. Vuelve la música en el corte siguiente."
+   },
+   {
+    "t": "0:41.95",
+    "que_pasa": "«Hey Meta, take a photo»",
+    "antes": "4,4 s presentando las gafas",
+    "remate": "golpe ×2,6 a los ojos, 1,13 s",
+    "despues": "0,47 s de vuelta a general, sin decir nada",
+    "como_se_subraya": "La música baja unos 9 dB en ese plano."
+   },
+   {
+    "t": "0:48.75",
+    "que_pasa": "«¿Por qué tuviste que sentarte encima?» «Porque no entraba»",
+    "antes": "2,1 s sin música",
+    "remate": "golpe a la cara de Adri 13 f después de «entraba», 0,58 s",
+    "despues": "Borja asiente, 0,83 s («eso es»)",
+    "como_se_subraya": "Silencio, golpe y cara de otro."
+   },
+   {
+    "t": "0:52.55",
+    "que_pasa": "«vas a pasar un poco de frío por ese pie»",
+    "antes": "2,4 s",
+    "remate": "zoom animado ×2,2 a la chancla, 0,85 s",
+    "despues": "corte",
+    "como_se_subraya": "El zoom llega a la cosa a la vez que la frase."
+   },
+   {
+    "t": "1:06.38",
+    "que_pasa": "«Chingapú»",
+    "antes": "la música calla 1,5 s antes",
+    "remate": "inserto de otra grabación, 1,35 s, luz cálida",
+    "despues": "corte a Jopa y vuelve la música",
+    "como_se_subraya": "La misma cara en otro sitio: se entiende como recuerdo.",
+    "plano_feo_que_se_deja": "Es una cara movida y muy pegada."
+   },
+   {
+    "t": "1:10.92",
+    "que_pasa": "«¿eres mayor de edad?»: Jopa busca y saca un carné falso de Hawái",
+    "antes": "1,5 s buscando en silencio, mirando abajo",
+    "remate": "zoom animado ×2,7 al carné, 1:12.35–1:13.60",
+    "despues": "corte a Jopa con el carné; 5,7 s sin música en total",
+    "como_se_subraya": "Nadie explica el carné. Solo silencio y zoom."
+   },
+   {
+    "t": "1:19.24",
+    "que_pasa": "«Islandia» «Ya fuimos, Adri»",
+    "antes": "la música calla en cuanto dice Islandia",
+    "remate": "Adri se va andando del cuadro (1:25.0–1:25.55)",
+    "despues": "0,4 s de calle vacía",
+    "como_se_subraya": "6,7 s sin música; plano vacío a propósito.",
+    "plano_feo_que_se_deja": "La calle sin nadie."
+   },
+   {
+    "t": "1:47.18",
+    "que_pasa": "Risas con Lily y el mapa",
+    "antes": "3,8 s de música y carcajadas",
+    "remate": "Borja sonriendo en la calle (plano de las presentaciones), en blanco y negro muy contrastado, 0,92 s",
+    "despues": "«eso echaremos de menos»",
+    "como_se_subraya": "La música se corta en ese fotograma."
+   },
+   {
+    "t": "2:20–2:54",
+    "que_pasa": "Ronda de preguntas en el coche: pasaporte, visados, pastillas, «algo para el olor de tus pies»",
+    "antes": "Plex pregunta en plano abierto, 1,3–3,6 s",
+    "remate": "golpe a la cara de quien se da por aludido, callado, 0,7–2,1 s",
+    "despues": "coche «95» 0,45–1,0 s",
+    "como_se_subraya": "9 golpes en 34 s, hasta ×4,5. El silencio de la cara es la respuesta.",
+    "plano_feo_que_se_deja": "Grano y verde por el recorte de ×4,5."
+   },
+   {
+    "t": "2:32.50",
+    "que_pasa": "Palabrotas de Plex",
+    "antes": "—",
+    "remate": "pitido de 1 kHz y boca pixelada: 2:32.50 (0,3 s), 2:35.85 (0,45 s), 2:37.65 (0,7 s)",
+    "despues": "sigue como si nada",
+    "como_se_subraya": "La censura se ve y se oye."
+   },
+   {
+    "t": "3:12.37",
+    "que_pasa": "Marifé confunde nombres: «¿quién es Elena?» «ah, tu madre»",
+    "antes": "1,9 s",
+    "remate": "el subtítulo da la frase entera",
+    "despues": "manos y móvil, 3 s",
+    "como_se_subraya": "Solo subtítulo; el humor lo pone ella.",
+    "plano_feo_que_se_deja": "3 s de manos sin cara."
+   },
+   {
+    "t": "3:41.73",
+    "que_pasa": "«el de la Esqueletis»",
+    "antes": "Marifé lo nombra 1,8 s antes",
+    "remate": "clip de archivo: besa la máscara de calavera",
+    "despues": "la calavera en rojo y azul, 0,57 s, con el último golpe de la música",
+    "como_se_subraya": "El archivo explica el guiño y el duotono lo remata."
+   },
+   {
+    "t": "4:24.37",
+    "que_pasa": "Un desconocido mira la escena y se ríe",
+    "antes": "la cámara se va cerrando a él unos 1,6 s",
+    "remate": "«ese señor está flipando», en blanco",
+    "despues": "vuelve a Adri",
+    "como_se_subraya": "Subtítulo del editor en otro color."
+   },
+   {
+    "t": "4:54.23",
+    "que_pasa": "«¿qué miras, Jopa?»",
+    "antes": "Jopa mira a un lado, 2 s",
+    "remate": "barrido a las azafatas, 3,7 s",
+    "despues": "barrido de vuelta a su cara",
+    "como_se_subraya": "Sin texto, música ni efecto.",
+    "plano_feo_que_se_deja": "Contraluz y espaldas."
+   },
+   {
+    "t": "6:31.43",
+    "que_pasa": "«amigo, es tu momento», «hostia, que me caigo»",
+    "antes": "música muy fuerte con el zueco de Cars, 1,2 s",
+    "remate": "blanco y negro al tropezar (6:32.63), 0,9 s",
+    "despues": "corte a la tienda",
+    "como_se_subraya": "La música se corta en el mismo fotograma en que se va el color.",
+    "plano_feo_que_se_deja": "Escalera y maletas movidas."
+   },
+   {
+    "t": "7:14.63",
+    "que_pasa": "Vlog con la cámara del abuelo; Jopa detrás, serio",
+    "antes": "14,2 s de toma sin cortes ni música",
+    "remate": "tren «95» ampliado a la cara de Jopa, 0,72 s",
+    "despues": "Plex: «qué bueno ha sido»",
+    "como_se_subraya": "El gráfico ya conocido, cambiado para señalar a quien toca."
+   },
+   {
+    "t": "7:35.25",
+    "que_pasa": "Anuncio de una modelo con pintalabios y, de un barrido, Jopa mirándolo",
+    "antes": "Termina de hablar y entra música 0,75 s antes del corte",
+    "remate": "7:37.60 la cara seria de Jopa",
+    "despues": "2 s aguantando la cara",
+    "como_se_subraya": "Con música a tope y sin voz",
+    "plano_feo_que_se_deja": "El barrido de 0,6 s"
+   },
+   {
+    "t": "8:03.47",
+    "que_pasa": "«Primer palmazo» y la cara de Adri",
+    "antes": "«Se viene posible primer palmazo»",
+    "remate": "golpe ×1,92, 0,93 s, callado",
+    "despues": "8:04.40: vuelve Marifé, de 4:35.12: «Muy buena vibra, vais a estar felices» (2,3 s)",
+    "como_se_subraya": "Sin música: la imagen y la voz de la promesa, tal cual"
+   },
+   {
+    "t": "8:17.43",
+    "que_pasa": "«7 kilos, que es lo que pesa mi nepe»",
+    "antes": "8 s de queja seria",
+    "remate": "golpe ×1,88, 0,45 s",
+    "despues": "Sigue con las maletas como si nada",
+    "como_se_subraya": "Solo el golpe"
+   },
+   {
+    "t": "8:34.17",
+    "que_pasa": "«Si pasa, yo sé el por qué» → barrido → «por la pulsera»",
+    "antes": "«Me encajaría todo»",
+    "remate": "La cámara se va a Jopa, que enseña la muñeca con el hilo rojo",
+    "despues": "Barrido a Adri: el hilo lo puso su madre",
+    "como_se_subraya": "Sin cortes: dos barridos dentro de la toma",
+    "plano_feo_que_se_deja": "Adri queda a contraluz, casi negro, 1 s"
+   },
+   {
+    "t": "9:16.83",
+    "que_pasa": "Jopa busca a un ciclista en primera y se choca con la azafata",
+    "antes": "Plex cuenta a dónde ha ido",
+    "remate": "«uy perdón»… «perdón», con la camisa llenando el cuadro",
+    "despues": "Jopa vuelve y golpe ×2,63 a la azafata, que sonríe",
+    "como_se_subraya": "Subtítulo y cámara de Jopa",
+    "plano_feo_que_se_deja": "2 s de camisa y techo"
+   },
+   {
+    "t": "9:29.53",
+    "que_pasa": "Borja hincha una almohada enorme en el asiento",
+    "antes": "Plex: «se ha traído una almohada hinchable»",
+    "remate": "golpe ×2,63 a Borja soplando; «eso no está permitido»",
+    "despues": "9:34.4 Adri se parte; 9:36.18 Marifé: «este hilo está bendecido» (voz de 4:18.63), 0,82 s",
+    "como_se_subraya": "Subtítulo del aviso y clip que vuelve"
+   },
+   {
+    "t": "10:16.68",
+    "que_pasa": "El carrito que le ha roto la rodilla «era Rayo McQueen»",
+    "antes": "30 s contándolo en serio a cámara",
+    "remate": "Sus pies: un zueco rojo de Cars y una chancla, 2,9 s",
+    "despues": "10:19.58: la desconocida, «vais a tener buen karma» (de 6:01.7), 1,28 s",
+    "como_se_subraya": "A los 0,9 s entra la misma música del zueco de 6:30.65"
+   },
+   {
+    "t": "10:47.27",
+    "que_pasa": "«Dormir plácidamente como esa buena señora de ahí»",
+    "antes": "Zoom ×4 desde arriba, buscándola",
+    "remate": "golpe ×1,83 a la señora",
+    "despues": "Vuelve a Plex explicando",
+    "como_se_subraya": "La cámara ya va hacia ella antes de nombrarla"
+   },
+   {
+    "t": "11:09.35",
+    "que_pasa": "Varios adultos detrás de un coche teledirigido",
+    "antes": "«Hay un McLaren teledirigido»",
+    "remate": "El vídeo se encoge sobre negro: «- ella: estará con otra… / - los pibes:»",
+    "despues": "5,75 s sin comentar nada",
+    "como_se_subraya": "Formato meme; la música sigue por debajo"
+   },
+   {
+    "t": "11:21.07",
+    "que_pasa": "«Un buen karma»",
+    "antes": "«Grande Adri», golpe ×1,98",
+    "remate": "La desconocida, 0,72 s",
+    "despues": "Sigue la charla de los cascos",
+    "como_se_subraya": "El clip entra más fuerte que las otras veces"
+   },
+   {
+    "t": "11:29.57",
+    "que_pasa": "Pagan los cascos",
+    "antes": "«Bueno, pues de oreja, ¿no?» y Jopa se toca la oreja",
+    "remate": "«-380€» en rojo con un timbre",
+    "despues": "«Me cago en la leche»",
+    "como_se_subraya": "Cifra 8 f antes de oírla"
+   },
+   {
+    "t": "12:08.77",
+    "que_pasa": "Chiste de marketing de las sudaderas",
+    "antes": "Adri callado, golpe ×1,49, 1,78 s",
+    "remate": "«dreamwolf.es», 2,3 s",
+    "despues": "golpe ×1,71 a Adri y risas",
+    "como_se_subraya": "El anuncio es el remate, no un corte publicitario"
+   },
+   {
+    "t": "12:16.37",
+    "que_pasa": "Un desconocido saluda desde el pasillo",
+    "antes": "«¿Qué pasa, amigo?»",
+    "remate": "«holaa» pegado a él, no abajo",
+    "despues": "Corte",
+    "como_se_subraya": "El texto va donde está quien habla"
+   },
+   {
+    "t": "12:23.45",
+    "que_pasa": "«Somos españoles, somos españoles»",
+    "antes": "«A little boy»",
+    "remate": "En la segunda vez el texto salta a ×1,55",
+    "despues": "Adri se ríe",
+    "como_se_subraya": "«es» y «les» en rojo: queda rojo, amarillo y rojo, como la bandera"
+   },
+   {
+    "t": "12:28.75",
+    "que_pasa": "«Huele mal tú»",
+    "antes": "«Me huele a sobaco, ¿no?» «Madre mía»",
+    "remate": "Borja se tapa la nariz",
+    "despues": "golpe ×1,9 a Jopa, 0,42 s, y corte a la noche",
+    "como_se_subraya": "Nada más que subtítulo"
+   },
+   {
+    "t": "12:40.77",
+    "que_pasa": "Duermen en el avión, en visión nocturna",
+    "antes": "Caja de música muy floja desde 12:37.35",
+    "remate": "Adri dormido y Plex despierto mirando a cámara: la música sube unos 11 dB de golpe",
+    "despues": "«duermo con un ojo abierto lol» con zoom al ojo",
+    "como_se_subraya": "Es la música la que hace el chiste",
+    "plano_feo_que_se_deja": "1 s casi negro (12:39)"
+   },
+   {
+    "t": "12:56.77",
+    "que_pasa": "«Jopa, ¿cómo va el AirPod?» «Pues no va porque no está, bro»",
+    "antes": "Jopa boca abajo entre asientos",
+    "remate": "La respuesta, subtitulada",
+    "despues": "13:03.80: la desconocida otra vez, ahora teñida de naranja, 0,75 s",
+    "como_se_subraya": "A la tercera el clip cambia de color",
+    "plano_feo_que_se_deja": "4 s de nuca"
+   },
+   {
+    "t": "13:28.85",
+    "que_pasa": "«¿En Finlandia? ¿En Noruega? Bueno, pues no: estamos en África»",
+    "antes": "Tres cortes de menos de 1 s, uno por país",
+    "remate": "«África», y al poco se pone la gorra del revés",
+    "despues": "«Hace calor… y está lloviendo un montón»",
+    "como_se_subraya": "Cada pregunta, en un plano y un sitio distinto"
+   },
+   {
+    "t": "13:56.37",
+    "que_pasa": "«No ha funcionado el truco, chicos»",
+    "antes": "35 s explicando el truco del verano",
+    "remate": "Marifé: «Muy buena vibra», 0,98 s",
+    "despues": "«Se ha parcheado»",
+    "como_se_subraya": "El mismo trozo de 4:35, más corto que la primera vez"
+   },
+   {
+    "t": "15:19.08",
+    "que_pasa": "«Leones, ñus, cebras… ahí»",
+    "antes": "Imagina el documental",
+    "remate": "golpe ×1,84 en «ahí»: lluvia y un aparcamiento",
+    "despues": "«Nos han mentido en los documentales»",
+    "como_se_subraya": "Golpe de 0,48 s"
+   },
+   {
+    "t": "15:58.31",
+    "que_pasa": "«Vamos a tomar un café, kaka»: al guía le hace gracia y kaka significa hermano",
+    "antes": "Se lo oye decir y lo repite a cámara",
+    "remate": "15:59.68 golpe ×1,79 al guía sonriendo, 1,5 s",
+    "despues": "Se vuelve palabra de la casa: vuelve en 18:28.03, 23:14.68 y 23:17",
+    "como_se_subraya": "Golpe mudo a quien no habla"
+   },
+   {
+    "t": "16:17.60",
+    "que_pasa": "El masái moderno: «han dejado la tradición como patatas fritas»",
+    "antes": "Lo cuenta en serio, al volante",
+    "remate": "golpe ×1,73 que llega 19 f antes de la palabra",
+    "despues": "1,55 s y vuelve a ×1",
+    "como_se_subraya": "Solo el golpe"
+   },
+   {
+    "t": "16:51.87",
+    "que_pasa": "Safaris «un poco más peligrosos» y Borja no quiere",
+    "antes": "golpe ×1,46 a Plex",
+    "remate": "16:53.48: Borja dice que no con el dedo, callado, ×2,25",
+    "despues": "16:56.5 la cámara se va a él (×2,3 en 0,6 s): «yo me voy a quedar en el hotel»; 17:00.63 otro golpe ×2: «no, no, no»",
+    "como_se_subraya": "Tres escalones hacia la misma cara, sin música",
+    "plano_feo_que_se_deja": "El primer fotograma de Borja sale movido"
+   },
+   {
+    "t": "17:01.60",
+    "que_pasa": "Una cara dibujada en el vaho con ojos bizcos y sonrisa; detrás encaja la de verdad",
+    "antes": "«no, no, no» y corte",
+    "remate": "2,57 s",
+    "despues": "Sigue el viaje",
+    "como_se_subraya": "Música que entra en el corte",
+    "plano_feo_que_se_deja": "4:3, borroso y a contraluz"
+   },
+   {
+    "t": "17:08.38",
+    "que_pasa": "Bailan dentro del jeep, casi a oscuras",
+    "antes": "Vacas",
+    "remate": "5,37 s de una sola toma",
+    "despues": "Paisaje",
+    "como_se_subraya": "Sus voces van por encima de la música",
+    "plano_feo_que_se_deja": "Muy oscuro y movido: se deja porque se están riendo"
+   },
+   {
+    "t": "18:00.37",
+    "que_pasa": "Plex se une a los gritos de la tribu",
+    "antes": "Presenta a la tribu a cámara",
+    "remate": "golpe ×2,15, 0,78 s",
+    "despues": "18:01.15 el baile, sin voz",
+    "como_se_subraya": "Solo el golpe"
+   },
+   {
+    "t": "18:10.25",
+    "que_pasa": "Jopa canta a gritos pegado a un masái",
+    "antes": "9,1 s de baile general",
+    "remate": "Toma de 7,72 s que acaba en Plex riéndose",
+    "despues": "18:17.97 «saludamos así»",
+    "como_se_subraya": "Con el sonido directo a tope (−12 dB en la pista sin voz)",
+    "plano_feo_que_se_deja": "Barridos bruscos"
+   },
+   {
+    "t": "18:28.03",
+    "que_pasa": "«caca, caca» como saludo",
+    "antes": "10 s de saludo por el grupo",
+    "remate": "golpe ×3,62 al masái, el más fuerte del último tercio",
+    "despues": "1,83 s y vuelve",
+    "como_se_subraya": "Solo el golpe",
+    "plano_feo_que_se_deja": "Va muy ampliado y blando"
+   },
+   {
+    "t": "18:36.47",
+    "que_pasa": "Jopa saca su tarjeta de visita y se la da a un masái",
+    "antes": "«my Jopa, this is me»",
+    "remate": "18:41.15 «un placer conocerte macjopa»",
+    "despues": "Se abrazan",
+    "como_se_subraya": "Subtítulo que escribe el nombre como lo dice"
+   },
+   {
+    "t": "18:47.55",
+    "que_pasa": "Cuatro cartelas de tráiler: «TODO IBA BIEN… ADRI HABÍA PERDIDO SU EQUIPAJE»",
+    "antes": "Abrazo con Adri, sin música",
+    "remate": "18:50.80 la cuarta, 1,43 s",
+    "despues": "Corte al suelo del jeep",
+    "como_se_subraya": "Negro y golpes de música cada 0,6 s; voz cero"
+   },
+   {
+    "t": "19:10.65",
+    "que_pasa": "Aparece una mochila… que no es la suya",
+    "antes": "«no está en el coche, Adri»",
+    "remate": "«bro que coj*nes»",
+    "despues": "1,7 s y a oscuras: «me esta dando algo tio»",
+    "como_se_subraya": "Subtítulo con asterisco",
+    "plano_feo_que_se_deja": "El plano oscuro de después"
+   },
+   {
+    "t": "19:23.78",
+    "que_pasa": "La prueba: Adri de espaldas sin mochila",
+    "antes": "«acabamos de revisar la grabación»",
+    "remate": "19:24.0–19:24.5 todo se va a negro menos la sudadera amarilla; 1,4 s",
+    "despues": "19:25.88 la cara de Adri",
+    "como_se_subraya": "El color dice dónde mirar; la música sigue",
+    "plano_feo_que_se_deja": "El barrido de entrada"
+   },
+   {
+    "t": "19:49.07",
+    "que_pasa": "«Pero tengo mi vida… hasta el blog»",
+    "antes": "«eso se pasa a veces», dice el guía",
+    "remate": "golpe ×1,65 a Adri",
+    "despues": "Sigue revolviendo",
+    "como_se_subraya": "La música rompe otra vez en ese corte"
+   },
+   {
+    "t": "20:04.50",
+    "que_pasa": "«Atentos al palmazo de Adrián, que se ha dejado la mochila»",
+    "antes": "5,1 s sin voz ni música andando hacia la mesa",
+    "remate": "20:11.27 Borja mirando, ×2,37, 0,78 s",
+    "despues": "«¿dónde se la ha dejado?»",
+    "como_se_subraya": "Silencio; la palabra «palmazo» nació en 8:02"
+   },
+   {
+    "t": "20:30.90",
+    "que_pasa": "Jopa vio la mochila en el suelo y no dijo nada",
+    "antes": "20:24.13 lo cuenta entero, 6 s",
+    "remate": "golpe ×1,73 «la cogerá ahora, ¿no?» → ×1,44 «se me ha olvidado decírselo» → ×1 «yo la había visto»",
+    "despues": "20:34.98 entra Marifé",
+    "como_se_subraya": "Cada frase, un paso atrás"
+   },
+   {
+    "t": "20:34.98",
+    "que_pasa": "Marifé, teñida de naranja: «vais a estar felices»",
+    "antes": "«la había visto» y 0,7 s de silencio",
+    "remate": "1,52 s, con su voz unos 5 dB más fuerte que la charla",
+    "despues": "«minutos después…»",
+    "como_se_subraya": "Tinte y voz propia, sin música"
+   },
+   {
+    "t": "20:50.05",
+    "que_pasa": "Vuelve la prueba, más corta",
+    "antes": "«recuperar la maleta de Adri»",
+    "remate": "1,53 s",
+    "despues": "«madre mia bro»",
+    "como_se_subraya": "La música crece desde 20:45 y se corta en ese corte"
+   },
+   {
+    "t": "21:02.78",
+    "que_pasa": "Adri tiene el cuello rojo",
+    "antes": "«te has quemado muchísimo»",
+    "remate": "21:04.85 «pero si no había sol»",
+    "despues": "Salto a la misma toma y sigue",
+    "como_se_subraya": "Enseñarlo, sin más"
+   },
+   {
+    "t": "21:22.65",
+    "que_pasa": "Adri sale con la mochila sacando músculo, como en un póster",
+    "antes": "Plex: «no me dejan grabar dentro»",
+    "remate": "Barras de cine, color saturado y música: 9,25 s",
+    "despues": "21:31.90 todo se va en 1 f y siguen hablando",
+    "como_se_subraya": "Los tres recursos entran y salen a la vez"
+   },
+   {
+    "t": "21:32.50",
+    "que_pasa": "«¿Sabes por qué no me di cuenta?» · «mi vlog está aquí y no me importaba nada más»",
+    "antes": "Vuelve el plano normal",
+    "remate": "21:51.0–21:53.0",
+    "despues": "21:53.18 «¡La tenemos!», con la misma canción",
+    "como_se_subraya": "Nada: es la charla"
+   },
+   {
+    "t": "22:10.03",
+    "que_pasa": "La desconocida del «buen karma», quemada en blanco y negro",
+    "antes": "«nos hemos quemado un montón»",
+    "remate": "1,2 s y un grito unos 12 dB por encima de la charla",
+    "despues": "Vuelve al coche",
+    "como_se_subraya": "El contraste extremo hace de quemadura"
+   },
+   {
+    "t": "22:25.30",
+    "que_pasa": "«Un buen momento para recordar el juego de las hostias» y se las dan sobre la quemadura",
+    "antes": "Lo anuncia a cámara",
+    "remate": "3,6 s de bofetada y risas sin cortar",
+    "despues": "«pequeño consejo…»",
+    "como_se_subraya": "Nada"
+   },
+   {
+    "t": "22:38.53",
+    "que_pasa": "«Oficialmente, el life hack de verano ha funcionado»",
+    "antes": "«hace muchísimo calor»",
+    "remate": "0,3 s de bañador y barrido a la cara",
+    "despues": "Sigue el resumen",
+    "como_se_subraya": "La imagen llega antes que la frase",
+    "plano_feo_que_se_deja": "Barrido desde las piernas"
+   },
+   {
+    "t": "22:49.98",
+    "que_pasa": "«mamá, necesito pomada»",
+    "antes": "«quemados, reventados y con palmazos»",
+    "remate": "primer plano de Plex, 2,77 s",
+    "despues": "La voz del guía entra 0,98 s antes que su plano",
+    "como_se_subraya": "Acercarse a la cara",
+    "plano_feo_que_se_deja": "Primerísimo plano, sudado"
+   },
+   {
+    "t": "23:13.90",
+    "que_pasa": "«No nos atacará nada, ¿no?» — «nada»… «nada»",
+    "antes": "El guía: «yo soy un guía profesional»",
+    "remate": "El segundo «nada» sale ×1,57 más grande",
+    "despues": "«nos vemos mañana cacas»",
+    "como_se_subraya": "Solo el tamaño del subtítulo"
+   },
+   {
+    "t": "23:24.85",
+    "que_pasa": "«¿Escucháis eso?»",
+    "antes": "Plex a cámara, 1,87 s",
+    "remate": "golpe ×3,4 de perfil con el dedo en la oreja, 1,23 s de grillos",
+    "despues": "«Efectivamente, grillos»",
+    "como_se_subraya": "El sonido sube 34 dB y se quita con el corte"
+   },
+   {
+    "t": "23:36.90",
+    "que_pasa": "Enseña la jirafa y no se ve",
+    "antes": "«de camino hemos visto una jirafa»",
+    "remate": "4,55 s de noche verde",
+    "despues": "«no se ha visto bien»",
+    "como_se_subraya": "Lo reconoce",
+    "plano_feo_que_se_deja": "Plano casi negro"
+   },
+   {
+    "t": "24:02.40",
+    "que_pasa": "Adri ya duerme en la litera: «hola»",
+    "antes": "«por ahí tenemos al Adri»",
+    "remate": "1,7 s, con la linterna en la cara",
+    "despues": "«cuatro chavales…»",
+    "como_se_subraya": "Nada",
+    "plano_feo_que_se_deja": "Deslumbrado"
+   },
+   {
+    "t": "24:17.30",
+    "que_pasa": "Borja se ha quedado la cama grande: «voy a dormir como un rey»",
+    "antes": "«¿a quién le encanta dormir?»",
+    "remate": "24:18.5 bajo la mosquitera, con linterna",
+    "despues": "«las paredes son de papel; ten amigos para esto»",
+    "como_se_subraya": "Nada",
+    "plano_feo_que_se_deja": "Luz azul de linterna"
+   },
+   {
+    "t": "24:46.10",
+    "que_pasa": "Plex tapa el objetivo con la mano y sale Borja de 0:36.65: «eso es»",
+    "antes": "«muchas gracias por ver, chao, chao»",
+    "remate": "0,92 s",
+    "despues": "Fin del vídeo, sin pantalla final",
+    "como_se_subraya": "Golpe del micro al tapar (−8 dB) y corte"
+   }
+  ]
+ },
+ "letras": {
+  "total": {
+   "n": 136,
+   "segundos": 159.3,
+   "por_minuto": 5.5,
+   "nota": "La pegatina de «JOPA CAM» (3 veces, 16,4 s) va aparte."
+  },
+  "recuento": {
+   "subtitulos_amarillos": 118,
+   "frases_en_blanco": 7,
+   "cartelas_negras": 4,
+   "lugar": 2,
+   "cabecera": 1,
+   "salto_de_tiempo": 1,
+   "precio": 1,
+   "meme": 1,
+   "web": 1
+  },
+  "reparto_en_el_tiempo": "7,1 por minuto en la parte 1, 5,3 en la 2 y 4,4 en la 3.",
+  "familia": "Una sola: grotesca ancha y muy negra (parecidas libres: Archivo Expanded 900 y Unbounded 800), con borde negro fino y sombra negra dura. Sin cajas.",
+  "alguna_detras_de_la_persona": "No, ninguna en los 25 minutos.",
+  "tipos": [
+   {
+    "tipo": "Subtítulo de quien se oye mal",
+    "n": 118,
+    "segundos": 121.47,
+    "por_minuto": 4.8,
+    "para_que": "Voces lejos del micro: Marifé, quien conduce, la mujer, el mostrador, los demás en el avión, la tribu y el guía de noche.",
+    "color": "Amarillo #E8DF01",
+    "mayusculas": "Minúsculas, sin punto final; se escapan tildes",
+    "alto_pct": "5,5 % la mayúscula; 7–9 % con letras altas y bajas",
+    "sitio": "Centrado, y≈91 %. Única excepción: «holaa», pegado a quien saluda (12:16.37)",
+    "entrada_salida_f": "1 f y 1 f, sin animación",
+    "frente_a_la_palabra": "Mediana 2 f antes (35 medidos en las partes 1 y 2)",
+    "dur_mediana_s": 0.94,
+    "dur_min_max_s": [
+     0.2,
+     2.53
+    ],
+    "palabras_mediana": 4,
+    "variantes": [
+     "«somos españoles» crece ×1 → ×1,55 al repetirse, con letras en rojo (12:23.45)",
+     "«nada» crece ×1,57 al repetirse (23:14.30)"
+    ]
+   },
+   {
+    "tipo": "Frase en blanco",
+    "n": 7,
+    "segundos": 12.01,
+    "para_que": "La voz de quien graba o del editor, para no confundirla con la de quien sale",
+    "ejemplos": [
+     "4:24.37 «ese señor está flipando»",
+     "7:53.27 «*No nos dejaban meter las maletas*», al centro y entre asteriscos",
+     "17:17.25 «pues creo que estamos»"
+    ],
+    "entrada_salida_f": "1 f y 1 f"
+   },
+   {
+    "tipo": "Cartela negra",
+    "n": 4,
+    "segundos": 4.68,
+    "t": "18:47.55",
+    "para_que": "El giro: «TODO IBA BIEN» / «NOS IBAN A ENSEÑAR SUS COSTUMBRES» / «CUANDO DE REPENTE...» / «ADRI HABÍA PERDIDO SU EQUIPAJE»",
+    "entrada_salida_f": "Corte seco: 1,05 · 1,20 · 1,00 · 1,43 s",
+    "sonido": "Un golpe de música cada 0,6 s"
+   },
+   {
+    "tipo": "Rótulo de lugar",
+    "n": 2,
+    "segundos": 3.92,
+    "textos": [
+     "QATAR (9:43.33)",
+     "TANZANIA (15:05.90)"
+    ],
+    "color": "Blanco con chincheta roja, sin píldora",
+    "alto_pct": "4,7 %",
+    "sitio": "Abajo a la izquierda, y≈95 %",
+    "entrada_salida_f": "Sube en 18 f y frena; baja en 14–16 f, con el mismo golpe de aire"
+   },
+   {
+    "tipo": "Cabecera del día",
+    "n": 1,
+    "segundos": 1.75,
+    "t": "0:21.48",
+    "alto_pct": "7 % y 15 %, a ojo",
+    "sitio": "Centro, sobre mapamundi",
+    "entrada_salida_f": "Por corte; la destapa un avión rojo en 33 f"
+   },
+   {
+    "tipo": "Salto de tiempo",
+    "n": 1,
+    "segundos": 4.23,
+    "texto": "minutos después...",
+    "t": "20:36.50",
+    "sitio": "Arriba a la izquierda, para dejar libre el subtítulo",
+    "entrada_salida_f": "Con el corte; sale 12 f antes del siguiente"
+   },
+   {
+    "tipo": "Precio que se pierde",
+    "n": 1,
+    "segundos": 3.18,
+    "texto": "-380€",
+    "t": "11:29.57",
+    "color": "Rojo",
+    "entrada_salida_f": "Con el corte, 8 f antes de la palabra; suena un timbre"
+   },
+   {
+    "tipo": "Meme sobre negro",
+    "n": 1,
+    "segundos": 5.75,
+    "t": "11:09.35",
+    "sitio": "Dos líneas debajo del vídeo encogido (×0,61)"
+   },
+   {
+    "tipo": "Marca propia",
+    "n": 1,
+    "segundos": 2.31,
+    "texto": "dreamwolf.es",
+    "t": "12:08.77"
+   },
+   {
+    "tipo": "Pegatina de segunda cámara",
+    "n": 3,
+    "segundos": 16.4,
+    "texto": "JOPA CAM · REC",
+    "ts": [
+     "7:29.53",
+     "7:53.27",
+     "9:14.05"
+    ],
+    "nota": "Punto rojo que parpadea cada 0,48 s; fuera del total"
+   }
+  ],
+  "partir_en_dos": "Trozos seguidos sin hueco, por ideas: «que me tenéis atacada / de los nervios» (3:04.65), «y lo más importante no tenéis / que olvidar una cosa» (22:59.25).",
+  "aguantan_el_corte": "Cruzan barridos, casi nunca un corte. En la parte 3, 26 de los 33 subtítulos empiezan o acaban en el fotograma de un corte, y en cinco el salto queda escondido en el cambio de texto.",
+  "sin_texto": [
+   "Todo lo dicho a cámara",
+   "Los nombres de los cuatro",
+   "Las preguntas del coche y sus remates",
+   "La explicación de África y la sorpresa del jeep: 2 min 8 s sin texto (12:58–15:05)",
+   "La petición de suscripción (24:29), que tampoco lleva botón"
+  ],
+  "lista": [
+   {
+    "t": "0:21.48",
+    "hasta": "0:23.23",
+    "dur_s": 1.75,
+    "texto": "LA VUELTA AL MUNDO 2 / DIA 01/80",
+    "color": "blanco",
+    "palabras": 7,
+    "tipo": "cabecera"
+   },
+   {
+    "t": "2:04.73",
+    "hasta": "2:05.67",
+    "dur_s": 0.94,
+    "texto": "¿te gusta mi maleta?",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "2:06.58",
+    "hasta": "2:07.53",
+    "dur_s": 0.95,
+    "texto": "es hermosa",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "3:04.65",
+    "hasta": "3:05.47",
+    "dur_s": 0.82,
+    "texto": "que me tenéis atacada",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "3:05.47",
+    "hasta": "3:06.18",
+    "dur_s": 0.71,
+    "texto": "de los nervios",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "3:06.18",
+    "hasta": "3:06.95",
+    "dur_s": 0.77,
+    "texto": "que estoy atacada!",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "3:06.95",
+    "hasta": "3:08.00",
+    "dur_s": 1.05,
+    "texto": "que me tenéis atacadita!",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "3:08.97",
+    "hasta": "3:09.40",
+    "dur_s": 0.43,
+    "texto": "verás...",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "3:11.88",
+    "hasta": "3:12.37",
+    "dur_s": 0.49,
+    "texto": "elena?",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "3:12.37",
+    "hasta": "3:13.07",
+    "dur_s": 0.7,
+    "texto": "quién es elena?",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "3:13.95",
+    "hasta": "3:14.65",
+    "dur_s": 0.7,
+    "texto": "ah tu madre",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "3:17.20",
+    "hasta": "3:18.05",
+    "dur_s": 0.85,
+    "texto": "marifé no elena",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "3:24.45",
+    "hasta": "3:26.08",
+    "dur_s": 1.63,
+    "texto": "no me quieres Dani",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "3:48.57",
+    "hasta": "3:49.53",
+    "dur_s": 0.96,
+    "texto": "ni preservativos ni nada",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "3:50.28",
+    "hasta": "3:50.93",
+    "dur_s": 0.65,
+    "texto": "llevo tres",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "3:50.93",
+    "hasta": "3:51.70",
+    "dur_s": 0.77,
+    "texto": "y los llevo aquí mira",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "3:52.03",
+    "hasta": "3:52.45",
+    "dur_s": 0.42,
+    "texto": "anda",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "3:52.45",
+    "hasta": "3:53.18",
+    "dur_s": 0.73,
+    "texto": "que con tres para",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "3:53.18",
+    "hasta": "3:53.97",
+    "dur_s": 0.79,
+    "texto": "toda la vuelta al mundo",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "3:54.33",
+    "hasta": "3:56.13",
+    "dur_s": 1.8,
+    "texto": "vas a tener para todos los paises",
+    "color": "amarillo",
+    "palabras": 7
+   },
+   {
+    "t": "3:56.13",
+    "hasta": "3:57.38",
+    "dur_s": 1.25,
+    "texto": "un frasquito de colonia",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "4:01.37",
+    "hasta": "4:02.18",
+    "dur_s": 0.81,
+    "texto": "yo no llevo ni uno",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "4:11.75",
+    "hasta": "4:12.75",
+    "dur_s": 1.0,
+    "texto": "pon orden que estos",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "4:12.75",
+    "hasta": "4:13.58",
+    "dur_s": 0.83,
+    "texto": "se me van de madre",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "4:14.75",
+    "hasta": "4:15.38",
+    "dur_s": 0.63,
+    "texto": "el hilo rojo",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "4:24.37",
+    "hasta": "4:25.88",
+    "dur_s": 1.51,
+    "texto": "ese señor está flipando",
+    "color": "blanco",
+    "palabras": 4
+   },
+   {
+    "t": "4:47.30",
+    "hasta": "4:49.00",
+    "dur_s": 1.7,
+    "texto": "1,2,3 equipo!",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "5:02.28",
+    "hasta": "5:03.17",
+    "dur_s": 0.89,
+    "texto": "he vuelto al colegio...",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "5:07.25",
+    "hasta": "5:07.87",
+    "dur_s": 0.62,
+    "texto": "o mejor",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "5:15.27",
+    "hasta": "5:16.27",
+    "dur_s": 1.0,
+    "texto": "joer Adrián...",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "5:26.93",
+    "hasta": "5:28.18",
+    "dur_s": 1.25,
+    "texto": "¿tenéis un poquito de tiempo?",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "5:28.18",
+    "hasta": "5:29.57",
+    "dur_s": 1.39,
+    "texto": "que necesitamos un SOS",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "5:30.53",
+    "hasta": "5:31.37",
+    "dur_s": 0.84,
+    "texto": "es que no sabemos...",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "5:36.30",
+    "hasta": "5:37.83",
+    "dur_s": 1.53,
+    "texto": "pero le cambiaron el pasaporte",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "5:37.83",
+    "hasta": "5:39.23",
+    "dur_s": 1.4,
+    "texto": "porque nos robaron",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "5:39.23",
+    "hasta": "5:40.28",
+    "dur_s": 1.05,
+    "texto": "y ahora resulta que no nos vale",
+    "color": "amarillo",
+    "palabras": 7
+   },
+   {
+    "t": "5:40.28",
+    "hasta": "5:42.00",
+    "dur_s": 1.72,
+    "texto": "y no podemos pedirlo por el móvil",
+    "color": "amarillo",
+    "palabras": 7
+   },
+   {
+    "t": "5:42.00",
+    "hasta": "5:42.98",
+    "dur_s": 0.98,
+    "texto": "nos pide unas cosas",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "5:42.98",
+    "hasta": "5:43.80",
+    "dur_s": 0.82,
+    "texto": "que no sabemos",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "5:55.10",
+    "hasta": "5:55.88",
+    "dur_s": 0.78,
+    "texto": "ah claro...",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "5:56.55",
+    "hasta": "5:58.03",
+    "dur_s": 1.48,
+    "texto": "le tenías que dar a la flecha",
+    "color": "blanco",
+    "palabras": 7
+   },
+   {
+    "t": "5:58.03",
+    "hasta": "5:59.10",
+    "dur_s": 1.07,
+    "texto": "buenas acciones",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "5:59.10",
+    "hasta": "6:00.00",
+    "dur_s": 0.9,
+    "texto": "buenas recompensas",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "6:00.00",
+    "hasta": "6:00.77",
+    "dur_s": 0.77,
+    "texto": "esto nos va a ayudar no?",
+    "color": "amarillo",
+    "palabras": 6
+   },
+   {
+    "t": "6:00.77",
+    "hasta": "6:01.18",
+    "dur_s": 0.41,
+    "texto": "100%?",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "6:02.97",
+    "hasta": "6:03.70",
+    "dur_s": 0.73,
+    "texto": "mira te voy a dar un hilo",
+    "color": "amarillo",
+    "palabras": 7
+   },
+   {
+    "t": "6:03.70",
+    "hasta": "6:04.37",
+    "dur_s": 0.67,
+    "texto": "de la energía",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "6:10.30",
+    "hasta": "6:11.80",
+    "dur_s": 1.5,
+    "texto": "como la típica que va por sol ahí",
+    "color": "amarillo",
+    "palabras": 8
+   },
+   {
+    "t": "6:11.80",
+    "hasta": "6:12.67",
+    "dur_s": 0.87,
+    "texto": "dando pulseras",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "6:55.60",
+    "hasta": "6:56.18",
+    "dur_s": 0.58,
+    "texto": "vale que el tren",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "6:56.18",
+    "hasta": "6:56.85",
+    "dur_s": 0.67,
+    "texto": "esta hecho a medida",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "6:56.85",
+    "hasta": "6:57.77",
+    "dur_s": 0.92,
+    "texto": "de titanes no?",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "7:53.27",
+    "hasta": "7:54.48",
+    "dur_s": 1.21,
+    "texto": "si les cabe un bulto",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "7:53.27",
+    "hasta": "7:57.28",
+    "dur_s": 4.01,
+    "texto": "*No nos dejaban meter las maletas*",
+    "color": "blanco",
+    "palabras": 6
+   },
+   {
+    "t": "7:54.48",
+    "hasta": "7:55.35",
+    "dur_s": 0.87,
+    "texto": "dentro de otro",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "7:55.35",
+    "hasta": "7:56.25",
+    "dur_s": 0.9,
+    "texto": "hagan todo lo posible",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "7:56.25",
+    "hasta": "7:57.28",
+    "dur_s": 1.03,
+    "texto": "porque en vez de parecer",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "7:57.28",
+    "hasta": "7:58.53",
+    "dur_s": 1.25,
+    "texto": "que llevan 3 o 4 bultos",
+    "color": "amarillo",
+    "palabras": 6
+   },
+   {
+    "t": "7:58.53",
+    "hasta": "7:59.85",
+    "dur_s": 1.32,
+    "texto": "llevan 2 o 1...",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "7:59.85",
+    "hasta": "8:00.95",
+    "dur_s": 1.1,
+    "texto": "vale gracias...",
+    "color": "blanco",
+    "palabras": 2
+   },
+   {
+    "t": "8:34.17",
+    "hasta": "8:35.48",
+    "dur_s": 1.31,
+    "texto": "si pasa yo se el por qué...",
+    "color": "amarillo",
+    "palabras": 7
+   },
+   {
+    "t": "8:41.53",
+    "hasta": "8:43.25",
+    "dur_s": 1.72,
+    "texto": "si son los del check-in online",
+    "color": "amarillo",
+    "palabras": 6
+   },
+   {
+    "t": "8:43.25",
+    "hasta": "8:44.35",
+    "dur_s": 1.1,
+    "texto": "que han venido con un montón",
+    "color": "amarillo",
+    "palabras": 6
+   },
+   {
+    "t": "8:44.35",
+    "hasta": "8:44.75",
+    "dur_s": 0.4,
+    "texto": "de bultos",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "8:44.75",
+    "hasta": "8:46.17",
+    "dur_s": 1.42,
+    "texto": "entonces a ver que traen ahora...",
+    "color": "amarillo",
+    "palabras": 6
+   },
+   {
+    "t": "8:46.48",
+    "hasta": "8:47.15",
+    "dur_s": 0.67,
+    "texto": "a ver...",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "8:47.98",
+    "hasta": "8:48.65",
+    "dur_s": 0.67,
+    "texto": "mochila...",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "8:48.93",
+    "hasta": "8:49.88",
+    "dur_s": 0.95,
+    "texto": "si pero puedo quitarle...?",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "8:49.88",
+    "hasta": "8:51.18",
+    "dur_s": 1.3,
+    "texto": "esoooo",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "8:51.87",
+    "hasta": "8:52.63",
+    "dur_s": 0.76,
+    "texto": "¿esto de quien es?",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "8:52.63",
+    "hasta": "8:52.83",
+    "dur_s": 0.2,
+    "texto": "mia",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "8:52.83",
+    "hasta": "8:54.25",
+    "dur_s": 1.42,
+    "texto": "vamos a bajar algunas maletitas",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "8:54.25",
+    "hasta": "8:54.48",
+    "dur_s": 0.23,
+    "texto": "vale?",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "8:54.48",
+    "hasta": "8:55.58",
+    "dur_s": 1.1,
+    "texto": "porque eso es demasiado",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "9:16.83",
+    "hasta": "9:17.40",
+    "dur_s": 0.57,
+    "texto": "uy perdón",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "9:18.38",
+    "hasta": "9:18.77",
+    "dur_s": 0.39,
+    "texto": "perdón",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "9:30.87",
+    "hasta": "9:31.63",
+    "dur_s": 0.76,
+    "texto": "no permitido",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "9:32.47",
+    "hasta": "9:33.77",
+    "dur_s": 1.3,
+    "texto": "eso no está permitido",
+    "color": "amarillo",
+    "palabras": 4
+   },
+   {
+    "t": "9:43.33",
+    "hasta": "9:45.80",
+    "dur_s": 2.47,
+    "texto": "QATAR (con chincheta roja)",
+    "color": "blanco",
+    "palabras": 1,
+    "tipo": "rotulo_lugar"
+   },
+   {
+    "t": "10:38.15",
+    "hasta": "10:39.00",
+    "dur_s": 0.85,
+    "texto": "una heladería tú",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "11:09.35",
+    "hasta": "11:15.10",
+    "dur_s": 5.75,
+    "texto": "- ella: estará con otra... / - los pibes:",
+    "color": "blanco",
+    "palabras": 6,
+    "tipo": "meme"
+   },
+   {
+    "t": "11:29.57",
+    "hasta": "11:32.75",
+    "dur_s": 3.18,
+    "texto": "-380€",
+    "color": "rojo",
+    "palabras": 1,
+    "tipo": "precio"
+   },
+   {
+    "t": "12:08.77",
+    "hasta": "12:11.08",
+    "dur_s": 2.31,
+    "texto": "dreamwolf.es",
+    "color": "blanco",
+    "palabras": 1,
+    "tipo": "marca"
+   },
+   {
+    "t": "12:16.37",
+    "hasta": "12:17.07",
+    "dur_s": 0.7,
+    "texto": "holaa",
+    "color": "amarillo",
+    "palabras": 1
+   },
+   {
+    "t": "12:20.23",
+    "hasta": "12:22.47",
+    "dur_s": 2.24,
+    "texto": "el tiene un niño pequeño",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "12:22.47",
+    "hasta": "12:24.17",
+    "dur_s": 1.7,
+    "texto": "somos españoles",
+    "color": "amarillo, con «es» y «les» en rojo",
+    "palabras": 2
+   },
+   {
+    "t": "12:28.75",
+    "hasta": "12:29.57",
+    "dur_s": 0.82,
+    "texto": "huele mal tú",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "12:45.05",
+    "hasta": "12:46.08",
+    "dur_s": 1.03,
+    "texto": "duermo con un ojo abierto lol",
+    "color": "blanco",
+    "palabras": 6
+   },
+   {
+    "t": "12:50.63",
+    "hasta": "12:51.30",
+    "dur_s": 0.67,
+    "texto": "palmando bueno",
+    "color": "amarillo",
+    "palabras": 2
+   },
+   {
+    "t": "12:51.30",
+    "hasta": "12:51.97",
+    "dur_s": 0.67,
+    "texto": "y el Borja ha perdido",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "12:51.97",
+    "hasta": "12:52.50",
+    "dur_s": 0.53,
+    "texto": "una sudadera ya",
+    "color": "amarillo",
+    "palabras": 3
+   },
+   {
+    "t": "12:56.77",
+    "hasta": "12:58.07",
+    "dur_s": 1.3,
+    "texto": "pues no va porque no esta bro",
+    "color": "amarillo",
+    "palabras": 7
+   },
+   {
+    "t": "15:05.90",
+    "hasta": "15:07.35",
+    "dur_s": 1.45,
+    "texto": "TANZANIA (con chincheta roja)",
+    "color": "blanco",
+    "palabras": 1,
+    "tipo": "rotulo_lugar"
+   },
+   {
+    "t": "15:32.73",
+    "hasta": "15:33.38",
+    "dur_s": 0.65,
+    "texto": "¿esto quien la ha hecho?",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "15:33.38",
+    "hasta": "15:34.03",
+    "dur_s": 0.65,
+    "texto": "¿esto lo has hecho tu?",
+    "color": "amarillo",
+    "palabras": 5
+   },
+   {
+    "t": "15:34.17",
+    "hasta": "15:35.25",
+    "dur_s": 1.08,
+    "texto": "¿pero esto tu lo sabías no?",
+    "color": "amarillo",
+    "palabras": 6
+   },
+   {
+    "t": "17:17.25",
+    "hasta": "17:19.10",
+    "dur_s": 1.85,
+    "texto": "pues creo que estamos",
+    "color": "blanco",
+    "palabras": 4,
+    "tipo": "frase en blanco"
+   },
+   {
+    "t": "17:24.05",
+    "hasta": "17:25.08",
+    "dur_s": 1.03,
+    "texto": "hemos llegado",
+    "color": "blanco",
+    "palabras": 2,
+    "tipo": "frase en blanco"
+   },
+   {
+    "t": "18:17.97",
+    "hasta": "18:18.80",
+    "dur_s": 0.83,
+    "texto": "saludamos así",
+    "color": "amarillo",
+    "palabras": 2,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "18:41.15",
+    "hasta": "18:42.45",
+    "dur_s": 1.3,
+    "texto": "un placer conocerte macjopa",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "18:43.83",
+    "hasta": "18:44.50",
+    "dur_s": 0.67,
+    "texto": "un placer conocerte",
+    "color": "amarillo",
+    "palabras": 3,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "18:47.55",
+    "hasta": "18:48.60",
+    "dur_s": 1.05,
+    "texto": "TODO IBA BIEN",
+    "color": "blanco",
+    "palabras": 3,
+    "tipo": "cartela negra"
+   },
+   {
+    "t": "18:48.60",
+    "hasta": "18:49.80",
+    "dur_s": 1.2,
+    "texto": "NOS IBAN A ENSEÑAR / SUS COSTUMBRES",
+    "color": "blanco",
+    "palabras": 6,
+    "tipo": "cartela negra"
+   },
+   {
+    "t": "18:49.80",
+    "hasta": "18:50.80",
+    "dur_s": 1.0,
+    "texto": "CUANDO DE REPENTE...",
+    "color": "blanco",
+    "palabras": 3,
+    "tipo": "cartela negra"
+   },
+   {
+    "t": "18:50.80",
+    "hasta": "18:52.23",
+    "dur_s": 1.43,
+    "texto": "ADRI HABÍA PERDIDO / SU EQUIPAJE",
+    "color": "blanco",
+    "palabras": 5,
+    "tipo": "cartela negra"
+   },
+   {
+    "t": "18:52.23",
+    "hasta": "18:53.47",
+    "dur_s": 1.24,
+    "texto": "mi mochila grande es",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "18:53.47",
+    "hasta": "18:54.50",
+    "dur_s": 1.03,
+    "texto": "yo creo que habéis",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "18:54.50",
+    "hasta": "18:55.50",
+    "dur_s": 1.0,
+    "texto": "cogido todo ahí eh",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "18:56.25",
+    "hasta": "18:57.25",
+    "dur_s": 1.0,
+    "texto": "no si yo la deje...",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "18:57.70",
+    "hasta": "18:58.38",
+    "dur_s": 0.68,
+    "texto": "a donde?",
+    "color": "amarillo",
+    "palabras": 2,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "19:10.65",
+    "hasta": "19:12.38",
+    "dur_s": 1.73,
+    "texto": "bro que coj*nes",
+    "color": "amarillo",
+    "palabras": 3,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "19:12.38",
+    "hasta": "19:13.13",
+    "dur_s": 0.75,
+    "texto": "madremia tu",
+    "color": "amarillo",
+    "palabras": 2,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "19:13.13",
+    "hasta": "19:14.17",
+    "dur_s": 1.04,
+    "texto": "me esta dando algo tio",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "20:36.50",
+    "hasta": "20:37.45",
+    "dur_s": 0.95,
+    "texto": "esta recuperada",
+    "color": "amarillo",
+    "palabras": 2,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "20:36.50",
+    "hasta": "20:40.73",
+    "dur_s": 4.23,
+    "texto": "minutos después...",
+    "color": "blanco",
+    "palabras": 2,
+    "tipo": "salto de tiempo"
+   },
+   {
+    "t": "20:39.37",
+    "hasta": "20:40.93",
+    "dur_s": 1.56,
+    "texto": "si en el mismo check point",
+    "color": "amarillo",
+    "palabras": 6,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "20:51.58",
+    "hasta": "20:52.40",
+    "dur_s": 0.82,
+    "texto": "madre mia bro",
+    "color": "amarillo",
+    "palabras": 3,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "20:52.40",
+    "hasta": "20:53.43",
+    "dur_s": 1.03,
+    "texto": "tengo mucho sueño",
+    "color": "amarillo",
+    "palabras": 3,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "21:04.85",
+    "hasta": "21:05.87",
+    "dur_s": 1.02,
+    "texto": "pero si no había sol",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "22:51.77",
+    "hasta": "22:53.57",
+    "dur_s": 1.8,
+    "texto": "mañana los bichos al camino",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "22:53.57",
+    "hasta": "22:56.10",
+    "dur_s": 2.53,
+    "texto": "y si necesitáis algo parando",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "22:56.10",
+    "hasta": "22:57.85",
+    "dur_s": 1.75,
+    "texto": "porque estáis en vacaciones",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "22:57.85",
+    "hasta": "22:58.75",
+    "dur_s": 0.9,
+    "texto": "no hay prisa",
+    "color": "amarillo",
+    "palabras": 3,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "22:59.25",
+    "hasta": "23:00.68",
+    "dur_s": 1.43,
+    "texto": "y lo más importante no tenéis",
+    "color": "amarillo",
+    "palabras": 6,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:00.68",
+    "hasta": "23:01.97",
+    "dur_s": 1.29,
+    "texto": "que olvidar una cosa",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:01.97",
+    "hasta": "23:02.60",
+    "dur_s": 0.63,
+    "texto": "como hoy",
+    "color": "amarillo",
+    "palabras": 2,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:02.60",
+    "hasta": "23:04.47",
+    "dur_s": 1.87,
+    "texto": "para que no hagamos vueltas",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:04.47",
+    "hasta": "23:05.83",
+    "dur_s": 1.36,
+    "texto": "no os preocupéis el safari",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:05.83",
+    "hasta": "23:07.00",
+    "dur_s": 1.17,
+    "texto": "va a ser muy bien",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:07.00",
+    "hasta": "23:08.80",
+    "dur_s": 1.8,
+    "texto": "yo soy un guía profesional",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:09.38",
+    "hasta": "23:10.03",
+    "dur_s": 0.65,
+    "texto": "eh si si",
+    "color": "amarillo",
+    "palabras": 3,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:10.03",
+    "hasta": "23:11.05",
+    "dur_s": 1.02,
+    "texto": "no os preocupéis eh",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:11.05",
+    "hasta": "23:13.17",
+    "dur_s": 2.12,
+    "texto": "para los bichos y todo...",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:13.90",
+    "hasta": "23:14.68",
+    "dur_s": 0.78,
+    "texto": "nada / NADA (crece ×1,57 en 23:14.30)",
+    "color": "amarillo",
+    "palabras": 1,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:14.68",
+    "hasta": "23:16.20",
+    "dur_s": 1.52,
+    "texto": "nos vemos mañana cacas",
+    "color": "amarillo",
+    "palabras": 4,
+    "tipo": "subtítulo"
+   },
+   {
+    "t": "23:19.68",
+    "hasta": "23:21.43",
+    "dur_s": 1.75,
+    "texto": "dormís como cachorro de leones",
+    "color": "amarillo",
+    "palabras": 5,
+    "tipo": "subtítulo"
+   }
+  ]
+ },
+ "zooms": {
+  "resumen": "51 golpes por corte sobre la misma toma: 2,1 por minuto. De ×1,18 a ×4,49, mediana ×2,05; duran 1,1 s de mediana. 20 van a quien calla (23 con los dudosos), el 39 %. Todos mudos menos el de los grillos.",
+  "recuento": {
+   "golpes": 51,
+   "a_quien_calla": 20,
+   "dudosos": 3,
+   "animados_hacia_dentro": 9,
+   "animados_hacia_fuera": 1,
+   "dentro_de_la_toma": 7,
+   "lentos_sostenidos": 0
+  },
+  "por_parte": [
+   {
+    "parte": 1,
+    "n": 21,
+    "por_minuto": 2.9,
+    "escala_mediana": 2.5,
+    "a_quien_calla": "7–10"
+   },
+   {
+    "parte": 2,
+    "n": 16,
+    "por_minuto": 1.9,
+    "escala_mediana": 1.86,
+    "a_quien_calla": "9"
+   },
+   {
+    "parte": 3,
+    "n": 14,
+    "por_minuto": 1.5,
+    "escala_mediana": 1.81,
+    "a_quien_calla": "4"
+   }
+  ],
+  "curva": "1 fotograma y vuelta por corte. Dos veces van en escalones: 3:08.63 (acercándose) y 20:30.90 (alejándose, uno por frase).",
+  "animados": [
+   {
+    "t": "0:32.15 · 0:52.55 · 1:04.95 · 1:12.35",
+    "que": "hacia la cara o la cosa del chiste, ×1,9–2,7 en 0,65–1,25 s"
+   },
+   {
+    "t": "1:26.10",
+    "que": "hacia fuera, ×2,2 → ×1"
+   },
+   {
+    "t": "7:44.37 · 10:43.87 · 11:02.83 · 12:37.35 · 12:43.57",
+    "que": "hacia la cosa, ×2–4 en 0,9–2,5 s"
+   }
+  ],
+  "cuando_se_quedan_quietos": [
+   "4:46–6:01, beso, hilo y ayuda",
+   "12:37–15:19, por qué África y el jeep",
+   "18:30–19:49, la búsqueda de la mochila",
+   "20:33–23:09, la vuelta al aeropuerto y las quemaduras (queda la duda de 22:49.98)"
+  ],
+  "saltos_a_la_misma_escala": "La norma cuando uno habla solo: ×0,9–1,18, a la vista.",
+  "cada_golpe": [
+   {
+    "plano": 12,
+    "t": "0:41.95",
+    "dur_s": 1.13,
+    "escala": 2.6,
+    "a_que": "Jopa: ojos y gafas",
+    "con": "«take a photo»",
+    "calla": false
+   },
+   {
+    "plano": 16,
+    "t": "0:48.75",
+    "dur_s": 0.58,
+    "escala": 2.94,
+    "a_que": "Adri",
+    "con": "«porque no entraba»",
+    "calla": "dudoso"
+   },
+   {
+    "plano": 26,
+    "t": "1:27.93",
+    "dur_s": 0.97,
+    "escala": 2.24,
+    "a_que": "Borja",
+    "con": "«no están en mis planes»",
+    "calla": false
+   },
+   {
+    "plano": 33,
+    "t": "1:41.03",
+    "dur_s": 1.22,
+    "escala": 1.18,
+    "a_que": "mapa",
+    "con": "lo despliegan",
+    "calla": false
+   },
+   {
+    "plano": 34,
+    "t": "1:42.25",
+    "dur_s": 1.58,
+    "escala": 2.5,
+    "a_que": "Australia, con la cara de Lily",
+    "con": "«la Lily por ahí»",
+    "calla": false
+   },
+   {
+    "plano": 43,
+    "t": "1:51.10",
+    "dur_s": 0.88,
+    "escala": 2.91,
+    "a_que": "fan con gorra, callado",
+    "con": "«adiós, que volvamos a vernos»",
+    "calla": true
+   },
+   {
+    "plano": 57,
+    "t": "2:22.27",
+    "dur_s": 1.1,
+    "escala": 2.4,
+    "a_que": "los tres de atrás",
+    "con": "«sí, creo que sí»",
+    "calla": false
+   },
+   {
+    "plano": 59,
+    "t": "2:25.75",
+    "dur_s": 2.1,
+    "escala": 2.05,
+    "a_que": "los tres de atrás, callados",
+    "con": "«seis meses»",
+    "calla": true
+   },
+   {
+    "plano": 61,
+    "t": "2:28.87",
+    "dur_s": 1.03,
+    "escala": "sin medir",
+    "a_que": "Borja, callado",
+    "con": "tras el coche",
+    "calla": true
+   },
+   {
+    "plano": 63,
+    "t": "2:33.55",
+    "dur_s": 1.45,
+    "escala": 2.23,
+    "a_que": "los tres de atrás",
+    "con": "los visados",
+    "calla": false
+   },
+   {
+    "plano": 65,
+    "t": "2:36.30",
+    "dur_s": 1.0,
+    "escala": 4.04,
+    "a_que": "Borja (no está claro si habla)",
+    "con": "«los de Borja»",
+    "calla": false
+   },
+   {
+    "plano": 67,
+    "t": "2:39.10",
+    "dur_s": 0.95,
+    "escala": 4.49,
+    "a_que": "Jopa, callado",
+    "con": "nadie habla",
+    "calla": true
+   },
+   {
+    "plano": 71,
+    "t": "2:42.98",
+    "dur_s": 0.72,
+    "escala": "sin medir",
+    "a_que": "Borja, callado",
+    "con": "«dos cajas»",
+    "calla": true
+   },
+   {
+    "plano": 74,
+    "t": "2:46.38",
+    "dur_s": 1.47,
+    "escala": 2.43,
+    "a_que": "los tres de atrás, callados",
+    "con": "«el olor de tus pies»",
+    "calla": true
+   },
+   {
+    "plano": 77,
+    "t": "2:49.15",
+    "dur_s": 1.18,
+    "escala": 3.38,
+    "a_que": "Adri, callado",
+    "con": "«nada»",
+    "calla": true
+   },
+   {
+    "plano": 87,
+    "t": "3:08.63",
+    "dur_s": 0.77,
+    "escala": 2.39,
+    "a_que": "Marifé con el móvil",
+    "con": "«¡verdad!»",
+    "calla": false
+   },
+   {
+    "plano": 88,
+    "t": "3:09.40",
+    "dur_s": 0.63,
+    "escala": 2.53,
+    "a_que": "Marifé, aún más cerca",
+    "con": "segundo escalón",
+    "calla": false
+   },
+   {
+    "plano": 114,
+    "t": "3:54.68",
+    "dur_s": 1.45,
+    "escala": 1.86,
+    "a_que": "Marifé hablando",
+    "con": "«para todos los países»",
+    "calla": false
+   },
+   {
+    "plano": 128,
+    "t": "4:18.57",
+    "dur_s": 0.82,
+    "escala": 2.03,
+    "a_que": "Marifé, concentrada",
+    "con": "el hilo está bendecido",
+    "calla": "dudoso"
+   },
+   {
+    "plano": 132,
+    "t": "4:37.35",
+    "dur_s": 8.83,
+    "escala": 2.82,
+    "a_que": "la muñeca con el hilo",
+    "con": "«así»",
+    "calla": false
+   },
+   {
+    "plano": 150,
+    "t": "6:01.18",
+    "dur_s": 1.75,
+    "escala": 2.74,
+    "a_que": "la mujer",
+    "con": "«100 %?»",
+    "calla": "dudoso"
+   },
+   {
+    "plano": 197,
+    "t": "8:03.47",
+    "dur_s": 0.93,
+    "escala": 1.92,
+    "a_que": "Adri, mueca",
+    "con": "tras «primer palmazo»",
+    "calla": true
+   },
+   {
+    "plano": 201,
+    "t": "8:17.43",
+    "dur_s": 0.45,
+    "escala": 1.88,
+    "a_que": "Plex",
+    "con": "en «nepe» (12 f antes)",
+    "calla": false
+   },
+   {
+    "plano": 208,
+    "t": "8:33.25",
+    "dur_s": 0.92,
+    "escala": 1.58,
+    "a_que": "Adri",
+    "con": "«me encajaría todo»",
+    "calla": false
+   },
+   {
+    "plano": 225,
+    "t": "9:21.23",
+    "dur_s": 1.42,
+    "escala": 2.63,
+    "a_que": "La azafata, que sonríe callada",
+    "con": "sin voz",
+    "calla": true
+   },
+   {
+    "plano": 231,
+    "t": "9:29.53",
+    "dur_s": 1.33,
+    "escala": 2.63,
+    "a_que": "Borja soplando la almohada",
+    "con": "sin voz",
+    "calla": true
+   },
+   {
+    "plano": 245,
+    "t": "10:26.40",
+    "dur_s": 1.47,
+    "escala": 1.41,
+    "a_que": "Plex",
+    "con": "«otras 6 horas también»",
+    "calla": false
+   },
+   {
+    "plano": 251,
+    "t": "10:40.57",
+    "dur_s": 0.47,
+    "escala": 2.39,
+    "a_que": "Plex, se ríe",
+    "con": "tras «yo quiero un helado»",
+    "calla": true
+   },
+   {
+    "plano": 256,
+    "t": "10:47.27",
+    "dur_s": 1.28,
+    "escala": 1.83,
+    "a_que": "La señora dormida",
+    "con": "«esa buena señora de ahí»",
+    "calla": true
+   },
+   {
+    "plano": 259,
+    "t": "11:02.25",
+    "dur_s": 0.53,
+    "escala": 2.09,
+    "a_que": "Plex",
+    "con": "«porque hay un…»: presenta el McLaren",
+    "calla": false
+   },
+   {
+    "plano": 267,
+    "t": "11:20.23",
+    "dur_s": 0.83,
+    "escala": 1.98,
+    "a_que": "Adri de perfil: la oreja",
+    "con": "«grande Adri»",
+    "calla": true
+   },
+   {
+    "plano": 284,
+    "t": "12:03.35",
+    "dur_s": 1.78,
+    "escala": 1.49,
+    "a_que": "Adri callado",
+    "con": "mientras le dicen que no sabe de marketing",
+    "calla": true
+   },
+   {
+    "plano": 286,
+    "t": "12:11.08",
+    "dur_s": 0.77,
+    "escala": 1.71,
+    "a_que": "Adri callado",
+    "con": "corta el anuncio de la web",
+    "calla": true
+   },
+   {
+    "plano": 290,
+    "t": "12:18.67",
+    "dur_s": 1.57,
+    "escala": 1.63,
+    "a_que": "Jopa",
+    "con": "«Gastón parezco»",
+    "calla": false
+   },
+   {
+    "plano": 296,
+    "t": "12:36.93",
+    "dur_s": 0.42,
+    "escala": 1.9,
+    "a_que": "Jopa, guiño",
+    "con": "sin voz",
+    "calla": true
+   },
+   {
+    "plano": 355,
+    "t": "15:19.08",
+    "dur_s": 0.48,
+    "escala": 1.84,
+    "a_que": "Plex",
+    "con": "«ahí» (los animales)",
+    "calla": false
+   },
+   {
+    "plano": 357,
+    "t": "15:27.38",
+    "dur_s": 2.17,
+    "escala": 1.79,
+    "a_que": "El guía",
+    "con": "«y luego escampa en febrero»",
+    "calla": false
+   },
+   {
+    "plano": 373,
+    "t": "15:59.68",
+    "dur_s": 1.5,
+    "escala": 1.79,
+    "a_que": "El guía, que sonríe",
+    "con": "Plex explica «kaka significa hermano»",
+    "calla": true
+   },
+   {
+    "plano": 377,
+    "t": "16:17.60",
+    "dur_s": 1.55,
+    "escala": 1.73,
+    "a_que": "El guía",
+    "con": "19 f antes de «patatas fritas»",
+    "calla": false
+   },
+   {
+    "plano": 380,
+    "t": "16:33.87",
+    "dur_s": 0.92,
+    "escala": 1.49,
+    "a_que": "El guía",
+    "con": "«más leales, con lanza y todo»",
+    "calla": false
+   },
+   {
+    "plano": 385,
+    "t": "16:51.87",
+    "dur_s": 1.62,
+    "escala": 1.46,
+    "a_que": "Plex",
+    "con": "«unos un poco más peligrosos»",
+    "calla": false
+   },
+   {
+    "plano": 386,
+    "t": "16:53.48",
+    "dur_s": 0.98,
+    "escala": 2.25,
+    "a_que": "Borja, que dice que no con el dedo",
+    "con": "sin voz",
+    "calla": true
+   },
+   {
+    "plano": 388,
+    "t": "17:00.63",
+    "dur_s": 0.97,
+    "escala": 2.0,
+    "a_que": "Borja",
+    "con": "«no, no, no, no»",
+    "calla": false
+   },
+   {
+    "plano": 412,
+    "t": "18:00.37",
+    "dur_s": 0.78,
+    "escala": 2.15,
+    "a_que": "Plex, gritando",
+    "con": "antes del baile",
+    "calla": false
+   },
+   {
+    "plano": 437,
+    "t": "18:28.03",
+    "dur_s": 1.83,
+    "escala": 3.62,
+    "a_que": "Un masái",
+    "con": "«caca, caca»",
+    "calla": false
+   },
+   {
+    "plano": 471,
+    "t": "19:49.07",
+    "dur_s": 1.1,
+    "escala": 1.65,
+    "a_que": "Adri",
+    "con": "«mi vida»: lo que ha perdido",
+    "calla": false
+   },
+   {
+    "plano": 480,
+    "t": "20:11.27",
+    "dur_s": 0.78,
+    "escala": 2.37,
+    "a_que": "Borja, que se queda mirando",
+    "con": "«se ha dejado la mochila»",
+    "calla": true
+   },
+   {
+    "plano": 485,
+    "t": "20:30.90",
+    "dur_s": 1.5,
+    "escala": 1.73,
+    "a_que": "Jopa",
+    "con": "«la cogerá ahora, ¿no?»",
+    "calla": false
+   },
+   {
+    "plano": 486,
+    "t": "20:32.40",
+    "dur_s": 1.18,
+    "escala": 1.44,
+    "a_que": "Jopa: segundo escalón, hacia fuera",
+    "con": "«se me ha olvidado decírselo»; en 20:33.58 vuelve a ×1",
+    "calla": false
+   },
+   {
+    "plano": 534,
+    "t": "23:09.38",
+    "dur_s": 1.67,
+    "escala": 1.84,
+    "a_que": "El guía",
+    "con": "«eh, sí, sí; no os preocupéis»",
+    "calla": false
+   },
+   {
+    "plano": 537,
+    "t": "23:24.85",
+    "dur_s": 1.23,
+    "escala": 3.4,
+    "a_que": "Plex de perfil, con el dedo en la oreja",
+    "con": "grillos",
+    "calla": true
+   }
+  ],
+  "dentro_de_la_toma": [
+   {
+    "t": "4:21.60–4:26.30 · 9:23.93–9:29.07 la almohada: se acerca, se va a la cara de Adri y vuelve",
+    "que": "se acerca a alguien o a algo y vuelve, sin cortar"
+   },
+   {
+    "t": "16:56.5 · 19:37.6 · 21:11.5 · 21:17.9 · 21:20.38",
+    "que": "hacia lo que está lejos, ×1,7–3,7; parecen de la cámara"
+   }
+  ]
+ },
+ "transiciones": {
+  "corte_seco": "471 de 471 cortes",
+  "lista": [
+   {
+    "tipo": "Fundido desde negro",
+    "t": "0:00.00",
+    "fotogramas": 54
+   },
+   {
+    "tipo": "Barras de cine",
+    "t": "0:00.00–0:02.33 y 21:22.65–21:24.18",
+    "nota": "0 → 97 px por lado en 2,33 s; 0 → 108 px en 1,5 s. Se quitan en 1 f (0:21.48 y 21:31.90)"
+   },
+   {
+    "tipo": "Avión que cruza y destapa",
+    "t": "0:22.85",
+    "fotogramas": 33
+   },
+   {
+    "tipo": "Mapa ilustrado con avión",
+    "t": "9:38.70 y 12:46.08",
+    "segundos": 7.66,
+    "nota": "Caras y monumentos que saltan en 1,3 s; línea de puntos; sin nombres"
+   },
+   {
+    "tipo": "Videocámara 4:3 con bandas negras para saltarse un trayecto",
+    "t": "2:53.95 · 7:39.27 · 11:51.40 · 17:01.60"
+   },
+   {
+    "tipo": "Cartelas negras",
+    "t": "18:47.55"
+   },
+   {
+    "tipo": "«minutos después...»",
+    "t": "20:36.50"
+   },
+   {
+    "tipo": "Voz que entra antes que la imagen",
+    "t": "9:42.38 (0,2 s) · 12:48.79 (1,1 s) · 22:51.77 (0,98 s, ya subtitulada)"
+   },
+   {
+    "tipo": "Mano que tapa el objetivo",
+    "t": "24:46.05"
+   },
+   {
+    "tipo": "Barrido de cámara que hace de corte",
+    "n": 148
+   }
+  ],
+  "regla": "Corte seco siempre. Lo construido se guarda para salir de viaje, cambiar de país y dar el giro."
+ },
+ "musica": {
+  "aviso": "Medido, no escuchado. Los géneros de musica.json no valen: cuenta como música el jeep, la terminal y el tren.",
+  "con_musica_s": 273.91,
+  "pct": 18.4,
+  "ventanas": 36,
+  "por_parte": [
+   {
+    "parte": 1,
+    "s": 93.28,
+    "pct": 21.3,
+    "ventanas": 21
+   },
+   {
+    "parte": 2,
+    "s": 76.73,
+    "pct": 15.3,
+    "ventanas": 9
+   },
+   {
+    "parte": 3,
+    "s": 103.9,
+    "pct": 19.0,
+    "ventanas": 6
+   }
+  ],
+  "nivel": "Sin voz, de −10 a −17 dB; bajo la voz, de −18 a −29 dB. La voz queda de 8 a 12 dB por encima (13,1 de mediana en audio.json).",
+  "como_entra": "En el fotograma de un corte, o a menos de 10 f, casi siempre. Solo crecen dos: el jeep (14:19.45) y la vuelta al aeropuerto (20:45.00).",
+  "como_sale": "En seco, en un corte o al acabar una frase.",
+  "trozos_de_una_cancion": [
+   "Presentaciones, 0:00–1:32: 9 trozos (parecido 0,82–0,95)",
+   "Sintonía «95»: 10 veces, siempre desde el mismo punto",
+   "La mochila: arranca en 18:47.55 y vuelve a romper en 19:49.2",
+   "Lo épico: 21:22.65 y otra vez en «¡La tenemos!», 21:53.18"
+  ],
+  "cuando_calla": [
+   {
+    "t": "21:57.20–24:47.22",
+    "s": 170.0,
+    "para_que": "quemados, guía, cabaña y despedida"
+   },
+   {
+    "t": "3:45.73–6:31.43",
+    "s": 165.7,
+    "para_que": "hilo rojo y ayuda a la mujer"
+   },
+   {
+    "t": "14:36.00–17:01.60",
+    "s": 145.6,
+    "para_que": "llegada con el jeep, «Tanzania» y la charla con el guía"
+   },
+   {
+    "t": "12:48.90–14:19.45",
+    "s": 90.6,
+    "para_que": "antes de la sorpresa del jeep"
+   },
+   {
+    "t": "17:17.25–18:47.55",
+    "s": 90.3,
+    "para_que": "la tribu suena sola"
+   },
+   {
+    "t": "7:44.40–8:41.70",
+    "s": 57.3,
+    "para_que": "las maletas"
+   },
+   {
+    "t": "19:56.75–20:45.00",
+    "s": 48.3,
+    "para_que": "dar la noticia"
+   }
+  ],
+  "el_volumen_cuenta": [
+   "12:40.77: de los dormidos a la cara de Plex, unos 11 dB más",
+   "17:06.37 y 17:13.75: 13 dB más cuando la imagen pasa de 4:3 a 16:9"
+  ],
+  "la_idea": "La música puntúa. Entra con una persona, un trayecto o un problema, y se quita para el chiste y para lo que pasa de verdad.",
+  "tramos": [
+   {
+    "desde": "0:00.00",
+    "hasta": "0:28.44",
+    "s": 28.44,
+    "nota": "Canción de la cabecera entera. A −12 dB sin voz (0:00–0:23.2) y a −20 dB en cuanto hablan. Calla 0,6 s antes de «me he cansado de ser malo» (0:29.05)."
+   },
+   {
+    "desde": "0:30.10",
+    "hasta": "0:34.45",
+    "s": 4.35,
+    "nota": "Vuelve en el corte a Adri. Calla antes de «mejor dicho… eso es» y del plano de Borja riéndose (0:36.60)."
+   },
+   {
+    "desde": "0:37.56",
+    "hasta": "0:43.15",
+    "s": 5.59,
+    "nota": "Vuelve en el corte a Jopa. Baja unos 9 dB de 0:42.0 a 0:43.1, justo en el plano de las gafas («take a photo»)."
+   },
+   {
+    "desde": "0:43.60",
+    "hasta": "0:46.65",
+    "s": 3.05,
+    "nota": "Vuelve con la maleta. Calla en «¿por qué tuviste que sentarte encima?», 2,1 s antes del golpe «porque no entraba» (0:48.75)."
+   },
+   {
+    "desde": "0:50.20",
+    "hasta": "0:55.84",
+    "s": 5.64,
+    "nota": "Vuelve en el corte a Jopa. Calla al acabar la pregunta «¿por qué llevas una cámara si el que grabo soy yo?»."
+   },
+   {
+    "desde": "1:01.05",
+    "hasta": "1:04.90",
+    "s": 3.85,
+    "nota": "Vuelve en el corte a Borja. Calla antes de «Chingapú» (inserto de otra grabación, 1:06.38)."
+   },
+   {
+    "desde": "1:07.76",
+    "hasta": "1:10.92",
+    "s": 3.16,
+    "nota": "Vuelve en «pregunta importante». Calla mientras Jopa busca el carné y lo enseña: 5,7 s mudos."
+   },
+   {
+    "desde": "1:16.60",
+    "hasta": "1:19.24",
+    "s": 2.64,
+    "nota": "Vuelve en el corte a Adri. Calla después de «Islandia» y antes de «ya fuimos, Adri»: 6,7 s mudos, con la calle vacía incluida."
+   },
+   {
+    "desde": "1:25.98",
+    "hasta": "1:31.78",
+    "s": 5.8,
+    "nota": "Vuelve en el corte a Borja («y Australia, ver a la Lily»). Calla al pedir el mapa."
+   },
+   {
+    "desde": "1:43.40",
+    "hasta": "1:47.26",
+    "s": 3.86,
+    "nota": "Entra de golpe con la cara de Lily en Australia (otra canción: no casa con la anterior) y se corta en el fotograma del plano en blanco y negro (1:47.18)."
+   },
+   {
+    "desde": "2:15.13",
+    "hasta": "2:20.23",
+    "s": 5.1,
+    "nota": "Canción nueva y fuerte (−11 dB) en el corte: Plex saluda desde el coche. Se corta en seco al volver del coche «95»."
+   },
+   {
+    "desde": "2:27.85",
+    "hasta": "2:28.87",
+    "s": 1.02,
+    "nota": "Sintonía del coche «95», segunda vez."
+   },
+   {
+    "desde": "2:40.63",
+    "hasta": "2:41.57",
+    "s": 0.94,
+    "nota": "Coche, tercera."
+   },
+   {
+    "desde": "2:43.70",
+    "hasta": "2:44.15",
+    "s": 0.45,
+    "nota": "Coche, cuarta (0,45 s)."
+   },
+   {
+    "desde": "2:47.85",
+    "hasta": "2:48.45",
+    "s": 0.6,
+    "nota": "Coche, quinta."
+   },
+   {
+    "desde": "2:53.95",
+    "hasta": "3:04.00",
+    "s": 10.05,
+    "nota": "Otra canción, en el corte a la videocámara vieja; cubre los 9,8 s sin voz de la autovía y acaba 0,2 s después de ver a Marifé."
+   },
+   {
+    "desde": "3:41.73",
+    "hasta": "3:45.73",
+    "s": 4.0,
+    "nota": "Música propia del clip de archivo; el último golpe cae en el corte a la calavera (3:45.17)."
+   },
+   {
+    "desde": "6:31.43",
+    "hasta": "6:32.65",
+    "s": 1.22,
+    "nota": "Trozo muy fuerte (−17 dB) con el zueco rojo; se corta en el fotograma en que la imagen pasa a blanco y negro."
+   },
+   {
+    "desde": "6:46.67",
+    "hasta": "6:48.57",
+    "s": 1.9,
+    "nota": "Sintonía del tren «95» (la misma del coche)."
+   },
+   {
+    "desde": "6:59.55",
+    "hasta": "7:00.45",
+    "s": 0.9,
+    "nota": "Tren, segunda."
+   },
+   {
+    "desde": "7:14.63",
+    "hasta": "7:15.35",
+    "s": 0.72,
+    "nota": "Tren, tercera, con la cara de Jopa ampliada."
+   },
+   {
+    "desde": "7:34.50",
+    "hasta": "7:44.40",
+    "s": 9.9,
+    "nota": "Tienda y videocámara 4:3. Entra 0,75 s antes del corte (−35 dB) y rompe en el corte (−12 dB). Calla al llegar al panel de Doha."
+   },
+   {
+    "desde": "8:41.70",
+    "hasta": "8:56.10",
+    "s": 14.4,
+    "nota": "Embarque a escondidas: base repetitiva a −18 dB bajo diálogos lejanos (−18 dB). Aquí la música va tan alta como la voz porque todo va subtitulado."
+   },
+   {
+    "desde": "9:22.65",
+    "hasta": "9:24.00",
+    "s": 1.35,
+    "nota": "Avión «95»: la misma sintonía del coche y del tren."
+   },
+   {
+    "desde": "9:38.70",
+    "hasta": "9:42.60",
+    "s": 3.9,
+    "nota": "Mapa a Doha: OTRA VEZ la sintonía «95», 3,9 s. −11 dB sin voz."
+   },
+   {
+    "desde": "10:17.55",
+    "hasta": "10:19.58",
+    "s": 2.03,
+    "nota": "Zueco de Cars: la música de 6:30.65, por debajo de la voz (−20 a −24 frente a −14)."
+   },
+   {
+    "desde": "11:02.78",
+    "hasta": "11:15.10",
+    "s": 12.32,
+    "nota": "Coche teledirigido y meme: base a unos 130 golpes por minuto, floja (−24 dB). Desde 11:12 casi no se oye. Sigue el mismo pulso por encima de 3 cortes: está puesta en el montaje. Quizá se oye ya desde 11:01.6 a −42 dB."
+   },
+   {
+    "desde": "11:50.17",
+    "hasta": "11:54.90",
+    "s": 4.73,
+    "nota": "Simulador y videocámara 4:3, sin voz, −17 dB."
+   },
+   {
+    "desde": "12:37.35",
+    "hasta": "12:48.90",
+    "s": 11.55,
+    "nota": "Noche: caja de música floja (−21 dB) y a los 3,4 s salta a −8 dB con la cara de Plex. Sigue por encima del mapa a Tanzania y calla cuando ya habla Borja."
+   },
+   {
+    "desde": "14:19.45",
+    "hasta": "14:36.00",
+    "s": 16.55,
+    "nota": "El jeep: entra creciendo en 0,3 s cuando se ve la rueda, −22 dB bajo los gritos (−13), y se va apagando desde 14:30."
+   },
+   {
+    "desde": "17:01.60",
+    "hasta": "17:17.25",
+    "s": 15.65,
+    "nota": "Viaje sin voz. Entra en el corte. A −24 dB en los planos 4:3 y a −11 dB en los dos de 16:9 (17:06.37 y 17:13.75): los graves suben 14–18 dB cuando la imagen llena la pantalla. En 17:08–17:13 hay voces por encima."
+   },
+   {
+    "desde": "18:47.55",
+    "hasta": "18:59.60",
+    "s": 12.05,
+    "nota": "Cartelas y primera búsqueda. Rompe en el fotograma de la primera cartela (−17 dB, golpes cada 0,6 s) y baja a −24 dB cuando hablan. Se para 0,8 s."
+   },
+   {
+    "desde": "19:00.40",
+    "hasta": "19:56.75",
+    "s": 56.35,
+    "nota": "La misma pieza. −29 dB bajo la charla; en 19:49.2 vuelve a sonar el arranque de las cartelas (el mismo desfase, 62,12 s, en dos puntos distintos). Muere en el corte en que Plex se va a dar la noticia."
+   },
+   {
+    "desde": "20:45.00",
+    "hasta": "20:51.58",
+    "s": 6.58,
+    "nota": "Nota que crece de −48 a −21 dB sobre «teníamos que ir al aeropuerto» y se corta en el corte a Adri de espaldas."
+   },
+   {
+    "desde": "21:22.65",
+    "hasta": "21:31.90",
+    "s": 9.25,
+    "nota": "Momento épico: misma entrada y misma salida que las barras. −23 dB bajo las voces."
+   },
+   {
+    "desde": "21:53.18",
+    "hasta": "21:57.20",
+    "s": 4.02,
+    "nota": "«¡La tenemos!»: la misma canción del momento épico (dos puntos con el mismo desfase, 26,50 s). Calla antes de «gracias a ti, hermano»."
+   }
+  ],
+  "efectos": {
+   "metodo": "Solo lo confirmado con el espectro, el corte y la misma onda en otro sitio.",
+   "n_confirmados": 25,
+   "por_minuto": 1.0,
+   "confirmados": [
+    {
+     "tipo": "Sintonía del gráfico «95» (arranque de la canción del coche)",
+     "n": 10,
+     "ts": [
+      "2:18.93",
+      "2:27.85",
+      "2:40.63",
+      "2:43.70",
+      "2:47.85",
+      "6:46.67",
+      "6:59.55",
+      "7:14.63",
+      "9:22.65 avión",
+      "9:38.70 mapa"
+     ],
+     "prueba": "La misma onda: parecido 0,98–1,00 entre las diez",
+     "nivel": "−8 a −12 dB, cuando el coche real está a unos −20"
+    },
+    {
+     "tipo": "Pitido de 1 kHz con la boca pixelada",
+     "n": 3,
+     "ts": [
+      "2:32.55 (0,35 s)",
+      "2:35.90 (0,5 s)",
+      "2:37.75 (0,7 s)"
+     ],
+     "nota": "Mientras pita se quita todo lo demás."
+    },
+    {
+     "tipo": "Golpe de aire grave y corto (0,3 s): lo que entra y lo que sale",
+     "n": 8,
+     "ts": [
+      "9:43.38 QATAR entra",
+      "9:45.61 QATAR sale",
+      "10:50.73 foto entra",
+      "10:52.69 foto sale",
+      "10:54.87 foto entra",
+      "10:57.49 foto sale",
+      "15:05.87 TANZANIA entra",
+      "15:07.20 TANZANIA sale"
+     ],
+     "prueba": "La misma onda las 8 veces (parecido 0,91–0,98). El pico cae a 6 f o menos de empezar a moverse la cosa en 7 de 8; en la salida de la segunda foto llega 15 f tarde.",
+     "nivel": "Pico −10 a −15 dB en la pista sin voz"
+    },
+    {
+     "tipo": "Timbre de caja",
+     "n": 1,
+     "ts": [
+      "11:29.57 «-380€»"
+     ],
+     "prueba": "Arranca en el fotograma del corte; tonos fijos en 2,2, 4,0 y 4,8 kHz que se apagan en 0,9 s",
+     "nivel": "Pico −19 dB"
+    },
+    {
+     "tipo": "Música del zueco de Cars",
+     "n": 2,
+     "ts": [
+      "6:31.43 (1,2 s, corta en el blanco y negro)",
+      "10:17.55"
+     ],
+     "prueba": "Es el mismo trozo: 10:17.55 se parece 0,81 a 6:30.65 y 0,70 a 6:31.50",
+     "nivel": "−20 dB"
+    },
+    {
+     "tipo": "Grillos (ambiente subido)",
+     "n": 1,
+     "ts": [
+      "23:24.85–23:26.10"
+     ],
+     "prueba": "La pista sin voz pasa de −57 a −23 dB en 3–4 f, dura lo que el golpe y vuelve a −47: solo se oye en ese plano",
+     "nivel": "−23 dB"
+    }
+   ],
+   "mudos": [
+    "los golpes de zoom (menos el de los grillos)",
+    "subtítulos",
+    "tintes",
+    "barridos",
+    "cartelas, aparte de su música"
+   ],
+   "lectura": "Un sonido, un sentido: la sintonía «95» para el chiste y el viaje (10), el golpe de aire para lo que entra y sale por un borde (8), el pitido para la palabrota (3)."
+  }
+ },
+ "lo_que_no_hacemos": [
+  {
+   "que": "La promesa que vuelve: alguien dice algo bueno en serio («muy buena vibra», «vais a tener buen karma») y, cada vez que algo sale mal, se repone ese trozo con su voz, 0,7–2,3 s",
+   "donde": "Marifé y la desconocida: 8:04.40, 9:36.18, 10:19.58, 11:21.07, 13:03.80, 13:56.37, 20:34.98 y 22:10.03. Ocho veces en 14 min",
+   "por_que_funciona": "El espectador lo entiende sin explicación y espera la siguiente. Une anécdotas sueltas (maletas, rodilla, cascos, auricular, lluvia) en una sola broma.",
+   "la_skill_hoy": "Se puede montar: BROLL o V(…) con el clip y REPETIR_OK. Nada ayuda a encontrarlo: ni el registro visual ni SKILL.md piden apuntar promesas para reponerlas cuando se tuercen. vlog.md solo dice «plex-viaje callback 5 veces». El recurso «momento: antes» escribe ANTES en la esquina, y aquí no lleva nada.",
+   "esfuerzo": "bajo: una regla y una lista de «frases que se pueden desmentir» al leer la transcripción"
+  },
+  {
+   "que": "Repetir una toma alegre como prueba de lo que salió mal",
+   "donde": "La sorpresa del jeep (14:19) vuelve en 19:23.78; la llegada (13:12.9), en 19:35.05",
+   "por_que_funciona": "El espectador vio la pista y no se dio cuenta. Da ganas de volver atrás.",
+   "la_skill_hoy": "Se puede con BROLL + REPETIR_OK. Nada lo busca: al perderse o romperse algo, nadie pide mirar los brutos anteriores.",
+   "esfuerzo": "bajo: una pregunta en el registro visual («¿se ve ya antes?»)"
+  },
+  {
+   "que": "Apagar todo el plano menos una cosa por su color: la imagen se va a negro en medio segundo y queda la sudadera amarilla sin mochila",
+   "donde": "19:23.78 (2,10 s) y 20:50.05 (1,53 s)",
+   "por_que_funciona": "Demuestra en 2 s lo que costaría explicar: dice dónde mirar y qué falta. Como la toma ya se vio en 14:19, el espectador comprueba que lo tuvo delante.",
+   "la_skill_hoy": "FOCOS deja en color una elipse que sigue al sujeto, con lo de fuera en gris y un 35 % más oscuro («oscuro» se puede subir). No aísla por color ni recorta la silueta, así que se vería el fondo dentro de la elipse.",
+   "esfuerzo": "bajo con FOCOS y «oscuro» alto; medio si se quiere por color o con la silueta de recortar_persona.py"
+  },
+  {
+   "que": "Un gráfico propio que vuelve como separador de chiste, siempre con el mismo arranque de canción y cada vez más corto; la última vez cambia para señalar a alguien",
+   "donde": "Coche: 2:18.93, 2:27.85, 2:40.63, 2:43.70, 2:47.85. Tren: 6:46.67, 6:59.55, 7:14.63 (ampliado a Jopa)",
+   "por_que_funciona": "La primera vez presenta la broma (1,30 s); después basta medio segundo. Como la canción entra desde cero, se reconoce al instante y sirve de punto final a cada pregunta.",
+   "la_skill_hoy": "No hay nada para esto. Se puede montar a mano: el clip en BROLL y una ventana {\"seco\": True} por vez, pero paso3 se para con REPETIDO y hay que apuntarlo en REPETIR_OK. PROPIOS pinta gráficos del creador con sonido, sin la idea de repetir y acortar.",
+   "esfuerzo": "medio: una lista nueva (gráfico, música, anclas) que ponga imagen y música juntas y acorte sola"
+  },
+  {
+   "que": "Ronda de preguntas: pregunta en plano abierto, golpe a la cara de quien no contesta, separador",
+   "donde": "2:20.23–2:53.95: 9 golpes y 4 separadores en 34 s",
+   "por_que_funciona": "La cara muda contesta mejor que la voz, y el separador da permiso para pasar a otra cosa.",
+   "la_skill_hoy": "REACCIONES ya da el golpe a quien calla (0,5–1,6 s), pero con tope ×1,8. Aquí son ×2 a ×4,5. No hay receta que junte las tres piezas.",
+   "esfuerzo": "bajo: receta en el estilo dinámico; el tope solo se sube si el bruto da para ello"
+  },
+  {
+   "que": "La misma canción partida: un trozo por persona, entra en su corte y se quita antes de su chiste",
+   "donde": "0:24.97–1:31.78: 9 trozos y 8 silencios",
+   "por_que_funciona": "Cada persona tiene su entrada y cada chiste su silencio, sin cambiar de tema musical.",
+   "la_skill_hoy": "Las piezas están: VENTANAS con {\"seco\": True} y HUECOS_MUSICA (silencio en seco antes del remate). Falta la receta: la regla general sigue pidiendo entrar por sección y salir en 3 s.",
+   "esfuerzo": "bajo: escribir la receta"
+  },
+  {
+   "que": "Barras de cine que se cierran, solas en la intro y con color y música en una broma épica",
+   "donde": "0:00.00–0:21.48: de 0 a 97 px por lado en 2,33 s. 21:22.65–21:31.90: de 0 a 108 px en 1,5 s, con color saturado y música; todo se va en 1 f",
+   "por_que_funciona": "Imita un tráiler y, al quitarse todo de golpe con la persona aún posando, el corte es el remate.",
+   "la_skill_hoy": "No hay barras de cine (BARRAS es progreso) ni color por tramo (LOOK es de todo el vídeo; APARTES solo quita color).",
+   "esfuerzo": "bajo: dos rectángulos y un LUT o saturación por tramo, atados a una ventana de música «seco»"
+  },
+  {
+   "que": "Cartelas negras de tráiler para dar el giro",
+   "donde": "18:47.55–18:52.23: cuatro frases, 4,68 s, sin voz",
+   "por_que_funciona": "Se pasa de la fiesta al problema sin explicarlo, y la última frase es la noticia. La música rompe en la primera.",
+   "la_skill_hoy": "CARTELAS_DIA hace una sola, con destello antes y después; MAQUINA escribe letra a letra sobre negro. No hay una serie por corte seco.",
+   "esfuerzo": "bajo: admitir una lista de textos y «flash»: 0"
+  },
+  {
+   "que": "Tintes de una frase: rojo entero, blanco y negro muy contrastado y duotono rojo y azul",
+   "donde": "Rojo 0:29.05; naranja 13:03.80 y 20:34.98; duotono 3:45.17; blanco y negro muy contrastado 1:47.18 y 22:10.03; azulado 19:35.05",
+   "por_que_funciona": "Cada color dice una cosa: el malo, la broma que vuelve, el terror, el recuerdo. Y a la tercera vez renueva un clip ya visto.",
+   "la_skill_hoy": "APARTES solo tiene «bn» y «apagado». FALLOS, blanco y negro. Sin tinte, contraste extremo ni duotono.",
+   "esfuerzo": "bajo: tres looks más en APARTES"
+  },
+  {
+   "que": "Una segunda cámara con papel propio: se presenta, y luego se ve lo que graba, en 4:3, apagado y sin música",
+   "donde": "Videocámara 4:3 sobre negro: 2:53.95, 7:00.45, 7:39.27, 11:51.40 y 17:01.60. Vertical con pegatina «JOPA CAM», cara y REC que parpadea: 7:29.53, 7:53.27 y 9:14.05",
+   "por_que_funciona": "El espectador sabe de quién es esa mirada. El cambio de formato avisa solo, sin rótulo.",
+   "la_skill_hoy": "BROLL {\"entero\": True} enseña el 4:3 o el vertical completo sobre su propio desenfoque, no sobre negro. El LOOK es de todo el vídeo. No hay pegatina.",
+   "esfuerzo": "bajo la pegatina; medio el fondo negro y el look por clip"
+  },
+  {
+   "que": "Foto al lado de la cara mientras sigue hablando: entra resbalando desde la izquierda, se queda 2–2,6 s y se va",
+   "donde": "10:50.73–10:52.78 habitación (36 % del ancho, 85 % del alto) y 10:54.83–10:57.40 piscina (42 % × 48 %). Entran en unos 16 f frenando y salen en 6–10 f",
+   "por_que_funciona": "Enseña lo que no pudieron grabar sin perder la cara. Plex está centrado y la foto le tapa solo el fondo.",
+   "la_skill_hoy": "BROLL tapa todo el plano. m_captura y m_clip son del estilo motion, no de un vlog. Queda PROPIOS, a mano.",
+   "esfuerzo": "medio: una pieza nueva que coloque la foto en el lado libre"
+  },
+  {
+   "que": "Subir el sonido del sitio solo mientras dura el golpe",
+   "donde": "23:24.85: grillos, 1,23 s, +34 dB",
+   "por_que_funciona": "«¿Escucháis eso?» se contesta con el oído. Golpe a quien escucha y sonido a la vez.",
+   "la_skill_hoy": "SUENA hace sonar un recurso de BROLL a −9/−12 dB. No sube el ambiente del plano que ya se ve, y REACCIONES es mudo y con tope ×1,8 (aquí ×3,4).",
+   "esfuerzo": "bajo: un «snd» de ambiente en REACCIONES"
+  },
+  {
+   "que": "El mismo golpe de aire al entrar y al salir cada cosa",
+   "donde": "8 veces, ver sonido",
+   "por_que_funciona": "Cierra el gesto: lo que entra con ruido se va con ruido.",
+   "la_skill_hoy": "paso5_audio.py pone el sonido en la entrada (o en «snd_en»); no hay sonido de salida.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "La música cambia de volumen en un corte para decir «mira ahí» o para abrir la imagen",
+   "donde": "12:40.77 (+11 dB, Plex despierto) y 17:06.37 y 17:13.75 (+13 dB, de 4:3 a 16:9)",
+   "por_que_funciona": "No hay voz ni texto: el salto dice «mira ahí».",
+   "la_skill_hoy": "VENTANAS admite {\"seco\": True, \"db\": 3}; harían falta dos ventanas pegadas de la misma pista, sin probar.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Salir del golpe en escalones, uno por frase",
+   "donde": "20:30.90: ×1,73 → ×1,44 → ×1",
+   "por_que_funciona": "Cada paso atrás es una confesión más; al final se ve la mesa entera y a los otros.",
+   "la_skill_hoy": "La base manda volver siempre a ×1,0 entre golpes (G002). Aquí es la excepción que lo aprovecha.",
+   "esfuerzo": "ninguno: decidir si se admite como excepción de chiste"
+  },
+  {
+   "que": "El subtítulo crece cuando la palabra se repite",
+   "donde": "23:14.30, «nada» ×1,57",
+   "por_que_funciona": "Da el tono de la segunda vez sin zoom ni efecto.",
+   "la_skill_hoy": "SUBS tiene un solo tamaño; habría que meter un GOLPES aparte.",
+   "esfuerzo": "bajo: tamaño opcional por subtítulo"
+  },
+  {
+   "que": "Esconder el salto de imagen en el cambio de subtítulo",
+   "donde": "18:53.47, 22:53.57, 22:57.85, 23:01.97 y 23:11.05",
+   "por_que_funciona": "El ojo está leyendo; el corte pasa por parte del texto.",
+   "la_skill_hoy": "Los textos se cuelgan de la palabra y los cortes de la frase; nada los hace coincidir.",
+   "esfuerzo": "bajo: al montar SUBS, ajustar al corte si está a menos de 6 f"
+  },
+  {
+   "que": "Zoom animado que acaba en la cosa del chiste, no en la cara",
+   "donde": "0:52.55 chancla, 1:12.35 carné",
+   "por_que_funciona": "El movimiento lleva la vista al objeto y da tiempo a adivinar; con corte se pierde la sorpresa.",
+   "la_skill_hoy": "ENTRADAS acerca a la frase, centrado en la cara. A una cosa solo se va con zoom fijo en BROLL o con DETALLE, que pide un rótulo seguido.",
+   "esfuerzo": "bajo o medio: dejar poner cx, cy a mano en ENTRADAS"
+  },
+  {
+   "que": "Abrir pegado a la cara y soltar el plano",
+   "donde": "1:26.10–1:26.90, ×2,2 → ×1",
+   "por_que_funciona": "Entra por la sonrisa y descubre dónde está: da energía a una frase sencilla.",
+   "la_skill_hoy": "No hay entrada hacia fuera a petición. VAIVENES va y vuelve; la deriva «fuera» es lenta y solo para foto o trípode.",
+   "esfuerzo": "bajo: ENTRADAS con escala de salida"
+  },
+  {
+   "que": "Boca pixelada a la vez que el pitido",
+   "donde": "2:32.50, 2:35.85, 2:37.65",
+   "por_que_funciona": "La censura se ve aunque no se oiga y pasa a ser un chiste.",
+   "la_skill_hoy": "PITIDOS pone el tono de 1 kHz. La imagen no se toca: tapar_persona.py difumina personas, no la boca. También sale en la ficha fAM9vbNKJ-o.",
+   "esfuerzo": "medio: con la caja de la cara ya seguida, pixelar el tercio de abajo mientras dura el pitido"
+  },
+  {
+   "que": "Un objeto que cruza la cabecera y destapa el plano siguiente",
+   "donde": "0:22.85–0:23.40, avión rojo",
+   "por_que_funciona": "Une el mapa con la calle sin corte ni fundido, y presenta el rojo «95» que luego usan coche, tren y zueco.",
+   "la_skill_hoy": "Intro.tsx tiene partidas, máquina, contadores y cartelas; ninguna destapa con un objeto.",
+   "esfuerzo": "medio: máscara que sigue al objeto. Lo dibuja el creador"
+  },
+  {
+   "que": "Mapa que se puebla y avión que vuela dejando puntos",
+   "donde": "9:38.70 y 12:46.08",
+   "por_que_funciona": "En 3,8 s dice de dónde a dónde, y las caras pegadas adelantan a quién verán en otras paradas.",
+   "la_skill_hoy": "MapaSatelite ya dibuja una ruta y es lo que prefiere Lucas. No tiene avión que recorra la línea ni objetos que salten.",
+   "esfuerzo": "medio; antes de tocarlo, que Lucas lo vea"
+  },
+  {
+   "que": "Clip de archivo que explica un guiño y se remata con su fotograma teñido",
+   "donde": "3:41.73–3:45.73",
+   "por_que_funciona": "Quien no lo vio se entera en 3,4 s; quien sí, se ríe otra vez.",
+   "la_skill_hoy": "El archivo sobre lo que se nombra ya es regla (preferencias, 2026-11-12). Con su propio sonido y remate no: SUENA lo baja a −12 dB.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Meme: el vídeo encogido sobre negro con dos líneas debajo",
+   "donde": "11:09.35–11:15.10",
+   "por_que_funciona": "Cambia el marco sin parar la escena y convierte 6 s de gente corriendo en un chiste que se lee.",
+   "la_skill_hoy": "No existe.",
+   "esfuerzo": "medio: encoger el vídeo base y dos líneas de texto"
+  },
+  {
+   "que": "Texto pegado a quien habla cuando no es del grupo",
+   "donde": "12:16.37 «holaa»",
+   "por_que_funciona": "Con cuatro personas en cuadro, dice quién saluda.",
+   "la_skill_hoy": "TRK sigue a un sujeto, pero es para nombres y cosas; SUBS va siempre abajo.",
+   "esfuerzo": "bajo"
+  },
+  {
+   "que": "Ir y volver con la cámara en vez de cortar",
+   "donde": "148 barridos en todo el vídeo; p. ej. 3:28.43, 4:52.23, 14:14.83 y 18:18–18:28",
+   "por_que_funciona": "Se ve la relación: quién mira, qué mira y qué cara pone.",
+   "la_skill_hoy": "Es de grabación. El montaje tiende a cortar esos barridos como planos vacíos.",
+   "esfuerzo": "ninguno en montaje: consejo de grabación y excepción en planos_vacios.py si el barrido une dos caras en menos de 0,5 s"
+  },
+  {
+   "que": "Cerrar el vídeo con el primer chiste, sin pantalla final",
+   "donde": "24:46.30: Borja, «eso es», de 0:36.65",
+   "por_que_funciona": "Premia a quien ha llegado hasta el final y deja 0,9 s de sonrisa en vez de un cartel.",
+   "la_skill_hoy": "Hay reglas para el cierre y para la pantalla final; ninguna propone volver a un chiste del principio.",
+   "esfuerzo": "ninguno: es una idea para la receta de cierre"
+  },
+  {
+   "que": "La web propia escrita en medio de una discusión en broma",
+   "donde": "12:08.77, 2,3 s",
+   "por_que_funciona": "El anuncio es el remate del chiste.",
+   "la_skill_hoy": "Nada parecido; NOTAS serviría.",
+   "esfuerzo": "bajo, solo si el creador vende algo"
+  }
+ ],
+ "lo_que_mas_renta": [
+  "Apuntar en el registro visual las promesas y los «ya se veía venir», y reponerlos cuando toque: solo pide una pregunta más (8:04.40, 19:23.78).",
+  "Tintes de una frase en APARTES: rojo, naranja y contraste extremo.",
+  "Serie de cartelas negras por corte seco con la música en la primera (18:47.55).",
+  "Barras de cine atadas a una ventana de música (0:00 y 21:22.65).",
+  "Ambiente subido en REACCIONES cuando la frase pregunta por un sonido (23:24.85)."
+ ],
+ "confirma": [
+  {
+   "que": "Corte seco siempre",
+   "prueba": "471 de 471"
+  },
+  {
+   "que": "Salto a la misma escala, a la vista",
+   "prueba": "los 7 de la parte 1 que no vio el detector, 32 en la 2 y 32 en la 3"
+  },
+  {
+   "que": "Subtítulo solo a quien se oye mal; quieto",
+   "prueba": "118 en 25 min, todos de golpe; ninguno a Plex cuando habla a cámara"
+  },
+  {
+   "que": "Los golpes y los cortes, mudos",
+   "prueba": "50 de 51 golpes"
+  },
+  {
+   "que": "La imagen llega antes que su palabra; el chiste, después",
+   "prueba": "16 de 22, mediana 20 f; coche «95» 2–4 f después"
+  },
+  {
+   "que": "Lo serio va quieto y sin música",
+   "prueba": "3:45–6:31, 2 min 46 s sin música y ningún golpe de 4:46 a 6:01"
+  },
+  {
+   "que": "Silencio largo antes de lo importante",
+   "prueba": "90,6 s antes del jeep"
+  },
+  {
+   "que": "Los momentos fuertes no se aceleran",
+   "prueba": "jeep 10,1 + 10,8 + 12,7 s; baile 9,1 y 7,7 s"
+  },
+  {
+   "que": "Volver de otro momento se marca",
+   "prueba": "tinte, contraste u oscurecido en 7 clips; los demás, por el sitio y la voz"
+  },
+  {
+   "que": "Un sonido, un sentido",
+   "prueba": "sintonía «95» ×10, golpe de aire ×8, pitido ×3"
+  },
+  {
+   "que": "Nada de zoom lento sostenido",
+   "prueba": "0 en 25 min"
+  },
+  {
+   "que": "Sin pantalla final",
+   "prueba": "acaba en Borja sonriendo, 24:46.30"
+  },
+  {
+   "que": "Fallo en blanco y negro con la música cortada",
+   "prueba": "6:32.63"
+  }
+ ],
+ "corrige": [
+  {
+   "donde": "CONTEXTO.md, tabla «Plex día 1», y ficha vieja: ritmo",
+   "antes": "22 cortes/min y mediana de 1,82 s",
+   "ahora": "19,0 por minuto y mediana de 2,41 s",
+   "por_que": "148 barridos de cámara contados como cortes; faltaban 64 saltos"
+  },
+  {
+   "donde": "Objetivo de ritmo de la skill (mediana ~2,2 s, 22–27 cambios/min)",
+   "antes": "se apoya en parte en este vídeo",
+   "ahora": "aquí son 19 cortes por minuto, y el detector exagera un 18 %: conviene mirarlo en la síntesis",
+   "por_que": "cámara en mano con muchos barridos"
+  },
+  {
+   "donde": "NOTAS_vlog § 1, «el golpe de zoom es para quien calla»",
+   "antes": "casi siempre",
+   "ahora": "aquí 20 de 51 (23 con dudosos): cuatro de cada diez. El resto cae en la palabra del chiste o en la cosa",
+   "por_que": "51 golpes mirados uno a uno"
+  },
+  {
+   "donde": "NOTAS_vlog § 6, «se gastan al principio: solo en plex-gane»",
+   "antes": "solo un vídeo",
+   "ahora": "aquí también: 2,9 → 1,9 → 1,5 por minuto",
+   "por_que": "recuento por partes"
+  },
+  {
+   "donde": "Ficha vieja, baile masái (18:01–18:17)",
+   "antes": "18 cortes en 14 s, «un ángulo distinto en cada corte»",
+   "ahora": "dos tomas de 9,10 y 7,72 s: de lo más lento del vídeo",
+   "por_que": "17 barridos contados como cortes"
+  },
+  {
+   "donde": "Ficha vieja, insertos (9:36, 13:56, 20:35, 22:10)",
+   "antes": "«meme de una mujer» y «foto fija»",
+   "ahora": "dos personas de este vídeo, ocho clips con su voz; el de 22:10 se mueve",
+   "por_que": "imagen 0,97–1,00 y voz 0,81–1,00"
+  },
+  {
+   "donde": "Ficha vieja, insertos: coche «95»",
+   "antes": "3 veces en 8 s",
+   "ahora": "5 veces en 29 s, un tren igual 3 veces y un avión",
+   "por_que": "visto entero"
+  },
+  {
+   "donde": "Ficha vieja, barras",
+   "antes": "2,35:1",
+   "ahora": "2,17:1 en la intro y 2,22:1 en 21:22.65",
+   "por_que": "97 y 108 px por lado"
+  },
+  {
+   "donde": "Ficha vieja, fundido de entrada",
+   "antes": "0,25 s",
+   "ahora": "0,9 s",
+   "por_que": "medido a 1 f"
+  },
+  {
+   "donde": "Ficha vieja, zooms",
+   "antes": "2 animados en el primer minuto; golpes a 3/min y luego 0,3/min, de ×2 a ×3",
+   "ahora": "10 animados y 51 golpes, de ×1,18 a ×4,49; en el último tercio, 1,5 por minuto",
+   "por_que": "medido casando puntos"
+  },
+  {
+   "donde": "Ficha vieja, «vídeo vertical» y «vídeo de móvil» (2:54 y 17:02)",
+   "antes": "móvil",
+   "ahora": "la videocámara 4:3 de Adri, apagada y sobre negro",
+   "por_que": "visto a 1 f"
+  },
+  {
+   "donde": "Ficha vieja, 15:06,7",
+   "antes": "punch-in de ×1,5",
+   "ahora": "cambio de toma; el golpe es 15:19.08 (×1,84)",
+   "por_que": "medido"
+  },
+  {
+   "donde": "Ficha vieja, estructura",
+   "antes": "fans hasta 2:38 y coche hasta 5:00",
+   "ahora": "fans 1:33–2:00, maletas 2:00–2:15, coche 2:15–3:01, aeropuerto desde 3:01",
+   "por_que": "visto entero, plano a plano"
+  },
+  {
+   "donde": "CONTEXTO.md, «Lugar»",
+   "antes": "chincheta roja y píldora blanca, 3–3,5 s",
+   "ahora": "sin píldora; 2,47 y 1,45 s",
+   "por_que": "visto a 1 f"
+  },
+  {
+   "donde": "CONTEXTO.md, «Palabra-golpe» de Plex",
+   "antes": "×1 → ×1,5 → ×2 cada 15 f",
+   "ahora": "un solo salto, ×1 → ×1,55, al repetirse la palabra (12:23.45 y 23:14.30). No cambia la regla de Lucas: el texto que crece, continuo",
+   "por_que": "visto a 1 f"
+  },
+  {
+   "donde": "musica.json y audio.json",
+   "antes": "42 % con música",
+   "ahora": "18,4 % (273,91 s)",
+   "por_que": "contaban jeep, terminal, tren y ambiente"
+  }
+ ],
+ "nuevo": [
+  "Dos «videntes» sin querer sostienen el vídeo: la madre de Adri y una desconocida a la que ayudaron. Sus frases vuelven cada dos minutos de media.",
+  "«Eso es» de Borja abre (0:36) y cierra (24:46) el vídeo.",
+  "La sorpresa del jeep llevaba dentro el problema: Adri ya iba sin mochila (14:19 → 19:23).",
+  "Todo el rojo sale de la broma de Cars: avión, coche, tren y zuecos.",
+  "El mapa de la cabecera existe en papel y se usa en escena (1:37–1:47).",
+  "El destino se dice en dos veces y el país lo pone el guía, 2 min después de aterrizar.",
+  "La tribu se enseña en cuatro pasos: desenfocada con texto, la cara de Adri, el general y Plex contándolo (17:17–17:25).",
+  "Dos colores para dos voces: amarillo quien sale, blanco quien graba.",
+  "Una mala toma de móvil o gafas se presenta con el nombre de quien graba."
+ ],
+ "reglas": [
+  {
+   "regla": "Cuando alguien prometa algo bueno en serio, apúntalo; cada vez que algo salga mal, repón su frase con su voz de 0 a 0,8 s después de la queja: entera la primera vez (2,3 s) y luego de 0,7 a 1,5 s.",
+   "ejemplos": [
+    "8:04.40",
+    "10:19.58",
+    "20:34.98"
+   ]
+  },
+  {
+   "regla": "Cuando un clip vuelva por tercera vez, cámbiale algo: color, contraste o a quién señala.",
+   "ejemplos": [
+    "13:03.80 naranja",
+    "22:10.03 blanco y negro",
+    "7:14.63 tren ampliado a Jopa"
+   ]
+  },
+  {
+   "regla": "Cuando algo se pierda o se rompa, busca en lo ya grabado el plano en que se veía venir y reponlo de 1,5 a 2,1 s con todo oscuro menos la pista.",
+   "ejemplos": [
+    "19:23.78",
+    "20:50.05"
+   ]
+  },
+  {
+   "regla": "Cuando una pregunta se quede sin respuesta, corta a la cara de quien calla de 0,7 a 1,5 s, a ×1,8 o más, y vuelve por corte.",
+   "ejemplos": [
+    "2:28.87",
+    "2:49.15",
+    "16:53.48",
+    "20:11.27"
+   ]
+  },
+  {
+   "regla": "Cuando presentes a varias personas, da a cada una un trozo de la misma canción que entre en su corte y quítalo en seco de 0,6 a 2 s antes de su chiste.",
+   "ejemplos": [
+    "0:28.44 → 0:29.05",
+    "0:46.65 → 0:48.75",
+    "1:04.90 → 1:06.38"
+   ]
+  },
+  {
+   "regla": "Cuando venga la sorpresa del vídeo, deja antes al menos 60 s sin música, no cortes la toma en que se descubre y haz entrar la música en el fotograma en que se ve.",
+   "ejemplos": [
+    "12:48.90 → 14:19.45",
+    "14:14.83–14:48.40"
+   ]
+  },
+  {
+   "regla": "Cuando pase algo que no se repite, no cortes: gira la cámara, de 6 a 15 s por toma.",
+   "ejemplos": [
+    "4:50.95",
+    "14:35.73",
+    "18:01.15"
+   ]
+  },
+  {
+   "regla": "Cuando la historia gire a peor, párala con 3 o 4 cartelas negras de 1 a 1,4 s por corte seco: la noticia en la última y la música en el fotograma de la primera.",
+   "ejemplos": [
+    "18:47.55",
+    "18:50.80"
+   ]
+  },
+  {
+   "regla": "Cuando cambies el color por un chiste, que dure de 0,6 a 1,5 s y sin música debajo.",
+   "ejemplos": [
+    "0:29.05",
+    "1:47.18",
+    "6:32.63",
+    "20:34.98"
+   ]
+  },
+  {
+   "regla": "Cuando un gráfico sea un chiste que vuelve, ponlo de 2 a 4 f después de la última palabra, con el mismo arranque de música: 1,3 s la primera vez y 0,5 s las siguientes.",
+   "ejemplos": [
+    "2:18.93 → 2:43.70",
+    "6:46.67 → 7:14.63"
+   ]
+  },
+  {
+   "regla": "Cuando hable alguien lejos del micro, subtitula cada frase en trozos de 2 a 7 palabras que entren en 1 f; si la imagen salta cerca, haz coincidir los dos.",
+   "ejemplos": [
+    "3:04.65",
+    "8:41.53",
+    "22:53.57"
+   ]
+  },
+  {
+   "regla": "Cuando un plano no tenga cara, déjalo solo si es el chiste, si se nombra justo eso, si va sin voz y con música menos de 3,5 s o si hay una pregunta abierta y se entiende la conversación.",
+   "ejemplos": [
+    "1:25.55",
+    "5:11.98",
+    "17:06.37",
+    "18:52.23"
+   ]
+  }
+ ],
+ "reglas_menores": [
+  {
+   "regla": "Cuando el chiste sea una cosa, llega a ella con un zoom animado de 0,85 a 1,25 s hasta ×2,2–2,7 y sal por corte.",
+   "ejemplos": [
+    "0:52.55",
+    "1:12.35"
+   ]
+  },
+  {
+   "regla": "Cuando alguien cite algo de otro vídeo, enseña el clip con su sonido, de 1,3 a 3,5 s, después de que lo nombre.",
+   "ejemplos": [
+    "1:06.38",
+    "3:41.73"
+   ]
+  },
+  {
+   "regla": "Cuando se nombre algo que no se pudo grabar, mete su foto junto a la cara de 5 a 9 f después de la palabra y quítala a los 2–2,6 s.",
+   "ejemplos": [
+    "10:50.73",
+    "10:54.83"
+   ]
+  },
+  {
+   "regla": "Cuando algo entre y salga por un borde, ponle el mismo sonido corto las dos veces, y uno solo para todo el vídeo.",
+   "ejemplos": [
+    "9:43.38 y 9:45.61",
+    "15:05.87 y 15:07.20"
+   ]
+  },
+  {
+   "regla": "Cuando la cámara cambie a peor, di en la imagen de quién es.",
+   "ejemplos": [
+    "7:29.53",
+    "9:14.05"
+   ]
+  },
+  {
+   "regla": "Cuando el sitio suene por sí mismo, quita la música y súbelo.",
+   "ejemplos": [
+    "18:01.15",
+    "23:24.85"
+   ]
+  },
+  {
+   "regla": "Cuando te rías de algo en tono épico, mete barras, color y música a la vez y quítalo todo en el mismo fotograma con la persona aún posando.",
+   "ejemplos": [
+    "21:22.65 → 21:31.90"
+   ]
+  },
+  {
+   "regla": "Cuando cambien de país, mapa de menos de 4 s sin nombres y el rótulo en el primer plano del sitio.",
+   "ejemplos": [
+    "9:38.70 → 9:43.33",
+    "12:46.08 → 15:05.90"
+   ]
+  },
+  {
+   "regla": "Cuando acabes, vuelve menos de 1 s al primer chiste, con su voz.",
+   "ejemplos": [
+    "24:46.30"
+   ]
+  }
+ ],
+ "dudas": [
+  "Nadie ha oído la música, la voz ni los efectos: son medidas. «La misma onda» sale de comparar (0,54–1,00).",
+  "Los zooms animados hacia cosas (7:44, 10:43, 11:02, 12:37, 12:43, 16:56, 21:11, 21:17) pueden ser de la cámara o del montaje. Igual en 4:21.60.",
+  "Escalas sin medir bien: 2:28.87, 2:42.98 y 22:49.98 (≈×1,6 a ojo, fuera de la cuenta de golpes); la de 2:25.75 sale de otra parte de la escena.",
+  "21:10.35–21:13.97: notas a −27 dB que acaban en el corte. Puede ser música puesta o el hilo del local; no cuenta (3,6 s). La del coche teledirigido puede empezar ya en 11:01.6.",
+  "16:53.4: golpe grave junto a un golpe de zoom; puede ser un bache. 11:21.07 puede llevar un efecto bajo la voz. 2:34.45–2:35.35: tono de 2,1 kHz sin identificar.",
+  "24:23.68 (linterna que se enciende) no lo cuento como corte, pero la imagen también se mueve 14 px.",
+  "No se ve quién habla en el texto blanco de 5:56.55, si Plex o el editor.",
+  "El reparto por función es una decisión plano a plano; entre reacción y gracia, o habla y acción, puede bailar alguno.",
+  "La transcripción falla en 11:58–12:14, 17:52–18:01 y en la búsqueda (18:52–19:14): ahí mandan los subtítulos y la imagen.",
+  "El alto de las letras de la cabecera y el tipo de letra son a ojo."
+ ],
+ "archivos_de_apoyo": {
+  "carpeta": "refs/repaso/_analisis/2023-11-15_la-vuelta-al-mundo-en-80-dias-ii-dia-1/ (fuera del repo)",
+  "tiras": "detalle/r1_*.jpg, r2_*.jpg y r3_*.jpg",
+  "partes": [
+   "repaso/parte_01.json",
+   "repaso/parte_02.json",
+   "repaso/parte_03.json"
+  ]
+ }
+}
