@@ -12,7 +12,7 @@ Uso (desde out/<slug>/): hoja_seguimiento.py"""
 import json, subprocess
 import numpy as np, cv2
 from comun import ALTO, ANCHO, CAPAS_JSON, FPS, TRABAJO, bruto, caja_texto, fuente, video
-from dinamica import CARA_Y, color, encuadre
+from dinamica import CARA_Y, color, encuadre, escala
 
 vid = video(); RW, RH = 1600, 900          # recorte alrededor del punto, en px del lienzo
 trks = [it for it in json.load(open(CAPAS_JSON, encoding="utf-8"))["items"] if it["t"] == "trk"]
@@ -20,9 +20,7 @@ trks = [it for it in json.load(open(CAPAS_JSON, encoding="utf-8"))["items"] if i
 
 def fotograma(F_):      # el fotograma F_ del montaje a resolución de lienzo (como hoja_textos.fotograma, sin reducir)
     v = next((v for v in vid if v["o"] <= F_ < v["o"] + v["n"]), vid[-1]); k = F_ - v["o"]
-    if v.get("t"): z = v["z1"] + (v["z0"] - v["z1"]) * max(0, 1 - k / v["t"]) ** 3
-    else: z = v["z0"] + (v["z1"] - v["z0"]) * k / max(v["n"], 1)
-    W2, H2, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y if not v["b"] else 0.5))
+    W2, H2, x, y = encuadre(escala(v, k), v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y if not v["b"] else 0.5))
     ent, pre = fuente(v["clip"], (v["in"] + k * v["speed"]) / FPS)
     pre += color(v, k)          # el fail (FALLOS) y el aparte (APARTES), sin color, como en el render
     raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-frames:v", "1", "-vf", f"{pre}scale={W2}:{H2},crop={ANCHO}:{ALTO}:{x}:{y}", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"], capture_output=True).stdout

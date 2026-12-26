@@ -6,7 +6,7 @@ ver.py --lienzo [F F]: estilo motion, antes de renderizar. Pinta los gráficos d
 segundo, y dice qué tramos dejan el lienzo casi vacío (motion_plan.py LIENZO). No necesita el montaje limpio."""
 import glob, json, os, re, shutil, subprocess, sys
 from comun import ALTO, ANCHO, COMP, ESTUDIO, FPS, SLUG, TRABAJO, fuente, video
-from dinamica import CARA_Y, al_lienzo, color, con_panel, encuadre
+from dinamica import CARA_Y, al_lienzo, color, con_panel, encuadre, escala
 
 os.makedirs(f"{TRABAJO}/still", exist_ok=True); NPX = shutil.which("npx") or "npx"; _CJ = f"{ESTUDIO}/src/videos/{SLUG}/capas.json"
 GL = ["--gl=angle"] if os.name == "nt" or (os.path.exists(_CJ) and '"m_3d"' in open(_CJ, encoding="utf-8").read()) else []      # la escena 3D (m_3d) pide la GPU también en macOS
@@ -48,9 +48,7 @@ vid = video(); rangos = json.load(open(f"{TRABAJO}/video.json"))["rangos"]
 for arg in sys.argv[1:]:
     F_ = fr(arg)
     v = next(v for v in vid if v["o"] <= F_ < v["o"] + v["n"]); k = F_ - v["o"]
-    if v.get("t"): z = v["z1"] + (v["z0"] - v["z1"]) * max(0, 1 - k / v["t"]) ** 3
-    else: z = v["z0"] + (v["z1"] - v["z0"]) * k / max(v["n"], 1)
-    t = (v["in"] + k * v["speed"]) / FPS; w, h, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y))
+    t = (v["in"] + k * v["speed"]) / FPS; z = escala(v, k); w, h, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y))
     png = os.path.abspath(f"{TRABAJO}/still/s{F_}.png"); sal = f"{TRABAJO}/still/v{F_}.jpg"
     ent, pre = fuente(v["clip"], t); base = ["ffmpeg", "-nostdin", "-v", "error", "-y", *ent]
     pre += color(v, k)          # el fail (FALLOS) y el aparte (APARTES), sin color, como en el render

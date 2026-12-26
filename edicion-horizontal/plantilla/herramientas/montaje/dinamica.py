@@ -8,6 +8,7 @@ Números medidos en refs/dinamicos (YoSoyPlex, TheGrefg, elxokas) y corregidos p
 Todas las coordenadas van en píxeles del LIENZO (ANCHO x ALTO de proyecto.py)."""
 import sys
 import json
+import math
 import numpy as np
 from comun import ALTO as AH, ANCHO as AW, F, FPS, ajuste, fuente, norm
 
@@ -75,6 +76,13 @@ def encuadre(z, cx, cy, ax=0.5, ay=CARA_Y):
     x = (w - AW) / 2 if cx is None else min(max(cx * z - ax * AW, 0), w - AW)
     y = (h - AH) * 0.4 if cy is None else min(max(cy * z - ay * AH, 0), h - AH)
     return w, h, 2 * int(x / 2), 2 * int(y / 2)
+
+
+def escala(v, k):
+    """La escala del plano v en su fotograma k: la misma que pinta filtro_zoom (menos los vaivenes y las rampas, "anim")."""
+    z0, z1, t = v["z0"], v["z1"], v.get("t")
+    if v.get("abre"): return z0 ** (0.5 + 0.5 * math.cos(math.pi * min(k / t, 1)))
+    return z1 + (z0 - z1) * max(0, 1 - k / t) ** 3 if t else z0 + (z1 - z0) * k / max(v["n"], 1)
 
 
 def planos_de_voz(P, W, caras, esp, secciones, sin_escala=(), oidas=None):
@@ -215,8 +223,9 @@ def con_panel(v, k, cadena):
     return ent, f"{cadena},{empuje(v, k)}setsar=1,setpts=PTS-STARTPTS[pm];[1:v]{pre}{columna(q, p['px'])}setsar=1,setpts=PTS-STARTPTS[pc];[pm][pc]overlay=x={x}:y=0"
 
 
-def _zoom_fino(z, r, cx, cy, ax, ay):
-    """El plano, quieto a escala z, y encima el zoom animado r (expresión de «in», nunca < 1), con precisión de subpíxel."""
+def _zoom_fino(z, r, cx, cy, ax, ay, hasta=None):
+    """El plano, quieto a escala z, y encima el zoom animado r (expresión de «in», nunca < 1), con precisión de subpíxel. hasta: el fotograma en que r ya
+    es 1; desde ahí la imagen pasa sin tocar (perspective a 4K es lento)."""
     # Con scale + crop por fotograma el tamaño va de 2 en 2 px y el recorte en px enteros: en un zoom LENTO (la deriva
     # del estilo motion, +1,2 %/s) el ancho, el alto y la posición saltan en fotogramas distintos y la imagen TIEMBLA
     # (Lucas, reset-dopamina, 2026-12-09: «durante todo el vídeo la cámara tiembla»). Aquí el plano se deja a su escala
@@ -226,7 +235,7 @@ def _zoom_fino(z, r, cx, cy, ax, ay):
     px = AW / 2 if cx is None else min(max(cx * z - x, 0), AW); py = AH / 2 if cy is None else min(max(cy * z - y, 0), AH)
     xa, ya = f"{px:.2f}*(1-1/{r})", f"{py:.2f}*(1-1/{r})"; xb, yb = f"{xa}+W/{r}", f"{ya}+H/{r}"
     return (f"scale={w}:{h}:flags=bicubic,crop={AW}:{AH}:{x}:{y},perspective=x0='{xa}':y0='{ya}':x1='{xb}':y1='{ya}':"
-            f"x2='{xa}':y2='{yb}':x3='{xb}':y3='{yb}':interpolation=cubic:eval=frame,")
+            f"x2='{xa}':y2='{yb}':x3='{xb}':y3='{yb}':interpolation=cubic:eval=frame" + (f":enable='lt(n,{hasta})'," if hasta is not None else ","))
 
 
 def filtro_zoom(v, f_ini=0):
@@ -239,6 +248,9 @@ def filtro_zoom(v, f_ini=0):
     pre = al_lienzo(v)
     if z0 == 1 and z1 == 1 and not v.get("anim"): return pre + f"scale={AW}:{AH}:flags=bicubic,"
     cx, cy, ax, ay = v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y)
+    # ABRE (paso3): de z0 a ×1,0 en t fotogramas. Arranca y frena suave, y encoge parejo, como las 6 refs medidas fotograma a fotograma (2026-12-26). Con la
+    # frenada de abajo lo de cerca no se llegaba a ver: a ×1,8 y 18 fotogramas, el 16 % del camino se iba en el primero. Fino siempre: con scale + crop bailaba 1 px
+    if v.get("abre"): return pre + _zoom_fino(1, f"pow({z0:.5f},0.5+0.5*cos(PI*min((in-1+{f_ini})/{t},1)))", cx, cy, ax, ay, t - f_ini)
     an = v.get("anim")
     if an and t == 0 and z0 == z1:      # vaivén / rampa hacia un remate (paso3: VAIVENES, ZOOM_REMATE), sobre la escala del plano
         fino = ZOOM_FINO and (an["z"] >= 1 if an["tipo"] == "vaiven" else an["vel"] >= 0)

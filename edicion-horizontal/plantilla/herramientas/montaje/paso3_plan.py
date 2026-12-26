@@ -61,6 +61,10 @@ JUEGO Y RITMO (Juego.tsx / dinamica.py; estilos reto y vlog, pero valen en cualq
             {cx, cy, z: 1.65, musica: True}?)]; 0,5–1,6 s, mudo, entra y sale por corte. cx, cy: esa cara, en px del lienzo o de 0 a 1; solo
             hacen falta si hay varias (si faltan, paso3 dice dónde está cada una). No en un momento serio. z, como mucho 1,8.
             "musica": False = la música se calla en seco en el fotograma en que entra y vuelve en el que sale (paso6_musica.py)
+  ABRE       el plano nace CERRADO en una cara o una cosa y se abre a ×1,0 para descubrir lo que la rodea: [(ancla, {z: 1.6, cx, cy, f}?)].
+            En un corte a otra toma; o detrás de un golpe que ya la tenía cerrada (REACCIONES, FUERTES): entonces sale de ese mismo encuadre y z, cx, cy
+            sobran. cx, cy: lo que se ve de cerca, en px del lienzo o de 0 a 1; sin ellos, la cara, si solo hay una. f: fotogramas (0,6 s de serie; de 0,33
+            a 1,2 s). z, como mucho 1,8. Para enseñar QUIÉN más está o DÓNDE: si alrededor no hay nada, no se pone. Vale en una pieza V y en un BROLL
   TRANQUILO  [(ancla_inicio, ancla_fin)]: lo serio (una pérdida, una despedida, un discurso) va QUIETO: dentro, quien habla a ×1,0, sin
             cortes de escala, deriva ni golpes; lo que se pida ahí (FUERTES, REACCIONES, VAIVENES…) se quita y se dice. Fuera, nada cambia.
             Un recurso no se parte; el que lleva su zoom escrito en BROLL lo conserva
@@ -76,7 +80,7 @@ import json, os, re, subprocess, sys
 import numpy as np, cv2
 from comun import ALTO as AH, ANCHO as AW, AQUI, BOTON_ESC, CAPAS_JSON, CREADOR, ESTUDIO, F, FPS, IDIOMA, MARGEN, SINCRO, SLUG, TRABAJO, TRANSCRIPCIONES, Linea, ajuste, bruto, buscar, caja_nombre, caja_texto, cruce, de_panel, fuera, marca, medidas, palabras, texto_dicho
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
-from dinamica import CARA_MAX, CARA_Y, Caras, Z_FUERTE, avance, contener, encuadre, planos_de_voz
+from dinamica import CARA_MAX, CARA_Y, Caras, Z_FUERTE, avance, contener, encuadre, escala, planos_de_voz
 
 g = lambda n, d: getattr(plan, n, d)
 BROLL, TRK, DETALLE, MAPAS, SUBS = g("BROLL", []), g("TRK", []), set(g("DETALLE", ())), g("MAPAS", []), g("SUBS", [])
@@ -85,7 +89,7 @@ TITULO, SUSCRIBE, BOTONES, PROPIOS = g("TITULO", None), g("SUSCRIBE", None), g("
 FALLOS, APARTES, REPETIR_OK, SUENA, PANEL = g("FALLOS", []), g("APARTES", []), g("REPETIR_OK", []), g("SUENA", []), g("PANEL", [])
 PARTIDAS, MAQUINA, CONTADORES, CARTELAS_DIA, OSCURECER = g("PARTIDAS", []), g("MAQUINA", []), g("CONTADORES", []), g("CARTELAS_DIA", []), g("OSCURECER", [])
 DESTELLOS, MARCADORES, BARRAS, LISTAS, VIDAS, ELIMINADOS = (g(k, []) for k in ("DESTELLOS", "MARCADORES", "BARRAS", "LISTAS", "VIDAS", "ELIMINADOS"))
-VAIVENES, ZOOM_REMATE, REACCIONES, TRANQUILO = g("VAIVENES", []), g("ZOOM_REMATE", []), g("REACCIONES", []), g("TRANQUILO", [])
+VAIVENES, ZOOM_REMATE, REACCIONES, TRANQUILO, ABRE = g("VAIVENES", []), g("ZOOM_REMATE", []), g("REACCIONES", []), g("TRANQUILO", []), g("ABRE", [])
 L = Linea(); P, W, M = L.piezas, L.palabras, L.marcas
 
 
@@ -324,11 +328,13 @@ for v in vid:      # y el plano que solo pisa un trozo del bloque (el deslizamie
     if not v["b"] and any(a < v["o"] + v["n"] and b > v["o"] for a, b in _FIJOS) and ("esp" not in v or esp[v["esp"]].get("motion")):
         v.update(z0=1.0, z1=1.0, t=0, quieto=True)
 def _plano(fr): return next((v for v in vid if v["o"] <= fr < v["o"] + v["n"]), None)
+_mm = lambda f: f"{int(f / FPS // 60)}:{f / FPS % 60:04.1f}"
+seguida = lambda x, y: x["clip"] == y["clip"] and x["speed"] == y["speed"] and abs(x["in"] + x["n"] * x["speed"] - y["in"]) <= 1      # la misma toma, sin salto
 def cortar(f):   # parte el plano que contiene el frame f
     for i, v in enumerate(vid):
         if v["o"] < f < v["o"] + v["n"]:
             k = f - v["o"]; b = dict(v); b["in"] = v["in"] + round(k * v["speed"]); b["n"] = v["n"] - k; b["o"] = f
-            if b.get("t"): b["z0"] = b["z1"]; b["t"] = 0
+            if b.get("t"): b["z0"] = b["z1"]; b["t"] = 0; b.pop("abre", None)
             elif v["z0"] != v["z1"]: b["z0"] = v["z1"] = v["z0"] + (v["z1"] - v["z0"]) * k / v["n"]      # un recurso con deriva: cada trozo, su parte del camino
             v["n"] = k
             vid.insert(i + 1, b); return
@@ -363,11 +369,18 @@ for v in vid:
 # ---- golpe a la cara que CALLA (REACCIONES): a escala fija, de corte a corte, sobre lo que se ve en ese momento ----
 # FUERTES pide una frase, y en una pieza V sin charla ni se mira. En 10–11 de las 15 refs de vlog (6 canales) el golpe va también a quien escucha
 # o se queda mudo: 0,5–1,6 s y vuelta a ×1,0 (_repaso/NOTAS_vlog.md § 6, 2026-12-25). Va antes que los vaivenes y los recursos, que mandan sobre él.
-_f_mir = f"{TRABAJO}/reacciones.json"; _miradas = json.load(open(_f_mir)) if (REACCIONES or PANEL) and os.path.exists(_f_mir) else {}
+_f_mir = f"{TRABAJO}/reacciones.json"; _miradas = json.load(open(_f_mir)) if (REACCIONES or PANEL or ABRE) and os.path.exists(_f_mir) else {}
 def mirar(c, t, d):      # leer el bruto tarda de 5 a 30 s por golpe en 4K: lo mirado se guarda para la próxima vez
     q = f"{c} {t:.3f} {d:.3f}"
     if q not in _miradas: _miradas[q] = caras_tramo(c, t, t + d); json.dump(_miradas, open(_f_mir, "w"))
     return _miradas[q]
+def cual(cs, cx, cy):
+    """(la cara a la que va el zoom | None, por qué no se puede | None). Con cx, cy, la que haya ahí, si la hay; sin ellos, la única que se vea."""
+    if cx is not None: return next((c for c in sorted(cs, key=lambda c: np.hypot(c["cx"] - cx, c["cy"] - cy)) if np.hypot(c["cx"] - cx, c["cy"] - cy) < 1.5 * c["w"] and c["cob"] >= 0.85), None), None
+    cs = [c for c in cs if c["w"] >= 0.03 * AW]      # más pequeña, ni con el golpe se le ve el gesto
+    if len(cs) > 1: return None, f"hay {len(cs)} caras; di cuál: " + " · ".join(f'{{"cx": {c["cx"]:.0f}, "cy": {c["cy"]:.0f}}}' for c in cs)      # con varias no se adivina: el programa no sabe quién habla
+    if not cs or cs[0]["cob"] < 0.85: return None, f"la cara {'se ve a ratos' if cs else 'no se ve'}: pon cx, cy o elige otro momento"
+    return cs[0], None
 def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None, musica=True):
     """Pone el golpe k en f0. Devuelve por qué no se puede, o None si ha quedado puesto."""
     v = _plano(f0); golpe = "ya hay un golpe, una cifra o un rótulo pegado al sujeto"
@@ -385,15 +398,9 @@ def reaccion(k, f0, seg, z=Z_FUERTE, cx=None, cy=None, musica=True):
     if any(it["f0"] < f1 and it["f1"] > f0 for it in items): return golpe      # aquí solo hay rótulos con seguimiento
     for x in ([vid[i - 1]] if i and f0 == v["o"] else []) + [x for x in vid if x["o"] == f1]:
         if x["clip"] == v["clip"] and x["z1"] > 1.01 and not libre(x): return "va pegada a otro golpe: entre dos se vuelve a ×1,0"
-    cs = mirar(v["clip"], (v["in"] + (f0 - v["o"]) * v["speed"]) / FPS, (f1 - f0) * v["speed"] / FPS)
-    if cx is None:      # con varias no se adivina: el programa no sabe quién habla
-        cs = [c for c in cs if c["w"] >= 0.03 * AW]      # más pequeña, ni con el golpe se le ve el gesto
-        if len(cs) > 1: return f"hay {len(cs)} caras; di cuál: " + " · ".join(f'{{"cx": {c["cx"]:.0f}, "cy": {c["cy"]:.0f}}}' for c in cs)
-        if not cs or cs[0]["cob"] < 0.85: return f"la cara {'se ve a ratos' if cs else 'no se ve'}: pon cx, cy o elige otro momento"
-        cara = cs[0]
-    else:
-        if max(cx, cy) <= 1: cx, cy = cx * AW, cy * AH
-        cara = next((c for c in sorted(cs, key=lambda c: np.hypot(c["cx"] - cx, c["cy"] - cy)) if np.hypot(c["cx"] - cx, c["cy"] - cy) < 1.5 * c["w"] and c["cob"] >= 0.85), None)
+    if cx is not None and max(cx, cy) <= 1: cx, cy = cx * AW, cy * AH
+    cara, por = cual(mirar(v["clip"], (v["in"] + (f0 - v["o"]) * v["speed"]) / FPS, (f1 - f0) * v["speed"] / FPS), cx, cy)
+    if por: return por
     m = {**v, "o": f0, "n": f1 - f0, "in": v["in"] + round((f0 - v["o"]) * v["speed"]), "t": 0, "ax": 0.5, "ay": CARA_Y, "reac": k, **({} if musica else {"calla": 1})}      # calla: paso6 quita ahí la música
     pide = min(z, Z_FUERTE); z = min(z, 1.8, CARA_MAX * AW / cara["w"] if cara else 1.8); m.update(z0=z, z1=z, cx=cara["cx"] if cara else cx, cy=cara["cy"] if cara else cy)
     if cara: contener(m, cara)
@@ -564,6 +571,56 @@ for it, e, c, t0, caja in TRK_PRINCIPAL:
         it["f0"] += k; it["pos"] = it["pos"][k:]; e["f0"] = it["f0"] - F(0.4); ok = ok[k:]
     if not all(ok): raise SystemExit(f"rótulo {it['grande']}: un recurso tapa su plano por medio (frame {it['f0'] + ok.index(False)}): mueve el recurso o acorta t1")
 
+# ---- ABRIR de golpe (ABRE): de la cara o la cosa a lo que la rodea ----
+# El motor solo sabía cerrar; abrir, solo al empezar capítulo y sobre quien habla (ABRE_SECCION). En 6 refs de 6 canales el plano nace cerrado, o sale de un golpe, y
+# se abre en 0,4–1,2 s (de ×1,2 a ×2,2; MrBeast, ×7,5): primero se ve a uno y enseguida quién más está o dónde (_repaso/NOTAS_dinamicos.md § 7, 2026-12-26). A mitad de
+# una toma a ×1,0 no vale: sería cerrar de un salto para volver a abrir. Va después de los recursos (también se abren) y antes de los nombres, que siguen el encuadre.
+def abrir(k, f0, z=1.6, cx=None, cy=None, f=F(0.6)):
+    """Pone la apertura k en f0. Devuelve por qué no se puede, o None si ha quedado puesta."""
+    if not F(0.33) <= f <= F(1.2): return f"f = {f} fotogramas ({f / FPS:.2f} s): de {F(0.33)} a {F(1.2)}"
+    if z < 1.2: return f"z = {z:g}: a menos de ×1,2 no se nota"
+    v = _plano(f0); c = min((v["o"], v["o"] + v["n"]), key=lambda x: abs(x - f0)) if v else 0
+    if v and abs(c - f0) <= F(0.32): f0 = c; v = _plano(f0)
+    if v is None: return "ahí no hay plano"
+    i = j = vid.index(v); libre = lambda x: not ("esp" in x or x.get("reac") or x.get("anim") or x.get("quieto") or "entero" in x)
+    u = v if f0 > v["o"] else vid[i - 1] if i and seguida(vid[i - 1], v) else None      # lo que se ve justo antes, si es la misma toma
+    if quieto(v): return "va en un tramo tranquilo"
+    if v.get("quieto"): return "el presentador va en tarjeta o en pantalla partida"
+    if u is not v and not libre(v): return "ahí empieza un golpe: ánclala donde acaba" if v["z1"] > 1.01 else "ahí empieza un rótulo o un recurso «entero»: uno de los dos"
+    if u is not v and v["b"] and (v["z0"], v["z1"]) != (1, 1): return "ese recurso ya lleva su zoom en BROLL: quítaselo"
+    if u:      # detrás de un golpe: sale de su mismo encuadre, y así no se ve ningún salto
+        if u.get("anim") or (f0 < u["o"] + u["t"] if u.get("t") else u["z0"] != u["z1"]): return "ahí ya hay otro zoom en marcha"
+        if u["z1"] < 1.2: return f"es a mitad de una toma a ×{u['z1']:g}: ánclala en un corte a otra toma, o detrás de un golpe (REACCIONES, FUERTES) que ya la tenga cerrada"
+        if u is v and "esp" in v and esp[v["esp"]]["tipo"] == "dato": return "ahí hay una cifra al lado de la cara"
+        z = u["z1"]; x, y = encuadre(z, u.get("cx"), u.get("cy"), u["ax"], u["ay"])[2:]
+    fin = v["o"] + v["n"]; sig = lambda: vid[j + 1] if j + 1 < len(vid) and seguida(vid[j], vid[j + 1]) else None
+    while fin < f0 + f + F(0.5) and (y_ := sig()) and libre(y_): j += 1; fin += y_["n"]      # la misma toma sigue tras un corte de escala
+    if fin < f0 + f + F(0.5): return "va pegada a otro golpe" if sig() else f"la toma se acaba {fin - f0} fotogramas después: no da tiempo a ver lo que se abre"
+    y_ = sig(); cerca = y_ and y_["z1"] > 1.01 and y_["o"] < f0 + f + F(1)
+    if cerca and not libre(y_): return "va pegada a otro golpe"
+    toca = lambda a, b: a < f0 + f and b > f0
+    if any(toca(it["f0"], it["f1"]) for it in items) or any(toca(L.ancla(a), L.ancla(a) + F(d)) for a, d, *_ in [*g("DETRAS", []), *ELIMINADOS]): return "ahí hay un rótulo, una X o un texto pegado a la persona"
+    if any(f0 < pegar(L.ancla(x)) < f0 + f for par in FALLOS for x in par): return "ahí empieza o acaba un fail"
+    if not u:      # en un corte: centrada en lo que se dice, o en la cara
+        if cx is not None and max(cx, cy) <= 1: cx, cy = cx * AW, cy * AH
+        cara, por = cual(mirar(v["clip"], v["in"] / FPS, 0.3 * v["speed"]), cx, cy)      # donde está al NACER el plano; luego ya se está abriendo
+        if por: return por
+        pide = min(z, 1.8); z = min(pide, CARA_MAX * AW / cara["w"]) if cara else pide; cx, cy, ay = (cara["cx"], cara["cy"], CARA_Y) if cara else (cx, cy, 0.5)
+        if z < 1 + (pide - 1) / 2: return f"la cara ya es grande: solo cabe ×{z:.2f}, y desde ahí no se descubre nada"
+        x, y = encuadre(z, cx, cy, 0.5, ay)[2:]; px, py = (cx * z - x) / AW, (cy * z - y) / AH
+        if not (0.28 <= px <= 0.72 and 0.15 <= py <= 0.85): print(f"AVISO ABRE: en {_mm(f0)} lo de cerca nace descentrado (al {100 * px:.0f} % del ancho y el {100 * py:.0f} % del alto): está muy al borde del plano; sube z o elige otra cosa")
+    # el zoom gira alrededor de un punto fijo: el que hace que en el primer fotograma se vea justo ese trozo. Así va recto y acaba en el plano entero
+    cx, cy = min(x / (z - 1), AW), min(y / (z - 1), AH)
+    m = {**{q: w for q, w in v.items() if q not in ("esp", "reac", "calla")}, "o": f0, "in": v["in"] + round((f0 - v["o"]) * v["speed"]), "n": fin - f0, "z0": round(z, 4), "z1": 1.0, "t": f, "abre": k,
+         "cx": round(cx, 2), "cy": round(cy, 2), "ax": cx / AW, "ay": cy / AH}
+    if cerca: y_.update(z0=1.0, z1=1.0)
+    if u is v: v["n"] = f0 - v["o"]
+    vid[i:j + 1] = ([v] if u is v else []) + [m]
+_abre = []
+for k, (a, *op) in enumerate(ABRE, 1):
+    if op and set(op[0]) - {"z", "cx", "cy", "f"} or op and ("cx" in op[0]) != ("cy" in op[0]): raise SystemExit(f'ABRE en {_mm(L.ancla(a))}: {op[0]} no vale: {{"z": 1.6, "cx": 0.5, "cy": 0.4, "f": {F(0.6)}}}, y cx, cy van juntos')
+    _abre.append((L.ancla(a), abrir(k, L.ancla(a), **(op[0] if op else {}))))
+
 # ---- los nombres sobre la cabeza, con el encuadre que YA tiene cada plano: poner un nombre no cambia ni un corte ni un zoom ----
 # (la flecha deja su plano a ×1,0 desde 0,4 s antes: en el nombre se veía como un salto a media frase; casa-creadores, 2:27,5)
 _con_nombre = []; _dicen = []
@@ -574,7 +631,7 @@ for o0, n, c, t0, caja, txt, lado, dice in NOMBRES:
         x = v["o"] if x - v["o"] <= F(0.2) else x; y = v["o"] + v["n"] if v["o"] + v["n"] - y <= F(0.32) else y; t0 += (x - o0) / FPS if x < o0 else 0; o0 = min(x, o0); n = y - o0
         if any(p < y and q > x for p, q in _tranq): print(f"AVISO RÉPLICA: «{txt}» no se pone: va en un tramo tranquilo"); continue
     for f in range(o0, o0 + n):
-        v = _plano(f); k = f - v["o"]; z = v["z1"] + (v["z0"] - v["z1"]) * max(0, 1 - k / v["t"]) ** 3 if v.get("t") else v["z0"]
+        v = _plano(f); k = f - v["o"]; z = escala(v, k)
         ve = v["clip"] == c and abs((v["in"] + k * v["speed"]) / FPS - t0 - (f - o0) / FPS) < 0.06 and (v.get("t") or v["z0"] == v["z1"]) and not v.get("anim") and "entero" not in v
         enc.append((z, *encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", 0.5 if v["b"] else CARA_Y))[2:]) if ve else None)
     a = next((i for i in range(x - o0 if dice else 0, n) if enc[i]), n); b = next((i for i in range(a, n) if not enc[i]), n); corta = 0.5 if dice else 0.8
@@ -634,7 +691,7 @@ for x in _mom:
 # cuadro y la imagen se corre para que la cara quede centrada en el resto (_repaso/NOTAS_dinamicos.md § 10, 2026-12-26). Va dentro de sus planos
 # ("panel" y "empuje"), sin gráficos de por medio: lo monta paso4. Se mira al final, con los recursos, los rótulos y los golpes ya puestos.
 PANEL_ANCHO = ajuste("PANEL_ANCHO", 0.33); PANEL_ENTRA = F(ajuste("PANEL_ENTRA", 0.3))      # partes del ancho (refs, 0,28–0,42); segundos que tarda en entrar (0,2–0,4)
-_paneles = []; seguida = lambda x, y: x["clip"] == y["clip"] and x["speed"] == y["speed"] and abs(x["in"] + x["n"] * x["speed"] - y["in"]) <= 1      # la misma toma, sin salto
+_paneles = []
 def panel(f0, f1, fuentes, lado=None, ancho=PANEL_ANCHO, cara=None):
     """Pone el panel. Devuelve por qué no se puede, o None si ha quedado puesto."""
     toca = lambda a, b: a < f1 and b > f0; vs = [v for v in vid if toca(v["o"], v["o"] + v["n"])]
@@ -684,7 +741,6 @@ def panel(f0, f1, fuentes, lado=None, ancho=PANEL_ANCHO, cara=None):
     _paneles.append(p); caben = [m + s for (_, _, m, _), s in zip(ve, ss)]
     print(f"panel {_mm(f0)}, {(f1 - f0) / FPS:.1f} s, {l} ({100 * px / AW:.0f} %), {len(ps)} clip{'s' * (len(ps) > 1)}: la cara, en el {', '.join(f'{100 * (x - h0) / (h1 - h0):.0f}' for x in caben)} % de su hueco; se va {'deslizando' if p['sal'] else 'con el corte'}")
     if f1 - f0 > F(11): print(f"AVISO PANEL: el de {_mm(f0)} dura {(f1 - f0) / FPS:.1f} s; en las refs, de 2 a 10,5")
-_mm = lambda f: f"{int(f / FPS // 60)}:{f / FPS % 60:04.1f}"
 for a, *r in PANEL:
     o = r.pop() if isinstance(r[-1], dict) else {}; f0 = L.ancla(a); lis = [tuple(x) for x in r[0]] if isinstance(r[0], list) else None
     if set(o) - {"lado", "ancho", "cara"} or o.get("lado", "izq") not in ("izq", "der") or not 0.2 <= o.get("ancho", PANEL_ANCHO) <= 0.45 or lis and len(r) > 1 or not lis and not 3 <= len(r) <= 4:
@@ -1041,7 +1097,9 @@ json.dump({"fps": FPS, "total": L.total, "ancho": AW, "alto": AH, "creador": CRE
 # cada plano del presentador sin otro zoom animado se acerca CREEP por segundo desde su primer fotograma y vuelve en el corte.
 _creep = ajuste("CREEP", 0)
 if _creep:
+    _abren = {y["o"] for x, y in zip(vid, vid[1:]) if y.get("abre") and seguida(x, y)}      # lo que va justo antes de abrir se queda quieto: la apertura sale de esa escala, y si no, un saltito
     for v in vid:
+        if v["o"] + v["n"] in _abren: continue
         if v.get("quieto") or v.get("reac") or v.get("panel") or bajo_contador(v["o"], v["o"] + v["n"]): continue      # en tarjeta, en pantalla partida o al lado de un panel, quieto; el golpe de REACCIONES y lo que va bajo un contador que salta, a escala fija
         if any(x < v["o"] + v["n"] and y > v["o"] for x, y in _con_nombre): continue      # el nombre va clavado a la cabeza
         if not v.get("b") and not v.get("t") and not v.get("anim") and v["z0"] == v["z1"] and v["n"] > F(0.8):
@@ -1081,6 +1139,10 @@ for k, (f, por) in enumerate(_reac, 1):
     if por: _no.append(f"  {_mm(f)}: {por}")
     else: _rs.append(f"{_mm(pl[0]['o'])} ×{pl[0]['z1']:g} {n / FPS:.1f} s{' sin música' if pl[0].get('calla') else ''}")
 if _reac: print(f"reacciones: {len(_rs)} de {len(_reac)} con golpe" + (f" ({' · '.join(_rs)})" if _rs else "") + (". SIN GOLPE:\n" + "\n".join(_no) if _no else ""))
+_ab = {v["abre"]: v for v in vid if v.get("abre")}
+if _abre:
+    si = [f"{_mm(v['o'])} ×{v['z0']:.3g} → ×1 en {v['t'] / FPS:.1f} s" for v in _ab.values()]; no = [f"  {_mm(f)}: {por or 'la tapa un panel'}" for k, (f, por) in enumerate(_abre, 1) if k not in _ab]
+    print(f"aperturas: {len(si)} de {len(_abre)}" + (f" ({' · '.join(si)})" if si else "") + (". SIN PONER:\n" + "\n".join(no) if no else ""))
 if _dicen: print("réplicas en la cabeza, PROPUESTAS que aprueba el creador: " + " · ".join(f"{_mm(f)} «{x}» {n / FPS:.1f} s" for f, n, x in sorted(_dicen)))
 for a, b in _tranq:      # los cortes que quedan son saltos a la misma escala, a la vista: si van muy seguidos, se mira en movimiento
     ve = sum(a < y["o"] < b and (x["clip"] != y["clip"] or abs(x["in"] + x["n"] * x["speed"] - y["in"]) > 1) for x, y in zip(vid, vid[1:]))

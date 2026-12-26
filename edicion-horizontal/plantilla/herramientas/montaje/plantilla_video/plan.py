@@ -88,6 +88,9 @@ FUERTES = []         # (clip, "frase", n): punch-in de golpe x1,65 a la cara mie
 REACCIONES = []      # (ancla, segundos[, {"cx": 0.62, "cy": 0.4}]): golpe a la cara que CALLA (escucha, se ríe, se queda muda), sin frase y también en
 #                    # una pieza V. 0,5-1,6 s. cx, cy, solo si hay varias caras (paso3 dice dónde están). No en un momento serio.
 #                    # {"musica": False}: la música calla justo mientras se ve esa cara. Para la que contesta sin hablar: 1-3 por vídeo.
+ABRE = []            # (ancla[, {"cx": 0.62, "cy": 0.4}]): el plano nace cerrado (x1,6) en una cara o una cosa y se abre a x1,0 en 0,6 s: enseña quién más está o
+#                    # dónde. En un corte a otra toma, o donde acaba un golpe de REACCIONES o FUERTES (sale de él sin salto). cx, cy: lo que se ve de cerca; sin
+#                    # ellos, la cara, si solo hay una. Donde alrededor no hay nada que descubrir, no.
 TRANQUILO = []       # [(ancla de inicio, ancla de fin)]: lo serio (una pérdida, una despedida, un discurso) va quieto: dentro, todo a x1,0 y sin golpes
 ENTRADAS = []        # (clip, "frase", n, escala): zoom-in animado rápido con frenada («mira», el nombre del animal, el remate). Pocos.
 DATOS = []           # (ancla de frase, "CIFRA", "qué es", duración mínima s): cifra junto a la cara, en el instante en que se dice
