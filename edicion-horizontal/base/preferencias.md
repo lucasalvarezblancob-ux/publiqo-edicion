@@ -79,8 +79,9 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   detrás de la cabeza en el gancho). `refs/estudio/NOTAS_motion.md` § 22: 8 vídeos de 3 canales.
   - **Sí**: el título del vídeo dentro del gancho, con el creador a cámara; el dato o la cifra más fuerte del vídeo,
     con el creador quieto; un gráfico de credencial en una intro explicativa.
-  - **Cuánto**: 1–3 por vídeo, en el primer minuto y en el dato fuerte. No es la forma normal de un golpe: si todos
-    van por detrás, deja de ser un golpe de efecto (en las referencias, 1–2 por vídeo; 8 en el que más).
+  - **Cuánto**: 1–3 por vídeo, sobre todo en el gancho (así va en casi todos los 13 de 71 vídeos que lo llevan) y, fuera
+    de él, solo en el dato más fuerte. No es la forma normal de un golpe: si todos van por detrás, deja de ser un golpe
+    de efecto (en las referencias, 1–2 por vídeo; 8 en el que más).
   - **No**: plano a pulso con la persona moviéndose mucho o entrando y saliendo de cuadro; más gente en el plano (el
     recorte coge a todos: mira la hoja); persona que ocupa más del ~45 % del ancho (no queda texto que leer); recursos
     sin persona; texto de más de 2–3 palabras o de menos del 18 % del alto; más de ~3 s seguidos.
@@ -100,7 +101,13 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
     (`prueba_clip.py`): la máscara se revisa a tamaño real, no en la hoja pequeña. Modelo `birefnet-general-lite`
     (`DETRAS_MODELO`; ~3 s por fotograma): el anterior, `u2net_human_seg`, dejaba halo y se comía brazos.
 - **Color por función**: acento = dato, número, énfasis; blanco = información; blanco en minúsculas entre *asteriscos* =
-  comentario del editor. Contorno negro + sombra corta; sin cajas ni pastillas.
+  comentario del editor; sin asteriscos y sobre una cabeza = lo que esa persona calla. Contorno negro + sombra corta;
+  sin cajas ni pastillas.
+- 2026-12-24 — **Ningún texto secundario por debajo del 5,5 % del alto de cuerpo** (≈ 4 % de letra a la vista;
+  `TEXTO_MIN`, G014): la línea de arriba y la de abajo del título, el subtítulo de una sección, la frase pequeña de un
+  dato y la de un rótulo con flecha. Se tiene que leer en el móvil. Si es tan larga que no cabe, se queda en el tamaño
+  que quepa: mejor acortarla. Por qué: salían al 1,5–2 % y en las referencias van al 2,8–5 %; en la v1 no se leían y en
+  la v2 se agrandaron a mano. (vídeo: casa-creadores)
 - **Idioma: el del vídeo, SIEMPRE detectado del audio** (`paso0_preparar.py` lo imprime por bruto), nunca supuesto por el
   nombre del creador, el país ni el idioma en que te escriben. Transcripción, rótulos, título, capítulos y descripción
   van en ese idioma. Por qué: «ten en cuenta el idioma del vídeo siempre» (el primer bruto estaba en inglés y Lucas
@@ -109,10 +116,20 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
 ## Ritmo, cortes y zooms
 - 2026-11-11 — **Dinamismo con juego de escala.** A cámara, un cambio visual cada 2,5–4,5 s: corte de escala DE GOLPE en
   un límite de frase, escalas alternas ×1,0 ↔ ×1,12–1,5; frase fuerte ×1,65 mientras dura (1–2 por minuto); pocos zooms
-  animados (entrada rápida con frenada). **Nada de zoom lento sostenido.** Lo hace `dinamica.py`; lo elegido a mano va en
-  `FUERTES` y `ENTRADAS` de `plan.py`; el gusto de cada creador, en `personal/<creador>/ajustes.py`. Objetivo en vídeo hablado:
-  mediana de plano ~2,2 s y 22–27 cambios/min. Por qué: «no me parecen lo suficientemente dinámicos, falta algo de juego
-  con zooms y cortes» (refs: Plex, Grefg, Xokas, Lucas Valero). (ramon v1 → v2)
+  animados (entrada rápida con frenada). **Nada de zoom lento sostenido.** Lo hace `dinamica.py`, en las piezas T y en
+  las V donde se oye hablar más de 1,2 s por pieza (`V_CHARLA`, G013); la acción sin charla se queda a ×1,0. Lo elegido
+  a mano va en `FUERTES`, `ENTRADAS` y `ABRE` de `plan.py`; el gusto de cada creador, en
+  `personal/<creador>/ajustes.py`. Objetivo en vídeo hablado: mediana de plano ~2,2 s y 22–27 cambios/min. Por qué: «no
+  me parecen lo suficientemente dinámicos, falta algo de juego con zooms y cortes» (refs: Plex, Grefg, Xokas, Lucas
+  Valero). (ramon v1 → v2)
+- 2026-12-26 — **Abrir para descubrir** (`ABRE`): el plano nace cerrado en una cara o una cosa y se abre hasta enseñar
+  lo que la rodea: de la botella a los dos que se la juegan, de quien se lo piensa a los que le miran.
+  - Solo si al abrir aparece algo que cuenta: otra persona, el sitio, el premio. Si no, el plano va entero.
+  - En un corte a otra toma, o donde acaba un golpe de `REACCIONES` o `FUERTES`. Nunca a mitad de una toma a ×1,0.
+  - Lo de cerca, hacia el centro del plano: lo que está en un borde nace descentrado.
+  - Mejor con la cámara quieta: si ya se mueve, se nota menos.
+  - Nunca en un momento serio ni a menos de 1 s de otro golpe.
+  - Se mira con `ver.py` en el primer fotograma y al acabar de abrirse. Si no cabe, `paso3_plan.py` no la pone y dice por qué.
 - 2026-11-11 — **Los zooms tienen que apuntar bien.** Un punch-in contiene la cara durante TODO el plano (no vale centrar
   en la mediana si la persona se mueve); si no cabe, se cierra menos. Con detección de cara floja (< 85 % de muestras),
   máximo ×1,2 y centrado. Un zoom a un objeto o animal lleva su centro a mano (`(zoom, cx, cy)`) y se comprueba con
@@ -123,8 +140,9 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   tramos se da con recursos de lo que se habla, no con zoom. Por qué: Lucas, prueba-3 v2, «está zoomeado a su hombro,
   mejor sin zoom» y «hay un zoom a una pared». (vídeo: prueba-3)
 - **Se corta por el texto, no por tiempos.** El EDL elige cada frase por su texto literal en la transcripción y
-  `paso1_alinear.py` afina los bordes con alineación forzada (los tiempos de Whisper van ~0,17 s adelantados, hasta
-  0,8 s). Después `comprobar_voz.py`: ratio ≥ 0,97 y ninguna palabra comida o repetida en un borde.
+  `paso1_alinear.py` afina los bordes con alineación forzada (los tiempos de Whisper van ~0,17 s adelantados, hasta 0,8
+  s). Después `comprobar_voz.py`: ratio ≥ 0,97 y ninguna palabra comida o repetida en un borde (el ratio compara solo
+  las piezas T; de las V dice cuántas palabras se oyen, y no cuentan como fallo).
 - 2026-11-14 — **Las frases, ENTERAS: no se corta a media frase.** Una pieza `T(…)` empieza donde empieza la frase (con
   su sujeto, su «hay que…», su «vamos a…») y acaba donde acaba (con su remate, su verbo, su «porque…» si lo lleva).
   El fallo típico es copiar de la transcripción solo el trozo «bueno» y dejar fuera dos palabras de delante o la
@@ -337,33 +355,66 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
 - 2026-11-11 — **Un recurso tiene que enseñar aquello de lo que se habla desde su primer fotograma.** Nada de paredes,
   barridos de cámara, arranques de plano ni el sujeto diminuto. Por qué: «elige los planos de recurso con criterio» (en
   la v2 había recursos donde solo se veía pared). (ramon v2 → v3)
-- 2026-11-15 — **Paredes: tampoco en el plano PRINCIPAL.** Cuando quien graba cambia de sitio, de ángulo o de foco
-  (se acerca al acuario, le pasa la cámara, se moja el micro, va a por algo) el plano principal se queda en pared,
-  techo, suelo, un barrido o pegado al cuerpo mientras sigue sonando la voz. Eso no se deja nunca. Después de
-  `paso3_plan.py`, **`planos_vacios.py`**: lista los planos principales sin cara que el registro visual describe así,
-  con lo que se dice encima, y hace `trabajo/vacios.jpg`. Cada uno se decide mirando la hoja:
+- 2026-12-25 — **Antes de poner un recurso, cuatro preguntas**, mirando ese trozo exacto con `tira.py` (no basta con la ficha):
+  1. **¿Qué enseña en su primer segundo, sin sonido?** Si no se sabe decir, no vale (`aporta: nada`).
+  2. **¿Es lo que se nombra en ese momento?** La cosa (`dato`) o alguien haciéndola (`accion`). Un `sitio`, solo si la
+     voz lo nombra o se acaba de llegar a él.
+  3. **¿Ha salido ya algo que se vea igual?** Otro segundo del mismo clip cuenta como repetido. En el cuerpo, una vez;
+     el tráiler puede adelantar un plano del cuerpo.
+  4. **¿Es mejor que la cara que tapa?** Si no enseña lo que se nombra, no se tapa.
+  Se busca en este orden: lo que se nombra (`dato`, `accion`) → la cara de quien escucha (`reaccion`) → un plano bonito
+  del sitio (`sitio`, nota 3). Nunca un `nada`, ni alguien hablando (`habla`) debajo de la voz de otro. Excepción: la
+  imagen que lleva la contraria a la voz **a propósito**, como chiste (dice «no paraban con el móvil, yo no» y sale él
+  con el móvil). Por qué: en casa-creadores v1 la revisión encontró un muro sobre «la casa principal», la pista vacía
+  sobre «nos vamos a jugar a tenis» y la misma natación tres veces. (vídeo: casa-creadores)
+- 2026-12-26 — **La cosa y la cara a la vez: `PANEL`.** Cuando la gracia o la emoción está en cómo lo cuenta (se ríen,
+  señala, se emociona), lo que nombra va en una columna a un lado y él sigue a la vista.
+  - Se escribe como un `BROLL`; una línea de `BROLL` vale tal cual: `(ancla, clip, segundo, duración, (None, cx, cy))`.
+    Varios clips seguidos, con una lista.
+  - 2–10 s, mudo. Si la cara no cabe entera o hay un rótulo ahí, `paso3_plan.py` no lo pone o se para, y dice por qué.
+  - **Si la cara no añade nada, `BROLL`**: una mesa de comida o un paisaje lucen más a pantalla completa.
+  - Lo ancho no cabe: se elige la parte que se ve con `cx, cy` y se mira en `hoja_recursos.py`. Un clip vertical cabe casi entero.
+  - Medidas, en `ajustes.py`: `PANEL_ANCHO` (0,33 del ancho; de 0,2 a 0,45) y `PANEL_ENTRA` (tarda 0,3 s en entrar).
+- 2026-11-15 — **Paredes: tampoco en el plano PRINCIPAL.** Cuando quien graba cambia de sitio, de ángulo o de foco (se
+  acerca al acuario, le pasa la cámara, se moja el micro, va a por algo) el plano principal se queda en pared, techo,
+  suelo, un barrido o pegado al cuerpo mientras sigue sonando la voz. Eso no se deja nunca. Después de `paso3_plan.py`,
+  **`planos_vacios.py`**: revisa los planos principales **y los recursos**, con lo que se dice encima, y hace
+  `trabajo/vacios.jpg` (`--sin-hoja`: solo la lista, en segundos, para repasar después de corregir). Avisa de `NADA` (no
+  se ve nada mientras suena la voz), `SOBRA` (la cara se va antes del corte o tarda en llegar: se recorta), `RECURSO`
+  (no enseña nada, o es flojo), `NO NOMBRA` (un sitio del que no se habla), `SE PARECE` (la misma imagen otra vez) y
+  `SIN MIRAR` (clips sin registro visual). Uno de cada cuatro avisos es falso: se decide mirando la hoja:
   - no se dice nada que importe (reencuadres, «ahora sí», el micro mojado, «no sé si va») → **fuera del EDL**;
   - se dice algo → **`BROLL` de aquello de lo que habla** («esto se está muriendo» → la planta que se muere; «se fue»,
-    «mira el medaka» → el pez; «estaba aquí» → donde estaba), de los mismos brutos (`mejores_recursos`, otra cámara)
-    o del archivo del creador; si no hay nada de eso, un plano bonito del sitio;
+    «mira el medaka» → el pez; «estaba aquí» → donde estaba), de los mismos brutos (`mejores_recursos`, otra cámara) o
+    del archivo del creador; si no hay nada de eso, la cara de quien escucha o un plano bonito del sitio;
   - **«mira X» y X está grabado en algún bruto** (otra cámara, la subacuática, otro momento) → ese plano, aunque el
     principal valga;
   - es un desplazamiento con sentido (va al cuadro eléctrico) → se queda, corto y sin zoom;
   - **el reencuadre al coger la cámara** (entre dos frases: él coge la cámara, se ve la pared, vuelve a encuadrar) se
     corta, aunque eso parta la pieza en dos.
-  Lo que se deje a propósito (él trabajando de espaldas: hay acción) se apunta en `VACIOS_OK` de `plan.py`.
-  Por qué: Lucas, prueba-3 v2: siete de sus diez correcciones eran esto («se ve la pared», «pon un plano de lo que se
-  muere», «pon el medaka o algo relacionado, de los brutos o de los recursos», «poner recursos de la várzea o algún
-  plano»). (vídeo: prueba-3)
+  Lo que se deje a propósito (él trabajando de espaldas: hay acción; algo gracioso; enseñar la casa) se apunta en
+  `VACIOS_OK` de `plan.py`, **siempre con su motivo** (sin motivo no cuenta): por minuto, `{"4:34": "por qué"}`; por
+  trozo de bruto, `{(clip, segundo): "por qué"}`, que aguanta aunque cambie el montaje; o de un ancla a otra,
+  `{("@tour", "@tour_fin"): "enseña la casa"}`, cuando el sitio es el tema. Ni así vale un plano a oscuras, borroso o
+  con la cámara pegada al cuerpo. Por qué: Lucas, prueba-3 v2: siete de sus diez correcciones eran esto («se ve la
+  pared», «pon un plano de lo que se muere», «pon el medaka o algo relacionado, de los brutos o de los recursos», «poner
+  recursos de la várzea o algún plano»). (vídeo: prueba-3)
 - **Antes de montar, registro visual de TODOS los brutos** (qué se ve en cada segundo): hojas densas del paso 0 + un
   agente por bruto con `herramientas/montaje/ENCARGO_REGISTRO_VISUAL.md`, **hasta 4–5 a la vez en Mac** (de dos en dos
   en Windows con 16 GB de RAM). Sin
   registro no se eligen recursos. Por qué: «estudia a fondo los brutos».
-- Se eligen de `mejores_recursos` del registro, **se miran** (`tira.py`) y, con el plan hecho, **se revisan todos** con
-  `hoja_recursos.py` antes de renderizar. Si el sujeto queda pequeño, zoom al sujeto; si no hay imagen de algo que se
-  nombra, **no se inventa**: se queda el plano a cámara (con texto o zoom) y se le dice al creador qué falta (foto de
-  banco, grabación suya).
+- Se eligen de `mejores_recursos` del registro por lo que aportan (`aporta`, las cuatro preguntas de arriba), **se
+  miran** (`tira.py`) y, con el plan hecho, **se revisan todos** con `hoja_recursos.py` antes de renderizar. Si el
+  sujeto queda pequeño, zoom al sujeto; si no hay imagen de algo que se nombra, **no se inventa**: se queda el plano a
+  cámara (con texto o zoom) y se le dice al creador qué falta (foto de banco, grabación suya).
 - Duración 1,5–4 s; si pasa de ~3 s, corte de escala a la mitad. No se repite un tramo en el mismo vídeo.
+- 2026-12-26 — **El ancla es la palabra que nombra la cosa, y el recurso entra un poco antes** (`RECURSO_ANTES`, G018):
+  hasta 0,45 s, sin salirse de su frase. Lo hace solo `paso3_plan.py` y dice cuántos ha movido. Por qué: el corte cae al
+  empezar la frase y no a mitad de palabra; cuando se nombra la cosa, ya se está viendo.
+  - En la palabra se ve el mismo fotograma que si no se moviera, y acaba donde acababa. **Se mira su comienzo** en
+    `hoja_recursos.py`: es un trozo que antes no salía.
+  - **Un remate, una prueba o un chiste llega después de su palabra, nunca antes**: `{"adelanto": 0}` al final de ese recurso.
+  - No se mueve si ya entra en un corte, va sincronizado, sigue a otro recurso o a un golpe, o taparía un rótulo.
 - 2026-11-17 — **Ningún trozo de bruto sale dos veces, y un recurso de la MISMA toma que la frase que tapa no es un
   recurso.** La regla de arriba («no se repite un tramo») no la medía nada y en alimentacion v1 había 31 repeticiones:
   Lucas vio dos («22:55–23:03 repites el mismo clip dos veces», «se repite el clip de la terrapene en la intro»). Tres
@@ -377,18 +428,21 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
      ya no deja que una pieza empiece antes de donde acaba, montada, la palabra que la precede).
   `paso3_plan.py` se para con `REPETIDO` (y propone el tramo libre más cercano del mismo bruto, que se mira con
   `tira.py`); lo repetido a propósito va en `REPETIR_OK`. El tráiler puede repetir planos del cuerpo (sale de él), pero
-  no repetirse a sí mismo. Al quitar un recurso, `planos_vacios.py` otra vez: lo que tapaba puede ser una pared. (vídeo: alimentacion)
+  no repetirse a sí mismo. **Otro segundo del mismo clip que se vea igual también es repetirlo**: `planos_vacios.py` lo
+  dice como `SE PARECE` si sale dos veces en el cuerpo, dos en el tráiler o tres en total. Al quitar un recurso,
+  `planos_vacios.py` otra vez: lo que tapaba puede ser una pared. (vídeo: alimentacion)
 - 2026-11-17 — **El corte de escala de un recurso largo va hacia el SUJETO, no al centro.** Un recurso de más de 3,2 s se
   parte en ×1,0 → ×1,25; si el sujeto no está en el centro (la tortuga abajo, en las manos), el ×1,25 lo saca de cuadro o
   lo deja donde caen los rótulos. En `BROLL`, `(None, cx, cy)` lleva el ×1,25 hacia ese punto. Por qué: Lucas, «el zoom a
   lo mejor un poco más centrado en la tortuga». (vídeo: alimentacion)
-- 2026-11-17 — **Un gesto que se hace callado se enseña, más cerca y con su sonido, y la frase siguiente entra por encima.**
-  Un silencio de un par de segundos dentro de lo hablado (echa el agua, coloca el plato) no se tapa con un recurso mudo
-  de otra cosa: se corta, o se enseña el gesto con zoom (`BROLL` del mismo instante con `(zoom, cx, cy)`, que sustituye
-  al principal sin repetirlo) mientras empieza la frase de después. Por qué: Lucas, «en el 1:50… hay como un segundo
-  muerto en el que pone el agua y está muteado el audio, yo pondría como pone el agua algo zoomeado y el principio de lo
-  que dice después por encima». **Causa:** el EDL se lee como texto: el silencio no estaba en ninguna parte. Ahora
-  `comprobar_voz.py` lista los `HUECO`. (vídeo: alimentacion)
+- 2026-11-17 — **Un gesto que se hace callado se enseña, más cerca y con su sonido, y la frase siguiente entra por
+  encima.** Un silencio de un par de segundos dentro de lo hablado (echa el agua, coloca el plato) no se tapa con un
+  recurso mudo de otra cosa: se corta, o se enseña el gesto con zoom (`BROLL` del mismo instante con `(zoom, cx, cy)`,
+  que sustituye al principal sin repetirlo) mientras empieza la frase de después. Si el recurso es de otro instante u
+  otro clip, su sonido se pide con `SUENA`; del mismo instante ya se oye con la voz, y ponerlo otra vez lo doblaría. Por
+  qué: Lucas, «en el 1:50… hay como un segundo muerto en el que pone el agua y está muteado el audio, yo pondría como
+  pone el agua algo zoomeado y el principio de lo que dice después por encima». **Causa:** el EDL se lee como texto: el
+  silencio no estaba en ninguna parte. Ahora `comprobar_voz.py` lista los `HUECO`. (vídeo: alimentacion)
 - 2026-11-12 — **Lo que se nombra y no está en los brutos del día se tapa con archivo, cuando lo haya.** El pasado
   («cuando empezamos a construir…»), otra época del año, una especie, un sitio, una planta: si en sus `recursos/` hay un
   clip clasificado de eso, va sobre su voz en el momento en que lo nombra (1,5–4 s, como cualquier recurso), aunque
@@ -406,7 +460,7 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
 - 2026-11-19 — **Si el creador lee** (teleprompter o notas: `mirada: fuera_lee` en el registro visual durante frases
   seguidas), **su plano no se queda**, aunque la voz sea buena. Por orden:
   1. la otra cámara, si en ella mira al objetivo, SINCRONIZADA (`@sync`, abajo);
-  2. recursos de lo que nombra, uno por frase, empezando en la palabra que lo nombra (o lo que hace: «se lanzan sobre
+  2. recursos de lo que nombra, uno por frase, con el ancla en la palabra que lo nombra (o lo que hace: «se lanzan sobre
      sus presas» → el martín pescador lanzándose);
   3. si no hay, stock de lo que nombra (`base/recursos.md` § 5 bis), de la especie exacta.
   Una ficha gráfica encima no basta: debajo sigue viéndose que lee. Por qué: Reino Selva, «4:04 - 6:40: no miro a
@@ -418,15 +472,15 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   `fuera_lee`) y en la otra cámara, en el mismo instante, mira al objetivo, la frase va con la otra cámara SINCRONIZADA
   (`(ancla, "@sync:<clip>", None, zoom)` en `BROLL`, hasta el final de la pieza de voz; regla de abajo). Para saber a
   cuál mira se cruzan los dos registros con el desfase de `SINCRO`. El cambio de cámara va en el corte entre frases,
-  donde él gira; si gira a mitad de frase, en el instante en que ya mira al otro objetivo, nunca antes. Ese cambio ya
-  es el corte de escala de ese corte: no se le suma un zoom digital en el mismo corte (`estilos/reto.md`: con 2 o más
+  donde él gira; si gira a mitad de frase, en el instante en que ya mira al otro objetivo, nunca antes. Ese cambio ya es
+  el corte de escala de ese corte: no se le suma un zoom digital en el mismo corte (`estilos/reto.md`: con 2 o más
   cámaras, el ritmo sale del cambio de cámara y casi no hay zoom digital). La cámara a la que no mira solo entra en
   cortes cortos de ritmo (el lateral, 1–2,5 s) o cuando no habla a cámara (camina, hace algo: la que mejor le encuadra,
   casi siempre la que le sigue). Nunca se queda en ella una frase entera mientras él habla al otro objetivo. Por qué:
   Lucas, «si tengo dos cámaras y voy un rato hablo a una, otro a otra, también para que se vayan cambiando de planos y
-  sea más dinámico, que se pueda seleccionar la cámara a la que mira». Referencias: con 2–10 cámaras salen 24–34
-  cortes/min, frente a 20–21 con una (`estilos/reto.md`); en jjw-diamond cada corte es otra cámara. Primer vídeo: una
-  cámara fija y otra que le sigue (2026-11-27).
+  sea más dinámico, que se pueda seleccionar la cámara a la que mira». Referencias: con 2–10 cámaras salen 23–34
+  cortes/min, frente a 21–23 con una (`estilos/reto.md`); en jjw-diamond casi cada corte es otra cámara. Primer vídeo:
+  una cámara fija y otra que le sigue (2026-11-27).
 - 2026-11-19 — **Un plano de otra cámara sobre la voz se saca del MISMO instante**: el desfase se mide por correlación
   del audio (`sincro.py <clip voz> <clip otra>` → `SINCRO` en `proyecto.py`) y el plano se pide con
   `(ancla, "@sync:<clip>", duración | None, zoom)` en `BROLL`: el segundo sale del montaje y no pasa del final de la
@@ -511,11 +565,13 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   textos que tapaban algo y se movieron. (vídeo: alimentacion)
 - 2026-11-17 — **Cuando el creador nombra varias cosas que se ven («flores de hibiscus, Mazuri y variado de lechugas»),
   una flecha con el nombre a cada una, que aparece cuando la dice.** Tres `TRK` con su segundo de entrada cada uno; las
-  coordenadas, de `rejilla.py`. Lo mismo con un animal o personaje que se presenta y está en plano: su nombre con
-  flecha (y su apodo si el creador tiene uno: `personal/<creador>/preferencias.md`). Por qué: Lucas, «lo ideal es que
-  pongas una flecha con el nombre señalando a cada una de las 3 cosas que nombra… para que el espectador sepa qué es
-  cada una» y «le ponía una flecha con el nombre para resaltarlo». **Causa:** el `TRK` se quedó sin usar en todo el vídeo
-  porque había que calcular la caja a ojo; `rejilla.py` da las coordenadas en píxeles del lienzo. (vídeo: alimentacion)
+  coordenadas, de `rejilla.py`. Lo mismo con un animal o personaje que se presenta y está en plano: su nombre con flecha
+  (y su apodo si el creador tiene uno: `personal/<creador>/preferencias.md`). A una **persona** que se presenta en un
+  vlog, el nombre sobre la cabeza y sin flecha (`{"cabeza": True}`; `vlog.md`, Textos). La caja, la de su cara en el
+  `t0` exacto, con `rejilla.py`. Por qué: Lucas, «lo ideal es que pongas una flecha con el nombre señalando a cada una
+  de las 3 cosas que nombra… para que el espectador sepa qué es cada una» y «le ponía una flecha con el nombre para
+  resaltarlo». **Causa:** el `TRK` se quedó sin usar en todo el vídeo porque había que calcular la caja a ojo;
+  `rejilla.py` da las coordenadas en píxeles del lienzo. (vídeo: alimentacion)
 - **Nunca un texto antes de que se diga.** Todo cuelga de anclas (frase o marca), no de frames a mano; compruébalo con
   `timing_textos.py` (abajo, «Timing de los textos») y con `ver.py` en el frame anterior y en el de la palabra.
 - **Subtítulos solo donde se oye mal** (ruido, viento, voz lejana, otro idioma): abajo, una línea, 3–6 palabras, de
@@ -524,6 +580,14 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
 - **Nombres, cifras y especies: literales.** Lo que no salga en la transcripción o no te lo haya dicho el creador
   (nombres científicos, datos) va marcado como pendiente de validar. Las **notas del editor** son propuestas: se le
   enseñan antes de darlas por buenas.
+- 2026-12-26 — **Lo que la cara calla, sobre su cabeza** (`TRK` con `{"cabeza": True, "dice": True}`): «mentira», «no sé
+  yo...». Para quien no contesta a una pregunta o pone una cara que ya lo dice todo.
+  - De 1 a 3 palabras y de 0,5 a 1,5 s, dentro de un solo plano.
+  - Mejor con un golpe de `REACCIONES` a la vez. En plano general se lee, pero gana menos.
+  - Dos caras seguidas, cada una con la suya, montan un diálogo.
+  - Es una propuesta, como las notas: `paso3_plan.py` las lista al final y el creador aprueba cada una.
+  - Nunca una burla, ni en un momento serio, ni algo que la persona no firmaría.
+  - Después, siempre, `hoja_seguimiento.py`: una réplica en la cabeza de otro es peor que ninguna.
 - Nada tapa la cara ni el sujeto. En los últimos 20 s deja libres las zonas de las tarjetas de YouTube si hay pantalla final.
 
 ### Timing de los textos (cuándo entra y cuándo se va cada uno)
@@ -664,6 +728,11 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   + ~10–14 s), secuencias de planos sin voz, mapas, la frase emotiva y el cierre. Orientación: **30–40 % del vídeo,
   14–17 dB bajo la voz**, entrada rápida y salida de 3 s; en planos sin voz sube. Por qué: «no hace falta que la pongas
   en cada momento, solo cuando toque, a veces poniendo planos». (ramon v2)
+  - 2026-12-26 — **La distancia la pone sola `paso6_musica.py`** (`MUSICA_AJUSTA`, G017): mide la música bajo lo que se
+    cuenta y, si cae fuera de `MUSICA_OBJETIVO`, corrige los niveles hasta el centro y dice cuánto. Por qué: Lucas pide
+    una distancia a la voz, y un número fijo solo la da con una voz.
+    - Para tenerla más alta o más baja se cambia `MUSICA_OBJETIVO`, no `BASE`.
+    - Un `BASE` puesto a mano, en `NIVELES` o en el `ajustes.py` del creador, manda: no se corrige, solo avisa.
 - **La música la descarga el creador** de su banco con licencia y la deja en `personal/<creador>/recursos/musica/` (catálogo en
   `CATALOGO.md`). Claude no descarga nada de un banco sin confirmación pista a pista y **no puede escucharla**: elige por
   ficha (BPM, etiquetas) y lo dice; el creador confirma de oído.
@@ -721,13 +790,14 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   color». (vídeo: alimentacion)
 - Nunca huecos mudos: un plano sin voz lleva su sonido original bajo o música.
   - 2026-11-14 — **Ningún plano sin voz se queda sin música** (él andando, mirando, un recurso sin habla): los respiros
-    de música entre ventanas solo caen donde se habla, y en todo rato de más de 1,5 s sin palabras la música sube
-    (nivel `SINVOZ`). Lo hace solo `paso6_musica.py`: si un hueco de más de 1 s queda sin voz y sin música, adelanta la
-    ventana siguiente (la canción nueva entra con el plano sin voz) o alarga la anterior, e imprime `puente: …`. Por qué:
-    Lucas, en 1:46 de `1311` v2, «cuando dice "vámonos" hay un plano en el que sale caminando y no habla ni nada y no
-    hay música; ponle música a eso». Causa: las ventanas acababan a −3,5/−4 s fijos de cada capítulo para dejar un
-    respiro antes del rótulo, sin mirar si ahí se hablaba, y la subida «sin voz» solo se aplicaba a los recursos, no a
-    un plano suyo en el que no habla. Pasaba en dos cambios de capítulo. (vídeo: 1311)
+    de música entre ventanas solo caen donde se habla, y en todo rato de más de 1,5 s sin palabras la música sube (nivel
+    `SINVOZ`). Lo hace solo `paso6_musica.py`: si un hueco de más de 1 s queda sin voz y sin música, adelanta la ventana
+    siguiente (la canción nueva entra con el plano sin voz) o alarga la anterior, e imprime `puente: …`. Por qué: Lucas,
+    en 1:46 de `1311` v2, «cuando dice "vámonos" hay un plano en el que sale caminando y no habla ni nada y no hay
+    música; ponle música a eso». Causa: las ventanas acababan a −3,5/−4 s fijos de cada capítulo para dejar un respiro
+    antes del rótulo, sin mirar si ahí se hablaba, y la subida «sin voz» solo se aplicaba a los recursos, no a un plano
+    suyo en el que no habla. Pasaba en dos cambios de capítulo. Excepción, siempre pedida: la cara que calla con
+    `{"musica": False}`, de alrededor de 1 s y con el sonido del sitio. (vídeo: 1311)
 
 ## Entrega
 - **Horizontal 16:9, H.264, a la mejor resolución que haya en los brutos** (3840×2160, 2560×1440 o 1920×1080; nunca se
@@ -783,19 +853,20 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   y, si no va, usa x264. No actualices controladores sin permiso. `videotoolbox` (macOS) está escrito pero sin probar:
   compara un tramo con x264 antes de fiarte.
 - 2026-11-17 — **Durante TODA la edición hay un vigilante aparte, no solo en el render.** Al empezar el vídeo se lanza
-  `vigilante.py` en segundo plano (y un cron de la sesión cada 10 min con `vigilante.py estado`). Cada 10 minutos: cierra
-  lo que lleve 10 min vivo sin gastar CPU (Remotion, esbuild, ffmpeg, un paso de `herramientas/` colgado) con todo lo que
-  cuelga de él, relanza el render si se ha muerto o colgado (`render_todo.py` deja `trabajo/render_pedido.json`; como
-  mucho 3 veces) y libera memoria (navegadores de Remotion y servicios de esbuild huérfanos; en Windows con poca memoria,
-  recorta lo que no es de la edición). Nunca cierra nada del usuario ni toca un render que avanza. Por qué: Lucas, «sobre
-  el parón de casi 3 h, quiero que cuando estés editando un vídeo haya un agente que cada 10 min revise si hay algún
-  proceso parado y lo relance… y de paso, que libere algo de RAM». **Causa del parón:** una orden de Remotion lanzada en
-  PRIMER PLANO se colgó (el servicio de esbuild se quedó con la salida abierta) y la herramienta Bash esperó 2 h 40 min;
-  con la sesión ocupada no salta ningún cron, y la vigilancia que había (`vigilar_render.py`) solo existía durante el
-  render. Por eso el vigilante es un proceso aparte: al cerrar lo colgado, la orden vuelve y la sesión sigue sola. Y
-  además: **toda orden que pueda tardar o quedarse esperando (Remotion, render, transcripción) va en segundo plano o con
-  tope de tiempo** (`ver.py` corta a los 4 min). Al encontrarlo había un navegador de Remotion huérfano desde hacía 4 h 30.
-  `vigilar_render.py` sigue valiendo para una pasada a mano (memoria y estado del render).
+  `vigilante.py` en segundo plano (y un cron de la sesión cada 10 min con `vigilante.py estado`). Cada 10 minutos:
+  cierra lo que lleve 10 min vivo sin gastar CPU ni trabajar en la gráfica (Remotion, esbuild, ffmpeg, un paso de
+  `herramientas/` colgado) con todo lo que cuelga de él; `timeout` y las consolas que solo envuelven otra orden no
+  cuentan; relanza el render si se ha muerto o colgado (`render_todo.py` deja `trabajo/render_pedido.json`; como mucho 3
+  veces) y libera memoria (navegadores de Remotion y servicios de esbuild huérfanos; en Windows con poca memoria,
+  recorta lo que no es de la edición). Nunca cierra nada del usuario ni toca un render que avanza. Por qué: Lucas,
+  «sobre el parón de casi 3 h, quiero que cuando estés editando un vídeo haya un agente que cada 10 min revise si hay
+  algún proceso parado y lo relance… y de paso, que libere algo de RAM». **Causa del parón:** una orden de Remotion
+  lanzada en PRIMER PLANO se colgó (el servicio de esbuild se quedó con la salida abierta) y la herramienta Bash esperó
+  2 h 40 min; con la sesión ocupada no salta ningún cron, y la vigilancia que había (`vigilar_render.py`) solo existía
+  durante el render. Por eso el vigilante es un proceso aparte: al cerrar lo colgado, la orden vuelve y la sesión sigue
+  sola. Y además: **toda orden que pueda tardar o quedarse esperando (Remotion, render, transcripción) va en segundo
+  plano o con tope de tiempo** (`ver.py` corta a los 4 min). Al encontrarlo había un navegador de Remotion huérfano
+  desde hacía 4 h 30. `vigilar_render.py` sigue valiendo para una pasada a mano (memoria y estado del render).
   **«Colgado» se mide proceso a proceso, nunca con la suma del grupo** (el mismo día, en la primera prueba, el vigilante
   cerró el render BUENO en el tramo 46: el render lanza un ffmpeg nuevo por tramo y, al acabar uno y empezar otro, la
   CPU sumada del grupo BAJA aunque avance). Ahora cuenta la CPU gastada por cada proceso desde la pasada anterior (uno

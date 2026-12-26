@@ -179,21 +179,20 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
    alargando hasta el borde de la frase, o se apunta en `OK_A_MEDIAS` del EDL por qué vale; y **la misma idea dos
    veces** (`REPITE`): la retoma se corta y se queda la toma buena, o se apunta en `OK_REPITE` por qué va) →
    `paso2_voz.py` (mide el ruido de fondo: con `AVISO RUIDO` y Adobe en su Chrome, la voz se limpia con Adobe Enhance
-   Speech tras confirmarlo, `voz_limpia.py`; preferencias → Audio) → `comprobar_voz.py` (ratio ≥ 0,97 y ninguna palabra comida o repetida en un corte; si no, corrige
+   Speech tras confirmarlo, `voz_limpia.py`; preferencias → Audio) → `comprobar_voz.py` (ratio ≥ 0,97 —compara solo las piezas T; de las V dice cuántas palabras se oyen, y no cuentan como fallo— y ninguna palabra comida o repetida en un corte; si no, corrige
    el EDL; y cada `HUECO` —silencio de más de 1,5 s dentro de lo hablado: se corta o se enseña el gesto con su sonido— y
    cada `VOZ SIN TEXTO` —casi siempre quien graba dando indicaciones: fuera— se resuelve; y cada `AVISO ESTIRADA` de
    `paso1_alinear.py` —ahí suena algo que Whisper no transcribió, casi siempre una orden de rodaje—, con `retranscribir.py`).
 4. **Plan → `plan.py`**: recursos sobre la voz (`BROLL`, elegidos del registro visual y **mirados** con `tira.py`; en
    el tráiler, varios planos cortos con una lista `(ancla, [(clip, s, dur), …])`; `(None, cx, cy)` lleva el corte de
-   escala hacia el sujeto; nunca de la misma toma que la frase que tapan; la otra cámara sobre su voz, siempre `@sync` con `SINCRO` medido por `sincro.py`; con varias cámaras, mientras habla se ve la cámara a la que mira (`mirada: camara`, cruzando los dos registros); si lee un teleprompter, su plano no se queda), fails (`FALLOS`: blanco y negro y voz
-   saturada hasta que se recupera; preferencias → Audio),
-   frases fuertes y zooms (`FUERTES`, `ENTRADAS`), cifras (`DATOS`), palabras-golpe (`GOLPES`), rótulos con seguimiento
-   (`TRK`: el nombre de lo que se presenta o se enumera, con flecha, en su palabra; **la caja se mide con `rejilla.py` en
+   escala hacia el sujeto; nunca de la misma toma que la frase que tapan; si importa ver la cosa Y la cara, la misma línea en `PANEL`: sale en una columna a un lado; la otra cámara sobre su voz, siempre `@sync` con `SINCRO` medido por `sincro.py`; con varias cámaras, mientras habla se ve la cámara a la que mira (`mirada: camara`, cruzando los dos registros); si lee un teleprompter, su plano no se queda), fails (`FALLOS`: blanco y negro y voz saturada hasta que se recupera; preferencias → Audio), apartes (`APARTES`: tras algo gracioso, 0,5–2,5 s sin color ni música, con un golpe y la voz intacta; la primera vez se le propone al creador),
+   frases fuertes y zooms (`FUERTES`, `ENTRADAS`; `paso3_plan.py` dice cuáles se quedan SIN GOLPE y por qué: elige otra frase o dale el remate con un `GOLPE`; `REACCIONES`: golpe a la cara que calla, sin frase; con `{"musica": False}`, también calla la música; `ABRE`: nace cerrado y se abre para descubrir; `TRANQUILO`: el momento serio, sin zooms), cifras (`DATOS`), palabras-golpe (`GOLPES`), rótulos con seguimiento
+   (`TRK`: el nombre de lo que se presenta o se enumera, con flecha, en su palabra; el de una persona, sobre su cabeza y sin flecha, con `{"cabeza": True}`; lo que esa persona calla, igual y con `"dice": True`: propuesta que aprueba el creador; **la caja se mide con `rejilla.py` en
    el `t0` exacto, el primer segundo en que se ve ESE plano en el montaje, nunca con las fracciones del registro visual;
    medio lado ≈ medio tamaño del sujeto**: pájaro 60–80 px en 4K, perro 150–250), mapas (`MAPAS`), subtítulos solo donde se oye mal (`SUBS`), título (`TITULO`), petición de suscripción
    (`BOTONES`: siempre el botón animado de la skill, abajo en el centro, en el idioma del vídeo y **solo**: ningún texto a la vez), matrículas (`TAPAR`), personas del fondo (`TAPAR_PERSONAS`), **texto por detrás de la persona** (`DETRAS` + un golpe grande: por iniciativa propia cuando el plano lo pide —el título dentro del gancho con el creador a cámara, el dato más fuerte con el creador quieto—, 1–3 por vídeo; al lado de la persona o, con `{"detras": "centro"}`, a todo el ancho detrás de la cabeza; cuándo no: preferencias → Marca y estilo), palabrotas (`PITIDOS`: si el creador lo pide, TODAS; lista con `palabrotas.py`), voz de quien no quiere que se le reconozca (`VOZ_DISFRAZ`: tono arriba, solo si el creador lo pide; preferencias → Audio), resalte de algo importante que se pierde en el plano (`FOCOS`: blanco y negro todo menos el
    sujeto; con criterio, 1–2 por vídeo), gráficos propios del creador (`PROPIOS`) y música por ventanas
-   (`PISTAS`, `VENTANAS`; pistas nuevas y planos que faltan: Shutterstock con Claude in Chrome si `personal/bancos.md`
+   (`PISTAS`, `VENTANAS`; `{"seco": True, "db": 3}` en la del clímax: entra de golpe por encima de la voz, tras 40–50 s callada; pistas nuevas y planos que faltan: Shutterstock con Claude in Chrome si `personal/bancos.md`
    lo tiene —si no existe, se hace la prueba—, `base/recursos.md` § 5 bis). Los cortes de escala alternos los pone solo el motor (`dinamica.py`, con los números de
    `personal/<creador>/ajustes.py` si el creador los ha cambiado). **Aplica aquí lo del creador**: su
    `preferencias.md` y su `recursos.md` (intro, outro, mascota, tipo de música) — § 4.
@@ -216,14 +215,15 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
    - `hoja_recursos.py` → mira TODAS las hojas: cada recurso enseña su sujeto desde el primer fotograma. Y
      `trabajo/trailer.jpg`: un fotograma de cada plano del tráiler; ningún animal ni momento sale dos veces.
    - `hoja_seguimiento.py` → mira cada `trabajo/trk_N.jpg`: 8 fotogramas del montaje por rótulo con flecha; en los 8,
-     su plano (`principal`, o el recurso que toca si va sobre recurso) y el punto rojo **encima del sujeto**. Si no: `t0`
+     su plano (`principal`, o el recurso que toca si va sobre recurso) y el punto rojo **encima del sujeto**. Con un nombre sobre la cabeza, el recuadro amarillo es el nombre: en los 8, junto a la cara de quien se llama así. Un nombre en otra persona es peor que ninguno: ante la duda, se quita. Si no: `t0`
      al primer segundo en que se ve el plano y la caja medida otra vez con `rejilla.py` (preferencias → Textos).
    - `hoja_textos.py` → mira TODAS las hojas: cada texto sobre su plano, al entrar y al irse, con su caja. Ninguno tapa
      lo que se enseña en ese momento (el animal, las manos que hacen algo, los platos, una cara): si tapa, `lado`, `y`,
      la mascota al otro lado o una flecha que siga al sujeto (preferencias → Textos).
-   - `planos_vacios.py` → planos principales sin cara sobre pared, techo, barrido o la cámara pegada al cuerpo, con
-     lo que se dice encima (`trabajo/vacios.jpg`): cada uno fuera del EDL, tapado con un recurso de lo que se habla o
-     apuntado en `VACIOS_OK` (preferencias → Paredes).
+   - `planos_vacios.py` → planos y recursos que no aportan (pared, barrido, cara que se va antes del corte, un sitio que
+     no se nombra) y los que parecen repetidos, con lo que se dice encima (`trabajo/vacios.jpg`; `--sin-hoja`, solo la
+     lista): cada uno se quita, se recorta, se tapa con un recurso de lo que se habla o se apunta en `VACIOS_OK` con su
+     motivo (preferencias → Paredes). `SIN MIRAR` = falta el registro visual de ese clip.
    - Si hay `VOZ_DISFRAZ` (o habla alguien más): `voces.py` → frases con pinta de ser de la otra persona y cuáles faltan
      por disfrazar; `paso5_audio.py` lo repite como `AVISO VOZ:` (preferencias → Audio).
    - `ver.py F …` en cada texto (frame anterior a la palabra: no está; frame de la palabra: está), cada cifra, cada zoom
@@ -239,7 +239,7 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
      vida privada, promociones, cambios de estructura). (preferencias → Que el vídeo lo cuente todo)
 6. **Render híbrido** — `paso4_render.py capas` (Remotion, solo los rangos con gráfico, ProRes con alfa) →
    `paso4_render.py tramos auto 2` (ffmpeg desde los brutos; NVENC si hay, si no x264) → audio: `paso5_audio.py` (voz +
-   efectos, −14 LUFS) y, si hay música, `paso6_musica.py` (rellena solo los planos sin voz que quedaban sin música: `puente: …`) → `paso4_render.py unir ../AAAA-MM-DD_<slug>.mp4`.
+   efectos, −14 LUFS) y, si hay música, `paso6_musica.py` (rellena solo los planos sin voz que quedaban sin música: `puente: …`; pone sola la música a la distancia de la voz que pide el estilo: `música ajustada a la voz: …`. Si aun así sale `AVISO: la música queda baja` o `alta`, es que hay un `BASE` a mano: se cambia por el que dice y se repite) → `paso4_render.py unir ../AAAA-MM-DD_<slug>.mp4`.
    Es reanudable. Para retocar un vídeo ya entregado con una versión anterior de la skill, `paso3_plan.py --legado`
    (las comprobaciones nuevas de solapes y repeticiones avisan sin parar; un texto fuera del cuadro sí para).
    Si cambias el plan, se rehacen solo los tramos y capas que cambian: `rehacer.py guardar` antes de `paso3_plan.py` y
@@ -254,8 +254,10 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
    se cuelga, lo relanza solo, hasta 3 veces). El cron de la sesión mira `vigilante.py estado`; con `TERMINADO` o la
    salida hecha, sigue con el paso 7. `vigilar_render.py <salida>` vale para una pasada a mano. La vigilancia no cambia
    el resultado: el vídeo sale idéntico con ella o sin ella.
-7. **Comprueba el archivo final** (obligatorio, no se entrega sin esto): ffprobe (resolución, fps, nº de frames,
-   etiquetas bt709), sonoridad (`ebur128`), **color contra el bruto** (preferencias → COLOR) y **fotogramas sacados del
+7. **Comprueba el archivo final** (obligatorio, no se entrega sin esto): `revisar_final.py ../AAAA-MM-DD_<slug>.mp4` desde
+   `out/<slug>/` (resolución, fps, nº de frames, etiquetas bt709, sonoridad, silencios, destellos, negros, imagen parada,
+   franjas y cortes fuera de su sitio) y **mira su hoja** (`trabajo/revisar_final.jpg`): cada aviso se arregla o se sabe por
+   qué está; **color contra el bruto** (preferencias → COLOR) y **fotogramas sacados del
    archivo final** en cada gráfico, en cada recurso y en cada cambio de sección. **Matrículas**: recortes a tamaño
    real del archivo final, cada 2–3 fotogramas, en todo el tramo en que el vehículo está en plano (también cuando
    parece tapada: preferencias → Matrículas). Al entregar, di qué has comprobado y

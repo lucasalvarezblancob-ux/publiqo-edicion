@@ -134,3 +134,67 @@ borde más limpio (`DETRAS_MODELO`; el de antes: `DETRAS_MODELO = "u2net_human_s
 {"id": "G012", "fecha": "2026-12-14", "tipo": "regla", "nombre": "DETRAS_INICIATIVA",
  "regla_antes": "El texto por detrás de la persona (DETRAS) solo se pone si el creador o el guion lo piden, nunca por iniciativa de quien edita."}
 ```
+
+## G013 — Cortes de escala también en las piezas V donde se habla (2026-12-24)
+Segunda pasada: en la charla de grupo y el diálogo suelto las referencias también cortan de escala (`plex-gane` 2:08,
+`plex-coche` 6:13, `jjw-diamond` 7:42, `elxokas`; 3 canales). La skill dejaba las piezas V enteras a ×1,0 aunque alguien
+hablara a cámara. Ahora entran en el juego de escala las V con más de 1,2 s de habla por pieza; la acción sin charla se
+queda a ×1,0. En motion va a 0 (`motion.py`): no le afecta. Deshacer: `V_CHARLA = 0`.
+```json
+{"id": "G013", "fecha": "2026-12-24", "tipo": "ajuste", "nombre": "V_CHARLA", "antes": 0, "ahora": 1.2,
+ "regla_antes": "Las piezas V (acción y charla sin texto) no llevaban cortes de escala: se quedaban a ×1,0 de principio a fin, aunque alguien hablara a cámara."}
+```
+
+## G014 — Letra mínima en los textos secundarios (2026-12-24)
+Segunda pasada: en 8 canales la letra pequeña va al 2,8–5 % del alto; la nuestra salía al 1,5–2 % y en el móvil no se leía.
+Las líneas de arriba y de abajo del título, el subtítulo de sección y la frase pequeña de un dato o de un rótulo con flecha
+no bajan de 0,055 del alto de cuerpo (≈ 4 % de letra a la vista). Deshacer: `TEXTO_MIN = 0`.
+```json
+{"id": "G014", "fecha": "2026-12-24", "tipo": "ajuste", "nombre": "TEXTO_MIN", "antes": 0, "ahora": 0.055,
+ "regla_antes": "Los textos secundarios (líneas del título, subtítulo de sección, frase pequeña de un dato o de un rótulo) salían en proporción al texto grande, sin mínimo: al 1,5–2 % del alto."}
+```
+
+## G015 — La X de «eliminado» sigue la cara (2026-12-24)
+Lucas, 2026-11-24: «trackea el cuerpo». La X entraba descolocada y tardaba casi 2 s en llegar a su sitio si la persona se
+movía. Ahora busca la cara en cada fotograma; si la ve en menos del 60 %, vuelve al método de antes. Deshacer:
+`ELIMINADO_CARA = False`.
+```json
+{"id": "G015", "fecha": "2026-12-24", "tipo": "ajuste", "nombre": "ELIMINADO_CARA", "antes": false, "ahora": true,
+ "regla_antes": "La X de «eliminado» partía de la posición mediana de la cara en el plano y seguía la imagen desde ahí: si la persona se movía, entraba descolocada y tardaba en llegar a su sitio."}
+```
+
+## G016 — Cartela de cambio de día legible (2026-12-25)
+Segunda pasada: 5 de 5 referencias con cartela de día la llevan al 3,6–4,1 % del alto sobre negro, o más grande sobre
+imagen. La nuestra (`CARTELAS_DIA`) salía al 2,2 %. Un `{"alto": 0.03}` puesto en el plan manda sobre el ajuste. Deshacer:
+`CARTELA_DIA_ALTO = 0.022`.
+```json
+{"id": "G016", "fecha": "2026-12-25", "tipo": "ajuste", "nombre": "CARTELA_DIA_ALTO", "antes": 0.022, "ahora": 0.04,
+ "regla_antes": "El texto de la cartela de cambio de día (CARTELAS_DIA) iba al 2,2 % del alto del cuadro."}
+```
+
+## G017 — La música se pone sola a la distancia de la voz que pide el estilo (2026-12-26)
+Lucas pide una distancia («~10 dB bajo la voz» en retos, 14–17 en general) y un número fijo solo la da con una voz: con el
+nivel de serie quedaba a 13 dB con una y a 21 con otra. `paso6_musica.py` mide la música bajo lo que se cuenta y, si cae
+fuera de `MUSICA_OBJETIVO`, corrige los niveles. Un `BASE` puesto a mano manda: ahí solo avisa. Medido, no escuchado.
+Deshacer: `MUSICA_AJUSTA = False`.
+```json
+{"id": "G017", "fecha": "2026-12-26", "tipo": "ajuste", "nombre": "MUSICA_AJUSTA", "antes": false, "ahora": true,
+ "regla_antes": "La música iba a unos dB fijos (MUSICA_NIVELES), los mismos para todas las voces; a cuántos dB de la voz quedaba dependía de lo fuerte que hablase cada uno."}
+```
+
+## G018 — El recurso entra un poco antes de la palabra que nombra la cosa (2026-12-26)
+Segunda pasada: la cosa se ve antes de nombrarla en 8 vlogs, 11 dinámicos, 5 retos y los 13 documentales; el remate, la prueba
+y el chiste, después. `paso3_plan.py` adelanta cada recurso hasta 0,45 s sin salirse de su frase y dice cuántos ha movido;
+`{"adelanto": 0}` al final de un recurso lo deja en su palabra. Deshacer: `RECURSO_ANTES = 0`.
+```json
+{"id": "G018", "fecha": "2026-12-26", "tipo": "ajuste", "nombre": "RECURSO_ANTES", "antes": 0, "ahora": 0.45,
+ "regla_antes": "El recurso entraba justo en la palabra que nombra la cosa, aunque cayera a mitad de frase."}
+```
+
+## G019 — El título se va justo en el corte (2026-12-26)
+La regla ya lo decía («sale por corte») y el código no lo cumplía: se iba 2 fotogramas antes y el plano de debajo daba un
+destello sin oscurecer (visto en `casa-creadores` v2, 0:25). Deshacer: `TITULO_AL_CORTE = False`.
+```json
+{"id": "G019", "fecha": "2026-12-26", "tipo": "ajuste", "nombre": "TITULO_AL_CORTE", "antes": false, "ahora": true,
+ "regla_antes": "El título se iba 2 fotogramas antes de su final y podía acabar un poco antes del corte: el plano de debajo daba un destello sin oscurecer."}
+```

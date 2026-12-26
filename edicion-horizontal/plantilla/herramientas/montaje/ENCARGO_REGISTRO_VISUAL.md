@@ -32,7 +32,7 @@ barrido de cámara. Todo en español de España.
   "donde": "sitio(s) en que transcurre el clip, y de dónde viene y a dónde va el creador si se deduce",
   "tramos": [
     {"t0": 0, "t1": 12, "tipo": "a_camara", "que": "de pie en el garaje hablando a cámara, plano medio",
-     "sujeto": "el creador", "camara": "trípode", "recurso": 0, "dice": "presenta la tortuga rusa", "mirada": "camara", "nota": ""}
+     "sujeto": "el creador", "camara": "trípode", "recurso": 0, "aporta": "habla", "dice": "presenta la tortuga rusa", "mirada": "camara", "nota": ""}
   ],
   "mejores_recursos": [
     {"t0": 541.0, "t1": 545.5, "que": "tortuga rusa quieta bajo la lámpara, plano cercano estable", "para": "cuando hable de la tortuga rusa o de recintos secos"}
@@ -59,6 +59,23 @@ barrido de cámara. Todo en español de España.
 - `camara`: `trípode`, `mano estable`, `mano movida`, `barrido`.
 - `recurso`: 0 = no vale como plano de recurso; 1 = flojo; 2 = bueno; 3 = muy bueno (sujeto claro, estable y bien
   encuadrado durante al menos 2,5 s seguidos).
+- `aporta`: qué se lleva quien ve ese trozo en un móvil, **sin sonido y sin haber visto lo de antes**. No es lo mismo que
+  `recurso`: un plano puede estar quieto y bien encuadrado y no contar nada. Un solo valor.
+  Primero, la criba. **Si en 1 s no se reconoce a nadie ni nada, es `nada`**: pared, suelo, techo o cielo; la cámara girando o
+  borrosa; una espalda, un brazo o el pelo que tapan el cuadro; a oscuras; una cara cortada (con los ojos y la boca
+  dentro, vale, y un primer plano exagerado a propósito también);
+  un sitio donde tendría que pasar algo y la gente sale tan pequeña (menos de 1/5 del alto) que no se ve qué hace. Estar de
+  espaldas no basta: un grupo que anda hacia un sitio o alguien que entra en una casa se entiende, y es `accion`.
+  Si pasa la criba, lo que más pese:
+  - `gracia`: pasa algo que haría reír a quien no estuvo allí (una caída, alguien que se cuela en el plano). Una risa es `reaccion`;
+  - `accion`: alguien hace algo y sin oírlo sabrías decir qué (golpea la bola, salta, cocina, anda hacia la mesa, posa);
+  - `reaccion`: una cara que se ríe, se sorprende o escucha a otro. Quieta, esperando a que corten, es `nada`;
+  - `habla`: lo que hay que ver es a quien habla. Vale con SU voz, nunca como recurso encima de otra;
+  - `dato`: una cosa concreta que se reconoce de un vistazo (un plato, un objeto, un animal, un cartel, una pantalla);
+  - `sitio`: el lugar ocupa más cuadro que la gente y se sabe cuál es (la fachada entera, la piscina, la habitación).
+  Si dudas entre dos, el que buscaría el montador; el otro, en `nota`. Si dentro de un tramo cambia lo que aporta, son dos tramos.
+  En `sujeto` y `que`, llama a las cosas por el nombre que usaría quien habla («casa», «piscina», «mesa»): con esas palabras se
+  comprueba si la voz nombra lo que se ve.
 - `dice`: de qué habla en ese tramo (una frase, en español), o "" si no habla.
 - `mirada` (solo si habla): `camara` (mira a ESTA cámara), `otra_camara` (habla «a cámara», con el tono de quien
   presenta, pero a otro objetivo del rodaje: se le ve de tres cuartos o de perfil y delante no hay nadie con quien
@@ -70,7 +87,7 @@ barrido de cámara. Todo en español de España.
 - `desplazamiento` (solo si alguien se mueve de un sitio a otro: anda, baja escaleras, entra, conduce): de dónde sale y
   a dónde llega, por lo que se ve ("de la piscina, por la portezuela, baja a la terraza de los recintos"). El montador lo
   usa para poner ese plano en el momento del vídeo en que ocurre ese trayecto, no en otro.
-- `mejores_recursos`: los mejores tramos para usar como plano de recurso, con inicio y final EXACTOS en los que el sujeto
+- `mejores_recursos`: los mejores tramos para usar como plano de recurso (nunca uno con `aporta: nada`), con inicio y final EXACTOS en los que el sujeto
   ya está en imagen y la cámara estable (comprueba inicio y final con fotogramas sueltos), y para qué frase o tema sirven.
 - `evitar`: tramos que por la transcripción parecen aprovechables pero no enseñan nada (paredes, barridos, desenfoques).
 - `momentos`: **todo lo que PASA y hace gracia o importa, aunque se vea movido o feo** (nota de recurso 0 da igual):

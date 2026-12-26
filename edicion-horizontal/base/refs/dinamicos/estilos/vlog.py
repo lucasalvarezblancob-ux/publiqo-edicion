@@ -55,5 +55,5 @@ SFX = {"golpe": None, "trk": None, "titulo": None}
 # SINVOZ: sin voz la música va a nivel de la voz de mediana (−7 a +10; por encima en Plex, alessio-vuelta y
 #       nil-sagrada). −8,5 la deja ≈ 5,5 dB por debajo: dentro de lo medido y 8,5 más alta que bajo la voz. Base: -13.
 MUSICA_NIVELES = {"BASE": -17.0, "SINVOZ": -8.5}
-# A cuántos dB de la voz tiene que quedar (no cambia nada: paso6 avisa si se aparta más de 2). 13,7 con las 11 en español (decisión 10).
+# A cuántos dB de la voz tiene que quedar (manda: paso6 corrige los niveles hasta quedar ahí, G017). 13,7 con las 11 en español (decisión 10).
 MUSICA_OBJETIVO = (-13, -15)

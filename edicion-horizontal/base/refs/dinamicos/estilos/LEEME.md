@@ -24,12 +24,12 @@ edición, nunca su marca, sus recursos ni sus reglas.
 
 | Estilo | Estado | Referencias candidatas (ya en `../`) |
 |---|---|---|
-| [vlog](vlog.md) | **analizado** (15 refs, 2026-11-24; con `vlog.py`; incluye § En viajes y la frontera con reto) | Alessio Pierucci ×3, Nil OGT ×4, Plex ×3, byCalitos, Luisito Comunica, Rubén Holgado ×3 |
+| [vlog](vlog.md) | **analizado** (15 refs, 2026-11-24, vueltas a medir el 2026-12-25; con `vlog.py`; incluye § En viajes y la frontera con reto) | Alessio Pierucci ×3, Nil OGT ×4, Plex ×3, byCalitos, Luisito Comunica, Rubén Holgado ×3 |
 | [viaje](viaje.md) | = vlog (§ En viajes) | — |
-| [reto](reto.md) | **analizado** (7 refs + 1 de contraste, 2026-11-24; con `reto.py`) | Plex ×2, Jesse James West ×2, MrBeast ×2, THE FEZZ; contraste: Lucas Álvarez (Survivor Race) |
+| [reto](reto.md) | **analizado** (7 refs + 1 de contraste, 2026-11-24, vueltas a medir el 2026-12-25; con `reto.py`) | Plex ×2, Jesse James West ×2, MrBeast ×2, THE FEZZ; contraste: Lucas Álvarez (Survivor Race) |
 | [entreno](entreno.md) | sin analizar | ninguna: hacen falta referencias |
-| [documental](../../estudio/estilos/documental.md) | **analizado** (13 refs, 2026-12-02; con `documental.py`). Es de **estudio**: vive en `refs/estudio/estilos/`, se carga igual (`ESTILO = "documental"`) | AntsCanada ×2, Dr. Plants, Casual Geographic ×4, Bizarre Beasts, Ze Frank, Moth Light, BeyondTheBlue, BBC Earth, Free Documentary |
-| [motion](../../estudio/estilos/motion.md) | **analizado y aprobado** (16 refs, 2026-12-08/09; con `motion.py`, `Motion.tsx` y `motion_plan.py`; primer vídeo aprobado por Lucas el 2026-12-09). Es de **estudio**: persona a cámara + motion graphics hechos desde cero. Tres preajustes (`camara`, `pantalla`, `explicador`). Se carga igual (`ESTILO = "motion"`) | Adrián Sáenz ×5, camposgym ×4, Aleix Treso ×2, Arnas St, Caffeinated Blogger, vidIQ, Yeray Artajo, Matt Penny |
+| [documental](../../estudio/estilos/documental.md) | **analizado** (13 refs, 2026-12-02 y 2026-12-24; con `documental.py`; sin usar aún en un vídeo). Es de **estudio**: vive en `refs/estudio/estilos/`, se carga igual (`ESTILO = "documental"`) | AntsCanada ×2, Dr. Plants, Casual Geographic ×4, Bizarre Beasts, Ze Frank, Moth Light, BeyondTheBlue, BBC Earth, Free Documentary |
+| [motion](../../estudio/estilos/motion.md) | **analizado y aprobado** (21 refs, 2026-12-08/24; con `motion.py`, `Motion.tsx` y `motion_plan.py`; primer vídeo aprobado por Lucas el 2026-12-09). Es de **estudio**: persona a cámara + motion graphics hechos desde cero. Tres preajustes (`camara`, `pantalla`, `explicador`). Se carga igual (`ESTILO = "motion"`) | Adrián Sáenz ×5, Nate Gentile ×5, camposgym ×4, Aleix Treso ×2, Arnas St, Caffeinated Blogger, vidIQ, Yeray Artajo, Matt Penny |
 
 Un estilo **sin analizar** todavía no cambia nada: si lo piden, se avisa en una línea («el estilo X aún no tiene
 reglas propias; lo edito con la base y, si quieres, analizo referencias») y se edita con `../CONTEXTO.md`.
@@ -41,7 +41,10 @@ Z_FUERTE, SFX, MUSICA_NIVELES…). Lo carga `herramientas/montaje/comun.py` solo
 
 `estándar de la skill < <skill>/…/estilos/<estilo>.py < refs/dinamicos/estilos/<estilo>.py (local) < personal/<creador>/ajustes.py < plan.py`
 
-Los diccionarios (SFX, MUSICA_NIVELES) se suman: el creador solo pisa las claves que pone. Un ESTILO que no existe
+Los diccionarios (SFX, MUSICA_NIVELES) se suman: el creador solo pisa las claves que pone. `MUSICA_OBJETIVO` es a
+cuántos dB de la voz se quiere la música, y manda: `paso6_musica.py` corrige los niveles hasta quedar ahí.
+`MUSICA_NIVELES` es el punto de partida y lo que separa un momento de otro. Si el creador pone su propio `BASE`, no se
+corrige, y el objetivo del estilo deja de valer: cuenta el suyo o, si no lo pone, de −14 a −17. Un ESTILO que no existe
 para el montaje con un aviso. Sin `<estilo>.py`, el estilo no cambia ningún número.
 
 ## Cómo se llena un estilo
