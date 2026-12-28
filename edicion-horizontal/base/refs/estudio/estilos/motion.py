@@ -55,10 +55,11 @@ MOTION_LETRA_MIN = 0.03
 ESCALAS = [1.0, 1.25, 1.0, 1.2, 1.0, 1.3, 1.0, 1.22]
 # Punch-in de frase fuerte: dentro del rango de los cortes de escala de CG (nunca un ×1,65 de vlog). Base: 1.65.
 Z_FUERTE = 1.3
-# Deriva lenta de cada plano del presentador, 1,2 %/s. Base: 0 (sin deriva). paso3_plan.py → CREEP.
+# Deriva lenta de cada plano del presentador, 0,6 %/s. Base: 0 (sin deriva). paso3_plan.py → CREEP.
 # 2026-12-24: medida a 1 f, NO es lo común: 13 de 21 refs tienen la cara quieta (CG ×4 incluidos) y las demás van casi siempre a
-# 0,1–1 %/s. El valor se queda porque Lucas aprobó reset-dopamina v2 con él; bajarlo a 0.005 (o a 0 en planos cortos) lo decide él.
-CREEP = 0.012
+# 0,1–1 %/s. 2026-12-28: a la mitad (Lucas dejó decidirlo). reset-dopamina v2, la que aprobó, iba a 0.012: ese valor en ajustes.py o en
+# plan.py lo devuelve.
+CREEP = 0.006
 # Un V que sigue al plano anterior (el aire que se deja tras una frase, mismo bruto y seguido) lo continúa: con deriva, el
 # corte a ×1,0 de ese resto se veía como un bote de 12–15 f (reset-dopamina, 2026-12-09). Base: False.
 V_CONTINUA = True

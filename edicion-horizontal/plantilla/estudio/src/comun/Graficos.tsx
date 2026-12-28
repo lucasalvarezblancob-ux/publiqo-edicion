@@ -131,6 +131,20 @@ export const Golpe: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur, 
   const esc = sube || fundido ? 1 : it.alto ? pop(f) : pop(f) * interpolate(f, [0, dur], [1, 1.22], { extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
   const dy = sube ? interpolate(f, [0, 8], [fs * 0.55, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }) : 0;
   const op = sube ? entra(f, 3) : fundido ? entra(f, 4) : 1;
+  // it.limpio (documental, GOLPES_LIMPIOS): cifra o término en blanco, pequeño y QUIETO, sin contorno; solo una sombra suave que lo despega de un
+  // fondo claro. Entra fundido en 6 f. En la prueba de documental el contorno negro y el contador hacían que pareciera un vlog. Medida: comun.caja_texto.
+  if (it.limpio) {
+    const p = Math.min(H * (it.alto ?? 0.06), (W * 0.8) / (largo * 0.62));
+    return (
+      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: it.x != null ? "flex-start" : "center", paddingBottom: H * (it.y ?? 0.1) }}>
+        <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: p, lineHeight: 1.2, color: it.color ?? "white", textAlign: "center", whiteSpace: "nowrap", opacity: entra(f, 6),
+          textShadow: `0 0 ${(p * 0.5).toFixed(1)}px rgba(0,0,0,.55), 0 ${(p * 0.03).toFixed(1)}px ${(p * 0.12).toFixed(1)}px rgba(0,0,0,.6)`,
+          transform: it.x != null ? "translateX(-50%)" : undefined, marginLeft: it.x != null ? W * it.x : undefined }}>
+          {lineas.map((l, i) => <div key={i}>{l}</div>)}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: it.x != null ? "flex-start" : "center", paddingBottom: H * (it.y ?? 0.1) }}>
       {/* it.x (centro, 0-1): el golpe GRANDE de DETRAS va al lado libre de la persona (Nil: el «24 %» al lado, solo la mano por delante) */}

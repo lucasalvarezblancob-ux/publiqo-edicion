@@ -462,7 +462,7 @@ def caja_texto(it, f=None):
     W, H = ANCHO, ALTO; t = it["t"]; cj = ajuste("CAJAS", {}).get(t)
     s = lambda k: str(it.get(k) or "")
     # (un golpe GRANDE, con "alto", no usa la caja fija del creador: su tamaño es otro; banco de pruebas 2026-11-24)
-    if cj and not (t == "golpe" and it.get("alto")): return [tuple(cj[it.get("lado", "der")] if isinstance(cj, dict) else cj)]
+    if cj and not (t == "golpe" and (it.get("alto") or it.get("limpio"))): return [tuple(cj[it.get("lado", "der")] if isinstance(cj, dict) else cj)]
     if t in ("titulo", "mapa", "cartela_dia") or (t == "maquina" and it.get("fondo") != "ninguno"): return [(0.0, 0.0, 1.0, 1.0)]
     if t == "panel": return [(0.0, 0.0, it["ancho"], 1.0) if it["lado"] == "izq" else (1 - it["ancho"], 0.0, 1.0, 1.0)]      # no es un gráfico (paso4): solo para que nada le caiga encima
     if t in ("oscurecer", "destello") or t.startswith("m_"): return []      # m_*: estilo motion, cada bloque se compone entero y se revisa con ver.py (motion.md § 8)
@@ -520,7 +520,9 @@ def caja_texto(it, f=None):
         y1 = H * 0.93; return [(x0 / W, (y1 - 0.23 * H * 0.9) / H, (x0 + numw + 0.03 * H + txt) / W, y1 / H)]
     if t == "golpe":
         ls = s("txt").split("|"); n = max(len(l) for l in ls)
-        if it.get("alto"):      # grande y quieto (Graficos.tsx Golpe): ancho MEDIDO con su letra, sin crecimiento
+        if it.get("limpio"):      # documental: blanco, pequeño y quieto, con la letra de los textos (Graficos.tsx Golpe)
+            fs = min(it.get("alto", 0.06) * H, 0.8 * W / (max(n, 2) * 0.62)); w, h = n * fs * 0.62, len(ls) * fs * 1.2
+        elif it.get("alto"):      # grande y quieto (Graficos.tsx Golpe): ancho MEDIDO con su letra, sin crecimiento
             fs = min(it["alto"] * H, 0.9 * W / (max(n, 2) * 0.98)); w, h = n * fs * 0.98, len(ls) * fs * 1.12     # +0,06 em de espaciado
             ar = [ancho_real(l.upper(), fs, espaciado=fs * 0.06) for l in ls]
             if all(a_ is not None for a_ in ar): w = max(ar) + 4 * 0.006 * H      # + el contorno por los dos lados

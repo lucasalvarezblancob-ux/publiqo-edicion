@@ -96,7 +96,7 @@ ABRE = []            # (ancla[, {"cx": 0.62, "cy": 0.4}]): el plano nace cerrado
 TRANQUILO = []       # [(ancla de inicio, ancla de fin)]: lo serio (una pérdida, una despedida, un discurso) va quieto: dentro, todo a x1,0 y sin golpes
 ENTRADAS = []        # (clip, "frase", n, escala): zoom-in animado rápido con frenada («mira», el nombre del animal, el remate). Pocos.
 DATOS = []           # (ancla de frase, "CIFRA", "qué es", duración mínima s): cifra junto a la cara, en el instante en que se dice
-GOLPES = []          # (ancla, duración s, "PALABRA|SEGUNDA LÍNEA"[, {"y": 0.62}]): palabra-golpe grande abajo (o más arriba, si abajo está lo que se enseña)
+GOLPES = []          # (ancla, duración s, "PALABRA|SEGUNDA LÍNEA"[, {"y": 0.62}]): palabra-golpe grande abajo (o más arriba, si abajo está lo que se enseña); {"limpio": True}: blanca, pequeña y quieta, sin contorno (en documental, de serie)
 NOTAS = []           # (ancla, retardo s, duración s, "*comentario del editor*"): PROPUESTAS, se validan con el creador
 
 # ---- Voz limpia (ruido de fondo): paso2_voz.py avisa con AVISO RUIDO y, con Adobe y el sí de quien edita, usa la voz que

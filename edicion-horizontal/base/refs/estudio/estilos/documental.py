@@ -19,6 +19,12 @@ ABRE_SECCION = 1.0
 # Bizarre Beasts: 2 punch-in ×1,25 en 15 min, en seco y los dos en la frase del giro (6:08,83 y 8:08,12). Base: 1.65.
 Z_FUERTE = 1.25
 
+# ---------- La cifra y el término (paso3_plan.py → GOLPES; Graficos.tsx → Golpe) ----------
+# True: lo que se pide en GOLPES sale blanco, al 6 % del alto, quieto y sin contorno negro, con una sombra suave (documental.md § 11: letra sans, sin caja,
+# 0,03–0,06 del alto). En la prueba A/B (2026-12-24) ni el contador amarillo ni la letra con contorno convencían: parecían un vlog. Decidido el 2026-12-28.
+# En uno suelto, {"limpio": False}. Base: False (grande, en el color de acento, con contorno y creciendo).
+GOLPES_LIMPIOS = True
+
 # ---------- Efectos de sonido (paso5_audio.py) ----------
 # Aquí solo van los efectos de MONTAJE, y se quedan en cero: ninguna de las 13 los pone en los cortes corrientes. La que
 # tiene alguno tiene uno, siempre el mismo y con un significado (el golpe de cada palabra grande en Dr. Plants, el reloj de

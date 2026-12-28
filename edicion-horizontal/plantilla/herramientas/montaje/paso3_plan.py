@@ -888,9 +888,10 @@ for i, e in enumerate(esp):
         x, y = ((xo + 0.11 + 0.98) / 2 if xo < 0.5 else (xo - 0.11 + 0.02) / 2), 0.46; mw = (0.98 - xo - 0.11 if xo < 0.5 else xo - 0.11 - 0.02) * 0.92
     else: print(f"AVISO: dato {'en un tramo tranquilo' if quieto(v) else 'sin cara'}, va abajo al centro:", e["grande"])
     items.append({"t": "dato", "f0": v["o"] + F(0.08), "f1": pl[-1]["o"] + pl[-1]["n"], "grande": e["grande"], "peq": e["peq"], "x": round(x, 3), "y": y, "mw": round(mw, 3)})
+_limpio = {"limpio": True} if ajuste("GOLPES_LIMPIOS", False) else {}      # documental: sin contorno, pequeño y quieto; {"limpio": False} en uno lo deja como siempre
 for a, d, txt, *op in GOLPES:      # (ancla, segundos, "TEXTO"[, {"y": 0.62}]): y = altura de la base si abajo tapa lo que se enseña
     f0 = L.ancla(a); al = next((p for p in _con_panel if p["f0"] <= f0 < p["f1"]), None)      # con un panel, centrado en lo que queda libre
-    items.append({"t": "golpe", "f0": f0, "f1": f0 + F(d), "txt": txt, **({"x": round((1 + (al["ancho"] if al["lado"] == "izq" else -al["ancho"])) / 2, 3)} if al else {}), **(op[0] if op else {})})
+    items.append({"t": "golpe", "f0": f0, "f1": f0 + F(d), "txt": txt, **_limpio, **({"x": round((1 + (al["ancho"] if al["lado"] == "izq" else -al["ancho"])) / 2, 3)} if al else {}), **(op[0] if op else {})})
 for a, ret, d, txt in NOTAS:
     f0 = L.ancla(a) + F(ret); items.append({"t": "nota", "f0": f0, "f1": f0 + F(d), "txt": txt})
 # ---- kit de intros (Intro.tsx): solo si el plan.py los pide ----
