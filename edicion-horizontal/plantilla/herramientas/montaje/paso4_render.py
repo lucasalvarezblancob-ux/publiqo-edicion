@@ -59,7 +59,11 @@ def capas(tope=0):
         if os.path.exists(o): continue
         if tope and time.time() - t > tope:
             n = sum(not os.path.exists(f"{OUT}/capas/c{x}.mov") for x, _ in V["rangos"]); print(f"capas: quedan {n} rangos; relanza para seguir"); sys.exit(3)
-        r = subprocess.run([NPX, "remotion", "render", f"build-{SLUG}", COMP, o + ".tmp.mov", "--config=remotion.capas.config.ts", f"--frames={a}-{b - 1}", *_gl(a, b), f"--concurrency={HILOS}"], cwd=ESTUDIO, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        for h in (HILOS, max(1, HILOS // 2)):      # un corte suelto del navegador (memoria, red local: ERR_NO_BUFFER_SPACE a los 23 min, 2026-12-28) no tira todo el vídeo: esa capa se repite una vez con la mitad
+            r = subprocess.run([NPX, "remotion", "render", f"build-{SLUG}", COMP, o + ".tmp.mov", "--config=remotion.capas.config.ts", f"--frames={a}-{b - 1}", *_gl(a, b), f"--concurrency={h}"], cwd=ESTUDIO, capture_output=True, text=True, encoding="utf-8", errors="replace")
+            if not r.returncode: break
+            print(f"capa {a}-{b}: falló con {h} hilos" + (f"; la repito con {max(1, HILOS // 2)}" if h == HILOS and HILOS > 1 else ""), flush=True)
+            if HILOS == 1: break
         if r.returncode: print(r.stdout[-1500:], r.stderr[-1500:]); sys.exit(1)
         os.replace(o + ".tmp.mov", o); print(f"capa {a}-{b} lista ({time.time() - t:.0f} s)", flush=True)
     print(f"capas: {time.time() - t:.0f} s")
