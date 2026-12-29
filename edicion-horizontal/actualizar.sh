@@ -51,6 +51,12 @@ while IFS= read -r f; do
   echo "${viejo:-$nuevo}  $f" >> "$NUEVO"
 done < <(archivos_plantilla)
 mv "$NUEVO" "$MAN"
+# Root.tsx lleva los vídeos de cada uno y no se pisa: solo se le añade la línea sin la que tsc se queja cuando aún no hay ninguno.
+ROOT="$DEST/estudio/src/Root.tsx"
+if [ -f "$ROOT" ] && ! grep -q '^void Composition;' "$ROOT" && grep -q '^import { Composition } from "remotion";' "$ROOT"; then
+  tmp="$(mktemp)"; awk '{print} /^import \{ Composition \} from "remotion";/ && !h {h=1; print "void Composition; // con ningún vídeo todavía, tsc paraba: «\047Composition\047 is declared but its value is never read»" (/\r$/ ? "\r" : "")}' "$ROOT" > "$tmp" &&
+    cat "$tmp" > "$ROOT"; rm -f "$tmp"
+fi
 if [ -n "$RAPIDO" ] && [ $((cambio_pkg + cambio_req)) -gt 0 ]; then
   echo "  La versión nueva cambia dependencias (npm/pip): lanza bash .claude/skills/$NOMBRE/actualizar.sh antes de renderizar."
 else
@@ -61,7 +67,7 @@ fi
 # las que falten, sin tocar lo demás. Sin esto se quedaba sin tocar, pero los componentes de serie sí se ponían al día e
 # importaban paquetes que no estaban: el estudio no compilaba (Windows de Lucas, vf1.2, 2026-12-09: three y
 # @remotion/three de la pieza 3d no se instalaron porque su package.json tenía maplibre-gl y topojson desde noviembre).
-if printf '%s\n' "${tocados[@]}" | grep -qx 'estudio/package.json' && command -v node >/dev/null 2>&1; then
+if printf '%s\n' ${tocados[@]+"${tocados[@]}"} | grep -qx 'estudio/package.json' && command -v node >/dev/null 2>&1; then
   faltan="$(node -e '
     const [t, l] = process.argv.slice(1).map((p) => JSON.parse(require("fs").readFileSync(p, "utf8")));
     const tiene = { ...(l.dependencies || {}), ...(l.devDependencies || {}) };

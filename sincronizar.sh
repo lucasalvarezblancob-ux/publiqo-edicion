@@ -25,7 +25,12 @@ marca="$REPO/.git/ultima-sincronizacion"
 ahora="$(date +%s)"; antes="$(cat "$marca" 2>/dev/null | limpia || true)"
 if [ "${1:-}" = --ya ] || [ $((ahora - ${antes:-0})) -ge 21600 ]; then
   echo "$ahora" > "$marca"
-  if git -C "$REPO" -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=15 fetch -q --tags origin main 2>/dev/null; then
+  # --force: una etiqueta que cambió en GitHub se pone al día. Sin él, la vf1.0 bajada entre el 2 y el 8-12-2026 hacía
+  # fallar la descarga entera, sin decirlo (Windows de Lucas, parado del 9 al 29). Si aun así fallan las etiquetas, la rama sola.
+  baja() { git -C "$REPO" -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=15 fetch -q "$@" origin main 2>&1; }
+  bien="$REPO/.git/ultima-descarga"; [ -e "$bien" ] || echo "$ahora" > "$bien"
+  if err="$(baja --force --tags)" || err="$(baja --no-tags)"; then
+    echo "$ahora" > "$bien"
     viejo="$(git -C "$REPO" rev-parse HEAD)"; nuevo="$(git -C "$REPO" rev-parse origin/main)"
     if [ "$viejo" != "$nuevo" ]; then
       if git -C "$REPO" merge-base --is-ancestor origin/main HEAD; then :          # vas por delante (autor sin publicar)
@@ -36,8 +41,12 @@ if [ "${1:-}" = --ya ] || [ $((ahora - ${antes:-0})) -ge 21600 ]; then
       elif git -C "$REPO" merge -q --ff-only origin/main; then
         v="$(git -C "$REPO" describe --tags --abbrev=0 2>/dev/null | limpia)"
         echo "Publiqo Edición: actualizadas solas a ${v:-la última versión} ($(git -C "$REPO" rev-list --count "$viejo..HEAD") cambios). Novedades: git -C \"$REPO\" log --oneline ${viejo:0:7}..HEAD"
+      else echo "Publiqo Edición: hay versión nueva, pero no se ha podido poner (git -C \"$REPO\" merge --ff-only origin/main dice por qué)."
       fi
     fi
+  else      # un rato sin red no se avisa; una semana sin poder descargar, sí
+    ult="$(limpia < "$bien")"; dias=$(((ahora - ${ult:-$ahora}) / 86400))
+    [ $dias -lt 7 ] || echo "Publiqo Edición: lleva $dias días sin poder descargar versiones nuevas. Dice: $(printf '%s\n' "$err" | limpia | grep -m1 -E 'fatal|error|rejected' || printf '%s' "$err" | head -1)"
   fi
 fi
 
