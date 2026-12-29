@@ -32,7 +32,7 @@ Lee plan.py del vídeo (todo opcional; lo que no esté, no se pone):
             Sin "lado", el contrario a la cara. "cara" elige una si hay varias. Si la cara no cabe entera en su hueco, no se pone y dice por qué
   REPETIR_OK [(clip, segundo)]: tramos del bruto que salen dos veces A PROPÓSITO (si no, paso3 se para: «REPETIDO»)
   REPETIR_CLIP_OK [(clip, "por qué")]: con UN_CLIP_UNA_VEZ (estilo documental), clips de recurso que salen más de una vez
-            porque no hay más (si no, paso3 se para: «MISMO CLIP»)
+            porque al volver significa otra cosa, o es otra escena de un bruto propio (si no, paso3 se para: «MISMO CLIP»)
   KIT DE INTROS (estudio/src/comun/Intro.tsx; base/intros.md → «Dos tipos de intro»):
   PARTIDAS  etiqueta partida «izq | der» (nombre, título, «lugar | hora»): [(ancla, segundos, "IZQ", "DER", {desfase, y, alto, color})]
   MAQUINA   lema a máquina, 1 letra/fotograma, sobre negro: [(ancla, "texto", {fijo: 25, cps: 1, fondo: "negro"|"ninguno"})]
@@ -812,7 +812,7 @@ if ajuste("UN_CLIP_UNA_VEZ", False):
     _mc = [f"MISMO CLIP: {c} sale {len(ap)} veces de recurso ({', '.join(_mm(a) for a, _ in ap)})" for c, ap in _veces.items() if len(ap) > 1 and c not in _okc]
     for r_ in _mc: print(r_)
     if _mc: parar("Hay clips de recurso que salen más de una vez: pon otro clip del mismo tema (trabajo/stock_candidatos.md) o, "
-                  "si de verdad no hay más, REPETIR_CLIP_OK = [(clip, 'por qué')] en plan.py (documental.md § 2)")
+                  "si al volver significa otra cosa (que falte material no vale), REPETIR_CLIP_OK = [(clip, 'por qué')] en plan.py (documental.md § 2)")
 # ---- el recurso entra al INICIO de la frase que lo nombra (estilo documental: AVISO_ENTRADA; Lucas, 2026-12-03) ----
 # Medido en las 13 refs (documental.md § 5): el plano de lo que se nombra entra ANTES de la palabra en los 13 (mediana
 # −0,14 a −1,9 s), casi nunca tarde (0–2 de cada 15–30), y con voz seguida el corte cae al inicio de la frase (62–80 % a ±0,3 s;

@@ -55,7 +55,7 @@ FALLOS = []          # [(ancla de inicio, ancla de fin)], p. ej. [(((A, "Uy", -1
 # ---- Apartes: el comentario del editor tras algo gracioso. En un fotograma se va el color, cae un golpe y calla la música; la voz no se toca.
 APARTES = []         # [(ancla, segundos[, {"look": "apagado", "snd": None}])]: 0,5-2,5 s, 2-3 por vídeo; "apagado" deja un 20 % de color; None, sin golpe
 REPETIR_OK = []      # [(clip, segundo)]: tramos de bruto que salen dos veces A PROPÓSITO
-REPETIR_CLIP_OK = []  # [(clip, "por qué")]: estilo documental, clips de recurso que salen 2+ veces porque no hay más
+REPETIR_CLIP_OK = []  # [(clip, "por qué")]: estilo documental, clips de recurso que salen 2+ veces porque al volver significan otra cosa (que falte material no vale)
 VACIOS_OK = {}       # {"m:ss": "por qué"} o {(clip, segundo): "por qué"}: planos sin nada que ver que se quedan A PROPÓSITO, siempre con motivo
                      # {("@tour", "@tour_fin"): "enseña la casa"}: de un ancla a otra, el sitio es el tema (planos_vacios.py)
 
