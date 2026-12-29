@@ -1,5 +1,10 @@
 # Segunda pasada de edición horizontal: informe para Lucas
 
+> **Al día a 2026-12-29.** El punto 4 está decidido (`para_redactar/decisiones_lucas.md`), el Mac ha repasado las reglas
+> (`REDACTADO.md`) y ya hay un vídeo entero exportado con lo nuevo: `reset-dopamina`, 3:02, en motion. Ningún vlog, reto,
+> dinámico ni documental se ha exportado entero, y la música sigue sin oírla nadie. Las fichas no van a `main`: están en la
+> rama `segunda-pasada`, en `edicion-horizontal/base/refs/_repaso/fichas/`. Lo de abajo es el informe del 26, tal cual.
+
 26 de diciembre de 2026. Unos 10 minutos de lectura. Los clips están en el ordenador; al final del punto 2 tienes cuáles mirar.
 
 ## 1. Lo más importante

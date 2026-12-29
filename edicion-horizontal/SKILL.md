@@ -240,7 +240,8 @@ monta la imagen desde los brutos; Remotion solo dibuja los gráficos, que van en
 6. **Render híbrido** — `paso4_render.py capas` (Remotion, solo los rangos con gráfico, ProRes con alfa) →
    `paso4_render.py tramos auto 2` (ffmpeg desde los brutos; NVENC si hay, si no x264) → audio: `paso5_audio.py` (voz +
    efectos, −14 LUFS) y, si hay música, `paso6_musica.py` (rellena solo los planos sin voz que quedaban sin música: `puente: …`; pone sola la música a la distancia de la voz que pide el estilo: `música ajustada a la voz: …`. Si aun así sale `AVISO: la música queda baja` o `alta`, es que hay un `BASE` a mano: se cambia por el que dice y se repite) → `paso4_render.py unir ../AAAA-MM-DD_<slug>.mp4`.
-   Es reanudable. Para retocar un vídeo ya entregado con una versión anterior de la skill, `paso3_plan.py --legado`
+   Es reanudable. Si una capa falla, `paso4_render.py` la repite sola una vez con la mitad de hilos y lo dice; si vuelve a
+   fallar, se para: se cierra lo que sobre y se relanza la misma orden, que sigue por donde iba. Para retocar un vídeo ya entregado con una versión anterior de la skill, `paso3_plan.py --legado`
    (las comprobaciones nuevas de solapes y repeticiones avisan sin parar; un texto fuera del cuadro sí para).
    Si cambias el plan, se rehacen solo los tramos y capas que cambian: `rehacer.py guardar` antes de `paso3_plan.py` y
    `rehacer.py borrar` después; luego `paso3_plan.py && render_todo.py` con una salida nueva (`&&`, nunca `;`). Tiempo orientativo: ×2,7 la duración en 4K.

@@ -101,7 +101,7 @@ He leído entero `git diff origin/main`, código y reglas, y he cruzado los dos 
 
 ## Un tropiezo mío
 
-Al dibujar los fotogramas, mi programa se descargó un navegador de Remotion (120 MB) en `C:\Users\Lucas\node_modules\.remotion`, fuera de donde me toca escribir.
+Al dibujar los fotogramas, mi programa se descargó un navegador de Remotion (120 MB) en la carpeta del usuario, fuera de donde me toca escribir.
 Lo paré, comprobé que en esa carpeta no había nada de antes y la borré. Repetí la prueba con el navegador que ya tenía `estudio/`.
 
 ## Dudas

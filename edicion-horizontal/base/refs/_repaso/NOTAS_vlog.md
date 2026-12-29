@@ -1,6 +1,6 @@
 # NOTAS de la segunda pasada — grupo vlog (15 vídeos, 6 canales)
 
-Síntesis del 2026-12-25 sobre las 15 fichas de `fichas/vlog/`. Las 15 están vistas enteras: ninguna pesa menos que otra.
+Síntesis del 2026-12-25 sobre las 15 fichas de `fichas/vlog/` (rama `segunda-pasada`). Las 15 están vistas enteras: ninguna pesa menos que otra.
 Corrige los números de `../dinamicos/estilos/vlog.md`, que salían del detector y de recuentos a ojo de 2–6 minutos; ahora hay recuento
 plano a plano. «Nuestro vídeo» es `casa-creadores` (el del banco). Claude no oye: música y efectos son pistas medidas.
 Lo que no pude comprobar está en § 13.

@@ -4,7 +4,7 @@
 compra, evento), viaje (llegar a un sitio, moverse, descubrirlo; también la visita a un sitio con quien lo enseña) y
 aventura sin marcador. **Viaje es este mismo estilo** con una sección propia: [En viajes](#en-viajes). No hay estilo «visita».
 **Estado**: analizado (15 referencias de 6 canales, 2026-11-24; vueltas a medir enteras el 2026-12-25:
-`../../_repaso/NOTAS_vlog.md` y `../../_repaso/fichas/vlog/`, que mandan sobre las fichas de la tabla); decisiones de Lucas en
+`../../_repaso/NOTAS_vlog.md`, que manda sobre las fichas de la tabla); decisiones de Lucas en
 «Decisiones».
 **En las fichas**: `video.estilo` es el archivo de estilo (`vlog`); `video.tipo`, el contenido (`viaje` 11, `dia_a_dia` 3,
 `aventura` 1).

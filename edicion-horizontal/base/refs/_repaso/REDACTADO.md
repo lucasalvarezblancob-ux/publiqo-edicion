@@ -60,5 +60,7 @@ Leído entero el borrador de Windows contra `main`. Lo de arriba se queda como e
 - `SKILL.md` § 0: motion, 21 refs.
 - **Corregido al pasarlo**: `REPETIR_OK` solo admite `(clip, segundo)`; con el motivo dentro, `paso3_plan.py` se rompe. El motivo va en un comentario al lado. Donde sí va dentro es en `REPETIR_CLIP_OK`.
 - El nombre de un amigo de Lucas, fuera de las notas y del comentario de `paso3_plan.py`: el repo es público.
+- `SKILL.md`, paso 6: el reintento de una capa que falla (`paso4_render.py`, 2026-12-28).
+- **`fichas/` fuera de esta rama** (9,2 MB): siguen en la rama `segunda-pasada`. Las tres citas que tenían las reglas apuntan ahora a `NOTAS_*.md`. Fuera también las rutas del ordenador de Lucas.
 
 Comprobado en el Mac: compilan todos los `.py`, `tsc` sin errores, y G013–G019 se deshacen y vuelven en una carpeta de prueba. No se ha montado ni exportado ningún vídeo aquí.

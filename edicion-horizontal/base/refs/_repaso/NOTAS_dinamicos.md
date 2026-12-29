@@ -1,6 +1,6 @@
 # NOTAS de la segunda pasada: grupo dinámicos (15 vídeos de 6 canales + 3 mapas)
 
-Síntesis del 2026-12-26 sobre las 18 fichas de `fichas/dinamicos/`. Las 18 están vistas enteras. Corrige los números de
+Síntesis del 2026-12-26 sobre las 18 fichas de `fichas/dinamicos/` (rama `segunda-pasada`). Las 18 están vistas enteras. Corrige los números de
 `../dinamicos/CONTEXTO.md`, que salían del detector y de muestreos. Los totales «de 15» no cuentan los tres mapas: son shorts
 verticales de 8 a 31 s, sin persona ni voz a cámara, y solo se usan en el § 11. Claude no oye: la música y los efectos son pistas medidas.
 

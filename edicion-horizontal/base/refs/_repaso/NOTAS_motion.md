@@ -1,6 +1,6 @@
 # NOTAS de la segunda pasada — grupo motion (21 vídeos, 9 canales)
 
-Síntesis del 2026-12-24 sobre las 21 fichas de `fichas/motion/`. Las 21 están vistas enteras: ninguna pesa menos que otra.
+Síntesis del 2026-12-24 sobre las 21 fichas de `fichas/motion/` (rama `segunda-pasada`). Las 21 están vistas enteras: ninguna pesa menos que otra.
 Lo de `../estudio/NOTAS_motion.md` (16 fichas viejas) sigue valiendo salvo donde aquí se corrige. «Nuestro vídeo» es
 `2026-12-09_reset-dopamina_v2` (3:02, aprobado por Lucas); lo que digo de él lo he comprobado yo fotograma a fotograma en
 los tramos que cito. Claude no oye: la música y los efectos son pistas medidas. Lo que no pude comprobar está en § 14.

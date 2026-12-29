@@ -1,6 +1,6 @@
 # NOTAS de la segunda pasada: grupo reto (7 vídeos de 4 canales + 1 de Lucas)
 
-Síntesis del 2026-12-25 sobre las 8 fichas de `fichas/reto/`. Las 8 están vistas enteras. Corrige los números de
+Síntesis del 2026-12-25 sobre las 8 fichas de `fichas/reto/` (rama `segunda-pasada`). Las 8 están vistas enteras. Corrige los números de
 `../dinamicos/estilos/reto.md`, que salían del detector y de recuentos a ojo de 3–5 minutos. Los totales «de 7» no cuentan
 lucas-survivor, que es de contraste. Claude no oye: la música y los efectos son pistas medidas.
 

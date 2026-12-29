@@ -1,8 +1,8 @@
 # CONTEXTO — vídeos dinámicos (vlog, viaje, reto, día de entreno) · YouTube 16:9
 
 Análisis del 2026-11-11 sobre 9 vídeos (4 h 40 min): 5 de **Rubén Holgado** y 4 de **Paul Cuffaro**. Vueltos a medir
-enteros, con Plex, Xokas, Grefg, Valero y los mapas, el 2026-12-26: `../_repaso/NOTAS_dinamicos.md` y
-`../_repaso/fichas/dinamicos/`, que mandan sobre las fichas de aquí. Solo edición; la calidad de imagen de las copias
+enteros, con Plex, Xokas, Grefg, Valero y los mapas, el 2026-12-26: `../_repaso/NOTAS_dinamicos.md`, que manda
+sobre las fichas de aquí. Solo edición; la calidad de imagen de las copias
 (720p/1080p) no cuenta. Fichas por vídeo: `<creador>/<video>.json`. Enlaces, títulos y fechas: `VIDEOS.tsv`. Método y
 herramientas: `_analisis/METODO.md`.
 
@@ -167,7 +167,7 @@ Visto fotograma a fotograma en el gancho de `2026-09-27_mejor-trabajo-del-mundo`
 falta algo de juego con zooms y cortes»; «para los textos y títulos guíate en Xokas y Plex un poco más»; «la animación
 del mapa no me gusta» (pasó 3 shorts de mapas); «Remotion hace buenos motion graphics, tenlo en cuenta». Fichas:
 `yosoyplex/` (días 1 y 4), `thegrefg/`, `elxokas/` (santuario de Frank, café de Colombia), `lucas-valero/`, `_mapas/`.
-Fichas nuevas de todos, y de los días 10 y 16 de Plex, en `../_repaso/fichas/dinamicos/`.
+Lo medido de nuevo en todos, y en los días 10 y 16 de Plex, en `../_repaso/NOTAS_dinamicos.md`.
 
 ### Cifras por referencia
 

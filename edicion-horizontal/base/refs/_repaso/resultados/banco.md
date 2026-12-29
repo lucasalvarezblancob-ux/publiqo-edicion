@@ -44,7 +44,7 @@ No se aplican uno a uno: son para cambios de la skill y aquí no hay ninguno. La
 - La música y los efectos de casa-creadores: solo está la voz.
 
 ## Fuera del banco
-`paso1` se bajó solo su modelo de alinear voz (1,18 GB, `C:\Users\Lucas\.cache\torch\hub\checkpoints\model.pt`), porque ya no estaba en el disco. No se ha visto ningún otro archivo nuevo en las carpetas de Lucas.
+`paso1` se bajó solo su modelo de alinear voz (1,18 GB, en la caché de torch del usuario), porque ya no estaba en el disco. No se ha visto ningún otro archivo nuevo en las carpetas de Lucas.
 
 ## Cómo se deshace
 Primero, quitar las tres uniones con `rmdir` (nunca `rm -rf`, que borraría lo de dentro): `herramientas\.venv`, `estudio\node_modules` y

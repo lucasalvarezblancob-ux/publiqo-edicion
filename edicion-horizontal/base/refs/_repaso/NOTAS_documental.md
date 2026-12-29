@@ -1,6 +1,6 @@
 # NOTAS de la segunda pasada — grupo documental (13 vídeos, 9 canales)
 
-Síntesis del 2026-12-24 sobre las 13 fichas de `fichas/documental/`. Las 13 están vistas enteras: ninguna pesa menos que otra.
+Síntesis del 2026-12-24 sobre las 13 fichas de `fichas/documental/` (rama `segunda-pasada`). Las 13 están vistas enteras: ninguna pesa menos que otra.
 Lo de `../estudio/NOTAS_documental.md` (13 fichas viejas de los mismos vídeos) sigue valiendo salvo donde aquí se corrige (§ 13). El estilo
 **nunca se ha usado en un vídeo de Lucas**: no hay «nuestro vídeo» con el que comparar, así que lo que hacemos hoy sale de leer el código.
 Claude no oye: la música y los efectos son pistas medidas. Lo que no pude comprobar está en § 15.
