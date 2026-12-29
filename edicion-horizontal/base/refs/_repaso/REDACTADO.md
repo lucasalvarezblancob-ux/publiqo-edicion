@@ -49,3 +49,16 @@ El Mac no había subido nada: `origin/segunda-pasada-mac` no existe y lo último
 - `documental.md`, Estado: dice que solo se ha probado en trozos de 72–81 s, no en un vídeo entero. En § 13, `VACIOS_OK`.
 - `LEEME.md` de estilos y `estudio/CONTEXTO.md`: motion, con sus 21 refs y Nate Gentile.
 - `vlog.py` y `reto.py`: solo el comentario de `MUSICA_OBJETIVO`, que decía «no cambia nada» y ya no es verdad.
+
+## Repasado y cerrado en el Mac (2026-12-29)
+
+Leído entero el borrador de Windows contra `main`. Lo de arriba se queda como estaba, con estos cambios:
+- `para_redactar/decisiones_lucas.md`, las diez: `CAMBIOS_GLOBALES.md` (G017: se queda, y cómo deshacerlo del todo en vlog y reto) · `vlog.md`, Decisión 5 · `reto.md`, Decisión 5 · `motion.md` §§ 2.5, 7 y 11
+  · `documental.md`, Estado, §§ 1, 2, 8 y 11 y «Por decidir» · `preferencias.md`: la frase que vuelve, si falta material suyo, y `AL EDITOR`. La 9 es la única con frase de Lucas; las demás dicen «decidido por Claude con permiso de Lucas».
+- `para_redactar/regresion.md`, los tres retoques: `vlog.md` (5 de 15; nombres de persona) y `CONTEXTO.md` (listas).
+- `vlog.md`, cartela de cambio de día: la frase del texto y la del sonido estaban mezcladas.
+- `SKILL.md` § 0: motion, 21 refs.
+- **Corregido al pasarlo**: `REPETIR_OK` solo admite `(clip, segundo)`; con el motivo dentro, `paso3_plan.py` se rompe. El motivo va en un comentario al lado. Donde sí va dentro es en `REPETIR_CLIP_OK`.
+- El nombre de un amigo de Lucas, fuera de las notas y del comentario de `paso3_plan.py`: el repo es público.
+
+Comprobado en el Mac: compilan todos los `.py`, `tsc` sin errores, y G013–G019 se deshacen y vuelven en una carpeta de prueba. No se ha montado ni exportado ningún vídeo aquí.

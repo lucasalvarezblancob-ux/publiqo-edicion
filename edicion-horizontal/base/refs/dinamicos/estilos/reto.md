@@ -438,7 +438,7 @@ Estudio de las dos recetas: `INTROS_corta_vs_explicativa.md` (no se repite aquí
    a ×1,0 en el corte. Nunca como fondo continuo sobre quien habla.
 4. **Destellos sin tope**: el destello blanco de 4–8 f es marca de paso (prueba nueva, revelación, gráfico que puntúa),
    no transición: no cuenta para el tope de 5 transiciones construidas.
-5. **Calibración de `MUSICA_NIVELES`**: medida el 2026-12-25 (dB bajo la voz ≈ −BASE − 3); falta que Lucas lo oiga. El
+5. **Calibración de `MUSICA_NIVELES`**: medida el 2026-12-25 (dB bajo la voz ≈ −BASE − 3), no escuchada: se dice al entregar. El
    objetivo del estilo es de 9 a 12 (`MUSICA_OBJETIVO` en `reto.py`): `paso6_musica.py` lo mide y lo corrige solo
    (G017). La **ganancia del impacto de sección** se comprueba en el banco de pruebas.
 

@@ -164,7 +164,7 @@ En `PROPUESTAS.md` están las 47 ideas sin aplicar, incluidas varias de estas. N
 
 **Ya está a la vista**
 - La copia de trabajo ya está en GitHub, que es público. Lleva notas y código, sin imágenes, vídeo ni audio.
-- En las notas aparece Oyer por su nombre. Si no quieres, se cambia.
+- En las notas aparecía un amigo por su nombre: quitado el 2026-12-29.
 
 **Dos fallos antiguos, encontrados y sin tocar**
 - Algunos planos salen adelantados un fotograma; en la casa, unos 129 de 457, según el cálculo. Con segunda cámara puede afectar a los labios. Arreglarlo movería la imagen de cualquier vídeo, así que merece su propia prueba.

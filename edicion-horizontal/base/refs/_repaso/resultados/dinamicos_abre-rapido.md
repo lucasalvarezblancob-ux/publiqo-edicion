@@ -4,7 +4,7 @@
 
 ## Para Lucas, en dos líneas
 Ahora un plano puede empezar pegado a una cara o a una cosa y abrirse en medio segundo hasta enseñar quién más está o dónde.
-Compara `antes_4_oyer.mp4` y `despues_4_oyer.mp4` (4 s): antes la cámara saltaba de su cara al plano general; ahora se abre y aparecen los tres que le miran.
+Compara `antes_4_*.mp4` y `despues_4_*.mp4` (4 s): antes la cámara saltaba de su cara al plano general; ahora se abre y aparecen los tres que le miran.
 
 ## Qué se ha cambiado y dónde
 En `plantilla/herramientas/montaje/`:
@@ -41,7 +41,7 @@ El texto de las reglas está en `para_redactar/dinamicos_abre-rapido.md` y susti
 
 | Sitio | De qué a qué | Cuánto gana |
 |---|---|---|
-| 16:15,8 | de la cara de Oyer, tras un golpe, a los tres que le miran | mucho: antes era un salto |
+| 16:15,8 | de la cara de un amigo, tras un golpe, a los tres que le miran | mucho: antes era un salto |
 | 14:46,3 | de la botella de cava a los dos que se la juegan | mucho: se entiende por qué compiten |
 | 10:36,0 | del que habla a toda la mesa con los móviles | algo: además disimula un corte entre dos planos casi iguales |
 | 6:47,4 | de la sandía a la merienda | algo: la cámara ya se movía y se nota menos |
@@ -90,7 +90,7 @@ Ninguno: cero en los dos vídeos del banco, que no usan `ABRE`. En las pruebas, 
 
 ## Dónde está
 En `Desktop\Horizontal\refs\repaso\banco\pruebas\abre-rapido\`:
-- **Antes y después**, con la voz: `antes_1_cava.mp4`, `antes_2_mesa.mp4`, `antes_3_sandia.mp4`, `antes_4_oyer.mp4` y sus `despues_…`.
+- **Antes y después**, con la voz: `antes_1_cava.mp4`, `antes_2_mesa.mp4`, `antes_3_sandia.mp4`, `antes_4_*.mp4` y sus `despues_…`.
 - **Fotogramas**: `h_1.jpg` a `h_4.jpg` (arriba antes, abajo después) y `seguidos_1.jpg` a `seguidos_4.jpg`.
 - **Referencias**: `referencias.jpg`, y en `refs\` la escala de cada una fotograma a fotograma.
 - **Medidas**: `medidas.txt`. **Para repetirlo**: `programas\`, `casos\` y `salida_despues.txt`.

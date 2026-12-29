@@ -4,7 +4,7 @@
 
 ## Para Lucas, en dos líneas
 La cámara ya puede saltar de golpe a la cara de quien escucha, se ríe o se queda callado, y volver, aunque en ese momento nadie diga nada. Antes solo podía con quien hablaba.
-Mira `antes_1_piscina.mp4` y `despues_1_piscina.mp4` (6,5 s, con su voz): Oyer se lo piensa en el borde mientras le gritan «¡dale, dale!», y ahora se le ve la cara.
+Mira `antes_1_piscina.mp4` y `despues_1_piscina.mp4` (6,5 s, con su voz): un amigo se lo piensa en el borde mientras le gritan «¡dale, dale!», y ahora se le ve la cara.
 
 ## Qué se ha cambiado y dónde
 En `plantilla/herramientas/montaje/`:
@@ -31,10 +31,10 @@ El texto de la regla está en `para_redactar/vlog_golpe-reaccion.md` y sustituye
 
 | | Minuto | Antes | Ahora |
 |---|---|---|---|
-| 1. Oyer en el borde (pieza `V`, varias caras) | 16:14,6 | 12,5 s seguidos sin un corte; él, pequeño | ×1,8 durante 1,2 s: se le ve pensárselo. **La mejor** |
+| 1. Un amigo en el borde (pieza `V`, varias caras) | 16:14,6 | 12,5 s seguidos sin un corte; él, pequeño | ×1,8 durante 1,2 s: se le ve pensárselo. **La mejor** |
 | 2. El entrenador se tapa la boca (pieza `V`, varias caras) | 3:48,7 | plano de los dos | ×1,65 durante 1,4 s. Mejora menos: Lucas queda cortado por el borde un momento |
 | 3. Lucas escucha en el agua (pieza `T`, una cara) | 6:14,7 | ×1,15 | ×1,65 durante 1,2 s; se le ve atender |
-| 4. Oyer escucha la pregunta (pieza `T`) | 13:35,2 | ×1,0 | ×1,515 durante 0,9 s; al final el pelo roza el borde de arriba |
+| 4. Un amigo escucha la pregunta (pieza `T`) | 13:35,2 | ×1,0 | ×1,515 durante 0,9 s; al final el pelo roza el borde de arriba |
 
 Medido en los vídeos acabados, fotograma a fotograma:
 

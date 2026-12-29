@@ -36,7 +36,7 @@ Empieza por oír la música nueva: está medida, pero nadie la ha escuchado.
 - **Las 10 decisiones.** Las cinco primeras de `PROPUESTAS.md`, más las que chocan con algo que dijo Lucas o necesitan su oído o su gusto: música, blanco y negro, documental, repetir una escena y la casa de creadores. Las demás siguen en `PROPUESTAS.md` y en los «Por decidir» de `para_redactar/`.
 - **Separar lo que sale solo de lo que coloca quien edita.** Lo primero cambia los próximos vídeos sin pedirlo; lo segundo, no.
 - **Decir que la música de vlog y reto necesita dos pasos para volver atrás.** Quitar G017 no basta: también cambió el volumen de partida (vlog, de −22 a −17; reto, de −19 a −13,5).
-- **Avisar de que la rama ya está en GitHub, que es público**, y de que las notas nombran a Oyer (tres archivos de `resultados/`). No lo he cambiado: son de otras unidades.
+- **Avisar de que la rama ya está en GitHub, que es público**, y de que las notas nombraban a un amigo de Lucas (quitado en el Mac el 2026-12-29).
 
 ## Cuatro filtros
 No aplican: no hay ninguna mejora nueva.

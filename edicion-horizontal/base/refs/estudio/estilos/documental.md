@@ -6,9 +6,9 @@ Capa opcional, **aislada de la base**: solo se aplica si `out/<slug>/proyecto.py
 edición muy, muy diferente a todo lo demás»). Los números del motor van en `documental.py` (al lado).
 
 **Qué es**: documental o divulgativo: una persona quieta a cámara y mucho plano de recurso (stock y archivo propio).
-**Estado**: analizado (13 refs, 2026-12-02 y 2026-12-24; con `documental.py`). Sin usar todavía en un vídeo de verdad (solo
-una prueba de 72–81 s en local, `../../_repaso/resultados/banco_documental.md`): lo que no funcione al montar el primero se
-corrige aquí.
+**Estado**: analizado (13 refs, 2026-12-02 y 2026-12-24; con `documental.py`). Entre las reglas de antes y estas, se quedan
+estas (2026-12-28, decidido por Claude con permiso de Lucas). Sin usar todavía en un vídeo de verdad: solo una prueba de
+72–81 s en local (`../../_repaso/resultados/banco_documental.md`). Lo que no funcione al montar el primero se corrige aquí.
 
 El creador está **quieto, sentado en un sitio, hablando a cámara**, y encima va **muchísimo plano de recurso**: su propio
 material de archivo y stock (Adobe Stock y Shutterstock si los tiene; si no, bancos gratis). Lucas: «de vez en cuando
@@ -32,8 +32,10 @@ Va en el orden en que se monta: historia → buscar → quién sale → orden de
 | Ratos sin voz | casi ninguno | 17–68 % del vídeo |
 | El plano corta con | la frase (62–80 % de los cortes) | lo que pasa dentro (8–26 % con la frase) |
 
-**La nuestra es la clase, con una a tres escenas dentro**: ratos de 6–14 s en que la voz calla y se ve pasar algo (Casual
-Geographic lo hace en 3 de 4 vídeos). Van como pieza `V(…)` del EDL, con su sonido (§ 8), donde más tensión hay.
+**La nuestra es la clase, con una a tres escenas dentro**: ratos en que la voz calla y se ve pasar algo (Casual Geographic lo
+hace en 3 de 4 vídeos, de 6 a 14 s). **Aquí, de 4 a 7 s y como mucho uno por bloque**, con algo que pase dentro; si no pasa
+nada, 2 s (2026-12-28, decidido por Claude con permiso de Lucas). Van como pieza `V(…)` del EDL, con su sonido (§ 8), donde
+más tensión hay.
 
 **La ficha del vídeo**, antes de buscar nada (`trabajo/ficha_documental.md`; Lucas, 2026-12-03: «que se entienda todo el
 contexto del vídeo para buscar los mejores vídeos y ponerlos en el momento concreto»). Se lee la transcripción montada ENTERA
@@ -69,7 +71,8 @@ le dice antes de montar, por si lo puede grabar.
    mira, **antes** del último regalo (una imagen, un dato), no después. La última frase, sola, sobre el plano más quieto; al
    acabar, la imagen aguanta **0,5–1 s** y se corta (7 refs, de 0,2 a 1,0 s). Si hay **otro clip del mismo sitio o del mismo
    sujeto con algo cambiado** (lleno → vacío, de día → de noche), ese: es lo que pide «a poder ser, que no se repitan» (§ 2).
-   Se busca o se graba desde el principio. Si no lo hay, el mismo clip vale, y va en `REPETIR_CLIP_OK` con el motivo «cierre».
+   Se busca o se graba desde el principio. Si no lo hay, el mismo clip vale solo
+   si al volver significa otra cosa, y va en `REPETIR_CLIP_OK` con el motivo «cierre».
 
 ## 2. Buscar el recurso
 
@@ -117,9 +120,11 @@ primero que encuentres; también míralos y analízalos para tener un contexto d
   o por qué no) y el elegido.
 
 **Cada clip, una sola vez en el vídeo** (Lucas, 2026-12-03: «a poder ser, que no se repitan vídeos de stock o planos durante el
-vídeo: es mejor que haya variedad»). Tampoco otro tramo del mismo clip: si un tema vuelve, **otro clip**. Solo se repite si de
-verdad no hay más, buscado en todas las fuentes y apuntado; entonces va en `REPETIR_CLIP_OK = [("clip", "por qué")]` en
-`plan.py`, con otro tramo y si se puede otro encuadre, y se dice al entregar. Lo comprueba `paso3_plan.py` (`UN_CLIP_UNA_VEZ`: se
+vídeo: es mejor que haya variedad»). Tampoco otro tramo del mismo clip: si un tema vuelve, **otro clip**. Que falte
+material no es motivo para repetir (`preferencias.md`, «Si falta material suyo»): se busca otro recurso y, si no aparece en
+ninguna fuente, se queda quien habla a cámara. Se repite solo si al volver significa otra cosa; entonces va en
+`REPETIR_CLIP_OK = [("clip", "por qué")]` en `plan.py`, y se dice al entregar. En un bruto propio lo que no se repite es la
+escena, no el archivo: otro sitio u otro momento del mismo clip vale, con el motivo «otra escena». Lo comprueba `paso3_plan.py` (`UN_CLIP_UNA_VEZ`: se
 para con `MISMO CLIP`), pero **solo en los `BROLL`**: si un clip de archivo va como pieza `V(…)`, se vigila a mano. El arranque
 puede repetir planos del cuerpo (sale de él), pero no repetirse a sí mismo. Quien presenta no cuenta: es el plano principal.
 
@@ -267,6 +272,8 @@ dentro del vídeo cambia con lo que hace la voz:
   - Al entregar se dice qué planos suenan y en qué minuto, para que se oigan.
 - **Si ese sonido es bueno, se queda solo**: ahí no se pone ventana de música, y con `vol` ≥ 0,5 el motor no lo cuenta como hueco
   (Lucas, en los vlogs: «huecos con el sonido del lugar»). Si es viento o ruido, música y el clip mudo.
+- **Voces de otra gente**: sí, si vienen en el material del creador y dicen algo que cuenta la historia. Nunca de un clip de
+  banco. Si se reconoce a alguien en primer plano, se avisa al entregar. (2026-12-28, decidido por Claude con permiso de Lucas.)
 - Un golpe de susto, como mucho, tras 2 s de silencio.
 
 ## 9. Música: más baja, y saber dónde se quita
@@ -294,6 +301,9 @@ dentro del vídeo cambia con lo que hace la voz:
 - 0–2,8 por minuto en las refs; aquí, **0,5–2**. Se rotulan **nombres** (especie, lugar, término técnico) una vez, abajo a la
   izquierda, a 0,03–0,06 del alto. El término que sostiene la explicación, más grande y centrado.
 - **La cifra solo se escribe si es el argumento o se compara con otra**; las dos, con el mismo formato y en el mismo sitio.
+  Va **blanca, pequeña (6 % del alto), quieta y sin contorno negro**, solo con una sombra suave: ni contador ni color de acento.
+  Se pide en `GOLPES`, que aquí ya sale así (`GOLPES_LIMPIOS`; en uno suelto, `{"limpio": False}`). Por qué: con contorno y
+  contador parecía un vlog. (2026-12-28, decidido por Claude con permiso de Lucas.)
 - **Sin subtítulos palabra a palabra** (0 de 13), salvo que el creador los tenga en su `preferencias.md`. Tampoco texto detrás de
   la persona (0 de 13) ni contador «1/7».
 - Entran en su palabra o hasta 1 s después, y se quedan 3–4,4 s; pueden cruzar el corte si el plano siguiente enseña lo mismo.
@@ -340,7 +350,7 @@ faltaban 30–140 cortes por vídeo. Recontar con umbral 3–5 y comprobar miran
 
 ## Por decidir con el primer creador que lo use
 
-1. Modelo A o B (§ 3).
+1. Quien presenta, a pantalla completa o recortado (modelos A y B de § 3).
 2. Ritmo medio, rápido o lento (§ 6).
 3. Si la música va tan baja (−13 dB) o como en sus vlogs.
 4. Si tiene cuenta de Adobe Stock o Shutterstock y qué cubre (§ 2; lo dice `personal/bancos.md`).

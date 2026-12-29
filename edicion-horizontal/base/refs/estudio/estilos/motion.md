@@ -68,8 +68,9 @@ escala y con menos desenfoque de lo apuntado. Si un número de aquí y el de una
      en segundos, si hay que retrasarlo a propósito).
 5. **Se mueve con el verbo y luego se para 1–3 s**, para que se lea; quieto del todo no: las capturas derivan ≈0,45 %/s
    (`deriva`), y la cámara virtual se acerca a la zona que se nombra en **28 f ease-in-out cúbico** (×1 → ×1,79 en el
-   ejemplo; `zooms` de la captura). Al presentador se le acerca un 1,2 %/s (`CREEP`, aprobado en `reset-dopamina` v2; en
-   las refs, 13 de 21 van quietas y el resto casi siempre a 0,1–1 %/s: § 11) y vuelve en cada corte. El aire que se deja
+   ejemplo; `zooms` de la captura). Al presentador se le acerca un 0,6 %/s (`CREEP`; en las refs, 13 de 21 van
+   quietas y el resto casi siempre a 0,1–1 %/s) y vuelve en cada corte. Hasta el 2026-12-28 era el doble, como en
+   `reset-dopamina` v2: `CREEP = 0.012` en `ajustes.py` o `plan.py` lo devuelve. El aire que se deja
    tras una frase (`V` pegado a su plano) **continúa ese plano**, sin corte a ×1 (`V_CONTINUA` en `motion.py`; si no, un
    bote de 12–15 f).
 6. **Un acento sobre neutro.** La palabra clave en el acento (el de la marca del creador) y lo demás en blanco, negro o
@@ -243,7 +244,10 @@ aprobado, 16,6) y `paso6_musica.py` lo ajusta solo. Por preajuste, con `VENTANAS
   (ARN) o sin música (CB) si el creador lo prefiere. Lo de antes de la marca `cuerpo` no entra en esa medida: ahí no
   hace falta tocar el objetivo.
 
-En los tres, como en la base, la música **se calla 2–20 s en la idea difícil** y vuelve en la palabra que la resuelve (12 de 21 refs).
+- 2026-12-28 — **En los tres, la música se calla una vez por vídeo, 2–6 s, en la frase más difícil o más importante**, aunque
+  haya un gráfico, y vuelve en la palabra que la resuelve (12 de 21 refs; allí, de 2 a 20 s). No en un dato cualquiera. Se
+  pide con `HUECOS_MUSICA = [(ancla de esa palabra, segundos)]`: calla los segundos de antes y vuelve en el corte siguiente; para
+  que vuelva clavada en la palabra, se parte la ventana en `VENTANAS`. (Decidido por Claude con permiso de Lucas.)
 
 ## 8. Método: el guion gráfico
 
@@ -313,5 +317,5 @@ transcripción del montaje, con qué pieza le toca (o «presentador»).
 - **Licencias de sonido**: 9 de los sonidos de serie no tienen una licencia clara. Hay sustitutos CC0 en Openverse y
   `earshot` como verificador (`../_herramientas/repos_sonido.md`). Se cambian solo con el OK de Lucas.
 - Cuánto aguanta el presentador solo en el cuerpo, en el preajuste `camara`, con los brutos de cada creador.
-- **De la segunda pasada** (cara quieta o con deriva, rojo para lo malo, menos tarjetas de capítulo, cara limpia al
+- **De la segunda pasada** (rojo para lo malo, menos tarjetas de capítulo, cara limpia al
   opinar, cierre): `../../_repaso/para_redactar/sintesis_motion.md`, parte C.

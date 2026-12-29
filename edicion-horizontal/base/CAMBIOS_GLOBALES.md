@@ -175,8 +175,11 @@ imagen. La nuestra (`CARTELAS_DIA`) salía al 2,2 %. Un `{"alto": 0.03}` puesto 
 ## G017 — La música se pone sola a la distancia de la voz que pide el estilo (2026-12-26)
 Lucas pide una distancia («~10 dB bajo la voz» en retos, 14–17 en general) y un número fijo solo la da con una voz: con el
 nivel de serie quedaba a 13 dB con una y a 21 con otra. `paso6_musica.py` mide la música bajo lo que se cuenta y, si cae
-fuera de `MUSICA_OBJETIVO`, corrige los niveles. Un `BASE` puesto a mano manda: ahí solo avisa. Medido, no escuchado.
-Deshacer: `MUSICA_AJUSTA = False`.
+fuera de `MUSICA_OBJETIVO`, corrige los niveles. Un `BASE` puesto a mano manda: ahí solo avisa. Se queda
+(decidido por Claude con permiso de Lucas, 2026-12-28). Está medido, no escuchado: se dice al entregar el primer vídeo de
+cada estilo, para que se oiga. Deshacer: `MUSICA_AJUSTA = False`; en vlog y reto, para volver del todo, además
+`NIVELES = {"BASE": -22.0}` (vlog) o `{"BASE": -19.0, "SINVOZ": -10.0, "SECCION": -6.0}` (reto) en el `plan.py` de ese vídeo,
+no en `ajustes.py`: ahí valdría para todos los estilos.
 ```json
 {"id": "G017", "fecha": "2026-12-26", "tipo": "ajuste", "nombre": "MUSICA_AJUSTA", "antes": false, "ahora": true,
  "regla_antes": "La música iba a unos dB fijos (MUSICA_NIVELES), los mismos para todas las voces; a cuántos dB de la voz quedaba dependía de lo fuerte que hablase cada uno."}

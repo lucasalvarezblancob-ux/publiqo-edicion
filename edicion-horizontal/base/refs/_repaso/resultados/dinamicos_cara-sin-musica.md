@@ -47,7 +47,7 @@ El texto de la regla está en `para_redactar/dinamicos_cara-sin-musica.md` y sus
 |---|---|---|---|
 | 2. Lucas mira el corcho | 15:06,53 · 1,30 s | −24 → −40 dB (16 menos) | **La buena**: silencio entre «el momento de la verdad» y «cuidado, no me revientes» |
 | 1. «¿Tenéis hambre, chicas?» | 12:22,67 · 1,10 s | −17,9 → −19,3; en medio, hasta 12 menos | Se nota: la de las gafas aprieta los labios y no contesta |
-| 3. Oyer en el borde | 16:14,63 · 1,20 s | 0,2 dB menos | **No se nota**: todos gritan. El programa ahora lo avisa |
+| 3. Un amigo en el borde | 16:14,63 · 1,20 s | 0,2 dB menos | **No se nota**: todos gritan. El programa ahora lo avisa |
 
 - La música vale exactamente cero en todos los fotogramas de la cara y vuelve en el primero de después. En los bordes no hay chasquido: el salto entre muestras es menor que el de la propia canción.
 - Fuera de las caras, la música es idéntica muestra a muestra.

@@ -233,6 +233,10 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   - **imagen**: un «mejor recurso» sin usar, un animal haciendo algo, una acción que abre o cierra una escena.
   No es recuperable: retomas y la misma idea dicha otra vez, arranques, instrucciones al cámara o al editor, y lo que
   se dice sin que se vea nada que lo sostenga.
+  - 2026-12-28 — **Si alguien le habla al editor** («editor, pon una foto aquí»), se sigue cortando, pero no en silencio:
+    `descartes.py` lo marca `AL EDITOR` y, si se puede cumplir o contestar en pantalla, se le propone al creador con su
+    minuto. Lo decide él. Por qué: en 5 refs de 3 canales, contestar a esa frase es el chiste. (Decidido por Claude con
+    permiso de Lucas.)
 - 2026-11-14 — **Lo que le da TOQUE al vídeo se queda, desde el primer EDL.** El toque es la personalidad del creador:
   el humor y las salidas, lo que le dice al perro, al animal o a quien graba, las reacciones (un «¡guau!», un susto,
   un «pobrecilla»), las anécdotas, las explicaciones y los porqués, lo que siente por lo que hace (le sabe mal
@@ -431,6 +435,18 @@ Formato: `- AAAA-MM-DD — regla. Por qué. (vídeo)`. Si una regla nueva contra
   no repetirse a sí mismo. **Otro segundo del mismo clip que se vea igual también es repetirlo**: `planos_vacios.py` lo
   dice como `SE PARECE` si sale dos veces en el cuerpo, dos en el tráiler o tres en total. Al quitar un recurso,
   `planos_vacios.py` otra vez: lo que tapaba puede ser una pared. (vídeo: alimentacion)
+  - 2026-12-28 — **Excepción: la frase del principio que vuelve cuando se cumple.** Como mucho dos por vídeo, y solo si al
+    volver significa otra cosa (la promesa que se cumple, el «esto es fácil» de antes de caerse). 0,7–2,3 s y siempre más
+    cerca o en gris, para que se note que es un recuerdo y no un fallo. Va en `REPETIR_OK` como `(clip, segundo)`, con el
+    motivo en un comentario al lado; si `frases.py` la marca `REPITE`, también en `OK_REPITE`. (Decidido por Claude con
+    permiso de Lucas.)
+- 2026-12-28 — **Si falta material suyo, se usan recursos; las escenas no se repiten.** Por este orden: otra imagen de sus
+  brutos que no haya salido, su archivo (`personal/<creador>/recursos/`), los bancos en los que tenga la sesión iniciada y
+  los gratis (`base/recursos.md` § 5 bis). Lo de banco enseña lo que se nombra y no se hace pasar por algo que le ocurrió a
+  él. Una escena se repite **solo si vale la pena esa en concreto**, porque al volver significa otra cosa (el cierre en
+  círculo, la promesa que se cumple), nunca por falta de material; se apunta como la excepción de arriba y se dice al
+  entregar. Lo que no se repite es la escena, no el archivo: un bruto largo con tres sitios distintos da para tres planos.
+  Por qué: Lucas, «usa recursos, no repitas escenas, a no ser que realmente valga la pena repetir esa escena en concreto».
 - 2026-11-17 — **El corte de escala de un recurso largo va hacia el SUJETO, no al centro.** Un recurso de más de 3,2 s se
   parte en ×1,0 → ×1,25; si el sujeto no está en el centro (la tortuga abajo, en las manos), el ×1,25 lo saca de cuadro o
   lo deja donde caen los rótulos. En `BROLL`, `(None, cx, cy)` lleva el ×1,25 hacia ese punto. Por qué: Lucas, «el zoom a

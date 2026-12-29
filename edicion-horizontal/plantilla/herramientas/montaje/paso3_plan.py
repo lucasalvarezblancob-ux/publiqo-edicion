@@ -913,7 +913,7 @@ def _cara_en(fr):
         c = _CARAS.en(v["clip"], v["in"] + int((fr - v["o"]) * v.get("speed", 1)), 5)
         return (v["cx"] * v["z1"] - cxr) / AW, (v["cy"] * v["z1"] - cyr) / AH, ((c["w"] if c else AW * 0.08) * v["z1"]) / AW
     # plano sin cara asignada (planos V de acción, sin zoom a una cara): se mira la cara detectada en ese trozo del bruto
-    # (Windows, banco D360: la X caía al centro aunque caras_<clip>.json tenía la cara de Oyer en ese segundo)
+    # (Windows, banco D360: la X caía al centro aunque caras_<clip>.json tenía la cara en ese segundo)
     c = _CARAS.en(v["clip"], v["in"] + int((fr - v["o"]) * v.get("speed", 1)), 5)
     if not c: return None
     x, y = (c["cx"] * v["z1"] - cxr) / AW, (c["cy"] * v["z1"] - cyr) / AH

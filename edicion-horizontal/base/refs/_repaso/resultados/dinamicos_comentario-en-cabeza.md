@@ -100,7 +100,7 @@ El estudio pasa la comprobación de tipos sin errores.
 
 ## Dónde está
 En `Desktop\Horizontal\refs\repaso\banco\pruebas\comentario-en-cabeza\`:
-- **Antes y después**, con la voz: `antes_1_chicas.mp4`, `antes_2_oyer.mp4`, `antes_3_corcho.mp4` y sus `despues_…`.
+- **Antes y después**, con la voz: `antes_1_chicas.mp4`, `antes_2_*.mp4`, `antes_3_corcho.mp4` y sus `despues_…`.
 - **Fotogramas**: `h_1.jpg`, `h_2.jpg` y `h_3.jpg` (arriba antes, abajo después), `seguidos_1.jpg`, `seguidos_2.jpg` y `hoja_seguimiento_1.jpg` a `_4.jpg`.
 - **Medidas**: `medidas.txt` y `redondeo_fuente.txt`. **Para repetirlo**: `programas\`, `casos\`, `salida_antes.txt` y `salida_despues.txt`.
 - `refs\`: tiras de las referencias; se quedan solo ahí.

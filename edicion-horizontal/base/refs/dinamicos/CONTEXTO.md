@@ -198,8 +198,8 @@ Fichas nuevas de todos, y de los días 10 y 16 de Plex, en `../_repaso/fichas/di
    a ×1,0 en 0,4–1,2 s, saliendo y frenando suave (6 refs, 6 canales). Zoom al detalle del animal x1,6–x2,6+ en 0,4–0,75
    s, aguantar 2–5 s (Xokas).
 5. **Nada de zoom lento sostenido** (0 de 15 a cámara). El plano de recurso va fijo; si dura más de ~3 s, corte de
-   escala a la mitad (x1,0 → x1,25). Entra algo antes de su palabra (`RECURSO_ANTES`, G018); en una lista, clavado; si
-   es un chiste, después de la última sílaba (`{"adelanto": 0}`).
+   escala a la mitad (x1,0 → x1,25). Entra algo antes de su palabra (`RECURSO_ANTES`, G018); en una lista solo se adelanta
+   el primer plano y los demás van clavados a su palabra; si es un chiste, después de la última sílaba (`{"adelanto": 0}`).
 6. **Ráfagas:** 3–5 planos de 0,5–0,8 s para el gancho, enumeraciones y remates (Plex 1,1–1,3/min; Lucas Valero abre con
    15 planos de 0,42–0,82 s). En el resto, sin abusar.
 7. **Insertos-chiste** de 0,5–1,5 s (Plex) y **aparte en blanco y negro** de 0,5–2,5 s, 2–3 por vídeo como mucho (Xokas,

@@ -241,7 +241,7 @@ Intro → premisa o promesa → bloques (paradas, zonas, momentos del día) con 
    nil-tomorrowland; alessio-vuelta antes de 7:36.35; luisito, 3 min, 23:11–26:21) y con una frase de giro en dos tiempos
    («estamos bien. O eso pensaba yo», rh-hotel 28:08–28:11). En el pico, la música entra de golpe por encima de la voz
    (rh-avispas +1,5 dB, 13:23, y baja 15 en cuanto habla la voz en off; rh-hotel +2,7 dB, 28:46; plex-gane +3,9 dB, 14:17) o
-   no entra (luisito): Decisión 9. **El pico se sostiene**: plano largo y menos cortes (7 de 15, ver §2.5); plex-gane, ni un
+   no entra (luisito): Decisión 9. **El pico se sostiene**: plano largo y menos cortes (5 de 15, ver §2.5); plex-gane, ni un
    golpe sobre él en 5:58, 14:48.52–20:46.55.
 7. **Desenlace: la promesa vuelve con el mismo gráfico** (6 de 15): rh-avispas precios verdes en 0:09.41 → los mismos precios
    y «total: 2.750€» en 22:51.0; nil-tomorrowland Garrix de la cabecera → foto final (16:43.4); alessio-capri maletas al llegar
@@ -391,8 +391,8 @@ Intro → premisa o promesa → bloques (paradas, zonas, momentos del día) con 
 - **Nombres de persona**: etiqueta pequeña (≈ 4 % de letra) sobre la cabeza, sin flecha ni caja, que la sigue 1–3 s y se va
   con el corte, solo en la primera aparición (RH ×3, plex-viaje): `TRK` con `{"cabeza": True}`. Solo nombres que se dicen en
   el vídeo o que da el creador. Si la cabeza toca el borde de arriba, el nombre va al lado; si tampoco cabe, o puede parecer
-  el de otra persona, no se pone y `paso3_plan.py` lo dice. No cambia ningún corte ni zoom; píldora con el usuario pegada al
-  pecho (nil-sagrada); retrato + nombre que se escribe en 13–35 f para personajes históricos (nil-sagrada 0:27.03).
+  el de otra persona, no se pone y `paso3_plan.py` lo dice. No cambia ningún corte ni zoom. Otras formas vistas, sin pieza hecha:
+  píldora con el usuario pegada al pecho (nil-sagrada); retrato + nombre que se escribe en 13–35 f para personajes históricos (nil-sagrada 0:27.03).
 
 ## Intro
 
@@ -517,10 +517,10 @@ Lo que se añade cuando el vlog es un viaje o la visita a un sitio (11 de 15). T
 - **Hora del día como rótulo** (alessio ×3): «Walk | 10 am», «Lunch da Adolfo | 2:50 pm» (alessio-capri); 8–12 horas por vídeo
   en el de 24 h. Es elipsis y estructura a la vez.
 - **Salto de día con cartela** (5 de 15):
-  - Cartela de 53–55 f: 7 f de blanco → 39 f de negro con el texto al 4 % (`CARTELA_DIA_ALTO`) → 3 f de blanco. Corta, de 1 a
-    4 palabras: solo está a la vista 1,4 s. Desde 40 letras el programa la encoge para que quepa en una línea; mejor
-    acortarla; obturador o riser de 0,5–0,7 s; el audio siguiente entra 12–17 f antes (alessio-vuelta «Day after»,
-    alessio-capri «Next day» 5:45.4, 15:26.80, 21:21.90).
+  - Cartela de 53–55 f: 7 f de blanco → 39 f de negro con el texto al 4 % (`CARTELA_DIA_ALTO`) → 3 f de blanco. Obturador o
+    riser de 0,5–0,7 s; el audio siguiente entra 12–17 f antes (alessio-vuelta «Day after», alessio-capri «Next day»
+    5:45.4, 15:26.80, 21:21.90). El texto, de 1 a 4 palabras: solo está a la vista 1,4 s. Desde 40 letras el programa la
+    encoge para que quepa en una línea; mejor acortarla.
   - «DÍA N · DÍA DE LA SEMANA (comentario irónico en amarillo)», 2,2–6,4 s, sobre un paisaje con zoom lento lineal de 2,2–3,3
     %/s (rh-titanic, 6 en 33 min; «DÍA 1 · SÁBADO» 3:12.76). Es la regla de la base.
   - **«DÍA N» con empujón**: zoom acelerado ×1,9 en ≈ 1,6 s que acaba en el rótulo, golpe de sonido sobre silencio y la voz en
@@ -595,7 +595,8 @@ Lo que se añade cuando el vlog es un viaje o la visita a un sitio (11 de 15). T
 4. **Texto quieto**: en este estilo el texto entra en el fotograma de su palabra (±3 f), sin rebote, y se queda quieto
    hasta el corte (sin crecimiento). Sin estilo, la base sigue como estaba.
 5. **Escalas suaves medidas** (`vlog.py`) + **golpes fuertes** (`Z_FUERTE`) en los momentos clave: el dinamismo sale de
-   los cortes (~22/min) y de los golpes, no de escalas mayores.
+   los cortes (~22/min) y de los golpes, no de escalas mayores. Las refs saltan casi siempre a la misma escala, pero manda
+   el juego de zooms y cortes que pidió Lucas; quien quiera probarlo en un vídeo, `ESCALAS = [1.0]` en su `plan.py`.
 
 Decididas en el Mac con el criterio de las referencias (se pueden cambiar si Lucas lo pide):
 6. Rótulos de información (sitio/hora, tarjeta de datos, barra de viaje) **pueden cruzar cortes**; los de énfasis
