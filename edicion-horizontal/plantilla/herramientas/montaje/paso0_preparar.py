@@ -19,6 +19,7 @@ import json, os, shutil, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from comun import ALTO, ANALISIS, ANCHO, AQUI, BRUTOS, FPS, IDIOMA, PY, TRABAJO, TRANSCRIPCIONES, _cl, bruto, clips, revelado
 from vigilar_render import memoria
+import giro
 
 H = os.path.dirname(AQUI)   # herramientas/
 HOJAS = f"{ANALISIS}/visual/hojas"
@@ -28,7 +29,7 @@ if not lista: raise SystemExit(f"No hay brutos en {BRUTOS}")
 t0 = time.time()
 
 # 1. Ficha técnica (rápida): en orden, para que la tabla salga entera y ordenada
-durs = {}; LOGS = []
+durs = {}; LOGS = []; GIROS = giro.revisar(lista)      # DJI: el giro de los metadatos que no es de verdad se quita antes de mirar nada
 print(f"{'clip':14} {'tamaño':>11} {'fps':>6} {'dur':>8}  notas")
 for c in lista:
     f = bruto(c)
@@ -36,7 +37,7 @@ for c in lista:
     st = s["streams"][0]; a, b = st["r_frame_rate"].split("/"); fps = float(a) / float(b); dur = float(s["format"]["duration"]); durs[c] = dur
     rot = next((abs(int(float(x["rotation"]))) for x in st.get("side_data_list", []) if "rotation" in x), 0)
     w, h = (st["height"], st["width"]) if rot in (90, 270) else (st["width"], st["height"])
-    notas = []
+    notas = [GIROS[c]] if c in GIROS else []
     if st.get("color_transfer") in ("arib-std-b67", "smpte2084"): notas.append("HDR: no hace falta proxy del bruto entero; tras paso3_plan.py, sdr.py convierte a SDR solo los trozos que se usan (comprueba el color de alguno con comparar_color.sh)")
     rv = revelado(c)                                  # G009: ¿grabado en LOG? → se revela con su LUT (sin él sale gris)
     if rv["tipo"] == "log":

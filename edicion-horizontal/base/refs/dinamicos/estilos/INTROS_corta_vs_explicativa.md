@@ -75,7 +75,7 @@
 | Silueta del trazado | PNG/SVG estático al lado del selfie, 92 % del alto | F1 f893–929 (0:29.80) |
 | Inserto ajeno | videojuego, documental, fotos de archivo a pantalla completa | F1 f930–965 · Restaurante f679–878 · Sagrada f727–788 |
 | Timelapse / morph | fotos históricas fundidas, B/N→color, zoom-out ×1,00→×0,54 ease-out en 76 f | Sagrada f36–111 (0:01.20) |
-| Foto → tarjeta | foto 12–31 f a pantalla completa en su palabra y encoge a tarjeta con marco y pie sobre un fondo negro texturado único; clic de obturador | Sagrada f1579–1647 (0:52.63) |
+| Foto → tarjeta | foto 12–31 f a pantalla completa en su palabra y corte a tarjeta con marco y pie, que se enfoca en 5–6 f, sobre un fondo negro texturado único; clic de obturador | Sagrada f1579–1647 (0:52.63) |
 | Retrato + nombre que se escribe | retrato con bordes difuminados que crece ×1,00→×1,21 en 12 f; nombre escrito en 13 f | Bocabella (Sagrada f811–874, 0:27.03) |
 | Placas que se sustituyen | placas con retrato; Villar se deshace en píxeles (16 f) y entra Gaudí (17 f) en su palabra | Sagrada f1833–1976 (1:01.10) |
 | Ilustración por capas | pintura en 3 capas, una figura por nombre (5–6 f de fundido) con toque suave cada una | Sagrada f575–620 (0:19.17) |

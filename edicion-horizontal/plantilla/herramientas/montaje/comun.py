@@ -81,8 +81,11 @@ def _cargar(ruta, en):
 
 _aj = {}
 for _d in (_ESTILOS if ESTILO else []): _aj.update(_cargar(f"{_d}/{ESTILO}.py", {}))
-for _k, _v in _cargar(f"{PERSONAL}/ajustes.py" if PERSONAL else "", {}).items():   # el creador manda sobre el estilo;
+_cr = _cargar(f"{PERSONAL}/ajustes.py" if PERSONAL else "", {})
+for _k, _v in _cr.items():   # el creador manda sobre el estilo;
     _aj[_k] = {**_aj[_k], **_v} if isinstance(_v, dict) and isinstance(_aj.get(_k), dict) else _v   # SFX, MUSICA_NIVELES: se suman
+# Si el creador pone su nivel de música, el objetivo del estilo ya no le vale (paso6 le diría que la subiera): el suyo o el de siempre.
+if "BASE" in _cr.get("MUSICA_NIVELES", {}) and "MUSICA_OBJETIVO" not in _cr: _aj.pop("MUSICA_OBJETIVO", None)
 
 
 def ajuste(nombre, defecto):
@@ -104,6 +107,7 @@ def marca():
     for k, v in (_g("MARCA") or {}).items():
         r[k] = {**(r.get(k) or {}), **v} if isinstance(v, dict) and isinstance(r.get(k), dict) else v
     r.setdefault("contorno", ajuste("CONTORNO", "trazo"))      # G007: "trazo" (contorno liso) o "sombras" (el de antes)
+    r["texto_min"] = TEXTO_MIN                                 # G014: letra mínima de los textos secundarios (letra_peq)
     # G008 (Lucas, banco 2026-11-24: «la fuente predefinida, ¿podría ser la que usa Nil Ojeda tal cual?»): Nil usa SF Pro
     # Display, que no es libre; Inter Tight es su equivalente libre (mismas proporciones, R de pata recta). Solo si el creador
     # no trae "fuentes" en su marca.json. FUENTES_BASE = None en ajustes.py vuelve a las de marca.ts (Unbounded + Lexend).
@@ -113,13 +117,13 @@ def marca():
 
 
 _MEDIDAS = {}
-def familia_titulos():
-    """La familia de los títulos/golpes/cifras que pintará Remotion: la de la marca (o G008) o, si no, la de marca.ts."""
-    f = (marca().get("fuentes") or {}).get("titulos")
+def familia_titulos(cual="titulos", const="F_ANCHA"):
+    """La familia de los títulos/golpes/cifras que pintará Remotion: la de la marca (o G008) o, si no, la de marca.ts. La de los textos: ("textos", "F_TXT")."""
+    f = (marca().get("fuentes") or {}).get(cual)
     if isinstance(f, dict): f = f.get("familia")
     if f: return f
     try:
-        m = re.search(r"F_ANCHA\s*=\s*load(\w+)\(", open(f"{ESTUDIO}/src/comun/marca.ts", encoding="utf-8").read())
+        m = re.search(const + r"\s*=\s*load(\w+)\(", open(f"{ESTUDIO}/src/comun/marca.ts", encoding="utf-8").read())
         return re.sub(r"(?<!^)([A-Z])", r" \1", m.group(1)) if m else None
     except OSError: return None
 
@@ -154,6 +158,12 @@ def ancho_real(txt, fs, familia=None, peso=900, espaciado=0.0):
     return fnt.getlength(txt) / 200 * fs + espaciado * max(len(txt) - 1, 0)
 
 
+def alto_mayuscula(familia, peso=900):
+    """Alto de una mayúscula de esa letra, en partes del cuerpo (0,7 si no se puede medir)."""
+    if not ancho_real("H", 200, familia, peso): return 0.7
+    c = _MEDIDAS[(familia, peso)].getbbox("H"); return (c[3] - c[1]) / 200
+
+
 def sin_tildes(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
 
@@ -174,8 +184,18 @@ def bruto(clip):
         if RECURSOS: hits += sorted(glob.glob(os.path.join(glob.escape(RECURSOS), "**", glob.escape(clip) + ".*"), recursive=True))
         hits = [f for f in hits if f.lower().endswith((".mp4", ".mov", ".m4v", ".mxf", ".mkv"))]
         if not hits: raise SystemExit(f"No encuentro el bruto {clip} en {dirs}")
-        _brutos[clip] = hits[0].replace("\\", "/")
+        sin_giro = f"{TRABAJO}/giro/{clip}.mp4"      # DJI con un giro falso en los metadatos: su copia sin él (giro.py)
+        _brutos[clip] = sin_giro if os.path.exists(sin_giro) else hits[0].replace("\\", "/")
     return _brutos[clip]
+
+
+def medidas(clip):
+    """Ancho y alto de un bruto como SE VE: un vertical de móvil suele venir apaisado, con una marca de giro de 90°."""
+    import subprocess
+    s = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:stream_side_data=rotation:stream_tags=rotate",
+                                   "-of", "json", bruto(clip)], capture_output=True, text=True).stdout)["streams"][0]
+    g = abs(int(float(s.get("tags", {}).get("rotate", 0) or next((d.get("rotation", 0) for d in s.get("side_data_list", []) if "rotation" in d), 0))))
+    return (s["height"], s["width"]) if g in (90, 270) else (s["width"], s["height"])
 
 
 def clips():
@@ -390,6 +410,11 @@ def video():
     return [v for t in json.load(open(f"{TRABAJO}/video.json"))["tramos"] for v in t]
 
 
+def de_panel(vid):
+    """Los clips que salen en los paneles al lado de la cara (PANEL), una vez cada uno: van dentro de los planos que tienen debajo."""
+    return [q for p in {v["panel"]["f0"]: v["panel"] for v in vid if v.get("panel")}.values() for q in p["planos"]]
+
+
 # ---- Dónde cae cada gráfico en pantalla (para que dos textos no se pisen y para la hoja de textos) ----
 # Lucas, 2026-11-17 (alimentacion): «en el punto 2/7 se solapan dos textos, esto no puede pasar nunca» y «vuelven a
 # sobreponerse textos, NO PUEDE PASAR». Causa: la tarjeta de capítulo (abajo a la izquierda, 3 s) y el rótulo de la
@@ -399,6 +424,7 @@ def video():
 # gráficos propios de un creador se miden como un rótulo abajo al centro (con "lado", "x" o "y" si los lleva) o como una
 # mascota a un lado si llevan "anim"; si alguno va en otro sitio, su caja va en personal/<creador>/ajustes.py:
 #   CAJAS = {"tipo": (x0, y0, x1, y1)}  o  {"tipo": {"der": (…), "izq": (…)}}   (en partes del lienzo, 0-1)
+TEXTO_MIN = ajuste("TEXTO_MIN", 0.055)     # G014: letra mínima de los textos secundarios, en partes del alto; 0 = los tamaños de antes
 BOTON_ESC = ajuste("BOTON_ESC", 0.34)      # tamaño de serie de los botones de suscribir (ancho de su lienzo original / ancho del vídeo)
 
 
@@ -414,21 +440,41 @@ def fuera(cajas, tol=0.004):
     return max((max(-x0, -y0, x1 - 1, y1 - 1) for x0, y0, x1, y1 in cajas), default=0) if cajas else 0
 
 
+def letra_peq(txt, antes, ancho):
+    """Letra (px) de un texto SECUNDARIO: TEXTO_MIN si cabe en `ancho` px, nunca menos que `antes` (fracción del alto).
+    = letraPeq de Graficos.tsx."""
+    return max(ALTO * antes, min(ALTO * TEXTO_MIN, ancho / (max(len(txt), 2) * 0.66)))
+
+
+def caja_nombre(txt, dice=False):
+    """(ancho, alto) en px del nombre sobre la cabeza (TRK con {"cabeza": True}; Graficos.tsx Nombre): la letra mínima de G014.
+    Con `dice`, la réplica: la letra de las notas al 8 % del alto (en 7 de Rubén Holgado, del 5,7 al 20,8 %, mediana 10,8), menos si es larga."""
+    if dice:
+        fs = max(0.055 * ALTO, min(0.08 * ALTO, 0.32 * ANCHO / (max(len(txt), 2) * 0.6))); w = ancho_real(txt, fs, familia_titulos("textos", "F_TXT"), 600)
+        return (w if w is not None else max(len(txt), 2) * fs * 0.6) + 4 * 0.004 * ALTO, fs + 2 * 0.004 * ALTO
+    fs = letra_peq(txt, 0.04, ANCHO * 0.3); w = ancho_real(txt, fs)
+    return (w if w is not None else max(len(txt), 2) * fs * 0.82) + 4 * 0.004 * ALTO, fs * 0.8 + 2 * 0.004 * ALTO
+
+
 def caja_texto(it, f=None):
     """[(x0, y0, x1, y1)] en partes del lienzo (0-1) que ocupa el gráfico `it` de capas.json; [] si no ocupa sitio.
     Con `f` (frame del montaje), la de ese instante (los rótulos con flecha se mueven con su sujeto)."""
     W, H = ANCHO, ALTO; t = it["t"]; cj = ajuste("CAJAS", {}).get(t)
     s = lambda k: str(it.get(k) or "")
     # (un golpe GRANDE, con "alto", no usa la caja fija del creador: su tamaño es otro; banco de pruebas 2026-11-24)
-    if cj and not (t == "golpe" and it.get("alto")): return [tuple(cj[it.get("lado", "der")] if isinstance(cj, dict) else cj)]
+    if cj and not (t == "golpe" and (it.get("alto") or it.get("limpio"))): return [tuple(cj[it.get("lado", "der")] if isinstance(cj, dict) else cj)]
     if t in ("titulo", "mapa", "cartela_dia") or (t == "maquina" and it.get("fondo") != "ninguno"): return [(0.0, 0.0, 1.0, 1.0)]
+    if t == "panel": return [(0.0, 0.0, it["ancho"], 1.0) if it["lado"] == "izq" else (1 - it["ancho"], 0.0, 1.0, 1.0)]      # no es un gráfico (paso4): solo para que nada le caiga encima
     if t in ("oscurecer", "destello") or t.startswith("m_"): return []      # m_*: estilo motion, cada bloque se compone entero y se revisa con ver.py (motion.md § 8)
     if t == "marcador":          # Juego.tsx Marcador (MrBeast): bloque centrado a 2 % del lateral y 3 % de arriba/abajo
-        fs = it.get("alto", 0.097); n = len(f"{it.get('prefijo', '')}{it.get('hasta', '')}{it.get('sufijo', '')}")
+        fs = it.get("alto", 0.097); n = max(len(f"{it.get('prefijo', '')}{x}{it.get('sufijo', '')}") for x in [val for _, val in it.get("valores", [])] or [it.get("hasta", "")])
         ls = s("etiqueta").split("|") if it.get("etiqueta") else []
         w = max([n * fs * 0.78 * H / W] + [len(l) * fs * 0.4 * 0.72 * H / W for l in ls]); h = fs * (1.0 + 0.04 + 0.4 * len(ls))
         e = it.get("esquina", "si"); x0 = 0.02 if e[1] == "i" else 0.98 - w; y0 = 0.03 if e[0] == "s" else 0.97 - h
         return [(x0, y0, x0 + w, y0 + h)]
+    if t == "momento":           # Juego.tsx Momento: una línea arriba a la izquierda, con los márgenes del marcador
+        fs = 0.08 * H; w = ancho_real(s("txt"), fs, "Montserrat"); w = len(s("txt")) * fs * 0.8 if w is None else w
+        return [(0.02, 0.03, 0.02 + w / W, 0.03 + fs / H)]
     if t in ("lista", "vidas"):      # Juego.tsx: en una esquina (MARGEN 0,045 del alto)
         e = it.get("esquina", {"lista": "ii", "vidas": "ii"}[t]); m = 0.045
         if t == "lista" and it.get("estilo") != "panel":      # tarjeta de Notas (Juego.tsx Lista): 3 % izq., 4,9 % abajo
@@ -470,11 +516,13 @@ def caja_texto(it, f=None):
         x0 = 0.07 * H; de = it.get("de") or 0
         numw = 0.23 * H * 0.62 * len(str(it.get("n", ""))) + (0.085 * H * 0.62 * (1 + len(str(de))) if de else 0)
         fs = min(0.075 * H, 0.62 * W / (max(len(s("titulo")), 2) * 0.82))
-        txt = max(len(s("titulo")) * fs * 0.75, len(s("sub")) * 0.034 * H * 0.5, de * 0.056 * H)
+        txt = max(len(s("titulo")) * fs * 0.75, len(s("sub")) * letra_peq(s("sub"), 0.034, 0.62 * W) * 0.5, de * 0.056 * H)
         y1 = H * 0.93; return [(x0 / W, (y1 - 0.23 * H * 0.9) / H, (x0 + numw + 0.03 * H + txt) / W, y1 / H)]
     if t == "golpe":
         ls = s("txt").split("|"); n = max(len(l) for l in ls)
-        if it.get("alto"):      # grande y quieto (Graficos.tsx Golpe): ancho MEDIDO con su letra, sin crecimiento
+        if it.get("limpio"):      # documental: blanco, pequeño y quieto, con la letra de los textos (Graficos.tsx Golpe)
+            fs = min(it.get("alto", 0.06) * H, 0.8 * W / (max(n, 2) * 0.62)); w, h = n * fs * 0.62, len(ls) * fs * 1.2
+        elif it.get("alto"):      # grande y quieto (Graficos.tsx Golpe): ancho MEDIDO con su letra, sin crecimiento
             fs = min(it["alto"] * H, 0.9 * W / (max(n, 2) * 0.98)); w, h = n * fs * 0.98, len(ls) * fs * 1.12     # +0,06 em de espaciado
             ar = [ancho_real(l.upper(), fs, espaciado=fs * 0.06) for l in ls]
             if all(a_ is not None for a_ in ar): w = max(ar) + 4 * 0.006 * H      # + el contorno por los dos lados
@@ -488,18 +536,21 @@ def caja_texto(it, f=None):
         fs = (0.046 if t == "nota" else 0.05) * H; b = 0.075 if t == "nota" else 0.1; w = len(s("txt")) * fs * 0.52
         return [((W - w) / 2 / W, 1 - b - fs * 1.3 / H, (W + w) / 2 / W, 1 - b)]
     if t == "dato":
-        fs = min(0.22 * H, W * it.get("mw", 0.4) / (max(len(s("grande")), 2) * 0.82)); w = max(len(s("grande")) * fs * 0.9, len(s("peq")) * 0.04 * H * 0.6) * 1.15; h = fs + 0.06 * H
+        fs = min(0.22 * H, W * it.get("mw", 0.4) / (max(len(s("grande")), 2) * 0.82)); fp = letra_peq(s("peq"), 0.04, W * it.get("mw", 0.4)); w = max(len(s("grande")) * fs * 0.9, len(s("peq")) * fp * 0.6) * 1.15; h = fs + fp + 0.02 * H
         x, y = dentro(it.get("x", 0.5) * W, w / 2), it.get("y", 0.74) * H; return [((x - w / 2) / W, (y - h / 2) / H, (x + w / 2) / W, (y + h / 2) / H)]
+    if t == "trk" and it.get("en"):      # el nombre sobre la cabeza: su centro ya viene de paso3
+        en = it["en"]; w, h = caja_nombre(s("grande"), it.get("dice"))
+        return [((x - w / 2) / W, (y - h / 2) / H, (x + w / 2) / W, (y + h / 2) / H) for x, y in ([en[min(max(f - it["f0"], 0), len(en) - 1)]] if f is not None else (en[0], en[len(en) // 2], en[-1]))]
     if t == "trk":
         pos = it.get("pos") or []; out = []
-        w = max(len(s("grande")) * 0.06 * H * 0.9, len(s("peq")) * 0.034 * H * 0.6) * 1.12; h = 0.06 * H * 1.1 + 0.04 * H
+        fp = letra_peq(s("peq"), 0.034, W * 0.3); w = max(len(s("grande")) * 0.06 * H * 0.9, len(s("peq")) * fp * 0.6) * 1.12; h = 0.06 * H * 1.1 + fp + 0.006 * H
         muestras = [pos[min(max(f - it["f0"], 0), len(pos) - 1)]] if (pos and f is not None) else ([pos[0], pos[len(pos) // 2], pos[-1]] if pos else [])
         for x, y in muestras:
             sitio = lambda iz: (lambda t: t - w >= W * 0.02 if iz else t + w <= W * 0.98)(min(max(x + (-1 if iz else 1) * 0.13 * H, 0.3 * H), W - 0.3 * H))
             izq = it.get("lado") == "izq"
             if not sitio(izq) and sitio(not izq): izq = not izq          # como Graficos.tsx: al otro lado si no cabe
             tx = min(max(x + (-1 if izq else 1) * 0.13 * H, 0.3 * H), W - 0.3 * H); tx = max(tx, W * 0.02 + w) if izq else min(tx, W * 0.98 - w)
-            ty = max(y - 0.13 * H, 0.12 * H)
+            ty = max(y - 0.13 * H, 0.086 * H + fp)
             out.append(((tx - w if izq else tx) / W, (ty - h) / H, (tx if izq else tx + w) / W, ty / H))
         return out
     if t == "boton":

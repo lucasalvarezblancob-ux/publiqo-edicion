@@ -1,0 +1,239 @@
+[
+ {
+  "id": "contador-que-salta",
+  "titulo": "El contador salta en el corte y la imagen se queda quieta",
+  "que": "En `MARCADORES`, `hasta` admite también una lista `[(ancla, valor), …]`: UNA pieza que se queda en su esquina y cambia de golpe en cada ancla. Si el ancla cae a menos de 6 f de un corte, se pega a él. Opción `\"meta\": n`: al pasar de n, la cifra en amarillo. Los planos de debajo que son de la misma toma van a la misma escala (sin corte de escala): si cambia el tamaño, parece otro plano y no un salto.",
+  "por_que": "Es cómo los retos quitan lo aburrido de una prueba larga sin engañar: se ve que faltan repeticiones. Hoy hay que encadenar un marcador por salto, calculando a mano cuánto dura cada uno, y el motor cambia la escala debajo.",
+  "refs": [
+   "The Fezz · k17LT9yvbYk · 2:57.97 — 5 → 15 en la misma toma; 4:01.53, 16 → 29; 7:05.68, 12 → 25; 9:35.28, 8 → 13 (22 saltos)",
+   "Jesse James West · aSV2zd-qch0 · 5:14.95 — de 10 a 390 repeticiones, con el contador quieto encima",
+   "Jesse James West · 11WwqobM_RE · 29:19.1–29:30.6 — 0, 1, salto, 10, 11, 12 y 13, este en amarillo porque la meta eran 12",
+   "MrBeast · 3RmOvxilbPM · 0:49.34 en adelante — contador fijo que baja 3–13 f después de cada X"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/estudio/src/comun/Juego.tsx",
+   "plantilla/herramientas/montaje/paso5_audio.py",
+   "plantilla/herramientas/montaje/comun.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo: con un número suelto, `MARCADORES` hace lo de siempre. Cuidado con el clic de `paso5_audio.py`, que hoy solo suena al entrar: aquí, uno flojo por salto. El diseño «tal cual» de MrBeast que pidió Lucas no se toca.",
+  "prueba": "`casa-creadores`: las 10 flexiones que se cuentan en voz alta (clip 0045, desde 1:25) y el duelo (`@flexiones`, clip 0056). 8–12 s, antes y después: que la cifra cambie en el mismo fotograma que el corte o que la palabra, que no parpadee y que el encuadre no salte. Con un número suelto, `comparar.py` tiene que decir IGUAL.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "fuera-de-momento",
+  "titulo": "Una sola marca para lo que no es de ahora: «luego» y «antes»",
+  "que": "En las opciones de un recurso de `BROLL`: `{\"momento\": \"luego\"}` o `\"antes\"`. Pone la palabra arriba a la izquierda (MÁS ADELANTE / ANTES, o en el idioma del vídeo) y oscurece un poco los bordes, de corte a corte. El color NO se toca. Aviso si en un `antes` o un `luego` el plano dura más de 2,5 s cuando contesta a una pregunta.",
+  "por_que": "La regla está escrita desde G006 («material fuera de su sitio, siempre marcado») y no hay pieza: cada vez se haría distinto. Además tapa huecos de voz con imagen buena que ya se tiene. vlog la dejó pendiente («recuerdo») por no tener material de otro momento; un adelanto del propio vídeo sí lo hay.",
+  "refs": [
+   "Jesse James West · aSV2zd-qch0 · 0:50.25, 1:37.76, 1:44.60, 4:15.79 y 5:30.03 — COMING UP; 2:09.20, 6:50.81 y 9:50.99 — EARLIER",
+   "Jesse James West · 11WwqobM_RE · 16:39.77 — contesta «just dogs» con el perro; 20:55.85 — EARLIER contesta «how'd you get in here?»",
+   "MrBeast · gTKS8SAwUzE · 1:26.35 — COMING UP con el mismo plano que luego sale en 5:16.72",
+   "MrBeast · 3RmOvxilbPM · 0:09.31 — adelanto rotulado, 12 clips; 12:46.93 — EARLIER en blanco y negro con una persona en color"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/comun.py",
+   "plantilla/estudio/src/comun/Juego.tsx",
+   "plantilla/herramientas/montaje/hoja_textos.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo-medio: sin la opción no cambia nada. La palabra puede caer donde ya hay un marcador (misma esquina): se comprueba el choque. Chocaría con la regla del color si apagara la imagen; por eso solo bordes y letra, y lo de quitar color se le pregunta a Lucas.",
+  "prueba": "`casa-creadores`: un adelanto de 2 s del cava sobre una frase del principio que lo nombre, y un `antes` corto en el tramo de los eliminados. Antes (sin marca) y después: que se entienda a la primera, que la palabra se lea a tamaño de móvil y que no tape una cara.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "musica-objetivo",
+  "titulo": "Que el programa diga si la música está donde la pide el estilo",
+  "que": "`paso6_musica.py` ya mide a cuántos dB queda la música de la voz, pero siempre escribe «objetivo: de -14 a -17». Cada estilo dice el suyo (`MUSICA_OBJETIVO` en su `.py`: reto (-9, -12), vlog (-13, -15); sin él, el de siempre). Si se aparta más de 2 dB, AVISO con el valor de `BASE` que lo clava. No cambia ningún nivel.",
+  "por_que": "Lucas decidió «~10 dB bajo la voz» y salían 15; en vlog pasó lo mismo. Nadie se dio cuenta porque el mensaje daba por bueno otro número.",
+  "refs": [
+   "Lucas, 2026-11-24 (`reto.md`, Decisiones 1 y 5): «~10 dB bajo la voz» y «Calibración de `MUSICA_NIVELES`…: se comprueban en el banco de pruebas»",
+   "Plex · kLwVAYDdMeI · todo — 10–11 dB; Jesse James West · 11WwqobM_RE · todo — 11,8; MrBeast · gTKS8SAwUzE · 1:03–6:23 — 8,9"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso6_musica.py",
+   "base/refs/dinamicos/estilos/reto.py",
+   "base/refs/dinamicos/estilos/vlog.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Casi ninguno: es un mensaje. Si avisara siempre, dejaría de leerse: hay que medirlo.",
+  "prueba": "`reset-dopamina` con los niveles viejos de reto (medido: −16,2, tiene que avisar) y con los nuevos (−10,7, no). La música y la mezcla, byte a byte iguales que antes del cambio.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "marcador-filas",
+  "titulo": "Marcador de varias personas: solo se enciende la que se nombra",
+  "que": "Pieza `TOTALES`: de 2 a 4 filas fijas con nombre, color y cifra. Entran ya puestas; en cada ancla se enciende una (5–6 f) y las demás bajan al 50 %. Una cifra puede subir una vez.",
+  "por_que": "Tres cifras se leen en 2 s porque solo una está encendida. Sirve para cualquier reto entre dos o más.",
+  "refs": [
+   "MrBeast · gTKS8SAwUzE · 13:38–13:46.19 — cada corte lleva a quien tiene la cifra y solo su fila está encendida (13 marcadores)",
+   "The Fezz · k17LT9yvbYk · 15:36.95 — índice de pruebas que se aclara",
+   "Jesse James West · 11WwqobM_RE · 28:15.36 — solo la línea que se lee",
+   "MrBeast · 3RmOvxilbPM · 20:34.10 — se enciende lo que se nombra"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Juego.tsx",
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/comun.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: pieza nueva. El marcador entero solo lo hace un vídeo; los otros tres comparten la idea de encender.",
+  "prueba": "Un reto con dos o más cifras de verdad.",
+  "aplicar": false,
+  "motivo_si_no": "Ningún vídeo del banco tiene varias cifras que comparar: habría que inventárselas. Primera candidata cuando haya un reto."
+ },
+ {
+  "id": "abre-desde-la-cosa",
+  "titulo": "El plano nace cerrado en una cosa y se abre para enseñar quién está",
+  "que": "Poder pedir `ABRE_SECCION` en cualquier corte, con su escala (×2 como mucho) y su centro: 12–20 f con frenada.",
+  "por_que": "Sitúa sin gastar un plano de situación. Hoy solo se abre al empezar capítulo, a ×1,4.",
+  "refs": [
+   "Jesse James West · 11WwqobM_RE · 13:59.44, 19:32.40, 24:48.65 y 30:23.15",
+   "MrBeast · gTKS8SAwUzE · 5:19.32, 11:21.2 y 14:31.2 — tirón hacia atrás que descubre"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/dinamica.py",
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "`casa-creadores`: de la sandía a la mesa.",
+  "aplicar": false,
+  "motivo_si_no": "Solo dos vídeos: no pasa el primer filtro."
+ },
+ {
+  "id": "golpe-en-la-pausa",
+  "titulo": "El golpe de zoom entra en el silencio de antes",
+  "que": "Que `FUERTES` admita `{\"antes\": 0.7}` y empiece en la pausa, no en la frase.",
+  "por_que": "La cara callada anuncia el chiste. La frase cae cuando ya estás mirando.",
+  "refs": [
+   "Plex · kvPKQ0B9RRo · 4:01.94 (23 f antes) y 5:43.14 (≈ 0,7 s)",
+   "MrBeast · 3RmOvxilbPM · 13:35.65 (×1,66) y 16:39.10 (×2,1), entre la pregunta y la respuesta"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "`casa-creadores`: un remate con pausa delante.",
+  "aplicar": false,
+  "motivo_si_no": "Solo dos vídeos. Mientras, sale con `REACCIONES` puesta en la pausa."
+ },
+ {
+  "id": "fundido-tiempo",
+  "titulo": "Fundido corto para «más tarde, lo mismo»",
+  "que": "Encadenado de 12–14 f entre dos planos de la misma actividad, con los gráficos quietos encima.",
+  "por_que": "Dice que ha pasado el tiempo sin escribirlo.",
+  "refs": [
+   "Jesse James West · aSV2zd-qch0 · 5:14.95 y 12:20.70–12:24.75 (27)",
+   "Jesse James West · 11WwqobM_RE · 12:14.80 y 25:35.17 (11, en recuerdos)",
+   "MrBeast · gTKS8SAwUzE · 3:38.1 y 15:31.43"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso4_render.py",
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: toca el render, que hoy une planos a corte.",
+  "prueba": "`casa-creadores`: las flexiones.",
+  "aplicar": false,
+  "motivo_si_no": "Es de gusto, y documental ya lo dejó fuera por lo mismo. El número que salta dice igual sin tocar el render."
+ },
+ {
+  "id": "golpe-a-objeto",
+  "titulo": "Golpe por corte a un cartel o a un cuerpo, hasta ×2,5",
+  "que": "Subir el tope de `REACCIONES` de ×1,8 a ×2,5 cuando `cx`, `cy` no son una cara.",
+  "por_que": "Es el mejor gag de la Survivor: cartel, calambre y cara con la misma toma en dos tamaños.",
+  "refs": [
+   "Lucas · QwP9mT5jjJs · 14:37.03 (×2,8), 14:55.97 (×2,23) y 14:59.70 (×2,55)",
+   "Plex · kvPKQ0B9RRo · 7:18.17 — ×2,97 a un detalle",
+   "Jesse James West · aSV2zd-qch0 · 15:44.18 — ×3,17"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Pierde nitidez con 4K.",
+  "prueba": "`casa-creadores`: un objeto de cerca.",
+  "aplicar": false,
+  "motivo_si_no": "Lucas: «más de ×2 solo para un detalle que lo merezca». El tope es suyo: va en «Por decidir»."
+ },
+ {
+  "id": "serio-con-fondo",
+  "titulo": "En lo serio: silencio en la pregunta y un fondo sin ritmo en la respuesta",
+  "que": "Que `TRANQUILO` admita su propia pista, que entra en el corte de la respuesta.",
+  "por_que": "El silencio avisa de que va en serio.",
+  "refs": [
+   "Jesse James West · 11WwqobM_RE · 3:28.8 → 3:33.21 y 29:48.0 → 29:53.93"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso6_musica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Hace falta una pista sin ritmo.",
+  "aplicar": false,
+  "motivo_si_no": "Un solo vídeo, y ya se puede hacer con dos ventanas de `VENTANAS`."
+ },
+ {
+  "id": "pico-sin-letras",
+  "titulo": "Aviso si sale una letra nueva en el pico",
+  "que": "Una marca `climax` en el EDL y un aviso en `hoja_textos.py` si entra algo entre ella y el resultado, salvo el contador.",
+  "por_que": "4 de 7 dejan el pico limpio de 28 a 92 s.",
+  "refs": [
+   "The Fezz · k17LT9yvbYk · últimos 92 s",
+   "MrBeast · gTKS8SAwUzE · 21:20.91–22:45.40",
+   "Jesse James West · 11WwqobM_RE · 19:41–20:09",
+   "Jesse James West · aSV2zd-qch0 · 19:03.7–19:42.9"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/hoja_textos.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Un aviso más que leer.",
+  "prueba": "Un reto con su pico.",
+  "aplicar": false,
+  "motivo_si_no": "Ninguno de los dos vídeos del banco tiene un pico así: no se pueden medir los avisos falsos. Queda como regla."
+ },
+ {
+  "id": "revisar-lo-exportado",
+  "titulo": "Mirar el vídeo ya exportado: marco negro y fotogramas repetidos",
+  "que": "Un control final: primera y última columna casi negras en un fotograma por plano, y repetidos en 10 s con movimiento.",
+  "por_que": "Son fallos que llegaron a YouTube.",
+  "refs": [
+   "Lucas · QwP9mT5jjJs · 5:23.57–5:44.50 y otros tres tramos (marco de 5 px); todo el vídeo, 1 de cada 5 fotogramas repetido"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/vigilar_render.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Bajo.",
+  "prueba": "Los dos vídeos del banco, que tienen que salir limpios.",
+  "aplicar": false,
+  "motivo_si_no": "Es un fallo de su montaje de antes, no de la skill, y no pasa el primer filtro. Lo apunto para `global`."
+ },
+ {
+  "id": "temblor-esfuerzo",
+  "titulo": "Temblor y golpe grave en el esfuerzo",
+  "que": "Corte a ×1,4 con sacudida de 1–2 s y un grave que sube antes.",
+  "por_que": "Enseña una fuerza que no se ve.",
+  "refs": [
+   "The Fezz · k17LT9yvbYk · 14:22.11, 14:31.41, 14:39.04, 14:51.02 y 15:00.19",
+   "Lucas · QwP9mT5jjJs · 14:50.50"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/dinamica.py",
+   "plantilla/herramientas/montaje/paso5_audio.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Cansa enseguida.",
+  "prueba": "—",
+  "aplicar": false,
+  "motivo_si_no": "De gusto y de un solo canal de referencia: lo decide Lucas."
+ }
+]

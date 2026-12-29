@@ -71,7 +71,10 @@ tema y tiene su ficha. Sin ficha, el clip no existe: al montar se busca en el í
   Clips de una misma sesión: `AAAA-MM-DD_<sesion>_NN-<que-se-ve>.ext` (`NN` = orden en que se grabaron).
 - Técnica con `ffprobe`: duración, resolución, fps, giro y **HDR o SDR** (`color_transfer` = `arib-std-b67` o
   `smpte2084` → HDR: `sdr.py` convierte solo los trozos que se usen; preferencias → COLOR) y **si está en Log**
-  (`herramientas/color_log.py <clip>`: se revela con el LUT de su perfil; G009).
+  (`herramientas/color_log.py <clip>`: se revela con el LUT de su perfil; G009). **El giro de los metadatos de DJI no es
+  de fiar**: `paso0_preparar.py` lo comprueba con las caras y, si es falso, usa una copia sin recodificar
+  (`trabajo/giro/`). Si avisa de «sin caras que lo confirmen», mira `trabajo/giro/hoja.jpg`; a mano, `GIROS = {"clip":
+  True}` en `proyecto.py` (True = girado de verdad, False = falso). El de iPhone sí es bueno y no se toca.
 - Vista general con `herramientas/hoja_contactos.sh CLIP hoja.jpg 1` (una celda por segundo) y, donde haya algo bueno,
   más fino (`… 0.25 <inicio> <duración>`) para dar inicio y final exactos.
 - Si hablan: `herramientas/transcribir.sh` (el idioma se detecta) → qué se dice y si el audio sirve.
@@ -183,10 +186,10 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
    Si una descarga falla porque se cerró la sesión o cambió el plan, se repite la prueba y se actualiza el archivo.
 
 **Cómo se usa** (con `bancos.md` en SÍ):
-- **Buscar y escuchar/ver previas, libre**: se busca por mood, género y BPM (música) o por lo que dice la frase
-  (vídeo: la especie exacta, el sitio, el gesto; en un canal de animales, la especie correcta o nada). Para cada hueco,
-  2–3 candidatos. Con `ESTILO = "documental"`, Adobe Stock antes que Shutterstock (si tiene sesión), búsqueda exhaustiva (5–8 candidatos mirados y analizados por hueco) y
-  cada clip una sola vez: `refs/estudio/estilos/documental.md` § 5 bis.
+- **Buscar y escuchar/ver previas, libre**: se busca por mood, género y BPM (música) o por lo que dice la frase (vídeo:
+  la especie exacta, el sitio, el gesto; en un canal de animales, la especie correcta o nada). Para cada hueco, 2–3
+  candidatos. Con `ESTILO = "documental"`, Adobe Stock antes que Shutterstock (si tiene sesión), búsqueda exhaustiva
+  (5–8 candidatos mirados y analizados por hueco) y cada clip una sola vez: `refs/estudio/estilos/documental.md` § 2.
 - **Descargar, con UNA confirmación por tanda**: antes de descargar se enseña la lista (pista o clip, id, duración,
   para qué ventana o frase, y créditos que gasta si el plan los cuenta) y quien edita dice «sí» una vez para esa tanda;
   no hace falta pedir pista a pista. **Nunca** extras de pago (stems, licencias ampliadas, comprar créditos o cambiar
@@ -209,7 +212,8 @@ todos los creadores de esa carpeta). Si no existe, **la primera vez que haga fal
   cobra aparte).
 - **Archivos**: bajan como `shutterstock_<id>.mov`/`.mp4`. Pueden ser verticales o DCI 4096×2160: `ffprobe` antes de
   montar. El render recorta al centro a 16:9 lo que no lo es (`hoja_recursos.py` avisa con `AVISO PROPORCIÓN`); un
-  vertical, mejor como copia `_h` recortada a mano a la altura del sujeto (preferencias → Lecciones técnicas).
+  vertical, mejor como copia `_h` recortada a mano a la altura del sujeto (preferencias → Lecciones técnicas). Si hay
+  que verlo todo, `{"entero": True}` al final de su `BROLL`: sale completo, sobre sí mismo desenfocado.
 - **Tamaño**: pueden pesar hasta 2,2 GB cada uno (ProRes). Se bajan por tandas y se mueven al disco de recursos del
   creador en cuanto acaban, para no llenar el ordenador.
 - **Especie**: en un canal de animales, compruébala en el título de cada clip. Garza real es *Ardea cinerea*, no la garza
@@ -256,7 +260,7 @@ en `personal/<creador>/recursos.md`. Cómo se monta todo eso: `SKILL.md` § 4.
 ## 9. Botones de YouTube (recurso de la skill)
 
 16 animaciones de «suscríbete / me gusta / campana», ya sin fondo, en `estudio/public/botones/bNN.webm` (+ `.json` con
-sus medidas y `.mp3` con su sonido: clic y campanilla). Se piden en `plan.py`:
+sus medidas y los fotogramas en que se pulsa cada botón, `clics`). Se piden en `plan.py`:
 
 ```python
 BOTONES = [((A, "suscríbete al canal", -1), 2)]                       # abajo al centro, a un tercio del ancho (así va siempre)
@@ -268,17 +272,19 @@ estos botones animados, y va ABAJO EN EL CENTRO.** No a un lado, y no un texto o
 pone subscribe en texto en vez de usar lo que te dije» y «cuando se ponga suscribir, lo ponemos abajo en medio con las
 animaciones estas, no en un lado» (vídeo: ramon, v5).
 
-Dura lo que dura la animación y suena su propio sonido (0,35). Opciones: `vel` (velocidad; el sonido se acelera igual,
-sin cambiar de tono), `esc` (tamaño: ancho del lienzo original; 0,34 de serie desde 2026-11-17: con 0,5 Lucas lo veía «muy grande»), `y` (altura del centro, 0,8 de serie; solo
-se cambia si abajo tapa algo que se está enseñando). **Encájalo con la voz**: que el clic en «SUSCRÍBETE» caiga en la
-palabra (en el 2, el clic es a los 5,2 s de animación: empieza 5,2 s antes, o 4,1 s con `vel` 1,25) y que la barra se
-haya recogido antes del corte siguiente o del outro. Si no cabe: `vel` hasta 1,5 o un botón corto (6, 10).
+Dura lo que dura la animación y suena un clic cada vez que el cursor pulsa (`SFX["boton"]`; `None` lo deja mudo). El 6 y
+el 10, que no pulsan nada, llevan un pop al entrar. Opciones: `vel` (velocidad; los clics se mueven con ella), `esc`
+(tamaño: ancho del lienzo original; 0,34 de serie desde 2026-11-17: con 0,5 Lucas lo veía «muy grande»), `y` (altura del
+centro, 0,8 de serie; solo se cambia si abajo tapa algo que se está enseñando). **Encájalo con la voz**: que el clic en
+«SUSCRÍBETE» caiga en la palabra (en el 2, el clic es a los 5,2 s de animación: empieza 5,2 s antes, o 4,1 s con `vel`
+1,25) y que la barra se haya recogido antes del corte siguiente o del outro. Si no cabe: `vel` hasta 1,5 o un botón
+corto (6, 10).
 
 | Nº | Dura | Qué es | Cuándo |
 |---|---|---|---|
 | 1 | 8,7 s | Barra blanca redondeada: logo de YouTube, pulgar, «SUSCRITO» y campana; un cursor los pulsa | petición completa (suscríbete + like + campana), sobria |
 | 2 | 9,8 s | Barra con el logo rojo de YouTube, pulgar, «SUSCRÍBETE» en rojo que pasa a «SUSCRITO», campana | la petición completa clásica; la más reconocible |
-| 3 | 12,0 s | Botón rosa «DALE ME GUSTA» con pulgar que pasa a «COMPARTE» con flecha | cuando pide like y compartir, no suscripción |
+| 3 | 12,0 s | Botón rosa «DALE ME GUSTA» con pulgar que pasa a «COMPARTE» con flecha | cuando pide like y compartir, no suscripción; **no usar: pone «SUBSCRIBETE»** |
 | 4 | 10,5 s | Tira gris como la interfaz de YouTube: me gusta / no me gusta, «Suscrito», campana; cursor de flecha | discreta, estilo interfaz |
 | 5 | 9,7 s | Pulgar azul, «Suscrito» en rojo sobre blanco y campana roja | suscripción + campana, colorida |
 | 6 | 2,6 s | Botón rojo de reproducir + «SUSCRÍBETE PARA MÁS» | **corto**: recordatorio rápido a mitad de vídeo |
@@ -290,7 +296,7 @@ haya recogido antes del corte siguiente o del outro. Si no cabe: `vel` hasta 1,5
 | 12 | 8,3 s | Barra gris clara ancha, «SUSCRITO» pequeño y campana | discreta |
 | 13 | 8,0 s | Lista de tres renglones: «DALE LIKE», «SUSCRÍBETE», «ACTIVA LA CAMPANA» | cuando pide las tres cosas seguidas; más alta que las barras: mira que no tape |
 | 14 | 9,9 s | Botón rojo grande «SUSCRÍBETE» que una mano pulsa y se vuelve campana | la más llamativa: cierre del vídeo |
-| 15 | 8,6 s | Tira gris: me gusta / no me gusta, «SUSCRÍBETE» rojo que pasa a gris, campana | estilo interfaz, con el cambio de color |
+| 15 | 8,6 s | Tira gris: me gusta / no me gusta, «SUSCRÍBETE» rojo que pasa a gris, campana | estilo interfaz, con el cambio de color; **no usar: los rótulos van al revés** |
 | 16 | 8,5 s | Barra gris ancha «Suscrito» + campana | discreta |
 
 - **Todos llevan texto en ESPAÑOL, y el texto va en el idioma del vídeo.** En un vídeo en otro idioma se usa la

@@ -37,9 +37,16 @@ export const borde = (r: number) => {
 let CONTORNO_MODO = "trazo";
 export const usarContorno = (m?: object) => { CONTORNO_MODO = (m && (m as { contorno?: string }).contorno) || "trazo"; };
 export const contorno = (r: number): React.CSSProperties =>
-  CONTORNO_MODO === "sombras" ? { ...contorno(r) } : {
+  CONTORNO_MODO === "sombras" ? { textShadow: borde(r) } : {
     WebkitTextStroke: `${(2 * r).toFixed(1)}px #000`, paintOrder: "stroke fill",
     textShadow: "0 " + (r * 1.6).toFixed(1) + "px " + (r * 2.5).toFixed(1) + "px rgba(0,0,0,.6)" };
+// Letra mínima de los textos SECUNDARIOS (la línea del título, «viernes» bajo «DÍA 1», «kcal al día»): fracción del alto (G014).
+// A 0,034–0,04 la mayúscula mide el 2,4–2,9 % del alto y en el móvil no se lee (casa-creadores, revisión de 2026-11-25); en las
+// referencias, 3,3–5 %. Sale de TEXTO_MIN (comun.marca); 0 = los tamaños de antes. `max` = ancho que tiene: si no cabe, se
+// encoge, pero nunca por debajo del de antes. Mismo cálculo en comun.letra_peq.
+let TEXTO_MIN = 0;
+export const usarTextoMin = (m?: object) => { TEXTO_MIN = Number((m && (m as { texto_min?: number }).texto_min) || 0); };
+export const letraPeq = (txt: string, antes: number, max: number, H: number) => Math.max(H * antes, Math.min(H * TEXTO_MIN, max / (Math.max(txt.length, 2) * 0.66)));
 // tamaño de letra para que un texto de una línea quepa en `max` px (la familia ancha ocupa ~0,82 de su cuerpo por letra)
 export const ajusta = (txt: string, max: number, tope: number, ancho = 0.82) => Math.min(tope, max / (Math.max(txt.length, 2) * ancho));
 // NINGÚN texto se sale del cuadro (Lucas, 2026-11-17: «los textos no se pueden salir de pantalla nunca, es un error muy
@@ -50,13 +57,14 @@ export const dentro = (centro: number, mitad: number, W: number) => Math.min(Mat
 // Título del vídeo: línea pequeña, palabra enorme en acento, línea pequeña. Sobre el plano de fondo oscurecido.
 export const Titulo: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur, it }) => {
   const { height: H, width: W } = useVideoConfig();
-  const fuera = f >= dur - 2 ? 0 : 1;
-  const fs = ajusta(String(it.grande ?? ""), W * 0.9, H * 0.2);
+  // G019: se queda hasta su último fotograma. Antes se iba 2 antes (it.sale = 2) y, como acaba en un corte, la imagen de debajo daba un destello sin oscurecer.
+  const fuera = f >= dur - (it.sale ?? 0) ? 0 : 1;
+  const fs = ajusta(String(it.grande ?? ""), W * 0.9, H * 0.2), peq = (s: unknown) => letraPeq(String(s ?? ""), 0.036, W * 0.8, H);
   return (
     <AbsoluteFill style={{ backgroundColor: "rgba(0,0,0,.45)", justifyContent: "center", alignItems: "center", opacity: fuera }}>
-      {it.arriba ? <div style={{ fontFamily: F_TXT, fontSize: H * 0.036, letterSpacing: H * 0.006, color: "white", fontWeight: 800, ...contorno(H * 0.003), opacity: f >= 8 ? 1 : 0 }}>{it.arriba}</div> : null}
+      {it.arriba ? <div style={{ fontFamily: F_TXT, fontSize: peq(it.arriba), letterSpacing: H * 0.006, color: "white", fontWeight: 800, ...contorno(H * 0.003), opacity: f >= 8 ? 1 : 0 }}>{it.arriba}</div> : null}
       <div style={{ fontFamily: F_ANCHA, fontSize: fs, lineHeight: 1.05, fontWeight: 900, color: ACENTO, ...contorno(H * 0.006), transform: "scale(" + pop(f) + ")", whiteSpace: "nowrap" }}>{it.grande}</div>
-      {it.abajo ? <div style={{ fontFamily: F_TXT, fontSize: H * 0.036, color: "white", fontWeight: 600, ...contorno(H * 0.003), marginTop: H * 0.012, opacity: f >= 16 ? 1 : 0 }}>{it.abajo}</div> : null}
+      {it.abajo ? <div style={{ fontFamily: F_TXT, fontSize: peq(it.abajo), color: "white", fontWeight: 600, ...contorno(H * 0.003), marginTop: H * 0.012, opacity: f >= 16 ? 1 : 0 }}>{it.abajo}</div> : null}
     </AbsoluteFill>
   );
 };
@@ -80,7 +88,7 @@ export const Seccion: React.FC<{ f: number; dur: number; it: Item }> = ({ f, it 
         )}
         <div style={{ paddingBottom: H * 0.004 }}>
           <div style={{ fontFamily: F_ANCHA, fontWeight: 900, fontSize: fs, color: "white", ...contorno(H * 0.004), lineHeight: 1.1, whiteSpace: "nowrap", opacity: f >= 4 ? 1 : 0 }}>{it.titulo}</div>
-          <div style={{ fontFamily: F_TXT, fontSize: H * 0.034, fontWeight: 600, color: "white", ...contorno(H * 0.0025), marginTop: H * 0.006, opacity: f >= 10 ? 1 : 0 }}>{it.sub}</div>
+          <div style={{ fontFamily: F_TXT, fontSize: letraPeq(String(it.sub ?? ""), 0.034, W * 0.62, H), fontWeight: 600, color: "white", ...contorno(H * 0.0025), marginTop: H * 0.006, opacity: f >= 10 ? 1 : 0 }}>{it.sub}</div>
           <div style={{ display: "flex", gap: H * 0.006, marginTop: H * 0.018 }}>
             {Array.from({ length: de }, (_, i) => (
               <div key={i} style={{ width: H * 0.05, height: H * 0.009, background: i < it.n ? ACENTO : "rgba(255,255,255,.4)", opacity: f >= 10 + i ? 1 : 0 }} />
@@ -96,11 +104,12 @@ export const Seccion: React.FC<{ f: number; dur: number; it: Item }> = ({ f, it 
 export const Dato: React.FC<{ f: number; it: Item }> = ({ f, it }) => {
   const { height: H, width: W } = useVideoConfig();
   const fs = ajusta(String(it.grande), W * it.mw, H * 0.22);
-  const mitad = (Math.max(String(it.grande).length * fs * 0.9, String(it.peq ?? "").length * H * 0.04 * 0.6) * 1.15) / 2;
+  const fp = letraPeq(String(it.peq ?? ""), 0.04, W * it.mw, H);
+  const mitad = (Math.max(String(it.grande).length * fs * 0.9, String(it.peq ?? "").length * fp * 0.6) * 1.15) / 2;
   return (
     <div style={{ position: "absolute", left: dentro(W * it.x, mitad, W), top: H * it.y, transform: "translate(-50%, -50%) scale(" + pop(f) + ") rotate(-3deg)", textAlign: "center", whiteSpace: "nowrap" }}>
       <div style={{ fontFamily: F_ANCHA, fontWeight: 900, fontSize: fs, lineHeight: 1, color: ACENTO, ...contorno(H * 0.007) }}>{it.grande}</div>
-      <div style={{ fontFamily: F_TXT, fontWeight: 800, fontSize: H * 0.04, color: "white", ...contorno(H * 0.003), marginTop: H * 0.012, opacity: f >= 7 ? 1 : 0 }}>{it.peq}</div>
+      <div style={{ fontFamily: F_TXT, fontWeight: 800, fontSize: fp, color: "white", ...contorno(H * 0.003), marginTop: H * 0.012, opacity: f >= 7 ? 1 : 0 }}>{it.peq}</div>
     </div>
   );
 };
@@ -122,6 +131,20 @@ export const Golpe: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur, 
   const esc = sube || fundido ? 1 : it.alto ? pop(f) : pop(f) * interpolate(f, [0, dur], [1, 1.22], { extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
   const dy = sube ? interpolate(f, [0, 8], [fs * 0.55, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }) : 0;
   const op = sube ? entra(f, 3) : fundido ? entra(f, 4) : 1;
+  // it.limpio (documental, GOLPES_LIMPIOS): cifra o término en blanco, pequeño y QUIETO, sin contorno; solo una sombra suave que lo despega de un
+  // fondo claro. Entra fundido en 6 f. En la prueba de documental el contorno negro y el contador hacían que pareciera un vlog. Medida: comun.caja_texto.
+  if (it.limpio) {
+    const p = Math.min(H * (it.alto ?? 0.06), (W * 0.8) / (largo * 0.62));
+    return (
+      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: it.x != null ? "flex-start" : "center", paddingBottom: H * (it.y ?? 0.1) }}>
+        <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: p, lineHeight: 1.2, color: it.color ?? "white", textAlign: "center", whiteSpace: "nowrap", opacity: entra(f, 6),
+          textShadow: `0 0 ${(p * 0.5).toFixed(1)}px rgba(0,0,0,.55), 0 ${(p * 0.03).toFixed(1)}px ${(p * 0.12).toFixed(1)}px rgba(0,0,0,.6)`,
+          transform: it.x != null ? "translateX(-50%)" : undefined, marginLeft: it.x != null ? W * it.x : undefined }}>
+          {lineas.map((l, i) => <div key={i}>{l}</div>)}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: it.x != null ? "flex-start" : "center", paddingBottom: H * (it.y ?? 0.1) }}>
       {/* it.x (centro, 0-1): el golpe GRANDE de DETRAS va al lado libre de la persona (Nil: el «24 %» al lado, solo la mano por delante) */}
@@ -194,13 +217,14 @@ export const Seguido: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur
   const o = entra(f, 4) * sale(f, dur, 5);
   const s = pop(f);
   // el nombre va al lado pedido; si por ese lado no cabe entero, al otro (ningún texto se sale del cuadro)
-  const ancho = Math.max(String(it.grande).length * H * 0.06 * 0.9, String(it.peq ?? "").length * H * 0.034 * 0.6) * 1.12;
+  const fp = letraPeq(String(it.peq ?? ""), 0.034, Wd * 0.3, H);
+  const ancho = Math.max(String(it.grande).length * H * 0.06 * 0.9, String(it.peq ?? "").length * fp * 0.6) * 1.12;
   let izq = it.lado === "izq";
   const sitio = (iz: boolean) => { const t = Math.min(Math.max(x + (iz ? -1 : 1) * H * 0.13, H * 0.3), Wd - H * 0.3); return iz ? t - ancho >= Wd * 0.02 : t + ancho <= Wd * 0.98; };
   if (!sitio(izq) && sitio(!izq)) izq = !izq;
   const dx = (izq ? -1 : 1) * H * 0.13, dy = -H * 0.13;
   const tx0 = Math.min(Math.max(x + dx, H * 0.3), Wd - H * 0.3);
-  const tx = izq ? Math.max(tx0, Wd * 0.02 + ancho) : Math.min(tx0, Wd * 0.98 - ancho), ty = Math.max(y + dy, H * 0.12);
+  const tx = izq ? Math.max(tx0, Wd * 0.02 + ancho) : Math.min(tx0, Wd * 0.98 - ancho), ty = Math.max(y + dy, H * 0.086 + fp);
   const ang = (Math.atan2(y - ty, x - tx) * 180) / Math.PI;
   const largo = Math.hypot(x - tx, y - ty) - H * 0.075;
   return (
@@ -210,9 +234,23 @@ export const Seguido: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur
       </div>
       <div style={{ position: "absolute", left: tx, top: ty, transform: `translate(${izq ? "-100%" : "0"}, -100%) scale(${s})`, transformOrigin: izq ? "100% 100%" : "0 100%", textAlign: izq ? "right" : "left", whiteSpace: "nowrap" }}>
         <div style={{ fontFamily: F_ANCHA, fontSize: H * 0.06, fontWeight: 900, color: ACENTO, ...contorno(H * 0.004), lineHeight: 1.1 }}>{it.grande}</div>
-        <div style={{ fontFamily: F_TXT, fontSize: H * 0.034, fontWeight: 800, color: "white", ...contorno(H * 0.0025) }}>{it.peq}</div>
+        <div style={{ fontFamily: F_TXT, fontSize: fp, fontWeight: 800, color: "white", ...contorno(H * 0.0025) }}>{it.peq}</div>
       </div>
     </AbsoluteFill>
+  );
+};
+
+// Nombre de una persona sobre su cabeza (TRK con {"cabeza": True}): sin flecha y sin caja, como los de Rubén Holgado y Plex. paso3_plan.py da el
+// centro del texto en cada fotograma (it.en), ya sin salirse ni tapar una cara. Entra de golpe y se va con el corte. Medida: comun.caja_nombre.
+// Con it.dice, lo que esa persona calla («en serio?»): la letra y el blanco de Nota, más grande, y entero desde el primer fotograma, que es el del corte.
+export const Nombre: React.FC<{ f: number; it: Item }> = ({ f, it }) => {
+  const { height: H, width: W } = useVideoConfig();
+  const [x, y] = it.en[Math.min(f, it.en.length - 1)];
+  if (it.dice) return (
+    <div style={{ position: "absolute", left: x, top: y, transform: "translate(-50%, -50%)", whiteSpace: "nowrap", fontFamily: F_TXT, fontWeight: 600, fontSize: Math.max(H * 0.055, Math.min(H * 0.08, (W * 0.32) / (Math.max(String(it.grande).length, 2) * 0.6))), lineHeight: 1, color: "white", ...contorno(H * 0.004) }}>{it.grande}</div>
+  );
+  return (
+    <div style={{ position: "absolute", left: x, top: y, transform: "translate(-50%, -50%) scale(" + pop(f) + ")", whiteSpace: "nowrap", fontFamily: F_ANCHA, fontWeight: 900, fontSize: letraPeq(String(it.grande), 0.04, W * 0.3, H), lineHeight: 1, color: ACENTO, ...contorno(H * 0.004) }}>{it.grande}</div>
   );
 };
 
@@ -220,7 +258,7 @@ export const Seguido: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur
 export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extra?: (it: Item, f: number, dur: number, k: string) => React.ReactNode }> = ({ datos, extra }) => {
   const frame = useCurrentFrame();
   usarMarca(datos.marca);      // color y cuentas del creador de ESTE vídeo (personal/<creador>/marca.json)
-  usarFuentes(datos.marca); usarContorno(datos.marca);    // sus fuentes, si marca.json o MARCA de proyecto.py traen "fuentes" (si no, las de marca.ts)
+  usarFuentes(datos.marca); usarContorno(datos.marca); usarTextoMin(datos.marca);    // sus fuentes, si marca.json o MARCA de proyecto.py traen "fuentes" (si no, las de marca.ts)
   // los fondos del estilo motion (lienzo y presentador) van siempre debajo del resto de lo que esté vivo
   // (salvo el presentador de una pantalla partida, "encima": pasa por delante de las piezas mientras se desliza)
   const fondo = (it: Item) => (it.t === "m_lienzo" ? 2 : it.t === "m_base" ? (it.encima ? -1 : 1) : 0);
@@ -228,10 +266,10 @@ export const CapasBase: React.FC<{ datos: { items: Item[]; marca?: Marca }; extr
   return (
     <AbsoluteFill style={{ fontFamily: F_RELLENO }}>
       {vivos.map((it) => {
-        const f = frame - it.f0, dur = it.f1 - it.f0, k = `${it.t}${it.f0}`;
+        const f = frame - it.f0, dur = it.f1 - it.f0, k = `${it.t}${it.f0}-${datos.items.indexOf(it)}`;      // con su puesto en la lista: dos piezas del mismo tipo que entran a la vez compartían clave y una se quedaba pintada al irse (2026-12-24)
         if (it.t === "titulo") return <Titulo key={k} f={f} dur={dur} it={it} />;
         if (it.t === "seccion") return <Seccion key={k} f={f} dur={dur} it={it} />;
-        if (it.t === "trk") return <Seguido key={k} f={f} dur={dur} it={it} />;
+        if (it.t === "trk") return it.en ? <Nombre key={k} f={f} it={it} /> : <Seguido key={k} f={f} dur={dur} it={it} />;
         if (it.t === "sub") return <Sub key={k} it={it} />;
         if (it.t === "dato") return <Dato key={k} f={f} it={it} />;
         if (it.t === "golpe") return <Golpe key={k} f={f} dur={dur} it={it} />;

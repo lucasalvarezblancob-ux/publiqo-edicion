@@ -85,6 +85,7 @@ const Flecha: React.FC<{ alto: number; dir: string; color: string; grueso: numbe
 
 // CARTELA DE CAMBIO DE DÍA (Alessio): destello blanco `flash_in` f → negro con el texto `negro` f → destello `flash_out` f.
 // Tapa la imagen entera (va encima de todo). El obturador o el whoosh que muere en el destello van en su sonido.
+// `alto` lo pone siempre paso3_plan.py (CARTELA_DIA_ALTO, G016); el 0,022 de aquí es el de antes, para un capas.json viejo.
 export const CartelaDia: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur, it }) => {
   const { height: H } = useVideoConfig();
   const fi = it.flash_in ?? 6, fo = it.flash_out ?? 5;

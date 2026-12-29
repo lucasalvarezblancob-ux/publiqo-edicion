@@ -1,0 +1,260 @@
+[
+ {
+  "id": "panel-lateral",
+  "titulo": "Lo que se nombra, en un panel al lado de la cara",
+  "que": "`PANEL = [(ancla, segundos, clip, t, {\"lado\": \"izq\", \"ancho\": 0.33, \"cx\": 0.5})]` en `plan.py`: una columna a todo el alto con un trozo de bruto o una foto, mientras quien habla sigue a la vista en el resto. El plano principal se recoloca para que su cara quede centrada en el hueco. Entra deslizando en 0,2–0,4 s y sale en la mitad o con el corte. 2–10 s. Mudo. Con varios clips seguidos, el panel se queda y cambian por corte. Si la cara no cabe entera en el hueco, no se pone y se dice por qué.",
+  "por_que": "`BROLL` lo tapa todo: o se ve la cosa o se ve la cara. Cuando la gracia o la emoción está en cómo lo cuenta, hoy hay que elegir. Las pantallas partidas que ya hay son del estilo motion y no admiten bruto.",
+  "refs": [
+   "Plex · YZ2VBs_L-yQ · 8:48.42 — 7,2 s, tres clips, 32 % del ancho; entra en 11 f y empuja la imagen 240 px; también 10:48.63",
+   "Plex · f7XyEQsj5ac · 11:30.27 — 8,7 s al 33 %; y 19:32.83, 10,5 s",
+   "Plex · H60gIOBl-PM · 10:50.73 — foto al 36 % del ancho, 2 s; y 10:54.83",
+   "Lucas Valero · 25cCk0oNb5E · 17:39.10 — ≈ 40 %, 2,1 s; también 17:43.32 y 19:02.40",
+   "Rubén Holgado · 8cKZWMFUVaM · 12:22.78 — foto en el hueco que deja; y 12:36.92",
+   "Rubén Holgado · zViswHE1zTo · 6:14.21 — recuadro del 22–25 % sobre una zona sin caras; y 6:20.68",
+   "Paul Cuffaro · SRY6LjNxD18 · 3:51.56 — ventana vertical a la derecha, 28–31 %"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/paso4_render.py",
+   "plantilla/herramientas/montaje/dinamica.py",
+   "plantilla/herramientas/montaje/hoja_recursos.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Medio: es la pieza más grande de la lista. Sin `PANEL` en el plan no cambia nada. Vigilar tres cosas: que la cara no salte al entrar el panel, que ningún rótulo ni subtítulo caiga encima (`comun.cruce`) y que `REPETIDO` cuente también los clips del panel.",
+  "prueba": "casa-creadores: 2 frases a cámara que nombran algo que está en los brutos y que hoy llevan un `BROLL` a pantalla completa. El mismo tramo de 6–8 s con `BROLL` y con `PANEL`. La cara, entera y centrada en su hueco en todos los fotogramas; y con la lista vacía, `comparar.py` da IGUAL.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "cara-sin-musica",
+  "titulo": "La música se calla con la cara muda",
+  "que": "Opción `{\"musica\": False}` en `REACCIONES`: la música se corta en seco en el fotograma en que entra el golpe y vuelve en el fotograma en que se va. Lo hace `paso6_musica.py` igual que en los `APARTES`. Sin la opción, como ahora. Si el golpe pasa de 1,5 s, avisa: la norma es que nada sin voz se quede sin música más de ese rato.",
+  "por_que": "La cara que calla hace gracia porque de repente no suena nada. Hoy hay que añadir un `HUECOS_MUSICA` aparte y calcular a mano los segundos, porque ese hueco se mide hacia atrás desde un remate y vuelve en el corte siguiente, que no es siempre el final del golpe.",
+  "refs": [
+   "Rubén Holgado · IZlB9E1scL4 · 16:20.75 — ×2,00, 2,1 s en silencio total; también 20:59.09 y 24:26.36",
+   "Rubén Holgado · 8cKZWMFUVaM · 17:34.35 — tres caras seguidas; la canción se corta en la primera",
+   "Rubén Holgado · zViswHE1zTo · 1:35.43 — 0,60 s; y 9:07.05, callada de 9:07.1 a 9:09.5",
+   "Plex · YZ2VBs_L-yQ · 0:32.75 — 0,67 s; la música cae a la vez",
+   "Plex · f7XyEQsj5ac · 2:00.33 — 1,0 s; de −34 a −62 dB en 0,1 s, en el corte a la cara",
+   "Lucas Valero · 25cCk0oNb5E · 21:36.90 — se va justo antes del remate y el chiste queda a pelo"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/paso6_musica.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Bajo: solo si se pide. Que no se junte con un aparte ni con un hueco ya puesto, y que no deje un resto de música de menos de 1 s entre dos silencios.",
+  "prueba": "casa-creadores: 2 reacciones calladas que caigan dentro de una ventana de música, con sonido, antes y después. Medir la pista de música: cero desde el fotograma en que entra el golpe hasta el que sale, sin chasquido. Con la opción quitada, `musica.wav` idéntico al de antes.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "comentario-en-cabeza",
+  "titulo": "Lo que la cara calla, escrito sobre su cabeza",
+  "que": "`{\"cabeza\": True, \"dice\": True}` en `TRK`: el mismo seguimiento que el nombre, pero para una réplica de 1–3 palabras («en serio?», «nope»). En minúsculas y con la letra de las notas del editor, para que no parezca un nombre; se admite desde 0,5 s (el nombre pide 0,8) y no salta el aviso de «solo la primera vez».",
+  "por_que": "El nombre sobre la cabeza ya funciona, pero está pensado para presentar a alguien. Con dos caras calladas y dos palabras se monta un diálogo que no existía. Una `NOTAS` abajo no dice de quién es.",
+  "refs": [
+   "Rubén Holgado · zViswHE1zTo · 8:02.98 — «en serio?», 0,60 s, y 8:03.58 — «nope», 0,57 s, cada una sobre su cara",
+   "Rubén Holgado · IZlB9E1scL4 · 1:23.72 — «yo no», 0,47 s; también 3:55.8, 8:59.87, 21:48.07 y 22:38.26",
+   "Rubén Holgado · 8cKZWMFUVaM · 11:08.87 — «rip oídos» sobre su cabeza",
+   "Plex · hL1PE7EzghM · 9:29.20 — «NPC», 0,83 s, sigue a la persona",
+   "Plex · H60gIOBl-PM · 12:16.37 — «holaa», 0,7 s, pegado a quien saluda y no abajo"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/comun.py",
+   "plantilla/estudio/src/comun/Graficos.tsx"
+  ],
+  "alcance": "global",
+  "riesgo": "Bajo en el código. En el contenido, medio: pone palabras en boca de alguien. Va como las notas del editor: propuesta que valida el creador, nunca una burla ni en un momento serio.",
+  "prueba": "casa-creadores: una pareja de caras calladas con su réplica (0,6–1 s cada una) y una sola. El texto no toca ninguna cara, se lee en un fotograma parado y se va con el corte. Los nombres que ya había, iguales.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "abre-rapido",
+  "titulo": "Abrir de golpe: de la cara a lo que la rodea",
+  "que": "`ABRE = [(ancla, {\"z\": 1.6, \"cx\": 0.5, \"cy\": 0.4, \"f\": 12})]` en `plan.py`: en ese fotograma el plano está cerrado en una cara o una cosa y se abre a ×1,0 con frenada en 10–25 f. En un corte, nace cerrado; a mitad de plano, solo detrás de un golpe que ya lo tenía cerrado. ×1,8 como mucho.",
+  "por_que": "Descubre quién está o dónde sin gastar un plano de situación. El motor ya sabe hacerlo (`ABRE_SECCION`, ×1,4), pero solo al empezar capítulo y sobre quien habla. En reto se quedó en `false` (`abre-desde-la-cosa`) porque eran dos vídeos: con estos, son 6 de 6 canales.",
+  "refs": [
+   "elxokas · t_Y973V_XiA · 21:51.64 — ×0,68 en 15 f, de la cara a la mesa; también 22:19.52 y 22:21.76",
+   "Plex · H60gIOBl-PM · 1:26.10 — ×2,2 → ×1 en 0,8 s, pegado a la sonrisa",
+   "Lucas Valero · 25cCk0oNb5E · 21:37.86 — ×1,74 → ×1,0 en 54 f, con la risa",
+   "Rubén Holgado · zViswHE1zTo · 0:00.00 — ×1 → ×0,83 en 0,4 s, con la primera palabra",
+   "Jesse James West · 11WwqobM_RE · 13:59.44 (grupo reto)",
+   "MrBeast · gTKS8SAwUzE · 5:19.32 (grupo reto)"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/dinamica.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Bajo: sin `ABRE` no cambia nada. Que no caiga pegado a otro golpe ni en un tramo tranquilo.",
+  "prueba": "casa-creadores: de la sandía a la mesa y de una cara a todo el grupo, 3–4 s cada uno. Que no tiemble, que lo de cerca esté centrado en el primer fotograma y que acabe exactamente a ×1,0.",
+  "aplicar": true,
+  "motivo_si_no": null
+ },
+ {
+  "id": "frase-que-vuelve",
+  "titulo": "La promesa que vuelve con su propia voz",
+  "que": "Reponer 0,7–2,3 s de un clip ya visto, con su sonido, cuando pasa lo contrario de lo que se prometió; más cerca (×1,5) o con el color apagado para que se note que es una cita. `REPETIR_OK` ya lo permite; faltaría que el registro visual apuntase las promesas.",
+  "por_que": "Une historias sueltas y el público espera la siguiente. En d1 vuelve ocho veces.",
+  "refs": [
+   "Plex · H60gIOBl-PM · 8:04.40 — y siete más hasta 22:10.03",
+   "Plex · YZ2VBs_L-yQ · 3:42.43 y 10:21.17",
+   "Plex · hL1PE7EzghM · 0:50.83 → 6:30.30",
+   "Paul Cuffaro · 9yIo_gw2kV8 · 26:53.01 → 27:09.03 — el mismo clip a ×1,576",
+   "Lucas Valero · 25cCk0oNb5E · 6:45.30 y 10:43.74"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/ENCARGO_REGISTRO_VISUAL.md"
+  ],
+  "alcance": "global",
+  "riesgo": "Medio: se parece mucho a lo que Lucas ya corrigió dos veces.",
+  "prueba": "El mismo desenlace con y sin la frase repuesta.",
+  "aplicar": false,
+  "motivo_si_no": "Choca con una regla escrita («Ningún trozo de bruto sale dos veces», alimentacion v1). Aquí la repetición es el chiste, pero lo tiene que decir Lucas: va en «Por decidir»."
+ },
+ {
+  "id": "pide-al-editor",
+  "titulo": "Avisar cuando alguien le habla al editor",
+  "que": "`descartes.py` marca aparte («SE LO PIDE AL EDITOR») las frases que nombran el montaje: «pon un vídeo», «haz zoom», «aquí se cortaría», «editor».",
+  "por_que": "Hoy `preferencias.md` las da por no recuperables. Obedecerlas o contestarlas es de lo más celebrado en 5 vídeos.",
+  "refs": [
+   "Lucas Valero · 25cCk0oNb5E · 13:31.78 — el vídeo entra 4 f después de pedirlo; y 22:46.04",
+   "Paul Cuffaro · 9yIo_gw2kV8 · 15:24.42 — «you can zoom in»",
+   "Paul Cuffaro · SRY6LjNxD18 · 32:16.04 — «roll the clip», a los 9 f",
+   "Plex · f7XyEQsj5ac · 10:17.00 — música, bandas y color, cada cosa en su palabra",
+   "Plex · hL1PE7EzghM · 3:43.46 — «aquí en el vídeo se cortaría», y no corta"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/descartes.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Bajo: es un aviso.",
+  "prueba": "Un vídeo donde alguien se lo pida de verdad.",
+  "aplicar": false,
+  "motivo_si_no": "En el banco no hay ni un caso (0 frases en 10.704 palabras de sus tres vídeos): solo se podría probar que no molesta, no que sirve. La regla sí se propone."
+ },
+ {
+  "id": "mapa-en-su-palabra",
+  "titulo": "El nombre del mapa, cuando se dice",
+  "que": "En `MAPAS`, un ancla opcional para la etiqueta (y el relleno), en vez de salir siempre a los 2,2 s; y otra opción para que entre sin rebote. Apagadas de serie.",
+  "por_que": "La regla es «texto en el fotograma de su palabra, ±3 f» y el mapa no puede cumplirla. Ninguna de las 3 refs hace rebotar la etiqueta.",
+  "refs": [
+   "The Marqo Polo · mUAAUNUxV6s · 0:12.83 — el movimiento se cuenta hacia atrás desde la palabra",
+   "Indool geo · aFfvM_Gcrp0 · 0:04.43 — de golpe, sin rebote",
+   "MotionAtlas · J23wym4IMmM · 0:06.63 — se monta en 9 f, sin rebote"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/MapaSatelite.tsx",
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/timing_textos.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Bajo si va apagada: el mapa de ahora lo aprobó Lucas en `ramon`.",
+  "prueba": "El mapa de `ramon` con la etiqueta en su palabra y a los 2,2 s.",
+  "aplicar": false,
+  "motivo_si_no": "Ningún vídeo del banco lleva mapa. Y las tres refs son shorts verticales a compás, no un mapa con voz encima. Para cuando llegue un vídeo con uno."
+ },
+ {
+  "id": "barrido-de-sitio",
+  "titulo": "Barrido con dirección para cambiar de sitio",
+  "que": "`BARRIDO = [(ancla_del_corte, {\"hacia\": \"der\"})]`: los dos planos se empujan con desenfoque en 7–9 f (0,3 s) y un soplido cuyo pico cae 2–3 f después del corte. Al volver, el gemelo al revés.",
+  "por_que": "Dice «hemos cambiado de sitio» sin trayecto ni rótulo.",
+  "refs": [
+   "elxokas · t_Y973V_XiA · 7:17.08 — 7 f, en el sentido en que andan; vuelta en 9:33.32",
+   "elxokas · fAM9vbNKJ-o · 5:47.38 — y tres más",
+   "TheGrefg · OaKD1C59wy4 · 0:05.56 — con los bordes en espejo; también 0:32.00 y 2:10.33",
+   "Paul Cuffaro · yfE2WBzp_EA · 1:04.16 — vertical, 4 f"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso4_render.py",
+   "plantilla/herramientas/montaje/paso5_audio.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Medio: une dos planos que hoy se hacen por separado.",
+  "prueba": "Un cambio de sitio de casa-creadores, por corte y con barrido.",
+  "aplicar": false,
+  "motivo_si_no": "Es de gusto: 14 de 15 cambian casi siempre a corte seco y Lucas no ha pedido transiciones. Va en «Por decidir»."
+ },
+ {
+  "id": "foco-de-golpe",
+  "titulo": "Foco corto, de golpe y casi negro",
+  "que": "Opción `{\"golpe\": True}` en `FOCOS`: sin fundido, lo de fuera casi negro, 0,6–1,7 s.",
+  "por_que": "Señala algo en mitad de una frase sin parar la escena.",
+  "refs": [
+   "Rubén Holgado · IZlB9E1scL4 · 0:09.78 — 1,23 s; también 2:44.63, 6:37.13, 10:57.09 y 12:29.08",
+   "Plex · H60gIOBl-PM · 19:23.78",
+   "Plex · f7XyEQsj5ac · 13:12.80",
+   "Plex · hL1PE7EzghM · 11:48.57"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/foco.py"
+  ],
+  "alcance": "global",
+  "riesgo": "Bajo.",
+  "prueba": "El mismo detalle con los dos focos.",
+  "aplicar": false,
+  "motivo_si_no": "El foco de ahora (en gris, 2–5 s, con fundido) nació de una petición de Lucas y le gustó. Uno más duro es de gusto: «Por decidir»."
+ },
+ {
+  "id": "aparte-rojo",
+  "titulo": "El aparte en rojo para la barbaridad",
+  "que": "`\"look\": \"rojo\"` en `APARTES`: la frase que se pasa, teñida 1–1,5 s.",
+  "por_que": "Cada color con un sentido cansa menos: d16 lleva 14 apartes en 15 minutos.",
+  "refs": [
+   "Plex · f7XyEQsj5ac · 0:43.33 — también 4:34.83 y 8:56.60",
+   "Plex · H60gIOBl-PM · 0:29.05",
+   "Plex · hL1PE7EzghM · 0:50.83",
+   "Lucas Valero · 25cCk0oNb5E · 10:43.74"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/paso3_plan.py",
+   "plantilla/herramientas/montaje/dinamica.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Medio: tiñe el bruto.",
+  "prueba": "El mismo aparte en gris y en rojo.",
+  "aplicar": false,
+  "motivo_si_no": "«El color del bruto no se toca» es de Lucas; el gris entró porque lo pidió para los fails. Un tinte lo tiene que decidir él."
+ },
+ {
+  "id": "bandas-de-cine",
+  "titulo": "Bandas de cine que se caen en un fotograma",
+  "que": "Dos bandas del 7–9 % que entran en 2–3 s con su música y desaparecen de golpe, con la música, en el remate.",
+  "por_que": "La salida es el chiste.",
+  "refs": [
+   "Plex · H60gIOBl-PM · 21:22.65",
+   "Plex · f7XyEQsj5ac · 1:31.80 y 7:27.67",
+   "Plex · hL1PE7EzghM · 3:03.10"
+  ],
+  "archivos": [
+   "plantilla/estudio/src/comun/Juego.tsx",
+   "plantilla/herramientas/montaje/paso3_plan.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Un tramo solemne que se rompe.",
+  "aplicar": false,
+  "motivo_si_no": "Un solo canal: no pasa el primer filtro."
+ },
+ {
+  "id": "boca-pixelada",
+  "titulo": "Boca pixelada con el pitido",
+  "que": "Un cuadro pixelado sobre la boca mientras dura el pitido.",
+  "por_que": "La palabrota tapada se ve además de oírse.",
+  "refs": [
+   "elxokas · fAM9vbNKJ-o · 6:41.40",
+   "Plex · H60gIOBl-PM · 2:32.50, 2:35.85 y 2:37.65"
+  ],
+  "archivos": [
+   "plantilla/herramientas/montaje/tapar.py"
+  ],
+  "alcance": "estilo",
+  "riesgo": "Bajo.",
+  "prueba": "Una palabrota de casa-creadores.",
+  "aplicar": false,
+  "motivo_si_no": "Dos vídeos: faltan refs."
+ }
+]

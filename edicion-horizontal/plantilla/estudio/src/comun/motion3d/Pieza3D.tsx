@@ -25,11 +25,16 @@ const SALE = Easing.bezier(0.16, 1, 0.3, 1);
 // ancho real de un texto en px (canvas, con la fuente ya cargada): cada creador tiene su letra y una estimación por letras
 // no sirve (con Unbounded, «IRONMAN 70.3» se salía del cuadro por los dos lados)
 let lienzoMedida: CanvasRenderingContext2D | null = null;
-const ancho = (texto: string, familia: string, peso: number | string, px: number, espaciado = 0) => {
+export const ancho = (texto: string, familia: string, peso: number | string, px: number, espaciado = 0) => {
   lienzoMedida = lienzoMedida ?? document.createElement("canvas").getContext("2d");
   if (!lienzoMedida) return texto.length * px * 0.6;
   lienzoMedida.font = `${peso} ${px}px ${familia}`;
   return lienzoMedida.measureText(texto).width + espaciado * px * texto.length;
+};
+// una mayúscula de esa letra, en em: cuánto mide su tinta y a qué altura cae la línea base respecto al centro de la línea
+export const mayuscula = (familia: string, peso: number | string) => {
+  ancho("H", familia, peso, 200); const m = lienzoMedida?.measureText("H");
+  return m && m.actualBoundingBoxAscent ? { alto: m.actualBoundingBoxAscent / 200, base: (m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 400 } : { alto: 0.73, base: 0.36 };
 };
 // el tamaño que llena como mucho `maximo` px de ancho, sin pasar de `tope`
 const cabe = (texto: string, familia: string, peso: number | string, tope: number, maximo: number, espaciado = 0) =>

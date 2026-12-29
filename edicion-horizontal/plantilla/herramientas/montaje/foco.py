@@ -85,6 +85,7 @@ def afectados():
 
 def ventana(v):
     """Trozo del bruto que se ve en el plano (con su zoom más abierto), en píxeles del bruto y con medidas pares."""
+    if v.get("entero"): raise SystemExit(f"FOCOS: {v['clip']} sale «entero» en {v['o'] / FPS:.1f} s y ahí el resalte no llega a todo el clip: quita uno de los dos")
     z = min(v["z0"], v["z1"]); w, h, x, y = encuadre(z, v.get("cx"), v.get("cy"), v.get("ax", 0.5), v.get("ay", CARA_Y))
     x0 = max(0, int(x / z) - 8); y0 = max(0, int(y / z) - 8); x1 = min(ANCHO, int((x + ANCHO) / z) + 9); y1 = min(ALTO, int((y + ALTO) / z) + 9)
     x0 -= x0 % 2; y0 -= y0 % 2; x1 -= (x1 - x0) % 2; y1 -= (y1 - y0) % 2

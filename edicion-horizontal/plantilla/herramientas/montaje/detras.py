@@ -224,6 +224,7 @@ else:
     for f in os.listdir(D):
         if f.startswith("p") and f.rsplit(".", 1)[-1] in ("json", "mov") and f.rsplit(".", 1)[0] not in vivos: os.remove(f"{D}/{f}")
     for v, f0, f1 in trozos():
+        if v.get("entero"): raise SystemExit(f"DETRAS: {f0}-{f1} cae en {v['clip']}, que sale «entero»: ahí la persona no se puede poner por delante del texto. Quita uno de los dos")
         if v.get("b"): print(f"AVISO: {f0}-{f1} cae en un recurso ({v['clip']}): se recorta igual; si no sale nadie, quítalo de DETRAS");
         recortar(v, f0, f1)
     colocar()

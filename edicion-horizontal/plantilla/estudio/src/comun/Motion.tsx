@@ -1,8 +1,8 @@
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, getInputProps, Img, interpolate, OffthreadVideo, staticFile, useVideoConfig } from "remotion";
 import { ACENTO } from "./marca";
-import { F_ANCHA, F_TXT } from "./fuentes";
-import { Pieza3D } from "./motion3d/Pieza3D";
+import { F_ANCHA, F_TXT, useLetra } from "./fuentes";
+import { ancho, mayuscula, Pieza3D } from "./motion3d/Pieza3D";
 
 // ESTILO MOTION (estudio): persona a cámara + motion graphics hechos desde cero. Catálogo y números en
 // base/refs/estudio/estilos/motion.md (sale de 16 referencias medidas a 1 fotograma, 2026-12-08/09; notas en
@@ -14,7 +14,7 @@ import { Pieza3D } from "./motion3d/Pieza3D";
 //   y SUBE ≈10 px. Se VE desde su primer fotograma, con todo el desenfoque y toda la subida (banco, 2026-12-09: con
 //   opacidad 0 en el primero, todo iba 1 f tarde y a la mitad). SIN escala y sin rebote: eso, solo iconos y sellos.
 // - Salida = 6 f de opacidad lineal con el texto desenfocándose (→ 10 px), sin moverse; o se va con el corte.
-// - Cada pieza entra EN su palabra (paso3 la cuelga de la palabra con "en"); listas, 0,4–1,1 s antes.
+// - Cada pieza entra EN su palabra (paso3 la cuelga de la palabra con "en"); listas, 0,4–1,1 s antes (0,2 con los huecos puestos).
 // - Los números de fotogramas son a 30 fps (los de refs a 25 fps están convertidos).
 // - Un acento (el de la marca) sobre neutro; la letra de la marca. Nada quieto: deriva lenta de cámara virtual.
 // Las medidas de las referencias están a 1080p: todo se multiplica por u = alto / 1080.
@@ -92,6 +92,16 @@ const CON_TILDE = /[ÁÉÍÓÚÀÈÌÒÙÂÊÎÔÛÄËÏÖÜÑ]/;
 // texto grande «en el acento»: en color si se lee; si no, en tinta sobre una franja del acento
 const enAcento = (it: Item, T: Tema): React.CSSProperties => acentoSeLee(it, T) ? { color: ACENTO }
   : { display: "inline-block", color: T.tinta, background: ACENTO, padding: "0.04em 0.16em 0.08em", lineHeight: 1.02, borderRadius: "0.06em", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" };
+// letra_min (paso3: MOTION_LETRA_MIN → motion_plan.letra_minima): el cuerpo más pequeño que puede llevar un texto SECUNDARIO de la pieza (sobretítulo, pie,
+// etiqueta, píldora), en partes del alto y ya limitado a lo que cabe. Nunca encoge: si el texto ya iba más grande, se queda. Sin letra_min, lo de siempre.
+const cuerpo = (it: Item, antes: number, H: number) => Math.max(antes, (it.letra_min ?? 0) * H);
+// lo mismo, para un texto que puede saltar de línea: si se agranda, sus líneas se reparten (que no quede una palabra suelta)
+const chico = (it: Item, antes: number, H: number) => { const c = cuerpo(it, antes, H); return { fontSize: c, ...(c > antes ? { textWrap: "balance" } : {}) } as React.CSSProperties; };
+// un sobretítulo que se agranda crece hacia ARRIBA: ocupa el mismo alto que antes y lo de debajo no se mueve. letra_tr: espaciado más corto para que quepa en una línea
+const sobre = (it: Item, antes: number, H: number): React.CSSProperties => {
+  const c = cuerpo(it, antes, H);
+  return { ...chico(it, antes, H), fontFamily: F_TXT, fontWeight: 700, letterSpacing: `${c > antes ? it.letra_tr ?? 0.15 : 0.15}em`, textTransform: "uppercase", ...(c > antes ? { lineHeight: 1, marginTop: 1.22 * antes - c } : {}) };
+};
 const colorDe = (it: Item, T: Tema) => (it.sobre === "presentador" ? "#FFFFFF" : T.tinta);
 const sombraTexto = (it: Item, u: number) => (it.sobre === "presentador" ? `0 ${2 * u}px ${14 * u}px rgba(0,0,0,.55)` : undefined);
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ%]/g, "");
@@ -115,6 +125,7 @@ export const Lienzo: React.FC<{ it: Item; f: number; desenfoque?: number }> = ({
     : T.rejilla === "puntos" ? `radial-gradient(${T.claro ? "#d6d5db" : "rgba(255,255,255,.08)"} ${1.4 * u}px, transparent ${1.6 * u}px)` : "none";
   const pan: number[] | undefined = it.pan; let dx = 0, mov = 0;
   if (pan) { const t = Math.min(1, Math.max(0, (f - pan[0]) / pan[1])); dx = -pan[2] * u * E.in_out(t); mov = 6.5 * (t < 0.5 ? 4 * t * t : 4 * (1 - t) * (1 - t)) * (t > 0 && t < 1 ? 1 : 0); }
+  const va = it.vacia ? salida(f, it.vacia[0], u, it.vacia[1]) : { o: 1, blur: 0 }, bp = desenfoque * u + va.blur;      // el panel se apaga antes de que el presentador lo pise (paso3: «vacia»)
   const b = desenfoque + mov; const m = 0.05 * H;     // el lienzo sobra 5 % por cada lado: al desenfocarlo no enseña el borde
   return (
     <AbsoluteFill style={{ background: T.fondo }}>
@@ -123,7 +134,7 @@ export const Lienzo: React.FC<{ it: Item; f: number; desenfoque?: number }> = ({
         <AbsoluteFill style={{ background: brillo, transform: pan ? `translateX(${(pan[2] * u + dx).toFixed(1)}px)` : undefined }} />
       </div>
       {it.panel ? <div style={{ position: "absolute", left: it.panel[0] * W, top: it.panel[1] * H, width: (it.panel[2] - it.panel[0]) * W, height: (it.panel[3] - it.panel[1]) * H, borderRadius: (it.panel_r ?? 0.0167) * H,
-        background: T.panel, boxShadow: T.claro ? T.sombra : `inset 0 0 0 ${Math.max(1, u)}px rgba(255,255,255,.55)`, filter: desenfoque > 0.05 ? `blur(${(desenfoque * u).toFixed(2)}px)` : undefined }} /> : null}
+        background: T.panel, boxShadow: T.claro ? T.sombra : `inset 0 0 0 ${Math.max(1, u)}px rgba(255,255,255,.55)`, opacity: va.o < 1 ? va.o : undefined, filter: bp > 0.05 * u ? `blur(${bp.toFixed(2)}px)` : undefined }} /> : null}
       {T.grano ? <Grano f={f} nivel={T.grano} /> : null}
     </AbsoluteFill>
   );
@@ -163,7 +174,7 @@ export const Base: React.FC<{ it: Item; f: number }> = ({ it, f }) => {
   const bl = ((c.blur + (enf && f >= enf[0] && f - enf[0] < 16 ? enf[1] * Math.pow(0.75, f - enf[0]) : 0)) * u) / esc, entero = c.w >= 0.999 && c.h >= 0.999, idf = `mbase${it.f0}`;
   const filtro = [bl > 0.05 ? (entero ? `url(#${idf})` : `blur(${bl.toFixed(2)}px)`) : "", c.sat < 0.999 ? `saturate(${c.sat.toFixed(3)})` : ""].join(" ").trim();
   const cx = it.cx ?? 0.5, cy = it.ay ?? 0.38;                 // la cara en el plano
-  if (c.op <= 0.001) return null;                              // tapado por el gráfico (bloque «pantalla»): ni se pide el fotograma del vídeo
+  if (c.op <= 0.001 || getInputProps().sin_presentador) return null;      // tapado por el gráfico (bloque «pantalla»), o ver.py --lienzo, que solo mide los gráficos: ni se pide el fotograma del vídeo
   const cw = c.w * W, ch = c.h * H; const tarjeta = c.w < 0.999 || c.h < 0.999;
   // tamaño del vídeo: ×1 si la caja es casi tan alta como el plano (tarjeta); si es más baja (partida), baja con el alto de la
   // caja, de forma continua (antes se quedaba a ×1 hasta +14 f y hacía un codo)
@@ -278,12 +289,26 @@ export const Rotulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
       <div style={{ opacity: s.o * (caja === "ninguna" ? 1 : a1.o), textAlign: izq ? "left" : "right",
         background: fondo, borderRadius: caja === "ninguna" ? 0 : 20 * u, padding: caja === "ninguna" ? 0 : `${28 * u}px ${33 * u}px`,
         border: caja === "vidrio" ? `${u}px solid rgba(255,255,255,.2)` : undefined, boxShadow: caja === "ninguna" ? undefined : `0 ${16 * u}px ${60 * u}px rgba(0,0,0,.14)` }}>
-        {it.arriba ? <div style={{ ...txt(a1), fontFamily: F_TXT, fontWeight: it.peso ?? 700, fontSize: grande * 0.47, lineHeight: 1.1, letterSpacing: "-0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined }}>{it.arriba}</div> : null}
+        {it.arriba ? <div style={{ ...txt(a1), fontFamily: F_TXT, fontWeight: it.peso ?? 700, ...chico(it, grande * 0.47, H), lineHeight: 1.1, letterSpacing: "-0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined }}>{it.arriba}</div> : null}
         {f >= t2 || caja === "ninguna" ? <div style={{ height: crece < 1 ? alto2 * crece : undefined, overflow: crece < 1 ? "hidden" : undefined, paddingTop: hueco, boxSizing: "border-box" }}><div style={{ ...txt(it.arriba ? a2 : a1), fontFamily: F_ANCHA, fontWeight: 800, fontSize: grande, lineHeight: 0.98, letterSpacing: "0.01em", color: tinta, textShadow: caja === "ninguna" ? sombraTexto(it, u) : undefined, whiteSpace: "pre-line" }}><span style={it.acento === false ? undefined : (caja === "ninguna" ? enAcento(it, T) : { color: caja === "clara" && lum(ACENTO) >= 0.45 ? tinta : ACENTO })}>{texto}</span></div></div> : null}
       </div>
     </div>
   );
 };
+
+// ---------------------------------------------------------------- «no»: lo que se quita (lista e iconos)
+// signo: "no" (en la pieza, o por fila o icono): ✕ en vez de ✓, y lo quitado se apaga al 58 %. El acento, solo para lo que sí. La ✕ va en la tinta
+// del tema, sin rojo (en su gris se perdía a tamaño de móvil): Nate Gentile 38:04 (✓ en su acento, ✕ gris y el nombre atenuado) y camposgym 4:49,9
+// (la ✕, 7 f después del icono, en dos trazos encadenados, y el disco se apaga en ≈7 f); en rojo, Matt Penny 0:19,7 y 3:37 y Aleix Treso 7:14,6.
+// Cada trazo, 3 f (CG 2, MP 5). Sin signo, el ✓ de siempre.
+const NO_OP = 0.58;
+const esNo = (signo: any, i: number) => (Array.isArray(signo) ? signo[i] : signo) === "no";
+const Aspa: React.FC<{ k: number; color: string; grosor: number }> = ({ k, color, grosor }) => (      // en un viewBox de 24
+  <>{["M7.8 7.8l8.4 8.4", "M16.2 7.8l-8.4 8.4"].map((d, j) => {
+    const p = interpolate(k - 3 * j, [0, 3], [0, 1], CL);
+    return p > 0 ? <path key={j} d={d} fill="none" stroke={color} strokeWidth={grosor} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} /> : null;
+  })}</>
+);
 
 // ---------------------------------------------------------------- 11. lista que se construye fila a fila
 // filas = ["texto", …]; en = [f, …] (cuándo entra cada fila; paso3 las cuelga de su palabra, 0,9 s antes: en la
@@ -295,6 +320,11 @@ export const Rotulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
 // - las anteriores NO se atenúan: el bloque entero sube medio paso para seguir centrado (≈37 f);
 // - la casilla se marca después, ≈12 f tras entrar la fila.
 // atenuar: 0,4 → las ya dichas bajan a esa opacidad (otras refs); numeros: 1., 2., 3.
+// huecos (paso3: MOTION_LISTA_HUECOS; Matt Penny 0:36, Adrián 2:11, Nate Gentile 34:43): todas las filas están en su sitio desde el primer
+// fotograma, vacías (contorno, casilla o número y una barra donde irá el texto, en el gris del tema). Cada una se llena en su palabra (0,2 s
+// antes) y NADA se mueve: ni sube, ni el bloque se recentra. Sin huecos, lo de arriba.
+// logos = [[{img, en, fondo, ocupa}, …] por fila]: dentro de su fila, a la derecha, cada uno en su palabra (nacen como los de «iconos»).
+// signo "no": la ✕ cae cuando caería el ✓; la fila se apaga después, cuando ya está escrita y han llegado sus logos (que siguen a todo color).
 const FILA_SUBE: [number, number][] = [[0, 1], [1.2, 0.94], [3.6, 0.79], [4.8, 0.64], [6, 0.49], [7.2, 0.39], [8.4, 0.31], [9.6, 0.25], [12, 0.17], [14.4, 0.11], [16.8, 0.07], [20.4, 0.03], [26.4, 0]];
 const FILA_OP: [number, number][] = [[0, 0], [1.2, 0.05], [2.4, 0.13], [3.6, 0.29], [4.8, 0.47], [6, 0.6], [7.2, 0.69], [9.6, 0.8], [12, 0.88], [14.4, 0.92], [16.8, 0.95], [22.8, 1]];
 const FILA_BLUR: [number, number][] = [[0, 25], [3.6, 25], [4.8, 20], [6, 16], [7.2, 13], [8.4, 11], [9.6, 9], [12, 6.5], [14.4, 5], [16.8, 4], [20.4, 2], [26.4, 0]];
@@ -303,46 +333,63 @@ export const Lista: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
   const { H, u } = useU(); const T = tema(it);
   const filas: string[] = it.filas ?? []; const en: number[] = it.en ?? filas.map((_, i) => i * 30);
   // forma: "capsula" (la de la referencia: fila en cápsula con su casilla y el texto tecleado; de serie sobre el lienzo) | "texto" (de serie sobre el presentador)
-  const capsula = (it.forma ?? (it.sobre === "presentador" ? "texto" : "capsula")) === "capsula"; const check = it.check ?? (capsula && !it.numeros);
+  const capsula = (it.forma ?? (it.sobre === "presentador" ? "texto" : "capsula")) === "capsula"; const check = it.signo ? true : it.check ?? (capsula && !it.numeros);
   const tam = (it.tam ?? (it.sobre === "presentador" ? 0.052 : capsula ? 0.063 : 0.07)) * H; const s = fuera(f, dur, u, it);
   const activa = en.filter((x) => f >= x).length - 1; const alto = capsula ? tam * 1.97 : tam * 1.1, hueco = capsula ? alto * 0.21 : tam * 0.38, paso = alto + hueco;
-  const baja = filas.reduce((a, _, i) => a + (i ? (paso / 2) * (1 - tabla(f - en[i], BLOQUE_SUBE)) : 0), 0);     // filas que aún no han entrado: el bloque, centrado en las que hay
+  const huecos = !!it.huecos, gris = it.sobre === "presentador" ? "#D6D6DA" : T.claro ? TEMAS.claro.gris : T.gris;      // el gris del tema «gris» no se despega de su lienzo
+  const baja = huecos ? 0 : filas.reduce((a, _, i) => a + (i ? (paso / 2) * (1 - tabla(f - en[i], BLOQUE_SUBE)) : 0), 0);     // filas que aún no han entrado: el bloque, centrado en las que hay
   const tintaFila = capsula ? (T.claro ? T.panelTinta : "#FDFBF7") : colorDe(it, T);
   return (
     <Zona it={it}>
       <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, width: "fit-content", maxWidth: capsula ? "96%" : "88%", transform: `translateY(${baja.toFixed(1)}px)` }}>
-        {it.titulo ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.5, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
+        {it.titulo ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, huecos ? 0 : 10), ...sobre(it, tam * 0.5, H), color: sobretitulo(it, T), marginBottom: tam * 0.5 }}>{it.titulo}</div> : null}
         {filas.map((txt, i) => {
           // todas las filas recorren lo mismo (0,75 de su alto); en las filas 2+ parte de ese recorrido lo pone el bloque al recentrarse
-          const k = f - en[i]; const o = tabla(k, FILA_OP), b = k >= 0 ? tabla(k, FILA_BLUR) * u * (alto / (0.124 * H)) : 0;
+          const k = f - en[i]; const ll = huecos ? decae(k + 1, 8) : 1;      // ll: 0 = hueco, 1 = llena
+          const o = tabla(k, FILA_OP), b = k >= 0 ? tabla(k, FILA_BLUR) * u * (alto / (0.124 * H)) : 0;
           const dy = tabla(k, FILA_SUBE) * 0.75 * alto - (i ? (paso / 2) * (1 - tabla(k, BLOQUE_SUBE)) : 0);
           const apaga = it.atenuar ? interpolate(f - (en[i + 1] ?? 1e9), [0, 6], [1, it.atenuar === true ? 0.4 : it.atenuar], CL) : 1;
           const chk = interpolate(k - 12, [0, 5], [0, 1], { ...CL, easing: E.cub_out }); const cr = interpolate(k - 9, [0, 4], [0, 1], { ...CL, easing: E.cub_out });
-          const n = capsula && it.tecleado !== false ? Math.max(0, Math.min(txt.length, Math.floor((k - 5) * (25 / 30)))) : txt.length;     // ≈1 letra por fotograma, con la caja ya llegando
+          const n = capsula && it.tecleado !== false ? Math.max(0, Math.min(txt.length, Math.floor((huecos ? k + 1 : k - 5) * (25 / 30)))) : k >= 0 || !huecos ? txt.length : 0;     // ≈1 letra por fotograma, con la caja ya llegando (con hueco, ya está)
+          const no = esNo(it.signo, i), dicha = Math.max(20, capsula && it.tecleado !== false ? txt.length * 1.2 + 6 : 0, ...((it.logos?.[i] ?? []) as Item[]).map((lg) => lg.en - en[i] + 12));      // dicha: fotogramas hasta que la fila está entera
+          const op = no ? Math.min(1, interpolate(k - dicha, [0, 7], [1, NO_OP], CL) / apaga) : 1;      // con «atenuar» manda el más bajo de los dos: no se multiplican
+          const llena: React.CSSProperties = { background: T.claro ? T.panel : "linear-gradient(180deg, #47474C 0%, #343438 50%, #232327 100%)", boxShadow: T.claro ? T.sombra : `inset 0 ${Math.max(1, u)}px 0 rgba(255,255,255,.14)` };
+          const vacia: React.CSSProperties = { position: "relative", isolation: "isolate", background: T.claro ? "rgba(0,0,0,.035)" : "rgba(255,255,255,.045)", boxShadow: `inset 0 0 0 ${Math.max(1, 1.5 * u)}px ${gris}66` };
           return (
-            <div key={i} style={{ display: "flex", alignItems: "center", gap: capsula ? alto * 0.21 : tam * 0.45, height: alto, marginBottom: i < filas.length - 1 ? hueco : 0, opacity: o * apaga,
-              filter: b > 0.05 ? `blur(${b.toFixed(2)}px)` : undefined, transform: `translateY(${dy.toFixed(1)}px)`,
-              ...(capsula ? { boxSizing: "border-box" as const, padding: `0 ${alto * 0.4}px 0 ${alto * 0.27}px`, borderRadius: alto / 2, background: T.claro ? T.panel : "linear-gradient(180deg, #47474C 0%, #343438 50%, #232327 100%)",
-                boxShadow: T.claro ? T.sombra : `inset 0 ${Math.max(1, u)}px 0 rgba(255,255,255,.14)` } : {}) }}>
-              {check && capsula ? (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: capsula ? alto * 0.21 : tam * 0.45, height: alto, marginBottom: i < filas.length - 1 ? hueco : 0,
+              ...(huecos ? ((v) => ({ ...v, opacity: Number(v.opacity) * apaga }))(vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 0))
+                : { opacity: o * apaga, filter: b > 0.05 ? `blur(${b.toFixed(2)}px)` : undefined, transform: `translateY(${dy.toFixed(1)}px)` }),
+              ...(capsula ? { boxSizing: "border-box" as const, padding: `0 ${alto * 0.4}px 0 ${alto * 0.27}px`, borderRadius: alto / 2, ...(huecos ? vacia : no ? { position: "relative", isolation: "isolate" } : llena) } : {}) }}>
+              {(huecos || no) && capsula ? <div style={{ position: "absolute", inset: 0, zIndex: -1, borderRadius: alto / 2, ...llena, opacity: ll * op }} /> : null}
+              {no ? (
+                <svg width={capsula ? alto * 0.54 : tam * 0.9} height={capsula ? alto * 0.54 : tam * 0.9} viewBox="0 0 24 24" style={{ flex: "none" }}>
+                  {capsula ? <circle cx="12" cy="12" r="11" fill="none" stroke={gris} strokeWidth="1.8" /> : <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="none" stroke={gris} strokeWidth="2" />}
+                  <Aspa k={k - 12} color={tintaFila} grosor={2.6} />
+                </svg>
+              ) : check && capsula ? (
                 <svg width={alto * 0.54} height={alto * 0.54} viewBox="0 0 24 24" style={{ flex: "none" }}>
-                  <circle cx="12" cy="12" r="2.6" fill={T.claro ? "rgba(0,0,0,.25)" : "rgba(0,0,0,.5)"} />
+                  {huecos ? <circle cx="12" cy="12" r="11" fill="none" stroke={gris} strokeWidth="1.8" /> : <circle cx="12" cy="12" r="2.6" fill={T.claro ? "rgba(0,0,0,.25)" : "rgba(0,0,0,.5)"} />}
                   <circle cx="12" cy="12" r={12 * cr} fill={ACENTO} />
                   <path d="M6.8 12.6l3.5 3.5 7-7.6" fill="none" stroke="#0b0c10" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - chk} />
                 </svg>
               ) : check ? (
                 <svg width={tam * 0.9} height={tam * 0.9} viewBox="0 0 24 24" style={{ flex: "none" }}>
-                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill={i <= activa ? ACENTO : "none"} stroke={i <= activa ? ACENTO : T.gris} strokeWidth="2" />
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill={i <= activa ? ACENTO : "none"} stroke={i <= activa ? ACENTO : huecos ? gris : T.gris} strokeWidth="2" />
                   <path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#0b0c10" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - chk} />
                 </svg>
               ) : it.numeros ? (
-                <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam * 0.9, color: acentoSeLee(it, T) || (capsula && !T.claro) ? ACENTO : T.tinta, minWidth: tam * 1.1 }}>{i + 1}.</div>
+                <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam * 0.9, color: huecos && k < 0 ? gris : acentoSeLee(it, T) || (capsula && !T.claro) ? ACENTO : T.tinta, minWidth: tam * 1.1 }}>{i + 1}.</div>
               ) : (
-                <div style={{ width: tam * 0.22, height: tam * 0.22, borderRadius: "50%", background: ACENTO, flex: "none" }} />
+                <div style={{ width: tam * 0.22, height: tam * 0.22, borderRadius: "50%", background: huecos && k < 0 ? gris : ACENTO, flex: "none" }} />
               )}
-              <div style={{ fontFamily: F_TXT, fontWeight: it.peso ?? (capsula ? 700 : 800), fontSize: tam, lineHeight: 1.1, letterSpacing: "-0.01em", color: tintaFila, textShadow: capsula ? undefined : sombraTexto(it, u), whiteSpace: "nowrap" }}>
-                {txt.slice(0, n)}<span style={{ opacity: 0 }}>{txt.slice(n)}</span>
+              <div style={{ fontFamily: F_TXT, fontWeight: it.peso ?? (capsula ? 700 : 800), fontSize: tam, lineHeight: 1.1, letterSpacing: "-0.01em", color: tintaFila, textShadow: capsula ? undefined : sombraTexto(it, u), whiteSpace: "nowrap", position: huecos ? "relative" : undefined, opacity: no ? op : undefined }}>
+                {huecos && (k < 0 || (ll < 1 && n < txt.length)) ? <span style={{ position: "absolute", left: 0, top: "50%", width: "72%", height: tam * 0.2, marginTop: -tam * 0.1, borderRadius: tam, background: gris, opacity: 0.4 * (1 - ll) }} /> : null}
+                {huecos ? <span style={{ opacity: ll }}>{txt.slice(0, n)}</span> : txt.slice(0, n)}<span style={{ opacity: 0 }}>{txt.slice(n)}</span>
               </div>
+              {it.logos?.[i]?.length ? <div style={{ display: "flex", gap: alto * 0.12, marginLeft: "auto" }}>{(it.logos[i] as Item[]).map((lg, j) => (
+                <div key={j} style={{ width: alto * 0.68, height: alto * 0.68, borderRadius: "50%", overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center", background: lg.fondo, transform: `scale(${tabla(f - lg.en, ICONO_ESC).toFixed(4)})` }}>
+                  <Img src={staticFile(lg.img)} style={{ width: `${(lg.ocupa ?? it.ocupa ?? 1) * 100}%`, height: `${(lg.ocupa ?? it.ocupa ?? 1) * 100}%`, objectFit: "contain" }} />
+                </div>))}</div> : null}
             </div>
           );
         })}
@@ -356,9 +403,11 @@ export const Lista: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
 // original: el 60 % en 4 f, el 91 % en 9 f); a la vez aparece en ≈6 f (desenfoque 8 → 0, sube 18 px, sin escala); la
 // unidad («etiqueta») llega 9 f DESPUÉS de acabar la cuenta, con su blur-in de 5 f, a ≈0,32 del cuerpo por debajo. Dígitos de ≈21 % del alto.
 // prefijo, sufijo, dec, etiqueta (debajo), arriba, tam, dur_f. Idioma del vídeo para la coma decimal y los miles.
+// cuenta_en (paso3: MOTION_CIFRA = "llega"): hasta ese fotograma espera en «desde»; así el último dígito sale en su palabra (motion_plan.py → cuenta_cifra).
 export const Cifra: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
-  const { H, u } = useU(); const T = tema(it); const d = it.dur_f ?? 24, dec = it.dec ?? 0;
-  const v0 = interpolate(f, [0.8, d + 0.8], [it.desde ?? 0, it.hasta ?? 0], { ...CL, easing: E.expo_out });
+  const { H, u } = useU(); const T = tema(it); const d = it.dur_f ?? 24, dec = it.dec ?? 0, k = f - (it.cuenta_en ?? 0);
+  // la curva acaba en 1 − 2⁻¹⁰, no en 1: sin el último paso, 1.000 se quedaba para siempre en 999 y 99,9 en 99,8 (toda cifra de más de 512 pasos)
+  const v0 = k >= d + 0.8 ? it.hasta ?? 0 : interpolate(k, [0.8, d + 0.8], [it.desde ?? 0, it.hasta ?? 0], { ...CL, easing: E.expo_out });
   const v = dec ? v0 : Math.round(v0);
   const loc = it.idioma === "en" ? "en-US" : "es-ES";
   const txt = (it.prefijo ?? "") + v.toLocaleString(loc, { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: (it.hasta ?? 0) >= 10000 }) + (it.sufijo ?? "");
@@ -366,9 +415,9 @@ export const Cifra: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
   return (
     <Zona it={it} style={{ flexDirection: "column" }}>
       <div style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, textAlign: "center" }}>
-        {it.arriba ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 10), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.14, letterSpacing: "0.15em", paddingLeft: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: tam * 0.04 }}>{it.arriba}</div> : null}
+        {it.arriba ? <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 10), ...sobre(it, tam * 0.14, H), paddingLeft: sobre(it, tam * 0.14, H).letterSpacing, color: sobretitulo(it, T), marginBottom: tam * 0.04 }}>{it.arriba}</div> : null}
         <div style={{ ...vida(f, dur, u, { ...it, sin_salida: true }, 6, 8, 1, 18), fontFamily: F_ANCHA, fontWeight: 800, fontSize: tam, lineHeight: 1, letterSpacing: "-0.02em", paddingRight: "0.02em", color: colorDe(it, T), fontVariantNumeric: "tabular-nums", textShadow: sombraTexto(it, u) }}><span style={it.color === "tinta" ? undefined : enAcento(it, T)}>{txt}</span></div>
-        {it.etiqueta ? <div style={{ ...estilo(entrada(f - (it.etiqueta_en ?? d + 9), u, 5, 8, 1, 9)), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.22, color: colorDe(it, T), marginTop: tam * 0.32, textShadow: sombraTexto(it, u) }}>{it.etiqueta}</div> : null}
+        {it.etiqueta ? <div style={{ ...estilo(entrada(f - (it.etiqueta_en ?? d + 9), u, 5, 8, 1, 9)), fontFamily: F_TXT, fontWeight: 700, ...chico(it, tam * 0.22, H), color: colorDe(it, T), marginTop: tam * 0.32, textShadow: sombraTexto(it, u) }}>{it.etiqueta}</div> : null}
       </div>
     </Zona>
   );
@@ -490,6 +539,7 @@ export const Clip: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, du
 // «que sean a color como los logos normales, no en blanco y negro»). Por icono (o para todos, en la pieza): fondo = color del
 // disco ("#fff" para un logo oscuro sobre el lienzo oscuro) y ocupa = parte del disco que llena la imagen (de serie 0,62; 1 si
 // la imagen ya es el icono de la app, con su fondo).
+// signo: "no", en la pieza o por icono: la ✕ lo cruza a los 12 f de nacer y el disco, el icono y su rótulo se apagan.
 const ICONO_ESC: [number, number][] = [[-1, 0], [8, 1], [11, 1.046], [18, 0.986], [25, 1.005], [28, 1]];
 export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur }) => {
   const { H, u } = useU(); const T = tema(it); const xs: Item[] = it.iconos ?? [];
@@ -501,14 +551,20 @@ export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }>
       <div style={{ display: "flex", gap: hueco, opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined, alignItems: "flex-start", transform: `translateX(${corre.toFixed(1)}px)` }}>
         {xs.map((ic, i) => {
           const g = f - en[i]; const reb = it.rebote ?? 0.046;
+          const no = esNo(ic.signo ?? it.signo, i), op = no ? interpolate(g - 14, [0, 7], [1, NO_OP], CL) : 1;
           const a = reb ? { o: g < 0 ? 0 : 1, blur: 0, s: 1 + (tabla(g, ICONO_ESC) - 1) * (g > 8 ? reb / 0.046 : 1), y: 0 } : entrada(g, u, 8, 18, 0.46, 0);
+          const cara = (
+            <div style={{ ...(no ? { opacity: op } : estilo(a)), width: tam, height: tam, borderRadius: it.forma === "baldosa" ? tam * 0.24 : "50%", display: "flex", alignItems: "center", justifyContent: "center",
+              overflow: (ic.ocupa ?? it.ocupa ?? 0.62) >= 1 ? "hidden" : undefined, background: it.baldosa === false ? "transparent" : ic.fondo ?? it.fondo ?? disco, boxShadow: it.baldosa === false || T.borde !== "transparent" ? undefined : T.sombra, outline: it.baldosa !== false && T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined }}>
+              {ic.img ? <Img src={staticFile(ic.img)} style={{ width: `${(ic.ocupa ?? it.ocupa ?? 0.62) * 100}%`, height: `${(ic.ocupa ?? it.ocupa ?? 0.62) * 100}%`, objectFit: "contain" }} /> : <div style={{ fontSize: tam * 0.5, lineHeight: 1 }}>{ic.emoji}</div>}
+            </div>
+          );
           return (
             <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: tam * 0.1, width: tam }}>
-              <div style={{ ...estilo(a), width: tam, height: tam, borderRadius: it.forma === "baldosa" ? tam * 0.24 : "50%", display: "flex", alignItems: "center", justifyContent: "center",
-                overflow: (ic.ocupa ?? it.ocupa ?? 0.62) >= 1 ? "hidden" : undefined, background: it.baldosa === false ? "transparent" : ic.fondo ?? it.fondo ?? disco, boxShadow: it.baldosa === false || T.borde !== "transparent" ? undefined : T.sombra, outline: it.baldosa !== false && T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined }}>
-                {ic.img ? <Img src={staticFile(ic.img)} style={{ width: `${(ic.ocupa ?? it.ocupa ?? 0.62) * 100}%`, height: `${(ic.ocupa ?? it.ocupa ?? 0.62) * 100}%`, objectFit: "contain" }} /> : <div style={{ fontSize: tam * 0.5, lineHeight: 1 }}>{ic.emoji}</div>}
-              </div>
-              {ic.txt ? <div style={{ ...estilo(entrada(g - 6, u, 6, 6, 1, 6)), fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.17, color: colorDe(it, T), textShadow: sombraTexto(it, u), textAlign: "center", width: tam * 1.3, flex: "none" }}>{ic.txt}</div> : null}
+              {no ? <div style={{ ...estilo(a), position: "relative", width: tam, height: tam, flex: "none" }}>{cara}
+                <svg width={tam * 1.6} height={tam * 1.6} viewBox="0 0 24 24" style={{ position: "absolute", left: -tam * 0.3, top: -tam * 0.3, filter: colorDe(it, T) === T.tinta && T.claro ? undefined : `drop-shadow(0 0 ${(tam * 0.02).toFixed(1)}px rgba(0,0,0,.8))` }}><Aspa k={g - 12} color={colorDe(it, T)} grosor={0.85} /></svg>
+              </div> : cara}
+              {ic.txt ? <div style={{ ...estilo(entrada(g - 6, u, 6, 6, 1, 6), no ? { o: op, blur: 0 } : undefined), fontFamily: F_TXT, fontWeight: 700, ...chico(it, tam * 0.17, H), color: colorDe(it, T), textShadow: sombraTexto(it, u), textAlign: "center", width: tam * 1.3, ...(cuerpo(it, tam * 0.17, H) > tam * 0.17 ? { maxWidth: tam * 1.3 - 0.45 * cuerpo(it, tam * 0.17, H), minWidth: "min-content" } : {}), flex: "none" }}>{ic.txt}</div> : null}
             </div>
           );
         })}
@@ -527,7 +583,7 @@ export const Iconos: React.FC<{ it: Item; f: number; dur: number; fps: number }>
 export const Tecleo: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur, fps }) => {
   const { W, H, u } = useU(); const T = tema(it); const txt = String(it.texto ?? "");
   const desde = it.empieza ?? 9; const n = f < desde ? 0 : Math.max(0, Math.min(txt.length, Math.floor(((f - desde) / fps) * (it.cps ?? 22.22) + 1.148)));
-  const acabado = n >= txt.length; const tam = (it.tam ?? 0.03) * H; const campo = it.ancho !== undefined;
+  const acabado = n >= txt.length; const tam = cuerpo(it, (it.tam ?? 0.03) * H, H); const campo = it.ancho !== undefined;
   const clara = it.caja ? it.caja === "clara" : (T.claro || it.sobre === "presentador");
   const tinta = clara ? "#050608" : "#F2F2F5"; const cur = !clara || lum(ACENTO) < 0.45 ? ACENTO : "#3F68DA";      // el cursor, en el acento si se lee sobre la burbuja
   const sa = fuera(f, dur, u, it, 7);      // salida de 7 f acelerando: opacidad 1 − q² (0,98 · 0,92 · 0,82 · 0,67 · 0,49 · 0,27)
@@ -554,6 +610,10 @@ export const Tecleo: React.FC<{ it: Item; f: number; dur: number; fps: number }>
 };
 
 // ---------------------------------------------------------------- 17. tarjeta de capítulo o de puesto
+// entradas medidas del número y del título (las mismas en los dos tamaños)
+const CAP_NUM_OP: [number, number][] = [[0, 0.54], [1, 0.8], [2, 0.92], [3, 0.97], [4, 1]];
+const capNumMueve = (k: number) => `skewX(${(-tabla(k, [[0, 6.6], [1, 5.6], [2, 4.3], [4, 3.1], [6, 1.9], [8, 1.2], [10, 0.7], [13, 0]])).toFixed(2)}deg) scale(${tabla(k, [[0, 1.19], [1, 1.06], [2, 1.02], [3, 1]]).toFixed(3)})`;
+const capTitulo = (kt: number, u: number): React.CSSProperties => ({ opacity: kt < 0 ? 0 : tabla(kt, [[0, 0.53], [1, 0.83], [2, 0.94], [3, 0.98], [4, 1]]), transform: `translateY(${(tabla(kt, [[0, 7], [3, 0]]) * u).toFixed(1)}px)` });
 // Medido en Aleix M09 (tira 17): no hay caja; tres textos apilados y alineados a la izquierda sobre el lienzo.
 // - corte seco al lienzo, que hace un paneo de cámara de 42 f (lo pone paso3 en el lienzo: "pan");
 // - el NÚMERO aparece 27 f después del corte ("num_en"), con la cámara aún moviéndose: opacidad 0,54 → 1 en 4 f, escala
@@ -564,12 +624,53 @@ export const Tecleo: React.FC<{ it: Item; f: number; dur: number; fps: number }>
 // - salida: corte seco (con "sal", blur-fade).
 // tamaños: número 14,3 % del alto de tinta (cuerpo 0,159), etiqueta 3,7 %, título ≈8 %; los tres, alineados a la izquierda
 // por la TINTA (la etiqueta se compensa −0,06 em: con «1» queda a ras del número y a 3 px del título; depende del glifo). de: n puntos de progreso (n de total). linea: true → filete.
+// lleno (paso3: MOTION_CAPITULO): en la tira 17 lo que llena el cuadro es el mapa de al lado; el texto solo, sobre el lienzo, se quedaba en el
+// 12–24 % del ancho (reset-dopamina). Sin mapa llena el texto, centrado: camposgym 2:40 (56 × 50 %), Nate Gentile 5:19 (87 % de ancho), Yeray 1:03
+// (65 %), Aleix 4:00 (número del 29 % del alto). El número, 23,5 % del alto; el título, del ancho de la META, entre el 13 y el 34 % del alto por línea:
+// en una línea si cabe así, y si no en dos (por el «|», o por donde queden más parejas). Se mide con la letra de verdad, y si no cabe en su
+// zona, encoge todo a la vez. Las entradas son las medidas; el título, 8 f después del número (en las refs, 3–10). Deriva: se acerca un 1 %/s sin irse del centro.
+const LLENO = { num: 0.235, min: 0.13, max: 0.34, dos: 0.15, meta: 0.62, tope: 0.86 };
+const enDos = (t: string, an: (x: string) => number) => {
+  const p = t.split(" "); const cortes = p.slice(1).map((_, i) => [p.slice(0, i + 1).join(" "), p.slice(i + 1).join(" ")]);
+  return cortes.length ? cortes.reduce((a, b) => (Math.max(...b.map(an)) < Math.max(...a.map(an)) ? b : a)) : [t];
+};
+const CapituloLleno: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
+  const { W, H, u } = useU(); useLetra(F_ANCHA); const T = tema(it); const z = zonaPx(it, W, H); const num = it.num_en ?? 4, etq = num + 3, tit = Math.max(it.titulo_en ?? num + 8, num + 4);
+  const s = it.sal ? salida(f, dur, u, it.sal) : { o: 1, blur: 0 }; const k = f - num, kt = f - tit; const M = mayuscula(F_ANCHA, 800);
+  const an = (x: string) => ancho(x, F_ANCHA, 800, 100, 0.01) / 100;      // en em
+  const crudo = String(it.titulo ?? "").trim(), una = crudo.replace(/\s*\|\s*/g, " "); const meta = Math.min(LLENO.meta * W, 0.94 * z.w), tope = Math.min(LLENO.tope * W, z.w), c = (x: number) => (x * H) / M.alto;
+  const partido = crudo.split(/\s*\|\s*/), ls = !crudo ? [] : it.tam_titulo ? partido : an(una) * c(LLENO.min) <= tope ? [una] : partido.length > 1 ? partido : enDos(una, an);
+  const largo = Math.max(0.1, ...ls.map(an)); const ideal = it.tam_titulo ? it.tam_titulo * H : Math.min(tope / largo, Math.max(c(LLENO.min), Math.min(meta / largo, c(ls.length > 1 ? LLENO.dos : LLENO.max))));
+  const tilde = (x: string) => (CON_TILDE.test(x) ? 0.2 : 0);      // la tilde sube por encima de la mayúscula
+  // alturas de tinta, de arriba abajo
+  const nAlto = it.tam ? it.tam * H * M.alto : LLENO.num * H, tAlto = ideal * M.alto, seLee = acentoSeLee(it, T), aire = 0.042 * H + (seLee ? 0 : 0.03 * H), etqAlto = it.arriba ? 0.037 * H : 0;
+  const total = nAlto + aire + (etqAlto ? etqAlto + 0.042 * H : 0) + (it.linea ? 0.047 * H : 0) + ls.reduce((a, x, i) => a + tAlto * (1 + tilde(x) + (i ? 0.2 : 0)), 0) + (it.de ? 0.054 * H : 0);
+  const e = Math.min(1, z.h / total);
+  const tinta = (cuerpo: number): React.CSSProperties => ({ fontFamily: F_ANCHA, fontWeight: 800, fontSize: cuerpo, letterSpacing: "0.01em", height: cuerpo * M.alto, lineHeight: `${cuerpo * M.alto}px`, whiteSpace: "pre" });      // caja = tinta de la mayúscula
+  const baja = (cuerpo: number): React.CSSProperties => ({ position: "relative", top: cuerpo * (M.alto / 2 - M.base) });
+  const aNum: React.CSSProperties = { opacity: k < 0 ? 0 : tabla(k, CAP_NUM_OP), transform: capNumMueve(k), transformOrigin: "50% 100%" }, aTit = capTitulo(kt, u);
+  return (
+    <Zona it={it} style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flex: "none", transform: it.deriva === false || k <= 0 ? undefined : `scale(${(1 + 0.00033 * k).toFixed(5)}) rotate(0.01deg)` }}>{/* el giro no se ve: sin él, el navegador cuadra la letra pequeña a píxeles enteros y la etiqueta va a saltitos de 0,8 px */}
+        <div style={{ ...aNum, ...tinta((nAlto * e) / M.alto), position: "relative", color: seLee ? ACENTO : T.tinta, fontStyle: it.cursiva ? "italic" : undefined }}>
+          {seLee ? null : <div style={{ position: "absolute", inset: `${-0.11 * nAlto * e}px ${-0.16 * nAlto * e}px`, background: ACENTO, borderRadius: 0.07 * nAlto * e }} />}
+          <span style={baja((nAlto * e) / M.alto)}>{it.n}{it.punto ? <span style={{ color: T.tinta }}>.</span> : null}</span>
+        </div>
+        <div style={{ height: aire * e }} />
+        {it.arriba ? <div style={{ ...estilo(entrada(f - etq, u, 6, 0, 1, 5)), fontFamily: F_TXT, fontWeight: 600, fontSize: 0.051 * H * e, height: etqAlto * e, lineHeight: `${etqAlto * e}px`, color: T.claro ? TEMAS.claro.gris : T.gris, marginBottom: 0.042 * H * e, whiteSpace: "pre" }}>{it.arriba}</div> : null}
+        {it.linea ? <div style={{ width: 0.06 * W * interpolate(f - etq, [0, 3], [0, 1], CL), height: 0.005 * H, background: seLee ? ACENTO : T.tinta, marginBottom: 0.042 * H * e }} /> : null}
+        <div style={{ ...aTit, color: T.tinta, display: "flex", flexDirection: "column", alignItems: "center" }}>
+          {ls.map((x, i) => <div key={i} style={{ ...tinta(ideal * e), marginTop: tAlto * e * (tilde(x) + (i ? 0.2 : 0)) }}><span style={baja(ideal * e)}>{x}</span></div>)}
+        </div>
+        {it.de ? <div style={{ ...aTit, display: "flex", gap: 0.012 * H, marginTop: 0.042 * H * e }}>{Array.from({ length: it.de }, (_, i) => <div key={i} style={{ width: 0.012 * H, height: 0.012 * H, borderRadius: "50%", background: i < it.n ? (seLee ? ACENTO : T.tinta) : T.gris, opacity: i < it.n ? 1 : 0.45 }} />)}</div> : null}
+      </div>
+    </Zona>
+  );
+};
 export const Capitulo: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { W, H, u } = useU(); const T = tema(it); const num = it.num_en ?? 27, etq = num + 3, tit = Math.max(it.titulo_en ?? num + 46, num + 4);      // el título nunca antes que su número
   const s = it.sal ? salida(f, dur, u, it.sal) : { o: 1, blur: 0 }; const k = f - num, kt = f - tit;
-  const an: React.CSSProperties = { opacity: k < 0 ? 0 : tabla(k, [[0, 0.54], [1, 0.8], [2, 0.92], [3, 0.97], [4, 1]]),
-    transform: `skewX(${(-tabla(k, [[0, 6.6], [1, 5.6], [2, 4.3], [4, 3.1], [6, 1.9], [8, 1.2], [10, 0.7], [13, 0]])).toFixed(2)}deg) scale(${tabla(k, [[0, 1.19], [1, 1.06], [2, 1.02], [3, 1]]).toFixed(3)})`, transformOrigin: "0% 100%" };
-  const at: React.CSSProperties = { opacity: kt < 0 ? 0 : tabla(kt, [[0, 0.53], [1, 0.83], [2, 0.94], [3, 0.98], [4, 1]]), transform: `translateY(${(tabla(kt, [[0, 7], [3, 0]]) * u).toFixed(1)}px)` };
+  const an: React.CSSProperties = { opacity: k < 0 ? 0 : tabla(k, CAP_NUM_OP), transform: capNumMueve(k), transformOrigin: "0% 100%" }, at = capTitulo(kt, u);
   const tam = (it.tam ?? 0.159) * H; const dv = it.deriva === false ? 0 : Math.max(0, k);
   return (
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined }}>
@@ -613,14 +714,14 @@ export const Sello: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, d
 // ---------------------------------------------------------------- 14 + 25. píldoras y CTA
 export const Pildoras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
   const { H, u } = useU(); const T = tema(it); const xs: string[] = it.pildoras ?? []; const en: number[] = it.en ?? xs.map((_, i) => i * 5);
-  const tam = (it.tam ?? 0.045) * H; const activa: number = it.activa ?? -1;
+  const base = (it.tam ?? 0.045) * H; const letra = cuerpo(it, base * 0.72, H), tam = Math.max(base, letra / 1.05); const activa: number = it.activa ?? -1;
   return (
     <Zona it={it}>
       <div style={{ display: "flex", gap: tam * 0.35, flexWrap: "wrap", justifyContent: "center", maxWidth: "90%" }}>
         {xs.map((p, i) => (
           <div key={i} style={{ ...vida(f - en[i], dur - en[i], u, it, 5, 10, 1, 10), height: tam * 1.6, padding: `0 ${tam * 0.7}px`, borderRadius: tam, display: "flex", alignItems: "center",
             background: i === activa ? ACENTO : (T.claro ? "#14141C" : "rgba(255,255,255,.1)"), border: i === activa || T.claro ? undefined : `${u}px solid rgba(255,255,255,.18)`,
-            fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.72, color: i === activa ? "#0b0c10" : "#F2F2F5", whiteSpace: "nowrap" }}>{p}</div>
+            fontFamily: F_TXT, fontWeight: 700, fontSize: letra, color: i === activa ? "#0b0c10" : "#F2F2F5", whiteSpace: "nowrap" }}>{p}</div>
         ))}
       </div>
     </Zona>
@@ -631,7 +732,7 @@ export const Cta: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur
   return (
     <div style={{ position: "absolute", left: W / 2, bottom: H * 0.07, transform: "translateX(-50%)" }}>
       <div style={{ ...vida(f, dur, u, it, 6, 10, 1, 14), height: tam, padding: `0 ${tam * 0.55}px`, borderRadius: tam, background: "rgba(14,14,18,.88)", border: `${u}px solid rgba(255,255,255,.18)`,
-        display: "flex", alignItems: "center", gap: tam * 0.25, fontFamily: F_TXT, fontWeight: 700, fontSize: tam * 0.36, color: "#F2F2F5", whiteSpace: "nowrap" }}>
+        display: "flex", alignItems: "center", gap: tam * 0.25, fontFamily: F_TXT, fontWeight: 700, fontSize: cuerpo(it, tam * 0.36, H), color: "#F2F2F5", whiteSpace: "nowrap" }}>
         <div style={{ width: tam * 0.34, height: tam * 0.34, borderRadius: "50%", background: ACENTO }} />{it.texto ?? "Enlace en la descripción"}
       </div>
     </div>
@@ -646,10 +747,10 @@ export const Comparacion: React.FC<{ it: Item; f: number; dur: number }> = ({ it
     const gana = it.gana === (i ? "b" : "a"); const pierde = it.gana && !gana; const k = interpolate(f - g, [0, 8], [0, 1], { ...CL, easing: E.in_out });
     return (
       <div style={{ ...vida(f - i * 6, dur - i * 6, u, it, 6, 10, 1, 12), width: 0.3 * W, padding: 0.04 * H, borderRadius: 0.024 * H, background: T.panel, boxShadow: T.sombra,
-        outline: gana && k ? `${0.004 * H * k}px solid ${ACENTO}` : T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, opacity: pierde ? 1 - 0.5 * k : undefined, textAlign: "center" }}>
-        <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.034 * H, color: T.gris, textTransform: "uppercase", letterSpacing: "0.12em" }}>{x.titulo}</div>
+        outline: gana && k ? `${0.004 * H * k}px solid ${ACENTO}` : T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, opacity: pierde ? 1 - 0.5 * k : undefined, textAlign: "center", alignSelf: it.letra_min ? "stretch" : undefined }}>
+        <div style={{ fontFamily: F_TXT, fontWeight: 700, ...chico(it, 0.034 * H, H), color: T.gris, textTransform: "uppercase", letterSpacing: "0.12em" }}>{x.titulo}</div>
         <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: 0.12 * H, color: gana && (!T.claro || lum(ACENTO) < 0.45) ? ACENTO : T.panelTinta, margin: `${0.01 * H}px 0` }}>{x.valor}</div>
-        {x.nota ? <div style={{ fontFamily: F_TXT, fontWeight: 600, fontSize: 0.03 * H, color: T.panelTinta }}>{x.nota}</div> : null}
+        {x.nota ? <div style={{ fontFamily: F_TXT, fontWeight: 600, ...chico(it, 0.03 * H, H), color: T.panelTinta }}>{x.nota}</div> : null}
       </div>
     );
   };
@@ -678,7 +779,53 @@ export const Diagrama: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f
             <React.Fragment key={i}>
               {i ? <div style={{ width: 0.05 * W, height: 0.005 * H, background: T.gris, position: "relative" }}><div style={{ position: "absolute", inset: 0, background: acentoSeLee(it, T) ? ACENTO : T.tinta, transform: `scaleX(${linea})`, transformOrigin: "0 50%" }} /></div> : null}
               <div style={{ ...estilo(entrada(f - en[i], u, 6, 10, 1, 10)), width: nw, padding: `${0.03 * H}px ${0.02 * H}px`, borderRadius: 0.02 * H, background: T.panel, boxShadow: T.sombra,
-                outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, textAlign: "center", fontFamily: F_TXT, fontWeight: 800, fontSize: 0.042 * H, color: T.panelTinta }}>{n}</div>
+                outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, textAlign: "center", fontFamily: F_TXT, fontWeight: 800, fontSize: cuerpo(it, 0.042 * H, H), color: T.panelTinta }}>{n}</div>
+            </React.Fragment>
+          );
+        })}
+      </div>
+    </Zona>
+  );
+};
+
+// pista: false (paso3: MOTION_DIAGRAMA_PISTA). Con la pista gris puesta desde el principio, el diagrama empezaba con dos rayas sueltas y sin cajas
+// (reset-dopamina 2:48). Aquí una raya nunca sale antes que su caja: Adrián 1:07 y 23:26, Nate Gentile 12:16.
+// - cada raya se traza en 8 f, sin pista, DESDE que entra la caja a la que va;
+// - lo que hay va siempre centrado: en los 23 f anteriores a cada caja, el grupo se aparta y encoge para hacerle sitio (Adrián 23:32: 19 f a 25 fps,
+//   ×0,95; camposgym 1:20) y la caja nueva aparece ya en el suyo. Con pocas cajas, más grandes: hasta CADENA.esc veces, sin pasar de CADENA.caja del ancho;
+// - las cajas, iguales de alto, con la letra más grande que quepa (o hasta un 20 % menor, nunca por debajo del 3 % de mayúscula, si así se ahorra una
+//   línea). Si en fila no llega a ese 3 % (zona estrecha: tarjeta, partida; o muchas cajas), van en columna si así la letra sale mayor. Todo, dentro de su zona.
+const CADENA = { caja: 0.36, une: 0.05, une_col: 0.07, tam: 0.075, min: 0.03, esc: 1.3 };
+const DiagramaCadena: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, dur }) => {
+  const { W, H, u } = useU(); useLetra(F_TXT); const T = tema(it); const ns: string[] = it.nodos ?? []; const en: number[] = it.en ?? ns.map((_, i) => i * 14);
+  const N = Math.max(ns.length, 1), z = zonaPx(it, W, H), px = 0.022 * H; const s = fuera(f, dur, u, it);
+  const an = (x: string) => ancho(x, F_TXT, 800, 100) / 100;      // en em
+  const lineas = (t: string, max: number) => { let n = 1, l = ""; for (const w of t.split(" ")) { const j = l ? `${l} ${w}` : w; if (l && an(j) > max) { n++; l = w; } else l = j; } return n; };
+  const largo = Math.max(...ns.flatMap((t) => t.split(" ")).map(an), 0.1), min = (CADENA.min * H) / mayuscula(F_TXT, 800).alto;
+  const mide = (col: boolean) => {
+    const zw = (col ? 0.88 : 0.96) * z.w, zh = 0.92 * z.h, py = (col ? 0.022 : 0.036) * H; const tope = CADENA.caja * W, une = col ? Math.min(CADENA.une_col * H, (0.3 * zh) / N) : CADENA.une * W;
+    const a = Math.min(tope, col ? zw : (zw - (N - 1) * une) / N), hm = col ? (zh - (N - 1) * une) / N : zh; let v = { tam: 0.012 * H, h: 0.1 * H, n: 99, max: 99 }, t0 = 0;
+    for (let tam = CADENA.tam * H; tam > 0.012 * H && (!t0 || tam > Math.max(0.8 * t0, min)); tam *= 0.98) {
+      const max = (0.99 * (a - 2 * px)) / tam, ls = ns.map((t) => lineas(t, max)), n = ls.reduce((x, y) => x + y, 0), h = Math.max(...ls, 1) * tam * 1.2 + 2 * py;
+      if (largo <= max && Math.max(...ls) <= 3 && h <= hm && n < v.n) { v = { tam, h, n, max }; t0 = t0 || tam; }
+    }
+    const total = (k: number) => k * (col ? v.h : a) + (k - 1) * une;
+    const esc = (k: number) => Math.min(CADENA.esc, tope / a, zw / (col ? a : total(k)), zh / (col ? total(k) : v.h));      // con k cajas a la vista; con todas, 1
+    return { ...v, col, une, a, esc, hueco: (k: number) => (esc(k) * (total(N) - total(k))) / 2 };
+  };
+  const fila = mide(false), colu = mide(true); const d = fila.tam >= Math.min(min, colu.tam) ? fila : colu;
+  const sitio = (v: (k: number) => number) => ns.reduce((r, _, i) => (i ? r + (v(i + 1) - v(i)) * interpolate(f - en[i], [-23, 0], [0, 1], { ...CL, easing: E.in_out }) : r), v(1));
+  return (
+    <Zona it={it}>
+      <div style={{ display: "flex", flex: "none", flexDirection: d.col ? "column" : "row", alignItems: "center", opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur}px)` : undefined,
+        transform: `translate${d.col ? "Y" : "X"}(${sitio(d.hueco).toFixed(2)}px) scale(${sitio(d.esc).toFixed(5)}) rotate(0.035deg)` }}>{/* el giro no se ve: sin él la letra va a saltitos de hasta 1 px al encoger, y con 0,02° también (como en CapituloLleno, pero más giro) */}
+        {ns.map((n, i) => {
+          const p = interpolate(f - en[i], [0, 8], [0, 1], { ...CL, easing: E.in_out }), g = 0.005 * H;
+          return (
+            <React.Fragment key={i}>
+              {i ? <div style={{ flex: "none", width: d.col ? g : d.une, height: d.col ? d.une : g, background: acentoSeLee(it, T) ? ACENTO : T.tinta, transform: `rotate(-0.035deg) ${d.col ? `scaleY(${p})` : `scaleX(${p})`}`, transformOrigin: "0 0" }} /> : null}{/* la raya, sin el giro del grupo: se le veía un escalón de 1 px */}
+              <div style={{ ...estilo(i === 0 && it.sin_entrada ? ENTRADA1 : entrada(f - en[i], u, 6, 10, 1, 10)), flex: "none", boxSizing: "border-box", width: d.a, height: d.h, padding: `0 ${px}px`, borderRadius: 0.02 * H, background: T.panel, boxShadow: T.sombra,
+                outline: T.borde !== "transparent" ? `${u}px solid ${T.borde}` : undefined, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", fontFamily: F_TXT, fontWeight: 800, fontSize: d.tam, lineHeight: 1.2, color: T.panelTinta }}><span style={{ textWrap: lineas(n, d.max) === 2 ? "balance" : undefined } as React.CSSProperties}>{n}</span></div>
             </React.Fragment>
           );
         })}
@@ -699,7 +846,7 @@ export const Barras: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f, 
           const p = interpolate(f - en[i], [0, it.llenado_f ?? 24], [0, 1], { ...CL, easing: E.cub_out }); const a = entrada(f - en[i], u, 5, 8, 1, 0);
           return (
             <div key={i} style={{ marginBottom: 0.035 * H, opacity: a.o, filter: a.blur > 0.05 ? `blur(${a.blur}px)` : undefined }}>
-              <div style={{ display: "flex", justifyContent: "space-between", fontFamily: F_TXT, fontWeight: 700, fontSize: 0.036 * H, color: colorDe(it, T), marginBottom: 0.01 * H }}>
+              <div style={{ display: "flex", justifyContent: "space-between", fontFamily: F_TXT, fontWeight: 700, fontSize: cuerpo(it, 0.036 * H, H), color: colorDe(it, T), marginBottom: 0.01 * H }}>
                 <span>{b.txt}</span><span style={{ fontVariantNumeric: "tabular-nums" }}>{b.etiqueta ?? Math.round((b.valor ?? 0) * p)}</span>
               </div>
               <div style={{ height: 0.03 * H, borderRadius: 0.015 * H, background: T.claro ? "#E4E3E8" : "rgba(255,255,255,.1)", overflow: "hidden" }}>
@@ -718,7 +865,7 @@ export const Titular: React.FC<{ it: Item; f: number; dur: number }> = ({ it, f,
   const { W, H, u } = useU(); const T = tema(it);
   return (
     <div style={{ position: "absolute", left: W * (it.x ?? 0.07), top: H * (it.y ?? 0.1), maxWidth: W * 0.8, ...vida(f, dur, u, it, 6, 8, 1, 10) }}>
-      {it.arriba ? <div style={{ fontFamily: F_TXT, fontWeight: 700, fontSize: 0.028 * H, letterSpacing: "0.15em", textTransform: "uppercase", color: sobretitulo(it, T), marginBottom: 0.01 * H + (CON_TILDE.test(String(it.texto ?? "")) ? 0.12 * (it.tam ?? 0.075) * H : 0) }}>{it.arriba}</div> : null}
+      {it.arriba ? <div style={{ ...sobre(it, 0.028 * H, H), color: sobretitulo(it, T), marginBottom: 0.01 * H + (CON_TILDE.test(String(it.texto ?? "")) ? 0.12 * (it.tam ?? 0.075) * H : 0) }}>{it.arriba}</div> : null}
       <div style={{ fontFamily: F_ANCHA, fontWeight: 800, fontSize: (it.tam ?? 0.075) * H, lineHeight: 1.02, letterSpacing: "-0.015em", color: colorDe(it, T), textShadow: sombraTexto(it, u) }}>
         {String(it.texto ?? "").split(" ").map((w, i) => <React.Fragment key={i}><span style={(it.clave ?? []).map(norm).includes(norm(w)) ? enAcento(it, T) : undefined}>{w}</span>{" "}</React.Fragment>)}
       </div>
@@ -741,6 +888,9 @@ export const PiezaMotion: React.FC<{ it: Item; f: number; dur: number }> = ({ it
   const { fps, height } = useVideoConfig(); const fb = desenfoqueCorte(it, f);
   if (it.t === "m_lienzo") return <Lienzo it={it} f={f} desenfoque={fb} />;
   const p = <PiezaSola it={it} f={f} dur={dur} fps={fps} />;
+  // «vacia» (paso3): el presentador vuelve deslizándose o creciendo y la pieza, sea la que sea, se apaga entera antes de que la pise
+  // (la salida de § 2.3: opacidad lineal y desenfoque 0 → 10 px)
+  if (it.vacia) { const s = salida(f, dur, height / 1080, it.vacia); if (s.o < 1) return <AbsoluteFill style={{ opacity: s.o, filter: s.blur > 0.05 ? `blur(${s.blur.toFixed(2)}px)` : undefined }}>{p}</AbsoluteFill>; }
   return fb > 0.3 ? <AbsoluteFill style={{ filter: `blur(${(fb * height / 1080).toFixed(2)}px)` }}>{p}</AbsoluteFill> : p;
 };
 const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = ({ it, f, dur, fps }) => {
@@ -754,13 +904,13 @@ const PiezaSola: React.FC<{ it: Item; f: number; dur: number; fps: number }> = (
     case "m_clip": return <Clip it={it} f={f} dur={dur} />;
     case "m_iconos": return <Iconos it={it} f={f} dur={dur} fps={fps} />;
     case "m_tecleo": return <Tecleo it={it} f={f} dur={dur} fps={fps} />;
-    case "m_capitulo": return <Capitulo it={it} f={f} dur={dur} />;
+    case "m_capitulo": return it.lleno ? <CapituloLleno it={it} f={f} dur={dur} /> : <Capitulo it={it} f={f} dur={dur} />;
     case "m_slam": return <Slam it={it} f={f} dur={dur} />;
     case "m_sello": return <Sello it={it} f={f} dur={dur} />;
     case "m_pildoras": return <Pildoras it={it} f={f} dur={dur} />;
     case "m_cta": return <Cta it={it} f={f} dur={dur} />;
     case "m_comparacion": return <Comparacion it={it} f={f} dur={dur} />;
-    case "m_diagrama": return <Diagrama it={it} f={f} dur={dur} />;
+    case "m_diagrama": return it.pista === false ? <DiagramaCadena it={it} f={f} dur={dur} /> : <Diagrama it={it} f={f} dur={dur} />;
     case "m_barras": return <Barras it={it} f={f} dur={dur} />;
     case "m_titular": return <Titular it={it} f={f} dur={dur} />;
     case "m_3d": { const T = tema(it); return <Pieza3D it={it} f={f} C={{ claro: T.claro, tinta: T.tinta, gris: T.gris, panelTinta: T.panelTinta, fondo: T.fondo, seLee: acentoSeLee(it, T) }} />; }      // escena 3D (motion3d/)

@@ -1,10 +1,10 @@
 """Paso 5: audio final SIN música = voz montada + efectos de sonido puntuales, filtrado suave y -14 LUFS.
 Efectos: SOLO pegados a gráficos (título, capítulo, rótulo, mapa, cifra…), nunca en cada corte («a veces»).
 El mapa tipo -> (sonido, ganancia) se puede cambiar o vaciar en plan.py con SFX = {...}; los sonidos están en
-estudio/public/sonidos/. Salida: trabajo/mezcla.wav (sin normalizar, para el paso 6) y trabajo/audio_final.wav."""
+estudio/public/sonidos/. Y lo que se ve: el sonido propio de los recursos de SUENA (plan.py). Salida: trabajo/mezcla.wav (sin normalizar, para el paso 6) y trabajo/audio_final.wav."""
 import json, os, subprocess
 import numpy as np, soundfile as sf
-from comun import CAPAS_JSON, ESTUDIO, FPS, TRABAJO, ajuste
+from comun import CAPAS_JSON, ESTUDIO, F, FPS, TRABAJO, ajuste
 import plan      # después de comun: es quien mete la carpeta del vídeo en el path
 
 SR = 48000; SND = f"{ESTUDIO}/public/sonidos"
@@ -22,10 +22,16 @@ SFX = {"titulo": ("impact-bass-1", 0.30), "seccion": ("whoosh-short", 0.22), "tr
        # Ganancias igualadas por sonoridad con los de siempre (ping a 0,22 ≈ −38 LUFS en la mezcla); sonidos de CREDITOS.md.
        "maquina": ("maquina-escribir", 0.15), "cartela_dia": ("camara-foto-1", 0.3), "contador": ("ding", 0.05),
        "destello": ("whoosh-short", 0.14), "lista": ("ding", 0.06), "vidas": ("golpe-videojuego", 0.07),
-       "eliminado": ("impact-bass-2", 0.15), "marcador": ("click", 0.25)}
+       "eliminado": ("impact-bass-2", 0.15), "marcador": ("click", 0.25),
+       # Aparte (APARTES): el golpe cae en el fotograma en que se va el color. impact-bass-1 pega en el primer fotograma (el 2 tarda 10) y a 0,1 queda
+       # como en las refs, de 4 a 14 dB bajo la voz (medido en 9 golpes de 4 vlogs, 2026-12-25); a 0,25 sonaba más que ella.
+       "aparte": ("impact-bass-1", 0.1),
+       "boton": ("click", 0.3)}      # un clic en cada pulsación del botón de suscribirse ("clics" de su .json); None = mudo
 SFX = {**SFX, **ajuste("SFX", {})}                 # personal/<creador>/ajustes.py: cambia o quita (None) el de un tipo
-SFX = {k: v for k, v in getattr(plan, "SFX", SFX).items() if v}   # plan.py del vídeo: sustituye el mapa entero
+SFX = {k: v for k, v in {"boton": SFX["boton"], "aparte": SFX["aparte"], **getattr(plan, "SFX", SFX)}.items() if v}   # plan.py del vídeo: sustituye el mapa entero, menos el clic del botón y el golpe del aparte (se quitan con None)
 LUFS = ajuste("LUFS", -14)
+VOZ = "highpass=f=80,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=160:makeup=2"      # la voz en la mezcla: paso alto 80 Hz + compresión suave
+SUENA_DB = ajuste("SUENA_DB", (-12, -9))      # recursos de SUENA sin dB en el plan: respecto a la voz, con ella encima y si nadie habla
 import re
 DINERO = re.compile(r"[€$£¥]|\b(euros?|d[oó]lares?|dollars?|pesos?|d[ií]rhams?|libras?)\b", re.I)
 
@@ -38,6 +44,50 @@ def normalizar(entrada, salida):
                     f"loudnorm=I={LUFS}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true",
                     "-ar", str(SR), salida], check=True)
     return m
+
+
+def lo_que_se_ve(fx, y):
+    """SUENA de plan.py: cada recurso pedido suena con el audio de SU clip, desde el mismo segundo que la imagen y de corte a corte
+    (2 f de fundido), a los dB que se pidan por debajo de la voz de alrededor. paso3 lo deja en el plano («suena»). La voz no se toca.
+    No se pone, y se avisa, lo que ensucia: sin pista, casi mudo, con alguien hablando o si ya suena por ser la toma de la voz. Si
+    alguien habla lo dicen la transcripción y un detector de voz: la transcripción sola se salta a la gente del fondo.
+    Por qué: en 8 de 13 documentales (6 canales) se oye lo que se ve, y nuestro recurso sobre la voz salía mudo (2026-12-24)."""
+    from comun import SINCRO, Linea, bruto, palabras, video
+    from faster_whisper.vad import VadOptions, get_speech_timestamps
+    from scipy.signal import resample_poly
+    seg = []
+    for v in video():
+        if "suena" not in v: continue
+        u = seg[-1] if seg else None
+        if u and (u["clip"], u["o"] + u["n"], u["in"] + u["n"]) == (v["clip"], v["o"], v["in"]): u["n"] += v["n"]      # corte de escala: sigue siendo el mismo plano
+        else: seg.append(dict(v))
+    if not seg:
+        if getattr(plan, "SUENA", []): print("AVISO SUENA: no hay ningún recurso marcado en trabajo/video.json: lanza antes paso3_plan.py")
+        return
+    L = Linea(); db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); R = 16000; dichas = [(w["o0"], w["o1"]) for w in L.palabras if "o0" in w]
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f"{TRABAJO}/voz_fx_pre.wav", "-af", VOZ, "-ar", str(R), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    voz = np.frombuffer(raw, np.float32).reshape(-1, y.shape[1])      # como queda en la mezcla: contra eso se mide
+    def dicho(a, b): return [(max(p, a), min(q, b)) for p, q in dichas if min(q, b) - max(p, a) > 0]
+    for s in seg:
+        c, f0, n, t, (pide, vale) = s["clip"], s["o"], s["n"], s["in"] / FPS, s["suena"]; donde = f"{int(f0 / FPS // 60)}:{f0 / FPS % 60:04.1f} {c} ({t:.1f} s)"
+        p = next((p for p in L.piezas if p["o"] <= f0 < p["o"] + p["n"]), None); par = SINCRO.get(c)
+        off = None if not p or p["speed"] != 1 or not p["vol"] else 0 if p["clip"] == c else par[1] * FPS if par and par[0] == p["clip"] else None
+        if off is not None and abs(p["in"] + f0 - p["o"] + off - s["in"]) < 0.5 * FPS: print(f"AVISO SUENA: {donde}: es la misma toma que la voz y ya se oye; no se pone otra vez"); continue
+        raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{t:.4f}", "-t", f"{n / FPS:.4f}", "-i", bruto(c), "-map", "0:a:0", "-af", "highpass=f=80", "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
+        x = np.frombuffer(raw, np.float32).reshape(-1, 2)[:n * SR // FPS].copy(); w = int(0.4 * SR)
+        if not len(x): print(f"AVISO SUENA: {donde}: el clip no tiene pista de sonido ahí; sale mudo"); continue
+        if db(x) < -50: print(f"AVISO SUENA: {donde}: ese trozo está casi mudo ({db(x):.0f} dB); subirlo solo sacaría soplido: no se pone"); continue
+        try: dice = " ".join(q["p"].strip() for q in palabras(c) if min(q["fin"], t + n / FPS) - max(q["t"], t) > 0.1)
+        except SystemExit: dice = ""      # sin transcribir: queda el detector
+        oye = sum(q["end"] - q["start"] for q in get_speech_timestamps(resample_poly(x.mean(1), 1, 3).astype(np.float32), VadOptions(min_speech_duration_ms=250, speech_pad_ms=0))) / 16000
+        if (dice or oye >= 0.3) and not vale: print(f"AVISO SUENA: {donde}: ahí habla alguien ({f'«{dice[:60]}»' if dice else f'{oye:.1f} s según el detector de voz'}): no se pone. Otro trozo u otro clip; si lo ha escuchado una persona y vale, (ancla, dB, \"por qué\")"); continue
+        nivel = max(db(x), max(db(x[i:i + w]) for i in range(0, max(1, len(x) - w), w // 4)) - 6)      # un golpe suelto no pasa de 6 dB por encima de lo pedido
+        habla = sum(b - a for a, b in dicho(f0, f0 + n)) >= F(0.3); pide = SUENA_DB[0 if habla else 1] if pide is None else pide
+        cerca = next((d for d in (dicho(f0 - m, f0 + n + m) for m in (0, F(5), F(20))) if sum(b - a for a, b in d) >= F(1)), dichas)
+        g = (db(np.concatenate([voz[int(a * R / FPS):int(b * R / FPS)] for a, b in cerca])) if cerca else -18) + pide - nivel; real = pide + db(x) - nivel
+        k = min(2 * SR // FPS, len(x) // 4); x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
+        o = f0 * SR // FPS; x = x[:len(fx) - o]; fx[o:o + len(x)] += x * 10 ** (g / 20)
+        print(f"suena {donde}, {n / FPS:.1f} s, a {real:.0f} dB de la voz ({'con voz encima' if habla else 'sin voz'}{f'; pedidos {pide:.0f}, pero lleva un golpe fuerte' if real < pide - 1.5 else ''}); el clip, {g:+.0f} dB" + (f". Escuchado: {vale}" if vale else ""))
 
 
 if __name__ == "__main__":
@@ -130,9 +180,10 @@ if __name__ == "__main__":
             amp = np.abs(x).max(1); db = 20 if any(k in n for k in ("maquina", "click", "ding", "camara", "caja")) else 30
             umbral = max(10 ** (-45 / 20), amp.max() * 10 ** (-db / 20))
             on = np.where(amp > umbral)[0]
+            if amp.max(initial=0) < 0.001: mudos.add(n); print(f"AVISO: el sonido {n} está MUDO (pico por debajo de −60 dB): no se oirá nada; elige otro (estudio/public/sonidos/)")
             cache[(n, vel)] = x[max(0, on[0] - SR // 200):] if len(on) else x
         return cache[(n, vel)]
-    fx = np.zeros_like(y); n = 0
+    fx = np.zeros_like(y); n = 0; mudos = set()      # mudos: archivos sin sonido; no cuentan como efecto
 
     def momentos(it):
         """Fotogramas (desde la entrada de la pieza) en que suena: el CAMBIO de cada pieza de juego, o la entrada."""
@@ -140,21 +191,26 @@ if __name__ == "__main__":
         t = it["t"]
         if t == "lista": return sorted(int(x) for x in (it.get("marca") or {}).values())
         if t == "vidas": return [int(it["pierde_en"])] if it.get("pierde_en") is not None else []
+        if t == "boton": return [round(c / it["caja"]["fps"] / float(it.get("vel", 1)) * FPS) for c in it["caja"].get("clics", [])]
         if t == "contador": return [int(it.get("dur_f", 28))]
+        if it.get("valores"): return [k for (_, a), (k, b) in zip(it["valores"], it["valores"][1:]) if abs(b - a) > 1 and not any(x <= k < y for x, y in it.get("oculto", []))]      # el contador que salta: solo donde se SALTA números; de uno en uno sería un metrónomo
         if t == "marcador": return [0] if it.get("desde") is not None and it.get("desde") != it.get("hasta") else []
         return [0]
 
     for it in C["items"]:
+        if it["t"] == "titulo" and not it.get("snd") and "titulo" not in SFX and not getattr(plan, "PISTAS", []):      # casa-creadores v1: 4 s sin voz, sin música y sin efecto
+            print(f"AVISO SILENCIO: el título de {it['f0'] / FPS:.1f} s no lleva ni música (PISTAS) ni efecto (el estilo lo deja mudo): pon música o \"snd\": [\"impact-bass-1\", 0.3] en TITULO")
         for nombre, g, en, *dur in it.get("sons", []):     # estilo motion: varios sonidos por pieza [archivo, ganancia, fotograma desde su entrada (puede ser < 0), duración en f]
             s0 = snd(nombre) * g
             if dur:      # tecleo: se repite lo que dura escribir y se apaga en 20 ms
                 L_ = int(dur[0]) * SR // FPS; s0 = np.tile(s0, (L_ // max(len(s0), 1) + 1, 1))[:L_].copy(); k = min(len(s0), SR // 50); s0[-k:] *= np.linspace(1, 0, k)[:, None]
             o = max(0, (it["f0"] + int(en)) * SR // FPS)
-            if o < len(fx): s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += 1
+            if o < len(fx): s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += nombre not in mudos
         if not it.get("snd") and it["t"] not in SFX and "dinero" in SFX and DINERO.search(str(it.get("txt", "")) + " " + str(it.get("sub", ""))):
             it = {**it, "snd": SFX["dinero"]}
         if it.get("snd") or it["t"] in SFX:      # "snd_en": fotogramas desde la entrada (el CAMBIO: casilla, vida, X); "snd": [archivo, ganancia, velocidad?] en el item (botones, gráficos propios) manda sobre el mapa por tipo
-            nombre, g, *v = it.get("snd") or SFX[it["t"]]; base = snd(nombre, float(v[0]) if v else 1.0) * g
+            nombre, g, *v = it.get("snd") or SFX[it["t"]]; g *= 0.5 if it.get("valores") and not it.get("snd") else 1      # el contador que salta, flojo: en las refs va mudo
+            base = snd(nombre, float(v[0]) if v else 1.0) * g
             if it["t"] == "maquina" and not it.get("snd"):      # el tecleo dura lo que se tarda en escribir el lema
                 L_ = int(np.ceil(len(str(it.get("txt", ""))) / float(it.get("cps", 1)))) * SR // FPS
                 s0 = np.tile(base, (L_ // max(len(base), 1) + 1, 1))[:L_].copy(); k = min(len(s0), SR // 50); s0[-k:] *= np.linspace(1, 0, k)[:, None]
@@ -162,11 +218,13 @@ if __name__ == "__main__":
             for m_ in momentos(it):
                 o = (it["f0"] + m_) * SR // FPS
                 if o >= len(fx): continue
-                s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += 1
-    sf.write(f"{TRABAJO}/voz_fx_pre.wav", y, SR); sf.write(f"{TRABAJO}/fx.wav", fx, SR)
-    # voz: paso alto 80 Hz + compresión suave; luego mezcla con efectos
+                s = s0[:len(fx) - o]; fx[o:o + len(s)] += s; n += nombre not in mudos
+    for a in json.load(open(f"{TRABAJO}/video.json")).get("apartes", []):      # el golpe del aparte (paso3) se apaga con él: los graves de la librería son un zumbido de 2 s
+        s = a.get("snd", SFX.get("aparte")); o, D = a["f0"] * SR // FPS, (a["f1"] - a["f0"]) * SR // FPS
+        if s: s0 = snd(s[0])[:D] * s[1]; fx[o:o + len(s0)] += s0 * (1 - np.arange(len(s0)) / D)[:, None] ** 2; n += s[0] not in mudos
+    sf.write(f"{TRABAJO}/voz_fx_pre.wav", y, SR); lo_que_se_ve(fx, y); sf.write(f"{TRABAJO}/fx.wav", fx, SR)
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{TRABAJO}/voz_fx_pre.wav", "-i", f"{TRABAJO}/fx.wav", "-filter_complex",
-                    "[0:a]highpass=f=80,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=160:makeup=2[v];[v][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]", f"{TRABAJO}/mezcla.wav"], check=True)
+                    f"[0:a]{VOZ}[v];[v][1:a]amix=inputs=2:normalize=0[m]", "-map", "[m]", f"{TRABAJO}/mezcla.wav"], check=True)
     m = normalizar(f"{TRABAJO}/mezcla.wav", f"{TRABAJO}/audio_final.wav")
     print(f"{n} efectos; entrada {m['input_i']} LUFS, LRA {m['input_lra']}")
     r = subprocess.run(["ffmpeg", "-nostdin", "-i", f"{TRABAJO}/audio_final.wav", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr

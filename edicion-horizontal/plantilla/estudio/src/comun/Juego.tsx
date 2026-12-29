@@ -33,23 +33,42 @@ export const Destello: React.FC<{ f: number; dur: number; it: Item }> = ({ f, du
 // contorno, solo sombra suave; etiqueta CENTRADA debajo, misma familia 800, mayúscula ~40 % de la de la cifra, en una o dos
 // líneas («|» parte; interlineado 1,0). Bloque centrado sobre sí mismo, a ~2 % del borde lateral y ~3 % del de arriba.
 // Si trae `desde`, la cifra va de `desde` a `hasta` en `dur_f` f (salto seco con dur_f = 0, como THE FEZZ).
+// Con `valores` ([[fotograma, cifra], …]; paso3, MARCADORES con una lista) es el contador que SALTA: cambia de golpe en cada uno. Con etiqueta,
+// el bloque mide desde el principio lo que su cifra más ancha, para que al pasar de 9 a 10 la etiqueta no se mueva. Pasada la `meta`, en amarillo (JJW).
 export const Marcador: React.FC<{ f: number; it: Item }> = ({ f, it }) => {
   const { height: H, width: W } = useVideoConfig();
+  if (it.oculto?.some(([a, b]: [number, number]) => f >= a && f < b)) return null;      // debajo hay un plano de otro momento (Momento)
   const hasta = Number(it.hasta ?? 0), desde = it.desde ?? hasta, d = it.dur_f ?? 12;
-  const v = d > 0 ? interpolate(f, [0, d], [desde, hasta], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }) : (f >= 0 ? hasta : desde);
-  const num = Math.round(v).toLocaleString(it.idioma === "en" ? "en-US" : "es-ES");
+  const vs: [number, number][] | undefined = it.valores;
+  const v = vs ? (vs.filter(([k]) => f >= k).pop() ?? vs[0])[1] : d > 0 ? interpolate(f, [0, d], [desde, hasta], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }) : (f >= 0 ? hasta : desde);
+  const cifra = (x: number) => <>{it.prefijo ?? ""}{Math.round(x).toLocaleString(it.idioma === "en" ? "en-US" : "es-ES")}{it.sufijo ?? ""}</>;
   const fs = H * (it.alto ?? 0.097), fam = fuente(it.fuente ?? "Montserrat", F_ANCHA), e = it.esquina ?? "si";
   const sombra = `0 ${H * 0.003}px ${H * 0.012}px rgba(0,0,0,.45)`;
   const pos: React.CSSProperties = { position: "absolute", display: "flex", flexDirection: "column", alignItems: "center", textShadow: sombra, color: it.color ?? "white" };
   if (e[0] === "s") pos.top = H * 0.03; else pos.bottom = H * 0.03;
   if (e[1] === "i") pos.left = W * 0.02; else pos.right = W * 0.02;
+  const letra: React.CSSProperties = { fontFamily: fam, fontWeight: 900, fontSize: fs, lineHeight: 1 };
   return (
     <AbsoluteFill>
       <div style={pos}>
-        <div style={{ fontFamily: fam, fontWeight: 900, fontSize: fs, lineHeight: 1 }}>{it.prefijo ?? ""}{num}{it.sufijo ?? ""}</div>
+        {vs && it.etiqueta ? vs.map(([k, x]) => <div key={k} style={{ ...letra, height: 0, visibility: "hidden" }}>{cifra(x)}</div>) : null}
+        <div style={{ ...letra, ...(it.meta != null && Math.round(v) > it.meta ? { color: it.color_meta ?? "#FFD60A" } : {}) }}>{cifra(v)}</div>
         {it.etiqueta ? <div style={{ fontFamily: fam, fontWeight: 800, fontSize: fs * 0.4, lineHeight: 1.0, textAlign: "center", textTransform: "uppercase", marginTop: fs * 0.04 }}>
           {String(it.etiqueta).split("|").map((l: string, k: number) => <div key={k}>{l}</div>)}</div> : null}
       </div>
+    </AbsoluteFill>
+  );
+};
+
+// LO QUE NO ES DE AHORA (BROLL con "momento"; paso3): MÁS ADELANTE / ANTES mientras se ve un plano de otro momento. Medido en 6 etiquetas de Jesse
+// James West y MrBeast (2026-12-25): arriba a la izquierda, x 1,7–3,2 %, mayúscula del 4,9–5,8 % del alto (aquí, 5,6), geométrica muy negra, quieta y muda.
+// La letra del marcador, con contorno: va sobre cielos y paredes claras. `bordes` (0–1): cuánto se oscurecen las esquinas; sin él, la imagen no se toca.
+export const Momento: React.FC<{ it: Item }> = ({ it }) => {
+  const { height: H, width: W } = useVideoConfig();
+  return (
+    <AbsoluteFill>
+      {it.bordes ? <AbsoluteFill style={{ background: `radial-gradient(farthest-corner, transparent 45%, rgba(0,0,0,${it.bordes}))` }} /> : null}
+      <div style={{ position: "absolute", left: W * 0.02, top: H * 0.03, whiteSpace: "nowrap", fontFamily: fuente("Montserrat", F_ANCHA), fontWeight: 900, fontSize: H * 0.08, lineHeight: 1, color: "white", ...contorno(H * 0.003) }}>{it.txt}</div>
     </AbsoluteFill>
   );
 };
@@ -229,11 +248,12 @@ export const Eliminado: React.FC<{ f: number; it: Item }> = ({ f, it }) => {
   );
 };
 
-export const TIPOS_JUEGO = new Set(["destello", "marcador", "barra", "lista", "vidas", "eliminado"]);
+export const TIPOS_JUEGO = new Set(["destello", "marcador", "momento", "barra", "lista", "vidas", "eliminado"]);
 
 export const PiezaJuego: React.FC<{ f: number; dur: number; it: Item }> = ({ f, dur, it }) => {
   if (it.t === "destello") return <Destello f={f} dur={dur} it={it} />;
   if (it.t === "marcador") return <Marcador f={f} it={it} />;
+  if (it.t === "momento") return <Momento it={it} />;
   if (it.t === "barra") return <Barra f={f} it={it} />;
   if (it.t === "lista") return <Lista f={f} dur={dur} it={it} />;
   if (it.t === "vidas") return <Vidas f={f} it={it} />;

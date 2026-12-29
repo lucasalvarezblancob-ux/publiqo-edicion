@@ -8,12 +8,12 @@ Uso:  paso4_render.py capas [TOPE_SEG]     con TOPE_SEG no empieza otro rango pa
       paso4_render.py unir ../AAAA-MM-DD_<slug>.mp4
 Reanudable: lo que ya existe no se repite. Si cambias el plan, borra trabajo/tramos (y trabajo/capas si cambian los
 gráficos o sus rangos). El color del bruto no se toca: sin filtros de color, salida bt709 limitada (la única excepción es
-un fail pedido en FALLOS, que va en blanco y negro).
+lo que se pide: un fail, FALLOS, o un aparte, APARTES).
 Brutos HDR (iPhone): `tramos` hace antes, solo, la copia SDR de los trozos que se usan (sdr.py)."""
 import glob, json, os, shutil, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from comun import COMP, ESTUDIO, FPS, SLUG, TRABAJO, filtro_look, fuente, look_efectivo
-from dinamica import filtro_zoom
+from dinamica import avance_ff, color, columna, empuje, filtro_zoom
 
 V = json.load(open(f"{TRABAJO}/video.json")); OUT = os.path.abspath(TRABAJO); LOOK = filtro_look()
 os.makedirs(f"{TRABAJO}/capas", exist_ok=True); os.makedirs(f"{TRABAJO}/tramos", exist_ok=True)
@@ -59,7 +59,11 @@ def capas(tope=0):
         if os.path.exists(o): continue
         if tope and time.time() - t > tope:
             n = sum(not os.path.exists(f"{OUT}/capas/c{x}.mov") for x, _ in V["rangos"]); print(f"capas: quedan {n} rangos; relanza para seguir"); sys.exit(3)
-        r = subprocess.run([NPX, "remotion", "render", f"build-{SLUG}", COMP, o + ".tmp.mov", "--config=remotion.capas.config.ts", f"--frames={a}-{b - 1}", *_gl(a, b), f"--concurrency={HILOS}"], cwd=ESTUDIO, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        for h in (HILOS, max(1, HILOS // 2)):      # un corte suelto del navegador (memoria, red local: ERR_NO_BUFFER_SPACE a los 23 min, 2026-12-28) no tira todo el vídeo: esa capa se repite una vez con la mitad
+            r = subprocess.run([NPX, "remotion", "render", f"build-{SLUG}", COMP, o + ".tmp.mov", "--config=remotion.capas.config.ts", f"--frames={a}-{b - 1}", *_gl(a, b), f"--concurrency={h}"], cwd=ESTUDIO, capture_output=True, text=True, encoding="utf-8", errors="replace")
+            if not r.returncode: break
+            print(f"capa {a}-{b}: falló con {h} hilos" + (f"; la repito con {max(1, HILOS // 2)}" if h == HILOS and HILOS > 1 else ""), flush=True)
+            if HILOS == 1: break
         if r.returncode: print(r.stdout[-1500:], r.stderr[-1500:]); sys.exit(1)
         os.replace(o + ".tmp.mov", o); print(f"capa {a}-{b} lista ({time.time() - t:.0f} s)", flush=True)
     print(f"capas: {time.time() - t:.0f} s")
@@ -103,11 +107,18 @@ def tramo(i, enc, sin_capas=False):
             P = json.load(open(pj + ".json")); m = len(tr) + len(parches); parches.append(pj + ".mov")
             f = (f"[{m}:v]setpts=PTS-STARTPTS,scale=out_color_matrix=bt709:out_range=limited,format=yuva420p[p{j}_{q}];" + f[:-1] +
                  f"[r{j}_{q}];[r{j}_{q}][p{j}_{q}]overlay=x={P['x']}:y={P['y']}:eof_action=pass,")
-        if v.get("bn"): f += "hue=s=0,"      # fail (FALLOS en plan.py): blanco y negro solo en ese tramo
-        f += filtro_zoom(v)
+        f += color(v) + filtro_zoom(v) + empuje(v)      # color: solo en un fail (FALLOS) o en un aparte (APARTES); empuje: solo con un PANEL al lado
         f += f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={v['n']},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{j}]"; fc.append(f)
     for p in parches: cmd += ["-i", p]
     fc.append("".join(f"[v{j}]" for j in range(len(tr))) + f"concat=n={len(tr)}:v=1:a=0[b0]"); n = len(tr) + len(parches); k = 0
+    # panel al lado de la cara (PANEL): sus clips seguidos en una columna que entra y se va; debajo, el plano ya se ha corrido (dinamica.empuje)
+    for p in {v["panel"]["f0"]: v["panel"] for v in tr if v.get("panel")}.values():
+        for j, q in enumerate(p["planos"]):
+            ent, _ = fuente(q["clip"], q["in"] / FPS, q["n"] / FPS, exigir=True); cmd += [*ent[:-2], "-t", f"{q['n'] / FPS + 0.5:.3f}", *ent[-2:]]
+            fc.append(f"[{n + j}:v]setpts=PTS-STARTPTS,fps={FPS}," + (LOOK + "," if LOOK else "") + columna(q, p["px"]) + f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={q['n']},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[q{k}_{j}]")
+        a = p["f0"] - T0; A = avance_ff(p, f"(round(t*{FPS})-{a})"); x = f"{p['px']}*({A}-1)" if p["lado"] == "izq" else f"W-{p['px']}*{A}"
+        fc.append("".join(f"[q{k}_{j}]" for j in range(len(p["planos"]))) + f"concat=n={len(p['planos'])}:v=1:a=0,settb=AVTB,setpts=PTS+({a}-0.3)/{FPS}/TB[q{k}];"
+                  f"[b{k}][q{k}]overlay=x='{x}':y=0:enable='between(n,{a},{a + p['n'] - 1})':eof_action=repeat[b{k + 1}]"); n += len(p["planos"]); k += 1
     for a, b in ([] if sin_capas else V["rangos"]):
         if a >= T0 and b <= T1:
             cmd += ["-i", f"{TRABAJO}/capas/c{a}.mov"]
@@ -122,7 +133,7 @@ def tramo(i, enc, sin_capas=False):
     for v in ([] if sin_capas else tr):
         for pj in sorted(glob.glob(f"{TRABAJO}/detras/p{v['o']}_*.json")):
             P = json.load(open(pj)); cmd += ["-i", pj[:-5] + ".mov"]
-            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+{P['f0'] - v['o']}/{FPS}/TB,format=rgba," + filtro_zoom(v, P['f0'] - v['o']) +
+            fc.append(f"[{n}:v]settb=AVTB,setpts=PTS-STARTPTS+{P['f0'] - v['o']}/{FPS}/TB," + color(v, f_ini=P['f0'] - v['o']) + "format=rgba," + filtro_zoom(v, P['f0'] - v['o']) +
                       f"setpts=PTS+({v['o'] - T0}-0.3)/{FPS}/TB,format=yuva420p[d{k}];[b{k}][d{k}]overlay=enable='between(n,{P['f0'] - T0},{P['f1'] - T0 - 1})':eof_action=repeat[b{k + 1}]")
             n += 1; k += 1
     fc.append(f"[b{k}]format=yuv420p[out]")

@@ -16,16 +16,17 @@ Valen para cualquier estilo. Se elige por el vídeo, no por el estilo: ¿hay una
 enseñan qué va a pasar en el vídeo, elegidos para dar **curiosidad y ganas de verlo**. Nunca planos de relleno ni
 de transición (caminar, coche, pasillo). Cada clip tiene que responder a «¿por qué querría alguien ver esto?»: un
 momento de acción o de reacción, un sitio espectacular, una promesa (algo que se ve empezar y no acabar).
-**Kit de intros** (`estudio/src/comun/Intro.tsx`; se piden en el `plan.py` del vídeo, ver la cabecera de `paso3_plan.py`):
-`PARTIDAS` (etiqueta partida «izq | der», 2.ª palabra a +11 f), `MAQUINA` (lema a máquina, 1 letra/f, sobre negro),
-`CONTADORES` (cifra que sube con frenada en ~28 f), `CARTELAS_DIA` (destello → negro con texto → destello) y `OSCURECER`
-(fondo al 50 % bajo un rótulo). **Texto por detrás de la persona**: `DETRAS = [(ancla, segundos)]` en el `plan.py` +
-`detras.py` (recorta a la persona desde el bruto y `paso4_render.py` la pone encima de los gráficos con el zoom de su
-plano; mirar `detras.py hoja`). Al lado de la persona (de serie) o centrado detrás de la cabeza (`{"detras": "centro"}`
-en el golpe): el título dentro del gancho es su sitio natural. **Cuándo sí, cuánto y cuándo no**: `preferencias.md` →
-Marca y estilo (desde 2026-12-14 se propone por iniciativa propia, 1–3 por vídeo). Un vídeo que no los lleva sale exactamente igual. Pendiente: estrobo desde el EDL,
-cortes del tráiler pegados al acento, foto que encoge a tarjeta, zoom animado a cámara y
-comprobador de sincronía (cada ilustración en su palabra).
+**Kit de intros** (`estudio/src/comun/Intro.tsx`; se piden en el `plan.py` del vídeo, ver la cabecera de
+`paso3_plan.py`): `PARTIDAS` (etiqueta partida «izq | der», 2.ª palabra a +11 f), `MAQUINA` (lema a máquina, 1 letra/f,
+sobre negro), `CONTADORES` (cifra que sube con frenada en ~28 f), `CARTELAS_DIA` (destello → negro con el texto al 4 %
+del alto, `CARTELA_DIA_ALTO` → destello) y `OSCURECER` (fondo al 50 % bajo un rótulo). **Texto por detrás de la
+persona**: `DETRAS = [(ancla, segundos)]` en el `plan.py` + `detras.py` (recorta a la persona desde el bruto y
+`paso4_render.py` la pone encima de los gráficos con el zoom de su plano; mirar `detras.py hoja`). Al lado de la persona
+(de serie) o centrado detrás de la cabeza (`{"detras": "centro"}` en el golpe): el título dentro del gancho es su sitio
+natural. **Cuándo sí, cuánto y cuándo no**: `preferencias.md` → Marca y estilo (desde 2026-12-14 se propone por
+iniciativa propia, 1–3 por vídeo). Un vídeo que no los lleva sale exactamente igual. Pendiente: estrobo desde el EDL,
+cortes del tráiler pegados al acento, foto que encoge a tarjeta, zoom animado a cámara y comprobador de sincronía (cada
+ilustración en su palabra).
 Los números y la receta de cada una salen de las fichas (`refs/dinamicos/alessio-pierucci/`, `refs/dinamicos/nil-ogt/`)
 y se escriben aquí cuando acabe el estudio. Mientras, la estructura de serie de abajo sigue siendo la de siempre.
 
@@ -46,7 +47,8 @@ Reglas:
     del creador troceada o sobre su voz en off. Guion: qué es esto → por qué importa (peligro, dinero, rareza, reto) →
     promesa de lo que se va a ver.
   - *Tráiler en directo* (tipo Paul Cuffaro): 4–6 momentos con su sonido original, 2,2–2,5 s por plano; la música se
-    apaga 2–3 veces para dejar una frase limpia; el último plano es el más largo y deja la sorpresa sin enseñar.
+    apaga de 1 a 5 veces para dejar una frase limpia y vuelve en un corte; el último plano suele ser el más largo y deja
+    la sorpresa sin enseñar.
 - 2026-11-17 — **Tráiler-resumen: planos cortos, llamativos y un animal (o momento) distinto en cada uno.** Una frase
   general («tenemos más de 100 animales repartidos por todo el territorio») no lleva UN plano de 6 s: lleva 2–3 planos de
   1,5–2 s de lo más espectacular (en un canal de animales: el lagarto caimán, los uromastyx, las ranas), con
